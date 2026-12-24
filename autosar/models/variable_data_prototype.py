@@ -41,18 +41,11 @@ __NAMESPACE__ = "http://autosar.org/schema/r4.0"
 @dataclass(kw_only=True)
 class VariableDataPrototype:
     """
-    @RESTRICT_TO_STANDARD:CP:AP!
-
-    A VariableDataPrototype is used to contain values in an ECU
-    application. This means that most likely a VariableDataPrototype
-    allocates "static" memory on the ECU. In some cases optimization
-    strategies might lead to a situation where the memory allocation can be
-    avoided. In particular, the value of a VariableDataPrototype is likely
-    to change as the ECU on which it is used executes.
-    @RESTRICT_TO_STANDARD:FO! A VariableDataPrototype is used to contain
-    arbitrary values in a software component. In particular, the value of a
-    VariableDataPrototype is likely to change over its lifetime.
-    @END_RESTRICT_TO_STANDARD!
+    A [ARTechTerm{VariableDataPrototype}] represents a formalized generic
+    piece of information that is typically mutable by the application
+    software layer. [ARTechTerm{VariableDataPrototype}] is used in various
+    contexts and the specific context gives the otherwise generic
+    [ARTechTerm{VariableDataPrototype}] a dedicated semantics.
 
     :ivar short_name: This specifies an identifying shortName for the
         object. It needs to be unique within its context and is intended
@@ -80,12 +73,31 @@ class VariableDataPrototype:
         Values). These are not intended as documentation but are mere
         design notes.
     :ivar sw_data_def_props: This property allows to specify data
-        definition properties which apply on data prototype level.
+        definition properties which apply on data prototype level. This
+        aggregation contains a variation point although it is not
+        variant. Therefore, this variation point shall not exist in
+        models. See constr_2638.
     :ivar type_tref: This represents the corresponding data type.
     :ivar init_value: Specifies initial value(s) of the
-        VariableDataPrototype
+        VariableDataPrototype This aggregation contains a variation
+        point although it is not variant. Therefore, this variation
+        point shall not exist in models. See constr_2638.
     :ivar variation_point: This element was generated/modified due to an
-        atpVariation stereotype.
+        atpVariation stereotype. Applicable for:
+        ApplicationInterface.indication Applicable for:
+        BswInternalBehavior.arTypedPerInstanceMemory Applicable for:
+        BswModuleDescription.providedData Applicable for:
+        BswModuleDescription.requiredData Applicable for:
+        InternalBehavior.staticMemory Applicable for:
+        ServiceInterface.event Applicable for:
+        SwcInternalBehavior.arTypedPerInstanceMemory Applicable for:
+        SwcInternalBehavior.explicitInterRunnableVariable Applicable
+        for: SwcInternalBehavior.implicitInterRunnableVariable Not
+        Applicable for: BulkNvDataDescriptor.bulkNvBlock Not Applicable
+        for: DiagnosticSovdAccessArgument.contentObject Not Applicable
+        for: NvBlockDescriptor.ramBlock Not Applicable for:
+        NvDataInterface.nvData Not Applicable for:
+        SenderReceiverInterface.dataElement
     :ivar s: Checksum calculated by the user's tool environment for an
         ArObject. May be used in an own tool environment to determine if
         an ArObject has changed. The checksum has no semantic meaning

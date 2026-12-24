@@ -55,7 +55,7 @@ class ConsistencyNeeds:
         Values). These are not intended as documentation but are mere
         design notes.
     :ivar blueprint_policys: This role indicates whether the
-        blueprintable element will be modifiable or not motifiable.
+        blueprintable element will be modifiable or not modifiable.
     :ivar short_name_pattern: This attribute represents the pattern
         which shall be used to build the shortName of the derived
         elements. As of now it is modeled as a String.  In general it
@@ -67,32 +67,26 @@ class ConsistencyNeeds:
         etc.)
     :ivar dpg_does_not_require_coherencys: This group of
         VariableDataPrototypes does not require coherency with respect
-        to the implicit communication behavior. The upper multiplicity
-        of this role has been increased to * due to resolving an
-        atpVariation stereotype. The previous value was -1.
+        to the implicit communication behavior.
     :ivar dpg_requires_coherencys: This group of VariableDataPrototypes
         requires coherency with respect to the implicit communication
         behavior, i.e. all read and write access to
         VariableDataPrototypes in the DataPrototypeGroup by the
         RunnableEntitys of the RunnableEntityGroup need to be handled in
-        a coherent manner. The upper multiplicity of this role has been
-        increased to * due to resolving an atpVariation stereotype. The
-        previous value was -1.
+        a coherent manner.
     :ivar reg_does_not_require_stabilitys: This group of
         RunnableEntities does not require stability with respect to the
-        implicit communication behavior. The upper multiplicity of this
-        role has been increased to * due to resolving an atpVariation
-        stereotype. The previous value was -1.
+        implicit communication behavior.
     :ivar reg_requires_stabilitys: This group of RunnableEntities
         requires stability with respect to the implicit communication
         behavior, i.e. all read and write access to
         VariableDataPrototypes in the DataPrototypeGroup by the
         RunnableEntitys of the RunnableEntityGroup need to be handled in
-        a stable manner. The upper multiplicity of this role has been
-        increased to * due to resolving an atpVariation stereotype. The
-        previous value was -1.
+        a stable manner.
     :ivar variation_point: This element was generated/modified due to an
-        atpVariation stereotype.
+        atpVariation stereotype. Applicable for:
+        ConsistencyNeedsBlueprintSet.consistencyNeeds Applicable for:
+        SwComponentType.consistencyNeeds
     :ivar s: Checksum calculated by the user's tool environment for an
         ArObject. May be used in an own tool environment to determine if
         an ArObject has changed. The checksum has no semantic meaning

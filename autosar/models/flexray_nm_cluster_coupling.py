@@ -18,7 +18,8 @@ class FlexrayNmClusterCoupling:
     FlexRay clusters.
 
     :ivar variation_point: This element was generated/modified due to an
-        atpVariation stereotype.
+        atpVariation stereotype. Applicable for:
+        NmConfig.nmClusterCoupling
     :ivar coupled_cluster_refs: Reference to coupled FlexRay Clusters.
     :ivar nm_control_bit_vector_enabled: Enables control bit vector
         support.

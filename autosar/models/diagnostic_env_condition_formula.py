@@ -3,7 +3,11 @@ from __future__ import annotations
 from dataclasses import dataclass, field
 
 from .diagnostic_env_data_condition import DiagnosticEnvDataCondition
+from .diagnostic_env_data_element_condition import (
+    DiagnosticEnvDataElementCondition,
+)
 from .diagnostic_env_mode_condition import DiagnosticEnvModeCondition
+from .diagnostic_env_sovd_data_condition import DiagnosticEnvSovdDataCondition
 from .diagnostic_logical_operator_enum import DiagnosticLogicalOperatorEnum
 from .positive_integer import PositiveInteger
 
@@ -109,6 +113,16 @@ class DiagnosticEnvConditionFormula:
                 },
             )
         )
+        diagnostic_env_data_element_condition: list[
+            DiagnosticEnvDataElementCondition
+        ] = field(
+            default_factory=list,
+            metadata={
+                "name": "DIAGNOSTIC-ENV-DATA-ELEMENT-CONDITION",
+                "type": "Element",
+                "namespace": "http://autosar.org/schema/r4.0",
+            },
+        )
         diagnostic_env_mode_condition: list[DiagnosticEnvModeCondition] = (
             field(
                 default_factory=list,
@@ -118,4 +132,14 @@ class DiagnosticEnvConditionFormula:
                     "namespace": "http://autosar.org/schema/r4.0",
                 },
             )
+        )
+        diagnostic_env_sovd_data_condition: list[
+            DiagnosticEnvSovdDataCondition
+        ] = field(
+            default_factory=list,
+            metadata={
+                "name": "DIAGNOSTIC-ENV-SOVD-DATA-CONDITION",
+                "type": "Element",
+                "namespace": "http://autosar.org/schema/r4.0",
+            },
         )

@@ -58,13 +58,16 @@ class BswDebugInfo:
         design notes.
     :ivar local_debug_datas: A data element declared locally to this
         module, cluster or library. It shall be used (within AUTOSAR)
-        only for debugging purposes.
+        only for debugging purposes. This aggregation contains a
+        variation point although it is not variant. Therefore, this
+        variation point shall not exist in models. See constr_2638.
     :ivar parameter_accessed_for_debug_refs: Indicates a parameter as to
         be debugged.
     :ivar variable_accessed_for_debug_refs: Indicates a variable as to
         be debugged.
     :ivar variation_point: This element was generated/modified due to an
-        atpVariation stereotype.
+        atpVariation stereotype. Applicable for:
+        BswImplementation.debugInfo
     :ivar s: Checksum calculated by the user's tool environment for an
         ArObject. May be used in an own tool environment to determine if
         an ArObject has changed. The checksum has no semantic meaning

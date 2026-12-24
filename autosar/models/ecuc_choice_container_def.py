@@ -42,6 +42,7 @@ from .positive_integer_value_variation_point import (
 )
 from .ref import Ref
 from .short_name_fragment import ShortNameFragment
+from .string import String
 from .traceable_subtypes_enum import TraceableSubtypesEnum
 
 __NAMESPACE__ = "http://autosar.org/schema/r4.0"
@@ -91,16 +92,15 @@ class EcucChoiceContainerDef:
         parameter definition shall be ignored.
     :ivar lower_multiplicity: The lower multiplicity of the specified
         element. 0: optional 1: at least one occurrence n: at least n
-        occurrences atpVariation: [RS_ECUC_00082]
+        occurrences
     :ivar upper_multiplicity: The upper multiplicity of the specified
         element. 0: no occurrence (used for VSMD) 1: at most one
         occurrence m: at most m occurrences If upperMultiplicity is set
-        than upperMultiplicityInfinite shall not be used. atpVariation:
-        [RS_ECUC_00082]
+        than upperMultiplicityInfinite shall not be used.
     :ivar upper_multiplicity_infinite: To express an infinite number of
         occurrences of this element this attribute has to be set to
         true. If upperMultiplicityInfinite is set than upperMultiplicity
-        shall not be used. atpVariation: [RS_ECUC_00082]
+        shall not be used.
     :ivar scope: Specifies the scope of this configuration element.
     :ivar destination_uri_refs: Several destinationUris can be defined
         for an EcucContainerDef. With such destinationUris an
@@ -113,6 +113,9 @@ class EcucChoiceContainerDef:
         EcucModuleDef is set to VENDOR_SPECIFIC_MODULE_DEFINITION and if
         the upperMultiplicity is greater than the lowerMultiplicity then
         this aggregation is mandatory.
+    :ivar origin: This attribute specifies whether this configuration
+        container is an AUTOSAR standardized container or whether it is
+        vendor-specific.
     :ivar post_build_changeable: Specifies if the number of instances of
         this container may be changed in post-build selectable and post-
         build loadable time in the ECU Configuration Value Description.
@@ -311,6 +314,14 @@ class EcucChoiceContainerDef:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
+    origin: String | None = field(
+        default=None,
+        metadata={
+            "name": "ORIGIN",
+            "type": "Element",
+            "namespace": "http://autosar.org/schema/r4.0",
+        },
+    )
     post_build_changeable: Boolean | None = field(
         default=None,
         metadata={
@@ -496,16 +507,15 @@ class EcucParamConfContainerDef:
         parameter definition shall be ignored.
     :ivar lower_multiplicity: The lower multiplicity of the specified
         element. 0: optional 1: at least one occurrence n: at least n
-        occurrences atpVariation: [RS_ECUC_00082]
+        occurrences
     :ivar upper_multiplicity: The upper multiplicity of the specified
         element. 0: no occurrence (used for VSMD) 1: at most one
         occurrence m: at most m occurrences If upperMultiplicity is set
-        than upperMultiplicityInfinite shall not be used. atpVariation:
-        [RS_ECUC_00082]
+        than upperMultiplicityInfinite shall not be used.
     :ivar upper_multiplicity_infinite: To express an infinite number of
         occurrences of this element this attribute has to be set to
         true. If upperMultiplicityInfinite is set than upperMultiplicity
-        shall not be used. atpVariation: [RS_ECUC_00082]
+        shall not be used.
     :ivar scope: Specifies the scope of this configuration element.
     :ivar destination_uri_refs: Several destinationUris can be defined
         for an EcucContainerDef. With such destinationUris an
@@ -518,6 +528,9 @@ class EcucParamConfContainerDef:
         EcucModuleDef is set to VENDOR_SPECIFIC_MODULE_DEFINITION and if
         the upperMultiplicity is greater than the lowerMultiplicity then
         this aggregation is mandatory.
+    :ivar origin: This attribute specifies whether this configuration
+        container is an AUTOSAR standardized container or whether it is
+        vendor-specific.
     :ivar post_build_changeable: Specifies if the number of instances of
         this container may be changed in post-build selectable and post-
         build loadable time in the ECU Configuration Value Description.
@@ -721,6 +734,14 @@ class EcucParamConfContainerDef:
         default=None,
         metadata={
             "name": "MULTIPLICITY-CONFIG-CLASSES",
+            "type": "Element",
+            "namespace": "http://autosar.org/schema/r4.0",
+        },
+    )
+    origin: String | None = field(
+        default=None,
+        metadata={
+            "name": "ORIGIN",
             "type": "Element",
             "namespace": "http://autosar.org/schema/r4.0",
         },

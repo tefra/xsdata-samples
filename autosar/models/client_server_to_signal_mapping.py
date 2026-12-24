@@ -42,7 +42,8 @@ class ClientServerToSignalMapping:
     :ivar service_instance_refs: Via this reference a connection between
         the VFB View and the Ethernet Services can be created.
     :ivar variation_point: This element was generated/modified due to an
-        atpVariation stereotype.
+        atpVariation stereotype. Applicable for:
+        SystemMapping.dataMapping
     :ivar call_signal_ref: Reference to the callSignal to which the IN
         and INOUT ArgumentDataPrototypes are mapped.
     :ivar client_server_operation_iref: Reference to a

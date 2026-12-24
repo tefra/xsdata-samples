@@ -57,7 +57,10 @@ class SecurityEventContextMappingApplication:
         Values). These are not intended as documentation but are mere
         design notes.
     :ivar variation_point: This element was generated/modified due to an
-        atpVariation stereotype.
+        atpVariation stereotype. Applicable for: ARPackage.element Not
+        Applicable for:
+        DiagnosticMasterToSlaveEventMappingSet.masterToSlaveEventMapping
+        Not Applicable for: FlexrayArTpChannel.pduPool
     :ivar filter_chains: This reference defines the filter chain to be
         applied to each of the referenced security events (depending on
         the reporting mode). This property was modified due to
@@ -68,9 +71,6 @@ class SecurityEventContextMappingApplication:
     :ivar mapped_security_events: This aggregation represents (through
         further references) the SecurityEventDefinitions to be mapped to
         an IdsmInstance with additional mapping-dependent properties.
-        The upper multiplicity of this role has been increased to * due
-        to resolving an atpVariation stereotype. The previous value was
-        -1.
     :ivar affected_application: This attribute is used to identify the
         name of the application in whose executional context a security
         event can occur. This application can be, for example, a name of

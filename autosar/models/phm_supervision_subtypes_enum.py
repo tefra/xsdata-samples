@@ -1,0 +1,14 @@
+from __future__ import annotations
+
+from enum import StrEnum
+
+__NAMESPACE__ = "http://autosar.org/schema/r4.0"
+
+
+class PhmSupervisionSubtypesEnum(StrEnum):
+    ALIVE_SUPERVISION = "ALIVE-SUPERVISION"
+    DEADLINE_SUPERVISION = "DEADLINE-SUPERVISION"
+    LOGICAL_SUPERVISION = "LOGICAL-SUPERVISION"
+    NO_CHECKPOINT_SUPERVISION = "NO-CHECKPOINT-SUPERVISION"
+    NO_SUPERVISION = "NO-SUPERVISION"
+    PHM_SUPERVISION = "PHM-SUPERVISION"

@@ -53,7 +53,10 @@ class DiagnosticJ1939FreezeFrame:
         Values). These are not intended as documentation but are mere
         design notes.
     :ivar variation_point: This element was generated/modified due to an
-        atpVariation stereotype.
+        atpVariation stereotype. Applicable for: ARPackage.element Not
+        Applicable for:
+        DiagnosticMasterToSlaveEventMappingSet.masterToSlaveEventMapping
+        Not Applicable for: FlexrayArTpChannel.pduPool
     :ivar node_ref: This represents the DiagnosticJ1939Node to which the
         J1939 freeze frame is associated.
     :ivar spn_refs: This represents the collection of SPNs that make the

@@ -58,7 +58,10 @@ class CompositionRPortToExecutableRPortMapping:
         Values). These are not intended as documentation but are mere
         design notes.
     :ivar variation_point: This element was generated/modified due to an
-        atpVariation stereotype.
+        atpVariation stereotype. Applicable for: ARPackage.element Not
+        Applicable for:
+        DiagnosticMasterToSlaveEventMappingSet.masterToSlaveEventMapping
+        Not Applicable for: FlexrayArTpChannel.pduPool
     :ivar process_design_ref: This reference identifies the impacted
         ProcessDesign for this mapping. This allows for mapping multiple
         services to the same PortPrototype on an Executable by also

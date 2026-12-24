@@ -21,7 +21,21 @@ class AnyInstanceRef:
         specified by the instance ref.
     :ivar target_ref: This is the target of the instance ref.
     :ivar variation_point: This element was generated/modified due to an
-        atpVariation stereotype.
+        atpVariation stereotype. Applicable for:
+        RptContainer.byPassPoint Not Applicable for:
+        ApmcInstanceReferenceValue.value Not Applicable for:
+        ApmcUpstreamDocInstanceReferenceValue.value Not Applicable for:
+        ApmcUriInstanceReferenceValue.value Not Applicable for:
+        Collection.collectedInstance Not Applicable for:
+        Collection.sourceInstance Not Applicable for:
+        DocumentationContext.feature Not Applicable for:
+        EcucInstanceReferenceValue.value Not Applicable for:
+        FlatInstanceDescriptor.ecuExtractReference Not Applicable for:
+        FlatInstanceDescriptor.upstreamReference Not Applicable for:
+        RptHook.rptArHook Not Applicable for:
+        SecurityEventReportInstanceValue.object Not Applicable for:
+        ViewMap.firstElementInstance Not Applicable for:
+        ViewMap.secondElementInstance
     :ivar s: Checksum calculated by the user's tool environment for an
         ArObject. May be used in an own tool environment to determine if
         an ArObject has changed. The checksum has no semantic meaning

@@ -9,6 +9,7 @@ from .admin_data import (
     VariationPoint,
 )
 from .category_string import CategoryString
+from .cp_software_cluster_subtypes_enum import CpSoftwareClusterSubtypesEnum
 from .diagnostic_enable_condition_subtypes_enum import (
     DiagnosticEnableConditionSubtypesEnum,
 )
@@ -16,13 +17,13 @@ from .identifier import Identifier
 from .multi_language_overview_paragraph import MultiLanguageOverviewParagraph
 from .multilanguage_long_name import MultilanguageLongName
 from .process_design_subtypes_enum import ProcessDesignSubtypesEnum
+from .r_port_prototype_in_executable_instance_ref import (
+    RPortPrototypeInExecutableInstanceRef,
+)
 from .ref import Ref
 from .short_name_fragment import ShortNameFragment
 from .swc_service_dependency_in_composition_instance_ref import (
     SwcServiceDependencyInCompositionInstanceRef,
-)
-from .swc_service_dependency_in_executable_instance_ref import (
-    SwcServiceDependencyInExecutableInstanceRef,
 )
 from .swc_service_dependency_in_system_instance_ref import (
     SwcServiceDependencyInSystemInstanceRef,
@@ -37,8 +38,8 @@ __NAMESPACE__ = "http://autosar.org/schema/r4.0"
 @dataclass(kw_only=True)
 class DiagnosticEnableConditionPortMapping:
     """
-    Defines to which SWC service ports with DiagnosticEnableConditionNeeds
-    the DiagnosticEnableCondition is mapped.
+    Defines to which SWC service ports the DiagnosticEnableCondition is
+    mapped.
 
     :ivar short_name: This specifies an identifying shortName for the
         object. It needs to be unique within its context and is intended
@@ -66,21 +67,29 @@ class DiagnosticEnableConditionPortMapping:
         Values). These are not intended as documentation but are mere
         design notes.
     :ivar variation_point: This element was generated/modified due to an
-        atpVariation stereotype.
+        atpVariation stereotype. Applicable for: ARPackage.element Not
+        Applicable for:
+        DiagnosticMasterToSlaveEventMappingSet.masterToSlaveEventMapping
+        Not Applicable for: FlexrayArTpChannel.pduPool
+    :ivar provider_software_cluster_ref: This reference can be used in
+        an early design phase to associate an element of a diagnostic
+        extract with an existing provided CPSoftwareCluster.
+    :ivar requester_software_cluster_ref: This reference can be used in
+        an early design phase to associate an element of a diagnostic
+        extract with an existing requested CPSoftwareCluster.
     :ivar enable_condition_ref: Reference to the EnableCondition which
-        is mapped to a SWC service port with
-        DiagnosticEnableConditionNeeds.
+        is mapped to a SWC service port.
     :ivar process_ref: Reference to the representation of a Process that
         is required because the mapping could be different for different
         Processes referring to a specific Executable.
+    :ivar r_port_prototype_in_executable_iref: This aggregation allows
+        for the usage of the DiagnosticEnableConditionPortMapping on the
+        AUTOSAR adaptive platform.
     :ivar swc_flat_service_dependency_ref: Reference to a
         SwcServiceDependencyType that links ServiceNeeds to SWC service
         ports. This reference can be used in early stages of the
         development in order to identify the SwcServiceDependency
         without a full System Context.
-    :ivar swc_service_dependency_in_executable_iref: This aggregation
-        allows for the usage of the DiagnosticEnableConditionPortMapping
-        on the AUTOSAR adaptive platform.
     :ivar swc_service_dependency_in_system_iref: Instance reference to a
         SwcServiceDependency that links ServiceNeeds to SWC service
         ports.
@@ -194,6 +203,26 @@ class DiagnosticEnableConditionPortMapping:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
+    provider_software_cluster_ref: (
+        DiagnosticEnableConditionPortMapping.ProviderSoftwareClusterRef | None
+    ) = field(
+        default=None,
+        metadata={
+            "name": "PROVIDER-SOFTWARE-CLUSTER-REF",
+            "type": "Element",
+            "namespace": "http://autosar.org/schema/r4.0",
+        },
+    )
+    requester_software_cluster_ref: (
+        DiagnosticEnableConditionPortMapping.RequesterSoftwareClusterRef | None
+    ) = field(
+        default=None,
+        metadata={
+            "name": "REQUESTER-SOFTWARE-CLUSTER-REF",
+            "type": "Element",
+            "namespace": "http://autosar.org/schema/r4.0",
+        },
+    )
     enable_condition_ref: (
         DiagnosticEnableConditionPortMapping.EnableConditionRef | None
     ) = field(
@@ -214,22 +243,22 @@ class DiagnosticEnableConditionPortMapping:
             },
         )
     )
+    r_port_prototype_in_executable_iref: (
+        RPortPrototypeInExecutableInstanceRef | None
+    ) = field(
+        default=None,
+        metadata={
+            "name": "R-PORT-PROTOTYPE-IN-EXECUTABLE-IREF",
+            "type": "Element",
+            "namespace": "http://autosar.org/schema/r4.0",
+        },
+    )
     swc_flat_service_dependency_ref: (
         DiagnosticEnableConditionPortMapping.SwcFlatServiceDependencyRef | None
     ) = field(
         default=None,
         metadata={
             "name": "SWC-FLAT-SERVICE-DEPENDENCY-REF",
-            "type": "Element",
-            "namespace": "http://autosar.org/schema/r4.0",
-        },
-    )
-    swc_service_dependency_in_executable_iref: (
-        SwcServiceDependencyInExecutableInstanceRef | None
-    ) = field(
-        default=None,
-        metadata={
-            "name": "SWC-SERVICE-DEPENDENCY-IN-EXECUTABLE-IREF",
             "type": "Element",
             "namespace": "http://autosar.org/schema/r4.0",
         },
@@ -297,6 +326,24 @@ class DiagnosticEnableConditionPortMapping:
                 "type": "Element",
                 "namespace": "http://autosar.org/schema/r4.0",
             },
+        )
+
+    @dataclass(kw_only=True)
+    class ProviderSoftwareClusterRef(Ref):
+        dest: CpSoftwareClusterSubtypesEnum = field(
+            metadata={
+                "name": "DEST",
+                "type": "Attribute",
+            }
+        )
+
+    @dataclass(kw_only=True)
+    class RequesterSoftwareClusterRef(Ref):
+        dest: CpSoftwareClusterSubtypesEnum = field(
+            metadata={
+                "name": "DEST",
+                "type": "Attribute",
+            }
         )
 
     @dataclass(kw_only=True)

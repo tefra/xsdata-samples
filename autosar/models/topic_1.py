@@ -114,7 +114,8 @@ class Topic1:
     :ivar traceable_table: This represents a traceable table within a
         topic.
     :ivar variation_point: This element was generated/modified due to an
-        atpVariation stereotype.
+        atpVariation stereotype. Applicable for: TopicOrMsrQuery.topic1
+        Not Applicable for: MsrQueryResultTopic1.topic1
     :ivar s: Checksum calculated by the user's tool environment for an
         ArObject. May be used in an own tool environment to determine if
         an ArObject has changed. The checksum has no semantic meaning

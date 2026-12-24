@@ -29,7 +29,8 @@ class HwAttributeValue:
     :ivar v: This represents a numerical hardware attribute value.
     :ivar vt: This represents a textual hardware attribute value.
     :ivar variation_point: This element was generated/modified due to an
-        atpVariation stereotype.
+        atpVariation stereotype. Applicable for:
+        HwDescriptionEntity.hwAttributeValue
     :ivar s: Checksum calculated by the user's tool environment for an
         ArObject. May be used in an own tool environment to determine if
         an ArObject has changed. The checksum has no semantic meaning

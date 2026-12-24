@@ -22,7 +22,8 @@ class CommonSignalPath:
     :ivar introduction: This represents introductory documentation about
         the signal path constraint.
     :ivar variation_point: This element was generated/modified due to an
-        atpVariation stereotype.
+        atpVariation stereotype. Applicable for:
+        SystemMapping.signalPathConstraint
     :ivar operations: The arguments sent in one direction (either from
         client to server or server to client) of the operations that
         shall take the same signal path.

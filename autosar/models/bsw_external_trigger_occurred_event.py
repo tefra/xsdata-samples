@@ -73,7 +73,8 @@ class BswExternalTriggerOccurredEvent:
         disabled.
     :ivar starts_on_event_ref: The entity which is started by the event.
     :ivar variation_point: This element was generated/modified due to an
-        atpVariation stereotype.
+        atpVariation stereotype. Applicable for:
+        BswInternalBehavior.event
     :ivar trigger_ref: The trigger associated with this event. The
         trigger is external to this module.
     :ivar s: Checksum calculated by the user's tool environment for an

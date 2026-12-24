@@ -24,7 +24,8 @@ __NAMESPACE__ = "http://autosar.org/schema/r4.0"
 class QueuedSenderComSpec:
     """
     Communication attributes specific to distribution of events
-    (PPortPrototype, SenderReceiverInterface and dataElement carries an
+    ([ARMetaClass{PPortPrototype}], [ARMetaClass{SenderReceiverInterface}]
+    and [ARMetaClassRole{dataElement}{SenderReceiverInterface}] carries an
     "event").
 
     :ivar composite_network_representations: This represents a
@@ -39,10 +40,13 @@ class QueuedSenderComSpec:
         values shall be dealt with.
     :ivar network_representation: A networkRepresentation is used to
         define how the dataElement is mapped to a communication bus.
+        This aggregation contains a variation point although it is not
+        variant. Therefore, this variation point shall not exist in
+        models. See constr_2638.
     :ivar sender_intent: This attribute represents the expressed intent
-        of the client. The client may decide to claim that existing
+        of the sender. The sender may decide to claim that existing
         resources of a ServiceInterface are expressly not used by this
-        specific client. The conceptual background of this claim may be
+        specific sender. The conceptual background of this claim may be
         driven by security, safety, etc.
     :ivar transmission_acknowledge: Requested transmission
         acknowledgement for data element.

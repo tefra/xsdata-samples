@@ -37,7 +37,9 @@ class PortDefinedArgumentValue:
     Note that this is restricted to PPortPrototypes of a
     ClientServerInterface.
 
-    :ivar value: Specifies the actual value.
+    :ivar value: Specifies the actual value. This aggregation contains a
+        variation point although it is not variant. Therefore, this
+        variation point shall not exist in models. See constr_2638.
     :ivar value_type_tref: The implementation type of this argument
         value. It should not be composite type or a pointer.
     :ivar s: Checksum calculated by the user's tool environment for an

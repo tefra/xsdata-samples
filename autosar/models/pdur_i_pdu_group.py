@@ -52,7 +52,10 @@ class PdurIPduGroup:
         Values). These are not intended as documentation but are mere
         design notes.
     :ivar variation_point: This element was generated/modified due to an
-        atpVariation stereotype.
+        atpVariation stereotype. Applicable for: ARPackage.element Not
+        Applicable for:
+        DiagnosticMasterToSlaveEventMappingSet.masterToSlaveEventMapping
+        Not Applicable for: FlexrayArTpChannel.pduPool
     :ivar communication_mode: This attribute defines the use-case for
         this PduRIPduGroup. For example, in a diagnostic mode all IPdus
         - which are not involved in diagnostic - are disabled. The use

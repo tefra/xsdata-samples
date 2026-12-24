@@ -1,0 +1,1496 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ns0:AUTOSAR xmlns:ns0="http://autosar.org/schema/r4.0">
+  <ns0:AR-PACKAGES>
+    <ns0:AR-PACKAGE>
+      <ns0:SHORT-NAME>AUTOSAR</ns0:SHORT-NAME>
+      <ns0:LONG-NAME>
+        <ns0:L-4 L="EN">AUTOSAR</ns0:L-4>
+      </ns0:LONG-NAME>
+      <ns0:AR-PACKAGES>
+        <ns0:AR-PACKAGE>
+          <ns0:SHORT-NAME>AISpecification</ns0:SHORT-NAME>
+          <ns0:LONG-NAME>
+            <ns0:L-4 L="EN">AISpecification</ns0:L-4>
+          </ns0:LONG-NAME>
+          <ns0:AR-PACKAGES>
+            <ns0:AR-PACKAGE>
+              <ns0:SHORT-NAME>LifeCycleInfoSets</ns0:SHORT-NAME>
+              <ns0:CATEGORY>STANDARD</ns0:CATEGORY>
+              <ns0:REFERENCE-BASES>
+                <ns0:REFERENCE-BASE>
+                  <ns0:SHORT-LABEL>Units</ns0:SHORT-LABEL>
+                  <ns0:PACKAGE-REF DEST="AR-PACKAGE">/AUTOSAR/PhysicalUnits/Units_Blueprint</ns0:PACKAGE-REF>
+                </ns0:REFERENCE-BASE>
+                <ns0:REFERENCE-BASE>
+                  <ns0:SHORT-LABEL>Units_obsolete</ns0:SHORT-LABEL>
+                  <ns0:PACKAGE-REF DEST="AR-PACKAGE">/AUTOSAR/AISpecification/Units_obsolete</ns0:PACKAGE-REF>
+                </ns0:REFERENCE-BASE>
+              </ns0:REFERENCE-BASES>
+              <ns0:ELEMENTS>
+                <ns0:LIFE-CYCLE-INFO-SET>
+                  <ns0:SHORT-NAME>UnitLifeCycles</ns0:SHORT-NAME>
+                  <ns0:LIFE-CYCLE-INFOS>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF BASE="Units" DEST="UNIT">Ampr</ns0:LC-OBJECT-REF>
+                      <ns0:LC-STATE-REF DEST="LIFE-CYCLE-STATE">/AUTOSAR/GenDef/LifeCycleStateDefinitionGroups/AutosarLifeCycleStates/valid</ns0:LC-STATE-REF>
+                      <ns0:PERIOD-BEGIN>
+                        <ns0:AR-RELEASE-VERSION>4.4.0</ns0:AR-RELEASE-VERSION>
+                      </ns0:PERIOD-BEGIN>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF BASE="Units" DEST="UNIT">AmprPerSec</ns0:LC-OBJECT-REF>
+                      <ns0:LC-STATE-REF DEST="LIFE-CYCLE-STATE">/AUTOSAR/GenDef/LifeCycleStateDefinitionGroups/AutosarLifeCycleStates/valid</ns0:LC-STATE-REF>
+                      <ns0:PERIOD-BEGIN>
+                        <ns0:AR-RELEASE-VERSION>4.4.0</ns0:AR-RELEASE-VERSION>
+                      </ns0:PERIOD-BEGIN>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF BASE="Units" DEST="UNIT">AmprSec</ns0:LC-OBJECT-REF>
+                      <ns0:LC-STATE-REF DEST="LIFE-CYCLE-STATE">/AUTOSAR/GenDef/LifeCycleStateDefinitionGroups/AutosarLifeCycleStates/valid</ns0:LC-STATE-REF>
+                      <ns0:PERIOD-BEGIN>
+                        <ns0:AR-RELEASE-VERSION>4.4.0</ns0:AR-RELEASE-VERSION>
+                      </ns0:PERIOD-BEGIN>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF BASE="Units" DEST="UNIT">Bar</ns0:LC-OBJECT-REF>
+                      <ns0:LC-STATE-REF DEST="LIFE-CYCLE-STATE">/AUTOSAR/GenDef/LifeCycleStateDefinitionGroups/AutosarLifeCycleStates/valid</ns0:LC-STATE-REF>
+                      <ns0:PERIOD-BEGIN>
+                        <ns0:AR-RELEASE-VERSION>4.4.0</ns0:AR-RELEASE-VERSION>
+                      </ns0:PERIOD-BEGIN>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF BASE="Units" DEST="UNIT">BarPerSec</ns0:LC-OBJECT-REF>
+                      <ns0:LC-STATE-REF DEST="LIFE-CYCLE-STATE">/AUTOSAR/GenDef/LifeCycleStateDefinitionGroups/AutosarLifeCycleStates/valid</ns0:LC-STATE-REF>
+                      <ns0:PERIOD-BEGIN>
+                        <ns0:AR-RELEASE-VERSION>4.4.0</ns0:AR-RELEASE-VERSION>
+                      </ns0:PERIOD-BEGIN>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF BASE="Units" DEST="UNIT">Bel</ns0:LC-OBJECT-REF>
+                      <ns0:LC-STATE-REF DEST="LIFE-CYCLE-STATE">/AUTOSAR/GenDef/LifeCycleStateDefinitionGroups/AutosarLifeCycleStates/valid</ns0:LC-STATE-REF>
+                      <ns0:PERIOD-BEGIN>
+                        <ns0:AR-RELEASE-VERSION>4.4.0</ns0:AR-RELEASE-VERSION>
+                      </ns0:PERIOD-BEGIN>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF BASE="Units" DEST="UNIT">Bit</ns0:LC-OBJECT-REF>
+                      <ns0:LC-STATE-REF DEST="LIFE-CYCLE-STATE">/AUTOSAR/GenDef/LifeCycleStateDefinitionGroups/AutosarLifeCycleStates/valid</ns0:LC-STATE-REF>
+                      <ns0:PERIOD-BEGIN>
+                        <ns0:AR-RELEASE-VERSION>4.4.0</ns0:AR-RELEASE-VERSION>
+                      </ns0:PERIOD-BEGIN>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF BASE="Units" DEST="UNIT">BitPerSec</ns0:LC-OBJECT-REF>
+                      <ns0:LC-STATE-REF DEST="LIFE-CYCLE-STATE">/AUTOSAR/GenDef/LifeCycleStateDefinitionGroups/AutosarLifeCycleStates/valid</ns0:LC-STATE-REF>
+                      <ns0:PERIOD-BEGIN>
+                        <ns0:AR-RELEASE-VERSION>4.4.0</ns0:AR-RELEASE-VERSION>
+                      </ns0:PERIOD-BEGIN>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF BASE="Units" DEST="UNIT">Byte</ns0:LC-OBJECT-REF>
+                      <ns0:LC-STATE-REF DEST="LIFE-CYCLE-STATE">/AUTOSAR/GenDef/LifeCycleStateDefinitionGroups/AutosarLifeCycleStates/valid</ns0:LC-STATE-REF>
+                      <ns0:PERIOD-BEGIN>
+                        <ns0:AR-RELEASE-VERSION>4.4.0</ns0:AR-RELEASE-VERSION>
+                      </ns0:PERIOD-BEGIN>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF BASE="Units" DEST="UNIT">BytPerSec</ns0:LC-OBJECT-REF>
+                      <ns0:LC-STATE-REF DEST="LIFE-CYCLE-STATE">/AUTOSAR/GenDef/LifeCycleStateDefinitionGroups/AutosarLifeCycleStates/valid</ns0:LC-STATE-REF>
+                      <ns0:PERIOD-BEGIN>
+                        <ns0:AR-RELEASE-VERSION>4.4.0</ns0:AR-RELEASE-VERSION>
+                      </ns0:PERIOD-BEGIN>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF BASE="Units" DEST="UNIT">Cd</ns0:LC-OBJECT-REF>
+                      <ns0:LC-STATE-REF DEST="LIFE-CYCLE-STATE">/AUTOSAR/GenDef/LifeCycleStateDefinitionGroups/AutosarLifeCycleStates/valid</ns0:LC-STATE-REF>
+                      <ns0:PERIOD-BEGIN>
+                        <ns0:AR-RELEASE-VERSION>4.4.0</ns0:AR-RELEASE-VERSION>
+                      </ns0:PERIOD-BEGIN>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF BASE="Units" DEST="UNIT">CentiMtr</ns0:LC-OBJECT-REF>
+                      <ns0:LC-STATE-REF DEST="LIFE-CYCLE-STATE">/AUTOSAR/GenDef/LifeCycleStateDefinitionGroups/AutosarLifeCycleStates/valid</ns0:LC-STATE-REF>
+                      <ns0:PERIOD-BEGIN>
+                        <ns0:AR-RELEASE-VERSION>4.4.0</ns0:AR-RELEASE-VERSION>
+                      </ns0:PERIOD-BEGIN>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF BASE="Units" DEST="UNIT">CentiMtrSqd</ns0:LC-OBJECT-REF>
+                      <ns0:LC-STATE-REF DEST="LIFE-CYCLE-STATE">/AUTOSAR/GenDef/LifeCycleStateDefinitionGroups/AutosarLifeCycleStates/valid</ns0:LC-STATE-REF>
+                      <ns0:PERIOD-BEGIN>
+                        <ns0:AR-RELEASE-VERSION>4.4.0</ns0:AR-RELEASE-VERSION>
+                      </ns0:PERIOD-BEGIN>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF BASE="Units" DEST="UNIT">Coulomb</ns0:LC-OBJECT-REF>
+                      <ns0:LC-STATE-REF DEST="LIFE-CYCLE-STATE">/AUTOSAR/GenDef/LifeCycleStateDefinitionGroups/AutosarLifeCycleStates/valid</ns0:LC-STATE-REF>
+                      <ns0:PERIOD-BEGIN>
+                        <ns0:AR-RELEASE-VERSION>4.4.0</ns0:AR-RELEASE-VERSION>
+                      </ns0:PERIOD-BEGIN>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF BASE="Units" DEST="UNIT">Day</ns0:LC-OBJECT-REF>
+                      <ns0:LC-STATE-REF DEST="LIFE-CYCLE-STATE">/AUTOSAR/GenDef/LifeCycleStateDefinitionGroups/AutosarLifeCycleStates/valid</ns0:LC-STATE-REF>
+                      <ns0:PERIOD-BEGIN>
+                        <ns0:AR-RELEASE-VERSION>4.4.0</ns0:AR-RELEASE-VERSION>
+                      </ns0:PERIOD-BEGIN>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF BASE="Units" DEST="UNIT">DeciBel</ns0:LC-OBJECT-REF>
+                      <ns0:LC-STATE-REF DEST="LIFE-CYCLE-STATE">/AUTOSAR/GenDef/LifeCycleStateDefinitionGroups/AutosarLifeCycleStates/valid</ns0:LC-STATE-REF>
+                      <ns0:PERIOD-BEGIN>
+                        <ns0:AR-RELEASE-VERSION>4.4.0</ns0:AR-RELEASE-VERSION>
+                      </ns0:PERIOD-BEGIN>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF BASE="Units" DEST="UNIT">Deg</ns0:LC-OBJECT-REF>
+                      <ns0:LC-STATE-REF DEST="LIFE-CYCLE-STATE">/AUTOSAR/GenDef/LifeCycleStateDefinitionGroups/AutosarLifeCycleStates/valid</ns0:LC-STATE-REF>
+                      <ns0:PERIOD-BEGIN>
+                        <ns0:AR-RELEASE-VERSION>4.4.0</ns0:AR-RELEASE-VERSION>
+                      </ns0:PERIOD-BEGIN>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF BASE="Units" DEST="UNIT">DegCgrd</ns0:LC-OBJECT-REF>
+                      <ns0:LC-STATE-REF DEST="LIFE-CYCLE-STATE">/AUTOSAR/GenDef/LifeCycleStateDefinitionGroups/AutosarLifeCycleStates/valid</ns0:LC-STATE-REF>
+                      <ns0:PERIOD-BEGIN>
+                        <ns0:AR-RELEASE-VERSION>4.4.0</ns0:AR-RELEASE-VERSION>
+                      </ns0:PERIOD-BEGIN>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF BASE="Units" DEST="UNIT">DegPerSec</ns0:LC-OBJECT-REF>
+                      <ns0:LC-STATE-REF DEST="LIFE-CYCLE-STATE">/AUTOSAR/GenDef/LifeCycleStateDefinitionGroups/AutosarLifeCycleStates/valid</ns0:LC-STATE-REF>
+                      <ns0:PERIOD-BEGIN>
+                        <ns0:AR-RELEASE-VERSION>4.4.0</ns0:AR-RELEASE-VERSION>
+                      </ns0:PERIOD-BEGIN>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF BASE="Units" DEST="UNIT">Frd</ns0:LC-OBJECT-REF>
+                      <ns0:LC-STATE-REF DEST="LIFE-CYCLE-STATE">/AUTOSAR/GenDef/LifeCycleStateDefinitionGroups/AutosarLifeCycleStates/valid</ns0:LC-STATE-REF>
+                      <ns0:PERIOD-BEGIN>
+                        <ns0:AR-RELEASE-VERSION>4.4.0</ns0:AR-RELEASE-VERSION>
+                      </ns0:PERIOD-BEGIN>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF BASE="Units" DEST="UNIT">Gr</ns0:LC-OBJECT-REF>
+                      <ns0:LC-STATE-REF DEST="LIFE-CYCLE-STATE">/AUTOSAR/GenDef/LifeCycleStateDefinitionGroups/AutosarLifeCycleStates/valid</ns0:LC-STATE-REF>
+                      <ns0:PERIOD-BEGIN>
+                        <ns0:AR-RELEASE-VERSION>4.4.0</ns0:AR-RELEASE-VERSION>
+                      </ns0:PERIOD-BEGIN>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF BASE="Units" DEST="UNIT">GrPerLtr</ns0:LC-OBJECT-REF>
+                      <ns0:LC-STATE-REF DEST="LIFE-CYCLE-STATE">/AUTOSAR/GenDef/LifeCycleStateDefinitionGroups/AutosarLifeCycleStates/valid</ns0:LC-STATE-REF>
+                      <ns0:PERIOD-BEGIN>
+                        <ns0:AR-RELEASE-VERSION>4.4.0</ns0:AR-RELEASE-VERSION>
+                      </ns0:PERIOD-BEGIN>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF BASE="Units" DEST="UNIT">GrPerMol</ns0:LC-OBJECT-REF>
+                      <ns0:LC-STATE-REF DEST="LIFE-CYCLE-STATE">/AUTOSAR/GenDef/LifeCycleStateDefinitionGroups/AutosarLifeCycleStates/valid</ns0:LC-STATE-REF>
+                      <ns0:PERIOD-BEGIN>
+                        <ns0:AR-RELEASE-VERSION>4.4.0</ns0:AR-RELEASE-VERSION>
+                      </ns0:PERIOD-BEGIN>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF BASE="Units" DEST="UNIT">GrPerSec</ns0:LC-OBJECT-REF>
+                      <ns0:LC-STATE-REF DEST="LIFE-CYCLE-STATE">/AUTOSAR/GenDef/LifeCycleStateDefinitionGroups/AutosarLifeCycleStates/valid</ns0:LC-STATE-REF>
+                      <ns0:PERIOD-BEGIN>
+                        <ns0:AR-RELEASE-VERSION>4.4.0</ns0:AR-RELEASE-VERSION>
+                      </ns0:PERIOD-BEGIN>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF BASE="Units" DEST="UNIT">HectoPa</ns0:LC-OBJECT-REF>
+                      <ns0:LC-STATE-REF DEST="LIFE-CYCLE-STATE">/AUTOSAR/GenDef/LifeCycleStateDefinitionGroups/AutosarLifeCycleStates/valid</ns0:LC-STATE-REF>
+                      <ns0:PERIOD-BEGIN>
+                        <ns0:AR-RELEASE-VERSION>4.4.0</ns0:AR-RELEASE-VERSION>
+                      </ns0:PERIOD-BEGIN>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF BASE="Units" DEST="UNIT">HectoPaPerSec</ns0:LC-OBJECT-REF>
+                      <ns0:LC-STATE-REF DEST="LIFE-CYCLE-STATE">/AUTOSAR/GenDef/LifeCycleStateDefinitionGroups/AutosarLifeCycleStates/valid</ns0:LC-STATE-REF>
+                      <ns0:PERIOD-BEGIN>
+                        <ns0:AR-RELEASE-VERSION>4.4.0</ns0:AR-RELEASE-VERSION>
+                      </ns0:PERIOD-BEGIN>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF BASE="Units" DEST="UNIT">HectoPaPerVolt</ns0:LC-OBJECT-REF>
+                      <ns0:LC-STATE-REF DEST="LIFE-CYCLE-STATE">/AUTOSAR/GenDef/LifeCycleStateDefinitionGroups/AutosarLifeCycleStates/valid</ns0:LC-STATE-REF>
+                      <ns0:PERIOD-BEGIN>
+                        <ns0:AR-RELEASE-VERSION>4.4.0</ns0:AR-RELEASE-VERSION>
+                      </ns0:PERIOD-BEGIN>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF BASE="Units" DEST="UNIT">HectoPaSecPerMtrCubd</ns0:LC-OBJECT-REF>
+                      <ns0:LC-STATE-REF DEST="LIFE-CYCLE-STATE">/AUTOSAR/GenDef/LifeCycleStateDefinitionGroups/AutosarLifeCycleStates/valid</ns0:LC-STATE-REF>
+                      <ns0:PERIOD-BEGIN>
+                        <ns0:AR-RELEASE-VERSION>4.4.0</ns0:AR-RELEASE-VERSION>
+                      </ns0:PERIOD-BEGIN>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF BASE="Units" DEST="UNIT">Henry</ns0:LC-OBJECT-REF>
+                      <ns0:LC-STATE-REF DEST="LIFE-CYCLE-STATE">/AUTOSAR/GenDef/LifeCycleStateDefinitionGroups/AutosarLifeCycleStates/valid</ns0:LC-STATE-REF>
+                      <ns0:PERIOD-BEGIN>
+                        <ns0:AR-RELEASE-VERSION>4.4.0</ns0:AR-RELEASE-VERSION>
+                      </ns0:PERIOD-BEGIN>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF BASE="Units" DEST="UNIT">HenryPerMtr</ns0:LC-OBJECT-REF>
+                      <ns0:LC-STATE-REF DEST="LIFE-CYCLE-STATE">/AUTOSAR/GenDef/LifeCycleStateDefinitionGroups/AutosarLifeCycleStates/valid</ns0:LC-STATE-REF>
+                      <ns0:PERIOD-BEGIN>
+                        <ns0:AR-RELEASE-VERSION>4.4.0</ns0:AR-RELEASE-VERSION>
+                      </ns0:PERIOD-BEGIN>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF BASE="Units" DEST="UNIT">Hr</ns0:LC-OBJECT-REF>
+                      <ns0:LC-STATE-REF DEST="LIFE-CYCLE-STATE">/AUTOSAR/GenDef/LifeCycleStateDefinitionGroups/AutosarLifeCycleStates/valid</ns0:LC-STATE-REF>
+                      <ns0:PERIOD-BEGIN>
+                        <ns0:AR-RELEASE-VERSION>4.4.0</ns0:AR-RELEASE-VERSION>
+                      </ns0:PERIOD-BEGIN>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF BASE="Units" DEST="UNIT">Hz</ns0:LC-OBJECT-REF>
+                      <ns0:LC-STATE-REF DEST="LIFE-CYCLE-STATE">/AUTOSAR/GenDef/LifeCycleStateDefinitionGroups/AutosarLifeCycleStates/valid</ns0:LC-STATE-REF>
+                      <ns0:PERIOD-BEGIN>
+                        <ns0:AR-RELEASE-VERSION>4.4.0</ns0:AR-RELEASE-VERSION>
+                      </ns0:PERIOD-BEGIN>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF BASE="Units" DEST="UNIT">Jou</ns0:LC-OBJECT-REF>
+                      <ns0:LC-STATE-REF DEST="LIFE-CYCLE-STATE">/AUTOSAR/GenDef/LifeCycleStateDefinitionGroups/AutosarLifeCycleStates/valid</ns0:LC-STATE-REF>
+                      <ns0:PERIOD-BEGIN>
+                        <ns0:AR-RELEASE-VERSION>4.4.0</ns0:AR-RELEASE-VERSION>
+                      </ns0:PERIOD-BEGIN>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF BASE="Units" DEST="UNIT">JouPerKelvin</ns0:LC-OBJECT-REF>
+                      <ns0:LC-STATE-REF DEST="LIFE-CYCLE-STATE">/AUTOSAR/GenDef/LifeCycleStateDefinitionGroups/AutosarLifeCycleStates/valid</ns0:LC-STATE-REF>
+                      <ns0:PERIOD-BEGIN>
+                        <ns0:AR-RELEASE-VERSION>4.4.0</ns0:AR-RELEASE-VERSION>
+                      </ns0:PERIOD-BEGIN>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF BASE="Units" DEST="UNIT">JouPerKiloGr</ns0:LC-OBJECT-REF>
+                      <ns0:LC-STATE-REF DEST="LIFE-CYCLE-STATE">/AUTOSAR/GenDef/LifeCycleStateDefinitionGroups/AutosarLifeCycleStates/valid</ns0:LC-STATE-REF>
+                      <ns0:PERIOD-BEGIN>
+                        <ns0:AR-RELEASE-VERSION>4.4.0</ns0:AR-RELEASE-VERSION>
+                      </ns0:PERIOD-BEGIN>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF BASE="Units" DEST="UNIT">JouPerKiloGrPerKelvin</ns0:LC-OBJECT-REF>
+                      <ns0:LC-STATE-REF DEST="LIFE-CYCLE-STATE">/AUTOSAR/GenDef/LifeCycleStateDefinitionGroups/AutosarLifeCycleStates/valid</ns0:LC-STATE-REF>
+                      <ns0:PERIOD-BEGIN>
+                        <ns0:AR-RELEASE-VERSION>4.4.0</ns0:AR-RELEASE-VERSION>
+                      </ns0:PERIOD-BEGIN>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF BASE="Units" DEST="UNIT">JouPerMol</ns0:LC-OBJECT-REF>
+                      <ns0:LC-STATE-REF DEST="LIFE-CYCLE-STATE">/AUTOSAR/GenDef/LifeCycleStateDefinitionGroups/AutosarLifeCycleStates/valid</ns0:LC-STATE-REF>
+                      <ns0:PERIOD-BEGIN>
+                        <ns0:AR-RELEASE-VERSION>4.4.0</ns0:AR-RELEASE-VERSION>
+                      </ns0:PERIOD-BEGIN>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF BASE="Units" DEST="UNIT">JouPerMolPerKelvin</ns0:LC-OBJECT-REF>
+                      <ns0:LC-STATE-REF DEST="LIFE-CYCLE-STATE">/AUTOSAR/GenDef/LifeCycleStateDefinitionGroups/AutosarLifeCycleStates/valid</ns0:LC-STATE-REF>
+                      <ns0:PERIOD-BEGIN>
+                        <ns0:AR-RELEASE-VERSION>4.4.0</ns0:AR-RELEASE-VERSION>
+                      </ns0:PERIOD-BEGIN>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF BASE="Units" DEST="UNIT">Kat</ns0:LC-OBJECT-REF>
+                      <ns0:LC-STATE-REF DEST="LIFE-CYCLE-STATE">/AUTOSAR/GenDef/LifeCycleStateDefinitionGroups/AutosarLifeCycleStates/valid</ns0:LC-STATE-REF>
+                      <ns0:PERIOD-BEGIN>
+                        <ns0:AR-RELEASE-VERSION>4.4.0</ns0:AR-RELEASE-VERSION>
+                      </ns0:PERIOD-BEGIN>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF BASE="Units" DEST="UNIT">KelvinAbslt</ns0:LC-OBJECT-REF>
+                      <ns0:LC-STATE-REF DEST="LIFE-CYCLE-STATE">/AUTOSAR/GenDef/LifeCycleStateDefinitionGroups/AutosarLifeCycleStates/valid</ns0:LC-STATE-REF>
+                      <ns0:PERIOD-BEGIN>
+                        <ns0:AR-RELEASE-VERSION>4.4.0</ns0:AR-RELEASE-VERSION>
+                      </ns0:PERIOD-BEGIN>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF BASE="Units" DEST="UNIT">KelvinPerSec</ns0:LC-OBJECT-REF>
+                      <ns0:LC-STATE-REF DEST="LIFE-CYCLE-STATE">/AUTOSAR/GenDef/LifeCycleStateDefinitionGroups/AutosarLifeCycleStates/valid</ns0:LC-STATE-REF>
+                      <ns0:PERIOD-BEGIN>
+                        <ns0:AR-RELEASE-VERSION>4.4.0</ns0:AR-RELEASE-VERSION>
+                      </ns0:PERIOD-BEGIN>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF BASE="Units" DEST="UNIT">KelvinRel</ns0:LC-OBJECT-REF>
+                      <ns0:LC-STATE-REF DEST="LIFE-CYCLE-STATE">/AUTOSAR/GenDef/LifeCycleStateDefinitionGroups/AutosarLifeCycleStates/valid</ns0:LC-STATE-REF>
+                      <ns0:PERIOD-BEGIN>
+                        <ns0:AR-RELEASE-VERSION>4.4.0</ns0:AR-RELEASE-VERSION>
+                      </ns0:PERIOD-BEGIN>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF BASE="Units" DEST="UNIT">KiloBitPerSec</ns0:LC-OBJECT-REF>
+                      <ns0:LC-STATE-REF DEST="LIFE-CYCLE-STATE">/AUTOSAR/GenDef/LifeCycleStateDefinitionGroups/AutosarLifeCycleStates/valid</ns0:LC-STATE-REF>
+                      <ns0:PERIOD-BEGIN>
+                        <ns0:AR-RELEASE-VERSION>4.4.0</ns0:AR-RELEASE-VERSION>
+                      </ns0:PERIOD-BEGIN>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF BASE="Units" DEST="UNIT">KiloGr</ns0:LC-OBJECT-REF>
+                      <ns0:LC-STATE-REF DEST="LIFE-CYCLE-STATE">/AUTOSAR/GenDef/LifeCycleStateDefinitionGroups/AutosarLifeCycleStates/valid</ns0:LC-STATE-REF>
+                      <ns0:PERIOD-BEGIN>
+                        <ns0:AR-RELEASE-VERSION>4.4.0</ns0:AR-RELEASE-VERSION>
+                      </ns0:PERIOD-BEGIN>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF BASE="Units" DEST="UNIT">KiloGrPerHr</ns0:LC-OBJECT-REF>
+                      <ns0:LC-STATE-REF DEST="LIFE-CYCLE-STATE">/AUTOSAR/GenDef/LifeCycleStateDefinitionGroups/AutosarLifeCycleStates/valid</ns0:LC-STATE-REF>
+                      <ns0:PERIOD-BEGIN>
+                        <ns0:AR-RELEASE-VERSION>4.4.0</ns0:AR-RELEASE-VERSION>
+                      </ns0:PERIOD-BEGIN>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF BASE="Units" DEST="UNIT">KiloGrPerMtrCubd</ns0:LC-OBJECT-REF>
+                      <ns0:LC-STATE-REF DEST="LIFE-CYCLE-STATE">/AUTOSAR/GenDef/LifeCycleStateDefinitionGroups/AutosarLifeCycleStates/valid</ns0:LC-STATE-REF>
+                      <ns0:PERIOD-BEGIN>
+                        <ns0:AR-RELEASE-VERSION>4.4.0</ns0:AR-RELEASE-VERSION>
+                      </ns0:PERIOD-BEGIN>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF BASE="Units" DEST="UNIT">KiloGrPerSec</ns0:LC-OBJECT-REF>
+                      <ns0:LC-STATE-REF DEST="LIFE-CYCLE-STATE">/AUTOSAR/GenDef/LifeCycleStateDefinitionGroups/AutosarLifeCycleStates/valid</ns0:LC-STATE-REF>
+                      <ns0:PERIOD-BEGIN>
+                        <ns0:AR-RELEASE-VERSION>4.4.0</ns0:AR-RELEASE-VERSION>
+                      </ns0:PERIOD-BEGIN>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF BASE="Units" DEST="UNIT">KiloGrSqrMtr</ns0:LC-OBJECT-REF>
+                      <ns0:LC-STATE-REF DEST="LIFE-CYCLE-STATE">/AUTOSAR/GenDef/LifeCycleStateDefinitionGroups/AutosarLifeCycleStates/valid</ns0:LC-STATE-REF>
+                      <ns0:PERIOD-BEGIN>
+                        <ns0:AR-RELEASE-VERSION>4.4.0</ns0:AR-RELEASE-VERSION>
+                      </ns0:PERIOD-BEGIN>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF BASE="Units" DEST="UNIT">KiloHz</ns0:LC-OBJECT-REF>
+                      <ns0:LC-STATE-REF DEST="LIFE-CYCLE-STATE">/AUTOSAR/GenDef/LifeCycleStateDefinitionGroups/AutosarLifeCycleStates/valid</ns0:LC-STATE-REF>
+                      <ns0:PERIOD-BEGIN>
+                        <ns0:AR-RELEASE-VERSION>4.4.0</ns0:AR-RELEASE-VERSION>
+                      </ns0:PERIOD-BEGIN>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF BASE="Units" DEST="UNIT">KiloJou</ns0:LC-OBJECT-REF>
+                      <ns0:LC-STATE-REF DEST="LIFE-CYCLE-STATE">/AUTOSAR/GenDef/LifeCycleStateDefinitionGroups/AutosarLifeCycleStates/valid</ns0:LC-STATE-REF>
+                      <ns0:PERIOD-BEGIN>
+                        <ns0:AR-RELEASE-VERSION>4.4.0</ns0:AR-RELEASE-VERSION>
+                      </ns0:PERIOD-BEGIN>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF BASE="Units" DEST="UNIT">KiloMtr</ns0:LC-OBJECT-REF>
+                      <ns0:LC-STATE-REF DEST="LIFE-CYCLE-STATE">/AUTOSAR/GenDef/LifeCycleStateDefinitionGroups/AutosarLifeCycleStates/valid</ns0:LC-STATE-REF>
+                      <ns0:PERIOD-BEGIN>
+                        <ns0:AR-RELEASE-VERSION>4.4.0</ns0:AR-RELEASE-VERSION>
+                      </ns0:PERIOD-BEGIN>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF BASE="Units" DEST="UNIT">KiloMtrPerHr</ns0:LC-OBJECT-REF>
+                      <ns0:LC-STATE-REF DEST="LIFE-CYCLE-STATE">/AUTOSAR/GenDef/LifeCycleStateDefinitionGroups/AutosarLifeCycleStates/valid</ns0:LC-STATE-REF>
+                      <ns0:PERIOD-BEGIN>
+                        <ns0:AR-RELEASE-VERSION>4.4.0</ns0:AR-RELEASE-VERSION>
+                      </ns0:PERIOD-BEGIN>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF BASE="Units" DEST="UNIT">KiloMtrPerHrPerSec</ns0:LC-OBJECT-REF>
+                      <ns0:LC-STATE-REF DEST="LIFE-CYCLE-STATE">/AUTOSAR/GenDef/LifeCycleStateDefinitionGroups/AutosarLifeCycleStates/valid</ns0:LC-STATE-REF>
+                      <ns0:PERIOD-BEGIN>
+                        <ns0:AR-RELEASE-VERSION>4.4.0</ns0:AR-RELEASE-VERSION>
+                      </ns0:PERIOD-BEGIN>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF BASE="Units" DEST="UNIT">KiloNwt</ns0:LC-OBJECT-REF>
+                      <ns0:LC-STATE-REF DEST="LIFE-CYCLE-STATE">/AUTOSAR/GenDef/LifeCycleStateDefinitionGroups/AutosarLifeCycleStates/valid</ns0:LC-STATE-REF>
+                      <ns0:PERIOD-BEGIN>
+                        <ns0:AR-RELEASE-VERSION>4.4.0</ns0:AR-RELEASE-VERSION>
+                      </ns0:PERIOD-BEGIN>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF BASE="Units" DEST="UNIT">KiloNwtMtrPerSec</ns0:LC-OBJECT-REF>
+                      <ns0:LC-STATE-REF DEST="LIFE-CYCLE-STATE">/AUTOSAR/GenDef/LifeCycleStateDefinitionGroups/AutosarLifeCycleStates/valid</ns0:LC-STATE-REF>
+                      <ns0:PERIOD-BEGIN>
+                        <ns0:AR-RELEASE-VERSION>4.4.0</ns0:AR-RELEASE-VERSION>
+                      </ns0:PERIOD-BEGIN>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF BASE="Units" DEST="UNIT">KiloOhm</ns0:LC-OBJECT-REF>
+                      <ns0:LC-STATE-REF DEST="LIFE-CYCLE-STATE">/AUTOSAR/GenDef/LifeCycleStateDefinitionGroups/AutosarLifeCycleStates/valid</ns0:LC-STATE-REF>
+                      <ns0:PERIOD-BEGIN>
+                        <ns0:AR-RELEASE-VERSION>4.4.0</ns0:AR-RELEASE-VERSION>
+                      </ns0:PERIOD-BEGIN>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF BASE="Units" DEST="UNIT">KiloVolt</ns0:LC-OBJECT-REF>
+                      <ns0:LC-STATE-REF DEST="LIFE-CYCLE-STATE">/AUTOSAR/GenDef/LifeCycleStateDefinitionGroups/AutosarLifeCycleStates/valid</ns0:LC-STATE-REF>
+                      <ns0:PERIOD-BEGIN>
+                        <ns0:AR-RELEASE-VERSION>4.4.0</ns0:AR-RELEASE-VERSION>
+                      </ns0:PERIOD-BEGIN>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF BASE="Units" DEST="UNIT">KiloWatt</ns0:LC-OBJECT-REF>
+                      <ns0:LC-STATE-REF DEST="LIFE-CYCLE-STATE">/AUTOSAR/GenDef/LifeCycleStateDefinitionGroups/AutosarLifeCycleStates/valid</ns0:LC-STATE-REF>
+                      <ns0:PERIOD-BEGIN>
+                        <ns0:AR-RELEASE-VERSION>4.4.0</ns0:AR-RELEASE-VERSION>
+                      </ns0:PERIOD-BEGIN>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF BASE="Units" DEST="UNIT">KiloWattHr</ns0:LC-OBJECT-REF>
+                      <ns0:LC-STATE-REF DEST="LIFE-CYCLE-STATE">/AUTOSAR/GenDef/LifeCycleStateDefinitionGroups/AutosarLifeCycleStates/valid</ns0:LC-STATE-REF>
+                      <ns0:PERIOD-BEGIN>
+                        <ns0:AR-RELEASE-VERSION>4.4.0</ns0:AR-RELEASE-VERSION>
+                      </ns0:PERIOD-BEGIN>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF BASE="Units" DEST="UNIT">KiloWattHrPer100KiloMtr</ns0:LC-OBJECT-REF>
+                      <ns0:LC-STATE-REF DEST="LIFE-CYCLE-STATE">/AUTOSAR/GenDef/LifeCycleStateDefinitionGroups/AutosarLifeCycleStates/valid</ns0:LC-STATE-REF>
+                      <ns0:PERIOD-BEGIN>
+                        <ns0:AR-RELEASE-VERSION>4.4.0</ns0:AR-RELEASE-VERSION>
+                      </ns0:PERIOD-BEGIN>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF BASE="Units" DEST="UNIT">Ltr</ns0:LC-OBJECT-REF>
+                      <ns0:LC-STATE-REF DEST="LIFE-CYCLE-STATE">/AUTOSAR/GenDef/LifeCycleStateDefinitionGroups/AutosarLifeCycleStates/valid</ns0:LC-STATE-REF>
+                      <ns0:PERIOD-BEGIN>
+                        <ns0:AR-RELEASE-VERSION>4.4.0</ns0:AR-RELEASE-VERSION>
+                      </ns0:PERIOD-BEGIN>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF BASE="Units" DEST="UNIT">LtrPer100KiloMtr</ns0:LC-OBJECT-REF>
+                      <ns0:LC-STATE-REF DEST="LIFE-CYCLE-STATE">/AUTOSAR/GenDef/LifeCycleStateDefinitionGroups/AutosarLifeCycleStates/valid</ns0:LC-STATE-REF>
+                      <ns0:PERIOD-BEGIN>
+                        <ns0:AR-RELEASE-VERSION>4.4.0</ns0:AR-RELEASE-VERSION>
+                      </ns0:PERIOD-BEGIN>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF BASE="Units" DEST="UNIT">LtrPerHr</ns0:LC-OBJECT-REF>
+                      <ns0:LC-STATE-REF DEST="LIFE-CYCLE-STATE">/AUTOSAR/GenDef/LifeCycleStateDefinitionGroups/AutosarLifeCycleStates/valid</ns0:LC-STATE-REF>
+                      <ns0:PERIOD-BEGIN>
+                        <ns0:AR-RELEASE-VERSION>4.4.0</ns0:AR-RELEASE-VERSION>
+                      </ns0:PERIOD-BEGIN>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF BASE="Units" DEST="UNIT">LtrPerKiloMtr</ns0:LC-OBJECT-REF>
+                      <ns0:LC-STATE-REF DEST="LIFE-CYCLE-STATE">/AUTOSAR/GenDef/LifeCycleStateDefinitionGroups/AutosarLifeCycleStates/valid</ns0:LC-STATE-REF>
+                      <ns0:PERIOD-BEGIN>
+                        <ns0:AR-RELEASE-VERSION>4.4.0</ns0:AR-RELEASE-VERSION>
+                      </ns0:PERIOD-BEGIN>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF BASE="Units" DEST="UNIT">MegaBitPerSec</ns0:LC-OBJECT-REF>
+                      <ns0:LC-STATE-REF DEST="LIFE-CYCLE-STATE">/AUTOSAR/GenDef/LifeCycleStateDefinitionGroups/AutosarLifeCycleStates/valid</ns0:LC-STATE-REF>
+                      <ns0:PERIOD-BEGIN>
+                        <ns0:AR-RELEASE-VERSION>4.4.0</ns0:AR-RELEASE-VERSION>
+                      </ns0:PERIOD-BEGIN>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF BASE="Units" DEST="UNIT">MegaHz</ns0:LC-OBJECT-REF>
+                      <ns0:LC-STATE-REF DEST="LIFE-CYCLE-STATE">/AUTOSAR/GenDef/LifeCycleStateDefinitionGroups/AutosarLifeCycleStates/valid</ns0:LC-STATE-REF>
+                      <ns0:PERIOD-BEGIN>
+                        <ns0:AR-RELEASE-VERSION>4.4.0</ns0:AR-RELEASE-VERSION>
+                      </ns0:PERIOD-BEGIN>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF BASE="Units" DEST="UNIT">MegaJou</ns0:LC-OBJECT-REF>
+                      <ns0:LC-STATE-REF DEST="LIFE-CYCLE-STATE">/AUTOSAR/GenDef/LifeCycleStateDefinitionGroups/AutosarLifeCycleStates/valid</ns0:LC-STATE-REF>
+                      <ns0:PERIOD-BEGIN>
+                        <ns0:AR-RELEASE-VERSION>4.4.0</ns0:AR-RELEASE-VERSION>
+                      </ns0:PERIOD-BEGIN>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF BASE="Units" DEST="UNIT">MegaOhm</ns0:LC-OBJECT-REF>
+                      <ns0:LC-STATE-REF DEST="LIFE-CYCLE-STATE">/AUTOSAR/GenDef/LifeCycleStateDefinitionGroups/AutosarLifeCycleStates/valid</ns0:LC-STATE-REF>
+                      <ns0:PERIOD-BEGIN>
+                        <ns0:AR-RELEASE-VERSION>4.4.0</ns0:AR-RELEASE-VERSION>
+                      </ns0:PERIOD-BEGIN>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF BASE="Units" DEST="UNIT">MegaPa</ns0:LC-OBJECT-REF>
+                      <ns0:LC-STATE-REF DEST="LIFE-CYCLE-STATE">/AUTOSAR/GenDef/LifeCycleStateDefinitionGroups/AutosarLifeCycleStates/valid</ns0:LC-STATE-REF>
+                      <ns0:PERIOD-BEGIN>
+                        <ns0:AR-RELEASE-VERSION>4.4.0</ns0:AR-RELEASE-VERSION>
+                      </ns0:PERIOD-BEGIN>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF BASE="Units" DEST="UNIT">MegaWatt</ns0:LC-OBJECT-REF>
+                      <ns0:LC-STATE-REF DEST="LIFE-CYCLE-STATE">/AUTOSAR/GenDef/LifeCycleStateDefinitionGroups/AutosarLifeCycleStates/valid</ns0:LC-STATE-REF>
+                      <ns0:PERIOD-BEGIN>
+                        <ns0:AR-RELEASE-VERSION>4.4.0</ns0:AR-RELEASE-VERSION>
+                      </ns0:PERIOD-BEGIN>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF BASE="Units" DEST="UNIT">MicroAmpr</ns0:LC-OBJECT-REF>
+                      <ns0:LC-STATE-REF DEST="LIFE-CYCLE-STATE">/AUTOSAR/GenDef/LifeCycleStateDefinitionGroups/AutosarLifeCycleStates/valid</ns0:LC-STATE-REF>
+                      <ns0:PERIOD-BEGIN>
+                        <ns0:AR-RELEASE-VERSION>4.4.0</ns0:AR-RELEASE-VERSION>
+                      </ns0:PERIOD-BEGIN>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF BASE="Units" DEST="UNIT">MicroFrd</ns0:LC-OBJECT-REF>
+                      <ns0:LC-STATE-REF DEST="LIFE-CYCLE-STATE">/AUTOSAR/GenDef/LifeCycleStateDefinitionGroups/AutosarLifeCycleStates/valid</ns0:LC-STATE-REF>
+                      <ns0:PERIOD-BEGIN>
+                        <ns0:AR-RELEASE-VERSION>4.4.0</ns0:AR-RELEASE-VERSION>
+                      </ns0:PERIOD-BEGIN>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF BASE="Units" DEST="UNIT">MicroGr</ns0:LC-OBJECT-REF>
+                      <ns0:LC-STATE-REF DEST="LIFE-CYCLE-STATE">/AUTOSAR/GenDef/LifeCycleStateDefinitionGroups/AutosarLifeCycleStates/valid</ns0:LC-STATE-REF>
+                      <ns0:PERIOD-BEGIN>
+                        <ns0:AR-RELEASE-VERSION>4.4.0</ns0:AR-RELEASE-VERSION>
+                      </ns0:PERIOD-BEGIN>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF BASE="Units" DEST="UNIT">MicroJou</ns0:LC-OBJECT-REF>
+                      <ns0:LC-STATE-REF DEST="LIFE-CYCLE-STATE">/AUTOSAR/GenDef/LifeCycleStateDefinitionGroups/AutosarLifeCycleStates/valid</ns0:LC-STATE-REF>
+                      <ns0:PERIOD-BEGIN>
+                        <ns0:AR-RELEASE-VERSION>4.4.0</ns0:AR-RELEASE-VERSION>
+                      </ns0:PERIOD-BEGIN>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF BASE="Units" DEST="UNIT">MicroLtr</ns0:LC-OBJECT-REF>
+                      <ns0:LC-STATE-REF DEST="LIFE-CYCLE-STATE">/AUTOSAR/GenDef/LifeCycleStateDefinitionGroups/AutosarLifeCycleStates/valid</ns0:LC-STATE-REF>
+                      <ns0:PERIOD-BEGIN>
+                        <ns0:AR-RELEASE-VERSION>4.4.0</ns0:AR-RELEASE-VERSION>
+                      </ns0:PERIOD-BEGIN>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF BASE="Units" DEST="UNIT">MicroLtrPerSec</ns0:LC-OBJECT-REF>
+                      <ns0:LC-STATE-REF DEST="LIFE-CYCLE-STATE">/AUTOSAR/GenDef/LifeCycleStateDefinitionGroups/AutosarLifeCycleStates/valid</ns0:LC-STATE-REF>
+                      <ns0:PERIOD-BEGIN>
+                        <ns0:AR-RELEASE-VERSION>4.4.0</ns0:AR-RELEASE-VERSION>
+                      </ns0:PERIOD-BEGIN>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF BASE="Units" DEST="UNIT">MicroMtr</ns0:LC-OBJECT-REF>
+                      <ns0:LC-STATE-REF DEST="LIFE-CYCLE-STATE">/AUTOSAR/GenDef/LifeCycleStateDefinitionGroups/AutosarLifeCycleStates/valid</ns0:LC-STATE-REF>
+                      <ns0:PERIOD-BEGIN>
+                        <ns0:AR-RELEASE-VERSION>4.4.0</ns0:AR-RELEASE-VERSION>
+                      </ns0:PERIOD-BEGIN>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF BASE="Units" DEST="UNIT">MicroSec</ns0:LC-OBJECT-REF>
+                      <ns0:LC-STATE-REF DEST="LIFE-CYCLE-STATE">/AUTOSAR/GenDef/LifeCycleStateDefinitionGroups/AutosarLifeCycleStates/valid</ns0:LC-STATE-REF>
+                      <ns0:PERIOD-BEGIN>
+                        <ns0:AR-RELEASE-VERSION>4.4.0</ns0:AR-RELEASE-VERSION>
+                      </ns0:PERIOD-BEGIN>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF BASE="Units" DEST="UNIT">MicroTesla</ns0:LC-OBJECT-REF>
+                      <ns0:LC-STATE-REF DEST="LIFE-CYCLE-STATE">/AUTOSAR/GenDef/LifeCycleStateDefinitionGroups/AutosarLifeCycleStates/valid</ns0:LC-STATE-REF>
+                      <ns0:PERIOD-BEGIN>
+                        <ns0:AR-RELEASE-VERSION>4.4.0</ns0:AR-RELEASE-VERSION>
+                      </ns0:PERIOD-BEGIN>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF BASE="Units" DEST="UNIT">MilliAmpr</ns0:LC-OBJECT-REF>
+                      <ns0:LC-STATE-REF DEST="LIFE-CYCLE-STATE">/AUTOSAR/GenDef/LifeCycleStateDefinitionGroups/AutosarLifeCycleStates/valid</ns0:LC-STATE-REF>
+                      <ns0:PERIOD-BEGIN>
+                        <ns0:AR-RELEASE-VERSION>4.4.0</ns0:AR-RELEASE-VERSION>
+                      </ns0:PERIOD-BEGIN>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF BASE="Units" DEST="UNIT">MilliAmprPerSec</ns0:LC-OBJECT-REF>
+                      <ns0:LC-STATE-REF DEST="LIFE-CYCLE-STATE">/AUTOSAR/GenDef/LifeCycleStateDefinitionGroups/AutosarLifeCycleStates/valid</ns0:LC-STATE-REF>
+                      <ns0:PERIOD-BEGIN>
+                        <ns0:AR-RELEASE-VERSION>4.4.0</ns0:AR-RELEASE-VERSION>
+                      </ns0:PERIOD-BEGIN>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF BASE="Units" DEST="UNIT">MilliBar</ns0:LC-OBJECT-REF>
+                      <ns0:LC-STATE-REF DEST="LIFE-CYCLE-STATE">/AUTOSAR/GenDef/LifeCycleStateDefinitionGroups/AutosarLifeCycleStates/valid</ns0:LC-STATE-REF>
+                      <ns0:PERIOD-BEGIN>
+                        <ns0:AR-RELEASE-VERSION>4.4.0</ns0:AR-RELEASE-VERSION>
+                      </ns0:PERIOD-BEGIN>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF BASE="Units" DEST="UNIT">MilliFrd</ns0:LC-OBJECT-REF>
+                      <ns0:LC-STATE-REF DEST="LIFE-CYCLE-STATE">/AUTOSAR/GenDef/LifeCycleStateDefinitionGroups/AutosarLifeCycleStates/valid</ns0:LC-STATE-REF>
+                      <ns0:PERIOD-BEGIN>
+                        <ns0:AR-RELEASE-VERSION>4.4.0</ns0:AR-RELEASE-VERSION>
+                      </ns0:PERIOD-BEGIN>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF BASE="Units" DEST="UNIT">MilliGr</ns0:LC-OBJECT-REF>
+                      <ns0:LC-STATE-REF DEST="LIFE-CYCLE-STATE">/AUTOSAR/GenDef/LifeCycleStateDefinitionGroups/AutosarLifeCycleStates/valid</ns0:LC-STATE-REF>
+                      <ns0:PERIOD-BEGIN>
+                        <ns0:AR-RELEASE-VERSION>4.4.0</ns0:AR-RELEASE-VERSION>
+                      </ns0:PERIOD-BEGIN>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF BASE="Units" DEST="UNIT">MilliGrPerSec</ns0:LC-OBJECT-REF>
+                      <ns0:LC-STATE-REF DEST="LIFE-CYCLE-STATE">/AUTOSAR/GenDef/LifeCycleStateDefinitionGroups/AutosarLifeCycleStates/valid</ns0:LC-STATE-REF>
+                      <ns0:PERIOD-BEGIN>
+                        <ns0:AR-RELEASE-VERSION>4.4.0</ns0:AR-RELEASE-VERSION>
+                      </ns0:PERIOD-BEGIN>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF BASE="Units" DEST="UNIT">MilliJou</ns0:LC-OBJECT-REF>
+                      <ns0:LC-STATE-REF DEST="LIFE-CYCLE-STATE">/AUTOSAR/GenDef/LifeCycleStateDefinitionGroups/AutosarLifeCycleStates/valid</ns0:LC-STATE-REF>
+                      <ns0:PERIOD-BEGIN>
+                        <ns0:AR-RELEASE-VERSION>4.4.0</ns0:AR-RELEASE-VERSION>
+                      </ns0:PERIOD-BEGIN>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF BASE="Units" DEST="UNIT">MilliLtr</ns0:LC-OBJECT-REF>
+                      <ns0:LC-STATE-REF DEST="LIFE-CYCLE-STATE">/AUTOSAR/GenDef/LifeCycleStateDefinitionGroups/AutosarLifeCycleStates/valid</ns0:LC-STATE-REF>
+                      <ns0:PERIOD-BEGIN>
+                        <ns0:AR-RELEASE-VERSION>4.4.0</ns0:AR-RELEASE-VERSION>
+                      </ns0:PERIOD-BEGIN>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF BASE="Units" DEST="UNIT">MilliMtr</ns0:LC-OBJECT-REF>
+                      <ns0:LC-STATE-REF DEST="LIFE-CYCLE-STATE">/AUTOSAR/GenDef/LifeCycleStateDefinitionGroups/AutosarLifeCycleStates/valid</ns0:LC-STATE-REF>
+                      <ns0:PERIOD-BEGIN>
+                        <ns0:AR-RELEASE-VERSION>4.4.0</ns0:AR-RELEASE-VERSION>
+                      </ns0:PERIOD-BEGIN>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF BASE="Units" DEST="UNIT">MilliMtrCubd</ns0:LC-OBJECT-REF>
+                      <ns0:LC-STATE-REF DEST="LIFE-CYCLE-STATE">/AUTOSAR/GenDef/LifeCycleStateDefinitionGroups/AutosarLifeCycleStates/valid</ns0:LC-STATE-REF>
+                      <ns0:PERIOD-BEGIN>
+                        <ns0:AR-RELEASE-VERSION>4.4.0</ns0:AR-RELEASE-VERSION>
+                      </ns0:PERIOD-BEGIN>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF BASE="Units" DEST="UNIT">MilliMtrCubdPerSec</ns0:LC-OBJECT-REF>
+                      <ns0:LC-STATE-REF DEST="LIFE-CYCLE-STATE">/AUTOSAR/GenDef/LifeCycleStateDefinitionGroups/AutosarLifeCycleStates/valid</ns0:LC-STATE-REF>
+                      <ns0:PERIOD-BEGIN>
+                        <ns0:AR-RELEASE-VERSION>4.4.0</ns0:AR-RELEASE-VERSION>
+                      </ns0:PERIOD-BEGIN>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF BASE="Units" DEST="UNIT">MilliOhm</ns0:LC-OBJECT-REF>
+                      <ns0:LC-STATE-REF DEST="LIFE-CYCLE-STATE">/AUTOSAR/GenDef/LifeCycleStateDefinitionGroups/AutosarLifeCycleStates/valid</ns0:LC-STATE-REF>
+                      <ns0:PERIOD-BEGIN>
+                        <ns0:AR-RELEASE-VERSION>4.4.0</ns0:AR-RELEASE-VERSION>
+                      </ns0:PERIOD-BEGIN>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF BASE="Units" DEST="UNIT">MilliSec</ns0:LC-OBJECT-REF>
+                      <ns0:LC-STATE-REF DEST="LIFE-CYCLE-STATE">/AUTOSAR/GenDef/LifeCycleStateDefinitionGroups/AutosarLifeCycleStates/valid</ns0:LC-STATE-REF>
+                      <ns0:PERIOD-BEGIN>
+                        <ns0:AR-RELEASE-VERSION>4.4.0</ns0:AR-RELEASE-VERSION>
+                      </ns0:PERIOD-BEGIN>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF BASE="Units" DEST="UNIT">MilliTesla</ns0:LC-OBJECT-REF>
+                      <ns0:LC-STATE-REF DEST="LIFE-CYCLE-STATE">/AUTOSAR/GenDef/LifeCycleStateDefinitionGroups/AutosarLifeCycleStates/valid</ns0:LC-STATE-REF>
+                      <ns0:PERIOD-BEGIN>
+                        <ns0:AR-RELEASE-VERSION>4.4.0</ns0:AR-RELEASE-VERSION>
+                      </ns0:PERIOD-BEGIN>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF BASE="Units" DEST="UNIT">MilliVolt</ns0:LC-OBJECT-REF>
+                      <ns0:LC-STATE-REF DEST="LIFE-CYCLE-STATE">/AUTOSAR/GenDef/LifeCycleStateDefinitionGroups/AutosarLifeCycleStates/valid</ns0:LC-STATE-REF>
+                      <ns0:PERIOD-BEGIN>
+                        <ns0:AR-RELEASE-VERSION>4.4.0</ns0:AR-RELEASE-VERSION>
+                      </ns0:PERIOD-BEGIN>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF BASE="Units" DEST="UNIT">MilliVoltPerSec</ns0:LC-OBJECT-REF>
+                      <ns0:LC-STATE-REF DEST="LIFE-CYCLE-STATE">/AUTOSAR/GenDef/LifeCycleStateDefinitionGroups/AutosarLifeCycleStates/valid</ns0:LC-STATE-REF>
+                      <ns0:PERIOD-BEGIN>
+                        <ns0:AR-RELEASE-VERSION>4.4.0</ns0:AR-RELEASE-VERSION>
+                      </ns0:PERIOD-BEGIN>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF BASE="Units" DEST="UNIT">MilliWatt</ns0:LC-OBJECT-REF>
+                      <ns0:LC-STATE-REF DEST="LIFE-CYCLE-STATE">/AUTOSAR/GenDef/LifeCycleStateDefinitionGroups/AutosarLifeCycleStates/valid</ns0:LC-STATE-REF>
+                      <ns0:PERIOD-BEGIN>
+                        <ns0:AR-RELEASE-VERSION>4.4.0</ns0:AR-RELEASE-VERSION>
+                      </ns0:PERIOD-BEGIN>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF BASE="Units" DEST="UNIT">Mins</ns0:LC-OBJECT-REF>
+                      <ns0:LC-STATE-REF DEST="LIFE-CYCLE-STATE">/AUTOSAR/GenDef/LifeCycleStateDefinitionGroups/AutosarLifeCycleStates/valid</ns0:LC-STATE-REF>
+                      <ns0:PERIOD-BEGIN>
+                        <ns0:AR-RELEASE-VERSION>4.4.0</ns0:AR-RELEASE-VERSION>
+                      </ns0:PERIOD-BEGIN>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF BASE="Units" DEST="UNIT">Ml</ns0:LC-OBJECT-REF>
+                      <ns0:LC-STATE-REF DEST="LIFE-CYCLE-STATE">/AUTOSAR/GenDef/LifeCycleStateDefinitionGroups/AutosarLifeCycleStates/valid</ns0:LC-STATE-REF>
+                      <ns0:PERIOD-BEGIN>
+                        <ns0:AR-RELEASE-VERSION>4.4.0</ns0:AR-RELEASE-VERSION>
+                      </ns0:PERIOD-BEGIN>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF BASE="Units" DEST="UNIT">MlPerHr</ns0:LC-OBJECT-REF>
+                      <ns0:LC-STATE-REF DEST="LIFE-CYCLE-STATE">/AUTOSAR/GenDef/LifeCycleStateDefinitionGroups/AutosarLifeCycleStates/valid</ns0:LC-STATE-REF>
+                      <ns0:PERIOD-BEGIN>
+                        <ns0:AR-RELEASE-VERSION>4.4.0</ns0:AR-RELEASE-VERSION>
+                      </ns0:PERIOD-BEGIN>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF BASE="Units" DEST="UNIT">Mol</ns0:LC-OBJECT-REF>
+                      <ns0:LC-STATE-REF DEST="LIFE-CYCLE-STATE">/AUTOSAR/GenDef/LifeCycleStateDefinitionGroups/AutosarLifeCycleStates/valid</ns0:LC-STATE-REF>
+                      <ns0:PERIOD-BEGIN>
+                        <ns0:AR-RELEASE-VERSION>4.4.0</ns0:AR-RELEASE-VERSION>
+                      </ns0:PERIOD-BEGIN>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF BASE="Units" DEST="UNIT">MolPerLtr</ns0:LC-OBJECT-REF>
+                      <ns0:LC-STATE-REF DEST="LIFE-CYCLE-STATE">/AUTOSAR/GenDef/LifeCycleStateDefinitionGroups/AutosarLifeCycleStates/valid</ns0:LC-STATE-REF>
+                      <ns0:PERIOD-BEGIN>
+                        <ns0:AR-RELEASE-VERSION>4.4.0</ns0:AR-RELEASE-VERSION>
+                      </ns0:PERIOD-BEGIN>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF BASE="Units" DEST="UNIT">MolPerLtrPerSec</ns0:LC-OBJECT-REF>
+                      <ns0:LC-STATE-REF DEST="LIFE-CYCLE-STATE">/AUTOSAR/GenDef/LifeCycleStateDefinitionGroups/AutosarLifeCycleStates/valid</ns0:LC-STATE-REF>
+                      <ns0:PERIOD-BEGIN>
+                        <ns0:AR-RELEASE-VERSION>4.4.0</ns0:AR-RELEASE-VERSION>
+                      </ns0:PERIOD-BEGIN>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF BASE="Units" DEST="UNIT">MolPerMtrCubd</ns0:LC-OBJECT-REF>
+                      <ns0:LC-STATE-REF DEST="LIFE-CYCLE-STATE">/AUTOSAR/GenDef/LifeCycleStateDefinitionGroups/AutosarLifeCycleStates/valid</ns0:LC-STATE-REF>
+                      <ns0:PERIOD-BEGIN>
+                        <ns0:AR-RELEASE-VERSION>4.4.0</ns0:AR-RELEASE-VERSION>
+                      </ns0:PERIOD-BEGIN>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF BASE="Units" DEST="UNIT">MolPerSec</ns0:LC-OBJECT-REF>
+                      <ns0:LC-STATE-REF DEST="LIFE-CYCLE-STATE">/AUTOSAR/GenDef/LifeCycleStateDefinitionGroups/AutosarLifeCycleStates/valid</ns0:LC-STATE-REF>
+                      <ns0:PERIOD-BEGIN>
+                        <ns0:AR-RELEASE-VERSION>4.4.0</ns0:AR-RELEASE-VERSION>
+                      </ns0:PERIOD-BEGIN>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF BASE="Units" DEST="UNIT">Mtr</ns0:LC-OBJECT-REF>
+                      <ns0:LC-STATE-REF DEST="LIFE-CYCLE-STATE">/AUTOSAR/GenDef/LifeCycleStateDefinitionGroups/AutosarLifeCycleStates/valid</ns0:LC-STATE-REF>
+                      <ns0:PERIOD-BEGIN>
+                        <ns0:AR-RELEASE-VERSION>4.4.0</ns0:AR-RELEASE-VERSION>
+                      </ns0:PERIOD-BEGIN>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF BASE="Units" DEST="UNIT">MtrCubd</ns0:LC-OBJECT-REF>
+                      <ns0:LC-STATE-REF DEST="LIFE-CYCLE-STATE">/AUTOSAR/GenDef/LifeCycleStateDefinitionGroups/AutosarLifeCycleStates/valid</ns0:LC-STATE-REF>
+                      <ns0:PERIOD-BEGIN>
+                        <ns0:AR-RELEASE-VERSION>4.4.0</ns0:AR-RELEASE-VERSION>
+                      </ns0:PERIOD-BEGIN>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF BASE="Units" DEST="UNIT">MtrCubdPerHr</ns0:LC-OBJECT-REF>
+                      <ns0:LC-STATE-REF DEST="LIFE-CYCLE-STATE">/AUTOSAR/GenDef/LifeCycleStateDefinitionGroups/AutosarLifeCycleStates/valid</ns0:LC-STATE-REF>
+                      <ns0:PERIOD-BEGIN>
+                        <ns0:AR-RELEASE-VERSION>4.4.0</ns0:AR-RELEASE-VERSION>
+                      </ns0:PERIOD-BEGIN>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF BASE="Units" DEST="UNIT">MtrCubdPerHrPerSec</ns0:LC-OBJECT-REF>
+                      <ns0:LC-STATE-REF DEST="LIFE-CYCLE-STATE">/AUTOSAR/GenDef/LifeCycleStateDefinitionGroups/AutosarLifeCycleStates/valid</ns0:LC-STATE-REF>
+                      <ns0:PERIOD-BEGIN>
+                        <ns0:AR-RELEASE-VERSION>4.4.0</ns0:AR-RELEASE-VERSION>
+                      </ns0:PERIOD-BEGIN>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF BASE="Units" DEST="UNIT">MtrCubdPerKiloGr</ns0:LC-OBJECT-REF>
+                      <ns0:LC-STATE-REF DEST="LIFE-CYCLE-STATE">/AUTOSAR/GenDef/LifeCycleStateDefinitionGroups/AutosarLifeCycleStates/valid</ns0:LC-STATE-REF>
+                      <ns0:PERIOD-BEGIN>
+                        <ns0:AR-RELEASE-VERSION>4.4.0</ns0:AR-RELEASE-VERSION>
+                      </ns0:PERIOD-BEGIN>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF BASE="Units" DEST="UNIT">MtrPerSec</ns0:LC-OBJECT-REF>
+                      <ns0:LC-STATE-REF DEST="LIFE-CYCLE-STATE">/AUTOSAR/GenDef/LifeCycleStateDefinitionGroups/AutosarLifeCycleStates/valid</ns0:LC-STATE-REF>
+                      <ns0:PERIOD-BEGIN>
+                        <ns0:AR-RELEASE-VERSION>4.4.0</ns0:AR-RELEASE-VERSION>
+                      </ns0:PERIOD-BEGIN>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF BASE="Units" DEST="UNIT">MtrPerSecCubd</ns0:LC-OBJECT-REF>
+                      <ns0:LC-STATE-REF DEST="LIFE-CYCLE-STATE">/AUTOSAR/GenDef/LifeCycleStateDefinitionGroups/AutosarLifeCycleStates/valid</ns0:LC-STATE-REF>
+                      <ns0:PERIOD-BEGIN>
+                        <ns0:AR-RELEASE-VERSION>4.4.0</ns0:AR-RELEASE-VERSION>
+                      </ns0:PERIOD-BEGIN>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF BASE="Units" DEST="UNIT">MtrPerSecSqd</ns0:LC-OBJECT-REF>
+                      <ns0:LC-STATE-REF DEST="LIFE-CYCLE-STATE">/AUTOSAR/GenDef/LifeCycleStateDefinitionGroups/AutosarLifeCycleStates/valid</ns0:LC-STATE-REF>
+                      <ns0:PERIOD-BEGIN>
+                        <ns0:AR-RELEASE-VERSION>4.4.0</ns0:AR-RELEASE-VERSION>
+                      </ns0:PERIOD-BEGIN>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF BASE="Units" DEST="UNIT">MtrSqd</ns0:LC-OBJECT-REF>
+                      <ns0:LC-STATE-REF DEST="LIFE-CYCLE-STATE">/AUTOSAR/GenDef/LifeCycleStateDefinitionGroups/AutosarLifeCycleStates/valid</ns0:LC-STATE-REF>
+                      <ns0:PERIOD-BEGIN>
+                        <ns0:AR-RELEASE-VERSION>4.4.0</ns0:AR-RELEASE-VERSION>
+                      </ns0:PERIOD-BEGIN>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF BASE="Units" DEST="UNIT">MtrSqdPerSec</ns0:LC-OBJECT-REF>
+                      <ns0:LC-STATE-REF DEST="LIFE-CYCLE-STATE">/AUTOSAR/GenDef/LifeCycleStateDefinitionGroups/AutosarLifeCycleStates/valid</ns0:LC-STATE-REF>
+                      <ns0:PERIOD-BEGIN>
+                        <ns0:AR-RELEASE-VERSION>4.4.0</ns0:AR-RELEASE-VERSION>
+                      </ns0:PERIOD-BEGIN>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF BASE="Units" DEST="UNIT">NanoFrd</ns0:LC-OBJECT-REF>
+                      <ns0:LC-STATE-REF DEST="LIFE-CYCLE-STATE">/AUTOSAR/GenDef/LifeCycleStateDefinitionGroups/AutosarLifeCycleStates/valid</ns0:LC-STATE-REF>
+                      <ns0:PERIOD-BEGIN>
+                        <ns0:AR-RELEASE-VERSION>4.4.0</ns0:AR-RELEASE-VERSION>
+                      </ns0:PERIOD-BEGIN>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF BASE="Units" DEST="UNIT">NanoSec</ns0:LC-OBJECT-REF>
+                      <ns0:LC-STATE-REF DEST="LIFE-CYCLE-STATE">/AUTOSAR/GenDef/LifeCycleStateDefinitionGroups/AutosarLifeCycleStates/valid</ns0:LC-STATE-REF>
+                      <ns0:PERIOD-BEGIN>
+                        <ns0:AR-RELEASE-VERSION>4.4.0</ns0:AR-RELEASE-VERSION>
+                      </ns0:PERIOD-BEGIN>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF BASE="Units" DEST="UNIT">NoUnit</ns0:LC-OBJECT-REF>
+                      <ns0:LC-STATE-REF DEST="LIFE-CYCLE-STATE">/AUTOSAR/GenDef/LifeCycleStateDefinitionGroups/AutosarLifeCycleStates/valid</ns0:LC-STATE-REF>
+                      <ns0:PERIOD-BEGIN>
+                        <ns0:AR-RELEASE-VERSION>4.4.0</ns0:AR-RELEASE-VERSION>
+                      </ns0:PERIOD-BEGIN>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF BASE="Units" DEST="UNIT">Nwt</ns0:LC-OBJECT-REF>
+                      <ns0:LC-STATE-REF DEST="LIFE-CYCLE-STATE">/AUTOSAR/GenDef/LifeCycleStateDefinitionGroups/AutosarLifeCycleStates/valid</ns0:LC-STATE-REF>
+                      <ns0:PERIOD-BEGIN>
+                        <ns0:AR-RELEASE-VERSION>4.4.0</ns0:AR-RELEASE-VERSION>
+                      </ns0:PERIOD-BEGIN>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF BASE="Units" DEST="UNIT">NwtMtr</ns0:LC-OBJECT-REF>
+                      <ns0:LC-STATE-REF DEST="LIFE-CYCLE-STATE">/AUTOSAR/GenDef/LifeCycleStateDefinitionGroups/AutosarLifeCycleStates/valid</ns0:LC-STATE-REF>
+                      <ns0:PERIOD-BEGIN>
+                        <ns0:AR-RELEASE-VERSION>4.4.0</ns0:AR-RELEASE-VERSION>
+                      </ns0:PERIOD-BEGIN>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF BASE="Units" DEST="UNIT">NwtMtrPerRpm</ns0:LC-OBJECT-REF>
+                      <ns0:LC-STATE-REF DEST="LIFE-CYCLE-STATE">/AUTOSAR/GenDef/LifeCycleStateDefinitionGroups/AutosarLifeCycleStates/valid</ns0:LC-STATE-REF>
+                      <ns0:PERIOD-BEGIN>
+                        <ns0:AR-RELEASE-VERSION>4.4.0</ns0:AR-RELEASE-VERSION>
+                      </ns0:PERIOD-BEGIN>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF BASE="Units" DEST="UNIT">NwtMtrPerRpmPerSec</ns0:LC-OBJECT-REF>
+                      <ns0:LC-STATE-REF DEST="LIFE-CYCLE-STATE">/AUTOSAR/GenDef/LifeCycleStateDefinitionGroups/AutosarLifeCycleStates/valid</ns0:LC-STATE-REF>
+                      <ns0:PERIOD-BEGIN>
+                        <ns0:AR-RELEASE-VERSION>4.4.0</ns0:AR-RELEASE-VERSION>
+                      </ns0:PERIOD-BEGIN>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF BASE="Units" DEST="UNIT">NwtMtrPerSec</ns0:LC-OBJECT-REF>
+                      <ns0:LC-STATE-REF DEST="LIFE-CYCLE-STATE">/AUTOSAR/GenDef/LifeCycleStateDefinitionGroups/AutosarLifeCycleStates/valid</ns0:LC-STATE-REF>
+                      <ns0:PERIOD-BEGIN>
+                        <ns0:AR-RELEASE-VERSION>4.4.0</ns0:AR-RELEASE-VERSION>
+                      </ns0:PERIOD-BEGIN>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF BASE="Units" DEST="UNIT">NwtMtrSec</ns0:LC-OBJECT-REF>
+                      <ns0:LC-STATE-REF DEST="LIFE-CYCLE-STATE">/AUTOSAR/GenDef/LifeCycleStateDefinitionGroups/AutosarLifeCycleStates/valid</ns0:LC-STATE-REF>
+                      <ns0:PERIOD-BEGIN>
+                        <ns0:AR-RELEASE-VERSION>4.4.0</ns0:AR-RELEASE-VERSION>
+                      </ns0:PERIOD-BEGIN>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF BASE="Units" DEST="UNIT">NwtMtrSqrSec</ns0:LC-OBJECT-REF>
+                      <ns0:LC-STATE-REF DEST="LIFE-CYCLE-STATE">/AUTOSAR/GenDef/LifeCycleStateDefinitionGroups/AutosarLifeCycleStates/valid</ns0:LC-STATE-REF>
+                      <ns0:PERIOD-BEGIN>
+                        <ns0:AR-RELEASE-VERSION>4.4.0</ns0:AR-RELEASE-VERSION>
+                      </ns0:PERIOD-BEGIN>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF BASE="Units" DEST="UNIT">NwtPerMtr</ns0:LC-OBJECT-REF>
+                      <ns0:LC-STATE-REF DEST="LIFE-CYCLE-STATE">/AUTOSAR/GenDef/LifeCycleStateDefinitionGroups/AutosarLifeCycleStates/valid</ns0:LC-STATE-REF>
+                      <ns0:PERIOD-BEGIN>
+                        <ns0:AR-RELEASE-VERSION>4.4.0</ns0:AR-RELEASE-VERSION>
+                      </ns0:PERIOD-BEGIN>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF BASE="Units" DEST="UNIT">NwtSecPerMtr</ns0:LC-OBJECT-REF>
+                      <ns0:LC-STATE-REF DEST="LIFE-CYCLE-STATE">/AUTOSAR/GenDef/LifeCycleStateDefinitionGroups/AutosarLifeCycleStates/valid</ns0:LC-STATE-REF>
+                      <ns0:PERIOD-BEGIN>
+                        <ns0:AR-RELEASE-VERSION>4.4.0</ns0:AR-RELEASE-VERSION>
+                      </ns0:PERIOD-BEGIN>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF BASE="Units" DEST="UNIT">Ohm</ns0:LC-OBJECT-REF>
+                      <ns0:LC-STATE-REF DEST="LIFE-CYCLE-STATE">/AUTOSAR/GenDef/LifeCycleStateDefinitionGroups/AutosarLifeCycleStates/valid</ns0:LC-STATE-REF>
+                      <ns0:PERIOD-BEGIN>
+                        <ns0:AR-RELEASE-VERSION>4.4.0</ns0:AR-RELEASE-VERSION>
+                      </ns0:PERIOD-BEGIN>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF BASE="Units" DEST="UNIT">Pa</ns0:LC-OBJECT-REF>
+                      <ns0:LC-STATE-REF DEST="LIFE-CYCLE-STATE">/AUTOSAR/GenDef/LifeCycleStateDefinitionGroups/AutosarLifeCycleStates/valid</ns0:LC-STATE-REF>
+                      <ns0:PERIOD-BEGIN>
+                        <ns0:AR-RELEASE-VERSION>4.4.0</ns0:AR-RELEASE-VERSION>
+                      </ns0:PERIOD-BEGIN>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF BASE="Units" DEST="UNIT">PaPerMtrCubdPerSec</ns0:LC-OBJECT-REF>
+                      <ns0:LC-STATE-REF DEST="LIFE-CYCLE-STATE">/AUTOSAR/GenDef/LifeCycleStateDefinitionGroups/AutosarLifeCycleStates/valid</ns0:LC-STATE-REF>
+                      <ns0:PERIOD-BEGIN>
+                        <ns0:AR-RELEASE-VERSION>4.4.0</ns0:AR-RELEASE-VERSION>
+                      </ns0:PERIOD-BEGIN>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF BASE="Units" DEST="UNIT">PaPerSec</ns0:LC-OBJECT-REF>
+                      <ns0:LC-STATE-REF DEST="LIFE-CYCLE-STATE">/AUTOSAR/GenDef/LifeCycleStateDefinitionGroups/AutosarLifeCycleStates/valid</ns0:LC-STATE-REF>
+                      <ns0:PERIOD-BEGIN>
+                        <ns0:AR-RELEASE-VERSION>4.4.0</ns0:AR-RELEASE-VERSION>
+                      </ns0:PERIOD-BEGIN>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF BASE="Units" DEST="UNIT">PaSec</ns0:LC-OBJECT-REF>
+                      <ns0:LC-STATE-REF DEST="LIFE-CYCLE-STATE">/AUTOSAR/GenDef/LifeCycleStateDefinitionGroups/AutosarLifeCycleStates/valid</ns0:LC-STATE-REF>
+                      <ns0:PERIOD-BEGIN>
+                        <ns0:AR-RELEASE-VERSION>4.4.0</ns0:AR-RELEASE-VERSION>
+                      </ns0:PERIOD-BEGIN>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF BASE="Units" DEST="UNIT">Perc</ns0:LC-OBJECT-REF>
+                      <ns0:LC-STATE-REF DEST="LIFE-CYCLE-STATE">/AUTOSAR/GenDef/LifeCycleStateDefinitionGroups/AutosarLifeCycleStates/valid</ns0:LC-STATE-REF>
+                      <ns0:PERIOD-BEGIN>
+                        <ns0:AR-RELEASE-VERSION>4.4.0</ns0:AR-RELEASE-VERSION>
+                      </ns0:PERIOD-BEGIN>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF BASE="Units" DEST="UNIT">PercPerMilliSec</ns0:LC-OBJECT-REF>
+                      <ns0:LC-STATE-REF DEST="LIFE-CYCLE-STATE">/AUTOSAR/GenDef/LifeCycleStateDefinitionGroups/AutosarLifeCycleStates/valid</ns0:LC-STATE-REF>
+                      <ns0:PERIOD-BEGIN>
+                        <ns0:AR-RELEASE-VERSION>4.4.0</ns0:AR-RELEASE-VERSION>
+                      </ns0:PERIOD-BEGIN>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF BASE="Units" DEST="UNIT">PercPerSec</ns0:LC-OBJECT-REF>
+                      <ns0:LC-STATE-REF DEST="LIFE-CYCLE-STATE">/AUTOSAR/GenDef/LifeCycleStateDefinitionGroups/AutosarLifeCycleStates/valid</ns0:LC-STATE-REF>
+                      <ns0:PERIOD-BEGIN>
+                        <ns0:AR-RELEASE-VERSION>4.4.0</ns0:AR-RELEASE-VERSION>
+                      </ns0:PERIOD-BEGIN>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF BASE="Units" DEST="UNIT">PerMille</ns0:LC-OBJECT-REF>
+                      <ns0:LC-STATE-REF DEST="LIFE-CYCLE-STATE">/AUTOSAR/GenDef/LifeCycleStateDefinitionGroups/AutosarLifeCycleStates/valid</ns0:LC-STATE-REF>
+                      <ns0:PERIOD-BEGIN>
+                        <ns0:AR-RELEASE-VERSION>4.4.0</ns0:AR-RELEASE-VERSION>
+                      </ns0:PERIOD-BEGIN>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF BASE="Units" DEST="UNIT">PerMin</ns0:LC-OBJECT-REF>
+                      <ns0:LC-STATE-REF DEST="LIFE-CYCLE-STATE">/AUTOSAR/GenDef/LifeCycleStateDefinitionGroups/AutosarLifeCycleStates/valid</ns0:LC-STATE-REF>
+                      <ns0:PERIOD-BEGIN>
+                        <ns0:AR-RELEASE-VERSION>4.4.0</ns0:AR-RELEASE-VERSION>
+                      </ns0:PERIOD-BEGIN>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF BASE="Units" DEST="UNIT">PerMtr</ns0:LC-OBJECT-REF>
+                      <ns0:LC-STATE-REF DEST="LIFE-CYCLE-STATE">/AUTOSAR/GenDef/LifeCycleStateDefinitionGroups/AutosarLifeCycleStates/valid</ns0:LC-STATE-REF>
+                      <ns0:PERIOD-BEGIN>
+                        <ns0:AR-RELEASE-VERSION>4.4.0</ns0:AR-RELEASE-VERSION>
+                      </ns0:PERIOD-BEGIN>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF BASE="Units" DEST="UNIT">PerSec</ns0:LC-OBJECT-REF>
+                      <ns0:LC-STATE-REF DEST="LIFE-CYCLE-STATE">/AUTOSAR/GenDef/LifeCycleStateDefinitionGroups/AutosarLifeCycleStates/valid</ns0:LC-STATE-REF>
+                      <ns0:PERIOD-BEGIN>
+                        <ns0:AR-RELEASE-VERSION>4.4.0</ns0:AR-RELEASE-VERSION>
+                      </ns0:PERIOD-BEGIN>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF BASE="Units" DEST="UNIT">PerSecSqd</ns0:LC-OBJECT-REF>
+                      <ns0:LC-STATE-REF DEST="LIFE-CYCLE-STATE">/AUTOSAR/GenDef/LifeCycleStateDefinitionGroups/AutosarLifeCycleStates/valid</ns0:LC-STATE-REF>
+                      <ns0:PERIOD-BEGIN>
+                        <ns0:AR-RELEASE-VERSION>4.4.0</ns0:AR-RELEASE-VERSION>
+                      </ns0:PERIOD-BEGIN>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF BASE="Units" DEST="UNIT">PicoFrd</ns0:LC-OBJECT-REF>
+                      <ns0:LC-STATE-REF DEST="LIFE-CYCLE-STATE">/AUTOSAR/GenDef/LifeCycleStateDefinitionGroups/AutosarLifeCycleStates/valid</ns0:LC-STATE-REF>
+                      <ns0:PERIOD-BEGIN>
+                        <ns0:AR-RELEASE-VERSION>4.4.0</ns0:AR-RELEASE-VERSION>
+                      </ns0:PERIOD-BEGIN>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF BASE="Units" DEST="UNIT">PicoSec</ns0:LC-OBJECT-REF>
+                      <ns0:LC-STATE-REF DEST="LIFE-CYCLE-STATE">/AUTOSAR/GenDef/LifeCycleStateDefinitionGroups/AutosarLifeCycleStates/valid</ns0:LC-STATE-REF>
+                      <ns0:PERIOD-BEGIN>
+                        <ns0:AR-RELEASE-VERSION>4.4.0</ns0:AR-RELEASE-VERSION>
+                      </ns0:PERIOD-BEGIN>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF BASE="Units" DEST="UNIT">Ppm</ns0:LC-OBJECT-REF>
+                      <ns0:LC-STATE-REF DEST="LIFE-CYCLE-STATE">/AUTOSAR/GenDef/LifeCycleStateDefinitionGroups/AutosarLifeCycleStates/valid</ns0:LC-STATE-REF>
+                      <ns0:PERIOD-BEGIN>
+                        <ns0:AR-RELEASE-VERSION>4.4.0</ns0:AR-RELEASE-VERSION>
+                      </ns0:PERIOD-BEGIN>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF BASE="Units" DEST="UNIT">Rad</ns0:LC-OBJECT-REF>
+                      <ns0:LC-STATE-REF DEST="LIFE-CYCLE-STATE">/AUTOSAR/GenDef/LifeCycleStateDefinitionGroups/AutosarLifeCycleStates/valid</ns0:LC-STATE-REF>
+                      <ns0:PERIOD-BEGIN>
+                        <ns0:AR-RELEASE-VERSION>4.4.0</ns0:AR-RELEASE-VERSION>
+                      </ns0:PERIOD-BEGIN>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF BASE="Units" DEST="UNIT">RadPerSec</ns0:LC-OBJECT-REF>
+                      <ns0:LC-STATE-REF DEST="LIFE-CYCLE-STATE">/AUTOSAR/GenDef/LifeCycleStateDefinitionGroups/AutosarLifeCycleStates/valid</ns0:LC-STATE-REF>
+                      <ns0:PERIOD-BEGIN>
+                        <ns0:AR-RELEASE-VERSION>4.4.0</ns0:AR-RELEASE-VERSION>
+                      </ns0:PERIOD-BEGIN>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF BASE="Units" DEST="UNIT">RadPerSecSqd</ns0:LC-OBJECT-REF>
+                      <ns0:LC-STATE-REF DEST="LIFE-CYCLE-STATE">/AUTOSAR/GenDef/LifeCycleStateDefinitionGroups/AutosarLifeCycleStates/valid</ns0:LC-STATE-REF>
+                      <ns0:PERIOD-BEGIN>
+                        <ns0:AR-RELEASE-VERSION>4.4.0</ns0:AR-RELEASE-VERSION>
+                      </ns0:PERIOD-BEGIN>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF BASE="Units" DEST="UNIT">Rpm</ns0:LC-OBJECT-REF>
+                      <ns0:LC-STATE-REF DEST="LIFE-CYCLE-STATE">/AUTOSAR/GenDef/LifeCycleStateDefinitionGroups/AutosarLifeCycleStates/valid</ns0:LC-STATE-REF>
+                      <ns0:PERIOD-BEGIN>
+                        <ns0:AR-RELEASE-VERSION>4.4.0</ns0:AR-RELEASE-VERSION>
+                      </ns0:PERIOD-BEGIN>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF BASE="Units" DEST="UNIT">RpmPerSec</ns0:LC-OBJECT-REF>
+                      <ns0:LC-STATE-REF DEST="LIFE-CYCLE-STATE">/AUTOSAR/GenDef/LifeCycleStateDefinitionGroups/AutosarLifeCycleStates/valid</ns0:LC-STATE-REF>
+                      <ns0:PERIOD-BEGIN>
+                        <ns0:AR-RELEASE-VERSION>4.4.0</ns0:AR-RELEASE-VERSION>
+                      </ns0:PERIOD-BEGIN>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF BASE="Units" DEST="UNIT">S</ns0:LC-OBJECT-REF>
+                      <ns0:LC-STATE-REF DEST="LIFE-CYCLE-STATE">/AUTOSAR/GenDef/LifeCycleStateDefinitionGroups/AutosarLifeCycleStates/valid</ns0:LC-STATE-REF>
+                      <ns0:PERIOD-BEGIN>
+                        <ns0:AR-RELEASE-VERSION>4.4.0</ns0:AR-RELEASE-VERSION>
+                      </ns0:PERIOD-BEGIN>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF BASE="Units" DEST="UNIT">Sec</ns0:LC-OBJECT-REF>
+                      <ns0:LC-STATE-REF DEST="LIFE-CYCLE-STATE">/AUTOSAR/GenDef/LifeCycleStateDefinitionGroups/AutosarLifeCycleStates/valid</ns0:LC-STATE-REF>
+                      <ns0:PERIOD-BEGIN>
+                        <ns0:AR-RELEASE-VERSION>4.4.0</ns0:AR-RELEASE-VERSION>
+                      </ns0:PERIOD-BEGIN>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF BASE="Units" DEST="UNIT">SPerMtr</ns0:LC-OBJECT-REF>
+                      <ns0:LC-STATE-REF DEST="LIFE-CYCLE-STATE">/AUTOSAR/GenDef/LifeCycleStateDefinitionGroups/AutosarLifeCycleStates/valid</ns0:LC-STATE-REF>
+                      <ns0:PERIOD-BEGIN>
+                        <ns0:AR-RELEASE-VERSION>4.4.0</ns0:AR-RELEASE-VERSION>
+                      </ns0:PERIOD-BEGIN>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF BASE="Units" DEST="UNIT">SPerMtrPerSec</ns0:LC-OBJECT-REF>
+                      <ns0:LC-STATE-REF DEST="LIFE-CYCLE-STATE">/AUTOSAR/GenDef/LifeCycleStateDefinitionGroups/AutosarLifeCycleStates/valid</ns0:LC-STATE-REF>
+                      <ns0:PERIOD-BEGIN>
+                        <ns0:AR-RELEASE-VERSION>4.4.0</ns0:AR-RELEASE-VERSION>
+                      </ns0:PERIOD-BEGIN>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF BASE="Units" DEST="UNIT">Tesla</ns0:LC-OBJECT-REF>
+                      <ns0:LC-STATE-REF DEST="LIFE-CYCLE-STATE">/AUTOSAR/GenDef/LifeCycleStateDefinitionGroups/AutosarLifeCycleStates/valid</ns0:LC-STATE-REF>
+                      <ns0:PERIOD-BEGIN>
+                        <ns0:AR-RELEASE-VERSION>4.4.0</ns0:AR-RELEASE-VERSION>
+                      </ns0:PERIOD-BEGIN>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF BASE="Units" DEST="UNIT">Tonne</ns0:LC-OBJECT-REF>
+                      <ns0:LC-STATE-REF DEST="LIFE-CYCLE-STATE">/AUTOSAR/GenDef/LifeCycleStateDefinitionGroups/AutosarLifeCycleStates/valid</ns0:LC-STATE-REF>
+                      <ns0:PERIOD-BEGIN>
+                        <ns0:AR-RELEASE-VERSION>4.4.0</ns0:AR-RELEASE-VERSION>
+                      </ns0:PERIOD-BEGIN>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF BASE="Units" DEST="UNIT">Volt</ns0:LC-OBJECT-REF>
+                      <ns0:LC-STATE-REF DEST="LIFE-CYCLE-STATE">/AUTOSAR/GenDef/LifeCycleStateDefinitionGroups/AutosarLifeCycleStates/valid</ns0:LC-STATE-REF>
+                      <ns0:PERIOD-BEGIN>
+                        <ns0:AR-RELEASE-VERSION>4.4.0</ns0:AR-RELEASE-VERSION>
+                      </ns0:PERIOD-BEGIN>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF BASE="Units" DEST="UNIT">VoltPerMilliSec</ns0:LC-OBJECT-REF>
+                      <ns0:LC-STATE-REF DEST="LIFE-CYCLE-STATE">/AUTOSAR/GenDef/LifeCycleStateDefinitionGroups/AutosarLifeCycleStates/valid</ns0:LC-STATE-REF>
+                      <ns0:PERIOD-BEGIN>
+                        <ns0:AR-RELEASE-VERSION>4.4.0</ns0:AR-RELEASE-VERSION>
+                      </ns0:PERIOD-BEGIN>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF BASE="Units" DEST="UNIT">VoltPerMtr</ns0:LC-OBJECT-REF>
+                      <ns0:LC-STATE-REF DEST="LIFE-CYCLE-STATE">/AUTOSAR/GenDef/LifeCycleStateDefinitionGroups/AutosarLifeCycleStates/valid</ns0:LC-STATE-REF>
+                      <ns0:PERIOD-BEGIN>
+                        <ns0:AR-RELEASE-VERSION>4.4.0</ns0:AR-RELEASE-VERSION>
+                      </ns0:PERIOD-BEGIN>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF BASE="Units" DEST="UNIT">VoltPerSec</ns0:LC-OBJECT-REF>
+                      <ns0:LC-STATE-REF DEST="LIFE-CYCLE-STATE">/AUTOSAR/GenDef/LifeCycleStateDefinitionGroups/AutosarLifeCycleStates/valid</ns0:LC-STATE-REF>
+                      <ns0:PERIOD-BEGIN>
+                        <ns0:AR-RELEASE-VERSION>4.4.0</ns0:AR-RELEASE-VERSION>
+                      </ns0:PERIOD-BEGIN>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF BASE="Units" DEST="UNIT">Watt</ns0:LC-OBJECT-REF>
+                      <ns0:LC-STATE-REF DEST="LIFE-CYCLE-STATE">/AUTOSAR/GenDef/LifeCycleStateDefinitionGroups/AutosarLifeCycleStates/valid</ns0:LC-STATE-REF>
+                      <ns0:PERIOD-BEGIN>
+                        <ns0:AR-RELEASE-VERSION>4.4.0</ns0:AR-RELEASE-VERSION>
+                      </ns0:PERIOD-BEGIN>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF BASE="Units" DEST="UNIT">WattPerKelvinPerMtrSqd</ns0:LC-OBJECT-REF>
+                      <ns0:LC-STATE-REF DEST="LIFE-CYCLE-STATE">/AUTOSAR/GenDef/LifeCycleStateDefinitionGroups/AutosarLifeCycleStates/valid</ns0:LC-STATE-REF>
+                      <ns0:PERIOD-BEGIN>
+                        <ns0:AR-RELEASE-VERSION>4.4.0</ns0:AR-RELEASE-VERSION>
+                      </ns0:PERIOD-BEGIN>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF BASE="Units" DEST="UNIT">WattPerMtrPerKelvin</ns0:LC-OBJECT-REF>
+                      <ns0:LC-STATE-REF DEST="LIFE-CYCLE-STATE">/AUTOSAR/GenDef/LifeCycleStateDefinitionGroups/AutosarLifeCycleStates/valid</ns0:LC-STATE-REF>
+                      <ns0:PERIOD-BEGIN>
+                        <ns0:AR-RELEASE-VERSION>4.4.0</ns0:AR-RELEASE-VERSION>
+                      </ns0:PERIOD-BEGIN>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF BASE="Units" DEST="UNIT">WattPerSec</ns0:LC-OBJECT-REF>
+                      <ns0:LC-STATE-REF DEST="LIFE-CYCLE-STATE">/AUTOSAR/GenDef/LifeCycleStateDefinitionGroups/AutosarLifeCycleStates/valid</ns0:LC-STATE-REF>
+                      <ns0:PERIOD-BEGIN>
+                        <ns0:AR-RELEASE-VERSION>4.4.0</ns0:AR-RELEASE-VERSION>
+                      </ns0:PERIOD-BEGIN>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF BASE="Units" DEST="UNIT">WattSec</ns0:LC-OBJECT-REF>
+                      <ns0:LC-STATE-REF DEST="LIFE-CYCLE-STATE">/AUTOSAR/GenDef/LifeCycleStateDefinitionGroups/AutosarLifeCycleStates/valid</ns0:LC-STATE-REF>
+                      <ns0:PERIOD-BEGIN>
+                        <ns0:AR-RELEASE-VERSION>4.4.0</ns0:AR-RELEASE-VERSION>
+                      </ns0:PERIOD-BEGIN>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF BASE="Units" DEST="UNIT">Wb</ns0:LC-OBJECT-REF>
+                      <ns0:LC-STATE-REF DEST="LIFE-CYCLE-STATE">/AUTOSAR/GenDef/LifeCycleStateDefinitionGroups/AutosarLifeCycleStates/valid</ns0:LC-STATE-REF>
+                      <ns0:PERIOD-BEGIN>
+                        <ns0:AR-RELEASE-VERSION>4.4.0</ns0:AR-RELEASE-VERSION>
+                      </ns0:PERIOD-BEGIN>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF BASE="Units" DEST="UNIT">Yr</ns0:LC-OBJECT-REF>
+                      <ns0:LC-STATE-REF DEST="LIFE-CYCLE-STATE">/AUTOSAR/GenDef/LifeCycleStateDefinitionGroups/AutosarLifeCycleStates/valid</ns0:LC-STATE-REF>
+                      <ns0:PERIOD-BEGIN>
+                        <ns0:AR-RELEASE-VERSION>4.4.0</ns0:AR-RELEASE-VERSION>
+                      </ns0:PERIOD-BEGIN>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF BASE="Units_obsolete" DEST="UNIT">Bar</ns0:LC-OBJECT-REF>
+                      <ns0:LC-STATE-REF DEST="LIFE-CYCLE-STATE">/AUTOSAR/GenDef/LifeCycleStateDefinitionGroups/AutosarLifeCycleStates/obsolete</ns0:LC-STATE-REF>
+                      <ns0:PERIOD-BEGIN>
+                        <ns0:AR-RELEASE-VERSION>4.4.0</ns0:AR-RELEASE-VERSION>
+                      </ns0:PERIOD-BEGIN>
+                      <ns0:USE-INSTEAD-REFS>
+                        <ns0:USE-INSTEAD-REF BASE="Units" DEST="UNIT">Bar</ns0:USE-INSTEAD-REF>
+                      </ns0:USE-INSTEAD-REFS>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF BASE="Units_obsolete" DEST="UNIT">DegCgrd</ns0:LC-OBJECT-REF>
+                      <ns0:LC-STATE-REF DEST="LIFE-CYCLE-STATE">/AUTOSAR/GenDef/LifeCycleStateDefinitionGroups/AutosarLifeCycleStates/obsolete</ns0:LC-STATE-REF>
+                      <ns0:PERIOD-BEGIN>
+                        <ns0:AR-RELEASE-VERSION>4.4.0</ns0:AR-RELEASE-VERSION>
+                      </ns0:PERIOD-BEGIN>
+                      <ns0:USE-INSTEAD-REFS>
+                        <ns0:USE-INSTEAD-REF BASE="Units" DEST="UNIT">DegCgrd</ns0:USE-INSTEAD-REF>
+                      </ns0:USE-INSTEAD-REFS>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF BASE="Units_obsolete" DEST="UNIT">HectoPa</ns0:LC-OBJECT-REF>
+                      <ns0:LC-STATE-REF DEST="LIFE-CYCLE-STATE">/AUTOSAR/GenDef/LifeCycleStateDefinitionGroups/AutosarLifeCycleStates/obsolete</ns0:LC-STATE-REF>
+                      <ns0:PERIOD-BEGIN>
+                        <ns0:AR-RELEASE-VERSION>4.4.0</ns0:AR-RELEASE-VERSION>
+                      </ns0:PERIOD-BEGIN>
+                      <ns0:USE-INSTEAD-REFS>
+                        <ns0:USE-INSTEAD-REF BASE="Units" DEST="UNIT">HectoPa</ns0:USE-INSTEAD-REF>
+                      </ns0:USE-INSTEAD-REFS>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF BASE="Units_obsolete" DEST="UNIT">Hz</ns0:LC-OBJECT-REF>
+                      <ns0:LC-STATE-REF DEST="LIFE-CYCLE-STATE">/AUTOSAR/GenDef/LifeCycleStateDefinitionGroups/AutosarLifeCycleStates/obsolete</ns0:LC-STATE-REF>
+                      <ns0:PERIOD-BEGIN>
+                        <ns0:AR-RELEASE-VERSION>4.4.0</ns0:AR-RELEASE-VERSION>
+                      </ns0:PERIOD-BEGIN>
+                      <ns0:USE-INSTEAD-REFS>
+                        <ns0:USE-INSTEAD-REF BASE="Units" DEST="UNIT">Hz</ns0:USE-INSTEAD-REF>
+                      </ns0:USE-INSTEAD-REFS>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF BASE="Units_obsolete" DEST="UNIT">Kelvin</ns0:LC-OBJECT-REF>
+                      <ns0:LC-STATE-REF DEST="LIFE-CYCLE-STATE">/AUTOSAR/GenDef/LifeCycleStateDefinitionGroups/AutosarLifeCycleStates/obsolete</ns0:LC-STATE-REF>
+                      <ns0:PERIOD-BEGIN>
+                        <ns0:AR-RELEASE-VERSION>4.4.0</ns0:AR-RELEASE-VERSION>
+                      </ns0:PERIOD-BEGIN>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF BASE="Units_obsolete" DEST="UNIT">KelvinRel</ns0:LC-OBJECT-REF>
+                      <ns0:LC-STATE-REF DEST="LIFE-CYCLE-STATE">/AUTOSAR/GenDef/LifeCycleStateDefinitionGroups/AutosarLifeCycleStates/obsolete</ns0:LC-STATE-REF>
+                      <ns0:PERIOD-BEGIN>
+                        <ns0:AR-RELEASE-VERSION>4.4.0</ns0:AR-RELEASE-VERSION>
+                      </ns0:PERIOD-BEGIN>
+                      <ns0:USE-INSTEAD-REFS>
+                        <ns0:USE-INSTEAD-REF BASE="Units" DEST="UNIT">KelvinRel</ns0:USE-INSTEAD-REF>
+                      </ns0:USE-INSTEAD-REFS>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF BASE="Units_obsolete" DEST="UNIT">KiloGr</ns0:LC-OBJECT-REF>
+                      <ns0:LC-STATE-REF DEST="LIFE-CYCLE-STATE">/AUTOSAR/GenDef/LifeCycleStateDefinitionGroups/AutosarLifeCycleStates/obsolete</ns0:LC-STATE-REF>
+                      <ns0:PERIOD-BEGIN>
+                        <ns0:AR-RELEASE-VERSION>4.4.0</ns0:AR-RELEASE-VERSION>
+                      </ns0:PERIOD-BEGIN>
+                      <ns0:USE-INSTEAD-REFS>
+                        <ns0:USE-INSTEAD-REF BASE="Units" DEST="UNIT">KiloGr</ns0:USE-INSTEAD-REF>
+                      </ns0:USE-INSTEAD-REFS>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF BASE="Units_obsolete" DEST="UNIT">KiloHz</ns0:LC-OBJECT-REF>
+                      <ns0:LC-STATE-REF DEST="LIFE-CYCLE-STATE">/AUTOSAR/GenDef/LifeCycleStateDefinitionGroups/AutosarLifeCycleStates/obsolete</ns0:LC-STATE-REF>
+                      <ns0:PERIOD-BEGIN>
+                        <ns0:AR-RELEASE-VERSION>4.4.0</ns0:AR-RELEASE-VERSION>
+                      </ns0:PERIOD-BEGIN>
+                      <ns0:USE-INSTEAD-REFS>
+                        <ns0:USE-INSTEAD-REF BASE="Units" DEST="UNIT">KiloHz</ns0:USE-INSTEAD-REF>
+                      </ns0:USE-INSTEAD-REFS>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF BASE="Units_obsolete" DEST="UNIT">KiloMtr</ns0:LC-OBJECT-REF>
+                      <ns0:LC-STATE-REF DEST="LIFE-CYCLE-STATE">/AUTOSAR/GenDef/LifeCycleStateDefinitionGroups/AutosarLifeCycleStates/obsolete</ns0:LC-STATE-REF>
+                      <ns0:PERIOD-BEGIN>
+                        <ns0:AR-RELEASE-VERSION>4.4.0</ns0:AR-RELEASE-VERSION>
+                      </ns0:PERIOD-BEGIN>
+                      <ns0:USE-INSTEAD-REFS>
+                        <ns0:USE-INSTEAD-REF BASE="Units" DEST="UNIT">KiloMtr</ns0:USE-INSTEAD-REF>
+                      </ns0:USE-INSTEAD-REFS>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF BASE="Units_obsolete" DEST="UNIT">Mtr</ns0:LC-OBJECT-REF>
+                      <ns0:LC-STATE-REF DEST="LIFE-CYCLE-STATE">/AUTOSAR/GenDef/LifeCycleStateDefinitionGroups/AutosarLifeCycleStates/obsolete</ns0:LC-STATE-REF>
+                      <ns0:PERIOD-BEGIN>
+                        <ns0:AR-RELEASE-VERSION>4.4.0</ns0:AR-RELEASE-VERSION>
+                      </ns0:PERIOD-BEGIN>
+                      <ns0:USE-INSTEAD-REFS>
+                        <ns0:USE-INSTEAD-REF BASE="Units" DEST="UNIT">Mtr</ns0:USE-INSTEAD-REF>
+                      </ns0:USE-INSTEAD-REFS>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF BASE="Units_obsolete" DEST="UNIT">MtrPerSec</ns0:LC-OBJECT-REF>
+                      <ns0:LC-STATE-REF DEST="LIFE-CYCLE-STATE">/AUTOSAR/GenDef/LifeCycleStateDefinitionGroups/AutosarLifeCycleStates/obsolete</ns0:LC-STATE-REF>
+                      <ns0:PERIOD-BEGIN>
+                        <ns0:AR-RELEASE-VERSION>4.4.0</ns0:AR-RELEASE-VERSION>
+                      </ns0:PERIOD-BEGIN>
+                      <ns0:USE-INSTEAD-REFS>
+                        <ns0:USE-INSTEAD-REF BASE="Units" DEST="UNIT">MtrPerSec</ns0:USE-INSTEAD-REF>
+                      </ns0:USE-INSTEAD-REFS>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF BASE="Units_obsolete" DEST="UNIT">MtrPerSecCubd</ns0:LC-OBJECT-REF>
+                      <ns0:LC-STATE-REF DEST="LIFE-CYCLE-STATE">/AUTOSAR/GenDef/LifeCycleStateDefinitionGroups/AutosarLifeCycleStates/obsolete</ns0:LC-STATE-REF>
+                      <ns0:PERIOD-BEGIN>
+                        <ns0:AR-RELEASE-VERSION>4.4.0</ns0:AR-RELEASE-VERSION>
+                      </ns0:PERIOD-BEGIN>
+                      <ns0:USE-INSTEAD-REFS>
+                        <ns0:USE-INSTEAD-REF BASE="Units" DEST="UNIT">MtrPerSecCubd</ns0:USE-INSTEAD-REF>
+                      </ns0:USE-INSTEAD-REFS>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF BASE="Units_obsolete" DEST="UNIT">MtrPerSecSqd</ns0:LC-OBJECT-REF>
+                      <ns0:LC-STATE-REF DEST="LIFE-CYCLE-STATE">/AUTOSAR/GenDef/LifeCycleStateDefinitionGroups/AutosarLifeCycleStates/obsolete</ns0:LC-STATE-REF>
+                      <ns0:PERIOD-BEGIN>
+                        <ns0:AR-RELEASE-VERSION>4.4.0</ns0:AR-RELEASE-VERSION>
+                      </ns0:PERIOD-BEGIN>
+                      <ns0:USE-INSTEAD-REFS>
+                        <ns0:USE-INSTEAD-REF BASE="Units" DEST="UNIT">MtrPerSecSqd</ns0:USE-INSTEAD-REF>
+                      </ns0:USE-INSTEAD-REFS>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF BASE="Units_obsolete" DEST="UNIT">MtrRecpr</ns0:LC-OBJECT-REF>
+                      <ns0:LC-STATE-REF DEST="LIFE-CYCLE-STATE">/AUTOSAR/GenDef/LifeCycleStateDefinitionGroups/AutosarLifeCycleStates/obsolete</ns0:LC-STATE-REF>
+                      <ns0:PERIOD-BEGIN>
+                        <ns0:AR-RELEASE-VERSION>4.4.0</ns0:AR-RELEASE-VERSION>
+                      </ns0:PERIOD-BEGIN>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF BASE="Units_obsolete" DEST="UNIT">NoUnit</ns0:LC-OBJECT-REF>
+                      <ns0:LC-STATE-REF DEST="LIFE-CYCLE-STATE">/AUTOSAR/GenDef/LifeCycleStateDefinitionGroups/AutosarLifeCycleStates/obsolete</ns0:LC-STATE-REF>
+                      <ns0:PERIOD-BEGIN>
+                        <ns0:AR-RELEASE-VERSION>4.4.0</ns0:AR-RELEASE-VERSION>
+                      </ns0:PERIOD-BEGIN>
+                      <ns0:USE-INSTEAD-REFS>
+                        <ns0:USE-INSTEAD-REF BASE="Units" DEST="UNIT">NoUnit</ns0:USE-INSTEAD-REF>
+                      </ns0:USE-INSTEAD-REFS>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF BASE="Units_obsolete" DEST="UNIT">Nwt</ns0:LC-OBJECT-REF>
+                      <ns0:LC-STATE-REF DEST="LIFE-CYCLE-STATE">/AUTOSAR/GenDef/LifeCycleStateDefinitionGroups/AutosarLifeCycleStates/obsolete</ns0:LC-STATE-REF>
+                      <ns0:PERIOD-BEGIN>
+                        <ns0:AR-RELEASE-VERSION>4.4.0</ns0:AR-RELEASE-VERSION>
+                      </ns0:PERIOD-BEGIN>
+                      <ns0:USE-INSTEAD-REFS>
+                        <ns0:USE-INSTEAD-REF BASE="Units" DEST="UNIT">Nwt</ns0:USE-INSTEAD-REF>
+                      </ns0:USE-INSTEAD-REFS>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF BASE="Units_obsolete" DEST="UNIT">NwtMtr</ns0:LC-OBJECT-REF>
+                      <ns0:LC-STATE-REF DEST="LIFE-CYCLE-STATE">/AUTOSAR/GenDef/LifeCycleStateDefinitionGroups/AutosarLifeCycleStates/obsolete</ns0:LC-STATE-REF>
+                      <ns0:PERIOD-BEGIN>
+                        <ns0:AR-RELEASE-VERSION>4.4.0</ns0:AR-RELEASE-VERSION>
+                      </ns0:PERIOD-BEGIN>
+                      <ns0:USE-INSTEAD-REFS>
+                        <ns0:USE-INSTEAD-REF BASE="Units" DEST="UNIT">NwtMtr</ns0:USE-INSTEAD-REF>
+                      </ns0:USE-INSTEAD-REFS>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF BASE="Units_obsolete" DEST="UNIT">NwtMtrPerSec</ns0:LC-OBJECT-REF>
+                      <ns0:LC-STATE-REF DEST="LIFE-CYCLE-STATE">/AUTOSAR/GenDef/LifeCycleStateDefinitionGroups/AutosarLifeCycleStates/obsolete</ns0:LC-STATE-REF>
+                      <ns0:PERIOD-BEGIN>
+                        <ns0:AR-RELEASE-VERSION>4.4.0</ns0:AR-RELEASE-VERSION>
+                      </ns0:PERIOD-BEGIN>
+                      <ns0:USE-INSTEAD-REFS>
+                        <ns0:USE-INSTEAD-REF BASE="Units" DEST="UNIT">NwtMtrPerSec</ns0:USE-INSTEAD-REF>
+                      </ns0:USE-INSTEAD-REFS>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF BASE="Units_obsolete" DEST="UNIT">NwtPerMtr</ns0:LC-OBJECT-REF>
+                      <ns0:LC-STATE-REF DEST="LIFE-CYCLE-STATE">/AUTOSAR/GenDef/LifeCycleStateDefinitionGroups/AutosarLifeCycleStates/obsolete</ns0:LC-STATE-REF>
+                      <ns0:PERIOD-BEGIN>
+                        <ns0:AR-RELEASE-VERSION>4.4.0</ns0:AR-RELEASE-VERSION>
+                      </ns0:PERIOD-BEGIN>
+                      <ns0:USE-INSTEAD-REFS>
+                        <ns0:USE-INSTEAD-REF BASE="Units" DEST="UNIT">NwtPerMtr</ns0:USE-INSTEAD-REF>
+                      </ns0:USE-INSTEAD-REFS>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF BASE="Units_obsolete" DEST="UNIT">NwtSecPerMtr</ns0:LC-OBJECT-REF>
+                      <ns0:LC-STATE-REF DEST="LIFE-CYCLE-STATE">/AUTOSAR/GenDef/LifeCycleStateDefinitionGroups/AutosarLifeCycleStates/obsolete</ns0:LC-STATE-REF>
+                      <ns0:PERIOD-BEGIN>
+                        <ns0:AR-RELEASE-VERSION>4.4.0</ns0:AR-RELEASE-VERSION>
+                      </ns0:PERIOD-BEGIN>
+                      <ns0:USE-INSTEAD-REFS>
+                        <ns0:USE-INSTEAD-REF BASE="Units" DEST="UNIT">NwtSecPerMtr</ns0:USE-INSTEAD-REF>
+                      </ns0:USE-INSTEAD-REFS>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF BASE="Units_obsolete" DEST="UNIT">Pa</ns0:LC-OBJECT-REF>
+                      <ns0:LC-STATE-REF DEST="LIFE-CYCLE-STATE">/AUTOSAR/GenDef/LifeCycleStateDefinitionGroups/AutosarLifeCycleStates/obsolete</ns0:LC-STATE-REF>
+                      <ns0:PERIOD-BEGIN>
+                        <ns0:AR-RELEASE-VERSION>4.4.0</ns0:AR-RELEASE-VERSION>
+                      </ns0:PERIOD-BEGIN>
+                      <ns0:USE-INSTEAD-REFS>
+                        <ns0:USE-INSTEAD-REF BASE="Units" DEST="UNIT">Pa</ns0:USE-INSTEAD-REF>
+                      </ns0:USE-INSTEAD-REFS>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF BASE="Units_obsolete" DEST="UNIT">Perc</ns0:LC-OBJECT-REF>
+                      <ns0:LC-STATE-REF DEST="LIFE-CYCLE-STATE">/AUTOSAR/GenDef/LifeCycleStateDefinitionGroups/AutosarLifeCycleStates/obsolete</ns0:LC-STATE-REF>
+                      <ns0:PERIOD-BEGIN>
+                        <ns0:AR-RELEASE-VERSION>4.4.0</ns0:AR-RELEASE-VERSION>
+                      </ns0:PERIOD-BEGIN>
+                      <ns0:USE-INSTEAD-REFS>
+                        <ns0:USE-INSTEAD-REF BASE="Units" DEST="UNIT">Perc</ns0:USE-INSTEAD-REF>
+                      </ns0:USE-INSTEAD-REFS>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF BASE="Units_obsolete" DEST="UNIT">PercPerSec</ns0:LC-OBJECT-REF>
+                      <ns0:LC-STATE-REF DEST="LIFE-CYCLE-STATE">/AUTOSAR/GenDef/LifeCycleStateDefinitionGroups/AutosarLifeCycleStates/obsolete</ns0:LC-STATE-REF>
+                      <ns0:PERIOD-BEGIN>
+                        <ns0:AR-RELEASE-VERSION>4.4.0</ns0:AR-RELEASE-VERSION>
+                      </ns0:PERIOD-BEGIN>
+                      <ns0:USE-INSTEAD-REFS>
+                        <ns0:USE-INSTEAD-REF BASE="Units" DEST="UNIT">PercPerSec</ns0:USE-INSTEAD-REF>
+                      </ns0:USE-INSTEAD-REFS>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF BASE="Units_obsolete" DEST="UNIT">Rad</ns0:LC-OBJECT-REF>
+                      <ns0:LC-STATE-REF DEST="LIFE-CYCLE-STATE">/AUTOSAR/GenDef/LifeCycleStateDefinitionGroups/AutosarLifeCycleStates/obsolete</ns0:LC-STATE-REF>
+                      <ns0:PERIOD-BEGIN>
+                        <ns0:AR-RELEASE-VERSION>4.4.0</ns0:AR-RELEASE-VERSION>
+                      </ns0:PERIOD-BEGIN>
+                      <ns0:USE-INSTEAD-REFS>
+                        <ns0:USE-INSTEAD-REF BASE="Units" DEST="UNIT">Rad</ns0:USE-INSTEAD-REF>
+                      </ns0:USE-INSTEAD-REFS>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF BASE="Units_obsolete" DEST="UNIT">RadPerSec</ns0:LC-OBJECT-REF>
+                      <ns0:LC-STATE-REF DEST="LIFE-CYCLE-STATE">/AUTOSAR/GenDef/LifeCycleStateDefinitionGroups/AutosarLifeCycleStates/obsolete</ns0:LC-STATE-REF>
+                      <ns0:PERIOD-BEGIN>
+                        <ns0:AR-RELEASE-VERSION>4.4.0</ns0:AR-RELEASE-VERSION>
+                      </ns0:PERIOD-BEGIN>
+                      <ns0:USE-INSTEAD-REFS>
+                        <ns0:USE-INSTEAD-REF BASE="Units" DEST="UNIT">RadPerSec</ns0:USE-INSTEAD-REF>
+                      </ns0:USE-INSTEAD-REFS>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF BASE="Units_obsolete" DEST="UNIT">RadPerSecSqd</ns0:LC-OBJECT-REF>
+                      <ns0:LC-STATE-REF DEST="LIFE-CYCLE-STATE">/AUTOSAR/GenDef/LifeCycleStateDefinitionGroups/AutosarLifeCycleStates/obsolete</ns0:LC-STATE-REF>
+                      <ns0:PERIOD-BEGIN>
+                        <ns0:AR-RELEASE-VERSION>4.4.0</ns0:AR-RELEASE-VERSION>
+                      </ns0:PERIOD-BEGIN>
+                      <ns0:USE-INSTEAD-REFS>
+                        <ns0:USE-INSTEAD-REF BASE="Units" DEST="UNIT">RadPerSecSqd</ns0:USE-INSTEAD-REF>
+                      </ns0:USE-INSTEAD-REFS>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF BASE="Units_obsolete" DEST="UNIT">Rpm</ns0:LC-OBJECT-REF>
+                      <ns0:LC-STATE-REF DEST="LIFE-CYCLE-STATE">/AUTOSAR/GenDef/LifeCycleStateDefinitionGroups/AutosarLifeCycleStates/obsolete</ns0:LC-STATE-REF>
+                      <ns0:PERIOD-BEGIN>
+                        <ns0:AR-RELEASE-VERSION>4.4.0</ns0:AR-RELEASE-VERSION>
+                      </ns0:PERIOD-BEGIN>
+                      <ns0:USE-INSTEAD-REFS>
+                        <ns0:USE-INSTEAD-REF BASE="Units" DEST="UNIT">Rpm</ns0:USE-INSTEAD-REF>
+                      </ns0:USE-INSTEAD-REFS>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF BASE="Units_obsolete" DEST="UNIT">RpmPerSec</ns0:LC-OBJECT-REF>
+                      <ns0:LC-STATE-REF DEST="LIFE-CYCLE-STATE">/AUTOSAR/GenDef/LifeCycleStateDefinitionGroups/AutosarLifeCycleStates/obsolete</ns0:LC-STATE-REF>
+                      <ns0:PERIOD-BEGIN>
+                        <ns0:AR-RELEASE-VERSION>4.4.0</ns0:AR-RELEASE-VERSION>
+                      </ns0:PERIOD-BEGIN>
+                      <ns0:USE-INSTEAD-REFS>
+                        <ns0:USE-INSTEAD-REF BASE="Units" DEST="UNIT">RpmPerSec</ns0:USE-INSTEAD-REF>
+                      </ns0:USE-INSTEAD-REFS>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF BASE="Units_obsolete" DEST="UNIT">Sec</ns0:LC-OBJECT-REF>
+                      <ns0:LC-STATE-REF DEST="LIFE-CYCLE-STATE">/AUTOSAR/GenDef/LifeCycleStateDefinitionGroups/AutosarLifeCycleStates/obsolete</ns0:LC-STATE-REF>
+                      <ns0:PERIOD-BEGIN>
+                        <ns0:AR-RELEASE-VERSION>4.4.0</ns0:AR-RELEASE-VERSION>
+                      </ns0:PERIOD-BEGIN>
+                      <ns0:USE-INSTEAD-REFS>
+                        <ns0:USE-INSTEAD-REF BASE="Units" DEST="UNIT">Sec</ns0:USE-INSTEAD-REF>
+                      </ns0:USE-INSTEAD-REFS>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF BASE="Units_obsolete" DEST="UNIT">Volt</ns0:LC-OBJECT-REF>
+                      <ns0:LC-STATE-REF DEST="LIFE-CYCLE-STATE">/AUTOSAR/GenDef/LifeCycleStateDefinitionGroups/AutosarLifeCycleStates/obsolete</ns0:LC-STATE-REF>
+                      <ns0:PERIOD-BEGIN>
+                        <ns0:AR-RELEASE-VERSION>4.4.0</ns0:AR-RELEASE-VERSION>
+                      </ns0:PERIOD-BEGIN>
+                      <ns0:USE-INSTEAD-REFS>
+                        <ns0:USE-INSTEAD-REF BASE="Units" DEST="UNIT">Volt</ns0:USE-INSTEAD-REF>
+                      </ns0:USE-INSTEAD-REFS>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF BASE="Units" DEST="UNIT">NwtMtrSec</ns0:LC-OBJECT-REF>
+                      <ns0:LC-STATE-REF DEST="LIFE-CYCLE-STATE">/AUTOSAR/GenDef/LifeCycleStateDefinitionGroups/AutosarLifeCycleStates/valid</ns0:LC-STATE-REF>
+                      <ns0:PERIOD-BEGIN>
+                        <ns0:AR-RELEASE-VERSION>4.5.0</ns0:AR-RELEASE-VERSION>
+                      </ns0:PERIOD-BEGIN>
+                      <ns0:REMARK>
+                        <ns0:P>
+                          <ns0:L-1 L="EN">Correction of Longname</ns0:L-1>
+                        </ns0:P>
+                      </ns0:REMARK>
+                    </ns0:LIFE-CYCLE-INFO>
+                  </ns0:LIFE-CYCLE-INFOS>
+                </ns0:LIFE-CYCLE-INFO-SET>
+              </ns0:ELEMENTS>
+            </ns0:AR-PACKAGE>
+          </ns0:AR-PACKAGES>
+        </ns0:AR-PACKAGE>
+      </ns0:AR-PACKAGES>
+    </ns0:AR-PACKAGE>
+  </ns0:AR-PACKAGES>
+</ns0:AUTOSAR>

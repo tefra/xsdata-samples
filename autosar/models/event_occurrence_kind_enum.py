@@ -10,8 +10,9 @@ __NAMESPACE__ = "http://autosar.org/schema/r4.0"
 @dataclass(kw_only=True)
 class EventOccurrenceKindEnum:
     """
-    This is used to describe the type of the occurrence of an event within
-    a given time interval.
+    Specifies the
+    [ARMetaClassRole{eventOccurrenceKind}{SynchronizationTimingConstraint}]
+    for a [ARMetaClass{SynchronizationTimingConstraint}].
 
     :ivar value:
     :ivar s: Checksum calculated by the user's tool environment for an

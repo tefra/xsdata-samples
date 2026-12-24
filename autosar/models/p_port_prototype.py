@@ -68,8 +68,9 @@ class PPortPrototype:
         defining a model element (e.g. the ECU Configuration Parameter
         Values). These are not intended as documentation but are mere
         design notes.
-    :ivar client_server_annotations: Annotation of this PortPrototype
-        with respect to client/server communication.
+    :ivar client_server_annotations: Annotation of this
+        [ARTechTerm{PortPrototype}] with respect to client/server
+        communication.
     :ivar delegated_port_annotation: Annotations on this delegated port.
     :ivar io_hw_abstraction_server_annotations: Annotations on this IO
         Hardware Abstraction port.
@@ -84,7 +85,7 @@ class PPortPrototype:
         ports sender/receiver communication.
     :ivar trigger_port_annotations: Annotations on this trigger port.
     :ivar variation_point: This element was generated/modified due to an
-        atpVariation stereotype.
+        atpVariation stereotype. Applicable for: SwComponentType.port
     :ivar provided_com_specs: Provided communication attributes per
         interface element (data element or operation).
     :ivar provided_interface_tref: The interface that this port
@@ -240,7 +241,7 @@ class PPortPrototype:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    port_prototype_props: RPortPrototypeProps | None = field(
+    port_prototype_props: PPortPrototype.PortPrototypeProps | None = field(
         default=None,
         metadata={
             "name": "PORT-PROTOTYPE-PROPS",
@@ -391,6 +392,17 @@ class PPortPrototype:
             default_factory=list,
             metadata={
                 "name": "PARAMETER-PORT-ANNOTATION",
+                "type": "Element",
+                "namespace": "http://autosar.org/schema/r4.0",
+            },
+        )
+
+    @dataclass(kw_only=True)
+    class PortPrototypeProps:
+        r_port_prototype_props: RPortPrototypeProps | None = field(
+            default=None,
+            metadata={
+                "name": "R-PORT-PROTOTYPE-PROPS",
                 "type": "Element",
                 "namespace": "http://autosar.org/schema/r4.0",
             },

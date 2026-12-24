@@ -32,7 +32,8 @@ class PerInstanceMemorySize:
         components implementations. Different algorithms in the
         implementation might require a different PerInstanceMemorySize.
     :ivar variation_point: This element was generated/modified due to an
-        atpVariation stereotype.
+        atpVariation stereotype. Applicable for:
+        SwcImplementation.perInstanceMemorySize
     :ivar s: Checksum calculated by the user's tool environment for an
         ArObject. May be used in an own tool environment to determine if
         an ArObject has changed. The checksum has no semantic meaning

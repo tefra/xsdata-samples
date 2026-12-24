@@ -27,6 +27,7 @@ from .category_string import CategoryString
 from .exclusive_area_nesting_order_subtypes_enum import (
     ExclusiveAreaNestingOrderSubtypesEnum,
 )
+from .exclusive_area_ref_conditional import ExclusiveAreaRefConditional
 from .exclusive_area_subtypes_enum import ExclusiveAreaSubtypesEnum
 from .executable_entity_activation_reason import (
     ExecutableEntityActivationReason,
@@ -78,12 +79,17 @@ class BswCalledEntity:
         defining a model element (e.g. the ECU Configuration Parameter
         Values). These are not intended as documentation but are mere
         design notes.
-    :ivar activation_reasons: If the ExecutableEntity provides at least
-        one activationReason element the RTE resp. BSW Scheduler shall
-        provide means to read the activation vector of this executable
-        entity execution. If no activationReason element is provided the
-        feature of being able to determine the activating RTEEvent is
-        disabled for this ExecutableEntity.
+    :ivar activation_reasons: If the [ARMetaClass{ExecutableEntity}]
+        provides at least one [ARTechTerm{activationReason}] element the
+        RTE resp. BSW Scheduler shall provide means to read the
+        activation vector of this executable entity execution. If no
+        [ARTechTerm{activationReason}] element is provided the feature
+        of being able to determine the activating RTEEvent is disabled
+        for this [ARMetaClass{ExecutableEntity}].
+    :ivar can_enters: This means that the executable entity can
+        enter/leave the referenced exclusive area through explicit API
+        calls. This property was modified due to atpVariation
+        (DirectedAssociationPattern).
     :ivar can_enter_exclusive_area_refs: This means that the executable
         entity can enter/leave the referenced exclusive area through
         explicit API calls.
@@ -98,6 +104,9 @@ class BswCalledEntity:
         interfaces can have also reentrant or multicoreReentrant
         implementations, and reentrant interfaces can also have
         multicoreReentrant implementations.
+    :ivar runs_insides: The executable entity runs completely inside the
+        referenced exclusive area. This property was modified due to
+        atpVariation (DirectedAssociationPattern).
     :ivar runs_inside_exclusive_area_refs: The executable entity runs
         completely inside the referenced exclusive area.
     :ivar sw_addr_method_ref: Addressing method related to this code
@@ -112,28 +121,22 @@ class BswCalledEntity:
     :ivar activation_points: Activation point used by the module entity
         to activate one or more internal triggers. This property was
         modified due to atpVariation (DirectedAssociationPattern).
-    :ivar call_points: A call point used in the code of this entitiy.
-        The variablity of this association is especially targeted at
-        debug scenarios: It is possible to have one variant calling into
-        the AUTOSAR debug module and another one which doesn't. The
-        upper multiplicity of this role has been increased to * due to
-        resolving an atpVariation stereotype. The previous value was -1.
+    :ivar call_points: A call point used in the code of this entity. The
+        variability of this association is especially targeted at debug
+        scenarios: It is possible to have one variant calling into the
+        AUTOSAR debug module and another one which doesn't.
     :ivar called_entrys: The entry of another (or the same) BSW module
         which is called by this entry (usually via C function call).
         This information allows to set up a model of call chains. The
         variablity of this association is especially targeted at debug
         scenarios: It is possible to have one variant calling into the
         AUTOSAR debug module and another one which doesn't. Note that
-        this relation has been merked as obsolete, since the more
+        this relation has been marked as obsolete, since the more
         powerful definition of a callPoint should be used. This property
         was modified due to atpVariation (DirectedAssociationPattern).
     :ivar data_receive_points: The data is received via the BSW
-        Scheduler. The upper multiplicity of this role has been
-        increased to * due to resolving an atpVariation stereotype. The
-        previous value was -1.
-    :ivar data_send_points: The data is sent via the BSW Scheduler. The
-        upper multiplicity of this role has been increased to * due to
-        resolving an atpVariation stereotype. The previous value was -1.
+        Scheduler.
+    :ivar data_send_points: The data is sent via the BSW Scheduler.
     :ivar implemented_entry_ref: The entry which is implemented by this
         module entity.
     :ivar issued_triggers: A trigger issued by this entity via BSW
@@ -151,7 +154,8 @@ class BswCalledEntity:
         defined in the SWS RTE. The prefix supersedes default rules for
         the prefix of those names.
     :ivar variation_point: This element was generated/modified due to an
-        atpVariation stereotype.
+        atpVariation stereotype. Applicable for:
+        BswInternalBehavior.entity
     :ivar s: Checksum calculated by the user's tool environment for an
         ArObject. May be used in an own tool environment to determine if
         an ArObject has changed. The checksum has no semantic meaning
@@ -255,6 +259,14 @@ class BswCalledEntity:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
+    can_enters: BswCalledEntity.CanEnters | None = field(
+        default=None,
+        metadata={
+            "name": "CAN-ENTERS",
+            "type": "Element",
+            "namespace": "http://autosar.org/schema/r4.0",
+        },
+    )
     can_enter_exclusive_area_refs: (
         BswCalledEntity.CanEnterExclusiveAreaRefs | None
     ) = field(
@@ -287,6 +299,14 @@ class BswCalledEntity:
         default=None,
         metadata={
             "name": "REENTRANCY-LEVEL",
+            "type": "Element",
+            "namespace": "http://autosar.org/schema/r4.0",
+        },
+    )
+    runs_insides: BswCalledEntity.RunsInsides | None = field(
+        default=None,
+        metadata={
+            "name": "RUNS-INSIDES",
             "type": "Element",
             "namespace": "http://autosar.org/schema/r4.0",
         },
@@ -458,6 +478,19 @@ class BswCalledEntity:
         )
 
     @dataclass(kw_only=True)
+    class CanEnters:
+        exclusive_area_ref_conditional: list[ExclusiveAreaRefConditional] = (
+            field(
+                default_factory=list,
+                metadata={
+                    "name": "EXCLUSIVE-AREA-REF-CONDITIONAL",
+                    "type": "Element",
+                    "namespace": "http://autosar.org/schema/r4.0",
+                },
+            )
+        )
+
+    @dataclass(kw_only=True)
     class CanEnterExclusiveAreaRefs:
         can_enter_exclusive_area_ref: list[
             BswCalledEntity.CanEnterExclusiveAreaRefs.CanEnterExclusiveAreaRef
@@ -500,6 +533,19 @@ class BswCalledEntity:
                     "type": "Attribute",
                 }
             )
+
+    @dataclass(kw_only=True)
+    class RunsInsides:
+        exclusive_area_ref_conditional: list[ExclusiveAreaRefConditional] = (
+            field(
+                default_factory=list,
+                metadata={
+                    "name": "EXCLUSIVE-AREA-REF-CONDITIONAL",
+                    "type": "Element",
+                    "namespace": "http://autosar.org/schema/r4.0",
+                },
+            )
+        )
 
     @dataclass(kw_only=True)
     class RunsInsideExclusiveAreaRefs:

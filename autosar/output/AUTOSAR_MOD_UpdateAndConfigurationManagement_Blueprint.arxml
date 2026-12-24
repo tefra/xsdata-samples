@@ -1,0 +1,3088 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ns0:AUTOSAR xmlns:ns0="http://autosar.org/schema/r4.0">
+  <ns0:ADMIN-DATA>
+    <ns0:LANGUAGE>EN</ns0:LANGUAGE>
+    <ns0:USED-LANGUAGES>
+      <ns0:L-10 L="EN" xml:space="default">English</ns0:L-10>
+    </ns0:USED-LANGUAGES>
+  </ns0:ADMIN-DATA>
+  <ns0:AR-PACKAGES>
+    <ns0:AR-PACKAGE>
+      <ns0:SHORT-NAME>AUTOSAR</ns0:SHORT-NAME>
+      <ns0:AR-PACKAGES>
+        <ns0:AR-PACKAGE>
+          <ns0:SHORT-NAME>UpdateAndConfigurationManagement</ns0:SHORT-NAME>
+          <ns0:REFERENCE-BASES>
+            <ns0:REFERENCE-BASE>
+              <ns0:SHORT-LABEL>ArTrace</ns0:SHORT-LABEL>
+              <ns0:GLOBAL-IN-PACKAGE-REFS>
+                <ns0:GLOBAL-IN-PACKAGE-REF DEST="AR-PACKAGE">/AUTOSAR/UpdateAndConfigurationManagement</ns0:GLOBAL-IN-PACKAGE-REF>
+              </ns0:GLOBAL-IN-PACKAGE-REFS>
+              <ns0:GLOBAL-ELEMENTS>
+                <ns0:GLOBAL-ELEMENT>CHAPTER</ns0:GLOBAL-ELEMENT>
+                <ns0:GLOBAL-ELEMENT>TOPIC-1</ns0:GLOBAL-ELEMENT>
+                <ns0:GLOBAL-ELEMENT>CAPTION</ns0:GLOBAL-ELEMENT>
+                <ns0:GLOBAL-ELEMENT>XREF-TARGET</ns0:GLOBAL-ELEMENT>
+              </ns0:GLOBAL-ELEMENTS>
+            </ns0:REFERENCE-BASE>
+            <ns0:REFERENCE-BASE>
+              <ns0:SHORT-LABEL>RS_UCM</ns0:SHORT-LABEL>
+              <ns0:GLOBAL-IN-PACKAGE-REFS>
+                <ns0:GLOBAL-IN-PACKAGE-REF DEST="AR-PACKAGE">/AUTOSAR/Documents/AP_RS_UpdateAndConfigurationManagement/Documentations</ns0:GLOBAL-IN-PACKAGE-REF>
+              </ns0:GLOBAL-IN-PACKAGE-REFS>
+              <ns0:GLOBAL-ELEMENTS>
+                <ns0:GLOBAL-ELEMENT>CHAPTER</ns0:GLOBAL-ELEMENT>
+                <ns0:GLOBAL-ELEMENT>TOPIC-1</ns0:GLOBAL-ELEMENT>
+                <ns0:GLOBAL-ELEMENT>CAPTION</ns0:GLOBAL-ELEMENT>
+                <ns0:GLOBAL-ELEMENT>XREF-TARGET</ns0:GLOBAL-ELEMENT>
+              </ns0:GLOBAL-ELEMENTS>
+            </ns0:REFERENCE-BASE>
+            <ns0:REFERENCE-BASE>
+              <ns0:SHORT-LABEL>RS_VUCM</ns0:SHORT-LABEL>
+              <ns0:GLOBAL-IN-PACKAGE-REFS>
+                <ns0:GLOBAL-IN-PACKAGE-REF DEST="AR-PACKAGE">/AUTOSAR/Documents/AP_RS_VehicleUpdateAndConfigurationManagement/Documentations</ns0:GLOBAL-IN-PACKAGE-REF>
+              </ns0:GLOBAL-IN-PACKAGE-REFS>
+              <ns0:GLOBAL-ELEMENTS>
+                <ns0:GLOBAL-ELEMENT>CHAPTER</ns0:GLOBAL-ELEMENT>
+                <ns0:GLOBAL-ELEMENT>TOPIC-1</ns0:GLOBAL-ELEMENT>
+                <ns0:GLOBAL-ELEMENT>CAPTION</ns0:GLOBAL-ELEMENT>
+                <ns0:GLOBAL-ELEMENT>XREF-TARGET</ns0:GLOBAL-ELEMENT>
+              </ns0:GLOBAL-ELEMENTS>
+            </ns0:REFERENCE-BASE>
+          </ns0:REFERENCE-BASES>
+          <ns0:AR-PACKAGES>
+            <ns0:AR-PACKAGE>
+              <ns0:SHORT-NAME>AdaptiveApplicationSwComponentTypes_Blueprint</ns0:SHORT-NAME>
+              <ns0:CATEGORY>BLUEPRINT</ns0:CATEGORY>
+              <ns0:ELEMENTS>
+                <ns0:ADAPTIVE-APPLICATION-SW-COMPONENT-TYPE>
+                  <ns0:SHORT-NAME>PKGMGR</ns0:SHORT-NAME>
+                  <ns0:PORTS>
+                    <ns0:P-PORT-PROTOTYPE>
+                      <ns0:SHORT-NAME>PackageManagement</ns0:SHORT-NAME>
+                      <ns0:DESC>
+                        <ns0:L-2 L="EN">Provide services like receiving, processing and activating Software Packages. Providing history, update status and Software Package and Software Cluster information.</ns0:L-2>
+                      </ns0:DESC>
+                      <ns0:INTRODUCTION>
+                        <ns0:TRACE>
+                          <ns0:SHORT-NAME>SWS_UCM_00073</ns0:SHORT-NAME>
+                          <ns0:TRACE-REFS>
+                            <ns0:TRACE-REF BASE="RS_UCM" DEST="TRACEABLE">RS_UCM_00001</ns0:TRACE-REF>
+                            <ns0:TRACE-REF BASE="RS_UCM" DEST="TRACEABLE">RS_UCM_00003</ns0:TRACE-REF>
+                            <ns0:TRACE-REF BASE="RS_UCM" DEST="TRACEABLE">RS_UCM_00004</ns0:TRACE-REF>
+                          </ns0:TRACE-REFS>
+                        </ns0:TRACE>
+                      </ns0:INTRODUCTION>
+                    </ns0:P-PORT-PROTOTYPE>
+                    <ns0:R-PORT-PROTOTYPE>
+                      <ns0:SHORT-NAME>UpdateRequest</ns0:SHORT-NAME>
+                      <ns0:DESC>
+                        <ns0:L-2 L="EN">The UpdateRequest interface is intended to be used by UCM to interact with StateManagement to perform updates, installation and removal of SoftwareClusters.</ns0:L-2>
+                      </ns0:DESC>
+                      <ns0:INTRODUCTION>
+                        <ns0:TRACE>
+                          <ns0:SHORT-NAME>SWS_UCM_00288</ns0:SHORT-NAME>
+                          <ns0:TRACE-REFS>
+                            <ns0:TRACE-REF BASE="RS_UCM" DEST="TRACEABLE">RS_UCM_00026</ns0:TRACE-REF>
+                          </ns0:TRACE-REFS>
+                        </ns0:TRACE>
+                      </ns0:INTRODUCTION>
+                      <ns0:REQUIRED-INTERFACE-TREF DEST="SERVICE-INTERFACE">/AUTOSAR/StateManagement/ServiceInterfaces_Blueprint/UpdateRequest</ns0:REQUIRED-INTERFACE-TREF>
+                    </ns0:R-PORT-PROTOTYPE>
+                  </ns0:PORTS>
+                </ns0:ADAPTIVE-APPLICATION-SW-COMPONENT-TYPE>
+              </ns0:ELEMENTS>
+            </ns0:AR-PACKAGE>
+            <ns0:AR-PACKAGE>
+              <ns0:SHORT-NAME>ApApplicationErrors_Blueprint</ns0:SHORT-NAME>
+              <ns0:CATEGORY>BLUEPRINT</ns0:CATEGORY>
+              <ns0:ELEMENTS>
+                <ns0:AP-APPLICATION-ERROR>
+                  <ns0:SHORT-NAME>kAuthenticationFailed</ns0:SHORT-NAME>
+                  <ns0:DESC>
+                    <ns0:L-2 L="EN">Package authentication failed.</ns0:L-2>
+                  </ns0:DESC>
+                  <ns0:ERROR-CODE>8</ns0:ERROR-CODE>
+                  <ns0:ERROR-DOMAIN-REF DEST="AP-APPLICATION-ERROR-DOMAIN">/AUTOSAR/UpdateAndConfigurationManagement/ApApplicationErrors_Blueprint/Ucm</ns0:ERROR-DOMAIN-REF>
+                </ns0:AP-APPLICATION-ERROR>
+                <ns0:AP-APPLICATION-ERROR>
+                  <ns0:SHORT-NAME>kBlockInconsistent</ns0:SHORT-NAME>
+                  <ns0:DESC>
+                    <ns0:L-2 L="EN">Consistency check for transferred block failed.</ns0:L-2>
+                  </ns0:DESC>
+                  <ns0:ERROR-CODE>25</ns0:ERROR-CODE>
+                  <ns0:ERROR-DOMAIN-REF DEST="AP-APPLICATION-ERROR-DOMAIN">/AUTOSAR/UpdateAndConfigurationManagement/ApApplicationErrors_Blueprint/Ucm</ns0:ERROR-DOMAIN-REF>
+                </ns0:AP-APPLICATION-ERROR>
+                <ns0:AP-APPLICATION-ERROR>
+                  <ns0:SHORT-NAME>kDeltaIncompatible</ns0:SHORT-NAME>
+                  <ns0:DESC>
+                    <ns0:L-2 L="EN">Delta package dependency check failed.</ns0:L-2>
+                  </ns0:DESC>
+                  <ns0:ERROR-CODE>29</ns0:ERROR-CODE>
+                  <ns0:ERROR-DOMAIN-REF DEST="AP-APPLICATION-ERROR-DOMAIN">/AUTOSAR/UpdateAndConfigurationManagement/ApApplicationErrors_Blueprint/Ucm</ns0:ERROR-DOMAIN-REF>
+                </ns0:AP-APPLICATION-ERROR>
+                <ns0:AP-APPLICATION-ERROR>
+                  <ns0:SHORT-NAME>kPackageVersionIncompatible</ns0:SHORT-NAME>
+                  <ns0:DESC>
+                    <ns0:L-2 L="EN">The version of the Software or Vehicle Package to be processed is not compatible with the current version of UCM or V-UCM.</ns0:L-2>
+                  </ns0:DESC>
+                  <ns0:ERROR-CODE>24</ns0:ERROR-CODE>
+                  <ns0:ERROR-DOMAIN-REF DEST="AP-APPLICATION-ERROR-DOMAIN">/AUTOSAR/UpdateAndConfigurationManagement/ApApplicationErrors_Blueprint/Ucm</ns0:ERROR-DOMAIN-REF>
+                </ns0:AP-APPLICATION-ERROR>
+                <ns0:AP-APPLICATION-ERROR>
+                  <ns0:SHORT-NAME>kBlockIncorrect</ns0:SHORT-NAME>
+                  <ns0:DESC>
+                    <ns0:L-2 L="EN">The same block number is received twice.</ns0:L-2>
+                  </ns0:DESC>
+                  <ns0:ERROR-CODE>2</ns0:ERROR-CODE>
+                  <ns0:ERROR-DOMAIN-REF DEST="AP-APPLICATION-ERROR-DOMAIN">/AUTOSAR/UpdateAndConfigurationManagement/ApApplicationErrors_Blueprint/Ucm</ns0:ERROR-DOMAIN-REF>
+                </ns0:AP-APPLICATION-ERROR>
+                <ns0:AP-APPLICATION-ERROR>
+                  <ns0:SHORT-NAME>kBlockSizeIncorrect</ns0:SHORT-NAME>
+                  <ns0:DESC>
+                    <ns0:L-2 L="EN">The size of the block exceeds the provided block size from TransferStart or TransferVehiclePackage.</ns0:L-2>
+                  </ns0:DESC>
+                  <ns0:ERROR-CODE>30</ns0:ERROR-CODE>
+                  <ns0:ERROR-DOMAIN-REF DEST="AP-APPLICATION-ERROR-DOMAIN">/AUTOSAR/UpdateAndConfigurationManagement/ApApplicationErrors_Blueprint/Ucm</ns0:ERROR-DOMAIN-REF>
+                </ns0:AP-APPLICATION-ERROR>
+                <ns0:AP-APPLICATION-ERROR>
+                  <ns0:SHORT-NAME>kSizeIncorrect</ns0:SHORT-NAME>
+                  <ns0:DESC>
+                    <ns0:L-2 L="EN">The size of the Software or Vehicle Package exceeds the provided size in TransferStart.</ns0:L-2>
+                  </ns0:DESC>
+                  <ns0:ERROR-CODE>3</ns0:ERROR-CODE>
+                  <ns0:ERROR-DOMAIN-REF DEST="AP-APPLICATION-ERROR-DOMAIN">/AUTOSAR/UpdateAndConfigurationManagement/ApApplicationErrors_Blueprint/Ucm</ns0:ERROR-DOMAIN-REF>
+                </ns0:AP-APPLICATION-ERROR>
+                <ns0:AP-APPLICATION-ERROR>
+                  <ns0:SHORT-NAME>kDataInsufficient</ns0:SHORT-NAME>
+                  <ns0:DESC>
+                    <ns0:L-2 L="EN">TransferExit has been called but total transferred data size does not match expected data size provided with TransferStart call.</ns0:L-2>
+                  </ns0:DESC>
+                  <ns0:ERROR-CODE>6</ns0:ERROR-CODE>
+                  <ns0:ERROR-DOMAIN-REF DEST="AP-APPLICATION-ERROR-DOMAIN">/AUTOSAR/UpdateAndConfigurationManagement/ApApplicationErrors_Blueprint/Ucm</ns0:ERROR-DOMAIN-REF>
+                </ns0:AP-APPLICATION-ERROR>
+                <ns0:AP-APPLICATION-ERROR>
+                  <ns0:SHORT-NAME>kMemoryInsufficient</ns0:SHORT-NAME>
+                  <ns0:DESC>
+                    <ns0:L-2 L="EN">Insufficient memory to perform operation.</ns0:L-2>
+                  </ns0:DESC>
+                  <ns0:ERROR-CODE>1</ns0:ERROR-CODE>
+                  <ns0:ERROR-DOMAIN-REF DEST="AP-APPLICATION-ERROR-DOMAIN">/AUTOSAR/UpdateAndConfigurationManagement/ApApplicationErrors_Blueprint/Ucm</ns0:ERROR-DOMAIN-REF>
+                </ns0:AP-APPLICATION-ERROR>
+                <ns0:AP-APPLICATION-ERROR>
+                  <ns0:SHORT-NAME>kChecksumDescriptionInvalid</ns0:SHORT-NAME>
+                  <ns0:DESC>
+                    <ns0:L-2 L="EN">Checksum attribute not recognised.</ns0:L-2>
+                  </ns0:DESC>
+                  <ns0:ERROR-CODE>35</ns0:ERROR-CODE>
+                  <ns0:ERROR-DOMAIN-REF DEST="AP-APPLICATION-ERROR-DOMAIN">/AUTOSAR/UpdateAndConfigurationManagement/ApApplicationErrors_Blueprint/Ucm</ns0:ERROR-DOMAIN-REF>
+                </ns0:AP-APPLICATION-ERROR>
+                <ns0:AP-APPLICATION-ERROR>
+                  <ns0:SHORT-NAME>kPackageManifestInvalid</ns0:SHORT-NAME>
+                  <ns0:DESC>
+                    <ns0:L-2 L="EN">Package manifest could not be read.</ns0:L-2>
+                  </ns0:DESC>
+                  <ns0:ERROR-CODE>13</ns0:ERROR-CODE>
+                  <ns0:ERROR-DOMAIN-REF DEST="AP-APPLICATION-ERROR-DOMAIN">/AUTOSAR/UpdateAndConfigurationManagement/ApApplicationErrors_Blueprint/Ucm</ns0:ERROR-DOMAIN-REF>
+                </ns0:AP-APPLICATION-ERROR>
+                <ns0:AP-APPLICATION-ERROR>
+                  <ns0:SHORT-NAME>kTransferIdInvalid</ns0:SHORT-NAME>
+                  <ns0:DESC>
+                    <ns0:L-2 L="EN">The Transfer ID is invalid.</ns0:L-2>
+                  </ns0:DESC>
+                  <ns0:ERROR-CODE>4</ns0:ERROR-CODE>
+                  <ns0:ERROR-DOMAIN-REF DEST="AP-APPLICATION-ERROR-DOMAIN">/AUTOSAR/UpdateAndConfigurationManagement/ApApplicationErrors_Blueprint/Ucm</ns0:ERROR-DOMAIN-REF>
+                </ns0:AP-APPLICATION-ERROR>
+                <ns0:AP-APPLICATION-ERROR>
+                  <ns0:SHORT-NAME>kDependencyMissing</ns0:SHORT-NAME>
+                  <ns0:DESC>
+                    <ns0:L-2 L="EN">Activation is not allowed because dependencies are missing.</ns0:L-2>
+                  </ns0:DESC>
+                  <ns0:ERROR-CODE>21</ns0:ERROR-CODE>
+                  <ns0:ERROR-DOMAIN-REF DEST="AP-APPLICATION-ERROR-DOMAIN">/AUTOSAR/UpdateAndConfigurationManagement/ApApplicationErrors_Blueprint/Ucm</ns0:ERROR-DOMAIN-REF>
+                </ns0:AP-APPLICATION-ERROR>
+                <ns0:AP-APPLICATION-ERROR>
+                  <ns0:SHORT-NAME>kNotAbleToRevertPackages</ns0:SHORT-NAME>
+                  <ns0:DESC>
+                    <ns0:L-2 L="EN">RevertProcessedSwPackages failed.</ns0:L-2>
+                  </ns0:DESC>
+                  <ns0:ERROR-CODE>15</ns0:ERROR-CODE>
+                  <ns0:ERROR-DOMAIN-REF DEST="AP-APPLICATION-ERROR-DOMAIN">/AUTOSAR/UpdateAndConfigurationManagement/ApApplicationErrors_Blueprint/Ucm</ns0:ERROR-DOMAIN-REF>
+                </ns0:AP-APPLICATION-ERROR>
+                <ns0:AP-APPLICATION-ERROR>
+                  <ns0:SHORT-NAME>kOldVersion</ns0:SHORT-NAME>
+                  <ns0:DESC>
+                    <ns0:L-2 L="EN">Software Package version is too old.</ns0:L-2>
+                  </ns0:DESC>
+                  <ns0:ERROR-CODE>9</ns0:ERROR-CODE>
+                  <ns0:ERROR-DOMAIN-REF DEST="AP-APPLICATION-ERROR-DOMAIN">/AUTOSAR/UpdateAndConfigurationManagement/ApApplicationErrors_Blueprint/Ucm</ns0:ERROR-DOMAIN-REF>
+                </ns0:AP-APPLICATION-ERROR>
+                <ns0:AP-APPLICATION-ERROR>
+                  <ns0:SHORT-NAME>kOperationNotPermitted</ns0:SHORT-NAME>
+                  <ns0:DESC>
+                    <ns0:L-2 L="EN">The operation is not supported in the current context.</ns0:L-2>
+                  </ns0:DESC>
+                  <ns0:ERROR-CODE>5</ns0:ERROR-CODE>
+                  <ns0:ERROR-DOMAIN-REF DEST="AP-APPLICATION-ERROR-DOMAIN">/AUTOSAR/UpdateAndConfigurationManagement/ApApplicationErrors_Blueprint/Ucm</ns0:ERROR-DOMAIN-REF>
+                </ns0:AP-APPLICATION-ERROR>
+                <ns0:AP-APPLICATION-ERROR>
+                  <ns0:SHORT-NAME>kPackageInconsistent</ns0:SHORT-NAME>
+                  <ns0:DESC>
+                    <ns0:L-2 L="EN">Package integrity check failed.</ns0:L-2>
+                  </ns0:DESC>
+                  <ns0:ERROR-CODE>7</ns0:ERROR-CODE>
+                  <ns0:ERROR-DOMAIN-REF DEST="AP-APPLICATION-ERROR-DOMAIN">/AUTOSAR/UpdateAndConfigurationManagement/ApApplicationErrors_Blueprint/Ucm</ns0:ERROR-DOMAIN-REF>
+                </ns0:AP-APPLICATION-ERROR>
+                <ns0:AP-APPLICATION-ERROR>
+                  <ns0:SHORT-NAME>kPersistencyAllocationFailed</ns0:SHORT-NAME>
+                  <ns0:DESC>
+                    <ns0:L-2 L="EN">UCM failed to allocate persistent data.</ns0:L-2>
+                  </ns0:DESC>
+                  <ns0:ERROR-CODE>41</ns0:ERROR-CODE>
+                  <ns0:ERROR-DOMAIN-REF DEST="AP-APPLICATION-ERROR-DOMAIN">/AUTOSAR/UpdateAndConfigurationManagement/ApApplicationErrors_Blueprint/Ucm</ns0:ERROR-DOMAIN-REF>
+                </ns0:AP-APPLICATION-ERROR>
+                <ns0:AP-APPLICATION-ERROR>
+                  <ns0:SHORT-NAME>kPrepareUpdateFailed</ns0:SHORT-NAME>
+                  <ns0:DESC>
+                    <ns0:L-2 L="EN">Error during update preparation step.</ns0:L-2>
+                  </ns0:DESC>
+                  <ns0:ERROR-CODE>19</ns0:ERROR-CODE>
+                  <ns0:ERROR-DOMAIN-REF DEST="AP-APPLICATION-ERROR-DOMAIN">/AUTOSAR/UpdateAndConfigurationManagement/ApApplicationErrors_Blueprint/Ucm</ns0:ERROR-DOMAIN-REF>
+                </ns0:AP-APPLICATION-ERROR>
+                <ns0:AP-APPLICATION-ERROR>
+                  <ns0:SHORT-NAME>kProcessedSoftwarePackageInconsistent</ns0:SHORT-NAME>
+                  <ns0:DESC>
+                    <ns0:L-2 L="EN">The processed Software Package integrity check has failed.</ns0:L-2>
+                  </ns0:DESC>
+                  <ns0:ERROR-CODE>23</ns0:ERROR-CODE>
+                  <ns0:ERROR-DOMAIN-REF DEST="AP-APPLICATION-ERROR-DOMAIN">/AUTOSAR/UpdateAndConfigurationManagement/ApApplicationErrors_Blueprint/Ucm</ns0:ERROR-DOMAIN-REF>
+                </ns0:AP-APPLICATION-ERROR>
+                <ns0:AP-APPLICATION-ERROR>
+                  <ns0:SHORT-NAME>kProcessSwPackageCanceled</ns0:SHORT-NAME>
+                  <ns0:DESC>
+                    <ns0:L-2 L="EN">The processing operation has been interrupted by a Cancel() call.</ns0:L-2>
+                  </ns0:DESC>
+                  <ns0:ERROR-CODE>22</ns0:ERROR-CODE>
+                  <ns0:ERROR-DOMAIN-REF DEST="AP-APPLICATION-ERROR-DOMAIN">/AUTOSAR/UpdateAndConfigurationManagement/ApApplicationErrors_Blueprint/Ucm</ns0:ERROR-DOMAIN-REF>
+                </ns0:AP-APPLICATION-ERROR>
+                <ns0:AP-APPLICATION-ERROR>
+                  <ns0:SHORT-NAME>kServiceBusy</ns0:SHORT-NAME>
+                  <ns0:DESC>
+                    <ns0:L-2 L="EN">Another processing is already ongoing and therefore the current processing request has to be rejected.</ns0:L-2>
+                  </ns0:DESC>
+                  <ns0:ERROR-CODE>12</ns0:ERROR-CODE>
+                  <ns0:ERROR-DOMAIN-REF DEST="AP-APPLICATION-ERROR-DOMAIN">/AUTOSAR/UpdateAndConfigurationManagement/ApApplicationErrors_Blueprint/Ucm</ns0:ERROR-DOMAIN-REF>
+                </ns0:AP-APPLICATION-ERROR>
+                <ns0:AP-APPLICATION-ERROR>
+                  <ns0:SHORT-NAME>kSoftwareClusterMissing</ns0:SHORT-NAME>
+                  <ns0:DESC>
+                    <ns0:L-2 L="EN">The Software Cluster is not present in the Machine.</ns0:L-2>
+                  </ns0:DESC>
+                  <ns0:ERROR-CODE>37</ns0:ERROR-CODE>
+                  <ns0:ERROR-DOMAIN-REF DEST="AP-APPLICATION-ERROR-DOMAIN">/AUTOSAR/UpdateAndConfigurationManagement/ApApplicationErrors_Blueprint/Ucm</ns0:ERROR-DOMAIN-REF>
+                </ns0:AP-APPLICATION-ERROR>
+                <ns0:AP-APPLICATION-ERROR>
+                  <ns0:SHORT-NAME>kSwclRemovalDenied</ns0:SHORT-NAME>
+                  <ns0:DESC>
+                    <ns0:L-2 L="EN">Attempt to remove PLATFORM_CORE Software Cluster.</ns0:L-2>
+                  </ns0:DESC>
+                  <ns0:ERROR-CODE>39</ns0:ERROR-CODE>
+                  <ns0:ERROR-DOMAIN-REF DEST="AP-APPLICATION-ERROR-DOMAIN">/AUTOSAR/UpdateAndConfigurationManagement/ApApplicationErrors_Blueprint/Ucm</ns0:ERROR-DOMAIN-REF>
+                </ns0:AP-APPLICATION-ERROR>
+                <ns0:AP-APPLICATION-ERROR>
+                  <ns0:SHORT-NAME>kTransferFailed</ns0:SHORT-NAME>
+                  <ns0:DESC>
+                    <ns0:L-2 L="EN">UCM cannot persist transferred block.</ns0:L-2>
+                  </ns0:DESC>
+                  <ns0:ERROR-CODE>38</ns0:ERROR-CODE>
+                  <ns0:ERROR-DOMAIN-REF DEST="AP-APPLICATION-ERROR-DOMAIN">/AUTOSAR/UpdateAndConfigurationManagement/ApApplicationErrors_Blueprint/Ucm</ns0:ERROR-DOMAIN-REF>
+                </ns0:AP-APPLICATION-ERROR>
+                <ns0:AP-APPLICATION-ERROR>
+                  <ns0:SHORT-NAME>kPackageUnexpected</ns0:SHORT-NAME>
+                  <ns0:DESC>
+                    <ns0:L-2 L="EN">The Software Package name does not correspond to the RequestedPackage field value.</ns0:L-2>
+                  </ns0:DESC>
+                  <ns0:ERROR-CODE>32</ns0:ERROR-CODE>
+                  <ns0:ERROR-DOMAIN-REF DEST="AP-APPLICATION-ERROR-DOMAIN">/AUTOSAR/UpdateAndConfigurationManagement/ApApplicationErrors_Blueprint/Ucm</ns0:ERROR-DOMAIN-REF>
+                </ns0:AP-APPLICATION-ERROR>
+                <ns0:AP-APPLICATION-ERROR>
+                  <ns0:SHORT-NAME>kPackageFormatUnsupported</ns0:SHORT-NAME>
+                  <ns0:DESC>
+                    <ns0:L-2 L="EN">The Vehicle Package or Software Package archiving format is not supported.</ns0:L-2>
+                  </ns0:DESC>
+                  <ns0:ERROR-CODE>40</ns0:ERROR-CODE>
+                  <ns0:ERROR-DOMAIN-REF DEST="AP-APPLICATION-ERROR-DOMAIN">/AUTOSAR/UpdateAndConfigurationManagement/ApApplicationErrors_Blueprint/Ucm</ns0:ERROR-DOMAIN-REF>
+                </ns0:AP-APPLICATION-ERROR>
+                <ns0:AP-APPLICATION-ERROR>
+                  <ns0:SHORT-NAME>kUpdateSessionRejected</ns0:SHORT-NAME>
+                  <ns0:DESC>
+                    <ns0:L-2 L="EN">Start of an update session was rejected by State Management</ns0:L-2>
+                  </ns0:DESC>
+                  <ns0:ERROR-CODE>33</ns0:ERROR-CODE>
+                  <ns0:ERROR-DOMAIN-REF DEST="AP-APPLICATION-ERROR-DOMAIN">/AUTOSAR/UpdateAndConfigurationManagement/ApApplicationErrors_Blueprint/Ucm</ns0:ERROR-DOMAIN-REF>
+                </ns0:AP-APPLICATION-ERROR>
+                <ns0:AP-APPLICATION-ERROR>
+                  <ns0:SHORT-NAME>kVerificationFailed</ns0:SHORT-NAME>
+                  <ns0:DESC>
+                    <ns0:L-2 L="EN">State Management returned verification failure</ns0:L-2>
+                  </ns0:DESC>
+                  <ns0:ERROR-CODE>36</ns0:ERROR-CODE>
+                  <ns0:ERROR-DOMAIN-REF DEST="AP-APPLICATION-ERROR-DOMAIN">/AUTOSAR/UpdateAndConfigurationManagement/ApApplicationErrors_Blueprint/Ucm</ns0:ERROR-DOMAIN-REF>
+                </ns0:AP-APPLICATION-ERROR>
+                <ns0:AP-APPLICATION-ERROR>
+                  <ns0:SHORT-NAME>kInvalidUri</ns0:SHORT-NAME>
+                  <ns0:DESC>
+                    <ns0:L-2 L="EN">Provided URI is not valid.</ns0:L-2>
+                  </ns0:DESC>
+                  <ns0:ERROR-CODE>43</ns0:ERROR-CODE>
+                  <ns0:ERROR-DOMAIN-REF DEST="AP-APPLICATION-ERROR-DOMAIN">/AUTOSAR/UpdateAndConfigurationManagement/ApApplicationErrors_Blueprint/Ucm</ns0:ERROR-DOMAIN-REF>
+                </ns0:AP-APPLICATION-ERROR>
+                <ns0:AP-APPLICATION-ERROR-DOMAIN>
+                  <ns0:SHORT-NAME>Ucm</ns0:SHORT-NAME>
+                  <ns0:INTRODUCTION>
+                    <ns0:TRACE>
+                      <ns0:SHORT-NAME>SWS_UCM_00136</ns0:SHORT-NAME>
+                      <ns0:TRACE-REFS>
+                        <ns0:TRACE-REF BASE="RS_UCM" DEST="TRACEABLE">RS_UCM_00006</ns0:TRACE-REF>
+                        <ns0:TRACE-REF BASE="RS_UCM" DEST="TRACEABLE">RS_UCM_00007</ns0:TRACE-REF>
+                        <ns0:TRACE-REF BASE="RS_UCM" DEST="TRACEABLE">RS_UCM_00012</ns0:TRACE-REF>
+                        <ns0:TRACE-REF BASE="RS_UCM" DEST="TRACEABLE">RS_UCM_00013</ns0:TRACE-REF>
+                        <ns0:TRACE-REF BASE="RS_UCM" DEST="TRACEABLE">RS_UCM_00014</ns0:TRACE-REF>
+                      </ns0:TRACE-REFS>
+                    </ns0:TRACE>
+                  </ns0:INTRODUCTION>
+                  <ns0:VALUE>0x8000000000000701</ns0:VALUE>
+                </ns0:AP-APPLICATION-ERROR-DOMAIN>
+              </ns0:ELEMENTS>
+            </ns0:AR-PACKAGE>
+            <ns0:AR-PACKAGE>
+              <ns0:SHORT-NAME>CompositionSwComponentTypes_Blueprint</ns0:SHORT-NAME>
+              <ns0:CATEGORY>BLUEPRINT</ns0:CATEGORY>
+              <ns0:ELEMENTS>
+                <ns0:COMPOSITION-SW-COMPONENT-TYPE>
+                  <ns0:SHORT-NAME>UCM</ns0:SHORT-NAME>
+                  <ns0:COMPONENTS>
+                    <ns0:SW-COMPONENT-PROTOTYPE>
+                      <ns0:SHORT-NAME>PKGMGR</ns0:SHORT-NAME>
+                      <ns0:TYPE-TREF DEST="ADAPTIVE-APPLICATION-SW-COMPONENT-TYPE">/AUTOSAR/UpdateAndConfigurationManagement/AdaptiveApplicationSwComponentTypes_Blueprint/PKGMGR</ns0:TYPE-TREF>
+                    </ns0:SW-COMPONENT-PROTOTYPE>
+                  </ns0:COMPONENTS>
+                </ns0:COMPOSITION-SW-COMPONENT-TYPE>
+              </ns0:ELEMENTS>
+            </ns0:AR-PACKAGE>
+            <ns0:AR-PACKAGE>
+              <ns0:SHORT-NAME>CompuMethods_Blueprint</ns0:SHORT-NAME>
+              <ns0:CATEGORY>BLUEPRINT</ns0:CATEGORY>
+              <ns0:ELEMENTS>
+                <ns0:COMPU-METHOD>
+                  <ns0:SHORT-NAME>ActionType</ns0:SHORT-NAME>
+                  <ns0:CATEGORY>TEXTTABLE</ns0:CATEGORY>
+                  <ns0:BLUEPRINT-POLICYS>
+                    <ns0:BLUEPRINT-POLICY-NOT-MODIFIABLE>
+                      <ns0:ATTRIBUTE-NAME>COMPU-INTERNAL-TO-PHYS</ns0:ATTRIBUTE-NAME>
+                    </ns0:BLUEPRINT-POLICY-NOT-MODIFIABLE>
+                  </ns0:BLUEPRINT-POLICYS>
+                  <ns0:COMPU-INTERNAL-TO-PHYS>
+                    <ns0:COMPU-SCALES>
+                      <ns0:COMPU-SCALE>
+                        <ns0:DESC>
+                          <ns0:L-2 L="EN">Update of a SoftwareCluster.</ns0:L-2>
+                        </ns0:DESC>
+                        <ns0:LOWER-LIMIT INTERVAL-TYPE="CLOSED">0x00</ns0:LOWER-LIMIT>
+                        <ns0:UPPER-LIMIT INTERVAL-TYPE="CLOSED">0x00</ns0:UPPER-LIMIT>
+                        <ns0:COMPU-CONST>
+                          <ns0:VT>kUpdate</ns0:VT>
+                        </ns0:COMPU-CONST>
+                      </ns0:COMPU-SCALE>
+                      <ns0:COMPU-SCALE>
+                        <ns0:DESC>
+                          <ns0:L-2 L="EN">Installation of a new SoftwareCluster.</ns0:L-2>
+                        </ns0:DESC>
+                        <ns0:LOWER-LIMIT INTERVAL-TYPE="CLOSED">0x01</ns0:LOWER-LIMIT>
+                        <ns0:UPPER-LIMIT INTERVAL-TYPE="CLOSED">0x01</ns0:UPPER-LIMIT>
+                        <ns0:COMPU-CONST>
+                          <ns0:VT>kInstall</ns0:VT>
+                        </ns0:COMPU-CONST>
+                      </ns0:COMPU-SCALE>
+                      <ns0:COMPU-SCALE>
+                        <ns0:DESC>
+                          <ns0:L-2 L="EN">Removal of a SoftwareCluster.</ns0:L-2>
+                        </ns0:DESC>
+                        <ns0:LOWER-LIMIT INTERVAL-TYPE="CLOSED">0x02</ns0:LOWER-LIMIT>
+                        <ns0:UPPER-LIMIT INTERVAL-TYPE="CLOSED">0x02</ns0:UPPER-LIMIT>
+                        <ns0:COMPU-CONST>
+                          <ns0:VT>kRemove</ns0:VT>
+                        </ns0:COMPU-CONST>
+                      </ns0:COMPU-SCALE>
+                      <ns0:COMPU-SCALE>
+                        <ns0:DESC>
+                          <ns0:L-2 L="EN">Update the configuration of a SoftwareCluster.</ns0:L-2>
+                        </ns0:DESC>
+                        <ns0:LOWER-LIMIT INTERVAL-TYPE="CLOSED">0x03</ns0:LOWER-LIMIT>
+                        <ns0:UPPER-LIMIT INTERVAL-TYPE="CLOSED">0x03</ns0:UPPER-LIMIT>
+                        <ns0:COMPU-CONST>
+                          <ns0:VT>kUpdateConfiguration</ns0:VT>
+                        </ns0:COMPU-CONST>
+                      </ns0:COMPU-SCALE>
+                    </ns0:COMPU-SCALES>
+                  </ns0:COMPU-INTERNAL-TO-PHYS>
+                </ns0:COMPU-METHOD>
+                <ns0:COMPU-METHOD>
+                  <ns0:SHORT-NAME>UpdateStateType</ns0:SHORT-NAME>
+                  <ns0:CATEGORY>TEXTTABLE</ns0:CATEGORY>
+                  <ns0:BLUEPRINT-POLICYS>
+                    <ns0:BLUEPRINT-POLICY-NOT-MODIFIABLE>
+                      <ns0:ATTRIBUTE-NAME>COMPU-INTERNAL-TO-PHYS</ns0:ATTRIBUTE-NAME>
+                    </ns0:BLUEPRINT-POLICY-NOT-MODIFIABLE>
+                  </ns0:BLUEPRINT-POLICYS>
+                  <ns0:COMPU-INTERNAL-TO-PHYS>
+                    <ns0:COMPU-SCALES>
+                      <ns0:COMPU-SCALE>
+                        <ns0:DESC>
+                          <ns0:L-2 L="EN">UCM is ready to prepare an update cycle by getting software packages transferred or processing them.</ns0:L-2>
+                        </ns0:DESC>
+                        <ns0:LOWER-LIMIT INTERVAL-TYPE="CLOSED">0x02</ns0:LOWER-LIMIT>
+                        <ns0:UPPER-LIMIT INTERVAL-TYPE="CLOSED">0x02</ns0:UPPER-LIMIT>
+                        <ns0:COMPU-CONST>
+                          <ns0:VT>kPreparing</ns0:VT>
+                        </ns0:COMPU-CONST>
+                      </ns0:COMPU-SCALE>
+                      <ns0:COMPU-SCALE>
+                        <ns0:DESC>
+                          <ns0:L-2 L="EN">UCM is performing the dependency check and preparing the activation of the processed Software packages.</ns0:L-2>
+                        </ns0:DESC>
+                        <ns0:LOWER-LIMIT INTERVAL-TYPE="CLOSED">0x03</ns0:LOWER-LIMIT>
+                        <ns0:UPPER-LIMIT INTERVAL-TYPE="CLOSED">0x03</ns0:UPPER-LIMIT>
+                        <ns0:COMPU-CONST>
+                          <ns0:VT>kActivating</ns0:VT>
+                        </ns0:COMPU-CONST>
+                      </ns0:COMPU-SCALE>
+                      <ns0:COMPU-SCALE>
+                        <ns0:DESC>
+                          <ns0:L-2 L="EN">Software changes introduced with processed Software Packages has been activated and executed.</ns0:L-2>
+                        </ns0:DESC>
+                        <ns0:LOWER-LIMIT INTERVAL-TYPE="CLOSED">0x04</ns0:LOWER-LIMIT>
+                        <ns0:UPPER-LIMIT INTERVAL-TYPE="CLOSED">0x04</ns0:UPPER-LIMIT>
+                        <ns0:COMPU-CONST>
+                          <ns0:VT>kActivated</ns0:VT>
+                        </ns0:COMPU-CONST>
+                      </ns0:COMPU-SCALE>
+                      <ns0:COMPU-SCALE>
+                        <ns0:DESC>
+                          <ns0:L-2 L="EN">UCM is reverting changes introduced with processed packages.</ns0:L-2>
+                        </ns0:DESC>
+                        <ns0:LOWER-LIMIT INTERVAL-TYPE="CLOSED">0x05</ns0:LOWER-LIMIT>
+                        <ns0:UPPER-LIMIT INTERVAL-TYPE="CLOSED">0x05</ns0:UPPER-LIMIT>
+                        <ns0:COMPU-CONST>
+                          <ns0:VT>kRollingBack</ns0:VT>
+                        </ns0:COMPU-CONST>
+                      </ns0:COMPU-SCALE>
+                      <ns0:COMPU-SCALE>
+                        <ns0:DESC>
+                          <ns0:L-2 L="EN">Software changes introduced with processed Software Packages has been deactivated and original software is executed.</ns0:L-2>
+                        </ns0:DESC>
+                        <ns0:LOWER-LIMIT INTERVAL-TYPE="CLOSED">0x06</ns0:LOWER-LIMIT>
+                        <ns0:UPPER-LIMIT INTERVAL-TYPE="CLOSED">0x06</ns0:UPPER-LIMIT>
+                        <ns0:COMPU-CONST>
+                          <ns0:VT>kRolledBack</ns0:VT>
+                        </ns0:COMPU-CONST>
+                      </ns0:COMPU-SCALE>
+                      <ns0:COMPU-SCALE>
+                        <ns0:DESC>
+                          <ns0:L-2 L="EN">Making sure that the system is in a clean state.</ns0:L-2>
+                        </ns0:DESC>
+                        <ns0:LOWER-LIMIT INTERVAL-TYPE="CLOSED">0x07</ns0:LOWER-LIMIT>
+                        <ns0:UPPER-LIMIT INTERVAL-TYPE="CLOSED">0x07</ns0:UPPER-LIMIT>
+                        <ns0:COMPU-CONST>
+                          <ns0:VT>kCleaningUp</ns0:VT>
+                        </ns0:COMPU-CONST>
+                      </ns0:COMPU-SCALE>
+                      <ns0:COMPU-SCALE>
+                        <ns0:DESC>
+                          <ns0:L-2 L="EN">UCM (via State Management) is checking that the processed packages have been properly restarted.</ns0:L-2>
+                        </ns0:DESC>
+                        <ns0:LOWER-LIMIT INTERVAL-TYPE="CLOSED">0x08</ns0:LOWER-LIMIT>
+                        <ns0:UPPER-LIMIT INTERVAL-TYPE="CLOSED">0x08</ns0:UPPER-LIMIT>
+                        <ns0:COMPU-CONST>
+                          <ns0:VT>kVerifying</ns0:VT>
+                        </ns0:COMPU-CONST>
+                      </ns0:COMPU-SCALE>
+                      <ns0:COMPU-SCALE>
+                        <ns0:DESC>
+                          <ns0:L-2 L="EN">UCM failed to revert changes introduced with processed packages.</ns0:L-2>
+                        </ns0:DESC>
+                        <ns0:LOWER-LIMIT INTERVAL-TYPE="CLOSED">0x09</ns0:LOWER-LIMIT>
+                        <ns0:UPPER-LIMIT INTERVAL-TYPE="CLOSED">0x09</ns0:UPPER-LIMIT>
+                        <ns0:COMPU-CONST>
+                          <ns0:VT>kRollingBackFailed</ns0:VT>
+                        </ns0:COMPU-CONST>
+                      </ns0:COMPU-SCALE>
+                    </ns0:COMPU-SCALES>
+                  </ns0:COMPU-INTERNAL-TO-PHYS>
+                </ns0:COMPU-METHOD>
+                <ns0:COMPU-METHOD>
+                  <ns0:SHORT-NAME>RunningStateType</ns0:SHORT-NAME>
+                  <ns0:CATEGORY>TEXTTABLE</ns0:CATEGORY>
+                  <ns0:BLUEPRINT-POLICYS>
+                    <ns0:BLUEPRINT-POLICY-NOT-MODIFIABLE>
+                      <ns0:ATTRIBUTE-NAME>COMPU-INTERNAL-TO-PHYS</ns0:ATTRIBUTE-NAME>
+                    </ns0:BLUEPRINT-POLICY-NOT-MODIFIABLE>
+                  </ns0:BLUEPRINT-POLICYS>
+                  <ns0:COMPU-INTERNAL-TO-PHYS>
+                    <ns0:COMPU-SCALES>
+                      <ns0:COMPU-SCALE>
+                        <ns0:DESC>
+                          <ns0:L-2 L="EN">The current update state is running.</ns0:L-2>
+                        </ns0:DESC>
+                        <ns0:LOWER-LIMIT INTERVAL-TYPE="CLOSED">0x00</ns0:LOWER-LIMIT>
+                        <ns0:UPPER-LIMIT INTERVAL-TYPE="CLOSED">0x00</ns0:UPPER-LIMIT>
+                        <ns0:COMPU-CONST>
+                          <ns0:VT>kRunning</ns0:VT>
+                        </ns0:COMPU-CONST>
+                      </ns0:COMPU-SCALE>
+                      <ns0:COMPU-SCALE>
+                        <ns0:DESC>
+                          <ns0:L-2 L="EN">The current update state is suspended.</ns0:L-2>
+                        </ns0:DESC>
+                        <ns0:LOWER-LIMIT INTERVAL-TYPE="CLOSED">0x01</ns0:LOWER-LIMIT>
+                        <ns0:UPPER-LIMIT INTERVAL-TYPE="CLOSED">0x01</ns0:UPPER-LIMIT>
+                        <ns0:COMPU-CONST>
+                          <ns0:VT>kSuspended</ns0:VT>
+                        </ns0:COMPU-CONST>
+                      </ns0:COMPU-SCALE>
+                    </ns0:COMPU-SCALES>
+                  </ns0:COMPU-INTERNAL-TO-PHYS>
+                </ns0:COMPU-METHOD>
+                <ns0:COMPU-METHOD>
+                  <ns0:SHORT-NAME>ResultType</ns0:SHORT-NAME>
+                  <ns0:CATEGORY>TEXTTABLE</ns0:CATEGORY>
+                  <ns0:BLUEPRINT-POLICYS>
+                    <ns0:BLUEPRINT-POLICY-NOT-MODIFIABLE>
+                      <ns0:ATTRIBUTE-NAME>COMPU-INTERNAL-TO-PHYS</ns0:ATTRIBUTE-NAME>
+                    </ns0:BLUEPRINT-POLICY-NOT-MODIFIABLE>
+                  </ns0:BLUEPRINT-POLICYS>
+                  <ns0:COMPU-INTERNAL-TO-PHYS>
+                    <ns0:COMPU-SCALES>
+                      <ns0:COMPU-SCALE>
+                        <ns0:DESC>
+                          <ns0:L-2 L="EN">Activation was successful.</ns0:L-2>
+                        </ns0:DESC>
+                        <ns0:LOWER-LIMIT INTERVAL-TYPE="CLOSED">0x00</ns0:LOWER-LIMIT>
+                        <ns0:UPPER-LIMIT INTERVAL-TYPE="CLOSED">0x00</ns0:UPPER-LIMIT>
+                        <ns0:COMPU-CONST>
+                          <ns0:VT>kActivated</ns0:VT>
+                        </ns0:COMPU-CONST>
+                      </ns0:COMPU-SCALE>
+                      <ns0:COMPU-SCALE>
+                        <ns0:DESC>
+                          <ns0:L-2 L="EN">UCM was activated but rolled back by its Client.</ns0:L-2>
+                        </ns0:DESC>
+                        <ns0:LOWER-LIMIT INTERVAL-TYPE="CLOSED">0x01</ns0:LOWER-LIMIT>
+                        <ns0:UPPER-LIMIT INTERVAL-TYPE="CLOSED">0x01</ns0:UPPER-LIMIT>
+                        <ns0:COMPU-CONST>
+                          <ns0:VT>kActivatedAndRolledBack</ns0:VT>
+                        </ns0:COMPU-CONST>
+                      </ns0:COMPU-SCALE>
+                      <ns0:COMPU-SCALE>
+                        <ns0:DESC>
+                          <ns0:L-2 L="EN">UCM's action failed.</ns0:L-2>
+                        </ns0:DESC>
+                        <ns0:LOWER-LIMIT INTERVAL-TYPE="CLOSED">0x02</ns0:LOWER-LIMIT>
+                        <ns0:UPPER-LIMIT INTERVAL-TYPE="CLOSED">0x02</ns0:UPPER-LIMIT>
+                        <ns0:COMPU-CONST>
+                          <ns0:VT>kVerificationFailed</ns0:VT>
+                        </ns0:COMPU-CONST>
+                      </ns0:COMPU-SCALE>
+                    </ns0:COMPU-SCALES>
+                  </ns0:COMPU-INTERNAL-TO-PHYS>
+                </ns0:COMPU-METHOD>
+                <ns0:COMPU-METHOD>
+                  <ns0:SHORT-NAME>SwClusterStateType</ns0:SHORT-NAME>
+                  <ns0:CATEGORY>TEXTTABLE</ns0:CATEGORY>
+                  <ns0:BLUEPRINT-POLICYS>
+                    <ns0:BLUEPRINT-POLICY-NOT-MODIFIABLE>
+                      <ns0:ATTRIBUTE-NAME>COMPU-INTERNAL-TO-PHYS</ns0:ATTRIBUTE-NAME>
+                    </ns0:BLUEPRINT-POLICY-NOT-MODIFIABLE>
+                  </ns0:BLUEPRINT-POLICYS>
+                  <ns0:COMPU-INTERNAL-TO-PHYS>
+                    <ns0:COMPU-SCALES>
+                      <ns0:COMPU-SCALE>
+                        <ns0:DESC>
+                          <ns0:L-2 L="EN">State of a SoftwareCluster that is installed on the adaptive platform and installation has finished.</ns0:L-2>
+                        </ns0:DESC>
+                        <ns0:LOWER-LIMIT INTERVAL-TYPE="CLOSED">0x00</ns0:LOWER-LIMIT>
+                        <ns0:UPPER-LIMIT INTERVAL-TYPE="CLOSED">0x00</ns0:UPPER-LIMIT>
+                        <ns0:COMPU-CONST>
+                          <ns0:VT>kPresent</ns0:VT>
+                        </ns0:COMPU-CONST>
+                      </ns0:COMPU-SCALE>
+                      <ns0:COMPU-SCALE>
+                        <ns0:DESC>
+                          <ns0:L-2 L="EN">State of a SoftwareCluster that has been newly installed.</ns0:L-2>
+                        </ns0:DESC>
+                        <ns0:LOWER-LIMIT INTERVAL-TYPE="CLOSED">0x01</ns0:LOWER-LIMIT>
+                        <ns0:UPPER-LIMIT INTERVAL-TYPE="CLOSED">0x01</ns0:UPPER-LIMIT>
+                        <ns0:COMPU-CONST>
+                          <ns0:VT>kAdded</ns0:VT>
+                        </ns0:COMPU-CONST>
+                      </ns0:COMPU-SCALE>
+                      <ns0:COMPU-SCALE>
+                        <ns0:DESC>
+                          <ns0:L-2 L="EN">State of a SoftwareCluster that has been updated.</ns0:L-2>
+                        </ns0:DESC>
+                        <ns0:LOWER-LIMIT INTERVAL-TYPE="CLOSED">0x02</ns0:LOWER-LIMIT>
+                        <ns0:UPPER-LIMIT INTERVAL-TYPE="CLOSED">0x02</ns0:UPPER-LIMIT>
+                        <ns0:COMPU-CONST>
+                          <ns0:VT>kUpdating</ns0:VT>
+                        </ns0:COMPU-CONST>
+                      </ns0:COMPU-SCALE>
+                      <ns0:COMPU-SCALE>
+                        <ns0:DESC>
+                          <ns0:L-2 L="EN">State of a SoftwareCluster that is being removed.</ns0:L-2>
+                        </ns0:DESC>
+                        <ns0:LOWER-LIMIT INTERVAL-TYPE="CLOSED">0x03</ns0:LOWER-LIMIT>
+                        <ns0:UPPER-LIMIT INTERVAL-TYPE="CLOSED">0x03</ns0:UPPER-LIMIT>
+                        <ns0:COMPU-CONST>
+                          <ns0:VT>kRemoved</ns0:VT>
+                        </ns0:COMPU-CONST>
+                      </ns0:COMPU-SCALE>
+                    </ns0:COMPU-SCALES>
+                  </ns0:COMPU-INTERNAL-TO-PHYS>
+                </ns0:COMPU-METHOD>
+                <ns0:COMPU-METHOD>
+                  <ns0:SHORT-NAME>TransferStateType</ns0:SHORT-NAME>
+                  <ns0:CATEGORY>TEXTTABLE</ns0:CATEGORY>
+                  <ns0:BLUEPRINT-POLICYS>
+                    <ns0:BLUEPRINT-POLICY-NOT-MODIFIABLE>
+                      <ns0:ATTRIBUTE-NAME>COMPU-INTERNAL-TO-PHYS</ns0:ATTRIBUTE-NAME>
+                    </ns0:BLUEPRINT-POLICY-NOT-MODIFIABLE>
+                  </ns0:BLUEPRINT-POLICYS>
+                  <ns0:COMPU-INTERNAL-TO-PHYS>
+                    <ns0:COMPU-SCALES>
+                      <ns0:COMPU-SCALE>
+                        <ns0:DESC>
+                          <ns0:L-2 L="EN">Software package is being transferred, i.e. not completely received.</ns0:L-2>
+                        </ns0:DESC>
+                        <ns0:LOWER-LIMIT INTERVAL-TYPE="CLOSED">0x00</ns0:LOWER-LIMIT>
+                        <ns0:UPPER-LIMIT INTERVAL-TYPE="CLOSED">0x00</ns0:UPPER-LIMIT>
+                        <ns0:COMPU-CONST>
+                          <ns0:VT>kTransferring</ns0:VT>
+                        </ns0:COMPU-CONST>
+                      </ns0:COMPU-SCALE>
+                      <ns0:COMPU-SCALE>
+                        <ns0:DESC>
+                          <ns0:L-2 L="EN">Software package is completely transferred and ready to be processed.</ns0:L-2>
+                        </ns0:DESC>
+                        <ns0:LOWER-LIMIT INTERVAL-TYPE="CLOSED">0x01</ns0:LOWER-LIMIT>
+                        <ns0:UPPER-LIMIT INTERVAL-TYPE="CLOSED">0x01</ns0:UPPER-LIMIT>
+                        <ns0:COMPU-CONST>
+                          <ns0:VT>kTransferred</ns0:VT>
+                        </ns0:COMPU-CONST>
+                      </ns0:COMPU-SCALE>
+                    </ns0:COMPU-SCALES>
+                  </ns0:COMPU-INTERNAL-TO-PHYS>
+                </ns0:COMPU-METHOD>
+                <ns0:COMPU-METHOD>
+                  <ns0:SHORT-NAME>ProcessingStateType</ns0:SHORT-NAME>
+                  <ns0:CATEGORY>TEXTTABLE</ns0:CATEGORY>
+                  <ns0:BLUEPRINT-POLICYS>
+                    <ns0:BLUEPRINT-POLICY-NOT-MODIFIABLE>
+                      <ns0:ATTRIBUTE-NAME>COMPU-INTERNAL-TO-PHYS</ns0:ATTRIBUTE-NAME>
+                    </ns0:BLUEPRINT-POLICY-NOT-MODIFIABLE>
+                  </ns0:BLUEPRINT-POLICYS>
+                  <ns0:COMPU-INTERNAL-TO-PHYS>
+                    <ns0:COMPU-SCALES>
+                      <ns0:COMPU-SCALE>
+                        <ns0:DESC>
+                          <ns0:L-2 L="EN">Software package is being transferred.</ns0:L-2>
+                        </ns0:DESC>
+                        <ns0:LOWER-LIMIT INTERVAL-TYPE="CLOSED">0x00</ns0:LOWER-LIMIT>
+                        <ns0:UPPER-LIMIT INTERVAL-TYPE="CLOSED">0x00</ns0:UPPER-LIMIT>
+                        <ns0:COMPU-CONST>
+                          <ns0:VT>kReady</ns0:VT>
+                        </ns0:COMPU-CONST>
+                      </ns0:COMPU-SCALE>
+                      <ns0:COMPU-SCALE>
+                        <ns0:DESC>
+                          <ns0:L-2 L="EN">Software package is currently being processed.</ns0:L-2>
+                        </ns0:DESC>
+                        <ns0:LOWER-LIMIT INTERVAL-TYPE="CLOSED">0x02</ns0:LOWER-LIMIT>
+                        <ns0:UPPER-LIMIT INTERVAL-TYPE="CLOSED">0x02</ns0:UPPER-LIMIT>
+                        <ns0:COMPU-CONST>
+                          <ns0:VT>kProcessing</ns0:VT>
+                        </ns0:COMPU-CONST>
+                      </ns0:COMPU-SCALE>
+                      <ns0:COMPU-SCALE>
+                        <ns0:DESC>
+                          <ns0:L-2 L="EN">Software package processing finished.</ns0:L-2>
+                        </ns0:DESC>
+                        <ns0:LOWER-LIMIT INTERVAL-TYPE="CLOSED">0x03</ns0:LOWER-LIMIT>
+                        <ns0:UPPER-LIMIT INTERVAL-TYPE="CLOSED">0x03</ns0:UPPER-LIMIT>
+                        <ns0:COMPU-CONST>
+                          <ns0:VT>kProcessed</ns0:VT>
+                        </ns0:COMPU-CONST>
+                      </ns0:COMPU-SCALE>
+                      <ns0:COMPU-SCALE>
+                        <ns0:DESC>
+                          <ns0:L-2 L="EN">Processing of the software package failed.</ns0:L-2>
+                        </ns0:DESC>
+                        <ns0:LOWER-LIMIT INTERVAL-TYPE="CLOSED">0x05</ns0:LOWER-LIMIT>
+                        <ns0:UPPER-LIMIT INTERVAL-TYPE="CLOSED">0x05</ns0:UPPER-LIMIT>
+                        <ns0:COMPU-CONST>
+                          <ns0:VT>kProcessingFailed</ns0:VT>
+                        </ns0:COMPU-CONST>
+                      </ns0:COMPU-SCALE>
+                    </ns0:COMPU-SCALES>
+                  </ns0:COMPU-INTERNAL-TO-PHYS>
+                </ns0:COMPU-METHOD>
+                <ns0:COMPU-METHOD>
+                  <ns0:SHORT-NAME>DependencyRoleType</ns0:SHORT-NAME>
+                  <ns0:CATEGORY>TEXTTABLE</ns0:CATEGORY>
+                  <ns0:BLUEPRINT-POLICYS>
+                    <ns0:BLUEPRINT-POLICY-NOT-MODIFIABLE>
+                      <ns0:ATTRIBUTE-NAME>COMPU-INTERNAL-TO-PHYS</ns0:ATTRIBUTE-NAME>
+                    </ns0:BLUEPRINT-POLICY-NOT-MODIFIABLE>
+                  </ns0:BLUEPRINT-POLICYS>
+                  <ns0:COMPU-INTERNAL-TO-PHYS>
+                    <ns0:COMPU-SCALES>
+                      <ns0:COMPU-SCALE>
+                        <ns0:DESC>
+                          <ns0:L-2 L="EN">depends of</ns0:L-2>
+                        </ns0:DESC>
+                        <ns0:LOWER-LIMIT INTERVAL-TYPE="CLOSED">0x00</ns0:LOWER-LIMIT>
+                        <ns0:UPPER-LIMIT INTERVAL-TYPE="CLOSED">0x00</ns0:UPPER-LIMIT>
+                        <ns0:COMPU-CONST>
+                          <ns0:VT>kDependOn</ns0:VT>
+                        </ns0:COMPU-CONST>
+                      </ns0:COMPU-SCALE>
+                      <ns0:COMPU-SCALE>
+                        <ns0:DESC>
+                          <ns0:L-2 L="EN">conflicts to</ns0:L-2>
+                        </ns0:DESC>
+                        <ns0:LOWER-LIMIT INTERVAL-TYPE="CLOSED">0x01</ns0:LOWER-LIMIT>
+                        <ns0:UPPER-LIMIT INTERVAL-TYPE="CLOSED">0x01</ns0:UPPER-LIMIT>
+                        <ns0:COMPU-CONST>
+                          <ns0:VT>kConflictsTo</ns0:VT>
+                        </ns0:COMPU-CONST>
+                      </ns0:COMPU-SCALE>
+                    </ns0:COMPU-SCALES>
+                  </ns0:COMPU-INTERNAL-TO-PHYS>
+                </ns0:COMPU-METHOD>
+                <ns0:COMPU-METHOD>
+                  <ns0:SHORT-NAME>LogicalOperationType</ns0:SHORT-NAME>
+                  <ns0:CATEGORY>TEXTTABLE</ns0:CATEGORY>
+                  <ns0:BLUEPRINT-POLICYS>
+                    <ns0:BLUEPRINT-POLICY-NOT-MODIFIABLE>
+                      <ns0:ATTRIBUTE-NAME>COMPU-INTERNAL-TO-PHYS</ns0:ATTRIBUTE-NAME>
+                    </ns0:BLUEPRINT-POLICY-NOT-MODIFIABLE>
+                  </ns0:BLUEPRINT-POLICYS>
+                  <ns0:COMPU-INTERNAL-TO-PHYS>
+                    <ns0:COMPU-SCALES>
+                      <ns0:COMPU-SCALE>
+                        <ns0:DESC>
+                          <ns0:L-2 L="EN">Logical AND</ns0:L-2>
+                        </ns0:DESC>
+                        <ns0:LOWER-LIMIT INTERVAL-TYPE="CLOSED">0x00</ns0:LOWER-LIMIT>
+                        <ns0:UPPER-LIMIT INTERVAL-TYPE="CLOSED">0x00</ns0:UPPER-LIMIT>
+                        <ns0:COMPU-CONST>
+                          <ns0:VT>kLogicalAnd</ns0:VT>
+                        </ns0:COMPU-CONST>
+                      </ns0:COMPU-SCALE>
+                      <ns0:COMPU-SCALE>
+                        <ns0:DESC>
+                          <ns0:L-2 L="EN">Logical OR</ns0:L-2>
+                        </ns0:DESC>
+                        <ns0:LOWER-LIMIT INTERVAL-TYPE="CLOSED">0x01</ns0:LOWER-LIMIT>
+                        <ns0:UPPER-LIMIT INTERVAL-TYPE="CLOSED">0x01</ns0:UPPER-LIMIT>
+                        <ns0:COMPU-CONST>
+                          <ns0:VT>kLogicalOr</ns0:VT>
+                        </ns0:COMPU-CONST>
+                      </ns0:COMPU-SCALE>
+                    </ns0:COMPU-SCALES>
+                  </ns0:COMPU-INTERNAL-TO-PHYS>
+                </ns0:COMPU-METHOD>
+                <ns0:COMPU-METHOD>
+                  <ns0:SHORT-NAME>DependencyOperatorType</ns0:SHORT-NAME>
+                  <ns0:CATEGORY>TEXTTABLE</ns0:CATEGORY>
+                  <ns0:BLUEPRINT-POLICYS>
+                    <ns0:BLUEPRINT-POLICY-NOT-MODIFIABLE>
+                      <ns0:ATTRIBUTE-NAME>COMPU-INTERNAL-TO-PHYS</ns0:ATTRIBUTE-NAME>
+                    </ns0:BLUEPRINT-POLICY-NOT-MODIFIABLE>
+                  </ns0:BLUEPRINT-POLICYS>
+                  <ns0:COMPU-INTERNAL-TO-PHYS>
+                    <ns0:COMPU-SCALES>
+                      <ns0:COMPU-SCALE>
+                        <ns0:DESC>
+                          <ns0:L-2 L="EN">Greater than</ns0:L-2>
+                        </ns0:DESC>
+                        <ns0:LOWER-LIMIT INTERVAL-TYPE="CLOSED">0x00</ns0:LOWER-LIMIT>
+                        <ns0:UPPER-LIMIT INTERVAL-TYPE="CLOSED">0x00</ns0:UPPER-LIMIT>
+                        <ns0:COMPU-CONST>
+                          <ns0:VT>kGreaterThan</ns0:VT>
+                        </ns0:COMPU-CONST>
+                      </ns0:COMPU-SCALE>
+                      <ns0:COMPU-SCALE>
+                        <ns0:DESC>
+                          <ns0:L-2 L="EN">Equal</ns0:L-2>
+                        </ns0:DESC>
+                        <ns0:LOWER-LIMIT INTERVAL-TYPE="CLOSED">0x01</ns0:LOWER-LIMIT>
+                        <ns0:UPPER-LIMIT INTERVAL-TYPE="CLOSED">0x01</ns0:UPPER-LIMIT>
+                        <ns0:COMPU-CONST>
+                          <ns0:VT>kEqual</ns0:VT>
+                        </ns0:COMPU-CONST>
+                      </ns0:COMPU-SCALE>
+                      <ns0:COMPU-SCALE>
+                        <ns0:DESC>
+                          <ns0:L-2 L="EN">Less than</ns0:L-2>
+                        </ns0:DESC>
+                        <ns0:LOWER-LIMIT INTERVAL-TYPE="CLOSED">0x02</ns0:LOWER-LIMIT>
+                        <ns0:UPPER-LIMIT INTERVAL-TYPE="CLOSED">0x02</ns0:UPPER-LIMIT>
+                        <ns0:COMPU-CONST>
+                          <ns0:VT>kLessThan</ns0:VT>
+                        </ns0:COMPU-CONST>
+                      </ns0:COMPU-SCALE>
+                      <ns0:COMPU-SCALE>
+                        <ns0:DESC>
+                          <ns0:L-2 L="EN">Greater than or equal</ns0:L-2>
+                        </ns0:DESC>
+                        <ns0:LOWER-LIMIT INTERVAL-TYPE="CLOSED">0x03</ns0:LOWER-LIMIT>
+                        <ns0:UPPER-LIMIT INTERVAL-TYPE="CLOSED">0x03</ns0:UPPER-LIMIT>
+                        <ns0:COMPU-CONST>
+                          <ns0:VT>kGreaterThanOrEqual</ns0:VT>
+                        </ns0:COMPU-CONST>
+                      </ns0:COMPU-SCALE>
+                      <ns0:COMPU-SCALE>
+                        <ns0:DESC>
+                          <ns0:L-2 L="EN">Less than or equal</ns0:L-2>
+                        </ns0:DESC>
+                        <ns0:LOWER-LIMIT INTERVAL-TYPE="CLOSED">0x04</ns0:LOWER-LIMIT>
+                        <ns0:UPPER-LIMIT INTERVAL-TYPE="CLOSED">0x04</ns0:UPPER-LIMIT>
+                        <ns0:COMPU-CONST>
+                          <ns0:VT>kLessThanOrEqual</ns0:VT>
+                        </ns0:COMPU-CONST>
+                      </ns0:COMPU-SCALE>
+                    </ns0:COMPU-SCALES>
+                  </ns0:COMPU-INTERNAL-TO-PHYS>
+                </ns0:COMPU-METHOD>
+              </ns0:ELEMENTS>
+            </ns0:AR-PACKAGE>
+            <ns0:AR-PACKAGE>
+              <ns0:SHORT-NAME>DataConstrs_Blueprint</ns0:SHORT-NAME>
+              <ns0:CATEGORY>BLUEPRINT</ns0:CATEGORY>
+              <ns0:ELEMENTS>
+                <ns0:DATA-CONSTR>
+                  <ns0:SHORT-NAME>ActionType</ns0:SHORT-NAME>
+                  <ns0:DATA-CONSTR-RULES>
+                    <ns0:DATA-CONSTR-RULE>
+                      <ns0:INTERNAL-CONSTRS>
+                        <ns0:LOWER-LIMIT>0x00</ns0:LOWER-LIMIT>
+                        <ns0:UPPER-LIMIT>0x02</ns0:UPPER-LIMIT>
+                      </ns0:INTERNAL-CONSTRS>
+                    </ns0:DATA-CONSTR-RULE>
+                  </ns0:DATA-CONSTR-RULES>
+                </ns0:DATA-CONSTR>
+                <ns0:DATA-CONSTR>
+                  <ns0:SHORT-NAME>UpdateStateType</ns0:SHORT-NAME>
+                  <ns0:DATA-CONSTR-RULES>
+                    <ns0:DATA-CONSTR-RULE>
+                      <ns0:INTERNAL-CONSTRS>
+                        <ns0:LOWER-LIMIT>0x00</ns0:LOWER-LIMIT>
+                        <ns0:UPPER-LIMIT>0x08</ns0:UPPER-LIMIT>
+                      </ns0:INTERNAL-CONSTRS>
+                    </ns0:DATA-CONSTR-RULE>
+                  </ns0:DATA-CONSTR-RULES>
+                </ns0:DATA-CONSTR>
+                <ns0:DATA-CONSTR>
+                  <ns0:SHORT-NAME>RunningStateType</ns0:SHORT-NAME>
+                  <ns0:DATA-CONSTR-RULES>
+                    <ns0:DATA-CONSTR-RULE>
+                      <ns0:INTERNAL-CONSTRS>
+                        <ns0:LOWER-LIMIT>0x00</ns0:LOWER-LIMIT>
+                        <ns0:UPPER-LIMIT>0x01</ns0:UPPER-LIMIT>
+                      </ns0:INTERNAL-CONSTRS>
+                    </ns0:DATA-CONSTR-RULE>
+                  </ns0:DATA-CONSTR-RULES>
+                </ns0:DATA-CONSTR>
+                <ns0:DATA-CONSTR>
+                  <ns0:SHORT-NAME>ResultType</ns0:SHORT-NAME>
+                  <ns0:DATA-CONSTR-RULES>
+                    <ns0:DATA-CONSTR-RULE>
+                      <ns0:INTERNAL-CONSTRS>
+                        <ns0:LOWER-LIMIT>0x00</ns0:LOWER-LIMIT>
+                        <ns0:UPPER-LIMIT>0x02</ns0:UPPER-LIMIT>
+                      </ns0:INTERNAL-CONSTRS>
+                    </ns0:DATA-CONSTR-RULE>
+                  </ns0:DATA-CONSTR-RULES>
+                </ns0:DATA-CONSTR>
+                <ns0:DATA-CONSTR>
+                  <ns0:SHORT-NAME>SwClusterStateType</ns0:SHORT-NAME>
+                  <ns0:DATA-CONSTR-RULES>
+                    <ns0:DATA-CONSTR-RULE>
+                      <ns0:INTERNAL-CONSTRS>
+                        <ns0:LOWER-LIMIT>0x00</ns0:LOWER-LIMIT>
+                        <ns0:UPPER-LIMIT>0x03</ns0:UPPER-LIMIT>
+                      </ns0:INTERNAL-CONSTRS>
+                    </ns0:DATA-CONSTR-RULE>
+                  </ns0:DATA-CONSTR-RULES>
+                </ns0:DATA-CONSTR>
+                <ns0:DATA-CONSTR>
+                  <ns0:SHORT-NAME>SwPackageStateType</ns0:SHORT-NAME>
+                  <ns0:DATA-CONSTR-RULES>
+                    <ns0:DATA-CONSTR-RULE>
+                      <ns0:INTERNAL-CONSTRS>
+                        <ns0:LOWER-LIMIT>0x00</ns0:LOWER-LIMIT>
+                        <ns0:UPPER-LIMIT>0x04</ns0:UPPER-LIMIT>
+                      </ns0:INTERNAL-CONSTRS>
+                    </ns0:DATA-CONSTR-RULE>
+                  </ns0:DATA-CONSTR-RULES>
+                </ns0:DATA-CONSTR>
+                <ns0:DATA-CONSTR>
+                  <ns0:SHORT-NAME>TransferStateType</ns0:SHORT-NAME>
+                  <ns0:DATA-CONSTR-RULES>
+                    <ns0:DATA-CONSTR-RULE>
+                      <ns0:INTERNAL-CONSTRS>
+                        <ns0:LOWER-LIMIT>0x00</ns0:LOWER-LIMIT>
+                        <ns0:UPPER-LIMIT>0x01</ns0:UPPER-LIMIT>
+                      </ns0:INTERNAL-CONSTRS>
+                    </ns0:DATA-CONSTR-RULE>
+                  </ns0:DATA-CONSTR-RULES>
+                </ns0:DATA-CONSTR>
+                <ns0:DATA-CONSTR>
+                  <ns0:SHORT-NAME>ProcessingStateType</ns0:SHORT-NAME>
+                  <ns0:DATA-CONSTR-RULES>
+                    <ns0:DATA-CONSTR-RULE>
+                      <ns0:INTERNAL-CONSTRS>
+                        <ns0:LOWER-LIMIT>0x00</ns0:LOWER-LIMIT>
+                        <ns0:UPPER-LIMIT>0x03</ns0:UPPER-LIMIT>
+                      </ns0:INTERNAL-CONSTRS>
+                    </ns0:DATA-CONSTR-RULE>
+                  </ns0:DATA-CONSTR-RULES>
+                </ns0:DATA-CONSTR>
+                <ns0:DATA-CONSTR>
+                  <ns0:SHORT-NAME>DependencyRoleType</ns0:SHORT-NAME>
+                  <ns0:DATA-CONSTR-RULES>
+                    <ns0:DATA-CONSTR-RULE>
+                      <ns0:INTERNAL-CONSTRS>
+                        <ns0:LOWER-LIMIT>0x00</ns0:LOWER-LIMIT>
+                        <ns0:UPPER-LIMIT>0x01</ns0:UPPER-LIMIT>
+                      </ns0:INTERNAL-CONSTRS>
+                    </ns0:DATA-CONSTR-RULE>
+                  </ns0:DATA-CONSTR-RULES>
+                </ns0:DATA-CONSTR>
+                <ns0:DATA-CONSTR>
+                  <ns0:SHORT-NAME>LogicalOperationType</ns0:SHORT-NAME>
+                  <ns0:DATA-CONSTR-RULES>
+                    <ns0:DATA-CONSTR-RULE>
+                      <ns0:INTERNAL-CONSTRS>
+                        <ns0:LOWER-LIMIT>0x00</ns0:LOWER-LIMIT>
+                        <ns0:UPPER-LIMIT>0x01</ns0:UPPER-LIMIT>
+                      </ns0:INTERNAL-CONSTRS>
+                    </ns0:DATA-CONSTR-RULE>
+                  </ns0:DATA-CONSTR-RULES>
+                </ns0:DATA-CONSTR>
+                <ns0:DATA-CONSTR>
+                  <ns0:SHORT-NAME>DependencyOperatorType</ns0:SHORT-NAME>
+                  <ns0:DATA-CONSTR-RULES>
+                    <ns0:DATA-CONSTR-RULE>
+                      <ns0:INTERNAL-CONSTRS>
+                        <ns0:LOWER-LIMIT>0x00</ns0:LOWER-LIMIT>
+                        <ns0:UPPER-LIMIT>0x04</ns0:UPPER-LIMIT>
+                      </ns0:INTERNAL-CONSTRS>
+                    </ns0:DATA-CONSTR-RULE>
+                  </ns0:DATA-CONSTR-RULES>
+                </ns0:DATA-CONSTR>
+              </ns0:ELEMENTS>
+            </ns0:AR-PACKAGE>
+            <ns0:AR-PACKAGE>
+              <ns0:SHORT-NAME>ImplementationDataTypes_Blueprint</ns0:SHORT-NAME>
+              <ns0:ELEMENTS>
+                <ns0:STD-CPP-IMPLEMENTATION-DATA-TYPE>
+                  <ns0:SHORT-NAME>ActionType</ns0:SHORT-NAME>
+                  <ns0:DESC>
+                    <ns0:L-2 L="EN">Represents the UCM action.</ns0:L-2>
+                  </ns0:DESC>
+                  <ns0:CATEGORY>TYPE_REFERENCE</ns0:CATEGORY>
+                  <ns0:INTRODUCTION>
+                    <ns0:TRACE>
+                      <ns0:SHORT-NAME>SWS_UCM_00132</ns0:SHORT-NAME>
+                      <ns0:TRACE-REFS>
+                        <ns0:TRACE-REF BASE="RS_UCM" DEST="TRACEABLE">RS_UCM_00032</ns0:TRACE-REF>
+                      </ns0:TRACE-REFS>
+                    </ns0:TRACE>
+                  </ns0:INTRODUCTION>
+                  <ns0:SW-DATA-DEF-PROPS>
+                    <ns0:SW-DATA-DEF-PROPS-VARIANTS>
+                      <ns0:SW-DATA-DEF-PROPS-CONDITIONAL>
+                        <ns0:COMPU-METHOD-REF DEST="COMPU-METHOD">/AUTOSAR/UpdateAndConfigurationManagement/CompuMethods_Blueprint/ActionType</ns0:COMPU-METHOD-REF>
+                        <ns0:DATA-CONSTR-REF DEST="DATA-CONSTR">/AUTOSAR/UpdateAndConfigurationManagement/DataConstrs_Blueprint/ActionType</ns0:DATA-CONSTR-REF>
+                      </ns0:SW-DATA-DEF-PROPS-CONDITIONAL>
+                    </ns0:SW-DATA-DEF-PROPS-VARIANTS>
+                  </ns0:SW-DATA-DEF-PROPS>
+                  <ns0:NAMESPACES>
+                    <ns0:SYMBOL-PROPS>
+                      <ns0:SHORT-NAME>ara</ns0:SHORT-NAME>
+                      <ns0:SYMBOL>ara</ns0:SYMBOL>
+                    </ns0:SYMBOL-PROPS>
+                    <ns0:SYMBOL-PROPS>
+                      <ns0:SHORT-NAME>ucm</ns0:SHORT-NAME>
+                      <ns0:SYMBOL>ucm</ns0:SYMBOL>
+                    </ns0:SYMBOL-PROPS>
+                  </ns0:NAMESPACES>
+                  <ns0:TYPE-REFERENCE-REF DEST="STD-CPP-IMPLEMENTATION-DATA-TYPE">/AUTOSAR/StdTypes/uint8_t</ns0:TYPE-REFERENCE-REF>
+                </ns0:STD-CPP-IMPLEMENTATION-DATA-TYPE>
+                <ns0:STD-CPP-IMPLEMENTATION-DATA-TYPE>
+                  <ns0:SHORT-NAME>ByteVectorType</ns0:SHORT-NAME>
+                  <ns0:DESC>
+                    <ns0:L-2 L="EN">Byte vector representing raw data.</ns0:L-2>
+                  </ns0:DESC>
+                  <ns0:CATEGORY>VECTOR</ns0:CATEGORY>
+                  <ns0:INTRODUCTION>
+                    <ns0:TRACE>
+                      <ns0:SHORT-NAME>SWS_UCM_00032</ns0:SHORT-NAME>
+                      <ns0:TRACE-REFS>
+                        <ns0:TRACE-REF BASE="RS_UCM" DEST="TRACEABLE">RS_UCM_00025</ns0:TRACE-REF>
+                      </ns0:TRACE-REFS>
+                    </ns0:TRACE>
+                  </ns0:INTRODUCTION>
+                  <ns0:NAMESPACES>
+                    <ns0:SYMBOL-PROPS>
+                      <ns0:SHORT-NAME>ara</ns0:SHORT-NAME>
+                      <ns0:SYMBOL>ara</ns0:SYMBOL>
+                    </ns0:SYMBOL-PROPS>
+                    <ns0:SYMBOL-PROPS>
+                      <ns0:SHORT-NAME>ucm</ns0:SHORT-NAME>
+                      <ns0:SYMBOL>ucm</ns0:SYMBOL>
+                    </ns0:SYMBOL-PROPS>
+                  </ns0:NAMESPACES>
+                  <ns0:TEMPLATE-ARGUMENTS>
+                    <ns0:CPP-TEMPLATE-ARGUMENT>
+                      <ns0:TEMPLATE-TYPE-REF DEST="STD-CPP-IMPLEMENTATION-DATA-TYPE">/AUTOSAR/StdTypes/uint8_t</ns0:TEMPLATE-TYPE-REF>
+                    </ns0:CPP-TEMPLATE-ARGUMENT>
+                  </ns0:TEMPLATE-ARGUMENTS>
+                </ns0:STD-CPP-IMPLEMENTATION-DATA-TYPE>
+                <ns0:STD-CPP-IMPLEMENTATION-DATA-TYPE>
+                  <ns0:SHORT-NAME>HistoryType</ns0:SHORT-NAME>
+                  <ns0:DESC>
+                    <ns0:L-2 L="EN">Time refers to the verification time of the software cluster (when UCM Subordinate enters kVerifying). UCM shall get time from Time Sync Functional Cluster via UcmToTimeBaseResourceMapping.timeBaseResource</ns0:L-2>
+                  </ns0:DESC>
+                  <ns0:CATEGORY>STRUCTURE</ns0:CATEGORY>
+                  <ns0:INTRODUCTION>
+                    <ns0:TRACE>
+                      <ns0:SHORT-NAME>SWS_UCM_00134</ns0:SHORT-NAME>
+                      <ns0:TRACE-REFS>
+                        <ns0:TRACE-REF BASE="RS_UCM" DEST="TRACEABLE">RS_UCM_00032</ns0:TRACE-REF>
+                      </ns0:TRACE-REFS>
+                    </ns0:TRACE>
+                  </ns0:INTRODUCTION>
+                  <ns0:NAMESPACES>
+                    <ns0:SYMBOL-PROPS>
+                      <ns0:SHORT-NAME>ara</ns0:SHORT-NAME>
+                      <ns0:SYMBOL>ara</ns0:SYMBOL>
+                    </ns0:SYMBOL-PROPS>
+                    <ns0:SYMBOL-PROPS>
+                      <ns0:SHORT-NAME>ucm</ns0:SHORT-NAME>
+                      <ns0:SYMBOL>ucm</ns0:SYMBOL>
+                    </ns0:SYMBOL-PROPS>
+                  </ns0:NAMESPACES>
+                  <ns0:SUB-ELEMENTS>
+                    <ns0:CPP-IMPLEMENTATION-DATA-TYPE-ELEMENT>
+                      <ns0:SHORT-NAME>time</ns0:SHORT-NAME>
+                      <ns0:DESC>
+                        <ns0:L-2 L="EN">Date and time of UCM’s action resolution.</ns0:L-2>
+                      </ns0:DESC>
+                      <ns0:TYPE-REFERENCE>
+                        <ns0:INPLACE>false</ns0:INPLACE>
+                        <ns0:TYPE-REFERENCE-REF DEST="STD-CPP-IMPLEMENTATION-DATA-TYPE">/AUTOSAR/StdTypes/uint64_t</ns0:TYPE-REFERENCE-REF>
+                      </ns0:TYPE-REFERENCE>
+                    </ns0:CPP-IMPLEMENTATION-DATA-TYPE-ELEMENT>
+                    <ns0:CPP-IMPLEMENTATION-DATA-TYPE-ELEMENT>
+                      <ns0:SHORT-NAME>swClusterName</ns0:SHORT-NAME>
+                      <ns0:DESC>
+                        <ns0:L-2 L="EN">Name of the SoftwareCluster</ns0:L-2>
+                      </ns0:DESC>
+                      <ns0:TYPE-REFERENCE>
+                        <ns0:INPLACE>false</ns0:INPLACE>
+                        <ns0:TYPE-REFERENCE-REF DEST="STD-CPP-IMPLEMENTATION-DATA-TYPE">/AUTOSAR/UpdateAndConfigurationManagement/ImplementationDataTypes_Blueprint/SwClusterNameType</ns0:TYPE-REFERENCE-REF>
+                      </ns0:TYPE-REFERENCE>
+                    </ns0:CPP-IMPLEMENTATION-DATA-TYPE-ELEMENT>
+                    <ns0:CPP-IMPLEMENTATION-DATA-TYPE-ELEMENT>
+                      <ns0:SHORT-NAME>version</ns0:SHORT-NAME>
+                      <ns0:DESC>
+                        <ns0:L-2 L="EN">Version of the SoftwareCluster</ns0:L-2>
+                      </ns0:DESC>
+                      <ns0:TYPE-REFERENCE>
+                        <ns0:INPLACE>false</ns0:INPLACE>
+                        <ns0:TYPE-REFERENCE-REF DEST="STD-CPP-IMPLEMENTATION-DATA-TYPE">/AUTOSAR/UpdateAndConfigurationManagement/ImplementationDataTypes_Blueprint/StrongRevisionLabelString</ns0:TYPE-REFERENCE-REF>
+                      </ns0:TYPE-REFERENCE>
+                    </ns0:CPP-IMPLEMENTATION-DATA-TYPE-ELEMENT>
+                    <ns0:CPP-IMPLEMENTATION-DATA-TYPE-ELEMENT>
+                      <ns0:SHORT-NAME>action</ns0:SHORT-NAME>
+                      <ns0:DESC>
+                        <ns0:L-2 L="EN">What action was performed by UCM</ns0:L-2>
+                      </ns0:DESC>
+                      <ns0:TYPE-REFERENCE>
+                        <ns0:INPLACE>false</ns0:INPLACE>
+                        <ns0:TYPE-REFERENCE-REF DEST="STD-CPP-IMPLEMENTATION-DATA-TYPE">/AUTOSAR/UpdateAndConfigurationManagement/ImplementationDataTypes_Blueprint/ActionType</ns0:TYPE-REFERENCE-REF>
+                      </ns0:TYPE-REFERENCE>
+                    </ns0:CPP-IMPLEMENTATION-DATA-TYPE-ELEMENT>
+                    <ns0:CPP-IMPLEMENTATION-DATA-TYPE-ELEMENT>
+                      <ns0:SHORT-NAME>resolution</ns0:SHORT-NAME>
+                      <ns0:DESC>
+                        <ns0:L-2 L="EN">What action was performed by UCM</ns0:L-2>
+                      </ns0:DESC>
+                      <ns0:TYPE-REFERENCE>
+                        <ns0:INPLACE>false</ns0:INPLACE>
+                        <ns0:TYPE-REFERENCE-REF DEST="STD-CPP-IMPLEMENTATION-DATA-TYPE">/AUTOSAR/UpdateAndConfigurationManagement/ImplementationDataTypes_Blueprint/ResultType</ns0:TYPE-REFERENCE-REF>
+                      </ns0:TYPE-REFERENCE>
+                    </ns0:CPP-IMPLEMENTATION-DATA-TYPE-ELEMENT>
+                    <ns0:CPP-IMPLEMENTATION-DATA-TYPE-ELEMENT>
+                      <ns0:SHORT-NAME>failureError</ns0:SHORT-NAME>
+                      <ns0:DESC>
+                        <ns0:L-2 L="EN">Ucm error code.</ns0:L-2>
+                      </ns0:DESC>
+                      <ns0:TYPE-REFERENCE>
+                        <ns0:INPLACE>false</ns0:INPLACE>
+                        <ns0:TYPE-REFERENCE-REF DEST="STD-CPP-IMPLEMENTATION-DATA-TYPE">/AUTOSAR/StdTypes/uint64_t</ns0:TYPE-REFERENCE-REF>
+                      </ns0:TYPE-REFERENCE>
+                    </ns0:CPP-IMPLEMENTATION-DATA-TYPE-ELEMENT>
+                  </ns0:SUB-ELEMENTS>
+                </ns0:STD-CPP-IMPLEMENTATION-DATA-TYPE>
+                <ns0:STD-CPP-IMPLEMENTATION-DATA-TYPE>
+                  <ns0:SHORT-NAME>HistoryVectorType</ns0:SHORT-NAME>
+                  <ns0:DESC>
+                    <ns0:L-2 L="EN">Represents a list of UCM actions</ns0:L-2>
+                  </ns0:DESC>
+                  <ns0:CATEGORY>VECTOR</ns0:CATEGORY>
+                  <ns0:INTRODUCTION>
+                    <ns0:TRACE>
+                      <ns0:SHORT-NAME>SWS_UCM_00135</ns0:SHORT-NAME>
+                      <ns0:TRACE-REFS>
+                        <ns0:TRACE-REF BASE="RS_UCM" DEST="TRACEABLE">RS_UCM_00032</ns0:TRACE-REF>
+                      </ns0:TRACE-REFS>
+                    </ns0:TRACE>
+                  </ns0:INTRODUCTION>
+                  <ns0:NAMESPACES>
+                    <ns0:SYMBOL-PROPS>
+                      <ns0:SHORT-NAME>ara</ns0:SHORT-NAME>
+                      <ns0:SYMBOL>ara</ns0:SYMBOL>
+                    </ns0:SYMBOL-PROPS>
+                    <ns0:SYMBOL-PROPS>
+                      <ns0:SHORT-NAME>ucm</ns0:SHORT-NAME>
+                      <ns0:SYMBOL>ucm</ns0:SYMBOL>
+                    </ns0:SYMBOL-PROPS>
+                  </ns0:NAMESPACES>
+                  <ns0:TEMPLATE-ARGUMENTS>
+                    <ns0:CPP-TEMPLATE-ARGUMENT>
+                      <ns0:TEMPLATE-TYPE-REF DEST="STD-CPP-IMPLEMENTATION-DATA-TYPE">/AUTOSAR/UpdateAndConfigurationManagement/ImplementationDataTypes_Blueprint/HistoryType</ns0:TEMPLATE-TYPE-REF>
+                    </ns0:CPP-TEMPLATE-ARGUMENT>
+                  </ns0:TEMPLATE-ARGUMENTS>
+                </ns0:STD-CPP-IMPLEMENTATION-DATA-TYPE>
+                <ns0:STD-CPP-IMPLEMENTATION-DATA-TYPE>
+                  <ns0:SHORT-NAME>UpdateStateType</ns0:SHORT-NAME>
+                  <ns0:DESC>
+                    <ns0:L-2 L="EN">Represents the state of UCM.</ns0:L-2>
+                  </ns0:DESC>
+                  <ns0:CATEGORY>TYPE_REFERENCE</ns0:CATEGORY>
+                  <ns0:INTRODUCTION>
+                    <ns0:TRACE>
+                      <ns0:SHORT-NAME>SWS_UCM_00396</ns0:SHORT-NAME>
+                      <ns0:TRACE-REFS>
+                        <ns0:TRACE-REF BASE="RS_UCM" DEST="TRACEABLE">RS_UCM_00024</ns0:TRACE-REF>
+                        <ns0:TRACE-REF BASE="RS_UCM" DEST="TRACEABLE">RS_UCM_00026</ns0:TRACE-REF>
+                      </ns0:TRACE-REFS>
+                    </ns0:TRACE>
+                  </ns0:INTRODUCTION>
+                  <ns0:SW-DATA-DEF-PROPS>
+                    <ns0:SW-DATA-DEF-PROPS-VARIANTS>
+                      <ns0:SW-DATA-DEF-PROPS-CONDITIONAL>
+                        <ns0:COMPU-METHOD-REF DEST="COMPU-METHOD">/AUTOSAR/UpdateAndConfigurationManagement/CompuMethods_Blueprint/UpdateStateType</ns0:COMPU-METHOD-REF>
+                        <ns0:DATA-CONSTR-REF DEST="DATA-CONSTR">/AUTOSAR/UpdateAndConfigurationManagement/DataConstrs_Blueprint/UpdateStateType</ns0:DATA-CONSTR-REF>
+                      </ns0:SW-DATA-DEF-PROPS-CONDITIONAL>
+                    </ns0:SW-DATA-DEF-PROPS-VARIANTS>
+                  </ns0:SW-DATA-DEF-PROPS>
+                  <ns0:NAMESPACES>
+                    <ns0:SYMBOL-PROPS>
+                      <ns0:SHORT-NAME>ara</ns0:SHORT-NAME>
+                      <ns0:SYMBOL>ara</ns0:SYMBOL>
+                    </ns0:SYMBOL-PROPS>
+                    <ns0:SYMBOL-PROPS>
+                      <ns0:SHORT-NAME>ucm</ns0:SHORT-NAME>
+                      <ns0:SYMBOL>ucm</ns0:SYMBOL>
+                    </ns0:SYMBOL-PROPS>
+                  </ns0:NAMESPACES>
+                  <ns0:TYPE-REFERENCE-REF DEST="STD-CPP-IMPLEMENTATION-DATA-TYPE">/AUTOSAR/StdTypes/uint8_t</ns0:TYPE-REFERENCE-REF>
+                </ns0:STD-CPP-IMPLEMENTATION-DATA-TYPE>
+                <ns0:STD-CPP-IMPLEMENTATION-DATA-TYPE>
+                  <ns0:SHORT-NAME>RunningStateType</ns0:SHORT-NAME>
+                  <ns0:DESC>
+                    <ns0:L-2 L="EN">Represents the running status of a update state.</ns0:L-2>
+                  </ns0:DESC>
+                  <ns0:CATEGORY>TYPE_REFERENCE</ns0:CATEGORY>
+                  <ns0:INTRODUCTION>
+                    <ns0:TRACE>
+                      <ns0:SHORT-NAME>SWS_UCM_00395</ns0:SHORT-NAME>
+                      <ns0:TRACE-REFS>
+                        <ns0:TRACE-REF BASE="RS_UCM" DEST="TRACEABLE">RS_UCM_00024</ns0:TRACE-REF>
+                      </ns0:TRACE-REFS>
+                    </ns0:TRACE>
+                  </ns0:INTRODUCTION>
+                  <ns0:SW-DATA-DEF-PROPS>
+                    <ns0:SW-DATA-DEF-PROPS-VARIANTS>
+                      <ns0:SW-DATA-DEF-PROPS-CONDITIONAL>
+                        <ns0:COMPU-METHOD-REF DEST="COMPU-METHOD">/AUTOSAR/UpdateAndConfigurationManagement/CompuMethods_Blueprint/RunningStateType</ns0:COMPU-METHOD-REF>
+                        <ns0:DATA-CONSTR-REF DEST="DATA-CONSTR">/AUTOSAR/UpdateAndConfigurationManagement/DataConstrs_Blueprint/RunningStateType</ns0:DATA-CONSTR-REF>
+                      </ns0:SW-DATA-DEF-PROPS-CONDITIONAL>
+                    </ns0:SW-DATA-DEF-PROPS-VARIANTS>
+                  </ns0:SW-DATA-DEF-PROPS>
+                  <ns0:NAMESPACES>
+                    <ns0:SYMBOL-PROPS>
+                      <ns0:SHORT-NAME>ara</ns0:SHORT-NAME>
+                      <ns0:SYMBOL>ara</ns0:SYMBOL>
+                    </ns0:SYMBOL-PROPS>
+                    <ns0:SYMBOL-PROPS>
+                      <ns0:SHORT-NAME>ucm</ns0:SHORT-NAME>
+                      <ns0:SYMBOL>ucm</ns0:SYMBOL>
+                    </ns0:SYMBOL-PROPS>
+                  </ns0:NAMESPACES>
+                  <ns0:TYPE-REFERENCE-REF DEST="STD-CPP-IMPLEMENTATION-DATA-TYPE">/AUTOSAR/StdTypes/uint8_t</ns0:TYPE-REFERENCE-REF>
+                </ns0:STD-CPP-IMPLEMENTATION-DATA-TYPE>
+                <ns0:STD-CPP-IMPLEMENTATION-DATA-TYPE>
+                  <ns0:SHORT-NAME>CurrentStatusType</ns0:SHORT-NAME>
+                  <ns0:DESC>
+                    <ns0:L-2 L="EN">Represents the current status as a combination of the update state and the associated running state.</ns0:L-2>
+                  </ns0:DESC>
+                  <ns0:CATEGORY>STRUCTURE</ns0:CATEGORY>
+                  <ns0:INTRODUCTION>
+                    <ns0:TRACE>
+                      <ns0:SHORT-NAME>SWS_UCM_00044</ns0:SHORT-NAME>
+                      <ns0:TRACE-REFS>
+                        <ns0:TRACE-REF BASE="RS_UCM" DEST="TRACEABLE">RS_UCM_00024</ns0:TRACE-REF>
+                        <ns0:TRACE-REF BASE="RS_UCM" DEST="TRACEABLE">RS_UCM_00026</ns0:TRACE-REF>
+                      </ns0:TRACE-REFS>
+                    </ns0:TRACE>
+                  </ns0:INTRODUCTION>
+                  <ns0:NAMESPACES>
+                    <ns0:SYMBOL-PROPS>
+                      <ns0:SHORT-NAME>ara</ns0:SHORT-NAME>
+                      <ns0:SYMBOL>ara</ns0:SYMBOL>
+                    </ns0:SYMBOL-PROPS>
+                    <ns0:SYMBOL-PROPS>
+                      <ns0:SHORT-NAME>ucm</ns0:SHORT-NAME>
+                      <ns0:SYMBOL>ucm</ns0:SYMBOL>
+                    </ns0:SYMBOL-PROPS>
+                  </ns0:NAMESPACES>
+                  <ns0:SUB-ELEMENTS>
+                    <ns0:CPP-IMPLEMENTATION-DATA-TYPE-ELEMENT>
+                      <ns0:SHORT-NAME>updateState</ns0:SHORT-NAME>
+                      <ns0:DESC>
+                        <ns0:L-2 L="EN">Current update state.</ns0:L-2>
+                      </ns0:DESC>
+                      <ns0:TYPE-REFERENCE>
+                        <ns0:INPLACE>false</ns0:INPLACE>
+                        <ns0:TYPE-REFERENCE-REF DEST="STD-CPP-IMPLEMENTATION-DATA-TYPE">/AUTOSAR/UpdateAndConfigurationManagement/ImplementationDataTypes_Blueprint/UpdateStateType</ns0:TYPE-REFERENCE-REF>
+                      </ns0:TYPE-REFERENCE>
+                    </ns0:CPP-IMPLEMENTATION-DATA-TYPE-ELEMENT>
+                    <ns0:CPP-IMPLEMENTATION-DATA-TYPE-ELEMENT>
+                      <ns0:SHORT-NAME>runningState</ns0:SHORT-NAME>
+                      <ns0:DESC>
+                        <ns0:L-2 L="EN">Current running state associated with the update state.</ns0:L-2>
+                      </ns0:DESC>
+                      <ns0:TYPE-REFERENCE>
+                        <ns0:INPLACE>false</ns0:INPLACE>
+                        <ns0:TYPE-REFERENCE-REF DEST="STD-CPP-IMPLEMENTATION-DATA-TYPE">/AUTOSAR/UpdateAndConfigurationManagement/ImplementationDataTypes_Blueprint/RunningStateType</ns0:TYPE-REFERENCE-REF>
+                      </ns0:TYPE-REFERENCE>
+                    </ns0:CPP-IMPLEMENTATION-DATA-TYPE-ELEMENT>
+                  </ns0:SUB-ELEMENTS>
+                </ns0:STD-CPP-IMPLEMENTATION-DATA-TYPE>
+                <ns0:STD-CPP-IMPLEMENTATION-DATA-TYPE>
+                  <ns0:SHORT-NAME>ResultType</ns0:SHORT-NAME>
+                  <ns0:DESC>
+                    <ns0:L-2 L="EN">Represents the result of UCM action.</ns0:L-2>
+                  </ns0:DESC>
+                  <ns0:CATEGORY>TYPE_REFERENCE</ns0:CATEGORY>
+                  <ns0:INTRODUCTION>
+                    <ns0:TRACE>
+                      <ns0:SHORT-NAME>SWS_UCM_00133</ns0:SHORT-NAME>
+                      <ns0:TRACE-REFS>
+                        <ns0:TRACE-REF BASE="RS_UCM" DEST="TRACEABLE">RS_UCM_00032</ns0:TRACE-REF>
+                      </ns0:TRACE-REFS>
+                    </ns0:TRACE>
+                  </ns0:INTRODUCTION>
+                  <ns0:SW-DATA-DEF-PROPS>
+                    <ns0:SW-DATA-DEF-PROPS-VARIANTS>
+                      <ns0:SW-DATA-DEF-PROPS-CONDITIONAL>
+                        <ns0:COMPU-METHOD-REF DEST="COMPU-METHOD">/AUTOSAR/UpdateAndConfigurationManagement/CompuMethods_Blueprint/ResultType</ns0:COMPU-METHOD-REF>
+                        <ns0:DATA-CONSTR-REF DEST="DATA-CONSTR">/AUTOSAR/UpdateAndConfigurationManagement/DataConstrs_Blueprint/ResultType</ns0:DATA-CONSTR-REF>
+                      </ns0:SW-DATA-DEF-PROPS-CONDITIONAL>
+                    </ns0:SW-DATA-DEF-PROPS-VARIANTS>
+                  </ns0:SW-DATA-DEF-PROPS>
+                  <ns0:NAMESPACES>
+                    <ns0:SYMBOL-PROPS>
+                      <ns0:SHORT-NAME>ara</ns0:SHORT-NAME>
+                      <ns0:SYMBOL>ara</ns0:SYMBOL>
+                    </ns0:SYMBOL-PROPS>
+                    <ns0:SYMBOL-PROPS>
+                      <ns0:SHORT-NAME>ucm</ns0:SHORT-NAME>
+                      <ns0:SYMBOL>ucm</ns0:SYMBOL>
+                    </ns0:SYMBOL-PROPS>
+                  </ns0:NAMESPACES>
+                  <ns0:TYPE-REFERENCE-REF DEST="STD-CPP-IMPLEMENTATION-DATA-TYPE">/AUTOSAR/StdTypes/uint8_t</ns0:TYPE-REFERENCE-REF>
+                </ns0:STD-CPP-IMPLEMENTATION-DATA-TYPE>
+                <ns0:STD-CPP-IMPLEMENTATION-DATA-TYPE>
+                  <ns0:SHORT-NAME>StringType</ns0:SHORT-NAME>
+                  <ns0:DESC>
+                    <ns0:L-2 L="EN">Placeholder for previous /AUTOSAR/StringType/string type.</ns0:L-2>
+                  </ns0:DESC>
+                  <ns0:CATEGORY>STRING</ns0:CATEGORY>
+                  <ns0:NAMESPACES>
+                    <ns0:SYMBOL-PROPS>
+                      <ns0:SHORT-NAME>ara</ns0:SHORT-NAME>
+                      <ns0:SYMBOL>ara</ns0:SYMBOL>
+                    </ns0:SYMBOL-PROPS>
+                    <ns0:SYMBOL-PROPS>
+                      <ns0:SHORT-NAME>ucm</ns0:SHORT-NAME>
+                      <ns0:SYMBOL>ucm</ns0:SYMBOL>
+                    </ns0:SYMBOL-PROPS>
+                  </ns0:NAMESPACES>
+                </ns0:STD-CPP-IMPLEMENTATION-DATA-TYPE>
+                <ns0:STD-CPP-IMPLEMENTATION-DATA-TYPE>
+                  <ns0:SHORT-NAME>UriString</ns0:SHORT-NAME>
+                  <ns0:DESC>
+                    <ns0:L-2 L="EN">UriString primitive as described in TPS Manifest</ns0:L-2>
+                  </ns0:DESC>
+                  <ns0:CATEGORY>STRING</ns0:CATEGORY>
+                  <ns0:NAMESPACES>
+                    <ns0:SYMBOL-PROPS>
+                      <ns0:SHORT-NAME>ara</ns0:SHORT-NAME>
+                      <ns0:SYMBOL>ara</ns0:SYMBOL>
+                    </ns0:SYMBOL-PROPS>
+                    <ns0:SYMBOL-PROPS>
+                      <ns0:SHORT-NAME>ucm</ns0:SHORT-NAME>
+                      <ns0:SYMBOL>ucm</ns0:SYMBOL>
+                    </ns0:SYMBOL-PROPS>
+                  </ns0:NAMESPACES>
+                </ns0:STD-CPP-IMPLEMENTATION-DATA-TYPE>
+                <ns0:STD-CPP-IMPLEMENTATION-DATA-TYPE>
+                  <ns0:SHORT-NAME>StrongRevisionLabelString</ns0:SHORT-NAME>
+                  <ns0:DESC>
+                    <ns0:L-2 L="EN">Primitive type representing SoftwareCluster (SoftwarePackage) version.</ns0:L-2>
+                  </ns0:DESC>
+                  <ns0:CATEGORY>STRING</ns0:CATEGORY>
+                  <ns0:INTRODUCTION>
+                    <ns0:TRACE>
+                      <ns0:SHORT-NAME>SWS_UCM_00175</ns0:SHORT-NAME>
+                      <ns0:TRACE-REFS>
+                        <ns0:TRACE-REF BASE="RS_UCM" DEST="TRACEABLE">RS_UCM_00002</ns0:TRACE-REF>
+                      </ns0:TRACE-REFS>
+                    </ns0:TRACE>
+                  </ns0:INTRODUCTION>
+                  <ns0:NAMESPACES>
+                    <ns0:SYMBOL-PROPS>
+                      <ns0:SHORT-NAME>ara</ns0:SHORT-NAME>
+                      <ns0:SYMBOL>ara</ns0:SYMBOL>
+                    </ns0:SYMBOL-PROPS>
+                    <ns0:SYMBOL-PROPS>
+                      <ns0:SHORT-NAME>ucm</ns0:SHORT-NAME>
+                      <ns0:SYMBOL>ucm</ns0:SYMBOL>
+                    </ns0:SYMBOL-PROPS>
+                  </ns0:NAMESPACES>
+                </ns0:STD-CPP-IMPLEMENTATION-DATA-TYPE>
+                <ns0:STD-CPP-IMPLEMENTATION-DATA-TYPE>
+                  <ns0:SHORT-NAME>SwClusterInfoType</ns0:SHORT-NAME>
+                  <ns0:DESC>
+                    <ns0:L-2 L="EN">Represents the information of a SoftwareCluster.</ns0:L-2>
+                  </ns0:DESC>
+                  <ns0:CATEGORY>STRUCTURE</ns0:CATEGORY>
+                  <ns0:INTRODUCTION>
+                    <ns0:TRACE>
+                      <ns0:SHORT-NAME>SWS_UCM_00078</ns0:SHORT-NAME>
+                      <ns0:TRACE-REFS>
+                        <ns0:TRACE-REF BASE="RS_UCM" DEST="TRACEABLE">RS_UCM_00002</ns0:TRACE-REF>
+                        <ns0:TRACE-REF BASE="RS_UCM" DEST="TRACEABLE">RS_UCM_00011</ns0:TRACE-REF>
+                      </ns0:TRACE-REFS>
+                    </ns0:TRACE>
+                  </ns0:INTRODUCTION>
+                  <ns0:NAMESPACES>
+                    <ns0:SYMBOL-PROPS>
+                      <ns0:SHORT-NAME>ara</ns0:SHORT-NAME>
+                      <ns0:SYMBOL>ara</ns0:SYMBOL>
+                    </ns0:SYMBOL-PROPS>
+                    <ns0:SYMBOL-PROPS>
+                      <ns0:SHORT-NAME>ucm</ns0:SHORT-NAME>
+                      <ns0:SYMBOL>ucm</ns0:SYMBOL>
+                    </ns0:SYMBOL-PROPS>
+                  </ns0:NAMESPACES>
+                  <ns0:SUB-ELEMENTS>
+                    <ns0:CPP-IMPLEMENTATION-DATA-TYPE-ELEMENT>
+                      <ns0:SHORT-NAME>name</ns0:SHORT-NAME>
+                      <ns0:DESC>
+                        <ns0:L-2 L="EN">Name of the SoftwareCluster</ns0:L-2>
+                      </ns0:DESC>
+                      <ns0:TYPE-REFERENCE>
+                        <ns0:INPLACE>false</ns0:INPLACE>
+                        <ns0:TYPE-REFERENCE-REF DEST="STD-CPP-IMPLEMENTATION-DATA-TYPE">/AUTOSAR/UpdateAndConfigurationManagement/ImplementationDataTypes_Blueprint/SwClusterNameType</ns0:TYPE-REFERENCE-REF>
+                      </ns0:TYPE-REFERENCE>
+                    </ns0:CPP-IMPLEMENTATION-DATA-TYPE-ELEMENT>
+                    <ns0:CPP-IMPLEMENTATION-DATA-TYPE-ELEMENT>
+                      <ns0:SHORT-NAME>version</ns0:SHORT-NAME>
+                      <ns0:DESC>
+                        <ns0:L-2 L="EN">SoftwareCluster version</ns0:L-2>
+                      </ns0:DESC>
+                      <ns0:TYPE-REFERENCE>
+                        <ns0:INPLACE>false</ns0:INPLACE>
+                        <ns0:TYPE-REFERENCE-REF DEST="STD-CPP-IMPLEMENTATION-DATA-TYPE">/AUTOSAR/UpdateAndConfigurationManagement/ImplementationDataTypes_Blueprint/StrongRevisionLabelString</ns0:TYPE-REFERENCE-REF>
+                      </ns0:TYPE-REFERENCE>
+                    </ns0:CPP-IMPLEMENTATION-DATA-TYPE-ELEMENT>
+                    <ns0:CPP-IMPLEMENTATION-DATA-TYPE-ELEMENT>
+                      <ns0:SHORT-NAME>state</ns0:SHORT-NAME>
+                      <ns0:DESC>
+                        <ns0:L-2 L="EN">State of the SoftwareCluster</ns0:L-2>
+                      </ns0:DESC>
+                      <ns0:TYPE-REFERENCE>
+                        <ns0:INPLACE>false</ns0:INPLACE>
+                        <ns0:TYPE-REFERENCE-REF DEST="STD-CPP-IMPLEMENTATION-DATA-TYPE">/AUTOSAR/UpdateAndConfigurationManagement/ImplementationDataTypes_Blueprint/SwClusterStateType</ns0:TYPE-REFERENCE-REF>
+                      </ns0:TYPE-REFERENCE>
+                    </ns0:CPP-IMPLEMENTATION-DATA-TYPE-ELEMENT>
+                    <ns0:CPP-IMPLEMENTATION-DATA-TYPE-ELEMENT>
+                      <ns0:SHORT-NAME>size</ns0:SHORT-NAME>
+                      <ns0:DESC>
+                        <ns0:L-2 L="EN">Size of compressed Software Package or of Software Cluster.</ns0:L-2>
+                      </ns0:DESC>
+                      <ns0:TYPE-REFERENCE>
+                        <ns0:INPLACE>false</ns0:INPLACE>
+                        <ns0:TYPE-REFERENCE-REF DEST="STD-CPP-IMPLEMENTATION-DATA-TYPE">/AUTOSAR/StdTypes/uint64_t</ns0:TYPE-REFERENCE-REF>
+                      </ns0:TYPE-REFERENCE>
+                    </ns0:CPP-IMPLEMENTATION-DATA-TYPE-ELEMENT>
+                  </ns0:SUB-ELEMENTS>
+                </ns0:STD-CPP-IMPLEMENTATION-DATA-TYPE>
+                <ns0:STD-CPP-IMPLEMENTATION-DATA-TYPE>
+                  <ns0:SHORT-NAME>SwClusterInfoVectorType</ns0:SHORT-NAME>
+                  <ns0:DESC>
+                    <ns0:L-2 L="EN">Represents a dynamic size array of SoftwareClusters</ns0:L-2>
+                  </ns0:DESC>
+                  <ns0:CATEGORY>VECTOR</ns0:CATEGORY>
+                  <ns0:INTRODUCTION>
+                    <ns0:TRACE>
+                      <ns0:SHORT-NAME>SWS_UCM_00079</ns0:SHORT-NAME>
+                      <ns0:TRACE-REFS>
+                        <ns0:TRACE-REF BASE="RS_UCM" DEST="TRACEABLE">RS_UCM_00002</ns0:TRACE-REF>
+                        <ns0:TRACE-REF BASE="RS_UCM" DEST="TRACEABLE">RS_UCM_00006</ns0:TRACE-REF>
+                        <ns0:TRACE-REF BASE="RS_UCM" DEST="TRACEABLE">RS_UCM_00010</ns0:TRACE-REF>
+                        <ns0:TRACE-REF BASE="RS_UCM" DEST="TRACEABLE">RS_UCM_00011</ns0:TRACE-REF>
+                        <ns0:TRACE-REF BASE="RS_UCM" DEST="TRACEABLE">RS_UCM_00012</ns0:TRACE-REF>
+                      </ns0:TRACE-REFS>
+                    </ns0:TRACE>
+                  </ns0:INTRODUCTION>
+                  <ns0:NAMESPACES>
+                    <ns0:SYMBOL-PROPS>
+                      <ns0:SHORT-NAME>ara</ns0:SHORT-NAME>
+                      <ns0:SYMBOL>ara</ns0:SYMBOL>
+                    </ns0:SYMBOL-PROPS>
+                    <ns0:SYMBOL-PROPS>
+                      <ns0:SHORT-NAME>ucm</ns0:SHORT-NAME>
+                      <ns0:SYMBOL>ucm</ns0:SYMBOL>
+                    </ns0:SYMBOL-PROPS>
+                  </ns0:NAMESPACES>
+                  <ns0:TEMPLATE-ARGUMENTS>
+                    <ns0:CPP-TEMPLATE-ARGUMENT>
+                      <ns0:TEMPLATE-TYPE-REF DEST="STD-CPP-IMPLEMENTATION-DATA-TYPE">/AUTOSAR/UpdateAndConfigurationManagement/ImplementationDataTypes_Blueprint/SwClusterInfoType</ns0:TEMPLATE-TYPE-REF>
+                    </ns0:CPP-TEMPLATE-ARGUMENT>
+                  </ns0:TEMPLATE-ARGUMENTS>
+                </ns0:STD-CPP-IMPLEMENTATION-DATA-TYPE>
+                <ns0:STD-CPP-IMPLEMENTATION-DATA-TYPE>
+                  <ns0:SHORT-NAME>SwClusterManifestInfoType</ns0:SHORT-NAME>
+                  <ns0:DESC>
+                    <ns0:L-2 L="EN">Represents the manifest information of a Software Cluster.</ns0:L-2>
+                  </ns0:DESC>
+                  <ns0:CATEGORY>STRUCTURE</ns0:CATEGORY>
+                  <ns0:INTRODUCTION>
+                    <ns0:TRACE>
+                      <ns0:SHORT-NAME>SWS_UCM_00312</ns0:SHORT-NAME>
+                      <ns0:TRACE-REFS>
+                        <ns0:TRACE-REF BASE="RS_UCM" DEST="TRACEABLE">RS_UCM_00002</ns0:TRACE-REF>
+                        <ns0:TRACE-REF BASE="RS_UCM" DEST="TRACEABLE">RS_UCM_00011</ns0:TRACE-REF>
+                      </ns0:TRACE-REFS>
+                    </ns0:TRACE>
+                  </ns0:INTRODUCTION>
+                  <ns0:NAMESPACES>
+                    <ns0:SYMBOL-PROPS>
+                      <ns0:SHORT-NAME>ara</ns0:SHORT-NAME>
+                      <ns0:SYMBOL>ara</ns0:SYMBOL>
+                    </ns0:SYMBOL-PROPS>
+                    <ns0:SYMBOL-PROPS>
+                      <ns0:SHORT-NAME>ucm</ns0:SHORT-NAME>
+                      <ns0:SYMBOL>ucm</ns0:SYMBOL>
+                    </ns0:SYMBOL-PROPS>
+                  </ns0:NAMESPACES>
+                  <ns0:SUB-ELEMENTS>
+                    <ns0:CPP-IMPLEMENTATION-DATA-TYPE-ELEMENT>
+                      <ns0:SHORT-NAME>swClusterName</ns0:SHORT-NAME>
+                      <ns0:DESC>
+                        <ns0:L-2 L="EN">Name of the SoftwareCluster</ns0:L-2>
+                      </ns0:DESC>
+                      <ns0:TYPE-REFERENCE>
+                        <ns0:INPLACE>false</ns0:INPLACE>
+                        <ns0:TYPE-REFERENCE-REF DEST="STD-CPP-IMPLEMENTATION-DATA-TYPE">/AUTOSAR/UpdateAndConfigurationManagement/ImplementationDataTypes_Blueprint/SwClusterNameType</ns0:TYPE-REFERENCE-REF>
+                      </ns0:TYPE-REFERENCE>
+                    </ns0:CPP-IMPLEMENTATION-DATA-TYPE-ELEMENT>
+                    <ns0:CPP-IMPLEMENTATION-DATA-TYPE-ELEMENT>
+                      <ns0:SHORT-NAME>version</ns0:SHORT-NAME>
+                      <ns0:DESC>
+                        <ns0:L-2 L="EN">SoftwareCluster version</ns0:L-2>
+                      </ns0:DESC>
+                      <ns0:TYPE-REFERENCE>
+                        <ns0:INPLACE>false</ns0:INPLACE>
+                        <ns0:TYPE-REFERENCE-REF DEST="STD-CPP-IMPLEMENTATION-DATA-TYPE">/AUTOSAR/UpdateAndConfigurationManagement/ImplementationDataTypes_Blueprint/StrongRevisionLabelString</ns0:TYPE-REFERENCE-REF>
+                      </ns0:TYPE-REFERENCE>
+                    </ns0:CPP-IMPLEMENTATION-DATA-TYPE-ELEMENT>
+                    <ns0:CPP-IMPLEMENTATION-DATA-TYPE-ELEMENT>
+                      <ns0:SHORT-NAME>typeApproval</ns0:SHORT-NAME>
+                      <ns0:DESC>
+                        <ns0:L-2 L="EN">TypeApproval carries the homologation information that may be specific for a given country.</ns0:L-2>
+                      </ns0:DESC>
+                      <ns0:TYPE-REFERENCE>
+                        <ns0:INPLACE>false</ns0:INPLACE>
+                        <ns0:TYPE-REFERENCE-REF DEST="STD-CPP-IMPLEMENTATION-DATA-TYPE">/AUTOSAR/UpdateAndConfigurationManagement/ImplementationDataTypes_Blueprint/StringType</ns0:TYPE-REFERENCE-REF>
+                      </ns0:TYPE-REFERENCE>
+                    </ns0:CPP-IMPLEMENTATION-DATA-TYPE-ELEMENT>
+                    <ns0:CPP-IMPLEMENTATION-DATA-TYPE-ELEMENT>
+                      <ns0:SHORT-NAME>license</ns0:SHORT-NAME>
+                      <ns0:DESC>
+                        <ns0:L-2 L="EN">License has the full text of a license of the enclosing SoftwareCluster.</ns0:L-2>
+                      </ns0:DESC>
+                      <ns0:TYPE-REFERENCE>
+                        <ns0:INPLACE>false</ns0:INPLACE>
+                        <ns0:TYPE-REFERENCE-REF DEST="STD-CPP-IMPLEMENTATION-DATA-TYPE">/AUTOSAR/UpdateAndConfigurationManagement/ImplementationDataTypes_Blueprint/StringType</ns0:TYPE-REFERENCE-REF>
+                      </ns0:TYPE-REFERENCE>
+                    </ns0:CPP-IMPLEMENTATION-DATA-TYPE-ELEMENT>
+                    <ns0:CPP-IMPLEMENTATION-DATA-TYPE-ELEMENT>
+                      <ns0:SHORT-NAME>releaseNotes</ns0:SHORT-NAME>
+                      <ns0:DESC>
+                        <ns0:L-2 L="EN">ReleaseNotes for the explanations of changes since the previous version.</ns0:L-2>
+                      </ns0:DESC>
+                      <ns0:TYPE-REFERENCE>
+                        <ns0:INPLACE>false</ns0:INPLACE>
+                        <ns0:TYPE-REFERENCE-REF DEST="STD-CPP-IMPLEMENTATION-DATA-TYPE">/AUTOSAR/UpdateAndConfigurationManagement/ImplementationDataTypes_Blueprint/StringType</ns0:TYPE-REFERENCE-REF>
+                      </ns0:TYPE-REFERENCE>
+                    </ns0:CPP-IMPLEMENTATION-DATA-TYPE-ELEMENT>
+                    <ns0:CPP-IMPLEMENTATION-DATA-TYPE-ELEMENT>
+                      <ns0:SHORT-NAME>dependencyModel</ns0:SHORT-NAME>
+                      <ns0:DESC>
+                        <ns0:L-2 L="EN">dependency model between Software Clusters</ns0:L-2>
+                      </ns0:DESC>
+                      <ns0:TYPE-REFERENCE>
+                        <ns0:INPLACE>false</ns0:INPLACE>
+                        <ns0:TYPE-REFERENCE-REF DEST="STD-CPP-IMPLEMENTATION-DATA-TYPE">/AUTOSAR/UpdateAndConfigurationManagement/ImplementationDataTypes_Blueprint/DependencyVectorType</ns0:TYPE-REFERENCE-REF>
+                      </ns0:TYPE-REFERENCE>
+                    </ns0:CPP-IMPLEMENTATION-DATA-TYPE-ELEMENT>
+                  </ns0:SUB-ELEMENTS>
+                </ns0:STD-CPP-IMPLEMENTATION-DATA-TYPE>
+                <ns0:STD-CPP-IMPLEMENTATION-DATA-TYPE>
+                  <ns0:SHORT-NAME>DependencyVectorType</ns0:SHORT-NAME>
+                  <ns0:DESC>
+                    <ns0:L-2 L="EN">Represents a vector of dependencies between Software Clusters</ns0:L-2>
+                  </ns0:DESC>
+                  <ns0:CATEGORY>VECTOR</ns0:CATEGORY>
+                  <ns0:INTRODUCTION>
+                    <ns0:TRACE>
+                      <ns0:SHORT-NAME>SWS_UCM_00313</ns0:SHORT-NAME>
+                      <ns0:TRACE-REFS>
+                        <ns0:TRACE-REF BASE="RS_UCM" DEST="TRACEABLE">RS_UCM_00007</ns0:TRACE-REF>
+                        <ns0:TRACE-REF BASE="RS_VUCM" DEST="TRACEABLE">RS_VUCM_00037</ns0:TRACE-REF>
+                      </ns0:TRACE-REFS>
+                    </ns0:TRACE>
+                  </ns0:INTRODUCTION>
+                  <ns0:NAMESPACES>
+                    <ns0:SYMBOL-PROPS>
+                      <ns0:SHORT-NAME>ara</ns0:SHORT-NAME>
+                      <ns0:SYMBOL>ara</ns0:SYMBOL>
+                    </ns0:SYMBOL-PROPS>
+                    <ns0:SYMBOL-PROPS>
+                      <ns0:SHORT-NAME>ucm</ns0:SHORT-NAME>
+                      <ns0:SYMBOL>ucm</ns0:SYMBOL>
+                    </ns0:SYMBOL-PROPS>
+                  </ns0:NAMESPACES>
+                  <ns0:TEMPLATE-ARGUMENTS>
+                    <ns0:CPP-TEMPLATE-ARGUMENT>
+                      <ns0:TEMPLATE-TYPE-REF DEST="STD-CPP-IMPLEMENTATION-DATA-TYPE">/AUTOSAR/UpdateAndConfigurationManagement/ImplementationDataTypes_Blueprint/DependencyType</ns0:TEMPLATE-TYPE-REF>
+                    </ns0:CPP-TEMPLATE-ARGUMENT>
+                  </ns0:TEMPLATE-ARGUMENTS>
+                </ns0:STD-CPP-IMPLEMENTATION-DATA-TYPE>
+                <ns0:STD-CPP-IMPLEMENTATION-DATA-TYPE>
+                  <ns0:SHORT-NAME>DependencyType</ns0:SHORT-NAME>
+                  <ns0:DESC>
+                    <ns0:L-2 L="EN">Represents dependencies between Software Clusters</ns0:L-2>
+                  </ns0:DESC>
+                  <ns0:CATEGORY>STRUCTURE</ns0:CATEGORY>
+                  <ns0:INTRODUCTION>
+                    <ns0:TRACE>
+                      <ns0:SHORT-NAME>SWS_UCM_00314</ns0:SHORT-NAME>
+                      <ns0:TRACE-REFS>
+                        <ns0:TRACE-REF BASE="RS_UCM" DEST="TRACEABLE">RS_UCM_00007</ns0:TRACE-REF>
+                        <ns0:TRACE-REF BASE="RS_VUCM" DEST="TRACEABLE">RS_VUCM_00037</ns0:TRACE-REF>
+                      </ns0:TRACE-REFS>
+                    </ns0:TRACE>
+                  </ns0:INTRODUCTION>
+                  <ns0:NAMESPACES>
+                    <ns0:SYMBOL-PROPS>
+                      <ns0:SHORT-NAME>ara</ns0:SHORT-NAME>
+                      <ns0:SYMBOL>ara</ns0:SYMBOL>
+                    </ns0:SYMBOL-PROPS>
+                    <ns0:SYMBOL-PROPS>
+                      <ns0:SHORT-NAME>ucm</ns0:SHORT-NAME>
+                      <ns0:SYMBOL>ucm</ns0:SYMBOL>
+                    </ns0:SYMBOL-PROPS>
+                  </ns0:NAMESPACES>
+                  <ns0:SUB-ELEMENTS>
+                    <ns0:CPP-IMPLEMENTATION-DATA-TYPE-ELEMENT>
+                      <ns0:SHORT-NAME>dependencyRole</ns0:SHORT-NAME>
+                      <ns0:DESC>
+                        <ns0:L-2 L="EN">Dependency role, depends of or conflicts to</ns0:L-2>
+                      </ns0:DESC>
+                      <ns0:TYPE-REFERENCE>
+                        <ns0:INPLACE>false</ns0:INPLACE>
+                        <ns0:TYPE-REFERENCE-REF DEST="STD-CPP-IMPLEMENTATION-DATA-TYPE">/AUTOSAR/UpdateAndConfigurationManagement/ImplementationDataTypes_Blueprint/DependencyRoleType</ns0:TYPE-REFERENCE-REF>
+                      </ns0:TYPE-REFERENCE>
+                    </ns0:CPP-IMPLEMENTATION-DATA-TYPE-ELEMENT>
+                    <ns0:CPP-IMPLEMENTATION-DATA-TYPE-ELEMENT>
+                      <ns0:SHORT-NAME>category</ns0:SHORT-NAME>
+                      <ns0:DESC>
+                        <ns0:L-2 L="EN">dependency category, for instance vehicle or platform</ns0:L-2>
+                      </ns0:DESC>
+                      <ns0:TYPE-REFERENCE>
+                        <ns0:INPLACE>false</ns0:INPLACE>
+                        <ns0:TYPE-REFERENCE-REF DEST="STD-CPP-IMPLEMENTATION-DATA-TYPE">/AUTOSAR/UpdateAndConfigurationManagement/ImplementationDataTypes_Blueprint/StringType</ns0:TYPE-REFERENCE-REF>
+                      </ns0:TYPE-REFERENCE>
+                    </ns0:CPP-IMPLEMENTATION-DATA-TYPE-ELEMENT>
+                    <ns0:CPP-IMPLEMENTATION-DATA-TYPE-ELEMENT>
+                      <ns0:SHORT-NAME>logicalOperator</ns0:SHORT-NAME>
+                      <ns0:DESC>
+                        <ns0:L-2 L="EN">Logical dependency operator, Or or And.</ns0:L-2>
+                      </ns0:DESC>
+                      <ns0:TYPE-REFERENCE>
+                        <ns0:INPLACE>false</ns0:INPLACE>
+                        <ns0:TYPE-REFERENCE-REF DEST="STD-CPP-IMPLEMENTATION-DATA-TYPE">/AUTOSAR/UpdateAndConfigurationManagement/ImplementationDataTypes_Blueprint/LogicalOperationType</ns0:TYPE-REFERENCE-REF>
+                      </ns0:TYPE-REFERENCE>
+                    </ns0:CPP-IMPLEMENTATION-DATA-TYPE-ELEMENT>
+                    <ns0:CPP-IMPLEMENTATION-DATA-TYPE-ELEMENT>
+                      <ns0:SHORT-NAME>compareCondition</ns0:SHORT-NAME>
+                      <ns0:DESC>
+                        <ns0:L-2 L="EN">comparison condition to be applied between Software Clusters</ns0:L-2>
+                      </ns0:DESC>
+                      <ns0:TYPE-REFERENCE>
+                        <ns0:INPLACE>false</ns0:INPLACE>
+                        <ns0:TYPE-REFERENCE-REF DEST="STD-CPP-IMPLEMENTATION-DATA-TYPE">/AUTOSAR/UpdateAndConfigurationManagement/ImplementationDataTypes_Blueprint/DependencyCompareConditionType</ns0:TYPE-REFERENCE-REF>
+                      </ns0:TYPE-REFERENCE>
+                    </ns0:CPP-IMPLEMENTATION-DATA-TYPE-ELEMENT>
+                  </ns0:SUB-ELEMENTS>
+                </ns0:STD-CPP-IMPLEMENTATION-DATA-TYPE>
+                <ns0:STD-CPP-IMPLEMENTATION-DATA-TYPE>
+                  <ns0:SHORT-NAME>DependencyCompareConditionType</ns0:SHORT-NAME>
+                  <ns0:DESC>
+                    <ns0:L-2 L="EN">operator to be applied to target Software Cluster's version</ns0:L-2>
+                  </ns0:DESC>
+                  <ns0:CATEGORY>STRUCTURE</ns0:CATEGORY>
+                  <ns0:INTRODUCTION>
+                    <ns0:TRACE>
+                      <ns0:SHORT-NAME>SWS_UCM_00315</ns0:SHORT-NAME>
+                      <ns0:TRACE-REFS>
+                        <ns0:TRACE-REF BASE="RS_UCM" DEST="TRACEABLE">RS_UCM_00007</ns0:TRACE-REF>
+                        <ns0:TRACE-REF BASE="RS_VUCM" DEST="TRACEABLE">RS_VUCM_00037</ns0:TRACE-REF>
+                      </ns0:TRACE-REFS>
+                    </ns0:TRACE>
+                  </ns0:INTRODUCTION>
+                  <ns0:NAMESPACES>
+                    <ns0:SYMBOL-PROPS>
+                      <ns0:SHORT-NAME>ara</ns0:SHORT-NAME>
+                      <ns0:SYMBOL>ara</ns0:SYMBOL>
+                    </ns0:SYMBOL-PROPS>
+                    <ns0:SYMBOL-PROPS>
+                      <ns0:SHORT-NAME>ucm</ns0:SHORT-NAME>
+                      <ns0:SYMBOL>ucm</ns0:SYMBOL>
+                    </ns0:SYMBOL-PROPS>
+                  </ns0:NAMESPACES>
+                  <ns0:SUB-ELEMENTS>
+                    <ns0:CPP-IMPLEMENTATION-DATA-TYPE-ELEMENT>
+                      <ns0:SHORT-NAME>targetSwCluster</ns0:SHORT-NAME>
+                      <ns0:DESC>
+                        <ns0:L-2 L="EN">Software Cluster name and version</ns0:L-2>
+                      </ns0:DESC>
+                      <ns0:TYPE-REFERENCE>
+                        <ns0:INPLACE>false</ns0:INPLACE>
+                        <ns0:TYPE-REFERENCE-REF DEST="STD-CPP-IMPLEMENTATION-DATA-TYPE">/AUTOSAR/UpdateAndConfigurationManagement/ImplementationDataTypes_Blueprint/SwNameVersionType</ns0:TYPE-REFERENCE-REF>
+                      </ns0:TYPE-REFERENCE>
+                    </ns0:CPP-IMPLEMENTATION-DATA-TYPE-ELEMENT>
+                    <ns0:CPP-IMPLEMENTATION-DATA-TYPE-ELEMENT>
+                      <ns0:SHORT-NAME>dependencyOperator</ns0:SHORT-NAME>
+                      <ns0:DESC>
+                        <ns0:L-2 L="EN">dependency operator, like greater than</ns0:L-2>
+                      </ns0:DESC>
+                      <ns0:TYPE-REFERENCE>
+                        <ns0:INPLACE>false</ns0:INPLACE>
+                        <ns0:TYPE-REFERENCE-REF DEST="STD-CPP-IMPLEMENTATION-DATA-TYPE">/AUTOSAR/UpdateAndConfigurationManagement/ImplementationDataTypes_Blueprint/DependencyOperatorType</ns0:TYPE-REFERENCE-REF>
+                      </ns0:TYPE-REFERENCE>
+                    </ns0:CPP-IMPLEMENTATION-DATA-TYPE-ELEMENT>
+                    <ns0:CPP-IMPLEMENTATION-DATA-TYPE-ELEMENT>
+                      <ns0:SHORT-NAME>considerBuildNumber</ns0:SHORT-NAME>
+                      <ns0:DESC>
+                        <ns0:L-2 L="EN">flag to consider or not the build number of the version</ns0:L-2>
+                      </ns0:DESC>
+                      <ns0:TYPE-REFERENCE>
+                        <ns0:INPLACE>false</ns0:INPLACE>
+                        <ns0:TYPE-REFERENCE-REF DEST="STD-CPP-IMPLEMENTATION-DATA-TYPE">/AUTOSAR/StdTypes/bool</ns0:TYPE-REFERENCE-REF>
+                      </ns0:TYPE-REFERENCE>
+                    </ns0:CPP-IMPLEMENTATION-DATA-TYPE-ELEMENT>
+                  </ns0:SUB-ELEMENTS>
+                </ns0:STD-CPP-IMPLEMENTATION-DATA-TYPE>
+                <ns0:STD-CPP-IMPLEMENTATION-DATA-TYPE>
+                  <ns0:SHORT-NAME>DependencyOperatorType</ns0:SHORT-NAME>
+                  <ns0:DESC>
+                    <ns0:L-2 L="EN">Represents the dependency operator to be applied between versions of Software Cluster</ns0:L-2>
+                  </ns0:DESC>
+                  <ns0:CATEGORY>TYPE_REFERENCE</ns0:CATEGORY>
+                  <ns0:INTRODUCTION>
+                    <ns0:TRACE>
+                      <ns0:SHORT-NAME>SWS_UCM_00316</ns0:SHORT-NAME>
+                      <ns0:TRACE-REFS>
+                        <ns0:TRACE-REF BASE="RS_UCM" DEST="TRACEABLE">RS_UCM_00007</ns0:TRACE-REF>
+                        <ns0:TRACE-REF BASE="RS_VUCM" DEST="TRACEABLE">RS_VUCM_00037</ns0:TRACE-REF>
+                      </ns0:TRACE-REFS>
+                    </ns0:TRACE>
+                  </ns0:INTRODUCTION>
+                  <ns0:SW-DATA-DEF-PROPS>
+                    <ns0:SW-DATA-DEF-PROPS-VARIANTS>
+                      <ns0:SW-DATA-DEF-PROPS-CONDITIONAL>
+                        <ns0:COMPU-METHOD-REF DEST="COMPU-METHOD">/AUTOSAR/UpdateAndConfigurationManagement/CompuMethods_Blueprint/DependencyOperatorType</ns0:COMPU-METHOD-REF>
+                        <ns0:DATA-CONSTR-REF DEST="DATA-CONSTR">/AUTOSAR/UpdateAndConfigurationManagement/DataConstrs_Blueprint/DependencyOperatorType</ns0:DATA-CONSTR-REF>
+                      </ns0:SW-DATA-DEF-PROPS-CONDITIONAL>
+                    </ns0:SW-DATA-DEF-PROPS-VARIANTS>
+                  </ns0:SW-DATA-DEF-PROPS>
+                  <ns0:NAMESPACES>
+                    <ns0:SYMBOL-PROPS>
+                      <ns0:SHORT-NAME>ara</ns0:SHORT-NAME>
+                      <ns0:SYMBOL>ara</ns0:SYMBOL>
+                    </ns0:SYMBOL-PROPS>
+                    <ns0:SYMBOL-PROPS>
+                      <ns0:SHORT-NAME>ucm</ns0:SHORT-NAME>
+                      <ns0:SYMBOL>ucm</ns0:SYMBOL>
+                    </ns0:SYMBOL-PROPS>
+                  </ns0:NAMESPACES>
+                  <ns0:TYPE-REFERENCE-REF DEST="STD-CPP-IMPLEMENTATION-DATA-TYPE">/AUTOSAR/StdTypes/uint8_t</ns0:TYPE-REFERENCE-REF>
+                </ns0:STD-CPP-IMPLEMENTATION-DATA-TYPE>
+                <ns0:STD-CPP-IMPLEMENTATION-DATA-TYPE>
+                  <ns0:SHORT-NAME>LogicalOperationType</ns0:SHORT-NAME>
+                  <ns0:DESC>
+                    <ns0:L-2 L="EN">Represents the logical operation to be applied between dependencies of Software Clusters</ns0:L-2>
+                  </ns0:DESC>
+                  <ns0:CATEGORY>TYPE_REFERENCE</ns0:CATEGORY>
+                  <ns0:INTRODUCTION>
+                    <ns0:TRACE>
+                      <ns0:SHORT-NAME>SWS_UCM_00317</ns0:SHORT-NAME>
+                      <ns0:TRACE-REFS>
+                        <ns0:TRACE-REF BASE="RS_UCM" DEST="TRACEABLE">RS_UCM_00007</ns0:TRACE-REF>
+                        <ns0:TRACE-REF BASE="RS_VUCM" DEST="TRACEABLE">RS_VUCM_00037</ns0:TRACE-REF>
+                      </ns0:TRACE-REFS>
+                    </ns0:TRACE>
+                  </ns0:INTRODUCTION>
+                  <ns0:SW-DATA-DEF-PROPS>
+                    <ns0:SW-DATA-DEF-PROPS-VARIANTS>
+                      <ns0:SW-DATA-DEF-PROPS-CONDITIONAL>
+                        <ns0:COMPU-METHOD-REF DEST="COMPU-METHOD">/AUTOSAR/UpdateAndConfigurationManagement/CompuMethods_Blueprint/LogicalOperationType</ns0:COMPU-METHOD-REF>
+                        <ns0:DATA-CONSTR-REF DEST="DATA-CONSTR">/AUTOSAR/UpdateAndConfigurationManagement/DataConstrs_Blueprint/LogicalOperationType</ns0:DATA-CONSTR-REF>
+                      </ns0:SW-DATA-DEF-PROPS-CONDITIONAL>
+                    </ns0:SW-DATA-DEF-PROPS-VARIANTS>
+                  </ns0:SW-DATA-DEF-PROPS>
+                  <ns0:NAMESPACES>
+                    <ns0:SYMBOL-PROPS>
+                      <ns0:SHORT-NAME>ara</ns0:SHORT-NAME>
+                      <ns0:SYMBOL>ara</ns0:SYMBOL>
+                    </ns0:SYMBOL-PROPS>
+                    <ns0:SYMBOL-PROPS>
+                      <ns0:SHORT-NAME>ucm</ns0:SHORT-NAME>
+                      <ns0:SYMBOL>ucm</ns0:SYMBOL>
+                    </ns0:SYMBOL-PROPS>
+                  </ns0:NAMESPACES>
+                  <ns0:TYPE-REFERENCE-REF DEST="STD-CPP-IMPLEMENTATION-DATA-TYPE">/AUTOSAR/StdTypes/uint8_t</ns0:TYPE-REFERENCE-REF>
+                </ns0:STD-CPP-IMPLEMENTATION-DATA-TYPE>
+                <ns0:STD-CPP-IMPLEMENTATION-DATA-TYPE>
+                  <ns0:SHORT-NAME>DependencyRoleType</ns0:SHORT-NAME>
+                  <ns0:DESC>
+                    <ns0:L-2 L="EN">Represents the logical operation to be applied between dependencies of Software Clusters</ns0:L-2>
+                  </ns0:DESC>
+                  <ns0:CATEGORY>TYPE_REFERENCE</ns0:CATEGORY>
+                  <ns0:INTRODUCTION>
+                    <ns0:TRACE>
+                      <ns0:SHORT-NAME>SWS_UCM_00318</ns0:SHORT-NAME>
+                      <ns0:TRACE-REFS>
+                        <ns0:TRACE-REF BASE="RS_UCM" DEST="TRACEABLE">RS_UCM_00007</ns0:TRACE-REF>
+                        <ns0:TRACE-REF BASE="RS_VUCM" DEST="TRACEABLE">RS_VUCM_00037</ns0:TRACE-REF>
+                      </ns0:TRACE-REFS>
+                    </ns0:TRACE>
+                  </ns0:INTRODUCTION>
+                  <ns0:SW-DATA-DEF-PROPS>
+                    <ns0:SW-DATA-DEF-PROPS-VARIANTS>
+                      <ns0:SW-DATA-DEF-PROPS-CONDITIONAL>
+                        <ns0:COMPU-METHOD-REF DEST="COMPU-METHOD">/AUTOSAR/UpdateAndConfigurationManagement/CompuMethods_Blueprint/DependencyRoleType</ns0:COMPU-METHOD-REF>
+                        <ns0:DATA-CONSTR-REF DEST="DATA-CONSTR">/AUTOSAR/UpdateAndConfigurationManagement/DataConstrs_Blueprint/DependencyRoleType</ns0:DATA-CONSTR-REF>
+                      </ns0:SW-DATA-DEF-PROPS-CONDITIONAL>
+                    </ns0:SW-DATA-DEF-PROPS-VARIANTS>
+                  </ns0:SW-DATA-DEF-PROPS>
+                  <ns0:NAMESPACES>
+                    <ns0:SYMBOL-PROPS>
+                      <ns0:SHORT-NAME>ara</ns0:SHORT-NAME>
+                      <ns0:SYMBOL>ara</ns0:SYMBOL>
+                    </ns0:SYMBOL-PROPS>
+                    <ns0:SYMBOL-PROPS>
+                      <ns0:SHORT-NAME>ucm</ns0:SHORT-NAME>
+                      <ns0:SYMBOL>ucm</ns0:SYMBOL>
+                    </ns0:SYMBOL-PROPS>
+                  </ns0:NAMESPACES>
+                  <ns0:TYPE-REFERENCE-REF DEST="STD-CPP-IMPLEMENTATION-DATA-TYPE">/AUTOSAR/StdTypes/uint8_t</ns0:TYPE-REFERENCE-REF>
+                </ns0:STD-CPP-IMPLEMENTATION-DATA-TYPE>
+                <ns0:STD-CPP-IMPLEMENTATION-DATA-TYPE>
+                  <ns0:SHORT-NAME>SwClusterStateType</ns0:SHORT-NAME>
+                  <ns0:DESC>
+                    <ns0:L-2 L="EN">Represents the state of a SoftwareCluster on the adaptive platform.</ns0:L-2>
+                  </ns0:DESC>
+                  <ns0:CATEGORY>TYPE_REFERENCE</ns0:CATEGORY>
+                  <ns0:INTRODUCTION>
+                    <ns0:TRACE>
+                      <ns0:SHORT-NAME>SWS_UCM_00077</ns0:SHORT-NAME>
+                      <ns0:TRACE-REFS>
+                        <ns0:TRACE-REF BASE="RS_UCM" DEST="TRACEABLE">RS_UCM_00002</ns0:TRACE-REF>
+                        <ns0:TRACE-REF BASE="RS_UCM" DEST="TRACEABLE">RS_UCM_00006</ns0:TRACE-REF>
+                        <ns0:TRACE-REF BASE="RS_UCM" DEST="TRACEABLE">RS_UCM_00010</ns0:TRACE-REF>
+                        <ns0:TRACE-REF BASE="RS_UCM" DEST="TRACEABLE">RS_UCM_00011</ns0:TRACE-REF>
+                        <ns0:TRACE-REF BASE="RS_UCM" DEST="TRACEABLE">RS_UCM_00012</ns0:TRACE-REF>
+                      </ns0:TRACE-REFS>
+                    </ns0:TRACE>
+                  </ns0:INTRODUCTION>
+                  <ns0:SW-DATA-DEF-PROPS>
+                    <ns0:SW-DATA-DEF-PROPS-VARIANTS>
+                      <ns0:SW-DATA-DEF-PROPS-CONDITIONAL>
+                        <ns0:COMPU-METHOD-REF DEST="COMPU-METHOD">/AUTOSAR/UpdateAndConfigurationManagement/CompuMethods_Blueprint/SwClusterStateType</ns0:COMPU-METHOD-REF>
+                        <ns0:DATA-CONSTR-REF DEST="DATA-CONSTR">/AUTOSAR/UpdateAndConfigurationManagement/DataConstrs_Blueprint/SwClusterStateType</ns0:DATA-CONSTR-REF>
+                      </ns0:SW-DATA-DEF-PROPS-CONDITIONAL>
+                    </ns0:SW-DATA-DEF-PROPS-VARIANTS>
+                  </ns0:SW-DATA-DEF-PROPS>
+                  <ns0:NAMESPACES>
+                    <ns0:SYMBOL-PROPS>
+                      <ns0:SHORT-NAME>ara</ns0:SHORT-NAME>
+                      <ns0:SYMBOL>ara</ns0:SYMBOL>
+                    </ns0:SYMBOL-PROPS>
+                    <ns0:SYMBOL-PROPS>
+                      <ns0:SHORT-NAME>ucm</ns0:SHORT-NAME>
+                      <ns0:SYMBOL>ucm</ns0:SYMBOL>
+                    </ns0:SYMBOL-PROPS>
+                  </ns0:NAMESPACES>
+                  <ns0:TYPE-REFERENCE-REF DEST="STD-CPP-IMPLEMENTATION-DATA-TYPE">/AUTOSAR/StdTypes/uint8_t</ns0:TYPE-REFERENCE-REF>
+                </ns0:STD-CPP-IMPLEMENTATION-DATA-TYPE>
+                <ns0:STD-CPP-IMPLEMENTATION-DATA-TYPE>
+                  <ns0:SHORT-NAME>SwClusterNameType</ns0:SHORT-NAME>
+                  <ns0:DESC>
+                    <ns0:L-2 L="EN">SoftwareCluster shortName attribute inherited from referrable metaClass.</ns0:L-2>
+                  </ns0:DESC>
+                  <ns0:CATEGORY>STRING</ns0:CATEGORY>
+                  <ns0:INTRODUCTION>
+                    <ns0:TRACE>
+                      <ns0:SHORT-NAME>SWS_UCM_00071</ns0:SHORT-NAME>
+                      <ns0:TRACE-REFS>
+                        <ns0:TRACE-REF BASE="RS_UCM" DEST="TRACEABLE">RS_UCM_00002</ns0:TRACE-REF>
+                      </ns0:TRACE-REFS>
+                    </ns0:TRACE>
+                  </ns0:INTRODUCTION>
+                  <ns0:NAMESPACES>
+                    <ns0:SYMBOL-PROPS>
+                      <ns0:SHORT-NAME>ara</ns0:SHORT-NAME>
+                      <ns0:SYMBOL>ara</ns0:SYMBOL>
+                    </ns0:SYMBOL-PROPS>
+                    <ns0:SYMBOL-PROPS>
+                      <ns0:SHORT-NAME>ucm</ns0:SHORT-NAME>
+                      <ns0:SYMBOL>ucm</ns0:SYMBOL>
+                    </ns0:SYMBOL-PROPS>
+                  </ns0:NAMESPACES>
+                </ns0:STD-CPP-IMPLEMENTATION-DATA-TYPE>
+                <ns0:STD-CPP-IMPLEMENTATION-DATA-TYPE>
+                  <ns0:SHORT-NAME>SwPackageNameType</ns0:SHORT-NAME>
+                  <ns0:DESC>
+                    <ns0:L-2 L="EN">SoftwarePackage shortName attribute inherited from referrable metaClass.</ns0:L-2>
+                  </ns0:DESC>
+                  <ns0:CATEGORY>STRING</ns0:CATEGORY>
+                  <ns0:INTRODUCTION>
+                    <ns0:TRACE>
+                      <ns0:SHORT-NAME>SWS_UCM_00362</ns0:SHORT-NAME>
+                      <ns0:TRACE-REFS>
+                        <ns0:TRACE-REF BASE="RS_UCM" DEST="TRACEABLE">RS_UCM_00002</ns0:TRACE-REF>
+                      </ns0:TRACE-REFS>
+                    </ns0:TRACE>
+                  </ns0:INTRODUCTION>
+                  <ns0:NAMESPACES>
+                    <ns0:SYMBOL-PROPS>
+                      <ns0:SHORT-NAME>ara</ns0:SHORT-NAME>
+                      <ns0:SYMBOL>ara</ns0:SYMBOL>
+                    </ns0:SYMBOL-PROPS>
+                    <ns0:SYMBOL-PROPS>
+                      <ns0:SHORT-NAME>ucm</ns0:SHORT-NAME>
+                      <ns0:SYMBOL>ucm</ns0:SYMBOL>
+                    </ns0:SYMBOL-PROPS>
+                  </ns0:NAMESPACES>
+                </ns0:STD-CPP-IMPLEMENTATION-DATA-TYPE>
+                <ns0:STD-CPP-IMPLEMENTATION-DATA-TYPE>
+                  <ns0:SHORT-NAME>SwNameVersionType</ns0:SHORT-NAME>
+                  <ns0:DESC>
+                    <ns0:L-2 L="EN">Represents the information of a Software Package (Software Cluster) name and version.</ns0:L-2>
+                  </ns0:DESC>
+                  <ns0:CATEGORY>STRUCTURE</ns0:CATEGORY>
+                  <ns0:INTRODUCTION>
+                    <ns0:TRACE>
+                      <ns0:SHORT-NAME>SWS_UCM_00176</ns0:SHORT-NAME>
+                      <ns0:TRACE-REFS>
+                        <ns0:TRACE-REF BASE="RS_UCM" DEST="TRACEABLE">RS_UCM_00002</ns0:TRACE-REF>
+                      </ns0:TRACE-REFS>
+                    </ns0:TRACE>
+                  </ns0:INTRODUCTION>
+                  <ns0:NAMESPACES>
+                    <ns0:SYMBOL-PROPS>
+                      <ns0:SHORT-NAME>ara</ns0:SHORT-NAME>
+                      <ns0:SYMBOL>ara</ns0:SYMBOL>
+                    </ns0:SYMBOL-PROPS>
+                    <ns0:SYMBOL-PROPS>
+                      <ns0:SHORT-NAME>ucm</ns0:SHORT-NAME>
+                      <ns0:SYMBOL>ucm</ns0:SYMBOL>
+                    </ns0:SYMBOL-PROPS>
+                  </ns0:NAMESPACES>
+                  <ns0:SUB-ELEMENTS>
+                    <ns0:CPP-IMPLEMENTATION-DATA-TYPE-ELEMENT>
+                      <ns0:SHORT-NAME>swClusterName</ns0:SHORT-NAME>
+                      <ns0:DESC>
+                        <ns0:L-2 L="EN">Software Cluster name</ns0:L-2>
+                      </ns0:DESC>
+                      <ns0:TYPE-REFERENCE>
+                        <ns0:INPLACE>false</ns0:INPLACE>
+                        <ns0:TYPE-REFERENCE-REF DEST="STD-CPP-IMPLEMENTATION-DATA-TYPE">/AUTOSAR/UpdateAndConfigurationManagement/ImplementationDataTypes_Blueprint/SwClusterNameType</ns0:TYPE-REFERENCE-REF>
+                      </ns0:TYPE-REFERENCE>
+                    </ns0:CPP-IMPLEMENTATION-DATA-TYPE-ELEMENT>
+                    <ns0:CPP-IMPLEMENTATION-DATA-TYPE-ELEMENT>
+                      <ns0:SHORT-NAME>version</ns0:SHORT-NAME>
+                      <ns0:DESC>
+                        <ns0:L-2 L="EN">Software version</ns0:L-2>
+                      </ns0:DESC>
+                      <ns0:TYPE-REFERENCE>
+                        <ns0:INPLACE>false</ns0:INPLACE>
+                        <ns0:TYPE-REFERENCE-REF DEST="STD-CPP-IMPLEMENTATION-DATA-TYPE">/AUTOSAR/UpdateAndConfigurationManagement/ImplementationDataTypes_Blueprint/StrongRevisionLabelString</ns0:TYPE-REFERENCE-REF>
+                      </ns0:TYPE-REFERENCE>
+                    </ns0:CPP-IMPLEMENTATION-DATA-TYPE-ELEMENT>
+                  </ns0:SUB-ELEMENTS>
+                </ns0:STD-CPP-IMPLEMENTATION-DATA-TYPE>
+                <ns0:STD-CPP-IMPLEMENTATION-DATA-TYPE>
+                  <ns0:SHORT-NAME>SwPackageStateType</ns0:SHORT-NAME>
+                  <ns0:DESC>
+                    <ns0:L-2 L="EN">Represents the current status of a software package on the platform.</ns0:L-2>
+                  </ns0:DESC>
+                  <ns0:CATEGORY>STRUCTURE</ns0:CATEGORY>
+                  <ns0:INTRODUCTION>
+                    <ns0:TRACE>
+                      <ns0:SHORT-NAME>SWS_UCM_00038</ns0:SHORT-NAME>
+                      <ns0:TRACE-REFS>
+                        <ns0:TRACE-REF BASE="RS_UCM" DEST="TRACEABLE">RS_UCM_00024</ns0:TRACE-REF>
+                      </ns0:TRACE-REFS>
+                    </ns0:TRACE>
+                  </ns0:INTRODUCTION>
+                  <ns0:NAMESPACES>
+                    <ns0:SYMBOL-PROPS>
+                      <ns0:SHORT-NAME>ara</ns0:SHORT-NAME>
+                      <ns0:SYMBOL>ara</ns0:SYMBOL>
+                    </ns0:SYMBOL-PROPS>
+                    <ns0:SYMBOL-PROPS>
+                      <ns0:SHORT-NAME>ucm</ns0:SHORT-NAME>
+                      <ns0:SYMBOL>ucm</ns0:SYMBOL>
+                    </ns0:SYMBOL-PROPS>
+                  </ns0:NAMESPACES>
+                  <ns0:SUB-ELEMENTS>
+                    <ns0:CPP-IMPLEMENTATION-DATA-TYPE-ELEMENT>
+                      <ns0:SHORT-NAME>transferState</ns0:SHORT-NAME>
+                      <ns0:DESC>
+                        <ns0:L-2 L="EN">Current transfer state of a software package.</ns0:L-2>
+                      </ns0:DESC>
+                      <ns0:TYPE-REFERENCE>
+                        <ns0:INPLACE>false</ns0:INPLACE>
+                        <ns0:TYPE-REFERENCE-REF DEST="STD-CPP-IMPLEMENTATION-DATA-TYPE">/AUTOSAR/UpdateAndConfigurationManagement/ImplementationDataTypes_Blueprint/TransferStateType</ns0:TYPE-REFERENCE-REF>
+                      </ns0:TYPE-REFERENCE>
+                    </ns0:CPP-IMPLEMENTATION-DATA-TYPE-ELEMENT>
+                    <ns0:CPP-IMPLEMENTATION-DATA-TYPE-ELEMENT>
+                      <ns0:SHORT-NAME>processingState</ns0:SHORT-NAME>
+                      <ns0:DESC>
+                        <ns0:L-2 L="EN">Current processing state of a software package.</ns0:L-2>
+                      </ns0:DESC>
+                      <ns0:TYPE-REFERENCE>
+                        <ns0:INPLACE>false</ns0:INPLACE>
+                        <ns0:TYPE-REFERENCE-REF DEST="STD-CPP-IMPLEMENTATION-DATA-TYPE">/AUTOSAR/UpdateAndConfigurationManagement/ImplementationDataTypes_Blueprint/ProcessingStateType</ns0:TYPE-REFERENCE-REF>
+                      </ns0:TYPE-REFERENCE>
+                    </ns0:CPP-IMPLEMENTATION-DATA-TYPE-ELEMENT>
+                  </ns0:SUB-ELEMENTS>
+                </ns0:STD-CPP-IMPLEMENTATION-DATA-TYPE>
+                <ns0:STD-CPP-IMPLEMENTATION-DATA-TYPE>
+                  <ns0:SHORT-NAME>SwPackageInfoType</ns0:SHORT-NAME>
+                  <ns0:DESC>
+                    <ns0:L-2 L="EN">Represents the information of a Software Package.</ns0:L-2>
+                  </ns0:DESC>
+                  <ns0:CATEGORY>STRUCTURE</ns0:CATEGORY>
+                  <ns0:INTRODUCTION>
+                    <ns0:TRACE>
+                      <ns0:SHORT-NAME>SWS_UCM_00039</ns0:SHORT-NAME>
+                      <ns0:TRACE-REFS>
+                        <ns0:TRACE-REF BASE="RS_UCM" DEST="TRACEABLE">RS_UCM_00002</ns0:TRACE-REF>
+                        <ns0:TRACE-REF BASE="RS_UCM" DEST="TRACEABLE">RS_UCM_00006</ns0:TRACE-REF>
+                        <ns0:TRACE-REF BASE="RS_UCM" DEST="TRACEABLE">RS_UCM_00010</ns0:TRACE-REF>
+                        <ns0:TRACE-REF BASE="RS_UCM" DEST="TRACEABLE">RS_UCM_00011</ns0:TRACE-REF>
+                        <ns0:TRACE-REF BASE="RS_UCM" DEST="TRACEABLE">RS_UCM_00012</ns0:TRACE-REF>
+                      </ns0:TRACE-REFS>
+                    </ns0:TRACE>
+                  </ns0:INTRODUCTION>
+                  <ns0:NAMESPACES>
+                    <ns0:SYMBOL-PROPS>
+                      <ns0:SHORT-NAME>ara</ns0:SHORT-NAME>
+                      <ns0:SYMBOL>ara</ns0:SYMBOL>
+                    </ns0:SYMBOL-PROPS>
+                    <ns0:SYMBOL-PROPS>
+                      <ns0:SHORT-NAME>ucm</ns0:SHORT-NAME>
+                      <ns0:SYMBOL>ucm</ns0:SYMBOL>
+                    </ns0:SYMBOL-PROPS>
+                  </ns0:NAMESPACES>
+                  <ns0:SUB-ELEMENTS>
+                    <ns0:CPP-IMPLEMENTATION-DATA-TYPE-ELEMENT>
+                      <ns0:SHORT-NAME>swClusterName</ns0:SHORT-NAME>
+                      <ns0:DESC>
+                        <ns0:L-2 L="EN">Software Cluster name</ns0:L-2>
+                      </ns0:DESC>
+                      <ns0:TYPE-REFERENCE>
+                        <ns0:INPLACE>false</ns0:INPLACE>
+                        <ns0:TYPE-REFERENCE-REF DEST="STD-CPP-IMPLEMENTATION-DATA-TYPE">/AUTOSAR/UpdateAndConfigurationManagement/ImplementationDataTypes_Blueprint/SwClusterNameType</ns0:TYPE-REFERENCE-REF>
+                      </ns0:TYPE-REFERENCE>
+                    </ns0:CPP-IMPLEMENTATION-DATA-TYPE-ELEMENT>
+                    <ns0:CPP-IMPLEMENTATION-DATA-TYPE-ELEMENT>
+                      <ns0:SHORT-NAME>swPackageName</ns0:SHORT-NAME>
+                      <ns0:DESC>
+                        <ns0:L-2 L="EN">Software Package name</ns0:L-2>
+                      </ns0:DESC>
+                      <ns0:TYPE-REFERENCE>
+                        <ns0:INPLACE>false</ns0:INPLACE>
+                        <ns0:TYPE-REFERENCE-REF DEST="STD-CPP-IMPLEMENTATION-DATA-TYPE">/AUTOSAR/UpdateAndConfigurationManagement/ImplementationDataTypes_Blueprint/SwPackageNameType</ns0:TYPE-REFERENCE-REF>
+                      </ns0:TYPE-REFERENCE>
+                    </ns0:CPP-IMPLEMENTATION-DATA-TYPE-ELEMENT>
+                    <ns0:CPP-IMPLEMENTATION-DATA-TYPE-ELEMENT>
+                      <ns0:SHORT-NAME>version</ns0:SHORT-NAME>
+                      <ns0:DESC>
+                        <ns0:L-2 L="EN">SoftwareCluster version</ns0:L-2>
+                      </ns0:DESC>
+                      <ns0:TYPE-REFERENCE>
+                        <ns0:INPLACE>false</ns0:INPLACE>
+                        <ns0:TYPE-REFERENCE-REF DEST="STD-CPP-IMPLEMENTATION-DATA-TYPE">/AUTOSAR/UpdateAndConfigurationManagement/ImplementationDataTypes_Blueprint/StrongRevisionLabelString</ns0:TYPE-REFERENCE-REF>
+                      </ns0:TYPE-REFERENCE>
+                    </ns0:CPP-IMPLEMENTATION-DATA-TYPE-ELEMENT>
+                    <ns0:CPP-IMPLEMENTATION-DATA-TYPE-ELEMENT>
+                      <ns0:SHORT-NAME>transferId</ns0:SHORT-NAME>
+                      <ns0:DESC>
+                        <ns0:L-2 L="EN">TransferID of the Software Package</ns0:L-2>
+                      </ns0:DESC>
+                      <ns0:TYPE-REFERENCE>
+                        <ns0:INPLACE>false</ns0:INPLACE>
+                        <ns0:TYPE-REFERENCE-REF DEST="STD-CPP-IMPLEMENTATION-DATA-TYPE">/AUTOSAR/UpdateAndConfigurationManagement/ImplementationDataTypes_Blueprint/TransferIdType</ns0:TYPE-REFERENCE-REF>
+                      </ns0:TYPE-REFERENCE>
+                    </ns0:CPP-IMPLEMENTATION-DATA-TYPE-ELEMENT>
+                    <ns0:CPP-IMPLEMENTATION-DATA-TYPE-ELEMENT>
+                      <ns0:SHORT-NAME>consecutiveBytesReceived</ns0:SHORT-NAME>
+                      <ns0:DESC>
+                        <ns0:L-2 L="EN">Consecutive bytes received for the Software Package</ns0:L-2>
+                      </ns0:DESC>
+                      <ns0:TYPE-REFERENCE>
+                        <ns0:INPLACE>false</ns0:INPLACE>
+                        <ns0:TYPE-REFERENCE-REF DEST="STD-CPP-IMPLEMENTATION-DATA-TYPE">/AUTOSAR/StdTypes/uint64_t</ns0:TYPE-REFERENCE-REF>
+                      </ns0:TYPE-REFERENCE>
+                    </ns0:CPP-IMPLEMENTATION-DATA-TYPE-ELEMENT>
+                    <ns0:CPP-IMPLEMENTATION-DATA-TYPE-ELEMENT>
+                      <ns0:SHORT-NAME>consecutiveBlocksReceived</ns0:SHORT-NAME>
+                      <ns0:DESC>
+                        <ns0:L-2 L="EN">Number of consecutive memory blocks received for the Software Package</ns0:L-2>
+                      </ns0:DESC>
+                      <ns0:TYPE-REFERENCE>
+                        <ns0:INPLACE>false</ns0:INPLACE>
+                        <ns0:TYPE-REFERENCE-REF DEST="STD-CPP-IMPLEMENTATION-DATA-TYPE">/AUTOSAR/StdTypes/uint64_t</ns0:TYPE-REFERENCE-REF>
+                      </ns0:TYPE-REFERENCE>
+                    </ns0:CPP-IMPLEMENTATION-DATA-TYPE-ELEMENT>
+                    <ns0:CPP-IMPLEMENTATION-DATA-TYPE-ELEMENT>
+                      <ns0:SHORT-NAME>state</ns0:SHORT-NAME>
+                      <ns0:DESC>
+                        <ns0:L-2 L="EN">State of the Software Package</ns0:L-2>
+                      </ns0:DESC>
+                      <ns0:TYPE-REFERENCE>
+                        <ns0:INPLACE>false</ns0:INPLACE>
+                        <ns0:TYPE-REFERENCE-REF DEST="STD-CPP-IMPLEMENTATION-DATA-TYPE">/AUTOSAR/UpdateAndConfigurationManagement/ImplementationDataTypes_Blueprint/SwPackageStateType</ns0:TYPE-REFERENCE-REF>
+                      </ns0:TYPE-REFERENCE>
+                    </ns0:CPP-IMPLEMENTATION-DATA-TYPE-ELEMENT>
+                  </ns0:SUB-ELEMENTS>
+                </ns0:STD-CPP-IMPLEMENTATION-DATA-TYPE>
+                <ns0:STD-CPP-IMPLEMENTATION-DATA-TYPE>
+                  <ns0:SHORT-NAME>SwPackageInfoVectorType</ns0:SHORT-NAME>
+                  <ns0:DESC>
+                    <ns0:L-2 L="EN">Represents a dynamic size array of Software Packages</ns0:L-2>
+                  </ns0:DESC>
+                  <ns0:CATEGORY>VECTOR</ns0:CATEGORY>
+                  <ns0:INTRODUCTION>
+                    <ns0:TRACE>
+                      <ns0:SHORT-NAME>SWS_UCM_00040</ns0:SHORT-NAME>
+                      <ns0:TRACE-REFS>
+                        <ns0:TRACE-REF BASE="RS_UCM" DEST="TRACEABLE">RS_UCM_00002</ns0:TRACE-REF>
+                        <ns0:TRACE-REF BASE="RS_UCM" DEST="TRACEABLE">RS_UCM_00006</ns0:TRACE-REF>
+                        <ns0:TRACE-REF BASE="RS_UCM" DEST="TRACEABLE">RS_UCM_00010</ns0:TRACE-REF>
+                        <ns0:TRACE-REF BASE="RS_UCM" DEST="TRACEABLE">RS_UCM_00011</ns0:TRACE-REF>
+                        <ns0:TRACE-REF BASE="RS_UCM" DEST="TRACEABLE">RS_UCM_00012</ns0:TRACE-REF>
+                      </ns0:TRACE-REFS>
+                    </ns0:TRACE>
+                  </ns0:INTRODUCTION>
+                  <ns0:NAMESPACES>
+                    <ns0:SYMBOL-PROPS>
+                      <ns0:SHORT-NAME>ara</ns0:SHORT-NAME>
+                      <ns0:SYMBOL>ara</ns0:SYMBOL>
+                    </ns0:SYMBOL-PROPS>
+                    <ns0:SYMBOL-PROPS>
+                      <ns0:SHORT-NAME>ucm</ns0:SHORT-NAME>
+                      <ns0:SYMBOL>ucm</ns0:SYMBOL>
+                    </ns0:SYMBOL-PROPS>
+                  </ns0:NAMESPACES>
+                  <ns0:TEMPLATE-ARGUMENTS>
+                    <ns0:CPP-TEMPLATE-ARGUMENT>
+                      <ns0:TEMPLATE-TYPE-REF DEST="STD-CPP-IMPLEMENTATION-DATA-TYPE">/AUTOSAR/UpdateAndConfigurationManagement/ImplementationDataTypes_Blueprint/SwPackageInfoType</ns0:TEMPLATE-TYPE-REF>
+                    </ns0:CPP-TEMPLATE-ARGUMENT>
+                  </ns0:TEMPLATE-ARGUMENTS>
+                </ns0:STD-CPP-IMPLEMENTATION-DATA-TYPE>
+                <ns0:STD-CPP-IMPLEMENTATION-DATA-TYPE>
+                  <ns0:SHORT-NAME>TransferStateType</ns0:SHORT-NAME>
+                  <ns0:DESC>
+                    <ns0:L-2 L="EN">Represents the transfer state of a Software Package on the Platform.</ns0:L-2>
+                  </ns0:DESC>
+                  <ns0:CATEGORY>TYPE_REFERENCE</ns0:CATEGORY>
+                  <ns0:INTRODUCTION>
+                    <ns0:TRACE>
+                      <ns0:SHORT-NAME>SWS_UCM_00393</ns0:SHORT-NAME>
+                      <ns0:TRACE-REFS>
+                        <ns0:TRACE-REF BASE="RS_UCM" DEST="TRACEABLE">RS_UCM_00006</ns0:TRACE-REF>
+                        <ns0:TRACE-REF BASE="RS_UCM" DEST="TRACEABLE">RS_UCM_00010</ns0:TRACE-REF>
+                        <ns0:TRACE-REF BASE="RS_UCM" DEST="TRACEABLE">RS_UCM_00011</ns0:TRACE-REF>
+                        <ns0:TRACE-REF BASE="RS_UCM" DEST="TRACEABLE">RS_UCM_00012</ns0:TRACE-REF>
+                      </ns0:TRACE-REFS>
+                    </ns0:TRACE>
+                  </ns0:INTRODUCTION>
+                  <ns0:SW-DATA-DEF-PROPS>
+                    <ns0:SW-DATA-DEF-PROPS-VARIANTS>
+                      <ns0:SW-DATA-DEF-PROPS-CONDITIONAL>
+                        <ns0:COMPU-METHOD-REF DEST="COMPU-METHOD">/AUTOSAR/UpdateAndConfigurationManagement/CompuMethods_Blueprint/TransferStateType</ns0:COMPU-METHOD-REF>
+                        <ns0:DATA-CONSTR-REF DEST="DATA-CONSTR">/AUTOSAR/UpdateAndConfigurationManagement/DataConstrs_Blueprint/TransferStateType</ns0:DATA-CONSTR-REF>
+                      </ns0:SW-DATA-DEF-PROPS-CONDITIONAL>
+                    </ns0:SW-DATA-DEF-PROPS-VARIANTS>
+                  </ns0:SW-DATA-DEF-PROPS>
+                  <ns0:NAMESPACES>
+                    <ns0:SYMBOL-PROPS>
+                      <ns0:SHORT-NAME>ara</ns0:SHORT-NAME>
+                      <ns0:SYMBOL>ara</ns0:SYMBOL>
+                    </ns0:SYMBOL-PROPS>
+                    <ns0:SYMBOL-PROPS>
+                      <ns0:SHORT-NAME>ucm</ns0:SHORT-NAME>
+                      <ns0:SYMBOL>ucm</ns0:SYMBOL>
+                    </ns0:SYMBOL-PROPS>
+                  </ns0:NAMESPACES>
+                  <ns0:TYPE-REFERENCE-REF DEST="STD-CPP-IMPLEMENTATION-DATA-TYPE">/AUTOSAR/StdTypes/uint8_t</ns0:TYPE-REFERENCE-REF>
+                </ns0:STD-CPP-IMPLEMENTATION-DATA-TYPE>
+                <ns0:STD-CPP-IMPLEMENTATION-DATA-TYPE>
+                  <ns0:SHORT-NAME>ProcessingStateType</ns0:SHORT-NAME>
+                  <ns0:DESC>
+                    <ns0:L-2 L="EN">Represents the processing state of a Software Package on the Platform.</ns0:L-2>
+                  </ns0:DESC>
+                  <ns0:CATEGORY>TYPE_REFERENCE</ns0:CATEGORY>
+                  <ns0:INTRODUCTION>
+                    <ns0:TRACE>
+                      <ns0:SHORT-NAME>SWS_UCM_00394</ns0:SHORT-NAME>
+                      <ns0:TRACE-REFS>
+                        <ns0:TRACE-REF BASE="RS_UCM" DEST="TRACEABLE">RS_UCM_00006</ns0:TRACE-REF>
+                        <ns0:TRACE-REF BASE="RS_UCM" DEST="TRACEABLE">RS_UCM_00010</ns0:TRACE-REF>
+                        <ns0:TRACE-REF BASE="RS_UCM" DEST="TRACEABLE">RS_UCM_00011</ns0:TRACE-REF>
+                        <ns0:TRACE-REF BASE="RS_UCM" DEST="TRACEABLE">RS_UCM_00012</ns0:TRACE-REF>
+                      </ns0:TRACE-REFS>
+                    </ns0:TRACE>
+                  </ns0:INTRODUCTION>
+                  <ns0:SW-DATA-DEF-PROPS>
+                    <ns0:SW-DATA-DEF-PROPS-VARIANTS>
+                      <ns0:SW-DATA-DEF-PROPS-CONDITIONAL>
+                        <ns0:COMPU-METHOD-REF DEST="COMPU-METHOD">/AUTOSAR/UpdateAndConfigurationManagement/CompuMethods_Blueprint/ProcessingStateType</ns0:COMPU-METHOD-REF>
+                        <ns0:DATA-CONSTR-REF DEST="DATA-CONSTR">/AUTOSAR/UpdateAndConfigurationManagement/DataConstrs_Blueprint/ProcessingStateType</ns0:DATA-CONSTR-REF>
+                      </ns0:SW-DATA-DEF-PROPS-CONDITIONAL>
+                    </ns0:SW-DATA-DEF-PROPS-VARIANTS>
+                  </ns0:SW-DATA-DEF-PROPS>
+                  <ns0:NAMESPACES>
+                    <ns0:SYMBOL-PROPS>
+                      <ns0:SHORT-NAME>ara</ns0:SHORT-NAME>
+                      <ns0:SYMBOL>ara</ns0:SYMBOL>
+                    </ns0:SYMBOL-PROPS>
+                    <ns0:SYMBOL-PROPS>
+                      <ns0:SHORT-NAME>ucm</ns0:SHORT-NAME>
+                      <ns0:SYMBOL>ucm</ns0:SYMBOL>
+                    </ns0:SYMBOL-PROPS>
+                  </ns0:NAMESPACES>
+                  <ns0:TYPE-REFERENCE-REF DEST="STD-CPP-IMPLEMENTATION-DATA-TYPE">/AUTOSAR/StdTypes/uint8_t</ns0:TYPE-REFERENCE-REF>
+                </ns0:STD-CPP-IMPLEMENTATION-DATA-TYPE>
+                <ns0:STD-CPP-IMPLEMENTATION-DATA-TYPE>
+                  <ns0:SHORT-NAME>TransferIdType</ns0:SHORT-NAME>
+                  <ns0:DESC>
+                    <ns0:L-2 L="EN">Represents a handle identifier used to reference a particular transfer request.</ns0:L-2>
+                  </ns0:DESC>
+                  <ns0:CATEGORY>ARRAY</ns0:CATEGORY>
+                  <ns0:INTRODUCTION>
+                    <ns0:TRACE>
+                      <ns0:SHORT-NAME>SWS_UCM_00031</ns0:SHORT-NAME>
+                      <ns0:TRACE-REFS>
+                        <ns0:TRACE-REF BASE="RS_UCM" DEST="TRACEABLE">RS_UCM_00019</ns0:TRACE-REF>
+                        <ns0:TRACE-REF BASE="RS_UCM" DEST="TRACEABLE">RS_UCM_00025</ns0:TRACE-REF>
+                      </ns0:TRACE-REFS>
+                    </ns0:TRACE>
+                  </ns0:INTRODUCTION>
+                  <ns0:ARRAY-SIZE>16</ns0:ARRAY-SIZE>
+                  <ns0:NAMESPACES>
+                    <ns0:SYMBOL-PROPS>
+                      <ns0:SHORT-NAME>ara</ns0:SHORT-NAME>
+                      <ns0:SYMBOL>ara</ns0:SYMBOL>
+                    </ns0:SYMBOL-PROPS>
+                    <ns0:SYMBOL-PROPS>
+                      <ns0:SHORT-NAME>ucm</ns0:SHORT-NAME>
+                      <ns0:SYMBOL>ucm</ns0:SYMBOL>
+                    </ns0:SYMBOL-PROPS>
+                  </ns0:NAMESPACES>
+                  <ns0:TEMPLATE-ARGUMENTS>
+                    <ns0:CPP-TEMPLATE-ARGUMENT>
+                      <ns0:CATEGORY>VALUE</ns0:CATEGORY>
+                      <ns0:INPLACE>true</ns0:INPLACE>
+                      <ns0:TEMPLATE-TYPE-REF DEST="STD-CPP-IMPLEMENTATION-DATA-TYPE">/AUTOSAR/StdTypes/uint8_t</ns0:TEMPLATE-TYPE-REF>
+                    </ns0:CPP-TEMPLATE-ARGUMENT>
+                  </ns0:TEMPLATE-ARGUMENTS>
+                </ns0:STD-CPP-IMPLEMENTATION-DATA-TYPE>
+                <ns0:STD-CPP-IMPLEMENTATION-DATA-TYPE>
+                  <ns0:SHORT-NAME>UCMIdentifierType</ns0:SHORT-NAME>
+                  <ns0:DESC>
+                    <ns0:L-2 L="EN">UCM Module Instantiation Identifier.</ns0:L-2>
+                  </ns0:DESC>
+                  <ns0:CATEGORY>STRING</ns0:CATEGORY>
+                  <ns0:INTRODUCTION>
+                    <ns0:TRACE>
+                      <ns0:SHORT-NAME>SWS_UCM_00173</ns0:SHORT-NAME>
+                      <ns0:TRACE-REFS>
+                        <ns0:TRACE-REF BASE="RS_VUCM" DEST="TRACEABLE">RS_VUCM_00036</ns0:TRACE-REF>
+                      </ns0:TRACE-REFS>
+                    </ns0:TRACE>
+                  </ns0:INTRODUCTION>
+                  <ns0:NAMESPACES>
+                    <ns0:SYMBOL-PROPS>
+                      <ns0:SHORT-NAME>ara</ns0:SHORT-NAME>
+                      <ns0:SYMBOL>ara</ns0:SYMBOL>
+                    </ns0:SYMBOL-PROPS>
+                    <ns0:SYMBOL-PROPS>
+                      <ns0:SHORT-NAME>ucm</ns0:SHORT-NAME>
+                      <ns0:SYMBOL>ucm</ns0:SYMBOL>
+                    </ns0:SYMBOL-PROPS>
+                  </ns0:NAMESPACES>
+                </ns0:STD-CPP-IMPLEMENTATION-DATA-TYPE>
+                <ns0:STD-CPP-IMPLEMENTATION-DATA-TYPE>
+                  <ns0:SHORT-NAME>UCMIdentifierAndVersionType</ns0:SHORT-NAME>
+                  <ns0:DESC>
+                    <ns0:L-2 L="EN">Represents UCM Module Instantion number and version of UCM.</ns0:L-2>
+                  </ns0:DESC>
+                  <ns0:CATEGORY>STRUCTURE</ns0:CATEGORY>
+                  <ns0:INTRODUCTION>
+                    <ns0:TRACE>
+                      <ns0:SHORT-NAME>SWS_UCM_00309</ns0:SHORT-NAME>
+                      <ns0:TRACE-REFS>
+                        <ns0:TRACE-REF BASE="RS_VUCM" DEST="TRACEABLE">RS_VUCM_00035</ns0:TRACE-REF>
+                      </ns0:TRACE-REFS>
+                    </ns0:TRACE>
+                  </ns0:INTRODUCTION>
+                  <ns0:NAMESPACES>
+                    <ns0:SYMBOL-PROPS>
+                      <ns0:SHORT-NAME>ara</ns0:SHORT-NAME>
+                      <ns0:SYMBOL>ara</ns0:SYMBOL>
+                    </ns0:SYMBOL-PROPS>
+                    <ns0:SYMBOL-PROPS>
+                      <ns0:SHORT-NAME>ucm</ns0:SHORT-NAME>
+                      <ns0:SYMBOL>ucm</ns0:SYMBOL>
+                    </ns0:SYMBOL-PROPS>
+                  </ns0:NAMESPACES>
+                  <ns0:SUB-ELEMENTS>
+                    <ns0:CPP-IMPLEMENTATION-DATA-TYPE-ELEMENT>
+                      <ns0:SHORT-NAME>id</ns0:SHORT-NAME>
+                      <ns0:DESC>
+                        <ns0:L-2 L="EN">UCM identifier</ns0:L-2>
+                      </ns0:DESC>
+                      <ns0:TYPE-REFERENCE>
+                        <ns0:INPLACE>false</ns0:INPLACE>
+                        <ns0:TYPE-REFERENCE-REF DEST="STD-CPP-IMPLEMENTATION-DATA-TYPE">/AUTOSAR/UpdateAndConfigurationManagement/ImplementationDataTypes_Blueprint/UCMIdentifierType</ns0:TYPE-REFERENCE-REF>
+                      </ns0:TYPE-REFERENCE>
+                    </ns0:CPP-IMPLEMENTATION-DATA-TYPE-ELEMENT>
+                    <ns0:CPP-IMPLEMENTATION-DATA-TYPE-ELEMENT>
+                      <ns0:SHORT-NAME>version</ns0:SHORT-NAME>
+                      <ns0:DESC>
+                        <ns0:L-2 L="EN">UCM version</ns0:L-2>
+                      </ns0:DESC>
+                      <ns0:TYPE-REFERENCE>
+                        <ns0:INPLACE>false</ns0:INPLACE>
+                        <ns0:TYPE-REFERENCE-REF DEST="STD-CPP-IMPLEMENTATION-DATA-TYPE">/AUTOSAR/UpdateAndConfigurationManagement/ImplementationDataTypes_Blueprint/StrongRevisionLabelString</ns0:TYPE-REFERENCE-REF>
+                      </ns0:TYPE-REFERENCE>
+                    </ns0:CPP-IMPLEMENTATION-DATA-TYPE-ELEMENT>
+                  </ns0:SUB-ELEMENTS>
+                </ns0:STD-CPP-IMPLEMENTATION-DATA-TYPE>
+                <ns0:STD-CPP-IMPLEMENTATION-DATA-TYPE>
+                  <ns0:SHORT-NAME>ProgressInformationType</ns0:SHORT-NAME>
+                  <ns0:DESC>
+                    <ns0:L-2 L="EN">Provides progress information of the work done in current Package Management global state. The progress will be set to a value representing the progress between 0% and 100% (0x00 ... 0x64). The estimatedDuration will be set in seconds, where 0 determines that no estimation is available if the progress is not equal to 100%. The currentStatus will be set to the current state of the Package Management state machine.</ns0:L-2>
+                  </ns0:DESC>
+                  <ns0:CATEGORY>STRUCTURE</ns0:CATEGORY>
+                  <ns0:INTRODUCTION>
+                    <ns0:TRACE>
+                      <ns0:SHORT-NAME>SWS_UCM_00341</ns0:SHORT-NAME>
+                      <ns0:TRACE-REFS>
+                        <ns0:TRACE-REF BASE="RS_UCM" DEST="TRACEABLE">RS_UCM_00023</ns0:TRACE-REF>
+                        <ns0:TRACE-REF BASE="RS_UCM" DEST="TRACEABLE">RS_UCM_00024</ns0:TRACE-REF>
+                      </ns0:TRACE-REFS>
+                    </ns0:TRACE>
+                  </ns0:INTRODUCTION>
+                  <ns0:NAMESPACES>
+                    <ns0:SYMBOL-PROPS>
+                      <ns0:SHORT-NAME>ara</ns0:SHORT-NAME>
+                      <ns0:SYMBOL>ara</ns0:SYMBOL>
+                    </ns0:SYMBOL-PROPS>
+                    <ns0:SYMBOL-PROPS>
+                      <ns0:SHORT-NAME>ucm</ns0:SHORT-NAME>
+                      <ns0:SYMBOL>ucm</ns0:SYMBOL>
+                    </ns0:SYMBOL-PROPS>
+                  </ns0:NAMESPACES>
+                  <ns0:SUB-ELEMENTS>
+                    <ns0:CPP-IMPLEMENTATION-DATA-TYPE-ELEMENT>
+                      <ns0:SHORT-NAME>currentStatus</ns0:SHORT-NAME>
+                      <ns0:DESC>
+                        <ns0:L-2 L="EN">The current status of UCM.</ns0:L-2>
+                      </ns0:DESC>
+                      <ns0:TYPE-REFERENCE>
+                        <ns0:INPLACE>false</ns0:INPLACE>
+                        <ns0:TYPE-REFERENCE-REF DEST="STD-CPP-IMPLEMENTATION-DATA-TYPE">/AUTOSAR/UpdateAndConfigurationManagement/ImplementationDataTypes_Blueprint/UpdateStateType</ns0:TYPE-REFERENCE-REF>
+                      </ns0:TYPE-REFERENCE>
+                    </ns0:CPP-IMPLEMENTATION-DATA-TYPE-ELEMENT>
+                    <ns0:CPP-IMPLEMENTATION-DATA-TYPE-ELEMENT>
+                      <ns0:SHORT-NAME>progress</ns0:SHORT-NAME>
+                      <ns0:DESC>
+                        <ns0:L-2 L="EN">The progress information (0% - 100%) of the current active state in the Package Management state machine.</ns0:L-2>
+                      </ns0:DESC>
+                      <ns0:TYPE-REFERENCE>
+                        <ns0:INPLACE>false</ns0:INPLACE>
+                        <ns0:TYPE-REFERENCE-REF DEST="STD-CPP-IMPLEMENTATION-DATA-TYPE">/AUTOSAR/StdTypes/uint8_t</ns0:TYPE-REFERENCE-REF>
+                      </ns0:TYPE-REFERENCE>
+                    </ns0:CPP-IMPLEMENTATION-DATA-TYPE-ELEMENT>
+                    <ns0:CPP-IMPLEMENTATION-DATA-TYPE-ELEMENT>
+                      <ns0:SHORT-NAME>estimatedDuration</ns0:SHORT-NAME>
+                      <ns0:DESC>
+                        <ns0:L-2 L="EN">The estimated duration in seconds, where 0 determines that no estimation is available if the progress is not equal to 100%</ns0:L-2>
+                      </ns0:DESC>
+                      <ns0:TYPE-REFERENCE>
+                        <ns0:INPLACE>false</ns0:INPLACE>
+                        <ns0:TYPE-REFERENCE-REF DEST="STD-CPP-IMPLEMENTATION-DATA-TYPE">/AUTOSAR/StdTypes/uint32_t</ns0:TYPE-REFERENCE-REF>
+                      </ns0:TYPE-REFERENCE>
+                    </ns0:CPP-IMPLEMENTATION-DATA-TYPE-ELEMENT>
+                  </ns0:SUB-ELEMENTS>
+                </ns0:STD-CPP-IMPLEMENTATION-DATA-TYPE>
+              </ns0:ELEMENTS>
+            </ns0:AR-PACKAGE>
+            <ns0:AR-PACKAGE>
+              <ns0:SHORT-NAME>LifeCycleInfoSets</ns0:SHORT-NAME>
+              <ns0:ELEMENTS>
+                <ns0:LIFE-CYCLE-INFO-SET>
+                  <ns0:SHORT-NAME>Requirements</ns0:SHORT-NAME>
+                  <ns0:DEFAULT-LC-STATE-REF DEST="LIFE-CYCLE-STATE">/AUTOSAR/GenDef/LifeCycleStateDefinitionGroups/AutosarLifeCycleStates/valid</ns0:DEFAULT-LC-STATE-REF>
+                  <ns0:USED-LIFE-CYCLE-STATE-DEFINITION-GROUP-REF DEST="LIFE-CYCLE-STATE-DEFINITION-GROUP">/AUTOSAR/GenDef/LifeCycleStateDefinitionGroups/AutosarLifeCycleStates</ns0:USED-LIFE-CYCLE-STATE-DEFINITION-GROUP-REF>
+                </ns0:LIFE-CYCLE-INFO-SET>
+              </ns0:ELEMENTS>
+            </ns0:AR-PACKAGE>
+            <ns0:AR-PACKAGE>
+              <ns0:SHORT-NAME>ServiceInterfaces_Blueprint</ns0:SHORT-NAME>
+              <ns0:CATEGORY>BLUEPRINT</ns0:CATEGORY>
+              <ns0:ELEMENTS>
+                <ns0:SERVICE-INTERFACE>
+                  <ns0:SHORT-NAME>PackageManagement</ns0:SHORT-NAME>
+                  <ns0:INTRODUCTION>
+                    <ns0:TRACE>
+                      <ns0:SHORT-NAME>SWS_UCM_00131</ns0:SHORT-NAME>
+                      <ns0:TRACE-REFS>
+                        <ns0:TRACE-REF BASE="RS_UCM" DEST="TRACEABLE">RS_UCM_00001</ns0:TRACE-REF>
+                        <ns0:TRACE-REF BASE="RS_UCM" DEST="TRACEABLE">RS_UCM_00002</ns0:TRACE-REF>
+                        <ns0:TRACE-REF BASE="RS_UCM" DEST="TRACEABLE">RS_UCM_00008</ns0:TRACE-REF>
+                        <ns0:TRACE-REF BASE="RS_UCM" DEST="TRACEABLE">RS_UCM_00010</ns0:TRACE-REF>
+                        <ns0:TRACE-REF BASE="RS_UCM" DEST="TRACEABLE">RS_UCM_00011</ns0:TRACE-REF>
+                        <ns0:TRACE-REF BASE="RS_UCM" DEST="TRACEABLE">RS_UCM_00015</ns0:TRACE-REF>
+                        <ns0:TRACE-REF BASE="RS_UCM" DEST="TRACEABLE">RS_UCM_00018</ns0:TRACE-REF>
+                        <ns0:TRACE-REF BASE="RS_UCM" DEST="TRACEABLE">RS_UCM_00021</ns0:TRACE-REF>
+                        <ns0:TRACE-REF BASE="RS_UCM" DEST="TRACEABLE">RS_UCM_00023</ns0:TRACE-REF>
+                        <ns0:TRACE-REF BASE="RS_UCM" DEST="TRACEABLE">RS_UCM_00024</ns0:TRACE-REF>
+                        <ns0:TRACE-REF BASE="RS_UCM" DEST="TRACEABLE">RS_UCM_00025</ns0:TRACE-REF>
+                        <ns0:TRACE-REF BASE="RS_UCM" DEST="TRACEABLE">RS_UCM_00032</ns0:TRACE-REF>
+                      </ns0:TRACE-REFS>
+                    </ns0:TRACE>
+                  </ns0:INTRODUCTION>
+                  <ns0:IS-SERVICE>true</ns0:IS-SERVICE>
+                  <ns0:NAMESPACES>
+                    <ns0:SYMBOL-PROPS>
+                      <ns0:SHORT-NAME>ara</ns0:SHORT-NAME>
+                      <ns0:SYMBOL>ara</ns0:SYMBOL>
+                    </ns0:SYMBOL-PROPS>
+                    <ns0:SYMBOL-PROPS>
+                      <ns0:SHORT-NAME>ucm</ns0:SHORT-NAME>
+                      <ns0:SYMBOL>ucm</ns0:SYMBOL>
+                    </ns0:SYMBOL-PROPS>
+                  </ns0:NAMESPACES>
+                  <ns0:MAJOR-VERSION>1</ns0:MAJOR-VERSION>
+                  <ns0:MINOR-VERSION>0</ns0:MINOR-VERSION>
+                  <ns0:FIELDS>
+                    <ns0:FIELD>
+                      <ns0:SHORT-NAME>CurrentStatus</ns0:SHORT-NAME>
+                      <ns0:DESC>
+                        <ns0:L-2 L="EN">The current status of UCM.</ns0:L-2>
+                      </ns0:DESC>
+                      <ns0:INTRODUCTION>
+                        <ns0:TRACE>
+                          <ns0:SHORT-NAME>SWS_UCM_00361</ns0:SHORT-NAME>
+                          <ns0:TRACE-REFS>
+                            <ns0:TRACE-REF BASE="RS_UCM" DEST="TRACEABLE">RS_UCM_00018</ns0:TRACE-REF>
+                            <ns0:TRACE-REF BASE="RS_UCM" DEST="TRACEABLE">RS_UCM_00024</ns0:TRACE-REF>
+                          </ns0:TRACE-REFS>
+                        </ns0:TRACE>
+                      </ns0:INTRODUCTION>
+                      <ns0:TYPE-TREF DEST="STD-CPP-IMPLEMENTATION-DATA-TYPE">/AUTOSAR/UpdateAndConfigurationManagement/ImplementationDataTypes_Blueprint/CurrentStatusType</ns0:TYPE-TREF>
+                      <ns0:HAS-GETTER>true</ns0:HAS-GETTER>
+                      <ns0:HAS-NOTIFIER>true</ns0:HAS-NOTIFIER>
+                      <ns0:HAS-SETTER>false</ns0:HAS-SETTER>
+                    </ns0:FIELD>
+                  </ns0:FIELDS>
+                  <ns0:METHODS>
+                    <ns0:CLIENT-SERVER-OPERATION>
+                      <ns0:SHORT-NAME>GetId</ns0:SHORT-NAME>
+                      <ns0:DESC>
+                        <ns0:L-2 L="EN">Get the UCM Instance Identifier.</ns0:L-2>
+                      </ns0:DESC>
+                      <ns0:INTRODUCTION>
+                        <ns0:TRACE>
+                          <ns0:SHORT-NAME>SWS_UCM_00343</ns0:SHORT-NAME>
+                          <ns0:TRACE-REFS>
+                            <ns0:TRACE-REF BASE="RS_UCM" DEST="TRACEABLE">RS_UCM_00001</ns0:TRACE-REF>
+                            <ns0:TRACE-REF BASE="RS_UCM" DEST="TRACEABLE">RS_UCM_00002</ns0:TRACE-REF>
+                            <ns0:TRACE-REF BASE="RS_UCM" DEST="TRACEABLE">RS_UCM_00004</ns0:TRACE-REF>
+                            <ns0:TRACE-REF BASE="RS_UCM" DEST="TRACEABLE">RS_UCM_00010</ns0:TRACE-REF>
+                          </ns0:TRACE-REFS>
+                        </ns0:TRACE>
+                      </ns0:INTRODUCTION>
+                      <ns0:ARGUMENTS>
+                        <ns0:ARGUMENT-DATA-PROTOTYPE>
+                          <ns0:SHORT-NAME>id</ns0:SHORT-NAME>
+                          <ns0:DESC>
+                            <ns0:L-2 L="EN">UCM Module Instantiation Identifier.</ns0:L-2>
+                          </ns0:DESC>
+                          <ns0:TYPE-TREF DEST="STD-CPP-IMPLEMENTATION-DATA-TYPE">/AUTOSAR/UpdateAndConfigurationManagement/ImplementationDataTypes_Blueprint/UCMIdentifierType</ns0:TYPE-TREF>
+                          <ns0:DIRECTION>OUT</ns0:DIRECTION>
+                        </ns0:ARGUMENT-DATA-PROTOTYPE>
+                      </ns0:ARGUMENTS>
+                      <ns0:FIRE-AND-FORGET>false</ns0:FIRE-AND-FORGET>
+                    </ns0:CLIENT-SERVER-OPERATION>
+                    <ns0:CLIENT-SERVER-OPERATION>
+                      <ns0:SHORT-NAME>RegisterSoftwarePackage</ns0:SHORT-NAME>
+                      <ns0:DESC>
+                        <ns0:L-2 L="EN">registers a package that could already be in Machine's file system or to be downloaded.</ns0:L-2>
+                      </ns0:DESC>
+                      <ns0:INTRODUCTION>
+                        <ns0:TRACE>
+                          <ns0:SHORT-NAME>SWS_UCM_00344</ns0:SHORT-NAME>
+                          <ns0:TRACE-REFS>
+                            <ns0:TRACE-REF BASE="RS_UCM" DEST="TRACEABLE">RS_UCM_00019</ns0:TRACE-REF>
+                            <ns0:TRACE-REF BASE="RS_UCM" DEST="TRACEABLE">RS_UCM_00025</ns0:TRACE-REF>
+                          </ns0:TRACE-REFS>
+                        </ns0:TRACE>
+                      </ns0:INTRODUCTION>
+                      <ns0:ARGUMENTS>
+                        <ns0:ARGUMENT-DATA-PROTOTYPE>
+                          <ns0:SHORT-NAME>uri</ns0:SHORT-NAME>
+                          <ns0:DESC>
+                            <ns0:L-2 L="EN">uri pointing to software package.</ns0:L-2>
+                          </ns0:DESC>
+                          <ns0:TYPE-TREF DEST="STD-CPP-IMPLEMENTATION-DATA-TYPE">/AUTOSAR/UpdateAndConfigurationManagement/ImplementationDataTypes_Blueprint/UriString</ns0:TYPE-TREF>
+                          <ns0:DIRECTION>IN</ns0:DIRECTION>
+                        </ns0:ARGUMENT-DATA-PROTOTYPE>
+                        <ns0:ARGUMENT-DATA-PROTOTYPE>
+                          <ns0:SHORT-NAME>transferId</ns0:SHORT-NAME>
+                          <ns0:DESC>
+                            <ns0:L-2 L="EN">transfer identifier.</ns0:L-2>
+                          </ns0:DESC>
+                          <ns0:TYPE-TREF DEST="STD-CPP-IMPLEMENTATION-DATA-TYPE">/AUTOSAR/UpdateAndConfigurationManagement/ImplementationDataTypes_Blueprint/TransferIdType</ns0:TYPE-TREF>
+                          <ns0:DIRECTION>OUT</ns0:DIRECTION>
+                        </ns0:ARGUMENT-DATA-PROTOTYPE>
+                      </ns0:ARGUMENTS>
+                      <ns0:FIRE-AND-FORGET>false</ns0:FIRE-AND-FORGET>
+                      <ns0:POSSIBLE-AP-ERROR-REFS>
+                        <ns0:POSSIBLE-AP-ERROR-REF DEST="AP-APPLICATION-ERROR">/AUTOSAR/UpdateAndConfigurationManagement/ApApplicationErrors_Blueprint/kInvalidUri</ns0:POSSIBLE-AP-ERROR-REF>
+                      </ns0:POSSIBLE-AP-ERROR-REFS>
+                    </ns0:CLIENT-SERVER-OPERATION>
+                    <ns0:CLIENT-SERVER-OPERATION>
+                      <ns0:SHORT-NAME>TransferStart</ns0:SHORT-NAME>
+                      <ns0:DESC>
+                        <ns0:L-2 L="EN">Start the transfer of a Software Package after having received a Vehicle Package. The size of the Software Package to be transferred to UCM must be provided. UCM will generate a Transfer ID for subsequent calls to TransferData, TransferExit, ProcessSwPackage, DeleteTransfer.</ns0:L-2>
+                      </ns0:DESC>
+                      <ns0:INTRODUCTION>
+                        <ns0:TRACE>
+                          <ns0:SHORT-NAME>SWS_UCM_00345</ns0:SHORT-NAME>
+                          <ns0:TRACE-REFS>
+                            <ns0:TRACE-REF BASE="RS_UCM" DEST="TRACEABLE">RS_UCM_00019</ns0:TRACE-REF>
+                            <ns0:TRACE-REF BASE="RS_UCM" DEST="TRACEABLE">RS_UCM_00025</ns0:TRACE-REF>
+                          </ns0:TRACE-REFS>
+                        </ns0:TRACE>
+                      </ns0:INTRODUCTION>
+                      <ns0:ARGUMENTS>
+                        <ns0:ARGUMENT-DATA-PROTOTYPE>
+                          <ns0:SHORT-NAME>size</ns0:SHORT-NAME>
+                          <ns0:DESC>
+                            <ns0:L-2 L="EN">Size (in bytes) of the Software Package to be transferred.</ns0:L-2>
+                          </ns0:DESC>
+                          <ns0:TYPE-TREF DEST="STD-CPP-IMPLEMENTATION-DATA-TYPE">/AUTOSAR/StdTypes/uint64_t</ns0:TYPE-TREF>
+                          <ns0:DIRECTION>IN</ns0:DIRECTION>
+                        </ns0:ARGUMENT-DATA-PROTOTYPE>
+                        <ns0:ARGUMENT-DATA-PROTOTYPE>
+                          <ns0:SHORT-NAME>id</ns0:SHORT-NAME>
+                          <ns0:DESC>
+                            <ns0:L-2 L="EN">Return TransferId.</ns0:L-2>
+                          </ns0:DESC>
+                          <ns0:TYPE-TREF DEST="STD-CPP-IMPLEMENTATION-DATA-TYPE">/AUTOSAR/UpdateAndConfigurationManagement/ImplementationDataTypes_Blueprint/TransferIdType</ns0:TYPE-TREF>
+                          <ns0:DIRECTION>OUT</ns0:DIRECTION>
+                        </ns0:ARGUMENT-DATA-PROTOTYPE>
+                        <ns0:ARGUMENT-DATA-PROTOTYPE>
+                          <ns0:SHORT-NAME>blockSize</ns0:SHORT-NAME>
+                          <ns0:DESC>
+                            <ns0:L-2 L="EN">Size of the blocks to be received with TransferData method.</ns0:L-2>
+                          </ns0:DESC>
+                          <ns0:TYPE-TREF DEST="STD-CPP-IMPLEMENTATION-DATA-TYPE">/AUTOSAR/StdTypes/uint32_t</ns0:TYPE-TREF>
+                          <ns0:DIRECTION>OUT</ns0:DIRECTION>
+                        </ns0:ARGUMENT-DATA-PROTOTYPE>
+                      </ns0:ARGUMENTS>
+                      <ns0:FIRE-AND-FORGET>false</ns0:FIRE-AND-FORGET>
+                      <ns0:POSSIBLE-AP-ERROR-REFS>
+                        <ns0:POSSIBLE-AP-ERROR-REF DEST="AP-APPLICATION-ERROR">/AUTOSAR/UpdateAndConfigurationManagement/ApApplicationErrors_Blueprint/kMemoryInsufficient</ns0:POSSIBLE-AP-ERROR-REF>
+                      </ns0:POSSIBLE-AP-ERROR-REFS>
+                    </ns0:CLIENT-SERVER-OPERATION>
+                    <ns0:CLIENT-SERVER-OPERATION>
+                      <ns0:SHORT-NAME>TransferData</ns0:SHORT-NAME>
+                      <ns0:DESC>
+                        <ns0:L-2 L="EN">Block-wise transfer of a Software Package to UCM.</ns0:L-2>
+                      </ns0:DESC>
+                      <ns0:INTRODUCTION>
+                        <ns0:TRACE>
+                          <ns0:SHORT-NAME>SWS_UCM_00346</ns0:SHORT-NAME>
+                          <ns0:TRACE-REFS>
+                            <ns0:TRACE-REF BASE="RS_UCM" DEST="TRACEABLE">RS_UCM_00019</ns0:TRACE-REF>
+                            <ns0:TRACE-REF BASE="RS_UCM" DEST="TRACEABLE">RS_UCM_00025</ns0:TRACE-REF>
+                          </ns0:TRACE-REFS>
+                        </ns0:TRACE>
+                      </ns0:INTRODUCTION>
+                      <ns0:ARGUMENTS>
+                        <ns0:ARGUMENT-DATA-PROTOTYPE>
+                          <ns0:SHORT-NAME>id</ns0:SHORT-NAME>
+                          <ns0:DESC>
+                            <ns0:L-2 L="EN">Transfer ID.</ns0:L-2>
+                          </ns0:DESC>
+                          <ns0:TYPE-TREF DEST="STD-CPP-IMPLEMENTATION-DATA-TYPE">/AUTOSAR/UpdateAndConfigurationManagement/ImplementationDataTypes_Blueprint/TransferIdType</ns0:TYPE-TREF>
+                          <ns0:DIRECTION>IN</ns0:DIRECTION>
+                        </ns0:ARGUMENT-DATA-PROTOTYPE>
+                        <ns0:ARGUMENT-DATA-PROTOTYPE>
+                          <ns0:SHORT-NAME>data</ns0:SHORT-NAME>
+                          <ns0:DESC>
+                            <ns0:L-2 L="EN">Data block of the Software Package.</ns0:L-2>
+                          </ns0:DESC>
+                          <ns0:TYPE-TREF DEST="STD-CPP-IMPLEMENTATION-DATA-TYPE">/AUTOSAR/UpdateAndConfigurationManagement/ImplementationDataTypes_Blueprint/ByteVectorType</ns0:TYPE-TREF>
+                          <ns0:DIRECTION>IN</ns0:DIRECTION>
+                        </ns0:ARGUMENT-DATA-PROTOTYPE>
+                        <ns0:ARGUMENT-DATA-PROTOTYPE>
+                          <ns0:SHORT-NAME>blockCounter</ns0:SHORT-NAME>
+                          <ns0:DESC>
+                            <ns0:L-2 L="EN">Block counter value of the current block.</ns0:L-2>
+                          </ns0:DESC>
+                          <ns0:TYPE-TREF DEST="STD-CPP-IMPLEMENTATION-DATA-TYPE">/AUTOSAR/StdTypes/uint64_t</ns0:TYPE-TREF>
+                          <ns0:DIRECTION>IN</ns0:DIRECTION>
+                        </ns0:ARGUMENT-DATA-PROTOTYPE>
+                      </ns0:ARGUMENTS>
+                      <ns0:FIRE-AND-FORGET>false</ns0:FIRE-AND-FORGET>
+                      <ns0:POSSIBLE-AP-ERROR-REFS>
+                        <ns0:POSSIBLE-AP-ERROR-REF DEST="AP-APPLICATION-ERROR">/AUTOSAR/UpdateAndConfigurationManagement/ApApplicationErrors_Blueprint/kOperationNotPermitted</ns0:POSSIBLE-AP-ERROR-REF>
+                        <ns0:POSSIBLE-AP-ERROR-REF DEST="AP-APPLICATION-ERROR">/AUTOSAR/UpdateAndConfigurationManagement/ApApplicationErrors_Blueprint/kTransferIdInvalid</ns0:POSSIBLE-AP-ERROR-REF>
+                        <ns0:POSSIBLE-AP-ERROR-REF DEST="AP-APPLICATION-ERROR">/AUTOSAR/UpdateAndConfigurationManagement/ApApplicationErrors_Blueprint/kBlockIncorrect</ns0:POSSIBLE-AP-ERROR-REF>
+                        <ns0:POSSIBLE-AP-ERROR-REF DEST="AP-APPLICATION-ERROR">/AUTOSAR/UpdateAndConfigurationManagement/ApApplicationErrors_Blueprint/kBlockSizeIncorrect</ns0:POSSIBLE-AP-ERROR-REF>
+                        <ns0:POSSIBLE-AP-ERROR-REF DEST="AP-APPLICATION-ERROR">/AUTOSAR/UpdateAndConfigurationManagement/ApApplicationErrors_Blueprint/kSizeIncorrect</ns0:POSSIBLE-AP-ERROR-REF>
+                        <ns0:POSSIBLE-AP-ERROR-REF DEST="AP-APPLICATION-ERROR">/AUTOSAR/UpdateAndConfigurationManagement/ApApplicationErrors_Blueprint/kMemoryInsufficient</ns0:POSSIBLE-AP-ERROR-REF>
+                        <ns0:POSSIBLE-AP-ERROR-REF DEST="AP-APPLICATION-ERROR">/AUTOSAR/UpdateAndConfigurationManagement/ApApplicationErrors_Blueprint/kTransferFailed</ns0:POSSIBLE-AP-ERROR-REF>
+                        <ns0:POSSIBLE-AP-ERROR-REF DEST="AP-APPLICATION-ERROR">/AUTOSAR/UpdateAndConfigurationManagement/ApApplicationErrors_Blueprint/kBlockInconsistent</ns0:POSSIBLE-AP-ERROR-REF>
+                        <ns0:POSSIBLE-AP-ERROR-REF DEST="AP-APPLICATION-ERROR">/AUTOSAR/UpdateAndConfigurationManagement/ApApplicationErrors_Blueprint/kPackageFormatUnsupported</ns0:POSSIBLE-AP-ERROR-REF>
+                        <ns0:POSSIBLE-AP-ERROR-REF DEST="AP-APPLICATION-ERROR">/AUTOSAR/UpdateAndConfigurationManagement/ApApplicationErrors_Blueprint/kAuthenticationFailed</ns0:POSSIBLE-AP-ERROR-REF>
+                        <ns0:POSSIBLE-AP-ERROR-REF DEST="AP-APPLICATION-ERROR">/AUTOSAR/UpdateAndConfigurationManagement/ApApplicationErrors_Blueprint/kPackageManifestInvalid</ns0:POSSIBLE-AP-ERROR-REF>
+                        <ns0:POSSIBLE-AP-ERROR-REF DEST="AP-APPLICATION-ERROR">/AUTOSAR/UpdateAndConfigurationManagement/ApApplicationErrors_Blueprint/kPackageVersionIncompatible</ns0:POSSIBLE-AP-ERROR-REF>
+                        <ns0:POSSIBLE-AP-ERROR-REF DEST="AP-APPLICATION-ERROR">/AUTOSAR/UpdateAndConfigurationManagement/ApApplicationErrors_Blueprint/kPackageInconsistent</ns0:POSSIBLE-AP-ERROR-REF>
+                        <ns0:POSSIBLE-AP-ERROR-REF DEST="AP-APPLICATION-ERROR">/AUTOSAR/UpdateAndConfigurationManagement/ApApplicationErrors_Blueprint/kSwclRemovalDenied</ns0:POSSIBLE-AP-ERROR-REF>
+                        <ns0:POSSIBLE-AP-ERROR-REF DEST="AP-APPLICATION-ERROR">/AUTOSAR/UpdateAndConfigurationManagement/ApApplicationErrors_Blueprint/kOldVersion</ns0:POSSIBLE-AP-ERROR-REF>
+                      </ns0:POSSIBLE-AP-ERROR-REFS>
+                    </ns0:CLIENT-SERVER-OPERATION>
+                    <ns0:CLIENT-SERVER-OPERATION>
+                      <ns0:SHORT-NAME>TransferExit</ns0:SHORT-NAME>
+                      <ns0:DESC>
+                        <ns0:L-2 L="EN">Finish the transfer of a Software Package to UCM.</ns0:L-2>
+                      </ns0:DESC>
+                      <ns0:INTRODUCTION>
+                        <ns0:TRACE>
+                          <ns0:SHORT-NAME>SWS_UCM_00347</ns0:SHORT-NAME>
+                          <ns0:TRACE-REFS>
+                            <ns0:TRACE-REF BASE="RS_UCM" DEST="TRACEABLE">RS_UCM_00019</ns0:TRACE-REF>
+                            <ns0:TRACE-REF BASE="RS_UCM" DEST="TRACEABLE">RS_UCM_00025</ns0:TRACE-REF>
+                          </ns0:TRACE-REFS>
+                        </ns0:TRACE>
+                      </ns0:INTRODUCTION>
+                      <ns0:ARGUMENTS>
+                        <ns0:ARGUMENT-DATA-PROTOTYPE>
+                          <ns0:SHORT-NAME>id</ns0:SHORT-NAME>
+                          <ns0:DESC>
+                            <ns0:L-2 L="EN">Transfer ID of the currently running request.</ns0:L-2>
+                          </ns0:DESC>
+                          <ns0:TYPE-TREF DEST="STD-CPP-IMPLEMENTATION-DATA-TYPE">/AUTOSAR/UpdateAndConfigurationManagement/ImplementationDataTypes_Blueprint/TransferIdType</ns0:TYPE-TREF>
+                          <ns0:DIRECTION>IN</ns0:DIRECTION>
+                        </ns0:ARGUMENT-DATA-PROTOTYPE>
+                      </ns0:ARGUMENTS>
+                      <ns0:FIRE-AND-FORGET>false</ns0:FIRE-AND-FORGET>
+                      <ns0:POSSIBLE-AP-ERROR-REFS>
+                        <ns0:POSSIBLE-AP-ERROR-REF DEST="AP-APPLICATION-ERROR">/AUTOSAR/UpdateAndConfigurationManagement/ApApplicationErrors_Blueprint/kOperationNotPermitted</ns0:POSSIBLE-AP-ERROR-REF>
+                        <ns0:POSSIBLE-AP-ERROR-REF DEST="AP-APPLICATION-ERROR">/AUTOSAR/UpdateAndConfigurationManagement/ApApplicationErrors_Blueprint/kTransferIdInvalid</ns0:POSSIBLE-AP-ERROR-REF>
+                        <ns0:POSSIBLE-AP-ERROR-REF DEST="AP-APPLICATION-ERROR">/AUTOSAR/UpdateAndConfigurationManagement/ApApplicationErrors_Blueprint/kDataInsufficient</ns0:POSSIBLE-AP-ERROR-REF>
+                        <ns0:POSSIBLE-AP-ERROR-REF DEST="AP-APPLICATION-ERROR">/AUTOSAR/UpdateAndConfigurationManagement/ApApplicationErrors_Blueprint/kAuthenticationFailed</ns0:POSSIBLE-AP-ERROR-REF>
+                        <ns0:POSSIBLE-AP-ERROR-REF DEST="AP-APPLICATION-ERROR">/AUTOSAR/UpdateAndConfigurationManagement/ApApplicationErrors_Blueprint/kPackageFormatUnsupported</ns0:POSSIBLE-AP-ERROR-REF>
+                        <ns0:POSSIBLE-AP-ERROR-REF DEST="AP-APPLICATION-ERROR">/AUTOSAR/UpdateAndConfigurationManagement/ApApplicationErrors_Blueprint/kPackageInconsistent</ns0:POSSIBLE-AP-ERROR-REF>
+                        <ns0:POSSIBLE-AP-ERROR-REF DEST="AP-APPLICATION-ERROR">/AUTOSAR/UpdateAndConfigurationManagement/ApApplicationErrors_Blueprint/kPackageVersionIncompatible</ns0:POSSIBLE-AP-ERROR-REF>
+                        <ns0:POSSIBLE-AP-ERROR-REF DEST="AP-APPLICATION-ERROR">/AUTOSAR/UpdateAndConfigurationManagement/ApApplicationErrors_Blueprint/kPackageManifestInvalid</ns0:POSSIBLE-AP-ERROR-REF>
+                        <ns0:POSSIBLE-AP-ERROR-REF DEST="AP-APPLICATION-ERROR">/AUTOSAR/UpdateAndConfigurationManagement/ApApplicationErrors_Blueprint/kSwclRemovalDenied</ns0:POSSIBLE-AP-ERROR-REF>
+                        <ns0:POSSIBLE-AP-ERROR-REF DEST="AP-APPLICATION-ERROR">/AUTOSAR/UpdateAndConfigurationManagement/ApApplicationErrors_Blueprint/kOldVersion</ns0:POSSIBLE-AP-ERROR-REF>
+                      </ns0:POSSIBLE-AP-ERROR-REFS>
+                    </ns0:CLIENT-SERVER-OPERATION>
+                    <ns0:CLIENT-SERVER-OPERATION>
+                      <ns0:SHORT-NAME>DeleteTransfer</ns0:SHORT-NAME>
+                      <ns0:DESC>
+                        <ns0:L-2 L="EN">Delete a transferred Software Package.</ns0:L-2>
+                      </ns0:DESC>
+                      <ns0:INTRODUCTION>
+                        <ns0:TRACE>
+                          <ns0:SHORT-NAME>SWS_UCM_00348</ns0:SHORT-NAME>
+                          <ns0:TRACE-REFS>
+                            <ns0:TRACE-REF BASE="RS_UCM" DEST="TRACEABLE">RS_UCM_00019</ns0:TRACE-REF>
+                            <ns0:TRACE-REF BASE="RS_UCM" DEST="TRACEABLE">RS_UCM_00025</ns0:TRACE-REF>
+                          </ns0:TRACE-REFS>
+                        </ns0:TRACE>
+                      </ns0:INTRODUCTION>
+                      <ns0:ARGUMENTS>
+                        <ns0:ARGUMENT-DATA-PROTOTYPE>
+                          <ns0:SHORT-NAME>id</ns0:SHORT-NAME>
+                          <ns0:DESC>
+                            <ns0:L-2 L="EN">Transfer ID of the currently running request.</ns0:L-2>
+                          </ns0:DESC>
+                          <ns0:TYPE-TREF DEST="STD-CPP-IMPLEMENTATION-DATA-TYPE">/AUTOSAR/UpdateAndConfigurationManagement/ImplementationDataTypes_Blueprint/TransferIdType</ns0:TYPE-TREF>
+                          <ns0:DIRECTION>IN</ns0:DIRECTION>
+                        </ns0:ARGUMENT-DATA-PROTOTYPE>
+                      </ns0:ARGUMENTS>
+                      <ns0:FIRE-AND-FORGET>false</ns0:FIRE-AND-FORGET>
+                      <ns0:POSSIBLE-AP-ERROR-REFS>
+                        <ns0:POSSIBLE-AP-ERROR-REF DEST="AP-APPLICATION-ERROR">/AUTOSAR/UpdateAndConfigurationManagement/ApApplicationErrors_Blueprint/kTransferIdInvalid</ns0:POSSIBLE-AP-ERROR-REF>
+                        <ns0:POSSIBLE-AP-ERROR-REF DEST="AP-APPLICATION-ERROR">/AUTOSAR/UpdateAndConfigurationManagement/ApApplicationErrors_Blueprint/kOperationNotPermitted</ns0:POSSIBLE-AP-ERROR-REF>
+                      </ns0:POSSIBLE-AP-ERROR-REFS>
+                    </ns0:CLIENT-SERVER-OPERATION>
+                    <ns0:CLIENT-SERVER-OPERATION>
+                      <ns0:SHORT-NAME>ProcessSwPackage</ns0:SHORT-NAME>
+                      <ns0:DESC>
+                        <ns0:L-2 L="EN">Process a previously transferred Software Package or a partly transferred Software Package from a stream.</ns0:L-2>
+                      </ns0:DESC>
+                      <ns0:INTRODUCTION>
+                        <ns0:TRACE>
+                          <ns0:SHORT-NAME>SWS_UCM_00349</ns0:SHORT-NAME>
+                          <ns0:TRACE-REFS>
+                            <ns0:TRACE-REF BASE="RS_UCM" DEST="TRACEABLE">RS_UCM_00005</ns0:TRACE-REF>
+                            <ns0:TRACE-REF BASE="RS_UCM" DEST="TRACEABLE">RS_UCM_00015</ns0:TRACE-REF>
+                            <ns0:TRACE-REF BASE="RS_UCM" DEST="TRACEABLE">RS_UCM_00026</ns0:TRACE-REF>
+                          </ns0:TRACE-REFS>
+                        </ns0:TRACE>
+                      </ns0:INTRODUCTION>
+                      <ns0:ARGUMENTS>
+                        <ns0:ARGUMENT-DATA-PROTOTYPE>
+                          <ns0:SHORT-NAME>id</ns0:SHORT-NAME>
+                          <ns0:DESC>
+                            <ns0:L-2 L="EN">The Transfer ID of the Software Package which should be processed.</ns0:L-2>
+                          </ns0:DESC>
+                          <ns0:TYPE-TREF DEST="STD-CPP-IMPLEMENTATION-DATA-TYPE">/AUTOSAR/UpdateAndConfigurationManagement/ImplementationDataTypes_Blueprint/TransferIdType</ns0:TYPE-TREF>
+                          <ns0:DIRECTION>IN</ns0:DIRECTION>
+                        </ns0:ARGUMENT-DATA-PROTOTYPE>
+                      </ns0:ARGUMENTS>
+                      <ns0:FIRE-AND-FORGET>false</ns0:FIRE-AND-FORGET>
+                      <ns0:POSSIBLE-AP-ERROR-REFS>
+                        <ns0:POSSIBLE-AP-ERROR-REF DEST="AP-APPLICATION-ERROR">/AUTOSAR/UpdateAndConfigurationManagement/ApApplicationErrors_Blueprint/kOperationNotPermitted</ns0:POSSIBLE-AP-ERROR-REF>
+                        <ns0:POSSIBLE-AP-ERROR-REF DEST="AP-APPLICATION-ERROR">/AUTOSAR/UpdateAndConfigurationManagement/ApApplicationErrors_Blueprint/kServiceBusy</ns0:POSSIBLE-AP-ERROR-REF>
+                        <ns0:POSSIBLE-AP-ERROR-REF DEST="AP-APPLICATION-ERROR">/AUTOSAR/UpdateAndConfigurationManagement/ApApplicationErrors_Blueprint/kTransferIdInvalid</ns0:POSSIBLE-AP-ERROR-REF>
+                        <ns0:POSSIBLE-AP-ERROR-REF DEST="AP-APPLICATION-ERROR">/AUTOSAR/UpdateAndConfigurationManagement/ApApplicationErrors_Blueprint/kAuthenticationFailed</ns0:POSSIBLE-AP-ERROR-REF>
+                        <ns0:POSSIBLE-AP-ERROR-REF DEST="AP-APPLICATION-ERROR">/AUTOSAR/UpdateAndConfigurationManagement/ApApplicationErrors_Blueprint/kPackageVersionIncompatible</ns0:POSSIBLE-AP-ERROR-REF>
+                        <ns0:POSSIBLE-AP-ERROR-REF DEST="AP-APPLICATION-ERROR">/AUTOSAR/UpdateAndConfigurationManagement/ApApplicationErrors_Blueprint/kPackageManifestInvalid</ns0:POSSIBLE-AP-ERROR-REF>
+                        <ns0:POSSIBLE-AP-ERROR-REF DEST="AP-APPLICATION-ERROR">/AUTOSAR/UpdateAndConfigurationManagement/ApApplicationErrors_Blueprint/kSoftwareClusterMissing</ns0:POSSIBLE-AP-ERROR-REF>
+                        <ns0:POSSIBLE-AP-ERROR-REF DEST="AP-APPLICATION-ERROR">/AUTOSAR/UpdateAndConfigurationManagement/ApApplicationErrors_Blueprint/kDeltaIncompatible</ns0:POSSIBLE-AP-ERROR-REF>
+                        <ns0:POSSIBLE-AP-ERROR-REF DEST="AP-APPLICATION-ERROR">/AUTOSAR/UpdateAndConfigurationManagement/ApApplicationErrors_Blueprint/kMemoryInsufficient</ns0:POSSIBLE-AP-ERROR-REF>
+                        <ns0:POSSIBLE-AP-ERROR-REF DEST="AP-APPLICATION-ERROR">/AUTOSAR/UpdateAndConfigurationManagement/ApApplicationErrors_Blueprint/kChecksumDescriptionInvalid</ns0:POSSIBLE-AP-ERROR-REF>
+                        <ns0:POSSIBLE-AP-ERROR-REF DEST="AP-APPLICATION-ERROR">/AUTOSAR/UpdateAndConfigurationManagement/ApApplicationErrors_Blueprint/kProcessedSoftwarePackageInconsistent</ns0:POSSIBLE-AP-ERROR-REF>
+                        <ns0:POSSIBLE-AP-ERROR-REF DEST="AP-APPLICATION-ERROR">/AUTOSAR/UpdateAndConfigurationManagement/ApApplicationErrors_Blueprint/kSwclRemovalDenied</ns0:POSSIBLE-AP-ERROR-REF>
+                        <ns0:POSSIBLE-AP-ERROR-REF DEST="AP-APPLICATION-ERROR">/AUTOSAR/UpdateAndConfigurationManagement/ApApplicationErrors_Blueprint/kOldVersion</ns0:POSSIBLE-AP-ERROR-REF>
+                        <ns0:POSSIBLE-AP-ERROR-REF DEST="AP-APPLICATION-ERROR">/AUTOSAR/UpdateAndConfigurationManagement/ApApplicationErrors_Blueprint/kProcessSwPackageCanceled</ns0:POSSIBLE-AP-ERROR-REF>
+                      </ns0:POSSIBLE-AP-ERROR-REFS>
+                    </ns0:CLIENT-SERVER-OPERATION>
+                    <ns0:CLIENT-SERVER-OPERATION>
+                      <ns0:SHORT-NAME>RevertProcessedSwPackages</ns0:SHORT-NAME>
+                      <ns0:DESC>
+                        <ns0:L-2 L="EN">Revert the changes done by processing (ProcessSwPackage) of one or several software packages.</ns0:L-2>
+                      </ns0:DESC>
+                      <ns0:INTRODUCTION>
+                        <ns0:TRACE>
+                          <ns0:SHORT-NAME>SWS_UCM_00350</ns0:SHORT-NAME>
+                          <ns0:TRACE-REFS>
+                            <ns0:TRACE-REF BASE="RS_UCM" DEST="TRACEABLE">RS_UCM_00026</ns0:TRACE-REF>
+                          </ns0:TRACE-REFS>
+                        </ns0:TRACE>
+                      </ns0:INTRODUCTION>
+                      <ns0:FIRE-AND-FORGET>false</ns0:FIRE-AND-FORGET>
+                      <ns0:POSSIBLE-AP-ERROR-REFS>
+                        <ns0:POSSIBLE-AP-ERROR-REF DEST="AP-APPLICATION-ERROR">/AUTOSAR/UpdateAndConfigurationManagement/ApApplicationErrors_Blueprint/kOperationNotPermitted</ns0:POSSIBLE-AP-ERROR-REF>
+                        <ns0:POSSIBLE-AP-ERROR-REF DEST="AP-APPLICATION-ERROR">/AUTOSAR/UpdateAndConfigurationManagement/ApApplicationErrors_Blueprint/kNotAbleToRevertPackages</ns0:POSSIBLE-AP-ERROR-REF>
+                      </ns0:POSSIBLE-AP-ERROR-REFS>
+                    </ns0:CLIENT-SERVER-OPERATION>
+                    <ns0:CLIENT-SERVER-OPERATION>
+                      <ns0:SHORT-NAME>Cancel</ns0:SHORT-NAME>
+                      <ns0:DESC>
+                        <ns0:L-2 L="EN">This method aborts an ongoing processing of a Software Package.</ns0:L-2>
+                      </ns0:DESC>
+                      <ns0:INTRODUCTION>
+                        <ns0:TRACE>
+                          <ns0:SHORT-NAME>SWS_UCM_00351</ns0:SHORT-NAME>
+                          <ns0:TRACE-REFS>
+                            <ns0:TRACE-REF BASE="RS_UCM" DEST="TRACEABLE">RS_UCM_00020</ns0:TRACE-REF>
+                          </ns0:TRACE-REFS>
+                        </ns0:TRACE>
+                      </ns0:INTRODUCTION>
+                      <ns0:ARGUMENTS>
+                        <ns0:ARGUMENT-DATA-PROTOTYPE>
+                          <ns0:SHORT-NAME>id</ns0:SHORT-NAME>
+                          <ns0:DESC>
+                            <ns0:L-2 L="EN">The Transfer ID.</ns0:L-2>
+                          </ns0:DESC>
+                          <ns0:TYPE-TREF DEST="STD-CPP-IMPLEMENTATION-DATA-TYPE">/AUTOSAR/UpdateAndConfigurationManagement/ImplementationDataTypes_Blueprint/TransferIdType</ns0:TYPE-TREF>
+                          <ns0:DIRECTION>IN</ns0:DIRECTION>
+                        </ns0:ARGUMENT-DATA-PROTOTYPE>
+                      </ns0:ARGUMENTS>
+                      <ns0:FIRE-AND-FORGET>false</ns0:FIRE-AND-FORGET>
+                      <ns0:POSSIBLE-AP-ERROR-REFS>
+                        <ns0:POSSIBLE-AP-ERROR-REF DEST="AP-APPLICATION-ERROR">/AUTOSAR/UpdateAndConfigurationManagement/ApApplicationErrors_Blueprint/kOperationNotPermitted</ns0:POSSIBLE-AP-ERROR-REF>
+                        <ns0:POSSIBLE-AP-ERROR-REF DEST="AP-APPLICATION-ERROR">/AUTOSAR/UpdateAndConfigurationManagement/ApApplicationErrors_Blueprint/kTransferIdInvalid</ns0:POSSIBLE-AP-ERROR-REF>
+                      </ns0:POSSIBLE-AP-ERROR-REFS>
+                    </ns0:CLIENT-SERVER-OPERATION>
+                    <ns0:CLIENT-SERVER-OPERATION>
+                      <ns0:SHORT-NAME>Activate</ns0:SHORT-NAME>
+                      <ns0:DESC>
+                        <ns0:L-2 L="EN">This method activates the Software Clusters extracted from the processed Software Packages.</ns0:L-2>
+                      </ns0:DESC>
+                      <ns0:INTRODUCTION>
+                        <ns0:TRACE>
+                          <ns0:SHORT-NAME>SWS_UCM_00352</ns0:SHORT-NAME>
+                          <ns0:TRACE-REFS>
+                            <ns0:TRACE-REF BASE="RS_UCM" DEST="TRACEABLE">RS_UCM_00021</ns0:TRACE-REF>
+                            <ns0:TRACE-REF BASE="RS_UCM" DEST="TRACEABLE">RS_UCM_00030</ns0:TRACE-REF>
+                          </ns0:TRACE-REFS>
+                        </ns0:TRACE>
+                      </ns0:INTRODUCTION>
+                      <ns0:FIRE-AND-FORGET>false</ns0:FIRE-AND-FORGET>
+                      <ns0:POSSIBLE-AP-ERROR-REFS>
+                        <ns0:POSSIBLE-AP-ERROR-REF DEST="AP-APPLICATION-ERROR">/AUTOSAR/UpdateAndConfigurationManagement/ApApplicationErrors_Blueprint/kOperationNotPermitted</ns0:POSSIBLE-AP-ERROR-REF>
+                        <ns0:POSSIBLE-AP-ERROR-REF DEST="AP-APPLICATION-ERROR">/AUTOSAR/UpdateAndConfigurationManagement/ApApplicationErrors_Blueprint/kDependencyMissing</ns0:POSSIBLE-AP-ERROR-REF>
+                        <ns0:POSSIBLE-AP-ERROR-REF DEST="AP-APPLICATION-ERROR">/AUTOSAR/UpdateAndConfigurationManagement/ApApplicationErrors_Blueprint/kPersistencyAllocationFailed</ns0:POSSIBLE-AP-ERROR-REF>
+                        <ns0:POSSIBLE-AP-ERROR-REF DEST="AP-APPLICATION-ERROR">/AUTOSAR/UpdateAndConfigurationManagement/ApApplicationErrors_Blueprint/kUpdateSessionRejected</ns0:POSSIBLE-AP-ERROR-REF>
+                        <ns0:POSSIBLE-AP-ERROR-REF DEST="AP-APPLICATION-ERROR">/AUTOSAR/UpdateAndConfigurationManagement/ApApplicationErrors_Blueprint/kPrepareUpdateFailed</ns0:POSSIBLE-AP-ERROR-REF>
+                        <ns0:POSSIBLE-AP-ERROR-REF DEST="AP-APPLICATION-ERROR">/AUTOSAR/UpdateAndConfigurationManagement/ApApplicationErrors_Blueprint/kVerificationFailed</ns0:POSSIBLE-AP-ERROR-REF>
+                      </ns0:POSSIBLE-AP-ERROR-REFS>
+                    </ns0:CLIENT-SERVER-OPERATION>
+                    <ns0:CLIENT-SERVER-OPERATION>
+                      <ns0:SHORT-NAME>Rollback</ns0:SHORT-NAME>
+                      <ns0:DESC>
+                        <ns0:L-2 L="EN">Rollback the system to the state before the packages were processed.</ns0:L-2>
+                      </ns0:DESC>
+                      <ns0:INTRODUCTION>
+                        <ns0:TRACE>
+                          <ns0:SHORT-NAME>SWS_UCM_00353</ns0:SHORT-NAME>
+                          <ns0:TRACE-REFS>
+                            <ns0:TRACE-REF BASE="RS_UCM" DEST="TRACEABLE">RS_UCM_00008</ns0:TRACE-REF>
+                          </ns0:TRACE-REFS>
+                        </ns0:TRACE>
+                      </ns0:INTRODUCTION>
+                      <ns0:FIRE-AND-FORGET>false</ns0:FIRE-AND-FORGET>
+                      <ns0:POSSIBLE-AP-ERROR-REFS>
+                        <ns0:POSSIBLE-AP-ERROR-REF DEST="AP-APPLICATION-ERROR">/AUTOSAR/UpdateAndConfigurationManagement/ApApplicationErrors_Blueprint/kOperationNotPermitted</ns0:POSSIBLE-AP-ERROR-REF>
+                      </ns0:POSSIBLE-AP-ERROR-REFS>
+                    </ns0:CLIENT-SERVER-OPERATION>
+                    <ns0:CLIENT-SERVER-OPERATION>
+                      <ns0:SHORT-NAME>Finish</ns0:SHORT-NAME>
+                      <ns0:DESC>
+                        <ns0:L-2 L="EN">This method finishes the processing for the current set of processed Software Packages. It does a cleanup of all data of the processing including the sources of the Software Packages.</ns0:L-2>
+                      </ns0:DESC>
+                      <ns0:INTRODUCTION>
+                        <ns0:TRACE>
+                          <ns0:SHORT-NAME>SWS_UCM_00354</ns0:SHORT-NAME>
+                          <ns0:TRACE-REFS>
+                            <ns0:TRACE-REF BASE="RS_UCM" DEST="TRACEABLE">RS_UCM_00015</ns0:TRACE-REF>
+                          </ns0:TRACE-REFS>
+                        </ns0:TRACE>
+                      </ns0:INTRODUCTION>
+                      <ns0:FIRE-AND-FORGET>false</ns0:FIRE-AND-FORGET>
+                      <ns0:POSSIBLE-AP-ERROR-REFS>
+                        <ns0:POSSIBLE-AP-ERROR-REF DEST="AP-APPLICATION-ERROR">/AUTOSAR/UpdateAndConfigurationManagement/ApApplicationErrors_Blueprint/kOperationNotPermitted</ns0:POSSIBLE-AP-ERROR-REF>
+                      </ns0:POSSIBLE-AP-ERROR-REFS>
+                    </ns0:CLIENT-SERVER-OPERATION>
+                    <ns0:CLIENT-SERVER-OPERATION>
+                      <ns0:SHORT-NAME>GetHistory</ns0:SHORT-NAME>
+                      <ns0:DESC>
+                        <ns0:L-2 L="EN">Getter method to retrieve all actions that have been performed by UCM.</ns0:L-2>
+                      </ns0:DESC>
+                      <ns0:INTRODUCTION>
+                        <ns0:TRACE>
+                          <ns0:SHORT-NAME>SWS_UCM_00355</ns0:SHORT-NAME>
+                          <ns0:TRACE-REFS>
+                            <ns0:TRACE-REF BASE="RS_UCM" DEST="TRACEABLE">RS_UCM_00032</ns0:TRACE-REF>
+                          </ns0:TRACE-REFS>
+                        </ns0:TRACE>
+                      </ns0:INTRODUCTION>
+                      <ns0:ARGUMENTS>
+                        <ns0:ARGUMENT-DATA-PROTOTYPE>
+                          <ns0:SHORT-NAME>timestampGE</ns0:SHORT-NAME>
+                          <ns0:DESC>
+                            <ns0:L-2 L="EN">Earliest timestamp (inclusive)</ns0:L-2>
+                          </ns0:DESC>
+                          <ns0:TYPE-TREF DEST="STD-CPP-IMPLEMENTATION-DATA-TYPE">/AUTOSAR/StdTypes/uint64_t</ns0:TYPE-TREF>
+                          <ns0:DIRECTION>IN</ns0:DIRECTION>
+                        </ns0:ARGUMENT-DATA-PROTOTYPE>
+                        <ns0:ARGUMENT-DATA-PROTOTYPE>
+                          <ns0:SHORT-NAME>timestampLT</ns0:SHORT-NAME>
+                          <ns0:DESC>
+                            <ns0:L-2 L="EN">Latest timestamp (exclusive)</ns0:L-2>
+                          </ns0:DESC>
+                          <ns0:TYPE-TREF DEST="STD-CPP-IMPLEMENTATION-DATA-TYPE">/AUTOSAR/StdTypes/uint64_t</ns0:TYPE-TREF>
+                          <ns0:DIRECTION>IN</ns0:DIRECTION>
+                        </ns0:ARGUMENT-DATA-PROTOTYPE>
+                        <ns0:ARGUMENT-DATA-PROTOTYPE>
+                          <ns0:SHORT-NAME>history</ns0:SHORT-NAME>
+                          <ns0:DESC>
+                            <ns0:L-2 L="EN">The history of all actions that have been performed by UCM.</ns0:L-2>
+                          </ns0:DESC>
+                          <ns0:TYPE-TREF DEST="STD-CPP-IMPLEMENTATION-DATA-TYPE">/AUTOSAR/UpdateAndConfigurationManagement/ImplementationDataTypes_Blueprint/HistoryVectorType</ns0:TYPE-TREF>
+                          <ns0:DIRECTION>OUT</ns0:DIRECTION>
+                        </ns0:ARGUMENT-DATA-PROTOTYPE>
+                      </ns0:ARGUMENTS>
+                      <ns0:FIRE-AND-FORGET>false</ns0:FIRE-AND-FORGET>
+                    </ns0:CLIENT-SERVER-OPERATION>
+                    <ns0:CLIENT-SERVER-OPERATION>
+                      <ns0:SHORT-NAME>GetSwClusterChangeInfo</ns0:SHORT-NAME>
+                      <ns0:DESC>
+                        <ns0:L-2 L="EN">This method returns a list pending changes to the set of SoftwareClusters on the adaptive platform. The returned list includes all SoftwareClusters that are to be added, updated or removed. The list of changes is extended in the course of processing Software Packages.</ns0:L-2>
+                      </ns0:DESC>
+                      <ns0:INTRODUCTION>
+                        <ns0:TRACE>
+                          <ns0:SHORT-NAME>SWS_UCM_00356</ns0:SHORT-NAME>
+                          <ns0:TRACE-REFS>
+                            <ns0:TRACE-REF BASE="RS_UCM" DEST="TRACEABLE">RS_UCM_00011</ns0:TRACE-REF>
+                            <ns0:TRACE-REF BASE="RS_UCM" DEST="TRACEABLE">RS_UCM_00018</ns0:TRACE-REF>
+                          </ns0:TRACE-REFS>
+                        </ns0:TRACE>
+                      </ns0:INTRODUCTION>
+                      <ns0:ARGUMENTS>
+                        <ns0:ARGUMENT-DATA-PROTOTYPE>
+                          <ns0:SHORT-NAME>swInfo</ns0:SHORT-NAME>
+                          <ns0:DESC>
+                            <ns0:L-2 L="EN">List of SoftwareClusters that are in state kAdded,kUpdating or kRemoved.</ns0:L-2>
+                          </ns0:DESC>
+                          <ns0:TYPE-TREF DEST="STD-CPP-IMPLEMENTATION-DATA-TYPE">/AUTOSAR/UpdateAndConfigurationManagement/ImplementationDataTypes_Blueprint/SwClusterInfoVectorType</ns0:TYPE-TREF>
+                          <ns0:DIRECTION>OUT</ns0:DIRECTION>
+                        </ns0:ARGUMENT-DATA-PROTOTYPE>
+                      </ns0:ARGUMENTS>
+                      <ns0:FIRE-AND-FORGET>false</ns0:FIRE-AND-FORGET>
+                    </ns0:CLIENT-SERVER-OPERATION>
+                    <ns0:CLIENT-SERVER-OPERATION>
+                      <ns0:SHORT-NAME>GetSwClusterInfo</ns0:SHORT-NAME>
+                      <ns0:DESC>
+                        <ns0:L-2 L="EN">This method returns a list with information of all SoftwareClusters that are in state kPresent.</ns0:L-2>
+                      </ns0:DESC>
+                      <ns0:INTRODUCTION>
+                        <ns0:TRACE>
+                          <ns0:SHORT-NAME>SWS_UCM_00357</ns0:SHORT-NAME>
+                          <ns0:TRACE-REFS>
+                            <ns0:TRACE-REF BASE="RS_UCM" DEST="TRACEABLE">RS_UCM_00002</ns0:TRACE-REF>
+                          </ns0:TRACE-REFS>
+                        </ns0:TRACE>
+                      </ns0:INTRODUCTION>
+                      <ns0:ARGUMENTS>
+                        <ns0:ARGUMENT-DATA-PROTOTYPE>
+                          <ns0:SHORT-NAME>swInfo</ns0:SHORT-NAME>
+                          <ns0:DESC>
+                            <ns0:L-2 L="EN">List of installed SoftwareClusters that are in state kPresent.</ns0:L-2>
+                          </ns0:DESC>
+                          <ns0:TYPE-TREF DEST="STD-CPP-IMPLEMENTATION-DATA-TYPE">/AUTOSAR/UpdateAndConfigurationManagement/ImplementationDataTypes_Blueprint/SwClusterInfoVectorType</ns0:TYPE-TREF>
+                          <ns0:DIRECTION>OUT</ns0:DIRECTION>
+                        </ns0:ARGUMENT-DATA-PROTOTYPE>
+                      </ns0:ARGUMENTS>
+                      <ns0:FIRE-AND-FORGET>false</ns0:FIRE-AND-FORGET>
+                    </ns0:CLIENT-SERVER-OPERATION>
+                    <ns0:CLIENT-SERVER-OPERATION>
+                      <ns0:SHORT-NAME>GetSwClusterManifestInfo</ns0:SHORT-NAME>
+                      <ns0:DESC>
+                        <ns0:L-2 L="EN">This method returns the general information of a Software Cluster that are in state kPresent.</ns0:L-2>
+                      </ns0:DESC>
+                      <ns0:INTRODUCTION>
+                        <ns0:TRACE>
+                          <ns0:SHORT-NAME>SWS_UCM_00358</ns0:SHORT-NAME>
+                          <ns0:TRACE-REFS>
+                            <ns0:TRACE-REF BASE="RS_UCM" DEST="TRACEABLE">RS_UCM_00002</ns0:TRACE-REF>
+                          </ns0:TRACE-REFS>
+                        </ns0:TRACE>
+                      </ns0:INTRODUCTION>
+                      <ns0:ARGUMENTS>
+                        <ns0:ARGUMENT-DATA-PROTOTYPE>
+                          <ns0:SHORT-NAME>swClusterName</ns0:SHORT-NAME>
+                          <ns0:DESC>
+                            <ns0:L-2 L="EN">Name of the Software Cluster that is in state kPresent.</ns0:L-2>
+                          </ns0:DESC>
+                          <ns0:TYPE-TREF DEST="STD-CPP-IMPLEMENTATION-DATA-TYPE">/AUTOSAR/UpdateAndConfigurationManagement/ImplementationDataTypes_Blueprint/SwClusterNameType</ns0:TYPE-TREF>
+                          <ns0:DIRECTION>IN</ns0:DIRECTION>
+                        </ns0:ARGUMENT-DATA-PROTOTYPE>
+                        <ns0:ARGUMENT-DATA-PROTOTYPE>
+                          <ns0:SHORT-NAME>swInfo</ns0:SHORT-NAME>
+                          <ns0:DESC>
+                            <ns0:L-2 L="EN">Manifest information of Software Cluster at state kPresent.</ns0:L-2>
+                          </ns0:DESC>
+                          <ns0:TYPE-TREF DEST="STD-CPP-IMPLEMENTATION-DATA-TYPE">/AUTOSAR/UpdateAndConfigurationManagement/ImplementationDataTypes_Blueprint/SwClusterManifestInfoType</ns0:TYPE-TREF>
+                          <ns0:DIRECTION>OUT</ns0:DIRECTION>
+                        </ns0:ARGUMENT-DATA-PROTOTYPE>
+                      </ns0:ARGUMENTS>
+                      <ns0:FIRE-AND-FORGET>false</ns0:FIRE-AND-FORGET>
+                    </ns0:CLIENT-SERVER-OPERATION>
+                    <ns0:CLIENT-SERVER-OPERATION>
+                      <ns0:SHORT-NAME>GetSwPackages</ns0:SHORT-NAME>
+                      <ns0:DESC>
+                        <ns0:L-2 L="EN">This method returns the Software Packages that available in UCM.</ns0:L-2>
+                      </ns0:DESC>
+                      <ns0:INTRODUCTION>
+                        <ns0:TRACE>
+                          <ns0:SHORT-NAME>SWS_UCM_00359</ns0:SHORT-NAME>
+                          <ns0:TRACE-REFS>
+                            <ns0:TRACE-REF BASE="RS_UCM" DEST="TRACEABLE">RS_UCM_00011</ns0:TRACE-REF>
+                            <ns0:TRACE-REF BASE="RS_UCM" DEST="TRACEABLE">RS_UCM_00018</ns0:TRACE-REF>
+                          </ns0:TRACE-REFS>
+                        </ns0:TRACE>
+                      </ns0:INTRODUCTION>
+                      <ns0:ARGUMENTS>
+                        <ns0:ARGUMENT-DATA-PROTOTYPE>
+                          <ns0:SHORT-NAME>packages</ns0:SHORT-NAME>
+                          <ns0:DESC>
+                            <ns0:L-2 L="EN">List of Software Packages.</ns0:L-2>
+                          </ns0:DESC>
+                          <ns0:TYPE-TREF DEST="STD-CPP-IMPLEMENTATION-DATA-TYPE">/AUTOSAR/UpdateAndConfigurationManagement/ImplementationDataTypes_Blueprint/SwPackageInfoVectorType</ns0:TYPE-TREF>
+                          <ns0:DIRECTION>OUT</ns0:DIRECTION>
+                        </ns0:ARGUMENT-DATA-PROTOTYPE>
+                      </ns0:ARGUMENTS>
+                      <ns0:FIRE-AND-FORGET>false</ns0:FIRE-AND-FORGET>
+                    </ns0:CLIENT-SERVER-OPERATION>
+                    <ns0:CLIENT-SERVER-OPERATION>
+                      <ns0:SHORT-NAME>GetProgress</ns0:SHORT-NAME>
+                      <ns0:DESC>
+                        <ns0:L-2 L="EN">Get the progress information of the currently active state in the Package Management state machine.</ns0:L-2>
+                      </ns0:DESC>
+                      <ns0:INTRODUCTION>
+                        <ns0:TRACE>
+                          <ns0:SHORT-NAME>SWS_UCM_00360</ns0:SHORT-NAME>
+                          <ns0:TRACE-REFS>
+                            <ns0:TRACE-REF BASE="RS_UCM" DEST="TRACEABLE">RS_UCM_00011</ns0:TRACE-REF>
+                            <ns0:TRACE-REF BASE="RS_UCM" DEST="TRACEABLE">RS_UCM_00018</ns0:TRACE-REF>
+                          </ns0:TRACE-REFS>
+                        </ns0:TRACE>
+                      </ns0:INTRODUCTION>
+                      <ns0:ARGUMENTS>
+                        <ns0:ARGUMENT-DATA-PROTOTYPE>
+                          <ns0:SHORT-NAME>progressInformation</ns0:SHORT-NAME>
+                          <ns0:DESC>
+                            <ns0:L-2 L="EN">The progress information of the current active state in the Package Management state machine.</ns0:L-2>
+                          </ns0:DESC>
+                          <ns0:TYPE-TREF DEST="STD-CPP-IMPLEMENTATION-DATA-TYPE">/AUTOSAR/UpdateAndConfigurationManagement/ImplementationDataTypes_Blueprint/ProgressInformationType</ns0:TYPE-TREF>
+                          <ns0:DIRECTION>OUT</ns0:DIRECTION>
+                          <ns0:VARIATION-POINT>
+                            <ns0:BLUEPRINT-CONDITION>
+                              <ns0:NOTE NOTE-TYPE="INSTRUCTION">
+                                <ns0:P SI="Variation">
+                                  <ns0:L-1 L="EN">Structure containing UCM state and its progress and estimated duration.</ns0:L-1>
+                                </ns0:P>
+                              </ns0:NOTE>
+                            </ns0:BLUEPRINT-CONDITION>
+                          </ns0:VARIATION-POINT>
+                        </ns0:ARGUMENT-DATA-PROTOTYPE>
+                      </ns0:ARGUMENTS>
+                      <ns0:FIRE-AND-FORGET>false</ns0:FIRE-AND-FORGET>
+                    </ns0:CLIENT-SERVER-OPERATION>
+                    <ns0:CLIENT-SERVER-OPERATION>
+                      <ns0:SHORT-NAME>Suspend</ns0:SHORT-NAME>
+                      <ns0:DESC>
+                        <ns0:L-2 L="EN">This method suspends ongoing time consuming actions or actions related to specific states.</ns0:L-2>
+                      </ns0:DESC>
+                      <ns0:INTRODUCTION>
+                        <ns0:TRACE>
+                          <ns0:SHORT-NAME>SWS_UCM_00397</ns0:SHORT-NAME>
+                          <ns0:TRACE-REFS>
+                            <ns0:TRACE-REF BASE="RS_UCM" DEST="TRACEABLE">RS_UCM_00047</ns0:TRACE-REF>
+                          </ns0:TRACE-REFS>
+                        </ns0:TRACE>
+                      </ns0:INTRODUCTION>
+                      <ns0:FIRE-AND-FORGET>false</ns0:FIRE-AND-FORGET>
+                      <ns0:POSSIBLE-AP-ERROR-REFS>
+                        <ns0:POSSIBLE-AP-ERROR-REF DEST="AP-APPLICATION-ERROR">/AUTOSAR/UpdateAndConfigurationManagement/ApApplicationErrors_Blueprint/kOperationNotPermitted</ns0:POSSIBLE-AP-ERROR-REF>
+                      </ns0:POSSIBLE-AP-ERROR-REFS>
+                    </ns0:CLIENT-SERVER-OPERATION>
+                    <ns0:CLIENT-SERVER-OPERATION>
+                      <ns0:SHORT-NAME>Resume</ns0:SHORT-NAME>
+                      <ns0:DESC>
+                        <ns0:L-2 L="EN">This method resumes ongoing time consuming actions or actions related to specific states.</ns0:L-2>
+                      </ns0:DESC>
+                      <ns0:INTRODUCTION>
+                        <ns0:TRACE>
+                          <ns0:SHORT-NAME>SWS_UCM_00398</ns0:SHORT-NAME>
+                          <ns0:TRACE-REFS>
+                            <ns0:TRACE-REF BASE="RS_UCM" DEST="TRACEABLE">RS_UCM_00047</ns0:TRACE-REF>
+                          </ns0:TRACE-REFS>
+                        </ns0:TRACE>
+                      </ns0:INTRODUCTION>
+                      <ns0:FIRE-AND-FORGET>false</ns0:FIRE-AND-FORGET>
+                      <ns0:POSSIBLE-AP-ERROR-REFS>
+                        <ns0:POSSIBLE-AP-ERROR-REF DEST="AP-APPLICATION-ERROR">/AUTOSAR/UpdateAndConfigurationManagement/ApApplicationErrors_Blueprint/kOperationNotPermitted</ns0:POSSIBLE-AP-ERROR-REF>
+                      </ns0:POSSIBLE-AP-ERROR-REFS>
+                    </ns0:CLIENT-SERVER-OPERATION>
+                  </ns0:METHODS>
+                </ns0:SERVICE-INTERFACE>
+              </ns0:ELEMENTS>
+            </ns0:AR-PACKAGE>
+          </ns0:AR-PACKAGES>
+        </ns0:AR-PACKAGE>
+      </ns0:AR-PACKAGES>
+    </ns0:AR-PACKAGE>
+  </ns0:AR-PACKAGES>
+</ns0:AUTOSAR>

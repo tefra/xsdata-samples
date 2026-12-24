@@ -57,10 +57,13 @@ class NonqueuedSenderComSpec:
         values shall be dealt with.
     :ivar network_representation: A networkRepresentation is used to
         define how the dataElement is mapped to a communication bus.
+        This aggregation contains a variation point although it is not
+        variant. Therefore, this variation point shall not exist in
+        models. See constr_2638.
     :ivar sender_intent: This attribute represents the expressed intent
-        of the client. The client may decide to claim that existing
+        of the sender. The sender may decide to claim that existing
         resources of a ServiceInterface are expressly not used by this
-        specific client. The conceptual background of this claim may be
+        specific sender. The conceptual background of this claim may be
         driven by security, safety, etc.
     :ivar transmission_acknowledge: Requested transmission
         acknowledgement for data element.
@@ -73,7 +76,10 @@ class NonqueuedSenderComSpec:
     :ivar data_filter: The applicable filter algorithm for filtering the
         value of the corresponding dataElement.
     :ivar init_value: Initial value to be sent if sender component is
-        not yet fully initialized, but receiver needs data already.
+        not yet fully initialized, but receiver needs data already. This
+        aggregation contains a variation point although it is not
+        variant. Therefore, this variation point shall not exist in
+        models. See constr_2638.
     :ivar s: Checksum calculated by the user's tool environment for an
         ArObject. May be used in an own tool environment to determine if
         an ArObject has changed. The checksum has no semantic meaning

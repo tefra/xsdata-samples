@@ -51,7 +51,10 @@ class SoAdRoutingGroup:
         Values). These are not intended as documentation but are mere
         design notes.
     :ivar variation_point: This element was generated/modified due to an
-        atpVariation stereotype.
+        atpVariation stereotype. Applicable for: ARPackage.element Not
+        Applicable for:
+        DiagnosticMasterToSlaveEventMappingSet.masterToSlaveEventMapping
+        Not Applicable for: FlexrayArTpChannel.pduPool
     :ivar event_group_control_type: This attribute defines the type of a
         RoutingGroup. There are RoutingGroups that activate the data
         path for unicast or multicast events of an event group. And

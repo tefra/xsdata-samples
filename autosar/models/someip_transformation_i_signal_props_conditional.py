@@ -18,6 +18,9 @@ from .tlv_data_id_definition import TlvDataIdDefinition
 from .tlv_data_id_definition_set_subtypes_enum import (
     TlvDataIdDefinitionSetSubtypesEnum,
 )
+from .transformation_i_signal_props_ident import (
+    TransformationISignalPropsIdent,
+)
 from .transformation_technology_subtypes_enum import (
     TransformationTechnologySubtypesEnum,
 )
@@ -36,6 +39,9 @@ class SomeipTransformationISignalPropsConditional:
         the responsibility of the application.
     :ivar data_prototype_transformation_propss: Fine granular modeling
         of TransfromationProps on the level of DataPrototypes.
+    :ivar ident: This adds the ability to add a shortName to
+        TransformationISignalProps. Please note that the short-name
+        needs to be provided if the splitable mechanism is used.
     :ivar transformer_ref: Reference to the TransformationTechnology
         description that contains transformer specific and ISignal
         independent configuration properties.
@@ -127,6 +133,14 @@ class SomeipTransformationISignalPropsConditional:
         default=None,
         metadata={
             "name": "DATA-PROTOTYPE-TRANSFORMATION-PROPSS",
+            "type": "Element",
+            "namespace": "http://autosar.org/schema/r4.0",
+        },
+    )
+    ident: TransformationISignalPropsIdent | None = field(
+        default=None,
+        metadata={
+            "name": "IDENT",
             "type": "Element",
             "namespace": "http://autosar.org/schema/r4.0",
         },

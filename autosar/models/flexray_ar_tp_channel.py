@@ -94,7 +94,9 @@ class FlexrayArTpChannel:
         channel either references all NPdus of such a pool, or none.
     :ivar pdu_pools: Please note that this aggregation is deprecated and
         will be removed in future. The nPdu reference will be used
-        instead.
+        instead. This aggregation contains a variation point although it
+        is not variant. Therefore, this variation point shall not exist
+        in models. See constr_2638.
     :ivar time_br: This attribute defines the time in seconds between
         receiving the last CF of a block or an FF-x (or SF-x) and
         sending out an FC or AF.
@@ -138,7 +140,8 @@ class FlexrayArTpChannel:
         Please note that this attribute is deprecated and will be
         removed in future.
     :ivar variation_point: This element was generated/modified due to an
-        atpVariation stereotype.
+        atpVariation stereotype. Applicable for:
+        FlexrayArTpConfig.tpChannel
     :ivar s: Checksum calculated by the user's tool environment for an
         ArObject. May be used in an own tool environment to determine if
         an ArObject has changed. The checksum has no semantic meaning

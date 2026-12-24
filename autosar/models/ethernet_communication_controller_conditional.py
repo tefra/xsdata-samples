@@ -2,6 +2,9 @@ from __future__ import annotations
 
 from dataclasses import dataclass, field
 
+from .abstract_can_communication_controller_subtypes_enum import (
+    AbstractCanCommunicationControllerSubtypesEnum,
+)
 from .admin_data import VariationPoint
 from .boolean import Boolean
 from .coupling_port import CouplingPort
@@ -9,6 +12,7 @@ from .ethernet_mac_layer_type_enum import EthernetMacLayerTypeEnum
 from .integer import Integer
 from .mac_address_string import MacAddressString
 from .positive_integer import PositiveInteger
+from .ref import Ref
 from .time_value import TimeValue
 
 __NAMESPACE__ = "http://autosar.org/schema/r4.0"
@@ -24,8 +28,17 @@ class EthernetCommunicationControllerConditional:
         possible FALSE: wake up is not supported Note: If
         wakeUpByControllerSupported is set to TRUE the feature shall be
         supported by both hardware and basic software.
+    :ivar can_xl_config_ref: If the Ethernet frames handled by this
+        EthernetCommunicationController are to be tunneled through CAN
+        XL, then this reference shall refer to the
+        AbstractCanCommunicationController that aggregates the
+        CanControllerXlConfiguration of the physical CAN XL channel to
+        be used for tunneling.
     :ivar coupling_ports: Optional CouplingPort that can be used to
-        connect the ECU to a CouplingElement (e.g. a switch).
+        connect the ECU to a CouplingElement (e.g. a switch). This
+        aggregation contains a variation point although it is not
+        variant. Therefore, this variation point shall not exist in
+        models. See constr_2638.
     :ivar mac_layer_type: Specifies the mac layer type of the ethernet
         controller.
     :ivar mac_unicast_address: Media Access Control address (MAC
@@ -70,6 +83,16 @@ class EthernetCommunicationControllerConditional:
         default=None,
         metadata={
             "name": "WAKE-UP-BY-CONTROLLER-SUPPORTED",
+            "type": "Element",
+            "namespace": "http://autosar.org/schema/r4.0",
+        },
+    )
+    can_xl_config_ref: (
+        EthernetCommunicationControllerConditional.CanXlConfigRef | None
+    ) = field(
+        default=None,
+        metadata={
+            "name": "CAN-XL-CONFIG-REF",
             "type": "Element",
             "namespace": "http://autosar.org/schema/r4.0",
         },
@@ -163,6 +186,15 @@ class EthernetCommunicationControllerConditional:
             "pattern": r"([0-9]{4}-[0-9]{2}-[0-9]{2})(T[0-9]{2}:[0-9]{2}:[0-9]{2}(Z|([+\-][0-9]{2}:[0-9]{2})))?",
         },
     )
+
+    @dataclass(kw_only=True)
+    class CanXlConfigRef(Ref):
+        dest: AbstractCanCommunicationControllerSubtypesEnum = field(
+            metadata={
+                "name": "DEST",
+                "type": "Attribute",
+            }
+        )
 
     @dataclass(kw_only=True)
     class CouplingPorts:

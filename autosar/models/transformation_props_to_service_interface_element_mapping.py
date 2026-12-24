@@ -6,6 +6,7 @@ from .admin_data import (
     AdminData,
     Annotation,
     DocumentationBlock,
+    VariationPoint,
 )
 from .category_string import CategoryString
 from .client_server_operation_subtypes_enum import (
@@ -21,6 +22,7 @@ from .tlv_data_id_definition_set_subtypes_enum import (
     TlvDataIdDefinitionSetSubtypesEnum,
 )
 from .transformation_props_subtypes_enum import TransformationPropsSubtypesEnum
+from .trigger_subtypes_enum import TriggerSubtypesEnum
 from .variable_data_prototype_subtypes_enum import (
     VariableDataPrototypeSubtypesEnum,
 )
@@ -62,17 +64,28 @@ class TransformationPropsToServiceInterfaceElementMapping:
         defining a model element (e.g. the ECU Configuration Parameter
         Values). These are not intended as documentation but are mere
         design notes.
+    :ivar variation_point: This element was generated/modified due to an
+        atpVariation stereotype. Applicable for: ARPackage.element Not
+        Applicable for:
+        DiagnosticMasterToSlaveEventMappingSet.masterToSlaveEventMapping
+        Not Applicable for: FlexrayArTpChannel.pduPool
     :ivar event_refs: This represents the reference to one or several
         events of one ServiceInterface.
     :ivar field_refs: This represents the reference to one or several
         fields of one ServiceInterface.
+    :ivar method_call_refs: This represents the reference to one or
+        several method calls of one ServiceInterface.
     :ivar method_refs: This represents the reference to one or several
         methods of one ServiceInterface.
+    :ivar method_return_refs: This represents the reference to one or
+        several method return of one ServiceInterface.
     :ivar tlv_data_id_definition_refs: This reference identifies the
         TlvDataIdDefinitions relevant for the enclosing
         TransformationPropsToServiceInterfaceMapping.
     :ivar transformation_props_ref: This represents the reference to the
         applicable Serialization properties.
+    :ivar trigger_refs: This represents the reference to one or several
+        triggers of one ServiceInterface.
     :ivar s: Checksum calculated by the user's tool environment for an
         ArObject. May be used in an own tool environment to determine if
         an ArObject has changed. The checksum has no semantic meaning
@@ -173,6 +186,14 @@ class TransformationPropsToServiceInterfaceElementMapping:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
+    variation_point: VariationPoint | None = field(
+        default=None,
+        metadata={
+            "name": "VARIATION-POINT",
+            "type": "Element",
+            "namespace": "http://autosar.org/schema/r4.0",
+        },
+    )
     event_refs: (
         TransformationPropsToServiceInterfaceElementMapping.EventRefs | None
     ) = field(
@@ -193,12 +214,34 @@ class TransformationPropsToServiceInterfaceElementMapping:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
+    method_call_refs: (
+        TransformationPropsToServiceInterfaceElementMapping.MethodCallRefs
+        | None
+    ) = field(
+        default=None,
+        metadata={
+            "name": "METHOD-CALL-REFS",
+            "type": "Element",
+            "namespace": "http://autosar.org/schema/r4.0",
+        },
+    )
     method_refs: (
         TransformationPropsToServiceInterfaceElementMapping.MethodRefs | None
     ) = field(
         default=None,
         metadata={
             "name": "METHOD-REFS",
+            "type": "Element",
+            "namespace": "http://autosar.org/schema/r4.0",
+        },
+    )
+    method_return_refs: (
+        TransformationPropsToServiceInterfaceElementMapping.MethodReturnRefs
+        | None
+    ) = field(
+        default=None,
+        metadata={
+            "name": "METHOD-RETURN-REFS",
             "type": "Element",
             "namespace": "http://autosar.org/schema/r4.0",
         },
@@ -221,6 +264,16 @@ class TransformationPropsToServiceInterfaceElementMapping:
         default=None,
         metadata={
             "name": "TRANSFORMATION-PROPS-REF",
+            "type": "Element",
+            "namespace": "http://autosar.org/schema/r4.0",
+        },
+    )
+    trigger_refs: (
+        TransformationPropsToServiceInterfaceElementMapping.TriggerRefs | None
+    ) = field(
+        default=None,
+        metadata={
+            "name": "TRIGGER-REFS",
             "type": "Element",
             "namespace": "http://autosar.org/schema/r4.0",
         },
@@ -315,6 +368,28 @@ class TransformationPropsToServiceInterfaceElementMapping:
             )
 
     @dataclass(kw_only=True)
+    class MethodCallRefs:
+        method_call_ref: list[
+            TransformationPropsToServiceInterfaceElementMapping.MethodCallRefs.MethodCallRef
+        ] = field(
+            default_factory=list,
+            metadata={
+                "name": "METHOD-CALL-REF",
+                "type": "Element",
+                "namespace": "http://autosar.org/schema/r4.0",
+            },
+        )
+
+        @dataclass(kw_only=True)
+        class MethodCallRef(Ref):
+            dest: ClientServerOperationSubtypesEnum = field(
+                metadata={
+                    "name": "DEST",
+                    "type": "Attribute",
+                }
+            )
+
+    @dataclass(kw_only=True)
     class MethodRefs:
         method_ref: list[
             TransformationPropsToServiceInterfaceElementMapping.MethodRefs.MethodRef
@@ -329,6 +404,28 @@ class TransformationPropsToServiceInterfaceElementMapping:
 
         @dataclass(kw_only=True)
         class MethodRef(Ref):
+            dest: ClientServerOperationSubtypesEnum = field(
+                metadata={
+                    "name": "DEST",
+                    "type": "Attribute",
+                }
+            )
+
+    @dataclass(kw_only=True)
+    class MethodReturnRefs:
+        method_return_ref: list[
+            TransformationPropsToServiceInterfaceElementMapping.MethodReturnRefs.MethodReturnRef
+        ] = field(
+            default_factory=list,
+            metadata={
+                "name": "METHOD-RETURN-REF",
+                "type": "Element",
+                "namespace": "http://autosar.org/schema/r4.0",
+            },
+        )
+
+        @dataclass(kw_only=True)
+        class MethodReturnRef(Ref):
             dest: ClientServerOperationSubtypesEnum = field(
                 metadata={
                     "name": "DEST",
@@ -366,3 +463,25 @@ class TransformationPropsToServiceInterfaceElementMapping:
                 "type": "Attribute",
             }
         )
+
+    @dataclass(kw_only=True)
+    class TriggerRefs:
+        trigger_ref: list[
+            TransformationPropsToServiceInterfaceElementMapping.TriggerRefs.TriggerRef
+        ] = field(
+            default_factory=list,
+            metadata={
+                "name": "TRIGGER-REF",
+                "type": "Element",
+                "namespace": "http://autosar.org/schema/r4.0",
+            },
+        )
+
+        @dataclass(kw_only=True)
+        class TriggerRef(Ref):
+            dest: TriggerSubtypesEnum = field(
+                metadata={
+                    "name": "DEST",
+                    "type": "Attribute",
+                }
+            )

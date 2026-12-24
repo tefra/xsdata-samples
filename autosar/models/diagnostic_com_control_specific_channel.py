@@ -5,6 +5,9 @@ from dataclasses import dataclass, field
 from .communication_cluster_subtypes_enum import (
     CommunicationClusterSubtypesEnum,
 )
+from .ethernet_physical_channel_subtypes_enum import (
+    EthernetPhysicalChannelSubtypesEnum,
+)
 from .positive_integer import PositiveInteger
 from .ref import Ref
 
@@ -19,7 +22,9 @@ class DiagnosticComControlSpecificChannel:
     "communication control".
 
     :ivar specific_channel_ref: This represents the affected
-        CommunicationClusters in the role specificChannel
+        CommunicationCluster in the role specificChannel
+    :ivar specific_physical_channel_ref: This represents the affected
+        specific EthernetPhysicalChannel.
     :ivar subnet_number: This represents the applicable subnet number
         (which is an arbitrary number ranging from 1..14)
     :ivar s: Checksum calculated by the user's tool environment for an
@@ -43,6 +48,16 @@ class DiagnosticComControlSpecificChannel:
         default=None,
         metadata={
             "name": "SPECIFIC-CHANNEL-REF",
+            "type": "Element",
+            "namespace": "http://autosar.org/schema/r4.0",
+        },
+    )
+    specific_physical_channel_ref: (
+        DiagnosticComControlSpecificChannel.SpecificPhysicalChannelRef | None
+    ) = field(
+        default=None,
+        metadata={
+            "name": "SPECIFIC-PHYSICAL-CHANNEL-REF",
             "type": "Element",
             "namespace": "http://autosar.org/schema/r4.0",
         },
@@ -74,6 +89,15 @@ class DiagnosticComControlSpecificChannel:
     @dataclass(kw_only=True)
     class SpecificChannelRef(Ref):
         dest: CommunicationClusterSubtypesEnum = field(
+            metadata={
+                "name": "DEST",
+                "type": "Attribute",
+            }
+        )
+
+    @dataclass(kw_only=True)
+    class SpecificPhysicalChannelRef(Ref):
+        dest: EthernetPhysicalChannelSubtypesEnum = field(
             metadata={
                 "name": "DEST",
                 "type": "Attribute",

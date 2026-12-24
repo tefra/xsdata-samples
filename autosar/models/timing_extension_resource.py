@@ -53,17 +53,11 @@ class TimingExtensionResource:
         Values). These are not intended as documentation but are mere
         design notes.
     :ivar timing_arguments: This refers to an instance reference of an
-        argument of an operation call. The upper multiplicity of this
-        role has been increased to * due to resolving an atpVariation
-        stereotype. The previous value was -1.
+        argument of an operation call.
     :ivar timing_modes: This refers to an instance reference of a mode
-        declaration. The upper multiplicity of this role has been
-        increased to * due to resolving an atpVariation stereotype. The
-        previous value was -1.
+        declaration.
     :ivar timing_variables: This refers to an instance reference of a
-        variable. The upper multiplicity of this role has been increased
-        to * due to resolving an atpVariation stereotype. The previous
-        value was -1.
+        variable.
     :ivar s: Checksum calculated by the user's tool environment for an
         ArObject. May be used in an own tool environment to determine if
         an ArObject has changed. The checksum has no semantic meaning

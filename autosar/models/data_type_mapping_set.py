@@ -26,11 +26,13 @@ __NAMESPACE__ = "http://autosar.org/schema/r4.0"
 @dataclass(kw_only=True)
 class DataTypeMappingSet:
     """
-    This class represents a list of mappings between ApplicationDataTypes
-    and ImplementationDataTypes.
+    This class represents a list of mappings between
+    [ARMetaClass{ApplicationDataType}]s and
+    [ARMetaClass{ImplementationDataType}]s.
 
-    In addition, it can contain mappings between ImplementationDataTypes
-    and ModeDeclarationGroups.
+    In addition, it can contain mappings between
+    [ARMetaClass{ImplementationDataType}]s and
+    [ARMetaClass{ModeDeclarationGroup}]s.
 
     :ivar short_name: This specifies an identifying shortName for the
         object. It needs to be unique within its context and is intended
@@ -58,9 +60,12 @@ class DataTypeMappingSet:
         Values). These are not intended as documentation but are mere
         design notes.
     :ivar variation_point: This element was generated/modified due to an
-        atpVariation stereotype.
+        atpVariation stereotype. Applicable for: ARPackage.element Not
+        Applicable for:
+        DiagnosticMasterToSlaveEventMappingSet.masterToSlaveEventMapping
+        Not Applicable for: FlexrayArTpChannel.pduPool
     :ivar blueprint_policys: This role indicates whether the
-        blueprintable element will be modifiable or not motifiable.
+        blueprintable element will be modifiable or not modifiable.
     :ivar short_name_pattern: This attribute represents the pattern
         which shall be used to build the shortName of the derived
         elements. As of now it is modeled as a String.  In general it
@@ -71,10 +76,11 @@ class DataTypeMappingSet:
         as it applies to Identifier and CIdentifier (shortName, symbol
         etc.)
     :ivar data_type_maps: This is one particular association between an
-        ApplicationDataType and its AbstractImplementationDataType.
+        [ARMetaClass{ApplicationDataType}] and its
+        [ARMetaClass{AbstractImplementationDataType}].
     :ivar mode_request_type_maps: This is one particular association
-        between an ModeDeclarationGroup and its
-        AbstractImplementationDataType.
+        between an [ARMetaClass{ModeDeclarationGroup}] and its
+        [ARMetaClass{AbstractImplementationDataType}].
     :ivar s: Checksum calculated by the user's tool environment for an
         ArObject. May be used in an own tool environment to determine if
         an ArObject has changed. The checksum has no semantic meaning

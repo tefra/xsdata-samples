@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ns0:AUTOSAR xmlns:ns0="http://autosar.org/schema/r4.0">
+  <ns0:ADMIN-DATA>
+    <ns0:LANGUAGE>EN</ns0:LANGUAGE>
+    <ns0:USED-LANGUAGES>
+      <ns0:L-10 L="EN" xml:space="default">English</ns0:L-10>
+    </ns0:USED-LANGUAGES>
+  </ns0:ADMIN-DATA>
+  <ns0:AR-PACKAGES>
+    <ns0:AR-PACKAGE>
+      <ns0:SHORT-NAME>AUTOSAR</ns0:SHORT-NAME>
+      <ns0:REFERENCE-BASES>
+        <ns0:REFERENCE-BASE>
+          <ns0:SHORT-LABEL>ArTrace</ns0:SHORT-LABEL>
+          <ns0:GLOBAL-ELEMENTS>
+            <ns0:GLOBAL-ELEMENT>TRACEABLE</ns0:GLOBAL-ELEMENT>
+          </ns0:GLOBAL-ELEMENTS>
+          <ns0:PACKAGE-REF DEST="AR-PACKAGE">/AUTOSAR</ns0:PACKAGE-REF>
+        </ns0:REFERENCE-BASE>
+        <ns0:REFERENCE-BASE>
+          <ns0:SHORT-LABEL>Cite</ns0:SHORT-LABEL>
+          <ns0:GLOBAL-ELEMENTS>
+            <ns0:GLOBAL-ELEMENT>XDOC</ns0:GLOBAL-ELEMENT>
+          </ns0:GLOBAL-ELEMENTS>
+          <ns0:PACKAGE-REF DEST="AR-PACKAGE">/AUTOSAR</ns0:PACKAGE-REF>
+        </ns0:REFERENCE-BASE>
+        <ns0:REFERENCE-BASE>
+          <ns0:SHORT-LABEL>EnumMappingTables</ns0:SHORT-LABEL>
+          <ns0:PACKAGE-REF DEST="AR-PACKAGE">/AUTOSAR/DefaultEnumMappingTables</ns0:PACKAGE-REF>
+        </ns0:REFERENCE-BASE>
+      </ns0:REFERENCE-BASES>
+    </ns0:AR-PACKAGE>
+  </ns0:AR-PACKAGES>
+</ns0:AUTOSAR>

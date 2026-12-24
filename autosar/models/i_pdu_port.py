@@ -56,7 +56,8 @@ class IPduPort:
     :ivar communication_direction: Communication Direction of the
         Connector Port (input or output Port).
     :ivar variation_point: This element was generated/modified due to an
-        atpVariation stereotype.
+        atpVariation stereotype. Applicable for:
+        CommunicationConnector.ecuCommPortInstance
     :ivar i_pdu_signal_processing: Definition of the two signal
         processing modes Immediate and Deferred for both Tx and Rx
         IPdus.

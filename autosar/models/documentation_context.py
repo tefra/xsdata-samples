@@ -30,6 +30,9 @@ class DocumentationContext:
         name is targeted to human readers and acts like a headline.
     :ivar feature_iref: This refers to a particular  feature (instance
         in the M0 model) to which is the context of the documentation.
+        This aggregation contains a variation point although it is not
+        variant. Therefore, this variation point shall not exist in
+        models. See constr_2638.
     :ivar identifiable_ref: This is an identifiable object which is part
         of the context of the documentation.
     :ivar s: Checksum calculated by the user's tool environment for an

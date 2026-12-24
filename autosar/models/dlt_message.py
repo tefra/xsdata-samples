@@ -6,6 +6,7 @@ from .admin_data import (
     AdminData,
     Annotation,
     DocumentationBlock,
+    VariationPoint,
 )
 from .category_string import CategoryString
 from .dlt_argument import DltArgument
@@ -13,6 +14,7 @@ from .identifier import Identifier
 from .multi_language_overview_paragraph import MultiLanguageOverviewParagraph
 from .multilanguage_long_name import MultilanguageLongName
 from .positive_integer import PositiveInteger
+from .privacy_level import PrivacyLevel
 from .short_name_fragment import ShortNameFragment
 from .string import String
 
@@ -58,6 +60,12 @@ class DltMessage:
     :ivar message_source_file: This attribute describes the source file
         in which this log message was called.
     :ivar message_type_info: This attribute describes the message Type
+    :ivar privacy_level: The Privacy Level helps to identify the Log and
+        Trace content towards the degree of privacy to it.
+    :ivar variation_point: This element was generated/modified due to an
+        atpVariation stereotype. Applicable for:
+        LogAndTraceMessageCollectionSet.dltMessage Not Applicable for:
+        DltMessageCollectionSet.dltMessage
     :ivar s: Checksum calculated by the user's tool environment for an
         ArObject. May be used in an own tool environment to determine if
         an ArObject has changed. The checksum has no semantic meaning
@@ -189,6 +197,22 @@ class DltMessage:
         default=None,
         metadata={
             "name": "MESSAGE-TYPE-INFO",
+            "type": "Element",
+            "namespace": "http://autosar.org/schema/r4.0",
+        },
+    )
+    privacy_level: PrivacyLevel | None = field(
+        default=None,
+        metadata={
+            "name": "PRIVACY-LEVEL",
+            "type": "Element",
+            "namespace": "http://autosar.org/schema/r4.0",
+        },
+    )
+    variation_point: VariationPoint | None = field(
+        default=None,
+        metadata={
+            "name": "VARIATION-POINT",
             "type": "Element",
             "namespace": "http://autosar.org/schema/r4.0",
         },

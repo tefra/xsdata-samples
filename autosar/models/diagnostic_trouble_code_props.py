@@ -9,6 +9,7 @@ from .admin_data import (
     VariationPoint,
 )
 from .boolean import Boolean
+from .boolean_value_variation_point import BooleanValueVariationPoint
 from .category_string import CategoryString
 from .diagnostic_aging_subtypes_enum import DiagnosticAgingSubtypesEnum
 from .diagnostic_data_identifier_set_ref_conditional import (
@@ -27,6 +28,10 @@ from .diagnostic_memory_destination_subtypes_enum import (
     DiagnosticMemoryDestinationSubtypesEnum,
 )
 from .diagnostic_significance_enum import DiagnosticSignificanceEnum
+from .diagnostic_sovd_content_group_subtypes_enum import (
+    DiagnosticSovdContentGroupSubtypesEnum,
+)
+from .diagnostic_trouble_code_obd_props import DiagnosticTroubleCodeObdProps
 from .environment_capture_to_reporting_enum import (
     EnvironmentCaptureToReportingEnum,
 )
@@ -47,7 +52,7 @@ __NAMESPACE__ = "http://autosar.org/schema/r4.0"
 class DiagnosticTroubleCodeProps:
     """
     This element defines common Dtc properties that can be reused by
-    different non OBD-relevant DTCs.
+    different DTCs.
 
     :ivar short_name: This specifies an identifying shortName for the
         object. It needs to be unique within its context and is intended
@@ -75,11 +80,16 @@ class DiagnosticTroubleCodeProps:
         Values). These are not intended as documentation but are mere
         design notes.
     :ivar variation_point: This element was generated/modified due to an
-        atpVariation stereotype.
+        atpVariation stereotype. Applicable for: ARPackage.element Not
+        Applicable for:
+        DiagnosticMasterToSlaveEventMappingSet.masterToSlaveEventMapping
+        Not Applicable for: FlexrayArTpChannel.pduPool
     :ivar aging_allowed: This represents the decision whether aging is
         allowed for this DiagnosticTroubleCodeProps.
     :ivar aging_ref: Reference to an aging algorithm in case that an
         aging/unlearning of the event is allowed.
+    :ivar diagnostic_memory_ref: Reference to the applicable
+        DiagnosticMemoryDestination.
     :ivar environment_capture_to_reporting: This attribute determines
         the point in time, when the data actually is captured.
     :ivar extended_data_records: Defines the links to an extended data
@@ -95,19 +105,36 @@ class DiagnosticTroubleCodeProps:
         layout as a set of DIDs.
     :ivar freeze_frame_content_wwh_obd_ref: This reefrence identifies
         the layout of the WWH-OBD freeze frame.
-    :ivar immediate_nv_data_storage: Switch to enable immediate storage
+    :ivar immediate_nv_data_storage: Change description for Class
+        immediateNvDataStorage in table "Table A.111:
+        DiagnosticTroubleCodeProps": Switch to enable immediate storage
         triggering of an according event memory entry persistently to
-        NVRAM. true: immediate non-volatile storage triggering enabled
-        false: immediate non-volatile storage triggering disabled
+        NVRAM. true: immediate non-volatile storage triggering on first
+        occurrence and shutdown. false: immediate non-volatile storage
+        triggering on shutdown.
+    :ivar legislated_freeze_frame_content_uds_obds: This reference
+        identifies the layout of legislated freeze frames used for
+        emission related diagnostics over the UDS protocol such as
+        OBDonUDS or WWH-OBD. This property was modified due to
+        atpVariation (DirectedAssociationPattern).
     :ivar legislated_freeze_frame_content_wwh_obds: This reference
         identifies the layout of the WWH-OBD freeze frame. This property
         was modified due to atpVariation (DirectedAssociationPattern).
+    :ivar legislated_sovd_freeze_frame_content_ref: This reference
+        identifies the layout of legislated freeze frames used for
+        emission related diagnostics over the SOVD protocol.
     :ivar max_number_freeze_frame_records: This attribute defines the
         number of according freeze frame records, which can maximal be
         stored for this event. Therefore all these freeze frame records
         have the same freeze frame class.
     :ivar memory_destination_refs: The event destination assigns events
         to none, one or multiple origins.
+    :ivar obd_propss: This aggregation is used to define OBD-relevant
+        properties for a Diagnostic Trouble Code The upper multiplicity
+        of this role has been increased to * due to resolving an
+        atpVariation stereotype. The previous value was 1.
+    :ivar obd_relevance: The attribute controls whether the enclosing
+        DTC is relevant for OBD.
     :ivar priority: Priority of the event, in view of full event buffer.
         A lower value means higher priority.
     :ivar significance: Significance of the event, which indicates
@@ -116,6 +143,8 @@ class DiagnosticTroubleCodeProps:
     :ivar snapshot_record_contents: This represents the freeze frame
         layout as a set of DIDs. This property was modified due to
         atpVariation (DirectedAssociationPattern).
+    :ivar sovd_snapshot_content_ref: This represents the freeze frame
+        layout as a set of SOVD Content.
     :ivar s: Checksum calculated by the user's tool environment for an
         ArObject. May be used in an own tool environment to determine if
         an ArObject has changed. The checksum has no semantic meaning
@@ -237,6 +266,16 @@ class DiagnosticTroubleCodeProps:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
+    diagnostic_memory_ref: (
+        DiagnosticTroubleCodeProps.DiagnosticMemoryRef | None
+    ) = field(
+        default=None,
+        metadata={
+            "name": "DIAGNOSTIC-MEMORY-REF",
+            "type": "Element",
+            "namespace": "http://autosar.org/schema/r4.0",
+        },
+    )
     environment_capture_to_reporting: (
         EnvironmentCaptureToReportingEnum | None
     ) = field(
@@ -301,12 +340,32 @@ class DiagnosticTroubleCodeProps:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
+    legislated_freeze_frame_content_uds_obds: (
+        DiagnosticTroubleCodeProps.LegislatedFreezeFrameContentUdsObds | None
+    ) = field(
+        default=None,
+        metadata={
+            "name": "LEGISLATED-FREEZE-FRAME-CONTENT-UDS-OBDS",
+            "type": "Element",
+            "namespace": "http://autosar.org/schema/r4.0",
+        },
+    )
     legislated_freeze_frame_content_wwh_obds: (
         DiagnosticTroubleCodeProps.LegislatedFreezeFrameContentWwhObds | None
     ) = field(
         default=None,
         metadata={
             "name": "LEGISLATED-FREEZE-FRAME-CONTENT-WWH-OBDS",
+            "type": "Element",
+            "namespace": "http://autosar.org/schema/r4.0",
+        },
+    )
+    legislated_sovd_freeze_frame_content_ref: (
+        DiagnosticTroubleCodeProps.LegislatedSovdFreezeFrameContentRef | None
+    ) = field(
+        default=None,
+        metadata={
+            "name": "LEGISLATED-SOVD-FREEZE-FRAME-CONTENT-REF",
             "type": "Element",
             "namespace": "http://autosar.org/schema/r4.0",
         },
@@ -325,6 +384,22 @@ class DiagnosticTroubleCodeProps:
         default=None,
         metadata={
             "name": "MEMORY-DESTINATION-REFS",
+            "type": "Element",
+            "namespace": "http://autosar.org/schema/r4.0",
+        },
+    )
+    obd_propss: DiagnosticTroubleCodeProps.ObdPropss | None = field(
+        default=None,
+        metadata={
+            "name": "OBD-PROPSS",
+            "type": "Element",
+            "namespace": "http://autosar.org/schema/r4.0",
+        },
+    )
+    obd_relevance: BooleanValueVariationPoint | None = field(
+        default=None,
+        metadata={
+            "name": "OBD-RELEVANCE",
             "type": "Element",
             "namespace": "http://autosar.org/schema/r4.0",
         },
@@ -351,6 +426,16 @@ class DiagnosticTroubleCodeProps:
         default=None,
         metadata={
             "name": "SNAPSHOT-RECORD-CONTENTS",
+            "type": "Element",
+            "namespace": "http://autosar.org/schema/r4.0",
+        },
+    )
+    sovd_snapshot_content_ref: (
+        DiagnosticTroubleCodeProps.SovdSnapshotContentRef | None
+    ) = field(
+        default=None,
+        metadata={
+            "name": "SOVD-SNAPSHOT-CONTENT-REF",
             "type": "Element",
             "namespace": "http://autosar.org/schema/r4.0",
         },
@@ -410,6 +495,15 @@ class DiagnosticTroubleCodeProps:
         )
 
     @dataclass(kw_only=True)
+    class DiagnosticMemoryRef(Ref):
+        dest: DiagnosticMemoryDestinationSubtypesEnum = field(
+            metadata={
+                "name": "DEST",
+                "type": "Attribute",
+            }
+        )
+
+    @dataclass(kw_only=True)
     class ExtendedDataRecords:
         diagnostic_extended_data_record_ref_conditional: list[
             DiagnosticExtendedDataRecordRefConditional
@@ -454,6 +548,19 @@ class DiagnosticTroubleCodeProps:
         )
 
     @dataclass(kw_only=True)
+    class LegislatedFreezeFrameContentUdsObds:
+        diagnostic_data_identifier_set_ref_conditional: list[
+            DiagnosticDataIdentifierSetRefConditional
+        ] = field(
+            default_factory=list,
+            metadata={
+                "name": "DIAGNOSTIC-DATA-IDENTIFIER-SET-REF-CONDITIONAL",
+                "type": "Element",
+                "namespace": "http://autosar.org/schema/r4.0",
+            },
+        )
+
+    @dataclass(kw_only=True)
     class LegislatedFreezeFrameContentWwhObds:
         diagnostic_data_identifier_set_ref_conditional: list[
             DiagnosticDataIdentifierSetRefConditional
@@ -464,6 +571,15 @@ class DiagnosticTroubleCodeProps:
                 "type": "Element",
                 "namespace": "http://autosar.org/schema/r4.0",
             },
+        )
+
+    @dataclass(kw_only=True)
+    class LegislatedSovdFreezeFrameContentRef(Ref):
+        dest: DiagnosticSovdContentGroupSubtypesEnum = field(
+            metadata={
+                "name": "DEST",
+                "type": "Attribute",
+            }
         )
 
     @dataclass(kw_only=True)
@@ -489,6 +605,19 @@ class DiagnosticTroubleCodeProps:
             )
 
     @dataclass(kw_only=True)
+    class ObdPropss:
+        diagnostic_trouble_code_obd_props: list[
+            DiagnosticTroubleCodeObdProps
+        ] = field(
+            default_factory=list,
+            metadata={
+                "name": "DIAGNOSTIC-TROUBLE-CODE-OBD-PROPS",
+                "type": "Element",
+                "namespace": "http://autosar.org/schema/r4.0",
+            },
+        )
+
+    @dataclass(kw_only=True)
     class SnapshotRecordContents:
         diagnostic_data_identifier_set_ref_conditional: list[
             DiagnosticDataIdentifierSetRefConditional
@@ -499,4 +628,13 @@ class DiagnosticTroubleCodeProps:
                 "type": "Element",
                 "namespace": "http://autosar.org/schema/r4.0",
             },
+        )
+
+    @dataclass(kw_only=True)
+    class SovdSnapshotContentRef(Ref):
+        dest: DiagnosticSovdContentGroupSubtypesEnum = field(
+            metadata={
+                "name": "DEST",
+                "type": "Attribute",
+            }
         )

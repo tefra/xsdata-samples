@@ -12,6 +12,9 @@ from .category_string import CategoryString
 from .cp_software_cluster_resource_to_application_partition_mapping import (
     CpSoftwareClusterResourceToApplicationPartitionMapping,
 )
+from .cp_software_cluster_to_application_partition_mapping import (
+    CpSoftwareClusterToApplicationPartitionMapping,
+)
 from .cp_software_cluster_to_resource_mapping import (
     CpSoftwareClusterToResourceMapping,
 )
@@ -64,25 +67,25 @@ class CpSoftwareClusterMappingSet:
         Values). These are not intended as documentation but are mere
         design notes.
     :ivar variation_point: This element was generated/modified due to an
-        atpVariation stereotype.
+        atpVariation stereotype. Applicable for: ARPackage.element Not
+        Applicable for:
+        DiagnosticMasterToSlaveEventMappingSet.masterToSlaveEventMapping
+        Not Applicable for: FlexrayArTpChannel.pduPool
     :ivar port_element_to_com_resource_mappings: maps a communication
-        resource to CP Software Clusters The upper multiplicity of this
-        role has been increased to * due to resolving an atpVariation
-        stereotype. The previous value was -1.
+        resource to CP Software Clusters
     :ivar resource_to_application_partition_mappings: Maps a Software
         Cluster resource to an Application Partition to restrict the
-        usage. The upper multiplicity of this role has been increased to
-        * due to resolving an atpVariation stereotype. The previous
-        value was -1.
+        usage.
+    :ivar software_cluster_to_application_partition_mapping: Maps a
+        Software Cluster to an Application Partition to restrict the
+        usage. This aggregation contains a variation point although it
+        is not variant. Therefore, this variation point shall not exist
+        in models. See constr_2638.
     :ivar software_cluster_to_resource_mappings: maps a service resource
-        to CP Software Clusters The upper multiplicity of this role has
-        been increased to * due to resolving an atpVariation stereotype.
-        The previous value was -1.
+        to CP Software Clusters
     :ivar swc_to_application_partition_mappings: maps
         SwComponentPrototypes in a CP Software Cluster to
-        ApplicationPartitions The upper multiplicity of this role has
-        been increased to * due to resolving an atpVariation stereotype.
-        The previous value was -1.
+        ApplicationPartitions
     :ivar s: Checksum calculated by the user's tool environment for an
         ArObject. May be used in an own tool environment to determine if
         an ArObject has changed. The checksum has no semantic meaning
@@ -205,6 +208,16 @@ class CpSoftwareClusterMappingSet:
         default=None,
         metadata={
             "name": "RESOURCE-TO-APPLICATION-PARTITION-MAPPINGS",
+            "type": "Element",
+            "namespace": "http://autosar.org/schema/r4.0",
+        },
+    )
+    software_cluster_to_application_partition_mapping: (
+        CpSoftwareClusterToApplicationPartitionMapping | None
+    ) = field(
+        default=None,
+        metadata={
+            "name": "SOFTWARE-CLUSTER-TO-APPLICATION-PARTITION-MAPPING",
             "type": "Element",
             "namespace": "http://autosar.org/schema/r4.0",
         },

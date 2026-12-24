@@ -16,14 +16,17 @@ from .component_in_composition_instance_ref import (
 from .identifier import Identifier
 from .multi_language_overview_paragraph import MultiLanguageOverviewParagraph
 from .multilanguage_long_name import MultilanguageLongName
+from .p_port_in_composition_instance_ref import PPortInCompositionInstanceRef
 from .port_prototype_blueprint_subtypes_enum import (
     PortPrototypeBlueprintSubtypesEnum,
 )
 from .port_prototype_subtypes_enum import PortPrototypeSubtypesEnum
+from .r_port_in_composition_instance_ref import RPortInCompositionInstanceRef
 from .ref import Ref
 from .short_name_fragment import ShortNameFragment
 from .td_event_occurrence_expression import TdEventOccurrenceExpression
 from .td_event_trigger_type_enum import TdEventTriggerTypeEnum
+from .timing_clock_subtypes_enum import TimingClockSubtypesEnum
 from .trigger_subtypes_enum import TriggerSubtypesEnum
 
 __NAMESPACE__ = "http://autosar.org/schema/r4.0"
@@ -32,7 +35,8 @@ __NAMESPACE__ = "http://autosar.org/schema/r4.0"
 @dataclass(kw_only=True)
 class TdEventTrigger:
     """
-    This is used to describe timing events related to triggers at VFB
+    A [ARMetaClass{TimingDescriptionEvent}] triggered by a
+    [ARMetaClass{Trigger}] in a [ARMetaClass{TriggerInterface}] on VFB
     level.
 
     :ivar short_name: This specifies an identifying shortName for the
@@ -61,7 +65,10 @@ class TdEventTrigger:
         Values). These are not intended as documentation but are mere
         design notes.
     :ivar variation_point: This element was generated/modified due to an
-        atpVariation stereotype.
+        atpVariation stereotype. Applicable for:
+        TimingExtension.timingDescription
+    :ivar clock_reference_ref: Optional reference to a clock that holds
+        the time base for an TD event.
     :ivar occurrence_expression: The occurrence expression for this
         event.
     :ivar component_iref: The context for the scope of this timing
@@ -69,12 +76,14 @@ class TdEventTrigger:
     :ivar is_external: This attribute is used to refer to external
         events that are related to hardware I/O, like physical sensors
         and actuators, at Virtual Functional Bus (VFB) level.
-    :ivar port_prototype_blueprint_ref: The PortPrototypeBlueprint is
-        the scope of the timing event.
-    :ivar port_ref: The port scope of the timing event.
+    :ivar port_prototype_blueprint_ref: port on which the TimingEvent
+        shall apply (in the context of an AUTOSAR blueprint)
+    :ivar port_prototype_iref: [ARMetaClass{PortPrototype}] on which the
+        TimingEvent occurs
+    :ivar port_ref: port on which the TimingEvent shall apply
     :ivar td_event_trigger_type: The specific type of this timing event.
-    :ivar trigger_ref: The trigger which is provided (released) or
-        required (activate) in the given context.
+    :ivar trigger_ref: The referenced [ARMetaClass{Trigger}] from a
+        [ARMetaClass{TriggerInterface}].
     :ivar s: Checksum calculated by the user's tool environment for an
         ArObject. May be used in an own tool environment to determine if
         an ArObject has changed. The checksum has no semantic meaning
@@ -178,6 +187,14 @@ class TdEventTrigger:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
+    clock_reference_ref: TdEventTrigger.ClockReferenceRef | None = field(
+        default=None,
+        metadata={
+            "name": "CLOCK-REFERENCE-REF",
+            "type": "Element",
+            "namespace": "http://autosar.org/schema/r4.0",
+        },
+    )
     occurrence_expression: TdEventOccurrenceExpression | None = field(
         default=None,
         metadata={
@@ -208,6 +225,14 @@ class TdEventTrigger:
         default=None,
         metadata={
             "name": "PORT-PROTOTYPE-BLUEPRINT-REF",
+            "type": "Element",
+            "namespace": "http://autosar.org/schema/r4.0",
+        },
+    )
+    port_prototype_iref: TdEventTrigger.PortPrototypeIref | None = field(
+        default=None,
+        metadata={
+            "name": "PORT-PROTOTYPE-IREF",
             "type": "Element",
             "namespace": "http://autosar.org/schema/r4.0",
         },
@@ -282,12 +307,44 @@ class TdEventTrigger:
         )
 
     @dataclass(kw_only=True)
+    class ClockReferenceRef(Ref):
+        dest: TimingClockSubtypesEnum = field(
+            metadata={
+                "name": "DEST",
+                "type": "Attribute",
+            }
+        )
+
+    @dataclass(kw_only=True)
     class PortPrototypeBlueprintRef(Ref):
         dest: PortPrototypeBlueprintSubtypesEnum = field(
             metadata={
                 "name": "DEST",
                 "type": "Attribute",
             }
+        )
+
+    @dataclass(kw_only=True)
+    class PortPrototypeIref:
+        p_port_in_composition_instance_ref: (
+            PPortInCompositionInstanceRef | None
+        ) = field(
+            default=None,
+            metadata={
+                "name": "P-PORT-IN-COMPOSITION-INSTANCE-REF",
+                "type": "Element",
+                "namespace": "http://autosar.org/schema/r4.0",
+            },
+        )
+        r_port_in_composition_instance_ref: (
+            RPortInCompositionInstanceRef | None
+        ) = field(
+            default=None,
+            metadata={
+                "name": "R-PORT-IN-COMPOSITION-INSTANCE-REF",
+                "type": "Element",
+                "namespace": "http://autosar.org/schema/r4.0",
+            },
         )
 
     @dataclass(kw_only=True)

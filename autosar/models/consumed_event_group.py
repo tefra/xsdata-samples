@@ -94,7 +94,9 @@ class ConsumedEventGroup:
         service discovery to identify the instance of the event group.
     :ivar pdu_activation_routing_groups: The ServiceDiscovery module is
         able to activate and deactivate the PDU routing for receiving
-        events.
+        events. This aggregation contains a variation point although it
+        is not variant. Therefore, this variation point shall not exist
+        in models. See constr_2638.
     :ivar priority: Defines the frame priority where values from 0 (best
         effort) to 7 (highest) are allowed.
     :ivar routing_group_refs: The ServiceDiscovery module is able to
@@ -108,7 +110,8 @@ class ConsumedEventGroup:
         that are EventGroup specific. This property was modified due to
         atpVariation (DirectedAssociationPattern).
     :ivar variation_point: This element was generated/modified due to an
-        atpVariation stereotype.
+        atpVariation stereotype. Applicable for:
+        ConsumedServiceInstance.consumedEventGroup
     :ivar s: Checksum calculated by the user's tool environment for an
         ArObject. May be used in an own tool environment to determine if
         an ArObject has changed. The checksum has no semantic meaning

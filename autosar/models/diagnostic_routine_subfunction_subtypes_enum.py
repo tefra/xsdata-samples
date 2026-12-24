@@ -1,0 +1,12 @@
+from __future__ import annotations
+
+from enum import StrEnum
+
+__NAMESPACE__ = "http://autosar.org/schema/r4.0"
+
+
+class DiagnosticRoutineSubfunctionSubtypesEnum(StrEnum):
+    DIAGNOSTIC_REQUEST_ROUTINE_RESULTS = "DIAGNOSTIC-REQUEST-ROUTINE-RESULTS"
+    DIAGNOSTIC_ROUTINE_SUBFUNCTION = "DIAGNOSTIC-ROUTINE-SUBFUNCTION"
+    DIAGNOSTIC_START_ROUTINE = "DIAGNOSTIC-START-ROUTINE"
+    DIAGNOSTIC_STOP_ROUTINE = "DIAGNOSTIC-STOP-ROUTINE"

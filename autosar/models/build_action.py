@@ -60,7 +60,7 @@ class BuildAction:
         Values). These are not intended as documentation but are mere
         design notes.
     :ivar blueprint_policys: This role indicates whether the
-        blueprintable element will be modifiable or not motifiable.
+        blueprintable element will be modifiable or not modifiable.
     :ivar short_name_pattern: This attribute represents the pattern
         which shall be used to build the shortName of the derived
         elements. As of now it is modeled as a String.  In general it
@@ -80,16 +80,17 @@ class BuildAction:
         need to be performed in the specified order.
     :ivar follow_up_action_refs: This association specifies a set of
         follow up actions.
-    :ivar created_datas: This represents the artifacts which are cated
+    :ivar created_datas: This represents the artifacts which are created
         by the processor.
     :ivar input_datas: This represents the artifacts which are read by
         the processor.
-    :ivar modified_datas: This denotes the data which are modifed by the
-        action.
+    :ivar modified_datas: This denotes the data which are modified by
+        the action.
     :ivar required_environment_ref: This represents the environment
         which is required to use the specified Processor.
     :ivar variation_point: This element was generated/modified due to an
-        atpVariation stereotype.
+        atpVariation stereotype. Applicable for:
+        BuildActionManifest.buildAction
     :ivar s: Checksum calculated by the user's tool environment for an
         ArObject. May be used in an own tool environment to determine if
         an ArObject has changed. The checksum has no semantic meaning

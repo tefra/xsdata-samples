@@ -14,10 +14,10 @@ from .crypto_certificate_subtypes_enum import CryptoCertificateSubtypesEnum
 from .identifier import Identifier
 from .multi_language_overview_paragraph import MultiLanguageOverviewParagraph
 from .multilanguage_long_name import MultilanguageLongName
-from .port_prototype_in_executable_instance_ref import (
-    PortPrototypeInExecutableInstanceRef,
-)
 from .process_subtypes_enum import ProcessSubtypesEnum
+from .r_port_prototype_in_executable_instance_ref import (
+    RPortPrototypeInExecutableInstanceRef,
+)
 from .ref import Ref
 from .short_name_fragment import ShortNameFragment
 
@@ -28,8 +28,8 @@ __NAMESPACE__ = "http://autosar.org/schema/r4.0"
 class CryptoCertificateToPortPrototypeMapping:
     """
     This meta-class represents the ability to define a mapping between a
-    CryptoCertificate on deployment level to a given PortPrototype that is
-    typed by a CryptoCertificateInterface.
+    CryptoCertificate on target-configuration level to a given
+    PortPrototype that is typed by a CryptoCertificateInterface.
 
     :ivar short_name: This specifies an identifying shortName for the
         object. It needs to be unique within its context and is intended
@@ -57,7 +57,10 @@ class CryptoCertificateToPortPrototypeMapping:
         Values). These are not intended as documentation but are mere
         design notes.
     :ivar variation_point: This element was generated/modified due to an
-        atpVariation stereotype.
+        atpVariation stereotype. Applicable for: ARPackage.element Not
+        Applicable for:
+        DiagnosticMasterToSlaveEventMappingSet.masterToSlaveEventMapping
+        Not Applicable for: FlexrayArTpChannel.pduPool
     :ivar crypto_certificate_ref: This reference represents the mapped
         cryptoCertificate.
     :ivar port_prototype_iref: This reference represents the mapped
@@ -65,8 +68,8 @@ class CryptoCertificateToPortPrototypeMapping:
     :ivar process_ref: This reference represents the process required as
         context for the mapping.
     :ivar write_access: This attribute defines whether the application
-        has write-access to the CryptoCertificate (True) or only read-
-        access (False).
+        has write-access to the CryptoCertificate (true) or only read-
+        access (false).
     :ivar s: Checksum calculated by the user's tool environment for an
         ArObject. May be used in an own tool environment to determine if
         an ArObject has changed. The checksum has no semantic meaning
@@ -184,7 +187,7 @@ class CryptoCertificateToPortPrototypeMapping:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    port_prototype_iref: PortPrototypeInExecutableInstanceRef | None = field(
+    port_prototype_iref: RPortPrototypeInExecutableInstanceRef | None = field(
         default=None,
         metadata={
             "name": "PORT-PROTOTYPE-IREF",

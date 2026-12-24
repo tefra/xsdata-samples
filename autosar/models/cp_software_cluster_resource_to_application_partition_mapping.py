@@ -60,7 +60,10 @@ class CpSoftwareClusterResourceToApplicationPartitionMapping:
     :ivar resource_ref: Software Cluster Resource for which the mapping
         applies.
     :ivar variation_point: This element was generated/modified due to an
-        atpVariation stereotype.
+        atpVariation stereotype. Applicable for:
+        CpSoftwareClusterMappingSet.resourceToApplicationPartitionMapping
+        Applicable for:
+        SystemMapping.resourceToApplicationPartitionMapping
     :ivar s: Checksum calculated by the user's tool environment for an
         ArObject. May be used in an own tool environment to determine if
         an ArObject has changed. The checksum has no semantic meaning

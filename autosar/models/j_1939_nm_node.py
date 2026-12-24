@@ -15,13 +15,18 @@ from .communication_controller_subtypes_enum import (
 )
 from .identifier import Identifier
 from .integer import Integer
+from .j_1939_nm_address_configuration_capability_enum import (
+    J1939NmAddressConfigurationCapabilityEnum,
+)
 from .j_1939_node_name import J1939NodeName
+from .j_1939_node_subtypes_enum import J1939NodeSubtypesEnum
 from .machine_design_subtypes_enum import MachineDesignSubtypesEnum
 from .multi_language_overview_paragraph import MultiLanguageOverviewParagraph
 from .multilanguage_long_name import MultilanguageLongName
 from .nm_coordinator_role_enum import NmCoordinatorRoleEnum
 from .nm_ecu_subtypes_enum import NmEcuSubtypesEnum
 from .nm_pdu_subtypes_enum import NmPduSubtypesEnum
+from .nm_variant_enum import NmVariantEnum
 from .positive_integer import PositiveInteger
 from .ref import Ref
 from .short_name_fragment import ShortNameFragment
@@ -74,10 +79,17 @@ class J1939NmNode:
         in the NmCluster.
     :ivar nm_passive_mode_enabled: Enables support of the Passive Mode.
         The passive mode is configurable per channel.
+    :ivar nm_variant: Defines the functionality of Network Management.
     :ivar rx_nm_pdu_refs: receive NM Pdu.
     :ivar tx_nm_pdu_refs: transmit NM Pdu
     :ivar variation_point: This element was generated/modified due to an
-        atpVariation stereotype.
+        atpVariation stereotype. Applicable for: NmCluster.nmNode
+    :ivar address_configuration_capability: Defines the Address
+        Configuration Capability of the J1939NmNode (corresponding to an
+        SAE J1939 Controller Application, CA).
+    :ivar j_1939_node_ref: Reference to J1939Node that has a defined
+        J1939NodeName and is assocated with a
+        J1939ControllerApplication.
     :ivar node_name: NodeName configuration
     :ivar s: Checksum calculated by the user's tool environment for an
         ArObject. May be used in an own tool environment to determine if
@@ -230,6 +242,14 @@ class J1939NmNode:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
+    nm_variant: NmVariantEnum | None = field(
+        default=None,
+        metadata={
+            "name": "NM-VARIANT",
+            "type": "Element",
+            "namespace": "http://autosar.org/schema/r4.0",
+        },
+    )
     rx_nm_pdu_refs: J1939NmNode.RxNmPduRefs | None = field(
         default=None,
         metadata={
@@ -250,6 +270,24 @@ class J1939NmNode:
         default=None,
         metadata={
             "name": "VARIATION-POINT",
+            "type": "Element",
+            "namespace": "http://autosar.org/schema/r4.0",
+        },
+    )
+    address_configuration_capability: (
+        J1939NmAddressConfigurationCapabilityEnum | None
+    ) = field(
+        default=None,
+        metadata={
+            "name": "ADDRESS-CONFIGURATION-CAPABILITY",
+            "type": "Element",
+            "namespace": "http://autosar.org/schema/r4.0",
+        },
+    )
+    j_1939_node_ref: J1939NmNode.J1939NodeRef | None = field(
+        default=None,
+        metadata={
+            "name": "J-1939-NODE-REF",
             "type": "Element",
             "namespace": "http://autosar.org/schema/r4.0",
         },
@@ -373,3 +411,12 @@ class J1939NmNode:
                     "type": "Attribute",
                 }
             )
+
+    @dataclass(kw_only=True)
+    class J1939NodeRef(Ref):
+        dest: J1939NodeSubtypesEnum = field(
+            metadata={
+                "name": "DEST",
+                "type": "Attribute",
+            }
+        )

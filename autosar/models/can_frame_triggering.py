@@ -12,6 +12,7 @@ from .boolean import Boolean
 from .can_addressing_mode_type import CanAddressingModeType
 from .can_frame_rx_behavior_enum import CanFrameRxBehaviorEnum
 from .can_frame_tx_behavior_enum import CanFrameTxBehaviorEnum
+from .can_xl_frame_triggering_props import CanXlFrameTriggeringProps
 from .category_string import CategoryString
 from .frame_port_subtypes_enum import FramePortSubtypesEnum
 from .frame_subtypes_enum import FrameSubtypesEnum
@@ -70,7 +71,8 @@ class CanFrameTriggering:
     :ivar pdu_triggerings: This property was modified due to
         atpVariation (DirectedAssociationPattern).
     :ivar variation_point: This element was generated/modified due to an
-        atpVariation stereotype.
+        atpVariation stereotype. Applicable for:
+        PhysicalChannel.frameTriggering
     :ivar absolutely_scheduled_timings: Each frame in TTCAN is
         identified by its slot id and communication cycle. A description
         is provided by the usage of AbsolutelyScheduledTiming.
@@ -87,6 +89,8 @@ class CanFrameTriggering:
         expected for frame reception.
     :ivar can_frame_tx_behavior: Defines which CAN protocol shall be
         used for frame transmission.
+    :ivar can_xl_frame_triggering_props: Definition of CAN XL specific
+        attributes in case the frame is a CAN XL frame.
     :ivar identifier: This attribute is used to define the identifier
         this frame shall use on the CAN network.
     :ivar j_1939_requestable: Frame can be triggered by the J1939
@@ -262,6 +266,14 @@ class CanFrameTriggering:
         default=None,
         metadata={
             "name": "CAN-FRAME-TX-BEHAVIOR",
+            "type": "Element",
+            "namespace": "http://autosar.org/schema/r4.0",
+        },
+    )
+    can_xl_frame_triggering_props: CanXlFrameTriggeringProps | None = field(
+        default=None,
+        metadata={
+            "name": "CAN-XL-FRAME-TRIGGERING-PROPS",
             "type": "Element",
             "namespace": "http://autosar.org/schema/r4.0",
         },

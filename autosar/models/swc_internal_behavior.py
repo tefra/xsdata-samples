@@ -62,9 +62,11 @@ __NAMESPACE__ = "http://autosar.org/schema/r4.0"
 @dataclass(kw_only=True)
 class SwcInternalBehavior:
     """
-    The SwcInternalBehavior of an AtomicSwComponentType describes the
-    relevant aspects of the software-component with respect to the RTE,
-    i.e. the RunnableEntities and the RTEEvents they respond to.
+    The [ARTechTerm{SwcInternalBehavior}] of an
+    [ARMetaClass{AtomicSwComponentType}] describes the relevant aspects of
+    the software-component with respect to the RTE, i.e. the
+    [ARMetaClass{RunnableEntity}]s and the [ARMetaClass{RTEEvent}]s they
+    respond to.
 
     :ivar short_name: This specifies an identifying shortName for the
         object. It needs to be unique within its context and is intended
@@ -101,11 +103,8 @@ class SwcInternalBehavior:
         purpose to support variability in the software component or
         module implementations. Typically different algorithms in the
         implementation are requiring different number of memory objects.
-        The upper multiplicity of this role has been increased to * due
-        to resolving an atpVariation stereotype. The previous value was
-        -1.
     :ivar constant_value_mapping_refs: Reference to the
-        ConstanSpecificationMapping to be applied for the particular
+        ConstantSpecificationMapping to be applied for the particular
         InternalBehavior
     :ivar data_type_mapping_refs: Reference to the DataTypeMapping to be
         applied for the particular InternalBehavior
@@ -114,13 +113,9 @@ class SwcInternalBehavior:
         resp. module. The aggregation of ExclusiveAreas is subject to
         variability. Note: the number of ExclusiveAreas might vary due
         to the conditional existence of RunnableEntities or
-        BswModuleEntities. The upper multiplicity of this role has been
-        increased to * due to resolving an atpVariation stereotype. The
-        previous value was -1.
+        BswModuleEntities.
     :ivar exclusive_area_nesting_orders: This represents the set of
-        ExclusiveAreaNestingOrder owned by the InternalBehavior. The
-        upper multiplicity of this role has been increased to * due to
-        resolving an atpVariation stereotype. The previous value was -1.
+        ExclusiveAreaNestingOrder owned by the InternalBehavior.
     :ivar static_memorys: Describes a read and writeable static memory
         object representing measurerment variables implemented by this
         software component. The term "static" is used in the meaning of
@@ -132,60 +127,51 @@ class SwcInternalBehavior:
         subject to variability with the purpose to support variability
         in the software component's implementations. Typically different
         algorithms in the implementation are requiring different number
-        of memory objects. The upper multiplicity of this role has been
-        increased to * due to resolving an atpVariation stereotype. The
-        previous value was -1.
+        of memory objects.
     :ivar ar_typed_per_instance_memorys: Defines an AUTOSAR typed
         memory-block that needs to be available for each instance of the
         SW-component. This is typically only useful if
-        supportsMultipleInstantiation is set to "true" or if the
-        component defines NVRAM access via permanent blocks. The
-        aggregation of arTypedPerInstanceMemory is subject to
-        variability with the purpose to support variability in the
-        software component's implementations. Typically different
-        algorithms in the implementation are requiring different number
-        of memory objects. The upper multiplicity of this role has been
-        increased to * due to resolving an atpVariation stereotype. The
-        previous value was -1.
-    :ivar events: This is a RTEEvent specified for the particular
-        SwcInternalBehavior. The aggregation of RTEEvent is subject to
-        variability with the purpose to support the conditional
-        existence of RTE events. Note: the number of RTE events might
-        vary due to the conditional existence of PortPrototypes using
-        DataReceivedEvents or due to different scheduling needs of
-        algorithms. The upper multiplicity of this role has been
-        increased to * due to resolving an atpVariation stereotype. The
-        previous value was -1.
+        [ARMetaClassRole{supportsMultipleInstantiation}{SwcInternalBehavior}]
+        is set to "true" or if the component defines NVRAM access via
+        permanent blocks. The aggregation of
+        [ARMetaClassRole{arTypedPerInstanceMemory}{SwcInternalBehavior}]
+        is subject to variability with the purpose to support
+        variability in the software component's implementations.
+        Typically different algorithms in the implementation are
+        requiring different number of memory objects.
+    :ivar events: This is a [ARMetaClass{RTEEvent}] specified for the
+        particular [ARTechTerm{SwcInternalBehavior}]. The aggregation of
+        [ARMetaClass{RTEEvent}] is subject to variability with the
+        purpose to support the conditional existence of
+        [ARMetaClass{RTEEvent}]s. Note: the number of
+        [ARMetaClass{RTEEvent}]s might vary due to the conditional
+        existence of [ARMetaClass{PortPrototype}]s using
+        [ARMetaClass{DataReceivedEvent}]s or due to different scheduling
+        needs of algorithms.
     :ivar exclusive_area_policys: Options how to generate the
         ExclusiveArea related APIs. When no SwcExclusiveAreaPolicy is
-        specified for an ExclusiveArea the default values apply. The
-        upper multiplicity of this role has been increased to * due to
-        resolving an atpVariation stereotype. The previous value was -1.
+        specified for an ExclusiveArea the default values apply.
     :ivar explicit_inter_runnable_variables: Implement state message
         semantics for establishing communication among runnables of the
         same component. The aggregation of explicitInterRunnableVariable
         is subject to variability with the purpose to support
         variability in the software components implementations.
         Typically different algorithms in the implementation are
-        requiring different number of memory objects. The upper
-        multiplicity of this role has been increased to * due to
-        resolving an atpVariation stereotype. The previous value was -1.
+        requiring different number of memory objects.
     :ivar handle_termination_and_restart: This attribute controls the
         behavior with respect to stopping and restarting. The
-        corresponding AtomicSwComponentType may either not support stop
-        and restart, or support only stop, or support both stop and
-        restart.
+        corresponding [ARMetaClass{AtomicSwComponentType}] may either
+        not support stop and restart, or support only stop, or support
+        both stop and restart.
     :ivar implicit_inter_runnable_variables: Implement state message
         semantics for establishing communication among runnables of the
         same component. The aggregation of implicitInterRunnableVariable
         is subject to variability with the purpose to support
         variability in the software components implementations.
         Typically different algorithms in the implementation are
-        requiring different number of memory objects. The upper
-        multiplicity of this role has been increased to * due to
-        resolving an atpVariation stereotype. The previous value was -1.
-    :ivar included_data_type_sets: The includedDataTypeSet is used by a
-        software component for its implementation.
+        requiring different number of memory objects.
+    :ivar included_data_type_sets: The [ARTechTerm{includedDataTypeSet}]
+        is used by a software component for its implementation.
     :ivar included_mode_declaration_group_sets: This aggregation
         represents the included ModeDeclarationGroups
     :ivar instantiation_data_def_propss: The purpose of this is that
@@ -194,17 +180,13 @@ class SwcInternalBehavior:
         aggregation of InstantiationDataDefProps is subject to
         variability with the purpose to support the conditional
         existence of PortPrototypes and component local memories like
-        "perInstanceParameter" or "arTypedPerInstanceMemory". The upper
-        multiplicity of this role has been increased to * due to
-        resolving an atpVariation stereotype. The previous value was -1.
+        "perInstanceParameter" or "arTypedPerInstanceMemory".
     :ivar per_instance_memorys: Defines a per-instance memory object
         needed by this software component. The aggregation of
         PerInstanceMemory is subject to variability with the purpose to
         support variability in the software components implementations.
         Typically different algorithms in the implementation are
-        requiring different number of memory objects. The upper
-        multiplicity of this role has been increased to * due to
-        resolving an atpVariation stereotype. The previous value was -1.
+        requiring different number of memory objects.
     :ivar per_instance_parameters: Defines parameter(s) or
         characteristic value(s) that needs to be available for each
         instance of the software-component. This is typically only
@@ -213,24 +195,20 @@ class SwcInternalBehavior:
         with the purpose to support variability in the software
         components implementations. Typically different algorithms in
         the implementation are requiring different number of memory
-        objects. The upper multiplicity of this role has been increased
-        to * due to resolving an atpVariation stereotype. The previous
-        value was -1.
+        objects.
     :ivar port_api_options: Options for generating the signature of
         port-related calls from a runnable to the RTE and vice versa.
         The aggregation of PortPrototypes is subject to variability with
-        the purpose to support the conditional existence of ports. The
-        upper multiplicity of this role has been increased to * due to
-        resolving an atpVariation stereotype. The previous value was -1.
-    :ivar runnables: This is a RunnableEntity specified for the
-        particular SwcInternalBehavior. The aggregation of
-        RunnableEntity is subject to variability with the purpose to
-        support the conditional existence of RunnableEntities. Note: the
-        number of RunnableEntities might vary due to the conditional
-        existence of PortPrototypes using DataReceivedEvents or due to
-        different scheduling needs of algorithms. The upper multiplicity
-        of this role has been increased to * due to resolving an
-        atpVariation stereotype. The previous value was -1.
+        the purpose to support the conditional existence of ports.
+    :ivar runnables: This is a [ARMetaClass{RunnableEntity}] specified
+        for the particular [ARTechTerm{SwcInternalBehavior}]. The
+        aggregation of [ARMetaClass{RunnableEntity}] is subject to
+        variability with the purpose to support the conditional
+        existence of [ARMetaClass{RunnableEntity}]s. Note: the number of
+        [ARMetaClass{RunnableEntity}]s might vary due to the conditional
+        existence of [ARMetaClass{PortPrototype}]s using
+        [ARMetaClass{DataReceivedEvent}]s or due to different scheduling
+        needs of algorithms.
     :ivar service_dependencys: Defines the requirements on AUTOSAR
         Services for a particular item. The aggregation of
         SwcServiceDependency is subject to variability with the purpose
@@ -241,18 +219,14 @@ class SwcInternalBehavior:
         might be provided in later development steps or even by
         different expert domain (e.g OBD expert for Obd related  Service
         Needs) tools. Therefore the aggregation is
-        &lt;&lt;atpSplitable&gt;&gt;. The upper multiplicity of this
-        role has been increased to * due to resolving an atpVariation
-        stereotype. The previous value was -1.
+        &lt;&lt;atpSplitable&gt;&gt;.
     :ivar shared_parameters: Defines parameter(s) or characteristic
         value(s) shared between SwComponentPrototypes of the same
         SwComponentType The aggregation of sharedParameter is subject to
         variability with the purpose to support variability in the
         software components implementations. Typically different
         algorithms in the implementation are requiring different number
-        of memory objects. The upper multiplicity of this role has been
-        increased to * due to resolving an atpVariation stereotype. The
-        previous value was -1.
+        of memory objects.
     :ivar supports_multiple_instantiation: Indicate whether the
         corresponding software-component can be multiply instantiated on
         one ECU. In this case the attribute will result in an
@@ -261,7 +235,8 @@ class SwcInternalBehavior:
     :ivar variation_point_proxys: Proxy of a variation points in the
         C/C++ implementation.
     :ivar variation_point: This element was generated/modified due to an
-        atpVariation stereotype.
+        atpVariation stereotype. Applicable for:
+        AtomicSwComponentType.internalBehavior
     :ivar s: Checksum calculated by the user's tool environment for an
         ArObject. May be used in an own tool environment to determine if
         an ArObject has changed. The checksum has no semantic meaning

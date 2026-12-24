@@ -6,6 +6,10 @@ from .can_controller_fd_configuration import CanControllerFdConfiguration
 from .can_controller_fd_configuration_requirements import (
     CanControllerFdConfigurationRequirements,
 )
+from .can_controller_xl_configuration import CanControllerXlConfiguration
+from .can_controller_xl_configuration_requirements import (
+    CanControllerXlConfigurationRequirements,
+)
 from .float_mod import Float
 from .integer import Integer
 
@@ -31,6 +35,16 @@ class CanControllerConfigurationRequirements:
         element exists the controller supports CanFD frames and the ECU
         developer shall take these ranges as requirements for the
         configuration of the CanFD controller.
+    :ivar can_controller_xl_attributes: Bit timing related configuration
+        of a CAN controller for payload and CRC of a CanXL frame. If
+        this element exists the controller supports CanXL frames and the
+        ECU developer shall take these values for the configuration of
+        the CanXL controller.
+    :ivar can_controller_xl_requirements: Additional CanXL ranges of the
+        bit timing related configuration of a CanXL controller. If this
+        element exists the controller supports CanXL frames and the ECU
+        developer shall take these ranges as requirements for the
+        configuration of the CanXL controller.
     :ivar max_number_of_time_quanta_per_bit: Maximum number of time
         quanta in the bit time.
     :ivar max_sample_point: The max. value of the sample point as a
@@ -78,6 +92,24 @@ class CanControllerConfigurationRequirements:
         default=None,
         metadata={
             "name": "CAN-CONTROLLER-FD-REQUIREMENTS",
+            "type": "Element",
+            "namespace": "http://autosar.org/schema/r4.0",
+        },
+    )
+    can_controller_xl_attributes: CanControllerXlConfiguration | None = field(
+        default=None,
+        metadata={
+            "name": "CAN-CONTROLLER-XL-ATTRIBUTES",
+            "type": "Element",
+            "namespace": "http://autosar.org/schema/r4.0",
+        },
+    )
+    can_controller_xl_requirements: (
+        CanControllerXlConfigurationRequirements | None
+    ) = field(
+        default=None,
+        metadata={
+            "name": "CAN-CONTROLLER-XL-REQUIREMENTS",
             "type": "Element",
             "namespace": "http://autosar.org/schema/r4.0",
         },

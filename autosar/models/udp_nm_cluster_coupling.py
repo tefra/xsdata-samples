@@ -17,7 +17,8 @@ class UdpNmClusterCoupling:
     UdpNm clusters.
 
     :ivar variation_point: This element was generated/modified due to an
-        atpVariation stereotype.
+        atpVariation stereotype. Applicable for:
+        NmConfig.nmClusterCoupling
     :ivar coupled_cluster_refs: Reference to coupled UdpNm Clusters.
     :ivar nm_bus_load_reduction_enabled: Enables busload reduction
         support

@@ -29,7 +29,7 @@ class RoleBasedMcDataAssignment:
 
     :ivar execution_context_refs: Determines the executionContext in
         which the McDataInstance describing a local (e.g Task-Local)
-        buffer of a gobal buffer is valid.
+        buffer of a global buffer is valid.
     :ivar mc_data_instance_refs: The target of the assignment.
     :ivar role: Shall be used to specify the role of the assigned data
         instance in relation to the instance that owns the assignment.
@@ -37,7 +37,12 @@ class RoleBasedMcDataAssignment:
         attribute are: * GlobalMeasurementBuffer * RpEnablerFlag *
         RpRunnableDisablerFlag * BufferOf
     :ivar variation_point: This element was generated/modified due to an
-        atpVariation stereotype.
+        atpVariation stereotype. Applicable for:
+        RptExecutableEntity.rptRead Applicable for:
+        RptExecutableEntity.rptWrite Not Applicable for:
+        McDataInstance.mcDataAssignment Not Applicable for:
+        RptComponent.mcDataAssignment Not Applicable for:
+        RptExecutableEntityEvent.mcDataAssignment
     :ivar s: Checksum calculated by the user's tool environment for an
         ArObject. May be used in an own tool environment to determine if
         an ArObject has changed. The checksum has no semantic meaning

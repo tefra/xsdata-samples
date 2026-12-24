@@ -12,6 +12,9 @@ from .any_service_instance_id import AnyServiceInstanceId
 from .category_string import CategoryString
 from .dds_event_qos_props import DdsEventQosProps
 from .dds_field_qos_props import DdsFieldQosProps
+from .dds_service_instance_discovery_type_enum import (
+    DdsServiceInstanceDiscoveryTypeEnum,
+)
 from .dds_service_version import DdsServiceVersion
 from .end_2_end_event_protection_props import End2EndEventProtectionProps
 from .end_2_end_method_protection_props import End2EndMethodProtectionProps
@@ -65,7 +68,10 @@ class DdsRequiredServiceInstance:
         Values). These are not intended as documentation but are mere
         design notes.
     :ivar variation_point: This element was generated/modified due to an
-        atpVariation stereotype.
+        atpVariation stereotype. Applicable for: ARPackage.element Not
+        Applicable for:
+        DiagnosticMasterToSlaveEventMappingSet.masterToSlaveEventMapping
+        Not Applicable for: FlexrayArTpChannel.pduPool
     :ivar e_2_e_event_protection_propss: This aggregation allows to
         protect an event or a field notifier that is defined inside of
         the ServiceInterface that is referenced by the ServiceInstance
@@ -84,7 +90,8 @@ class DdsRequiredServiceInstance:
         the service instance.
     :ivar domain_id: This attribute identifies the DDS Domain the
         Service Instance shall join.
-    :ivar blacklisted_versions: Collection of blacklisted versions.
+    :ivar blocklisted_versions: Collection of blocklisted versions.
+    :ivar discovery_type: Discovery protocol.
     :ivar event_qos_propss: List of configuration properties for the
         Events that are required by the Service Instance.
     :ivar field_notifier_qos_propss: List of configuration properties
@@ -252,12 +259,20 @@ class DdsRequiredServiceInstance:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    blacklisted_versions: (
-        DdsRequiredServiceInstance.BlacklistedVersions | None
+    blocklisted_versions: (
+        DdsRequiredServiceInstance.BlocklistedVersions | None
     ) = field(
         default=None,
         metadata={
-            "name": "BLACKLISTED-VERSIONS",
+            "name": "BLOCKLISTED-VERSIONS",
+            "type": "Element",
+            "namespace": "http://autosar.org/schema/r4.0",
+        },
+    )
+    discovery_type: DdsServiceInstanceDiscoveryTypeEnum | None = field(
+        default=None,
+        metadata={
+            "name": "DISCOVERY-TYPE",
             "type": "Element",
             "namespace": "http://autosar.org/schema/r4.0",
         },
@@ -382,7 +397,7 @@ class DdsRequiredServiceInstance:
         )
 
     @dataclass(kw_only=True)
-    class BlacklistedVersions:
+    class BlocklistedVersions:
         dds_service_version: list[DdsServiceVersion] = field(
             default_factory=list,
             metadata={

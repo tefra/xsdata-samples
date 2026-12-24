@@ -54,7 +54,8 @@ class ClientServerToSignalGroupMapping:
     :ivar service_instance_refs: Via this reference a connection between
         the VFB View and the Ethernet Services can be created.
     :ivar variation_point: This element was generated/modified due to an
-        atpVariation stereotype.
+        atpVariation stereotype. Applicable for:
+        SystemMapping.dataMapping
     :ivar application_error: In client server communication, the server
         may return any value within the application error range.
     :ivar client_id: In case of a server on one ECU with multiple

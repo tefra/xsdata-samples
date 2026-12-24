@@ -10,6 +10,8 @@ __NAMESPACE__ = "http://autosar.org/schema/r4.0"
 @dataclass(kw_only=True)
 class IPsecPolicyEnum:
     """
+    Defines the filter actions that are supported by IPsec.
+
     :ivar value:
     :ivar s: Checksum calculated by the user's tool environment for an
         ArObject. May be used in an own tool environment to determine if

@@ -8,6 +8,7 @@ from .admin_data import (
     DocumentationBlock,
     VariationPoint,
 )
+from .boolean import Boolean
 from .category_string import CategoryString
 from .communication_connector_subtypes_enum import (
     CommunicationConnectorSubtypesEnum,
@@ -60,23 +61,18 @@ class LinTpNode:
         mandatory. In an ECU Extract this reference is optional
         (references to ECUs that are not part of the ECU Extract shall
         be avoided).
+    :ivar drop_not_requested_nad: Configures if TP Frames of not
+        requested LIN-Slaves are dropped or not.
     :ivar max_number_of_resp_pending_frames: Configures the maximum
-        number of allowed response pending frames. Please note that this
-        attribute is replaced by
-        LinTpConnection.maxNumberOfRespPendingFrames and shall no longer
-        be used.
+        number of allowed response pending frames.
     :ivar p_2_max: After reception of a response pending frame the P2
-        timeout counter is reloaded with the timeout time P2max. Please
-        note that this attribute is replaced by LinTpConnection.p2Max
-        and shall no longer be used.
-    :ivar p_2_timing: P2 timeout observation parameter. Please note that
-        this attribute is replaced by LinTpConnection.p2Timing and shall
-        no longer be used.
+        timeout counter is reloaded with the timeout time P2max.
+    :ivar p_2_timing: P2 timeout observation parameter.
     :ivar tp_address_ref: Reference to the TP Address that is used by
         the TpNode. This reference is optional in case that the
         multicast TP Address is used (reference from TpConnection).
     :ivar variation_point: This element was generated/modified due to an
-        atpVariation stereotype.
+        atpVariation stereotype. Applicable for: LinTpConfig.tpNode
     :ivar s: Checksum calculated by the user's tool environment for an
         ArObject. May be used in an own tool environment to determine if
         an ArObject has changed. The checksum has no semantic meaning
@@ -176,6 +172,14 @@ class LinTpNode:
         default=None,
         metadata={
             "name": "CONNECTOR-REF",
+            "type": "Element",
+            "namespace": "http://autosar.org/schema/r4.0",
+        },
+    )
+    drop_not_requested_nad: Boolean | None = field(
+        default=None,
+        metadata={
+            "name": "DROP-NOT-REQUESTED-NAD",
             "type": "Element",
             "namespace": "http://autosar.org/schema/r4.0",
         },

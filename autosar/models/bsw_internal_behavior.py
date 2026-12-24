@@ -28,6 +28,7 @@ from .bsw_internal_triggering_point_policy import (
     BswInternalTriggeringPointPolicy,
 )
 from .bsw_interrupt_entity import BswInterruptEntity
+from .bsw_interrupt_event import BswInterruptEvent
 from .bsw_mode_manager_error_event import BswModeManagerErrorEvent
 from .bsw_mode_receiver_policy import BswModeReceiverPolicy
 from .bsw_mode_sender_policy import BswModeSenderPolicy
@@ -53,6 +54,9 @@ from .exclusive_area import ExclusiveArea
 from .exclusive_area_nesting_order import ExclusiveAreaNestingOrder
 from .identifier import Identifier
 from .included_data_type_set import IncludedDataTypeSet
+from .included_mode_declaration_group_set import (
+    IncludedModeDeclarationGroupSet,
+)
 from .multi_language_overview_paragraph import MultiLanguageOverviewParagraph
 from .multilanguage_long_name import MultilanguageLongName
 from .parameter_data_prototype import ParameterDataPrototype
@@ -108,11 +112,8 @@ class BswInternalBehavior:
         purpose to support variability in the software component or
         module implementations. Typically different algorithms in the
         implementation are requiring different number of memory objects.
-        The upper multiplicity of this role has been increased to * due
-        to resolving an atpVariation stereotype. The previous value was
-        -1.
     :ivar constant_value_mapping_refs: Reference to the
-        ConstanSpecificationMapping to be applied for the particular
+        ConstantSpecificationMapping to be applied for the particular
         InternalBehavior
     :ivar data_type_mapping_refs: Reference to the DataTypeMapping to be
         applied for the particular InternalBehavior
@@ -121,13 +122,9 @@ class BswInternalBehavior:
         resp. module. The aggregation of ExclusiveAreas is subject to
         variability. Note: the number of ExclusiveAreas might vary due
         to the conditional existence of RunnableEntities or
-        BswModuleEntities. The upper multiplicity of this role has been
-        increased to * due to resolving an atpVariation stereotype. The
-        previous value was -1.
+        BswModuleEntities.
     :ivar exclusive_area_nesting_orders: This represents the set of
-        ExclusiveAreaNestingOrder owned by the InternalBehavior. The
-        upper multiplicity of this role has been increased to * due to
-        resolving an atpVariation stereotype. The previous value was -1.
+        ExclusiveAreaNestingOrder owned by the InternalBehavior.
     :ivar static_memorys: Describes a read and writeable static memory
         object representing measurerment variables implemented by this
         software component. The term "static" is used in the meaning of
@@ -139,9 +136,7 @@ class BswInternalBehavior:
         subject to variability with the purpose to support variability
         in the software component's implementations. Typically different
         algorithms in the implementation are requiring different number
-        of memory objects. The upper multiplicity of this role has been
-        increased to * due to resolving an atpVariation stereotype. The
-        previous value was -1.
+        of memory objects.
     :ivar ar_typed_per_instance_memorys: Defines an AUTOSAR typed
         memory-block that needs to be available for each instance of the
         Basic Software Module. The aggregation of
@@ -149,76 +144,47 @@ class BswInternalBehavior:
         purpose to support variability in the Basic Software Module's
         implementations. Typically different algorithms in the
         implementation are requiring different number of memory objects.
-        The upper multiplicity of this role has been increased to * due
-        to resolving an atpVariation stereotype. The previous value was
-        -1.
     :ivar bsw_per_instance_memory_policys: Policy for a
         arTypedPerInstanceMemory The policy selects the options of the
-        Schedule Manager API generation. The upper multiplicity of this
-        role has been increased to * due to resolving an atpVariation
-        stereotype. The previous value was -1.
+        Schedule Manager API generation.
     :ivar client_policys: Policy for a requiredClientServerEntry. The
         policy selects the options of the Schedule Manager API
-        generation. The upper multiplicity of this role has been
-        increased to * due to resolving an atpVariation stereotype. The
-        previous value was -1.
+        generation.
     :ivar exclusive_area_policys: Policy for an  ExclusiveArea in this
         BswInternalBehavior. The policy selects the options of the
-        Schedule Manager API generation. The upper multiplicity of this
-        role has been increased to * due to resolving an atpVariation
-        stereotype. The previous value was -1.
+        Schedule Manager API generation.
     :ivar included_data_type_sets: The includedDataTypeSet is used by a
         basic software module for its implementation.
+    :ivar included_mode_declaration_group_sets: This aggregation
+        represents the included ModeDeclarationGroups
     :ivar internal_triggering_point_policys: Policy for an
         internalTriggeringPoint in this BswInternalBehavior.. The policy
-        selects the options of the Schedule Manager API generation. The
-        upper multiplicity of this role has been increased to * due to
-        resolving an atpVariation stereotype. The previous value was -1.
+        selects the options of the Schedule Manager API generation.
     :ivar parameter_policys: Policy for a  perInstanceParameter in this
         BswInternalBehavior. The policy selects the options of the
-        Schedule Manager API generation. The upper multiplicity of this
-        role has been increased to * due to resolving an atpVariation
-        stereotype. The previous value was -1.
+        Schedule Manager API generation.
     :ivar released_trigger_policys: Policy for a  releasedTrigger. The
         policy selects the options of the Schedule Manager API
-        generation. The upper multiplicity of this role has been
-        increased to * due to resolving an atpVariation stereotype. The
-        previous value was -1.
+        generation.
     :ivar send_policys: Policy for a providedData. The policy selects
-        the options of the Schedule Manager API generation. The upper
-        multiplicity of this role has been increased to * due to
-        resolving an atpVariation stereotype. The previous value was -1.
+        the options of the Schedule Manager API generation.
     :ivar variation_point_proxys: Proxy of a variation points in the
         C/C++ implementation.
-    :ivar internal_triggering_points: An internal triggering point. The
-        upper multiplicity of this role has been increased to * due to
-        resolving an atpVariation stereotype. The previous value was -1.
-    :ivar entitys: A code entity for which the behavior is described The
-        upper multiplicity of this role has been increased to * due to
-        resolving an atpVariation stereotype. The previous value was -1.
-    :ivar events: An event required by this module behavior. The upper
-        multiplicity of this role has been increased to * due to
-        resolving an atpVariation stereotype. The previous value was -1.
+    :ivar internal_triggering_points: An internal triggering point.
+    :ivar entitys: A code entity for which the behavior is described
+    :ivar events: An event required by this module behavior.
     :ivar trigger_direct_implementations: Specifies a trigger to be
-        directly implemented via OS calls. The upper multiplicity of
-        this role has been increased to * due to resolving an
-        atpVariation stereotype. The previous value was -1.
+        directly implemented via OS calls.
     :ivar mode_sender_policys: Implementation policy for providing a
-        mode group. The upper multiplicity of this role has been
-        increased to * due to resolving an atpVariation stereotype. The
-        previous value was -1.
+        mode group.
     :ivar mode_receiver_policys: Implementation policy for the reception
-        of mode switches. The upper multiplicity of this role has been
-        increased to * due to resolving an atpVariation stereotype. The
-        previous value was -1.
+        of mode switches.
     :ivar service_dependencys: Defines the requirements on AUTOSAR
         Services for a particular item. The aggregation is subject to
         variability with the purpose to support the conditional
         existence of ServiceNeeds. The aggregation is splitable in order
         to support that ServiceNeeds might be provided in later
-        development steps. The upper multiplicity of this role has been
-        increased to * due to resolving an atpVariation stereotype. The
-        previous value was -1.
+        development steps.
     :ivar per_instance_parameters: Describes a read only memory object
         containing characteristic value(s)  needed by this
         BswInternalBehavior. The role name perInstanceParameter is
@@ -229,22 +195,12 @@ class BswInternalBehavior:
         Scheduler API. The main use case is the support of software
         emulation of calibration data. The aggregation is subject to
         variability with the purpose to support implementation variants.
-        The upper multiplicity of this role has been increased to * due
-        to resolving an atpVariation stereotype. The previous value was
-        -1.
     :ivar scheduler_name_prefixs: Optional definition of one or more
-        prefixes to be used for the BswScheduler. The upper multiplicity
-        of this role has been increased to * due to resolving an
-        atpVariation stereotype. The previous value was -1.
+        prefixes to be used for the BswScheduler.
     :ivar reception_policys: Data reception policy for inter-partition
-        and/or inter-core communication. The upper multiplicity of this
-        role has been increased to * due to resolving an atpVariation
-        stereotype. The previous value was -1.
+        and/or inter-core communication.
     :ivar distinguished_partitions: Indicates an abstract partition
         context in which the enclosing BswModuleEntity can be executed.
-        The upper multiplicity of this role has been increased to * due
-        to resolving an atpVariation stereotype. The previous value was
-        -1.
     :ivar s: Checksum calculated by the user's tool environment for an
         ArObject. May be used in an own tool environment to determine if
         an ArObject has changed. The checksum has no semantic meaning
@@ -440,6 +396,16 @@ class BswInternalBehavior:
         default=None,
         metadata={
             "name": "INCLUDED-DATA-TYPE-SETS",
+            "type": "Element",
+            "namespace": "http://autosar.org/schema/r4.0",
+        },
+    )
+    included_mode_declaration_group_sets: (
+        BswInternalBehavior.IncludedModeDeclarationGroupSets | None
+    ) = field(
+        default=None,
+        metadata={
+            "name": "INCLUDED-MODE-DECLARATION-GROUP-SETS",
             "type": "Element",
             "namespace": "http://autosar.org/schema/r4.0",
         },
@@ -781,6 +747,19 @@ class BswInternalBehavior:
         )
 
     @dataclass(kw_only=True)
+    class IncludedModeDeclarationGroupSets:
+        included_mode_declaration_group_set: list[
+            IncludedModeDeclarationGroupSet
+        ] = field(
+            default_factory=list,
+            metadata={
+                "name": "INCLUDED-MODE-DECLARATION-GROUP-SET",
+                "type": "Element",
+                "namespace": "http://autosar.org/schema/r4.0",
+            },
+        )
+
+    @dataclass(kw_only=True)
     class InternalTriggeringPointPolicys:
         bsw_internal_triggering_point_policy: list[
             BswInternalTriggeringPointPolicy
@@ -921,6 +900,14 @@ class BswInternalBehavior:
             default_factory=list,
             metadata={
                 "name": "BSW-INTERNAL-TRIGGER-OCCURRED-EVENT",
+                "type": "Element",
+                "namespace": "http://autosar.org/schema/r4.0",
+            },
+        )
+        bsw_interrupt_event: list[BswInterruptEvent] = field(
+            default_factory=list,
+            metadata={
+                "name": "BSW-INTERRUPT-EVENT",
                 "type": "Element",
                 "namespace": "http://autosar.org/schema/r4.0",
             },

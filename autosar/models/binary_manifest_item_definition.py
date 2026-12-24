@@ -7,6 +7,7 @@ from .admin_data import (
     Annotation,
     DocumentationBlock,
 )
+from .boolean import Boolean
 from .category_string import CategoryString
 from .identifier import Identifier
 from .multi_language_overview_paragraph import MultiLanguageOverviewParagraph
@@ -50,6 +51,10 @@ class BinaryManifestItemDefinition:
         design notes.
     :ivar auxiliary_field_definitions: This aggregation is used to
         define structured BinaryManifestItemDefinitions.
+    :ivar is_optional: If true, the handle definition or auxiliary field
+        of a binary manifest resource is optional and may not be used in
+        all BinaryManifestResources referring to this
+        BinaryManifestResourceDefinition.
     :ivar size: This attribute provides the ability to specify the size
         of the enclosing BinaryManifestResourceDefinition.
     :ivar s: Checksum calculated by the user's tool environment for an
@@ -155,6 +160,14 @@ class BinaryManifestItemDefinition:
         default=None,
         metadata={
             "name": "AUXILIARY-FIELD-DEFINITIONS",
+            "type": "Element",
+            "namespace": "http://autosar.org/schema/r4.0",
+        },
+    )
+    is_optional: Boolean | None = field(
+        default=None,
+        metadata={
+            "name": "IS-OPTIONAL",
             "type": "Element",
             "namespace": "http://autosar.org/schema/r4.0",
         },

@@ -25,9 +25,10 @@ __NAMESPACE__ = "http://autosar.org/schema/r4.0"
 @dataclass(kw_only=True)
 class VariableAndParameterInterfaceMapping:
     """
-    Defines the mapping of VariableDataPrototypes or
-    ParameterDataPrototypes in context of two different
-    SenderReceiverInterfaces, NvDataInterfaces or ParameterInterfaces.
+    Defines the mapping of [ARMetaClass{VariableDataPrototype}]s or
+    [ARMetaClass{ParameterDataPrototype}]s in context of two different
+    [ARMetaClass{SenderReceiverInterface}]s,
+    [ARMetaClass{NvDataInterface}]s or [ARMetaClass{ParameterInterface}]s.
 
     :ivar short_name: This specifies an identifying shortName for the
         object. It needs to be unique within its context and is intended
@@ -55,7 +56,7 @@ class VariableAndParameterInterfaceMapping:
         Values). These are not intended as documentation but are mere
         design notes.
     :ivar blueprint_policys: This role indicates whether the
-        blueprintable element will be modifiable or not motifiable.
+        blueprintable element will be modifiable or not modifiable.
     :ivar short_name_pattern: This attribute represents the pattern
         which shall be used to build the shortName of the derived
         elements. As of now it is modeled as a String.  In general it
@@ -66,7 +67,8 @@ class VariableAndParameterInterfaceMapping:
         as it applies to Identifier and CIdentifier (shortName, symbol
         etc.)
     :ivar variation_point: This element was generated/modified due to an
-        atpVariation stereotype.
+        atpVariation stereotype. Applicable for:
+        PortInterfaceMappingSet.portInterfaceMapping
     :ivar data_mappings: Defines the mapping of two particular
         VariableDataPrototypes or ParameterDataPrototypes with unequal
         names and/or unequal semantic (resolution or range) in context

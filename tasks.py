@@ -22,7 +22,7 @@ RESET = "\033[0m"
 
 SUITES = {
     "amadeus": "amadeus/schemas",
-    "autosar": "autosar/schemas/AUTOSAR_00049_COMPACT.xsd",
+    "autosar": "autosar/schemas/AUTOSAR_00054_COMPACT.xsd",
     "bpmn": "bpmn/schemas/BPMN20.xsd",
     "common_types": "common_types/Common-Types/src/main/resources/schemas/nhinc/hl7",
     "crossref": "crossref/schema/schemas/crossref5.3.1.xsd",

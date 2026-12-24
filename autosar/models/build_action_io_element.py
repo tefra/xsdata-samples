@@ -28,12 +28,15 @@ class BuildActionIoElement:
         particular semantic constraints on the entire substructure. See
         also Identifiable.
     :ivar sdgs: This special data group allows to denote specific data.
-        The structure is subject of mutual agreement.
+        The structure is subject of mutual agreement. This aggregation
+        contains a variation point although it is not variant.
+        Therefore, this variation point shall not exist in models. See
+        constr_2638.
     :ivar ecuc_definition_ref: This association denotes an ECUC
         parameter definition. The such referenced parameters are subject
-        of the build action input/ouptut. Note that the reference to the
+        of the build action input/output. Note that the reference to the
         definition denotes the right for a build action to read and/or
-        write values for the given defintion and all contained
+        write values for the given definition and all contained
         definitions.
     :ivar engineering_object: This represents an artifact applicable to
         the build action.

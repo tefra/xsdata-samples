@@ -2,11 +2,14 @@ from __future__ import annotations
 
 from dataclasses import dataclass, field
 
+from .boolean import Boolean
 from .contained_i_pdu_collection_semantics_enum import (
     ContainedIPduCollectionSemanticsEnum,
 )
 from .pdu_collection_trigger_enum import PduCollectionTriggerEnum
+from .pdu_triggering_subtypes_enum import PduTriggeringSubtypesEnum
 from .positive_integer import PositiveInteger
+from .ref import Ref
 from .time_value import TimeValue
 
 __NAMESPACE__ = "http://autosar.org/schema/r4.0"
@@ -20,12 +23,16 @@ class ContainedIPduProps:
 
     :ivar collection_semantics: Defines whether this ContainedIPdu shall
         be collected using a last-is-best or queued semantics.
+    :ivar contained_pdu_triggering_ref: Reference to Pdu for which the
+        ContainedIPduProps are valid.
     :ivar header_id_long_header: Defines the header id this IPdu shall
         have in case this IPdu is put inside a ContainerIPdu with
         headerType = longHeader.
     :ivar header_id_short_header: Defines the header id this IPdu shall
         have in case this IPdu is put inside a ContainerIPdu with
         headerType = shortHeader.
+    :ivar j_1939_requestable: Contained I-PDU can be triggered by the
+        J1939 request message.
     :ivar offset: Byte offset that describes the location of the
         ContainedPdu in the ContainerPdu if no header is used.
     :ivar priority: Defines a priority of a ContainedTxPdu. 255
@@ -64,6 +71,16 @@ class ContainedIPduProps:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
+    contained_pdu_triggering_ref: (
+        ContainedIPduProps.ContainedPduTriggeringRef | None
+    ) = field(
+        default=None,
+        metadata={
+            "name": "CONTAINED-PDU-TRIGGERING-REF",
+            "type": "Element",
+            "namespace": "http://autosar.org/schema/r4.0",
+        },
+    )
     header_id_long_header: PositiveInteger | None = field(
         default=None,
         metadata={
@@ -76,6 +93,14 @@ class ContainedIPduProps:
         default=None,
         metadata={
             "name": "HEADER-ID-SHORT-HEADER",
+            "type": "Element",
+            "namespace": "http://autosar.org/schema/r4.0",
+        },
+    )
+    j_1939_requestable: Boolean | None = field(
+        default=None,
+        metadata={
+            "name": "J-1939-REQUESTABLE",
             "type": "Element",
             "namespace": "http://autosar.org/schema/r4.0",
         },
@@ -135,3 +160,12 @@ class ContainedIPduProps:
             "pattern": r"([0-9]{4}-[0-9]{2}-[0-9]{2})(T[0-9]{2}:[0-9]{2}:[0-9]{2}(Z|([+\-][0-9]{2}:[0-9]{2})))?",
         },
     )
+
+    @dataclass(kw_only=True)
+    class ContainedPduTriggeringRef(Ref):
+        dest: PduTriggeringSubtypesEnum = field(
+            metadata={
+                "name": "DEST",
+                "type": "Attribute",
+            }
+        )

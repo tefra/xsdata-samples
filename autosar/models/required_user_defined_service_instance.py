@@ -59,7 +59,10 @@ class RequiredUserDefinedServiceInstance:
         Values). These are not intended as documentation but are mere
         design notes.
     :ivar variation_point: This element was generated/modified due to an
-        atpVariation stereotype.
+        atpVariation stereotype. Applicable for: ARPackage.element Not
+        Applicable for:
+        DiagnosticMasterToSlaveEventMappingSet.masterToSlaveEventMapping
+        Not Applicable for: FlexrayArTpChannel.pduPool
     :ivar e_2_e_event_protection_propss: This aggregation allows to
         protect an event or a field notifier that is defined inside of
         the ServiceInterface that is referenced by the ServiceInstance

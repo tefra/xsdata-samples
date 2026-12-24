@@ -10,6 +10,7 @@ from .admin_data import (
 )
 from .boolean import Boolean
 from .can_nm_range_config import CanNmRangeConfig
+from .can_xl_nm_node_props import CanXlNmNodeProps
 from .category_string import CategoryString
 from .communication_controller_subtypes_enum import (
     CommunicationControllerSubtypesEnum,
@@ -22,6 +23,7 @@ from .multilanguage_long_name import MultilanguageLongName
 from .nm_coordinator_role_enum import NmCoordinatorRoleEnum
 from .nm_ecu_subtypes_enum import NmEcuSubtypesEnum
 from .nm_pdu_subtypes_enum import NmPduSubtypesEnum
+from .nm_variant_enum import NmVariantEnum
 from .positive_integer import PositiveInteger
 from .ref import Ref
 from .short_name_fragment import ShortNameFragment
@@ -75,16 +77,19 @@ class CanNmNode:
         in the NmCluster.
     :ivar nm_passive_mode_enabled: Enables support of the Passive Mode.
         The passive mode is configurable per channel.
+    :ivar nm_variant: Defines the functionality of Network Management.
     :ivar rx_nm_pdu_refs: receive NM Pdu.
     :ivar tx_nm_pdu_refs: transmit NM Pdu
     :ivar variation_point: This element was generated/modified due to an
-        atpVariation stereotype.
+        atpVariation stereotype. Applicable for: NmCluster.nmNode
     :ivar all_nm_messages_keep_awake: Specifies if Nm drops irrelevant
         NM PDUs. false: Only NM PDUs with a Partial Network Information
         Bit (PNI) = true and containing a Partial Network request for
         this ECU trigger the standard RX indication handling and thus
         keep the ECU awake true: Every NM PDU triggers the standard RX
         indication handling and keeps the ECU awake
+    :ivar can_xl_nm_props: This aggregation contributes the CAN IDs for
+        the execution of CAN NM on the adaptive platform.
     :ivar nm_car_wake_up_filter_enabled: If this attribute is set to
         true the CareWakeUp filtering is supported.
     :ivar nm_car_wake_up_rx_enabled: If set to true this attribute
@@ -253,6 +258,14 @@ class CanNmNode:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
+    nm_variant: NmVariantEnum | None = field(
+        default=None,
+        metadata={
+            "name": "NM-VARIANT",
+            "type": "Element",
+            "namespace": "http://autosar.org/schema/r4.0",
+        },
+    )
     rx_nm_pdu_refs: CanNmNode.RxNmPduRefs | None = field(
         default=None,
         metadata={
@@ -281,6 +294,14 @@ class CanNmNode:
         default=None,
         metadata={
             "name": "ALL-NM-MESSAGES-KEEP-AWAKE",
+            "type": "Element",
+            "namespace": "http://autosar.org/schema/r4.0",
+        },
+    )
+    can_xl_nm_props: CanXlNmNodeProps | None = field(
+        default=None,
+        metadata={
+            "name": "CAN-XL-NM-PROPS",
             "type": "Element",
             "namespace": "http://autosar.org/schema/r4.0",
         },

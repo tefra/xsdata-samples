@@ -22,10 +22,14 @@ class TcpTp:
         connection.
     :ivar keep_alive_time: Specifies the time in seconds between the
         last data packet sent and the first keepalive probe.
-    :ivar keep_alives: Indicates if Keep-Alive messages are send.
+    :ivar keep_alives: Indicates if Keep-Alive messages are sent.
     :ivar nagles_algorithm: Indicates if Nagle's Algorithm is used.
     :ivar receive_window_min: Minimum size of the TCP receive window in
-        byte.
+        bytes.
+    :ivar tcp_retransmission_timeout: Defines the timeout in seconds
+        before an unacknowledged TCP segment is sent again. If the
+        tcpRetransmissionTimeout is not defined or set to "INF", no TCP
+        segments shall be re-transmitted.
     :ivar tcp_tp_port: TCP Port configuration.
     :ivar s: Checksum calculated by the user's tool environment for an
         ArObject. May be used in an own tool environment to determine if
@@ -86,6 +90,14 @@ class TcpTp:
         default=None,
         metadata={
             "name": "RECEIVE-WINDOW-MIN",
+            "type": "Element",
+            "namespace": "http://autosar.org/schema/r4.0",
+        },
+    )
+    tcp_retransmission_timeout: TimeValue | None = field(
+        default=None,
+        metadata={
+            "name": "TCP-RETRANSMISSION-TIMEOUT",
             "type": "Element",
             "namespace": "http://autosar.org/schema/r4.0",
         },

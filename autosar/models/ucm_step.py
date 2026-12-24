@@ -22,8 +22,8 @@ __NAMESPACE__ = "http://autosar.org/schema/r4.0"
 @dataclass(kw_only=True)
 class UcmStep:
     """
-    This meta-class represents the ability to define a rollout-condition
-    for a vehicle update campaign.
+    This meta-class represents one rollout step in which software packages
+    are processed on a specific Ucm.
 
     :ivar short_name: This specifies an identifying shortName for the
         object. It needs to be unique within its context and is intended

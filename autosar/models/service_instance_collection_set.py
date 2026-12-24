@@ -10,6 +10,8 @@ from .admin_data import (
 )
 from .category_string import CategoryString
 from .consumed_service_instance import ConsumedServiceInstance
+from .dds_cp_consumed_service_instance import DdsCpConsumedServiceInstance
+from .dds_cp_provided_service_instance import DdsCpProvidedServiceInstance
 from .identifier import Identifier
 from .multi_language_overview_paragraph import MultiLanguageOverviewParagraph
 from .multilanguage_long_name import MultilanguageLongName
@@ -50,11 +52,12 @@ class ServiceInstanceCollectionSet:
         Values). These are not intended as documentation but are mere
         design notes.
     :ivar variation_point: This element was generated/modified due to an
-        atpVariation stereotype.
+        atpVariation stereotype. Applicable for: ARPackage.element Not
+        Applicable for:
+        DiagnosticMasterToSlaveEventMappingSet.masterToSlaveEventMapping
+        Not Applicable for: FlexrayArTpChannel.pduPool
     :ivar service_instances: ServiceInstances that are part of the
-        collection. The upper multiplicity of this role has been
-        increased to * due to resolving an atpVariation stereotype. The
-        previous value was -1.
+        collection.
     :ivar s: Checksum calculated by the user's tool environment for an
         ArObject. May be used in an own tool environment to determine if
         an ArObject has changed. The checksum has no semantic meaning
@@ -221,6 +224,26 @@ class ServiceInstanceCollectionSet:
             default_factory=list,
             metadata={
                 "name": "CONSUMED-SERVICE-INSTANCE",
+                "type": "Element",
+                "namespace": "http://autosar.org/schema/r4.0",
+            },
+        )
+        dds_cp_consumed_service_instance: list[
+            DdsCpConsumedServiceInstance
+        ] = field(
+            default_factory=list,
+            metadata={
+                "name": "DDS-CP-CONSUMED-SERVICE-INSTANCE",
+                "type": "Element",
+                "namespace": "http://autosar.org/schema/r4.0",
+            },
+        )
+        dds_cp_provided_service_instance: list[
+            DdsCpProvidedServiceInstance
+        ] = field(
+            default_factory=list,
+            metadata={
+                "name": "DDS-CP-PROVIDED-SERVICE-INSTANCE",
                 "type": "Element",
                 "namespace": "http://autosar.org/schema/r4.0",
             },

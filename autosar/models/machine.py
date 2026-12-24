@@ -2,6 +2,9 @@ from __future__ import annotations
 
 from dataclasses import dataclass, field
 
+from .adaptive_firewall_module_instantiation import (
+    AdaptiveFirewallModuleInstantiation,
+)
 from .admin_data import (
     AdminData,
     Annotation,
@@ -9,9 +12,13 @@ from .admin_data import (
     VariationPoint,
 )
 from .category_string import CategoryString
+from .cm_module_instantiation import CmModuleInstantiation
 from .crypto_module_instantiation import CryptoModuleInstantiation
 from .do_ip_instantiation import DoIpInstantiation
 from .enter_exit_timeout import EnterExitTimeout
+from .generic_diagnostic_transport_instantiation import (
+    GenericDiagnosticTransportInstantiation,
+)
 from .generic_module_instantiation import GenericModuleInstantiation
 from .iam_module_instantiation import IamModuleInstantiation
 from .identifier import Identifier
@@ -26,13 +33,24 @@ from .processor import Processor
 from .ref import Ref
 from .sec_oc_deployment import SecOcDeployment
 from .short_name_fragment import ShortNameFragment
+from .sovd_gateway_instantiation import SovdGatewayInstantiation
+from .sovd_server_instantiation import SovdServerInstantiation
+from .state_management_module_instantiation import (
+    StateManagementModuleInstantiation,
+)
+from .suspend_to_ram_module_instantiation import (
+    SuspendToRamModuleInstantiation,
+)
 from .tag_with_optional_value import TagWithOptionalValue
 from .time_sync_module_instantiation import TimeSyncModuleInstantiation
 from .tls_deployment import TlsDeployment
 from .trusted_platform_executable_launch_behavior_enum import (
     TrustedPlatformExecutableLaunchBehaviorEnum,
 )
-from .ucm_module_instantiation import UcmModuleInstantiation
+from .ucm_master_module_instantiation import UcmMasterModuleInstantiation
+from .ucm_subordinate_module_instantiation import (
+    UcmSubordinateModuleInstantiation,
+)
 
 __NAMESPACE__ = "http://autosar.org/schema/r4.0"
 
@@ -68,22 +86,28 @@ class Machine:
         Values). These are not intended as documentation but are mere
         design notes.
     :ivar variation_point: This element was generated/modified due to an
-        atpVariation stereotype.
-    :ivar default_application_timeout: This aggration defines a default
-        timeout in the context of a given Machine with respect to the
-        launching and termination of applications.
+        atpVariation stereotype. Applicable for: ARPackage.element Not
+        Applicable for:
+        DiagnosticMasterToSlaveEventMappingSet.masterToSlaveEventMapping
+        Not Applicable for: FlexrayArTpChannel.pduPool
+    :ivar default_application_timeout: This aggregation defines a
+        default timeout in the context of a given Machine with respect
+        to the launching and termination of applications.
     :ivar environment_variables: This aggregation represents the
         collection of environment variables that shall be added to the
-        environment defined on the level of the enclosing Machine.
+        environment defined on the level of the enclosing Machine. This
+        aggregation contains a variation point although it is not
+        variant. Therefore, this variation point shall not exist in
+        models. See constr_2638.
     :ivar machine_design_ref: Reference to the MachineDesign this
         Machine is implementing.
     :ivar module_instantiations: Configuration of Adaptive Autosar
         module instances that are running on the machine.
     :ivar processors: This represents the collection of processors owned
         by the enclosing machine.
-    :ivar secure_communication_deployments: Deployment of secure
-        communication protocol configuration settings to crypto module
-        entities.
+    :ivar secure_communication_deployments: Target-configuration of
+        secure communication protocol configuration settings to crypto
+        module entities.
     :ivar trusted_platform_executable_launch_behavior: This attribute
         controls the behavior of how authentication affects the ability
         to launch for each Executable.
@@ -317,6 +341,24 @@ class Machine:
 
     @dataclass(kw_only=True)
     class ModuleInstantiations:
+        adaptive_firewall_module_instantiation: list[
+            AdaptiveFirewallModuleInstantiation
+        ] = field(
+            default_factory=list,
+            metadata={
+                "name": "ADAPTIVE-FIREWALL-MODULE-INSTANTIATION",
+                "type": "Element",
+                "namespace": "http://autosar.org/schema/r4.0",
+            },
+        )
+        cm_module_instantiation: list[CmModuleInstantiation] = field(
+            default_factory=list,
+            metadata={
+                "name": "CM-MODULE-INSTANTIATION",
+                "type": "Element",
+                "namespace": "http://autosar.org/schema/r4.0",
+            },
+        )
         crypto_module_instantiation: list[CryptoModuleInstantiation] = field(
             default_factory=list,
             metadata={
@@ -329,6 +371,16 @@ class Machine:
             default_factory=list,
             metadata={
                 "name": "DO-IP-INSTANTIATION",
+                "type": "Element",
+                "namespace": "http://autosar.org/schema/r4.0",
+            },
+        )
+        generic_diagnostic_transport_instantiation: list[
+            GenericDiagnosticTransportInstantiation
+        ] = field(
+            default_factory=list,
+            metadata={
+                "name": "GENERIC-DIAGNOSTIC-TRANSPORT-INSTANTIATION",
                 "type": "Element",
                 "namespace": "http://autosar.org/schema/r4.0",
             },
@@ -381,6 +433,42 @@ class Machine:
                 "namespace": "http://autosar.org/schema/r4.0",
             },
         )
+        sovd_gateway_instantiation: list[SovdGatewayInstantiation] = field(
+            default_factory=list,
+            metadata={
+                "name": "SOVD-GATEWAY-INSTANTIATION",
+                "type": "Element",
+                "namespace": "http://autosar.org/schema/r4.0",
+            },
+        )
+        sovd_server_instantiation: list[SovdServerInstantiation] = field(
+            default_factory=list,
+            metadata={
+                "name": "SOVD-SERVER-INSTANTIATION",
+                "type": "Element",
+                "namespace": "http://autosar.org/schema/r4.0",
+            },
+        )
+        state_management_module_instantiation: list[
+            StateManagementModuleInstantiation
+        ] = field(
+            default_factory=list,
+            metadata={
+                "name": "STATE-MANAGEMENT-MODULE-INSTANTIATION",
+                "type": "Element",
+                "namespace": "http://autosar.org/schema/r4.0",
+            },
+        )
+        suspend_to_ram_module_instantiation: list[
+            SuspendToRamModuleInstantiation
+        ] = field(
+            default_factory=list,
+            metadata={
+                "name": "SUSPEND-TO-RAM-MODULE-INSTANTIATION",
+                "type": "Element",
+                "namespace": "http://autosar.org/schema/r4.0",
+            },
+        )
         time_sync_module_instantiation: list[TimeSyncModuleInstantiation] = (
             field(
                 default_factory=list,
@@ -391,10 +479,22 @@ class Machine:
                 },
             )
         )
-        ucm_module_instantiation: list[UcmModuleInstantiation] = field(
+        ucm_master_module_instantiation: list[UcmMasterModuleInstantiation] = (
+            field(
+                default_factory=list,
+                metadata={
+                    "name": "UCM-MASTER-MODULE-INSTANTIATION",
+                    "type": "Element",
+                    "namespace": "http://autosar.org/schema/r4.0",
+                },
+            )
+        )
+        ucm_subordinate_module_instantiation: list[
+            UcmSubordinateModuleInstantiation
+        ] = field(
             default_factory=list,
             metadata={
-                "name": "UCM-MODULE-INSTANTIATION",
+                "name": "UCM-SUBORDINATE-MODULE-INSTANTIATION",
                 "type": "Element",
                 "namespace": "http://autosar.org/schema/r4.0",
             },

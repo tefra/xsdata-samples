@@ -57,7 +57,10 @@ class ISignalIPduGroup:
         Values). These are not intended as documentation but are mere
         design notes.
     :ivar variation_point: This element was generated/modified due to an
-        atpVariation stereotype.
+        atpVariation stereotype. Applicable for: ARPackage.element Not
+        Applicable for:
+        DiagnosticMasterToSlaveEventMappingSet.masterToSlaveEventMapping
+        Not Applicable for: FlexrayArTpChannel.pduPool
     :ivar communication_direction: This attribute determines in which
         direction IPdus that are contained in this IPduGroup will be
         transmitted (communication direction can be either In or Out).

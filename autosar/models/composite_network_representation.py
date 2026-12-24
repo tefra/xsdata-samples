@@ -21,7 +21,9 @@ class CompositeNetworkRepresentation:
     :ivar network_representation: The SwDataDefProps owned by the
         CompositeNetworkRepresentation are used to define the network
         representation of the leaf element of an
-        ApplicationCompositeDataType.
+        ApplicationCompositeDataType. This aggregation contains a
+        variation point although it is not variant. Therefore, this
+        variation point shall not exist in models. See constr_2638.
     :ivar s: Checksum calculated by the user's tool environment for an
         ArObject. May be used in an own tool environment to determine if
         an ArObject has changed. The checksum has no semantic meaning

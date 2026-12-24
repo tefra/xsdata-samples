@@ -25,14 +25,17 @@ __NAMESPACE__ = "http://autosar.org/schema/r4.0"
 @dataclass(kw_only=True)
 class AsynchronousServerCallResultPoint:
     """
-    If a RunnableEntity owns a AsynchronousServerCallResultPoint it is
-    entitled to get the result of the referenced
-    AsynchronousServerCallPoint.
+    If a [ARMetaClass{RunnableEntity}] owns an
+    [ARTechTerm{AsynchronousServerCallResultPoint}] it is entitled to get
+    the result of the referenced
+    [ARMetaClass{AsynchronousServerCallPoint}].
 
-    If it is associated with AsynchronousServerCallReturnsEvent, this
-    RTEEvent notifies the completion of the required ClientServerOperation
-    or a timeout. The occurrence of this event can either unblock a
-    WaitPoint or can lead to the invocation of a RunnableEntity.
+    If it is associated with an
+    [ARMetaClass{AsynchronousServerCallReturnsEvent}], this
+    [ARMetaClass{RTEEvent}] notifies the completion of the required
+    [ARMetaClass{ClientServerOperation}] or a timeout. The occurrence of
+    this event can either unblock a [ARMetaClass{WaitPoint}] or can lead to
+    the invocation of a [ARMetaClass{RunnableEntity}].
 
     :ivar short_name: This specifies an identifying shortName for the
         object. It needs to be unique within its context and is intended
@@ -66,7 +69,8 @@ class AsynchronousServerCallResultPoint:
         Asynchronous Server Call Point defines the asynchronous server
         call from which the results are returned.
     :ivar variation_point: This element was generated/modified due to an
-        atpVariation stereotype.
+        atpVariation stereotype. Applicable for:
+        RunnableEntity.asynchronousServerCallResultPoint
     :ivar s: Checksum calculated by the user's tool environment for an
         ArObject. May be used in an own tool environment to determine if
         an ArObject has changed. The checksum has no semantic meaning

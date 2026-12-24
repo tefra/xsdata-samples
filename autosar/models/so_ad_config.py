@@ -15,18 +15,13 @@ class SoAdConfig:
     """
     SoAd Configuration for one specific Physical Channel.
 
-    :ivar connections: The upper multiplicity of this role has been
-        increased to * due to resolving an atpVariation stereotype. The
-        previous value was -1.
-    :ivar connection_bundles: The upper multiplicity of this role has
-        been increased to * due to resolving an atpVariation stereotype.
-        The previous value was -1.
-    :ivar logic_addresss: The upper multiplicity of this role has been
-        increased to * due to resolving an atpVariation stereotype. The
-        previous value was -1.
-    :ivar socket_addresss: The upper multiplicity of this role has been
-        increased to * due to resolving an atpVariation stereotype. The
-        previous value was -1.
+    :ivar connections: This aggregation is obsolete and will be removed
+        in the future. The connectionGroup aggregation with
+        bundledConnections shall be used instead. Old description:
+        Collection of socket connections.
+    :ivar connection_bundles: Collection of SocketConnectionBundles.
+    :ivar logic_addresss: Collection of DoIp Addresses.
+    :ivar socket_addresss: Collection of SoAdAddresses.
     :ivar s: Checksum calculated by the user's tool environment for an
         ArObject. May be used in an own tool environment to determine if
         an ArObject has changed. The checksum has no semantic meaning

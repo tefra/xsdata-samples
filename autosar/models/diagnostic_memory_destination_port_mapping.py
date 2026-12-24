@@ -9,6 +9,7 @@ from .admin_data import (
     VariationPoint,
 )
 from .category_string import CategoryString
+from .cp_software_cluster_subtypes_enum import CpSoftwareClusterSubtypesEnum
 from .diagnostic_memory_destination_subtypes_enum import (
     DiagnosticMemoryDestinationSubtypesEnum,
 )
@@ -16,11 +17,11 @@ from .identifier import Identifier
 from .multi_language_overview_paragraph import MultiLanguageOverviewParagraph
 from .multilanguage_long_name import MultilanguageLongName
 from .process_design_subtypes_enum import ProcessDesignSubtypesEnum
+from .r_port_prototype_in_executable_instance_ref import (
+    RPortPrototypeInExecutableInstanceRef,
+)
 from .ref import Ref
 from .short_name_fragment import ShortNameFragment
-from .swc_service_dependency_in_executable_instance_ref import (
-    SwcServiceDependencyInExecutableInstanceRef,
-)
 
 __NAMESPACE__ = "http://autosar.org/schema/r4.0"
 
@@ -28,8 +29,7 @@ __NAMESPACE__ = "http://autosar.org/schema/r4.0"
 @dataclass(kw_only=True)
 class DiagnosticMemoryDestinationPortMapping:
     """
-    Defines to which SWC service ports with DiagnosticsEventInfoNeeds the
-    DiagnosticMemoryDestination is mapped.
+    Defines to which SWC service ports the DiagnosticMemoryDestination.
 
     :ivar short_name: This specifies an identifying shortName for the
         object. It needs to be unique within its context and is intended
@@ -57,16 +57,24 @@ class DiagnosticMemoryDestinationPortMapping:
         Values). These are not intended as documentation but are mere
         design notes.
     :ivar variation_point: This element was generated/modified due to an
-        atpVariation stereotype.
+        atpVariation stereotype. Applicable for: ARPackage.element Not
+        Applicable for:
+        DiagnosticMasterToSlaveEventMappingSet.masterToSlaveEventMapping
+        Not Applicable for: FlexrayArTpChannel.pduPool
+    :ivar provider_software_cluster_ref: This reference can be used in
+        an early design phase to associate an element of a diagnostic
+        extract with an existing provided CPSoftwareCluster.
+    :ivar requester_software_cluster_ref: This reference can be used in
+        an early design phase to associate an element of a diagnostic
+        extract with an existing requested CPSoftwareCluster.
     :ivar memory_destination_ref: Reference to the MemoryDestination
-        which is mapped to a SWC service port with
-        DiagnosticEventInfoNeeds.
+        which is mapped to a SWC service port.
     :ivar process_ref: Reference to the representation of a Process that
         is required because the mapping could be different for different
         Processes referring to a specific Executable.
-    :ivar swc_service_dependency_in_executable_iref: This aggregation
-        allows for the usage of the DiagnosticMemoryDestinationMapping
-        on the AUTOSAR adaptive platform.
+    :ivar r_port_prototype_in_executable_iref: This aggregation allows
+        for the usage of the DiagnosticMemoryDestinationMapping on the
+        AUTOSAR adaptive platform.
     :ivar s: Checksum calculated by the user's tool environment for an
         ArObject. May be used in an own tool environment to determine if
         an ArObject has changed. The checksum has no semantic meaning
@@ -174,6 +182,28 @@ class DiagnosticMemoryDestinationPortMapping:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
+    provider_software_cluster_ref: (
+        DiagnosticMemoryDestinationPortMapping.ProviderSoftwareClusterRef
+        | None
+    ) = field(
+        default=None,
+        metadata={
+            "name": "PROVIDER-SOFTWARE-CLUSTER-REF",
+            "type": "Element",
+            "namespace": "http://autosar.org/schema/r4.0",
+        },
+    )
+    requester_software_cluster_ref: (
+        DiagnosticMemoryDestinationPortMapping.RequesterSoftwareClusterRef
+        | None
+    ) = field(
+        default=None,
+        metadata={
+            "name": "REQUESTER-SOFTWARE-CLUSTER-REF",
+            "type": "Element",
+            "namespace": "http://autosar.org/schema/r4.0",
+        },
+    )
     memory_destination_ref: (
         DiagnosticMemoryDestinationPortMapping.MemoryDestinationRef | None
     ) = field(
@@ -194,12 +224,12 @@ class DiagnosticMemoryDestinationPortMapping:
             },
         )
     )
-    swc_service_dependency_in_executable_iref: (
-        SwcServiceDependencyInExecutableInstanceRef | None
+    r_port_prototype_in_executable_iref: (
+        RPortPrototypeInExecutableInstanceRef | None
     ) = field(
         default=None,
         metadata={
-            "name": "SWC-SERVICE-DEPENDENCY-IN-EXECUTABLE-IREF",
+            "name": "R-PORT-PROTOTYPE-IN-EXECUTABLE-IREF",
             "type": "Element",
             "namespace": "http://autosar.org/schema/r4.0",
         },
@@ -247,6 +277,24 @@ class DiagnosticMemoryDestinationPortMapping:
                 "type": "Element",
                 "namespace": "http://autosar.org/schema/r4.0",
             },
+        )
+
+    @dataclass(kw_only=True)
+    class ProviderSoftwareClusterRef(Ref):
+        dest: CpSoftwareClusterSubtypesEnum = field(
+            metadata={
+                "name": "DEST",
+                "type": "Attribute",
+            }
+        )
+
+    @dataclass(kw_only=True)
+    class RequesterSoftwareClusterRef(Ref):
+        dest: CpSoftwareClusterSubtypesEnum = field(
+            metadata={
+                "name": "DEST",
+                "type": "Attribute",
+            }
         )
 
     @dataclass(kw_only=True)

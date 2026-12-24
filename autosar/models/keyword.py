@@ -57,7 +57,9 @@ class Keyword:
         valid shortNames according to  the AUTOSAR naming conventions.
         Unlike shortName, it may contain any name token. E.g. it may
         consist of digits only.
-    :ivar classifications:
+    :ivar classifications: This attribute allows to attach
+        classification to the Keyword such as MEAN, ACTION, CONDITION,
+        INDEX, PREPOSITION
     :ivar s: Checksum calculated by the user's tool environment for an
         ArObject. May be used in an own tool environment to determine if
         an ArObject has changed. The checksum has no semantic meaning
@@ -216,12 +218,6 @@ class Keyword:
 
     @dataclass(kw_only=True)
     class Classifications:
-        """
-        :ivar classification: This attribute allows to attach
-            classification to the Keyword such as MEAN, ACTION,
-            CONDITION, INDEX, PREPOSITION
-        """
-
         classification: list[NmtokenString] = field(
             default_factory=list,
             metadata={

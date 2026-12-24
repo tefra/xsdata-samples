@@ -22,6 +22,7 @@ from .multilanguage_long_name import MultilanguageLongName
 from .positive_integer import PositiveInteger
 from .ref import Ref
 from .short_name_fragment import ShortNameFragment
+from .time_value import TimeValue
 from .udp_nm_node import UdpNmNode
 
 __NAMESPACE__ = "http://autosar.org/schema/r4.0"
@@ -67,9 +68,11 @@ class J1939NmCluster:
         indicate if the sleep of this network can be absolutely decided
         by the local node only and that no other nodes can oppose that
         decision.
-    :ivar nm_nodes: The upper multiplicity of this role has been
-        increased to * due to resolving an atpVariation stereotype. The
-        previous value was -1.
+    :ivar nm_light_timeout: Defines the timeout (in seconds) after
+        COMM_FULL_COMMUNICATION sub-state COMM_FULL_COM_READY_SLEEP is
+        left.
+    :ivar nm_nodes: Collection of NmNodes of the NmCluster.
+        atpVariation: Derived, because NmNode can be variable.
     :ivar nm_node_detection_enabled: Enables the Request Repeat Message
         Request support. Only valid if nmNodeIdEnabled is set to true.
     :ivar nm_node_id_enabled: Enables the source node identifier.
@@ -81,13 +84,24 @@ class J1939NmCluster:
         network is a synchronizing network for the NM coordination
         cluster which it belongs to. The network is expected to call
         Nm_SynchronizationPoint() at regular intervals.
+    :ivar pnc_cluster_vector_length: Optionally defines the length of
+        the PNC Vector per CommunicationCluster (and VLAN in case of
+        UdpNm). If not defined then System.pncVectorLength applies.
+        Should only make the PNC Vector shorter (or same length as
+        defined in System.pncVectorLength).
     :ivar variation_point: This element was generated/modified due to an
-        atpVariation stereotype.
+        atpVariation stereotype. Applicable for: NmConfig.nmCluster
     :ivar address_claim_enabled: This attribute specifies whether the
         J1939Nm Bsw module is used or not. If this attribute is set to
         false then the J1939Nm configuration shall not be derived from
         the system description. But even in this case the nmNodeId might
         still be necessary for the J1939Rm and J1939Tp.
+    :ivar uses_dynamic_addressing: Defines whether fully dynamic address
+        resolution according to SAE J1939-81 shall be supported on this
+        J1939NmCluster. * True: The dynamically allocated addresses on
+        the bus are matched at runtime to the configured addresses. *
+        False: The addresses on the bus resemble the configured
+        addresses.
     :ivar s: Checksum calculated by the user's tool environment for an
         ArObject. May be used in an own tool environment to determine if
         an ArObject has changed. The checksum has no semantic meaning
@@ -209,6 +223,14 @@ class J1939NmCluster:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
+    nm_light_timeout: TimeValue | None = field(
+        default=None,
+        metadata={
+            "name": "NM-LIGHT-TIMEOUT",
+            "type": "Element",
+            "namespace": "http://autosar.org/schema/r4.0",
+        },
+    )
     nm_nodes: J1939NmCluster.NmNodes | None = field(
         default=None,
         metadata={
@@ -257,6 +279,14 @@ class J1939NmCluster:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
+    pnc_cluster_vector_length: PositiveInteger | None = field(
+        default=None,
+        metadata={
+            "name": "PNC-CLUSTER-VECTOR-LENGTH",
+            "type": "Element",
+            "namespace": "http://autosar.org/schema/r4.0",
+        },
+    )
     variation_point: VariationPoint | None = field(
         default=None,
         metadata={
@@ -269,6 +299,14 @@ class J1939NmCluster:
         default=None,
         metadata={
             "name": "ADDRESS-CLAIM-ENABLED",
+            "type": "Element",
+            "namespace": "http://autosar.org/schema/r4.0",
+        },
+    )
+    uses_dynamic_addressing: Boolean | None = field(
+        default=None,
+        metadata={
+            "name": "USES-DYNAMIC-ADDRESSING",
             "type": "Element",
             "namespace": "http://autosar.org/schema/r4.0",
         },

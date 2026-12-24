@@ -45,12 +45,13 @@ class PortApiOption:
     :ivar supported_features: This collection specifies which features
         are supported by the RunnableEntitys which access a
         PortPrototype that it referenced by this PortAPIOption.
-    :ivar transformer_status_forwarding: This specifies whether a
-        RunnableEntity accessing a PortPrototype that is referenced by
-        this PortAPIOption shall be able to forward a status to the
-        transformer chain.
+    :ivar transformer_status_forwarding: This attribute specifies
+        whether a RunnableEntity accessing a PortPrototype that is
+        referenced by this PortAPIOption shall be able to forward a
+        status code to the transformer chain.
     :ivar variation_point: This element was generated/modified due to an
-        atpVariation stereotype.
+        atpVariation stereotype. Applicable for:
+        SwcInternalBehavior.portAPIOption
     :ivar s: Checksum calculated by the user's tool environment for an
         ArObject. May be used in an own tool environment to determine if
         an ArObject has changed. The checksum has no semantic meaning

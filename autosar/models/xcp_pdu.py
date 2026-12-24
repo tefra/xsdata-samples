@@ -12,11 +12,11 @@ from .boolean import Boolean
 from .category_string import CategoryString
 from .contained_i_pdu_props import ContainedIPduProps
 from .identifier import Identifier
-from .integer import Integer
 from .multi_language_overview_paragraph import MultiLanguageOverviewParagraph
 from .multilanguage_long_name import MultilanguageLongName
 from .positive_integer import PositiveInteger
 from .short_name_fragment import ShortNameFragment
+from .unlimited_integer import UnlimitedInteger
 
 __NAMESPACE__ = "http://autosar.org/schema/r4.0"
 
@@ -55,7 +55,10 @@ class XcpPdu:
         Values). These are not intended as documentation but are mere
         design notes.
     :ivar variation_point: This element was generated/modified due to an
-        atpVariation stereotype.
+        atpVariation stereotype. Applicable for: ARPackage.element Not
+        Applicable for:
+        DiagnosticMasterToSlaveEventMappingSet.masterToSlaveEventMapping
+        Not Applicable for: FlexrayArTpChannel.pduPool
     :ivar has_dynamic_length: This attribute defines whether the Pdu has
         dynamic length (true) or not (false). Please note that the usage
         of this attribute is restricted by [constr_3448].
@@ -181,7 +184,7 @@ class XcpPdu:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    length: Integer | None = field(
+    length: UnlimitedInteger | None = field(
         default=None,
         metadata={
             "name": "LENGTH",

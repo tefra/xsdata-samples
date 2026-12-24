@@ -5,6 +5,9 @@ from dataclasses import dataclass, field
 from .data_prototype_in_port_interface_ref import (
     DataPrototypeInPortInterfaceRef as DataPrototypeInPortInterfaceRefDataPrototypeInPortInterfaceRef,
 )
+from .data_prototype_transformation_props_ident import (
+    DataPrototypeTransformationPropsIdent,
+)
 from .data_prototype_with_application_data_type_in_system_ref import (
     DataPrototypeWithApplicationDataTypeInSystemRef,
 )
@@ -33,11 +36,16 @@ class DataPrototypeTransformationProps:
         DataPrototype that is transported in the serialized ISignal.
     :ivar data_prototype_ref: Reference to a DataPrototype that is
         transported in the serialized ISignal.
+    :ivar ident: This adds the ability to add a shortName to
+        DataPrototypeTransformationProps. Please note that the short-
+        name needs to be provided if the splitable mechanism is used.
     :ivar network_representation_props: Specification of the actual
         network representation for the referenced primitive
         DataPrototype. If a network representation is provided then the
         baseType shall be used by the Transformer as input for the
-        serialization/deserilaization.
+        serialization/deserilaization. This aggregation contains a
+        variation point although it is not variant. Therefore, this
+        variation point shall not exist in models. See constr_2638.
     :ivar transformation_props_ref: Collection of AutosarDataPrototype
         related configuration settings for a transformer.
     :ivar s: Checksum calculated by the user's tool environment for an
@@ -82,6 +90,14 @@ class DataPrototypeTransformationProps:
         default=None,
         metadata={
             "name": "DATA-PROTOTYPE-REF",
+            "type": "Element",
+            "namespace": "http://autosar.org/schema/r4.0",
+        },
+    )
+    ident: DataPrototypeTransformationPropsIdent | None = field(
+        default=None,
+        metadata={
+            "name": "IDENT",
             "type": "Element",
             "namespace": "http://autosar.org/schema/r4.0",
         },

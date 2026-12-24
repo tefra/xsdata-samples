@@ -31,13 +31,19 @@ __NAMESPACE__ = "http://autosar.org/schema/r4.0"
 @dataclass(kw_only=True)
 class NvProvideComSpec:
     """
-    Communication attributes of PPortPrototypes with respect to Nv data
-    communication on the provided side.
+    Communication attributes of [ARMetaClass{PPortPrototype}]s with respect
+    to Nv data communication on the provided side.
 
     :ivar ram_block_init_value: This represents the initial value of the
-        RAM Block that corresponds to the referenced variable.
+        RAM Block that corresponds to the referenced variable. This
+        aggregation contains a variation point although it is not
+        variant. Therefore, this variation point shall not exist in
+        models. See constr_2638.
     :ivar rom_block_init_value: This represents the initial value of the
-        ROM block that corresponds to the referenced variable.
+        ROM block that corresponds to the referenced variable. This
+        aggregation contains a variation point although it is not
+        variant. Therefore, this variation point shall not exist in
+        models. See constr_2638.
     :ivar variable_ref: This represents the variable for which the
         ComSpec is specified.
     :ivar s: Checksum calculated by the user's tool environment for an

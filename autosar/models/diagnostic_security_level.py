@@ -51,7 +51,10 @@ class DiagnosticSecurityLevel:
         Values). These are not intended as documentation but are mere
         design notes.
     :ivar variation_point: This element was generated/modified due to an
-        atpVariation stereotype.
+        atpVariation stereotype. Applicable for: ARPackage.element Not
+        Applicable for:
+        DiagnosticMasterToSlaveEventMappingSet.masterToSlaveEventMapping
+        Not Applicable for: FlexrayArTpChannel.pduPool
     :ivar access_data_record_size: This represents the size of the
         AccessDataRecord used in GetSeed. Unit:byte.
     :ivar key_size: This represents the size of the security key. Unit:

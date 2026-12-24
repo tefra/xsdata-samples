@@ -53,7 +53,10 @@ class DiagnosticFimEventGroup:
         Values). These are not intended as documentation but are mere
         design notes.
     :ivar variation_point: This element was generated/modified due to an
-        atpVariation stereotype.
+        atpVariation stereotype. Applicable for: ARPackage.element Not
+        Applicable for:
+        DiagnosticMasterToSlaveEventMappingSet.masterToSlaveEventMapping
+        Not Applicable for: FlexrayArTpChannel.pduPool
     :ivar event_refs: This reference represents the way of grouping
         diagnostic events into a summary event in the context of the
         Fim.

@@ -23,7 +23,7 @@ class BlueprintPolicyList:
         BlueprintPolicy. For navigation over the model a subset of xpath
         expressions is used.
     :ivar blueprint_derivation_guide: This role offers the possibility
-        to give addtional information to the policy.
+        to give additional information to the policy.
     :ivar max_number_of_elements: Maximum number of elements in list. If
         the maximum number is not constraint it shall be set to
         "undefined".

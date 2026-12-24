@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ns0:AUTOSAR xmlns:ns0="http://autosar.org/schema/r4.0">
+  <ns0:ADMIN-DATA>
+    <ns0:LANGUAGE>EN</ns0:LANGUAGE>
+    <ns0:USED-LANGUAGES>
+      <ns0:L-10 L="EN" xml:space="default">English</ns0:L-10>
+    </ns0:USED-LANGUAGES>
+  </ns0:ADMIN-DATA>
+  <ns0:AR-PACKAGES>
+    <ns0:AR-PACKAGE>
+      <ns0:SHORT-NAME>AUTOSAR</ns0:SHORT-NAME>
+      <ns0:AR-PACKAGES>
+        <ns0:AR-PACKAGE>
+          <ns0:SHORT-NAME>GenDef</ns0:SHORT-NAME>
+          <ns0:AR-PACKAGES>
+            <ns0:AR-PACKAGE>
+              <ns0:SHORT-NAME>BaseTypes</ns0:SHORT-NAME>
+              <ns0:ELEMENTS>
+                <ns0:SW-BASE-TYPE>
+                  <ns0:SHORT-NAME>int</ns0:SHORT-NAME>
+                  <ns0:LONG-NAME>
+                    <ns0:L-4 L="EN">int</ns0:L-4>
+                  </ns0:LONG-NAME>
+                  <ns0:CATEGORY>FIXED_LENGTH</ns0:CATEGORY>
+                  <ns0:NATIVE-DECLARATION>int</ns0:NATIVE-DECLARATION>
+                </ns0:SW-BASE-TYPE>
+                <ns0:SW-BASE-TYPE>
+                  <ns0:SHORT-NAME>utf8_codepoint</ns0:SHORT-NAME>
+                  <ns0:LONG-NAME>
+                    <ns0:L-4 L="EN">encoding UTF-8</ns0:L-4>
+                  </ns0:LONG-NAME>
+                  <ns0:CATEGORY>FIXED_LENGTH</ns0:CATEGORY>
+                  <ns0:BASE-TYPE-ENCODING>UTF-8</ns0:BASE-TYPE-ENCODING>
+                </ns0:SW-BASE-TYPE>
+                <ns0:SW-BASE-TYPE>
+                  <ns0:SHORT-NAME>void</ns0:SHORT-NAME>
+                  <ns0:LONG-NAME>
+                    <ns0:L-4 L="EN">void</ns0:L-4>
+                  </ns0:LONG-NAME>
+                  <ns0:CATEGORY>VOID</ns0:CATEGORY>
+                  <ns0:NATIVE-DECLARATION>void</ns0:NATIVE-DECLARATION>
+                </ns0:SW-BASE-TYPE>
+              </ns0:ELEMENTS>
+            </ns0:AR-PACKAGE>
+          </ns0:AR-PACKAGES>
+        </ns0:AR-PACKAGE>
+      </ns0:AR-PACKAGES>
+    </ns0:AR-PACKAGE>
+  </ns0:AR-PACKAGES>
+</ns0:AUTOSAR>

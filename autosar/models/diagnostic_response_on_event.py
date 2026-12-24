@@ -65,7 +65,10 @@ class DiagnosticResponseOnEvent:
         Values). These are not intended as documentation but are mere
         design notes.
     :ivar variation_point: This element was generated/modified due to an
-        atpVariation stereotype.
+        atpVariation stereotype. Applicable for: ARPackage.element Not
+        Applicable for:
+        DiagnosticMasterToSlaveEventMappingSet.masterToSlaveEventMapping
+        Not Applicable for: FlexrayArTpChannel.pduPool
     :ivar access_permission_ref: This represents the collection of
         DiagnosticAccessPermissions that allow for the execution of the
         referencing DiagnosticServiceInstance..
@@ -81,8 +84,7 @@ class DiagnosticResponseOnEvent:
         concrete class. Thereby,  the reference represents the ability
         to access shared attributes among all DiagnosticResponseOnEvent
         in the given context.
-    :ivar store_event_support: Defines how a specific event shall be
-        handled.
+    :ivar store_event_support:
     :ivar s: Checksum calculated by the user's tool environment for an
         ArObject. May be used in an own tool environment to determine if
         an ArObject has changed. The checksum has no semantic meaning

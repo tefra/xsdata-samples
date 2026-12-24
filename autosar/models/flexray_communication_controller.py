@@ -51,7 +51,9 @@ class FlexrayCommunicationController:
         Values). These are not intended as documentation but are mere
         design notes.
     :ivar variation_point: This element was generated/modified due to an
-        atpVariation stereotype.
+        atpVariation stereotype. Applicable for:
+        EcuInstance.commController Not Applicable for:
+        MachineDesign.communicationController
     :ivar flexray_communication_controller_variants: This element was
         generated/modified due to an atpVariation stereotype.
     :ivar s: Checksum calculated by the user's tool environment for an

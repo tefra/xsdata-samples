@@ -19,6 +19,7 @@ from .diagnostic_operation_cycle_subtypes_enum import (
 from .identifier import Identifier
 from .multi_language_overview_paragraph import MultiLanguageOverviewParagraph
 from .multilanguage_long_name import MultilanguageLongName
+from .positive_integer import PositiveInteger
 from .positive_integer_value_variation_point import (
     PositiveIntegerValueVariationPoint,
 )
@@ -65,9 +66,14 @@ class DiagnosticConnectedIndicator:
         defined as healing of a diagnostic event. The operation cycle in
         which the warning indicator will be switched off is defined
         here.
+    :ivar indicator_failure_cycle_counter_threshold: This attribute
+        defines the number of failure cycles for the
+        WarningIndicatorOnCriteria. Please note that this attribute is
+        not relevant for the Adaptive Platform.
     :ivar indicator_ref: Reference to the used indicator.
     :ivar variation_point: This element was generated/modified due to an
-        atpVariation stereotype.
+        atpVariation stereotype. Applicable for:
+        DiagnosticEvent.connectedIndicator
     :ivar s: Checksum calculated by the user's tool environment for an
         ArObject. May be used in an own tool environment to determine if
         an ArObject has changed. The checksum has no semantic meaning
@@ -192,6 +198,14 @@ class DiagnosticConnectedIndicator:
                 "namespace": "http://autosar.org/schema/r4.0",
             },
         )
+    )
+    indicator_failure_cycle_counter_threshold: PositiveInteger | None = field(
+        default=None,
+        metadata={
+            "name": "INDICATOR-FAILURE-CYCLE-COUNTER-THRESHOLD",
+            "type": "Element",
+            "namespace": "http://autosar.org/schema/r4.0",
+        },
     )
     indicator_ref: DiagnosticConnectedIndicator.IndicatorRef | None = field(
         default=None,

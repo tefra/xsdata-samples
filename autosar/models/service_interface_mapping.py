@@ -6,7 +6,11 @@ from .admin_data import (
     AdminData,
     Annotation,
     DocumentationBlock,
+    VariationPoint,
 )
+from .blueprint_policy_list import BlueprintPolicyList
+from .blueprint_policy_not_modifiable import BlueprintPolicyNotModifiable
+from .blueprint_policy_single import BlueprintPolicySingle
 from .category_string import CategoryString
 from .identifier import Identifier
 from .multi_language_overview_paragraph import MultiLanguageOverviewParagraph
@@ -14,6 +18,7 @@ from .multilanguage_long_name import MultilanguageLongName
 from .ref import Ref
 from .service_interface_subtypes_enum import ServiceInterfaceSubtypesEnum
 from .short_name_fragment import ShortNameFragment
+from .string import String
 
 __NAMESPACE__ = "http://autosar.org/schema/r4.0"
 
@@ -49,6 +54,20 @@ class ServiceInterfaceMapping:
         defining a model element (e.g. the ECU Configuration Parameter
         Values). These are not intended as documentation but are mere
         design notes.
+    :ivar blueprint_policys: This role indicates whether the
+        blueprintable element will be modifiable or not modifiable.
+    :ivar short_name_pattern: This attribute represents the pattern
+        which shall be used to build the shortName of the derived
+        elements. As of now it is modeled as a String.  In general it
+        should follow the pattern: pattern = (placeholder | namePart)*
+        placeholder = "{" namePart "}" namePart = identifier | "_" This
+        is subject to be refined in subsequent versions. Note that this
+        is marked as obsolete. Use the xml attribute namePattern instead
+        as it applies to Identifier and CIdentifier (shortName, symbol
+        etc.)
+    :ivar variation_point: This element was generated/modified due to an
+        atpVariation stereotype. Applicable for:
+        PortInterfaceMappingSet.portInterfaceMapping
     :ivar composite_service_interface_ref: This represents the composite
         ServiceInterface.
     :ivar source_service_interface_refs: ServiceInterface that is mapped
@@ -150,6 +169,30 @@ class ServiceInterfaceMapping:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
+    blueprint_policys: ServiceInterfaceMapping.BlueprintPolicys | None = field(
+        default=None,
+        metadata={
+            "name": "BLUEPRINT-POLICYS",
+            "type": "Element",
+            "namespace": "http://autosar.org/schema/r4.0",
+        },
+    )
+    short_name_pattern: String | None = field(
+        default=None,
+        metadata={
+            "name": "SHORT-NAME-PATTERN",
+            "type": "Element",
+            "namespace": "http://autosar.org/schema/r4.0",
+        },
+    )
+    variation_point: VariationPoint | None = field(
+        default=None,
+        metadata={
+            "name": "VARIATION-POINT",
+            "type": "Element",
+            "namespace": "http://autosar.org/schema/r4.0",
+        },
+    )
     composite_service_interface_ref: (
         ServiceInterfaceMapping.CompositeServiceInterfaceRef | None
     ) = field(
@@ -210,6 +253,35 @@ class ServiceInterfaceMapping:
             default_factory=list,
             metadata={
                 "name": "ANNOTATION",
+                "type": "Element",
+                "namespace": "http://autosar.org/schema/r4.0",
+            },
+        )
+
+    @dataclass(kw_only=True)
+    class BlueprintPolicys:
+        blueprint_policy_list: list[BlueprintPolicyList] = field(
+            default_factory=list,
+            metadata={
+                "name": "BLUEPRINT-POLICY-LIST",
+                "type": "Element",
+                "namespace": "http://autosar.org/schema/r4.0",
+            },
+        )
+        blueprint_policy_not_modifiable: list[BlueprintPolicyNotModifiable] = (
+            field(
+                default_factory=list,
+                metadata={
+                    "name": "BLUEPRINT-POLICY-NOT-MODIFIABLE",
+                    "type": "Element",
+                    "namespace": "http://autosar.org/schema/r4.0",
+                },
+            )
+        )
+        blueprint_policy_single: list[BlueprintPolicySingle] = field(
+            default_factory=list,
+            metadata={
+                "name": "BLUEPRINT-POLICY-SINGLE",
                 "type": "Element",
                 "namespace": "http://autosar.org/schema/r4.0",
             },

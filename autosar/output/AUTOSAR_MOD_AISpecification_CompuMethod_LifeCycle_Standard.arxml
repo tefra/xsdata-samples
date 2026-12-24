@@ -1,0 +1,1021 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ns0:AUTOSAR xmlns:ns0="http://autosar.org/schema/r4.0">
+  <ns0:AR-PACKAGES>
+    <ns0:AR-PACKAGE>
+      <ns0:SHORT-NAME>AUTOSAR</ns0:SHORT-NAME>
+      <ns0:LONG-NAME>
+        <ns0:L-4 L="EN">AUTOSAR</ns0:L-4>
+      </ns0:LONG-NAME>
+      <ns0:AR-PACKAGES>
+        <ns0:AR-PACKAGE>
+          <ns0:SHORT-NAME>AISpecification</ns0:SHORT-NAME>
+          <ns0:LONG-NAME>
+            <ns0:L-4 L="EN">AISpecification</ns0:L-4>
+          </ns0:LONG-NAME>
+          <ns0:AR-PACKAGES>
+            <ns0:AR-PACKAGE>
+              <ns0:SHORT-NAME>LifeCycleInfoSets</ns0:SHORT-NAME>
+              <ns0:CATEGORY>STANDARD</ns0:CATEGORY>
+              <ns0:REFERENCE-BASES>
+                <ns0:REFERENCE-BASE>
+                  <ns0:SHORT-LABEL>CompuMethods</ns0:SHORT-LABEL>
+                  <ns0:PACKAGE-REF DEST="AR-PACKAGE">/AUTOSAR/AISpecification/CompuMethods_Blueprint</ns0:PACKAGE-REF>
+                </ns0:REFERENCE-BASE>
+              </ns0:REFERENCE-BASES>
+              <ns0:ELEMENTS>
+                <ns0:LIFE-CYCLE-INFO-SET>
+                  <ns0:SHORT-NAME>CompuMethodObslt</ns0:SHORT-NAME>
+                  <ns0:DEFAULT-LC-STATE-REF DEST="LIFE-CYCLE-STATE">/AUTOSAR/GenDef/LifeCycleStateDefinitionGroups/AutosarLifeCycleStates/obsolete</ns0:DEFAULT-LC-STATE-REF>
+                  <ns0:LIFE-CYCLE-INFOS>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF BASE="CompuMethods" DEST="COMPU-METHOD">AckSts1</ns0:LC-OBJECT-REF>
+                      <ns0:PERIOD-BEGIN>
+                        <ns0:AR-RELEASE-VERSION>4.2.1</ns0:AR-RELEASE-VERSION>
+                      </ns0:PERIOD-BEGIN>
+                      <ns0:REMARK>
+                        <ns0:P>
+                          <ns0:L-1 L="EN">Change of shortname</ns0:L-1>
+                        </ns0:P>
+                      </ns0:REMARK>
+                      <ns0:USE-INSTEAD-REFS>
+                        <ns0:USE-INSTEAD-REF BASE="CompuMethods" DEST="COMPU-METHOD">AckSt1</ns0:USE-INSTEAD-REF>
+                      </ns0:USE-INSTEAD-REFS>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF BASE="CompuMethods" DEST="COMPU-METHOD">AlrmSts1</ns0:LC-OBJECT-REF>
+                      <ns0:PERIOD-BEGIN>
+                        <ns0:AR-RELEASE-VERSION>4.2.1</ns0:AR-RELEASE-VERSION>
+                      </ns0:PERIOD-BEGIN>
+                      <ns0:REMARK>
+                        <ns0:P>
+                          <ns0:L-1 L="EN">Change of shortname</ns0:L-1>
+                        </ns0:P>
+                      </ns0:REMARK>
+                      <ns0:USE-INSTEAD-REFS>
+                        <ns0:USE-INSTEAD-REF BASE="CompuMethods" DEST="COMPU-METHOD">AlrmSt1</ns0:USE-INSTEAD-REF>
+                      </ns0:USE-INSTEAD-REFS>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF BASE="CompuMethods" DEST="COMPU-METHOD">AvlSts1</ns0:LC-OBJECT-REF>
+                      <ns0:PERIOD-BEGIN>
+                        <ns0:AR-RELEASE-VERSION>4.2.1</ns0:AR-RELEASE-VERSION>
+                      </ns0:PERIOD-BEGIN>
+                      <ns0:REMARK>
+                        <ns0:P>
+                          <ns0:L-1 L="EN">Change of shortname</ns0:L-1>
+                        </ns0:P>
+                      </ns0:REMARK>
+                      <ns0:USE-INSTEAD-REFS>
+                        <ns0:USE-INSTEAD-REF BASE="CompuMethods" DEST="COMPU-METHOD">AvlSt1</ns0:USE-INSTEAD-REF>
+                      </ns0:USE-INSTEAD-REFS>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF BASE="CompuMethods" DEST="COMPU-METHOD">CalSts1</ns0:LC-OBJECT-REF>
+                      <ns0:PERIOD-BEGIN>
+                        <ns0:AR-RELEASE-VERSION>4.2.1</ns0:AR-RELEASE-VERSION>
+                      </ns0:PERIOD-BEGIN>
+                      <ns0:REMARK>
+                        <ns0:P>
+                          <ns0:L-1 L="EN">Change of shortname</ns0:L-1>
+                        </ns0:P>
+                      </ns0:REMARK>
+                      <ns0:USE-INSTEAD-REFS>
+                        <ns0:USE-INSTEAD-REF BASE="CompuMethods" DEST="COMPU-METHOD">CalSt1</ns0:USE-INSTEAD-REF>
+                      </ns0:USE-INSTEAD-REFS>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF BASE="CompuMethods" DEST="COMPU-METHOD">CrashSts1</ns0:LC-OBJECT-REF>
+                      <ns0:PERIOD-BEGIN>
+                        <ns0:AR-RELEASE-VERSION>4.2.1</ns0:AR-RELEASE-VERSION>
+                      </ns0:PERIOD-BEGIN>
+                      <ns0:REMARK>
+                        <ns0:P>
+                          <ns0:L-1 L="EN">Change of shortname</ns0:L-1>
+                        </ns0:P>
+                      </ns0:REMARK>
+                      <ns0:USE-INSTEAD-REFS>
+                        <ns0:USE-INSTEAD-REF BASE="CompuMethods" DEST="COMPU-METHOD">CrashSt1</ns0:USE-INSTEAD-REF>
+                      </ns0:USE-INSTEAD-REFS>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF BASE="CompuMethods" DEST="COMPU-METHOD">CrsCtrlAndAccSwtSts1</ns0:LC-OBJECT-REF>
+                      <ns0:PERIOD-BEGIN>
+                        <ns0:AR-RELEASE-VERSION>4.2.1</ns0:AR-RELEASE-VERSION>
+                      </ns0:PERIOD-BEGIN>
+                      <ns0:REMARK>
+                        <ns0:P>
+                          <ns0:L-1 L="EN">Change of shortname</ns0:L-1>
+                        </ns0:P>
+                      </ns0:REMARK>
+                      <ns0:USE-INSTEAD-REFS>
+                        <ns0:USE-INSTEAD-REF BASE="CompuMethods" DEST="COMPU-METHOD">CrsCtrlAndAccSwtSt1</ns0:USE-INSTEAD-REF>
+                      </ns0:USE-INSTEAD-REFS>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF BASE="CompuMethods" DEST="COMPU-METHOD">CtrlSts1</ns0:LC-OBJECT-REF>
+                      <ns0:PERIOD-BEGIN>
+                        <ns0:AR-RELEASE-VERSION>4.2.1</ns0:AR-RELEASE-VERSION>
+                      </ns0:PERIOD-BEGIN>
+                      <ns0:REMARK>
+                        <ns0:P>
+                          <ns0:L-1 L="EN">Change of shortname</ns0:L-1>
+                        </ns0:P>
+                      </ns0:REMARK>
+                      <ns0:USE-INSTEAD-REFS>
+                        <ns0:USE-INSTEAD-REF BASE="CompuMethods" DEST="COMPU-METHOD">CtrlSt1</ns0:USE-INSTEAD-REF>
+                      </ns0:USE-INSTEAD-REFS>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF BASE="CompuMethods" DEST="COMPU-METHOD">DetnSts1</ns0:LC-OBJECT-REF>
+                      <ns0:PERIOD-BEGIN>
+                        <ns0:AR-RELEASE-VERSION>4.2.1</ns0:AR-RELEASE-VERSION>
+                      </ns0:PERIOD-BEGIN>
+                      <ns0:REMARK>
+                        <ns0:P>
+                          <ns0:L-1 L="EN">Change of shortname</ns0:L-1>
+                        </ns0:P>
+                      </ns0:REMARK>
+                      <ns0:USE-INSTEAD-REFS>
+                        <ns0:USE-INSTEAD-REF BASE="CompuMethods" DEST="COMPU-METHOD">DetnSt1</ns0:USE-INSTEAD-REF>
+                      </ns0:USE-INSTEAD-REFS>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF BASE="CompuMethods" DEST="COMPU-METHOD">DevErrSts1</ns0:LC-OBJECT-REF>
+                      <ns0:PERIOD-BEGIN>
+                        <ns0:AR-RELEASE-VERSION>4.2.1</ns0:AR-RELEASE-VERSION>
+                      </ns0:PERIOD-BEGIN>
+                      <ns0:REMARK>
+                        <ns0:P>
+                          <ns0:L-1 L="EN">Change of shortname</ns0:L-1>
+                        </ns0:P>
+                      </ns0:REMARK>
+                      <ns0:USE-INSTEAD-REFS>
+                        <ns0:USE-INSTEAD-REF BASE="CompuMethods" DEST="COMPU-METHOD">DevErrSt1</ns0:USE-INSTEAD-REF>
+                      </ns0:USE-INSTEAD-REFS>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF BASE="CompuMethods" DEST="COMPU-METHOD">DevErrSts2</ns0:LC-OBJECT-REF>
+                      <ns0:PERIOD-BEGIN>
+                        <ns0:AR-RELEASE-VERSION>4.2.1</ns0:AR-RELEASE-VERSION>
+                      </ns0:PERIOD-BEGIN>
+                      <ns0:REMARK>
+                        <ns0:P>
+                          <ns0:L-1 L="EN">Change of shortname</ns0:L-1>
+                        </ns0:P>
+                      </ns0:REMARK>
+                      <ns0:USE-INSTEAD-REFS>
+                        <ns0:USE-INSTEAD-REF BASE="CompuMethods" DEST="COMPU-METHOD">DevErrSt2</ns0:USE-INSTEAD-REF>
+                      </ns0:USE-INSTEAD-REFS>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF BASE="CompuMethods" DEST="COMPU-METHOD">DevErrSts3</ns0:LC-OBJECT-REF>
+                      <ns0:PERIOD-BEGIN>
+                        <ns0:AR-RELEASE-VERSION>4.2.1</ns0:AR-RELEASE-VERSION>
+                      </ns0:PERIOD-BEGIN>
+                      <ns0:REMARK>
+                        <ns0:P>
+                          <ns0:L-1 L="EN">Change of shortname</ns0:L-1>
+                        </ns0:P>
+                      </ns0:REMARK>
+                      <ns0:USE-INSTEAD-REFS>
+                        <ns0:USE-INSTEAD-REF BASE="CompuMethods" DEST="COMPU-METHOD">DevErrSt3</ns0:USE-INSTEAD-REF>
+                      </ns0:USE-INSTEAD-REFS>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF BASE="CompuMethods" DEST="COMPU-METHOD">DevErrSts4</ns0:LC-OBJECT-REF>
+                      <ns0:PERIOD-BEGIN>
+                        <ns0:AR-RELEASE-VERSION>4.2.1</ns0:AR-RELEASE-VERSION>
+                      </ns0:PERIOD-BEGIN>
+                      <ns0:REMARK>
+                        <ns0:P>
+                          <ns0:L-1 L="EN">Change of shortname</ns0:L-1>
+                        </ns0:P>
+                      </ns0:REMARK>
+                      <ns0:USE-INSTEAD-REFS>
+                        <ns0:USE-INSTEAD-REF BASE="CompuMethods" DEST="COMPU-METHOD">DevErrSt4</ns0:USE-INSTEAD-REF>
+                      </ns0:USE-INSTEAD-REFS>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF BASE="CompuMethods" DEST="COMPU-METHOD">DevSts4</ns0:LC-OBJECT-REF>
+                      <ns0:PERIOD-BEGIN>
+                        <ns0:AR-RELEASE-VERSION>4.2.1</ns0:AR-RELEASE-VERSION>
+                      </ns0:PERIOD-BEGIN>
+                      <ns0:REMARK>
+                        <ns0:P>
+                          <ns0:L-1 L="EN">Change of shortname</ns0:L-1>
+                        </ns0:P>
+                      </ns0:REMARK>
+                      <ns0:USE-INSTEAD-REFS>
+                        <ns0:USE-INSTEAD-REF BASE="CompuMethods" DEST="COMPU-METHOD">DevSt4</ns0:USE-INSTEAD-REF>
+                      </ns0:USE-INSTEAD-REFS>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF BASE="CompuMethods" DEST="COMPU-METHOD">DevSts5</ns0:LC-OBJECT-REF>
+                      <ns0:PERIOD-BEGIN>
+                        <ns0:AR-RELEASE-VERSION>4.2.1</ns0:AR-RELEASE-VERSION>
+                      </ns0:PERIOD-BEGIN>
+                      <ns0:REMARK>
+                        <ns0:P>
+                          <ns0:L-1 L="EN">Change of shortname</ns0:L-1>
+                        </ns0:P>
+                      </ns0:REMARK>
+                      <ns0:USE-INSTEAD-REFS>
+                        <ns0:USE-INSTEAD-REF BASE="CompuMethods" DEST="COMPU-METHOD">DevSt5</ns0:USE-INSTEAD-REF>
+                      </ns0:USE-INSTEAD-REFS>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF BASE="CompuMethods" DEST="COMPU-METHOD">DevSts6</ns0:LC-OBJECT-REF>
+                      <ns0:PERIOD-BEGIN>
+                        <ns0:AR-RELEASE-VERSION>4.2.1</ns0:AR-RELEASE-VERSION>
+                      </ns0:PERIOD-BEGIN>
+                      <ns0:REMARK>
+                        <ns0:P>
+                          <ns0:L-1 L="EN">Change of shortname</ns0:L-1>
+                        </ns0:P>
+                      </ns0:REMARK>
+                      <ns0:USE-INSTEAD-REFS>
+                        <ns0:USE-INSTEAD-REF BASE="CompuMethods" DEST="COMPU-METHOD">DevSt6</ns0:USE-INSTEAD-REF>
+                      </ns0:USE-INSTEAD-REFS>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF BASE="CompuMethods" DEST="COMPU-METHOD">DevSts7</ns0:LC-OBJECT-REF>
+                      <ns0:PERIOD-BEGIN>
+                        <ns0:AR-RELEASE-VERSION>4.2.1</ns0:AR-RELEASE-VERSION>
+                      </ns0:PERIOD-BEGIN>
+                      <ns0:REMARK>
+                        <ns0:P>
+                          <ns0:L-1 L="EN">Change of shortname</ns0:L-1>
+                        </ns0:P>
+                      </ns0:REMARK>
+                      <ns0:USE-INSTEAD-REFS>
+                        <ns0:USE-INSTEAD-REF BASE="CompuMethods" DEST="COMPU-METHOD">DevSt7</ns0:USE-INSTEAD-REF>
+                      </ns0:USE-INSTEAD-REFS>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF BASE="CompuMethods" DEST="COMPU-METHOD">DoorHndlSts1</ns0:LC-OBJECT-REF>
+                      <ns0:PERIOD-BEGIN>
+                        <ns0:AR-RELEASE-VERSION>4.2.1</ns0:AR-RELEASE-VERSION>
+                      </ns0:PERIOD-BEGIN>
+                      <ns0:REMARK>
+                        <ns0:P>
+                          <ns0:L-1 L="EN">Change of shortname</ns0:L-1>
+                        </ns0:P>
+                      </ns0:REMARK>
+                      <ns0:USE-INSTEAD-REFS>
+                        <ns0:USE-INSTEAD-REF BASE="CompuMethods" DEST="COMPU-METHOD">DoorHndlSt1</ns0:USE-INSTEAD-REF>
+                      </ns0:USE-INSTEAD-REFS>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF BASE="CompuMethods" DEST="COMPU-METHOD">DoorSts1</ns0:LC-OBJECT-REF>
+                      <ns0:PERIOD-BEGIN>
+                        <ns0:AR-RELEASE-VERSION>4.2.1</ns0:AR-RELEASE-VERSION>
+                      </ns0:PERIOD-BEGIN>
+                      <ns0:REMARK>
+                        <ns0:P>
+                          <ns0:L-1 L="EN">Change of shortname</ns0:L-1>
+                        </ns0:P>
+                      </ns0:REMARK>
+                      <ns0:USE-INSTEAD-REFS>
+                        <ns0:USE-INSTEAD-REF BASE="CompuMethods" DEST="COMPU-METHOD">DoorSt1</ns0:USE-INSTEAD-REF>
+                      </ns0:USE-INSTEAD-REFS>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF BASE="CompuMethods" DEST="COMPU-METHOD">EgyMngtSts1</ns0:LC-OBJECT-REF>
+                      <ns0:PERIOD-BEGIN>
+                        <ns0:AR-RELEASE-VERSION>4.2.1</ns0:AR-RELEASE-VERSION>
+                      </ns0:PERIOD-BEGIN>
+                      <ns0:REMARK>
+                        <ns0:P>
+                          <ns0:L-1 L="EN">Change of shortname</ns0:L-1>
+                        </ns0:P>
+                      </ns0:REMARK>
+                      <ns0:USE-INSTEAD-REFS>
+                        <ns0:USE-INSTEAD-REF BASE="CompuMethods" DEST="COMPU-METHOD">EgyMngtSt1</ns0:USE-INSTEAD-REF>
+                      </ns0:USE-INSTEAD-REFS>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF BASE="CompuMethods" DEST="COMPU-METHOD">EpbBtnCtrlSts1</ns0:LC-OBJECT-REF>
+                      <ns0:PERIOD-BEGIN>
+                        <ns0:AR-RELEASE-VERSION>4.2.1</ns0:AR-RELEASE-VERSION>
+                      </ns0:PERIOD-BEGIN>
+                      <ns0:REMARK>
+                        <ns0:P>
+                          <ns0:L-1 L="EN">Change of shortname</ns0:L-1>
+                        </ns0:P>
+                      </ns0:REMARK>
+                      <ns0:USE-INSTEAD-REFS>
+                        <ns0:USE-INSTEAD-REF BASE="CompuMethods" DEST="COMPU-METHOD">EpbBtnCtrlSt1</ns0:USE-INSTEAD-REF>
+                      </ns0:USE-INSTEAD-REFS>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF BASE="CompuMethods" DEST="COMPU-METHOD">ImobSts1</ns0:LC-OBJECT-REF>
+                      <ns0:PERIOD-BEGIN>
+                        <ns0:AR-RELEASE-VERSION>4.2.1</ns0:AR-RELEASE-VERSION>
+                      </ns0:PERIOD-BEGIN>
+                      <ns0:REMARK>
+                        <ns0:P>
+                          <ns0:L-1 L="EN">Change of shortname</ns0:L-1>
+                        </ns0:P>
+                      </ns0:REMARK>
+                      <ns0:USE-INSTEAD-REFS>
+                        <ns0:USE-INSTEAD-REF BASE="CompuMethods" DEST="COMPU-METHOD">ImobSt1</ns0:USE-INSTEAD-REF>
+                      </ns0:USE-INSTEAD-REFS>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF BASE="CompuMethods" DEST="COMPU-METHOD">ImpctSts1</ns0:LC-OBJECT-REF>
+                      <ns0:PERIOD-BEGIN>
+                        <ns0:AR-RELEASE-VERSION>4.2.1</ns0:AR-RELEASE-VERSION>
+                      </ns0:PERIOD-BEGIN>
+                      <ns0:REMARK>
+                        <ns0:P>
+                          <ns0:L-1 L="EN">Change of shortname</ns0:L-1>
+                        </ns0:P>
+                      </ns0:REMARK>
+                      <ns0:USE-INSTEAD-REFS>
+                        <ns0:USE-INSTEAD-REF BASE="CompuMethods" DEST="COMPU-METHOD">ImpctSt1</ns0:USE-INSTEAD-REF>
+                      </ns0:USE-INSTEAD-REFS>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF BASE="CompuMethods" DEST="COMPU-METHOD">IndcrSts1</ns0:LC-OBJECT-REF>
+                      <ns0:PERIOD-BEGIN>
+                        <ns0:AR-RELEASE-VERSION>4.2.1</ns0:AR-RELEASE-VERSION>
+                      </ns0:PERIOD-BEGIN>
+                      <ns0:REMARK>
+                        <ns0:P>
+                          <ns0:L-1 L="EN">Change of shortname</ns0:L-1>
+                        </ns0:P>
+                      </ns0:REMARK>
+                      <ns0:USE-INSTEAD-REFS>
+                        <ns0:USE-INSTEAD-REF BASE="CompuMethods" DEST="COMPU-METHOD">IndcrSt1</ns0:USE-INSTEAD-REF>
+                      </ns0:USE-INSTEAD-REFS>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF BASE="CompuMethods" DEST="COMPU-METHOD">KeyInsertSts1</ns0:LC-OBJECT-REF>
+                      <ns0:PERIOD-BEGIN>
+                        <ns0:AR-RELEASE-VERSION>4.2.1</ns0:AR-RELEASE-VERSION>
+                      </ns0:PERIOD-BEGIN>
+                      <ns0:REMARK>
+                        <ns0:P>
+                          <ns0:L-1 L="EN">Change of shortname</ns0:L-1>
+                        </ns0:P>
+                      </ns0:REMARK>
+                      <ns0:USE-INSTEAD-REFS>
+                        <ns0:USE-INSTEAD-REF BASE="CompuMethods" DEST="COMPU-METHOD">KeyInsertSt1</ns0:USE-INSTEAD-REF>
+                      </ns0:USE-INSTEAD-REFS>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF BASE="CompuMethods" DEST="COMPU-METHOD">KeySts1</ns0:LC-OBJECT-REF>
+                      <ns0:PERIOD-BEGIN>
+                        <ns0:AR-RELEASE-VERSION>4.2.1</ns0:AR-RELEASE-VERSION>
+                      </ns0:PERIOD-BEGIN>
+                      <ns0:REMARK>
+                        <ns0:P>
+                          <ns0:L-1 L="EN">Change of shortname</ns0:L-1>
+                        </ns0:P>
+                      </ns0:REMARK>
+                      <ns0:USE-INSTEAD-REFS>
+                        <ns0:USE-INSTEAD-REF BASE="CompuMethods" DEST="COMPU-METHOD">KeySt1</ns0:USE-INSTEAD-REF>
+                      </ns0:USE-INSTEAD-REFS>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF BASE="CompuMethods" DEST="COMPU-METHOD">LockSts1</ns0:LC-OBJECT-REF>
+                      <ns0:PERIOD-BEGIN>
+                        <ns0:AR-RELEASE-VERSION>4.2.1</ns0:AR-RELEASE-VERSION>
+                      </ns0:PERIOD-BEGIN>
+                      <ns0:REMARK>
+                        <ns0:P>
+                          <ns0:L-1 L="EN">Change of shortname</ns0:L-1>
+                        </ns0:P>
+                      </ns0:REMARK>
+                      <ns0:USE-INSTEAD-REFS>
+                        <ns0:USE-INSTEAD-REF BASE="CompuMethods" DEST="COMPU-METHOD">LockSt1</ns0:USE-INSTEAD-REF>
+                      </ns0:USE-INSTEAD-REFS>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF BASE="CompuMethods" DEST="COMPU-METHOD">LockSts2</ns0:LC-OBJECT-REF>
+                      <ns0:PERIOD-BEGIN>
+                        <ns0:AR-RELEASE-VERSION>4.2.1</ns0:AR-RELEASE-VERSION>
+                      </ns0:PERIOD-BEGIN>
+                      <ns0:REMARK>
+                        <ns0:P>
+                          <ns0:L-1 L="EN">Change of shortname</ns0:L-1>
+                        </ns0:P>
+                      </ns0:REMARK>
+                      <ns0:USE-INSTEAD-REFS>
+                        <ns0:USE-INSTEAD-REF BASE="CompuMethods" DEST="COMPU-METHOD">LockSt2</ns0:USE-INSTEAD-REF>
+                      </ns0:USE-INSTEAD-REFS>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF BASE="CompuMethods" DEST="COMPU-METHOD">LockStsOfSteerCol1</ns0:LC-OBJECT-REF>
+                      <ns0:PERIOD-BEGIN>
+                        <ns0:AR-RELEASE-VERSION>4.2.1</ns0:AR-RELEASE-VERSION>
+                      </ns0:PERIOD-BEGIN>
+                      <ns0:REMARK>
+                        <ns0:P>
+                          <ns0:L-1 L="EN">Change of shortname</ns0:L-1>
+                        </ns0:P>
+                      </ns0:REMARK>
+                      <ns0:USE-INSTEAD-REFS>
+                        <ns0:USE-INSTEAD-REF BASE="CompuMethods" DEST="COMPU-METHOD">LockStOfSteerCol1</ns0:USE-INSTEAD-REF>
+                      </ns0:USE-INSTEAD-REFS>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF BASE="CompuMethods" DEST="COMPU-METHOD">MoveSts1</ns0:LC-OBJECT-REF>
+                      <ns0:PERIOD-BEGIN>
+                        <ns0:AR-RELEASE-VERSION>4.2.1</ns0:AR-RELEASE-VERSION>
+                      </ns0:PERIOD-BEGIN>
+                      <ns0:REMARK>
+                        <ns0:P>
+                          <ns0:L-1 L="EN">Change of shortname</ns0:L-1>
+                        </ns0:P>
+                      </ns0:REMARK>
+                      <ns0:USE-INSTEAD-REFS>
+                        <ns0:USE-INSTEAD-REF BASE="CompuMethods" DEST="COMPU-METHOD">MoveSt1</ns0:USE-INSTEAD-REF>
+                      </ns0:USE-INSTEAD-REFS>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF BASE="CompuMethods" DEST="COMPU-METHOD">ObstclDstInPrkgSegSts1</ns0:LC-OBJECT-REF>
+                      <ns0:PERIOD-BEGIN>
+                        <ns0:AR-RELEASE-VERSION>4.2.1</ns0:AR-RELEASE-VERSION>
+                      </ns0:PERIOD-BEGIN>
+                      <ns0:REMARK>
+                        <ns0:P>
+                          <ns0:L-1 L="EN">Change of shortname</ns0:L-1>
+                        </ns0:P>
+                      </ns0:REMARK>
+                      <ns0:USE-INSTEAD-REFS>
+                        <ns0:USE-INSTEAD-REF BASE="CompuMethods" DEST="COMPU-METHOD">ObstclDstInPrkgSegSt1</ns0:USE-INSTEAD-REF>
+                      </ns0:USE-INSTEAD-REFS>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF BASE="CompuMethods" DEST="COMPU-METHOD">OperModSts1</ns0:LC-OBJECT-REF>
+                      <ns0:PERIOD-BEGIN>
+                        <ns0:AR-RELEASE-VERSION>4.2.1</ns0:AR-RELEASE-VERSION>
+                      </ns0:PERIOD-BEGIN>
+                      <ns0:REMARK>
+                        <ns0:P>
+                          <ns0:L-1 L="EN">Change of shortname</ns0:L-1>
+                        </ns0:P>
+                      </ns0:REMARK>
+                      <ns0:USE-INSTEAD-REFS>
+                        <ns0:USE-INSTEAD-REF BASE="CompuMethods" DEST="COMPU-METHOD">OperModSt1</ns0:USE-INSTEAD-REF>
+                      </ns0:USE-INSTEAD-REFS>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF BASE="CompuMethods" DEST="COMPU-METHOD">OutdBriSts1</ns0:LC-OBJECT-REF>
+                      <ns0:PERIOD-BEGIN>
+                        <ns0:AR-RELEASE-VERSION>4.2.1</ns0:AR-RELEASE-VERSION>
+                      </ns0:PERIOD-BEGIN>
+                      <ns0:REMARK>
+                        <ns0:P>
+                          <ns0:L-1 L="EN">Change of shortname</ns0:L-1>
+                        </ns0:P>
+                      </ns0:REMARK>
+                      <ns0:USE-INSTEAD-REFS>
+                        <ns0:USE-INSTEAD-REF BASE="CompuMethods" DEST="COMPU-METHOD">OutdBriSt1</ns0:USE-INSTEAD-REF>
+                      </ns0:USE-INSTEAD-REFS>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF BASE="CompuMethods" DEST="COMPU-METHOD">OvrdnSts1</ns0:LC-OBJECT-REF>
+                      <ns0:PERIOD-BEGIN>
+                        <ns0:AR-RELEASE-VERSION>4.2.1</ns0:AR-RELEASE-VERSION>
+                      </ns0:PERIOD-BEGIN>
+                      <ns0:REMARK>
+                        <ns0:P>
+                          <ns0:L-1 L="EN">Change of shortname</ns0:L-1>
+                        </ns0:P>
+                      </ns0:REMARK>
+                      <ns0:USE-INSTEAD-REFS>
+                        <ns0:USE-INSTEAD-REF BASE="CompuMethods" DEST="COMPU-METHOD">OvrdnSt1</ns0:USE-INSTEAD-REF>
+                      </ns0:USE-INSTEAD-REFS>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF BASE="CompuMethods" DEST="COMPU-METHOD">ProfPenSts1</ns0:LC-OBJECT-REF>
+                      <ns0:PERIOD-BEGIN>
+                        <ns0:AR-RELEASE-VERSION>4.2.1</ns0:AR-RELEASE-VERSION>
+                      </ns0:PERIOD-BEGIN>
+                      <ns0:REMARK>
+                        <ns0:P>
+                          <ns0:L-1 L="EN">Change of shortname</ns0:L-1>
+                        </ns0:P>
+                      </ns0:REMARK>
+                      <ns0:USE-INSTEAD-REFS>
+                        <ns0:USE-INSTEAD-REF BASE="CompuMethods" DEST="COMPU-METHOD">ProfPenSt1</ns0:USE-INSTEAD-REF>
+                      </ns0:USE-INSTEAD-REFS>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF BASE="CompuMethods" DEST="COMPU-METHOD">ReqSts1</ns0:LC-OBJECT-REF>
+                      <ns0:PERIOD-BEGIN>
+                        <ns0:AR-RELEASE-VERSION>4.2.1</ns0:AR-RELEASE-VERSION>
+                      </ns0:PERIOD-BEGIN>
+                      <ns0:REMARK>
+                        <ns0:P>
+                          <ns0:L-1 L="EN">Change of shortname</ns0:L-1>
+                        </ns0:P>
+                      </ns0:REMARK>
+                      <ns0:USE-INSTEAD-REFS>
+                        <ns0:USE-INSTEAD-REF BASE="CompuMethods" DEST="COMPU-METHOD">ReqSt1</ns0:USE-INSTEAD-REF>
+                      </ns0:USE-INSTEAD-REFS>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF BASE="CompuMethods" DEST="COMPU-METHOD">ReqSts2</ns0:LC-OBJECT-REF>
+                      <ns0:PERIOD-BEGIN>
+                        <ns0:AR-RELEASE-VERSION>4.2.1</ns0:AR-RELEASE-VERSION>
+                      </ns0:PERIOD-BEGIN>
+                      <ns0:REMARK>
+                        <ns0:P>
+                          <ns0:L-1 L="EN">Change of shortname</ns0:L-1>
+                        </ns0:P>
+                      </ns0:REMARK>
+                      <ns0:USE-INSTEAD-REFS>
+                        <ns0:USE-INSTEAD-REF BASE="CompuMethods" DEST="COMPU-METHOD">ReqSt2</ns0:USE-INSTEAD-REF>
+                      </ns0:USE-INSTEAD-REFS>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF BASE="CompuMethods" DEST="COMPU-METHOD">RoadSts1</ns0:LC-OBJECT-REF>
+                      <ns0:PERIOD-BEGIN>
+                        <ns0:AR-RELEASE-VERSION>4.2.1</ns0:AR-RELEASE-VERSION>
+                      </ns0:PERIOD-BEGIN>
+                      <ns0:REMARK>
+                        <ns0:P>
+                          <ns0:L-1 L="EN">Change of shortname</ns0:L-1>
+                        </ns0:P>
+                      </ns0:REMARK>
+                      <ns0:USE-INSTEAD-REFS>
+                        <ns0:USE-INSTEAD-REF BASE="CompuMethods" DEST="COMPU-METHOD">RoadSt1</ns0:USE-INSTEAD-REF>
+                      </ns0:USE-INSTEAD-REFS>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF BASE="CompuMethods" DEST="COMPU-METHOD">StabrSts1</ns0:LC-OBJECT-REF>
+                      <ns0:PERIOD-BEGIN>
+                        <ns0:AR-RELEASE-VERSION>4.2.1</ns0:AR-RELEASE-VERSION>
+                      </ns0:PERIOD-BEGIN>
+                      <ns0:REMARK>
+                        <ns0:P>
+                          <ns0:L-1 L="EN">Change of shortname</ns0:L-1>
+                        </ns0:P>
+                      </ns0:REMARK>
+                      <ns0:USE-INSTEAD-REFS>
+                        <ns0:USE-INSTEAD-REF BASE="CompuMethods" DEST="COMPU-METHOD">StabrSt1</ns0:USE-INSTEAD-REF>
+                      </ns0:USE-INSTEAD-REFS>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF BASE="CompuMethods" DEST="COMPU-METHOD">StsOfObjMeasd1</ns0:LC-OBJECT-REF>
+                      <ns0:PERIOD-BEGIN>
+                        <ns0:AR-RELEASE-VERSION>4.2.1</ns0:AR-RELEASE-VERSION>
+                      </ns0:PERIOD-BEGIN>
+                      <ns0:REMARK>
+                        <ns0:P>
+                          <ns0:L-1 L="EN">Change of shortname</ns0:L-1>
+                        </ns0:P>
+                      </ns0:REMARK>
+                      <ns0:USE-INSTEAD-REFS>
+                        <ns0:USE-INSTEAD-REF BASE="CompuMethods" DEST="COMPU-METHOD">StOfObjMeasd1</ns0:USE-INSTEAD-REF>
+                      </ns0:USE-INSTEAD-REFS>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF BASE="CompuMethods" DEST="COMPU-METHOD">TSts1</ns0:LC-OBJECT-REF>
+                      <ns0:PERIOD-BEGIN>
+                        <ns0:AR-RELEASE-VERSION>4.2.1</ns0:AR-RELEASE-VERSION>
+                      </ns0:PERIOD-BEGIN>
+                      <ns0:REMARK>
+                        <ns0:P>
+                          <ns0:L-1 L="EN">Change of shortname</ns0:L-1>
+                        </ns0:P>
+                      </ns0:REMARK>
+                      <ns0:USE-INSTEAD-REFS>
+                        <ns0:USE-INSTEAD-REF BASE="CompuMethods" DEST="COMPU-METHOD">TSt1</ns0:USE-INSTEAD-REF>
+                      </ns0:USE-INSTEAD-REFS>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF BASE="CompuMethods" DEST="COMPU-METHOD">TirePMonWarnSts1</ns0:LC-OBJECT-REF>
+                      <ns0:PERIOD-BEGIN>
+                        <ns0:AR-RELEASE-VERSION>4.2.1</ns0:AR-RELEASE-VERSION>
+                      </ns0:PERIOD-BEGIN>
+                      <ns0:REMARK>
+                        <ns0:P>
+                          <ns0:L-1 L="EN">Change of shortname</ns0:L-1>
+                        </ns0:P>
+                      </ns0:REMARK>
+                      <ns0:USE-INSTEAD-REFS>
+                        <ns0:USE-INSTEAD-REF BASE="CompuMethods" DEST="COMPU-METHOD">TirePMonWarnSt1</ns0:USE-INSTEAD-REF>
+                      </ns0:USE-INSTEAD-REFS>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF BASE="CompuMethods" DEST="COMPU-METHOD">TirePMonWarnSts2</ns0:LC-OBJECT-REF>
+                      <ns0:PERIOD-BEGIN>
+                        <ns0:AR-RELEASE-VERSION>4.2.1</ns0:AR-RELEASE-VERSION>
+                      </ns0:PERIOD-BEGIN>
+                      <ns0:REMARK>
+                        <ns0:P>
+                          <ns0:L-1 L="EN">Change of shortname</ns0:L-1>
+                        </ns0:P>
+                      </ns0:REMARK>
+                      <ns0:USE-INSTEAD-REFS>
+                        <ns0:USE-INSTEAD-REF BASE="CompuMethods" DEST="COMPU-METHOD">TirePMonWarnSt2</ns0:USE-INSTEAD-REF>
+                      </ns0:USE-INSTEAD-REFS>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF BASE="CompuMethods" DEST="COMPU-METHOD">TirePMonWarnSts3</ns0:LC-OBJECT-REF>
+                      <ns0:PERIOD-BEGIN>
+                        <ns0:AR-RELEASE-VERSION>4.2.1</ns0:AR-RELEASE-VERSION>
+                      </ns0:PERIOD-BEGIN>
+                      <ns0:REMARK>
+                        <ns0:P>
+                          <ns0:L-1 L="EN">Change of shortname</ns0:L-1>
+                        </ns0:P>
+                      </ns0:REMARK>
+                      <ns0:USE-INSTEAD-REFS>
+                        <ns0:USE-INSTEAD-REF BASE="CompuMethods" DEST="COMPU-METHOD">TirePMonWarnSt3</ns0:USE-INSTEAD-REF>
+                      </ns0:USE-INSTEAD-REFS>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF BASE="CompuMethods" DEST="COMPU-METHOD">A8</ns0:LC-OBJECT-REF>
+                      <ns0:PERIOD-BEGIN>
+                        <ns0:AR-RELEASE-VERSION>4.1.1</ns0:AR-RELEASE-VERSION>
+                      </ns0:PERIOD-BEGIN>
+                      <ns0:REMARK>
+                        <ns0:P>
+                          <ns0:L-1 L="EN">changed specification</ns0:L-1>
+                        </ns0:P>
+                      </ns0:REMARK>
+                      <ns0:USE-INSTEAD-REFS>
+                        <ns0:USE-INSTEAD-REF BASE="CompuMethods" DEST="COMPU-METHOD">A13</ns0:USE-INSTEAD-REF>
+                      </ns0:USE-INSTEAD-REFS>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF BASE="CompuMethods" DEST="COMPU-METHOD">A9</ns0:LC-OBJECT-REF>
+                      <ns0:PERIOD-BEGIN>
+                        <ns0:AR-RELEASE-VERSION>4.1.1</ns0:AR-RELEASE-VERSION>
+                      </ns0:PERIOD-BEGIN>
+                      <ns0:REMARK>
+                        <ns0:P>
+                          <ns0:L-1 L="EN">changed specification</ns0:L-1>
+                        </ns0:P>
+                      </ns0:REMARK>
+                      <ns0:USE-INSTEAD-REFS>
+                        <ns0:USE-INSTEAD-REF BASE="CompuMethods" DEST="COMPU-METHOD">A14</ns0:USE-INSTEAD-REF>
+                      </ns0:USE-INSTEAD-REFS>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF BASE="CompuMethods" DEST="COMPU-METHOD">WhlRotlDirStd1</ns0:LC-OBJECT-REF>
+                      <ns0:LC-STATE-REF DEST="LIFE-CYCLE-STATE">/AUTOSAR/GenDef/LifeCycleStateDefinitionGroups/AutosarLifeCycleStates/obsolete</ns0:LC-STATE-REF>
+                      <ns0:PERIOD-BEGIN>
+                        <ns0:AR-RELEASE-VERSION>4.2.1</ns0:AR-RELEASE-VERSION>
+                      </ns0:PERIOD-BEGIN>
+                      <ns0:USE-INSTEAD-REFS>
+                        <ns0:USE-INSTEAD-REF BASE="CompuMethods" DEST="COMPU-METHOD">WhlRotlDirMeasd1</ns0:USE-INSTEAD-REF>
+                      </ns0:USE-INSTEAD-REFS>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF BASE="CompuMethods" DEST="COMPU-METHOD">BarIdentcl</ns0:LC-OBJECT-REF>
+                      <ns0:LC-STATE-REF DEST="LIFE-CYCLE-STATE">/AUTOSAR/GenDef/LifeCycleStateDefinitionGroups/AutosarLifeCycleStates/valid</ns0:LC-STATE-REF>
+                      <ns0:PERIOD-BEGIN>
+                        <ns0:AR-RELEASE-VERSION>4.2.2</ns0:AR-RELEASE-VERSION>
+                      </ns0:PERIOD-BEGIN>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF BASE="CompuMethods" DEST="COMPU-METHOD">DegCgrdIdentcl</ns0:LC-OBJECT-REF>
+                      <ns0:LC-STATE-REF DEST="LIFE-CYCLE-STATE">/AUTOSAR/GenDef/LifeCycleStateDefinitionGroups/AutosarLifeCycleStates/valid</ns0:LC-STATE-REF>
+                      <ns0:PERIOD-BEGIN>
+                        <ns0:AR-RELEASE-VERSION>4.2.2</ns0:AR-RELEASE-VERSION>
+                      </ns0:PERIOD-BEGIN>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF BASE="CompuMethods" DEST="COMPU-METHOD">HectoPaIdentcl</ns0:LC-OBJECT-REF>
+                      <ns0:LC-STATE-REF DEST="LIFE-CYCLE-STATE">/AUTOSAR/GenDef/LifeCycleStateDefinitionGroups/AutosarLifeCycleStates/valid</ns0:LC-STATE-REF>
+                      <ns0:PERIOD-BEGIN>
+                        <ns0:AR-RELEASE-VERSION>4.2.2</ns0:AR-RELEASE-VERSION>
+                      </ns0:PERIOD-BEGIN>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF BASE="CompuMethods" DEST="COMPU-METHOD">HzIdentcl</ns0:LC-OBJECT-REF>
+                      <ns0:LC-STATE-REF DEST="LIFE-CYCLE-STATE">/AUTOSAR/GenDef/LifeCycleStateDefinitionGroups/AutosarLifeCycleStates/valid</ns0:LC-STATE-REF>
+                      <ns0:PERIOD-BEGIN>
+                        <ns0:AR-RELEASE-VERSION>4.2.2</ns0:AR-RELEASE-VERSION>
+                      </ns0:PERIOD-BEGIN>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF BASE="CompuMethods" DEST="COMPU-METHOD">KiloGrIdentcl</ns0:LC-OBJECT-REF>
+                      <ns0:LC-STATE-REF DEST="LIFE-CYCLE-STATE">/AUTOSAR/GenDef/LifeCycleStateDefinitionGroups/AutosarLifeCycleStates/valid</ns0:LC-STATE-REF>
+                      <ns0:PERIOD-BEGIN>
+                        <ns0:AR-RELEASE-VERSION>4.2.2</ns0:AR-RELEASE-VERSION>
+                      </ns0:PERIOD-BEGIN>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF BASE="CompuMethods" DEST="COMPU-METHOD">KiloHzIdentcl</ns0:LC-OBJECT-REF>
+                      <ns0:LC-STATE-REF DEST="LIFE-CYCLE-STATE">/AUTOSAR/GenDef/LifeCycleStateDefinitionGroups/AutosarLifeCycleStates/valid</ns0:LC-STATE-REF>
+                      <ns0:PERIOD-BEGIN>
+                        <ns0:AR-RELEASE-VERSION>4.2.2</ns0:AR-RELEASE-VERSION>
+                      </ns0:PERIOD-BEGIN>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF BASE="CompuMethods" DEST="COMPU-METHOD">KiloMtrIdentcl</ns0:LC-OBJECT-REF>
+                      <ns0:LC-STATE-REF DEST="LIFE-CYCLE-STATE">/AUTOSAR/GenDef/LifeCycleStateDefinitionGroups/AutosarLifeCycleStates/valid</ns0:LC-STATE-REF>
+                      <ns0:PERIOD-BEGIN>
+                        <ns0:AR-RELEASE-VERSION>4.2.2</ns0:AR-RELEASE-VERSION>
+                      </ns0:PERIOD-BEGIN>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF BASE="CompuMethods" DEST="COMPU-METHOD">MtrIdentcl</ns0:LC-OBJECT-REF>
+                      <ns0:LC-STATE-REF DEST="LIFE-CYCLE-STATE">/AUTOSAR/GenDef/LifeCycleStateDefinitionGroups/AutosarLifeCycleStates/valid</ns0:LC-STATE-REF>
+                      <ns0:PERIOD-BEGIN>
+                        <ns0:AR-RELEASE-VERSION>4.2.2</ns0:AR-RELEASE-VERSION>
+                      </ns0:PERIOD-BEGIN>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF BASE="CompuMethods" DEST="COMPU-METHOD">MtrPerSecIdentcl</ns0:LC-OBJECT-REF>
+                      <ns0:LC-STATE-REF DEST="LIFE-CYCLE-STATE">/AUTOSAR/GenDef/LifeCycleStateDefinitionGroups/AutosarLifeCycleStates/valid</ns0:LC-STATE-REF>
+                      <ns0:PERIOD-BEGIN>
+                        <ns0:AR-RELEASE-VERSION>4.2.2</ns0:AR-RELEASE-VERSION>
+                      </ns0:PERIOD-BEGIN>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF BASE="CompuMethods" DEST="COMPU-METHOD">MtrPerSecCubdIdentcl</ns0:LC-OBJECT-REF>
+                      <ns0:LC-STATE-REF DEST="LIFE-CYCLE-STATE">/AUTOSAR/GenDef/LifeCycleStateDefinitionGroups/AutosarLifeCycleStates/valid</ns0:LC-STATE-REF>
+                      <ns0:PERIOD-BEGIN>
+                        <ns0:AR-RELEASE-VERSION>4.2.2</ns0:AR-RELEASE-VERSION>
+                      </ns0:PERIOD-BEGIN>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF BASE="CompuMethods" DEST="COMPU-METHOD">MtrPerSecSqdIdentcl</ns0:LC-OBJECT-REF>
+                      <ns0:LC-STATE-REF DEST="LIFE-CYCLE-STATE">/AUTOSAR/GenDef/LifeCycleStateDefinitionGroups/AutosarLifeCycleStates/valid</ns0:LC-STATE-REF>
+                      <ns0:PERIOD-BEGIN>
+                        <ns0:AR-RELEASE-VERSION>4.2.2</ns0:AR-RELEASE-VERSION>
+                      </ns0:PERIOD-BEGIN>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF BASE="CompuMethods" DEST="COMPU-METHOD">MtrRecprIdentcl</ns0:LC-OBJECT-REF>
+                      <ns0:LC-STATE-REF DEST="LIFE-CYCLE-STATE">/AUTOSAR/GenDef/LifeCycleStateDefinitionGroups/AutosarLifeCycleStates/valid</ns0:LC-STATE-REF>
+                      <ns0:PERIOD-BEGIN>
+                        <ns0:AR-RELEASE-VERSION>4.2.2</ns0:AR-RELEASE-VERSION>
+                      </ns0:PERIOD-BEGIN>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF BASE="CompuMethods" DEST="COMPU-METHOD">NoUnitIdentcl</ns0:LC-OBJECT-REF>
+                      <ns0:LC-STATE-REF DEST="LIFE-CYCLE-STATE">/AUTOSAR/GenDef/LifeCycleStateDefinitionGroups/AutosarLifeCycleStates/valid</ns0:LC-STATE-REF>
+                      <ns0:PERIOD-BEGIN>
+                        <ns0:AR-RELEASE-VERSION>4.2.2</ns0:AR-RELEASE-VERSION>
+                      </ns0:PERIOD-BEGIN>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF BASE="CompuMethods" DEST="COMPU-METHOD">NwtIdentcl</ns0:LC-OBJECT-REF>
+                      <ns0:LC-STATE-REF DEST="LIFE-CYCLE-STATE">/AUTOSAR/GenDef/LifeCycleStateDefinitionGroups/AutosarLifeCycleStates/valid</ns0:LC-STATE-REF>
+                      <ns0:PERIOD-BEGIN>
+                        <ns0:AR-RELEASE-VERSION>4.2.2</ns0:AR-RELEASE-VERSION>
+                      </ns0:PERIOD-BEGIN>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF BASE="CompuMethods" DEST="COMPU-METHOD">NwtMtrIdentcl</ns0:LC-OBJECT-REF>
+                      <ns0:LC-STATE-REF DEST="LIFE-CYCLE-STATE">/AUTOSAR/GenDef/LifeCycleStateDefinitionGroups/AutosarLifeCycleStates/valid</ns0:LC-STATE-REF>
+                      <ns0:PERIOD-BEGIN>
+                        <ns0:AR-RELEASE-VERSION>4.2.2</ns0:AR-RELEASE-VERSION>
+                      </ns0:PERIOD-BEGIN>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF BASE="CompuMethods" DEST="COMPU-METHOD">NwtMtrPerSecIdentcl</ns0:LC-OBJECT-REF>
+                      <ns0:LC-STATE-REF DEST="LIFE-CYCLE-STATE">/AUTOSAR/GenDef/LifeCycleStateDefinitionGroups/AutosarLifeCycleStates/valid</ns0:LC-STATE-REF>
+                      <ns0:PERIOD-BEGIN>
+                        <ns0:AR-RELEASE-VERSION>4.2.2</ns0:AR-RELEASE-VERSION>
+                      </ns0:PERIOD-BEGIN>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF BASE="CompuMethods" DEST="COMPU-METHOD">NwtPerMtrIdentcl</ns0:LC-OBJECT-REF>
+                      <ns0:LC-STATE-REF DEST="LIFE-CYCLE-STATE">/AUTOSAR/GenDef/LifeCycleStateDefinitionGroups/AutosarLifeCycleStates/valid</ns0:LC-STATE-REF>
+                      <ns0:PERIOD-BEGIN>
+                        <ns0:AR-RELEASE-VERSION>4.2.2</ns0:AR-RELEASE-VERSION>
+                      </ns0:PERIOD-BEGIN>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF BASE="CompuMethods" DEST="COMPU-METHOD">NwtSecPerMtrIdentcl</ns0:LC-OBJECT-REF>
+                      <ns0:LC-STATE-REF DEST="LIFE-CYCLE-STATE">/AUTOSAR/GenDef/LifeCycleStateDefinitionGroups/AutosarLifeCycleStates/valid</ns0:LC-STATE-REF>
+                      <ns0:PERIOD-BEGIN>
+                        <ns0:AR-RELEASE-VERSION>4.2.2</ns0:AR-RELEASE-VERSION>
+                      </ns0:PERIOD-BEGIN>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF BASE="CompuMethods" DEST="COMPU-METHOD">PercPerSecIdentcl</ns0:LC-OBJECT-REF>
+                      <ns0:LC-STATE-REF DEST="LIFE-CYCLE-STATE">/AUTOSAR/GenDef/LifeCycleStateDefinitionGroups/AutosarLifeCycleStates/valid</ns0:LC-STATE-REF>
+                      <ns0:PERIOD-BEGIN>
+                        <ns0:AR-RELEASE-VERSION>4.2.2</ns0:AR-RELEASE-VERSION>
+                      </ns0:PERIOD-BEGIN>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF BASE="CompuMethods" DEST="COMPU-METHOD">RadIdentcl</ns0:LC-OBJECT-REF>
+                      <ns0:LC-STATE-REF DEST="LIFE-CYCLE-STATE">/AUTOSAR/GenDef/LifeCycleStateDefinitionGroups/AutosarLifeCycleStates/valid</ns0:LC-STATE-REF>
+                      <ns0:PERIOD-BEGIN>
+                        <ns0:AR-RELEASE-VERSION>4.2.2</ns0:AR-RELEASE-VERSION>
+                      </ns0:PERIOD-BEGIN>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF BASE="CompuMethods" DEST="COMPU-METHOD">RadPerSecIdentcl</ns0:LC-OBJECT-REF>
+                      <ns0:LC-STATE-REF DEST="LIFE-CYCLE-STATE">/AUTOSAR/GenDef/LifeCycleStateDefinitionGroups/AutosarLifeCycleStates/valid</ns0:LC-STATE-REF>
+                      <ns0:PERIOD-BEGIN>
+                        <ns0:AR-RELEASE-VERSION>4.2.2</ns0:AR-RELEASE-VERSION>
+                      </ns0:PERIOD-BEGIN>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF BASE="CompuMethods" DEST="COMPU-METHOD">RadPerSecSqdIdentcl</ns0:LC-OBJECT-REF>
+                      <ns0:LC-STATE-REF DEST="LIFE-CYCLE-STATE">/AUTOSAR/GenDef/LifeCycleStateDefinitionGroups/AutosarLifeCycleStates/valid</ns0:LC-STATE-REF>
+                      <ns0:PERIOD-BEGIN>
+                        <ns0:AR-RELEASE-VERSION>4.2.2</ns0:AR-RELEASE-VERSION>
+                      </ns0:PERIOD-BEGIN>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF BASE="CompuMethods" DEST="COMPU-METHOD">RpmIdentcl</ns0:LC-OBJECT-REF>
+                      <ns0:LC-STATE-REF DEST="LIFE-CYCLE-STATE">/AUTOSAR/GenDef/LifeCycleStateDefinitionGroups/AutosarLifeCycleStates/valid</ns0:LC-STATE-REF>
+                      <ns0:PERIOD-BEGIN>
+                        <ns0:AR-RELEASE-VERSION>4.2.2</ns0:AR-RELEASE-VERSION>
+                      </ns0:PERIOD-BEGIN>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF BASE="CompuMethods" DEST="COMPU-METHOD">RpmPerSecIdentcl</ns0:LC-OBJECT-REF>
+                      <ns0:LC-STATE-REF DEST="LIFE-CYCLE-STATE">/AUTOSAR/GenDef/LifeCycleStateDefinitionGroups/AutosarLifeCycleStates/valid</ns0:LC-STATE-REF>
+                      <ns0:PERIOD-BEGIN>
+                        <ns0:AR-RELEASE-VERSION>4.2.2</ns0:AR-RELEASE-VERSION>
+                      </ns0:PERIOD-BEGIN>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF BASE="CompuMethods" DEST="COMPU-METHOD">SecIdentcl</ns0:LC-OBJECT-REF>
+                      <ns0:LC-STATE-REF DEST="LIFE-CYCLE-STATE">/AUTOSAR/GenDef/LifeCycleStateDefinitionGroups/AutosarLifeCycleStates/valid</ns0:LC-STATE-REF>
+                      <ns0:PERIOD-BEGIN>
+                        <ns0:AR-RELEASE-VERSION>4.2.2</ns0:AR-RELEASE-VERSION>
+                      </ns0:PERIOD-BEGIN>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF BASE="CompuMethods" DEST="COMPU-METHOD">VoltIdentcl</ns0:LC-OBJECT-REF>
+                      <ns0:LC-STATE-REF DEST="LIFE-CYCLE-STATE">/AUTOSAR/GenDef/LifeCycleStateDefinitionGroups/AutosarLifeCycleStates/valid</ns0:LC-STATE-REF>
+                      <ns0:PERIOD-BEGIN>
+                        <ns0:AR-RELEASE-VERSION>4.2.2</ns0:AR-RELEASE-VERSION>
+                      </ns0:PERIOD-BEGIN>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF BASE="CompuMethods" DEST="COMPU-METHOD">PtTqCluMaxFastIntvModTyp1</ns0:LC-OBJECT-REF>
+                      <ns0:LC-STATE-REF DEST="LIFE-CYCLE-STATE">/AUTOSAR/GenDef/LifeCycleStateDefinitionGroups/AutosarLifeCycleStates/valid</ns0:LC-STATE-REF>
+                      <ns0:PERIOD-BEGIN>
+                        <ns0:AR-RELEASE-VERSION>4.2.2</ns0:AR-RELEASE-VERSION>
+                      </ns0:PERIOD-BEGIN>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF BASE="CompuMethods" DEST="COMPU-METHOD">TrsmTqReqMaxMinTyp1</ns0:LC-OBJECT-REF>
+                      <ns0:LC-STATE-REF DEST="LIFE-CYCLE-STATE">/AUTOSAR/GenDef/LifeCycleStateDefinitionGroups/AutosarLifeCycleStates/valid</ns0:LC-STATE-REF>
+                      <ns0:PERIOD-BEGIN>
+                        <ns0:AR-RELEASE-VERSION>4.2.2</ns0:AR-RELEASE-VERSION>
+                      </ns0:PERIOD-BEGIN>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF BASE="CompuMethods" DEST="COMPU-METHOD">PtIntvModTqCluFastReqTyp1</ns0:LC-OBJECT-REF>
+                      <ns0:LC-STATE-REF DEST="LIFE-CYCLE-STATE">/AUTOSAR/GenDef/LifeCycleStateDefinitionGroups/AutosarLifeCycleStates/valid</ns0:LC-STATE-REF>
+                      <ns0:PERIOD-BEGIN>
+                        <ns0:AR-RELEASE-VERSION>4.3.0</ns0:AR-RELEASE-VERSION>
+                      </ns0:PERIOD-BEGIN>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF BASE="CompuMethods" DEST="COMPU-METHOD">PtTqCluMaxFastIntvModTyp1</ns0:LC-OBJECT-REF>
+                      <ns0:LC-STATE-REF DEST="LIFE-CYCLE-STATE">/AUTOSAR/GenDef/LifeCycleStateDefinitionGroups/AutosarLifeCycleStates/obsolete</ns0:LC-STATE-REF>
+                      <ns0:PERIOD-BEGIN>
+                        <ns0:AR-RELEASE-VERSION>4.3.0</ns0:AR-RELEASE-VERSION>
+                      </ns0:PERIOD-BEGIN>
+                      <ns0:USE-INSTEAD-REFS>
+                        <ns0:USE-INSTEAD-REF BASE="CompuMethods" DEST="COMPU-METHOD">PtIntvModTqCluFastReqTyp1</ns0:USE-INSTEAD-REF>
+                      </ns0:USE-INSTEAD-REFS>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF BASE="CompuMethods" DEST="COMPU-METHOD">TrsmTqReqTyp2</ns0:LC-OBJECT-REF>
+                      <ns0:LC-STATE-REF DEST="LIFE-CYCLE-STATE">/AUTOSAR/GenDef/LifeCycleStateDefinitionGroups/AutosarLifeCycleStates/valid</ns0:LC-STATE-REF>
+                      <ns0:PERIOD-BEGIN>
+                        <ns0:AR-RELEASE-VERSION>4.3.0</ns0:AR-RELEASE-VERSION>
+                      </ns0:PERIOD-BEGIN>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF BASE="CompuMethods" DEST="COMPU-METHOD">TrsmTqReqTyp1</ns0:LC-OBJECT-REF>
+                      <ns0:LC-STATE-REF DEST="LIFE-CYCLE-STATE">/AUTOSAR/GenDef/LifeCycleStateDefinitionGroups/AutosarLifeCycleStates/obsolete</ns0:LC-STATE-REF>
+                      <ns0:PERIOD-BEGIN>
+                        <ns0:AR-RELEASE-VERSION>4.3.0</ns0:AR-RELEASE-VERSION>
+                      </ns0:PERIOD-BEGIN>
+                      <ns0:USE-INSTEAD-REFS>
+                        <ns0:USE-INSTEAD-REF BASE="CompuMethods" DEST="COMPU-METHOD">TrsmTqReqTyp2</ns0:USE-INSTEAD-REF>
+                      </ns0:USE-INSTEAD-REFS>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF BASE="CompuMethods" DEST="COMPU-METHOD">Tq16</ns0:LC-OBJECT-REF>
+                      <ns0:LC-STATE-REF DEST="LIFE-CYCLE-STATE">/AUTOSAR/GenDef/LifeCycleStateDefinitionGroups/AutosarLifeCycleStates/obsolete</ns0:LC-STATE-REF>
+                      <ns0:PERIOD-BEGIN>
+                        <ns0:AR-RELEASE-VERSION>4.3.0</ns0:AR-RELEASE-VERSION>
+                      </ns0:PERIOD-BEGIN>
+                      <ns0:USE-INSTEAD-REFS>
+                        <ns0:USE-INSTEAD-REF BASE="CompuMethods" DEST="COMPU-METHOD">Tq5</ns0:USE-INSTEAD-REF>
+                      </ns0:USE-INSTEAD-REFS>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF BASE="CompuMethods" DEST="COMPU-METHOD">DegCgrdLnr1</ns0:LC-OBJECT-REF>
+                      <ns0:LC-STATE-REF DEST="LIFE-CYCLE-STATE">/AUTOSAR/GenDef/LifeCycleStateDefinitionGroups/AutosarLifeCycleStates/valid</ns0:LC-STATE-REF>
+                      <ns0:PERIOD-BEGIN>
+                        <ns0:AR-RELEASE-VERSION>4.3.0</ns0:AR-RELEASE-VERSION>
+                      </ns0:PERIOD-BEGIN>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF BASE="CompuMethods" DEST="COMPU-METHOD">RpmLnr1</ns0:LC-OBJECT-REF>
+                      <ns0:LC-STATE-REF DEST="LIFE-CYCLE-STATE">/AUTOSAR/GenDef/LifeCycleStateDefinitionGroups/AutosarLifeCycleStates/valid</ns0:LC-STATE-REF>
+                      <ns0:PERIOD-BEGIN>
+                        <ns0:AR-RELEASE-VERSION>4.3.0</ns0:AR-RELEASE-VERSION>
+                      </ns0:PERIOD-BEGIN>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF BASE="CompuMethods" DEST="COMPU-METHOD">TrsmPwrSt1</ns0:LC-OBJECT-REF>
+                      <ns0:LC-STATE-REF DEST="LIFE-CYCLE-STATE">/AUTOSAR/GenDef/LifeCycleStateDefinitionGroups/AutosarLifeCycleStates/valid</ns0:LC-STATE-REF>
+                      <ns0:PERIOD-BEGIN>
+                        <ns0:AR-RELEASE-VERSION>4.3.1</ns0:AR-RELEASE-VERSION>
+                      </ns0:PERIOD-BEGIN>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF BASE="CompuMethods" DEST="COMPU-METHOD">EnagSt1</ns0:LC-OBJECT-REF>
+                      <ns0:LC-STATE-REF DEST="LIFE-CYCLE-STATE">/AUTOSAR/GenDef/LifeCycleStateDefinitionGroups/AutosarLifeCycleStates/valid</ns0:LC-STATE-REF>
+                      <ns0:PERIOD-BEGIN>
+                        <ns0:AR-RELEASE-VERSION>4.3.1</ns0:AR-RELEASE-VERSION>
+                      </ns0:PERIOD-BEGIN>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF BASE="CompuMethods" DEST="COMPU-METHOD">GearSt1</ns0:LC-OBJECT-REF>
+                      <ns0:LC-STATE-REF DEST="LIFE-CYCLE-STATE">/AUTOSAR/GenDef/LifeCycleStateDefinitionGroups/AutosarLifeCycleStates/valid</ns0:LC-STATE-REF>
+                      <ns0:PERIOD-BEGIN>
+                        <ns0:AR-RELEASE-VERSION>4.3.1</ns0:AR-RELEASE-VERSION>
+                      </ns0:PERIOD-BEGIN>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF BASE="CompuMethods" DEST="COMPU-METHOD">TrsmPwrStCtrl1</ns0:LC-OBJECT-REF>
+                      <ns0:LC-STATE-REF DEST="LIFE-CYCLE-STATE">/AUTOSAR/GenDef/LifeCycleStateDefinitionGroups/AutosarLifeCycleStates/valid</ns0:LC-STATE-REF>
+                      <ns0:PERIOD-BEGIN>
+                        <ns0:AR-RELEASE-VERSION>4.5.0</ns0:AR-RELEASE-VERSION>
+                      </ns0:PERIOD-BEGIN>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF BASE="CompuMethods" DEST="COMPU-METHOD">Tq5</ns0:LC-OBJECT-REF>
+                      <ns0:LC-STATE-REF DEST="LIFE-CYCLE-STATE">/AUTOSAR/GenDef/LifeCycleStateDefinitionGroups/AutosarLifeCycleStates/valid</ns0:LC-STATE-REF>
+                      <ns0:PERIOD-BEGIN>
+                        <ns0:AR-RELEASE-VERSION>4.3.1</ns0:AR-RELEASE-VERSION>
+                      </ns0:PERIOD-BEGIN>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF BASE="CompuMethods" DEST="COMPU-METHOD">TrsmIntvModReqForTqCluReqForShiftIntvTyp1</ns0:LC-OBJECT-REF>
+                      <ns0:LC-STATE-REF DEST="LIFE-CYCLE-STATE">/AUTOSAR/GenDef/LifeCycleStateDefinitionGroups/AutosarLifeCycleStates/valid</ns0:LC-STATE-REF>
+                      <ns0:PERIOD-BEGIN>
+                        <ns0:AR-RELEASE-VERSION>4.5.0</ns0:AR-RELEASE-VERSION>
+                      </ns0:PERIOD-BEGIN>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF BASE="CompuMethods" DEST="COMPU-METHOD">PtIntvModTqCluFastReqTyp1</ns0:LC-OBJECT-REF>
+                      <ns0:LC-STATE-REF DEST="LIFE-CYCLE-STATE">/AUTOSAR/GenDef/LifeCycleStateDefinitionGroups/AutosarLifeCycleStates/obsolete</ns0:LC-STATE-REF>
+                      <ns0:PERIOD-BEGIN>
+                        <ns0:AR-RELEASE-VERSION>4.5.0</ns0:AR-RELEASE-VERSION>
+                      </ns0:PERIOD-BEGIN>
+                      <ns0:USE-INSTEAD-REFS>
+                        <ns0:USE-INSTEAD-REF BASE="CompuMethods" DEST="COMPU-METHOD">TrsmIntvModReqForTqCluReqForShiftIntvTyp1</ns0:USE-INSTEAD-REF>
+                      </ns0:USE-INSTEAD-REFS>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF BASE="CompuMethods" DEST="COMPU-METHOD">EngRunngDir1</ns0:LC-OBJECT-REF>
+                      <ns0:LC-STATE-REF DEST="LIFE-CYCLE-STATE">/AUTOSAR/GenDef/LifeCycleStateDefinitionGroups/AutosarLifeCycleStates/valid</ns0:LC-STATE-REF>
+                      <ns0:PERIOD-BEGIN>
+                        <ns0:AR-RELEASE-VERSION>4.3.1</ns0:AR-RELEASE-VERSION>
+                      </ns0:PERIOD-BEGIN>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF BASE="CompuMethods" DEST="COMPU-METHOD">Boolean</ns0:LC-OBJECT-REF>
+                      <ns0:LC-STATE-REF DEST="LIFE-CYCLE-STATE">/AUTOSAR/GenDef/LifeCycleStateDefinitionGroups/AutosarLifeCycleStates/valid</ns0:LC-STATE-REF>
+                      <ns0:PERIOD-BEGIN>
+                        <ns0:AR-RELEASE-VERSION>4.9.0</ns0:AR-RELEASE-VERSION>
+                      </ns0:PERIOD-BEGIN>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF BASE="CompuMethods" DEST="COMPU-METHOD">PercLnr1</ns0:LC-OBJECT-REF>
+                      <ns0:LC-STATE-REF DEST="LIFE-CYCLE-STATE">/AUTOSAR/GenDef/LifeCycleStateDefinitionGroups/AutosarLifeCycleStates/valid</ns0:LC-STATE-REF>
+                      <ns0:PERIOD-BEGIN>
+                        <ns0:AR-RELEASE-VERSION>4.9.0</ns0:AR-RELEASE-VERSION>
+                      </ns0:PERIOD-BEGIN>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF BASE="CompuMethods" DEST="COMPU-METHOD">AmprIdentcl</ns0:LC-OBJECT-REF>
+                      <ns0:LC-STATE-REF DEST="LIFE-CYCLE-STATE">/AUTOSAR/GenDef/LifeCycleStateDefinitionGroups/AutosarLifeCycleStates/valid</ns0:LC-STATE-REF>
+                      <ns0:PERIOD-BEGIN>
+                        <ns0:AR-RELEASE-VERSION>4.9.0</ns0:AR-RELEASE-VERSION>
+                      </ns0:PERIOD-BEGIN>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF BASE="CompuMethods" DEST="COMPU-METHOD">MolPerMtrCubdIdentcl</ns0:LC-OBJECT-REF>
+                      <ns0:LC-STATE-REF DEST="LIFE-CYCLE-STATE">/AUTOSAR/GenDef/LifeCycleStateDefinitionGroups/AutosarLifeCycleStates/valid</ns0:LC-STATE-REF>
+                      <ns0:PERIOD-BEGIN>
+                        <ns0:AR-RELEASE-VERSION>4.9.0</ns0:AR-RELEASE-VERSION>
+                      </ns0:PERIOD-BEGIN>
+                    </ns0:LIFE-CYCLE-INFO>
+                  </ns0:LIFE-CYCLE-INFOS>
+                  <ns0:USED-LIFE-CYCLE-STATE-DEFINITION-GROUP-REF DEST="LIFE-CYCLE-STATE-DEFINITION-GROUP">/AUTOSAR/GenDef/LifeCycleStateDefinitionGroups/AutosarLifeCycleStates</ns0:USED-LIFE-CYCLE-STATE-DEFINITION-GROUP-REF>
+                </ns0:LIFE-CYCLE-INFO-SET>
+              </ns0:ELEMENTS>
+            </ns0:AR-PACKAGE>
+          </ns0:AR-PACKAGES>
+        </ns0:AR-PACKAGE>
+      </ns0:AR-PACKAGES>
+    </ns0:AR-PACKAGE>
+  </ns0:AR-PACKAGES>
+</ns0:AUTOSAR>

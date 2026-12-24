@@ -32,7 +32,8 @@ class PermissibleSignalPath:
     :ivar introduction: This represents introductory documentation about
         the signal path constraint.
     :ivar variation_point: This element was generated/modified due to an
-        atpVariation stereotype.
+        atpVariation stereotype. Applicable for:
+        SystemMapping.signalPathConstraint
     :ivar operations: The arguments of an operation that can take the
         predefined way in the topology.
     :ivar physical_channel_refs: The SwcToSwcSignal can be transmitted

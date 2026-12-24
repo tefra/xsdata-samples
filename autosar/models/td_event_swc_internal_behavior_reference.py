@@ -19,6 +19,7 @@ from .ref import Ref
 from .short_name_fragment import ShortNameFragment
 from .td_event_occurrence_expression import TdEventOccurrenceExpression
 from .td_event_swc_subtypes_enum import TdEventSwcSubtypesEnum
+from .timing_clock_subtypes_enum import TimingClockSubtypesEnum
 
 __NAMESPACE__ = "http://autosar.org/schema/r4.0"
 
@@ -56,7 +57,10 @@ class TdEventSwcInternalBehaviorReference:
         Values). These are not intended as documentation but are mere
         design notes.
     :ivar variation_point: This element was generated/modified due to an
-        atpVariation stereotype.
+        atpVariation stereotype. Applicable for:
+        TimingExtension.timingDescription
+    :ivar clock_reference_ref: Optional reference to a clock that holds
+        the time base for an TD event.
     :ivar occurrence_expression: The occurrence expression for this
         event.
     :ivar component_iref: The context for the scope of this timing
@@ -170,6 +174,16 @@ class TdEventSwcInternalBehaviorReference:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
+    clock_reference_ref: (
+        TdEventSwcInternalBehaviorReference.ClockReferenceRef | None
+    ) = field(
+        default=None,
+        metadata={
+            "name": "CLOCK-REFERENCE-REF",
+            "type": "Element",
+            "namespace": "http://autosar.org/schema/r4.0",
+        },
+    )
     occurrence_expression: TdEventOccurrenceExpression | None = field(
         default=None,
         metadata={
@@ -239,6 +253,15 @@ class TdEventSwcInternalBehaviorReference:
                 "type": "Element",
                 "namespace": "http://autosar.org/schema/r4.0",
             },
+        )
+
+    @dataclass(kw_only=True)
+    class ClockReferenceRef(Ref):
+        dest: TimingClockSubtypesEnum = field(
+            metadata={
+                "name": "DEST",
+                "type": "Attribute",
+            }
         )
 
     @dataclass(kw_only=True)

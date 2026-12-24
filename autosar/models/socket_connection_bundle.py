@@ -29,7 +29,9 @@ class SocketConnectionBundle:
     :ivar short_name_fragments: This specifies how the
         Referrable.shortName is composed of several shortNameFragments.
     :ivar bundled_connections: Collection of SocketConnections in the
-        connectionGroup.
+        connectionGroup. This aggregation contains a variation point
+        although it is not variant. Therefore, this variation point
+        shall not exist in models. See constr_2638.
     :ivar differentiated_service_field: The 6-bit Differentiated Service
         Field in the IP headers may be used for classifying network
         traffic. If not set a value of zero is used to indicate packets
@@ -52,7 +54,8 @@ class SocketConnectionBundle:
         shall be enabled (udpChecksumEnabled) or skipped
         (udpChecksumDisabled) on the related socket connection.
     :ivar variation_point: This element was generated/modified due to an
-        atpVariation stereotype.
+        atpVariation stereotype. Applicable for:
+        SoAdConfig.connectionBundle
     :ivar s: Checksum calculated by the user's tool environment for an
         ArObject. May be used in an own tool environment to determine if
         an ArObject has changed. The checksum has no semantic meaning

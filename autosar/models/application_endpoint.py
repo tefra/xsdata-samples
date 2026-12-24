@@ -69,7 +69,10 @@ class ApplicationEndpoint:
         defining a model element (e.g. the ECU Configuration Parameter
         Values). These are not intended as documentation but are mere
         design notes.
-    :ivar consumed_service_instances: Consumed service instances.
+    :ivar consumed_service_instances: Consumed service instances. This
+        aggregation contains a variation point although it is not
+        variant. Therefore, this variation point shall not exist in
+        models. See constr_2638.
     :ivar discovery_technology: Defines the used Service-Discovery
         protocol.
     :ivar max_number_of_connections: This attribute defines the maximal
@@ -78,7 +81,10 @@ class ApplicationEndpoint:
     :ivar network_endpoint_ref: Reference to the network address.
     :ivar priority: Defines the frame priority where values from 0 (best
         effort) to 7 (highest) are allowed.
-    :ivar provided_service_instances: Provided service instances.
+    :ivar provided_service_instances: Provided service instances. This
+        aggregation contains a variation point although it is not
+        variant. Therefore, this variation point shall not exist in
+        models. See constr_2638.
     :ivar remoting_technology: Defines the used remoting Technology.
     :ivar serialization_technology_ref: Defines the used serialization
         technology.

@@ -28,6 +28,9 @@ class TimeSyncCorrection:
         linear reduction over a defined timespan. Values equal and
         greater than this value will be corrected by immediately setting
         the correct time and rate in form of a jump. Unit: seconds.
+    :ivar provider_rate_deviation_max: This attribute describes the
+        maximum allowed absolute value of the rate deviation value
+        [unit: ppm].
     :ivar rate_corrections_per_measurement_duration: Number of
         simultaneous rate measurements to determine the current rate
         deviation.
@@ -68,6 +71,14 @@ class TimeSyncCorrection:
         default=None,
         metadata={
             "name": "OFFSET-CORRECTION-JUMP-THRESHOLD",
+            "type": "Element",
+            "namespace": "http://autosar.org/schema/r4.0",
+        },
+    )
+    provider_rate_deviation_max: PositiveInteger | None = field(
+        default=None,
+        metadata={
+            "name": "PROVIDER-RATE-DEVIATION-MAX",
             "type": "Element",
             "namespace": "http://autosar.org/schema/r4.0",
         },

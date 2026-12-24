@@ -15,6 +15,7 @@ from .multilanguage_long_name import MultilanguageLongName
 from .persistency_collection_level_update_strategy_enum import (
     PersistencyCollectionLevelUpdateStrategyEnum,
 )
+from .persistency_deployment_uri import PersistencyDeploymentUri
 from .persistency_file import PersistencyFile
 from .persistency_redundancy_crc import PersistencyRedundancyCrc
 from .persistency_redundancy_hash import PersistencyRedundancyHash
@@ -22,7 +23,7 @@ from .persistency_redundancy_m_out_of_n import PersistencyRedundancyMOutOfN
 from .positive_integer import PositiveInteger
 from .positive_unlimited_integer import PositiveUnlimitedInteger
 from .short_name_fragment import ShortNameFragment
-from .uri_string import UriString
+from .strong_revision_label_string import StrongRevisionLabelString
 
 __NAMESPACE__ = "http://autosar.org/schema/r4.0"
 
@@ -32,7 +33,8 @@ class PersistencyFileStorage:
     """
     This meta-class comes with the ability to define a collection of single
     files (directory) that creates the deployment-side counterpart to a
-    PortPrototype typed by a PersistencyFileStorageInterface.
+    [ARMetaClass{PortPrototype}] typed by a
+    [ARMetaClass{PersistencyFileStorageInterface}].
 
     :ivar short_name: This specifies an identifying shortName for the
         object. It needs to be unique within its context and is intended
@@ -60,22 +62,28 @@ class PersistencyFileStorage:
         Values). These are not intended as documentation but are mere
         design notes.
     :ivar variation_point: This element was generated/modified due to an
-        atpVariation stereotype.
+        atpVariation stereotype. Applicable for: ARPackage.element Not
+        Applicable for:
+        DiagnosticMasterToSlaveEventMappingSet.masterToSlaveEventMapping
+        Not Applicable for: FlexrayArTpChannel.pduPool
+    :ivar deployment_uris: This aggregation represents the collection of
+        URIs relevant for the enclosing PersistencyDeployment.
     :ivar maximum_allowed_size: The value of this attribute represents
-        the maximum size allowed at deployment time for the enclosing
-        PersistencyDeployment.
+        the maximum size (unit: bytes) allowed at target-configuration
+        time for the enclosing PersistencyDeployment.
     :ivar minimum_sustained_size: The value of this attribute represents
-        the minimum size guaranteed at deployment time for the enclosing
-        PersistencyDeployment.
+        the minimum size (unit: bytes) guaranteed at deployment time for
+        the enclosing PersistencyDeployment.
     :ivar redundancy_handlings: This aggregation represents the chosen
         approaches to handle redundancy.
     :ivar update_strategy: This attribute shall be used to specify the
         update strategy of the respective PersistencyDeployment as a
         whole.
+    :ivar version: The attribute represents the version of the
+        [ARMetaClass{PersistencyFileStorage}] or
+        [ARMetaClass{PersistencyKeyValueStorage}].
     :ivar files: This aggregation represents the collection of files
         aggregated by the PersistencyFileStorage.
-    :ivar uri: This attribute holds the storage location for the
-        PersistencyFileStorage, e.g. a directory on the file system.
     :ivar s: Checksum calculated by the user's tool environment for an
         ArObject. May be used in an own tool environment to determine if
         an ArObject has changed. The checksum has no semantic meaning
@@ -181,6 +189,14 @@ class PersistencyFileStorage:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
+    deployment_uris: PersistencyFileStorage.DeploymentUris | None = field(
+        default=None,
+        metadata={
+            "name": "DEPLOYMENT-URIS",
+            "type": "Element",
+            "namespace": "http://autosar.org/schema/r4.0",
+        },
+    )
     maximum_allowed_size: PositiveUnlimitedInteger | None = field(
         default=None,
         metadata={
@@ -217,18 +233,18 @@ class PersistencyFileStorage:
             },
         )
     )
-    files: PersistencyFileStorage.Files | None = field(
+    version: StrongRevisionLabelString | None = field(
         default=None,
         metadata={
-            "name": "FILES",
+            "name": "VERSION",
             "type": "Element",
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    uri: UriString | None = field(
+    files: PersistencyFileStorage.Files | None = field(
         default=None,
         metadata={
-            "name": "URI",
+            "name": "FILES",
             "type": "Element",
             "namespace": "http://autosar.org/schema/r4.0",
         },
@@ -273,6 +289,17 @@ class PersistencyFileStorage:
             default_factory=list,
             metadata={
                 "name": "ANNOTATION",
+                "type": "Element",
+                "namespace": "http://autosar.org/schema/r4.0",
+            },
+        )
+
+    @dataclass(kw_only=True)
+    class DeploymentUris:
+        persistency_deployment_uri: list[PersistencyDeploymentUri] = field(
+            default_factory=list,
+            metadata={
+                "name": "PERSISTENCY-DEPLOYMENT-URI",
                 "type": "Element",
                 "namespace": "http://autosar.org/schema/r4.0",
             },

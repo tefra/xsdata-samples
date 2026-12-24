@@ -8,14 +8,12 @@ from .admin_data import (
     DocumentationBlock,
     VariationPoint,
 )
-from .boolean import Boolean
+from .artifact_locator import ArtifactLocator
 from .category_string import CategoryString
 from .crypto_service_certificate_subtypes_enum import (
     CryptoServiceCertificateSubtypesEnum,
 )
-from .function_group_state_in_function_group_set_instance_ref import (
-    FunctionGroupStateInFunctionGroupSetInstanceRef,
-)
+from .documentation_subtypes_enum import DocumentationSubtypesEnum
 from .identifier import Identifier
 from .multi_language_overview_paragraph import MultiLanguageOverviewParagraph
 from .multilanguage_long_name import MultilanguageLongName
@@ -25,7 +23,12 @@ from .revision_label_string import RevisionLabelString
 from .short_name_fragment import ShortNameFragment
 from .software_cluster_subtypes_enum import SoftwareClusterSubtypesEnum
 from .software_package_action_type_enum import SoftwarePackageActionTypeEnum
+from .software_package_activation_action_enum import (
+    SoftwarePackageActivationActionEnum,
+)
 from .strong_revision_label_string import StrongRevisionLabelString
+from .time_value import TimeValue
+from .uri_description import UriDescription
 
 __NAMESPACE__ = "http://autosar.org/schema/r4.0"
 
@@ -62,29 +65,38 @@ class SoftwarePackage:
         Values). These are not intended as documentation but are mere
         design notes.
     :ivar variation_point: This element was generated/modified due to an
-        atpVariation stereotype.
+        atpVariation stereotype. Applicable for: ARPackage.element Not
+        Applicable for:
+        DiagnosticMasterToSlaveEventMappingSet.masterToSlaveEventMapping
+        Not Applicable for: FlexrayArTpChannel.pduPool
     :ivar action_type: This attribute defines the action to be taken in
         the step of processing the enclosing SoftwarePackage.
+    :ivar activation_action: This attribute governs the action to be
+        taken after the installation of the SoftwareCluster completed.
+    :ivar artifact_locator: This attribute identifies the software
+        package at configuration time, out of the context of an AUTOSAR
+        model.
     :ivar compressed_software_package_size: This size represents the
         size of the compressed SoftwarePackage.
     :ivar delta_package_applicable_version: This attribute identifies
         the version of the included SoftwareCluster for which the
         enclosing SoftwarePackage can be used as a delta update
-    :ivar maximum_supported_ucm_version: This attribute identifies the
-        maximum supported version of the UCM for this SoftwarePackage.
+    :ivar estimated_duration_of_operation: This attribute provides an
+        estimation about how long the operation of the SoftwarePackage
+        is going to take for its transfer, processing and activation
+        when updated standalone (not within an update campaign)
     :ivar minimum_supported_ucm_version: This attribute identifies the
         minimum supported version of the UCM for this SoftwarePackage.
     :ivar packager_id: This attribute identifies Id of the organization
         that provides the packager generating the SoftwarePackage.
     :ivar packager_signature_ref: This reference identifies the
         certificate that represents the packager's signature.
-    :ivar post_verification_reboot: Reboot the platform after the
-        verification of the activated software.
-    :ivar pre_activate_irefs: The referenced function group states shall
-        be established for the switch between the already installed and
-        the activated software.
-    :ivar pre_activation_reboot: Reboot the platform before the switch
-        to the activated software.
+    :ivar primary_download_uri: This attribute represents the
+        description of the primary download location.
+    :ivar purpose_of_update_ref: The referenced Documentation is
+        supposed to provide a description of the purpose of the update.
+    :ivar secondary_download_uris: This attribute represents the
+        description of the secondary download locations.
     :ivar software_cluster_ref: This reference identifies the
         SoftwareCluster that belongs to the SoftwarePackage. The nature
         of this relation is actually more like an aggregation than a
@@ -93,8 +105,6 @@ class SoftwarePackage:
     :ivar uncompressed_software_cluster_size: This attribute gives an
         indication about the storage that has to be available on the
         target.
-    :ivar verify_irefs: The referenced function group states shall be
-        established for the verification of the activated software.
     :ivar s: Checksum calculated by the user's tool environment for an
         ArObject. May be used in an own tool environment to determine if
         an ArObject has changed. The checksum has no semantic meaning
@@ -206,6 +216,22 @@ class SoftwarePackage:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
+    activation_action: SoftwarePackageActivationActionEnum | None = field(
+        default=None,
+        metadata={
+            "name": "ACTIVATION-ACTION",
+            "type": "Element",
+            "namespace": "http://autosar.org/schema/r4.0",
+        },
+    )
+    artifact_locator: ArtifactLocator | None = field(
+        default=None,
+        metadata={
+            "name": "ARTIFACT-LOCATOR",
+            "type": "Element",
+            "namespace": "http://autosar.org/schema/r4.0",
+        },
+    )
     compressed_software_package_size: PositiveInteger | None = field(
         default=None,
         metadata={
@@ -222,10 +248,10 @@ class SoftwarePackage:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    maximum_supported_ucm_version: RevisionLabelString | None = field(
+    estimated_duration_of_operation: TimeValue | None = field(
         default=None,
         metadata={
-            "name": "MAXIMUM-SUPPORTED-UCM-VERSION",
+            "name": "ESTIMATED-DURATION-OF-OPERATION",
             "type": "Element",
             "namespace": "http://autosar.org/schema/r4.0",
         },
@@ -256,29 +282,31 @@ class SoftwarePackage:
             },
         )
     )
-    post_verification_reboot: Boolean | None = field(
+    primary_download_uri: UriDescription | None = field(
         default=None,
         metadata={
-            "name": "POST-VERIFICATION-REBOOT",
+            "name": "PRIMARY-DOWNLOAD-URI",
             "type": "Element",
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    pre_activate_irefs: SoftwarePackage.PreActivateIrefs | None = field(
+    purpose_of_update_ref: SoftwarePackage.PurposeOfUpdateRef | None = field(
         default=None,
         metadata={
-            "name": "PRE-ACTIVATE-IREFS",
+            "name": "PURPOSE-OF-UPDATE-REF",
             "type": "Element",
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    pre_activation_reboot: Boolean | None = field(
-        default=None,
-        metadata={
-            "name": "PRE-ACTIVATION-REBOOT",
-            "type": "Element",
-            "namespace": "http://autosar.org/schema/r4.0",
-        },
+    secondary_download_uris: SoftwarePackage.SecondaryDownloadUris | None = (
+        field(
+            default=None,
+            metadata={
+                "name": "SECONDARY-DOWNLOAD-URIS",
+                "type": "Element",
+                "namespace": "http://autosar.org/schema/r4.0",
+            },
+        )
     )
     software_cluster_ref: SoftwarePackage.SoftwareClusterRef | None = field(
         default=None,
@@ -292,14 +320,6 @@ class SoftwarePackage:
         default=None,
         metadata={
             "name": "UNCOMPRESSED-SOFTWARE-CLUSTER-SIZE",
-            "type": "Element",
-            "namespace": "http://autosar.org/schema/r4.0",
-        },
-    )
-    verify_irefs: SoftwarePackage.VerifyIrefs | None = field(
-        default=None,
-        metadata={
-            "name": "VERIFY-IREFS",
             "type": "Element",
             "namespace": "http://autosar.org/schema/r4.0",
         },
@@ -359,13 +379,20 @@ class SoftwarePackage:
         )
 
     @dataclass(kw_only=True)
-    class PreActivateIrefs:
-        pre_activate_iref: list[
-            FunctionGroupStateInFunctionGroupSetInstanceRef
-        ] = field(
+    class PurposeOfUpdateRef(Ref):
+        dest: DocumentationSubtypesEnum = field(
+            metadata={
+                "name": "DEST",
+                "type": "Attribute",
+            }
+        )
+
+    @dataclass(kw_only=True)
+    class SecondaryDownloadUris:
+        uri_description: list[UriDescription] = field(
             default_factory=list,
             metadata={
-                "name": "PRE-ACTIVATE-IREF",
+                "name": "URI-DESCRIPTION",
                 "type": "Element",
                 "namespace": "http://autosar.org/schema/r4.0",
             },
@@ -378,17 +405,4 @@ class SoftwarePackage:
                 "name": "DEST",
                 "type": "Attribute",
             }
-        )
-
-    @dataclass(kw_only=True)
-    class VerifyIrefs:
-        verify_iref: list[FunctionGroupStateInFunctionGroupSetInstanceRef] = (
-            field(
-                default_factory=list,
-                metadata={
-                    "name": "VERIFY-IREF",
-                    "type": "Element",
-                    "namespace": "http://autosar.org/schema/r4.0",
-                },
-            )
         )

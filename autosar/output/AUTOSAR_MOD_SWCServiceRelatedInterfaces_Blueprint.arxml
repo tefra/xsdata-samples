@@ -1,0 +1,548 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ns0:AUTOSAR xmlns:ns0="http://autosar.org/schema/r4.0">
+  <ns0:ADMIN-DATA>
+    <ns0:USED-LANGUAGES>
+      <ns0:L-10 L="EN" xml:space="default">English</ns0:L-10>
+    </ns0:USED-LANGUAGES>
+  </ns0:ADMIN-DATA>
+  <ns0:AR-PACKAGES>
+    <ns0:AR-PACKAGE>
+      <ns0:SHORT-NAME>AUTOSAR</ns0:SHORT-NAME>
+      <ns0:AR-PACKAGES>
+        <ns0:AR-PACKAGE>
+          <ns0:SHORT-NAME>NvBlockSoftwareComponentType</ns0:SHORT-NAME>
+          <ns0:AR-PACKAGES>
+            <ns0:AR-PACKAGE>
+              <ns0:SHORT-NAME>ClientServerInterfaces_Blueprint</ns0:SHORT-NAME>
+              <ns0:CATEGORY>BLUEPRINT</ns0:CATEGORY>
+              <ns0:ELEMENTS>
+                <ns0:CLIENT-SERVER-INTERFACE>
+                  <ns0:SHORT-NAME>NvMAdmin</ns0:SHORT-NAME>
+                  <ns0:IS-SERVICE>false</ns0:IS-SERVICE>
+                  <ns0:OPERATIONS>
+                    <ns0:CLIENT-SERVER-OPERATION>
+                      <ns0:SHORT-NAME>SetBlockProtection</ns0:SHORT-NAME>
+                      <ns0:INTRODUCTION>
+                        <ns0:P>
+                          <ns0:L-1 L="EN">Service for setting/resetting the write protection for a NV block.</ns0:L-1>
+                        </ns0:P>
+                      </ns0:INTRODUCTION>
+                      <ns0:ARGUMENTS>
+                        <ns0:ARGUMENT-DATA-PROTOTYPE>
+                          <ns0:SHORT-NAME>ProtectionEnabled</ns0:SHORT-NAME>
+                          <ns0:CATEGORY>TYPE_REFERENCE</ns0:CATEGORY>
+                          <ns0:TYPE-TREF DEST="IMPLEMENTATION-DATA-TYPE">/AUTOSAR/Platform/ImplementationDataTypes_Blueprint/boolean</ns0:TYPE-TREF>
+                          <ns0:DIRECTION>IN</ns0:DIRECTION>
+                        </ns0:ARGUMENT-DATA-PROTOTYPE>
+                      </ns0:ARGUMENTS>
+                      <ns0:POSSIBLE-ERROR-REFS>
+                        <ns0:POSSIBLE-ERROR-REF DEST="APPLICATION-ERROR">/AUTOSAR/NvBlockSoftwareComponentType/ClientServerInterfaces_Blueprint/NvMAdmin/E_OK</ns0:POSSIBLE-ERROR-REF>
+                        <ns0:POSSIBLE-ERROR-REF DEST="APPLICATION-ERROR">/AUTOSAR/NvBlockSoftwareComponentType/ClientServerInterfaces_Blueprint/NvMAdmin/E_NOT_OK</ns0:POSSIBLE-ERROR-REF>
+                      </ns0:POSSIBLE-ERROR-REFS>
+                      <ns0:VARIATION-POINT>
+                        <ns0:FORMAL-BLUEPRINT-GENERATOR>
+                          <ns0:EXPRESSION>FOR
+  configClass : ECV.subEltList("NvM/NvMCommon/NvMApiConfigClass");
+LET
+  isConfigClass3 = configClass.value() == "NVM_API_CONFIG_CLASS_3";
+WHERE
+  isConfigClass3;</ns0:EXPRESSION>
+                        </ns0:FORMAL-BLUEPRINT-GENERATOR>
+                      </ns0:VARIATION-POINT>
+                    </ns0:CLIENT-SERVER-OPERATION>
+                  </ns0:OPERATIONS>
+                  <ns0:POSSIBLE-ERRORS>
+                    <ns0:APPLICATION-ERROR>
+                      <ns0:SHORT-NAME>E_OK</ns0:SHORT-NAME>
+                      <ns0:DESC>
+                        <ns0:L-2 L="EN">Operation successful</ns0:L-2>
+                      </ns0:DESC>
+                      <ns0:ERROR-CODE>0</ns0:ERROR-CODE>
+                    </ns0:APPLICATION-ERROR>
+                    <ns0:APPLICATION-ERROR>
+                      <ns0:SHORT-NAME>E_NOT_OK</ns0:SHORT-NAME>
+                      <ns0:DESC>
+                        <ns0:L-2 L="EN">Operation failed</ns0:L-2>
+                      </ns0:DESC>
+                      <ns0:ERROR-CODE>1</ns0:ERROR-CODE>
+                    </ns0:APPLICATION-ERROR>
+                  </ns0:POSSIBLE-ERRORS>
+                </ns0:CLIENT-SERVER-INTERFACE>
+                <ns0:CLIENT-SERVER-INTERFACE>
+                  <ns0:SHORT-NAME>NvMNotifyInitBlock</ns0:SHORT-NAME>
+                  <ns0:INTRODUCTION>
+                    <ns0:P>
+                      <ns0:L-1 L="EN">Callback that is called by the NvM module when default data needs to be restored to the RAM image</ns0:L-1>
+                    </ns0:P>
+                  </ns0:INTRODUCTION>
+                  <ns0:IS-SERVICE>false</ns0:IS-SERVICE>
+                  <ns0:OPERATIONS>
+                    <ns0:CLIENT-SERVER-OPERATION>
+                      <ns0:SHORT-NAME>InitBlock</ns0:SHORT-NAME>
+                      <ns0:INTRODUCTION>
+                        <ns0:P>
+                          <ns0:L-1 L="EN">This callback is called if the initialization of a block has completed.</ns0:L-1>
+                        </ns0:P>
+                      </ns0:INTRODUCTION>
+                      <ns0:ARGUMENTS>
+                        <ns0:ARGUMENT-DATA-PROTOTYPE>
+                          <ns0:SHORT-NAME>InitBlockRequest</ns0:SHORT-NAME>
+                          <ns0:CATEGORY>TYPE_REFERENCE</ns0:CATEGORY>
+                          <ns0:INTRODUCTION>
+                            <ns0:P>
+                              <ns0:L-1 L="EN">--</ns0:L-1>
+                            </ns0:P>
+                          </ns0:INTRODUCTION>
+                          <ns0:TYPE-TREF DEST="IMPLEMENTATION-DATA-TYPE">/AUTOSAR/NvM/ImplementationDataTypes_Blueprint/NvM_InitBlockRequestType</ns0:TYPE-TREF>
+                          <ns0:DIRECTION>IN</ns0:DIRECTION>
+                        </ns0:ARGUMENT-DATA-PROTOTYPE>
+                      </ns0:ARGUMENTS>
+                    </ns0:CLIENT-SERVER-OPERATION>
+                  </ns0:OPERATIONS>
+                  <ns0:POSSIBLE-ERRORS>
+                    <ns0:APPLICATION-ERROR>
+                      <ns0:SHORT-NAME>E_OK</ns0:SHORT-NAME>
+                      <ns0:DESC>
+                        <ns0:L-2 L="EN">RAM block content was updated</ns0:L-2>
+                      </ns0:DESC>
+                      <ns0:ERROR-CODE>0</ns0:ERROR-CODE>
+                    </ns0:APPLICATION-ERROR>
+                    <ns0:APPLICATION-ERROR>
+                      <ns0:SHORT-NAME>RTE_E_RAM_UNCHANGED</ns0:SHORT-NAME>
+                      <ns0:DESC>
+                        <ns0:L-2 L="EN">RAM block content was not changed</ns0:L-2>
+                      </ns0:DESC>
+                      <ns0:ERROR-CODE>1</ns0:ERROR-CODE>
+                    </ns0:APPLICATION-ERROR>
+                  </ns0:POSSIBLE-ERRORS>
+                </ns0:CLIENT-SERVER-INTERFACE>
+                <ns0:CLIENT-SERVER-INTERFACE>
+                  <ns0:SHORT-NAME>NvMNotifyJobFinished</ns0:SHORT-NAME>
+                  <ns0:INTRODUCTION>
+                    <ns0:P>
+                      <ns0:L-1 L="EN">Callback that is called when a job has finished</ns0:L-1>
+                    </ns0:P>
+                  </ns0:INTRODUCTION>
+                  <ns0:IS-SERVICE>false</ns0:IS-SERVICE>
+                  <ns0:OPERATIONS>
+                    <ns0:CLIENT-SERVER-OPERATION>
+                      <ns0:SHORT-NAME>JobFinished</ns0:SHORT-NAME>
+                      <ns0:INTRODUCTION>
+                        <ns0:P>
+                          <ns0:L-1 L="EN">Callback that gets called if a job has finished</ns0:L-1>
+                        </ns0:P>
+                      </ns0:INTRODUCTION>
+                      <ns0:ARGUMENTS>
+                        <ns0:ARGUMENT-DATA-PROTOTYPE>
+                          <ns0:SHORT-NAME>BlockRequest</ns0:SHORT-NAME>
+                          <ns0:CATEGORY>TYPE_REFERENCE</ns0:CATEGORY>
+                          <ns0:TYPE-TREF DEST="IMPLEMENTATION-DATA-TYPE">/AUTOSAR/NvM/ImplementationDataTypes_Blueprint/NvM_BlockRequestType</ns0:TYPE-TREF>
+                          <ns0:DIRECTION>IN</ns0:DIRECTION>
+                        </ns0:ARGUMENT-DATA-PROTOTYPE>
+                        <ns0:ARGUMENT-DATA-PROTOTYPE>
+                          <ns0:SHORT-NAME>JobResult</ns0:SHORT-NAME>
+                          <ns0:CATEGORY>TYPE_REFERENCE</ns0:CATEGORY>
+                          <ns0:TYPE-TREF DEST="IMPLEMENTATION-DATA-TYPE">/AUTOSAR/NvM/ImplementationDataTypes_Blueprint/NvM_RequestResultType</ns0:TYPE-TREF>
+                          <ns0:DIRECTION>IN</ns0:DIRECTION>
+                        </ns0:ARGUMENT-DATA-PROTOTYPE>
+                      </ns0:ARGUMENTS>
+                      <ns0:POSSIBLE-ERROR-REFS>
+                        <ns0:POSSIBLE-ERROR-REF DEST="APPLICATION-ERROR">/AUTOSAR/NvBlockSoftwareComponentType/ClientServerInterfaces_Blueprint/NvMNotifyJobFinished/E_OK</ns0:POSSIBLE-ERROR-REF>
+                      </ns0:POSSIBLE-ERROR-REFS>
+                    </ns0:CLIENT-SERVER-OPERATION>
+                  </ns0:OPERATIONS>
+                  <ns0:POSSIBLE-ERRORS>
+                    <ns0:APPLICATION-ERROR>
+                      <ns0:SHORT-NAME>E_OK</ns0:SHORT-NAME>
+                      <ns0:DESC>
+                        <ns0:L-2 L="EN">Operation successful</ns0:L-2>
+                      </ns0:DESC>
+                      <ns0:ERROR-CODE>0</ns0:ERROR-CODE>
+                    </ns0:APPLICATION-ERROR>
+                  </ns0:POSSIBLE-ERRORS>
+                </ns0:CLIENT-SERVER-INTERFACE>
+                <ns0:CLIENT-SERVER-INTERFACE>
+                  <ns0:SHORT-NAME>NvMService</ns0:SHORT-NAME>
+                  <ns0:IS-SERVICE>false</ns0:IS-SERVICE>
+                  <ns0:OPERATIONS>
+                    <ns0:CLIENT-SERVER-OPERATION>
+                      <ns0:SHORT-NAME>EraseBlock</ns0:SHORT-NAME>
+                      <ns0:INTRODUCTION>
+                        <ns0:P>
+                          <ns0:L-1 L="EN">Service to erase a NV block.</ns0:L-1>
+                        </ns0:P>
+                      </ns0:INTRODUCTION>
+                      <ns0:POSSIBLE-ERROR-REFS>
+                        <ns0:POSSIBLE-ERROR-REF DEST="APPLICATION-ERROR">/AUTOSAR/NvBlockSoftwareComponentType/ClientServerInterfaces_Blueprint/NvMService/E_OK</ns0:POSSIBLE-ERROR-REF>
+                        <ns0:POSSIBLE-ERROR-REF DEST="APPLICATION-ERROR">/AUTOSAR/NvBlockSoftwareComponentType/ClientServerInterfaces_Blueprint/NvMService/E_NOT_OK</ns0:POSSIBLE-ERROR-REF>
+                      </ns0:POSSIBLE-ERROR-REFS>
+                      <ns0:VARIATION-POINT>
+                        <ns0:FORMAL-BLUEPRINT-GENERATOR>
+                          <ns0:EXPRESSION>FOR
+  configClass    : ECV.subEltList("NvM/NvMCommon/NvMApiConfigClass");
+LET
+  isConfigClass3 = configClass.value() == "NVM_API_CONFIG_CLASS_3";
+WHERE
+  isConfigClass3;</ns0:EXPRESSION>
+                        </ns0:FORMAL-BLUEPRINT-GENERATOR>
+                      </ns0:VARIATION-POINT>
+                    </ns0:CLIENT-SERVER-OPERATION>
+                    <ns0:CLIENT-SERVER-OPERATION>
+                      <ns0:SHORT-NAME>GetDataIndex</ns0:SHORT-NAME>
+                      <ns0:INTRODUCTION>
+                        <ns0:P>
+                          <ns0:L-1 L="EN">Service for getting the currently set DataIndex of a dataset NVRAM block</ns0:L-1>
+                        </ns0:P>
+                      </ns0:INTRODUCTION>
+                      <ns0:ARGUMENTS>
+                        <ns0:ARGUMENT-DATA-PROTOTYPE>
+                          <ns0:SHORT-NAME>DataIndex</ns0:SHORT-NAME>
+                          <ns0:CATEGORY>TYPE_REFERENCE</ns0:CATEGORY>
+                          <ns0:TYPE-TREF DEST="IMPLEMENTATION-DATA-TYPE">/AUTOSAR/Platform/ImplementationDataTypes_Blueprint/uint8</ns0:TYPE-TREF>
+                          <ns0:DIRECTION>OUT</ns0:DIRECTION>
+                        </ns0:ARGUMENT-DATA-PROTOTYPE>
+                      </ns0:ARGUMENTS>
+                      <ns0:POSSIBLE-ERROR-REFS>
+                        <ns0:POSSIBLE-ERROR-REF DEST="APPLICATION-ERROR">/AUTOSAR/NvBlockSoftwareComponentType/ClientServerInterfaces_Blueprint/NvMService/E_OK</ns0:POSSIBLE-ERROR-REF>
+                        <ns0:POSSIBLE-ERROR-REF DEST="APPLICATION-ERROR">/AUTOSAR/NvBlockSoftwareComponentType/ClientServerInterfaces_Blueprint/NvMService/E_NOT_OK</ns0:POSSIBLE-ERROR-REF>
+                      </ns0:POSSIBLE-ERROR-REFS>
+                      <ns0:VARIATION-POINT>
+                        <ns0:FORMAL-BLUEPRINT-GENERATOR>
+                          <ns0:EXPRESSION>FOR
+  configClass : ECV.subEltList("NvM/NvMCommon/NvMApiConfigClass");
+LET
+  isConfigClass2 = configClass.value() == "NVM_API_CONFIG_CLASS_2";
+WHERE
+  isConfigClass2;</ns0:EXPRESSION>
+                        </ns0:FORMAL-BLUEPRINT-GENERATOR>
+                      </ns0:VARIATION-POINT>
+                    </ns0:CLIENT-SERVER-OPERATION>
+                    <ns0:CLIENT-SERVER-OPERATION>
+                      <ns0:SHORT-NAME>GetErrorStatus</ns0:SHORT-NAME>
+                      <ns0:INTRODUCTION>
+                        <ns0:P>
+                          <ns0:L-1 L="EN">Service to read the block dependent error/status information.</ns0:L-1>
+                        </ns0:P>
+                      </ns0:INTRODUCTION>
+                      <ns0:ARGUMENTS>
+                        <ns0:ARGUMENT-DATA-PROTOTYPE>
+                          <ns0:SHORT-NAME>RequestResult</ns0:SHORT-NAME>
+                          <ns0:CATEGORY>TYPE_REFERENCE</ns0:CATEGORY>
+                          <ns0:TYPE-TREF DEST="IMPLEMENTATION-DATA-TYPE">/AUTOSAR/NvM/ImplementationDataTypes_Blueprint/NvM_RequestResultType</ns0:TYPE-TREF>
+                          <ns0:DIRECTION>OUT</ns0:DIRECTION>
+                        </ns0:ARGUMENT-DATA-PROTOTYPE>
+                      </ns0:ARGUMENTS>
+                      <ns0:POSSIBLE-ERROR-REFS>
+                        <ns0:POSSIBLE-ERROR-REF DEST="APPLICATION-ERROR">/AUTOSAR/NvBlockSoftwareComponentType/ClientServerInterfaces_Blueprint/NvMService/E_OK</ns0:POSSIBLE-ERROR-REF>
+                        <ns0:POSSIBLE-ERROR-REF DEST="APPLICATION-ERROR">/AUTOSAR/NvBlockSoftwareComponentType/ClientServerInterfaces_Blueprint/NvMService/E_NOT_OK</ns0:POSSIBLE-ERROR-REF>
+                      </ns0:POSSIBLE-ERROR-REFS>
+                    </ns0:CLIENT-SERVER-OPERATION>
+                    <ns0:CLIENT-SERVER-OPERATION>
+                      <ns0:SHORT-NAME>InvalidateNvBlock</ns0:SHORT-NAME>
+                      <ns0:INTRODUCTION>
+                        <ns0:P>
+                          <ns0:L-1 L="EN">Service to invalidate a NV block.</ns0:L-1>
+                        </ns0:P>
+                      </ns0:INTRODUCTION>
+                      <ns0:POSSIBLE-ERROR-REFS>
+                        <ns0:POSSIBLE-ERROR-REF DEST="APPLICATION-ERROR">/AUTOSAR/NvBlockSoftwareComponentType/ClientServerInterfaces_Blueprint/NvMService/E_OK</ns0:POSSIBLE-ERROR-REF>
+                        <ns0:POSSIBLE-ERROR-REF DEST="APPLICATION-ERROR">/AUTOSAR/NvBlockSoftwareComponentType/ClientServerInterfaces_Blueprint/NvMService/E_NOT_OK</ns0:POSSIBLE-ERROR-REF>
+                      </ns0:POSSIBLE-ERROR-REFS>
+                      <ns0:VARIATION-POINT>
+                        <ns0:FORMAL-BLUEPRINT-GENERATOR>
+                          <ns0:EXPRESSION>FOR
+  configClass    : ECV.subEltList("NvM/NvMCommon/NvMApiConfigClass");
+LET
+  isConfigClass3 = configClass.value() == "NVM_API_CONFIG_CLASS_3";
+WHERE
+  isConfigClass3;</ns0:EXPRESSION>
+                        </ns0:FORMAL-BLUEPRINT-GENERATOR>
+                      </ns0:VARIATION-POINT>
+                    </ns0:CLIENT-SERVER-OPERATION>
+                    <ns0:CLIENT-SERVER-OPERATION>
+                      <ns0:SHORT-NAME>ReadBlock</ns0:SHORT-NAME>
+                      <ns0:INTRODUCTION>
+                        <ns0:P>
+                          <ns0:L-1 L="EN">Service to copy the data of the NV block to its corresponding RAM block.</ns0:L-1>
+                        </ns0:P>
+                      </ns0:INTRODUCTION>
+                      <ns0:ARGUMENTS>
+                        <ns0:ARGUMENT-DATA-PROTOTYPE>
+                          <ns0:SHORT-NAME>DstPtr</ns0:SHORT-NAME>
+                          <ns0:CATEGORY>TYPE_REFERENCE</ns0:CATEGORY>
+                          <ns0:INTRODUCTION>
+                            <ns0:P>
+                              <ns0:L-1 L="EN">The parameter "DstPtr" shall be typed by an ImplementationDataType of category DATA_REFERENCE with the pointer target void to pass an address (pointer) to the RAM Block.</ns0:L-1>
+                            </ns0:P>
+                          </ns0:INTRODUCTION>
+                          <ns0:TYPE-TREF DEST="IMPLEMENTATION-DATA-TYPE">/AUTOSAR/Platform/ImplementationDataTypes_Blueprint/VoidPtr</ns0:TYPE-TREF>
+                          <ns0:DIRECTION>IN</ns0:DIRECTION>
+                        </ns0:ARGUMENT-DATA-PROTOTYPE>
+                      </ns0:ARGUMENTS>
+                      <ns0:POSSIBLE-ERROR-REFS>
+                        <ns0:POSSIBLE-ERROR-REF DEST="APPLICATION-ERROR">/AUTOSAR/NvBlockSoftwareComponentType/ClientServerInterfaces_Blueprint/NvMService/E_OK</ns0:POSSIBLE-ERROR-REF>
+                        <ns0:POSSIBLE-ERROR-REF DEST="APPLICATION-ERROR">/AUTOSAR/NvBlockSoftwareComponentType/ClientServerInterfaces_Blueprint/NvMService/E_NOT_OK</ns0:POSSIBLE-ERROR-REF>
+                      </ns0:POSSIBLE-ERROR-REFS>
+                      <ns0:VARIATION-POINT>
+                        <ns0:FORMAL-BLUEPRINT-GENERATOR>
+                          <ns0:EXPRESSION>FOR
+  configClass : ECV.subEltList("NvM/NvMCommon/NvMApiConfigClass");
+LET
+  isConfigClass2
+    = configClass.value() == "NVM_API_CONFIG_CLASS_2";
+  isConfigClass3
+    = configClass.value() == "NVM_API_CONFIG_CLASS_3";
+WHERE
+  isConfigClass2 OR isConfigClass3;</ns0:EXPRESSION>
+                        </ns0:FORMAL-BLUEPRINT-GENERATOR>
+                      </ns0:VARIATION-POINT>
+                    </ns0:CLIENT-SERVER-OPERATION>
+                    <ns0:CLIENT-SERVER-OPERATION>
+                      <ns0:SHORT-NAME>ReadPRAMBlock</ns0:SHORT-NAME>
+                      <ns0:INTRODUCTION>
+                        <ns0:P>
+                          <ns0:L-1 L="EN">Service to copy the data of the NV block to its corresponding RAM block.</ns0:L-1>
+                        </ns0:P>
+                      </ns0:INTRODUCTION>
+                      <ns0:POSSIBLE-ERROR-REFS>
+                        <ns0:POSSIBLE-ERROR-REF DEST="APPLICATION-ERROR">/AUTOSAR/NvBlockSoftwareComponentType/ClientServerInterfaces_Blueprint/NvMService/E_OK</ns0:POSSIBLE-ERROR-REF>
+                        <ns0:POSSIBLE-ERROR-REF DEST="APPLICATION-ERROR">/AUTOSAR/NvBlockSoftwareComponentType/ClientServerInterfaces_Blueprint/NvMService/E_NOT_OK</ns0:POSSIBLE-ERROR-REF>
+                      </ns0:POSSIBLE-ERROR-REFS>
+                      <ns0:VARIATION-POINT>
+                        <ns0:FORMAL-BLUEPRINT-GENERATOR>
+                          <ns0:EXPRESSION>FOR
+  configClass : ECV.subEltList("NvM/NvMCommon/NvMApiConfigClass");
+LET
+  isConfigClass2
+    = configClass.value() == "NVM_API_CONFIG_CLASS_2";
+  isConfigClass3
+   = configClass.value() == "NVM_API_CONFIG_CLASS_3";
+WHERE
+  isConfigClass2 OR isConfigClass3;</ns0:EXPRESSION>
+                        </ns0:FORMAL-BLUEPRINT-GENERATOR>
+                      </ns0:VARIATION-POINT>
+                    </ns0:CLIENT-SERVER-OPERATION>
+                    <ns0:CLIENT-SERVER-OPERATION>
+                      <ns0:SHORT-NAME>RestoreBlockDefaults</ns0:SHORT-NAME>
+                      <ns0:INTRODUCTION>
+                        <ns0:P>
+                          <ns0:L-1 L="EN">Service to restore the default data to its corresponding RAM block.</ns0:L-1>
+                        </ns0:P>
+                      </ns0:INTRODUCTION>
+                      <ns0:ARGUMENTS>
+                        <ns0:ARGUMENT-DATA-PROTOTYPE>
+                          <ns0:SHORT-NAME>DstPtr</ns0:SHORT-NAME>
+                          <ns0:CATEGORY>TYPE_REFERENCE</ns0:CATEGORY>
+                          <ns0:INTRODUCTION>
+                            <ns0:P>
+                              <ns0:L-1 L="EN">The parameter "DstPtr" shall be typed by an ImplementationDataType of category DATA_REFERENCE with the pointer target void to pass an address (pointer) to the RAM Block.</ns0:L-1>
+                            </ns0:P>
+                          </ns0:INTRODUCTION>
+                          <ns0:TYPE-TREF DEST="IMPLEMENTATION-DATA-TYPE">/AUTOSAR/Platform/ImplementationDataTypes_Blueprint/VoidPtr</ns0:TYPE-TREF>
+                          <ns0:DIRECTION>IN</ns0:DIRECTION>
+                        </ns0:ARGUMENT-DATA-PROTOTYPE>
+                      </ns0:ARGUMENTS>
+                      <ns0:POSSIBLE-ERROR-REFS>
+                        <ns0:POSSIBLE-ERROR-REF DEST="APPLICATION-ERROR">/AUTOSAR/NvBlockSoftwareComponentType/ClientServerInterfaces_Blueprint/NvMService/E_OK</ns0:POSSIBLE-ERROR-REF>
+                        <ns0:POSSIBLE-ERROR-REF DEST="APPLICATION-ERROR">/AUTOSAR/NvBlockSoftwareComponentType/ClientServerInterfaces_Blueprint/NvMService/E_NOT_OK</ns0:POSSIBLE-ERROR-REF>
+                      </ns0:POSSIBLE-ERROR-REFS>
+                      <ns0:VARIATION-POINT>
+                        <ns0:FORMAL-BLUEPRINT-GENERATOR>
+                          <ns0:EXPRESSION>FOR
+  configClass : ECV.subEltList("NvM/NvMCommon/NvMApiConfigClass");
+LET
+  isConfigClass2
+    = configClass.value() == "NVM_API_CONFIG_CLASS_2";
+  isConfigClass3
+    = configClass.value() == "NVM_API_CONFIG_CLASS_3";
+WHERE
+  isConfigClass2 OR isConfigClass3;</ns0:EXPRESSION>
+                        </ns0:FORMAL-BLUEPRINT-GENERATOR>
+                      </ns0:VARIATION-POINT>
+                    </ns0:CLIENT-SERVER-OPERATION>
+                    <ns0:CLIENT-SERVER-OPERATION>
+                      <ns0:SHORT-NAME>RestorePRAMBlockDefaults</ns0:SHORT-NAME>
+                      <ns0:INTRODUCTION>
+                        <ns0:P>
+                          <ns0:L-1 L="EN">Service to restore the default data to its corresponding RAM block.</ns0:L-1>
+                        </ns0:P>
+                      </ns0:INTRODUCTION>
+                      <ns0:POSSIBLE-ERROR-REFS>
+                        <ns0:POSSIBLE-ERROR-REF DEST="APPLICATION-ERROR">/AUTOSAR/NvBlockSoftwareComponentType/ClientServerInterfaces_Blueprint/NvMService/E_OK</ns0:POSSIBLE-ERROR-REF>
+                        <ns0:POSSIBLE-ERROR-REF DEST="APPLICATION-ERROR">/AUTOSAR/NvBlockSoftwareComponentType/ClientServerInterfaces_Blueprint/NvMService/E_NOT_OK</ns0:POSSIBLE-ERROR-REF>
+                      </ns0:POSSIBLE-ERROR-REFS>
+                      <ns0:VARIATION-POINT>
+                        <ns0:FORMAL-BLUEPRINT-GENERATOR>
+                          <ns0:EXPRESSION>FOR
+  configClass : ECV.subEltList("NvM/NvMCommon/NvMApiConfigClass");
+LET
+  isConfigClass2
+    = configClass.value() == "NVM_API_CONFIG_CLASS_2";
+  isConfigClass3
+    = configClass.value() == "NVM_API_CONFIG_CLASS_3";
+WHERE
+  isConfigClass2 OR isConfigClass3;</ns0:EXPRESSION>
+                        </ns0:FORMAL-BLUEPRINT-GENERATOR>
+                      </ns0:VARIATION-POINT>
+                    </ns0:CLIENT-SERVER-OPERATION>
+                    <ns0:CLIENT-SERVER-OPERATION>
+                      <ns0:SHORT-NAME>SetDataIndex</ns0:SHORT-NAME>
+                      <ns0:INTRODUCTION>
+                        <ns0:P>
+                          <ns0:L-1 L="EN">Service for setting the DataIndex of a dataset NVRAM block.</ns0:L-1>
+                        </ns0:P>
+                      </ns0:INTRODUCTION>
+                      <ns0:ARGUMENTS>
+                        <ns0:ARGUMENT-DATA-PROTOTYPE>
+                          <ns0:SHORT-NAME>DataIndex</ns0:SHORT-NAME>
+                          <ns0:CATEGORY>TYPE_REFERENCE</ns0:CATEGORY>
+                          <ns0:TYPE-TREF DEST="IMPLEMENTATION-DATA-TYPE">/AUTOSAR/Platform/ImplementationDataTypes_Blueprint/uint8</ns0:TYPE-TREF>
+                          <ns0:DIRECTION>IN</ns0:DIRECTION>
+                        </ns0:ARGUMENT-DATA-PROTOTYPE>
+                      </ns0:ARGUMENTS>
+                      <ns0:POSSIBLE-ERROR-REFS>
+                        <ns0:POSSIBLE-ERROR-REF DEST="APPLICATION-ERROR">/AUTOSAR/NvBlockSoftwareComponentType/ClientServerInterfaces_Blueprint/NvMService/E_OK</ns0:POSSIBLE-ERROR-REF>
+                        <ns0:POSSIBLE-ERROR-REF DEST="APPLICATION-ERROR">/AUTOSAR/NvBlockSoftwareComponentType/ClientServerInterfaces_Blueprint/NvMService/E_NOT_OK</ns0:POSSIBLE-ERROR-REF>
+                      </ns0:POSSIBLE-ERROR-REFS>
+                      <ns0:VARIATION-POINT>
+                        <ns0:FORMAL-BLUEPRINT-GENERATOR>
+                          <ns0:EXPRESSION>FOR
+  configClass : ECV.subEltList("NvM/NvMCommon/NvMApiConfigClass");
+LET
+  isConfigClass2
+    = configClass.value() == "NVM_API_CONFIG_CLASS_2";
+  isConfigClass3
+    = configClass.value() == "NVM_API_CONFIG_CLASS_3";
+  blockMgmTypes
+    = ECV.subEltList("NvM/NvMBlockDescriptor/NvMBlockManagementType");
+  isMgd(mgmtType)
+    = mgmtType.value() == "NVM_BLOCK_DATASET";
+  datasetMgdCount
+    = blockMgmTypes.filter(isMgd).count();
+WHERE
+  (isConfigClass2 OR isConfigClass3) AND (datasetMgdCount GT 0);</ns0:EXPRESSION>
+                        </ns0:FORMAL-BLUEPRINT-GENERATOR>
+                      </ns0:VARIATION-POINT>
+                    </ns0:CLIENT-SERVER-OPERATION>
+                    <ns0:CLIENT-SERVER-OPERATION>
+                      <ns0:SHORT-NAME>SetRamBlockStatus</ns0:SHORT-NAME>
+                      <ns0:INTRODUCTION>
+                        <ns0:P>
+                          <ns0:L-1 L="EN">Service for setting the RAM block status of an NVRAM block.</ns0:L-1>
+                        </ns0:P>
+                      </ns0:INTRODUCTION>
+                      <ns0:ARGUMENTS>
+                        <ns0:ARGUMENT-DATA-PROTOTYPE>
+                          <ns0:SHORT-NAME>BlockChanged</ns0:SHORT-NAME>
+                          <ns0:CATEGORY>TYPE_REFERENCE</ns0:CATEGORY>
+                          <ns0:TYPE-TREF DEST="IMPLEMENTATION-DATA-TYPE">/AUTOSAR/Platform/ImplementationDataTypes_Blueprint/boolean</ns0:TYPE-TREF>
+                          <ns0:DIRECTION>IN</ns0:DIRECTION>
+                        </ns0:ARGUMENT-DATA-PROTOTYPE>
+                      </ns0:ARGUMENTS>
+                      <ns0:POSSIBLE-ERROR-REFS>
+                        <ns0:POSSIBLE-ERROR-REF DEST="APPLICATION-ERROR">/AUTOSAR/NvBlockSoftwareComponentType/ClientServerInterfaces_Blueprint/NvMService/E_OK</ns0:POSSIBLE-ERROR-REF>
+                        <ns0:POSSIBLE-ERROR-REF DEST="APPLICATION-ERROR">/AUTOSAR/NvBlockSoftwareComponentType/ClientServerInterfaces_Blueprint/NvMService/E_NOT_OK</ns0:POSSIBLE-ERROR-REF>
+                      </ns0:POSSIBLE-ERROR-REFS>
+                      <ns0:VARIATION-POINT>
+                        <ns0:FORMAL-BLUEPRINT-GENERATOR>
+                          <ns0:EXPRESSION>LET
+  nvmBlockUseSetRamBlockStatus
+    = ECV.subEltList("NvM/NvMBlockDescriptor/NvMBlockUseSetRamBlockStatus");
+  useSetRamBlockStatus(useApi)
+    = useApi.value() == true;
+  useSetRamBlockStatusCount
+    = nvmBlockUseSetRamBlockStatus.filter(useSetRamBlockStatus).count();
+WHERE
+  (useSetRamBlockStatusCount GT 0);</ns0:EXPRESSION>
+                        </ns0:FORMAL-BLUEPRINT-GENERATOR>
+                      </ns0:VARIATION-POINT>
+                    </ns0:CLIENT-SERVER-OPERATION>
+                    <ns0:CLIENT-SERVER-OPERATION>
+                      <ns0:SHORT-NAME>WriteBlock</ns0:SHORT-NAME>
+                      <ns0:INTRODUCTION>
+                        <ns0:P>
+                          <ns0:L-1 L="EN">Service to copy the data of the RAM block to its corresponding NV block.</ns0:L-1>
+                        </ns0:P>
+                      </ns0:INTRODUCTION>
+                      <ns0:ARGUMENTS>
+                        <ns0:ARGUMENT-DATA-PROTOTYPE>
+                          <ns0:SHORT-NAME>SrcPtr</ns0:SHORT-NAME>
+                          <ns0:CATEGORY>TYPE_REFERENCE</ns0:CATEGORY>
+                          <ns0:INTRODUCTION>
+                            <ns0:P>
+                              <ns0:L-1 L="EN">The parameter "SrcPtr" shall be typed by an ImplementationDataType of category DATA_REFERENCE with the pointer target void to pass an address (pointer) to the RAM Block.</ns0:L-1>
+                            </ns0:P>
+                          </ns0:INTRODUCTION>
+                          <ns0:TYPE-TREF DEST="IMPLEMENTATION-DATA-TYPE">/AUTOSAR/Platform/ImplementationDataTypes_Blueprint/ConstVoidPtr</ns0:TYPE-TREF>
+                          <ns0:DIRECTION>IN</ns0:DIRECTION>
+                        </ns0:ARGUMENT-DATA-PROTOTYPE>
+                      </ns0:ARGUMENTS>
+                      <ns0:POSSIBLE-ERROR-REFS>
+                        <ns0:POSSIBLE-ERROR-REF DEST="APPLICATION-ERROR">/AUTOSAR/NvBlockSoftwareComponentType/ClientServerInterfaces_Blueprint/NvMService/E_OK</ns0:POSSIBLE-ERROR-REF>
+                        <ns0:POSSIBLE-ERROR-REF DEST="APPLICATION-ERROR">/AUTOSAR/NvBlockSoftwareComponentType/ClientServerInterfaces_Blueprint/NvMService/E_NOT_OK</ns0:POSSIBLE-ERROR-REF>
+                      </ns0:POSSIBLE-ERROR-REFS>
+                      <ns0:VARIATION-POINT>
+                        <ns0:FORMAL-BLUEPRINT-GENERATOR>
+                          <ns0:EXPRESSION>FOR
+  configClass : ECV.subEltList("NvM/NvMCommon/NvMApiConfigClass");
+LET
+  isConfigClass2
+    = configClass.value() == "NVM_API_CONFIG_CLASS_2";
+  isConfigClass3
+    = configClass.value() == "NVM_API_CONFIG_CLASS_3";
+WHERE
+  isConfigClass2 OR isConfigClass3;</ns0:EXPRESSION>
+                        </ns0:FORMAL-BLUEPRINT-GENERATOR>
+                      </ns0:VARIATION-POINT>
+                    </ns0:CLIENT-SERVER-OPERATION>
+                    <ns0:CLIENT-SERVER-OPERATION>
+                      <ns0:SHORT-NAME>WritePRAMBlock</ns0:SHORT-NAME>
+                      <ns0:INTRODUCTION>
+                        <ns0:P>
+                          <ns0:L-1 L="EN">Service to copy the data of the RAM block to its corresponding NV block.</ns0:L-1>
+                        </ns0:P>
+                      </ns0:INTRODUCTION>
+                      <ns0:POSSIBLE-ERROR-REFS>
+                        <ns0:POSSIBLE-ERROR-REF DEST="APPLICATION-ERROR">/AUTOSAR/NvBlockSoftwareComponentType/ClientServerInterfaces_Blueprint/NvMService/E_OK</ns0:POSSIBLE-ERROR-REF>
+                        <ns0:POSSIBLE-ERROR-REF DEST="APPLICATION-ERROR">/AUTOSAR/NvBlockSoftwareComponentType/ClientServerInterfaces_Blueprint/NvMService/E_NOT_OK</ns0:POSSIBLE-ERROR-REF>
+                      </ns0:POSSIBLE-ERROR-REFS>
+                      <ns0:VARIATION-POINT>
+                        <ns0:FORMAL-BLUEPRINT-GENERATOR>
+                          <ns0:EXPRESSION>FOR
+  configClass : ECV.subEltList("NvM/NvMCommon/NvMApiConfigClass");
+LET
+  isConfigClass2
+    = configClass.value() == "NVM_API_CONFIG_CLASS_2";
+  isConfigClass3
+    = configClass.value() == "NVM_API_CONFIG_CLASS_3";
+WHERE
+  isConfigClass2 OR isConfigClass3;</ns0:EXPRESSION>
+                        </ns0:FORMAL-BLUEPRINT-GENERATOR>
+                      </ns0:VARIATION-POINT>
+                    </ns0:CLIENT-SERVER-OPERATION>
+                  </ns0:OPERATIONS>
+                  <ns0:POSSIBLE-ERRORS>
+                    <ns0:APPLICATION-ERROR>
+                      <ns0:SHORT-NAME>E_OK</ns0:SHORT-NAME>
+                      <ns0:DESC>
+                        <ns0:L-2 L="EN">Operation successful</ns0:L-2>
+                      </ns0:DESC>
+                      <ns0:ERROR-CODE>0</ns0:ERROR-CODE>
+                    </ns0:APPLICATION-ERROR>
+                    <ns0:APPLICATION-ERROR>
+                      <ns0:SHORT-NAME>E_NOT_OK</ns0:SHORT-NAME>
+                      <ns0:DESC>
+                        <ns0:L-2 L="EN">Operation failed</ns0:L-2>
+                      </ns0:DESC>
+                      <ns0:ERROR-CODE>1</ns0:ERROR-CODE>
+                    </ns0:APPLICATION-ERROR>
+                  </ns0:POSSIBLE-ERRORS>
+                </ns0:CLIENT-SERVER-INTERFACE>
+              </ns0:ELEMENTS>
+            </ns0:AR-PACKAGE>
+          </ns0:AR-PACKAGES>
+        </ns0:AR-PACKAGE>
+      </ns0:AR-PACKAGES>
+    </ns0:AR-PACKAGE>
+  </ns0:AR-PACKAGES>
+</ns0:AUTOSAR>

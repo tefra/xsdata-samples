@@ -20,7 +20,8 @@ class DiagnosticIumprGroupIdentifier:
         AUTOSAR and can therefore not be limited to the set of
         characters suitable for a shortName.
     :ivar variation_point: This element was generated/modified due to an
-        atpVariation stereotype.
+        atpVariation stereotype. Applicable for:
+        DiagnosticIumprGroup.iumprGroupIdentifier
     :ivar s: Checksum calculated by the user's tool environment for an
         ArObject. May be used in an own tool environment to determine if
         an ArObject has changed. The checksum has no semantic meaning

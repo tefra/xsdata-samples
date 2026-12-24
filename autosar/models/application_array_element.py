@@ -61,17 +61,20 @@ class ApplicationArrayElement:
         Values). These are not intended as documentation but are mere
         design notes.
     :ivar sw_data_def_props: This property allows to specify data
-        definition properties which apply on data prototype level.
+        definition properties which apply on data prototype level. This
+        aggregation contains a variation point although it is not
+        variant. Therefore, this variation point shall not exist in
+        models. See constr_2638.
     :ivar type_tref: This represents the corresponding data type.
     :ivar array_size_handling: The way how the size of the array is
         handled.
     :ivar array_size_semantics: This attribute controls how the
         information about the array size shall be interpreted.
     :ivar index_data_type_ref: This reference can be taken to assign a
-        CompuMethod of category TEXTTABLE  to the array. The texttable
-        entries associate a textual value to an index number such that
-        the element with that index number is represented by a symbolic
-        name.
+        [ARMetaClass{CompuMethod}] of category[ARTechTermRef{
+        TEXTTABLE}]  to the array. The texttable entries associate a
+        textual value to an index number such that the element with that
+        index number is represented by a symbolic name.
     :ivar max_number_of_elements: The maximum number of elements that
         the array can contain.
     :ivar s: Checksum calculated by the user's tool environment for an

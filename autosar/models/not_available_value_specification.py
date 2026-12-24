@@ -17,13 +17,48 @@ class NotAvailableValueSpecification:
 
     This ability is needed to support the existence of
     ApplicationRecordElements where attribute isOptional ist set to the
-    value True.
+    value true.
 
     :ivar short_label: This can be used to identify particular value
         specifications for human readers, for example elements of a
         record type.
     :ivar variation_point: This element was generated/modified due to an
-        atpVariation stereotype.
+        atpVariation stereotype. Applicable for:
+        ArrayValueSpecification.element Applicable for:
+        RecordValueSpecification.field Not Applicable for:
+        ApplicationAssocMapElementValueSpecification.key Not Applicable
+        for: ApplicationAssocMapElementValueSpecification.value Not
+        Applicable for: CalibrationParameterValue.applInitValue Not
+        Applicable for: CalibrationParameterValue.implInitValue Not
+        Applicable for: CompositeRuleBasedValueSpecification.argument
+        Not Applicable for: ConstantSpecification.valueSpec Not
+        Applicable for: CryptoServiceKey.developmentValue Not Applicable
+        for: DiagnosticEnvDataCondition.compareValue Not Applicable for:
+        DiagnosticEnvDataElementCondition.compareValue Not Applicable
+        for: DiagnosticEnvSovdDataCondition.compareValue Not Applicable
+        for: FieldSenderComSpec.initValue Not Applicable for:
+        ISignal.initValue Not Applicable for:
+        ISignal.receptionDefaultValue Not Applicable for:
+        ISignal.timeoutSubstitutionValue Not Applicable for:
+        MetaDataItem.metaDataItemType Not Applicable for:
+        NonqueuedReceiverComSpec.initValue Not Applicable for:
+        NonqueuedReceiverComSpec.timeoutSubstitutionValue Not Applicable
+        for: NonqueuedSenderComSpec.initValue Not Applicable for:
+        NvProvideComSpec.ramBlockInitValue Not Applicable for:
+        NvProvideComSpec.romBlockInitValue Not Applicable for:
+        NvRequireComSpec.initValue Not Applicable for:
+        ParameterDataPrototype.initValue Not Applicable for:
+        ParameterProvideComSpec.initValue Not Applicable for:
+        ParameterRequireComSpec.initValue Not Applicable for:
+        PersistencyDataRequiredComSpec.initValue Not Applicable for:
+        PersistencyKeyValuePair.initValue Not Applicable for:
+        PortDefinedArgumentValue.value Not Applicable for:
+        PortPrototypeBlueprintInitValue.value Not Applicable for:
+        SomeipEventDeployment.eventReceptionDefaultValue Not Applicable
+        for: StateManagementCompareCondition.compareValue Not Applicable
+        for: SwDataDefPropsContent.invalidValue Not Applicable for:
+        UserDefinedEventDeployment.eventReceptionDefaultValue Not
+        Applicable for: VariableDataPrototype.initValue
     :ivar default_pattern: The content of this attribute shall be used
         to initialize gaps in the memory occupied by a structured data
         type in the case that an NotAvailableValueSpecification is used.

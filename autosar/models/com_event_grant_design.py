@@ -55,11 +55,14 @@ class ComEventGrantDesign:
         Values). These are not intended as documentation but are mere
         design notes.
     :ivar variation_point: This element was generated/modified due to an
-        atpVariation stereotype.
+        atpVariation stereotype. Applicable for: ARPackage.element Not
+        Applicable for:
+        DiagnosticMasterToSlaveEventMappingSet.masterToSlaveEventMapping
+        Not Applicable for: FlexrayArTpChannel.pduPool
     :ivar process_design_ref: This reference identifies the
         corresponding ProcessDesign that gives context to the
         GrantDesing.
-    :ivar remote_subject_ref: This optional reference defines the
+    :ivar remote_subject_refs: This optional reference defines the
         remoteSubject that is allowed to access the defined Object via
         the Grant.
     :ivar event_iref: This reference represents the affected event.
@@ -176,10 +179,10 @@ class ComEventGrantDesign:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    remote_subject_ref: ComEventGrantDesign.RemoteSubjectRef | None = field(
+    remote_subject_refs: ComEventGrantDesign.RemoteSubjectRefs | None = field(
         default=None,
         metadata={
-            "name": "REMOTE-SUBJECT-REF",
+            "name": "REMOTE-SUBJECT-REFS",
             "type": "Element",
             "namespace": "http://autosar.org/schema/r4.0",
         },
@@ -247,10 +250,23 @@ class ComEventGrantDesign:
         )
 
     @dataclass(kw_only=True)
-    class RemoteSubjectRef(Ref):
-        dest: AbstractIamRemoteSubjectSubtypesEnum = field(
+    class RemoteSubjectRefs:
+        remote_subject_ref: list[
+            ComEventGrantDesign.RemoteSubjectRefs.RemoteSubjectRef
+        ] = field(
+            default_factory=list,
             metadata={
-                "name": "DEST",
-                "type": "Attribute",
-            }
+                "name": "REMOTE-SUBJECT-REF",
+                "type": "Element",
+                "namespace": "http://autosar.org/schema/r4.0",
+            },
         )
+
+        @dataclass(kw_only=True)
+        class RemoteSubjectRef(Ref):
+            dest: AbstractIamRemoteSubjectSubtypesEnum = field(
+                metadata={
+                    "name": "DEST",
+                    "type": "Attribute",
+                }
+            )

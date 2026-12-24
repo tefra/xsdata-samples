@@ -19,6 +19,10 @@ class UdpNmNetworkConfiguration:
         the message will be transmitted.
     :ivar ipv_6_multicast_ip_address: Multicast IPv6 Address to which
         the message will be transmitted
+    :ivar priority: This attribute defines the VLAN frame priority for
+        messages on the Socket defined by the udpPort and the multicast
+        IP address. Values from 0 (best effort) to 7 (highest) are
+        allowed.
     :ivar udp_port: This attribute allows to configure a udp port number
         that is used for reception and transmission of UdpNm messages.
     :ivar s: Checksum calculated by the user's tool environment for an
@@ -48,6 +52,14 @@ class UdpNmNetworkConfiguration:
         default=None,
         metadata={
             "name": "IPV-6-MULTICAST-IP-ADDRESS",
+            "type": "Element",
+            "namespace": "http://autosar.org/schema/r4.0",
+        },
+    )
+    priority: PositiveInteger | None = field(
+        default=None,
+        metadata={
+            "name": "PRIORITY",
             "type": "Element",
             "namespace": "http://autosar.org/schema/r4.0",
         },

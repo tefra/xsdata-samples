@@ -19,7 +19,9 @@ from .i_signal_port import ISignalPort
 from .identifier import Identifier
 from .multi_language_overview_paragraph import MultiLanguageOverviewParagraph
 from .multilanguage_long_name import MultilanguageLongName
+from .physical_channel_ref_conditional import PhysicalChannelRefConditional
 from .pnc_gateway_type_enum import PncGatewayTypeEnum
+from .pnc_mapping_ident_ref_conditional import PncMappingIdentRefConditional
 from .positive_integer import PositiveInteger
 from .positive_unlimited_integer import PositiveUnlimitedInteger
 from .ref import Ref
@@ -74,16 +76,28 @@ class CanCommunicationConnector:
         EcuInstance shall implement the dynamic PNC-to-channel-mapping
         functionality on this CommunicationConnector and its respective
         PhysicalChannel.
-    :ivar ecu_comm_port_instances: The upper multiplicity of this role
-        has been increased to * due to resolving an atpVariation
-        stereotype. The previous value was -1.
+    :ivar ecu_comm_port_instances: An ECUs reception or send ports.
+        atpVariation: If signals/PDUs/frames are variable, the
+        corresponding ports shall be variable, too.
+    :ivar explicit_wakeup_channels: Defines a restriction which
+        PhysicalChannels shall be woken up if this
+        CommunicationConnector is the wakeup source. If not defined,
+        then no restriction applies. This property was modified due to
+        atpVariation (DirectedAssociationPattern).
+    :ivar explicit_wakeup_pncs: Defines a restriction which PNCs shall
+        be woken up if this CommunicationConnector is the wakeup source.
+        If not defined, then no restriction applies. This property was
+        modified due to atpVariation (DirectedAssociationPattern).
+    :ivar pnc_filter_array_masks: Bit mask for NM-Pdu Payload used to
+        configure the NM filter mask for the Network Management.
     :ivar pnc_gateway_type: Defines if this EcuInstance shall implement
         the PncGateway functionality on this CommunicationConnector and
         its respective PhysicalChannel. Several EcuInstances on the same
         PhysicalChannel can have the PncGateway functionality enabled,
         but only one of them shall have the pncGatewayType "active".
     :ivar variation_point: This element was generated/modified due to an
-        atpVariation stereotype.
+        atpVariation stereotype. Applicable for: EcuInstance.connector
+        Not Applicable for: MachineDesign.communicationConnector
     :ivar pnc_wakeup_can_id: CAN Identifier used to configure the CAN
         Transceiver for partial network wakeup.
     :ivar pnc_wakeup_can_id_extended: Defines whether pncWakeupCanId and
@@ -229,6 +243,36 @@ class CanCommunicationConnector:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
+    explicit_wakeup_channels: (
+        CanCommunicationConnector.ExplicitWakeupChannels | None
+    ) = field(
+        default=None,
+        metadata={
+            "name": "EXPLICIT-WAKEUP-CHANNELS",
+            "type": "Element",
+            "namespace": "http://autosar.org/schema/r4.0",
+        },
+    )
+    explicit_wakeup_pncs: (
+        CanCommunicationConnector.ExplicitWakeupPncs | None
+    ) = field(
+        default=None,
+        metadata={
+            "name": "EXPLICIT-WAKEUP-PNCS",
+            "type": "Element",
+            "namespace": "http://autosar.org/schema/r4.0",
+        },
+    )
+    pnc_filter_array_masks: (
+        CanCommunicationConnector.PncFilterArrayMasks | None
+    ) = field(
+        default=None,
+        metadata={
+            "name": "PNC-FILTER-ARRAY-MASKS",
+            "type": "Element",
+            "namespace": "http://autosar.org/schema/r4.0",
+        },
+    )
     pnc_gateway_type: PncGatewayTypeEnum | None = field(
         default=None,
         metadata={
@@ -361,6 +405,43 @@ class CanCommunicationConnector:
             default_factory=list,
             metadata={
                 "name": "I-SIGNAL-PORT",
+                "type": "Element",
+                "namespace": "http://autosar.org/schema/r4.0",
+            },
+        )
+
+    @dataclass(kw_only=True)
+    class ExplicitWakeupChannels:
+        physical_channel_ref_conditional: list[
+            PhysicalChannelRefConditional
+        ] = field(
+            default_factory=list,
+            metadata={
+                "name": "PHYSICAL-CHANNEL-REF-CONDITIONAL",
+                "type": "Element",
+                "namespace": "http://autosar.org/schema/r4.0",
+            },
+        )
+
+    @dataclass(kw_only=True)
+    class ExplicitWakeupPncs:
+        pnc_mapping_ident_ref_conditional: list[
+            PncMappingIdentRefConditional
+        ] = field(
+            default_factory=list,
+            metadata={
+                "name": "PNC-MAPPING-IDENT-REF-CONDITIONAL",
+                "type": "Element",
+                "namespace": "http://autosar.org/schema/r4.0",
+            },
+        )
+
+    @dataclass(kw_only=True)
+    class PncFilterArrayMasks:
+        pnc_filter_array_mask: list[PositiveInteger] = field(
+            default_factory=list,
+            metadata={
+                "name": "PNC-FILTER-ARRAY-MASK",
                 "type": "Element",
                 "namespace": "http://autosar.org/schema/r4.0",
             },

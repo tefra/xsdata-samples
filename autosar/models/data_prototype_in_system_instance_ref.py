@@ -5,6 +5,9 @@ from dataclasses import dataclass, field
 from .application_composite_element_data_prototype_subtypes_enum import (
     ApplicationCompositeElementDataPrototypeSubtypesEnum,
 )
+from .autosar_data_prototype_subtypes_enum import (
+    AutosarDataPrototypeSubtypesEnum,
+)
 from .data_prototype_subtypes_enum import DataPrototypeSubtypesEnum
 from .port_prototype_subtypes_enum import PortPrototypeSubtypesEnum
 from .ref import Ref
@@ -25,6 +28,7 @@ class DataPrototypeInSystemInstanceRef:
     :ivar context_component_ref:
     :ivar context_port_ref: This represents the PortPrototype that is
         contained in the InstanceRef.
+    :ivar root_data_prototype_ref:
     :ivar context_data_prototype_ref:
     :ivar target_data_prototype_ref: This represents the target of the
         InstanceRef
@@ -69,6 +73,16 @@ class DataPrototypeInSystemInstanceRef:
         default=None,
         metadata={
             "name": "CONTEXT-PORT-REF",
+            "type": "Element",
+            "namespace": "http://autosar.org/schema/r4.0",
+        },
+    )
+    root_data_prototype_ref: (
+        DataPrototypeInSystemInstanceRef.RootDataPrototypeRef | None
+    ) = field(
+        default=None,
+        metadata={
+            "name": "ROOT-DATA-PROTOTYPE-REF",
             "type": "Element",
             "namespace": "http://autosar.org/schema/r4.0",
         },
@@ -130,6 +144,15 @@ class DataPrototypeInSystemInstanceRef:
     @dataclass(kw_only=True)
     class ContextPortRef(Ref):
         dest: PortPrototypeSubtypesEnum = field(
+            metadata={
+                "name": "DEST",
+                "type": "Attribute",
+            }
+        )
+
+    @dataclass(kw_only=True)
+    class RootDataPrototypeRef(Ref):
+        dest: AutosarDataPrototypeSubtypesEnum = field(
             metadata={
                 "name": "DEST",
                 "type": "Attribute",

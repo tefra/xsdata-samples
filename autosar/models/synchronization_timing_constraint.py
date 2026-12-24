@@ -35,26 +35,31 @@ class SynchronizationTimingConstraint:
     This constraint is used to restrict the timing behavior of different,
     but correlated events or event chains, with regard to synchronization.
 
-    Thereby, in case of imposing a synchronization timing constraint on
-    events or event chains the following two scenarios are supported: 1)
-    [synchronizationConstraintType=responseSynchronization] Events: An
-    arbitrary number of correlated events which play the role of responses
-    shall occur synchronously with respect to a predefined tolerance. Event
-    Chains: An arbitrary number of correlated event chains with a common
-    stimulus, but different responses, where the responses shall occur
-    synchronously with respect to a predefined tolerance. 2)
-    [synchronizationConstraintType=stimulusSynchronization] Events: An
-    arbitrary number of correlated events which play the role of stimuli
-    shall occur synchronously with respect to a predefined tolerance. Event
-    Chains: An arbitrary number of correlated event chains with a common
-    response, but different stimuli, where the stimuli shall occur
-    synchronously with respect to a predefined tolerance. In case of
-    imposing a synchronization timing constraint on events the following
-    two scenarios are supported: 1) [eventOccurrenceKind=singleOccurrence]
-    Any of the events shall occur only once in the given time interval. 2)
-    [eventOccurrenceKind=multipleOccurrences] Any of the events may occur
-    more than once in the given time interval. In other words multiple
-    occurrences of an event within the given time interval are permitted.
+    Two scenarios are supported: * If
+    ([ARMetaClassRole{synchronizationConstraintType}{SynchronizationTimingConstraint}]==[ARMetaClassRole{responseSynchronization}{SynchronizationTypeEnum}])
+    ** [ARMetaClass{TimingDescriptionEvent}]s: An arbitrary number of
+    correlated events which play the role of responses shall occur
+    synchronously with respect to a predefined tolerance. **
+    [ARMetaClass{TimingDescriptionEventChain}]s: An arbitrary number of
+    correlated event chains with a common stimulus, but different
+    responses, where the responses shall occur synchronously with respect
+    to a predefined tolerance. * If
+    ([ARMetaClassRole{synchronizationConstraintType}{SynchronizationTimingConstraint}]==[ARMetaClassRole{stimulusSynchronization}{SynchronizationTypeEnum}])
+    ** [ARMetaClass{TimingDescriptionEvent}]s:An arbitrary number of
+    correlated events which play the role of stimuli shall occur
+    synchronously with respect to a predefined tolerance. **
+    [ARMetaClass{TimingDescriptionEventChain}]s: An arbitrary number of
+    correlated event chains with a common response, but different stimuli,
+    where the stimuli shall occur synchronously with respect to a
+    predefined tolerance. In case the constraint is imposed on events the
+    following two scenarios are supported: * If
+    ([ARMetaClassRole{eventOccurrenceKind}{SynchronizationTimingConstraint}]==[AREnumLiteral{singleOccurrence}{EventOccurrenceKindEnum}]):
+    any of the events shall occur only once in the given time interval. *
+    If
+    ([ARMetaClassRole{eventOccurrenceKind}{SynchronizationTimingConstraint}]==[AREnumLiteral{multipleOccurrences}{EventOccurrenceKindEnum}]):
+    any of the events may occur more than once in the given time interval.
+    In other words multiple occurrences of an event within the given time
+    interval are permitted.
 
     :ivar short_name: This specifies an identifying shortName for the
         object. It needs to be unique within its context and is intended
@@ -81,25 +86,36 @@ class SynchronizationTimingConstraint:
         defining a model element (e.g. the ECU Configuration Parameter
         Values). These are not intended as documentation but are mere
         design notes.
-    :ivar trace_refs: This assocation represents the ability to trace to
-        upstream requirements / constraints. This supports for example
-        the bottom up tracing ProjectObjectives &lt;- MainRequirements
-        &lt;- Features &lt;- RequirementSpecs &lt;- BSW/AI
+    :ivar trace_refs: This association represents the ability to trace
+        to upstream requirements / constraints. This supports for
+        example  the bottom up tracing ProjectObjectives &lt;-
+        MainRequirements &lt;- Features &lt;- RequirementSpecs &lt;-
+        BSW/AI
     :ivar timing_condition_ref: A timing condition the timing constraint
         depends on. In other words it specifies the condition the timing
         constraint holds.
     :ivar variation_point: This element was generated/modified due to an
-        atpVariation stereotype.
-    :ivar event_occurrence_kind: The specific occurrence kind of an
-        event occurring within the given time interval.
+        atpVariation stereotype. Applicable for:
+        TimingExtension.timingGuarantee Applicable for:
+        TimingExtension.timingRequirement
+    :ivar event_occurrence_kind: Indicates whether the referenced events
+        shall occur only once (single occurrence) or multiple times
+        (multiple occurrences) in the given time interval.
     :ivar scope_event_refs: The events that are in the scope of the
-        constraint.
+        constraint.  Mutually exclusive to
+        [ARMetaClassRole{scope}{SynchronizationTimingConstraint}], see
+        ([constr_4522])
     :ivar scope_refs: The event chains that are in the scope of the
-        constraint.
-    :ivar synchronization_constraint_type: The specific type of this
-        synchronization constraint.
+        constraint.  Mutually exclusive to
+        [ARMetaClassRole{scopeEvent}{SynchronizationTimingConstraint}],
+        see ([constr_4522]).
+    :ivar synchronization_constraint_type: Indicates whether the
+        associated events of the SynchronizationTimingConstraint have a
+        common stimulus or response.
     :ivar tolerance: The maximum time interval, within which the
-        synchronized events shall occur.
+        synchronized events shall occur.  The events may occur in any
+        order within this time interval. The time interval starts at the
+        point-in-time when one of the referenced events occurs.
     :ivar s: Checksum calculated by the user's tool environment for an
         ArObject. May be used in an own tool environment to determine if
         an ArObject has changed. The checksum has no semantic meaning

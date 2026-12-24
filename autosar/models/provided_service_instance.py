@@ -17,6 +17,7 @@ from .event_handler import EventHandler
 from .identifier import Identifier
 from .multi_language_overview_paragraph import MultiLanguageOverviewParagraph
 from .multilanguage_long_name import MultilanguageLongName
+from .network_endpoint_ref_conditional import NetworkEndpointRefConditional
 from .pdu_activation_routing_group import PduActivationRoutingGroup
 from .positive_integer import PositiveInteger
 from .ref import Ref
@@ -64,9 +65,7 @@ class ProvidedServiceInstance:
         design notes.
     :ivar capability_records: A sequence of records to store arbitrary
         name/value pairs conveying additional information about the
-        named service. The upper multiplicity of this role has been
-        increased to * due to resolving an atpVariation stereotype. The
-        previous value was -1.
+        named service.
     :ivar major_version: Major Version of the ServiceInterface. Value
         can be set to a number that represents the Major Version of the
         service.
@@ -79,12 +78,20 @@ class ProvidedServiceInstance:
         activate and deactivate the PDU routing from and to TCP/IP-
         sockets.
     :ivar variation_point: This element was generated/modified due to an
-        atpVariation stereotype.
+        atpVariation stereotype. Applicable for:
+        ServiceInstanceCollectionSet.serviceInstance Not Applicable for:
+        ApplicationEndpoint.consumedServiceInstance Not Applicable for:
+        ApplicationEndpoint.providedServiceInstance
+    :ivar allowed_service_consumers: NetworkEndpoints on which the
+        ConsumedServiceInstances that are communicating with this
+        ProvidedServiceInstance are allowed to be located so that the
+        ACL check in the ServiceDiscovery is successful and the
+        connection is allowed to be established. This property was
+        modified due to atpVariation (DirectedAssociationPattern).
     :ivar auto_available: Defines that this ProvidedServiceInstance
         shall be offered by the service discovery at ECU start.
-    :ivar event_handlers: The upper multiplicity of this role has been
-        increased to * due to resolving an atpVariation stereotype. The
-        previous value was -1.
+    :ivar event_handlers: Collection of event groups provided by the
+        ProvidedServiceInstance
     :ivar instance_identifier: Instance identifier. Can be used for e.g.
         service discovery to identify the instance of the service.
     :ivar load_balancing_priority: Defines the value to be used for load
@@ -100,6 +107,12 @@ class ProvidedServiceInstance:
         by this ProvidedServiceInstance.
     :ivar priority: Defines the frame priority where values from 0 (best
         effort) to 7 (highest) are allowed.
+    :ivar remote_multicast_subscription_addresss: This reference defines
+        the remote multicast subscribed addresses of service consumers.
+        This reference shall ONLY be used if the remote address of the
+        clients is determined from the configuration and not at runtime.
+        This property was modified due to atpVariation
+        (DirectedAssociationPattern).
     :ivar remote_unicast_addresss: This reference defines the remote
         addresses of service consumers. This reference shall ONLY be
         used if the remote address of the clients is determined from the
@@ -255,6 +268,16 @@ class ProvidedServiceInstance:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
+    allowed_service_consumers: (
+        ProvidedServiceInstance.AllowedServiceConsumers | None
+    ) = field(
+        default=None,
+        metadata={
+            "name": "ALLOWED-SERVICE-CONSUMERS",
+            "type": "Element",
+            "namespace": "http://autosar.org/schema/r4.0",
+        },
+    )
     auto_available: Boolean | None = field(
         default=None,
         metadata={
@@ -317,6 +340,16 @@ class ProvidedServiceInstance:
         default=None,
         metadata={
             "name": "PRIORITY",
+            "type": "Element",
+            "namespace": "http://autosar.org/schema/r4.0",
+        },
+    )
+    remote_multicast_subscription_addresss: (
+        ProvidedServiceInstance.RemoteMulticastSubscriptionAddresss | None
+    ) = field(
+        default=None,
+        metadata={
+            "name": "REMOTE-MULTICAST-SUBSCRIPTION-ADDRESSS",
             "type": "Element",
             "namespace": "http://autosar.org/schema/r4.0",
         },
@@ -447,6 +480,19 @@ class ProvidedServiceInstance:
             )
 
     @dataclass(kw_only=True)
+    class AllowedServiceConsumers:
+        network_endpoint_ref_conditional: list[
+            NetworkEndpointRefConditional
+        ] = field(
+            default_factory=list,
+            metadata={
+                "name": "NETWORK-ENDPOINT-REF-CONDITIONAL",
+                "type": "Element",
+                "namespace": "http://autosar.org/schema/r4.0",
+            },
+        )
+
+    @dataclass(kw_only=True)
     class EventHandlers:
         event_handler: list[EventHandler] = field(
             default_factory=list,
@@ -459,6 +505,19 @@ class ProvidedServiceInstance:
 
     @dataclass(kw_only=True)
     class LocalUnicastAddresss:
+        application_endpoint_ref_conditional: list[
+            ApplicationEndpointRefConditional
+        ] = field(
+            default_factory=list,
+            metadata={
+                "name": "APPLICATION-ENDPOINT-REF-CONDITIONAL",
+                "type": "Element",
+                "namespace": "http://autosar.org/schema/r4.0",
+            },
+        )
+
+    @dataclass(kw_only=True)
+    class RemoteMulticastSubscriptionAddresss:
         application_endpoint_ref_conditional: list[
             ApplicationEndpointRefConditional
         ] = field(

@@ -9,19 +9,22 @@ from .admin_data import (
     VariationPoint,
 )
 from .category_string import CategoryString
-from .data_prototype_in_executable_instance_ref import (
-    DataPrototypeInExecutableInstanceRef,
-)
+from .cp_software_cluster_subtypes_enum import CpSoftwareClusterSubtypesEnum
 from .data_prototype_in_system_instance_ref import (
     DataPrototypeInSystemInstanceRef,
 )
 from .diagnostic_data_element_subtypes_enum import (
     DiagnosticDataElementSubtypesEnum,
 )
+from .diagnostic_parameter_element_access import (
+    DiagnosticParameterElementAccess,
+)
+from .diagnostic_parameter_ident_subtypes_enum import (
+    DiagnosticParameterIdentSubtypesEnum,
+)
 from .identifier import Identifier
 from .multi_language_overview_paragraph import MultiLanguageOverviewParagraph
 from .multilanguage_long_name import MultilanguageLongName
-from .process_design_subtypes_enum import ProcessDesignSubtypesEnum
 from .ref import Ref
 from .short_name_fragment import ShortNameFragment
 
@@ -64,20 +67,29 @@ class DiagnosticServiceDataMapping:
         Values). These are not intended as documentation but are mere
         design notes.
     :ivar variation_point: This element was generated/modified due to an
-        atpVariation stereotype.
+        atpVariation stereotype. Applicable for: ARPackage.element Not
+        Applicable for:
+        DiagnosticMasterToSlaveEventMappingSet.masterToSlaveEventMapping
+        Not Applicable for: FlexrayArTpChannel.pduPool
+    :ivar provider_software_cluster_ref: This reference can be used in
+        an early design phase to associate an element of a diagnostic
+        extract with an existing provided CPSoftwareCluster.
+    :ivar requester_software_cluster_ref: This reference can be used in
+        an early design phase to associate an element of a diagnostic
+        extract with an existing requested CPSoftwareCluster.
     :ivar diagnostic_data_element_ref: This represents the applicable
         payload that corresponds to the referenced DataPrototype in the
         role mappedDataElement or (in case of a usage on the adaptive
         platform) mappedApDataElement.
-    :ivar mapped_ap_data_element_iref: This represents the dataElement
-        in the application software of an adaptive AUTOSAR application
-        that is accessed for diagnostic purpose.
     :ivar mapped_data_element_iref: This represents the dataElement in
         the application software that is accessed for diagnostic
         purpose. This role is applicable on the classic platform.
-    :ivar process_ref: Reference to the representation of a Process that
-        is required because the mapping could be different for different
-        Processes referring to a specific Executable.
+    :ivar parameter_element_access: This aggregation represents the
+        single point of access to the reference to one specific
+        DiagnosticParameterElement.
+    :ivar diagnostic_parameter_ref: This represents the applicable
+        payload that corresponds to the referenced DataPrototype in the
+        role mappedDataElement.
     :ivar s: Checksum calculated by the user's tool environment for an
         ArObject. May be used in an own tool environment to determine if
         an ArObject has changed. The checksum has no semantic meaning
@@ -183,22 +195,32 @@ class DiagnosticServiceDataMapping:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
+    provider_software_cluster_ref: (
+        DiagnosticServiceDataMapping.ProviderSoftwareClusterRef | None
+    ) = field(
+        default=None,
+        metadata={
+            "name": "PROVIDER-SOFTWARE-CLUSTER-REF",
+            "type": "Element",
+            "namespace": "http://autosar.org/schema/r4.0",
+        },
+    )
+    requester_software_cluster_ref: (
+        DiagnosticServiceDataMapping.RequesterSoftwareClusterRef | None
+    ) = field(
+        default=None,
+        metadata={
+            "name": "REQUESTER-SOFTWARE-CLUSTER-REF",
+            "type": "Element",
+            "namespace": "http://autosar.org/schema/r4.0",
+        },
+    )
     diagnostic_data_element_ref: (
         DiagnosticServiceDataMapping.DiagnosticDataElementRef | None
     ) = field(
         default=None,
         metadata={
             "name": "DIAGNOSTIC-DATA-ELEMENT-REF",
-            "type": "Element",
-            "namespace": "http://autosar.org/schema/r4.0",
-        },
-    )
-    mapped_ap_data_element_iref: (
-        DataPrototypeInExecutableInstanceRef | None
-    ) = field(
-        default=None,
-        metadata={
-            "name": "MAPPED-AP-DATA-ELEMENT-IREF",
             "type": "Element",
             "namespace": "http://autosar.org/schema/r4.0",
         },
@@ -211,10 +233,20 @@ class DiagnosticServiceDataMapping:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    process_ref: DiagnosticServiceDataMapping.ProcessRef | None = field(
+    parameter_element_access: DiagnosticParameterElementAccess | None = field(
         default=None,
         metadata={
-            "name": "PROCESS-REF",
+            "name": "PARAMETER-ELEMENT-ACCESS",
+            "type": "Element",
+            "namespace": "http://autosar.org/schema/r4.0",
+        },
+    )
+    diagnostic_parameter_ref: (
+        DiagnosticServiceDataMapping.DiagnosticParameterRef | None
+    ) = field(
+        default=None,
+        metadata={
+            "name": "DIAGNOSTIC-PARAMETER-REF",
             "type": "Element",
             "namespace": "http://autosar.org/schema/r4.0",
         },
@@ -265,6 +297,24 @@ class DiagnosticServiceDataMapping:
         )
 
     @dataclass(kw_only=True)
+    class ProviderSoftwareClusterRef(Ref):
+        dest: CpSoftwareClusterSubtypesEnum = field(
+            metadata={
+                "name": "DEST",
+                "type": "Attribute",
+            }
+        )
+
+    @dataclass(kw_only=True)
+    class RequesterSoftwareClusterRef(Ref):
+        dest: CpSoftwareClusterSubtypesEnum = field(
+            metadata={
+                "name": "DEST",
+                "type": "Attribute",
+            }
+        )
+
+    @dataclass(kw_only=True)
     class DiagnosticDataElementRef(Ref):
         dest: DiagnosticDataElementSubtypesEnum = field(
             metadata={
@@ -274,8 +324,8 @@ class DiagnosticServiceDataMapping:
         )
 
     @dataclass(kw_only=True)
-    class ProcessRef(Ref):
-        dest: ProcessDesignSubtypesEnum = field(
+    class DiagnosticParameterRef(Ref):
+        dest: DiagnosticParameterIdentSubtypesEnum = field(
             metadata={
                 "name": "DEST",
                 "type": "Attribute",

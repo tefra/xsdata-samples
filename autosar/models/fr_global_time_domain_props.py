@@ -14,9 +14,13 @@ class FrGlobalTimeDomainProps:
     Enables the definition of Flexray GlobalTime specific properties.
 
     :ivar variation_point: This element was generated/modified due to an
-        atpVariation stereotype.
-    :ivar ofs_data_id_lists:
-    :ivar sync_data_id_lists:
+        atpVariation stereotype. Applicable for:
+        GlobalTimeDomain.globalTimeDomainProperty Not Applicable for:
+        GlobalTimeDomain.globalTimeDomainProps
+    :ivar ofs_data_id_lists: The DataIDList for OFS messages to
+        calculate CRC.
+    :ivar sync_data_id_lists: The DataIDList for SYNC messages to
+        calculate CRC.
     :ivar s: Checksum calculated by the user's tool environment for an
         ArObject. May be used in an own tool environment to determine if
         an ArObject has changed. The checksum has no semantic meaning
@@ -74,11 +78,6 @@ class FrGlobalTimeDomainProps:
 
     @dataclass(kw_only=True)
     class OfsDataIdLists:
-        """
-        :ivar ofs_data_id_list: The DataIDList for OFS messages to
-            calculate CRC.
-        """
-
         ofs_data_id_list: list[PositiveInteger] = field(
             default_factory=list,
             metadata={
@@ -91,11 +90,6 @@ class FrGlobalTimeDomainProps:
 
     @dataclass(kw_only=True)
     class SyncDataIdLists:
-        """
-        :ivar sync_data_id_list: The DataIDList for SYNC messages to
-            calculate CRC.
-        """
-
         sync_data_id_list: list[PositiveInteger] = field(
             default_factory=list,
             metadata={

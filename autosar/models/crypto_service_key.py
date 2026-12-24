@@ -69,13 +69,18 @@ class CryptoServiceKey:
         Values). These are not intended as documentation but are mere
         design notes.
     :ivar variation_point: This element was generated/modified due to an
-        atpVariation stereotype.
+        atpVariation stereotype. Applicable for: ARPackage.element Not
+        Applicable for:
+        DiagnosticMasterToSlaveEventMappingSet.masterToSlaveEventMapping
+        Not Applicable for: FlexrayArTpChannel.pduPool
     :ivar algorithm_family: This attribute represent the description of
         the family of the applicable crypto algorithm.
     :ivar development_value: This aggregation represents the ability to
         assign a specific value to the crypto key as part of the system
         description. This value can then be taken for the development of
-        the respective ECU.
+        the respective ECU. This aggregation contains a variation point
+        although it is not variant. Therefore, this variation point
+        shall not exist in models. See constr_2638.
     :ivar key_generation: This attribute describes how a the specific
         cryptographic key is created.
     :ivar key_storage_type: This attribute describes where the enclosing
@@ -83,7 +88,7 @@ class CryptoServiceKey:
         values for this attributes but it is possible to insert custom
         values as well.
     :ivar length: This attribute describes the length of the
-        cryptographic key.
+        cryptographic key in bits.
     :ivar s: Checksum calculated by the user's tool environment for an
         ArObject. May be used in an own tool environment to determine if
         an ArObject has changed. The checksum has no semantic meaning

@@ -62,7 +62,8 @@ class EcuMapping:
     :ivar hw_port_mappings: The ECUMapping contains the mapping of all
         HW Communication Ports of the ECU.
     :ivar variation_point: This element was generated/modified due to an
-        atpVariation stereotype.
+        atpVariation stereotype. Applicable for:
+        SystemMapping.ecuResourceMapping
     :ivar s: Checksum calculated by the user's tool environment for an
         ArObject. May be used in an own tool environment to determine if
         an ArObject has changed. The checksum has no semantic meaning

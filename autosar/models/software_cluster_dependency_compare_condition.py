@@ -7,6 +7,9 @@ from .ref import Ref
 from .software_cluster_dependency_operator_enum import (
     SoftwareClusterDependencyOperatorEnum,
 )
+from .software_cluster_design_subtypes_enum import (
+    SoftwareClusterDesignSubtypesEnum,
+)
 from .software_cluster_subtypes_enum import SoftwareClusterSubtypesEnum
 from .strong_revision_label_string import StrongRevisionLabelString
 
@@ -27,6 +30,8 @@ class SoftwareClusterDependencyCompareCondition:
         by some kind of hashing algorithm. In such a case it might make
         sense to include the build number in a test for equality but it
         is probably not reasonable to apply e.g. a less-than comparison.
+    :ivar software_cluster_design_ref: This reference identifies the
+        SoftwareClusterDesign to which the dependency/conflict applies.
     :ivar software_cluster_ref: This reference identifies the
         SoftwareCluster to which the dependency/conflict applies.
     :ivar version: This attribute represents the value of a version
@@ -58,6 +63,17 @@ class SoftwareClusterDependencyCompareCondition:
         default=None,
         metadata={
             "name": "CONSIDER-BUILD-NUMBER",
+            "type": "Element",
+            "namespace": "http://autosar.org/schema/r4.0",
+        },
+    )
+    software_cluster_design_ref: (
+        SoftwareClusterDependencyCompareCondition.SoftwareClusterDesignRef
+        | None
+    ) = field(
+        default=None,
+        metadata={
+            "name": "SOFTWARE-CLUSTER-DESIGN-REF",
             "type": "Element",
             "namespace": "http://autosar.org/schema/r4.0",
         },
@@ -95,6 +111,15 @@ class SoftwareClusterDependencyCompareCondition:
             "pattern": r"([0-9]{4}-[0-9]{2}-[0-9]{2})(T[0-9]{2}:[0-9]{2}:[0-9]{2}(Z|([+\-][0-9]{2}:[0-9]{2})))?",
         },
     )
+
+    @dataclass(kw_only=True)
+    class SoftwareClusterDesignRef(Ref):
+        dest: SoftwareClusterDesignSubtypesEnum = field(
+            metadata={
+                "name": "DEST",
+                "type": "Attribute",
+            }
+        )
 
     @dataclass(kw_only=True)
     class SoftwareClusterRef(Ref):

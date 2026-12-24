@@ -14,7 +14,6 @@ from .contained_i_pdu_props import ContainedIPduProps
 from .container_i_pdu_header_type_enum import ContainerIPduHeaderTypeEnum
 from .container_i_pdu_trigger_enum import ContainerIPduTriggerEnum
 from .identifier import Identifier
-from .integer import Integer
 from .multi_language_overview_paragraph import MultiLanguageOverviewParagraph
 from .multilanguage_long_name import MultilanguageLongName
 from .pdu_triggering_subtypes_enum import PduTriggeringSubtypesEnum
@@ -23,6 +22,7 @@ from .ref import Ref
 from .rx_accept_contained_i_pdu_enum import RxAcceptContainedIPduEnum
 from .short_name_fragment import ShortNameFragment
 from .time_value import TimeValue
+from .unlimited_integer import UnlimitedInteger
 
 __NAMESPACE__ = "http://autosar.org/schema/r4.0"
 
@@ -59,7 +59,10 @@ class ContainerIPdu:
         Values). These are not intended as documentation but are mere
         design notes.
     :ivar variation_point: This element was generated/modified due to an
-        atpVariation stereotype.
+        atpVariation stereotype. Applicable for: ARPackage.element Not
+        Applicable for:
+        DiagnosticMasterToSlaveEventMappingSet.masterToSlaveEventMapping
+        Not Applicable for: FlexrayArTpChannel.pduPool
     :ivar has_dynamic_length: This attribute defines whether the Pdu has
         dynamic length (true) or not (false). Please note that the usage
         of this attribute is restricted by [constr_3448].
@@ -74,6 +77,8 @@ class ContainerIPdu:
         for the PDU, e.g. the CAN ID.
     :ivar contained_i_pdu_props: Defines whether this IPdu may be
         collected inside a ContainerIPdu.
+    :ivar contained_i_pdu_triggering_propss: Defines properties for an
+        IPdu that is part of the ContainerIPdu.
     :ivar contained_pdu_triggering_refs: This PduTriggering shall be
         collected inside the ContainerIPdu.
     :ivar container_timeout: When this timeout expires the ContainerIPdu
@@ -94,7 +99,7 @@ class ContainerIPdu:
         has a fixed set of containedIPdus assigned for reception.
     :ivar threshold_size: Defines the size threshold which, when
         exceeded, triggers the sending of the ContainerIPdu although the
-        maxium Pdu size has not been reached yet. Unit: byte.
+        maximum Pdu size has not been reached yet. Unit: byte.
     :ivar unused_bit_pattern: IPduM fills not updated areas of the
         ContainerPdu with this byte-pattern.
     :ivar s: Checksum calculated by the user's tool environment for an
@@ -208,7 +213,7 @@ class ContainerIPdu:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    length: Integer | None = field(
+    length: UnlimitedInteger | None = field(
         default=None,
         metadata={
             "name": "LENGTH",
@@ -228,6 +233,16 @@ class ContainerIPdu:
         default=None,
         metadata={
             "name": "CONTAINED-I-PDU-PROPS",
+            "type": "Element",
+            "namespace": "http://autosar.org/schema/r4.0",
+        },
+    )
+    contained_i_pdu_triggering_propss: (
+        ContainerIPdu.ContainedIPduTriggeringPropss | None
+    ) = field(
+        default=None,
+        metadata={
+            "name": "CONTAINED-I-PDU-TRIGGERING-PROPSS",
             "type": "Element",
             "namespace": "http://autosar.org/schema/r4.0",
         },
@@ -346,6 +361,17 @@ class ContainerIPdu:
             default_factory=list,
             metadata={
                 "name": "ANNOTATION",
+                "type": "Element",
+                "namespace": "http://autosar.org/schema/r4.0",
+            },
+        )
+
+    @dataclass(kw_only=True)
+    class ContainedIPduTriggeringPropss:
+        contained_i_pdu_props: list[ContainedIPduProps] = field(
+            default_factory=list,
+            metadata={
+                "name": "CONTAINED-I-PDU-PROPS",
                 "type": "Element",
                 "namespace": "http://autosar.org/schema/r4.0",
             },

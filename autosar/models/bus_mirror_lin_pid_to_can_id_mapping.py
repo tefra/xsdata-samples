@@ -17,7 +17,7 @@ class BusMirrorLinPidToCanIdMapping:
     :ivar remapped_can_id: This attribute defines the CanId on the
         targetChannel.
     :ivar source_lin_pid_ref: This reference points to the sourceFrame
-        with sourceCanId on the sourceChannel.
+        with LIN identifier on the sourceChannel.
     :ivar s: Checksum calculated by the user's tool environment for an
         ArObject. May be used in an own tool environment to determine if
         an ArObject has changed. The checksum has no semantic meaning

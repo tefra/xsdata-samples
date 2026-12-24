@@ -76,16 +76,15 @@ class EcucForeignReferenceDef:
         parameter definition shall be ignored.
     :ivar lower_multiplicity: The lower multiplicity of the specified
         element. 0: optional 1: at least one occurrence n: at least n
-        occurrences atpVariation: [RS_ECUC_00082]
+        occurrences
     :ivar upper_multiplicity: The upper multiplicity of the specified
         element. 0: no occurrence (used for VSMD) 1: at most one
         occurrence m: at most m occurrences If upperMultiplicity is set
-        than upperMultiplicityInfinite shall not be used. atpVariation:
-        [RS_ECUC_00082]
+        than upperMultiplicityInfinite shall not be used.
     :ivar upper_multiplicity_infinite: To express an infinite number of
         occurrences of this element this attribute has to be set to
         true. If upperMultiplicityInfinite is set than upperMultiplicity
-        shall not be used. atpVariation: [RS_ECUC_00082]
+        shall not be used.
     :ivar scope: Specifies the scope of this configuration element.
     :ivar configuration_class_affection: Specifies whether changes on
         this parameter have some affection on other parameters.
@@ -123,6 +122,17 @@ class EcucForeignReferenceDef:
         STANDARDIZED_MODULE_DEFINITION. If the category attribute of the
         EcucModuleDef is set to VENDOR_SPECIFIC_MODULE_DEFINITION, then
         this aggregation is mandatory.
+    :ivar with_auto: Specifies whether it shall be allowed on the value
+        side to specify this reference value as "AUTO". If withAuto is
+        "true" it shall be possible to set the "isAutoValue" attribute
+        of the respective reference to "true". This means that the
+        actual value will not be considered during ECU Configuration but
+        will be (re-)calculated by the code generator and stored in the
+        value attribute afterwards. These implicit updated values might
+        require a re-generation of other modules which reference these
+        values. If withAuto is "false" it shall not be possible to set
+        the "isAutoValue" attribute of the respective reference to
+        "true". If withAuto is not present the default is "false".
     :ivar destination_type: The type in the AUTOSAR Metamodel to which
         instance this reference is allowed to point to.
     :ivar s: Checksum calculated by the user's tool environment for an
@@ -353,6 +363,14 @@ class EcucForeignReferenceDef:
                 "namespace": "http://autosar.org/schema/r4.0",
             },
         )
+    )
+    with_auto: Boolean | None = field(
+        default=None,
+        metadata={
+            "name": "WITH-AUTO",
+            "type": "Element",
+            "namespace": "http://autosar.org/schema/r4.0",
+        },
     )
     destination_type: String | None = field(
         default=None,

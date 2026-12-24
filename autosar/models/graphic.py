@@ -23,7 +23,8 @@ class Graphic:
         the development cycle. Categories are such as * SWSRC for source
         code * SWOBJ for object code * SWHDR for a C-header file Further
         roles need to be defined via Methodology.
-    :ivar revision_labels:
+    :ivar revision_labels: This is a revision label denoting a
+        particular version of the engineering object.
     :ivar domain: This denotes the domain in which the engineering
         object is stored. This allows to indicate various segments in
         the repository keeping the engineering objects. The domain may
@@ -248,11 +249,6 @@ class Graphic:
 
     @dataclass(kw_only=True)
     class RevisionLabels:
-        """
-        :ivar revision_label: This is a revision label denoting a
-            particular version of the engineering object.
-        """
-
         revision_label: list[RevisionLabelString] = field(
             default_factory=list,
             metadata={

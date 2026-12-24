@@ -71,9 +71,7 @@ class ApSomeipTransformationProps:
         an upcoming AUTOSAR release!
     :ivar is_dynamic_length_field_size: This attribute represents the
         ability to control the setting of the wire type for TLV
-        encoding. If the attribute is set to True then wire type 5-7
-        shall be used. If the attribute does not exist or is set to
-        False then wire type 4 shall be used.
+        encoding.
     :ivar session_handling: Defines whether the SOME/IP transformer
         shall use session handling for Sender/Receiver communication.
     :ivar size_of_array_length_field: Configures the SOME/IP

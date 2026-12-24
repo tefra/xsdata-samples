@@ -60,10 +60,12 @@ class RptExecutableEntityEvent:
     :ivar execution_context_refs: This describes the context in which
         the event of the executable entity is executed.
     :ivar mc_data_assignments: Reference to related McDataElements
-        describing the implementation of „RP runnable disabler flag" and
+        describing the implementation of "RP runnable disabler flag" and
         "stimulation enabler flag" The possible roles of the
         RoleBasedMcDataAssignment.role attribute are: *
-        RpRunnableDisablerFlag"
+        RpRunnableDisablerFlag This aggregation contains a variation
+        point although it is not variant. Therefore, this variation
+        point shall not exist in models. See constr_2638.
     :ivar rpt_event_id: RPT event id used for service points call.
     :ivar rpt_executable_entity_properties: Describes the implemented
         code preparation for rapid prototyping at ExecutableEntity
@@ -77,7 +79,8 @@ class RptExecutableEntityEvent:
         Service Points for a RTEEvent / BswEvent of a bypassed
         ExecutableEntity.
     :ivar variation_point: This element was generated/modified due to an
-        atpVariation stereotype.
+        atpVariation stereotype. Applicable for:
+        RptExecutableEntity.rptExecutableEntityEvent
     :ivar s: Checksum calculated by the user's tool environment for an
         ArObject. May be used in an own tool environment to determine if
         an ArObject has changed. The checksum has no semantic meaning

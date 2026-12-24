@@ -15,15 +15,7 @@ __NAMESPACE__ = "http://autosar.org/schema/r4.0"
 @dataclass(kw_only=True)
 class FrameMapping:
     """
-    The entire source frame is mapped as it is onto the target frame (what
-    in general is only possible inside of a common platform).
-
-    In this case source and target frame should be the identical object.
-    Each pair consists in a SOURCE and a TARGET referencing to a
-    FrameTriggering. The Frame Mapping is not supported by the Autosar BSW.
-    The existence is optional and has been incorporated into the System
-    Template mainly for compatibility in order to allow interchange between
-    FIBEX and AUTOSAR descriptions.
+    Maps the source frame to the target frame.
 
     :ivar introduction: This represents introductory documentation about
         the frame mapping.
@@ -32,7 +24,7 @@ class FrameMapping:
     :ivar target_frame_ref: Target destination of the referencing
         mapping.
     :ivar variation_point: This element was generated/modified due to an
-        atpVariation stereotype.
+        atpVariation stereotype. Applicable for: Gateway.frameMapping
     :ivar s: Checksum calculated by the user's tool environment for an
         ArObject. May be used in an own tool environment to determine if
         an ArObject has changed. The checksum has no semantic meaning

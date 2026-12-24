@@ -1,0 +1,2228 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<AUTOSAR xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xml="http://www.w3.org/XML/1998/namespace" xmlns="http://autosar.org/schema/r4.0" xsi:schemaLocation="http://autosar.org/schema/r4.0 AUTOSAR_00054.xsd">
+  <!-- AUTOSAR General Definitions -->
+  <!--
+    Document Owner:                 AUTOSAR
+    Document Responsibility:        AUTOSAR
+    Document Identification Number: 636
+    Document Status:                published
+    Part of AUTOSAR Standard:       Foundation
+    Part of AUTOSAR Release:        R25-11
+    -->
+  <!--Disclaimer
+
+This work (specification and/or software implementation) and the material
+contained in it, as released by AUTOSAR, is for the purpose of information
+only. AUTOSAR and the companies that have contributed to it shall not be liable
+for any use of the work.
+
+The material contained in this work is protected by copyright and other types
+of intellectual property rights. The commercial exploitation of the material
+contained in this work requires a license to such intellectual property rights.
+
+This work may be utilized or reproduced without any modification, in any form
+or by any means, for informational purposes only. For any other purpose, no
+part of the work may be utilized or reproduced, in any form or by any means,
+without permission in writing from the publisher.
+
+The work has been developed for automotive applications only. It has neither
+been developed, nor tested for non-automotive applications.
+
+The word AUTOSAR and the AUTOSAR logo are registered trademarks.
+-->
+  <ADMIN-DATA>
+    <LANGUAGE>EN</LANGUAGE>
+    <USED-LANGUAGES>
+      <L-10 L="EN" xml:space="default">English</L-10>
+    </USED-LANGUAGES>
+  </ADMIN-DATA>
+  <AR-PACKAGES>
+    <!-- AR-Package: AUTOSAR -->
+    <AR-PACKAGE>
+      <SHORT-NAME>AUTOSAR</SHORT-NAME>
+      <AR-PACKAGES>
+        <AR-PACKAGE>
+          <!-- AR-Package: /AUTOSAR/com -->
+          <SHORT-NAME>com</SHORT-NAME>
+          <AR-PACKAGES>
+            <AR-PACKAGE>
+              <SHORT-NAME>LogAndTraceMessageCollectionSets</SHORT-NAME>
+              <CATEGORY>STANDARD</CATEGORY>
+              <ELEMENTS>
+                <LOG-AND-TRACE-MESSAGE-COLLECTION-SET>
+                  <SHORT-NAME>violation</SHORT-NAME>
+                  <DLT-MESSAGES>
+                    <DLT-MESSAGE>
+                      <SHORT-NAME>WrongMethodCallProcessingModeViolation</SHORT-NAME>
+                      <DESC>
+                        <L-2 L="EN">Violation message that is sent in case a wrong processing mode is passed to the Skeleton constructor.</L-2>
+                      </DESC>
+                      <INTRODUCTION>
+                        <TRACE>
+                          <SHORT-NAME>SWS_CM_12100</SHORT-NAME>
+                          <LONG-NAME>
+                            <L-4 L="EN">ViolationMessage WrongMethodCallProcessingModeViolation</L-4>
+                          </LONG-NAME>
+                          <TRACE-REFS>
+                            <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_AP_00142</TRACE-REF>
+                          </TRACE-REFS>
+                        </TRACE>
+                      </INTRODUCTION>
+                      <DLT-ARGUMENTS>
+                        <DLT-ARGUMENT>
+                          <SHORT-NAME>modeledProcessId</SHORT-NAME>
+                          <DESC>
+                            <L-2 L="EN">Meta-model identifier of the process that caused the violation, i.e., its short name path with ’/’ as a separator.</L-2>
+                          </DESC>
+                          <DLT-ARGUMENT-PROPSS>
+                            <DLT-ARGUMENT-PROPS-REF-CONDITIONAL>
+                              <DLT-ARGUMENT-PROPS-REF DEST="DLT-ARGUMENT-PROPS">/AUTOSAR/GenDef/DltArgumentPropsSets/DltArgumentPropsCollection/utf8_string</DLT-ARGUMENT-PROPS-REF>
+                            </DLT-ARGUMENT-PROPS-REF-CONDITIONAL>
+                          </DLT-ARGUMENT-PROPSS>
+                        </DLT-ARGUMENT>
+                        <DLT-ARGUMENT>
+                          <SHORT-NAME>location</SHORT-NAME>
+                          <DESC>
+                            <L-2 L="EN">An implementation-defined identifier of the location where the violation was detected, for example {filename}:{linenumber}.</L-2>
+                          </DESC>
+                          <DLT-ARGUMENT-PROPSS>
+                            <DLT-ARGUMENT-PROPS-REF-CONDITIONAL>
+                              <DLT-ARGUMENT-PROPS-REF DEST="DLT-ARGUMENT-PROPS">/AUTOSAR/GenDef/DltArgumentPropsSets/DltArgumentPropsCollection/utf8_string</DLT-ARGUMENT-PROPS-REF>
+                            </DLT-ARGUMENT-PROPS-REF-CONDITIONAL>
+                          </DLT-ARGUMENT-PROPSS>
+                        </DLT-ARGUMENT>
+                        <DLT-ARGUMENT>
+                          <SHORT-NAME>processingMode</SHORT-NAME>
+                          <DESC>
+                            <L-2 L="EN">processingMode used to try to create the object.</L-2>
+                          </DESC>
+                          <DLT-ARGUMENT-PROPSS>
+                            <DLT-ARGUMENT-PROPS-REF-CONDITIONAL>
+                              <DLT-ARGUMENT-PROPS-REF DEST="DLT-ARGUMENT-PROPS">/AUTOSAR/GenDef/DltArgumentPropsSets/DltArgumentPropsCollection/utf8_string</DLT-ARGUMENT-PROPS-REF>
+                            </DLT-ARGUMENT-PROPS-REF-CONDITIONAL>
+                          </DLT-ARGUMENT-PROPSS>
+                        </DLT-ARGUMENT>
+                        <DLT-ARGUMENT>
+                          <SHORT-NAME>className</SHORT-NAME>
+                          <DESC>
+                            <L-2 L="EN">Name of the skeleton class that could not be constructed.</L-2>
+                          </DESC>
+                          <DLT-ARGUMENT-PROPSS>
+                            <DLT-ARGUMENT-PROPS-REF-CONDITIONAL>
+                              <DLT-ARGUMENT-PROPS-REF DEST="DLT-ARGUMENT-PROPS">/AUTOSAR/GenDef/DltArgumentPropsSets/DltArgumentPropsCollection/utf8_string</DLT-ARGUMENT-PROPS-REF>
+                            </DLT-ARGUMENT-PROPS-REF-CONDITIONAL>
+                          </DLT-ARGUMENT-PROPSS>
+                        </DLT-ARGUMENT>
+                      </DLT-ARGUMENTS>
+                      <MESSAGE-ID>0x80000fff</MESSAGE-ID>
+                      <MESSAGE-TYPE-INFO>DLT_LOG_FATAL</MESSAGE-TYPE-INFO>
+                    </DLT-MESSAGE>
+                    <DLT-MESSAGE>
+                      <SHORT-NAME>ErroneousServiceHandleViolation</SHORT-NAME>
+                      <DESC>
+                        <L-2 L="EN">Violation message that is sent in case an erroneous service handle is passed to the Proxy constructor.</L-2>
+                      </DESC>
+                      <INTRODUCTION>
+                        <TRACE>
+                          <SHORT-NAME>SWS_CM_12101</SHORT-NAME>
+                          <LONG-NAME>
+                            <L-4 L="EN">ViolationMessage ErroneousServiceHandleViolation</L-4>
+                          </LONG-NAME>
+                          <TRACE-REFS>
+                            <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_AP_00142</TRACE-REF>
+                          </TRACE-REFS>
+                        </TRACE>
+                      </INTRODUCTION>
+                      <DLT-ARGUMENTS>
+                        <DLT-ARGUMENT>
+                          <SHORT-NAME>modeledProcessId</SHORT-NAME>
+                          <DESC>
+                            <L-2 L="EN">Meta-model identifier of the process that caused the violation, i.e., its short name path with ’/’ as a separator.</L-2>
+                          </DESC>
+                          <DLT-ARGUMENT-PROPSS>
+                            <DLT-ARGUMENT-PROPS-REF-CONDITIONAL>
+                              <DLT-ARGUMENT-PROPS-REF DEST="DLT-ARGUMENT-PROPS">/AUTOSAR/GenDef/DltArgumentPropsSets/DltArgumentPropsCollection/utf8_string</DLT-ARGUMENT-PROPS-REF>
+                            </DLT-ARGUMENT-PROPS-REF-CONDITIONAL>
+                          </DLT-ARGUMENT-PROPSS>
+                        </DLT-ARGUMENT>
+                        <DLT-ARGUMENT>
+                          <SHORT-NAME>location</SHORT-NAME>
+                          <DESC>
+                            <L-2 L="EN">An implementation-defined identifier of the location where the violation was detected, for example {filename}:{linenumber}.</L-2>
+                          </DESC>
+                          <DLT-ARGUMENT-PROPSS>
+                            <DLT-ARGUMENT-PROPS-REF-CONDITIONAL>
+                              <DLT-ARGUMENT-PROPS-REF DEST="DLT-ARGUMENT-PROPS">/AUTOSAR/GenDef/DltArgumentPropsSets/DltArgumentPropsCollection/utf8_string</DLT-ARGUMENT-PROPS-REF>
+                            </DLT-ARGUMENT-PROPS-REF-CONDITIONAL>
+                          </DLT-ARGUMENT-PROPSS>
+                        </DLT-ARGUMENT>
+                        <DLT-ARGUMENT>
+                          <SHORT-NAME>processingMode</SHORT-NAME>
+                          <DESC>
+                            <L-2 L="EN">processingMode used to try to create the object.</L-2>
+                          </DESC>
+                          <DLT-ARGUMENT-PROPSS>
+                            <DLT-ARGUMENT-PROPS-REF-CONDITIONAL>
+                              <DLT-ARGUMENT-PROPS-REF DEST="DLT-ARGUMENT-PROPS">/AUTOSAR/GenDef/DltArgumentPropsSets/DltArgumentPropsCollection/utf8_string</DLT-ARGUMENT-PROPS-REF>
+                            </DLT-ARGUMENT-PROPS-REF-CONDITIONAL>
+                          </DLT-ARGUMENT-PROPSS>
+                        </DLT-ARGUMENT>
+                        <DLT-ARGUMENT>
+                          <SHORT-NAME>className</SHORT-NAME>
+                          <DESC>
+                            <L-2 L="EN">Name of the skeleton class that could not be constructed.</L-2>
+                          </DESC>
+                          <DLT-ARGUMENT-PROPSS>
+                            <DLT-ARGUMENT-PROPS-REF-CONDITIONAL>
+                              <DLT-ARGUMENT-PROPS-REF DEST="DLT-ARGUMENT-PROPS">/AUTOSAR/GenDef/DltArgumentPropsSets/DltArgumentPropsCollection/utf8_string</DLT-ARGUMENT-PROPS-REF>
+                            </DLT-ARGUMENT-PROPS-REF-CONDITIONAL>
+                          </DLT-ARGUMENT-PROPSS>
+                        </DLT-ARGUMENT>
+                      </DLT-ARGUMENTS>
+                      <MESSAGE-ID>0x80000ffe</MESSAGE-ID>
+                      <MESSAGE-TYPE-INFO>DLT_LOG_FATAL</MESSAGE-TYPE-INFO>
+                    </DLT-MESSAGE>
+                  </DLT-MESSAGES>
+                </LOG-AND-TRACE-MESSAGE-COLLECTION-SET>
+              </ELEMENTS>
+            </AR-PACKAGE>
+          </AR-PACKAGES>
+        </AR-PACKAGE>
+        <AR-PACKAGE>
+          <!-- AR-Package: /AUTOSAR/core/.. -->
+          <SHORT-NAME>core</SHORT-NAME>
+          <AR-PACKAGES>
+            <AR-PACKAGE>
+              <SHORT-NAME>LogAndTraceMessageCollectionSets</SHORT-NAME>
+              <CATEGORY>STANDARD</CATEGORY>
+              <ELEMENTS>
+                <LOG-AND-TRACE-MESSAGE-COLLECTION-SET>
+                  <SHORT-NAME>violation</SHORT-NAME>
+                  <DLT-MESSAGES>
+                    <!-- Messages are generated -->
+                    <DLT-MESSAGE>
+                      <SHORT-NAME>InsufficientPermissionsViolation</SHORT-NAME>
+                      <DESC>
+                        <L-2 L="EN">Sent in case the caller had insufficient permissions for the requested operation.</L-2>
+                      </DESC>
+                      <INTRODUCTION>
+                        <TRACE>
+                          <SHORT-NAME>SWS_CORE_13000</SHORT-NAME>
+                          <LONG-NAME>
+                            <L-4 L="EN">ViolationMessage InsufficientPermissionsViolation</L-4>
+                          </LONG-NAME>
+                          <TRACE-REFS>
+                            <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_AP_00142</TRACE-REF>
+                          </TRACE-REFS>
+                        </TRACE>
+                      </INTRODUCTION>
+                      <DLT-ARGUMENTS>
+                        <DLT-ARGUMENT>
+                          <SHORT-NAME>modeledProcessId</SHORT-NAME>
+                          <DESC>
+                            <L-2 L="EN">Meta-model identifier of the process that caused the violation, i.e., its short name path with ’/’ as a separator.</L-2>
+                          </DESC>
+                          <DLT-ARGUMENT-PROPSS>
+                            <DLT-ARGUMENT-PROPS-REF-CONDITIONAL>
+                              <DLT-ARGUMENT-PROPS-REF DEST="DLT-ARGUMENT-PROPS">/AUTOSAR/GenDef/DltArgumentPropsSets/DltArgumentPropsCollection/utf8_string</DLT-ARGUMENT-PROPS-REF>
+                            </DLT-ARGUMENT-PROPS-REF-CONDITIONAL>
+                          </DLT-ARGUMENT-PROPSS>
+                        </DLT-ARGUMENT>
+                        <DLT-ARGUMENT>
+                          <SHORT-NAME>location</SHORT-NAME>
+                          <DESC>
+                            <L-2 L="EN">An implementation-defined identifier of the location where the violation was detected, for example {filename}:{linenumber}.</L-2>
+                          </DESC>
+                          <DLT-ARGUMENT-PROPSS>
+                            <DLT-ARGUMENT-PROPS-REF-CONDITIONAL>
+                              <DLT-ARGUMENT-PROPS-REF DEST="DLT-ARGUMENT-PROPS">/AUTOSAR/GenDef/DltArgumentPropsSets/DltArgumentPropsCollection/utf8_string</DLT-ARGUMENT-PROPS-REF>
+                            </DLT-ARGUMENT-PROPS-REF-CONDITIONAL>
+                          </DLT-ARGUMENT-PROPSS>
+                        </DLT-ARGUMENT>
+                        <DLT-ARGUMENT>
+                          <SHORT-NAME>message</SHORT-NAME>
+                          <DESC>
+                            <L-2 L="EN">Additional message that describes the cause of the access violation.</L-2>
+                          </DESC>
+                          <DLT-ARGUMENT-PROPSS>
+                            <DLT-ARGUMENT-PROPS-REF-CONDITIONAL>
+                              <DLT-ARGUMENT-PROPS-REF DEST="DLT-ARGUMENT-PROPS">/AUTOSAR/GenDef/DltArgumentPropsSets/DltArgumentPropsCollection/utf8_string</DLT-ARGUMENT-PROPS-REF>
+                            </DLT-ARGUMENT-PROPS-REF-CONDITIONAL>
+                          </DLT-ARGUMENT-PROPSS>
+                        </DLT-ARGUMENT>
+                      </DLT-ARGUMENTS>
+                      <MESSAGE-ID>0x80001fff</MESSAGE-ID>
+                      <MESSAGE-TYPE-INFO>DLT_LOG_FATAL</MESSAGE-TYPE-INFO>
+                    </DLT-MESSAGE>
+                    <DLT-MESSAGE>
+                      <SHORT-NAME>IsoStdBadVariantAccessViolation</SHORT-NAME>
+                      <DESC>
+                        <L-2 L="EN">Description as per <TT TYPE="ARTechTerm">std::bad_variant_access</TT>.</L-2>
+                      </DESC>
+                      <INTRODUCTION>
+                        <TRACE>
+                          <SHORT-NAME>SWS_CORE_13001</SHORT-NAME>
+                          <LONG-NAME>
+                            <L-4 L="EN">ViolationMessage IsoStdBadVariantAccessViolation</L-4>
+                          </LONG-NAME>
+                          <TRACE-REFS>
+                            <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_AP_00142</TRACE-REF>
+                          </TRACE-REFS>
+                        </TRACE>
+                      </INTRODUCTION>
+                      <DLT-ARGUMENTS>
+                        <DLT-ARGUMENT>
+                          <SHORT-NAME>modeledProcessId</SHORT-NAME>
+                          <DESC>
+                            <L-2 L="EN">Meta-model identifier of the process that caused the violation, i.e., its short name path with ’/’ as a separator.</L-2>
+                          </DESC>
+                          <DLT-ARGUMENT-PROPSS>
+                            <DLT-ARGUMENT-PROPS-REF-CONDITIONAL>
+                              <DLT-ARGUMENT-PROPS-REF DEST="DLT-ARGUMENT-PROPS">/AUTOSAR/GenDef/DltArgumentPropsSets/DltArgumentPropsCollection/utf8_string</DLT-ARGUMENT-PROPS-REF>
+                            </DLT-ARGUMENT-PROPS-REF-CONDITIONAL>
+                          </DLT-ARGUMENT-PROPSS>
+                        </DLT-ARGUMENT>
+                        <DLT-ARGUMENT>
+                          <SHORT-NAME>location</SHORT-NAME>
+                          <DESC>
+                            <L-2 L="EN">An implementation-defined identifier of the location where the violation was detected, for example {filename}:{linenumber}.</L-2>
+                          </DESC>
+                          <DLT-ARGUMENT-PROPSS>
+                            <DLT-ARGUMENT-PROPS-REF-CONDITIONAL>
+                              <DLT-ARGUMENT-PROPS-REF DEST="DLT-ARGUMENT-PROPS">/AUTOSAR/GenDef/DltArgumentPropsSets/DltArgumentPropsCollection/utf8_string</DLT-ARGUMENT-PROPS-REF>
+                            </DLT-ARGUMENT-PROPS-REF-CONDITIONAL>
+                          </DLT-ARGUMENT-PROPSS>
+                        </DLT-ARGUMENT>
+                      </DLT-ARGUMENTS>
+                      <MESSAGE-ID>0x80001ffe</MESSAGE-ID>
+                      <MESSAGE-TYPE-INFO>DLT_LOG_FATAL</MESSAGE-TYPE-INFO>
+                    </DLT-MESSAGE>
+                    <DLT-MESSAGE>
+                      <SHORT-NAME>StringViewOutOfRangeViolation</SHORT-NAME>
+                      <DESC>
+                        <L-2 L="EN">Violation message that is sent in case of an out of range StringView access.</L-2>
+                      </DESC>
+                      <INTRODUCTION>
+                        <TRACE>
+                          <SHORT-NAME>SWS_CORE_13002</SHORT-NAME>
+                          <LONG-NAME>
+                            <L-4 L="EN">ViolationMessage StringViewOutOfRangeViolation</L-4>
+                          </LONG-NAME>
+                          <TRACE-REFS>
+                            <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_AP_00142</TRACE-REF>
+                          </TRACE-REFS>
+                        </TRACE>
+                      </INTRODUCTION>
+                      <DLT-ARGUMENTS>
+                        <DLT-ARGUMENT>
+                          <SHORT-NAME>modeledProcessId</SHORT-NAME>
+                          <DESC>
+                            <L-2 L="EN">Meta-model identifier of the process that caused the violation, i.e., its short name path with ’/’ as a separator.</L-2>
+                          </DESC>
+                          <DLT-ARGUMENT-PROPSS>
+                            <DLT-ARGUMENT-PROPS-REF-CONDITIONAL>
+                              <DLT-ARGUMENT-PROPS-REF DEST="DLT-ARGUMENT-PROPS">/AUTOSAR/GenDef/DltArgumentPropsSets/DltArgumentPropsCollection/utf8_string</DLT-ARGUMENT-PROPS-REF>
+                            </DLT-ARGUMENT-PROPS-REF-CONDITIONAL>
+                          </DLT-ARGUMENT-PROPSS>
+                        </DLT-ARGUMENT>
+                        <DLT-ARGUMENT>
+                          <SHORT-NAME>location</SHORT-NAME>
+                          <DESC>
+                            <L-2 L="EN">An implementation-defined identifier of the location where the violation was detected, for example {filename}:{linenumber}.</L-2>
+                          </DESC>
+                          <DLT-ARGUMENT-PROPSS>
+                            <DLT-ARGUMENT-PROPS-REF-CONDITIONAL>
+                              <DLT-ARGUMENT-PROPS-REF DEST="DLT-ARGUMENT-PROPS">/AUTOSAR/GenDef/DltArgumentPropsSets/DltArgumentPropsCollection/utf8_string</DLT-ARGUMENT-PROPS-REF>
+                            </DLT-ARGUMENT-PROPS-REF-CONDITIONAL>
+                          </DLT-ARGUMENT-PROPSS>
+                        </DLT-ARGUMENT>
+                        <DLT-ARGUMENT>
+                          <SHORT-NAME>position</SHORT-NAME>
+                          <DESC>
+                            <L-2 L="EN">Position index value passed as input parameter.</L-2>
+                          </DESC>
+                          <DLT-ARGUMENT-PROPSS>
+                            <DLT-ARGUMENT-PROPS-REF-CONDITIONAL>
+                              <DLT-ARGUMENT-PROPS-REF DEST="DLT-ARGUMENT-PROPS">/AUTOSAR/GenDef/DltArgumentPropsSets/DltArgumentPropsCollection/utf8_string</DLT-ARGUMENT-PROPS-REF>
+                            </DLT-ARGUMENT-PROPS-REF-CONDITIONAL>
+                          </DLT-ARGUMENT-PROPSS>
+                        </DLT-ARGUMENT>
+                        <DLT-ARGUMENT>
+                          <SHORT-NAME>stringSize</SHORT-NAME>
+                          <DESC>
+                            <L-2 L="EN">Size of StringView</L-2>
+                          </DESC>
+                          <DLT-ARGUMENT-PROPSS>
+                            <DLT-ARGUMENT-PROPS-REF-CONDITIONAL>
+                              <DLT-ARGUMENT-PROPS-REF DEST="DLT-ARGUMENT-PROPS">/AUTOSAR/GenDef/DltArgumentPropsSets/DltArgumentPropsCollection/utf8_string</DLT-ARGUMENT-PROPS-REF>
+                            </DLT-ARGUMENT-PROPS-REF-CONDITIONAL>
+                          </DLT-ARGUMENT-PROPSS>
+                        </DLT-ARGUMENT>
+                      </DLT-ARGUMENTS>
+                      <MESSAGE-ID>0x80001ffd</MESSAGE-ID>
+                      <MESSAGE-TYPE-INFO>DLT_LOG_FATAL</MESSAGE-TYPE-INFO>
+                    </DLT-MESSAGE>
+                    <DLT-MESSAGE>
+                      <SHORT-NAME>InstanceSpecifierMappingIntegrityViolation</SHORT-NAME>
+                      <DESC>
+                        <L-2 L="EN">InstanceSpecifier either cannot be resolved in the model in the context of your executable, or it refers to a model element other than a PortPrototype.</L-2>
+                      </DESC>
+                      <INTRODUCTION>
+                        <TRACE>
+                          <SHORT-NAME>SWS_CORE_13003</SHORT-NAME>
+                          <LONG-NAME>
+                            <L-4 L="EN">ViolationMessage InstanceSpecifierMappingIntegrityViolation</L-4>
+                          </LONG-NAME>
+                          <TRACE-REFS>
+                            <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_AP_00142</TRACE-REF>
+                          </TRACE-REFS>
+                        </TRACE>
+                      </INTRODUCTION>
+                      <DLT-ARGUMENTS>
+                        <DLT-ARGUMENT>
+                          <SHORT-NAME>modeledProcessId</SHORT-NAME>
+                          <DESC>
+                            <L-2 L="EN">Meta-model identifier of the process that caused the violation, i.e., its short name path with ’/’ as a separator.</L-2>
+                          </DESC>
+                          <DLT-ARGUMENT-PROPSS>
+                            <DLT-ARGUMENT-PROPS-REF-CONDITIONAL>
+                              <DLT-ARGUMENT-PROPS-REF DEST="DLT-ARGUMENT-PROPS">/AUTOSAR/GenDef/DltArgumentPropsSets/DltArgumentPropsCollection/utf8_string</DLT-ARGUMENT-PROPS-REF>
+                            </DLT-ARGUMENT-PROPS-REF-CONDITIONAL>
+                          </DLT-ARGUMENT-PROPSS>
+                        </DLT-ARGUMENT>
+                        <DLT-ARGUMENT>
+                          <SHORT-NAME>location</SHORT-NAME>
+                          <DESC>
+                            <L-2 L="EN">An implementation-defined identifier of the location where the violation was detected, for example {filename}:{linenumber}.</L-2>
+                          </DESC>
+                          <DLT-ARGUMENT-PROPSS>
+                            <DLT-ARGUMENT-PROPS-REF-CONDITIONAL>
+                              <DLT-ARGUMENT-PROPS-REF DEST="DLT-ARGUMENT-PROPS">/AUTOSAR/GenDef/DltArgumentPropsSets/DltArgumentPropsCollection/utf8_string</DLT-ARGUMENT-PROPS-REF>
+                            </DLT-ARGUMENT-PROPS-REF-CONDITIONAL>
+                          </DLT-ARGUMENT-PROPSS>
+                        </DLT-ARGUMENT>
+                        <DLT-ARGUMENT>
+                          <SHORT-NAME>instanceSpecifier</SHORT-NAME>
+                          <DESC>
+                            <L-2 L="EN">InstanceSpecifier used to try to create the object.</L-2>
+                          </DESC>
+                          <DLT-ARGUMENT-PROPSS>
+                            <DLT-ARGUMENT-PROPS-REF-CONDITIONAL>
+                              <DLT-ARGUMENT-PROPS-REF DEST="DLT-ARGUMENT-PROPS">/AUTOSAR/GenDef/DltArgumentPropsSets/DltArgumentPropsCollection/utf8_string</DLT-ARGUMENT-PROPS-REF>
+                            </DLT-ARGUMENT-PROPS-REF-CONDITIONAL>
+                          </DLT-ARGUMENT-PROPSS>
+                        </DLT-ARGUMENT>
+                        <DLT-ARGUMENT>
+                          <SHORT-NAME>className</SHORT-NAME>
+                          <DESC>
+                            <L-2 L="EN">Name of the class that was instantiated.</L-2>
+                          </DESC>
+                          <DLT-ARGUMENT-PROPSS>
+                            <DLT-ARGUMENT-PROPS-REF-CONDITIONAL>
+                              <DLT-ARGUMENT-PROPS-REF DEST="DLT-ARGUMENT-PROPS">/AUTOSAR/GenDef/DltArgumentPropsSets/DltArgumentPropsCollection/utf8_string</DLT-ARGUMENT-PROPS-REF>
+                            </DLT-ARGUMENT-PROPS-REF-CONDITIONAL>
+                          </DLT-ARGUMENT-PROPSS>
+                        </DLT-ARGUMENT>
+                      </DLT-ARGUMENTS>
+                      <MESSAGE-ID>0x80001ffc</MESSAGE-ID>
+                      <MESSAGE-TYPE-INFO>DLT_LOG_FATAL</MESSAGE-TYPE-INFO>
+                    </DLT-MESSAGE>
+                    <DLT-MESSAGE>
+                      <SHORT-NAME>PortInterfaceMappingViolation</SHORT-NAME>
+                      <DESC>
+                        <L-2 L="EN">The type of mapping does not match the expected type of PortInterface: {portInterfaceTypeName} referenced by a {mappingTypeName}.</L-2>
+                      </DESC>
+                      <INTRODUCTION>
+                        <TRACE>
+                          <SHORT-NAME>SWS_CORE_13004</SHORT-NAME>
+                          <LONG-NAME>
+                            <L-4 L="EN">ViolationMessage PortInterfaceMappingViolation</L-4>
+                          </LONG-NAME>
+                          <TRACE-REFS>
+                            <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_AP_00142</TRACE-REF>
+                          </TRACE-REFS>
+                        </TRACE>
+                      </INTRODUCTION>
+                      <DLT-ARGUMENTS>
+                        <DLT-ARGUMENT>
+                          <SHORT-NAME>modeledProcessId</SHORT-NAME>
+                          <DESC>
+                            <L-2 L="EN">Meta-model identifier of the process that caused the violation, i.e., its short name path with ’/’ as a separator.</L-2>
+                          </DESC>
+                          <DLT-ARGUMENT-PROPSS>
+                            <DLT-ARGUMENT-PROPS-REF-CONDITIONAL>
+                              <DLT-ARGUMENT-PROPS-REF DEST="DLT-ARGUMENT-PROPS">/AUTOSAR/GenDef/DltArgumentPropsSets/DltArgumentPropsCollection/utf8_string</DLT-ARGUMENT-PROPS-REF>
+                            </DLT-ARGUMENT-PROPS-REF-CONDITIONAL>
+                          </DLT-ARGUMENT-PROPSS>
+                        </DLT-ARGUMENT>
+                        <DLT-ARGUMENT>
+                          <SHORT-NAME>location</SHORT-NAME>
+                          <DESC>
+                            <L-2 L="EN">An implementation-defined identifier of the location where the violation was detected, for example {filename}:{linenumber}.</L-2>
+                          </DESC>
+                          <DLT-ARGUMENT-PROPSS>
+                            <DLT-ARGUMENT-PROPS-REF-CONDITIONAL>
+                              <DLT-ARGUMENT-PROPS-REF DEST="DLT-ARGUMENT-PROPS">/AUTOSAR/GenDef/DltArgumentPropsSets/DltArgumentPropsCollection/utf8_string</DLT-ARGUMENT-PROPS-REF>
+                            </DLT-ARGUMENT-PROPS-REF-CONDITIONAL>
+                          </DLT-ARGUMENT-PROPSS>
+                        </DLT-ARGUMENT>
+                        <DLT-ARGUMENT>
+                          <SHORT-NAME>instanceSpecifier</SHORT-NAME>
+                          <DESC>
+                            <L-2 L="EN">InstanceSpecifier used to try to create the object.</L-2>
+                          </DESC>
+                          <DLT-ARGUMENT-PROPSS>
+                            <DLT-ARGUMENT-PROPS-REF-CONDITIONAL>
+                              <DLT-ARGUMENT-PROPS-REF DEST="DLT-ARGUMENT-PROPS">/AUTOSAR/GenDef/DltArgumentPropsSets/DltArgumentPropsCollection/utf8_string</DLT-ARGUMENT-PROPS-REF>
+                            </DLT-ARGUMENT-PROPS-REF-CONDITIONAL>
+                          </DLT-ARGUMENT-PROPSS>
+                        </DLT-ARGUMENT>
+                        <DLT-ARGUMENT>
+                          <SHORT-NAME>className</SHORT-NAME>
+                          <DESC>
+                            <L-2 L="EN">Name of the class that was instantiated.</L-2>
+                          </DESC>
+                          <DLT-ARGUMENT-PROPSS>
+                            <DLT-ARGUMENT-PROPS-REF-CONDITIONAL>
+                              <DLT-ARGUMENT-PROPS-REF DEST="DLT-ARGUMENT-PROPS">/AUTOSAR/GenDef/DltArgumentPropsSets/DltArgumentPropsCollection/utf8_string</DLT-ARGUMENT-PROPS-REF>
+                            </DLT-ARGUMENT-PROPS-REF-CONDITIONAL>
+                          </DLT-ARGUMENT-PROPSS>
+                        </DLT-ARGUMENT>
+                      </DLT-ARGUMENTS>
+                      <MESSAGE-ID>0x80001ffb</MESSAGE-ID>
+                      <MESSAGE-TYPE-INFO>DLT_LOG_FATAL</MESSAGE-TYPE-INFO>
+                    </DLT-MESSAGE>
+                    <DLT-MESSAGE>
+                      <SHORT-NAME>ProcessMappingViolation</SHORT-NAME>
+                      <DESC>
+                        <L-2 L="EN">Matching InstanceRef exists, but no matching (modelled) Process found that matches the (runtime) process.</L-2>
+                      </DESC>
+                      <INTRODUCTION>
+                        <TRACE>
+                          <SHORT-NAME>SWS_CORE_13005</SHORT-NAME>
+                          <LONG-NAME>
+                            <L-4 L="EN">ViolationMessage ProcessMappingViolation</L-4>
+                          </LONG-NAME>
+                          <TRACE-REFS>
+                            <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_AP_00142</TRACE-REF>
+                          </TRACE-REFS>
+                        </TRACE>
+                      </INTRODUCTION>
+                      <DLT-ARGUMENTS>
+                        <DLT-ARGUMENT>
+                          <SHORT-NAME>modeledProcessId</SHORT-NAME>
+                          <DESC>
+                            <L-2 L="EN">Meta-model identifier of the process that caused the violation, i.e., its short name path with ’/’ as a separator.</L-2>
+                          </DESC>
+                          <DLT-ARGUMENT-PROPSS>
+                            <DLT-ARGUMENT-PROPS-REF-CONDITIONAL>
+                              <DLT-ARGUMENT-PROPS-REF DEST="DLT-ARGUMENT-PROPS">/AUTOSAR/GenDef/DltArgumentPropsSets/DltArgumentPropsCollection/utf8_string</DLT-ARGUMENT-PROPS-REF>
+                            </DLT-ARGUMENT-PROPS-REF-CONDITIONAL>
+                          </DLT-ARGUMENT-PROPSS>
+                        </DLT-ARGUMENT>
+                        <DLT-ARGUMENT>
+                          <SHORT-NAME>location</SHORT-NAME>
+                          <DESC>
+                            <L-2 L="EN">An implementation-defined identifier of the location where the violation was detected, for example {filename}:{linenumber}.</L-2>
+                          </DESC>
+                          <DLT-ARGUMENT-PROPSS>
+                            <DLT-ARGUMENT-PROPS-REF-CONDITIONAL>
+                              <DLT-ARGUMENT-PROPS-REF DEST="DLT-ARGUMENT-PROPS">/AUTOSAR/GenDef/DltArgumentPropsSets/DltArgumentPropsCollection/utf8_string</DLT-ARGUMENT-PROPS-REF>
+                            </DLT-ARGUMENT-PROPS-REF-CONDITIONAL>
+                          </DLT-ARGUMENT-PROPSS>
+                        </DLT-ARGUMENT>
+                        <DLT-ARGUMENT>
+                          <SHORT-NAME>instanceSpecifier</SHORT-NAME>
+                          <DESC>
+                            <L-2 L="EN">InstanceSpecifier used to try to create the object.</L-2>
+                          </DESC>
+                          <DLT-ARGUMENT-PROPSS>
+                            <DLT-ARGUMENT-PROPS-REF-CONDITIONAL>
+                              <DLT-ARGUMENT-PROPS-REF DEST="DLT-ARGUMENT-PROPS">/AUTOSAR/GenDef/DltArgumentPropsSets/DltArgumentPropsCollection/utf8_string</DLT-ARGUMENT-PROPS-REF>
+                            </DLT-ARGUMENT-PROPS-REF-CONDITIONAL>
+                          </DLT-ARGUMENT-PROPSS>
+                        </DLT-ARGUMENT>
+                        <DLT-ARGUMENT>
+                          <SHORT-NAME>className</SHORT-NAME>
+                          <DESC>
+                            <L-2 L="EN">Name of the class that was instantiated.</L-2>
+                          </DESC>
+                          <DLT-ARGUMENT-PROPSS>
+                            <DLT-ARGUMENT-PROPS-REF-CONDITIONAL>
+                              <DLT-ARGUMENT-PROPS-REF DEST="DLT-ARGUMENT-PROPS">/AUTOSAR/GenDef/DltArgumentPropsSets/DltArgumentPropsCollection/utf8_string</DLT-ARGUMENT-PROPS-REF>
+                            </DLT-ARGUMENT-PROPS-REF-CONDITIONAL>
+                          </DLT-ARGUMENT-PROPSS>
+                        </DLT-ARGUMENT>
+                      </DLT-ARGUMENTS>
+                      <MESSAGE-ID>0x80001ffa</MESSAGE-ID>
+                      <MESSAGE-TYPE-INFO>DLT_LOG_FATAL</MESSAGE-TYPE-INFO>
+                    </DLT-MESSAGE>
+                    <DLT-MESSAGE>
+                      <SHORT-NAME>InstanceSpecifierAlreadyInUseViolation</SHORT-NAME>
+                      <DESC>
+                        <L-2 L="EN">Violation message that is sent in case a constructor in the ara framework was called with an InstanceSpecifier already in use in this process.</L-2>
+                      </DESC>
+                      <INTRODUCTION>
+                        <TRACE>
+                          <SHORT-NAME>SWS_CORE_13006</SHORT-NAME>
+                          <LONG-NAME>
+                            <L-4 L="EN">ViolationMessage InstanceSpecifierAlreadyInUseViolation</L-4>
+                          </LONG-NAME>
+                          <TRACE-REFS>
+                            <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_AP_00142</TRACE-REF>
+                          </TRACE-REFS>
+                        </TRACE>
+                      </INTRODUCTION>
+                      <DLT-ARGUMENTS>
+                        <DLT-ARGUMENT>
+                          <SHORT-NAME>modeledProcessId</SHORT-NAME>
+                          <DESC>
+                            <L-2 L="EN">Meta-model identifier of the process that caused the violation, i.e., its short name path with ’/’ as a separator.</L-2>
+                          </DESC>
+                          <DLT-ARGUMENT-PROPSS>
+                            <DLT-ARGUMENT-PROPS-REF-CONDITIONAL>
+                              <DLT-ARGUMENT-PROPS-REF DEST="DLT-ARGUMENT-PROPS">/AUTOSAR/GenDef/DltArgumentPropsSets/DltArgumentPropsCollection/utf8_string</DLT-ARGUMENT-PROPS-REF>
+                            </DLT-ARGUMENT-PROPS-REF-CONDITIONAL>
+                          </DLT-ARGUMENT-PROPSS>
+                        </DLT-ARGUMENT>
+                        <DLT-ARGUMENT>
+                          <SHORT-NAME>location</SHORT-NAME>
+                          <DESC>
+                            <L-2 L="EN">An implementation-defined identifier of the location where the violation was detected, for example {filename}:{linenumber}.</L-2>
+                          </DESC>
+                          <DLT-ARGUMENT-PROPSS>
+                            <DLT-ARGUMENT-PROPS-REF-CONDITIONAL>
+                              <DLT-ARGUMENT-PROPS-REF DEST="DLT-ARGUMENT-PROPS">/AUTOSAR/GenDef/DltArgumentPropsSets/DltArgumentPropsCollection/utf8_string</DLT-ARGUMENT-PROPS-REF>
+                            </DLT-ARGUMENT-PROPS-REF-CONDITIONAL>
+                          </DLT-ARGUMENT-PROPSS>
+                        </DLT-ARGUMENT>
+                        <DLT-ARGUMENT>
+                          <SHORT-NAME>instanceSpecifier</SHORT-NAME>
+                          <DESC>
+                            <L-2 L="EN">InstanceSpecifier used to try to create the object.</L-2>
+                          </DESC>
+                          <DLT-ARGUMENT-PROPSS>
+                            <DLT-ARGUMENT-PROPS-REF-CONDITIONAL>
+                              <DLT-ARGUMENT-PROPS-REF DEST="DLT-ARGUMENT-PROPS">/AUTOSAR/GenDef/DltArgumentPropsSets/DltArgumentPropsCollection/utf8_string</DLT-ARGUMENT-PROPS-REF>
+                            </DLT-ARGUMENT-PROPS-REF-CONDITIONAL>
+                          </DLT-ARGUMENT-PROPSS>
+                        </DLT-ARGUMENT>
+                        <DLT-ARGUMENT>
+                          <SHORT-NAME>className</SHORT-NAME>
+                          <DESC>
+                            <L-2 L="EN">Name of the class that was instantiated.</L-2>
+                          </DESC>
+                          <DLT-ARGUMENT-PROPSS>
+                            <DLT-ARGUMENT-PROPS-REF-CONDITIONAL>
+                              <DLT-ARGUMENT-PROPS-REF DEST="DLT-ARGUMENT-PROPS">/AUTOSAR/GenDef/DltArgumentPropsSets/DltArgumentPropsCollection/utf8_string</DLT-ARGUMENT-PROPS-REF>
+                            </DLT-ARGUMENT-PROPS-REF-CONDITIONAL>
+                          </DLT-ARGUMENT-PROPSS>
+                        </DLT-ARGUMENT>
+                      </DLT-ARGUMENTS>
+                      <MESSAGE-ID>0x80001ff9</MESSAGE-ID>
+                      <MESSAGE-TYPE-INFO>DLT_LOG_FATAL</MESSAGE-TYPE-INFO>
+                    </DLT-MESSAGE>
+                    <DLT-MESSAGE>
+                      <SHORT-NAME>AraNotInitializedViolation</SHORT-NAME>
+                      <DESC>
+                        <L-2 L="EN">Violation message that is sent in case a constructor or function checks for an initialized ara and identifies that ara is not initialized.</L-2>
+                      </DESC>
+                      <INTRODUCTION>
+                        <TRACE>
+                          <SHORT-NAME>SWS_CORE_13007</SHORT-NAME>
+                          <LONG-NAME>
+                            <L-4 L="EN">ViolationMessage AraNotInitializedViolation</L-4>
+                          </LONG-NAME>
+                          <TRACE-REFS>
+                            <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_AP_00142</TRACE-REF>
+                          </TRACE-REFS>
+                        </TRACE>
+                      </INTRODUCTION>
+                      <DLT-ARGUMENTS>
+                        <DLT-ARGUMENT>
+                          <SHORT-NAME>modeledProcessId</SHORT-NAME>
+                          <DESC>
+                            <L-2 L="EN">Meta-model identifier of the process that caused the violation, i.e., its short name path with ’/’ as a separator.</L-2>
+                          </DESC>
+                          <DLT-ARGUMENT-PROPSS>
+                            <DLT-ARGUMENT-PROPS-REF-CONDITIONAL>
+                              <DLT-ARGUMENT-PROPS-REF DEST="DLT-ARGUMENT-PROPS">/AUTOSAR/GenDef/DltArgumentPropsSets/DltArgumentPropsCollection/utf8_string</DLT-ARGUMENT-PROPS-REF>
+                            </DLT-ARGUMENT-PROPS-REF-CONDITIONAL>
+                          </DLT-ARGUMENT-PROPSS>
+                        </DLT-ARGUMENT>
+                        <DLT-ARGUMENT>
+                          <SHORT-NAME>location</SHORT-NAME>
+                          <DESC>
+                            <L-2 L="EN">An implementation-defined identifier of the location where the violation was detected, for example {filename}:{linenumber}.</L-2>
+                          </DESC>
+                          <DLT-ARGUMENT-PROPSS>
+                            <DLT-ARGUMENT-PROPS-REF-CONDITIONAL>
+                              <DLT-ARGUMENT-PROPS-REF DEST="DLT-ARGUMENT-PROPS">/AUTOSAR/GenDef/DltArgumentPropsSets/DltArgumentPropsCollection/utf8_string</DLT-ARGUMENT-PROPS-REF>
+                            </DLT-ARGUMENT-PROPS-REF-CONDITIONAL>
+                          </DLT-ARGUMENT-PROPSS>
+                        </DLT-ARGUMENT>
+                        <DLT-ARGUMENT>
+                          <SHORT-NAME>instanceSpecifier</SHORT-NAME>
+                          <DESC>
+                            <L-2 L="EN">InstanceSpecifier used to try to create the object. (only present in case this violation is created by a function/constructor that has an InstanceSpecifier as an argument)</L-2>
+                          </DESC>
+                          <DLT-ARGUMENT-PROPSS>
+                            <DLT-ARGUMENT-PROPS-REF-CONDITIONAL>
+                              <DLT-ARGUMENT-PROPS-REF DEST="DLT-ARGUMENT-PROPS">/AUTOSAR/GenDef/DltArgumentPropsSets/DltArgumentPropsCollection/utf8_string</DLT-ARGUMENT-PROPS-REF>
+                            </DLT-ARGUMENT-PROPS-REF-CONDITIONAL>
+                          </DLT-ARGUMENT-PROPSS>
+                          <OPTIONAL>true</OPTIONAL>
+                        </DLT-ARGUMENT>
+                        <DLT-ARGUMENT>
+                          <SHORT-NAME>functionName</SHORT-NAME>
+                          <DESC>
+                            <L-2 L="EN">Name of the function/constructor that was called that checks for an initialized ara.</L-2>
+                          </DESC>
+                          <DLT-ARGUMENT-PROPSS>
+                            <DLT-ARGUMENT-PROPS-REF-CONDITIONAL>
+                              <DLT-ARGUMENT-PROPS-REF DEST="DLT-ARGUMENT-PROPS">/AUTOSAR/GenDef/DltArgumentPropsSets/DltArgumentPropsCollection/utf8_string</DLT-ARGUMENT-PROPS-REF>
+                            </DLT-ARGUMENT-PROPS-REF-CONDITIONAL>
+                          </DLT-ARGUMENT-PROPSS>
+                        </DLT-ARGUMENT>
+                      </DLT-ARGUMENTS>
+                      <MESSAGE-ID>0x80001ff8</MESSAGE-ID>
+                      <MESSAGE-TYPE-INFO>DLT_LOG_FATAL</MESSAGE-TYPE-INFO>
+                    </DLT-MESSAGE>
+                    <DLT-MESSAGE>
+                      <SHORT-NAME>WrongDomainOfAnErrorCodeViolation</SHORT-NAME>
+                      <DESC>
+                        <L-2 L="EN">Violation message that is sent in case an error code from a different error domain was passed to an error domain object for the error code's message retrieval.</L-2>
+                      </DESC>
+                      <INTRODUCTION>
+                        <TRACE>
+                          <SHORT-NAME>SWS_CORE_13008</SHORT-NAME>
+                          <LONG-NAME>
+                            <L-4 L="EN">ViolationMessage WrongDomainOfAnErrorCodeViolation</L-4>
+                          </LONG-NAME>
+                          <TRACE-REFS>
+                            <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_AP_00142</TRACE-REF>
+                          </TRACE-REFS>
+                        </TRACE>
+                      </INTRODUCTION>
+                      <DLT-ARGUMENTS>
+                        <DLT-ARGUMENT>
+                          <SHORT-NAME>modeledProcessId</SHORT-NAME>
+                          <DESC>
+                            <L-2 L="EN">Meta-model identifier of the process that caused the violation, i.e., its short name path with ’/’ as a separator.</L-2>
+                          </DESC>
+                          <DLT-ARGUMENT-PROPSS>
+                            <DLT-ARGUMENT-PROPS-REF-CONDITIONAL>
+                              <DLT-ARGUMENT-PROPS-REF DEST="DLT-ARGUMENT-PROPS">/AUTOSAR/GenDef/DltArgumentPropsSets/DltArgumentPropsCollection/utf8_string</DLT-ARGUMENT-PROPS-REF>
+                            </DLT-ARGUMENT-PROPS-REF-CONDITIONAL>
+                          </DLT-ARGUMENT-PROPSS>
+                        </DLT-ARGUMENT>
+                        <DLT-ARGUMENT>
+                          <SHORT-NAME>location</SHORT-NAME>
+                          <DESC>
+                            <L-2 L="EN">An implementation-defined identifier of the location where the violation was detected, for example {filename}:{linenumber}.</L-2>
+                          </DESC>
+                          <DLT-ARGUMENT-PROPSS>
+                            <DLT-ARGUMENT-PROPS-REF-CONDITIONAL>
+                              <DLT-ARGUMENT-PROPS-REF DEST="DLT-ARGUMENT-PROPS">/AUTOSAR/GenDef/DltArgumentPropsSets/DltArgumentPropsCollection/utf8_string</DLT-ARGUMENT-PROPS-REF>
+                            </DLT-ARGUMENT-PROPS-REF-CONDITIONAL>
+                          </DLT-ARGUMENT-PROPSS>
+                        </DLT-ARGUMENT>
+                        <DLT-ARGUMENT>
+                          <SHORT-NAME>errorCodeValue</SHORT-NAME>
+                          <DESC>
+                            <L-2 L="EN">Domain-specific error code value of the passed error code.</L-2>
+                          </DESC>
+                          <DLT-ARGUMENT-PROPSS>
+                            <DLT-ARGUMENT-PROPS-REF-CONDITIONAL>
+                              <DLT-ARGUMENT-PROPS-REF DEST="DLT-ARGUMENT-PROPS">/AUTOSAR/GenDef/DltArgumentPropsSets/DltArgumentPropsCollection/utf8_string</DLT-ARGUMENT-PROPS-REF>
+                            </DLT-ARGUMENT-PROPS-REF-CONDITIONAL>
+                          </DLT-ARGUMENT-PROPSS>
+                        </DLT-ARGUMENT>
+                        <DLT-ARGUMENT>
+                          <SHORT-NAME>errorCodeDomainName</SHORT-NAME>
+                          <DESC>
+                            <L-2 L="EN">ErrorDomain associated with the passed error code.</L-2>
+                          </DESC>
+                          <DLT-ARGUMENT-PROPSS>
+                            <DLT-ARGUMENT-PROPS-REF-CONDITIONAL>
+                              <DLT-ARGUMENT-PROPS-REF DEST="DLT-ARGUMENT-PROPS">/AUTOSAR/GenDef/DltArgumentPropsSets/DltArgumentPropsCollection/utf8_string</DLT-ARGUMENT-PROPS-REF>
+                            </DLT-ARGUMENT-PROPS-REF-CONDITIONAL>
+                          </DLT-ARGUMENT-PROPSS>
+                        </DLT-ARGUMENT>
+                        <DLT-ARGUMENT>
+                          <SHORT-NAME>errorDomainName</SHORT-NAME>
+                          <DESC>
+                            <L-2 L="EN">The function calls ErrorDomain name.</L-2>
+                          </DESC>
+                          <DLT-ARGUMENT-PROPSS>
+                            <DLT-ARGUMENT-PROPS-REF-CONDITIONAL>
+                              <DLT-ARGUMENT-PROPS-REF DEST="DLT-ARGUMENT-PROPS">/AUTOSAR/GenDef/DltArgumentPropsSets/DltArgumentPropsCollection/utf8_string</DLT-ARGUMENT-PROPS-REF>
+                            </DLT-ARGUMENT-PROPS-REF-CONDITIONAL>
+                          </DLT-ARGUMENT-PROPSS>
+                        </DLT-ARGUMENT>
+                      </DLT-ARGUMENTS>
+                      <MESSAGE-ID>0x80001ff7</MESSAGE-ID>
+                      <MESSAGE-TYPE-INFO>DLT_LOG_FATAL</MESSAGE-TYPE-INFO>
+                    </DLT-MESSAGE>
+                    <DLT-MESSAGE>
+                      <SHORT-NAME>ResultWithNoValueViolation</SHORT-NAME>
+                      <DESC>
+                        <L-2 L="EN">Violation message that is sent in case value of a Result is accessed while there is no value contained in this Result object.</L-2>
+                      </DESC>
+                      <INTRODUCTION>
+                        <TRACE>
+                          <SHORT-NAME>SWS_CORE_13009</SHORT-NAME>
+                          <LONG-NAME>
+                            <L-4 L="EN">ViolationMessage ResultWithNoValueViolation</L-4>
+                          </LONG-NAME>
+                          <TRACE-REFS>
+                            <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_AP_00142</TRACE-REF>
+                          </TRACE-REFS>
+                        </TRACE>
+                      </INTRODUCTION>
+                      <DLT-ARGUMENTS>
+                        <DLT-ARGUMENT>
+                          <SHORT-NAME>modeledProcessId</SHORT-NAME>
+                          <DESC>
+                            <L-2 L="EN">Meta-model identifier of the process that caused the violation, i.e., its short name path with ’/’ as a separator.</L-2>
+                          </DESC>
+                          <DLT-ARGUMENT-PROPSS>
+                            <DLT-ARGUMENT-PROPS-REF-CONDITIONAL>
+                              <DLT-ARGUMENT-PROPS-REF DEST="DLT-ARGUMENT-PROPS">/AUTOSAR/GenDef/DltArgumentPropsSets/DltArgumentPropsCollection/utf8_string</DLT-ARGUMENT-PROPS-REF>
+                            </DLT-ARGUMENT-PROPS-REF-CONDITIONAL>
+                          </DLT-ARGUMENT-PROPSS>
+                        </DLT-ARGUMENT>
+                        <DLT-ARGUMENT>
+                          <SHORT-NAME>location</SHORT-NAME>
+                          <DESC>
+                            <L-2 L="EN">An implementation-defined identifier of the location where the violation was detected, for example {filename}:{linenumber}.</L-2>
+                          </DESC>
+                          <DLT-ARGUMENT-PROPSS>
+                            <DLT-ARGUMENT-PROPS-REF-CONDITIONAL>
+                              <DLT-ARGUMENT-PROPS-REF DEST="DLT-ARGUMENT-PROPS">/AUTOSAR/GenDef/DltArgumentPropsSets/DltArgumentPropsCollection/utf8_string</DLT-ARGUMENT-PROPS-REF>
+                            </DLT-ARGUMENT-PROPS-REF-CONDITIONAL>
+                          </DLT-ARGUMENT-PROPSS>
+                        </DLT-ARGUMENT>
+                      </DLT-ARGUMENTS>
+                      <MESSAGE-ID>0x80001ff6</MESSAGE-ID>
+                      <MESSAGE-TYPE-INFO>DLT_LOG_FATAL</MESSAGE-TYPE-INFO>
+                    </DLT-MESSAGE>
+                    <DLT-MESSAGE>
+                      <SHORT-NAME>ResultWithNoErrorViolation</SHORT-NAME>
+                      <DESC>
+                        <L-2 L="EN">Violation message that is sent in case error of a Result is accessed while there is no error contained in this Result object.</L-2>
+                      </DESC>
+                      <INTRODUCTION>
+                        <TRACE>
+                          <SHORT-NAME>SWS_CORE_13010</SHORT-NAME>
+                          <LONG-NAME>
+                            <L-4 L="EN">ViolationMessage ResultWithNoErrorViolation</L-4>
+                          </LONG-NAME>
+                          <TRACE-REFS>
+                            <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_AP_00142</TRACE-REF>
+                          </TRACE-REFS>
+                        </TRACE>
+                      </INTRODUCTION>
+                      <DLT-ARGUMENTS>
+                        <DLT-ARGUMENT>
+                          <SHORT-NAME>modeledProcessId</SHORT-NAME>
+                          <DESC>
+                            <L-2 L="EN">Meta-model identifier of the process that caused the violation, i.e., its short name path with ’/’ as a separator.</L-2>
+                          </DESC>
+                          <DLT-ARGUMENT-PROPSS>
+                            <DLT-ARGUMENT-PROPS-REF-CONDITIONAL>
+                              <DLT-ARGUMENT-PROPS-REF DEST="DLT-ARGUMENT-PROPS">/AUTOSAR/GenDef/DltArgumentPropsSets/DltArgumentPropsCollection/utf8_string</DLT-ARGUMENT-PROPS-REF>
+                            </DLT-ARGUMENT-PROPS-REF-CONDITIONAL>
+                          </DLT-ARGUMENT-PROPSS>
+                        </DLT-ARGUMENT>
+                        <DLT-ARGUMENT>
+                          <SHORT-NAME>location</SHORT-NAME>
+                          <DESC>
+                            <L-2 L="EN">An implementation-defined identifier of the location where the violation was detected, for example {filename}:{linenumber}.</L-2>
+                          </DESC>
+                          <DLT-ARGUMENT-PROPSS>
+                            <DLT-ARGUMENT-PROPS-REF-CONDITIONAL>
+                              <DLT-ARGUMENT-PROPS-REF DEST="DLT-ARGUMENT-PROPS">/AUTOSAR/GenDef/DltArgumentPropsSets/DltArgumentPropsCollection/utf8_string</DLT-ARGUMENT-PROPS-REF>
+                            </DLT-ARGUMENT-PROPS-REF-CONDITIONAL>
+                          </DLT-ARGUMENT-PROPSS>
+                        </DLT-ARGUMENT>
+                      </DLT-ARGUMENTS>
+                      <MESSAGE-ID>0x80001ff5</MESSAGE-ID>
+                      <MESSAGE-TYPE-INFO>DLT_LOG_FATAL</MESSAGE-TYPE-INFO>
+                    </DLT-MESSAGE>
+                    <DLT-MESSAGE>
+                      <SHORT-NAME>FutureInvalidViolation</SHORT-NAME>
+                      <DESC>
+                        <L-2 L="EN">Violation message that is sent in case a prohibited function call was performed on an invalid Future object.</L-2>
+                      </DESC>
+                      <INTRODUCTION>
+                        <TRACE>
+                          <SHORT-NAME>SWS_CORE_13011</SHORT-NAME>
+                          <LONG-NAME>
+                            <L-4 L="EN">ViolationMessage FutureInvalidViolation</L-4>
+                          </LONG-NAME>
+                          <TRACE-REFS>
+                            <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_AP_00142</TRACE-REF>
+                          </TRACE-REFS>
+                        </TRACE>
+                      </INTRODUCTION>
+                      <DLT-ARGUMENTS>
+                        <DLT-ARGUMENT>
+                          <SHORT-NAME>modeledProcessId</SHORT-NAME>
+                          <DESC>
+                            <L-2 L="EN">Meta-model identifier of the process that caused the violation, i.e., its short name path with ’/’ as a separator.</L-2>
+                          </DESC>
+                          <DLT-ARGUMENT-PROPSS>
+                            <DLT-ARGUMENT-PROPS-REF-CONDITIONAL>
+                              <DLT-ARGUMENT-PROPS-REF DEST="DLT-ARGUMENT-PROPS">/AUTOSAR/GenDef/DltArgumentPropsSets/DltArgumentPropsCollection/utf8_string</DLT-ARGUMENT-PROPS-REF>
+                            </DLT-ARGUMENT-PROPS-REF-CONDITIONAL>
+                          </DLT-ARGUMENT-PROPSS>
+                        </DLT-ARGUMENT>
+                        <DLT-ARGUMENT>
+                          <SHORT-NAME>location</SHORT-NAME>
+                          <DESC>
+                            <L-2 L="EN">An implementation-defined identifier of the location where the violation was detected, for example {filename}:{linenumber}.</L-2>
+                          </DESC>
+                          <DLT-ARGUMENT-PROPSS>
+                            <DLT-ARGUMENT-PROPS-REF-CONDITIONAL>
+                              <DLT-ARGUMENT-PROPS-REF DEST="DLT-ARGUMENT-PROPS">/AUTOSAR/GenDef/DltArgumentPropsSets/DltArgumentPropsCollection/utf8_string</DLT-ARGUMENT-PROPS-REF>
+                            </DLT-ARGUMENT-PROPS-REF-CONDITIONAL>
+                          </DLT-ARGUMENT-PROPSS>
+                        </DLT-ARGUMENT>
+                        <DLT-ARGUMENT>
+                          <SHORT-NAME>methodName</SHORT-NAME>
+                          <DESC>
+                            <L-2 L="EN">Future class method name where the violation was detected.</L-2>
+                          </DESC>
+                          <DLT-ARGUMENT-PROPSS>
+                            <DLT-ARGUMENT-PROPS-REF-CONDITIONAL>
+                              <DLT-ARGUMENT-PROPS-REF DEST="DLT-ARGUMENT-PROPS">/AUTOSAR/GenDef/DltArgumentPropsSets/DltArgumentPropsCollection/utf8_string</DLT-ARGUMENT-PROPS-REF>
+                            </DLT-ARGUMENT-PROPS-REF-CONDITIONAL>
+                          </DLT-ARGUMENT-PROPSS>
+                        </DLT-ARGUMENT>
+                      </DLT-ARGUMENTS>
+                      <MESSAGE-ID>0x80001ff4</MESSAGE-ID>
+                      <MESSAGE-TYPE-INFO>DLT_LOG_FATAL</MESSAGE-TYPE-INFO>
+                    </DLT-MESSAGE>
+                    <DLT-MESSAGE>
+                      <SHORT-NAME>FutureContinuationHasThrownViolation</SHORT-NAME>
+                      <DESC>
+                        <L-2 L="EN">Violation message that is sent in case the continuation given to Future::then threw an exception.</L-2>
+                      </DESC>
+                      <INTRODUCTION>
+                        <TRACE>
+                          <SHORT-NAME>SWS_CORE_13012</SHORT-NAME>
+                          <LONG-NAME>
+                            <L-4 L="EN">ViolationMessage FutureContinuationHasThrownViolation</L-4>
+                          </LONG-NAME>
+                          <TRACE-REFS>
+                            <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_AP_00142</TRACE-REF>
+                          </TRACE-REFS>
+                        </TRACE>
+                      </INTRODUCTION>
+                      <DLT-ARGUMENTS>
+                        <DLT-ARGUMENT>
+                          <SHORT-NAME>modeledProcessId</SHORT-NAME>
+                          <DESC>
+                            <L-2 L="EN">Meta-model identifier of the process that caused the violation, i.e., its short name path with ’/’ as a separator.</L-2>
+                          </DESC>
+                          <DLT-ARGUMENT-PROPSS>
+                            <DLT-ARGUMENT-PROPS-REF-CONDITIONAL>
+                              <DLT-ARGUMENT-PROPS-REF DEST="DLT-ARGUMENT-PROPS">/AUTOSAR/GenDef/DltArgumentPropsSets/DltArgumentPropsCollection/utf8_string</DLT-ARGUMENT-PROPS-REF>
+                            </DLT-ARGUMENT-PROPS-REF-CONDITIONAL>
+                          </DLT-ARGUMENT-PROPSS>
+                        </DLT-ARGUMENT>
+                        <DLT-ARGUMENT>
+                          <SHORT-NAME>location</SHORT-NAME>
+                          <DESC>
+                            <L-2 L="EN">An implementation-defined identifier of the location where the violation was detected, for example {filename}:{linenumber}.</L-2>
+                          </DESC>
+                          <DLT-ARGUMENT-PROPSS>
+                            <DLT-ARGUMENT-PROPS-REF-CONDITIONAL>
+                              <DLT-ARGUMENT-PROPS-REF DEST="DLT-ARGUMENT-PROPS">/AUTOSAR/GenDef/DltArgumentPropsSets/DltArgumentPropsCollection/utf8_string</DLT-ARGUMENT-PROPS-REF>
+                            </DLT-ARGUMENT-PROPS-REF-CONDITIONAL>
+                          </DLT-ARGUMENT-PROPSS>
+                        </DLT-ARGUMENT>
+                        <DLT-ARGUMENT>
+                          <SHORT-NAME>exceptionExplanatoryString</SHORT-NAME>
+                          <DESC>
+                            <L-2 L="EN">Explanatory string of the exception if available.</L-2>
+                          </DESC>
+                          <DLT-ARGUMENT-PROPSS>
+                            <DLT-ARGUMENT-PROPS-REF-CONDITIONAL>
+                              <DLT-ARGUMENT-PROPS-REF DEST="DLT-ARGUMENT-PROPS">/AUTOSAR/GenDef/DltArgumentPropsSets/DltArgumentPropsCollection/utf8_string</DLT-ARGUMENT-PROPS-REF>
+                            </DLT-ARGUMENT-PROPS-REF-CONDITIONAL>
+                          </DLT-ARGUMENT-PROPSS>
+                        </DLT-ARGUMENT>
+                      </DLT-ARGUMENTS>
+                      <MESSAGE-ID>0x80001ff3</MESSAGE-ID>
+                      <MESSAGE-TYPE-INFO>DLT_LOG_FATAL</MESSAGE-TYPE-INFO>
+                    </DLT-MESSAGE>
+                    <DLT-MESSAGE>
+                      <SHORT-NAME>IsoStdFutureErrcFutureAlreadyRetrievedViolation</SHORT-NAME>
+                      <DESC>
+                        <L-2 L="EN">Description as per <TT TYPE="ARTechTerm">std::future_errc::future_already_retrieved</TT>.</L-2>
+                      </DESC>
+                      <INTRODUCTION>
+                        <TRACE>
+                          <SHORT-NAME>SWS_CORE_13013</SHORT-NAME>
+                          <LONG-NAME>
+                            <L-4 L="EN">ViolationMessage IsoStdFutureErrcFutureAlreadyRetrievedViolation</L-4>
+                          </LONG-NAME>
+                          <TRACE-REFS>
+                            <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_AP_00142</TRACE-REF>
+                          </TRACE-REFS>
+                        </TRACE>
+                      </INTRODUCTION>
+                      <DLT-ARGUMENTS>
+                        <DLT-ARGUMENT>
+                          <SHORT-NAME>modeledProcessId</SHORT-NAME>
+                          <DESC>
+                            <L-2 L="EN">Meta-model identifier of the process that caused the violation, i.e., its short name path with ’/’ as a separator.</L-2>
+                          </DESC>
+                          <DLT-ARGUMENT-PROPSS>
+                            <DLT-ARGUMENT-PROPS-REF-CONDITIONAL>
+                              <DLT-ARGUMENT-PROPS-REF DEST="DLT-ARGUMENT-PROPS">/AUTOSAR/GenDef/DltArgumentPropsSets/DltArgumentPropsCollection/utf8_string</DLT-ARGUMENT-PROPS-REF>
+                            </DLT-ARGUMENT-PROPS-REF-CONDITIONAL>
+                          </DLT-ARGUMENT-PROPSS>
+                        </DLT-ARGUMENT>
+                        <DLT-ARGUMENT>
+                          <SHORT-NAME>location</SHORT-NAME>
+                          <DESC>
+                            <L-2 L="EN">An implementation-defined identifier of the location where the violation was detected, for example {filename}:{linenumber}.</L-2>
+                          </DESC>
+                          <DLT-ARGUMENT-PROPSS>
+                            <DLT-ARGUMENT-PROPS-REF-CONDITIONAL>
+                              <DLT-ARGUMENT-PROPS-REF DEST="DLT-ARGUMENT-PROPS">/AUTOSAR/GenDef/DltArgumentPropsSets/DltArgumentPropsCollection/utf8_string</DLT-ARGUMENT-PROPS-REF>
+                            </DLT-ARGUMENT-PROPS-REF-CONDITIONAL>
+                          </DLT-ARGUMENT-PROPSS>
+                        </DLT-ARGUMENT>
+                      </DLT-ARGUMENTS>
+                      <MESSAGE-ID>0x80001ff2</MESSAGE-ID>
+                      <MESSAGE-TYPE-INFO>DLT_LOG_FATAL</MESSAGE-TYPE-INFO>
+                    </DLT-MESSAGE>
+                    <DLT-MESSAGE>
+                      <SHORT-NAME>IsoStdFutureErrcNoStateViolation</SHORT-NAME>
+                      <DESC>
+                        <L-2 L="EN">Description as per <TT TYPE="ARTechTerm">std::future_errc::no_state</TT>.</L-2>
+                      </DESC>
+                      <INTRODUCTION>
+                        <TRACE>
+                          <SHORT-NAME>SWS_CORE_13014</SHORT-NAME>
+                          <LONG-NAME>
+                            <L-4 L="EN">ViolationMessage IsoStdFutureErrcNoStateViolation</L-4>
+                          </LONG-NAME>
+                          <TRACE-REFS>
+                            <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_AP_00142</TRACE-REF>
+                          </TRACE-REFS>
+                        </TRACE>
+                      </INTRODUCTION>
+                      <DLT-ARGUMENTS>
+                        <DLT-ARGUMENT>
+                          <SHORT-NAME>modeledProcessId</SHORT-NAME>
+                          <DESC>
+                            <L-2 L="EN">Meta-model identifier of the process that caused the violation, i.e., its short name path with ’/’ as a separator.</L-2>
+                          </DESC>
+                          <DLT-ARGUMENT-PROPSS>
+                            <DLT-ARGUMENT-PROPS-REF-CONDITIONAL>
+                              <DLT-ARGUMENT-PROPS-REF DEST="DLT-ARGUMENT-PROPS">/AUTOSAR/GenDef/DltArgumentPropsSets/DltArgumentPropsCollection/utf8_string</DLT-ARGUMENT-PROPS-REF>
+                            </DLT-ARGUMENT-PROPS-REF-CONDITIONAL>
+                          </DLT-ARGUMENT-PROPSS>
+                        </DLT-ARGUMENT>
+                        <DLT-ARGUMENT>
+                          <SHORT-NAME>location</SHORT-NAME>
+                          <DESC>
+                            <L-2 L="EN">An implementation-defined identifier of the location where the violation was detected, for example {filename}:{linenumber}.</L-2>
+                          </DESC>
+                          <DLT-ARGUMENT-PROPSS>
+                            <DLT-ARGUMENT-PROPS-REF-CONDITIONAL>
+                              <DLT-ARGUMENT-PROPS-REF DEST="DLT-ARGUMENT-PROPS">/AUTOSAR/GenDef/DltArgumentPropsSets/DltArgumentPropsCollection/utf8_string</DLT-ARGUMENT-PROPS-REF>
+                            </DLT-ARGUMENT-PROPS-REF-CONDITIONAL>
+                          </DLT-ARGUMENT-PROPSS>
+                        </DLT-ARGUMENT>
+                      </DLT-ARGUMENTS>
+                      <MESSAGE-ID>0x80001ff1</MESSAGE-ID>
+                      <MESSAGE-TYPE-INFO>DLT_LOG_FATAL</MESSAGE-TYPE-INFO>
+                    </DLT-MESSAGE>
+                    <DLT-MESSAGE>
+                      <SHORT-NAME>IsoStdFutureErrcPromiseAlreadySatisfiedViolation</SHORT-NAME>
+                      <DESC>
+                        <L-2 L="EN">Description as per <TT TYPE="ARTechTerm">std::future_errc::promise_already_satisfied</TT>.</L-2>
+                      </DESC>
+                      <INTRODUCTION>
+                        <TRACE>
+                          <SHORT-NAME>SWS_CORE_13015</SHORT-NAME>
+                          <LONG-NAME>
+                            <L-4 L="EN">ViolationMessage IsoStdFutureErrcPromiseAlreadySatisfiedViolation</L-4>
+                          </LONG-NAME>
+                          <TRACE-REFS>
+                            <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_AP_00142</TRACE-REF>
+                          </TRACE-REFS>
+                        </TRACE>
+                      </INTRODUCTION>
+                      <DLT-ARGUMENTS>
+                        <DLT-ARGUMENT>
+                          <SHORT-NAME>modeledProcessId</SHORT-NAME>
+                          <DESC>
+                            <L-2 L="EN">Meta-model identifier of the process that caused the violation, i.e., its short name path with ’/’ as a separator.</L-2>
+                          </DESC>
+                          <DLT-ARGUMENT-PROPSS>
+                            <DLT-ARGUMENT-PROPS-REF-CONDITIONAL>
+                              <DLT-ARGUMENT-PROPS-REF DEST="DLT-ARGUMENT-PROPS">/AUTOSAR/GenDef/DltArgumentPropsSets/DltArgumentPropsCollection/utf8_string</DLT-ARGUMENT-PROPS-REF>
+                            </DLT-ARGUMENT-PROPS-REF-CONDITIONAL>
+                          </DLT-ARGUMENT-PROPSS>
+                        </DLT-ARGUMENT>
+                        <DLT-ARGUMENT>
+                          <SHORT-NAME>location</SHORT-NAME>
+                          <DESC>
+                            <L-2 L="EN">An implementation-defined identifier of the location where the violation was detected, for example {filename}:{linenumber}.</L-2>
+                          </DESC>
+                          <DLT-ARGUMENT-PROPSS>
+                            <DLT-ARGUMENT-PROPS-REF-CONDITIONAL>
+                              <DLT-ARGUMENT-PROPS-REF DEST="DLT-ARGUMENT-PROPS">/AUTOSAR/GenDef/DltArgumentPropsSets/DltArgumentPropsCollection/utf8_string</DLT-ARGUMENT-PROPS-REF>
+                            </DLT-ARGUMENT-PROPS-REF-CONDITIONAL>
+                          </DLT-ARGUMENT-PROPSS>
+                        </DLT-ARGUMENT>
+                        <DLT-ARGUMENT>
+                          <SHORT-NAME>targetField</SHORT-NAME>
+                          <DESC>
+                            <L-2 L="EN">Target field to set in the Promise setter method call where the violation was detected. Allowed values are: "value", "error", "result".</L-2>
+                          </DESC>
+                          <DLT-ARGUMENT-PROPSS>
+                            <DLT-ARGUMENT-PROPS-REF-CONDITIONAL>
+                              <DLT-ARGUMENT-PROPS-REF DEST="DLT-ARGUMENT-PROPS">/AUTOSAR/GenDef/DltArgumentPropsSets/DltArgumentPropsCollection/utf8_string</DLT-ARGUMENT-PROPS-REF>
+                            </DLT-ARGUMENT-PROPS-REF-CONDITIONAL>
+                          </DLT-ARGUMENT-PROPSS>
+                        </DLT-ARGUMENT>
+                      </DLT-ARGUMENTS>
+                      <MESSAGE-ID>0x80001ff0</MESSAGE-ID>
+                      <MESSAGE-TYPE-INFO>DLT_LOG_FATAL</MESSAGE-TYPE-INFO>
+                    </DLT-MESSAGE>
+                    <DLT-MESSAGE>
+                      <SHORT-NAME>PromiseNoSharedStateToSetViolation</SHORT-NAME>
+                      <DESC>
+                        <L-2 L="EN">Violation message that is sent in case the Promise had no shared state when a function was called that expected the shared state to exist.</L-2>
+                      </DESC>
+                      <INTRODUCTION>
+                        <TRACE>
+                          <SHORT-NAME>SWS_CORE_13016</SHORT-NAME>
+                          <LONG-NAME>
+                            <L-4 L="EN">ViolationMessage PromiseNoSharedStateToSetViolation</L-4>
+                          </LONG-NAME>
+                          <TRACE-REFS>
+                            <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_AP_00142</TRACE-REF>
+                          </TRACE-REFS>
+                        </TRACE>
+                      </INTRODUCTION>
+                      <DLT-ARGUMENTS>
+                        <DLT-ARGUMENT>
+                          <SHORT-NAME>modeledProcessId</SHORT-NAME>
+                          <DESC>
+                            <L-2 L="EN">Meta-model identifier of the process that caused the violation, i.e., its short name path with ’/’ as a separator.</L-2>
+                          </DESC>
+                          <DLT-ARGUMENT-PROPSS>
+                            <DLT-ARGUMENT-PROPS-REF-CONDITIONAL>
+                              <DLT-ARGUMENT-PROPS-REF DEST="DLT-ARGUMENT-PROPS">/AUTOSAR/GenDef/DltArgumentPropsSets/DltArgumentPropsCollection/utf8_string</DLT-ARGUMENT-PROPS-REF>
+                            </DLT-ARGUMENT-PROPS-REF-CONDITIONAL>
+                          </DLT-ARGUMENT-PROPSS>
+                        </DLT-ARGUMENT>
+                        <DLT-ARGUMENT>
+                          <SHORT-NAME>location</SHORT-NAME>
+                          <DESC>
+                            <L-2 L="EN">An implementation-defined identifier of the location where the violation was detected, for example {filename}:{linenumber}.</L-2>
+                          </DESC>
+                          <DLT-ARGUMENT-PROPSS>
+                            <DLT-ARGUMENT-PROPS-REF-CONDITIONAL>
+                              <DLT-ARGUMENT-PROPS-REF DEST="DLT-ARGUMENT-PROPS">/AUTOSAR/GenDef/DltArgumentPropsSets/DltArgumentPropsCollection/utf8_string</DLT-ARGUMENT-PROPS-REF>
+                            </DLT-ARGUMENT-PROPS-REF-CONDITIONAL>
+                          </DLT-ARGUMENT-PROPSS>
+                        </DLT-ARGUMENT>
+                        <DLT-ARGUMENT>
+                          <SHORT-NAME>targetField</SHORT-NAME>
+                          <DESC>
+                            <L-2 L="EN">Target field to set in the Promise setter method call where the violation was detected. Allowed values are: "value", "error", "result".</L-2>
+                          </DESC>
+                          <DLT-ARGUMENT-PROPSS>
+                            <DLT-ARGUMENT-PROPS-REF-CONDITIONAL>
+                              <DLT-ARGUMENT-PROPS-REF DEST="DLT-ARGUMENT-PROPS">/AUTOSAR/GenDef/DltArgumentPropsSets/DltArgumentPropsCollection/utf8_string</DLT-ARGUMENT-PROPS-REF>
+                            </DLT-ARGUMENT-PROPS-REF-CONDITIONAL>
+                          </DLT-ARGUMENT-PROPSS>
+                        </DLT-ARGUMENT>
+                      </DLT-ARGUMENTS>
+                      <MESSAGE-ID>0x80001fef</MESSAGE-ID>
+                      <MESSAGE-TYPE-INFO>DLT_LOG_FATAL</MESSAGE-TYPE-INFO>
+                    </DLT-MESSAGE>
+                    <DLT-MESSAGE>
+                      <SHORT-NAME>IsoStdOutOfRangeViolation</SHORT-NAME>
+                      <DESC>
+                        <L-2 L="EN">Description as per <TT TYPE="ARTechTerm">std::out_of_range</TT>.</L-2>
+                      </DESC>
+                      <INTRODUCTION>
+                        <TRACE>
+                          <SHORT-NAME>SWS_CORE_13017</SHORT-NAME>
+                          <LONG-NAME>
+                            <L-4 L="EN">ViolationMessage IsoStdOutOfRangeViolation</L-4>
+                          </LONG-NAME>
+                          <TRACE-REFS>
+                            <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_AP_00142</TRACE-REF>
+                          </TRACE-REFS>
+                        </TRACE>
+                      </INTRODUCTION>
+                      <DLT-ARGUMENTS>
+                        <DLT-ARGUMENT>
+                          <SHORT-NAME>modeledProcessId</SHORT-NAME>
+                          <DESC>
+                            <L-2 L="EN">Meta-model identifier of the process that caused the violation, i.e., its short name path with ’/’ as a separator.</L-2>
+                          </DESC>
+                          <DLT-ARGUMENT-PROPSS>
+                            <DLT-ARGUMENT-PROPS-REF-CONDITIONAL>
+                              <DLT-ARGUMENT-PROPS-REF DEST="DLT-ARGUMENT-PROPS">/AUTOSAR/GenDef/DltArgumentPropsSets/DltArgumentPropsCollection/utf8_string</DLT-ARGUMENT-PROPS-REF>
+                            </DLT-ARGUMENT-PROPS-REF-CONDITIONAL>
+                          </DLT-ARGUMENT-PROPSS>
+                        </DLT-ARGUMENT>
+                        <DLT-ARGUMENT>
+                          <SHORT-NAME>location</SHORT-NAME>
+                          <DESC>
+                            <L-2 L="EN">An implementation-defined identifier of the location where the violation was detected, for example {filename}:{linenumber}.</L-2>
+                          </DESC>
+                          <DLT-ARGUMENT-PROPSS>
+                            <DLT-ARGUMENT-PROPS-REF-CONDITIONAL>
+                              <DLT-ARGUMENT-PROPS-REF DEST="DLT-ARGUMENT-PROPS">/AUTOSAR/GenDef/DltArgumentPropsSets/DltArgumentPropsCollection/utf8_string</DLT-ARGUMENT-PROPS-REF>
+                            </DLT-ARGUMENT-PROPS-REF-CONDITIONAL>
+                          </DLT-ARGUMENT-PROPSS>
+                        </DLT-ARGUMENT>
+                        <DLT-ARGUMENT>
+                          <SHORT-NAME>indexValue</SHORT-NAME>
+                          <DESC>
+                            <L-2 L="EN">Index value passed as input parameter</L-2>
+                          </DESC>
+                          <DLT-ARGUMENT-PROPSS>
+                            <DLT-ARGUMENT-PROPS-REF-CONDITIONAL>
+                              <DLT-ARGUMENT-PROPS-REF DEST="DLT-ARGUMENT-PROPS">/AUTOSAR/GenDef/DltArgumentPropsSets/DltArgumentPropsCollection/utf8_string</DLT-ARGUMENT-PROPS-REF>
+                            </DLT-ARGUMENT-PROPS-REF-CONDITIONAL>
+                          </DLT-ARGUMENT-PROPSS>
+                        </DLT-ARGUMENT>
+                      </DLT-ARGUMENTS>
+                      <MESSAGE-ID>0x80001fee</MESSAGE-ID>
+                      <MESSAGE-TYPE-INFO>DLT_LOG_FATAL</MESSAGE-TYPE-INFO>
+                    </DLT-MESSAGE>
+                    <DLT-MESSAGE>
+                      <SHORT-NAME>IsoStdBadOptionalAccessViolation</SHORT-NAME>
+                      <DESC>
+                        <L-2 L="EN">Description as per <TT TYPE="ARTechTerm">std::bad_optional_access</TT>.</L-2>
+                      </DESC>
+                      <INTRODUCTION>
+                        <TRACE>
+                          <SHORT-NAME>SWS_CORE_13020</SHORT-NAME>
+                          <LONG-NAME>
+                            <L-4 L="EN">ViolationMessage IsoStdBadOptionalAccessViolation</L-4>
+                          </LONG-NAME>
+                          <TRACE-REFS>
+                            <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_AP_00142</TRACE-REF>
+                          </TRACE-REFS>
+                        </TRACE>
+                      </INTRODUCTION>
+                      <DLT-ARGUMENTS>
+                        <DLT-ARGUMENT>
+                          <SHORT-NAME>modeledProcessId</SHORT-NAME>
+                          <DESC>
+                            <L-2 L="EN">Meta-model identifier of the process that caused the violation, i.e., its short name path with ’/’ as a separator.</L-2>
+                          </DESC>
+                          <DLT-ARGUMENT-PROPSS>
+                            <DLT-ARGUMENT-PROPS-REF-CONDITIONAL>
+                              <DLT-ARGUMENT-PROPS-REF DEST="DLT-ARGUMENT-PROPS">/AUTOSAR/GenDef/DltArgumentPropsSets/DltArgumentPropsCollection/utf8_string</DLT-ARGUMENT-PROPS-REF>
+                            </DLT-ARGUMENT-PROPS-REF-CONDITIONAL>
+                          </DLT-ARGUMENT-PROPSS>
+                        </DLT-ARGUMENT>
+                        <DLT-ARGUMENT>
+                          <SHORT-NAME>location</SHORT-NAME>
+                          <DESC>
+                            <L-2 L="EN">An implementation-defined identifier of the location where the violation was detected, for example {filename}:{linenumber}.</L-2>
+                          </DESC>
+                          <DLT-ARGUMENT-PROPSS>
+                            <DLT-ARGUMENT-PROPS-REF-CONDITIONAL>
+                              <DLT-ARGUMENT-PROPS-REF DEST="DLT-ARGUMENT-PROPS">/AUTOSAR/GenDef/DltArgumentPropsSets/DltArgumentPropsCollection/utf8_string</DLT-ARGUMENT-PROPS-REF>
+                            </DLT-ARGUMENT-PROPS-REF-CONDITIONAL>
+                          </DLT-ARGUMENT-PROPSS>
+                        </DLT-ARGUMENT>
+                      </DLT-ARGUMENTS>
+                      <MESSAGE-ID>0x80001fed</MESSAGE-ID>
+                      <MESSAGE-TYPE-INFO>DLT_LOG_FATAL</MESSAGE-TYPE-INFO>
+                    </DLT-MESSAGE>
+                    <DLT-MESSAGE>
+                      <SHORT-NAME>IsoStdBadAllocViolation</SHORT-NAME>
+                      <DESC>
+                        <L-2 L="EN">Description as per <TT TYPE="ARTechTerm">std::bad_alloc</TT></L-2>
+                      </DESC>
+                      <INTRODUCTION>
+                        <TRACE>
+                          <SHORT-NAME>SWS_CORE_13021</SHORT-NAME>
+                          <LONG-NAME>
+                            <L-4 L="EN">ViolationMessage IsoStdBadAllocViolation</L-4>
+                          </LONG-NAME>
+                          <TRACE-REFS>
+                            <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_AP_00142</TRACE-REF>
+                          </TRACE-REFS>
+                        </TRACE>
+                      </INTRODUCTION>
+                      <DLT-ARGUMENTS>
+                        <DLT-ARGUMENT>
+                          <SHORT-NAME>modeledProcessId</SHORT-NAME>
+                          <DESC>
+                            <L-2 L="EN">Meta-model identifier of the process that caused the violation, i.e., its short name path with ’/’ as a separator.</L-2>
+                          </DESC>
+                          <DLT-ARGUMENT-PROPSS>
+                            <DLT-ARGUMENT-PROPS-REF-CONDITIONAL>
+                              <DLT-ARGUMENT-PROPS-REF DEST="DLT-ARGUMENT-PROPS">/AUTOSAR/GenDef/DltArgumentPropsSets/DltArgumentPropsCollection/utf8_string</DLT-ARGUMENT-PROPS-REF>
+                            </DLT-ARGUMENT-PROPS-REF-CONDITIONAL>
+                          </DLT-ARGUMENT-PROPSS>
+                        </DLT-ARGUMENT>
+                        <DLT-ARGUMENT>
+                          <SHORT-NAME>location</SHORT-NAME>
+                          <DESC>
+                            <L-2 L="EN">An implementation-defined identifier of the location where the violation was detected, for example {filename}:{linenumber}.</L-2>
+                          </DESC>
+                          <DLT-ARGUMENT-PROPSS>
+                            <DLT-ARGUMENT-PROPS-REF-CONDITIONAL>
+                              <DLT-ARGUMENT-PROPS-REF DEST="DLT-ARGUMENT-PROPS">/AUTOSAR/GenDef/DltArgumentPropsSets/DltArgumentPropsCollection/utf8_string</DLT-ARGUMENT-PROPS-REF>
+                            </DLT-ARGUMENT-PROPS-REF-CONDITIONAL>
+                          </DLT-ARGUMENT-PROPSS>
+                        </DLT-ARGUMENT>
+                      </DLT-ARGUMENTS>
+                      <MESSAGE-ID>0x80001fec</MESSAGE-ID>
+                      <MESSAGE-TYPE-INFO>DLT_LOG_FATAL</MESSAGE-TYPE-INFO>
+                    </DLT-MESSAGE>
+                    <DLT-MESSAGE>
+                      <SHORT-NAME>IsoStdInvalidArgumentViolation</SHORT-NAME>
+                      <DESC>
+                        <L-2 L="EN">Description as per <TT TYPE="ARTechTerm">std::invalid_argument</TT></L-2>
+                      </DESC>
+                      <INTRODUCTION>
+                        <TRACE>
+                          <SHORT-NAME>SWS_CORE_13022</SHORT-NAME>
+                          <LONG-NAME>
+                            <L-4 L="EN">ViolationMessage IsoStdInvalidArgumentViolation</L-4>
+                          </LONG-NAME>
+                          <TRACE-REFS>
+                            <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_AP_00142</TRACE-REF>
+                          </TRACE-REFS>
+                        </TRACE>
+                      </INTRODUCTION>
+                      <DLT-ARGUMENTS>
+                        <DLT-ARGUMENT>
+                          <SHORT-NAME>modeledProcessId</SHORT-NAME>
+                          <DESC>
+                            <L-2 L="EN">Meta-model identifier of the process that caused the violation, i.e., its short name path with ’/’ as a separator.</L-2>
+                          </DESC>
+                          <DLT-ARGUMENT-PROPSS>
+                            <DLT-ARGUMENT-PROPS-REF-CONDITIONAL>
+                              <DLT-ARGUMENT-PROPS-REF DEST="DLT-ARGUMENT-PROPS">/AUTOSAR/GenDef/DltArgumentPropsSets/DltArgumentPropsCollection/utf8_string</DLT-ARGUMENT-PROPS-REF>
+                            </DLT-ARGUMENT-PROPS-REF-CONDITIONAL>
+                          </DLT-ARGUMENT-PROPSS>
+                        </DLT-ARGUMENT>
+                        <DLT-ARGUMENT>
+                          <SHORT-NAME>location</SHORT-NAME>
+                          <DESC>
+                            <L-2 L="EN">An implementation-defined identifier of the location where the violation was detected, for example {filename}:{linenumber}.</L-2>
+                          </DESC>
+                          <DLT-ARGUMENT-PROPSS>
+                            <DLT-ARGUMENT-PROPS-REF-CONDITIONAL>
+                              <DLT-ARGUMENT-PROPS-REF DEST="DLT-ARGUMENT-PROPS">/AUTOSAR/GenDef/DltArgumentPropsSets/DltArgumentPropsCollection/utf8_string</DLT-ARGUMENT-PROPS-REF>
+                            </DLT-ARGUMENT-PROPS-REF-CONDITIONAL>
+                          </DLT-ARGUMENT-PROPSS>
+                        </DLT-ARGUMENT>
+                      </DLT-ARGUMENTS>
+                      <MESSAGE-ID>0x80001feb</MESSAGE-ID>
+                      <MESSAGE-TYPE-INFO>DLT_LOG_FATAL</MESSAGE-TYPE-INFO>
+                    </DLT-MESSAGE>
+                    <DLT-MESSAGE>
+                      <SHORT-NAME>IsoStdOverflowErrorViolation</SHORT-NAME>
+                      <DESC>
+                        <L-2 L="EN">Description as per <TT TYPE="ARTechTerm">std::overflow_error</TT></L-2>
+                      </DESC>
+                      <INTRODUCTION>
+                        <TRACE>
+                          <SHORT-NAME>SWS_CORE_13023</SHORT-NAME>
+                          <LONG-NAME>
+                            <L-4 L="EN">ViolationMessage IsoStdOverflowErrorViolation</L-4>
+                          </LONG-NAME>
+                          <TRACE-REFS>
+                            <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_AP_00142</TRACE-REF>
+                          </TRACE-REFS>
+                        </TRACE>
+                      </INTRODUCTION>
+                      <DLT-ARGUMENTS>
+                        <DLT-ARGUMENT>
+                          <SHORT-NAME>modeledProcessId</SHORT-NAME>
+                          <DESC>
+                            <L-2 L="EN">Meta-model identifier of the process that caused the violation, i.e., its short name path with ’/’ as a separator</L-2>
+                          </DESC>
+                          <DLT-ARGUMENT-PROPSS>
+                            <DLT-ARGUMENT-PROPS-REF-CONDITIONAL>
+                              <DLT-ARGUMENT-PROPS-REF DEST="DLT-ARGUMENT-PROPS">/AUTOSAR/GenDef/DltArgumentPropsSets/DltArgumentPropsCollection/utf8_string</DLT-ARGUMENT-PROPS-REF>
+                            </DLT-ARGUMENT-PROPS-REF-CONDITIONAL>
+                          </DLT-ARGUMENT-PROPSS>
+                        </DLT-ARGUMENT>
+                        <DLT-ARGUMENT>
+                          <SHORT-NAME>location</SHORT-NAME>
+                          <DESC>
+                            <L-2 L="EN">An implementation-defined identifier of the location where the violation was detected, for example {ClassName}:{MethodName}, {filename}:{linenumber}, etc.</L-2>
+                          </DESC>
+                          <DLT-ARGUMENT-PROPSS>
+                            <DLT-ARGUMENT-PROPS-REF-CONDITIONAL>
+                              <DLT-ARGUMENT-PROPS-REF DEST="DLT-ARGUMENT-PROPS">/AUTOSAR/GenDef/DltArgumentPropsSets/DltArgumentPropsCollection/utf8_string</DLT-ARGUMENT-PROPS-REF>
+                            </DLT-ARGUMENT-PROPS-REF-CONDITIONAL>
+                          </DLT-ARGUMENT-PROPSS>
+                        </DLT-ARGUMENT>
+                      </DLT-ARGUMENTS>
+                      <MESSAGE-ID>0x80001fea</MESSAGE-ID>
+                      <MESSAGE-TYPE-INFO>DLT_LOG_FATAL</MESSAGE-TYPE-INFO>
+                    </DLT-MESSAGE>
+                    <DLT-MESSAGE>
+                      <SHORT-NAME>IsoStdLengthErrorViolation</SHORT-NAME>
+                      <DESC>
+                        <L-2 L="EN">Description as per <TT TYPE="ARTechTerm">std::length_error</TT></L-2>
+                      </DESC>
+                      <INTRODUCTION>
+                        <TRACE>
+                          <SHORT-NAME>SWS_CORE_13024</SHORT-NAME>
+                          <LONG-NAME>
+                            <L-4 L="EN">ViolationMessage IsoStdLengthErrorViolation</L-4>
+                          </LONG-NAME>
+                          <TRACE-REFS>
+                            <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_AP_00142</TRACE-REF>
+                          </TRACE-REFS>
+                        </TRACE>
+                      </INTRODUCTION>
+                      <DLT-ARGUMENTS>
+                        <DLT-ARGUMENT>
+                          <SHORT-NAME>modeledProcessId</SHORT-NAME>
+                          <DESC>
+                            <L-2 L="EN">Meta-model identifier of the process that caused the violation, i.e., its short name path with ’/’ as a separator</L-2>
+                          </DESC>
+                          <DLT-ARGUMENT-PROPSS>
+                            <DLT-ARGUMENT-PROPS-REF-CONDITIONAL>
+                              <DLT-ARGUMENT-PROPS-REF DEST="DLT-ARGUMENT-PROPS">/AUTOSAR/GenDef/DltArgumentPropsSets/DltArgumentPropsCollection/utf8_string</DLT-ARGUMENT-PROPS-REF>
+                            </DLT-ARGUMENT-PROPS-REF-CONDITIONAL>
+                          </DLT-ARGUMENT-PROPSS>
+                        </DLT-ARGUMENT>
+                        <DLT-ARGUMENT>
+                          <SHORT-NAME>location</SHORT-NAME>
+                          <DESC>
+                            <L-2 L="EN">An implementation-defined identifier of the location where the violation was detected, for example {ClassName}:{MethodName}, {filename}:{linenumber}, etc.</L-2>
+                          </DESC>
+                          <DLT-ARGUMENT-PROPSS>
+                            <DLT-ARGUMENT-PROPS-REF-CONDITIONAL>
+                              <DLT-ARGUMENT-PROPS-REF DEST="DLT-ARGUMENT-PROPS">/AUTOSAR/GenDef/DltArgumentPropsSets/DltArgumentPropsCollection/utf8_string</DLT-ARGUMENT-PROPS-REF>
+                            </DLT-ARGUMENT-PROPS-REF-CONDITIONAL>
+                          </DLT-ARGUMENT-PROPSS>
+                        </DLT-ARGUMENT>
+                      </DLT-ARGUMENTS>
+                      <MESSAGE-ID>0x80001fe9</MESSAGE-ID>
+                      <MESSAGE-TYPE-INFO>DLT_LOG_FATAL</MESSAGE-TYPE-INFO>
+                    </DLT-MESSAGE>
+                  </DLT-MESSAGES>
+                </LOG-AND-TRACE-MESSAGE-COLLECTION-SET>
+              </ELEMENTS>
+            </AR-PACKAGE>
+          </AR-PACKAGES>
+        </AR-PACKAGE>
+        <AR-PACKAGE>
+          <!-- AR-Package: /AUTOSAR/exec -->
+          <SHORT-NAME>exec</SHORT-NAME>
+          <AR-PACKAGES>
+            <AR-PACKAGE>
+              <SHORT-NAME>LogAndTraceMessageCollectionSets</SHORT-NAME>
+              <CATEGORY>STANDARD</CATEGORY>
+              <ELEMENTS>
+                <LOG-AND-TRACE-MESSAGE-COLLECTION-SET>
+                  <SHORT-NAME>violation</SHORT-NAME>
+                  <DLT-MESSAGES>
+                    <DLT-MESSAGE>
+                      <SHORT-NAME>ExecutionClientMultipleInstanceViolation</SHORT-NAME>
+                      <DESC>
+                        <L-2 L="EN">Sent in case an additional instance of ExecutionClient is being created.</L-2>
+                      </DESC>
+                      <INTRODUCTION>
+                        <TRACE>
+                          <SHORT-NAME>SWS_EM_02597</SHORT-NAME>
+                          <LONG-NAME>
+                            <L-4 L="EN">ViolationMessage ExecutionClientMultipleInstanceViolation</L-4>
+                          </LONG-NAME>
+                          <TRACE-REFS>
+                            <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_EM_00152</TRACE-REF>
+                          </TRACE-REFS>
+                        </TRACE>
+                      </INTRODUCTION>
+                      <DLT-ARGUMENTS>
+                        <DLT-ARGUMENT>
+                          <SHORT-NAME>modeledProcessId</SHORT-NAME>
+                          <DESC>
+                            <L-2 L="EN">Meta-model identifier of the process that caused the violation, i.e., its short name path with ’/’ as a separator</L-2>
+                          </DESC>
+                          <DLT-ARGUMENT-PROPSS>
+                            <DLT-ARGUMENT-PROPS-REF-CONDITIONAL>
+                              <DLT-ARGUMENT-PROPS-REF DEST="DLT-ARGUMENT-PROPS">/AUTOSAR/GenDef/DltArgumentPropsSets/DltArgumentPropsCollection/utf8_string</DLT-ARGUMENT-PROPS-REF>
+                            </DLT-ARGUMENT-PROPS-REF-CONDITIONAL>
+                          </DLT-ARGUMENT-PROPSS>
+                        </DLT-ARGUMENT>
+                        <DLT-ARGUMENT>
+                          <SHORT-NAME>location</SHORT-NAME>
+                          <DESC>
+                            <L-2 L="EN">An implementation-defined identifier of the location where the violation was detected, for example {ClassName}:{MethodName}, {filename}:{linenumber}, etc..</L-2>
+                          </DESC>
+                          <DLT-ARGUMENT-PROPSS>
+                            <DLT-ARGUMENT-PROPS-REF-CONDITIONAL>
+                              <DLT-ARGUMENT-PROPS-REF DEST="DLT-ARGUMENT-PROPS">/AUTOSAR/GenDef/DltArgumentPropsSets/DltArgumentPropsCollection/utf8_string</DLT-ARGUMENT-PROPS-REF>
+                            </DLT-ARGUMENT-PROPS-REF-CONDITIONAL>
+                          </DLT-ARGUMENT-PROPSS>
+                        </DLT-ARGUMENT>
+                      </DLT-ARGUMENTS>
+                      <MESSAGE-ID>0x80004fff</MESSAGE-ID>
+                      <MESSAGE-TYPE-INFO>DLT_LOG_FATAL</MESSAGE-TYPE-INFO>
+                    </DLT-MESSAGE>
+                    <DLT-MESSAGE>
+                      <SHORT-NAME>ReportExecutionStateViolation</SHORT-NAME>
+                      <DESC>
+                        <L-2 L="EN">Sent in case of ara::exec::ExecutionClient::ReportExecutionState is invoked by a process configured as a Non-reporting Process.</L-2>
+                      </DESC>
+                      <INTRODUCTION>
+                        <TRACE>
+                          <SHORT-NAME>SWS_EM_02598</SHORT-NAME>
+                          <LONG-NAME>
+                            <L-4 L="EN">ViolationMessage ReportExecutionStateViolation</L-4>
+                          </LONG-NAME>
+                          <TRACE-REFS>
+                            <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_EM_00152</TRACE-REF>
+                          </TRACE-REFS>
+                        </TRACE>
+                      </INTRODUCTION>
+                      <DLT-ARGUMENTS>
+                        <DLT-ARGUMENT>
+                          <SHORT-NAME>modeledProcessId</SHORT-NAME>
+                          <DESC>
+                            <L-2 L="EN">Meta-model identifier of the process that caused the violation, i.e., its short name path with ’/’ as a separator</L-2>
+                          </DESC>
+                          <DLT-ARGUMENT-PROPSS>
+                            <DLT-ARGUMENT-PROPS-REF-CONDITIONAL>
+                              <DLT-ARGUMENT-PROPS-REF DEST="DLT-ARGUMENT-PROPS">/AUTOSAR/GenDef/DltArgumentPropsSets/DltArgumentPropsCollection/utf8_string</DLT-ARGUMENT-PROPS-REF>
+                            </DLT-ARGUMENT-PROPS-REF-CONDITIONAL>
+                          </DLT-ARGUMENT-PROPSS>
+                        </DLT-ARGUMENT>
+                      </DLT-ARGUMENTS>
+                      <MESSAGE-ID>0x80004ffe</MESSAGE-ID>
+                      <MESSAGE-TYPE-INFO>DLT_LOG_FATAL</MESSAGE-TYPE-INFO>
+                    </DLT-MESSAGE>
+                    <DLT-MESSAGE>
+                      <SHORT-NAME>StateClientUsageRestrictionViolation</SHORT-NAME>
+                      <DESC>
+                        <L-2 L="EN">Sent in case of StateClient API is invoked by a Process with Process.functionClusterAffiliation is configured to a value other than STATE_MANAGEMENT.</L-2>
+                      </DESC>
+                      <INTRODUCTION>
+                        <TRACE>
+                          <SHORT-NAME>SWS_EM_02599</SHORT-NAME>
+                          <LONG-NAME>
+                            <L-4 L="EN">ViolationMessage StateClientUsageRestrictionViolation</L-4>
+                          </LONG-NAME>
+                          <TRACE-REFS>
+                            <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_EM_00152</TRACE-REF>
+                          </TRACE-REFS>
+                        </TRACE>
+                      </INTRODUCTION>
+                      <DLT-ARGUMENTS>
+                        <DLT-ARGUMENT>
+                          <SHORT-NAME>modeledProcessId</SHORT-NAME>
+                          <DESC>
+                            <L-2 L="EN">Meta-model identifier of the process that caused the violation, i.e., its short name path with ’/’ as a separator</L-2>
+                          </DESC>
+                          <DLT-ARGUMENT-PROPSS>
+                            <DLT-ARGUMENT-PROPS-REF-CONDITIONAL>
+                              <DLT-ARGUMENT-PROPS-REF DEST="DLT-ARGUMENT-PROPS">/AUTOSAR/GenDef/DltArgumentPropsSets/DltArgumentPropsCollection/utf8_string</DLT-ARGUMENT-PROPS-REF>
+                            </DLT-ARGUMENT-PROPS-REF-CONDITIONAL>
+                          </DLT-ARGUMENT-PROPSS>
+                        </DLT-ARGUMENT>
+                      </DLT-ARGUMENTS>
+                      <MESSAGE-ID>0x80004ffd</MESSAGE-ID>
+                      <MESSAGE-TYPE-INFO>DLT_LOG_FATAL</MESSAGE-TYPE-INFO>
+                    </DLT-MESSAGE>
+                    <DLT-MESSAGE>
+                      <SHORT-NAME>StateClientMultipleInstanceViolation</SHORT-NAME>
+                      <DESC>
+                        <L-2 L="EN">Sent in case an additional instance of StateClient is being created.</L-2>
+                      </DESC>
+                      <INTRODUCTION>
+                        <TRACE>
+                          <SHORT-NAME>SWS_EM_02600</SHORT-NAME>
+                          <LONG-NAME>
+                            <L-4 L="EN">ViolationMessage StateClientMultipleInstanceViolation</L-4>
+                          </LONG-NAME>
+                          <TRACE-REFS>
+                            <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_EM_00152</TRACE-REF>
+                          </TRACE-REFS>
+                        </TRACE>
+                      </INTRODUCTION>
+                      <DLT-ARGUMENTS>
+                        <DLT-ARGUMENT>
+                          <SHORT-NAME>modeledProcessId</SHORT-NAME>
+                          <DESC>
+                            <L-2 L="EN">Meta-model identifier of the process that caused the violation, i.e., its short name path with ’/’ as a separator</L-2>
+                          </DESC>
+                          <DLT-ARGUMENT-PROPSS>
+                            <DLT-ARGUMENT-PROPS-REF-CONDITIONAL>
+                              <DLT-ARGUMENT-PROPS-REF DEST="DLT-ARGUMENT-PROPS">/AUTOSAR/GenDef/DltArgumentPropsSets/DltArgumentPropsCollection/utf8_string</DLT-ARGUMENT-PROPS-REF>
+                            </DLT-ARGUMENT-PROPS-REF-CONDITIONAL>
+                          </DLT-ARGUMENT-PROPSS>
+                        </DLT-ARGUMENT>
+                        <DLT-ARGUMENT>
+                          <SHORT-NAME>location</SHORT-NAME>
+                          <DESC>
+                            <L-2 L="EN">An implementation-defined identifier of the location where the violation was detected, for example {ClassName}:{MethodName}, {filename}:{linenumber}, etc..</L-2>
+                          </DESC>
+                          <DLT-ARGUMENT-PROPSS>
+                            <DLT-ARGUMENT-PROPS-REF-CONDITIONAL>
+                              <DLT-ARGUMENT-PROPS-REF DEST="DLT-ARGUMENT-PROPS">/AUTOSAR/GenDef/DltArgumentPropsSets/DltArgumentPropsCollection/utf8_string</DLT-ARGUMENT-PROPS-REF>
+                            </DLT-ARGUMENT-PROPS-REF-CONDITIONAL>
+                          </DLT-ARGUMENT-PROPSS>
+                        </DLT-ARGUMENT>
+                      </DLT-ARGUMENTS>
+                      <MESSAGE-ID>0x80004ffc</MESSAGE-ID>
+                      <MESSAGE-TYPE-INFO>DLT_LOG_FATAL</MESSAGE-TYPE-INFO>
+                    </DLT-MESSAGE>
+                  </DLT-MESSAGES>
+                </LOG-AND-TRACE-MESSAGE-COLLECTION-SET>
+              </ELEMENTS>
+            </AR-PACKAGE>
+          </AR-PACKAGES>
+        </AR-PACKAGE>
+        <AR-PACKAGE>
+          <!-- AR-Package: /AUTOSAR/diag -->
+          <SHORT-NAME>diag</SHORT-NAME>
+          <AR-PACKAGES>
+            <AR-PACKAGE>
+              <SHORT-NAME>LogAndTraceMessageCollectionSets</SHORT-NAME>
+              <CATEGORY>STANDARD</CATEGORY>
+              <ELEMENTS>
+                <LOG-AND-TRACE-MESSAGE-COLLECTION-SET>
+                  <SHORT-NAME>violation</SHORT-NAME>
+                  <DLT-MESSAGES>
+                    <DLT-MESSAGE>
+                      <SHORT-NAME>InvalidDebouncingAlgorithmViolation</SHORT-NAME>
+                      <DESC>
+                        <L-2 L="EN">Sent in case of a mismatch between the debouncing parameters in DEXT and the algorithm provided during object creation.</L-2>
+                      </DESC>
+                      <INTRODUCTION>
+                        <TRACE>
+                          <SHORT-NAME>SWS_DM_02061</SHORT-NAME>
+                          <LONG-NAME>
+                            <L-4 L="EN">ViolationMessage InvalidDebouncingAlgorithmViolation</L-4>
+                          </LONG-NAME>
+                          <TRACE-REFS>
+                            <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_Diag_04068</TRACE-REF>
+                            <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_AP_00149</TRACE-REF>
+                          </TRACE-REFS>
+                        </TRACE>
+                      </INTRODUCTION>
+                      <DLT-ARGUMENTS>
+                        <DLT-ARGUMENT>
+                          <SHORT-NAME>modeledProcessId</SHORT-NAME>
+                          <DESC>
+                            <L-2 L="EN">Meta-model identifier of the process that caused the violation, i.e., its short name path with ’/’ as a separator</L-2>
+                          </DESC>
+                          <DLT-ARGUMENT-PROPSS>
+                            <DLT-ARGUMENT-PROPS-REF-CONDITIONAL>
+                              <DLT-ARGUMENT-PROPS-REF DEST="DLT-ARGUMENT-PROPS">/AUTOSAR/GenDef/DltArgumentPropsSets/DltArgumentPropsCollection/utf8_string</DLT-ARGUMENT-PROPS-REF>
+                            </DLT-ARGUMENT-PROPS-REF-CONDITIONAL>
+                          </DLT-ARGUMENT-PROPSS>
+                        </DLT-ARGUMENT>
+                        <DLT-ARGUMENT>
+                          <SHORT-NAME>location</SHORT-NAME>
+                          <DESC>
+                            <L-2 L="EN">An implementation-defined identifier of the location where the violation was detected, for example {filename}:{linenumber}.</L-2>
+                          </DESC>
+                          <DLT-ARGUMENT-PROPSS>
+                            <DLT-ARGUMENT-PROPS-REF-CONDITIONAL>
+                              <DLT-ARGUMENT-PROPS-REF DEST="DLT-ARGUMENT-PROPS">/AUTOSAR/GenDef/DltArgumentPropsSets/DltArgumentPropsCollection/utf8_string</DLT-ARGUMENT-PROPS-REF>
+                            </DLT-ARGUMENT-PROPS-REF-CONDITIONAL>
+                          </DLT-ARGUMENT-PROPSS>
+                        </DLT-ARGUMENT>
+                        <DLT-ARGUMENT>
+                          <SHORT-NAME>modelledAlgorithm</SHORT-NAME>
+                          <DESC>
+                            <L-2 L="EN">Name of the mapped debounce algorithm according to DiagnosticEventToDebounceAlgorithmMapping.</L-2>
+                          </DESC>
+                          <DLT-ARGUMENT-PROPSS>
+                            <DLT-ARGUMENT-PROPS-REF-CONDITIONAL>
+                              <DLT-ARGUMENT-PROPS-REF DEST="DLT-ARGUMENT-PROPS">/AUTOSAR/GenDef/DltArgumentPropsSets/DltArgumentPropsCollection/utf8_string</DLT-ARGUMENT-PROPS-REF>
+                            </DLT-ARGUMENT-PROPS-REF-CONDITIONAL>
+                          </DLT-ARGUMENT-PROPSS>
+                        </DLT-ARGUMENT>
+                        <DLT-ARGUMENT>
+                          <SHORT-NAME>providedAlogrithm</SHORT-NAME>
+                          <DESC>
+                            <L-2 L="EN">Name of the algorithm provided during object construction.</L-2>
+                          </DESC>
+                          <DLT-ARGUMENT-PROPSS>
+                            <DLT-ARGUMENT-PROPS-REF-CONDITIONAL>
+                              <DLT-ARGUMENT-PROPS-REF DEST="DLT-ARGUMENT-PROPS">/AUTOSAR/GenDef/DltArgumentPropsSets/DltArgumentPropsCollection/utf8_string</DLT-ARGUMENT-PROPS-REF>
+                            </DLT-ARGUMENT-PROPS-REF-CONDITIONAL>
+                          </DLT-ARGUMENT-PROPSS>
+                        </DLT-ARGUMENT>
+                      </DLT-ARGUMENTS>
+                      <MESSAGE-ID>0x80003fff</MESSAGE-ID>
+                      <MESSAGE-TYPE-INFO>DLT_LOG_FATAL</MESSAGE-TYPE-INFO>
+                    </DLT-MESSAGE>
+                    <DLT-MESSAGE>
+                      <SHORT-NAME>UnexpectedMonitorActionHandlingViolation</SHORT-NAME>
+                      <DESC>
+                        <L-2 L="EN">Sent in case ara::diag::Monitor::ReportMonitorAction is called with a parameter "action" value that is not supported by the used debouncing method.</L-2>
+                      </DESC>
+                      <INTRODUCTION>
+                        <TRACE>
+                          <SHORT-NAME>SWS_DM_02062</SHORT-NAME>
+                          <LONG-NAME>
+                            <L-4 L="EN">ViolationMessage UnexpectedMonitorActionHandlingViolation</L-4>
+                          </LONG-NAME>
+                          <TRACE-REFS>
+                            <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_Diag_04179</TRACE-REF>
+                          </TRACE-REFS>
+                        </TRACE>
+                      </INTRODUCTION>
+                      <DLT-ARGUMENTS>
+                        <DLT-ARGUMENT>
+                          <SHORT-NAME>modeledProcessId</SHORT-NAME>
+                          <DESC>
+                            <L-2 L="EN">Meta-model identifier of the process that caused the violation, i.e., its short name path with ’/’ as a separator</L-2>
+                          </DESC>
+                          <DLT-ARGUMENT-PROPSS>
+                            <DLT-ARGUMENT-PROPS-REF-CONDITIONAL>
+                              <DLT-ARGUMENT-PROPS-REF DEST="DLT-ARGUMENT-PROPS">/AUTOSAR/GenDef/DltArgumentPropsSets/DltArgumentPropsCollection/utf8_string</DLT-ARGUMENT-PROPS-REF>
+                            </DLT-ARGUMENT-PROPS-REF-CONDITIONAL>
+                          </DLT-ARGUMENT-PROPSS>
+                        </DLT-ARGUMENT>
+                        <DLT-ARGUMENT>
+                          <SHORT-NAME>location</SHORT-NAME>
+                          <DESC>
+                            <L-2 L="EN">An implementation-defined identifier of the location where the violation was detected, for example {filename}:{linenumber}.</L-2>
+                          </DESC>
+                          <DLT-ARGUMENT-PROPSS>
+                            <DLT-ARGUMENT-PROPS-REF-CONDITIONAL>
+                              <DLT-ARGUMENT-PROPS-REF DEST="DLT-ARGUMENT-PROPS">/AUTOSAR/GenDef/DltArgumentPropsSets/DltArgumentPropsCollection/utf8_string</DLT-ARGUMENT-PROPS-REF>
+                            </DLT-ARGUMENT-PROPS-REF-CONDITIONAL>
+                          </DLT-ARGUMENT-PROPSS>
+                        </DLT-ARGUMENT>
+                        <DLT-ARGUMENT>
+                          <SHORT-NAME>monitorAction</SHORT-NAME>
+                          <DESC>
+                            <L-2 L="EN">Value of the requested "action" parameter of ara::diag::Monitor::ReportMonitorAction.</L-2>
+                          </DESC>
+                          <DLT-ARGUMENT-PROPSS>
+                            <DLT-ARGUMENT-PROPS-REF-CONDITIONAL>
+                              <DLT-ARGUMENT-PROPS-REF DEST="DLT-ARGUMENT-PROPS">/AUTOSAR/GenDef/DltArgumentPropsSets/DltArgumentPropsCollection/utf8_string</DLT-ARGUMENT-PROPS-REF>
+                            </DLT-ARGUMENT-PROPS-REF-CONDITIONAL>
+                          </DLT-ARGUMENT-PROPSS>
+                        </DLT-ARGUMENT>
+                        <DLT-ARGUMENT>
+                          <SHORT-NAME>debouncingMethod</SHORT-NAME>
+                          <DESC>
+                            <L-2 L="EN">Value of the used debouncing method.</L-2>
+                          </DESC>
+                          <DLT-ARGUMENT-PROPSS>
+                            <DLT-ARGUMENT-PROPS-REF-CONDITIONAL>
+                              <DLT-ARGUMENT-PROPS-REF DEST="DLT-ARGUMENT-PROPS">/AUTOSAR/GenDef/DltArgumentPropsSets/DltArgumentPropsCollection/utf8_string</DLT-ARGUMENT-PROPS-REF>
+                            </DLT-ARGUMENT-PROPS-REF-CONDITIONAL>
+                          </DLT-ARGUMENT-PROPSS>
+                        </DLT-ARGUMENT>
+                      </DLT-ARGUMENTS>
+                      <MESSAGE-ID>0x80003ffe</MESSAGE-ID>
+                      <MESSAGE-TYPE-INFO>DLT_LOG_FATAL</MESSAGE-TYPE-INFO>
+                    </DLT-MESSAGE>
+                  </DLT-MESSAGES>
+                </LOG-AND-TRACE-MESSAGE-COLLECTION-SET>
+              </ELEMENTS>
+            </AR-PACKAGE>
+          </AR-PACKAGES>
+        </AR-PACKAGE>
+        <AR-PACKAGE>
+          <!-- AR-Package: /AUTOSAR/idsm -->
+          <SHORT-NAME>idsm</SHORT-NAME>
+          <AR-PACKAGES>
+            <AR-PACKAGE>
+              <SHORT-NAME>LogAndTraceMessageCollectionSets</SHORT-NAME>
+              <CATEGORY>STANDARD</CATEGORY>
+              <ELEMENTS>
+                <LOG-AND-TRACE-MESSAGE-COLLECTION-SET>
+                  <SHORT-NAME>violation</SHORT-NAME>
+                  <DLT-MESSAGES>
+                    <DLT-MESSAGE>
+                      <SHORT-NAME>InvalidOriginalContextDataOffsetViolation</SHORT-NAME>
+                      <DESC>
+                        <L-2 L="EN">Violation message that is sent in case the parameter originalContextDataOffset is larger than the parameter additionalBytes in the constructor of the class ContextDataProvider.</L-2>
+                      </DESC>
+                      <INTRODUCTION>
+                        <TRACE>
+                          <SHORT-NAME>SWS_AIDSM_20000</SHORT-NAME>
+                          <LONG-NAME>
+                            <L-4 L="EN">ViolationMessage InvalidOriginalContextDataOffsetViolation</L-4>
+                          </LONG-NAME>
+                          <TRACE-REFS>
+                            <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_AP_00142</TRACE-REF>
+                          </TRACE-REFS>
+                        </TRACE>
+                      </INTRODUCTION>
+                      <DLT-ARGUMENTS>
+                        <DLT-ARGUMENT>
+                          <SHORT-NAME>modeledProcessId</SHORT-NAME>
+                          <DESC>
+                            <L-2 L="EN">Meta-model identifier of the process that caused the violation, i.e., its short name path with ’/’ as a separator.</L-2>
+                          </DESC>
+                          <DLT-ARGUMENT-PROPSS>
+                            <DLT-ARGUMENT-PROPS-REF-CONDITIONAL>
+                              <DLT-ARGUMENT-PROPS-REF DEST="DLT-ARGUMENT-PROPS">/AUTOSAR/GenDef/DltArgumentPropsSets/DltArgumentPropsCollection/utf8_string</DLT-ARGUMENT-PROPS-REF>
+                            </DLT-ARGUMENT-PROPS-REF-CONDITIONAL>
+                          </DLT-ARGUMENT-PROPSS>
+                        </DLT-ARGUMENT>
+                        <DLT-ARGUMENT>
+                          <SHORT-NAME>location</SHORT-NAME>
+                          <DESC>
+                            <L-2 L="EN">An implementation-defined identifier of the location where the violation was detected, for example {filename}:{linenumber}.</L-2>
+                          </DESC>
+                          <DLT-ARGUMENT-PROPSS>
+                            <DLT-ARGUMENT-PROPS-REF-CONDITIONAL>
+                              <DLT-ARGUMENT-PROPS-REF DEST="DLT-ARGUMENT-PROPS">/AUTOSAR/GenDef/DltArgumentPropsSets/DltArgumentPropsCollection/utf8_string</DLT-ARGUMENT-PROPS-REF>
+                            </DLT-ARGUMENT-PROPS-REF-CONDITIONAL>
+                          </DLT-ARGUMENT-PROPSS>
+                        </DLT-ARGUMENT>
+                        <DLT-ARGUMENT>
+                          <SHORT-NAME>originalContextDataOffset</SHORT-NAME>
+                          <DESC>
+                            <L-2 L="EN">Original Context Data Offset value passed as input parameter.</L-2>
+                          </DESC>
+                          <DLT-ARGUMENT-PROPSS>
+                            <DLT-ARGUMENT-PROPS-REF-CONDITIONAL>
+                              <DLT-ARGUMENT-PROPS-REF DEST="DLT-ARGUMENT-PROPS">/AUTOSAR/GenDef/DltArgumentPropsSets/DltArgumentPropsCollection/utf8_string</DLT-ARGUMENT-PROPS-REF>
+                            </DLT-ARGUMENT-PROPS-REF-CONDITIONAL>
+                          </DLT-ARGUMENT-PROPSS>
+                        </DLT-ARGUMENT>
+                        <DLT-ARGUMENT>
+                          <SHORT-NAME>additionalBytes</SHORT-NAME>
+                          <DESC>
+                            <L-2 L="EN">additionalBytes value passed as input parameter.</L-2>
+                          </DESC>
+                          <DLT-ARGUMENT-PROPSS>
+                            <DLT-ARGUMENT-PROPS-REF-CONDITIONAL>
+                              <DLT-ARGUMENT-PROPS-REF DEST="DLT-ARGUMENT-PROPS">/AUTOSAR/GenDef/DltArgumentPropsSets/DltArgumentPropsCollection/utf8_string</DLT-ARGUMENT-PROPS-REF>
+                            </DLT-ARGUMENT-PROPS-REF-CONDITIONAL>
+                          </DLT-ARGUMENT-PROPSS>
+                        </DLT-ARGUMENT>
+                      </DLT-ARGUMENTS>
+                      <MESSAGE-ID>0x80005fff</MESSAGE-ID>
+                      <MESSAGE-TYPE-INFO>DLT_LOG_FATAL</MESSAGE-TYPE-INFO>
+                    </DLT-MESSAGE>
+                  </DLT-MESSAGES>
+                </LOG-AND-TRACE-MESSAGE-COLLECTION-SET>
+              </ELEMENTS>
+            </AR-PACKAGE>
+          </AR-PACKAGES>
+        </AR-PACKAGE>
+        <AR-PACKAGE>
+          <!-- AR-Package: /AUTOSAR/per -->
+          <SHORT-NAME>per</SHORT-NAME>
+          <AR-PACKAGES>
+            <AR-PACKAGE>
+              <SHORT-NAME>LogAndTraceMessageCollectionSets</SHORT-NAME>
+              <CATEGORY>STANDARD</CATEGORY>
+              <ELEMENTS>
+                <LOG-AND-TRACE-MESSAGE-COLLECTION-SET>
+                  <SHORT-NAME>violation</SHORT-NAME>
+                  <DLT-MESSAGES>
+                    <DLT-MESSAGE>
+                      <SHORT-NAME>OutOfMemoryViolation</SHORT-NAME>
+                      <DESC>
+                        <L-2 L="EN">Memory allocation failed.</L-2>
+                      </DESC>
+                      <INTRODUCTION>
+                        <TRACE>
+                          <SHORT-NAME>SWS_PER_20028</SHORT-NAME>
+                          <LONG-NAME>
+                            <L-4 L="EN">ViolationMessage OutOfMemoryViolation</L-4>
+                          </LONG-NAME>
+                        </TRACE>
+                      </INTRODUCTION>
+                      <DLT-ARGUMENTS>
+                        <DLT-ARGUMENT>
+                          <SHORT-NAME>modeledProcessId</SHORT-NAME>
+                          <DESC>
+                            <L-2 L="EN">Meta-model identifier of the process that caused the violation, i.e., its short name path with ’/’ as a separator</L-2>
+                          </DESC>
+                          <DLT-ARGUMENT-PROPSS>
+                            <DLT-ARGUMENT-PROPS-REF-CONDITIONAL>
+                              <DLT-ARGUMENT-PROPS-REF DEST="DLT-ARGUMENT-PROPS">/AUTOSAR/GenDef/DltArgumentPropsSets/DltArgumentPropsCollection/utf8_string</DLT-ARGUMENT-PROPS-REF>
+                            </DLT-ARGUMENT-PROPS-REF-CONDITIONAL>
+                          </DLT-ARGUMENT-PROPSS>
+                        </DLT-ARGUMENT>
+                        <DLT-ARGUMENT>
+                          <SHORT-NAME>location</SHORT-NAME>
+                          <DESC>
+                            <L-2 L="EN">An implementation-defined identifier of the location where the violation was detected, for example {filename}:{linenumber}.</L-2>
+                          </DESC>
+                          <DLT-ARGUMENT-PROPSS>
+                            <DLT-ARGUMENT-PROPS-REF-CONDITIONAL>
+                              <DLT-ARGUMENT-PROPS-REF DEST="DLT-ARGUMENT-PROPS">/AUTOSAR/GenDef/DltArgumentPropsSets/DltArgumentPropsCollection/utf8_string</DLT-ARGUMENT-PROPS-REF>
+                            </DLT-ARGUMENT-PROPS-REF-CONDITIONAL>
+                          </DLT-ARGUMENT-PROPSS>
+                        </DLT-ARGUMENT>
+                        <DLT-ARGUMENT>
+                          <SHORT-NAME>variableName</SHORT-NAME>
+                          <DESC>
+                            <L-2 L="EN">Affected variable</L-2>
+                          </DESC>
+                          <DLT-ARGUMENT-PROPSS>
+                            <DLT-ARGUMENT-PROPS-REF-CONDITIONAL>
+                              <DLT-ARGUMENT-PROPS-REF DEST="DLT-ARGUMENT-PROPS">/AUTOSAR/GenDef/DltArgumentPropsSets/DltArgumentPropsCollection/utf8_string</DLT-ARGUMENT-PROPS-REF>
+                            </DLT-ARGUMENT-PROPS-REF-CONDITIONAL>
+                          </DLT-ARGUMENT-PROPSS>
+                        </DLT-ARGUMENT>
+                        <DLT-ARGUMENT>
+                          <SHORT-NAME>size</SHORT-NAME>
+                          <DESC>
+                            <L-2 L="EN">Size of the variable</L-2>
+                          </DESC>
+                          <DLT-ARGUMENT-PROPSS>
+                            <DLT-ARGUMENT-PROPS-REF-CONDITIONAL>
+                              <DLT-ARGUMENT-PROPS-REF DEST="DLT-ARGUMENT-PROPS">/AUTOSAR/GenDef/DltArgumentPropsSets/DltArgumentPropsCollection/uint64_literal</DLT-ARGUMENT-PROPS-REF>
+                            </DLT-ARGUMENT-PROPS-REF-CONDITIONAL>
+                          </DLT-ARGUMENT-PROPSS>
+                        </DLT-ARGUMENT>
+                      </DLT-ARGUMENTS>
+                      <MESSAGE-ID>0x80008fff</MESSAGE-ID>
+                      <MESSAGE-TYPE-INFO>DLT_LOG_FATAL</MESSAGE-TYPE-INFO>
+                    </DLT-MESSAGE>
+                    <DLT-MESSAGE>
+                      <SHORT-NAME>CalledWhileUnititializedViolation</SHORT-NAME>
+                      <DESC>
+                        <L-2 L="EN">A named constructor or global function of the Persistency API was called before ara::core::Initialize.</L-2>
+                      </DESC>
+                      <INTRODUCTION>
+                        <TRACE>
+                          <SHORT-NAME>SWS_PER_20029</SHORT-NAME>
+                          <LONG-NAME>
+                            <L-4 L="EN">ViolationMessage CalledWhileUnititializedViolation</L-4>
+                          </LONG-NAME>
+                        </TRACE>
+                      </INTRODUCTION>
+                      <DLT-ARGUMENTS>
+                        <DLT-ARGUMENT>
+                          <SHORT-NAME>modeledProcessId</SHORT-NAME>
+                          <DESC>
+                            <L-2 L="EN">Meta-model identifier of the process that caused the violation, i.e., its short name path with ’/’ as a separator</L-2>
+                          </DESC>
+                          <DLT-ARGUMENT-PROPSS>
+                            <DLT-ARGUMENT-PROPS-REF-CONDITIONAL>
+                              <DLT-ARGUMENT-PROPS-REF DEST="DLT-ARGUMENT-PROPS">/AUTOSAR/GenDef/DltArgumentPropsSets/DltArgumentPropsCollection/utf8_string</DLT-ARGUMENT-PROPS-REF>
+                            </DLT-ARGUMENT-PROPS-REF-CONDITIONAL>
+                          </DLT-ARGUMENT-PROPSS>
+                        </DLT-ARGUMENT>
+                        <DLT-ARGUMENT>
+                          <SHORT-NAME>location</SHORT-NAME>
+                          <DESC>
+                            <L-2 L="EN">An implementation-defined identifier of the location where the violation was detected, for example {filename}:{linenumber}.</L-2>
+                          </DESC>
+                          <DLT-ARGUMENT-PROPSS>
+                            <DLT-ARGUMENT-PROPS-REF-CONDITIONAL>
+                              <DLT-ARGUMENT-PROPS-REF DEST="DLT-ARGUMENT-PROPS">/AUTOSAR/GenDef/DltArgumentPropsSets/DltArgumentPropsCollection/utf8_string</DLT-ARGUMENT-PROPS-REF>
+                            </DLT-ARGUMENT-PROPS-REF-CONDITIONAL>
+                          </DLT-ARGUMENT-PROPSS>
+                        </DLT-ARGUMENT>
+                        <DLT-ARGUMENT>
+                          <SHORT-NAME>functionName</SHORT-NAME>
+                          <DESC>
+                            <L-2 L="EN">Affected function or method of the Persistency API</L-2>
+                          </DESC>
+                          <DLT-ARGUMENT-PROPSS>
+                            <DLT-ARGUMENT-PROPS-REF-CONDITIONAL>
+                              <DLT-ARGUMENT-PROPS-REF DEST="DLT-ARGUMENT-PROPS">/AUTOSAR/GenDef/DltArgumentPropsSets/DltArgumentPropsCollection/utf8_string</DLT-ARGUMENT-PROPS-REF>
+                            </DLT-ARGUMENT-PROPS-REF-CONDITIONAL>
+                          </DLT-ARGUMENT-PROPSS>
+                        </DLT-ARGUMENT>
+                      </DLT-ARGUMENTS>
+                      <MESSAGE-ID>0x80008ffe</MESSAGE-ID>
+                      <MESSAGE-TYPE-INFO>DLT_LOG_FATAL</MESSAGE-TYPE-INFO>
+                    </DLT-MESSAGE>
+                    <DLT-MESSAGE>
+                      <SHORT-NAME>InvalidConfigurationViolation</SHORT-NAME>
+                      <DESC>
+                        <L-2 L="EN">The installed Persistency configuration is unreadable, most likely it is corrupted.</L-2>
+                      </DESC>
+                      <INTRODUCTION>
+                        <TRACE>
+                          <SHORT-NAME>SWS_PER_20030</SHORT-NAME>
+                          <LONG-NAME>
+                            <L-4 L="EN">ViolationMessage InvalidConfigurationViolation</L-4>
+                          </LONG-NAME>
+                        </TRACE>
+                      </INTRODUCTION>
+                      <DLT-ARGUMENTS>
+                        <DLT-ARGUMENT>
+                          <SHORT-NAME>modeledProcessId</SHORT-NAME>
+                          <DESC>
+                            <L-2 L="EN">Meta-model identifier of the process that caused the violation, i.e., its short name path with '/' as a separator</L-2>
+                          </DESC>
+                          <DLT-ARGUMENT-PROPSS>
+                            <DLT-ARGUMENT-PROPS-REF-CONDITIONAL>
+                              <DLT-ARGUMENT-PROPS-REF DEST="DLT-ARGUMENT-PROPS">/AUTOSAR/GenDef/DltArgumentPropsSets/DltArgumentPropsCollection/utf8_string</DLT-ARGUMENT-PROPS-REF>
+                            </DLT-ARGUMENT-PROPS-REF-CONDITIONAL>
+                          </DLT-ARGUMENT-PROPSS>
+                        </DLT-ARGUMENT>
+                        <DLT-ARGUMENT>
+                          <SHORT-NAME>location</SHORT-NAME>
+                          <DESC>
+                            <L-2 L="EN">An implementation-defined identifier of the location where the violation was detected, for example {filename}:{linenumber}.</L-2>
+                          </DESC>
+                          <DLT-ARGUMENT-PROPSS>
+                            <DLT-ARGUMENT-PROPS-REF-CONDITIONAL>
+                              <DLT-ARGUMENT-PROPS-REF DEST="DLT-ARGUMENT-PROPS">/AUTOSAR/GenDef/DltArgumentPropsSets/DltArgumentPropsCollection/utf8_string</DLT-ARGUMENT-PROPS-REF>
+                            </DLT-ARGUMENT-PROPS-REF-CONDITIONAL>
+                          </DLT-ARGUMENT-PROPSS>
+                        </DLT-ARGUMENT>
+                      </DLT-ARGUMENTS>
+                      <MESSAGE-ID>0x80008ffd</MESSAGE-ID>
+                      <MESSAGE-TYPE-INFO>DLT_LOG_FATAL</MESSAGE-TYPE-INFO>
+                    </DLT-MESSAGE>
+                  </DLT-MESSAGES>
+                </LOG-AND-TRACE-MESSAGE-COLLECTION-SET>
+              </ELEMENTS>
+            </AR-PACKAGE>
+          </AR-PACKAGES>
+        </AR-PACKAGE>
+        <AR-PACKAGE>
+          <!-- AR-Package: /AUTOSAR/shwa -->
+          <SHORT-NAME>shwa</SHORT-NAME>
+          <AR-PACKAGES>
+            <AR-PACKAGE>
+              <SHORT-NAME>LogAndTraceMessageCollectionSets</SHORT-NAME>
+              <CATEGORY>STANDARD</CATEGORY>
+              <ELEMENTS>
+                <LOG-AND-TRACE-MESSAGE-COLLECTION-SET>
+                  <SHORT-NAME>violation</SHORT-NAME>
+                  <DLT-MESSAGES>
+                    <DLT-MESSAGE>
+                      <SHORT-NAME>CalledWhileUnititializedViolation</SHORT-NAME>
+                      <DESC>
+                        <L-2 L="EN">A named constructor or global function of the SHWA API was called before ara::core::Initialize.</L-2>
+                      </DESC>
+                      <INTRODUCTION>
+                        <TRACE>
+                          <SHORT-NAME>SWS_SHWA_00576</SHORT-NAME>
+                          <LONG-NAME>
+                            <L-4 L="EN">ViolationMessage CalledWhileUnititializedViolation</L-4>
+                          </LONG-NAME>
+                          <TRACE-REFS>
+                            <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_AP_00142</TRACE-REF>
+                          </TRACE-REFS>
+                        </TRACE>
+                      </INTRODUCTION>
+                      <DLT-ARGUMENTS>
+                        <DLT-ARGUMENT>
+                          <SHORT-NAME>modeledProcessId</SHORT-NAME>
+                          <DESC>
+                            <L-2 L="EN">Meta-model identifier of the process that caused the violation, i.e., its short name path with '/' as a separator</L-2>
+                          </DESC>
+                          <DLT-ARGUMENT-PROPSS>
+                            <DLT-ARGUMENT-PROPS-REF-CONDITIONAL>
+                              <DLT-ARGUMENT-PROPS-REF DEST="DLT-ARGUMENT-PROPS">/AUTOSAR/GenDef/DltArgumentPropsSets/DltArgumentPropsCollection/utf8_string</DLT-ARGUMENT-PROPS-REF>
+                            </DLT-ARGUMENT-PROPS-REF-CONDITIONAL>
+                          </DLT-ARGUMENT-PROPSS>
+                        </DLT-ARGUMENT>
+                        <DLT-ARGUMENT>
+                          <SHORT-NAME>location</SHORT-NAME>
+                          <DESC>
+                            <L-2 L="EN">An implementation-defined identifier of the location where the violation was detected, for example \\\\{filename}:\\\\{linenumber}.</L-2>
+                          </DESC>
+                          <DLT-ARGUMENT-PROPSS>
+                            <DLT-ARGUMENT-PROPS-REF-CONDITIONAL>
+                              <DLT-ARGUMENT-PROPS-REF DEST="DLT-ARGUMENT-PROPS">/AUTOSAR/GenDef/DltArgumentPropsSets/DltArgumentPropsCollection/utf8_string</DLT-ARGUMENT-PROPS-REF>
+                            </DLT-ARGUMENT-PROPS-REF-CONDITIONAL>
+                          </DLT-ARGUMENT-PROPSS>
+                        </DLT-ARGUMENT>
+                        <DLT-ARGUMENT>
+                          <SHORT-NAME>functionName</SHORT-NAME>
+                          <DESC>
+                            <L-2 L="EN">Affected function or method of the SHWA API.</L-2>
+                          </DESC>
+                          <DLT-ARGUMENT-PROPSS>
+                            <DLT-ARGUMENT-PROPS-REF-CONDITIONAL>
+                              <DLT-ARGUMENT-PROPS-REF DEST="DLT-ARGUMENT-PROPS">/AUTOSAR/GenDef/DltArgumentPropsSets/DltArgumentPropsCollection/utf8_string</DLT-ARGUMENT-PROPS-REF>
+                            </DLT-ARGUMENT-PROPS-REF-CONDITIONAL>
+                          </DLT-ARGUMENT-PROPSS>
+                        </DLT-ARGUMENT>
+                      </DLT-ARGUMENTS>
+                      <MESSAGE-ID>0x80012fff</MESSAGE-ID>
+                      <MESSAGE-TYPE-INFO>DLT_LOG_FATAL</MESSAGE-TYPE-INFO>
+                    </DLT-MESSAGE>
+                  </DLT-MESSAGES>
+                </LOG-AND-TRACE-MESSAGE-COLLECTION-SET>
+              </ELEMENTS>
+            </AR-PACKAGE>
+          </AR-PACKAGES>
+        </AR-PACKAGE>
+        <AR-PACKAGE>
+          <SHORT-NAME>LifeCycleInfoSets</SHORT-NAME>
+          <ELEMENTS>
+            <LIFE-CYCLE-INFO-SET>
+              <SHORT-NAME>Requirements_LogAndTraceMessageCollectionSets_violation</SHORT-NAME>
+              <DEFAULT-LC-STATE-REF DEST="LIFE-CYCLE-STATE">/AUTOSAR/GenDef/LifeCycleStateDefinitionGroups/AutosarLifeCycleStates/valid</DEFAULT-LC-STATE-REF>
+              <LIFE-CYCLE-INFOS>
+                <!-- LCIs are generated -->
+                <LIFE-CYCLE-INFO>
+                  <LC-OBJECT-REF BASE="ArTrace" DEST="TRACEABLE">SWS_CM_12100</LC-OBJECT-REF>
+                  <LC-STATE-REF DEST="LIFE-CYCLE-STATE">/AUTOSAR/GenDef/LifeCycleStateDefinitionGroups/AutosarLifeCycleStates/draft</LC-STATE-REF>
+                </LIFE-CYCLE-INFO>
+                <LIFE-CYCLE-INFO>
+                  <LC-OBJECT-REF BASE="ArTrace" DEST="TRACEABLE">SWS_CM_12101</LC-OBJECT-REF>
+                  <LC-STATE-REF DEST="LIFE-CYCLE-STATE">/AUTOSAR/GenDef/LifeCycleStateDefinitionGroups/AutosarLifeCycleStates/draft</LC-STATE-REF>
+                </LIFE-CYCLE-INFO>
+                <LIFE-CYCLE-INFO>
+                  <LC-OBJECT-REF BASE="ArTrace" DEST="TRACEABLE">SWS_CORE_13000</LC-OBJECT-REF>
+                  <LC-STATE-REF DEST="LIFE-CYCLE-STATE">/AUTOSAR/GenDef/LifeCycleStateDefinitionGroups/AutosarLifeCycleStates/draft</LC-STATE-REF>
+                </LIFE-CYCLE-INFO>
+                <LIFE-CYCLE-INFO>
+                  <LC-OBJECT-REF BASE="ArTrace" DEST="TRACEABLE">SWS_CORE_13001</LC-OBJECT-REF>
+                  <LC-STATE-REF DEST="LIFE-CYCLE-STATE">/AUTOSAR/GenDef/LifeCycleStateDefinitionGroups/AutosarLifeCycleStates/draft</LC-STATE-REF>
+                </LIFE-CYCLE-INFO>
+                <LIFE-CYCLE-INFO>
+                  <LC-OBJECT-REF BASE="ArTrace" DEST="TRACEABLE">SWS_CORE_13002</LC-OBJECT-REF>
+                  <LC-STATE-REF DEST="LIFE-CYCLE-STATE">/AUTOSAR/GenDef/LifeCycleStateDefinitionGroups/AutosarLifeCycleStates/removed</LC-STATE-REF>
+                </LIFE-CYCLE-INFO>
+                <LIFE-CYCLE-INFO>
+                  <LC-OBJECT-REF BASE="ArTrace" DEST="TRACEABLE">SWS_CORE_13003</LC-OBJECT-REF>
+                  <LC-STATE-REF DEST="LIFE-CYCLE-STATE">/AUTOSAR/GenDef/LifeCycleStateDefinitionGroups/AutosarLifeCycleStates/draft</LC-STATE-REF>
+                </LIFE-CYCLE-INFO>
+                <LIFE-CYCLE-INFO>
+                  <LC-OBJECT-REF BASE="ArTrace" DEST="TRACEABLE">SWS_CORE_13004</LC-OBJECT-REF>
+                  <LC-STATE-REF DEST="LIFE-CYCLE-STATE">/AUTOSAR/GenDef/LifeCycleStateDefinitionGroups/AutosarLifeCycleStates/draft</LC-STATE-REF>
+                </LIFE-CYCLE-INFO>
+                <LIFE-CYCLE-INFO>
+                  <LC-OBJECT-REF BASE="ArTrace" DEST="TRACEABLE">SWS_CORE_13005</LC-OBJECT-REF>
+                  <LC-STATE-REF DEST="LIFE-CYCLE-STATE">/AUTOSAR/GenDef/LifeCycleStateDefinitionGroups/AutosarLifeCycleStates/draft</LC-STATE-REF>
+                </LIFE-CYCLE-INFO>
+                <LIFE-CYCLE-INFO>
+                  <LC-OBJECT-REF BASE="ArTrace" DEST="TRACEABLE">SWS_CORE_13006</LC-OBJECT-REF>
+                  <LC-STATE-REF DEST="LIFE-CYCLE-STATE">/AUTOSAR/GenDef/LifeCycleStateDefinitionGroups/AutosarLifeCycleStates/draft</LC-STATE-REF>
+                </LIFE-CYCLE-INFO>
+                <LIFE-CYCLE-INFO>
+                  <LC-OBJECT-REF BASE="ArTrace" DEST="TRACEABLE">SWS_CORE_13007</LC-OBJECT-REF>
+                  <LC-STATE-REF DEST="LIFE-CYCLE-STATE">/AUTOSAR/GenDef/LifeCycleStateDefinitionGroups/AutosarLifeCycleStates/draft</LC-STATE-REF>
+                </LIFE-CYCLE-INFO>
+                <LIFE-CYCLE-INFO>
+                  <LC-OBJECT-REF BASE="ArTrace" DEST="TRACEABLE">SWS_CORE_13008</LC-OBJECT-REF>
+                  <LC-STATE-REF DEST="LIFE-CYCLE-STATE">/AUTOSAR/GenDef/LifeCycleStateDefinitionGroups/AutosarLifeCycleStates/draft</LC-STATE-REF>
+                </LIFE-CYCLE-INFO>
+                <LIFE-CYCLE-INFO>
+                  <LC-OBJECT-REF BASE="ArTrace" DEST="TRACEABLE">SWS_CORE_13009</LC-OBJECT-REF>
+                  <LC-STATE-REF DEST="LIFE-CYCLE-STATE">/AUTOSAR/GenDef/LifeCycleStateDefinitionGroups/AutosarLifeCycleStates/draft</LC-STATE-REF>
+                </LIFE-CYCLE-INFO>
+                <LIFE-CYCLE-INFO>
+                  <LC-OBJECT-REF BASE="ArTrace" DEST="TRACEABLE">SWS_CORE_13010</LC-OBJECT-REF>
+                  <LC-STATE-REF DEST="LIFE-CYCLE-STATE">/AUTOSAR/GenDef/LifeCycleStateDefinitionGroups/AutosarLifeCycleStates/draft</LC-STATE-REF>
+                </LIFE-CYCLE-INFO>
+                <LIFE-CYCLE-INFO>
+                  <LC-OBJECT-REF BASE="ArTrace" DEST="TRACEABLE">SWS_CORE_13011</LC-OBJECT-REF>
+                  <LC-STATE-REF DEST="LIFE-CYCLE-STATE">/AUTOSAR/GenDef/LifeCycleStateDefinitionGroups/AutosarLifeCycleStates/draft</LC-STATE-REF>
+                </LIFE-CYCLE-INFO>
+                <LIFE-CYCLE-INFO>
+                  <LC-OBJECT-REF BASE="ArTrace" DEST="TRACEABLE">SWS_CORE_13012</LC-OBJECT-REF>
+                  <LC-STATE-REF DEST="LIFE-CYCLE-STATE">/AUTOSAR/GenDef/LifeCycleStateDefinitionGroups/AutosarLifeCycleStates/draft</LC-STATE-REF>
+                </LIFE-CYCLE-INFO>
+                <LIFE-CYCLE-INFO>
+                  <LC-OBJECT-REF BASE="ArTrace" DEST="TRACEABLE">SWS_CORE_13013</LC-OBJECT-REF>
+                  <LC-STATE-REF DEST="LIFE-CYCLE-STATE">/AUTOSAR/GenDef/LifeCycleStateDefinitionGroups/AutosarLifeCycleStates/draft</LC-STATE-REF>
+                </LIFE-CYCLE-INFO>
+                <LIFE-CYCLE-INFO>
+                  <LC-OBJECT-REF BASE="ArTrace" DEST="TRACEABLE">SWS_CORE_13014</LC-OBJECT-REF>
+                  <LC-STATE-REF DEST="LIFE-CYCLE-STATE">/AUTOSAR/GenDef/LifeCycleStateDefinitionGroups/AutosarLifeCycleStates/draft</LC-STATE-REF>
+                </LIFE-CYCLE-INFO>
+                <LIFE-CYCLE-INFO>
+                  <LC-OBJECT-REF BASE="ArTrace" DEST="TRACEABLE">SWS_CORE_13015</LC-OBJECT-REF>
+                  <LC-STATE-REF DEST="LIFE-CYCLE-STATE">/AUTOSAR/GenDef/LifeCycleStateDefinitionGroups/AutosarLifeCycleStates/draft</LC-STATE-REF>
+                </LIFE-CYCLE-INFO>
+                <LIFE-CYCLE-INFO>
+                  <LC-OBJECT-REF BASE="ArTrace" DEST="TRACEABLE">SWS_CORE_13016</LC-OBJECT-REF>
+                  <LC-STATE-REF DEST="LIFE-CYCLE-STATE">/AUTOSAR/GenDef/LifeCycleStateDefinitionGroups/AutosarLifeCycleStates/draft</LC-STATE-REF>
+                </LIFE-CYCLE-INFO>
+                <LIFE-CYCLE-INFO>
+                  <LC-OBJECT-REF BASE="ArTrace" DEST="TRACEABLE">SWS_CORE_13017</LC-OBJECT-REF>
+                  <LC-STATE-REF DEST="LIFE-CYCLE-STATE">/AUTOSAR/GenDef/LifeCycleStateDefinitionGroups/AutosarLifeCycleStates/draft</LC-STATE-REF>
+                </LIFE-CYCLE-INFO>
+                <LIFE-CYCLE-INFO>
+                  <LC-OBJECT-REF BASE="ArTrace" DEST="TRACEABLE">SWS_CORE_13020</LC-OBJECT-REF>
+                  <LC-STATE-REF DEST="LIFE-CYCLE-STATE">/AUTOSAR/GenDef/LifeCycleStateDefinitionGroups/AutosarLifeCycleStates/draft</LC-STATE-REF>
+                </LIFE-CYCLE-INFO>
+                <LIFE-CYCLE-INFO>
+                  <LC-OBJECT-REF BASE="ArTrace" DEST="TRACEABLE">SWS_CORE_13021</LC-OBJECT-REF>
+                  <LC-STATE-REF DEST="LIFE-CYCLE-STATE">/AUTOSAR/GenDef/LifeCycleStateDefinitionGroups/AutosarLifeCycleStates/draft</LC-STATE-REF>
+                </LIFE-CYCLE-INFO>
+                <LIFE-CYCLE-INFO>
+                  <LC-OBJECT-REF BASE="ArTrace" DEST="TRACEABLE">SWS_CORE_13022</LC-OBJECT-REF>
+                  <LC-STATE-REF DEST="LIFE-CYCLE-STATE">/AUTOSAR/GenDef/LifeCycleStateDefinitionGroups/AutosarLifeCycleStates/draft</LC-STATE-REF>
+                </LIFE-CYCLE-INFO>
+                <LIFE-CYCLE-INFO>
+                  <LC-OBJECT-REF BASE="ArTrace" DEST="TRACEABLE">SWS_CORE_13023</LC-OBJECT-REF>
+                  <LC-STATE-REF DEST="LIFE-CYCLE-STATE">/AUTOSAR/GenDef/LifeCycleStateDefinitionGroups/AutosarLifeCycleStates/draft</LC-STATE-REF>
+                </LIFE-CYCLE-INFO>
+                <LIFE-CYCLE-INFO>
+                  <LC-OBJECT-REF BASE="ArTrace" DEST="TRACEABLE">SWS_CORE_13024</LC-OBJECT-REF>
+                  <LC-STATE-REF DEST="LIFE-CYCLE-STATE">/AUTOSAR/GenDef/LifeCycleStateDefinitionGroups/AutosarLifeCycleStates/draft</LC-STATE-REF>
+                </LIFE-CYCLE-INFO>
+                <LIFE-CYCLE-INFO>
+                  <LC-OBJECT-REF BASE="ArTrace" DEST="TRACEABLE">SWS_EM_02597</LC-OBJECT-REF>
+                  <LC-STATE-REF DEST="LIFE-CYCLE-STATE">/AUTOSAR/GenDef/LifeCycleStateDefinitionGroups/AutosarLifeCycleStates/draft</LC-STATE-REF>
+                </LIFE-CYCLE-INFO>
+                <LIFE-CYCLE-INFO>
+                  <LC-OBJECT-REF BASE="ArTrace" DEST="TRACEABLE">SWS_EM_02598</LC-OBJECT-REF>
+                  <LC-STATE-REF DEST="LIFE-CYCLE-STATE">/AUTOSAR/GenDef/LifeCycleStateDefinitionGroups/AutosarLifeCycleStates/draft</LC-STATE-REF>
+                </LIFE-CYCLE-INFO>
+                <LIFE-CYCLE-INFO>
+                  <LC-OBJECT-REF BASE="ArTrace" DEST="TRACEABLE">SWS_EM_02599</LC-OBJECT-REF>
+                  <LC-STATE-REF DEST="LIFE-CYCLE-STATE">/AUTOSAR/GenDef/LifeCycleStateDefinitionGroups/AutosarLifeCycleStates/draft</LC-STATE-REF>
+                </LIFE-CYCLE-INFO>
+                <LIFE-CYCLE-INFO>
+                  <LC-OBJECT-REF BASE="ArTrace" DEST="TRACEABLE">SWS_EM_02600</LC-OBJECT-REF>
+                  <LC-STATE-REF DEST="LIFE-CYCLE-STATE">/AUTOSAR/GenDef/LifeCycleStateDefinitionGroups/AutosarLifeCycleStates/draft</LC-STATE-REF>
+                </LIFE-CYCLE-INFO>
+                <LIFE-CYCLE-INFO>
+                  <LC-OBJECT-REF BASE="ArTrace" DEST="TRACEABLE">SWS_DM_02061</LC-OBJECT-REF>
+                  <LC-STATE-REF DEST="LIFE-CYCLE-STATE">/AUTOSAR/GenDef/LifeCycleStateDefinitionGroups/AutosarLifeCycleStates/draft</LC-STATE-REF>
+                </LIFE-CYCLE-INFO>
+                <LIFE-CYCLE-INFO>
+                  <LC-OBJECT-REF BASE="ArTrace" DEST="TRACEABLE">SWS_DM_02062</LC-OBJECT-REF>
+                  <LC-STATE-REF DEST="LIFE-CYCLE-STATE">/AUTOSAR/GenDef/LifeCycleStateDefinitionGroups/AutosarLifeCycleStates/draft</LC-STATE-REF>
+                </LIFE-CYCLE-INFO>
+                <LIFE-CYCLE-INFO>
+                  <LC-OBJECT-REF BASE="ArTrace" DEST="TRACEABLE">SWS_AIDSM_20000</LC-OBJECT-REF>
+                  <LC-STATE-REF DEST="LIFE-CYCLE-STATE">/AUTOSAR/GenDef/LifeCycleStateDefinitionGroups/AutosarLifeCycleStates/draft</LC-STATE-REF>
+                </LIFE-CYCLE-INFO>
+                <LIFE-CYCLE-INFO>
+                  <LC-OBJECT-REF BASE="ArTrace" DEST="TRACEABLE">SWS_PER_20028</LC-OBJECT-REF>
+                  <LC-STATE-REF DEST="LIFE-CYCLE-STATE">/AUTOSAR/GenDef/LifeCycleStateDefinitionGroups/AutosarLifeCycleStates/draft</LC-STATE-REF>
+                </LIFE-CYCLE-INFO>
+                <LIFE-CYCLE-INFO>
+                  <LC-OBJECT-REF BASE="ArTrace" DEST="TRACEABLE">SWS_PER_20029</LC-OBJECT-REF>
+                  <LC-STATE-REF DEST="LIFE-CYCLE-STATE">/AUTOSAR/GenDef/LifeCycleStateDefinitionGroups/AutosarLifeCycleStates/draft</LC-STATE-REF>
+                </LIFE-CYCLE-INFO>
+                <LIFE-CYCLE-INFO>
+                  <LC-OBJECT-REF BASE="ArTrace" DEST="TRACEABLE">SWS_PER_20030</LC-OBJECT-REF>
+                  <LC-STATE-REF DEST="LIFE-CYCLE-STATE">/AUTOSAR/GenDef/LifeCycleStateDefinitionGroups/AutosarLifeCycleStates/draft</LC-STATE-REF>
+                </LIFE-CYCLE-INFO>
+                <LIFE-CYCLE-INFO>
+                  <LC-OBJECT-REF BASE="ArTrace" DEST="TRACEABLE">SWS_SHWA_00576</LC-OBJECT-REF>
+                  <LC-STATE-REF DEST="LIFE-CYCLE-STATE">/AUTOSAR/GenDef/LifeCycleStateDefinitionGroups/AutosarLifeCycleStates/draft</LC-STATE-REF>
+                </LIFE-CYCLE-INFO>
+              </LIFE-CYCLE-INFOS>
+              <USED-LIFE-CYCLE-STATE-DEFINITION-GROUP-REF DEST="LIFE-CYCLE-STATE-DEFINITION-GROUP">/AUTOSAR/GenDef/LifeCycleStateDefinitionGroups/AutosarLifeCycleStates</USED-LIFE-CYCLE-STATE-DEFINITION-GROUP-REF>
+            </LIFE-CYCLE-INFO-SET>
+          </ELEMENTS>
+        </AR-PACKAGE>
+      </AR-PACKAGES>
+    </AR-PACKAGE>
+  </AR-PACKAGES>
+</AUTOSAR>

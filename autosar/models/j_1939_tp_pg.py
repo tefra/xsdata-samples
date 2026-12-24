@@ -6,6 +6,7 @@ from .boolean import Boolean
 from .i_pdu_subtypes_enum import IPduSubtypesEnum
 from .integer import Integer
 from .n_pdu_subtypes_enum import NPduSubtypesEnum
+from .positive_integer import PositiveInteger
 from .ref import Ref
 
 __NAMESPACE__ = "http://autosar.org/schema/r4.0"
@@ -39,6 +40,9 @@ class J1939TpPg:
         found in the NPdu class description. Nevertheless the
         J1939TpConnection must not reference a NPdu with this tpSdu
         reference.
+    :ivar tx_direct_pdu_priority: If configured, direct frames shall be
+        sent with this priority instead of the priority configured in
+        the CAN ID.
     :ivar s: Checksum calculated by the user's tool environment for an
         ArObject. May be used in an own tool environment to determine if
         an ArObject has changed. The checksum has no semantic meaning
@@ -90,6 +94,14 @@ class J1939TpPg:
         default=None,
         metadata={
             "name": "TP-SDU-REF",
+            "type": "Element",
+            "namespace": "http://autosar.org/schema/r4.0",
+        },
+    )
+    tx_direct_pdu_priority: PositiveInteger | None = field(
+        default=None,
+        metadata={
+            "name": "TX-DIRECT-PDU-PRIORITY",
             "type": "Element",
             "namespace": "http://autosar.org/schema/r4.0",
         },

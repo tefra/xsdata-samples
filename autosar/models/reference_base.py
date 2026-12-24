@@ -42,11 +42,11 @@ class ReferenceBase:
         a common ancestor package. Packages mentioned by
         ReferenceBase.globalInPackage are used in addition to the one in
         ReferenceBase.package.
-    :ivar global_elements:
+    :ivar global_elements: This attribute represents a meta-class for
+        which the global referencing is supported via this reference
+        base.
     :ivar package_ref: This association specifies the basis of all
-        relative references with the base equals shortLabel. This
-        association shall exist unless the value of baseIsThisPackage is
-        set to true.
+        relative references with the base equals shortLabel.
     :ivar s: Checksum calculated by the user's tool environment for an
         ArObject. May be used in an own tool environment to determine if
         an ArObject has changed. The checksum has no semantic meaning
@@ -158,12 +158,6 @@ class ReferenceBase:
 
     @dataclass(kw_only=True)
     class GlobalElements:
-        """
-        :ivar global_element: This attribute represents a meta-class for
-            which the global referencing is supported via this reference
-            base.
-        """
-
         global_element: list[ReferrableSubtypesEnum] = field(
             default_factory=list,
             metadata={

@@ -57,7 +57,10 @@ class HwType:
         Values). These are not intended as documentation but are mere
         design notes.
     :ivar variation_point: This element was generated/modified due to an
-        atpVariation stereotype.
+        atpVariation stereotype. Applicable for: ARPackage.element Not
+        Applicable for:
+        DiagnosticMasterToSlaveEventMappingSet.masterToSlaveEventMapping
+        Not Applicable for: FlexrayArTpChannel.pduPool
     :ivar hw_type_ref: This association is used to assign an optional
         HwType which contains the common attribute values for all
         occurences of this HwDescriptionEntity. Note that HwTypes can
@@ -66,9 +69,7 @@ class HwType:
     :ivar hw_category_refs: One of the associations representing one
         particular category of the hardware entity.
     :ivar hw_attribute_values: This aggregation represents a particular
-        hardware attribute value. The upper multiplicity of this role
-        has been increased to * due to resolving an atpVariation
-        stereotype. The previous value was -1.
+        hardware attribute value.
     :ivar s: Checksum calculated by the user's tool environment for an
         ArObject. May be used in an own tool environment to determine if
         an ArObject has changed. The checksum has no semantic meaning

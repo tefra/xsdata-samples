@@ -11,10 +11,15 @@ class SwServiceImplPolicyEnumSimple(StrEnum):
     :cvar INLINE_CONDITIONAL: The service (in AUTOSAR: BswModuleEntry)
         is implemented in a way that it either resolves to an inline
         function or to a standard function depending on conditions set
-        at a later point in time. This could be handled by using the
-        AUTOSAR compiler abstraction macros (INLINE, LOCAL_INLINE)
-        and/or by further compiler switches depending on ECU
-        configuration values.
+        at a later point in time. The following two values are
+        standardized (to be used for code sections only and exclusively
+        to each other): * INLINE - The code section is declared with the
+        keyword "inline". * LOCAL_INLINE  - The code section is declared
+        with the keyword "static inline". In both cases (INLINE and
+        LOCAL_INLINE) the inline expansion depends on the compiler.
+        Depending on this, the code section either corresponds to an
+        actual section in memory or is put into the section of the
+        caller.
     :cvar MACRO: macro service definition.
     :cvar STANDARD: Standard service and default value, if nothing is
         defined.

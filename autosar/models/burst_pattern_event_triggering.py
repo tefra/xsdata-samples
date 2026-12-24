@@ -28,10 +28,10 @@ __NAMESPACE__ = "http://autosar.org/schema/r4.0"
 @dataclass(kw_only=True)
 class BurstPatternEventTriggering:
     """
-    A BurstPatternEventTriggering describes the maximum number of
-    occurrences of the same event in a given time interval.
+    Describes the maximum number of occurrences of the same event in a
+    given time interval.
 
-    This is typically used to model a worst case activation scenario.
+    Typically used to model a worst case activation scenario.
 
     :ivar short_name: This specifies an identifying shortName for the
         object. It needs to be unique within its context and is intended
@@ -58,32 +58,42 @@ class BurstPatternEventTriggering:
         defining a model element (e.g. the ECU Configuration Parameter
         Values). These are not intended as documentation but are mere
         design notes.
-    :ivar trace_refs: This assocation represents the ability to trace to
-        upstream requirements / constraints. This supports for example
-        the bottom up tracing ProjectObjectives &lt;- MainRequirements
-        &lt;- Features &lt;- RequirementSpecs &lt;- BSW/AI
+    :ivar trace_refs: This association represents the ability to trace
+        to upstream requirements / constraints. This supports for
+        example  the bottom up tracing ProjectObjectives &lt;-
+        MainRequirements &lt;- Features &lt;- RequirementSpecs &lt;-
+        BSW/AI
     :ivar timing_condition_ref: A timing condition the timing constraint
         depends on. In other words it specifies the condition the timing
         constraint holds.
     :ivar variation_point: This element was generated/modified due to an
-        atpVariation stereotype.
+        atpVariation stereotype. Applicable for:
+        TimingExtension.timingGuarantee Applicable for:
+        TimingExtension.timingRequirement
     :ivar event_ref: The referenced timing event
     :ivar max_number_of_occurrences: The maximum number of event
-        occurrences within the given time interval.
-    :ivar minimum_inter_arrival_time: The parameter "Minimum Inter-
-        Arrival Time" specifies the minimum distance between subsequent
-        occurrences of the event within the given time interval.
-    :ivar pattern_jitter: The optional parameter "Pattern Jitter"
-        specifies the deviation of the time interval's starting point
-        from the beginning of the given period. This parameter is only
-        applicable in conjunction with the parameter "Pattern Period".
-    :ivar pattern_length: The parameter "Pattern Length" specifies the
-        duration of the time interval within which the event repeatedly
-        occurs. The event occurs at arbitrary points in time within the
-        given time interval.
-    :ivar pattern_period: The optional parameter "Pattern Period"
-        specifies the time distance between the beginnings of subsequent
-        repetitions of the given burst pattern.
+        occurrences within the given time interval. The event may never
+        occur, or may occur N times between 1 and
+        [ARMetaClassRole{maxNumberOfOccurrences}{BurstPatternEventTriggering}].
+        If the parameter
+        [ARMetaClassRole{minNumberOfOccurrences}{BurstPatternEventTriggering}]
+        is specified then the event occurs at least the number of times
+        specified by
+        [ARMetaClassRole{minNumberOfOccurrences}{BurstPatternEventTriggering}]
+        and at maximum by
+        [ARMetaClassRole{maxNumberOfOccurrences}{BurstPatternEventTriggering}].
+    :ivar minimum_inter_arrival_time: Specifies the minimum distance
+        between subsequent occurrences of the event within the given
+        time interval.
+    :ivar pattern_jitter: The maximum deviation of the time interval's
+        starting point from the beginning of the given period. This
+        parameter is only applicable in conjunction with the parameter
+        [ARMetaClassRole{patternPeriod}{BurstPatternEventTriggering}]
+    :ivar pattern_length: The duration of the time interval within which
+        the event repeatedly occurs. The event occurs at arbitrary
+        points in time within the given time interval.
+    :ivar pattern_period: The time distance between the beginnings of
+        subsequent repetitions of the given burst pattern.
     :ivar min_number_of_occurrences: The minimum number of event
         occurrences within the given time interval.
     :ivar s: Checksum calculated by the user's tool environment for an

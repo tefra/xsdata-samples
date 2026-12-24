@@ -56,7 +56,10 @@ class SystemSignalGroup:
         Values). These are not intended as documentation but are mere
         design notes.
     :ivar variation_point: This element was generated/modified due to an
-        atpVariation stereotype.
+        atpVariation stereotype. Applicable for: ARPackage.element Not
+        Applicable for:
+        DiagnosticMasterToSlaveEventMappingSet.masterToSlaveEventMapping
+        Not Applicable for: FlexrayArTpChannel.pduPool
     :ivar system_signal_refs: Reference to a set of SystemSignals that
         shall always be kept together.
     :ivar transforming_system_signal_ref: Optional reference to the

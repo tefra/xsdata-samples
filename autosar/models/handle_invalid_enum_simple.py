@@ -9,7 +9,8 @@ class HandleInvalidEnumSimple(StrEnum):
     """
     :cvar DONT_INVALIDATE: Invalidation is switched off.
     :cvar EXTERNAL_REPLACEMENT: Replace a received invalidValue. The
-        replacement value is sourced from the externalReplacement.
+        replacement value is sourced from the aggregation in the role
+        replaceWith.
     :cvar KEEP: The application software is supposed to  handle signal
         invalidation on RTE API level either by DataReceiveErrorEvent or
         check of error code on read access.

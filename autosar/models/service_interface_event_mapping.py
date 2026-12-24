@@ -6,6 +6,7 @@ from .admin_data import (
     AdminData,
     Annotation,
     DocumentationBlock,
+    VariationPoint,
 )
 from .category_string import CategoryString
 from .identifier import Identifier
@@ -52,6 +53,11 @@ class ServiceInterfaceEventMapping:
         defining a model element (e.g. the ECU Configuration Parameter
         Values). These are not intended as documentation but are mere
         design notes.
+    :ivar variation_point: This element was generated/modified due to an
+        atpVariation stereotype. Applicable for: ARPackage.element Not
+        Applicable for:
+        DiagnosticMasterToSlaveEventMappingSet.masterToSlaveEventMapping
+        Not Applicable for: FlexrayArTpChannel.pduPool
     :ivar source_event_ref: Reference to an event that is contained in
         the source ServiceInterface.
     :ivar target_event_ref: Reference to an event that is contained in
@@ -149,6 +155,14 @@ class ServiceInterfaceEventMapping:
         default=None,
         metadata={
             "name": "ANNOTATIONS",
+            "type": "Element",
+            "namespace": "http://autosar.org/schema/r4.0",
+        },
+    )
+    variation_point: VariationPoint | None = field(
+        default=None,
+        metadata={
+            "name": "VARIATION-POINT",
             "type": "Element",
             "namespace": "http://autosar.org/schema/r4.0",
         },

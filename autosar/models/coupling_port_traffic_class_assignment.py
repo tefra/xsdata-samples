@@ -19,9 +19,9 @@ class CouplingPortTrafficClassAssignment:
         for humans but even more for technical reference.
     :ivar short_name_fragments: This specifies how the
         Referrable.shortName is composed of several shortNameFragments.
-    :ivar prioritys:
+    :ivar prioritys: Defines a priority which is mapped onto a Traffic
+        Class.
     :ivar traffic_class: Defines the Traffic Class which is assigned.
-        range: 0-7
     :ivar s: Checksum calculated by the user's tool environment for an
         ArObject. May be used in an own tool environment to determine if
         an ArObject has changed. The checksum has no semantic meaning
@@ -99,17 +99,11 @@ class CouplingPortTrafficClassAssignment:
 
     @dataclass(kw_only=True)
     class Prioritys:
-        """
-        :ivar priority: Defines a priority which is mapped onto a
-            Traffic Class.
-        """
-
         priority: list[PositiveInteger] = field(
             default_factory=list,
             metadata={
                 "name": "PRIORITY",
                 "type": "Element",
                 "namespace": "http://autosar.org/schema/r4.0",
-                "max_occurs": 8,
             },
         )

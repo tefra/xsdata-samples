@@ -8,6 +8,7 @@ from .admin_data import (
     DocumentationBlock,
     VariationPoint,
 )
+from .boolean import Boolean
 from .category_string import CategoryString
 from .crypto_service_primitive_subtypes_enum import (
     CryptoServicePrimitiveSubtypesEnum,
@@ -54,13 +55,19 @@ class TlsCryptoServiceMapping:
         Values). These are not intended as documentation but are mere
         design notes.
     :ivar variation_point: This element was generated/modified due to an
-        atpVariation stereotype.
+        atpVariation stereotype. Applicable for:
+        SystemMapping.cryptoServiceMapping
     :ivar key_exchange_refs: This reference identifies the shared(i.e.
         applicable for each of the aggregated cipher suites) crypto
         service primitive for the execution of key exchange during the
         handshake phase.
     :ivar tls_cipher_suites: This aggregation represents the collection
         of supported cipher suites.
+    :ivar use_client_authentication_request: Defines if client
+        authentication shall be applied for this TLS connection.
+    :ivar use_security_extension_record_size_limit: Defines if the
+        security extension for max_fragment_length shall be supported as
+        defined in IETF RFC 8449, chapter 4.1.
     :ivar s: Checksum calculated by the user's tool environment for an
         ArObject. May be used in an own tool environment to determine if
         an ArObject has changed. The checksum has no semantic meaning
@@ -178,6 +185,22 @@ class TlsCryptoServiceMapping:
         default=None,
         metadata={
             "name": "TLS-CIPHER-SUITES",
+            "type": "Element",
+            "namespace": "http://autosar.org/schema/r4.0",
+        },
+    )
+    use_client_authentication_request: Boolean | None = field(
+        default=None,
+        metadata={
+            "name": "USE-CLIENT-AUTHENTICATION-REQUEST",
+            "type": "Element",
+            "namespace": "http://autosar.org/schema/r4.0",
+        },
+    )
+    use_security_extension_record_size_limit: Boolean | None = field(
+        default=None,
+        metadata={
+            "name": "USE-SECURITY-EXTENSION-RECORD-SIZE-LIMIT",
             "type": "Element",
             "namespace": "http://autosar.org/schema/r4.0",
         },

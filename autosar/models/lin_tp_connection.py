@@ -49,7 +49,9 @@ class LinTpConnection:
         protocol data unit (FF N_PDU) shall be encoded as Consecutive
         Frames network protocol data units (CF N_PDUs).
     :ivar drop_not_requested_nad: Configures if TP Frames of not
-        requested LIN-Slaves are dropped or not.
+        requested LIN-Slaves are dropped or not. Please note that this
+        attribute is replaced by LinTpNode.dropNotRequestedNad and shall
+        no longer be used.
     :ivar flow_control_ref: Reference to the  Flow Control NPdu. The
         Flow Control network protocol data unit (FC N_PDU) is identified
         by the Flow Control protocol control information (FC N_PCI). The
@@ -66,11 +68,17 @@ class LinTpConnection:
     :ivar lin_tp_n_sdu_ref: Reference to the IPdu that is segmented by
         the Transport Protocol.
     :ivar max_number_of_resp_pending_frames: Configures the maximum
-        number of allowed response pending frames.
+        number of allowed response pending frames. Please note that this
+        attribute is replaced by LinTpNode.maxNumberOfRespPendingFrames
+        and shall no longer be used.
     :ivar multicast_ref: TP address for 1:n connections.
     :ivar p_2_max: After reception of a response pending frame the P2
-        timeout counter is reloaded with the timeout time P2max.
-    :ivar p_2_timing: P2 timeout observation parameter.
+        timeout counter is reloaded with the timeout time P2max. Please
+        note that this attribute is replaced by LinTpNode.p2Max and
+        shall no longer be used.
+    :ivar p_2_timing: P2 timeout observation parameter. Please note that
+        this attribute is replaced by LinTpNode.p2Timing and shall no
+        longer be used.
     :ivar receiver_refs: The target of the TP connection.
     :ivar timeout_as: Time for transmission of the LIN frame (any N-PDU)
         on the sender side. Specified in seconds.
@@ -83,7 +91,8 @@ class LinTpConnection:
         N-PDU until the transmit request of the next CF N-PDU.
     :ivar transmitter_ref: The source of the TP connection.
     :ivar variation_point: This element was generated/modified due to an
-        atpVariation stereotype.
+        atpVariation stereotype. Applicable for:
+        LinTpConfig.tpConnection
     :ivar s: Checksum calculated by the user's tool environment for an
         ArObject. May be used in an own tool environment to determine if
         an ArObject has changed. The checksum has no semantic meaning

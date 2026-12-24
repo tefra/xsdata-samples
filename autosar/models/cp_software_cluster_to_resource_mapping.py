@@ -60,7 +60,9 @@ class CpSoftwareClusterToResourceMapping:
     :ivar service_resource_ref: Service resource for which the mapping
         applies.
     :ivar variation_point: This element was generated/modified due to an
-        atpVariation stereotype.
+        atpVariation stereotype. Applicable for:
+        CpSoftwareClusterMappingSet.softwareClusterToResourceMapping
+        Applicable for: SystemMapping.softwareClusterToResourceMapping
     :ivar s: Checksum calculated by the user's tool environment for an
         ArObject. May be used in an own tool environment to determine if
         an ArObject has changed. The checksum has no semantic meaning

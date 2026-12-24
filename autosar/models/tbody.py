@@ -15,9 +15,7 @@ class Tbody:
 
     Such a part can be the table head, the table body or the table foot.
 
-    :ivar row: This is a particular row in a table. The upper
-        multiplicity of this role has been increased to * due to
-        resolving an atpVariation stereotype. The previous value was -1.
+    :ivar row: This is a particular row in a table.
     :ivar s: Checksum calculated by the user's tool environment for an
         ArObject. May be used in an own tool environment to determine if
         an ArObject has changed. The checksum has no semantic meaning

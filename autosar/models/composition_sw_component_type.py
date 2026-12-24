@@ -25,6 +25,9 @@ from .multi_language_overview_paragraph import MultiLanguageOverviewParagraph
 from .multilanguage_long_name import MultilanguageLongName
 from .p_port_prototype import PPortPrototype
 from .pass_through_sw_connector import PassThroughSwConnector
+from .physical_dimension_mapping_set_subtypes_enum import (
+    PhysicalDimensionMappingSetSubtypesEnum,
+)
 from .port_group import PortGroup
 from .pr_port_prototype import PrPortPrototype
 from .r_port_prototype import RPortPrototype
@@ -32,6 +35,9 @@ from .ref import Ref
 from .short_name_fragment import ShortNameFragment
 from .string import String
 from .sw_component_documentation import SwComponentDocumentation
+from .sw_component_mapping_constraints_subtypes_enum import (
+    SwComponentMappingConstraintsSubtypesEnum,
+)
 from .sw_component_prototype import SwComponentPrototype
 from .unit_group_subtypes_enum import UnitGroupSubtypesEnum
 
@@ -41,12 +47,14 @@ __NAMESPACE__ = "http://autosar.org/schema/r4.0"
 @dataclass(kw_only=True)
 class CompositionSwComponentType:
     """
-    A CompositionSwComponentType aggregates SwComponentPrototypes (that in
-    turn are typed by SwComponentTypes) as well as SwConnectors for
-    primarily connecting SwComponentPrototypes among each others and
-    towards the surface of the CompositionSwComponentType.
+    A [ARTechTerm{CompositionSwComponentType}] aggregates
+    [ARMetaClass{SwComponentPrototype}]s (that in turn are typed by
+    [ARMetaClass{SwComponentType}])s as well as [ARMetaClass{SwConnector}]s
+    for primarily connecting [ARMetaClass{SwComponentPrototype}]s among
+    each others and towards the surface of the
+    [ARTechTerm{CompositionSwComponentType}].
 
-    By this means hierarchical structures of software-components can be
+    By this means, a hierarchical structures of software-components can be
     created.
 
     :ivar short_name: This specifies an identifying shortName for the
@@ -75,9 +83,12 @@ class CompositionSwComponentType:
         Values). These are not intended as documentation but are mere
         design notes.
     :ivar variation_point: This element was generated/modified due to an
-        atpVariation stereotype.
+        atpVariation stereotype. Applicable for: ARPackage.element Not
+        Applicable for:
+        DiagnosticMasterToSlaveEventMappingSet.masterToSlaveEventMapping
+        Not Applicable for: FlexrayArTpChannel.pduPool
     :ivar blueprint_policys: This role indicates whether the
-        blueprintable element will be modifiable or not motifiable.
+        blueprintable element will be modifiable or not modifiable.
     :ivar short_name_pattern: This attribute represents the pattern
         which shall be used to build the shortName of the derived
         elements. As of now it is modeled as a String.  In general it
@@ -88,79 +99,91 @@ class CompositionSwComponentType:
         as it applies to Identifier and CIdentifier (shortName, symbol
         etc.)
     :ivar sw_component_documentations: This adds a documentation to the
-        SwComponentType. The upper multiplicity of this role has been
-        increased to * due to resolving an atpVariation stereotype. The
-        previous value was 1.
+        [ARTechTerm{SwComponentType}]. The upper multiplicity of this
+        role has been increased to * due to resolving an atpVariation
+        stereotype. The previous value was 1.
     :ivar consistency_needss: This represents the collection of
-        ConsistencyNeeds owned by the enclosing SwComponentType. The
-        upper multiplicity of this role has been increased to * due to
-        resolving an atpVariation stereotype. The previous value was -1.
-    :ivar ports: The PortPrototypes through which this SwComponentType
-        can communicate. The aggregation of PortPrototype is subject to
-        variability with the purpose to support the conditional
-        existence of PortPrototypes. The upper multiplicity of this role
-        has been increased to * due to resolving an atpVariation
-        stereotype. The previous value was -1.
-    :ivar port_groups: A port group being part of this component. The
-        upper multiplicity of this role has been increased to * due to
-        resolving an atpVariation stereotype. The previous value was -1.
+        [ARMetaClass{ConsistencyNeeds}] owned by the enclosing
+        [ARTechTerm{SwComponentType}].
+    :ivar ports: The [ARMetaClass{PortPrototype}]s through which this
+        [ARTechTerm{SwComponentType}] can communicate. The aggregation
+        of [ARMetaClass{PortPrototype}] is subject to variability with
+        the purpose to support the conditional existence of
+        [ARMetaClass{PortPrototype}]s.
+    :ivar port_groups: A port group being part of this component.
+    :ivar swc_mapping_constraint_refs: Reference to constraints that are
+        valid for this SwComponentType.
     :ivar unit_group_refs: This allows for the specification of which
-        UnitGroups are relevant in the context of referencing
-        SwComponentType.
-    :ivar components: @RESTRICT_TO_STANDARD:CP! The instantiated
+        [ARMetaClass{UnitGroup}]s are relevant in the context of
+        referencing [ARTechTerm{SwComponentType}].
+    :ivar components: '''begin restrict to CP''' The instantiated
         components that are part of this composition. The aggregation of
-        SwComponentPrototype is subject to variability with the purpose
-        to support the conditional existence of a SwComponentPrototype.
-        Please be aware: if the conditional existence of
-        SwComponentPrototypes is resolved post-build the deselected
-        SwComponentPrototypes are still contained in the ECUs build but
-        the instances are inactive in in that they are not scheduled by
-        the RTE. The aggregation is marked as atpSplitable in order to
-        allow the addition of service components to the ECU extract
-        during the ECU integration. The use case for having 0 components
-        owned by the CompositionSwComponentType could be to deliver an
-        empty CompositionSwComponentType to e.g. a supplier for filling
-        the internal structure. @END_RESTRICT_TO_STANDARD!
-        @RESTRICT_TO_STANDARD:AP! The instantiated components that are
-        part of this composition. @END_RESTRICT_TO_STANDARD! The upper
-        multiplicity of this role has been increased to * due to
-        resolving an atpVariation stereotype. The previous value was -1.
-    :ivar connectors: SwConnectors have the principal ability to
-        establish a connection among PortPrototypes. They can have many
-        roles in the context of a CompositionSwComponentType. Details
-        are refined by subclasses. The aggregation of SwConnectors is
-        subject to variability with the purpose to support variant data
-        flow. @RESTRICT_TO_STANDARD:CP:AP! The aggregation is marked as
-        atpSplitable in order to allow the extension of the ECU extract
-        with AssemblySwConnectors between ApplicationSwComponentTypes
-        and ServiceSwComponentTypes during the ECU integration.
-        @END_RESTRICT_TO_STANDARD! The upper multiplicity of this role
-        has been increased to * due to resolving an atpVariation
-        stereotype. The previous value was -1.
+        [ARMetaClass{SwComponentPrototype}] is subject to variability
+        with the purpose to support the conditional existence of a
+        [ARMetaClass{SwComponentPrototype}]. Please be aware: if the
+        conditional existence of [ARMetaClass{SwComponentPrototype}]s is
+        resolved post-build, the deselected
+        [ARMetaClass{SwComponentPrototype}]s are still contained in the
+        ECUs build but the instances are inactive in that they are not
+        scheduled by the RTE. The aggregation is marked as atpSplitable
+        in order to allow the addition of service components to the ECU
+        extract during the ECU integration. The use case for having 0
+        components owned by the
+        [ARMetaClass{CompositionSwComponentType}] could be to deliver an
+        empty [ARMetaClass{CompositionSwComponentType}] to e.g. a
+        supplier for filling the internal structure. '''end restrict to
+        CP''' '''begin restrict to AP''' The instantiated components
+        that are part of this composition. '''end restrict to AP'''
+    :ivar connectors: [ARMetaClass{SwConnector}]s have the principal
+        ability to establish a connection among
+        [ARMetaClass{PortPrototype}]s. They can have many roles in the
+        context of a [ARMetaClass{CompositionSwComponentType}]. Details
+        are refined by subclasses. The aggregation of
+        [ARMetaClass{SwConnector}]s is subject to variability with the
+        purpose to support variant data flow. '''begin restrict to CP
+        AP''' The aggregation is marked as atpSplitable in order to
+        allow the extension of the ECU extract with
+        [ARMetaClass{AssemblySwConnector}]s between
+        [ARMetaClass{ApplicationSwComponentType}]s and
+        [ARMetaClass{ServiceSwComponentType}]s during the ECU
+        integration. '''end restrict to CP AP'''
     :ivar constant_value_mapping_refs: Reference to the
-        ConstantSpecificationMapping to be applied for initValues of
-        PPortComSpecs and RPortComSpec.
-    :ivar data_type_mapping_refs: @RESTRICT_TO_STANDARD:CP! Reference to
-        the DataTypeMapping to be applied for the used
-        ApplicationDataTypes in PortInterfaces. Background: when
-        developing subsystems it may happen that ApplicationDataTypes
-        are used on the surface of CompositionSwComponentTypes. In this
-        case it would be reasonable to be able to also provide the
-        intended mapping to the ImplementationDataTypes. However, this
-        mapping shall be informal and not technically binding for the
-        implementors mainly because the RTE generator is not concerned
-        about the CompositionSwComponentTypes. Rationale: if the mapping
-        of ApplicationDataTypes on the delegated and inner PortPrototype
-        matches then the mapping to ImplementationDataTypes is not
-        impacting compatibility. @END_RESTRICT_TO_STANDARD!
-        @RESTRICT_TO_STANDARD:AP! Reference to the DataTypeMapping to be
-        applied for the used ApplicationDataTypes in ServiceInterfaces.
-        @END_RESTRICT_TO_STANDARD!
+        [ARMetaClass{ConstantSpecificationMapping}] to be applied for
+        initValues of  [ARMetaClass{PPortComSpec}]s and
+        [ARMetaClass{RPortComSpec}].
+    :ivar data_type_mapping_refs: '''begin restrict to CP''' Reference
+        to the [ARMetaClass{DataTypeMappingSet}] to be applied for the
+        used  [ARMetaClass{ApplicationDataType}]s in
+        [ARMetaClass{PortInterface}]s. Background: when developing
+        subsystems it may happen that
+        [ARMetaClass{ApplicationDataType}]s are used on the surface of
+        [ARMetaClass{CompositionSwComponentType}]s. In this case it
+        would be reasonable to be able to also provide the intended
+        mapping to the [ARMetaClass{ImplementationDataType}]s. However,
+        this mapping shall be informal and not technically binding for
+        the implementors mainly because the RTE generator is not
+        concerned about the [ARMetaClass{CompositionSwComponentType}]s.
+        Rationale: if the mapping of [ARMetaClass{ApplicationDataType}]s
+        on the delegated and inner [ARMetaClass{PortPrototype}] matches
+        then the mapping to [ARMetaClass{ImplementationDataType}]s is
+        not impacting compatibility. '''end restrict to CP''' '''begin
+        restrict to AP''' Reference to the
+        [ARMetaClass{DataTypeMapping}] to be applied for the used
+        [ARMetaClass{ApplicationDataType}]s in
+        [ARMetaClass{ServiceInterface}]s. '''end restrict to AP'''
     :ivar instantiation_rte_event_propss: This allows to define
         instantiation specific properties for RTE Events, in particular
-        for instance specific scheduling. The upper multiplicity of this
-        role has been increased to * due to resolving an atpVariation
-        stereotype. The previous value was -1.
+        for instance specific scheduling.
+    :ivar physical_dimension_mapping_ref: This reference identifies the
+        [ARMetaClass{PhysicalDimensionMappingSet}] that is applicable in
+        the context of the enclosing
+        [ARMetaClass{CompositionSwComponentType}]. The
+        [ARMetaClass{PhysicalDimensionMapping}]s contained in the
+        [ARMetaClass{PhysicalDimensionMappingSet}] shall be taken into
+        account for the assessment of the compatibility of
+        [ARMetaClass{PhysicalDimension}]s in the context of creation of
+        a [ARMetaClass{PortInterfaceMapping}] in the scope of the
+        [ARMetaClass{CompositionSwComponentType}].
     :ivar s: Checksum calculated by the user's tool environment for an
         ArObject. May be used in an own tool environment to determine if
         an ArObject has changed. The checksum has no semantic meaning
@@ -320,6 +343,16 @@ class CompositionSwComponentType:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
+    swc_mapping_constraint_refs: (
+        CompositionSwComponentType.SwcMappingConstraintRefs | None
+    ) = field(
+        default=None,
+        metadata={
+            "name": "SWC-MAPPING-CONSTRAINT-REFS",
+            "type": "Element",
+            "namespace": "http://autosar.org/schema/r4.0",
+        },
+    )
     unit_group_refs: CompositionSwComponentType.UnitGroupRefs | None = field(
         default=None,
         metadata={
@@ -370,6 +403,16 @@ class CompositionSwComponentType:
         default=None,
         metadata={
             "name": "INSTANTIATION-RTE-EVENT-PROPSS",
+            "type": "Element",
+            "namespace": "http://autosar.org/schema/r4.0",
+        },
+    )
+    physical_dimension_mapping_ref: (
+        CompositionSwComponentType.PhysicalDimensionMappingRef | None
+    ) = field(
+        default=None,
+        metadata={
+            "name": "PHYSICAL-DIMENSION-MAPPING-REF",
             "type": "Element",
             "namespace": "http://autosar.org/schema/r4.0",
         },
@@ -509,6 +552,28 @@ class CompositionSwComponentType:
         )
 
     @dataclass(kw_only=True)
+    class SwcMappingConstraintRefs:
+        swc_mapping_constraint_ref: list[
+            CompositionSwComponentType.SwcMappingConstraintRefs.SwcMappingConstraintRef
+        ] = field(
+            default_factory=list,
+            metadata={
+                "name": "SWC-MAPPING-CONSTRAINT-REF",
+                "type": "Element",
+                "namespace": "http://autosar.org/schema/r4.0",
+            },
+        )
+
+        @dataclass(kw_only=True)
+        class SwcMappingConstraintRef(Ref):
+            dest: SwComponentMappingConstraintsSubtypesEnum = field(
+                metadata={
+                    "name": "DEST",
+                    "type": "Attribute",
+                }
+            )
+
+    @dataclass(kw_only=True)
     class UnitGroupRefs:
         unit_group_ref: list[
             CompositionSwComponentType.UnitGroupRefs.UnitGroupRef
@@ -623,4 +688,13 @@ class CompositionSwComponentType:
                 "type": "Element",
                 "namespace": "http://autosar.org/schema/r4.0",
             },
+        )
+
+    @dataclass(kw_only=True)
+    class PhysicalDimensionMappingRef(Ref):
+        dest: PhysicalDimensionMappingSetSubtypesEnum = field(
+            metadata={
+                "name": "DEST",
+                "type": "Attribute",
+            }
         )

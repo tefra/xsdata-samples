@@ -63,7 +63,8 @@ class MeasuredStackUsage:
     :ivar software_context: Contains details about the software context
         this stack usage is provided for.
     :ivar variation_point: This element was generated/modified due to an
-        atpVariation stereotype.
+        atpVariation stereotype. Applicable for:
+        ResourceConsumption.stackUsage
     :ivar average_memory_consumption: The average stack usage measured.
         Unit: byte.
     :ivar maximum_memory_consumption: The maximum stack usage measured.

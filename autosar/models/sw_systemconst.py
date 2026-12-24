@@ -55,11 +55,16 @@ class SwSystemconst:
         Values). These are not intended as documentation but are mere
         design notes.
     :ivar variation_point: This element was generated/modified due to an
-        atpVariation stereotype.
-    :ivar sw_data_def_props: This denotes the data defintion properties
+        atpVariation stereotype. Applicable for: ARPackage.element Not
+        Applicable for:
+        DiagnosticMasterToSlaveEventMappingSet.masterToSlaveEventMapping
+        Not Applicable for: FlexrayArTpChannel.pduPool
+    :ivar sw_data_def_props: This denotes the data definition properties
         of the system constant. This supports to express the limits and
         optionally a conversion within the internal to physical values
-        by a compu method.
+        by a compu method. This aggregation contains a variation point
+        although it is not variant. Therefore, this variation point
+        shall not exist in models. See constr_2638.
     :ivar s: Checksum calculated by the user's tool environment for an
         ArObject. May be used in an own tool environment to determine if
         an ArObject has changed. The checksum has no semantic meaning

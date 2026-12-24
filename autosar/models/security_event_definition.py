@@ -13,6 +13,9 @@ from .identifier import Identifier
 from .multi_language_overview_paragraph import MultiLanguageOverviewParagraph
 from .multilanguage_long_name import MultilanguageLongName
 from .positive_integer import PositiveInteger
+from .security_event_context_data_definition_ref_conditional import (
+    SecurityEventContextDataDefinitionRefConditional,
+)
 from .short_name_fragment import ShortNameFragment
 from .symbol_props import SymbolProps
 
@@ -51,13 +54,21 @@ class SecurityEventDefinition:
         Values). These are not intended as documentation but are mere
         design notes.
     :ivar variation_point: This element was generated/modified due to an
-        atpVariation stereotype.
+        atpVariation stereotype. Applicable for: ARPackage.element Not
+        Applicable for:
+        DiagnosticMasterToSlaveEventMappingSet.masterToSlaveEventMapping
+        Not Applicable for: FlexrayArTpChannel.pduPool
     :ivar event_symbol_name: This aggregation defines optionally an
         alternative EventName for the SecurityEventDefinition in case
         there is a collision of shortNames.
     :ivar id: This attribute represents the numerical identification of
         the defined security event. The identification shall be unique
         within the scope of the IDS.
+    :ivar security_event_context_data_definitions: Definition of
+        additional context data that is reported with the security event
+        in order to better support the analysis of a possible security
+        threat. This property was modified due to atpVariation
+        (DirectedAssociationPattern).
     :ivar s: Checksum calculated by the user's tool environment for an
         ArObject. May be used in an own tool environment to determine if
         an ArObject has changed. The checksum has no semantic meaning
@@ -179,6 +190,16 @@ class SecurityEventDefinition:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
+    security_event_context_data_definitions: (
+        SecurityEventDefinition.SecurityEventContextDataDefinitions | None
+    ) = field(
+        default=None,
+        metadata={
+            "name": "SECURITY-EVENT-CONTEXT-DATA-DEFINITIONS",
+            "type": "Element",
+            "namespace": "http://autosar.org/schema/r4.0",
+        },
+    )
     s: str | None = field(
         default=None,
         metadata={
@@ -219,6 +240,19 @@ class SecurityEventDefinition:
             default_factory=list,
             metadata={
                 "name": "ANNOTATION",
+                "type": "Element",
+                "namespace": "http://autosar.org/schema/r4.0",
+            },
+        )
+
+    @dataclass(kw_only=True)
+    class SecurityEventContextDataDefinitions:
+        security_event_context_data_definition_ref_conditional: list[
+            SecurityEventContextDataDefinitionRefConditional
+        ] = field(
+            default_factory=list,
+            metadata={
+                "name": "SECURITY-EVENT-CONTEXT-DATA-DEFINITION-REF-CONDITIONAL",
                 "type": "Element",
                 "namespace": "http://autosar.org/schema/r4.0",
             },

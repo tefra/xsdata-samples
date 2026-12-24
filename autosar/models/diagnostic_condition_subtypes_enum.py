@@ -1,0 +1,12 @@
+from __future__ import annotations
+
+from enum import StrEnum
+
+__NAMESPACE__ = "http://autosar.org/schema/r4.0"
+
+
+class DiagnosticConditionSubtypesEnum(StrEnum):
+    DIAGNOSTIC_CLEAR_CONDITION = "DIAGNOSTIC-CLEAR-CONDITION"
+    DIAGNOSTIC_CONDITION = "DIAGNOSTIC-CONDITION"
+    DIAGNOSTIC_ENABLE_CONDITION = "DIAGNOSTIC-ENABLE-CONDITION"
+    DIAGNOSTIC_STORAGE_CONDITION = "DIAGNOSTIC-STORAGE-CONDITION"

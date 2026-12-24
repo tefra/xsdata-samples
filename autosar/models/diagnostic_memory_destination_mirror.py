@@ -8,12 +8,19 @@ from .admin_data import (
     DocumentationBlock,
     VariationPoint,
 )
+from .boolean import Boolean
 from .category_string import CategoryString
+from .diagnostic_clear_dtc_limitation_enum import (
+    DiagnosticClearDtcLimitationEnum,
+)
 from .diagnostic_event_displacement_strategy_enum import (
     DiagnosticEventDisplacementStrategyEnum,
 )
 from .diagnostic_memory_entry_storage_trigger_enum import (
     DiagnosticMemoryEntryStorageTriggerEnum,
+)
+from .diagnostic_status_bit_handling_test_failed_since_last_clear_enum import (
+    DiagnosticStatusBitHandlingTestFailedSinceLastClearEnum,
 )
 from .diagnostic_type_of_freeze_frame_record_numeration_enum import (
     DiagnosticTypeOfFreezeFrameRecordNumerationEnum,
@@ -58,7 +65,28 @@ class DiagnosticMemoryDestinationMirror:
         Values). These are not intended as documentation but are mere
         design notes.
     :ivar variation_point: This element was generated/modified due to an
-        atpVariation stereotype.
+        atpVariation stereotype. Applicable for: ARPackage.element Not
+        Applicable for:
+        DiagnosticMasterToSlaveEventMappingSet.masterToSlaveEventMapping
+        Not Applicable for: FlexrayArTpChannel.pduPool
+    :ivar aging_requires_tested_cycle: Defines whether the aging cycle
+        counter is processed every aging cycles or else only tested
+        aging cycle are considered. If the attribute is set to TRUE:
+        only tested aging cycle are considered for aging cycle counter.
+        If the attribute is set to FALSE: aging cycle counter is
+        processed every aging cycle. '''begin restrict to AP''' On the
+        adaptive platform, the value of this attribute can be different
+        for each DiagnosticMemoryDestination. '''begin restrict to AP'''
+        '''begin restrict to CP''' On the classic platform, the value of
+        this attribute has to be identical for each
+        DiagnosticMemoryDestination. '''begin restrict to CP'''
+    :ivar clear_dtc_limitation: Defines the scope of the DEM_ClearDTC
+        Api. '''begin restrict to AP''' On the adaptive platform, the
+        value of this attribute can be different for each
+        DiagnosticMemoryDestination. '''begin restrict to AP''' '''begin
+        restrict to CP''' On the classic platform, the value of this
+        attribute has to be identical for each
+        DiagnosticMemoryDestination. '''begin restrict to CP'''
     :ivar dtc_status_availability_mask: Mask for the supported DTC
         status bits by the Dem.
     :ivar event_displacement_strategy: This attribute defines, whether
@@ -68,6 +96,18 @@ class DiagnosticMemoryDestinationMirror:
         number of event entries in the fault memory.
     :ivar memory_entry_storage_trigger: Describes the trigger to
         allocate an event memory entry.
+    :ivar status_bit_handling_test_failed_since_last_clear: This
+        attribute defines, whether the aging and displacement mechanism
+        shall be applied to the "TestFailedSinceLastClear" status bits.
+        '''begin restrict to AP''' On the adaptive platform, the value
+        of this attribute can be different for each
+        DiagnosticMemoryDestination. '''begin restrict to AP''' '''begin
+        restrict to CP''' On the classic platform, the value of this
+        attribute has to be identical for each
+        DiagnosticMemoryDestination. '''begin restrict to CP'''
+    :ivar status_bit_storage_test_failed: This parameter is used to
+        activate/deactivate the permanent storage of the "TestFailed"
+        status bits. true: storage activated false: storage deactivated
     :ivar type_of_freeze_frame_record_numeration: This attribute defines
         the type of assigning freeze frame record numbers for event-
         specific freeze frame records.
@@ -176,6 +216,22 @@ class DiagnosticMemoryDestinationMirror:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
+    aging_requires_tested_cycle: Boolean | None = field(
+        default=None,
+        metadata={
+            "name": "AGING-REQUIRES-TESTED-CYCLE",
+            "type": "Element",
+            "namespace": "http://autosar.org/schema/r4.0",
+        },
+    )
+    clear_dtc_limitation: DiagnosticClearDtcLimitationEnum | None = field(
+        default=None,
+        metadata={
+            "name": "CLEAR-DTC-LIMITATION",
+            "type": "Element",
+            "namespace": "http://autosar.org/schema/r4.0",
+        },
+    )
     dtc_status_availability_mask: PositiveInteger | None = field(
         default=None,
         metadata={
@@ -208,6 +264,24 @@ class DiagnosticMemoryDestinationMirror:
         default=None,
         metadata={
             "name": "MEMORY-ENTRY-STORAGE-TRIGGER",
+            "type": "Element",
+            "namespace": "http://autosar.org/schema/r4.0",
+        },
+    )
+    status_bit_handling_test_failed_since_last_clear: (
+        DiagnosticStatusBitHandlingTestFailedSinceLastClearEnum | None
+    ) = field(
+        default=None,
+        metadata={
+            "name": "STATUS-BIT-HANDLING-TEST-FAILED-SINCE-LAST-CLEAR",
+            "type": "Element",
+            "namespace": "http://autosar.org/schema/r4.0",
+        },
+    )
+    status_bit_storage_test_failed: Boolean | None = field(
+        default=None,
+        metadata={
+            "name": "STATUS-BIT-STORAGE-TEST-FAILED",
             "type": "Element",
             "namespace": "http://autosar.org/schema/r4.0",
         },

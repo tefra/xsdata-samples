@@ -76,7 +76,8 @@ class MeasuredExecutionTime:
     :ivar software_context: Provides information on the detailed
         SoftwareContext used to provide the ExecutionTime description.
     :ivar variation_point: This element was generated/modified due to an
-        atpVariation stereotype.
+        atpVariation stereotype. Applicable for:
+        ResourceConsumption.executionTime
     :ivar maximum_execution_time: The maximum measured execution time.
     :ivar minimum_execution_time: The minimum measured execution time.
     :ivar nominal_execution_time: The nominal measured execution time.

@@ -1,0 +1,1001 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ns0:AUTOSAR xmlns:ns0="http://autosar.org/schema/r4.0">
+  <ns0:ADMIN-DATA>
+    <ns0:LANGUAGE>EN</ns0:LANGUAGE>
+    <ns0:USED-LANGUAGES>
+      <ns0:L-10 L="EN" xml:space="default">English</ns0:L-10>
+    </ns0:USED-LANGUAGES>
+  </ns0:ADMIN-DATA>
+  <ns0:AR-PACKAGES>
+    <ns0:AR-PACKAGE>
+      <ns0:SHORT-NAME>AUTOSAR</ns0:SHORT-NAME>
+      <ns0:AR-PACKAGES>
+        <ns0:AR-PACKAGE>
+          <ns0:SHORT-NAME>GenDef</ns0:SHORT-NAME>
+          <ns0:AR-PACKAGES>
+            <ns0:AR-PACKAGE>
+              <ns0:SHORT-NAME>DiagnosticEvents</ns0:SHORT-NAME>
+              <ns0:LONG-NAME>
+                <ns0:L-4 L="EN">Standardized Production Errors</ns0:L-4>
+              </ns0:LONG-NAME>
+              <ns0:ELEMENTS>
+                <ns0:DIAGNOSTIC-EVENT>
+                  <ns0:SHORT-NAME>UCM_HISTORY_RECORD_FAILED</ns0:SHORT-NAME>
+                  <ns0:DESC>
+                    <ns0:L-2 L="FOR-ALL">UCM failed to record history entry</ns0:L-2>
+                  </ns0:DESC>
+                  <ns0:INTRODUCTION>
+                    <ns0:TRACE>
+                      <ns0:SHORT-NAME>SWS_UCM_00320</ns0:SHORT-NAME>
+                      <ns0:LONG-NAME>
+                        <ns0:L-4 L="EN">Diagnostic Event: History recording failed</ns0:L-4>
+                      </ns0:LONG-NAME>
+                      <ns0:TRACE-REFS>
+                        <ns0:TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_UCM_00045</ns0:TRACE-REF>
+                      </ns0:TRACE-REFS>
+                    </ns0:TRACE>
+                    <ns0:STRUCTURED-REQ>
+                      <ns0:SHORT-NAME>MC_UCM_HISTORY_RECORD_FAILED</ns0:SHORT-NAME>
+                      <ns0:LONG-NAME>
+                        <ns0:L-4 L="EN">Monitoring Condition (MC) of UCM_HISTORY_RECORD_FAILED</ns0:L-4>
+                      </ns0:LONG-NAME>
+                      <ns0:CATEGORY>DIAG_EVENT_MON_COND</ns0:CATEGORY>
+                      <ns0:DESCRIPTION>
+                        <ns0:P>
+                          <ns0:L-1 L="EN">This DTC is set during an Updating context</ns0:L-1>
+                        </ns0:P>
+                      </ns0:DESCRIPTION>
+                    </ns0:STRUCTURED-REQ>
+                    <ns0:STRUCTURED-REQ>
+                      <ns0:SHORT-NAME>Fail_UCM_HISTORY_RECORD_FAILED</ns0:SHORT-NAME>
+                      <ns0:LONG-NAME>
+                        <ns0:L-4 L="EN">Fail of UCM_HISTORY_RECORD_FAILED</ns0:L-4>
+                      </ns0:LONG-NAME>
+                      <ns0:CATEGORY>DIAG_EVENT_MAT_COND</ns0:CATEGORY>
+                      <ns0:DESCRIPTION>
+                        <ns0:P>
+                          <ns0:L-1 L="EN">UCM fails to record history</ns0:L-1>
+                        </ns0:P>
+                      </ns0:DESCRIPTION>
+                    </ns0:STRUCTURED-REQ>
+                  </ns0:INTRODUCTION>
+                </ns0:DIAGNOSTIC-EVENT>
+                <ns0:DIAGNOSTIC-EVENT>
+                  <ns0:SHORT-NAME>UCM_UPDATE_SESSION_FAILED</ns0:SHORT-NAME>
+                  <ns0:DESC>
+                    <ns0:L-2 L="FOR-ALL">UCM failed to start an update session</ns0:L-2>
+                  </ns0:DESC>
+                  <ns0:INTRODUCTION>
+                    <ns0:TRACE>
+                      <ns0:SHORT-NAME>SWS_UCM_00321</ns0:SHORT-NAME>
+                      <ns0:LONG-NAME>
+                        <ns0:L-4 L="EN">Diagnostic Event: Update session with SM rejected</ns0:L-4>
+                      </ns0:LONG-NAME>
+                      <ns0:TRACE-REFS>
+                        <ns0:TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_UCM_00045</ns0:TRACE-REF>
+                      </ns0:TRACE-REFS>
+                    </ns0:TRACE>
+                    <ns0:STRUCTURED-REQ>
+                      <ns0:SHORT-NAME>MC_UCM_UPDATE_SESSION_FAILED</ns0:SHORT-NAME>
+                      <ns0:LONG-NAME>
+                        <ns0:L-4 L="EN">Monitoring Condition (MC) of UCM_UPDATE_SESSION_FAILED</ns0:L-4>
+                      </ns0:LONG-NAME>
+                      <ns0:CATEGORY>DIAG_EVENT_MON_COND</ns0:CATEGORY>
+                      <ns0:DESCRIPTION>
+                        <ns0:P>
+                          <ns0:L-1 L="EN">This DTC is set during an Updating context</ns0:L-1>
+                        </ns0:P>
+                      </ns0:DESCRIPTION>
+                    </ns0:STRUCTURED-REQ>
+                    <ns0:STRUCTURED-REQ>
+                      <ns0:SHORT-NAME>Fail_UCM_UPDATE_SESSION_FAILED</ns0:SHORT-NAME>
+                      <ns0:LONG-NAME>
+                        <ns0:L-4 L="EN">Fail of UCM_UPDATE_SESSION_FAILED</ns0:L-4>
+                      </ns0:LONG-NAME>
+                      <ns0:CATEGORY>DIAG_EVENT_MAT_COND</ns0:CATEGORY>
+                      <ns0:DESCRIPTION>
+                        <ns0:P>
+                          <ns0:L-1 L="EN">SM returns kFailed on RequestUpdateSession</ns0:L-1>
+                        </ns0:P>
+                      </ns0:DESCRIPTION>
+                    </ns0:STRUCTURED-REQ>
+                    <ns0:STRUCTURED-REQ>
+                      <ns0:SHORT-NAME>Pass_UCM_UPDATE_SESSION_FAILED</ns0:SHORT-NAME>
+                      <ns0:LONG-NAME>
+                        <ns0:L-4 L="EN">Pass of UCM_UPDATE_SESSION_FAILED</ns0:L-4>
+                      </ns0:LONG-NAME>
+                      <ns0:CATEGORY>DIAG_EVENT_DEMAT_COND</ns0:CATEGORY>
+                      <ns0:DESCRIPTION>
+                        <ns0:P>
+                          <ns0:L-1 L="EN">Subsequent call of RequestUpdateSession succeeds</ns0:L-1>
+                        </ns0:P>
+                      </ns0:DESCRIPTION>
+                    </ns0:STRUCTURED-REQ>
+                  </ns0:INTRODUCTION>
+                </ns0:DIAGNOSTIC-EVENT>
+                <ns0:DIAGNOSTIC-EVENT>
+                  <ns0:SHORT-NAME>UCM_UPDATE_SESSION_REJECTED</ns0:SHORT-NAME>
+                  <ns0:DESC>
+                    <ns0:L-2 L="FOR-ALL">UCM failed to start an update session</ns0:L-2>
+                  </ns0:DESC>
+                  <ns0:INTRODUCTION>
+                    <ns0:TRACE>
+                      <ns0:SHORT-NAME>SWS_UCM_00375</ns0:SHORT-NAME>
+                      <ns0:LONG-NAME>
+                        <ns0:L-4 L="EN">Diagnostic Event: Update session with SM rejected</ns0:L-4>
+                      </ns0:LONG-NAME>
+                      <ns0:TRACE-REFS>
+                        <ns0:TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_UCM_00045</ns0:TRACE-REF>
+                      </ns0:TRACE-REFS>
+                    </ns0:TRACE>
+                    <ns0:STRUCTURED-REQ>
+                      <ns0:SHORT-NAME>MC_UCM_UPDATE_SESSION_REJECTED</ns0:SHORT-NAME>
+                      <ns0:LONG-NAME>
+                        <ns0:L-4 L="EN">Monitoring Condition (MC) of UCM_UPDATE_SESSION_REJECTED</ns0:L-4>
+                      </ns0:LONG-NAME>
+                      <ns0:CATEGORY>DIAG_EVENT_MON_COND</ns0:CATEGORY>
+                      <ns0:DESCRIPTION>
+                        <ns0:P>
+                          <ns0:L-1 L="EN">This DTC is set during an Updating context</ns0:L-1>
+                        </ns0:P>
+                      </ns0:DESCRIPTION>
+                    </ns0:STRUCTURED-REQ>
+                    <ns0:STRUCTURED-REQ>
+                      <ns0:SHORT-NAME>Fail_UCM_UPDATE_SESSION_REJECTED</ns0:SHORT-NAME>
+                      <ns0:LONG-NAME>
+                        <ns0:L-4 L="EN">Fail of UCM_UPDATE_SESSION_REJECTED</ns0:L-4>
+                      </ns0:LONG-NAME>
+                      <ns0:CATEGORY>DIAG_EVENT_MAT_COND</ns0:CATEGORY>
+                      <ns0:DESCRIPTION>
+                        <ns0:P>
+                          <ns0:L-1 L="EN">SM returns kRejected on RequestUpdateSession</ns0:L-1>
+                        </ns0:P>
+                      </ns0:DESCRIPTION>
+                    </ns0:STRUCTURED-REQ>
+                    <ns0:STRUCTURED-REQ>
+                      <ns0:SHORT-NAME>Pass_UCM_UPDATE_SESSION_REJECTED</ns0:SHORT-NAME>
+                      <ns0:LONG-NAME>
+                        <ns0:L-4 L="EN">Pass of UCM_UPDATE_SESSION_REJECTED</ns0:L-4>
+                      </ns0:LONG-NAME>
+                      <ns0:CATEGORY>DIAG_EVENT_DEMAT_COND</ns0:CATEGORY>
+                      <ns0:DESCRIPTION>
+                        <ns0:P>
+                          <ns0:L-1 L="EN">Subsequent call of RequestUpdateSession succeeds</ns0:L-1>
+                        </ns0:P>
+                      </ns0:DESCRIPTION>
+                    </ns0:STRUCTURED-REQ>
+                  </ns0:INTRODUCTION>
+                </ns0:DIAGNOSTIC-EVENT>
+                <ns0:DIAGNOSTIC-EVENT>
+                  <ns0:SHORT-NAME>UCM_PREPAREUPDATE_FAILED</ns0:SHORT-NAME>
+                  <ns0:DESC>
+                    <ns0:L-2 L="FOR-ALL">SM returned a negative result on call of PrepareUpdate()</ns0:L-2>
+                  </ns0:DESC>
+                  <ns0:INTRODUCTION>
+                    <ns0:TRACE>
+                      <ns0:SHORT-NAME>SWS_UCM_00322</ns0:SHORT-NAME>
+                      <ns0:LONG-NAME>
+                        <ns0:L-4 L="EN">Diagnostic Event: PrepareUpdate call to SM failed</ns0:L-4>
+                      </ns0:LONG-NAME>
+                      <ns0:TRACE-REFS>
+                        <ns0:TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_UCM_00045</ns0:TRACE-REF>
+                      </ns0:TRACE-REFS>
+                    </ns0:TRACE>
+                    <ns0:STRUCTURED-REQ>
+                      <ns0:SHORT-NAME>MC_UCM_PREPAREUPDATE_FAILED</ns0:SHORT-NAME>
+                      <ns0:LONG-NAME>
+                        <ns0:L-4 L="EN">Monitoring Condition (MC) of UCM_PREPAREUPDATE_FAILED</ns0:L-4>
+                      </ns0:LONG-NAME>
+                      <ns0:CATEGORY>DIAG_EVENT_MON_COND</ns0:CATEGORY>
+                      <ns0:DESCRIPTION>
+                        <ns0:P>
+                          <ns0:L-1 L="EN">This DTC is set during an Updating context</ns0:L-1>
+                        </ns0:P>
+                      </ns0:DESCRIPTION>
+                    </ns0:STRUCTURED-REQ>
+                    <ns0:STRUCTURED-REQ>
+                      <ns0:SHORT-NAME>Fail_UCM_PREPAREUPDATE_FAILED</ns0:SHORT-NAME>
+                      <ns0:LONG-NAME>
+                        <ns0:L-4 L="EN">Fail of UCM_PREPAREUPDATE_FAILED</ns0:L-4>
+                      </ns0:LONG-NAME>
+                      <ns0:CATEGORY>DIAG_EVENT_MAT_COND</ns0:CATEGORY>
+                      <ns0:DESCRIPTION>
+                        <ns0:P>
+                          <ns0:L-1 L="EN">UCM fails to call PrepareUpdate</ns0:L-1>
+                        </ns0:P>
+                      </ns0:DESCRIPTION>
+                    </ns0:STRUCTURED-REQ>
+                    <ns0:STRUCTURED-REQ>
+                      <ns0:SHORT-NAME>Pass_UCM_PREPAREUPDATE_FAILED</ns0:SHORT-NAME>
+                      <ns0:LONG-NAME>
+                        <ns0:L-4 L="EN">Pass of UCM_PREPAREUPDATE_FAILED</ns0:L-4>
+                      </ns0:LONG-NAME>
+                      <ns0:CATEGORY>DIAG_EVENT_DEMAT_COND</ns0:CATEGORY>
+                      <ns0:DESCRIPTION>
+                        <ns0:P>
+                          <ns0:L-1 L="EN">Subsequent call of PrepareUpdate succeeds</ns0:L-1>
+                        </ns0:P>
+                      </ns0:DESCRIPTION>
+                    </ns0:STRUCTURED-REQ>
+                  </ns0:INTRODUCTION>
+                </ns0:DIAGNOSTIC-EVENT>
+                <ns0:DIAGNOSTIC-EVENT>
+                  <ns0:SHORT-NAME>UCM_PREPAREUPDATE_REJECTED</ns0:SHORT-NAME>
+                  <ns0:DESC>
+                    <ns0:L-2 L="FOR-ALL">SM returned a negative result on call of PrepareUpdate()</ns0:L-2>
+                  </ns0:DESC>
+                  <ns0:INTRODUCTION>
+                    <ns0:TRACE>
+                      <ns0:SHORT-NAME>SWS_UCM_00262</ns0:SHORT-NAME>
+                      <ns0:LONG-NAME>
+                        <ns0:L-4 L="EN">Diagnostic Event: Update preparation rejected</ns0:L-4>
+                      </ns0:LONG-NAME>
+                      <ns0:TRACE-REFS>
+                        <ns0:TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_UCM_00026</ns0:TRACE-REF>
+                      </ns0:TRACE-REFS>
+                    </ns0:TRACE>
+                    <ns0:STRUCTURED-REQ>
+                      <ns0:SHORT-NAME>MC_UCM_PREPAREUPDATE_REJECTED</ns0:SHORT-NAME>
+                      <ns0:LONG-NAME>
+                        <ns0:L-4 L="EN">Monitoring Condition (MC) of UCM_PREPAREUPDATE_REJECTED</ns0:L-4>
+                      </ns0:LONG-NAME>
+                      <ns0:CATEGORY>DIAG_EVENT_MON_COND</ns0:CATEGORY>
+                      <ns0:DESCRIPTION>
+                        <ns0:P>
+                          <ns0:L-1 L="EN">This DTC is set during an Updating context</ns0:L-1>
+                        </ns0:P>
+                      </ns0:DESCRIPTION>
+                    </ns0:STRUCTURED-REQ>
+                    <ns0:STRUCTURED-REQ>
+                      <ns0:SHORT-NAME>Fail_UCM_PREPAREUPDATE_REJECTED</ns0:SHORT-NAME>
+                      <ns0:LONG-NAME>
+                        <ns0:L-4 L="EN">Fail of UCM_PREPAREUPDATE_REJECTED</ns0:L-4>
+                      </ns0:LONG-NAME>
+                      <ns0:CATEGORY>DIAG_EVENT_MAT_COND</ns0:CATEGORY>
+                      <ns0:DESCRIPTION>
+                        <ns0:P>
+                          <ns0:L-1 L="EN">UCM fails to call PrepareUpdate</ns0:L-1>
+                        </ns0:P>
+                      </ns0:DESCRIPTION>
+                    </ns0:STRUCTURED-REQ>
+                    <ns0:STRUCTURED-REQ>
+                      <ns0:SHORT-NAME>Pass_UCM_PREPAREUPDATE_REJECTED</ns0:SHORT-NAME>
+                      <ns0:LONG-NAME>
+                        <ns0:L-4 L="EN">Pass of UCM_PREPAREUPDATE_REJECTED</ns0:L-4>
+                      </ns0:LONG-NAME>
+                      <ns0:CATEGORY>DIAG_EVENT_DEMAT_COND</ns0:CATEGORY>
+                      <ns0:DESCRIPTION>
+                        <ns0:P>
+                          <ns0:L-1 L="EN">Subsequent call of PrepareUpdate succeeds</ns0:L-1>
+                        </ns0:P>
+                      </ns0:DESCRIPTION>
+                    </ns0:STRUCTURED-REQ>
+                  </ns0:INTRODUCTION>
+                </ns0:DIAGNOSTIC-EVENT>
+                <ns0:DIAGNOSTIC-EVENT>
+                  <ns0:SHORT-NAME>UCM_PREPAREROLLBACK_FAILED</ns0:SHORT-NAME>
+                  <ns0:DESC>
+                    <ns0:L-2 L="FOR-ALL">SM returned a negative result on the PrepareRollback call</ns0:L-2>
+                  </ns0:DESC>
+                  <ns0:INTRODUCTION>
+                    <ns0:TRACE>
+                      <ns0:SHORT-NAME>SWS_UCM_00366</ns0:SHORT-NAME>
+                      <ns0:LONG-NAME>
+                        <ns0:L-4 L="EN">Diagnostic Event: for UCM</ns0:L-4>
+                      </ns0:LONG-NAME>
+                      <ns0:TRACE-REFS>
+                        <ns0:TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_UCM_00045</ns0:TRACE-REF>
+                      </ns0:TRACE-REFS>
+                    </ns0:TRACE>
+                    <ns0:STRUCTURED-REQ>
+                      <ns0:SHORT-NAME>MC_UCM_PREPAREROLLBACK_FAILED</ns0:SHORT-NAME>
+                      <ns0:LONG-NAME>
+                        <ns0:L-4 L="EN">Monitoring Condition (MC) of UCM_PREPAREROLLBACK_FAILED</ns0:L-4>
+                      </ns0:LONG-NAME>
+                      <ns0:CATEGORY>DIAG_EVENT_MON_COND</ns0:CATEGORY>
+                      <ns0:DESCRIPTION>
+                        <ns0:P>
+                          <ns0:L-1 L="EN">This DTC is set during an Updating context</ns0:L-1>
+                        </ns0:P>
+                      </ns0:DESCRIPTION>
+                    </ns0:STRUCTURED-REQ>
+                    <ns0:STRUCTURED-REQ>
+                      <ns0:SHORT-NAME>Fail_UCM_PREPAREROLLBACK_FAILED</ns0:SHORT-NAME>
+                      <ns0:LONG-NAME>
+                        <ns0:L-4 L="EN">Fail of UCM_PREPAREROLLBACK_FAILED</ns0:L-4>
+                      </ns0:LONG-NAME>
+                      <ns0:CATEGORY>DIAG_EVENT_MAT_COND</ns0:CATEGORY>
+                      <ns0:DESCRIPTION>
+                        <ns0:P>
+                          <ns0:L-1 L="EN">UCM receives a negative result on calling PrepareRollback</ns0:L-1>
+                        </ns0:P>
+                      </ns0:DESCRIPTION>
+                    </ns0:STRUCTURED-REQ>
+                    <ns0:STRUCTURED-REQ>
+                      <ns0:SHORT-NAME>Pass_UCM_PREPAREROLLBACK_FAILED</ns0:SHORT-NAME>
+                      <ns0:LONG-NAME>
+                        <ns0:L-4 L="EN">Pass of UCM_PREPAREROLLBACK_FAILED</ns0:L-4>
+                      </ns0:LONG-NAME>
+                      <ns0:CATEGORY>DIAG_EVENT_DEMAT_COND</ns0:CATEGORY>
+                      <ns0:DESCRIPTION>
+                        <ns0:P>
+                          <ns0:L-1 L="EN">Prepare rollback sequence is completed with Finish()</ns0:L-1>
+                        </ns0:P>
+                      </ns0:DESCRIPTION>
+                    </ns0:STRUCTURED-REQ>
+                  </ns0:INTRODUCTION>
+                </ns0:DIAGNOSTIC-EVENT>
+                <ns0:DIAGNOSTIC-EVENT>
+                  <ns0:SHORT-NAME>UCM_PREPAREROLLBACK_REJECTED</ns0:SHORT-NAME>
+                  <ns0:DESC>
+                    <ns0:L-2 L="FOR-ALL">SM returned a negative result on the PrepareRollback call</ns0:L-2>
+                  </ns0:DESC>
+                  <ns0:INTRODUCTION>
+                    <ns0:TRACE>
+                      <ns0:SHORT-NAME>SWS_UCM_00367</ns0:SHORT-NAME>
+                      <ns0:LONG-NAME>
+                        <ns0:L-4 L="EN">Diagnostic Event: for UCM</ns0:L-4>
+                      </ns0:LONG-NAME>
+                      <ns0:TRACE-REFS>
+                        <ns0:TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_UCM_00045</ns0:TRACE-REF>
+                      </ns0:TRACE-REFS>
+                    </ns0:TRACE>
+                    <ns0:STRUCTURED-REQ>
+                      <ns0:SHORT-NAME>MC_UCM_PREPAREROLLBACK_REJECTED</ns0:SHORT-NAME>
+                      <ns0:LONG-NAME>
+                        <ns0:L-4 L="EN">Monitoring Condition (MC) of UCM_PREPAREROLLBACK_REJECTED</ns0:L-4>
+                      </ns0:LONG-NAME>
+                      <ns0:CATEGORY>DIAG_EVENT_MON_COND</ns0:CATEGORY>
+                      <ns0:DESCRIPTION>
+                        <ns0:P>
+                          <ns0:L-1 L="EN">This DTC is set during an Updating context</ns0:L-1>
+                        </ns0:P>
+                      </ns0:DESCRIPTION>
+                    </ns0:STRUCTURED-REQ>
+                    <ns0:STRUCTURED-REQ>
+                      <ns0:SHORT-NAME>Fail_UCM_PREPAREROLLBACK_REJECTED</ns0:SHORT-NAME>
+                      <ns0:LONG-NAME>
+                        <ns0:L-4 L="EN">Fail of UCM_PREPAREROLLBACK_REJECTED</ns0:L-4>
+                      </ns0:LONG-NAME>
+                      <ns0:CATEGORY>DIAG_EVENT_MAT_COND</ns0:CATEGORY>
+                      <ns0:DESCRIPTION>
+                        <ns0:P>
+                          <ns0:L-1 L="EN">UCM receives a negative result on calling PrepareRollback</ns0:L-1>
+                        </ns0:P>
+                      </ns0:DESCRIPTION>
+                    </ns0:STRUCTURED-REQ>
+                    <ns0:STRUCTURED-REQ>
+                      <ns0:SHORT-NAME>Pass_UCM_PREPAREROLLBACK_REJECTED</ns0:SHORT-NAME>
+                      <ns0:LONG-NAME>
+                        <ns0:L-4 L="EN">Pass of UCM_PREPAREROLLBACK_REJECTED</ns0:L-4>
+                      </ns0:LONG-NAME>
+                      <ns0:CATEGORY>DIAG_EVENT_DEMAT_COND</ns0:CATEGORY>
+                      <ns0:DESCRIPTION>
+                        <ns0:P>
+                          <ns0:L-1 L="EN">Prepare rollback sequence is completed with Finish()</ns0:L-1>
+                        </ns0:P>
+                      </ns0:DESCRIPTION>
+                    </ns0:STRUCTURED-REQ>
+                  </ns0:INTRODUCTION>
+                </ns0:DIAGNOSTIC-EVENT>
+                <ns0:DIAGNOSTIC-EVENT>
+                  <ns0:SHORT-NAME>UCM_ROLLBACK_FAILED</ns0:SHORT-NAME>
+                  <ns0:DESC>
+                    <ns0:L-2 L="FOR-ALL">UCM failed to rollback one or several Software Clusters</ns0:L-2>
+                  </ns0:DESC>
+                  <ns0:INTRODUCTION>
+                    <ns0:TRACE>
+                      <ns0:SHORT-NAME>SWS_UCM_00323</ns0:SHORT-NAME>
+                      <ns0:LONG-NAME>
+                        <ns0:L-4 L="EN">Diagnostic Event: RollBack failed</ns0:L-4>
+                      </ns0:LONG-NAME>
+                      <ns0:TRACE-REFS>
+                        <ns0:TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_UCM_00045</ns0:TRACE-REF>
+                      </ns0:TRACE-REFS>
+                    </ns0:TRACE>
+                    <ns0:STRUCTURED-REQ>
+                      <ns0:SHORT-NAME>MC_UCM_ROLLBACK_FAILED</ns0:SHORT-NAME>
+                      <ns0:LONG-NAME>
+                        <ns0:L-4 L="EN">Monitoring Condition (MC) of UCM_ROLLBACK_FAILED</ns0:L-4>
+                      </ns0:LONG-NAME>
+                      <ns0:CATEGORY>DIAG_EVENT_MON_COND</ns0:CATEGORY>
+                      <ns0:DESCRIPTION>
+                        <ns0:P>
+                          <ns0:L-1 L="EN">This DTC is set during an Updating context</ns0:L-1>
+                        </ns0:P>
+                      </ns0:DESCRIPTION>
+                    </ns0:STRUCTURED-REQ>
+                    <ns0:STRUCTURED-REQ>
+                      <ns0:SHORT-NAME>Fail_UCM_ROLLBACK_FAILED</ns0:SHORT-NAME>
+                      <ns0:LONG-NAME>
+                        <ns0:L-4 L="EN">Fail of UCM_ROLLBACK_FAILED</ns0:L-4>
+                      </ns0:LONG-NAME>
+                      <ns0:CATEGORY>DIAG_EVENT_MAT_COND</ns0:CATEGORY>
+                      <ns0:DESCRIPTION>
+                        <ns0:P>
+                          <ns0:L-1 L="EN">UCM fails to rollback one or several Software Clusters</ns0:L-1>
+                        </ns0:P>
+                      </ns0:DESCRIPTION>
+                    </ns0:STRUCTURED-REQ>
+                    <ns0:STRUCTURED-REQ>
+                      <ns0:SHORT-NAME>Pass_UCM_ROLLBACK_FAILED</ns0:SHORT-NAME>
+                      <ns0:LONG-NAME>
+                        <ns0:L-4 L="EN">Pass of UCM_ROLLBACK_FAILED</ns0:L-4>
+                      </ns0:LONG-NAME>
+                      <ns0:CATEGORY>DIAG_EVENT_DEMAT_COND</ns0:CATEGORY>
+                      <ns0:DESCRIPTION>
+                        <ns0:P>
+                          <ns0:L-1 L="EN">UCM succeeds in retrying Rollback</ns0:L-1>
+                        </ns0:P>
+                      </ns0:DESCRIPTION>
+                    </ns0:STRUCTURED-REQ>
+                  </ns0:INTRODUCTION>
+                </ns0:DIAGNOSTIC-EVENT>
+                <ns0:DIAGNOSTIC-EVENT>
+                  <ns0:SHORT-NAME>UCM_VERIFICATION_FAILED</ns0:SHORT-NAME>
+                  <ns0:DESC>
+                    <ns0:L-2 L="FOR-ALL">SM returned a negative result on the VerifyUpdate call</ns0:L-2>
+                  </ns0:DESC>
+                  <ns0:INTRODUCTION>
+                    <ns0:TRACE>
+                      <ns0:SHORT-NAME>SWS_UCM_00324</ns0:SHORT-NAME>
+                      <ns0:LONG-NAME>
+                        <ns0:L-4 L="EN">Diagnostic Event: Verification with SM at activation failed</ns0:L-4>
+                      </ns0:LONG-NAME>
+                      <ns0:TRACE-REFS>
+                        <ns0:TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_UCM_00045</ns0:TRACE-REF>
+                      </ns0:TRACE-REFS>
+                    </ns0:TRACE>
+                    <ns0:STRUCTURED-REQ>
+                      <ns0:SHORT-NAME>MC_UCM_VERIFICATION_FAILED</ns0:SHORT-NAME>
+                      <ns0:LONG-NAME>
+                        <ns0:L-4 L="EN">Monitoring Condition (MC) of UCM_VERIFICATION_FAILED</ns0:L-4>
+                      </ns0:LONG-NAME>
+                      <ns0:CATEGORY>DIAG_EVENT_MON_COND</ns0:CATEGORY>
+                      <ns0:DESCRIPTION>
+                        <ns0:P>
+                          <ns0:L-1 L="EN">This DTC is set during an Updating context</ns0:L-1>
+                        </ns0:P>
+                      </ns0:DESCRIPTION>
+                    </ns0:STRUCTURED-REQ>
+                    <ns0:STRUCTURED-REQ>
+                      <ns0:SHORT-NAME>Fail_UCM_VERIFICATION_FAILED</ns0:SHORT-NAME>
+                      <ns0:LONG-NAME>
+                        <ns0:L-4 L="EN">Fail of UCM_VERIFICATION_FAILED</ns0:L-4>
+                      </ns0:LONG-NAME>
+                      <ns0:CATEGORY>DIAG_EVENT_MAT_COND</ns0:CATEGORY>
+                      <ns0:DESCRIPTION>
+                        <ns0:P>
+                          <ns0:L-1 L="EN">UCM receives a negative result on calling VerifyUpdate</ns0:L-1>
+                        </ns0:P>
+                      </ns0:DESCRIPTION>
+                    </ns0:STRUCTURED-REQ>
+                    <ns0:STRUCTURED-REQ>
+                      <ns0:SHORT-NAME>Pass_UCM_VERIFICATION_FAILED</ns0:SHORT-NAME>
+                      <ns0:LONG-NAME>
+                        <ns0:L-4 L="EN">Pass of UCM_VERIFICATION_FAILED</ns0:L-4>
+                      </ns0:LONG-NAME>
+                      <ns0:CATEGORY>DIAG_EVENT_DEMAT_COND</ns0:CATEGORY>
+                      <ns0:DESCRIPTION>
+                        <ns0:P>
+                          <ns0:L-1 L="EN">Update sequence is completed with Finish()</ns0:L-1>
+                        </ns0:P>
+                      </ns0:DESCRIPTION>
+                    </ns0:STRUCTURED-REQ>
+                  </ns0:INTRODUCTION>
+                </ns0:DIAGNOSTIC-EVENT>
+                <ns0:DIAGNOSTIC-EVENT>
+                  <ns0:SHORT-NAME>UCM_UPDATE_VERIFICATION_REJECTED</ns0:SHORT-NAME>
+                  <ns0:DESC>
+                    <ns0:L-2 L="FOR-ALL">SM returned a negative result on the VerifyUpdate call</ns0:L-2>
+                  </ns0:DESC>
+                  <ns0:INTRODUCTION>
+                    <ns0:TRACE>
+                      <ns0:SHORT-NAME>SWS_UCM_00374</ns0:SHORT-NAME>
+                      <ns0:LONG-NAME>
+                        <ns0:L-4 L="EN">Diagnostic Event: Update verification rejected</ns0:L-4>
+                      </ns0:LONG-NAME>
+                      <ns0:TRACE-REFS>
+                        <ns0:TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_UCM_00030</ns0:TRACE-REF>
+                        <ns0:TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_UCM_00008</ns0:TRACE-REF>
+                      </ns0:TRACE-REFS>
+                    </ns0:TRACE>
+                    <ns0:STRUCTURED-REQ>
+                      <ns0:SHORT-NAME>MC_UCM_UPDATE_VERIFICATION_REJECTED</ns0:SHORT-NAME>
+                      <ns0:LONG-NAME>
+                        <ns0:L-4 L="EN">Monitoring Condition (MC) of UCM_UPDATE_VERIFICATION_REJECTED</ns0:L-4>
+                      </ns0:LONG-NAME>
+                      <ns0:CATEGORY>DIAG_EVENT_MON_COND</ns0:CATEGORY>
+                      <ns0:DESCRIPTION>
+                        <ns0:P>
+                          <ns0:L-1 L="EN">This DTC is set during an Updating context</ns0:L-1>
+                        </ns0:P>
+                      </ns0:DESCRIPTION>
+                    </ns0:STRUCTURED-REQ>
+                    <ns0:STRUCTURED-REQ>
+                      <ns0:SHORT-NAME>Fail_UCM_UPDATE_VERIFICATION_REJECTED</ns0:SHORT-NAME>
+                      <ns0:LONG-NAME>
+                        <ns0:L-4 L="EN">Fail of UCM_UPDATE_VERIFICATION_REJECTED</ns0:L-4>
+                      </ns0:LONG-NAME>
+                      <ns0:CATEGORY>DIAG_EVENT_MAT_COND</ns0:CATEGORY>
+                      <ns0:DESCRIPTION>
+                        <ns0:P>
+                          <ns0:L-1 L="EN">UCM receives a negative result on calling VerifyUpdate</ns0:L-1>
+                        </ns0:P>
+                      </ns0:DESCRIPTION>
+                    </ns0:STRUCTURED-REQ>
+                    <ns0:STRUCTURED-REQ>
+                      <ns0:SHORT-NAME>Pass_UCM_UPDATE_VERIFICATION_REJECTED</ns0:SHORT-NAME>
+                      <ns0:LONG-NAME>
+                        <ns0:L-4 L="EN">Pass of UCM_UPDATE_VERIFICATION_REJECTED</ns0:L-4>
+                      </ns0:LONG-NAME>
+                      <ns0:CATEGORY>DIAG_EVENT_DEMAT_COND</ns0:CATEGORY>
+                      <ns0:DESCRIPTION>
+                        <ns0:P>
+                          <ns0:L-1 L="EN">Update sequence is completed with Finish()</ns0:L-1>
+                        </ns0:P>
+                      </ns0:DESCRIPTION>
+                    </ns0:STRUCTURED-REQ>
+                  </ns0:INTRODUCTION>
+                </ns0:DIAGNOSTIC-EVENT>
+                <ns0:DIAGNOSTIC-EVENT>
+                  <ns0:SHORT-NAME>UCM_CANCEL_FAILED</ns0:SHORT-NAME>
+                  <ns0:DESC>
+                    <ns0:L-2 L="FOR-ALL">UCM failed to stop the ongoing Processing after a call of Cancel method was received</ns0:L-2>
+                  </ns0:DESC>
+                  <ns0:INTRODUCTION>
+                    <ns0:TRACE>
+                      <ns0:SHORT-NAME>SWS_UCM_00325</ns0:SHORT-NAME>
+                      <ns0:LONG-NAME>
+                        <ns0:L-4 L="EN">Diagnostic Event: Campaign cancelling failed</ns0:L-4>
+                      </ns0:LONG-NAME>
+                      <ns0:TRACE-REFS>
+                        <ns0:TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_UCM_00045</ns0:TRACE-REF>
+                      </ns0:TRACE-REFS>
+                    </ns0:TRACE>
+                    <ns0:STRUCTURED-REQ>
+                      <ns0:SHORT-NAME>MC_UCM_CANCEL_FAILED</ns0:SHORT-NAME>
+                      <ns0:LONG-NAME>
+                        <ns0:L-4 L="EN">Monitoring Condition (MC) of UCM_CANCEL_FAILED</ns0:L-4>
+                      </ns0:LONG-NAME>
+                      <ns0:CATEGORY>DIAG_EVENT_MON_COND</ns0:CATEGORY>
+                      <ns0:DESCRIPTION>
+                        <ns0:P>
+                          <ns0:L-1 L="EN">This DTC is set during an Updating context</ns0:L-1>
+                        </ns0:P>
+                      </ns0:DESCRIPTION>
+                    </ns0:STRUCTURED-REQ>
+                    <ns0:STRUCTURED-REQ>
+                      <ns0:SHORT-NAME>Fail_UCM_CANCEL_FAILED</ns0:SHORT-NAME>
+                      <ns0:LONG-NAME>
+                        <ns0:L-4 L="EN">Fail of UCM_CANCEL_FAILED</ns0:L-4>
+                      </ns0:LONG-NAME>
+                      <ns0:CATEGORY>DIAG_EVENT_MAT_COND</ns0:CATEGORY>
+                      <ns0:DESCRIPTION>
+                        <ns0:P>
+                          <ns0:L-1 L="EN">UCM fails to stop the processing of a software package on call of Cancel</ns0:L-1>
+                        </ns0:P>
+                      </ns0:DESCRIPTION>
+                    </ns0:STRUCTURED-REQ>
+                    <ns0:STRUCTURED-REQ>
+                      <ns0:SHORT-NAME>Pass_UCM_CANCEL_FAILED</ns0:SHORT-NAME>
+                      <ns0:LONG-NAME>
+                        <ns0:L-4 L="EN">Pass of UCM_CANCEL_FAILED</ns0:L-4>
+                      </ns0:LONG-NAME>
+                      <ns0:CATEGORY>DIAG_EVENT_DEMAT_COND</ns0:CATEGORY>
+                      <ns0:DESCRIPTION>
+                        <ns0:P>
+                          <ns0:L-1 L="EN">Update sequence is completed with Finish()</ns0:L-1>
+                        </ns0:P>
+                      </ns0:DESCRIPTION>
+                    </ns0:STRUCTURED-REQ>
+                  </ns0:INTRODUCTION>
+                </ns0:DIAGNOSTIC-EVENT>
+                <ns0:DIAGNOSTIC-EVENT>
+                  <ns0:SHORT-NAME>UCM_MISSING_DEPENDENCIES</ns0:SHORT-NAME>
+                  <ns0:DESC>
+                    <ns0:L-2 L="FOR-ALL">Software Cluster dependencies are not fulfilled with the set of currently processed Software Clusters</ns0:L-2>
+                  </ns0:DESC>
+                  <ns0:INTRODUCTION>
+                    <ns0:TRACE>
+                      <ns0:SHORT-NAME>SWS_UCM_00326</ns0:SHORT-NAME>
+                      <ns0:LONG-NAME>
+                        <ns0:L-4 L="EN">Diagnostic Event: Activation not possible because of missing dependencies</ns0:L-4>
+                      </ns0:LONG-NAME>
+                      <ns0:TRACE-REFS>
+                        <ns0:TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_UCM_00045</ns0:TRACE-REF>
+                      </ns0:TRACE-REFS>
+                    </ns0:TRACE>
+                    <ns0:STRUCTURED-REQ>
+                      <ns0:SHORT-NAME>MC_UCM_MISSING_DEPENDENCIES</ns0:SHORT-NAME>
+                      <ns0:LONG-NAME>
+                        <ns0:L-4 L="EN">Monitoring Condition (MC) of UCM_MISSING_DEPENDENCIES</ns0:L-4>
+                      </ns0:LONG-NAME>
+                      <ns0:CATEGORY>DIAG_EVENT_MON_COND</ns0:CATEGORY>
+                      <ns0:DESCRIPTION>
+                        <ns0:P>
+                          <ns0:L-1 L="EN">This DTC is set during an Updating context</ns0:L-1>
+                        </ns0:P>
+                      </ns0:DESCRIPTION>
+                    </ns0:STRUCTURED-REQ>
+                    <ns0:STRUCTURED-REQ>
+                      <ns0:SHORT-NAME>Fail_UCM_MISSING_DEPENDENCIES</ns0:SHORT-NAME>
+                      <ns0:LONG-NAME>
+                        <ns0:L-4 L="EN">Fail of UCM_MISSING_DEPENDENCIES</ns0:L-4>
+                      </ns0:LONG-NAME>
+                      <ns0:CATEGORY>DIAG_EVENT_MAT_COND</ns0:CATEGORY>
+                      <ns0:DESCRIPTION>
+                        <ns0:P>
+                          <ns0:L-1 L="EN">UCM detects an unmet dependency among the new Software Cluster set</ns0:L-1>
+                        </ns0:P>
+                      </ns0:DESCRIPTION>
+                    </ns0:STRUCTURED-REQ>
+                    <ns0:STRUCTURED-REQ>
+                      <ns0:SHORT-NAME>Pass_UCM_MISSING_DEPENDENCIES</ns0:SHORT-NAME>
+                      <ns0:LONG-NAME>
+                        <ns0:L-4 L="EN">Pass of UCM_MISSING_DEPENDENCIES</ns0:L-4>
+                      </ns0:LONG-NAME>
+                      <ns0:CATEGORY>DIAG_EVENT_DEMAT_COND</ns0:CATEGORY>
+                      <ns0:DESCRIPTION>
+                        <ns0:P>
+                          <ns0:L-1 L="EN">UCM detects all dependencies are fulfilled</ns0:L-1>
+                        </ns0:P>
+                      </ns0:DESCRIPTION>
+                    </ns0:STRUCTURED-REQ>
+                  </ns0:INTRODUCTION>
+                </ns0:DIAGNOSTIC-EVENT>
+                <ns0:DIAGNOSTIC-EVENT>
+                  <ns0:SHORT-NAME>UCM_OLD_VERSION_PACKAGE</ns0:SHORT-NAME>
+                  <ns0:DESC>
+                    <ns0:L-2 L="FOR-ALL">Attempt to update to older Software Cluster version than currently present and than previously removed</ns0:L-2>
+                  </ns0:DESC>
+                  <ns0:INTRODUCTION>
+                    <ns0:TRACE>
+                      <ns0:SHORT-NAME>SWS_UCM_00327</ns0:SHORT-NAME>
+                      <ns0:LONG-NAME>
+                        <ns0:L-4 L="EN">Diagnostic Event: Installing old software is not allowed</ns0:L-4>
+                      </ns0:LONG-NAME>
+                      <ns0:TRACE-REFS>
+                        <ns0:TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_UCM_00045</ns0:TRACE-REF>
+                      </ns0:TRACE-REFS>
+                    </ns0:TRACE>
+                    <ns0:STRUCTURED-REQ>
+                      <ns0:SHORT-NAME>Fail_UCM_OLD_VERSION_PACKAGE</ns0:SHORT-NAME>
+                      <ns0:LONG-NAME>
+                        <ns0:L-4 L="EN">Fail of UCM_OLD_VERSION_PACKAGE</ns0:L-4>
+                      </ns0:LONG-NAME>
+                      <ns0:CATEGORY>DIAG_EVENT_MAT_COND</ns0:CATEGORY>
+                      <ns0:DESCRIPTION>
+                        <ns0:P>
+                          <ns0:L-1 L="EN">If there has been an attempt to update a Software Cluster to older version than currently present and than previously removed, UCM shall report this failure as diagnostic error</ns0:L-1>
+                        </ns0:P>
+                      </ns0:DESCRIPTION>
+                    </ns0:STRUCTURED-REQ>
+                    <ns0:STRUCTURED-REQ>
+                      <ns0:SHORT-NAME>Pass_UCM_OLD_VERSION_PACKAGE</ns0:SHORT-NAME>
+                      <ns0:LONG-NAME>
+                        <ns0:L-4 L="EN">Pass of UCM_OLD_VERSION_PACKAGE</ns0:L-4>
+                      </ns0:LONG-NAME>
+                      <ns0:CATEGORY>DIAG_EVENT_DEMAT_COND</ns0:CATEGORY>
+                      <ns0:DESCRIPTION>
+                        <ns0:P>
+                          <ns0:L-1 L="EN">If UCM succeeded to update, UCM shall report the Prepassed status</ns0:L-1>
+                        </ns0:P>
+                      </ns0:DESCRIPTION>
+                    </ns0:STRUCTURED-REQ>
+                  </ns0:INTRODUCTION>
+                </ns0:DIAGNOSTIC-EVENT>
+                <ns0:DIAGNOSTIC-EVENT>
+                  <ns0:SHORT-NAME>UCM_CLEANUP_FAILED</ns0:SHORT-NAME>
+                  <ns0:DESC>
+                    <ns0:L-2 L="FOR-ALL">UCM Failed to clean up after an update cycle</ns0:L-2>
+                  </ns0:DESC>
+                  <ns0:INTRODUCTION>
+                    <ns0:TRACE>
+                      <ns0:SHORT-NAME>SWS_UCM_00410</ns0:SHORT-NAME>
+                      <ns0:LONG-NAME>
+                        <ns0:L-4 L="EN">Diagnostic Event: Cleanup failing is triggering production error</ns0:L-4>
+                      </ns0:LONG-NAME>
+                      <ns0:TRACE-REFS>
+                        <ns0:TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_UCM_00015</ns0:TRACE-REF>
+                        <ns0:TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_UCM_00045</ns0:TRACE-REF>
+                      </ns0:TRACE-REFS>
+                    </ns0:TRACE>
+                    <ns0:STRUCTURED-REQ>
+                      <ns0:SHORT-NAME>MC_UCM_CLEANUP_FAILED</ns0:SHORT-NAME>
+                      <ns0:LONG-NAME>
+                        <ns0:L-4 L="EN">Monitoring Condition (MC) of UCM_CLEANUP_FAILED</ns0:L-4>
+                      </ns0:LONG-NAME>
+                      <ns0:CATEGORY>DIAG_EVENT_MON_COND</ns0:CATEGORY>
+                      <ns0:DESCRIPTION>
+                        <ns0:P>
+                          <ns0:L-1 L="EN">This DTC is set during a clean-up context</ns0:L-1>
+                        </ns0:P>
+                      </ns0:DESCRIPTION>
+                    </ns0:STRUCTURED-REQ>
+                    <ns0:STRUCTURED-REQ>
+                      <ns0:SHORT-NAME>Fail_UCM_CLEANUP_FAILED</ns0:SHORT-NAME>
+                      <ns0:LONG-NAME>
+                        <ns0:L-4 L="EN">Fail of UCM_CLEANUP_FAILED</ns0:L-4>
+                      </ns0:LONG-NAME>
+                      <ns0:CATEGORY>DIAG_EVENT_MAT_COND</ns0:CATEGORY>
+                      <ns0:DESCRIPTION>
+                        <ns0:P>
+                          <ns0:L-1 L="EN">UCM fails to clean up after an update cycle</ns0:L-1>
+                        </ns0:P>
+                      </ns0:DESCRIPTION>
+                    </ns0:STRUCTURED-REQ>
+                    <ns0:STRUCTURED-REQ>
+                      <ns0:SHORT-NAME>Pass_UCM_CLEANUP_FAILED</ns0:SHORT-NAME>
+                      <ns0:LONG-NAME>
+                        <ns0:L-4 L="EN">Pass of UCM_CLEANUP_FAILED</ns0:L-4>
+                      </ns0:LONG-NAME>
+                      <ns0:CATEGORY>DIAG_EVENT_DEMAT_COND</ns0:CATEGORY>
+                      <ns0:DESCRIPTION>
+                        <ns0:P>
+                          <ns0:L-1 L="EN">UCM succeeds to perform clean up after update cycle</ns0:L-1>
+                        </ns0:P>
+                      </ns0:DESCRIPTION>
+                    </ns0:STRUCTURED-REQ>
+                  </ns0:INTRODUCTION>
+                </ns0:DIAGNOSTIC-EVENT>
+                <ns0:DIAGNOSTIC-EVENT>
+                  <ns0:SHORT-NAME>PER_E_HARDWARE</ns0:SHORT-NAME>
+                  <ns0:DESC>
+                    <ns0:L-2 L="FOR-ALL">Reading from or writing to the Storage failed</ns0:L-2>
+                  </ns0:DESC>
+                  <ns0:INTRODUCTION>
+                    <ns0:TRACE>
+                      <ns0:SHORT-NAME>SWS_PER_10001</ns0:SHORT-NAME>
+                      <ns0:LONG-NAME>
+                        <ns0:L-4 L="EN">Diagnostic Event: Reading from or writing to the Storage failed</ns0:L-4>
+                      </ns0:LONG-NAME>
+                    </ns0:TRACE>
+                    <ns0:STRUCTURED-REQ>
+                      <ns0:SHORT-NAME>Fail_PER_E_HARDWARE</ns0:SHORT-NAME>
+                      <ns0:LONG-NAME>
+                        <ns0:L-4 L="EN">Fail of PER_E_HARDWARE</ns0:L-4>
+                      </ns0:LONG-NAME>
+                      <ns0:CATEGORY>DIAG_EVENT_MON_COND</ns0:CATEGORY>
+                      <ns0:DESCRIPTION>
+                        <ns0:P>
+                          <ns0:L-1 L="EN">Persistency returns kPhysicalStorageFailure from any executed function or method, or a daemon has problems accessing the stored data.</ns0:L-1>
+                        </ns0:P>
+                      </ns0:DESCRIPTION>
+                    </ns0:STRUCTURED-REQ>
+                    <ns0:STRUCTURED-REQ>
+                      <ns0:SHORT-NAME>Pass_PER_E_HARDWARE</ns0:SHORT-NAME>
+                      <ns0:LONG-NAME>
+                        <ns0:L-4 L="EN">Pass of PER_E_HARDWARE</ns0:L-4>
+                      </ns0:LONG-NAME>
+                      <ns0:CATEGORY>DIAG_EVENT_DEMON_COND</ns0:CATEGORY>
+                      <ns0:DESCRIPTION>
+                        <ns0:P>
+                          <ns0:L-1 L="EN">Persistency executes a function or method successfully that can report kPhysicalStorageFailure, or a daemon accessed the stored data successfully.</ns0:L-1>
+                        </ns0:P>
+                      </ns0:DESCRIPTION>
+                    </ns0:STRUCTURED-REQ>
+                  </ns0:INTRODUCTION>
+                </ns0:DIAGNOSTIC-EVENT>
+                <ns0:DIAGNOSTIC-EVENT>
+                  <ns0:SHORT-NAME>PER_E_INTEGRITY_FAILED</ns0:SHORT-NAME>
+                  <ns0:DESC>
+                    <ns0:L-2 L="FOR-ALL">The structure of the Storage was destroyed</ns0:L-2>
+                  </ns0:DESC>
+                  <ns0:INTRODUCTION>
+                    <ns0:TRACE>
+                      <ns0:SHORT-NAME>SWS_PER_10002</ns0:SHORT-NAME>
+                      <ns0:LONG-NAME>
+                        <ns0:L-4 L="EN">Diagnostic Event: The structure of the Storage was destroyed</ns0:L-4>
+                      </ns0:LONG-NAME>
+                    </ns0:TRACE>
+                    <ns0:STRUCTURED-REQ>
+                      <ns0:SHORT-NAME>Fail_PER_E_INTEGRITY_FAILED</ns0:SHORT-NAME>
+                      <ns0:LONG-NAME>
+                        <ns0:L-4 L="EN">Fail of PER_E_INTEGRITY_FAILED</ns0:L-4>
+                      </ns0:LONG-NAME>
+                      <ns0:CATEGORY>DIAG_EVENT_MON_COND</ns0:CATEGORY>
+                      <ns0:DESCRIPTION>
+                        <ns0:P>
+                          <ns0:L-1 L="EN">Persistency returns kIntegrityCorrupted from any executed function or method, or a daemon detects a structural corruption in the stored data.</ns0:L-1>
+                        </ns0:P>
+                      </ns0:DESCRIPTION>
+                    </ns0:STRUCTURED-REQ>
+                    <ns0:STRUCTURED-REQ>
+                      <ns0:SHORT-NAME>Pass_PER_E_INTEGRITY_FAILED</ns0:SHORT-NAME>
+                      <ns0:LONG-NAME>
+                        <ns0:L-4 L="EN">Pass of PER_E_INTEGRITY_FAILED</ns0:L-4>
+                      </ns0:LONG-NAME>
+                      <ns0:CATEGORY>DIAG_EVENT_DEMON_COND</ns0:CATEGORY>
+                      <ns0:DESCRIPTION>
+                        <ns0:P>
+                          <ns0:L-1 L="EN">Persistency executes a function or method successfully that can report kIntegrityCorrupted, or a daemon accessed the stored data successfully.</ns0:L-1>
+                        </ns0:P>
+                      </ns0:DESCRIPTION>
+                    </ns0:STRUCTURED-REQ>
+                  </ns0:INTRODUCTION>
+                </ns0:DIAGNOSTIC-EVENT>
+                <ns0:DIAGNOSTIC-EVENT>
+                  <ns0:SHORT-NAME>PER_E_LOSS_OF_REDUNDANCY</ns0:SHORT-NAME>
+                  <ns0:DESC>
+                    <ns0:L-2 L="FOR-ALL">Redundancy of the Storage was lost</ns0:L-2>
+                  </ns0:DESC>
+                  <ns0:INTRODUCTION>
+                    <ns0:TRACE>
+                      <ns0:SHORT-NAME>SWS_PER_10003</ns0:SHORT-NAME>
+                      <ns0:LONG-NAME>
+                        <ns0:L-4 L="EN">Diagnostic Event: Redundancy of the Storage was lost</ns0:L-4>
+                      </ns0:LONG-NAME>
+                    </ns0:TRACE>
+                    <ns0:STRUCTURED-REQ>
+                      <ns0:SHORT-NAME>Fail_PER_E_LOSS_OF_REDUNDANCY</ns0:SHORT-NAME>
+                      <ns0:LONG-NAME>
+                        <ns0:L-4 L="EN">Fail of PER_E_LOSS_OF_REDUNDANCY</ns0:L-4>
+                      </ns0:LONG-NAME>
+                      <ns0:CATEGORY>DIAG_EVENT_MON_COND</ns0:CATEGORY>
+                      <ns0:DESCRIPTION>
+                        <ns0:P>
+                          <ns0:L-1 L="EN">Persistency returns kValidationFailed from any executed function or method, or a daemon detects loss of redundancy of the stored data.</ns0:L-1>
+                        </ns0:P>
+                      </ns0:DESCRIPTION>
+                    </ns0:STRUCTURED-REQ>
+                    <ns0:STRUCTURED-REQ>
+                      <ns0:SHORT-NAME>Pass_PER_E_LOSS_OF_REDUNDANCY</ns0:SHORT-NAME>
+                      <ns0:LONG-NAME>
+                        <ns0:L-4 L="EN">Pass of PER_E_LOSS_OF_REDUNDANCY</ns0:L-4>
+                      </ns0:LONG-NAME>
+                      <ns0:CATEGORY>DIAG_EVENT_DEMON_COND</ns0:CATEGORY>
+                      <ns0:DESCRIPTION>
+                        <ns0:P>
+                          <ns0:L-1 L="EN">Persistency executes a function or method successfully that can report kValidationFailed, or a daemon accessed the stored data successfully.</ns0:L-1>
+                        </ns0:P>
+                      </ns0:DESCRIPTION>
+                    </ns0:STRUCTURED-REQ>
+                  </ns0:INTRODUCTION>
+                </ns0:DIAGNOSTIC-EVENT>
+                <ns0:DIAGNOSTIC-EVENT>
+                  <ns0:SHORT-NAME>PHM_E_WATCHDOG_RESET</ns0:SHORT-NAME>
+                  <ns0:DESC>
+                    <ns0:L-2 L="FOR-ALL">PHM has triggered a watchdog reset.</ns0:L-2>
+                  </ns0:DESC>
+                  <ns0:INTRODUCTION>
+                    <ns0:TRACE>
+                      <ns0:SHORT-NAME>SWS_PHM_01362</ns0:SHORT-NAME>
+                      <ns0:LONG-NAME>
+                        <ns0:L-4 L="EN">Diagnostic events for Platform Health Management</ns0:L-4>
+                      </ns0:LONG-NAME>
+                      <ns0:TRACE-REFS>
+                        <ns0:TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_PHM_00115</ns0:TRACE-REF>
+                        <ns0:TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_HM_09244</ns0:TRACE-REF>
+                      </ns0:TRACE-REFS>
+                    </ns0:TRACE>
+                    <ns0:STRUCTURED-REQ>
+                      <ns0:SHORT-NAME>MC_PHM_E_WATCHDOG_RESET</ns0:SHORT-NAME>
+                      <ns0:LONG-NAME>
+                        <ns0:L-4 L="EN">Monitoring Condition (MC) of MC_PHM_E_WATCHDOG_RESET</ns0:L-4>
+                      </ns0:LONG-NAME>
+                      <ns0:CATEGORY>DIAG_EVENT_MON_COND</ns0:CATEGORY>
+                      <ns0:DESCRIPTION>
+                        <ns0:P>
+                          <ns0:L-1 L="EN">Continuously</ns0:L-1>
+                        </ns0:P>
+                      </ns0:DESCRIPTION>
+                    </ns0:STRUCTURED-REQ>
+                    <ns0:STRUCTURED-REQ>
+                      <ns0:SHORT-NAME>Fail_PHM_E_WATCHDOG_RESET</ns0:SHORT-NAME>
+                      <ns0:LONG-NAME>
+                        <ns0:L-4 L="EN">Fail of PHM_E_WATCHDOG_RESET</ns0:L-4>
+                      </ns0:LONG-NAME>
+                      <ns0:CATEGORY>DIAG_EVENT_MAT_COND</ns0:CATEGORY>
+                      <ns0:DESCRIPTION>
+                        <ns0:P>
+                          <ns0:L-1 L="EN">A supervision failure happened which actively triggered a watchdog reset.</ns0:L-1>
+                        </ns0:P>
+                      </ns0:DESCRIPTION>
+                    </ns0:STRUCTURED-REQ>
+                    <ns0:STRUCTURED-REQ>
+                      <ns0:SHORT-NAME>Pass_PHM_E_WATCHDOG_RESET</ns0:SHORT-NAME>
+                      <ns0:LONG-NAME>
+                        <ns0:L-4 L="EN">Pass of PHM_E_WATCHDOG_RESET</ns0:L-4>
+                      </ns0:LONG-NAME>
+                      <ns0:CATEGORY>DIAG_EVENT_DEMAT_COND</ns0:CATEGORY>
+                      <ns0:DESCRIPTION>
+                        <ns0:P>
+                          <ns0:L-1 L="EN">A clean machine start which is not caused by a watchdog reset.</ns0:L-1>
+                        </ns0:P>
+                      </ns0:DESCRIPTION>
+                    </ns0:STRUCTURED-REQ>
+                  </ns0:INTRODUCTION>
+                </ns0:DIAGNOSTIC-EVENT>
+              </ns0:ELEMENTS>
+            </ns0:AR-PACKAGE>
+            <ns0:AR-PACKAGE>
+              <ns0:SHORT-NAME>LifeCycleInfoSets</ns0:SHORT-NAME>
+              <ns0:ELEMENTS>
+                <ns0:LIFE-CYCLE-INFO-SET>
+                  <ns0:SHORT-NAME>Requirements_DiagnosticEvents_AP</ns0:SHORT-NAME>
+                  <ns0:DEFAULT-LC-STATE-REF DEST="LIFE-CYCLE-STATE">/AUTOSAR/GenDef/LifeCycleStateDefinitionGroups/AutosarLifeCycleStates/valid</ns0:DEFAULT-LC-STATE-REF>
+                  <ns0:LIFE-CYCLE-INFOS>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF BASE="ArTrace" DEST="TRACEABLE">SWS_UCM_00320</ns0:LC-OBJECT-REF>
+                      <ns0:LC-STATE-REF DEST="LIFE-CYCLE-STATE">/AUTOSAR/GenDef/LifeCycleStateDefinitionGroups/AutosarLifeCycleStates/valid</ns0:LC-STATE-REF>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF BASE="ArTrace" DEST="TRACEABLE">SWS_UCM_00321</ns0:LC-OBJECT-REF>
+                      <ns0:LC-STATE-REF DEST="LIFE-CYCLE-STATE">/AUTOSAR/GenDef/LifeCycleStateDefinitionGroups/AutosarLifeCycleStates/valid</ns0:LC-STATE-REF>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF BASE="ArTrace" DEST="TRACEABLE">SWS_UCM_00375</ns0:LC-OBJECT-REF>
+                      <ns0:LC-STATE-REF DEST="LIFE-CYCLE-STATE">/AUTOSAR/GenDef/LifeCycleStateDefinitionGroups/AutosarLifeCycleStates/valid</ns0:LC-STATE-REF>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF BASE="ArTrace" DEST="TRACEABLE">SWS_UCM_00322</ns0:LC-OBJECT-REF>
+                      <ns0:LC-STATE-REF DEST="LIFE-CYCLE-STATE">/AUTOSAR/GenDef/LifeCycleStateDefinitionGroups/AutosarLifeCycleStates/valid</ns0:LC-STATE-REF>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF BASE="ArTrace" DEST="TRACEABLE">SWS_UCM_00262</ns0:LC-OBJECT-REF>
+                      <ns0:LC-STATE-REF DEST="LIFE-CYCLE-STATE">/AUTOSAR/GenDef/LifeCycleStateDefinitionGroups/AutosarLifeCycleStates/valid</ns0:LC-STATE-REF>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF BASE="ArTrace" DEST="TRACEABLE">SWS_UCM_00366</ns0:LC-OBJECT-REF>
+                      <ns0:LC-STATE-REF DEST="LIFE-CYCLE-STATE">/AUTOSAR/GenDef/LifeCycleStateDefinitionGroups/AutosarLifeCycleStates/valid</ns0:LC-STATE-REF>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF BASE="ArTrace" DEST="TRACEABLE">SWS_UCM_00367</ns0:LC-OBJECT-REF>
+                      <ns0:LC-STATE-REF DEST="LIFE-CYCLE-STATE">/AUTOSAR/GenDef/LifeCycleStateDefinitionGroups/AutosarLifeCycleStates/valid</ns0:LC-STATE-REF>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF BASE="ArTrace" DEST="TRACEABLE">SWS_UCM_00323</ns0:LC-OBJECT-REF>
+                      <ns0:LC-STATE-REF DEST="LIFE-CYCLE-STATE">/AUTOSAR/GenDef/LifeCycleStateDefinitionGroups/AutosarLifeCycleStates/valid</ns0:LC-STATE-REF>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF BASE="ArTrace" DEST="TRACEABLE">SWS_UCM_00324</ns0:LC-OBJECT-REF>
+                      <ns0:LC-STATE-REF DEST="LIFE-CYCLE-STATE">/AUTOSAR/GenDef/LifeCycleStateDefinitionGroups/AutosarLifeCycleStates/valid</ns0:LC-STATE-REF>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF BASE="ArTrace" DEST="TRACEABLE">SWS_UCM_00374</ns0:LC-OBJECT-REF>
+                      <ns0:LC-STATE-REF DEST="LIFE-CYCLE-STATE">/AUTOSAR/GenDef/LifeCycleStateDefinitionGroups/AutosarLifeCycleStates/valid</ns0:LC-STATE-REF>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF BASE="ArTrace" DEST="TRACEABLE">SWS_UCM_00325</ns0:LC-OBJECT-REF>
+                      <ns0:LC-STATE-REF DEST="LIFE-CYCLE-STATE">/AUTOSAR/GenDef/LifeCycleStateDefinitionGroups/AutosarLifeCycleStates/valid</ns0:LC-STATE-REF>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF BASE="ArTrace" DEST="TRACEABLE">SWS_UCM_00326</ns0:LC-OBJECT-REF>
+                      <ns0:LC-STATE-REF DEST="LIFE-CYCLE-STATE">/AUTOSAR/GenDef/LifeCycleStateDefinitionGroups/AutosarLifeCycleStates/valid</ns0:LC-STATE-REF>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF BASE="ArTrace" DEST="TRACEABLE">SWS_UCM_00327</ns0:LC-OBJECT-REF>
+                      <ns0:LC-STATE-REF DEST="LIFE-CYCLE-STATE">/AUTOSAR/GenDef/LifeCycleStateDefinitionGroups/AutosarLifeCycleStates/valid</ns0:LC-STATE-REF>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF BASE="ArTrace" DEST="TRACEABLE">SWS_UCM_00410</ns0:LC-OBJECT-REF>
+                      <ns0:LC-STATE-REF DEST="LIFE-CYCLE-STATE">/AUTOSAR/GenDef/LifeCycleStateDefinitionGroups/AutosarLifeCycleStates/valid</ns0:LC-STATE-REF>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF BASE="ArTrace" DEST="TRACEABLE">SWS_PER_10001</ns0:LC-OBJECT-REF>
+                      <ns0:LC-STATE-REF DEST="LIFE-CYCLE-STATE">/AUTOSAR/GenDef/LifeCycleStateDefinitionGroups/AutosarLifeCycleStates/draft</ns0:LC-STATE-REF>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF BASE="ArTrace" DEST="TRACEABLE">SWS_PER_10002</ns0:LC-OBJECT-REF>
+                      <ns0:LC-STATE-REF DEST="LIFE-CYCLE-STATE">/AUTOSAR/GenDef/LifeCycleStateDefinitionGroups/AutosarLifeCycleStates/draft</ns0:LC-STATE-REF>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF BASE="ArTrace" DEST="TRACEABLE">SWS_PER_10003</ns0:LC-OBJECT-REF>
+                      <ns0:LC-STATE-REF DEST="LIFE-CYCLE-STATE">/AUTOSAR/GenDef/LifeCycleStateDefinitionGroups/AutosarLifeCycleStates/draft</ns0:LC-STATE-REF>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF BASE="ArTrace" DEST="TRACEABLE">SWS_PHM_01362</ns0:LC-OBJECT-REF>
+                      <ns0:LC-STATE-REF DEST="LIFE-CYCLE-STATE">/AUTOSAR/GenDef/LifeCycleStateDefinitionGroups/AutosarLifeCycleStates/draft</ns0:LC-STATE-REF>
+                    </ns0:LIFE-CYCLE-INFO>
+                  </ns0:LIFE-CYCLE-INFOS>
+                  <ns0:USED-LIFE-CYCLE-STATE-DEFINITION-GROUP-REF DEST="LIFE-CYCLE-STATE-DEFINITION-GROUP">/AUTOSAR/GenDef/LifeCycleStateDefinitionGroups/AutosarLifeCycleStates</ns0:USED-LIFE-CYCLE-STATE-DEFINITION-GROUP-REF>
+                </ns0:LIFE-CYCLE-INFO-SET>
+              </ns0:ELEMENTS>
+            </ns0:AR-PACKAGE>
+          </ns0:AR-PACKAGES>
+        </ns0:AR-PACKAGE>
+      </ns0:AR-PACKAGES>
+    </ns0:AR-PACKAGE>
+  </ns0:AR-PACKAGES>
+</ns0:AUTOSAR>

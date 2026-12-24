@@ -16,22 +16,35 @@ __NAMESPACE__ = "http://autosar.org/schema/r4.0"
 @dataclass(kw_only=True)
 class DataPrototypeMapping:
     """
-    Defines the mapping of two particular VariableDataPrototypes,
-    ParameterDataPrototypes or ArgumentDataPrototypes with unequal names
-    and/or unequal semantic (resolution or range) in context of two
-    different SenderReceiverInterface, NvDataInterface or
-    ParameterInterface or Operations.
+    Defines the mapping of two particular
+    [ARMetaClass{VariableDataPrototype}]s,
+    [ARMetaClass{ParameterDataPrototype}]s or
+    [ARMetaClass{ArgumentDataPrototype}]s with non-equal
+    [ARMetaClassRole{shortName}{Referrable}]s, non-equal structure
+    (specific condition is described by [constr_1187]), and/or non-equal
+    semantic (resolution or range) in context of two different
+    [ARMetaClass{SenderReceiverInterface}], [ARMetaClass{NvDataInterface}]
+    or [ARMetaClass{ParameterInterface}] or Operations.
 
-    If the semantic is unequal following rules apply: The textTableMapping
-    is only applicable if the referred DataPrototypes are typed by
-    AutosarDataType referring to CompuMethods of category TEXTTABLE,
-    SCALE_LINEAR_AND_TEXTTABLE or BITFIELD_TEXTTABLE. In the case that the
-    DataPrototypes are typed by AutosarDataType either referring to
-    CompuMethods of category LINEAR, IDENTICAL or referring to no
-    CompuMethod (which is similar as IDENTICAL) the linear conversion
-    factor is calculated out of the factorSiToUnit and offsetSiToUnit
-    attributes of the referred Units and the CompuRationalCoeffs of a
-    compuInternalToPhys of the referred CompuMethods.
+    If the semantic is unequal, the following rules apply: The
+    [ARMetaClassRole{textTableMapping}{DataprototypeMapping}] is only
+    applicable if the referred [ARMetaClass{DataPrototype}]s are typed by
+    [ARMetaClass{AutosarDataType}] referring to [ARMetaClass{CompuMethod}]s
+    of [ARMetaClassRole{category}{Identifiable}]
+    [ARTechTermRef{TEXTTABLE}], [ARTechTermRef{SCALE_LINEAR_AND_TEXTTABLE}]
+    or [ARTechTermRef{BITFIELD_TEXTTABLE}]. In the case that the
+    [ARMetaClass{DataPrototype}]s are typed by
+    [ARMetaClass{AutosarDataType}] either referring to
+    [ARMetaClass{CompuMethod}]s of
+    [ARMetaClassRole{category}{Identifiable}] [ARTechTermRef{LINEAR}],
+    [ARTechTermRef{IDENTICAL}] or referring to no
+    [ARMetaClass{CompuMethod}] (which is similar as
+    [ARTechTermRef{IDENTICAL}]) the linear conversion factor is calculated
+    out of the [ARMetaClassRole{factorSiToUnit}{Unit}] and
+    [ARMetaClassRole{offsetSiToUnit}{Unit}] attributes of the referred
+    [ARMetaClass{Unit}]s and the [ARMetaClass{CompuRationalCoeffs}] of a
+    [ARMetaClassRole{compuInternalToPhys}{CompuMethod}] of the referred
+    [ARMetaClass{CompuMethod}]s.
 
     :ivar first_data_prototype_ref: First to be mapped DataPrototype in
         context of a  SenderReceiverInterface, NvDataInterface,

@@ -32,7 +32,8 @@ class ModeAccessPoint:
     :ivar mode_group_iref: The mode declaration group that is accessed
         by this runnable.
     :ivar variation_point: This element was generated/modified due to an
-        atpVariation stereotype.
+        atpVariation stereotype. Applicable for:
+        RunnableEntity.modeAccessPoint
     :ivar s: Checksum calculated by the user's tool environment for an
         ArObject. May be used in an own tool environment to determine if
         an ArObject has changed. The checksum has no semantic meaning

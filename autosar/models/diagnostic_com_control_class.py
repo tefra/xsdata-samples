@@ -24,6 +24,9 @@ from .diagnostic_com_control_specific_channel import (
 from .diagnostic_com_control_sub_node_channel import (
     DiagnosticComControlSubNodeChannel,
 )
+from .ethernet_physical_channel_subtypes_enum import (
+    EthernetPhysicalChannelSubtypesEnum,
+)
 from .identifier import Identifier
 from .multi_language_overview_paragraph import MultiLanguageOverviewParagraph
 from .multilanguage_long_name import MultilanguageLongName
@@ -65,7 +68,10 @@ class DiagnosticComControlClass:
         Values). These are not intended as documentation but are mere
         design notes.
     :ivar variation_point: This element was generated/modified due to an
-        atpVariation stereotype.
+        atpVariation stereotype. Applicable for: ARPackage.element Not
+        Applicable for:
+        DiagnosticMasterToSlaveEventMappingSet.masterToSlaveEventMapping
+        Not Applicable for: FlexrayArTpChannel.pduPool
     :ivar access_permission_ref: This represents the collection of
         DiagnosticAccessPermissions that allow for the execution of the
         referencing DiagnosticServiceClass.
@@ -79,6 +85,14 @@ class DiagnosticComControlClass:
         control". By referring to the applicable CommunicationClusters
         it can be made sure that only the affected CommunicationClusters
         are accessed.
+    :ivar all_physical_channels: This reference represents the semantics
+        that all available channels shall be affected. It is still
+        necessary to refer to individual EthernetPhysicalChannels
+        because there could be private VLANs (and thus private
+        EthernetPhysicalChannels) in the System Extract that are not
+        subject to the service "communication control". By referring to
+        the applicable EthernetPhysicalChannels it can be made sure that
+        only the affected EthernetPhysicalChannels are accessed.
     :ivar specific_channels: This represents the ability to add
         additional attributes to the case that only specific channels
         are supposed to be considered,
@@ -221,6 +235,16 @@ class DiagnosticComControlClass:
             },
         )
     )
+    all_physical_channels: (
+        DiagnosticComControlClass.AllPhysicalChannels | None
+    ) = field(
+        default=None,
+        metadata={
+            "name": "ALL-PHYSICAL-CHANNELS",
+            "type": "Element",
+            "namespace": "http://autosar.org/schema/r4.0",
+        },
+    )
     specific_channels: DiagnosticComControlClass.SpecificChannels | None = (
         field(
             default=None,
@@ -311,6 +335,28 @@ class DiagnosticComControlClass:
         @dataclass(kw_only=True)
         class AllChannelsRef(Ref):
             dest: CommunicationClusterSubtypesEnum = field(
+                metadata={
+                    "name": "DEST",
+                    "type": "Attribute",
+                }
+            )
+
+    @dataclass(kw_only=True)
+    class AllPhysicalChannels:
+        all_physical_channels_ref: list[
+            DiagnosticComControlClass.AllPhysicalChannels.AllPhysicalChannelsRef
+        ] = field(
+            default_factory=list,
+            metadata={
+                "name": "ALL-PHYSICAL-CHANNELS-REF",
+                "type": "Element",
+                "namespace": "http://autosar.org/schema/r4.0",
+            },
+        )
+
+        @dataclass(kw_only=True)
+        class AllPhysicalChannelsRef(Ref):
+            dest: EthernetPhysicalChannelSubtypesEnum = field(
                 metadata={
                     "name": "DEST",
                     "type": "Attribute",

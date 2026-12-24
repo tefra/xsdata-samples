@@ -1,0 +1,382 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<AUTOSAR xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xml="http://www.w3.org/XML/1998/namespace" xmlns="http://autosar.org/schema/r4.0" xsi:schemaLocation="http://autosar.org/schema/r4.0 AUTOSAR_00054.xsd">
+  <!-- AUTOSAR General Definitions -->
+  <!--
+    Document Owner:                 AUTOSAR
+    Document Responsibility:        AUTOSAR
+    Document Identification Number: 636
+    Document Status:                published
+    Part of AUTOSAR Standard:       Foundation
+    Part of AUTOSAR Release:        R25-11
+    -->
+  <!--Disclaimer
+
+This work (specification and/or software implementation) and the material
+contained in it, as released by AUTOSAR, is for the purpose of information
+only. AUTOSAR and the companies that have contributed to it shall not be liable
+for any use of the work.
+
+The material contained in this work is protected by copyright and other types
+of intellectual property rights. The commercial exploitation of the material
+contained in this work requires a license to such intellectual property rights.
+
+This work may be utilized or reproduced without any modification, in any form
+or by any means, for informational purposes only. For any other purpose, no
+part of the work may be utilized or reproduced, in any form or by any means,
+without permission in writing from the publisher.
+
+The work has been developed for automotive applications only. It has neither
+been developed, nor tested for non-automotive applications.
+
+The word AUTOSAR and the AUTOSAR logo are registered trademarks.
+-->
+  <ADMIN-DATA>
+    <LANGUAGE>EN</LANGUAGE>
+    <USED-LANGUAGES>
+      <L-10 L="EN" xml:space="default">English</L-10>
+    </USED-LANGUAGES>
+  </ADMIN-DATA>
+  <AR-PACKAGES>
+    <!-- AR-Package: AUTOSAR -->
+    <AR-PACKAGE>
+      <SHORT-NAME>AUTOSAR</SHORT-NAME>
+      <AR-PACKAGES>
+        <AR-PACKAGE>
+          <!-- AR-Package: GenDef -->
+          <SHORT-NAME>GenDef</SHORT-NAME>
+          <AR-PACKAGES>
+            <AR-PACKAGE>
+              <!-- AR-Package: ImpositionTimeDefinitionGroups -->
+              <SHORT-NAME>ImpositionTimeDefinitionGroups</SHORT-NAME>
+              <CATEGORY>STANDARD</CATEGORY>
+              <ELEMENTS>
+                <!-- ImpositionTimeDefinitionGroup: ConstraintImpositionTimes -->
+                <IMPOSITION-TIME-DEFINITION-GROUP>
+                  <SHORT-NAME>ImpositionTimes</SHORT-NAME>
+                  <LONG-NAME>
+                    <L-4 L="EN">Imposition Time Definitions used in AUTOSAR Standards</L-4>
+                  </LONG-NAME>
+                  <DESC>
+                    <L-2 L="EN">This set represents the constraint imposition time definitions used by AUTOSAR on M2 level. See also <TT TYPE="ARTraceRefExt">TPS_STDT_00095</TT>, <TT TYPE="ARTraceRefExt">TPS_STDT_00096</TT> and <TT TYPE="ARTraceRefExt">TPS_STDT_00097</TT>.</L-2>
+                  </DESC>
+                  <IMPOSITION-TIMES>
+                    <!-- ImpositionTime: RteGen -->
+                    <IMPOSITION-TIME>
+                      <SHORT-NAME>IT_RteGen</SHORT-NAME>
+                      <LONG-NAME>
+                        <L-4 L="EN">RTE is generated</L-4>
+                      </LONG-NAME>
+                      <DESC>
+                        <L-2 L="EN">This imposition time denotes the step in the workflow where the model is considered complete such that the generation of the RTE can be executed. <E TYPE="ITALIC">At the time when the RTE is generated</E>, all constraints that need to be imposed <E TYPE="ITALIC">at the time when the contract phase generation is executed</E> <E TYPE="BOLD">and</E> those that are imposed <E TYPE="ITALIC">at any time in the workflow</E> also need to be observed. In other words, a constraint that is imposed <E TYPE="ITALIC">at the time when the contract phase generation is executed</E> shall also be imposed <E TYPE="ITALIC">at the time when the RTE is generated</E>.</L-2>
+                      </DESC>
+                    </IMPOSITION-TIME>
+                    <!-- ImpositionTime: CpgExe -->
+                    <IMPOSITION-TIME>
+                      <SHORT-NAME>IT_CpgExe</SHORT-NAME>
+                      <LONG-NAME>
+                        <L-4 L="EN">Contract Phase generation is executed</L-4>
+                      </LONG-NAME>
+                      <DESC>
+                        <L-2 L="EN">This imposition time is aimed at the time when a software-component is ready for generating the contract phase header files such that the implementation of the software-component can be started.</L-2>
+                      </DESC>
+                    </IMPOSITION-TIME>
+                    <!-- ImpositionTime: CompSwcT -->
+                    <IMPOSITION-TIME>
+                      <SHORT-NAME>IT_CompSwcT</SHORT-NAME>
+                      <LONG-NAME>
+                        <L-4 L="EN">Creation of the CompositionSwComponentType is finished</L-4>
+                      </LONG-NAME>
+                      <DESC>
+                        <L-2 L="EN">This imposition time applies to the creation of compositions of software-components. This imposition time is considered optional. In other words, there may be use cases to deliver <TT TYPE="ARMetaClass">CompositionSwComponentType</TT>s that violate constraints with this imposition time to another party. But it may also make sense in some cases to make sure, that a <TT TYPE="ARMetaClass">CompositionSwComponentType</TT> that is going to be delivered to another party fulfills the constraints associated with this binding time.</L-2>
+                      </DESC>
+                    </IMPOSITION-TIME>
+                    <!-- ImpositionTime: Apsd -->
+                    <IMPOSITION-TIME>
+                      <SHORT-NAME>IT_Apsd</SHORT-NAME>
+                      <LONG-NAME>
+                        <L-4 L="EN">Creation of the Abstract Platform System Description is finished</L-4>
+                      </LONG-NAME>
+                      <DESC>
+                        <L-2 L="EN">This imposition time indicates when the Abstract Platform System Description is complete.</L-2>
+                      </DESC>
+                    </IMPOSITION-TIME>
+                    <!-- ImpositionTime: SysDesc -->
+                    <IMPOSITION-TIME>
+                      <SHORT-NAME>IT_SysDesc</SHORT-NAME>
+                      <LONG-NAME>
+                        <L-4 L="EN">SYSTEM_DESCRIPTION is completed</L-4>
+                      </LONG-NAME>
+                      <DESC>
+                        <L-2 L="EN">This imposition time is aimed at the time when a system description (e.g. SYSTEM_DESCRIPTION or SYSTEM_EXTRACT or ECU_SYSTEM_DESCRIPTION) is complete for exchange between parties and is ready as input for Ecu Extract and Com Stack generators.</L-2>
+                      </DESC>
+                    </IMPOSITION-TIME>
+                    <!-- ImpositionTime: SwCluSysDesc -->
+                    <IMPOSITION-TIME>
+                      <SHORT-NAME>IT_SwCluSysDesc</SHORT-NAME>
+                      <LONG-NAME>
+                        <L-4 L="EN">SW_CLUSTER_SYSTEM_DESCRIPTION is completed</L-4>
+                      </LONG-NAME>
+                      <DESC>
+                        <L-2 L="EN">This imposition time denotes the step in the workflow where the SW_CLUSTER_SYSTEM_DESCRIPTION model is considered complete such that the development and integration of the Software Cluster can start.</L-2>
+                      </DESC>
+                    </IMPOSITION-TIME>
+                    <!-- ImpositionTime: EcuExt -->
+                    <IMPOSITION-TIME>
+                      <SHORT-NAME>IT_EcuExt</SHORT-NAME>
+                      <LONG-NAME>
+                        <L-4 L="EN">ECU_EXTRACT is completed</L-4>
+                      </LONG-NAME>
+                      <DESC>
+                        <L-2 L="EN">This imposition time denotes the step in the workflow where the ECU_EXTRACT model is considered complete such that it can be used as input for the generation of the RTE.</L-2>
+                      </DESC>
+                    </IMPOSITION-TIME>
+                    <!-- ImpositionTime: ResPool -->
+                    <IMPOSITION-TIME>
+                      <SHORT-NAME>IT_ResPool</SHORT-NAME>
+                      <LONG-NAME>
+                        <L-4 L="EN">Definition of the resource pool is finished</L-4>
+                      </LONG-NAME>
+                      <DESC>
+                        <L-2 L="EN">This imposition time denotes the step in the workflow where the pool of resources which can be provided or required by Software Clusters is considered complete such that such that the development and integration of the Software Cluster can start.</L-2>
+                      </DESC>
+                    </IMPOSITION-TIME>
+                    <!-- ImpositionTime: VfbTd -->
+                    <IMPOSITION-TIME>
+                      <SHORT-NAME>IT_VfbTd</SHORT-NAME>
+                      <LONG-NAME>
+                        <L-4 L="EN">VFB Timing Description is completed</L-4>
+                      </LONG-NAME>
+                      <DESC>
+                        <L-2 L="EN">This imposition time is aimed at the time when a VFB Timing is complete.</L-2>
+                      </DESC>
+                    </IMPOSITION-TIME>
+                    <!-- ImpositionTime: SwcTd -->
+                    <IMPOSITION-TIME>
+                      <SHORT-NAME>IT_SwcTd</SHORT-NAME>
+                      <LONG-NAME>
+                        <L-4 L="EN">Swc Timing Description is completed</L-4>
+                      </LONG-NAME>
+                      <DESC>
+                        <L-2 L="EN">This imposition time is aimed at the time when a Swc Timing is complete.</L-2>
+                      </DESC>
+                    </IMPOSITION-TIME>
+                    <!-- ImpositionTime: SysTd -->
+                    <IMPOSITION-TIME>
+                      <SHORT-NAME>IT_SysTd</SHORT-NAME>
+                      <LONG-NAME>
+                        <L-4 L="EN">System Timing Description is completed</L-4>
+                      </LONG-NAME>
+                      <DESC>
+                        <L-2 L="EN">This imposition time is aimed at the time when a System Timing is complete.</L-2>
+                      </DESC>
+                    </IMPOSITION-TIME>
+                    <!-- ImpositionTime: BswTd -->
+                    <IMPOSITION-TIME>
+                      <SHORT-NAME>IT_BswTd</SHORT-NAME>
+                      <LONG-NAME>
+                        <L-4 L="EN">Bsw Timing Description is completed</L-4>
+                      </LONG-NAME>
+                      <DESC>
+                        <L-2 L="EN">This imposition time is aimed at the time when a Bsw Timing is complete. This applies for both the Bsw Module Timing and the Bsw Composition Timing.</L-2>
+                      </DESC>
+                    </IMPOSITION-TIME>
+                    <!-- ImpositionTime: EcuTd -->
+                    <IMPOSITION-TIME>
+                      <SHORT-NAME>IT_EcuTd</SHORT-NAME>
+                      <LONG-NAME>
+                        <L-4 L="EN">Ecu Timing Description is completed</L-4>
+                      </LONG-NAME>
+                      <DESC>
+                        <L-2 L="EN">This imposition time is aimed at the time when a Ecu-wide Timing is complete.</L-2>
+                      </DESC>
+                    </IMPOSITION-TIME>
+                    <!-- ImpositionTime: SubClasTdEvAss -->
+                    <IMPOSITION-TIME>
+                      <SHORT-NAME>IT_SubClasTdEvAss</SHORT-NAME>
+                      <LONG-NAME>
+                        <L-4 L="EN">Imposition time associated with the concrete subclass of TimingDescriptionEvent is applied.</L-4>
+                      </LONG-NAME>
+                      <DESC>
+                        <L-2 L="EN">This means that the imposition time of the constraint cannot be unambiguously defined on the level of the abstract meta-class <TT TYPE="ARMetaClass">TimingDescriptionEvent</TT>. Sub-classes of <TT TYPE="ARMetaClass">TimingDescriptionEvent</TT> have imposition times associated with them (by means of constraints that refer to the subclasses) and the constraints that apply in the context of the definition of <TT TYPE="ARMetaClass">TimingDescriptionEvent</TT> shall therefore not contain a concrete imposition time but take over the imposition time from the applicable subclass. Example: subclass <TT TYPE="ARMetaClass">TDEventVfb</TT> is associated with the imposition time at the time when the VFB Timing Description is complete.</L-2>
+                      </DESC>
+                    </IMPOSITION-TIME>
+                    <!-- ImpositionTime: SubClasTeAss -->
+                    <IMPOSITION-TIME>
+                      <SHORT-NAME>IT_SubClasTeAss</SHORT-NAME>
+                      <LONG-NAME>
+                        <L-4 L="EN">Imposition time associated with the concrete subclass of TimingExtension.</L-4>
+                      </LONG-NAME>
+                      <DESC>
+                        <L-2 L="EN">This means that the imposition time is relative to the concrete subclass of TimingExtension (Timing View) in use, namely:<BR></BR>- at the time when the VFB Timing Description is complete,<BR></BR>- at the time when the Swc Timing Description is complete,<BR></BR>- at the time when the System Timing Description is complete,<BR></BR>- at the time when the Bsw Timing Description is complete,<BR></BR>- at the time when the Ecu Timing Description is complete</L-2>
+                      </DESC>
+                    </IMPOSITION-TIME>
+                    <!-- ImpositionTime: SubClasTdEv -->
+                    <IMPOSITION-TIME>
+                      <SHORT-NAME>IT_SubClasTdEv</SHORT-NAME>
+                      <LONG-NAME>
+                        <L-4 L="EN">Imposition time associated with the concrete subclass of TimingDescriptionEvent by condition.</L-4>
+                      </LONG-NAME>
+                      <DESC>
+                        <L-2 L="EN">The imposition time is associated with the concrete subclass of <TT TYPE="ARMetaClass">TimingDescriptionEvent</TT> if the constraint is applied to a <TT TYPE="ARMetaClass">TimingDescriptionEvent</TT> or at the imposition time associated with the concrete subclass of TimingExtension if the constraint is applied to a <TT TYPE="ARMetaClass">TimingDescriptionEventChain</TT>.</L-2>
+                      </DESC>
+                    </IMPOSITION-TIME>
+                    <!-- ImpositionTime: IT_BefAraApiGen -->
+                    <IMPOSITION-TIME>
+                      <SHORT-NAME>IT_BefAraApiGen</SHORT-NAME>
+                      <LONG-NAME>
+                        <L-4 L="EN">Before the generation of the ara API starts</L-4>
+                      </LONG-NAME>
+                      <DESC>
+                        <L-2 L="EN">This imposition time is aimed at the time when a software-component is ready for generating the header files such that the implementation of the software-component can be started.</L-2>
+                      </DESC>
+                    </IMPOSITION-TIME>
+                    <!-- ImpositionTime: IT_DesExe -->
+                    <IMPOSITION-TIME>
+                      <SHORT-NAME>IT_DesExe</SHORT-NAME>
+                      <LONG-NAME>
+                        <L-4 L="EN">Design of the Executable is completed</L-4>
+                      </LONG-NAME>
+                      <DESC>
+                        <L-2 L="EN">This imposition time is aimed at the time when an <TT TYPE="ARMetaClass">Executable</TT> is finished, i.e. it shall be used in constraints that target the consistency of the modeling of <TT TYPE="ARMetaClass">Executable</TT>.</L-2>
+                      </DESC>
+                    </IMPOSITION-TIME>
+                    <!-- ImpositionTime: IT_ProDes -->
+                    <IMPOSITION-TIME>
+                      <SHORT-NAME>IT_ProDes</SHORT-NAME>
+                      <LONG-NAME>
+                        <L-4 L="EN">ProcessDesign is completed</L-4>
+                      </LONG-NAME>
+                      <DESC>
+                        <L-2 L="EN">This imposition time is aimed at the time when a <TT TYPE="ARMetaClass">ProcessDesign</TT> is finished, i.e. it shall be used in constraints that target the consistency of the modeling of <TT TYPE="ARMetaClass">ProcessDesign</TT>.</L-2>
+                      </DESC>
+                    </IMPOSITION-TIME>
+                    <!-- ImpositionTime: IT_GraDes -->
+                    <IMPOSITION-TIME>
+                      <SHORT-NAME>IT_GraDes</SHORT-NAME>
+                      <LONG-NAME>
+                        <L-4 L="EN">GrantDesign is completed</L-4>
+                      </LONG-NAME>
+                      <DESC>
+                        <L-2 L="EN">This imposition time is aimed at the time when a <TT TYPE="ARMetaClass">GrantDesign</TT> is finished, i.e. it shall be used in constraints that target the consistency of the modeling of <TT TYPE="ARMetaClass">GrantDesign</TT>.</L-2>
+                      </DESC>
+                    </IMPOSITION-TIME>
+                    <!-- ImpositionTime: IT_SysDes -->
+                    <IMPOSITION-TIME>
+                      <SHORT-NAME>IT_SysDes</SHORT-NAME>
+                      <LONG-NAME>
+                        <L-4 L="EN">System design is completed</L-4>
+                      </LONG-NAME>
+                      <DESC>
+                        <L-2 L="EN">This imposition time denotes the step in the workflow, where the system design is about to be finished.</L-2>
+                      </DESC>
+                    </IMPOSITION-TIME>
+                    <!-- ImpositionTime: IT_SubSysDes -->
+                    <IMPOSITION-TIME>
+                      <SHORT-NAME>IT_SubSysDes</SHORT-NAME>
+                      <LONG-NAME>
+                        <L-4 L="EN">Sub-system design is completed</L-4>
+                      </LONG-NAME>
+                      <DESC>
+                        <L-2 L="EN">This imposition time denotes the step in the workflow, where the sub-system design is about to be finished.</L-2>
+                      </DESC>
+                    </IMPOSITION-TIME>
+                    <!-- ImpositionTime: IT_DiagDes -->
+                    <IMPOSITION-TIME>
+                      <SHORT-NAME>IT_DiagDes</SHORT-NAME>
+                      <LONG-NAME>
+                        <L-4 L="EN">Diagnostic design is completed</L-4>
+                      </LONG-NAME>
+                      <DESC>
+                        <L-2 L="EN">This imposition time denotes the step in the workflow, where the diagnostic design is about to be finished independent of the standard where it is applied. This includes the finalization, e.g., of the DEXT.</L-2>
+                      </DESC>
+                    </IMPOSITION-TIME>
+                    <!-- ImpositionTime: IT_MachDes -->
+                    <IMPOSITION-TIME>
+                      <SHORT-NAME>IT_MachDes</SHORT-NAME>
+                      <LONG-NAME>
+                        <L-4 L="EN">Machine design is completed</L-4>
+                      </LONG-NAME>
+                      <DESC>
+                        <L-2 L="EN">This imposition time denotes the step in the workflow, where the machine design is about to be finished.</L-2>
+                      </DESC>
+                    </IMPOSITION-TIME>
+                    <!-- ImpositionTime: IT_Mani -->
+                    <IMPOSITION-TIME>
+                      <SHORT-NAME>IT_Mani</SHORT-NAME>
+                      <LONG-NAME>
+                        <L-4 L="EN">Creation of the manifest is finished</L-4>
+                      </LONG-NAME>
+                      <DESC>
+                        <L-2 L="EN">This imposition time denotes the step in the workflow, where the manifest is considered complete such that the installation on a target platform can be started.</L-2>
+                      </DESC>
+                    </IMPOSITION-TIME>
+                    <!-- ImpositionTime: IT_FeatMod -->
+                    <IMPOSITION-TIME>
+                      <SHORT-NAME>IT_FeatMod</SHORT-NAME>
+                      <LONG-NAME>
+                        <L-4 L="EN">Feature Model is completed</L-4>
+                      </LONG-NAME>
+                      <DESC>
+                        <L-2 L="EN">This imposition time denotes the step in the workflow, where the feature model is about to be finished.</L-2>
+                      </DESC>
+                    </IMPOSITION-TIME>
+                    <!-- ImpositionTime: IT_LogTrace -->
+                    <IMPOSITION-TIME>
+                      <SHORT-NAME>IT_LogTrace</SHORT-NAME>
+                      <LONG-NAME>
+                        <L-4 L="EN">Log and Trace Extract is complete</L-4>
+                      </LONG-NAME>
+                      <DESC>
+                        <L-2 L="EN">This imposition time denotes the step in the workflow, where the Log and Trace Extract is about to be finished.</L-2>
+                      </DESC>
+                    </IMPOSITION-TIME>
+                    <!-- ImpositionTime: IT_ValSpec -->
+                    <IMPOSITION-TIME>
+                      <SHORT-NAME>IT_ValSpec</SHORT-NAME>
+                      <LONG-NAME>
+                        <L-4 L="EN">ValueSpecification is applied</L-4>
+                      </LONG-NAME>
+                      <DESC>
+                        <L-2 L="EN">This imposition time is aimed at the point in time where a <TT TYPE="ARMetaClass">ValueSpecification</TT> is applied to data object and consistency requirements between the <TT TYPE="ARMetaClass">ValueSpecification</TT> and the data object can be checked.</L-2>
+                      </DESC>
+                    </IMPOSITION-TIME>
+                    <!-- ImpositionTime: IT_BinObjMetaData -->
+                    <IMPOSITION-TIME>
+                      <SHORT-NAME>IT_BinObjMetaData</SHORT-NAME>
+                      <LONG-NAME>
+                        <L-4 L="EN">The definition of binary object meta-data is finished</L-4>
+                      </LONG-NAME>
+                      <DESC>
+                        <L-2 L="EN">This imposition time denotes the step in the workflow where the description of <TT TYPE="ARMetaClass">CpSoftwareClusterBinaryManifestDescriptor</TT> is considered complete so that that the Software Cluster Binary Manifest can be defined during the integration.</L-2>
+                      </DESC>
+                    </IMPOSITION-TIME>
+                    <!-- ImpositionTime: IT_BswMD -->
+                    <IMPOSITION-TIME>
+                      <SHORT-NAME>IT_BswMD</SHORT-NAME>
+                      <LONG-NAME>
+                        <L-4 L="EN">Configuration of the BSW module is finished</L-4>
+                      </LONG-NAME>
+                      <DESC>
+                        <L-2 L="EN">This imposition time is applicable at the time when the BSW module description is complete.</L-2>
+                      </DESC>
+                    </IMPOSITION-TIME>
+                    <!-- ImpositionTime: IT_CfgFc -->
+                    <IMPOSITION-TIME>
+                      <SHORT-NAME>IT_CfgFc</SHORT-NAME>
+                      <LONG-NAME>
+                        <L-4 L="EN">Configuration of Functional Cluster is finished</L-4>
+                      </LONG-NAME>
+                      <DESC>
+                        <L-2 L="EN">This imposition time denotes the step in the workflow, where the configuration of a functional cluster is considered complete such that the installation on a target platform can be started.</L-2>
+                      </DESC>
+                    </IMPOSITION-TIME>
+                  </IMPOSITION-TIMES>
+                </IMPOSITION-TIME-DEFINITION-GROUP>
+              </ELEMENTS>
+            </AR-PACKAGE>
+          </AR-PACKAGES>
+        </AR-PACKAGE>
+      </AR-PACKAGES>
+    </AR-PACKAGE>
+  </AR-PACKAGES>
+</AUTOSAR>

@@ -14,7 +14,9 @@ class MsrQueryResultTopic1:
     which is a set of topics.
 
     :ivar topic_1: This represents one particular topic in the query
-        result.
+        result. This aggregation contains a variation point although it
+        is not variant. Therefore, this variation point shall not exist
+        in models. See constr_2638.
     :ivar s: Checksum calculated by the user's tool environment for an
         ArObject. May be used in an own tool environment to determine if
         an ArObject has changed. The checksum has no semantic meaning

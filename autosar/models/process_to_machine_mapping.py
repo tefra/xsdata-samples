@@ -22,6 +22,7 @@ from .process_subtypes_enum import ProcessSubtypesEnum
 from .processor_core_subtypes_enum import ProcessorCoreSubtypesEnum
 from .ref import Ref
 from .short_name_fragment import ShortNameFragment
+from .uri_string import UriString
 
 __NAMESPACE__ = "http://autosar.org/schema/r4.0"
 
@@ -66,6 +67,9 @@ class ProcessToMachineMapping:
         context of the ProcessToMachineMapping.
     :ivar non_os_module_instantiation_ref: This supports the optional
         case that the process represents a platform module.
+    :ivar persistency_central_storage_uri: This attribute identifies a
+        central place for the mapped Process to store the list of
+        available storages and version information.
     :ivar process_ref: This reference identifies the Process in the
         context of the ProcessToMachineMapping.
     :ivar shall_not_run_on_refs: This reference indicates a collection
@@ -191,6 +195,14 @@ class ProcessToMachineMapping:
         default=None,
         metadata={
             "name": "NON-OS-MODULE-INSTANTIATION-REF",
+            "type": "Element",
+            "namespace": "http://autosar.org/schema/r4.0",
+        },
+    )
+    persistency_central_storage_uri: UriString | None = field(
+        default=None,
+        metadata={
+            "name": "PERSISTENCY-CENTRAL-STORAGE-URI",
             "type": "Element",
             "namespace": "http://autosar.org/schema/r4.0",
         },

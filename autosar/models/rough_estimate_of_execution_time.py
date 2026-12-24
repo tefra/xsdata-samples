@@ -76,7 +76,8 @@ class RoughEstimateOfExecutionTime:
     :ivar software_context: Provides information on the detailed
         SoftwareContext used to provide the ExecutionTime description.
     :ivar variation_point: This element was generated/modified due to an
-        atpVariation stereotype.
+        atpVariation stereotype. Applicable for:
+        ResourceConsumption.executionTime
     :ivar additional_information: Provides description on the rough
         estimate of the ExecutionTime.
     :ivar estimated_execution_time: The estimated execution time.

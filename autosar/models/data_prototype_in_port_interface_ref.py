@@ -8,6 +8,15 @@ from .application_composite_element_data_prototype_subtypes_enum import (
 from .autosar_data_prototype_subtypes_enum import (
     AutosarDataPrototypeSubtypesEnum,
 )
+from .data_prototype_in_client_server_interface_instance_ref import (
+    DataPrototypeInClientServerInterfaceInstanceRef,
+)
+from .data_prototype_in_sender_receiver_interface_instance_ref import (
+    DataPrototypeInSenderReceiverInterfaceInstanceRef,
+)
+from .data_prototype_in_service_interface_instance_ref import (
+    DataPrototypeInServiceInterfaceInstanceRef,
+)
 from .data_prototype_subtypes_enum import DataPrototypeSubtypesEnum
 from .positive_integer import PositiveInteger
 from .ref import Ref
@@ -27,6 +36,15 @@ class DataPrototypeInPortInterfaceRef:
         tag-id for the serialization of a specific DataPrototype in the
         context of a (potentially deeply-nested) composite  data
         structure.
+    :ivar data_prototype_in_client_server_interface_iref: This element
+        defines a reference to a DataPrototype in the context of a
+        ClientServerInterface.
+    :ivar data_prototype_in_sender_receiver_interface_iref: This element
+        defines a reference to a DataPrototype in the context of a
+        SenderReceiverInterface.
+    :ivar data_prototype_in_service_interface_iref: This element defines
+        a reference to a DataPrototype in the context of a
+        ServiceInterface.
     :ivar data_prototype_iref: This element defines a reference to a
         DataPrototype in the context of a PortInterface.
     :ivar s: Checksum calculated by the user's tool environment for an
@@ -48,6 +66,36 @@ class DataPrototypeInPortInterfaceRef:
         default=None,
         metadata={
             "name": "TAG-ID",
+            "type": "Element",
+            "namespace": "http://autosar.org/schema/r4.0",
+        },
+    )
+    data_prototype_in_client_server_interface_iref: (
+        DataPrototypeInClientServerInterfaceInstanceRef | None
+    ) = field(
+        default=None,
+        metadata={
+            "name": "DATA-PROTOTYPE-IN-CLIENT-SERVER-INTERFACE-IREF",
+            "type": "Element",
+            "namespace": "http://autosar.org/schema/r4.0",
+        },
+    )
+    data_prototype_in_sender_receiver_interface_iref: (
+        DataPrototypeInSenderReceiverInterfaceInstanceRef | None
+    ) = field(
+        default=None,
+        metadata={
+            "name": "DATA-PROTOTYPE-IN-SENDER-RECEIVER-INTERFACE-IREF",
+            "type": "Element",
+            "namespace": "http://autosar.org/schema/r4.0",
+        },
+    )
+    data_prototype_in_service_interface_iref: (
+        DataPrototypeInServiceInterfaceInstanceRef | None
+    ) = field(
+        default=None,
+        metadata={
+            "name": "DATA-PROTOTYPE-IN-SERVICE-INTERFACE-IREF",
             "type": "Element",
             "namespace": "http://autosar.org/schema/r4.0",
         },

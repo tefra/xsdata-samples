@@ -52,7 +52,8 @@ class FramePort:
     :ivar communication_direction: Communication Direction of the
         Connector Port (input or output Port).
     :ivar variation_point: This element was generated/modified due to an
-        atpVariation stereotype.
+        atpVariation stereotype. Applicable for:
+        CommunicationConnector.ecuCommPortInstance
     :ivar s: Checksum calculated by the user's tool environment for an
         ArObject. May be used in an own tool environment to determine if
         an ArObject has changed. The checksum has no semantic meaning

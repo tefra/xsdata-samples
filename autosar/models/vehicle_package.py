@@ -17,7 +17,9 @@ from .identifier import Identifier
 from .multi_language_overview_paragraph import MultiLanguageOverviewParagraph
 from .multilanguage_long_name import MultilanguageLongName
 from .ref import Ref
+from .revision_label_string import RevisionLabelString
 from .short_name_fragment import ShortNameFragment
+from .time_value import TimeValue
 from .ucm_description import UcmDescription
 from .ucm_description_subtypes_enum import UcmDescriptionSubtypesEnum
 from .uri_string import UriString
@@ -59,9 +61,21 @@ class VehiclePackage:
         Values). These are not intended as documentation but are mere
         design notes.
     :ivar variation_point: This element was generated/modified due to an
-        atpVariation stereotype.
+        atpVariation stereotype. Applicable for: ARPackage.element Not
+        Applicable for:
+        DiagnosticMasterToSlaveEventMappingSet.masterToSlaveEventMapping
+        Not Applicable for: FlexrayArTpChannel.pduPool
     :ivar driver_notifications: This aggregation provides the ability to
         configure the necessary driver notifications.
+    :ivar estimated_duration_of_campaign: This attribute provides an
+        estimation about how long the campaign based on the
+        VehiclePackage is going to take.
+    :ivar maximum_duration_of_campaign: Maximum time allowed for the
+        campaign to be active until UCM Master automatically cancels the
+        campaign.
+    :ivar minimum_supported_ucm_master_version: This attribute
+        identifies the minimum supported version of the UCM Master for
+        this VehiclePackage.
     :ivar packager_signature_ref: This reference identifies the
         certificate that represents the packager's signature.
     :ivar repository: This attribute identifies the repository where the
@@ -182,6 +196,30 @@ class VehiclePackage:
         default=None,
         metadata={
             "name": "DRIVER-NOTIFICATIONS",
+            "type": "Element",
+            "namespace": "http://autosar.org/schema/r4.0",
+        },
+    )
+    estimated_duration_of_campaign: TimeValue | None = field(
+        default=None,
+        metadata={
+            "name": "ESTIMATED-DURATION-OF-CAMPAIGN",
+            "type": "Element",
+            "namespace": "http://autosar.org/schema/r4.0",
+        },
+    )
+    maximum_duration_of_campaign: TimeValue | None = field(
+        default=None,
+        metadata={
+            "name": "MAXIMUM-DURATION-OF-CAMPAIGN",
+            "type": "Element",
+            "namespace": "http://autosar.org/schema/r4.0",
+        },
+    )
+    minimum_supported_ucm_master_version: RevisionLabelString | None = field(
+        default=None,
+        metadata={
+            "name": "MINIMUM-SUPPORTED-UCM-MASTER-VERSION",
             "type": "Element",
             "namespace": "http://autosar.org/schema/r4.0",
         },

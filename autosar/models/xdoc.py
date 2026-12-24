@@ -24,7 +24,7 @@ class Xdoc:
     :ivar short_name_fragments: This specifies how the
         Referrable.shortName is composed of several shortNameFragments.
     :ivar long_name_1: This specifies the long name of the object. The
-        role is longName1 for compatibilty to ASAM FSX
+        role is longName1 for compatibiilty to ASAM FSX
     :ivar number: This represents document number of an external
         document that is referenced. Kept as a string.
     :ivar state: This represents version and state of the external

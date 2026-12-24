@@ -7,7 +7,6 @@ from .admin_data import (
     Annotation,
     DocumentationBlock,
 )
-from .boolean import Boolean
 from .category_string import CategoryString
 from .identifier import Identifier
 from .multi_language_overview_paragraph import MultiLanguageOverviewParagraph
@@ -51,18 +50,10 @@ class SoftwarePackageStep:
         defining a model element (e.g. the ECU Configuration Parameter
         Values). These are not intended as documentation but are mere
         design notes.
-    :ivar activation_switch: If set to True, the enclosing
-        SoftarePackageStep represents the actual activation of all
-        affected SoftwarePackages.
-    :ivar pre_activate_refs: This reference identifies the
-        SoftwarePackage to be pre-activated in the enclosing
-        SoftwarePackageStep.
     :ivar process_ref: This reference identifies the SoftwarePackage to
         be processed in the enclosing SoftwarePackageStep.
     :ivar transfers: This aggregation clarifies the storing of the
         SoftwarePackage.
-    :ivar verify_refs: This reference identifies the SoftwarePackage to
-        be verified in the enclosing SoftwarePackageStep.
     :ivar s: Checksum calculated by the user's tool environment for an
         ArObject. May be used in an own tool environment to determine if
         an ArObject has changed. The checksum has no semantic meaning
@@ -160,22 +151,6 @@ class SoftwarePackageStep:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    activation_switch: Boolean | None = field(
-        default=None,
-        metadata={
-            "name": "ACTIVATION-SWITCH",
-            "type": "Element",
-            "namespace": "http://autosar.org/schema/r4.0",
-        },
-    )
-    pre_activate_refs: SoftwarePackageStep.PreActivateRefs | None = field(
-        default=None,
-        metadata={
-            "name": "PRE-ACTIVATE-REFS",
-            "type": "Element",
-            "namespace": "http://autosar.org/schema/r4.0",
-        },
-    )
     process_ref: SoftwarePackageStep.ProcessRef | None = field(
         default=None,
         metadata={
@@ -188,14 +163,6 @@ class SoftwarePackageStep:
         default=None,
         metadata={
             "name": "TRANSFERS",
-            "type": "Element",
-            "namespace": "http://autosar.org/schema/r4.0",
-        },
-    )
-    verify_refs: SoftwarePackageStep.VerifyRefs | None = field(
-        default=None,
-        metadata={
-            "name": "VERIFY-REFS",
             "type": "Element",
             "namespace": "http://autosar.org/schema/r4.0",
         },
@@ -246,28 +213,6 @@ class SoftwarePackageStep:
         )
 
     @dataclass(kw_only=True)
-    class PreActivateRefs:
-        pre_activate_ref: list[
-            SoftwarePackageStep.PreActivateRefs.PreActivateRef
-        ] = field(
-            default_factory=list,
-            metadata={
-                "name": "PRE-ACTIVATE-REF",
-                "type": "Element",
-                "namespace": "http://autosar.org/schema/r4.0",
-            },
-        )
-
-        @dataclass(kw_only=True)
-        class PreActivateRef(Ref):
-            dest: SoftwarePackageSubtypesEnum = field(
-                metadata={
-                    "name": "DEST",
-                    "type": "Attribute",
-                }
-            )
-
-    @dataclass(kw_only=True)
     class ProcessRef(Ref):
         dest: SoftwarePackageSubtypesEnum = field(
             metadata={
@@ -286,23 +231,3 @@ class SoftwarePackageStep:
                 "namespace": "http://autosar.org/schema/r4.0",
             },
         )
-
-    @dataclass(kw_only=True)
-    class VerifyRefs:
-        verify_ref: list[SoftwarePackageStep.VerifyRefs.VerifyRef] = field(
-            default_factory=list,
-            metadata={
-                "name": "VERIFY-REF",
-                "type": "Element",
-                "namespace": "http://autosar.org/schema/r4.0",
-            },
-        )
-
-        @dataclass(kw_only=True)
-        class VerifyRef(Ref):
-            dest: SoftwarePackageSubtypesEnum = field(
-                metadata={
-                    "name": "DEST",
-                    "type": "Attribute",
-                }
-            )

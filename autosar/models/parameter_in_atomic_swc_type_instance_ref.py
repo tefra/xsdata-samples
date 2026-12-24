@@ -24,8 +24,11 @@ class ParameterInAtomicSwcTypeInstanceRef:
         point for references into a CompositeDataType.
     :ivar context_data_prototype_ref: This ist the context in a
         compositeDataType.
-    :ivar target_data_prototype_ref: This is the target of the instance
-        ref
+    :ivar target_data_prototype_ref: This is the target parameter
+        element. Note that this must be nested in
+        ParameterDataPrototype. The target must be one of
+        ParameterDataPrototype,
+        ApplicationCompositeElementDataPrototype.
     :ivar s: Checksum calculated by the user's tool environment for an
         ArObject. May be used in an own tool environment to determine if
         an ArObject has changed. The checksum has no semantic meaning

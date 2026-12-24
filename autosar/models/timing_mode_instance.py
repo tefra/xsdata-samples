@@ -57,7 +57,9 @@ class TimingModeInstance:
     :ivar mode_instance: This refers to a specific mode declaration in
         the given context.
     :ivar variation_point: This element was generated/modified due to an
-        atpVariation stereotype.
+        atpVariation stereotype. Applicable for:
+        TimingExtensionResource.timingMode Not Applicable for:
+        TDEventOccurrenceExpression.mode
     :ivar s: Checksum calculated by the user's tool environment for an
         ArObject. May be used in an own tool environment to determine if
         an ArObject has changed. The checksum has no semantic meaning

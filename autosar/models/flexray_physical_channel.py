@@ -61,20 +61,25 @@ class FlexrayPhysicalChannel:
         design notes.
     :ivar comm_connectors: This property was modified due to
         atpVariation (DirectedAssociationPattern).
-    :ivar frame_triggerings: The upper multiplicity of this role has
-        been increased to * due to resolving an atpVariation stereotype.
-        The previous value was -1.
-    :ivar i_signal_triggerings: The upper multiplicity of this role has
-        been increased to * due to resolving an atpVariation stereotype.
-        The previous value was -1.
+    :ivar frame_triggerings: One frame triggering is defined for exactly
+        one channel. Channels may have assigned an arbitrary number of
+        frame triggerings. atpVariation: If signals/PDUs/frames are
+        variable, the corresponding triggerings shall be variable, too.
+    :ivar i_signal_triggerings: One ISignalTriggering is defined for
+        exactly one channel. Channels may have assigned an arbitrary
+        number of ISignaltriggerings. atpVariation: If
+        signals/PDUs/frames are variable, the corresponding triggerings
+        shall be variable, too.
     :ivar managed_physical_channel_refs: Reference between a channel
         with role managing channel and a channel with role managed
         channel.
-    :ivar pdu_triggerings: The upper multiplicity of this role has been
-        increased to * due to resolving an atpVariation stereotype. The
-        previous value was -1.
+    :ivar pdu_triggerings: One PduTriggering is defined for exactly one
+        channel. Channels may have assigned an arbitrary number of I-Pdu
+        triggerings. atpVariation: If signals/PDUs/frames are variable,
+        the corresponding triggerings shall be variable, too.
     :ivar variation_point: This element was generated/modified due to an
-        atpVariation stereotype.
+        atpVariation stereotype. Applicable for:
+        CommunicationClusterContent.physicalChannel
     :ivar channel_name: Name of the channel (Channel A or Channel B).
     :ivar s: Checksum calculated by the user's tool environment for an
         ArObject. May be used in an own tool environment to determine if

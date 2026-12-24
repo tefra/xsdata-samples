@@ -14,44 +14,44 @@ class InitialSdDelayConfig:
     This element is used to configure the offer behavior of the server and
     the find behavior on the client.
 
-    :ivar initial_delay_max_value: @RESTRICT_TO_STANDARD:CP! Max Value
+    :ivar initial_delay_max_value: '''begin restrict to CP''' Max Value
         in seconds to delay randomly the first offer (if aggregated by
         SdServerConfig) or the transmission of a find message (if
-        aggregated by SdClientConfig). @END_RESTRICT_TO_STANDARD!
-        @RESTRICT_TO_STANDARD:AP! Max Value in seconds to delay randomly
-        the first offer (if aggregated in role initialOfferBehavior by
+        aggregated by SdClientConfig). '''end restrict to CP''' '''begin
+        restrict to AP''' Max Value in seconds to delay randomly the
+        first offer (if aggregated in role initialOfferBehavior by
         SomeipSdServerServiceInstanceConfig) or the transmission of a
         find message (if aggregated in role initialFindBehavior by
-        SomeipSdClientServiceInstanceConfig). @END_RESTRICT_TO_STANDARD!
-    :ivar initial_delay_min_value: @RESTRICT_TO_STANDARD:CP! Min Value
+        SomeipSdClientServiceInstanceConfig). '''end restrict to AP'''
+    :ivar initial_delay_min_value: '''begin restrict to CP''' Min Value
         in seconds to delay randomly the first offer  or the
         transmission of a find message (if aggregated by
-        SdClientConfig). @END_RESTRICT_TO_STANDARD!
-        @RESTRICT_TO_STANDARD:AP! Min Value in seconds to delay randomly
-        the first offer (if aggregated in role initialOfferBehavior by
+        SdClientConfig). '''end restrict to CP''' '''begin restrict to
+        AP''' Min Value in seconds to delay randomly the first offer (if
+        aggregated in role initialOfferBehavior by
         SomeipSdServerServiceInstanceConfig) or the transmission of a
         find message  (if aggregated in role initialFindBehavior by
-        SomeipSdClientServiceInstanceConfig). @END_RESTRICT_TO_STANDARD!
-    :ivar initial_repetitions_base_delay: @RESTRICT_TO_STANDARD:CP! The
+        SomeipSdClientServiceInstanceConfig). '''end restrict to AP'''
+    :ivar initial_repetitions_base_delay: '''begin restrict to CP''' The
         base delay for offer repetitions (if aggregated by
         SdServerConfig) or find repetitions (if aggregated by
         SdClientConfig). Successive find messages have an exponential
-        back off delay. @END_RESTRICT_TO_STANDARD!
-        @RESTRICT_TO_STANDARD:AP! The base delay for offer repetitions
-        (if aggregated in role initialOfferBehavior by
+        back off delay. '''end restrict to CP''' '''begin restrict to
+        AP''' The base delay for offer repetitions (if aggregated in
+        role initialOfferBehavior by
         SomeipSdServerServiceInstanceConfig) or find repetitions (if
         aggregated in role initialFindBehavior by
         SomeipSdClientServiceInstanceConfig). Successive find messages
-        have an exponential back off delay. @END_RESTRICT_TO_STANDARD!
-    :ivar initial_repetitions_max: @RESTRICT_TO_STANDARD:CP! Describes
+        have an exponential back off delay. '''end restrict to AP'''
+    :ivar initial_repetitions_max: '''begin restrict to CP''' Describes
         the maximum amount of offer repetitions (if aggregated by
         SdServerConfig) or the maximum amount of find repetitions (if
-        aggregated by SdClientConfig). @END_RESTRICT_TO_STANDARD!
-        @RESTRICT_TO_STANDARD:AP! Describes the maximum amount of offer
+        aggregated by SdClientConfig). '''end restrict to CP''' '''begin
+        restrict to AP''' Describes the maximum amount of offer
         repetitions  (if aggregated in role initialOfferBehavior by
         SomeipSdServerServiceInstanceConfig) or the maximum amount of
         find repetitions (if aggregated in role initialFindBehavior by
-        SomeipSdClientServiceInstanceConfig). @END_RESTRICT_TO_STANDARD!
+        SomeipSdClientServiceInstanceConfig). '''end restrict to AP'''
     :ivar s: Checksum calculated by the user's tool environment for an
         ArObject. May be used in an own tool environment to determine if
         an ArObject has changed. The checksum has no semantic meaning

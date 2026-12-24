@@ -15,8 +15,9 @@ __NAMESPACE__ = "http://autosar.org/schema/r4.0"
 @dataclass(kw_only=True)
 class ClientServerOperationMapping:
     """
-    Defines the mapping of two particular ClientServerOperations in context
-    of two different ClientServerInterfaces.
+    Defines the mapping of two particular
+    [ARMetaClass{ClientServerOperation}]s in context of two different
+    [ARMetaClass{ClientServerInterface}]s.
 
     :ivar argument_mappings: Defines the mapping of two particular
         ArgumentDataPrototypes with unequal names or unequal semantic

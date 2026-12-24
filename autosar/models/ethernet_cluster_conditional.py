@@ -28,16 +28,13 @@ class EthernetClusterConditional:
     :ivar physical_channels: This relationship defines which channel
         element belongs to which cluster. A channel shall be assigned to
         exactly one cluster, whereas a cluster may have one or more
-        channels. The upper multiplicity of this role has been increased
-        to * due to resolving an atpVariation stereotype. The previous
-        value was -1.
+        channels.
     :ivar protocol_name: The name of the protocol used.
     :ivar protocol_version: The version of the protocol used.
     :ivar speed: This attribute is deprecated and is replaced by the
         attribute "baudrate". Old description: Channels speed in kbps.
-    :ivar coupling_port_connections: The upper multiplicity of this role
-        has been increased to * due to resolving an atpVariation
-        stereotype. The previous value was -1.
+    :ivar coupling_port_connections: Specification of connections
+        between CouplingElements and EcuInstances.
     :ivar coupling_port_startup_active_time: The attribute specifies the
         time in second a coupling port is switched on to enable the host
         ECU (ECU that maintains an Ethernet switch) to listen to the

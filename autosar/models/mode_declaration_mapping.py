@@ -21,7 +21,8 @@ __NAMESPACE__ = "http://autosar.org/schema/r4.0"
 @dataclass(kw_only=True)
 class ModeDeclarationMapping:
     """
-    This meta-class implements a concrete mapping of two ModeDeclarations.
+    This meta-class implements a concrete mapping of two
+    [ARMetaClass{ModeDeclaration}]s.
 
     :ivar short_name: This specifies an identifying shortName for the
         object. It needs to be unique within its context and is intended
@@ -50,7 +51,7 @@ class ModeDeclarationMapping:
         design notes.
     :ivar first_mode_refs: This represents the first ModeDeclaration of
         the ModeDeclarationMapping. This reference has the multiplicity
-        1 .. * to support use cases where e.g. one mode of the mode user
+        0 ..* to support use cases where e.g. one mode of the mode user
         is mapped to several modes of the mode manager.
     :ivar second_mode_ref: This represents the second ModeDeclaration of
         the ModeDeclarationMapping.

@@ -53,7 +53,10 @@ class ApplicationAssocMapElement:
         Values). These are not intended as documentation but are mere
         design notes.
     :ivar sw_data_def_props: This property allows to specify data
-        definition properties which apply on data prototype level.
+        definition properties which apply on data prototype level. This
+        aggregation contains a variation point although it is not
+        variant. Therefore, this variation point shall not exist in
+        models. See constr_2638.
     :ivar type_tref: This represents the corresponding data type.
     :ivar s: Checksum calculated by the user's tool environment for an
         ArObject. May be used in an own tool environment to determine if

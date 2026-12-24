@@ -16,6 +16,7 @@ from .identifier import Identifier
 from .multi_language_overview_paragraph import MultiLanguageOverviewParagraph
 from .multilanguage_long_name import MultilanguageLongName
 from .short_name_fragment import ShortNameFragment
+from .sw_data_def_props import SwDataDefProps
 
 __NAMESPACE__ = "http://autosar.org/schema/r4.0"
 
@@ -62,6 +63,11 @@ class CppImplementationDataTypeElement:
         the CppImplementationDataTypeElement as not valid at the sending
         end of a communication and determine its validity at the
         receiving end.
+    :ivar sw_data_def_props: This aggregation allows for the definition
+        of qualifying properties of the enclosing
+        CppImplementationDataTypeElement. This aggregation contains a
+        variation point although it is not variant. Therefore, this
+        variation point shall not exist in models. See constr_2638.
     :ivar type_reference: This aggregation defines the type of the
         CppImplementationDataTypeElement and determines whether in C++
         the CppImplementationDataTypeElement is defined inside or
@@ -167,6 +173,14 @@ class CppImplementationDataTypeElement:
         default=None,
         metadata={
             "name": "IS-OPTIONAL",
+            "type": "Element",
+            "namespace": "http://autosar.org/schema/r4.0",
+        },
+    )
+    sw_data_def_props: SwDataDefProps | None = field(
+        default=None,
+        metadata={
+            "name": "SW-DATA-DEF-PROPS",
             "type": "Element",
             "namespace": "http://autosar.org/schema/r4.0",
         },

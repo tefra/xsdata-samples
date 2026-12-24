@@ -63,7 +63,10 @@ class DiagnosticDynamicallyDefineDataIdentifierClass:
         Values). These are not intended as documentation but are mere
         design notes.
     :ivar variation_point: This element was generated/modified due to an
-        atpVariation stereotype.
+        atpVariation stereotype. Applicable for: ARPackage.element Not
+        Applicable for:
+        DiagnosticMasterToSlaveEventMappingSet.masterToSlaveEventMapping
+        Not Applicable for: FlexrayArTpChannel.pduPool
     :ivar access_permission_ref: This represents the collection of
         DiagnosticAccessPermissions that allow for the execution of the
         referencing DiagnosticServiceClass.
@@ -79,7 +82,10 @@ class DiagnosticDynamicallyDefineDataIdentifierClass:
     :ivar configuration_handling: This configuration switch defines
         whether DDDID definition is handled as non-volatile information
         or not.
-    :ivar subfunctions:
+    :ivar subfunctions: This attribute contains a list of applicable
+        subfunctions for all DiagnosticDynamicallyDefineDataIdentifier
+        that reference the
+        DiagnosticDynamicallyDefineDataIdentifierClass.
     :ivar s: Checksum calculated by the user's tool environment for an
         ArObject. May be used in an own tool environment to determine if
         an ArObject has changed. The checksum has no semantic meaning
@@ -293,13 +299,6 @@ class DiagnosticDynamicallyDefineDataIdentifierClass:
 
     @dataclass(kw_only=True)
     class Subfunctions:
-        """
-        :ivar subfunction: This attribute contains a list of applicable
-            subfunctions for all
-            DiagnosticDynamicallyDefineDataIdentifier that reference the
-            DiagnosticDynamicallyDefineDataIdentifierClass.
-        """
-
         subfunction: list[
             DiagnosticDynamicallyDefineDataIdentifierSubfunctionEnum
         ] = field(

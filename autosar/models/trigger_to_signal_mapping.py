@@ -41,7 +41,8 @@ class TriggerToSignalMapping:
     :ivar service_instance_refs: Via this reference a connection between
         the VFB View and the Ethernet Services can be created.
     :ivar variation_point: This element was generated/modified due to an
-        atpVariation stereotype.
+        atpVariation stereotype. Applicable for:
+        SystemMapping.dataMapping
     :ivar trigger_iref: This represents the Trigger that shall be used
         to trigger RunnableEntities deployed to a remote ECU.
     :ivar system_signal_ref: This is the SystemSignal taken to transport

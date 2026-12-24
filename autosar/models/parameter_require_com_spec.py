@@ -35,7 +35,9 @@ class ParameterRequireComSpec:
     required side of a connection.
 
     :ivar init_value: The initial value applicable for the corresponding
-        ParameterDataPrototype.
+        ParameterDataPrototype. This aggregation contains a variation
+        point although it is not variant. Therefore, this variation
+        point shall not exist in models. See constr_2638.
     :ivar parameter_ref: The ParameterDataPrototype to which the
         ParameterRequireComSpec applies.
     :ivar s: Checksum calculated by the user's tool environment for an

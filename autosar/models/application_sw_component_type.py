@@ -24,6 +24,9 @@ from .ref import Ref
 from .short_name_fragment import ShortNameFragment
 from .string import String
 from .sw_component_documentation import SwComponentDocumentation
+from .sw_component_mapping_constraints_subtypes_enum import (
+    SwComponentMappingConstraintsSubtypesEnum,
+)
 from .swc_internal_behavior import SwcInternalBehavior
 from .symbol_props import SymbolProps
 from .unit_group_subtypes_enum import UnitGroupSubtypesEnum
@@ -34,8 +37,8 @@ __NAMESPACE__ = "http://autosar.org/schema/r4.0"
 @dataclass(kw_only=True)
 class ApplicationSwComponentType:
     """
-    The ApplicationSwComponentType is used to represent the application
-    software.
+    The [ARTechTerm{ApplicationSwComponentType}] is used to represent the
+    application software.
 
     :ivar short_name: This specifies an identifying shortName for the
         object. It needs to be unique within its context and is intended
@@ -63,9 +66,12 @@ class ApplicationSwComponentType:
         Values). These are not intended as documentation but are mere
         design notes.
     :ivar variation_point: This element was generated/modified due to an
-        atpVariation stereotype.
+        atpVariation stereotype. Applicable for: ARPackage.element Not
+        Applicable for:
+        DiagnosticMasterToSlaveEventMappingSet.masterToSlaveEventMapping
+        Not Applicable for: FlexrayArTpChannel.pduPool
     :ivar blueprint_policys: This role indicates whether the
-        blueprintable element will be modifiable or not motifiable.
+        blueprintable element will be modifiable or not modifiable.
     :ivar short_name_pattern: This attribute represents the pattern
         which shall be used to build the shortName of the derived
         elements. As of now it is modeled as a String.  In general it
@@ -76,33 +82,31 @@ class ApplicationSwComponentType:
         as it applies to Identifier and CIdentifier (shortName, symbol
         etc.)
     :ivar sw_component_documentations: This adds a documentation to the
-        SwComponentType. The upper multiplicity of this role has been
-        increased to * due to resolving an atpVariation stereotype. The
-        previous value was 1.
+        [ARTechTerm{SwComponentType}]. The upper multiplicity of this
+        role has been increased to * due to resolving an atpVariation
+        stereotype. The previous value was 1.
     :ivar consistency_needss: This represents the collection of
-        ConsistencyNeeds owned by the enclosing SwComponentType. The
-        upper multiplicity of this role has been increased to * due to
-        resolving an atpVariation stereotype. The previous value was -1.
-    :ivar ports: The PortPrototypes through which this SwComponentType
-        can communicate. The aggregation of PortPrototype is subject to
-        variability with the purpose to support the conditional
-        existence of PortPrototypes. The upper multiplicity of this role
-        has been increased to * due to resolving an atpVariation
-        stereotype. The previous value was -1.
-    :ivar port_groups: A port group being part of this component. The
-        upper multiplicity of this role has been increased to * due to
-        resolving an atpVariation stereotype. The previous value was -1.
+        [ARMetaClass{ConsistencyNeeds}] owned by the enclosing
+        [ARTechTerm{SwComponentType}].
+    :ivar ports: The [ARMetaClass{PortPrototype}]s through which this
+        [ARTechTerm{SwComponentType}] can communicate. The aggregation
+        of [ARMetaClass{PortPrototype}] is subject to variability with
+        the purpose to support the conditional existence of
+        [ARMetaClass{PortPrototype}]s.
+    :ivar port_groups: A port group being part of this component.
+    :ivar swc_mapping_constraint_refs: Reference to constraints that are
+        valid for this SwComponentType.
     :ivar unit_group_refs: This allows for the specification of which
-        UnitGroups are relevant in the context of referencing
-        SwComponentType.
-    :ivar internal_behaviors: The SwcInternalBehaviors owned by an
-        AtomicSwComponentType can be located in a different physical
-        file. Therefore the aggregation is &lt;&lt;atpSplitable&gt;&gt;.
-        The upper multiplicity of this role has been increased to * due
-        to resolving an atpVariation stereotype. The previous value was
-        1.
-    :ivar symbol_props: This represents the SymbolProps for the
-        AtomicSwComponentType.
+        [ARMetaClass{UnitGroup}]s are relevant in the context of
+        referencing [ARTechTerm{SwComponentType}].
+    :ivar internal_behaviors: The [ARMetaClass{SwcInternalBehavior}]s
+        owned by an [ARTechTerm{AtomicSwComponentType}] can be located
+        in a different physical file. Therefore the aggregation is
+        &lt;&lt;atpSplitable&gt;&gt;. The upper multiplicity of this
+        role has been increased to * due to resolving an atpVariation
+        stereotype. The previous value was 1.
+    :ivar symbol_props: This represents the [ARMetaClass{SymbolProps}]
+        for the [ARTechTerm{AtomicSwComponentType}].
     :ivar s: Checksum calculated by the user's tool environment for an
         ArObject. May be used in an own tool environment to determine if
         an ArObject has changed. The checksum has no semantic meaning
@@ -258,6 +262,16 @@ class ApplicationSwComponentType:
         default=None,
         metadata={
             "name": "PORT-GROUPS",
+            "type": "Element",
+            "namespace": "http://autosar.org/schema/r4.0",
+        },
+    )
+    swc_mapping_constraint_refs: (
+        ApplicationSwComponentType.SwcMappingConstraintRefs | None
+    ) = field(
+        default=None,
+        metadata={
+            "name": "SWC-MAPPING-CONSTRAINT-REFS",
             "type": "Element",
             "namespace": "http://autosar.org/schema/r4.0",
         },
@@ -421,6 +435,28 @@ class ApplicationSwComponentType:
                 "namespace": "http://autosar.org/schema/r4.0",
             },
         )
+
+    @dataclass(kw_only=True)
+    class SwcMappingConstraintRefs:
+        swc_mapping_constraint_ref: list[
+            ApplicationSwComponentType.SwcMappingConstraintRefs.SwcMappingConstraintRef
+        ] = field(
+            default_factory=list,
+            metadata={
+                "name": "SWC-MAPPING-CONSTRAINT-REF",
+                "type": "Element",
+                "namespace": "http://autosar.org/schema/r4.0",
+            },
+        )
+
+        @dataclass(kw_only=True)
+        class SwcMappingConstraintRef(Ref):
+            dest: SwComponentMappingConstraintsSubtypesEnum = field(
+                metadata={
+                    "name": "DEST",
+                    "type": "Attribute",
+                }
+            )
 
     @dataclass(kw_only=True)
     class UnitGroupRefs:

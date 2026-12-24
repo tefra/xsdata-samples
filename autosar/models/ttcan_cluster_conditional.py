@@ -28,9 +28,7 @@ class TtcanClusterConditional:
     :ivar physical_channels: This relationship defines which channel
         element belongs to which cluster. A channel shall be assigned to
         exactly one cluster, whereas a cluster may have one or more
-        channels. The upper multiplicity of this role has been increased
-        to * due to resolving an atpVariation stereotype. The previous
-        value was -1.
+        channels.
     :ivar protocol_name: The name of the protocol used.
     :ivar protocol_version: The version of the protocol used.
     :ivar speed: This attribute is deprecated and is replaced by the
@@ -39,6 +37,8 @@ class TtcanClusterConditional:
         level.
     :ivar can_fd_baudrate: Specifies the data segment baud rate of the
         controller in bits/s.
+    :ivar can_xl_baudrate: Specifies the data segment baud rate of the
+        CAN XL controller in bits/s.
     :ivar basic_cycle_length: Length of a basic-cycle. Unit: NTUs
     :ivar ntu: Unit measuring all times and providing a constant of the
         whole network. For level 1, this is always the CAN bit time.
@@ -114,6 +114,14 @@ class TtcanClusterConditional:
         default=None,
         metadata={
             "name": "CAN-FD-BAUDRATE",
+            "type": "Element",
+            "namespace": "http://autosar.org/schema/r4.0",
+        },
+    )
+    can_xl_baudrate: PositiveUnlimitedInteger | None = field(
+        default=None,
+        metadata={
+            "name": "CAN-XL-BAUDRATE",
             "type": "Element",
             "namespace": "http://autosar.org/schema/r4.0",
         },

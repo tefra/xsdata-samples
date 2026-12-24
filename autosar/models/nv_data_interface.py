@@ -11,7 +11,7 @@ from .admin_data import (
 from .blueprint_policy_list import BlueprintPolicyList
 from .blueprint_policy_not_modifiable import BlueprintPolicyNotModifiable
 from .blueprint_policy_single import BlueprintPolicySingle
-from .boolean import Boolean
+from .boolean_value_variation_point import BooleanValueVariationPoint
 from .category_string import CategoryString
 from .identifier import Identifier
 from .multi_language_overview_paragraph import MultiLanguageOverviewParagraph
@@ -29,8 +29,8 @@ __NAMESPACE__ = "http://autosar.org/schema/r4.0"
 class NvDataInterface:
     """
     A non volatile data interface declares a number of
-    VariableDataPrototypes to be exchanged between non volatile block
-    components and atomic software components.
+    [ARMetaClass{VariableDataPrototype}]s to be exchanged between non
+    volatile block components and atomic software components.
 
     :ivar short_name: This specifies an identifying shortName for the
         object. It needs to be unique within its context and is intended
@@ -58,9 +58,12 @@ class NvDataInterface:
         Values). These are not intended as documentation but are mere
         design notes.
     :ivar variation_point: This element was generated/modified due to an
-        atpVariation stereotype.
+        atpVariation stereotype. Applicable for: ARPackage.element Not
+        Applicable for:
+        DiagnosticMasterToSlaveEventMappingSet.masterToSlaveEventMapping
+        Not Applicable for: FlexrayArTpChannel.pduPool
     :ivar blueprint_policys: This role indicates whether the
-        blueprintable element will be modifiable or not motifiable.
+        blueprintable element will be modifiable or not modifiable.
     :ivar short_name_pattern: This attribute represents the pattern
         which shall be used to build the shortName of the derived
         elements. As of now it is modeled as a String.  In general it
@@ -70,14 +73,16 @@ class NvDataInterface:
         is marked as obsolete. Use the xml attribute namePattern instead
         as it applies to Identifier and CIdentifier (shortName, symbol
         etc.)
-    :ivar is_service: This flag is set if the PortInterface is to be
-        used for communication between an * ApplicationSwComponentType
-        or * ServiceProxySwComponentType or *
-        SensorActuatorSwComponentType or *
-        ComplexDeviceDriverSwComponentType * ServiceSwComponentType *
-        EcuAbstractionSwComponentType and a ServiceSwComponentType
-        (namely an AUTOSAR Service) located on the same ECU. Otherwise
-        the flag is not set.
+    :ivar is_service: This flag is set if the
+        [ARTechTerm{PortInterface}] is to be used for communication
+        between an * [ARMetaClass{ApplicationSwComponentType}] or *
+        [ARMetaClass{ServiceProxySwComponentType}] or *
+        [ARMetaClass{SensorActuatorSwComponentType}] or *
+        [ARMetaClass{ComplexDeviceDriverSwComponentType}] *
+        [ARMetaClass{ServiceSwComponentType}] *
+        [ARMetaClass{EcuAbstractionSwComponentType}] and a
+        [ARMetaClass{ServiceSwComponentType}] (namely an AUTOSAR
+        Service) located on the same ECU. Otherwise the flag is not set.
     :ivar namespaces: This represents the SymbolProps used for the
         definition of a hierarchical namespace applicable for the
         generation of code artifacts out of the definition of a
@@ -85,6 +90,9 @@ class NvDataInterface:
     :ivar service_kind: This attribute provides further details about
         the nature of the applied service.
     :ivar nv_datas: The VariableDataPrototype of this nv data interface.
+        This aggregation contains a variation point although it is not
+        variant. Therefore, this variation point shall not exist in
+        models. See constr_2638.
     :ivar s: Checksum calculated by the user's tool environment for an
         ArObject. May be used in an own tool environment to determine if
         an ArObject has changed. The checksum has no semantic meaning
@@ -204,7 +212,7 @@ class NvDataInterface:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    is_service: Boolean | None = field(
+    is_service: BooleanValueVariationPoint | None = field(
         default=None,
         metadata={
             "name": "IS-SERVICE",

@@ -66,9 +66,12 @@ class BswModuleEntry:
         Values). These are not intended as documentation but are mere
         design notes.
     :ivar variation_point: This element was generated/modified due to an
-        atpVariation stereotype.
+        atpVariation stereotype. Applicable for: ARPackage.element Not
+        Applicable for:
+        DiagnosticMasterToSlaveEventMappingSet.masterToSlaveEventMapping
+        Not Applicable for: FlexrayArTpChannel.pduPool
     :ivar blueprint_policys: This role indicates whether the
-        blueprintable element will be modifiable or not motifiable.
+        blueprintable element will be modifiable or not modifiable.
     :ivar short_name_pattern: This attribute represents the pattern
         which shall be used to build the shortName of the derived
         elements. As of now it is modeled as a String.  In general it
@@ -93,12 +96,12 @@ class BswModuleEntry:
         sufficient because it maybe vendor specific (e.g. for callbacks
         which can have more than one instance).
     :ivar is_reentrant: Reentrancy from the viewpoint of function
-        callers: * True: Enables the service to be invoked again, before
-        the service has finished. * False: It is prohibited to invoke
+        callers: * true: Enables the service to be invoked again, before
+        the service has finished. * false: It is prohibited to invoke
         the service again before is has finished.
     :ivar is_synchronous: Synchronicity from the viewpoint of function
-        callers: * True: This calls a synchronous service, i.e. the
-        service is completed when the call returns. * False: The service
+        callers: * true: This calls a synchronous service, i.e. the
+        service is completed when the call returns. * false: The service
         (on semantical level) may not be complete when the call returns.
     :ivar call_type: The type of call associated with this service.
     :ivar execution_context: Specifies the execution context which is
@@ -112,9 +115,10 @@ class BswModuleEntry:
         or abstract. If the attribute is missing the entry is considered
         as concrete.
     :ivar return_type: The return type belonging to this bswModuleEntry.
-    :ivar arguments: An argument belonging to this BswModuleEntry. The
-        upper multiplicity of this role has been increased to * due to
-        resolving an atpVariation stereotype. The previous value was -1.
+        This aggregation contains a variation point although it is not
+        variant. Therefore, this variation point shall not exist in
+        models. See constr_2638.
+    :ivar arguments: An argument belonging to this BswModuleEntry.
     :ivar s: Checksum calculated by the user's tool environment for an
         ArObject. May be used in an own tool environment to determine if
         an ArObject has changed. The checksum has no semantic meaning

@@ -54,7 +54,8 @@ class TimingCondition:
     :ivar timing_condition_formula: This is the expression describing
         the dependency on a specific condition.
     :ivar variation_point: This element was generated/modified due to an
-        atpVariation stereotype.
+        atpVariation stereotype. Applicable for:
+        TimingExtension.timingCondition
     :ivar s: Checksum calculated by the user's tool environment for an
         ArObject. May be used in an own tool environment to determine if
         an ArObject has changed. The checksum has no semantic meaning

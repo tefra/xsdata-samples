@@ -47,7 +47,7 @@ class CanTpConnection:
         Transport Layer can adapt the BS value within the limit of this
         maximum BS
     :ivar multicast_ref: TP address for 1:n connections.
-    :ivar padding_activation: This specifies wheter or not Sfs, FCs and
+    :ivar padding_activation: This specifies whether or not Sfs, FCs and
         the last CF shall be padded to 8 bytes length in case it
         contains less payload. true: The N-PDU received uses padding for
         SF, FC and the last CF. (N-PDU length is always 8 bytes) false:
@@ -59,7 +59,7 @@ class CanTpConnection:
         for (N_Br + N_Ar). N_Br is the elapsed time between the
         receiving indication of a FF or CF or the transmit confirmation
         of a FC, until the transmit request of the next FC.
-    :ivar timeout_bs: This parameter defines the timout for waiting for
+    :ivar timeout_bs: This parameter defines the timeout for waiting for
         an FC or AF on the sender side in an 1:1 connection. Specified
         in seconds.
     :ivar timeout_cr: This parameter defines the timeout value for
@@ -76,7 +76,8 @@ class CanTpConnection:
         attribute is deprecated and will be removed in future.
     :ivar transmitter_ref: The source of the TP connection.
     :ivar variation_point: This element was generated/modified due to an
-        atpVariation stereotype.
+        atpVariation stereotype. Applicable for:
+        CanTpConfig.tpConnection
     :ivar s: Checksum calculated by the user's tool environment for an
         ArObject. May be used in an own tool environment to determine if
         an ArObject has changed. The checksum has no semantic meaning

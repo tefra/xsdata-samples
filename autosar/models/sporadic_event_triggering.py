@@ -27,8 +27,8 @@ __NAMESPACE__ = "http://autosar.org/schema/r4.0"
 @dataclass(kw_only=True)
 class SporadicEventTriggering:
     """
-    The SporadicEventTriggering describes the behavior of an event which
-    occurs occasionally or singly.
+    Describes the behavior of an event which occurs occasionally or
+    singularly.
 
     :ivar short_name: This specifies an identifying shortName for the
         object. It needs to be unique within its context and is intended
@@ -55,23 +55,29 @@ class SporadicEventTriggering:
         defining a model element (e.g. the ECU Configuration Parameter
         Values). These are not intended as documentation but are mere
         design notes.
-    :ivar trace_refs: This assocation represents the ability to trace to
-        upstream requirements / constraints. This supports for example
-        the bottom up tracing ProjectObjectives &lt;- MainRequirements
-        &lt;- Features &lt;- RequirementSpecs &lt;- BSW/AI
+    :ivar trace_refs: This association represents the ability to trace
+        to upstream requirements / constraints. This supports for
+        example  the bottom up tracing ProjectObjectives &lt;-
+        MainRequirements &lt;- Features &lt;- RequirementSpecs &lt;-
+        BSW/AI
     :ivar timing_condition_ref: A timing condition the timing constraint
         depends on. In other words it specifies the condition the timing
         constraint holds.
     :ivar variation_point: This element was generated/modified due to an
-        atpVariation stereotype.
+        atpVariation stereotype. Applicable for:
+        TimingExtension.timingGuarantee Applicable for:
+        TimingExtension.timingRequirement
     :ivar event_ref: The referenced timing event
     :ivar minimum_inter_arrival_time: The minimum time distance between
-        two consecutive occurrences of the associated event.
+        two consecutive (subsequent) occurrences of the associated
+        event.
     :ivar maximum_inter_arrival_time: The maximum time distance between
-        two consecutive occurrences of the associated event.
-    :ivar jitter: The maximum jitter of the sporadic event occurrence.
+        two consecutive (subsequent) occurrences of the associated
+        event.
+    :ivar jitter: The maximum devation of the sporadic event occurrence.
         Jitter=max |nthPeriod - standardPeriod|
-    :ivar period: The period of the event occurrence.
+    :ivar period: The periodic distance between subsequent occurrences
+        of the event.
     :ivar s: Checksum calculated by the user's tool environment for an
         ArObject. May be used in an own tool environment to determine if
         an ArObject has changed. The checksum has no semantic meaning

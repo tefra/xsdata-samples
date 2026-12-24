@@ -22,8 +22,8 @@ class CryptoKeySlotAllowedModification:
     :ivar max_number_of_allowed_updates: This attribute describes the
         maximum updates that are allowed to the slot.
     :ivar restrict_update: This attribute defines whether restrictions
-        on the number of updates are defined or not. False: no
-        restriction is placed on the number of updates. True:
+        on the number of updates are defined or not. * false: no
+        restriction is placed on the number of updates. * true:
         restrictions are placed on the number of updates with the
         attribute maxNumberOfAllowedUpdates.
     :ivar s: Checksum calculated by the user's tool environment for an

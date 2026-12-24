@@ -12,6 +12,9 @@ from .identifier import Identifier
 from .multi_language_overview_paragraph import MultiLanguageOverviewParagraph
 from .multilanguage_long_name import MultilanguageLongName
 from .short_name_fragment import ShortNameFragment
+from .verification_status_indication_mode_enum import (
+    VerificationStatusIndicationModeEnum,
+)
 
 __NAMESPACE__ = "http://autosar.org/schema/r4.0"
 
@@ -52,6 +55,10 @@ class SecureOnBoardCommunicationNeeds:
         defining a model element (e.g. the ECU Configuration Parameter
         Values). These are not intended as documentation but are mere
         design notes.
+    :ivar verification_status_indication_mode: This attribute provides
+        the ability to control the mode in which the application
+        software is notified about the result of authentication
+        attempts.
     :ivar s: Checksum calculated by the user's tool environment for an
         ArObject. May be used in an own tool environment to determine if
         an ArObject has changed. The checksum has no semantic meaning
@@ -145,6 +152,16 @@ class SecureOnBoardCommunicationNeeds:
         default=None,
         metadata={
             "name": "ANNOTATIONS",
+            "type": "Element",
+            "namespace": "http://autosar.org/schema/r4.0",
+        },
+    )
+    verification_status_indication_mode: (
+        VerificationStatusIndicationModeEnum | None
+    ) = field(
+        default=None,
+        metadata={
+            "name": "VERIFICATION-STATUS-INDICATION-MODE",
             "type": "Element",
             "namespace": "http://autosar.org/schema/r4.0",
         },

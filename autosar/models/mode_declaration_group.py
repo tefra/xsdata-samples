@@ -60,9 +60,12 @@ class ModeDeclarationGroup:
         Values). These are not intended as documentation but are mere
         design notes.
     :ivar variation_point: This element was generated/modified due to an
-        atpVariation stereotype.
+        atpVariation stereotype. Applicable for: ARPackage.element Not
+        Applicable for:
+        DiagnosticMasterToSlaveEventMappingSet.masterToSlaveEventMapping
+        Not Applicable for: FlexrayArTpChannel.pduPool
     :ivar blueprint_policys: This role indicates whether the
-        blueprintable element will be modifiable or not motifiable.
+        blueprintable element will be modifiable or not modifiable.
     :ivar short_name_pattern: This attribute represents the pattern
         which shall be used to build the shortName of the derived
         elements. As of now it is modeled as a String.  In general it
@@ -76,9 +79,7 @@ class ModeDeclarationGroup:
         ModeDeclarationGroup. This mode is active before any mode
         switches occurred.
     :ivar mode_declarations: The ModeDeclarations collected in this
-        ModeDeclarationGroup. The upper multiplicity of this role has
-        been increased to * due to resolving an atpVariation stereotype.
-        The previous value was -1.
+        ModeDeclarationGroup.
     :ivar mode_manager_error_behavior: This represents the ability to
         define the error behavior expected by the mode manager in case
         of errors on the mode user side (e.g. terminated mode user).

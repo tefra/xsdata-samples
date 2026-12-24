@@ -8,20 +8,25 @@ from .admin_data import (
     DocumentationBlock,
     VariationPoint,
 )
-from .boolean import Boolean
+from .boolean_value_variation_point import BooleanValueVariationPoint
 from .category_string import CategoryString
+from .diagnostic_trouble_code_props_ref_conditional import (
+    DiagnosticTroubleCodePropsRefConditional,
+)
 from .diagnostic_trouble_code_props_subtypes_enum import (
     DiagnosticTroubleCodePropsSubtypesEnum,
 )
-from .diagnostic_uds_severity_enum import DiagnosticUdsSeverityEnum
+from .diagnostic_uds_severity_enum_value_variation_point import (
+    DiagnosticUdsSeverityEnumValueVariationPoint,
+)
 from .diagnostic_wwh_obd_dtc_class_enum_value_variation_point import (
     DiagnosticWwhObdDtcClassEnumValueVariationPoint,
 )
+from .event_obd_readiness_group import EventObdReadinessGroup
 from .identifier import Identifier
 from .multi_language_overview_paragraph import MultiLanguageOverviewParagraph
 from .multilanguage_long_name import MultilanguageLongName
 from .nmtoken_string import NmtokenString
-from .positive_integer import PositiveInteger
 from .positive_integer_value_variation_point import (
     PositiveIntegerValueVariationPoint,
 )
@@ -34,7 +39,7 @@ __NAMESPACE__ = "http://autosar.org/schema/r4.0"
 @dataclass(kw_only=True)
 class DiagnosticTroubleCodeUds:
     """
-    This element is used to describe non OBD-relevant DTCs.
+    This element is used to describe diagnostic trouble codes (DTCs).
 
     :ivar short_name: This specifies an identifying shortName for the
         object. It needs to be unique within its context and is intended
@@ -62,20 +67,36 @@ class DiagnosticTroubleCodeUds:
         Values). These are not intended as documentation but are mere
         design notes.
     :ivar variation_point: This element was generated/modified due to an
-        atpVariation stereotype.
+        atpVariation stereotype. Applicable for: ARPackage.element Not
+        Applicable for:
+        DiagnosticMasterToSlaveEventMappingSet.masterToSlaveEventMapping
+        Not Applicable for: FlexrayArTpChannel.pduPool
     :ivar consider_pto_status: This attribute describes the affection of
-        the event by the Dem PTO handling. True: the event is affected
-        by the Dem PTO handling. False: the event is not affected by the
+        the event by the Dem PTO handling. true: the event is affected
+        by the Dem PTO handling. false: the event is not affected by the
         Dem PTO handling.
     :ivar dtc_props_ref: Defined properties associated with the DemDTC.
     :ivar event_obd_readiness_group: This attribute specifies the Event
         OBD Readiness group for PID $01 and PID $41 computation. This
         attribute is only applicable for emission-related ECUs.
+    :ivar event_readiness_groups: This attribute specifies the Event OBD
+        Readiness group for PID $01 and PID $41 computation. This
+        attribute is only applicable for emission-related ECUs. The
+        upper multiplicity of this role has been increased to * due to
+        resolving an atpVariation stereotype. The previous value was 1.
     :ivar functional_unit: This attribute specifies a 1-byte value which
         identifies the corresponding basic vehicle / system function
         which reports the DTC. This parameter is necessary for the
         report of severity information.
+    :ivar obd_dtc_value_3_byte: 3 Byte OBD DTC value based on the
+        definition from SAE J2012. The existence of this attribute is
+        only required if separated UDS and OBD DTC values are used for
+        SAE J1979-2. If this attribute does not exist, then UDS DTC
+        values are used with J1979-2.
     :ivar severity: DTC severity according to ISO 14229-1.
+    :ivar trouble_code_propss: Defined properties associated with the
+        DemDTC. This property was modified due to atpVariation
+        (DirectedAssociationPattern).
     :ivar uds_dtc_value: Unique Diagnostic Trouble Code value for UDS.
     :ivar wwh_obd_dtc_class: This attribute is used to identify (if
         applicable) the corresponding severity class of an WWH-OBD DTC.
@@ -184,7 +205,7 @@ class DiagnosticTroubleCodeUds:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    consider_pto_status: Boolean | None = field(
+    consider_pto_status: BooleanValueVariationPoint | None = field(
         default=None,
         metadata={
             "name": "CONSIDER-PTO-STATUS",
@@ -208,7 +229,17 @@ class DiagnosticTroubleCodeUds:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    functional_unit: PositiveInteger | None = field(
+    event_readiness_groups: (
+        DiagnosticTroubleCodeUds.EventReadinessGroups | None
+    ) = field(
+        default=None,
+        metadata={
+            "name": "EVENT-READINESS-GROUPS",
+            "type": "Element",
+            "namespace": "http://autosar.org/schema/r4.0",
+        },
+    )
+    functional_unit: PositiveIntegerValueVariationPoint | None = field(
         default=None,
         metadata={
             "name": "FUNCTIONAL-UNIT",
@@ -216,13 +247,31 @@ class DiagnosticTroubleCodeUds:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    severity: DiagnosticUdsSeverityEnum | None = field(
+    obd_dtc_value_3_byte: PositiveIntegerValueVariationPoint | None = field(
+        default=None,
+        metadata={
+            "name": "OBD-DTC-VALUE-3-BYTE",
+            "type": "Element",
+            "namespace": "http://autosar.org/schema/r4.0",
+        },
+    )
+    severity: DiagnosticUdsSeverityEnumValueVariationPoint | None = field(
         default=None,
         metadata={
             "name": "SEVERITY",
             "type": "Element",
             "namespace": "http://autosar.org/schema/r4.0",
         },
+    )
+    trouble_code_propss: DiagnosticTroubleCodeUds.TroubleCodePropss | None = (
+        field(
+            default=None,
+            metadata={
+                "name": "TROUBLE-CODE-PROPSS",
+                "type": "Element",
+                "namespace": "http://autosar.org/schema/r4.0",
+            },
+        )
     )
     uds_dtc_value: PositiveIntegerValueVariationPoint | None = field(
         default=None,
@@ -294,4 +343,28 @@ class DiagnosticTroubleCodeUds:
                 "name": "DEST",
                 "type": "Attribute",
             }
+        )
+
+    @dataclass(kw_only=True)
+    class EventReadinessGroups:
+        event_obd_readiness_group: list[EventObdReadinessGroup] = field(
+            default_factory=list,
+            metadata={
+                "name": "EVENT-OBD-READINESS-GROUP",
+                "type": "Element",
+                "namespace": "http://autosar.org/schema/r4.0",
+            },
+        )
+
+    @dataclass(kw_only=True)
+    class TroubleCodePropss:
+        diagnostic_trouble_code_props_ref_conditional: list[
+            DiagnosticTroubleCodePropsRefConditional
+        ] = field(
+            default_factory=list,
+            metadata={
+                "name": "DIAGNOSTIC-TROUBLE-CODE-PROPS-REF-CONDITIONAL",
+                "type": "Element",
+                "namespace": "http://autosar.org/schema/r4.0",
+            },
         )

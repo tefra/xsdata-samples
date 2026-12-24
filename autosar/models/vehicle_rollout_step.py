@@ -14,6 +14,9 @@ from .multilanguage_long_name import MultilanguageLongName
 from .short_name_fragment import ShortNameFragment
 from .string import String
 from .ucm_step import UcmStep
+from .violated_safety_condition_behavior_enum import (
+    ViolatedSafetyConditionBehaviorEnum,
+)
 
 __NAMESPACE__ = "http://autosar.org/schema/r4.0"
 
@@ -49,10 +52,16 @@ class VehicleRolloutStep:
         defining a model element (e.g. the ECU Configuration Parameter
         Values). These are not intended as documentation but are mere
         design notes.
-    :ivar safety_policy: This attribute contains the applicable safety
-        policy for the enclosing SoftwarePackageStep.
+    :ivar safety_conditions: This attribute represents a list of textual
+        safety conditions (e.g.: close the driver window) that need to
+        be fulfilled before the rollout step can proceed and need to be
+        maintained while the campaign's rolloutQualification is
+        executed.
     :ivar ucm_processings: This aggregation collects the
         UcmProcessingSteps that make up the rollout step.
+    :ivar violated_safety_condition_behavior: This attribute provides
+        options for the configuration of the reaction to a violated
+        safety condition.
     :ivar s: Checksum calculated by the user's tool environment for an
         ArObject. May be used in an own tool environment to determine if
         an ArObject has changed. The checksum has no semantic meaning
@@ -148,10 +157,10 @@ class VehicleRolloutStep:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    safety_policy: String | None = field(
+    safety_conditions: VehicleRolloutStep.SafetyConditions | None = field(
         default=None,
         metadata={
-            "name": "SAFETY-POLICY",
+            "name": "SAFETY-CONDITIONS",
             "type": "Element",
             "namespace": "http://autosar.org/schema/r4.0",
         },
@@ -160,6 +169,16 @@ class VehicleRolloutStep:
         default=None,
         metadata={
             "name": "UCM-PROCESSINGS",
+            "type": "Element",
+            "namespace": "http://autosar.org/schema/r4.0",
+        },
+    )
+    violated_safety_condition_behavior: (
+        ViolatedSafetyConditionBehaviorEnum | None
+    ) = field(
+        default=None,
+        metadata={
+            "name": "VIOLATED-SAFETY-CONDITION-BEHAVIOR",
             "type": "Element",
             "namespace": "http://autosar.org/schema/r4.0",
         },
@@ -204,6 +223,17 @@ class VehicleRolloutStep:
             default_factory=list,
             metadata={
                 "name": "ANNOTATION",
+                "type": "Element",
+                "namespace": "http://autosar.org/schema/r4.0",
+            },
+        )
+
+    @dataclass(kw_only=True)
+    class SafetyConditions:
+        safety_condition: list[String] = field(
+            default_factory=list,
+            metadata={
+                "name": "SAFETY-CONDITION",
                 "type": "Element",
                 "namespace": "http://autosar.org/schema/r4.0",
             },

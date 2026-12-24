@@ -12,6 +12,7 @@ from .category_string import CategoryString
 from .data_transformation_ref_conditional import (
     DataTransformationRefConditional,
 )
+from .dds_transformation_i_signal_props import DdsTransformationISignalProps
 from .end_to_end_transformation_i_signal_props import (
     EndToEndTransformationISignalProps,
 )
@@ -70,7 +71,10 @@ class ISignalGroup:
         Values). These are not intended as documentation but are mere
         design notes.
     :ivar variation_point: This element was generated/modified due to an
-        atpVariation stereotype.
+        atpVariation stereotype. Applicable for: ARPackage.element Not
+        Applicable for:
+        DiagnosticMasterToSlaveEventMappingSet.masterToSlaveEventMapping
+        Not Applicable for: FlexrayArTpChannel.pduPool
     :ivar com_based_signal_group_transformations: This property was
         modified due to atpVariation (DirectedAssociationPattern).
     :ivar i_signal_refs: Reference to a set of ISignals that shall
@@ -312,6 +316,16 @@ class ISignalGroup:
 
     @dataclass(kw_only=True)
     class TransformationISignalPropss:
+        dds_transformation_i_signal_props: list[
+            DdsTransformationISignalProps
+        ] = field(
+            default_factory=list,
+            metadata={
+                "name": "DDS-TRANSFORMATION-I-SIGNAL-PROPS",
+                "type": "Element",
+                "namespace": "http://autosar.org/schema/r4.0",
+            },
+        )
         end_to_end_transformation_i_signal_props: list[
             EndToEndTransformationISignalProps
         ] = field(

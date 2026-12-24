@@ -13,6 +13,7 @@ from .communication_connector_subtypes_enum import (
     CommunicationConnectorSubtypesEnum,
 )
 from .identifier import Identifier
+from .j_1939_node_subtypes_enum import J1939NodeSubtypesEnum
 from .multi_language_overview_paragraph import MultiLanguageOverviewParagraph
 from .multilanguage_long_name import MultilanguageLongName
 from .ref import Ref
@@ -58,11 +59,14 @@ class J1939TpNode:
         mandatory. In an ECU Extract this reference is optional
         (references to ECUs that are not part of the ECU Extract shall
         be avoided).
+    :ivar j_1939_node_ref: Reference to J1939Node that has a defined
+        J1939NodeName and is assocated with a
+        J1939ControllerApplication.
     :ivar tp_address_ref: Reference to the TP Address that is used by
         the TpNode. This reference is optional only when no TP is sent
         and only BAM is received.
     :ivar variation_point: This element was generated/modified due to an
-        atpVariation stereotype.
+        atpVariation stereotype. Applicable for: J1939TpConfig.tpNode
     :ivar s: Checksum calculated by the user's tool environment for an
         ArObject. May be used in an own tool environment to determine if
         an ArObject has changed. The checksum has no semantic meaning
@@ -166,6 +170,14 @@ class J1939TpNode:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
+    j_1939_node_ref: J1939TpNode.J1939NodeRef | None = field(
+        default=None,
+        metadata={
+            "name": "J-1939-NODE-REF",
+            "type": "Element",
+            "namespace": "http://autosar.org/schema/r4.0",
+        },
+    )
     tp_address_ref: J1939TpNode.TpAddressRef | None = field(
         default=None,
         metadata={
@@ -230,6 +242,15 @@ class J1939TpNode:
     @dataclass(kw_only=True)
     class ConnectorRef(Ref):
         dest: CommunicationConnectorSubtypesEnum = field(
+            metadata={
+                "name": "DEST",
+                "type": "Attribute",
+            }
+        )
+
+    @dataclass(kw_only=True)
+    class J1939NodeRef(Ref):
+        dest: J1939NodeSubtypesEnum = field(
             metadata={
                 "name": "DEST",
                 "type": "Attribute",

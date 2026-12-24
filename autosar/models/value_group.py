@@ -14,21 +14,18 @@ __NAMESPACE__ = "http://autosar.org/schema/r4.0"
 @dataclass(kw_only=True)
 class ValueGroup:
     """
-    This element enables valules to be grouped.
+    This element enables values to be grouped.
 
     It can be used to perform row and column-orientated groupings, so that
     these can be rendered properly e.g. as a table.
 
-    :ivar label: This label allows to give the valueGroup a partiluclar
-        name. It can be usel if the Values are rendered as a table.
-    :ivar vtf: Thias aggregation represents the ability to provide a
+    :ivar label: This label allows to give the valueGroup a particular
+        name. It can be used if the Values are rendered as a table.
+    :ivar vtf: This aggregation represents the ability to provide a
         value that is either numerical or text which existence is
-        subject to variability. From the formal point of view, the
-        aggregation needs to have the multiplicity 1 because SwValues is
-        modelled with stereotype &lt;&lt;atpMixed&gt;&gt;. Nevertheless,
-        the existence of vtf is optional and subject to constraints. The
-        upper multiplicity of this role has been increased to * due to
-        resolving an atpVariation stereotype. The previous value was 1.
+        subject to variability. The upper multiplicity of this role has
+        been increased to * due to resolving an atpVariation stereotype.
+        The previous value was 1.
     :ivar vf: This allows to specify the value as VariationPoint. It is
         distinguished to non variant for sake of compatibility to ASAM
         CDF 2.0.

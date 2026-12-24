@@ -21,6 +21,7 @@ from .positive_integer import PositiveInteger
 from .short_name_fragment import ShortNameFragment
 from .signal_i_pdu_counter import SignalIPduCounter
 from .signal_i_pdu_replication import SignalIPduReplication
+from .unlimited_integer import UnlimitedInteger
 
 __NAMESPACE__ = "http://autosar.org/schema/r4.0"
 
@@ -61,7 +62,10 @@ class ISignalIPdu:
         Values). These are not intended as documentation but are mere
         design notes.
     :ivar variation_point: This element was generated/modified due to an
-        atpVariation stereotype.
+        atpVariation stereotype. Applicable for: ARPackage.element Not
+        Applicable for:
+        DiagnosticMasterToSlaveEventMappingSet.masterToSlaveEventMapping
+        Not Applicable for: FlexrayArTpChannel.pduPool
     :ivar has_dynamic_length: This attribute defines whether the Pdu has
         dynamic length (true) or not (false). Please note that the usage
         of this attribute is restricted by [constr_3448].
@@ -76,16 +80,26 @@ class ISignalIPdu:
         for the PDU, e.g. the CAN ID.
     :ivar contained_i_pdu_props: Defines whether this IPdu may be
         collected inside a ContainerIPdu.
-    :ivar i_pdu_timing_specifications: The upper multiplicity of this
-        role has been increased to * due to resolving an atpVariation
-        stereotype. The previous value was 1.
-    :ivar i_signal_to_pdu_mappings: The upper multiplicity of this role
-        has been increased to * due to resolving an atpVariation
-        stereotype. The previous value was -1.
-    :ivar pdu_counters: The upper multiplicity of this role has been
+    :ivar i_pdu_timing_specifications: Timing specification for Com
+        IPdus (Transmission Modes). This information is mandatory for
+        the sender in a System Extract. This information may be omitted
+        on receivers in a System Extract. atpVariation: The timing of a
+        Pdu can vary. The upper multiplicity of this role has been
         increased to * due to resolving an atpVariation stereotype. The
         previous value was 1.
-    :ivar pdu_replications: The upper multiplicity of this role has been
+    :ivar i_signal_to_pdu_mappings: Definition of SignalToIPduMappings
+        included in the SignalIPdu. atpVariation: The content of a PDU
+        can be variable.
+    :ivar pdu_counters: An included Pdu counter is used to ensure that a
+        sequence of Pdus is maintained. The upper multiplicity of this
+        role has been increased to * due to resolving an atpVariation
+        stereotype. The previous value was 1.
+    :ivar pdu_replications: Pdu Replication is a form of redundancy
+        where the data content of one ISignalIPdu (source) is
+        transmitted inside a set of replica ISignalIPdus. These
+        ISignalIPdus (copies) have different Pdu IDs, identical
+        PduCounters, identical data content and are transmitted with the
+        same frequency. The upper multiplicity of this role has been
         increased to * due to resolving an atpVariation stereotype. The
         previous value was 1.
     :ivar unused_bit_pattern: AUTOSAR COM and AUTOSAR IPDUM are filling
@@ -203,7 +217,7 @@ class ISignalIPdu:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    length: Integer | None = field(
+    length: UnlimitedInteger | None = field(
         default=None,
         metadata={
             "name": "LENGTH",

@@ -71,7 +71,10 @@ class RequiredSomeipServiceInstance:
         Values). These are not intended as documentation but are mere
         design notes.
     :ivar variation_point: This element was generated/modified due to an
-        atpVariation stereotype.
+        atpVariation stereotype. Applicable for: ARPackage.element Not
+        Applicable for:
+        DiagnosticMasterToSlaveEventMappingSet.masterToSlaveEventMapping
+        Not Applicable for: FlexrayArTpChannel.pduPool
     :ivar e_2_e_event_protection_propss: This aggregation allows to
         protect an event or a field notifier that is defined inside of
         the ServiceInterface that is referenced by the ServiceInstance
@@ -85,10 +88,12 @@ class RequiredSomeipServiceInstance:
     :ivar service_interface_deployment_ref: Reference to a
         ServiceInterfaceDeployment that identifies the ServiceInterface
         that is represented by the ServiceInstance.
-    :ivar blacklisted_versions: Collection of blacklisted versions.
+    :ivar blocklisted_versions: Collection of blocklisted versions.
     :ivar capability_records: A sequence of records to store arbitrary
         name/value pairs conveying additional information about the
-        named service.
+        named service. This aggregation contains a variation point
+        although it is not variant. Therefore, this variation point
+        shall not exist in models. See constr_2638.
     :ivar method_request_propss: Configuration settings for individual
         methods that are requested by the ServiceInstance.
     :ivar required_event_groups: List of EventGroups that are used by
@@ -248,12 +253,12 @@ class RequiredSomeipServiceInstance:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    blacklisted_versions: (
-        RequiredSomeipServiceInstance.BlacklistedVersions | None
+    blocklisted_versions: (
+        RequiredSomeipServiceInstance.BlocklistedVersions | None
     ) = field(
         default=None,
         metadata={
-            "name": "BLACKLISTED-VERSIONS",
+            "name": "BLOCKLISTED-VERSIONS",
             "type": "Element",
             "namespace": "http://autosar.org/schema/r4.0",
         },
@@ -418,7 +423,7 @@ class RequiredSomeipServiceInstance:
         )
 
     @dataclass(kw_only=True)
-    class BlacklistedVersions:
+    class BlocklistedVersions:
         someip_service_version: list[SomeipServiceVersion] = field(
             default_factory=list,
             metadata={

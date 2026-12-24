@@ -18,6 +18,7 @@ from .multi_language_overview_paragraph import MultiLanguageOverviewParagraph
 from .multilanguage_long_name import MultilanguageLongName
 from .ref import Ref
 from .short_name_fragment import ShortNameFragment
+from .string import String
 
 __NAMESPACE__ = "http://autosar.org/schema/r4.0"
 
@@ -60,12 +61,15 @@ class HwPin:
     :ivar hw_category_refs: One of the associations representing one
         particular category of the hardware entity.
     :ivar hw_attribute_values: This aggregation represents a particular
-        hardware attribute value. The upper multiplicity of this role
-        has been increased to * due to resolving an atpVariation
-        stereotype. The previous value was -1.
+        hardware attribute value.
+    :ivar function_names: This attribute describes the function of the
+        pin (e.g. CLK for Clock).
+    :ivar packaging_pin_name: This attribute contains the name of the
+        pin according to the packaging of the hardware element (e.g.
+        A03).
     :ivar pin_number: This attribute contains the physical pin number.
     :ivar variation_point: This element was generated/modified due to an
-        atpVariation stereotype.
+        atpVariation stereotype. Applicable for: HwPinGroupContent.hwPin
     :ivar s: Checksum calculated by the user's tool environment for an
         ArObject. May be used in an own tool environment to determine if
         an ArObject has changed. The checksum has no semantic meaning
@@ -185,6 +189,22 @@ class HwPin:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
+    function_names: HwPin.FunctionNames | None = field(
+        default=None,
+        metadata={
+            "name": "FUNCTION-NAMES",
+            "type": "Element",
+            "namespace": "http://autosar.org/schema/r4.0",
+        },
+    )
+    packaging_pin_name: String | None = field(
+        default=None,
+        metadata={
+            "name": "PACKAGING-PIN-NAME",
+            "type": "Element",
+            "namespace": "http://autosar.org/schema/r4.0",
+        },
+    )
     pin_number: Integer | None = field(
         default=None,
         metadata={
@@ -281,6 +301,17 @@ class HwPin:
             default_factory=list,
             metadata={
                 "name": "HW-ATTRIBUTE-VALUE",
+                "type": "Element",
+                "namespace": "http://autosar.org/schema/r4.0",
+            },
+        )
+
+    @dataclass(kw_only=True)
+    class FunctionNames:
+        function_name: list[String] = field(
+            default_factory=list,
+            metadata={
+                "name": "FUNCTION-NAME",
                 "type": "Element",
                 "namespace": "http://autosar.org/schema/r4.0",
             },

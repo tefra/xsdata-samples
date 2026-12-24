@@ -62,7 +62,8 @@ class ComManagementMapping:
     :ivar physical_channel_refs: This reference maps the Mode Management
         PortGroup partial network to communication channels.
     :ivar variation_point: This element was generated/modified due to an
-        atpVariation stereotype.
+        atpVariation stereotype. Applicable for:
+        SystemMapping.comManagementMapping
     :ivar s: Checksum calculated by the user's tool environment for an
         ArObject. May be used in an own tool environment to determine if
         an ArObject has changed. The checksum has no semantic meaning

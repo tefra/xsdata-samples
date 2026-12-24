@@ -9,8 +9,10 @@ class EventOccurrenceKindEnumSimple(StrEnum):
     """
     :cvar MULTIPLE_OCCURRENCES: Specifies that an event may occur more
         than once in a given time interval.
-    :cvar SINGLE_OCCURRENCE: Specifies that an event shall occur only
-        once in a given time interval.
+    :cvar SINGLE_OCCURRENCE: The referenced event shall occur only once
+        in a given time interval. Indicates whether the referenced
+        events shall occur only once (single occurrence) or multiple
+        times (multiple occurrences) in the given time interval.
     """
 
     MULTIPLE_OCCURRENCES = "MULTIPLE-OCCURRENCES"

@@ -21,14 +21,9 @@ class RptSupportData:
     :ivar execution_contexts: Defines an environment for the execution
         of ExecutableEntites.
     :ivar rpt_components: Description of components for which rapid
-        prototyping support is implemented. The upper multiplicity of
-        this role has been increased to * due to resolving an
-        atpVariation stereotype. The previous value was -1.
+        prototyping support is implemented.
     :ivar rpt_service_points: This aggregation represents the collection
         of service points associated with the enclosing RptSuportData
-        The upper multiplicity of this role has been increased to * due
-        to resolving an atpVariation stereotype. The previous value was
-        -1.
     :ivar s: Checksum calculated by the user's tool environment for an
         ArObject. May be used in an own tool environment to determine if
         an ArObject has changed. The checksum has no semantic meaning

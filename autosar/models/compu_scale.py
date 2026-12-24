@@ -9,7 +9,8 @@ from .compu_rational_coeffs import CompuRationalCoeffs
 from .identifier import Identifier
 from .limit import Limit
 from .multi_language_overview_paragraph import MultiLanguageOverviewParagraph
-from .positive_integer import PositiveInteger
+from .positive_unlimited_integer import PositiveUnlimitedInteger
+from .string import String
 
 __NAMESPACE__ = "http://autosar.org/schema/r4.0"
 
@@ -20,6 +21,10 @@ class CompuScale:
     This meta-class represents the ability to specify one segment of a
     segmented computation method.
 
+    :ivar a_2_l_display_text: The value of this attribute shall be taken
+        for generating one display text (specifically the OutVal) within
+        the equivalent of the enclosing [ARMetaClass{CompuMethod}] in
+        A2L.
     :ivar short_label: This element specifies a short name for the
         particular scale. The name can for example be used to derive a
         programming language identifier.
@@ -49,7 +54,8 @@ class CompuScale:
     :ivar compu_rational_coeffs: This specifies the coefficients of the
         rational formula.
     :ivar variation_point: This element was generated/modified due to an
-        atpVariation stereotype.
+        atpVariation stereotype. Applicable for: CompuScales.compuScale
+        Not Applicable for: BufferProperties.bufferComputation
     :ivar s: Checksum calculated by the user's tool environment for an
         ArObject. May be used in an own tool environment to determine if
         an ArObject has changed. The checksum has no semantic meaning
@@ -65,6 +71,14 @@ class CompuScale:
     class Meta:
         name = "COMPU-SCALE"
 
+    a_2_l_display_text: String | None = field(
+        default=None,
+        metadata={
+            "name": "A-2-L-DISPLAY-TEXT",
+            "type": "Element",
+            "namespace": "http://autosar.org/schema/r4.0",
+        },
+    )
     short_label: Identifier | None = field(
         default=None,
         metadata={
@@ -89,7 +103,7 @@ class CompuScale:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    mask: PositiveInteger | None = field(
+    mask: PositiveUnlimitedInteger | None = field(
         default=None,
         metadata={
             "name": "MASK",

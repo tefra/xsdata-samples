@@ -53,7 +53,10 @@ class DiagnosticOperationCycle:
         Values). These are not intended as documentation but are mere
         design notes.
     :ivar variation_point: This element was generated/modified due to an
-        atpVariation stereotype.
+        atpVariation stereotype. Applicable for: ARPackage.element Not
+        Applicable for:
+        DiagnosticMasterToSlaveEventMappingSet.masterToSlaveEventMapping
+        Not Applicable for: FlexrayArTpChannel.pduPool
     :ivar automatic_end: If set to true the driving cycle shall
         automatically end at either Dem_Shutdown() or Dem_Init(). This
         attribute is only relevant for the AUTOSAR adaptive platform. It

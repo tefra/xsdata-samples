@@ -28,7 +28,8 @@ class RoleBasedDataTypeAssignment:
     :ivar used_implementation_data_type_ref: This represents the
         associated ImplementationDataType.
     :ivar variation_point: This element was generated/modified due to an
-        atpVariation stereotype.
+        atpVariation stereotype. Applicable for:
+        ServiceDependency.assignedDataType
     :ivar s: Checksum calculated by the user's tool environment for an
         ArObject. May be used in an own tool environment to determine if
         an ArObject has changed. The checksum has no semantic meaning

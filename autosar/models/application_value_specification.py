@@ -23,12 +23,47 @@ class ApplicationValueSpecification:
         specifications for human readers, for example elements of a
         record type.
     :ivar variation_point: This element was generated/modified due to an
-        atpVariation stereotype.
+        atpVariation stereotype. Applicable for:
+        ArrayValueSpecification.element Applicable for:
+        RecordValueSpecification.field Not Applicable for:
+        ApplicationAssocMapElementValueSpecification.key Not Applicable
+        for: ApplicationAssocMapElementValueSpecification.value Not
+        Applicable for: CalibrationParameterValue.applInitValue Not
+        Applicable for: CalibrationParameterValue.implInitValue Not
+        Applicable for: CompositeRuleBasedValueSpecification.argument
+        Not Applicable for: ConstantSpecification.valueSpec Not
+        Applicable for: CryptoServiceKey.developmentValue Not Applicable
+        for: DiagnosticEnvDataCondition.compareValue Not Applicable for:
+        DiagnosticEnvDataElementCondition.compareValue Not Applicable
+        for: DiagnosticEnvSovdDataCondition.compareValue Not Applicable
+        for: FieldSenderComSpec.initValue Not Applicable for:
+        ISignal.initValue Not Applicable for:
+        ISignal.receptionDefaultValue Not Applicable for:
+        ISignal.timeoutSubstitutionValue Not Applicable for:
+        MetaDataItem.metaDataItemType Not Applicable for:
+        NonqueuedReceiverComSpec.initValue Not Applicable for:
+        NonqueuedReceiverComSpec.timeoutSubstitutionValue Not Applicable
+        for: NonqueuedSenderComSpec.initValue Not Applicable for:
+        NvProvideComSpec.ramBlockInitValue Not Applicable for:
+        NvProvideComSpec.romBlockInitValue Not Applicable for:
+        NvRequireComSpec.initValue Not Applicable for:
+        ParameterDataPrototype.initValue Not Applicable for:
+        ParameterProvideComSpec.initValue Not Applicable for:
+        ParameterRequireComSpec.initValue Not Applicable for:
+        PersistencyDataRequiredComSpec.initValue Not Applicable for:
+        PersistencyKeyValuePair.initValue Not Applicable for:
+        PortDefinedArgumentValue.value Not Applicable for:
+        PortPrototypeBlueprintInitValue.value Not Applicable for:
+        SomeipEventDeployment.eventReceptionDefaultValue Not Applicable
+        for: StateManagementCompareCondition.compareValue Not Applicable
+        for: SwDataDefPropsContent.invalidValue Not Applicable for:
+        UserDefinedEventDeployment.eventReceptionDefaultValue Not
+        Applicable for: VariableDataPrototype.initValue
     :ivar category: Specifies to which category of ApplicationDataType
         this ApplicationValueSpecification can be applied (e.g. as an
         initial value), thus imposing constraints on the structure and
         semantics of the contained values, see [constr_1006] and
-        [constr_2051].
+        [constr_1519].
     :ivar sw_axis_conts: This represents the axis values of a Compound
         Primitive Data Type (curve or map). The first swAxisCont
         describes the x-axis, the second swAxisCont describes the

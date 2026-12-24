@@ -2,8 +2,8 @@ from __future__ import annotations
 
 from dataclasses import dataclass, field
 
-from .implementation_data_type_element_subtypes_enum import (
-    ImplementationDataTypeElementSubtypesEnum,
+from .abstract_implementation_data_type_element_subtypes_enum import (
+    AbstractImplementationDataTypeElementSubtypesEnum,
 )
 from .parameter_data_prototype_subtypes_enum import (
     ParameterDataPrototypeSubtypesEnum,
@@ -127,7 +127,7 @@ class ArParameterInImplementationDataInstanceRef:
 
         @dataclass(kw_only=True)
         class ContextDataPrototypeRef(Ref):
-            dest: ImplementationDataTypeElementSubtypesEnum = field(
+            dest: AbstractImplementationDataTypeElementSubtypesEnum = field(
                 metadata={
                     "name": "DEST",
                     "type": "Attribute",
@@ -154,7 +154,7 @@ class ArParameterInImplementationDataInstanceRef:
 
     @dataclass(kw_only=True)
     class TargetDataPrototypeRef(Ref):
-        dest: ImplementationDataTypeElementSubtypesEnum = field(
+        dest: AbstractImplementationDataTypeElementSubtypesEnum = field(
             metadata={
                 "name": "DEST",
                 "type": "Attribute",

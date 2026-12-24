@@ -45,7 +45,7 @@ __NAMESPACE__ = "http://autosar.org/schema/r4.0"
 class PersistencyKeyValuePair:
     """
     This meta-class represents the ability to formally model a key-value
-    pair in the context of the deployment of persistency.
+    pair in the context of the target-configuration of persistency.
 
     :ivar short_name: This specifies an identifying shortName for the
         object. It needs to be unique within its context and is intended
@@ -77,8 +77,13 @@ class PersistencyKeyValuePair:
     :ivar init_value: This aggregation represents the ability to define
         an initial value for the value side of the key-value pair.
         Please note that it does not make sense to configure an initial
-        value if the PersistencyDeploymentElement.updateStrategy is set
-        to the value delete.
+        value if the
+        [ARMetaClass{PersistencyDeploymentElement}].[ARMetaClassRole{updateStrategy}{PersistencyDeploymentElement}]
+        is set to the value
+        [ARMetaClassRole{delete}{PersistencyElementLevelUpdateStrategyEnum}].
+        This aggregation contains a variation point although it is not
+        variant. Therefore, this variation point shall not exist in
+        models. See constr_2638.
     :ivar value_data_type_ref: This reference represents the data type
         applicable for the value of the key-value pair.
     :ivar s: Checksum calculated by the user's tool environment for an

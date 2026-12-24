@@ -9,6 +9,9 @@ from .acl_role import AclRole
 from .adaptive_application_sw_component_type import (
     AdaptiveApplicationSwComponentType,
 )
+from .adaptive_firewall_to_port_prototype_mapping import (
+    AdaptiveFirewallToPortPrototypeMapping,
+)
 from .admin_data import (
     AdminData,
     Annotation,
@@ -20,13 +23,22 @@ from .allocator import Allocator
 from .ap_application_error import ApApplicationError
 from .ap_application_error_domain import ApApplicationErrorDomain
 from .ap_application_error_set import ApApplicationErrorSet
+from .apmc_definition_collection import ApmcDefinitionCollection
+from .apmc_functional_cluster_def import ApmcFunctionalClusterDef
+from .apmc_functional_cluster_value import ApmcFunctionalClusterValue
+from .apmc_value_collection import ApmcValueCollection
+from .applicability_info_set import ApplicabilityInfoSet
 from .application_array_data_type import ApplicationArrayDataType
 from .application_assoc_map_data_type import ApplicationAssocMapDataType
 from .application_deferred_data_type import ApplicationDeferredDataType
+from .application_interface import ApplicationInterface
 from .application_partition import ApplicationPartition
 from .application_primitive_data_type import ApplicationPrimitiveDataType
 from .application_record_data_type import ApplicationRecordDataType
 from .application_sw_component_type import ApplicationSwComponentType
+from .artifact_checksum_to_crypto_provider_mapping import (
+    ArtifactChecksumToCryptoProviderMapping,
+)
 from .blueprint_mapping_set import BlueprintMappingSet
 from .blueprint_policy_list import BlueprintPolicyList
 from .blueprint_policy_not_modifiable import BlueprintPolicyNotModifiable
@@ -48,6 +60,7 @@ from .calibration_parameter_value_set import CalibrationParameterValueSet
 from .can_cluster import CanCluster
 from .can_frame import CanFrame
 from .can_tp_config import CanTpConfig
+from .can_xl_props import CanXlProps
 from .category_string import CategoryString
 from .client_id_definition_set import ClientIdDefinitionSet
 from .client_server_interface import ClientServerInterface
@@ -72,10 +85,11 @@ from .com_offer_service_grant_design import ComOfferServiceGrantDesign
 from .com_sec_oc_to_crypto_key_slot_mapping import (
     ComSecOcToCryptoKeySlotMapping,
 )
+from .com_trigger_grant import ComTriggerGrant
+from .com_trigger_grant_design import ComTriggerGrantDesign
 from .complex_device_driver_sw_component_type import (
     ComplexDeviceDriverSwComponentType,
 )
-from .composite_interface import CompositeInterface
 from .composition_p_port_to_executable_p_port_mapping import (
     CompositionPPortToExecutablePPortMapping,
 )
@@ -98,17 +112,38 @@ from .cp_software_cluster_binary_manifest_descriptor import (
 )
 from .cp_software_cluster_mapping_set import CpSoftwareClusterMappingSet
 from .cp_software_cluster_resource_pool import CpSoftwareClusterResourcePool
+from .cp_sw_cluster_resource_to_diag_data_elem_mapping import (
+    CpSwClusterResourceToDiagDataElemMapping,
+)
+from .cp_sw_cluster_resource_to_diag_function_id_mapping import (
+    CpSwClusterResourceToDiagFunctionIdMapping,
+)
+from .cp_sw_cluster_to_diag_event_mapping import CpSwClusterToDiagEventMapping
+from .cp_sw_cluster_to_diag_routine_subfunction_mapping import (
+    CpSwClusterToDiagRoutineSubfunctionMapping,
+)
+from .crypto_certificate_group_interface import CryptoCertificateGroupInterface
+from .crypto_certificate_group_to_port_prototype_mapping import (
+    CryptoCertificateGroupToPortPrototypeMapping,
+)
 from .crypto_certificate_interface import CryptoCertificateInterface
 from .crypto_certificate_to_port_prototype_mapping import (
     CryptoCertificateToPortPrototypeMapping,
 )
+from .crypto_elliptic_curve_props import CryptoEllipticCurveProps
+from .crypto_key_slot_client_interface import CryptoKeySlotClientInterface
 from .crypto_key_slot_interface import CryptoKeySlotInterface
+from .crypto_key_slot_to_client_port_prototype_mapping import (
+    CryptoKeySlotToClientPortPrototypeMapping,
+)
 from .crypto_key_slot_to_port_prototype_mapping import (
     CryptoKeySlotToPortPrototypeMapping,
 )
-from .crypto_need_to_port_prototype_mapping import (
-    CryptoNeedToPortPrototypeMapping,
+from .crypto_key_slot_usage_design_mapping import (
+    CryptoKeySlotUsageDesignMapping,
 )
+from .crypto_key_slot_user_design import CryptoKeySlotUserDesign
+from .crypto_key_slot_user_design_mapping import CryptoKeySlotUserDesignMapping
 from .crypto_provider_interface import CryptoProviderInterface
 from .crypto_provider_to_port_prototype_mapping import (
     CryptoProviderToPortPrototypeMapping,
@@ -117,6 +152,7 @@ from .crypto_service_certificate import CryptoServiceCertificate
 from .crypto_service_key import CryptoServiceKey
 from .crypto_service_primitive import CryptoServicePrimitive
 from .crypto_service_queue import CryptoServiceQueue
+from .crypto_signature_scheme import CryptoSignatureScheme
 from .crypto_trust_master_interface import CryptoTrustMasterInterface
 from .custom_cpp_implementation_data_type import (
     CustomCppImplementationDataType,
@@ -126,15 +162,35 @@ from .data_exchange_point import DataExchangePoint
 from .data_transformation_set import DataTransformationSet
 from .data_type_mapping_set import DataTypeMappingSet
 from .dcm_i_pdu import DcmIPdu
+from .dds_cp_config import DdsCpConfig
 from .dds_provided_service_instance import DdsProvidedServiceInstance
 from .dds_required_service_instance import DdsRequiredServiceInstance
+from .dds_secure_com_props import DdsSecureComProps
+from .dds_secure_governance import DdsSecureGovernance
 from .dds_service_instance_to_machine_mapping import (
     DdsServiceInstanceToMachineMapping,
 )
 from .dds_service_interface_deployment import DdsServiceInterfaceDeployment
-from .deterministic_client import DeterministicClient
+from .dds_topic_access_rule import DdsTopicAccessRule
 from .diagnostic_access_permission import DiagnosticAccessPermission
 from .diagnostic_aging import DiagnosticAging
+from .diagnostic_auth_role import DiagnosticAuthRole
+from .diagnostic_auth_transmit_certificate import (
+    DiagnosticAuthTransmitCertificate,
+)
+from .diagnostic_auth_transmit_certificate_mapping import (
+    DiagnosticAuthTransmitCertificateMapping,
+)
+from .diagnostic_authentication_class import DiagnosticAuthenticationClass
+from .diagnostic_authentication_configuration import (
+    DiagnosticAuthenticationConfiguration,
+)
+from .diagnostic_authentication_interface import (
+    DiagnosticAuthenticationInterface,
+)
+from .diagnostic_authentication_port_mapping import (
+    DiagnosticAuthenticationPortMapping,
+)
 from .diagnostic_clear_condition import DiagnosticClearCondition
 from .diagnostic_clear_condition_group import DiagnosticClearConditionGroup
 from .diagnostic_clear_condition_port_mapping import (
@@ -154,6 +210,7 @@ from .diagnostic_clear_reset_emission_related_info_class import (
 )
 from .diagnostic_com_control import DiagnosticComControl
 from .diagnostic_com_control_class import DiagnosticComControlClass
+from .diagnostic_com_control_interface import DiagnosticComControlInterface
 from .diagnostic_condition_interface import DiagnosticConditionInterface
 from .diagnostic_connection import DiagnosticConnection
 from .diagnostic_contribution_set import DiagnosticContributionSet
@@ -172,22 +229,42 @@ from .diagnostic_data_identifier_interface import (
     DiagnosticDataIdentifierInterface,
 )
 from .diagnostic_data_identifier_set import DiagnosticDataIdentifierSet
+from .diagnostic_data_port_mapping import DiagnosticDataPortMapping
 from .diagnostic_data_transfer import DiagnosticDataTransfer
 from .diagnostic_data_transfer_class import DiagnosticDataTransferClass
+from .diagnostic_de_authentication import DiagnosticDeAuthentication
 from .diagnostic_dem_provided_data_mapping import (
     DiagnosticDemProvidedDataMapping,
 )
 from .diagnostic_do_ip_activation_line_interface import (
     DiagnosticDoIpActivationLineInterface,
 )
+from .diagnostic_do_ip_activation_line_port_mapping import (
+    DiagnosticDoIpActivationLinePortMapping,
+)
+from .diagnostic_do_ip_entity_identification_interface import (
+    DiagnosticDoIpEntityIdentificationInterface,
+)
+from .diagnostic_do_ip_entity_identification_port_mapping import (
+    DiagnosticDoIpEntityIdentificationPortMapping,
+)
 from .diagnostic_do_ip_group_identification_interface import (
     DiagnosticDoIpGroupIdentificationInterface,
+)
+from .diagnostic_do_ip_group_identification_port_mapping import (
+    DiagnosticDoIpGroupIdentificationPortMapping,
 )
 from .diagnostic_do_ip_power_mode_interface import (
     DiagnosticDoIpPowerModeInterface,
 )
+from .diagnostic_do_ip_power_mode_port_mapping import (
+    DiagnosticDoIpPowerModePortMapping,
+)
 from .diagnostic_do_ip_trigger_vehicle_announcement_interface import (
     DiagnosticDoIpTriggerVehicleAnnouncementInterface,
+)
+from .diagnostic_do_ip_trigger_vehicle_announcement_port_mapping import (
+    DiagnosticDoIpTriggerVehicleAnnouncementPortMapping,
 )
 from .diagnostic_download_interface import DiagnosticDownloadInterface
 from .diagnostic_dtc_information_interface import (
@@ -204,6 +281,11 @@ from .diagnostic_ecu_instance_props import DiagnosticEcuInstanceProps
 from .diagnostic_ecu_reset import DiagnosticEcuReset
 from .diagnostic_ecu_reset_class import DiagnosticEcuResetClass
 from .diagnostic_ecu_reset_interface import DiagnosticEcuResetInterface
+from .diagnostic_edr_data_provider_mapping import (
+    DiagnosticEdrDataProviderMapping,
+)
+from .diagnostic_edr_sender_port_mapping import DiagnosticEdrSenderPortMapping
+from .diagnostic_edr_server_port_mapping import DiagnosticEdrServerPortMapping
 from .diagnostic_enable_condition import DiagnosticEnableCondition
 from .diagnostic_enable_condition_group import DiagnosticEnableConditionGroup
 from .diagnostic_enable_condition_port_mapping import (
@@ -237,6 +319,18 @@ from .diagnostic_event_to_trouble_code_uds_mapping import (
     DiagnosticEventToTroubleCodeUdsMapping,
 )
 from .diagnostic_extended_data_record import DiagnosticExtendedDataRecord
+from .diagnostic_extended_data_record_client_port_mapping import (
+    DiagnosticExtendedDataRecordClientPortMapping,
+)
+from .diagnostic_extended_data_record_interface import (
+    DiagnosticExtendedDataRecordInterface,
+)
+from .diagnostic_external_authentication_interface import (
+    DiagnosticExternalAuthenticationInterface,
+)
+from .diagnostic_external_authentication_port_mapping import (
+    DiagnosticExternalAuthenticationPortMapping,
+)
 from .diagnostic_fim_alias_event import DiagnosticFimAliasEvent
 from .diagnostic_fim_alias_event_group import DiagnosticFimAliasEventGroup
 from .diagnostic_fim_alias_event_group_mapping import (
@@ -263,6 +357,9 @@ from .diagnostic_io_control_class import DiagnosticIoControlClass
 from .diagnostic_iumpr import DiagnosticIumpr
 from .diagnostic_iumpr_denominator_group import DiagnosticIumprDenominatorGroup
 from .diagnostic_iumpr_group import DiagnosticIumprGroup
+from .diagnostic_iumpr_to_function_identifier_mapping import (
+    DiagnosticIumprToFunctionIdentifierMapping,
+)
 from .diagnostic_j_1939_expanded_freeze_frame import (
     DiagnosticJ1939ExpandedFreezeFrame,
 )
@@ -292,6 +389,25 @@ from .diagnostic_memory_destination_user_defined import (
 )
 from .diagnostic_memory_identifier import DiagnosticMemoryIdentifier
 from .diagnostic_monitor_interface import DiagnosticMonitorInterface
+from .diagnostic_monitor_port_mapping import DiagnosticMonitorPortMapping
+from .diagnostic_multiple_condition_interface import (
+    DiagnosticMultipleConditionInterface,
+)
+from .diagnostic_multiple_condition_port_mapping import (
+    DiagnosticMultipleConditionPortMapping,
+)
+from .diagnostic_multiple_event_interface import (
+    DiagnosticMultipleEventInterface,
+)
+from .diagnostic_multiple_event_port_mapping import (
+    DiagnosticMultipleEventPortMapping,
+)
+from .diagnostic_multiple_monitor_interface import (
+    DiagnosticMultipleMonitorInterface,
+)
+from .diagnostic_multiple_monitor_port_mapping import (
+    DiagnosticMultipleMonitorPortMapping,
+)
 from .diagnostic_operation_cycle import DiagnosticOperationCycle
 from .diagnostic_operation_cycle_interface import (
     DiagnosticOperationCycleInterface,
@@ -301,6 +417,7 @@ from .diagnostic_operation_cycle_port_mapping import (
 )
 from .diagnostic_parameter_identifier import DiagnosticParameterIdentifier
 from .diagnostic_powertrain_freeze_frame import DiagnosticPowertrainFreezeFrame
+from .diagnostic_proof_of_ownership import DiagnosticProofOfOwnership
 from .diagnostic_protocol import DiagnosticProtocol
 from .diagnostic_provided_data_mapping import DiagnosticProvidedDataMapping
 from .diagnostic_read_data_by_identifier import DiagnosticReadDataByIdentifier
@@ -355,6 +472,9 @@ from .diagnostic_request_file_transfer import DiagnosticRequestFileTransfer
 from .diagnostic_request_file_transfer_class import (
     DiagnosticRequestFileTransferClass,
 )
+from .diagnostic_request_file_transfer_interface import (
+    DiagnosticRequestFileTransferInterface,
+)
 from .diagnostic_request_on_board_monitoring_test_results import (
     DiagnosticRequestOnBoardMonitoringTestResults,
 )
@@ -382,6 +502,7 @@ from .diagnostic_routine_generic_interface import (
     DiagnosticRoutineGenericInterface,
 )
 from .diagnostic_routine_interface import DiagnosticRoutineInterface
+from .diagnostic_secure_coding_mapping import DiagnosticSecureCodingMapping
 from .diagnostic_security_access import DiagnosticSecurityAccess
 from .diagnostic_security_access_class import DiagnosticSecurityAccessClass
 from .diagnostic_security_event_reporting_mode_mapping import (
@@ -394,9 +515,6 @@ from .diagnostic_security_level_interface import (
 from .diagnostic_security_level_port_mapping import (
     DiagnosticSecurityLevelPortMapping,
 )
-from .diagnostic_service_data_identifier_port_mapping import (
-    DiagnosticServiceDataIdentifierPortMapping,
-)
 from .diagnostic_service_data_mapping import DiagnosticServiceDataMapping
 from .diagnostic_service_generic_mapping import DiagnosticServiceGenericMapping
 from .diagnostic_service_sw_mapping import DiagnosticServiceSwMapping
@@ -404,10 +522,85 @@ from .diagnostic_service_table import DiagnosticServiceTable
 from .diagnostic_service_validation_interface import (
     DiagnosticServiceValidationInterface,
 )
+from .diagnostic_service_validation_mapping import (
+    DiagnosticServiceValidationMapping,
+)
 from .diagnostic_session import DiagnosticSession
 from .diagnostic_session_control import DiagnosticSessionControl
 from .diagnostic_session_control_class import DiagnosticSessionControlClass
-from .diagnostic_software_cluster_props import DiagnosticSoftwareClusterProps
+from .diagnostic_sovd_authorization_interface import (
+    DiagnosticSovdAuthorizationInterface,
+)
+from .diagnostic_sovd_authorization_port_mapping import (
+    DiagnosticSovdAuthorizationPortMapping,
+)
+from .diagnostic_sovd_bulk_data import DiagnosticSovdBulkData
+from .diagnostic_sovd_bulk_data_interface import (
+    DiagnosticSovdBulkDataInterface,
+)
+from .diagnostic_sovd_bulk_data_port_mapping import (
+    DiagnosticSovdBulkDataPortMapping,
+)
+from .diagnostic_sovd_config_content_mapping import (
+    DiagnosticSovdConfigContentMapping,
+)
+from .diagnostic_sovd_configuration_bulk_data import (
+    DiagnosticSovdConfigurationBulkData,
+)
+from .diagnostic_sovd_configuration_data_identifier_mapping import (
+    DiagnosticSovdConfigurationDataIdentifierMapping,
+)
+from .diagnostic_sovd_configuration_interface import (
+    DiagnosticSovdConfigurationInterface,
+)
+from .diagnostic_sovd_configuration_parameter import (
+    DiagnosticSovdConfigurationParameter,
+)
+from .diagnostic_sovd_configuration_port_mapping import (
+    DiagnosticSovdConfigurationPortMapping,
+)
+from .diagnostic_sovd_content import DiagnosticSovdContent
+from .diagnostic_sovd_content_element_interface import (
+    DiagnosticSovdContentElementInterface,
+)
+from .diagnostic_sovd_content_group import DiagnosticSovdContentGroup
+from .diagnostic_sovd_content_interface import DiagnosticSovdContentInterface
+from .diagnostic_sovd_content_port_mapping import (
+    DiagnosticSovdContentPortMapping,
+)
+from .diagnostic_sovd_data import DiagnosticSovdData
+from .diagnostic_sovd_data_category import DiagnosticSovdDataCategory
+from .diagnostic_sovd_fault_memory_access import (
+    DiagnosticSovdFaultMemoryAccess,
+)
+from .diagnostic_sovd_group import DiagnosticSovdGroup
+from .diagnostic_sovd_lock import DiagnosticSovdLock
+from .diagnostic_sovd_log import DiagnosticSovdLog
+from .diagnostic_sovd_method import DiagnosticSovdMethod
+from .diagnostic_sovd_operation import DiagnosticSovdOperation
+from .diagnostic_sovd_operation_interface import (
+    DiagnosticSovdOperationInterface,
+)
+from .diagnostic_sovd_operation_port_mapping import (
+    DiagnosticSovdOperationPortMapping,
+)
+from .diagnostic_sovd_proximity_challenge_interface import (
+    DiagnosticSovdProximityChallengeInterface,
+)
+from .diagnostic_sovd_proximity_challenge_port_mapping import (
+    DiagnosticSovdProximityChallengePortMapping,
+)
+from .diagnostic_sovd_service_validation_interface import (
+    DiagnosticSovdServiceValidationInterface,
+)
+from .diagnostic_sovd_service_validation_port_mapping import (
+    DiagnosticSovdServiceValidationPortMapping,
+)
+from .diagnostic_sovd_update import DiagnosticSovdUpdate
+from .diagnostic_sovd_update_interface import DiagnosticSovdUpdateInterface
+from .diagnostic_sovd_update_port_mapping import (
+    DiagnosticSovdUpdatePortMapping,
+)
 from .diagnostic_storage_condition import DiagnosticStorageCondition
 from .diagnostic_storage_condition_group import DiagnosticStorageConditionGroup
 from .diagnostic_storage_condition_port_mapping import (
@@ -417,6 +610,9 @@ from .diagnostic_test_result import DiagnosticTestResult
 from .diagnostic_test_routine_identifier import DiagnosticTestRoutineIdentifier
 from .diagnostic_transfer_exit import DiagnosticTransferExit
 from .diagnostic_transfer_exit_class import DiagnosticTransferExitClass
+from .diagnostic_transmit_certificate_interface import (
+    DiagnosticTransmitCertificateInterface,
+)
 from .diagnostic_trouble_code_group import DiagnosticTroubleCodeGroup
 from .diagnostic_trouble_code_j_1939 import DiagnosticTroubleCodeJ1939
 from .diagnostic_trouble_code_obd import DiagnosticTroubleCodeObd
@@ -429,6 +625,12 @@ from .diagnostic_trouble_code_uds_to_trouble_code_obd_mapping import (
     DiagnosticTroubleCodeUdsToTroubleCodeObdMapping,
 )
 from .diagnostic_upload_interface import DiagnosticUploadInterface
+from .diagnostic_verify_certificate_bidirectional import (
+    DiagnosticVerifyCertificateBidirectional,
+)
+from .diagnostic_verify_certificate_unidirectional import (
+    DiagnosticVerifyCertificateUnidirectional,
+)
 from .diagnostic_write_data_by_identifier import (
     DiagnosticWriteDataByIdentifier,
 )
@@ -439,11 +641,14 @@ from .diagnostic_write_memory_by_address import DiagnosticWriteMemoryByAddress
 from .diagnostic_write_memory_by_address_class import (
     DiagnosticWriteMemoryByAddressClass,
 )
-from .dlt_log_channel_design import DltLogChannelDesign
-from .dlt_log_channel_design_to_process_design_mapping import (
-    DltLogChannelDesignToProcessDesignMapping,
+from .dlt_application_to_process_mapping import DltApplicationToProcessMapping
+from .dlt_argument_props_set import DltArgumentPropsSet
+from .dlt_context import DltContext
+from .dlt_ecu import DltEcu
+from .dlt_log_sink import DltLogSink
+from .dlt_log_sink_to_port_prototype_mapping import (
+    DltLogSinkToPortPrototypeMapping,
 )
-from .dlt_log_channel_to_process_mapping import DltLogChannelToProcessMapping
 from .dlt_message_collection_set import DltMessageCollectionSet
 from .do_ip_tp_config import DoIpTpConfig
 from .documentation import Documentation
@@ -465,14 +670,21 @@ from .eth_tcp_ip_props import EthTcpIpProps
 from .eth_tp_config import EthTpConfig
 from .ethernet_cluster import EthernetCluster
 from .ethernet_frame import EthernetFrame
+from .ethernet_raw_data_stream_client_mapping import (
+    EthernetRawDataStreamClientMapping,
+)
 from .ethernet_raw_data_stream_grant import EthernetRawDataStreamGrant
-from .ethernet_raw_data_stream_mapping import EthernetRawDataStreamMapping
+from .ethernet_raw_data_stream_server_mapping import (
+    EthernetRawDataStreamServerMapping,
+)
 from .ethernet_wakeup_sleep_on_dataline_config_set import (
     EthernetWakeupSleepOnDatalineConfigSet,
 )
 from .evaluated_variant_set import EvaluatedVariantSet
 from .executable import Executable
 from .executable_timing import ExecutableTiming
+from .firewall_rule import FirewallRule
+from .firewall_state_switch_interface import FirewallStateSwitchInterface
 from .flat_map import FlatMap
 from .flexray_ar_tp_config import FlexrayArTpConfig
 from .flexray_cluster import FlexrayCluster
@@ -482,12 +694,26 @@ from .fm_feature import FmFeature
 from .fm_feature_map import FmFeatureMap
 from .fm_feature_model import FmFeatureModel
 from .fm_feature_selection_set import FmFeatureSelectionSet
+from .function_group_port_mapping import FunctionGroupPortMapping
 from .function_group_set import FunctionGroupSet
+from .functional_cluster_interacts_with_diagnostic_event_mapping import (
+    FunctionalClusterInteractsWithDiagnosticEventMapping,
+)
+from .functional_cluster_interacts_with_persistency_deployment_mapping import (
+    FunctionalClusterInteractsWithPersistencyDeploymentMapping,
+)
+from .functional_cluster_to_dlt_log_sink_mapping import (
+    FunctionalClusterToDltLogSinkMapping,
+)
+from .functional_cluster_to_security_event_definition_mapping import (
+    FunctionalClusterToSecurityEventDefinitionMapping,
+)
 from .gateway import Gateway
 from .general_purpose_connection import GeneralPurposeConnection
 from .general_purpose_i_pdu import GeneralPurposeIPdu
 from .general_purpose_pdu import GeneralPurposePdu
 from .generic_ethernet_frame import GenericEthernetFrame
+from .generic_tp_connection import GenericTpConnection
 from .global_time_domain import GlobalTimeDomain
 from .hw_category import HwCategory
 from .hw_element import HwElement
@@ -497,13 +723,57 @@ from .i_signal import ISignal
 from .i_signal_group import ISignalGroup
 from .i_signal_i_pdu import ISignalIPdu
 from .i_signal_i_pdu_group import ISignalIPduGroup
+from .i_signal_port_to_diagnostic_event_mapping import (
+    ISignalPortToDiagnosticEventMapping,
+)
 from .identifier import Identifier
 from .ids_design import IdsDesign
+from .idsm_context_provider_interface import IdsmContextProviderInterface
+from .idsm_context_provider_mapping import IdsmContextProviderMapping
 from .idsm_instance import IdsmInstance
 from .idsm_properties import IdsmProperties
+from .idsm_qualified_event_receiver_interface import (
+    IdsmQualifiedEventReceiverInterface,
+)
+from .idsm_qualified_event_receiver_mapping import (
+    IdsmQualifiedEventReceiverMapping,
+)
+from .idsm_reporting_mode_provider_interface import (
+    IdsmReportingModeProviderInterface,
+)
+from .idsm_reporting_mode_provider_mapping import (
+    IdsmReportingModeProviderMapping,
+)
+from .idsm_timestamp_provider_interface import IdsmTimestampProviderInterface
+from .idsm_timestamp_provider_mapping import IdsmTimestampProviderMapping
+from .ieee_1722_acf_bus_part_raw_data_stream_consumer_mapping import (
+    Ieee1722AcfBusPartRawDataStreamConsumerMapping,
+)
+from .ieee_1722_acf_bus_raw_data_stream_consumer_mapping import (
+    Ieee1722AcfBusRawDataStreamConsumerMapping,
+)
+from .ieee_1722_raw_data_stream_consumer_interface import (
+    Ieee1722RawDataStreamConsumerInterface,
+)
+from .ieee_1722_raw_data_stream_consumer_mapping import (
+    Ieee1722RawDataStreamConsumerMapping,
+)
+from .ieee_1722_raw_data_stream_producer_interface import (
+    Ieee1722RawDataStreamProducerInterface,
+)
+from .ieee_1722_raw_data_stream_producer_mapping import (
+    Ieee1722RawDataStreamProducerMapping,
+)
+from .ieee_1722_tp_aaf_connection import Ieee1722TpAafConnection
+from .ieee_1722_tp_acf_connection import Ieee1722TpAcfConnection
+from .ieee_1722_tp_config import Ieee1722TpConfig
+from .ieee_1722_tp_crf_connection import Ieee1722TpCrfConnection
 from .ieee_1722_tp_ethernet_frame import Ieee1722TpEthernetFrame
+from .ieee_1722_tp_iidc_connection import Ieee1722TpIidcConnection
+from .ieee_1722_tp_rvf_connection import Ieee1722TpRvfConnection
 from .implementation_data_type import ImplementationDataType
-from .interface_mapping_set import InterfaceMappingSet
+from .imposition_time_definition_group import ImpositionTimeDefinitionGroup
+from .interface_mapping import InterfaceMapping
 from .interpolation_routine_mapping_set import InterpolationRoutineMappingSet
 from .ip_iam_remote_subject import IpIamRemoteSubject
 from .ip_sec_config_props import IpSecConfigProps
@@ -511,6 +781,7 @@ from .ip_sec_iam_remote_subject import IpSecIamRemoteSubject
 from .j_1939_cluster import J1939Cluster
 from .j_1939_controller_application import J1939ControllerApplication
 from .j_1939_dcm_i_pdu import J1939DcmIPdu
+from .j_1939_protected_i_pdu import J1939ProtectedIPdu
 from .j_1939_tp_config import J1939TpConfig
 from .keyword_set import KeywordSet
 from .life_cycle_info_set import LifeCycleInfoSet
@@ -520,6 +791,15 @@ from .lin_event_triggered_frame import LinEventTriggeredFrame
 from .lin_sporadic_frame import LinSporadicFrame
 from .lin_tp_config import LinTpConfig
 from .lin_unconditional_frame import LinUnconditionalFrame
+from .log_and_trace_interface import LogAndTraceInterface
+from .log_and_trace_message_collection_set import (
+    LogAndTraceMessageCollectionSet,
+)
+from .lt_message_collection_to_port_prototype_mapping import (
+    LtMessageCollectionToPortPrototypeMapping,
+)
+from .mac_sec_global_kay_props import MacSecGlobalKayProps
+from .mac_sec_participant_set import MacSecParticipantSet
 from .machine import Machine
 from .machine_design import MachineDesign
 from .machine_timing import MachineTiming
@@ -532,10 +812,17 @@ from .multi_language_overview_paragraph import MultiLanguageOverviewParagraph
 from .multilanguage_long_name import MultilanguageLongName
 from .multiplexed_i_pdu import MultiplexedIPdu
 from .n_pdu import NPdu
+from .network_handle_port_mapping import NetworkHandlePortMapping
+from .network_management_port_interface import NetworkManagementPortInterface
 from .nm_config import NmConfig
+from .nm_handle_to_function_group_state_mapping import (
+    NmHandleToFunctionGroupStateMapping,
+)
+from .nm_interacts_with_sm_mapping import NmInteractsWithSmMapping
 from .nm_pdu import NmPdu
 from .nv_block_sw_component_type import NvBlockSwComponentType
 from .nv_data_interface import NvDataInterface
+from .os_task_proxy import OsTaskProxy
 from .parameter_interface import ParameterInterface
 from .parameter_sw_component_type import ParameterSwComponentType
 from .pdur_i_pdu_group import PdurIPduGroup
@@ -545,8 +832,8 @@ from .persistency_deployment_element_to_crypto_key_slot_mapping import (
 from .persistency_deployment_to_crypto_key_slot_mapping import (
     PersistencyDeploymentToCryptoKeySlotMapping,
 )
-from .persistency_deployment_to_dlt_log_channel_mapping import (
-    PersistencyDeploymentToDltLogChannelMapping,
+from .persistency_deployment_to_dlt_log_sink_mapping import (
+    PersistencyDeploymentToDltLogSinkMapping,
 )
 from .persistency_file_storage import PersistencyFileStorage
 from .persistency_file_storage_interface import PersistencyFileStorageInterface
@@ -590,8 +877,8 @@ from .post_build_variant_criterion_value_set import (
 from .predefined_variant import PredefinedVariant
 from .process import Process
 from .process_design import ProcessDesign
-from .process_design_to_machine_design_mapping_set import (
-    ProcessDesignToMachineDesignMappingSet,
+from .process_design_to_machine_design_mapping import (
+    ProcessDesignToMachineDesignMapping,
 )
 from .process_execution_error import ProcessExecutionError
 from .process_to_machine_mapping_set import ProcessToMachineMappingSet
@@ -607,6 +894,7 @@ from .raw_data_stream_client_interface import RawDataStreamClientInterface
 from .raw_data_stream_deployment import RawDataStreamDeployment
 from .raw_data_stream_grant_design import RawDataStreamGrantDesign
 from .raw_data_stream_server_interface import RawDataStreamServerInterface
+from .recovery_notification import RecoveryNotification
 from .recovery_notification_to_p_port_prototype_mapping import (
     RecoveryNotificationToPPortPrototypeMapping,
 )
@@ -618,12 +906,13 @@ from .required_someip_service_instance import RequiredSomeipServiceInstance
 from .required_user_defined_service_instance import (
     RequiredUserDefinedServiceInstance,
 )
-from .rest_http_port_prototype_mapping import RestHttpPortPrototypeMapping
-from .rest_service_interface import RestServiceInterface
 from .sdg_def import SdgDef
-from .secure_com_props_set import SecureComPropsSet
+from .sec_oc_secure_com_props import SecOcSecureComProps
 from .secure_communication_props_set import SecureCommunicationPropsSet
 from .secured_i_pdu import SecuredIPdu
+from .security_event_context_data_definition import (
+    SecurityEventContextDataDefinition,
+)
 from .security_event_context_mapping_application import (
     SecurityEventContextMappingApplication,
 )
@@ -639,6 +928,12 @@ from .security_event_context_mapping_functional_cluster import (
 from .security_event_definition import SecurityEventDefinition
 from .security_event_filter_chain import SecurityEventFilterChain
 from .security_event_mapping import SecurityEventMapping
+from .security_event_report_instance_definition import (
+    SecurityEventReportInstanceDefinition,
+)
+from .security_event_report_instance_value import (
+    SecurityEventReportInstanceValue,
+)
 from .security_event_report_interface import SecurityEventReportInterface
 from .security_event_report_to_security_event_definition_mapping import (
     SecurityEventReportToSecurityEventDefinitionMapping,
@@ -650,12 +945,13 @@ from .service_instance_collection_set import ServiceInstanceCollectionSet
 from .service_instance_to_port_prototype_mapping import (
     ServiceInstanceToPortPrototypeMapping,
 )
-from .service_instance_to_signal_mapping_set import (
-    ServiceInstanceToSignalMappingSet,
-)
+from .service_instance_to_signal_mapping import ServiceInstanceToSignalMapping
 from .service_interface import ServiceInterface
-from .service_interface_mapping_set import ServiceInterfaceMappingSet
+from .service_interface_event_mapping import ServiceInterfaceEventMapping
+from .service_interface_field_mapping import ServiceInterfaceFieldMapping
+from .service_interface_method_mapping import ServiceInterfaceMethodMapping
 from .service_interface_pedigree import ServiceInterfacePedigree
+from .service_interface_trigger_mapping import ServiceInterfaceTriggerMapping
 from .service_proxy_sw_component_type import ServiceProxySwComponentType
 from .service_sw_component_type import ServiceSwComponentType
 from .service_timing import ServiceTiming
@@ -663,16 +959,22 @@ from .short_name_fragment import ShortNameFragment
 from .signal_service_translation_props_set import (
     SignalServiceTranslationPropsSet,
 )
+from .sm_interacts_with_nm_mapping import SmInteractsWithNmMapping
 from .so_ad_routing_group import SoAdRoutingGroup
 from .socket_connection_ipdu_identifier_set import (
     SocketConnectionIpduIdentifierSet,
 )
 from .software_cluster import SoftwareCluster
 from .software_cluster_design import SoftwareClusterDesign
+from .software_cluster_diagnostic_deployment_props import (
+    SoftwareClusterDiagnosticDeploymentProps,
+)
 from .software_package import SoftwarePackage
 from .someip_data_prototype_transformation_props import (
     SomeipDataPrototypeTransformationProps,
 )
+from .someip_remote_multicast_config import SomeipRemoteMulticastConfig
+from .someip_remote_unicast_config import SomeipRemoteUnicastConfig
 from .someip_sd_client_event_group_timing_config import (
     SomeipSdClientEventGroupTimingConfig,
 )
@@ -692,12 +994,31 @@ from .someip_service_interface_deployment import (
     SomeipServiceInterfaceDeployment,
 )
 from .someip_tp_config import SomeipTpConfig
-from .startup_config_set import StartupConfigSet
+from .startup_config import StartupConfig
+from .state_client_interface import StateClientInterface
+from .state_dependent_firewall import StateDependentFirewall
+from .state_management_diag_trigger_interface import (
+    StateManagementDiagTriggerInterface,
+)
+from .state_management_em_error_interface import (
+    StateManagementEmErrorInterface,
+)
+from .state_management_function_group_switch_notification_interface import (
+    StateManagementFunctionGroupSwitchNotificationInterface,
+)
+from .state_management_phm_error_interface import (
+    StateManagementPhmErrorInterface,
+)
 from .std_cpp_implementation_data_type import StdCppImplementationDataType
 from .string import String
+from .suspend_to_ram_hub_interface import SuspendToRamHubInterface
+from .suspend_to_ram_hub_mapping import SuspendToRamHubMapping
+from .suspend_to_ram_satellite_interface import SuspendToRamSatelliteInterface
+from .suspend_to_ram_satellite_mapping import SuspendToRamSatelliteMapping
 from .sw_addr_method import SwAddrMethod
 from .sw_axis_type import SwAxisType
 from .sw_base_type import SwBaseType
+from .sw_component_mapping_constraints import SwComponentMappingConstraints
 from .sw_record_layout import SwRecordLayout
 from .sw_systemconst import SwSystemconst
 from .sw_systemconstant_value_set import SwSystemconstantValueSet
@@ -711,6 +1032,7 @@ from .synchronized_time_base_provider_interface import (
     SynchronizedTimeBaseProviderInterface,
 )
 from .system import System
+from .system_com_spec_definition_set import SystemComSpecDefinitionSet
 from .system_signal import SystemSignal
 from .system_signal_group import SystemSignalGroup
 from .system_timing import SystemTiming
@@ -722,14 +1044,18 @@ from .time_base_provider_to_persistency_mapping import (
 from .time_sync_port_prototype_to_time_base_mapping import (
     TimeSyncPortPrototypeToTimeBaseMapping,
 )
+from .tls_connection_group import TlsConnectionGroup
 from .tls_iam_remote_subject import TlsIamRemoteSubject
+from .tls_secure_com_props import TlsSecureComProps
 from .tlv_data_id_definition_set import TlvDataIdDefinitionSet
+from .trace_switch_config import TraceSwitchConfig
 from .transformation_props_set import TransformationPropsSet
-from .transformation_props_to_service_interface_element_mapping_set import (
-    TransformationPropsToServiceInterfaceElementMappingSet,
+from .transformation_props_to_service_interface_element_mapping import (
+    TransformationPropsToServiceInterfaceElementMapping,
 )
 from .trigger_interface import TriggerInterface
 from .ttcan_cluster import TtcanCluster
+from .ucm_to_time_base_resource_mapping import UcmToTimeBaseResourceMapping
 from .unit import Unit
 from .unit_group import UnitGroup
 from .user_defined_cluster import UserDefinedCluster
@@ -786,7 +1112,7 @@ class ArPackage:
         Values). These are not intended as documentation but are mere
         design notes.
     :ivar blueprint_policys: This role indicates whether the
-        blueprintable element will be modifiable or not motifiable.
+        blueprintable element will be modifiable or not modifiable.
     :ivar short_name_pattern: This attribute represents the pattern
         which shall be used to build the shortName of the derived
         elements. As of now it is modeled as a String.  In general it
@@ -800,15 +1126,12 @@ class ArPackage:
         package. This is the basis for all relative references within
         the package. The base needs to be selected according to the base
         attribute within the references.
-    :ivar elements: Elements that are part of this package The upper
-        multiplicity of this role has been increased to * due to
-        resolving an atpVariation stereotype. The previous value was -1.
+    :ivar elements: Elements that are part of this package
     :ivar ar_packages: This represents a sub package within an
-        ARPackage, thus allowing for an unlimited package hierarchy. The
-        upper multiplicity of this role has been increased to * due to
-        resolving an atpVariation stereotype. The previous value was -1.
+        ARPackage, thus allowing for an unlimited package hierarchy.
     :ivar variation_point: This element was generated/modified due to an
-        atpVariation stereotype.
+        atpVariation stereotype. Applicable for: ARPackage.arPackage
+        Applicable for: AUTOSAR.arPackage
     :ivar s: Checksum calculated by the user's tool environment for an
         ArObject. May be used in an own tool environment to determine if
         an ArObject has changed. The checksum has no semantic meaning
@@ -1081,6 +1404,16 @@ class ArPackage:
                 "namespace": "http://autosar.org/schema/r4.0",
             },
         )
+        adaptive_firewall_to_port_prototype_mapping: list[
+            AdaptiveFirewallToPortPrototypeMapping
+        ] = field(
+            default_factory=list,
+            metadata={
+                "name": "ADAPTIVE-FIREWALL-TO-PORT-PROTOTYPE-MAPPING",
+                "type": "Element",
+                "namespace": "http://autosar.org/schema/r4.0",
+            },
+        )
         alias_name_set: list[AliasNameSet] = field(
             default_factory=list,
             metadata={
@@ -1121,6 +1454,48 @@ class ArPackage:
                 "namespace": "http://autosar.org/schema/r4.0",
             },
         )
+        apmc_definition_collection: list[ApmcDefinitionCollection] = field(
+            default_factory=list,
+            metadata={
+                "name": "APMC-DEFINITION-COLLECTION",
+                "type": "Element",
+                "namespace": "http://autosar.org/schema/r4.0",
+            },
+        )
+        apmc_functional_cluster_def: list[ApmcFunctionalClusterDef] = field(
+            default_factory=list,
+            metadata={
+                "name": "APMC-FUNCTIONAL-CLUSTER-DEF",
+                "type": "Element",
+                "namespace": "http://autosar.org/schema/r4.0",
+            },
+        )
+        apmc_functional_cluster_value: list[ApmcFunctionalClusterValue] = (
+            field(
+                default_factory=list,
+                metadata={
+                    "name": "APMC-FUNCTIONAL-CLUSTER-VALUE",
+                    "type": "Element",
+                    "namespace": "http://autosar.org/schema/r4.0",
+                },
+            )
+        )
+        apmc_value_collection: list[ApmcValueCollection] = field(
+            default_factory=list,
+            metadata={
+                "name": "APMC-VALUE-COLLECTION",
+                "type": "Element",
+                "namespace": "http://autosar.org/schema/r4.0",
+            },
+        )
+        applicability_info_set: list[ApplicabilityInfoSet] = field(
+            default_factory=list,
+            metadata={
+                "name": "APPLICABILITY-INFO-SET",
+                "type": "Element",
+                "namespace": "http://autosar.org/schema/r4.0",
+            },
+        )
         application_array_data_type: list[ApplicationArrayDataType] = field(
             default_factory=list,
             metadata={
@@ -1148,6 +1523,14 @@ class ArPackage:
                     "namespace": "http://autosar.org/schema/r4.0",
                 },
             )
+        )
+        application_interface: list[ApplicationInterface] = field(
+            default_factory=list,
+            metadata={
+                "name": "APPLICATION-INTERFACE",
+                "type": "Element",
+                "namespace": "http://autosar.org/schema/r4.0",
+            },
         )
         application_partition: list[ApplicationPartition] = field(
             default_factory=list,
@@ -1184,6 +1567,16 @@ class ArPackage:
                     "namespace": "http://autosar.org/schema/r4.0",
                 },
             )
+        )
+        artifact_checksum_to_crypto_provider_mapping: list[
+            ArtifactChecksumToCryptoProviderMapping
+        ] = field(
+            default_factory=list,
+            metadata={
+                "name": "ARTIFACT-CHECKSUM-TO-CRYPTO-PROVIDER-MAPPING",
+                "type": "Element",
+                "namespace": "http://autosar.org/schema/r4.0",
+            },
         )
         blueprint_mapping_set: list[BlueprintMappingSet] = field(
             default_factory=list,
@@ -1317,6 +1710,14 @@ class ArPackage:
             default_factory=list,
             metadata={
                 "name": "CAN-TP-CONFIG",
+                "type": "Element",
+                "namespace": "http://autosar.org/schema/r4.0",
+            },
+        )
+        can_xl_props: list[CanXlProps] = field(
+            default_factory=list,
+            metadata={
+                "name": "CAN-XL-PROPS",
                 "type": "Element",
                 "namespace": "http://autosar.org/schema/r4.0",
             },
@@ -1467,20 +1868,28 @@ class ArPackage:
                 "namespace": "http://autosar.org/schema/r4.0",
             },
         )
+        com_trigger_grant: list[ComTriggerGrant] = field(
+            default_factory=list,
+            metadata={
+                "name": "COM-TRIGGER-GRANT",
+                "type": "Element",
+                "namespace": "http://autosar.org/schema/r4.0",
+            },
+        )
+        com_trigger_grant_design: list[ComTriggerGrantDesign] = field(
+            default_factory=list,
+            metadata={
+                "name": "COM-TRIGGER-GRANT-DESIGN",
+                "type": "Element",
+                "namespace": "http://autosar.org/schema/r4.0",
+            },
+        )
         complex_device_driver_sw_component_type: list[
             ComplexDeviceDriverSwComponentType
         ] = field(
             default_factory=list,
             metadata={
                 "name": "COMPLEX-DEVICE-DRIVER-SW-COMPONENT-TYPE",
-                "type": "Element",
-                "namespace": "http://autosar.org/schema/r4.0",
-            },
-        )
-        composite_interface: list[CompositeInterface] = field(
-            default_factory=list,
-            metadata={
-                "name": "COMPOSITE-INTERFACE",
                 "type": "Element",
                 "namespace": "http://autosar.org/schema/r4.0",
             },
@@ -1615,6 +2024,66 @@ class ArPackage:
                 "namespace": "http://autosar.org/schema/r4.0",
             },
         )
+        cp_sw_cluster_resource_to_diag_data_elem_mapping: list[
+            CpSwClusterResourceToDiagDataElemMapping
+        ] = field(
+            default_factory=list,
+            metadata={
+                "name": "CP-SW-CLUSTER-RESOURCE-TO-DIAG-DATA-ELEM-MAPPING",
+                "type": "Element",
+                "namespace": "http://autosar.org/schema/r4.0",
+            },
+        )
+        cp_sw_cluster_resource_to_diag_function_id_mapping: list[
+            CpSwClusterResourceToDiagFunctionIdMapping
+        ] = field(
+            default_factory=list,
+            metadata={
+                "name": "CP-SW-CLUSTER-RESOURCE-TO-DIAG-FUNCTION-ID-MAPPING",
+                "type": "Element",
+                "namespace": "http://autosar.org/schema/r4.0",
+            },
+        )
+        cp_sw_cluster_to_diag_event_mapping: list[
+            CpSwClusterToDiagEventMapping
+        ] = field(
+            default_factory=list,
+            metadata={
+                "name": "CP-SW-CLUSTER-TO-DIAG-EVENT-MAPPING",
+                "type": "Element",
+                "namespace": "http://autosar.org/schema/r4.0",
+            },
+        )
+        cp_sw_cluster_to_diag_routine_subfunction_mapping: list[
+            CpSwClusterToDiagRoutineSubfunctionMapping
+        ] = field(
+            default_factory=list,
+            metadata={
+                "name": "CP-SW-CLUSTER-TO-DIAG-ROUTINE-SUBFUNCTION-MAPPING",
+                "type": "Element",
+                "namespace": "http://autosar.org/schema/r4.0",
+            },
+        )
+        crypto_certificate_group_interface: list[
+            CryptoCertificateGroupInterface
+        ] = field(
+            default_factory=list,
+            metadata={
+                "name": "CRYPTO-CERTIFICATE-GROUP-INTERFACE",
+                "type": "Element",
+                "namespace": "http://autosar.org/schema/r4.0",
+            },
+        )
+        crypto_certificate_group_to_port_prototype_mapping: list[
+            CryptoCertificateGroupToPortPrototypeMapping
+        ] = field(
+            default_factory=list,
+            metadata={
+                "name": "CRYPTO-CERTIFICATE-GROUP-TO-PORT-PROTOTYPE-MAPPING",
+                "type": "Element",
+                "namespace": "http://autosar.org/schema/r4.0",
+            },
+        )
         crypto_certificate_interface: list[CryptoCertificateInterface] = field(
             default_factory=list,
             metadata={
@@ -1633,10 +2102,38 @@ class ArPackage:
                 "namespace": "http://autosar.org/schema/r4.0",
             },
         )
+        crypto_elliptic_curve_props: list[CryptoEllipticCurveProps] = field(
+            default_factory=list,
+            metadata={
+                "name": "CRYPTO-ELLIPTIC-CURVE-PROPS",
+                "type": "Element",
+                "namespace": "http://autosar.org/schema/r4.0",
+            },
+        )
+        crypto_key_slot_client_interface: list[
+            CryptoKeySlotClientInterface
+        ] = field(
+            default_factory=list,
+            metadata={
+                "name": "CRYPTO-KEY-SLOT-CLIENT-INTERFACE",
+                "type": "Element",
+                "namespace": "http://autosar.org/schema/r4.0",
+            },
+        )
         crypto_key_slot_interface: list[CryptoKeySlotInterface] = field(
             default_factory=list,
             metadata={
                 "name": "CRYPTO-KEY-SLOT-INTERFACE",
+                "type": "Element",
+                "namespace": "http://autosar.org/schema/r4.0",
+            },
+        )
+        crypto_key_slot_to_client_port_prototype_mapping: list[
+            CryptoKeySlotToClientPortPrototypeMapping
+        ] = field(
+            default_factory=list,
+            metadata={
+                "name": "CRYPTO-KEY-SLOT-TO-CLIENT-PORT-PROTOTYPE-MAPPING",
                 "type": "Element",
                 "namespace": "http://autosar.org/schema/r4.0",
             },
@@ -1651,12 +2148,30 @@ class ArPackage:
                 "namespace": "http://autosar.org/schema/r4.0",
             },
         )
-        crypto_need_to_port_prototype_mapping: list[
-            CryptoNeedToPortPrototypeMapping
+        crypto_key_slot_usage_design_mapping: list[
+            CryptoKeySlotUsageDesignMapping
         ] = field(
             default_factory=list,
             metadata={
-                "name": "CRYPTO-NEED-TO-PORT-PROTOTYPE-MAPPING",
+                "name": "CRYPTO-KEY-SLOT-USAGE-DESIGN-MAPPING",
+                "type": "Element",
+                "namespace": "http://autosar.org/schema/r4.0",
+            },
+        )
+        crypto_key_slot_user_design: list[CryptoKeySlotUserDesign] = field(
+            default_factory=list,
+            metadata={
+                "name": "CRYPTO-KEY-SLOT-USER-DESIGN",
+                "type": "Element",
+                "namespace": "http://autosar.org/schema/r4.0",
+            },
+        )
+        crypto_key_slot_user_design_mapping: list[
+            CryptoKeySlotUserDesignMapping
+        ] = field(
+            default_factory=list,
+            metadata={
+                "name": "CRYPTO-KEY-SLOT-USER-DESIGN-MAPPING",
                 "type": "Element",
                 "namespace": "http://autosar.org/schema/r4.0",
             },
@@ -1707,6 +2222,14 @@ class ArPackage:
             default_factory=list,
             metadata={
                 "name": "CRYPTO-SERVICE-QUEUE",
+                "type": "Element",
+                "namespace": "http://autosar.org/schema/r4.0",
+            },
+        )
+        crypto_signature_scheme: list[CryptoSignatureScheme] = field(
+            default_factory=list,
+            metadata={
+                "name": "CRYPTO-SIGNATURE-SCHEME",
                 "type": "Element",
                 "namespace": "http://autosar.org/schema/r4.0",
             },
@@ -1771,6 +2294,14 @@ class ArPackage:
                 "namespace": "http://autosar.org/schema/r4.0",
             },
         )
+        dds_cp_config: list[DdsCpConfig] = field(
+            default_factory=list,
+            metadata={
+                "name": "DDS-CP-CONFIG",
+                "type": "Element",
+                "namespace": "http://autosar.org/schema/r4.0",
+            },
+        )
         dds_provided_service_instance: list[DdsProvidedServiceInstance] = (
             field(
                 default_factory=list,
@@ -1790,6 +2321,22 @@ class ArPackage:
                     "namespace": "http://autosar.org/schema/r4.0",
                 },
             )
+        )
+        dds_secure_com_props: list[DdsSecureComProps] = field(
+            default_factory=list,
+            metadata={
+                "name": "DDS-SECURE-COM-PROPS",
+                "type": "Element",
+                "namespace": "http://autosar.org/schema/r4.0",
+            },
+        )
+        dds_secure_governance: list[DdsSecureGovernance] = field(
+            default_factory=list,
+            metadata={
+                "name": "DDS-SECURE-GOVERNANCE",
+                "type": "Element",
+                "namespace": "http://autosar.org/schema/r4.0",
+            },
         )
         dds_service_instance_to_machine_mapping: list[
             DdsServiceInstanceToMachineMapping
@@ -1811,10 +2358,10 @@ class ArPackage:
                 "namespace": "http://autosar.org/schema/r4.0",
             },
         )
-        deterministic_client: list[DeterministicClient] = field(
+        dds_topic_access_rule: list[DdsTopicAccessRule] = field(
             default_factory=list,
             metadata={
-                "name": "DETERMINISTIC-CLIENT",
+                "name": "DDS-TOPIC-ACCESS-RULE",
                 "type": "Element",
                 "namespace": "http://autosar.org/schema/r4.0",
             },
@@ -1831,6 +2378,74 @@ class ArPackage:
             default_factory=list,
             metadata={
                 "name": "DIAGNOSTIC-AGING",
+                "type": "Element",
+                "namespace": "http://autosar.org/schema/r4.0",
+            },
+        )
+        diagnostic_auth_role: list[DiagnosticAuthRole] = field(
+            default_factory=list,
+            metadata={
+                "name": "DIAGNOSTIC-AUTH-ROLE",
+                "type": "Element",
+                "namespace": "http://autosar.org/schema/r4.0",
+            },
+        )
+        diagnostic_auth_transmit_certificate: list[
+            DiagnosticAuthTransmitCertificate
+        ] = field(
+            default_factory=list,
+            metadata={
+                "name": "DIAGNOSTIC-AUTH-TRANSMIT-CERTIFICATE",
+                "type": "Element",
+                "namespace": "http://autosar.org/schema/r4.0",
+            },
+        )
+        diagnostic_auth_transmit_certificate_mapping: list[
+            DiagnosticAuthTransmitCertificateMapping
+        ] = field(
+            default_factory=list,
+            metadata={
+                "name": "DIAGNOSTIC-AUTH-TRANSMIT-CERTIFICATE-MAPPING",
+                "type": "Element",
+                "namespace": "http://autosar.org/schema/r4.0",
+            },
+        )
+        diagnostic_authentication_class: list[
+            DiagnosticAuthenticationClass
+        ] = field(
+            default_factory=list,
+            metadata={
+                "name": "DIAGNOSTIC-AUTHENTICATION-CLASS",
+                "type": "Element",
+                "namespace": "http://autosar.org/schema/r4.0",
+            },
+        )
+        diagnostic_authentication_configuration: list[
+            DiagnosticAuthenticationConfiguration
+        ] = field(
+            default_factory=list,
+            metadata={
+                "name": "DIAGNOSTIC-AUTHENTICATION-CONFIGURATION",
+                "type": "Element",
+                "namespace": "http://autosar.org/schema/r4.0",
+            },
+        )
+        diagnostic_authentication_interface: list[
+            DiagnosticAuthenticationInterface
+        ] = field(
+            default_factory=list,
+            metadata={
+                "name": "DIAGNOSTIC-AUTHENTICATION-INTERFACE",
+                "type": "Element",
+                "namespace": "http://autosar.org/schema/r4.0",
+            },
+        )
+        diagnostic_authentication_port_mapping: list[
+            DiagnosticAuthenticationPortMapping
+        ] = field(
+            default_factory=list,
+            metadata={
+                "name": "DIAGNOSTIC-AUTHENTICATION-PORT-MAPPING",
                 "type": "Element",
                 "namespace": "http://autosar.org/schema/r4.0",
             },
@@ -1915,6 +2530,16 @@ class ArPackage:
             default_factory=list,
             metadata={
                 "name": "DIAGNOSTIC-COM-CONTROL-CLASS",
+                "type": "Element",
+                "namespace": "http://autosar.org/schema/r4.0",
+            },
+        )
+        diagnostic_com_control_interface: list[
+            DiagnosticComControlInterface
+        ] = field(
+            default_factory=list,
+            metadata={
+                "name": "DIAGNOSTIC-COM-CONTROL-INTERFACE",
                 "type": "Element",
                 "namespace": "http://autosar.org/schema/r4.0",
             },
@@ -2033,6 +2658,14 @@ class ArPackage:
                 },
             )
         )
+        diagnostic_data_port_mapping: list[DiagnosticDataPortMapping] = field(
+            default_factory=list,
+            metadata={
+                "name": "DIAGNOSTIC-DATA-PORT-MAPPING",
+                "type": "Element",
+                "namespace": "http://autosar.org/schema/r4.0",
+            },
+        )
         diagnostic_data_transfer: list[DiagnosticDataTransfer] = field(
             default_factory=list,
             metadata={
@@ -2050,6 +2683,14 @@ class ArPackage:
                     "namespace": "http://autosar.org/schema/r4.0",
                 },
             )
+        )
+        diagnostic_de_authentication: list[DiagnosticDeAuthentication] = field(
+            default_factory=list,
+            metadata={
+                "name": "DIAGNOSTIC-DE-AUTHENTICATION",
+                "type": "Element",
+                "namespace": "http://autosar.org/schema/r4.0",
+            },
         )
         diagnostic_dem_provided_data_mapping: list[
             DiagnosticDemProvidedDataMapping
@@ -2071,12 +2712,52 @@ class ArPackage:
                 "namespace": "http://autosar.org/schema/r4.0",
             },
         )
+        diagnostic_do_ip_activation_line_port_mapping: list[
+            DiagnosticDoIpActivationLinePortMapping
+        ] = field(
+            default_factory=list,
+            metadata={
+                "name": "DIAGNOSTIC-DO-IP-ACTIVATION-LINE-PORT-MAPPING",
+                "type": "Element",
+                "namespace": "http://autosar.org/schema/r4.0",
+            },
+        )
+        diagnostic_do_ip_entity_identification_interface: list[
+            DiagnosticDoIpEntityIdentificationInterface
+        ] = field(
+            default_factory=list,
+            metadata={
+                "name": "DIAGNOSTIC-DO-IP-ENTITY-IDENTIFICATION-INTERFACE",
+                "type": "Element",
+                "namespace": "http://autosar.org/schema/r4.0",
+            },
+        )
+        diagnostic_do_ip_entity_identification_port_mapping: list[
+            DiagnosticDoIpEntityIdentificationPortMapping
+        ] = field(
+            default_factory=list,
+            metadata={
+                "name": "DIAGNOSTIC-DO-IP-ENTITY-IDENTIFICATION-PORT-MAPPING",
+                "type": "Element",
+                "namespace": "http://autosar.org/schema/r4.0",
+            },
+        )
         diagnostic_do_ip_group_identification_interface: list[
             DiagnosticDoIpGroupIdentificationInterface
         ] = field(
             default_factory=list,
             metadata={
                 "name": "DIAGNOSTIC-DO-IP-GROUP-IDENTIFICATION-INTERFACE",
+                "type": "Element",
+                "namespace": "http://autosar.org/schema/r4.0",
+            },
+        )
+        diagnostic_do_ip_group_identification_port_mapping: list[
+            DiagnosticDoIpGroupIdentificationPortMapping
+        ] = field(
+            default_factory=list,
+            metadata={
+                "name": "DIAGNOSTIC-DO-IP-GROUP-IDENTIFICATION-PORT-MAPPING",
                 "type": "Element",
                 "namespace": "http://autosar.org/schema/r4.0",
             },
@@ -2091,12 +2772,32 @@ class ArPackage:
                 "namespace": "http://autosar.org/schema/r4.0",
             },
         )
+        diagnostic_do_ip_power_mode_port_mapping: list[
+            DiagnosticDoIpPowerModePortMapping
+        ] = field(
+            default_factory=list,
+            metadata={
+                "name": "DIAGNOSTIC-DO-IP-POWER-MODE-PORT-MAPPING",
+                "type": "Element",
+                "namespace": "http://autosar.org/schema/r4.0",
+            },
+        )
         diagnostic_do_ip_trigger_vehicle_announcement_interface: list[
             DiagnosticDoIpTriggerVehicleAnnouncementInterface
         ] = field(
             default_factory=list,
             metadata={
                 "name": "DIAGNOSTIC-DO-IP-TRIGGER-VEHICLE-ANNOUNCEMENT-INTERFACE",
+                "type": "Element",
+                "namespace": "http://autosar.org/schema/r4.0",
+            },
+        )
+        diagnostic_do_ip_trigger_vehicle_announcement_port_mapping: list[
+            DiagnosticDoIpTriggerVehicleAnnouncementPortMapping
+        ] = field(
+            default_factory=list,
+            metadata={
+                "name": "DIAGNOSTIC-DO-IP-TRIGGER-VEHICLE-ANNOUNCEMENT-PORT-MAPPING",
                 "type": "Element",
                 "namespace": "http://autosar.org/schema/r4.0",
             },
@@ -2186,6 +2887,36 @@ class ArPackage:
                     "namespace": "http://autosar.org/schema/r4.0",
                 },
             )
+        )
+        diagnostic_edr_data_provider_mapping: list[
+            DiagnosticEdrDataProviderMapping
+        ] = field(
+            default_factory=list,
+            metadata={
+                "name": "DIAGNOSTIC-EDR-DATA-PROVIDER-MAPPING",
+                "type": "Element",
+                "namespace": "http://autosar.org/schema/r4.0",
+            },
+        )
+        diagnostic_edr_sender_port_mapping: list[
+            DiagnosticEdrSenderPortMapping
+        ] = field(
+            default_factory=list,
+            metadata={
+                "name": "DIAGNOSTIC-EDR-SENDER-PORT-MAPPING",
+                "type": "Element",
+                "namespace": "http://autosar.org/schema/r4.0",
+            },
+        )
+        diagnostic_edr_server_port_mapping: list[
+            DiagnosticEdrServerPortMapping
+        ] = field(
+            default_factory=list,
+            metadata={
+                "name": "DIAGNOSTIC-EDR-SERVER-PORT-MAPPING",
+                "type": "Element",
+                "namespace": "http://autosar.org/schema/r4.0",
+            },
         )
         diagnostic_enable_condition: list[DiagnosticEnableCondition] = field(
             default_factory=list,
@@ -2330,6 +3061,46 @@ class ArPackage:
                     "namespace": "http://autosar.org/schema/r4.0",
                 },
             )
+        )
+        diagnostic_extended_data_record_client_port_mapping: list[
+            DiagnosticExtendedDataRecordClientPortMapping
+        ] = field(
+            default_factory=list,
+            metadata={
+                "name": "DIAGNOSTIC-EXTENDED-DATA-RECORD-CLIENT-PORT-MAPPING",
+                "type": "Element",
+                "namespace": "http://autosar.org/schema/r4.0",
+            },
+        )
+        diagnostic_extended_data_record_interface: list[
+            DiagnosticExtendedDataRecordInterface
+        ] = field(
+            default_factory=list,
+            metadata={
+                "name": "DIAGNOSTIC-EXTENDED-DATA-RECORD-INTERFACE",
+                "type": "Element",
+                "namespace": "http://autosar.org/schema/r4.0",
+            },
+        )
+        diagnostic_external_authentication_interface: list[
+            DiagnosticExternalAuthenticationInterface
+        ] = field(
+            default_factory=list,
+            metadata={
+                "name": "DIAGNOSTIC-EXTERNAL-AUTHENTICATION-INTERFACE",
+                "type": "Element",
+                "namespace": "http://autosar.org/schema/r4.0",
+            },
+        )
+        diagnostic_external_authentication_port_mapping: list[
+            DiagnosticExternalAuthenticationPortMapping
+        ] = field(
+            default_factory=list,
+            metadata={
+                "name": "DIAGNOSTIC-EXTERNAL-AUTHENTICATION-PORT-MAPPING",
+                "type": "Element",
+                "namespace": "http://autosar.org/schema/r4.0",
+            },
         )
         diagnostic_fim_alias_event: list[DiagnosticFimAliasEvent] = field(
             default_factory=list,
@@ -2513,6 +3284,16 @@ class ArPackage:
                 "namespace": "http://autosar.org/schema/r4.0",
             },
         )
+        diagnostic_iumpr_to_function_identifier_mapping: list[
+            DiagnosticIumprToFunctionIdentifierMapping
+        ] = field(
+            default_factory=list,
+            metadata={
+                "name": "DIAGNOSTIC-IUMPR-TO-FUNCTION-IDENTIFIER-MAPPING",
+                "type": "Element",
+                "namespace": "http://autosar.org/schema/r4.0",
+            },
+        )
         diagnostic_j_1939_expanded_freeze_frame: list[
             DiagnosticJ1939ExpandedFreezeFrame
         ] = field(
@@ -2651,6 +3432,76 @@ class ArPackage:
                 "namespace": "http://autosar.org/schema/r4.0",
             },
         )
+        diagnostic_monitor_port_mapping: list[DiagnosticMonitorPortMapping] = (
+            field(
+                default_factory=list,
+                metadata={
+                    "name": "DIAGNOSTIC-MONITOR-PORT-MAPPING",
+                    "type": "Element",
+                    "namespace": "http://autosar.org/schema/r4.0",
+                },
+            )
+        )
+        diagnostic_multiple_condition_interface: list[
+            DiagnosticMultipleConditionInterface
+        ] = field(
+            default_factory=list,
+            metadata={
+                "name": "DIAGNOSTIC-MULTIPLE-CONDITION-INTERFACE",
+                "type": "Element",
+                "namespace": "http://autosar.org/schema/r4.0",
+            },
+        )
+        diagnostic_multiple_condition_port_mapping: list[
+            DiagnosticMultipleConditionPortMapping
+        ] = field(
+            default_factory=list,
+            metadata={
+                "name": "DIAGNOSTIC-MULTIPLE-CONDITION-PORT-MAPPING",
+                "type": "Element",
+                "namespace": "http://autosar.org/schema/r4.0",
+            },
+        )
+        diagnostic_multiple_event_interface: list[
+            DiagnosticMultipleEventInterface
+        ] = field(
+            default_factory=list,
+            metadata={
+                "name": "DIAGNOSTIC-MULTIPLE-EVENT-INTERFACE",
+                "type": "Element",
+                "namespace": "http://autosar.org/schema/r4.0",
+            },
+        )
+        diagnostic_multiple_event_port_mapping: list[
+            DiagnosticMultipleEventPortMapping
+        ] = field(
+            default_factory=list,
+            metadata={
+                "name": "DIAGNOSTIC-MULTIPLE-EVENT-PORT-MAPPING",
+                "type": "Element",
+                "namespace": "http://autosar.org/schema/r4.0",
+            },
+        )
+        diagnostic_multiple_monitor_interface: list[
+            DiagnosticMultipleMonitorInterface
+        ] = field(
+            default_factory=list,
+            metadata={
+                "name": "DIAGNOSTIC-MULTIPLE-MONITOR-INTERFACE",
+                "type": "Element",
+                "namespace": "http://autosar.org/schema/r4.0",
+            },
+        )
+        diagnostic_multiple_monitor_port_mapping: list[
+            DiagnosticMultipleMonitorPortMapping
+        ] = field(
+            default_factory=list,
+            metadata={
+                "name": "DIAGNOSTIC-MULTIPLE-MONITOR-PORT-MAPPING",
+                "type": "Element",
+                "namespace": "http://autosar.org/schema/r4.0",
+            },
+        )
         diagnostic_operation_cycle: list[DiagnosticOperationCycle] = field(
             default_factory=list,
             metadata={
@@ -2698,6 +3549,16 @@ class ArPackage:
                 "type": "Element",
                 "namespace": "http://autosar.org/schema/r4.0",
             },
+        )
+        diagnostic_proof_of_ownership: list[DiagnosticProofOfOwnership] = (
+            field(
+                default_factory=list,
+                metadata={
+                    "name": "DIAGNOSTIC-PROOF-OF-OWNERSHIP",
+                    "type": "Element",
+                    "namespace": "http://autosar.org/schema/r4.0",
+                },
+            )
         )
         diagnostic_protocol: list[DiagnosticProtocol] = field(
             default_factory=list,
@@ -2935,6 +3796,16 @@ class ArPackage:
                 "namespace": "http://autosar.org/schema/r4.0",
             },
         )
+        diagnostic_request_file_transfer_interface: list[
+            DiagnosticRequestFileTransferInterface
+        ] = field(
+            default_factory=list,
+            metadata={
+                "name": "DIAGNOSTIC-REQUEST-FILE-TRANSFER-INTERFACE",
+                "type": "Element",
+                "namespace": "http://autosar.org/schema/r4.0",
+            },
+        )
         diagnostic_request_on_board_monitoring_test_results: list[
             DiagnosticRequestOnBoardMonitoringTestResults
         ] = field(
@@ -3075,6 +3946,16 @@ class ArPackage:
                 "namespace": "http://autosar.org/schema/r4.0",
             },
         )
+        diagnostic_secure_coding_mapping: list[
+            DiagnosticSecureCodingMapping
+        ] = field(
+            default_factory=list,
+            metadata={
+                "name": "DIAGNOSTIC-SECURE-CODING-MAPPING",
+                "type": "Element",
+                "namespace": "http://autosar.org/schema/r4.0",
+            },
+        )
         diagnostic_security_access: list[DiagnosticSecurityAccess] = field(
             default_factory=list,
             metadata={
@@ -3131,16 +4012,6 @@ class ArPackage:
                 "namespace": "http://autosar.org/schema/r4.0",
             },
         )
-        diagnostic_service_data_identifier_port_mapping: list[
-            DiagnosticServiceDataIdentifierPortMapping
-        ] = field(
-            default_factory=list,
-            metadata={
-                "name": "DIAGNOSTIC-SERVICE-DATA-IDENTIFIER-PORT-MAPPING",
-                "type": "Element",
-                "namespace": "http://autosar.org/schema/r4.0",
-            },
-        )
         diagnostic_service_data_mapping: list[DiagnosticServiceDataMapping] = (
             field(
                 default_factory=list,
@@ -3189,6 +4060,16 @@ class ArPackage:
                 "namespace": "http://autosar.org/schema/r4.0",
             },
         )
+        diagnostic_service_validation_mapping: list[
+            DiagnosticServiceValidationMapping
+        ] = field(
+            default_factory=list,
+            metadata={
+                "name": "DIAGNOSTIC-SERVICE-VALIDATION-MAPPING",
+                "type": "Element",
+                "namespace": "http://autosar.org/schema/r4.0",
+            },
+        )
         diagnostic_session: list[DiagnosticSession] = field(
             default_factory=list,
             metadata={
@@ -3215,12 +4096,314 @@ class ArPackage:
                 "namespace": "http://autosar.org/schema/r4.0",
             },
         )
-        diagnostic_software_cluster_props: list[
-            DiagnosticSoftwareClusterProps
+        diagnostic_sovd_authorization_interface: list[
+            DiagnosticSovdAuthorizationInterface
         ] = field(
             default_factory=list,
             metadata={
-                "name": "DIAGNOSTIC-SOFTWARE-CLUSTER-PROPS",
+                "name": "DIAGNOSTIC-SOVD-AUTHORIZATION-INTERFACE",
+                "type": "Element",
+                "namespace": "http://autosar.org/schema/r4.0",
+            },
+        )
+        diagnostic_sovd_authorization_port_mapping: list[
+            DiagnosticSovdAuthorizationPortMapping
+        ] = field(
+            default_factory=list,
+            metadata={
+                "name": "DIAGNOSTIC-SOVD-AUTHORIZATION-PORT-MAPPING",
+                "type": "Element",
+                "namespace": "http://autosar.org/schema/r4.0",
+            },
+        )
+        diagnostic_sovd_bulk_data: list[DiagnosticSovdBulkData] = field(
+            default_factory=list,
+            metadata={
+                "name": "DIAGNOSTIC-SOVD-BULK-DATA",
+                "type": "Element",
+                "namespace": "http://autosar.org/schema/r4.0",
+            },
+        )
+        diagnostic_sovd_bulk_data_interface: list[
+            DiagnosticSovdBulkDataInterface
+        ] = field(
+            default_factory=list,
+            metadata={
+                "name": "DIAGNOSTIC-SOVD-BULK-DATA-INTERFACE",
+                "type": "Element",
+                "namespace": "http://autosar.org/schema/r4.0",
+            },
+        )
+        diagnostic_sovd_bulk_data_port_mapping: list[
+            DiagnosticSovdBulkDataPortMapping
+        ] = field(
+            default_factory=list,
+            metadata={
+                "name": "DIAGNOSTIC-SOVD-BULK-DATA-PORT-MAPPING",
+                "type": "Element",
+                "namespace": "http://autosar.org/schema/r4.0",
+            },
+        )
+        diagnostic_sovd_config_content_mapping: list[
+            DiagnosticSovdConfigContentMapping
+        ] = field(
+            default_factory=list,
+            metadata={
+                "name": "DIAGNOSTIC-SOVD-CONFIG-CONTENT-MAPPING",
+                "type": "Element",
+                "namespace": "http://autosar.org/schema/r4.0",
+            },
+        )
+        diagnostic_sovd_configuration_bulk_data: list[
+            DiagnosticSovdConfigurationBulkData
+        ] = field(
+            default_factory=list,
+            metadata={
+                "name": "DIAGNOSTIC-SOVD-CONFIGURATION-BULK-DATA",
+                "type": "Element",
+                "namespace": "http://autosar.org/schema/r4.0",
+            },
+        )
+        diagnostic_sovd_configuration_data_identifier_mapping: list[
+            DiagnosticSovdConfigurationDataIdentifierMapping
+        ] = field(
+            default_factory=list,
+            metadata={
+                "name": "DIAGNOSTIC-SOVD-CONFIGURATION-DATA-IDENTIFIER-MAPPING",
+                "type": "Element",
+                "namespace": "http://autosar.org/schema/r4.0",
+            },
+        )
+        diagnostic_sovd_configuration_interface: list[
+            DiagnosticSovdConfigurationInterface
+        ] = field(
+            default_factory=list,
+            metadata={
+                "name": "DIAGNOSTIC-SOVD-CONFIGURATION-INTERFACE",
+                "type": "Element",
+                "namespace": "http://autosar.org/schema/r4.0",
+            },
+        )
+        diagnostic_sovd_configuration_parameter: list[
+            DiagnosticSovdConfigurationParameter
+        ] = field(
+            default_factory=list,
+            metadata={
+                "name": "DIAGNOSTIC-SOVD-CONFIGURATION-PARAMETER",
+                "type": "Element",
+                "namespace": "http://autosar.org/schema/r4.0",
+            },
+        )
+        diagnostic_sovd_configuration_port_mapping: list[
+            DiagnosticSovdConfigurationPortMapping
+        ] = field(
+            default_factory=list,
+            metadata={
+                "name": "DIAGNOSTIC-SOVD-CONFIGURATION-PORT-MAPPING",
+                "type": "Element",
+                "namespace": "http://autosar.org/schema/r4.0",
+            },
+        )
+        diagnostic_sovd_content: list[DiagnosticSovdContent] = field(
+            default_factory=list,
+            metadata={
+                "name": "DIAGNOSTIC-SOVD-CONTENT",
+                "type": "Element",
+                "namespace": "http://autosar.org/schema/r4.0",
+            },
+        )
+        diagnostic_sovd_content_element_interface: list[
+            DiagnosticSovdContentElementInterface
+        ] = field(
+            default_factory=list,
+            metadata={
+                "name": "DIAGNOSTIC-SOVD-CONTENT-ELEMENT-INTERFACE",
+                "type": "Element",
+                "namespace": "http://autosar.org/schema/r4.0",
+            },
+        )
+        diagnostic_sovd_content_group: list[DiagnosticSovdContentGroup] = (
+            field(
+                default_factory=list,
+                metadata={
+                    "name": "DIAGNOSTIC-SOVD-CONTENT-GROUP",
+                    "type": "Element",
+                    "namespace": "http://autosar.org/schema/r4.0",
+                },
+            )
+        )
+        diagnostic_sovd_content_interface: list[
+            DiagnosticSovdContentInterface
+        ] = field(
+            default_factory=list,
+            metadata={
+                "name": "DIAGNOSTIC-SOVD-CONTENT-INTERFACE",
+                "type": "Element",
+                "namespace": "http://autosar.org/schema/r4.0",
+            },
+        )
+        diagnostic_sovd_content_port_mapping: list[
+            DiagnosticSovdContentPortMapping
+        ] = field(
+            default_factory=list,
+            metadata={
+                "name": "DIAGNOSTIC-SOVD-CONTENT-PORT-MAPPING",
+                "type": "Element",
+                "namespace": "http://autosar.org/schema/r4.0",
+            },
+        )
+        diagnostic_sovd_data: list[DiagnosticSovdData] = field(
+            default_factory=list,
+            metadata={
+                "name": "DIAGNOSTIC-SOVD-DATA",
+                "type": "Element",
+                "namespace": "http://autosar.org/schema/r4.0",
+            },
+        )
+        diagnostic_sovd_data_category: list[DiagnosticSovdDataCategory] = (
+            field(
+                default_factory=list,
+                metadata={
+                    "name": "DIAGNOSTIC-SOVD-DATA-CATEGORY",
+                    "type": "Element",
+                    "namespace": "http://autosar.org/schema/r4.0",
+                },
+            )
+        )
+        diagnostic_sovd_fault_memory_access: list[
+            DiagnosticSovdFaultMemoryAccess
+        ] = field(
+            default_factory=list,
+            metadata={
+                "name": "DIAGNOSTIC-SOVD-FAULT-MEMORY-ACCESS",
+                "type": "Element",
+                "namespace": "http://autosar.org/schema/r4.0",
+            },
+        )
+        diagnostic_sovd_group: list[DiagnosticSovdGroup] = field(
+            default_factory=list,
+            metadata={
+                "name": "DIAGNOSTIC-SOVD-GROUP",
+                "type": "Element",
+                "namespace": "http://autosar.org/schema/r4.0",
+            },
+        )
+        diagnostic_sovd_lock: list[DiagnosticSovdLock] = field(
+            default_factory=list,
+            metadata={
+                "name": "DIAGNOSTIC-SOVD-LOCK",
+                "type": "Element",
+                "namespace": "http://autosar.org/schema/r4.0",
+            },
+        )
+        diagnostic_sovd_log: list[DiagnosticSovdLog] = field(
+            default_factory=list,
+            metadata={
+                "name": "DIAGNOSTIC-SOVD-LOG",
+                "type": "Element",
+                "namespace": "http://autosar.org/schema/r4.0",
+            },
+        )
+        diagnostic_sovd_method: list[DiagnosticSovdMethod] = field(
+            default_factory=list,
+            metadata={
+                "name": "DIAGNOSTIC-SOVD-METHOD",
+                "type": "Element",
+                "namespace": "http://autosar.org/schema/r4.0",
+            },
+        )
+        diagnostic_sovd_operation: list[DiagnosticSovdOperation] = field(
+            default_factory=list,
+            metadata={
+                "name": "DIAGNOSTIC-SOVD-OPERATION",
+                "type": "Element",
+                "namespace": "http://autosar.org/schema/r4.0",
+            },
+        )
+        diagnostic_sovd_operation_interface: list[
+            DiagnosticSovdOperationInterface
+        ] = field(
+            default_factory=list,
+            metadata={
+                "name": "DIAGNOSTIC-SOVD-OPERATION-INTERFACE",
+                "type": "Element",
+                "namespace": "http://autosar.org/schema/r4.0",
+            },
+        )
+        diagnostic_sovd_operation_port_mapping: list[
+            DiagnosticSovdOperationPortMapping
+        ] = field(
+            default_factory=list,
+            metadata={
+                "name": "DIAGNOSTIC-SOVD-OPERATION-PORT-MAPPING",
+                "type": "Element",
+                "namespace": "http://autosar.org/schema/r4.0",
+            },
+        )
+        diagnostic_sovd_proximity_challenge_interface: list[
+            DiagnosticSovdProximityChallengeInterface
+        ] = field(
+            default_factory=list,
+            metadata={
+                "name": "DIAGNOSTIC-SOVD-PROXIMITY-CHALLENGE-INTERFACE",
+                "type": "Element",
+                "namespace": "http://autosar.org/schema/r4.0",
+            },
+        )
+        diagnostic_sovd_proximity_challenge_port_mapping: list[
+            DiagnosticSovdProximityChallengePortMapping
+        ] = field(
+            default_factory=list,
+            metadata={
+                "name": "DIAGNOSTIC-SOVD-PROXIMITY-CHALLENGE-PORT-MAPPING",
+                "type": "Element",
+                "namespace": "http://autosar.org/schema/r4.0",
+            },
+        )
+        diagnostic_sovd_service_validation_interface: list[
+            DiagnosticSovdServiceValidationInterface
+        ] = field(
+            default_factory=list,
+            metadata={
+                "name": "DIAGNOSTIC-SOVD-SERVICE-VALIDATION-INTERFACE",
+                "type": "Element",
+                "namespace": "http://autosar.org/schema/r4.0",
+            },
+        )
+        diagnostic_sovd_service_validation_port_mapping: list[
+            DiagnosticSovdServiceValidationPortMapping
+        ] = field(
+            default_factory=list,
+            metadata={
+                "name": "DIAGNOSTIC-SOVD-SERVICE-VALIDATION-PORT-MAPPING",
+                "type": "Element",
+                "namespace": "http://autosar.org/schema/r4.0",
+            },
+        )
+        diagnostic_sovd_update: list[DiagnosticSovdUpdate] = field(
+            default_factory=list,
+            metadata={
+                "name": "DIAGNOSTIC-SOVD-UPDATE",
+                "type": "Element",
+                "namespace": "http://autosar.org/schema/r4.0",
+            },
+        )
+        diagnostic_sovd_update_interface: list[
+            DiagnosticSovdUpdateInterface
+        ] = field(
+            default_factory=list,
+            metadata={
+                "name": "DIAGNOSTIC-SOVD-UPDATE-INTERFACE",
+                "type": "Element",
+                "namespace": "http://autosar.org/schema/r4.0",
+            },
+        )
+        diagnostic_sovd_update_port_mapping: list[
+            DiagnosticSovdUpdatePortMapping
+        ] = field(
+            default_factory=list,
+            metadata={
+                "name": "DIAGNOSTIC-SOVD-UPDATE-PORT-MAPPING",
                 "type": "Element",
                 "namespace": "http://autosar.org/schema/r4.0",
             },
@@ -3288,6 +4471,16 @@ class ArPackage:
                     "namespace": "http://autosar.org/schema/r4.0",
                 },
             )
+        )
+        diagnostic_transmit_certificate_interface: list[
+            DiagnosticTransmitCertificateInterface
+        ] = field(
+            default_factory=list,
+            metadata={
+                "name": "DIAGNOSTIC-TRANSMIT-CERTIFICATE-INTERFACE",
+                "type": "Element",
+                "namespace": "http://autosar.org/schema/r4.0",
+            },
         )
         diagnostic_trouble_code_group: list[DiagnosticTroubleCodeGroup] = (
             field(
@@ -3363,6 +4556,26 @@ class ArPackage:
                 "namespace": "http://autosar.org/schema/r4.0",
             },
         )
+        diagnostic_verify_certificate_bidirectional: list[
+            DiagnosticVerifyCertificateBidirectional
+        ] = field(
+            default_factory=list,
+            metadata={
+                "name": "DIAGNOSTIC-VERIFY-CERTIFICATE-BIDIRECTIONAL",
+                "type": "Element",
+                "namespace": "http://autosar.org/schema/r4.0",
+            },
+        )
+        diagnostic_verify_certificate_unidirectional: list[
+            DiagnosticVerifyCertificateUnidirectional
+        ] = field(
+            default_factory=list,
+            metadata={
+                "name": "DIAGNOSTIC-VERIFY-CERTIFICATE-UNIDIRECTIONAL",
+                "type": "Element",
+                "namespace": "http://autosar.org/schema/r4.0",
+            },
+        )
         diagnostic_write_data_by_identifier: list[
             DiagnosticWriteDataByIdentifier
         ] = field(
@@ -3403,30 +4616,54 @@ class ArPackage:
                 "namespace": "http://autosar.org/schema/r4.0",
             },
         )
-        dlt_log_channel_design: list[DltLogChannelDesign] = field(
+        dlt_application_to_process_mapping: list[
+            DltApplicationToProcessMapping
+        ] = field(
             default_factory=list,
             metadata={
-                "name": "DLT-LOG-CHANNEL-DESIGN",
+                "name": "DLT-APPLICATION-TO-PROCESS-MAPPING",
                 "type": "Element",
                 "namespace": "http://autosar.org/schema/r4.0",
             },
         )
-        dlt_log_channel_design_to_process_design_mapping: list[
-            DltLogChannelDesignToProcessDesignMapping
-        ] = field(
+        dlt_argument_props_set: list[DltArgumentPropsSet] = field(
             default_factory=list,
             metadata={
-                "name": "DLT-LOG-CHANNEL-DESIGN-TO-PROCESS-DESIGN-MAPPING",
+                "name": "DLT-ARGUMENT-PROPS-SET",
                 "type": "Element",
                 "namespace": "http://autosar.org/schema/r4.0",
             },
         )
-        dlt_log_channel_to_process_mapping: list[
-            DltLogChannelToProcessMapping
+        dlt_context: list[DltContext] = field(
+            default_factory=list,
+            metadata={
+                "name": "DLT-CONTEXT",
+                "type": "Element",
+                "namespace": "http://autosar.org/schema/r4.0",
+            },
+        )
+        dlt_ecu: list[DltEcu] = field(
+            default_factory=list,
+            metadata={
+                "name": "DLT-ECU",
+                "type": "Element",
+                "namespace": "http://autosar.org/schema/r4.0",
+            },
+        )
+        dlt_log_sink: list[DltLogSink] = field(
+            default_factory=list,
+            metadata={
+                "name": "DLT-LOG-SINK",
+                "type": "Element",
+                "namespace": "http://autosar.org/schema/r4.0",
+            },
+        )
+        dlt_log_sink_to_port_prototype_mapping: list[
+            DltLogSinkToPortPrototypeMapping
         ] = field(
             default_factory=list,
             metadata={
-                "name": "DLT-LOG-CHANNEL-TO-PROCESS-MAPPING",
+                "name": "DLT-LOG-SINK-TO-PORT-PROTOTYPE-MAPPING",
                 "type": "Element",
                 "namespace": "http://autosar.org/schema/r4.0",
             },
@@ -3607,6 +4844,16 @@ class ArPackage:
                 "namespace": "http://autosar.org/schema/r4.0",
             },
         )
+        ethernet_raw_data_stream_client_mapping: list[
+            EthernetRawDataStreamClientMapping
+        ] = field(
+            default_factory=list,
+            metadata={
+                "name": "ETHERNET-RAW-DATA-STREAM-CLIENT-MAPPING",
+                "type": "Element",
+                "namespace": "http://autosar.org/schema/r4.0",
+            },
+        )
         ethernet_raw_data_stream_grant: list[EthernetRawDataStreamGrant] = (
             field(
                 default_factory=list,
@@ -3617,12 +4864,12 @@ class ArPackage:
                 },
             )
         )
-        ethernet_raw_data_stream_mapping: list[
-            EthernetRawDataStreamMapping
+        ethernet_raw_data_stream_server_mapping: list[
+            EthernetRawDataStreamServerMapping
         ] = field(
             default_factory=list,
             metadata={
-                "name": "ETHERNET-RAW-DATA-STREAM-MAPPING",
+                "name": "ETHERNET-RAW-DATA-STREAM-SERVER-MAPPING",
                 "type": "Element",
                 "namespace": "http://autosar.org/schema/r4.0",
             },
@@ -3660,6 +4907,24 @@ class ArPackage:
                 "type": "Element",
                 "namespace": "http://autosar.org/schema/r4.0",
             },
+        )
+        firewall_rule: list[FirewallRule] = field(
+            default_factory=list,
+            metadata={
+                "name": "FIREWALL-RULE",
+                "type": "Element",
+                "namespace": "http://autosar.org/schema/r4.0",
+            },
+        )
+        firewall_state_switch_interface: list[FirewallStateSwitchInterface] = (
+            field(
+                default_factory=list,
+                metadata={
+                    "name": "FIREWALL-STATE-SWITCH-INTERFACE",
+                    "type": "Element",
+                    "namespace": "http://autosar.org/schema/r4.0",
+                },
+            )
         )
         flat_map: list[FlatMap] = field(
             default_factory=list,
@@ -3733,10 +4998,58 @@ class ArPackage:
                 "namespace": "http://autosar.org/schema/r4.0",
             },
         )
+        function_group_port_mapping: list[FunctionGroupPortMapping] = field(
+            default_factory=list,
+            metadata={
+                "name": "FUNCTION-GROUP-PORT-MAPPING",
+                "type": "Element",
+                "namespace": "http://autosar.org/schema/r4.0",
+            },
+        )
         function_group_set: list[FunctionGroupSet] = field(
             default_factory=list,
             metadata={
                 "name": "FUNCTION-GROUP-SET",
+                "type": "Element",
+                "namespace": "http://autosar.org/schema/r4.0",
+            },
+        )
+        functional_cluster_interacts_with_diagnostic_event_mapping: list[
+            FunctionalClusterInteractsWithDiagnosticEventMapping
+        ] = field(
+            default_factory=list,
+            metadata={
+                "name": "FUNCTIONAL-CLUSTER-INTERACTS-WITH-DIAGNOSTIC-EVENT-MAPPING",
+                "type": "Element",
+                "namespace": "http://autosar.org/schema/r4.0",
+            },
+        )
+        functional_cluster_interacts_with_persistency_deployment_mapping: list[
+            FunctionalClusterInteractsWithPersistencyDeploymentMapping
+        ] = field(
+            default_factory=list,
+            metadata={
+                "name": "FUNCTIONAL-CLUSTER-INTERACTS-WITH-PERSISTENCY-DEPLOYMENT-MAPPING",
+                "type": "Element",
+                "namespace": "http://autosar.org/schema/r4.0",
+            },
+        )
+        functional_cluster_to_dlt_log_sink_mapping: list[
+            FunctionalClusterToDltLogSinkMapping
+        ] = field(
+            default_factory=list,
+            metadata={
+                "name": "FUNCTIONAL-CLUSTER-TO-DLT-LOG-SINK-MAPPING",
+                "type": "Element",
+                "namespace": "http://autosar.org/schema/r4.0",
+            },
+        )
+        functional_cluster_to_security_event_definition_mapping: list[
+            FunctionalClusterToSecurityEventDefinitionMapping
+        ] = field(
+            default_factory=list,
+            metadata={
+                "name": "FUNCTIONAL-CLUSTER-TO-SECURITY-EVENT-DEFINITION-MAPPING",
                 "type": "Element",
                 "namespace": "http://autosar.org/schema/r4.0",
             },
@@ -3777,6 +5090,14 @@ class ArPackage:
             default_factory=list,
             metadata={
                 "name": "GENERIC-ETHERNET-FRAME",
+                "type": "Element",
+                "namespace": "http://autosar.org/schema/r4.0",
+            },
+        )
+        generic_tp_connection: list[GenericTpConnection] = field(
+            default_factory=list,
+            metadata={
+                "name": "GENERIC-TP-CONNECTION",
                 "type": "Element",
                 "namespace": "http://autosar.org/schema/r4.0",
             },
@@ -3853,6 +5174,16 @@ class ArPackage:
                 "namespace": "http://autosar.org/schema/r4.0",
             },
         )
+        i_signal_port_to_diagnostic_event_mapping: list[
+            ISignalPortToDiagnosticEventMapping
+        ] = field(
+            default_factory=list,
+            metadata={
+                "name": "I-SIGNAL-PORT-TO-DIAGNOSTIC-EVENT-MAPPING",
+                "type": "Element",
+                "namespace": "http://autosar.org/schema/r4.0",
+            },
+        )
         ids_design: list[IdsDesign] = field(
             default_factory=list,
             metadata={
@@ -3860,6 +5191,26 @@ class ArPackage:
                 "type": "Element",
                 "namespace": "http://autosar.org/schema/r4.0",
             },
+        )
+        idsm_context_provider_interface: list[IdsmContextProviderInterface] = (
+            field(
+                default_factory=list,
+                metadata={
+                    "name": "IDSM-CONTEXT-PROVIDER-INTERFACE",
+                    "type": "Element",
+                    "namespace": "http://autosar.org/schema/r4.0",
+                },
+            )
+        )
+        idsm_context_provider_mapping: list[IdsmContextProviderMapping] = (
+            field(
+                default_factory=list,
+                metadata={
+                    "name": "IDSM-CONTEXT-PROVIDER-MAPPING",
+                    "type": "Element",
+                    "namespace": "http://autosar.org/schema/r4.0",
+                },
+            )
         )
         idsm_instance: list[IdsmInstance] = field(
             default_factory=list,
@@ -3877,10 +5228,178 @@ class ArPackage:
                 "namespace": "http://autosar.org/schema/r4.0",
             },
         )
+        idsm_qualified_event_receiver_interface: list[
+            IdsmQualifiedEventReceiverInterface
+        ] = field(
+            default_factory=list,
+            metadata={
+                "name": "IDSM-QUALIFIED-EVENT-RECEIVER-INTERFACE",
+                "type": "Element",
+                "namespace": "http://autosar.org/schema/r4.0",
+            },
+        )
+        idsm_qualified_event_receiver_mapping: list[
+            IdsmQualifiedEventReceiverMapping
+        ] = field(
+            default_factory=list,
+            metadata={
+                "name": "IDSM-QUALIFIED-EVENT-RECEIVER-MAPPING",
+                "type": "Element",
+                "namespace": "http://autosar.org/schema/r4.0",
+            },
+        )
+        idsm_reporting_mode_provider_interface: list[
+            IdsmReportingModeProviderInterface
+        ] = field(
+            default_factory=list,
+            metadata={
+                "name": "IDSM-REPORTING-MODE-PROVIDER-INTERFACE",
+                "type": "Element",
+                "namespace": "http://autosar.org/schema/r4.0",
+            },
+        )
+        idsm_reporting_mode_provider_mapping: list[
+            IdsmReportingModeProviderMapping
+        ] = field(
+            default_factory=list,
+            metadata={
+                "name": "IDSM-REPORTING-MODE-PROVIDER-MAPPING",
+                "type": "Element",
+                "namespace": "http://autosar.org/schema/r4.0",
+            },
+        )
+        idsm_timestamp_provider_interface: list[
+            IdsmTimestampProviderInterface
+        ] = field(
+            default_factory=list,
+            metadata={
+                "name": "IDSM-TIMESTAMP-PROVIDER-INTERFACE",
+                "type": "Element",
+                "namespace": "http://autosar.org/schema/r4.0",
+            },
+        )
+        idsm_timestamp_provider_mapping: list[IdsmTimestampProviderMapping] = (
+            field(
+                default_factory=list,
+                metadata={
+                    "name": "IDSM-TIMESTAMP-PROVIDER-MAPPING",
+                    "type": "Element",
+                    "namespace": "http://autosar.org/schema/r4.0",
+                },
+            )
+        )
+        ieee_1722_acf_bus_part_raw_data_stream_consumer_mapping: list[
+            Ieee1722AcfBusPartRawDataStreamConsumerMapping
+        ] = field(
+            default_factory=list,
+            metadata={
+                "name": "IEEE-1722-ACF-BUS-PART-RAW-DATA-STREAM-CONSUMER-MAPPING",
+                "type": "Element",
+                "namespace": "http://autosar.org/schema/r4.0",
+            },
+        )
+        ieee_1722_acf_bus_raw_data_stream_consumer_mapping: list[
+            Ieee1722AcfBusRawDataStreamConsumerMapping
+        ] = field(
+            default_factory=list,
+            metadata={
+                "name": "IEEE-1722-ACF-BUS-RAW-DATA-STREAM-CONSUMER-MAPPING",
+                "type": "Element",
+                "namespace": "http://autosar.org/schema/r4.0",
+            },
+        )
+        ieee_1722_raw_data_stream_consumer_interface: list[
+            Ieee1722RawDataStreamConsumerInterface
+        ] = field(
+            default_factory=list,
+            metadata={
+                "name": "IEEE-1722-RAW-DATA-STREAM-CONSUMER-INTERFACE",
+                "type": "Element",
+                "namespace": "http://autosar.org/schema/r4.0",
+            },
+        )
+        ieee_1722_raw_data_stream_consumer_mapping: list[
+            Ieee1722RawDataStreamConsumerMapping
+        ] = field(
+            default_factory=list,
+            metadata={
+                "name": "IEEE-1722-RAW-DATA-STREAM-CONSUMER-MAPPING",
+                "type": "Element",
+                "namespace": "http://autosar.org/schema/r4.0",
+            },
+        )
+        ieee_1722_raw_data_stream_producer_interface: list[
+            Ieee1722RawDataStreamProducerInterface
+        ] = field(
+            default_factory=list,
+            metadata={
+                "name": "IEEE-1722-RAW-DATA-STREAM-PRODUCER-INTERFACE",
+                "type": "Element",
+                "namespace": "http://autosar.org/schema/r4.0",
+            },
+        )
+        ieee_1722_raw_data_stream_producer_mapping: list[
+            Ieee1722RawDataStreamProducerMapping
+        ] = field(
+            default_factory=list,
+            metadata={
+                "name": "IEEE-1722-RAW-DATA-STREAM-PRODUCER-MAPPING",
+                "type": "Element",
+                "namespace": "http://autosar.org/schema/r4.0",
+            },
+        )
+        ieee_1722_tp_aaf_connection: list[Ieee1722TpAafConnection] = field(
+            default_factory=list,
+            metadata={
+                "name": "IEEE-1722-TP-AAF-CONNECTION",
+                "type": "Element",
+                "namespace": "http://autosar.org/schema/r4.0",
+            },
+        )
+        ieee_1722_tp_acf_connection: list[Ieee1722TpAcfConnection] = field(
+            default_factory=list,
+            metadata={
+                "name": "IEEE-1722-TP-ACF-CONNECTION",
+                "type": "Element",
+                "namespace": "http://autosar.org/schema/r4.0",
+            },
+        )
+        ieee_1722_tp_config: list[Ieee1722TpConfig] = field(
+            default_factory=list,
+            metadata={
+                "name": "IEEE-1722-TP-CONFIG",
+                "type": "Element",
+                "namespace": "http://autosar.org/schema/r4.0",
+            },
+        )
+        ieee_1722_tp_crf_connection: list[Ieee1722TpCrfConnection] = field(
+            default_factory=list,
+            metadata={
+                "name": "IEEE-1722-TP-CRF-CONNECTION",
+                "type": "Element",
+                "namespace": "http://autosar.org/schema/r4.0",
+            },
+        )
         ieee_1722_tp_ethernet_frame: list[Ieee1722TpEthernetFrame] = field(
             default_factory=list,
             metadata={
                 "name": "IEEE-1722-TP-ETHERNET-FRAME",
+                "type": "Element",
+                "namespace": "http://autosar.org/schema/r4.0",
+            },
+        )
+        ieee_1722_tp_iidc_connection: list[Ieee1722TpIidcConnection] = field(
+            default_factory=list,
+            metadata={
+                "name": "IEEE-1722-TP-IIDC-CONNECTION",
+                "type": "Element",
+                "namespace": "http://autosar.org/schema/r4.0",
+            },
+        )
+        ieee_1722_tp_rvf_connection: list[Ieee1722TpRvfConnection] = field(
+            default_factory=list,
+            metadata={
+                "name": "IEEE-1722-TP-RVF-CONNECTION",
                 "type": "Element",
                 "namespace": "http://autosar.org/schema/r4.0",
             },
@@ -3893,10 +5412,20 @@ class ArPackage:
                 "namespace": "http://autosar.org/schema/r4.0",
             },
         )
-        interface_mapping_set: list[InterfaceMappingSet] = field(
+        imposition_time_definition_group: list[
+            ImpositionTimeDefinitionGroup
+        ] = field(
             default_factory=list,
             metadata={
-                "name": "INTERFACE-MAPPING-SET",
+                "name": "IMPOSITION-TIME-DEFINITION-GROUP",
+                "type": "Element",
+                "namespace": "http://autosar.org/schema/r4.0",
+            },
+        )
+        interface_mapping: list[InterfaceMapping] = field(
+            default_factory=list,
+            metadata={
+                "name": "INTERFACE-MAPPING",
                 "type": "Element",
                 "namespace": "http://autosar.org/schema/r4.0",
             },
@@ -3957,6 +5486,14 @@ class ArPackage:
             default_factory=list,
             metadata={
                 "name": "J-1939-DCM-I-PDU",
+                "type": "Element",
+                "namespace": "http://autosar.org/schema/r4.0",
+            },
+        )
+        j_1939_protected_i_pdu: list[J1939ProtectedIPdu] = field(
+            default_factory=list,
+            metadata={
+                "name": "J-1939-PROTECTED-I-PDU",
                 "type": "Element",
                 "namespace": "http://autosar.org/schema/r4.0",
             },
@@ -4031,6 +5568,50 @@ class ArPackage:
             default_factory=list,
             metadata={
                 "name": "LIN-UNCONDITIONAL-FRAME",
+                "type": "Element",
+                "namespace": "http://autosar.org/schema/r4.0",
+            },
+        )
+        log_and_trace_interface: list[LogAndTraceInterface] = field(
+            default_factory=list,
+            metadata={
+                "name": "LOG-AND-TRACE-INTERFACE",
+                "type": "Element",
+                "namespace": "http://autosar.org/schema/r4.0",
+            },
+        )
+        log_and_trace_message_collection_set: list[
+            LogAndTraceMessageCollectionSet
+        ] = field(
+            default_factory=list,
+            metadata={
+                "name": "LOG-AND-TRACE-MESSAGE-COLLECTION-SET",
+                "type": "Element",
+                "namespace": "http://autosar.org/schema/r4.0",
+            },
+        )
+        lt_message_collection_to_port_prototype_mapping: list[
+            LtMessageCollectionToPortPrototypeMapping
+        ] = field(
+            default_factory=list,
+            metadata={
+                "name": "LT-MESSAGE-COLLECTION-TO-PORT-PROTOTYPE-MAPPING",
+                "type": "Element",
+                "namespace": "http://autosar.org/schema/r4.0",
+            },
+        )
+        mac_sec_global_kay_props: list[MacSecGlobalKayProps] = field(
+            default_factory=list,
+            metadata={
+                "name": "MAC-SEC-GLOBAL-KAY-PROPS",
+                "type": "Element",
+                "namespace": "http://autosar.org/schema/r4.0",
+            },
+        )
+        mac_sec_participant_set: list[MacSecParticipantSet] = field(
+            default_factory=list,
+            metadata={
+                "name": "MAC-SEC-PARTICIPANT-SET",
                 "type": "Element",
                 "namespace": "http://autosar.org/schema/r4.0",
             },
@@ -4115,10 +5696,46 @@ class ArPackage:
                 "namespace": "http://autosar.org/schema/r4.0",
             },
         )
+        network_handle_port_mapping: list[NetworkHandlePortMapping] = field(
+            default_factory=list,
+            metadata={
+                "name": "NETWORK-HANDLE-PORT-MAPPING",
+                "type": "Element",
+                "namespace": "http://autosar.org/schema/r4.0",
+            },
+        )
+        network_management_port_interface: list[
+            NetworkManagementPortInterface
+        ] = field(
+            default_factory=list,
+            metadata={
+                "name": "NETWORK-MANAGEMENT-PORT-INTERFACE",
+                "type": "Element",
+                "namespace": "http://autosar.org/schema/r4.0",
+            },
+        )
         nm_config: list[NmConfig] = field(
             default_factory=list,
             metadata={
                 "name": "NM-CONFIG",
+                "type": "Element",
+                "namespace": "http://autosar.org/schema/r4.0",
+            },
+        )
+        nm_handle_to_function_group_state_mapping: list[
+            NmHandleToFunctionGroupStateMapping
+        ] = field(
+            default_factory=list,
+            metadata={
+                "name": "NM-HANDLE-TO-FUNCTION-GROUP-STATE-MAPPING",
+                "type": "Element",
+                "namespace": "http://autosar.org/schema/r4.0",
+            },
+        )
+        nm_interacts_with_sm_mapping: list[NmInteractsWithSmMapping] = field(
+            default_factory=list,
+            metadata={
+                "name": "NM-INTERACTS-WITH-SM-MAPPING",
                 "type": "Element",
                 "namespace": "http://autosar.org/schema/r4.0",
             },
@@ -4143,6 +5760,14 @@ class ArPackage:
             default_factory=list,
             metadata={
                 "name": "NV-DATA-INTERFACE",
+                "type": "Element",
+                "namespace": "http://autosar.org/schema/r4.0",
+            },
+        )
+        os_task_proxy: list[OsTaskProxy] = field(
+            default_factory=list,
+            metadata={
+                "name": "OS-TASK-PROXY",
                 "type": "Element",
                 "namespace": "http://autosar.org/schema/r4.0",
             },
@@ -4191,12 +5816,12 @@ class ArPackage:
                 "namespace": "http://autosar.org/schema/r4.0",
             },
         )
-        persistency_deployment_to_dlt_log_channel_mapping: list[
-            PersistencyDeploymentToDltLogChannelMapping
+        persistency_deployment_to_dlt_log_sink_mapping: list[
+            PersistencyDeploymentToDltLogSinkMapping
         ] = field(
             default_factory=list,
             metadata={
-                "name": "PERSISTENCY-DEPLOYMENT-TO-DLT-LOG-CHANNEL-MAPPING",
+                "name": "PERSISTENCY-DEPLOYMENT-TO-DLT-LOG-SINK-MAPPING",
                 "type": "Element",
                 "namespace": "http://autosar.org/schema/r4.0",
             },
@@ -4423,12 +6048,12 @@ class ArPackage:
                 "namespace": "http://autosar.org/schema/r4.0",
             },
         )
-        process_design_to_machine_design_mapping_set: list[
-            ProcessDesignToMachineDesignMappingSet
+        process_design_to_machine_design_mapping: list[
+            ProcessDesignToMachineDesignMapping
         ] = field(
             default_factory=list,
             metadata={
-                "name": "PROCESS-DESIGN-TO-MACHINE-DESIGN-MAPPING-SET",
+                "name": "PROCESS-DESIGN-TO-MACHINE-DESIGN-MAPPING",
                 "type": "Element",
                 "namespace": "http://autosar.org/schema/r4.0",
             },
@@ -4525,6 +6150,14 @@ class ArPackage:
                 "namespace": "http://autosar.org/schema/r4.0",
             },
         )
+        recovery_notification: list[RecoveryNotification] = field(
+            default_factory=list,
+            metadata={
+                "name": "RECOVERY-NOTIFICATION",
+                "type": "Element",
+                "namespace": "http://autosar.org/schema/r4.0",
+            },
+        )
         recovery_notification_to_p_port_prototype_mapping: list[
             RecoveryNotificationToPPortPrototypeMapping
         ] = field(
@@ -4565,24 +6198,6 @@ class ArPackage:
                 "namespace": "http://autosar.org/schema/r4.0",
             },
         )
-        rest_http_port_prototype_mapping: list[
-            RestHttpPortPrototypeMapping
-        ] = field(
-            default_factory=list,
-            metadata={
-                "name": "REST-HTTP-PORT-PROTOTYPE-MAPPING",
-                "type": "Element",
-                "namespace": "http://autosar.org/schema/r4.0",
-            },
-        )
-        rest_service_interface: list[RestServiceInterface] = field(
-            default_factory=list,
-            metadata={
-                "name": "REST-SERVICE-INTERFACE",
-                "type": "Element",
-                "namespace": "http://autosar.org/schema/r4.0",
-            },
-        )
         sdg_def: list[SdgDef] = field(
             default_factory=list,
             metadata={
@@ -4591,10 +6206,10 @@ class ArPackage:
                 "namespace": "http://autosar.org/schema/r4.0",
             },
         )
-        secure_com_props_set: list[SecureComPropsSet] = field(
+        sec_oc_secure_com_props: list[SecOcSecureComProps] = field(
             default_factory=list,
             metadata={
-                "name": "SECURE-COM-PROPS-SET",
+                "name": "SEC-OC-SECURE-COM-PROPS",
                 "type": "Element",
                 "namespace": "http://autosar.org/schema/r4.0",
             },
@@ -4613,6 +6228,16 @@ class ArPackage:
             default_factory=list,
             metadata={
                 "name": "SECURED-I-PDU",
+                "type": "Element",
+                "namespace": "http://autosar.org/schema/r4.0",
+            },
+        )
+        security_event_context_data_definition: list[
+            SecurityEventContextDataDefinition
+        ] = field(
+            default_factory=list,
+            metadata={
+                "name": "SECURITY-EVENT-CONTEXT-DATA-DEFINITION",
                 "type": "Element",
                 "namespace": "http://autosar.org/schema/r4.0",
             },
@@ -4677,6 +6302,26 @@ class ArPackage:
             default_factory=list,
             metadata={
                 "name": "SECURITY-EVENT-MAPPING",
+                "type": "Element",
+                "namespace": "http://autosar.org/schema/r4.0",
+            },
+        )
+        security_event_report_instance_definition: list[
+            SecurityEventReportInstanceDefinition
+        ] = field(
+            default_factory=list,
+            metadata={
+                "name": "SECURITY-EVENT-REPORT-INSTANCE-DEFINITION",
+                "type": "Element",
+                "namespace": "http://autosar.org/schema/r4.0",
+            },
+        )
+        security_event_report_instance_value: list[
+            SecurityEventReportInstanceValue
+        ] = field(
+            default_factory=list,
+            metadata={
+                "name": "SECURITY-EVENT-REPORT-INSTANCE-VALUE",
                 "type": "Element",
                 "namespace": "http://autosar.org/schema/r4.0",
             },
@@ -4747,12 +6392,12 @@ class ArPackage:
                 "namespace": "http://autosar.org/schema/r4.0",
             },
         )
-        service_instance_to_signal_mapping_set: list[
-            ServiceInstanceToSignalMappingSet
+        service_instance_to_signal_mapping: list[
+            ServiceInstanceToSignalMapping
         ] = field(
             default_factory=list,
             metadata={
-                "name": "SERVICE-INSTANCE-TO-SIGNAL-MAPPING-SET",
+                "name": "SERVICE-INSTANCE-TO-SIGNAL-MAPPING",
                 "type": "Element",
                 "namespace": "http://autosar.org/schema/r4.0",
             },
@@ -4765,20 +6410,50 @@ class ArPackage:
                 "namespace": "http://autosar.org/schema/r4.0",
             },
         )
-        service_interface_mapping_set: list[ServiceInterfaceMappingSet] = (
+        service_interface_event_mapping: list[ServiceInterfaceEventMapping] = (
             field(
                 default_factory=list,
                 metadata={
-                    "name": "SERVICE-INTERFACE-MAPPING-SET",
+                    "name": "SERVICE-INTERFACE-EVENT-MAPPING",
                     "type": "Element",
                     "namespace": "http://autosar.org/schema/r4.0",
                 },
             )
         )
+        service_interface_field_mapping: list[ServiceInterfaceFieldMapping] = (
+            field(
+                default_factory=list,
+                metadata={
+                    "name": "SERVICE-INTERFACE-FIELD-MAPPING",
+                    "type": "Element",
+                    "namespace": "http://autosar.org/schema/r4.0",
+                },
+            )
+        )
+        service_interface_method_mapping: list[
+            ServiceInterfaceMethodMapping
+        ] = field(
+            default_factory=list,
+            metadata={
+                "name": "SERVICE-INTERFACE-METHOD-MAPPING",
+                "type": "Element",
+                "namespace": "http://autosar.org/schema/r4.0",
+            },
+        )
         service_interface_pedigree: list[ServiceInterfacePedigree] = field(
             default_factory=list,
             metadata={
                 "name": "SERVICE-INTERFACE-PEDIGREE",
+                "type": "Element",
+                "namespace": "http://autosar.org/schema/r4.0",
+            },
+        )
+        service_interface_trigger_mapping: list[
+            ServiceInterfaceTriggerMapping
+        ] = field(
+            default_factory=list,
+            metadata={
+                "name": "SERVICE-INTERFACE-TRIGGER-MAPPING",
                 "type": "Element",
                 "namespace": "http://autosar.org/schema/r4.0",
             },
@@ -4819,6 +6494,14 @@ class ArPackage:
                 "namespace": "http://autosar.org/schema/r4.0",
             },
         )
+        sm_interacts_with_nm_mapping: list[SmInteractsWithNmMapping] = field(
+            default_factory=list,
+            metadata={
+                "name": "SM-INTERACTS-WITH-NM-MAPPING",
+                "type": "Element",
+                "namespace": "http://autosar.org/schema/r4.0",
+            },
+        )
         so_ad_routing_group: list[SoAdRoutingGroup] = field(
             default_factory=list,
             metadata={
@@ -4853,6 +6536,16 @@ class ArPackage:
                 "namespace": "http://autosar.org/schema/r4.0",
             },
         )
+        software_cluster_diagnostic_deployment_props: list[
+            SoftwareClusterDiagnosticDeploymentProps
+        ] = field(
+            default_factory=list,
+            metadata={
+                "name": "SOFTWARE-CLUSTER-DIAGNOSTIC-DEPLOYMENT-PROPS",
+                "type": "Element",
+                "namespace": "http://autosar.org/schema/r4.0",
+            },
+        )
         software_package: list[SoftwarePackage] = field(
             default_factory=list,
             metadata={
@@ -4867,6 +6560,24 @@ class ArPackage:
             default_factory=list,
             metadata={
                 "name": "SOMEIP-DATA-PROTOTYPE-TRANSFORMATION-PROPS",
+                "type": "Element",
+                "namespace": "http://autosar.org/schema/r4.0",
+            },
+        )
+        someip_remote_multicast_config: list[SomeipRemoteMulticastConfig] = (
+            field(
+                default_factory=list,
+                metadata={
+                    "name": "SOMEIP-REMOTE-MULTICAST-CONFIG",
+                    "type": "Element",
+                    "namespace": "http://autosar.org/schema/r4.0",
+                },
+            )
+        )
+        someip_remote_unicast_config: list[SomeipRemoteUnicastConfig] = field(
+            default_factory=list,
+            metadata={
+                "name": "SOMEIP-REMOTE-UNICAST-CONFIG",
                 "type": "Element",
                 "namespace": "http://autosar.org/schema/r4.0",
             },
@@ -4939,10 +6650,66 @@ class ArPackage:
                 "namespace": "http://autosar.org/schema/r4.0",
             },
         )
-        startup_config_set: list[StartupConfigSet] = field(
+        startup_config: list[StartupConfig] = field(
             default_factory=list,
             metadata={
-                "name": "STARTUP-CONFIG-SET",
+                "name": "STARTUP-CONFIG",
+                "type": "Element",
+                "namespace": "http://autosar.org/schema/r4.0",
+            },
+        )
+        state_client_interface: list[StateClientInterface] = field(
+            default_factory=list,
+            metadata={
+                "name": "STATE-CLIENT-INTERFACE",
+                "type": "Element",
+                "namespace": "http://autosar.org/schema/r4.0",
+            },
+        )
+        state_dependent_firewall: list[StateDependentFirewall] = field(
+            default_factory=list,
+            metadata={
+                "name": "STATE-DEPENDENT-FIREWALL",
+                "type": "Element",
+                "namespace": "http://autosar.org/schema/r4.0",
+            },
+        )
+        state_management_diag_trigger_interface: list[
+            StateManagementDiagTriggerInterface
+        ] = field(
+            default_factory=list,
+            metadata={
+                "name": "STATE-MANAGEMENT-DIAG-TRIGGER-INTERFACE",
+                "type": "Element",
+                "namespace": "http://autosar.org/schema/r4.0",
+            },
+        )
+        state_management_em_error_interface: list[
+            StateManagementEmErrorInterface
+        ] = field(
+            default_factory=list,
+            metadata={
+                "name": "STATE-MANAGEMENT-EM-ERROR-INTERFACE",
+                "type": "Element",
+                "namespace": "http://autosar.org/schema/r4.0",
+            },
+        )
+        state_management_function_group_switch_notification_interface: list[
+            StateManagementFunctionGroupSwitchNotificationInterface
+        ] = field(
+            default_factory=list,
+            metadata={
+                "name": "STATE-MANAGEMENT-FUNCTION-GROUP-SWITCH-NOTIFICATION-INTERFACE",
+                "type": "Element",
+                "namespace": "http://autosar.org/schema/r4.0",
+            },
+        )
+        state_management_phm_error_interface: list[
+            StateManagementPhmErrorInterface
+        ] = field(
+            default_factory=list,
+            metadata={
+                "name": "STATE-MANAGEMENT-PHM-ERROR-INTERFACE",
                 "type": "Element",
                 "namespace": "http://autosar.org/schema/r4.0",
             },
@@ -4953,6 +6720,42 @@ class ArPackage:
             default_factory=list,
             metadata={
                 "name": "STD-CPP-IMPLEMENTATION-DATA-TYPE",
+                "type": "Element",
+                "namespace": "http://autosar.org/schema/r4.0",
+            },
+        )
+        suspend_to_ram_hub_interface: list[SuspendToRamHubInterface] = field(
+            default_factory=list,
+            metadata={
+                "name": "SUSPEND-TO-RAM-HUB-INTERFACE",
+                "type": "Element",
+                "namespace": "http://autosar.org/schema/r4.0",
+            },
+        )
+        suspend_to_ram_hub_mapping: list[SuspendToRamHubMapping] = field(
+            default_factory=list,
+            metadata={
+                "name": "SUSPEND-TO-RAM-HUB-MAPPING",
+                "type": "Element",
+                "namespace": "http://autosar.org/schema/r4.0",
+            },
+        )
+        suspend_to_ram_satellite_interface: list[
+            SuspendToRamSatelliteInterface
+        ] = field(
+            default_factory=list,
+            metadata={
+                "name": "SUSPEND-TO-RAM-SATELLITE-INTERFACE",
+                "type": "Element",
+                "namespace": "http://autosar.org/schema/r4.0",
+            },
+        )
+        suspend_to_ram_satellite_mapping: list[
+            SuspendToRamSatelliteMapping
+        ] = field(
+            default_factory=list,
+            metadata={
+                "name": "SUSPEND-TO-RAM-SATELLITE-MAPPING",
                 "type": "Element",
                 "namespace": "http://autosar.org/schema/r4.0",
             },
@@ -4977,6 +6780,16 @@ class ArPackage:
             default_factory=list,
             metadata={
                 "name": "SW-BASE-TYPE",
+                "type": "Element",
+                "namespace": "http://autosar.org/schema/r4.0",
+            },
+        )
+        sw_component_mapping_constraints: list[
+            SwComponentMappingConstraints
+        ] = field(
+            default_factory=list,
+            metadata={
+                "name": "SW-COMPONENT-MAPPING-CONSTRAINTS",
                 "type": "Element",
                 "namespace": "http://autosar.org/schema/r4.0",
             },
@@ -5057,6 +6870,16 @@ class ArPackage:
                 "namespace": "http://autosar.org/schema/r4.0",
             },
         )
+        system_com_spec_definition_set: list[SystemComSpecDefinitionSet] = (
+            field(
+                default_factory=list,
+                metadata={
+                    "name": "SYSTEM-COM-SPEC-DEFINITION-SET",
+                    "type": "Element",
+                    "namespace": "http://autosar.org/schema/r4.0",
+                },
+            )
+        )
         system_signal: list[SystemSignal] = field(
             default_factory=list,
             metadata={
@@ -5119,10 +6942,26 @@ class ArPackage:
                 "namespace": "http://autosar.org/schema/r4.0",
             },
         )
+        tls_connection_group: list[TlsConnectionGroup] = field(
+            default_factory=list,
+            metadata={
+                "name": "TLS-CONNECTION-GROUP",
+                "type": "Element",
+                "namespace": "http://autosar.org/schema/r4.0",
+            },
+        )
         tls_iam_remote_subject: list[TlsIamRemoteSubject] = field(
             default_factory=list,
             metadata={
                 "name": "TLS-IAM-REMOTE-SUBJECT",
+                "type": "Element",
+                "namespace": "http://autosar.org/schema/r4.0",
+            },
+        )
+        tls_secure_com_props: list[TlsSecureComProps] = field(
+            default_factory=list,
+            metadata={
+                "name": "TLS-SECURE-COM-PROPS",
                 "type": "Element",
                 "namespace": "http://autosar.org/schema/r4.0",
             },
@@ -5135,6 +6974,14 @@ class ArPackage:
                 "namespace": "http://autosar.org/schema/r4.0",
             },
         )
+        trace_switch_config: list[TraceSwitchConfig] = field(
+            default_factory=list,
+            metadata={
+                "name": "TRACE-SWITCH-CONFIG",
+                "type": "Element",
+                "namespace": "http://autosar.org/schema/r4.0",
+            },
+        )
         transformation_props_set: list[TransformationPropsSet] = field(
             default_factory=list,
             metadata={
@@ -5143,12 +6990,12 @@ class ArPackage:
                 "namespace": "http://autosar.org/schema/r4.0",
             },
         )
-        transformation_props_to_service_interface_element_mapping_set: list[
-            TransformationPropsToServiceInterfaceElementMappingSet
+        transformation_props_to_service_interface_element_mapping: list[
+            TransformationPropsToServiceInterfaceElementMapping
         ] = field(
             default_factory=list,
             metadata={
-                "name": "TRANSFORMATION-PROPS-TO-SERVICE-INTERFACE-ELEMENT-MAPPING-SET",
+                "name": "TRANSFORMATION-PROPS-TO-SERVICE-INTERFACE-ELEMENT-MAPPING",
                 "type": "Element",
                 "namespace": "http://autosar.org/schema/r4.0",
             },
@@ -5165,6 +7012,16 @@ class ArPackage:
             default_factory=list,
             metadata={
                 "name": "TTCAN-CLUSTER",
+                "type": "Element",
+                "namespace": "http://autosar.org/schema/r4.0",
+            },
+        )
+        ucm_to_time_base_resource_mapping: list[
+            UcmToTimeBaseResourceMapping
+        ] = field(
+            default_factory=list,
+            metadata={
+                "name": "UCM-TO-TIME-BASE-RESOURCE-MAPPING",
                 "type": "Element",
                 "namespace": "http://autosar.org/schema/r4.0",
             },

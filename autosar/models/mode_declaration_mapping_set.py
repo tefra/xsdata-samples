@@ -22,7 +22,7 @@ __NAMESPACE__ = "http://autosar.org/schema/r4.0"
 class ModeDeclarationMappingSet:
     """
     This meta-class implements a container for
-    ModeDeclarationGroupMappings.
+    [ARMetaClass{ModeDeclarationGroupMapping}]s.
 
     :ivar short_name: This specifies an identifying shortName for the
         object. It needs to be unique within its context and is intended
@@ -50,7 +50,10 @@ class ModeDeclarationMappingSet:
         Values). These are not intended as documentation but are mere
         design notes.
     :ivar variation_point: This element was generated/modified due to an
-        atpVariation stereotype.
+        atpVariation stereotype. Applicable for: ARPackage.element Not
+        Applicable for:
+        DiagnosticMasterToSlaveEventMappingSet.masterToSlaveEventMapping
+        Not Applicable for: FlexrayArTpChannel.pduPool
     :ivar mode_declaration_mappings: This represents the collection of
         ModeDeclarationMappings owned by the enclosing
         ModeDeclarationMappingSet.

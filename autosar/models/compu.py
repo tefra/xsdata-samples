@@ -16,9 +16,7 @@ class Compu:
 
     :ivar compu_scales: This represents one scale within the compu
         method. Note that it contains a Variationpoint in order to
-        support blueprints of enumerations. The upper multiplicity of
-        this role has been increased to * due to resolving an
-        atpVariation stereotype. The previous value was -1.
+        support blueprints of enumerations.
     :ivar compu_default_value: This property can be used to specify an
         output value for a conversion formula, if the value to be
         converted lies outside the plausibility limit. Although this is

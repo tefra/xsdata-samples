@@ -22,19 +22,21 @@ __NAMESPACE__ = "http://autosar.org/schema/r4.0"
 @dataclass(kw_only=True)
 class ClientComSpec:
     """
-    @RESTRICT_TO_STANDARD:CP!
-
-    Client-specific communication attributes (RPortPrototype typed by
-    ClientServerInterface). @END_RESTRICT_TO_STANDARD!
-    @RESTRICT_TO_STANDARD:AP! Client-specific communication attributes
-    (RPortPrototype typed by ServiceInterface) that are relevant for
-    methods and field getters and setters. @END_RESTRICT_TO_STANDARD!
+    '''begin restrict to CP''' Client-specific communication attributes
+    ([ARMetaClass{RPortPrototype}] typed by
+    [ARMetaClass{ClientServerInterface}] '''end restrict to CP''' '''begin
+    restrict to AP''' Client-specific communication attributes
+    ([ARMetaClass{RPortPrototype}] typed by
+    [ARMetaClass{ServiceInterface}]) that are relevant for
+    [ARMetaClassRole{method}{ServiceInterface}] and
+    [ARMetaClassRole{field}{ServiceInterface}] getters and setters. '''end
+    restrict to AP'''.
 
     :ivar client_intent: This attribute represents the expressed intent
-        of the sender. The sender may decide to claim that existing
+        of the client. The client may decide to claim that existing
         resources of a ServiceInterface are expressly not used by this
-        specific sender. The conceptual background of this claim may be
-        driven by security, safety, etc."
+        specific client. The conceptual background of this claim may be
+        driven by security, safety, etc.
     :ivar end_to_end_call_response_timeout: This attribute defines the
         maximum time interval in which the application shall expect the
         servers's response (time between the sending of the call

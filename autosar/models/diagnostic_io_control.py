@@ -60,12 +60,15 @@ class DiagnosticIoControl:
         Values). These are not intended as documentation but are mere
         design notes.
     :ivar variation_point: This element was generated/modified due to an
-        atpVariation stereotype.
+        atpVariation stereotype. Applicable for: ARPackage.element Not
+        Applicable for:
+        DiagnosticMasterToSlaveEventMappingSet.masterToSlaveEventMapping
+        Not Applicable for: FlexrayArTpChannel.pduPool
     :ivar access_permission_ref: This represents the collection of
         DiagnosticAccessPermissions that allow for the execution of the
         referencing DiagnosticServiceInstance..
     :ivar control_enable_mask_bits: This aggregation represents the
-        control mask record consiting of single bits.
+        control mask record consisting of single bits.
     :ivar data_identifier_ref: This represents the corresponding
         DiagnosticDataIdentifier
     :ivar freeze_current_state: Setting this attribute to true

@@ -59,9 +59,12 @@ class BuildActionManifest:
         Values). These are not intended as documentation but are mere
         design notes.
     :ivar variation_point: This element was generated/modified due to an
-        atpVariation stereotype.
+        atpVariation stereotype. Applicable for: ARPackage.element Not
+        Applicable for:
+        DiagnosticMasterToSlaveEventMappingSet.masterToSlaveEventMapping
+        Not Applicable for: FlexrayArTpChannel.pduPool
     :ivar blueprint_policys: This role indicates whether the
-        blueprintable element will be modifiable or not motifiable.
+        blueprintable element will be modifiable or not modifiable.
     :ivar short_name_pattern: This attribute represents the pattern
         which shall be used to build the shortName of the derived
         elements. As of now it is modeled as a String.  In general it
@@ -77,14 +80,10 @@ class BuildActionManifest:
         shall be performed after all other actions in the manifest were
         performed.
     :ivar build_actions: This represents a particular action in the
-        build chain. The upper multiplicity of this role has been
-        increased to * due to resolving an atpVariation stereotype. The
-        previous value was -1.
+        build chain.
     :ivar build_action_environments: This represents a build action
-        environment. The upper multiplicity of this role has been
-        increased to * due to resolving an atpVariation stereotype. The
-        previous value was -1.
-    :ivar dynamic_action_refs: This denots an Action which is to be
+        environment.
+    :ivar dynamic_action_refs: This denotes an Action which is to be
         executed as part of the dynamic action set.
     :ivar s: Checksum calculated by the user's tool environment for an
         ArObject. May be used in an own tool environment to determine if

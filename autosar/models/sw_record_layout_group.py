@@ -81,11 +81,11 @@ class SwRecordLayoutGroup:
         independence from the sequence of components, because they can
         be referred to via name.
     :ivar sw_record_layout_ref: This association allows to support
-        reusable "sub"-record layouts. In particluar, the contents of
+        reusable "sub"-record layouts. In particular, the contents of
         the referenced record layout shall be used as if the record
         layout group in the referenced record layout was aggregated in
         the current record layout group. So, semantically it would be
-        equivalent to replace the particluar association with an
+        equivalent to replace the particular association with an
         aggregation of the  swRecordLayoutGroup of the referenced
         SwRecordLayout.
     :ivar sw_record_layout_v: Particular Value specification for this

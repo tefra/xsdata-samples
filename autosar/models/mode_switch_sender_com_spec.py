@@ -16,8 +16,8 @@ __NAMESPACE__ = "http://autosar.org/schema/r4.0"
 @dataclass(kw_only=True)
 class ModeSwitchSenderComSpec:
     """
-    Communication attributes of PPortPrototypes with respect to mode
-    communication.
+    Communication attributes of [ARMetaClass{PPortPrototype}]s with respect
+    to mode communication.
 
     :ivar enhanced_mode_api: This controls the creation of the enhanced
         mode API that returns information about the previous mode and

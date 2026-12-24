@@ -28,7 +28,7 @@ __NAMESPACE__ = "http://autosar.org/schema/r4.0"
 class EthernetRawDataStreamGrant:
     """
     This meta-class represents the ability to define the IAM configuration
-    for a EthernetRawDataStream on deployment level.
+    for a EthernetRawDataStream on target-configuration level.
 
     :ivar short_name: This specifies an identifying shortName for the
         object. It needs to be unique within its context and is intended
@@ -56,7 +56,10 @@ class EthernetRawDataStreamGrant:
         Values). These are not intended as documentation but are mere
         design notes.
     :ivar variation_point: This element was generated/modified due to an
-        atpVariation stereotype.
+        atpVariation stereotype. Applicable for: ARPackage.element Not
+        Applicable for:
+        DiagnosticMasterToSlaveEventMappingSet.masterToSlaveEventMapping
+        Not Applicable for: FlexrayArTpChannel.pduPool
     :ivar design_ref: This reference identifies the
         RawDataStreamGrantDesign that the enclosing
         RawDataStreamEventGrant was created from.

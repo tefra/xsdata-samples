@@ -22,7 +22,7 @@ class Xfile:
     :ivar short_name_fragments: This specifies how the
         Referrable.shortName is composed of several shortNameFragments.
     :ivar long_name_1: This specifies the long name of the object. The
-        role is longName1 for compatibilty to ASAM FSX
+        role is longName1 for compatibiilty to ASAM FSX
     :ivar url: This represents the URL of the external file.
     :ivar tool: This element describes the tool which was used to
         generate the corresponding Xfile . Kept as a string since no

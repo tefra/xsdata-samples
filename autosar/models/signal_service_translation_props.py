@@ -30,7 +30,7 @@ __NAMESPACE__ = "http://autosar.org/schema/r4.0"
 class SignalServiceTranslationProps:
     """
     This element allows to define the properties which are applicable for
-    the signal-service-translation service.
+    the signal/service translation service.
 
     :ivar short_name: This specifies an identifying shortName for the
         object. It needs to be unique within its context and is intended
@@ -62,8 +62,8 @@ class SignalServiceTranslationProps:
     :ivar control_pnc_refs: Reference to the PNCs which control the
         offer/subscribe behavior of the translated service instance.
     :ivar control_provided_event_group_refs: Reference to the provided
-        event groups (aka EventHandler) which control the availability
-        of the service instance.
+        event group (aka EventHandler) which is automatically available
+        when serviceControl equals translationStart.
     :ivar service_control: Defines how the service instance control
         shall behave.
     :ivar signal_service_translation_event_propss: Defines properties

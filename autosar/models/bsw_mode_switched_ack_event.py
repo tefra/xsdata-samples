@@ -77,7 +77,8 @@ class BswModeSwitchedAckEvent:
         disabled.
     :ivar starts_on_event_ref: The entity which is started by the event.
     :ivar variation_point: This element was generated/modified due to an
-        atpVariation stereotype.
+        atpVariation stereotype. Applicable for:
+        BswInternalBehavior.event
     :ivar mode_group_ref: A mode group provided by this module. The
         acknowledgement of a switch of this group raises this event.
     :ivar s: Checksum calculated by the user's tool environment for an

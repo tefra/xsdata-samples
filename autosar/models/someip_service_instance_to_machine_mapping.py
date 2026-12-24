@@ -11,6 +11,9 @@ from .admin_data import (
     DocumentationBlock,
     VariationPoint,
 )
+from .ap_application_endpoint_subtypes_enum import (
+    ApApplicationEndpointSubtypesEnum,
+)
 from .category_string import CategoryString
 from .communication_connector_subtypes_enum import (
     CommunicationConnectorSubtypesEnum,
@@ -25,6 +28,12 @@ from .sec_oc_secure_com_props_subtypes_enum import (
 )
 from .secure_com_props_subtypes_enum import SecureComPropsSubtypesEnum
 from .short_name_fragment import ShortNameFragment
+from .someip_remote_multicast_config_subtypes_enum import (
+    SomeipRemoteMulticastConfigSubtypesEnum,
+)
+from .someip_remote_unicast_config_subtypes_enum import (
+    SomeipRemoteUnicastConfigSubtypesEnum,
+)
 
 __NAMESPACE__ = "http://autosar.org/schema/r4.0"
 
@@ -64,46 +73,44 @@ class SomeipServiceInstanceToMachineMapping:
         Values). These are not intended as documentation but are mere
         design notes.
     :ivar variation_point: This element was generated/modified due to an
-        atpVariation stereotype.
+        atpVariation stereotype. Applicable for: ARPackage.element Not
+        Applicable for:
+        DiagnosticMasterToSlaveEventMappingSet.masterToSlaveEventMapping
+        Not Applicable for: FlexrayArTpChannel.pduPool
     :ivar communication_connector_ref: Reference to the Machine to which
         the ServiceInstance is mapped.
     :ivar sec_oc_com_props_for_multicast_refs: Reference to
         communication security configuration settings that are valid for
         the udp multicast endpoint (Port + Multicast IP Address) defined
         by the ServiceInstanceToMachineMapping.
-    :ivar secure_com_props_for_tcp_refs: Reference to communication
+    :ivar secure_com_props_for_tcp_ref: Reference to communication
         security configuration settings that are valid for the tcp
         unicast endpoint (Tcp Port + Unicast IP Address) defined by the
         ServiceInstanceToMachineMapping.
-    :ivar secure_com_props_for_udp_refs: Reference to communication
+    :ivar secure_com_props_for_udp_ref: Reference to communication
         security configuration settings that are valid for the udp
         unicast endpoint (Udp Port + Unicast IP Address) defined by the
         ServiceInstanceToMachineMapping.
     :ivar service_instance_refs: Reference to a ServiceInstance that is
         mapped to the Machine.
-    :ivar tcp_port: TcpPort configuration that is used for Method and
-        Event communication in IP-Unicast case. During SOME/IP Service
-        Discovery: PortNumber that is sent in the SD-Offer Message to
-        client (answer on SD-find) or clients (SD-offer). Method: This
-        is the destination-port where the server accepts the method call
-        messages (from the clients). This is the source-port where the
-        server sends the method response messages (to the client).
-        Event: This is the event source-port where the server sends the
-        event messages to the subscribed clients in IP-Unicast case.
+    :ivar remote_multicast_config_refs: This reference defines a remote
+        multicast Address (IP Address, Port) that is used in a static
+        configuration to setup the communication path between a service
+        provider and service consumer. This reference shall ONLY be used
+        if the remote address is determined from the configuration and
+        not at runtime from the Service Discovery.
+    :ivar remote_unicast_config_refs: In case that a static service
+        connection is used and a single peer exists this element is used
+        to statically configure the remote peer's address.
+    :ivar tcp_port_ref: local TcpPort that will be used by the
+        ServiceInstance for the communication.
     :ivar udp_collection_buffer_size_threshold: Specifies the amount of
         data in bytes that shall be buffered for data transmission over
         the udp connection specified by this
-        SomeipServiceInstanceToMachineMapping in case data collection is
-        enabled.
-    :ivar udp_port: UdpPort configuration that is used for Method and
-        Event communication in IP-Unicast case. During SOME/IP Service
-        Discovery: PortNumber that is sent in the SD-Offer Message to
-        client (answer on SD-find) or clients (SD-offer). Method: This
-        is the destination-port where the server accepts the method call
-        messages (from the clients). This is the source-port where the
-        server sends the method response messages (to the client).
-        Event: This is the event source-port where the server sends the
-        event messages to the subscribed clients in IP-Unicast case.
+        SomeipServiceInstanceToMachineMapping. If this attribute is set
+        to a value, then the data collection feature is enabled.
+    :ivar udp_port_ref: local UdpPort that will be used by the
+        ServiceInstance for the communication.
     :ivar s: Checksum calculated by the user's tool environment for an
         ArObject. May be used in an own tool environment to determine if
         an ArObject has changed. The checksum has no semantic meaning
@@ -232,22 +239,22 @@ class SomeipServiceInstanceToMachineMapping:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    secure_com_props_for_tcp_refs: (
-        SomeipServiceInstanceToMachineMapping.SecureComPropsForTcpRefs | None
+    secure_com_props_for_tcp_ref: (
+        SomeipServiceInstanceToMachineMapping.SecureComPropsForTcpRef | None
     ) = field(
         default=None,
         metadata={
-            "name": "SECURE-COM-PROPS-FOR-TCP-REFS",
+            "name": "SECURE-COM-PROPS-FOR-TCP-REF",
             "type": "Element",
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    secure_com_props_for_udp_refs: (
-        SomeipServiceInstanceToMachineMapping.SecureComPropsForUdpRefs | None
+    secure_com_props_for_udp_ref: (
+        SomeipServiceInstanceToMachineMapping.SecureComPropsForUdpRef | None
     ) = field(
         default=None,
         metadata={
-            "name": "SECURE-COM-PROPS-FOR-UDP-REFS",
+            "name": "SECURE-COM-PROPS-FOR-UDP-REF",
             "type": "Element",
             "namespace": "http://autosar.org/schema/r4.0",
         },
@@ -262,13 +269,35 @@ class SomeipServiceInstanceToMachineMapping:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    tcp_port: PositiveInteger | None = field(
+    remote_multicast_config_refs: (
+        SomeipServiceInstanceToMachineMapping.RemoteMulticastConfigRefs | None
+    ) = field(
         default=None,
         metadata={
-            "name": "TCP-PORT",
+            "name": "REMOTE-MULTICAST-CONFIG-REFS",
             "type": "Element",
             "namespace": "http://autosar.org/schema/r4.0",
         },
+    )
+    remote_unicast_config_refs: (
+        SomeipServiceInstanceToMachineMapping.RemoteUnicastConfigRefs | None
+    ) = field(
+        default=None,
+        metadata={
+            "name": "REMOTE-UNICAST-CONFIG-REFS",
+            "type": "Element",
+            "namespace": "http://autosar.org/schema/r4.0",
+        },
+    )
+    tcp_port_ref: SomeipServiceInstanceToMachineMapping.TcpPortRef | None = (
+        field(
+            default=None,
+            metadata={
+                "name": "TCP-PORT-REF",
+                "type": "Element",
+                "namespace": "http://autosar.org/schema/r4.0",
+            },
+        )
     )
     udp_collection_buffer_size_threshold: PositiveInteger | None = field(
         default=None,
@@ -278,13 +307,15 @@ class SomeipServiceInstanceToMachineMapping:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    udp_port: PositiveInteger | None = field(
-        default=None,
-        metadata={
-            "name": "UDP-PORT",
-            "type": "Element",
-            "namespace": "http://autosar.org/schema/r4.0",
-        },
+    udp_port_ref: SomeipServiceInstanceToMachineMapping.UdpPortRef | None = (
+        field(
+            default=None,
+            metadata={
+                "name": "UDP-PORT-REF",
+                "type": "Element",
+                "namespace": "http://autosar.org/schema/r4.0",
+            },
+        )
     )
     s: str | None = field(
         default=None,
@@ -363,48 +394,22 @@ class SomeipServiceInstanceToMachineMapping:
             )
 
     @dataclass(kw_only=True)
-    class SecureComPropsForTcpRefs:
-        secure_com_props_for_tcp_ref: list[
-            SomeipServiceInstanceToMachineMapping.SecureComPropsForTcpRefs.SecureComPropsForTcpRef
-        ] = field(
-            default_factory=list,
+    class SecureComPropsForTcpRef(Ref):
+        dest: SecureComPropsSubtypesEnum = field(
             metadata={
-                "name": "SECURE-COM-PROPS-FOR-TCP-REF",
-                "type": "Element",
-                "namespace": "http://autosar.org/schema/r4.0",
-            },
+                "name": "DEST",
+                "type": "Attribute",
+            }
         )
-
-        @dataclass(kw_only=True)
-        class SecureComPropsForTcpRef(Ref):
-            dest: SecureComPropsSubtypesEnum = field(
-                metadata={
-                    "name": "DEST",
-                    "type": "Attribute",
-                }
-            )
 
     @dataclass(kw_only=True)
-    class SecureComPropsForUdpRefs:
-        secure_com_props_for_udp_ref: list[
-            SomeipServiceInstanceToMachineMapping.SecureComPropsForUdpRefs.SecureComPropsForUdpRef
-        ] = field(
-            default_factory=list,
+    class SecureComPropsForUdpRef(Ref):
+        dest: SecureComPropsSubtypesEnum = field(
             metadata={
-                "name": "SECURE-COM-PROPS-FOR-UDP-REF",
-                "type": "Element",
-                "namespace": "http://autosar.org/schema/r4.0",
-            },
+                "name": "DEST",
+                "type": "Attribute",
+            }
         )
-
-        @dataclass(kw_only=True)
-        class SecureComPropsForUdpRef(Ref):
-            dest: SecureComPropsSubtypesEnum = field(
-                metadata={
-                    "name": "DEST",
-                    "type": "Attribute",
-                }
-            )
 
     @dataclass(kw_only=True)
     class ServiceInstanceRefs:
@@ -427,3 +432,65 @@ class SomeipServiceInstanceToMachineMapping:
                     "type": "Attribute",
                 }
             )
+
+    @dataclass(kw_only=True)
+    class RemoteMulticastConfigRefs:
+        remote_multicast_config_ref: list[
+            SomeipServiceInstanceToMachineMapping.RemoteMulticastConfigRefs.RemoteMulticastConfigRef
+        ] = field(
+            default_factory=list,
+            metadata={
+                "name": "REMOTE-MULTICAST-CONFIG-REF",
+                "type": "Element",
+                "namespace": "http://autosar.org/schema/r4.0",
+            },
+        )
+
+        @dataclass(kw_only=True)
+        class RemoteMulticastConfigRef(Ref):
+            dest: SomeipRemoteMulticastConfigSubtypesEnum = field(
+                metadata={
+                    "name": "DEST",
+                    "type": "Attribute",
+                }
+            )
+
+    @dataclass(kw_only=True)
+    class RemoteUnicastConfigRefs:
+        remote_unicast_config_ref: list[
+            SomeipServiceInstanceToMachineMapping.RemoteUnicastConfigRefs.RemoteUnicastConfigRef
+        ] = field(
+            default_factory=list,
+            metadata={
+                "name": "REMOTE-UNICAST-CONFIG-REF",
+                "type": "Element",
+                "namespace": "http://autosar.org/schema/r4.0",
+            },
+        )
+
+        @dataclass(kw_only=True)
+        class RemoteUnicastConfigRef(Ref):
+            dest: SomeipRemoteUnicastConfigSubtypesEnum = field(
+                metadata={
+                    "name": "DEST",
+                    "type": "Attribute",
+                }
+            )
+
+    @dataclass(kw_only=True)
+    class TcpPortRef(Ref):
+        dest: ApApplicationEndpointSubtypesEnum = field(
+            metadata={
+                "name": "DEST",
+                "type": "Attribute",
+            }
+        )
+
+    @dataclass(kw_only=True)
+    class UdpPortRef(Ref):
+        dest: ApApplicationEndpointSubtypesEnum = field(
+            metadata={
+                "name": "DEST",
+                "type": "Attribute",
+            }
+        )

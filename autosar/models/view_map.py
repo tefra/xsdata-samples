@@ -60,14 +60,18 @@ class ViewMap:
         scenarios, e.g. the mappings: *
         AR_AbstractSystemDescription_SystemDescription *
         AR_SystemDescription_SystemExtract
-    :ivar first_element_refs: Reference to identifible elements on the
+    :ivar first_element_refs: Reference to identifiable elements on the
         first "side".
-    :ivar second_element_refs: Reference to identifible elements on the
+    :ivar second_element_refs: Reference to identifiable elements on the
         second "side".
     :ivar first_element_instance_irefs: InstanceRefs to elements on the
-        first "side".
+        first "side". This aggregation contains a variation point
+        although it is not variant. Therefore, this variation point
+        shall not exist in models. See constr_2638.
     :ivar second_element_instance_irefs: InstanceRefs to elements on the
-        second "side".
+        second "side". This aggregation contains a variation point
+        although it is not variant. Therefore, this variation point
+        shall not exist in models. See constr_2638.
     :ivar s: Checksum calculated by the user's tool environment for an
         ArObject. May be used in an own tool environment to determine if
         an ArObject has changed. The checksum has no semantic meaning

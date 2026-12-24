@@ -67,7 +67,10 @@ class ProvidedSomeipServiceInstance:
         Values). These are not intended as documentation but are mere
         design notes.
     :ivar variation_point: This element was generated/modified due to an
-        atpVariation stereotype.
+        atpVariation stereotype. Applicable for: ARPackage.element Not
+        Applicable for:
+        DiagnosticMasterToSlaveEventMappingSet.masterToSlaveEventMapping
+        Not Applicable for: FlexrayArTpChannel.pduPool
     :ivar e_2_e_event_protection_propss: This aggregation allows to
         protect an event or a field notifier that is defined inside of
         the ServiceInterface that is referenced by the ServiceInstance
@@ -83,7 +86,9 @@ class ProvidedSomeipServiceInstance:
         that is represented by the ServiceInstance.
     :ivar capability_records: A sequence of records to store arbitrary
         name/value pairs conveying additional information about the
-        named service.
+        named service. This aggregation contains a variation point
+        although it is not variant. Therefore, this variation point
+        shall not exist in models. See constr_2638.
     :ivar event_propss: Configuration settings for individual events
         that are provided by the ServiceInstance.
     :ivar load_balancing_priority: This attribute is used to specify the
@@ -101,14 +106,18 @@ class ProvidedSomeipServiceInstance:
         instances.
     :ivar method_response_propss: Configuration settings for individual
         methods that are provided by the ServiceInstance.
+    :ivar priority: This attribute defines the VLAN frame priority for
+        SOME/IP messages  that are resulting from this
+        ProvidedSomeipServiceInstance (Method and Event communication).
+        Values from 0 (best effort) to 7 (highest) are allowed.
     :ivar provided_event_groups: List of EventGroups that are provided
         by the Service Instance.
     :ivar sd_server_config_ref: Server specific configuration settings
         relevant for the SOME/IP service discovery.
     :ivar service_instance_id: Identification number that is used by
         SOME/IP service discovery to identify the instance of the
-        service. The value 4294967295 for service instance id is
-        reserved and should not be used.
+        service. The value 65535 for service instance id is reserved and
+        should not be used.
     :ivar s: Checksum calculated by the user's tool environment for an
         ArObject. May be used in an own tool environment to determine if
         an ArObject has changed. The checksum has no semantic meaning
@@ -294,6 +303,14 @@ class ProvidedSomeipServiceInstance:
         default=None,
         metadata={
             "name": "METHOD-RESPONSE-PROPSS",
+            "type": "Element",
+            "namespace": "http://autosar.org/schema/r4.0",
+        },
+    )
+    priority: PositiveInteger | None = field(
+        default=None,
+        metadata={
+            "name": "PRIORITY",
             "type": "Element",
             "namespace": "http://autosar.org/schema/r4.0",
         },

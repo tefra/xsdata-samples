@@ -25,8 +25,9 @@ __NAMESPACE__ = "http://autosar.org/schema/r4.0"
 @dataclass(kw_only=True)
 class ComCertificateToCryptoCertificateMapping:
     """
-    This meta-class maps the CryptoServiceCertificate defined in the COM
-    deployment to the CryptoCertificate defined in the Crypto Stack.
+    This meta-class maps the CryptoServiceCertificate defined in
+    AdaptiveModuleInstantiation (see [ARTraceRefExt{TPS_MANI_01458}]) to
+    the Crypto Certificate defined in the Crypto Stack.
 
     :ivar short_name: This specifies an identifying shortName for the
         object. It needs to be unique within its context and is intended
@@ -54,11 +55,15 @@ class ComCertificateToCryptoCertificateMapping:
         Values). These are not intended as documentation but are mere
         design notes.
     :ivar variation_point: This element was generated/modified due to an
-        atpVariation stereotype.
+        atpVariation stereotype. Applicable for: ARPackage.element Not
+        Applicable for:
+        DiagnosticMasterToSlaveEventMappingSet.masterToSlaveEventMapping
+        Not Applicable for: FlexrayArTpChannel.pduPool
     :ivar crypto_certificate_ref: Reference to the CryptoCertifcate in
         the Crypto Stack.
     :ivar crypto_service_certificate_ref: Reference to the
-        cryptoServiceCertificate in the Com deployment
+        CryptoServiceCertificate in eligible AdaptiveModuleInstantiation
+        (see [ARTraceRefExt{TPS_MANI_01458}]).
     :ivar s: Checksum calculated by the user's tool environment for an
         ArObject. May be used in an own tool environment to determine if
         an ArObject has changed. The checksum has no semantic meaning

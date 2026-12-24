@@ -2,11 +2,11 @@ from __future__ import annotations
 
 from dataclasses import dataclass, field
 
+from .abstract_implementation_data_type_element_subtypes_enum import (
+    AbstractImplementationDataTypeElementSubtypesEnum,
+)
 from .autosar_data_prototype_subtypes_enum import (
     AutosarDataPrototypeSubtypesEnum,
-)
-from .implementation_data_type_element_subtypes_enum import (
-    ImplementationDataTypeElementSubtypesEnum,
 )
 from .port_prototype_subtypes_enum import PortPrototypeSubtypesEnum
 from .positive_integer import PositiveInteger
@@ -217,7 +217,7 @@ class ImplementationDataTypeElementInSystemRef:
 
         @dataclass(kw_only=True)
         class ContextImplementationDataElementRef(Ref):
-            dest: ImplementationDataTypeElementSubtypesEnum = field(
+            dest: AbstractImplementationDataTypeElementSubtypesEnum = field(
                 metadata={
                     "name": "DEST",
                     "type": "Attribute",
@@ -226,7 +226,7 @@ class ImplementationDataTypeElementInSystemRef:
 
     @dataclass(kw_only=True)
     class TargetImplementationDataTypeElementRef(Ref):
-        dest: ImplementationDataTypeElementSubtypesEnum = field(
+        dest: AbstractImplementationDataTypeElementSubtypesEnum = field(
             metadata={
                 "name": "DEST",
                 "type": "Attribute",

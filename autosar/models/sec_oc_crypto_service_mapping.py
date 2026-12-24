@@ -55,7 +55,8 @@ class SecOcCryptoServiceMapping:
         Values). These are not intended as documentation but are mere
         design notes.
     :ivar variation_point: This element was generated/modified due to an
-        atpVariation stereotype.
+        atpVariation stereotype. Applicable for:
+        SystemMapping.cryptoServiceMapping
     :ivar authentication_ref: This reference identifies the applicable
         crypto primitive for the authentication.
     :ivar crypto_service_key_ref: This reference identifies the

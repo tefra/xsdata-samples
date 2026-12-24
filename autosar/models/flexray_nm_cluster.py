@@ -69,9 +69,11 @@ class FlexrayNmCluster:
         indicate if the sleep of this network can be absolutely decided
         by the local node only and that no other nodes can oppose that
         decision.
-    :ivar nm_nodes: The upper multiplicity of this role has been
-        increased to * due to resolving an atpVariation stereotype. The
-        previous value was -1.
+    :ivar nm_light_timeout: Defines the timeout (in seconds) after
+        COMM_FULL_COMMUNICATION sub-state COMM_FULL_COM_READY_SLEEP is
+        left.
+    :ivar nm_nodes: Collection of NmNodes of the NmCluster.
+        atpVariation: Derived, because NmNode can be variable.
     :ivar nm_node_detection_enabled: Enables the Request Repeat Message
         Request support. Only valid if nmNodeIdEnabled is set to true.
     :ivar nm_node_id_enabled: Enables the source node identifier.
@@ -83,8 +85,13 @@ class FlexrayNmCluster:
         network is a synchronizing network for the NM coordination
         cluster which it belongs to. The network is expected to call
         Nm_SynchronizationPoint() at regular intervals.
+    :ivar pnc_cluster_vector_length: Optionally defines the length of
+        the PNC Vector per CommunicationCluster (and VLAN in case of
+        UdpNm). If not defined then System.pncVectorLength applies.
+        Should only make the PNC Vector shorter (or same length as
+        defined in System.pncVectorLength).
     :ivar variation_point: This element was generated/modified due to an
-        atpVariation stereotype.
+        atpVariation stereotype. Applicable for: NmConfig.nmCluster
     :ivar nm_car_wake_up_bit_position: Specifies the bit position of the
         CarWakeUp within the NmPdu.
     :ivar nm_car_wake_up_filter_enabled: If this attribute is set to
@@ -259,6 +266,14 @@ class FlexrayNmCluster:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
+    nm_light_timeout: TimeValue | None = field(
+        default=None,
+        metadata={
+            "name": "NM-LIGHT-TIMEOUT",
+            "type": "Element",
+            "namespace": "http://autosar.org/schema/r4.0",
+        },
+    )
     nm_nodes: FlexrayNmCluster.NmNodes | None = field(
         default=None,
         metadata={
@@ -303,6 +318,14 @@ class FlexrayNmCluster:
         default=None,
         metadata={
             "name": "NM-SYNCHRONIZING-NETWORK",
+            "type": "Element",
+            "namespace": "http://autosar.org/schema/r4.0",
+        },
+    )
+    pnc_cluster_vector_length: PositiveInteger | None = field(
+        default=None,
+        metadata={
+            "name": "PNC-CLUSTER-VECTOR-LENGTH",
             "type": "Element",
             "namespace": "http://autosar.org/schema/r4.0",
         },

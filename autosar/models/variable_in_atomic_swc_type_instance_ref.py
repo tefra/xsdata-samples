@@ -18,10 +18,10 @@ __NAMESPACE__ = "http://autosar.org/schema/r4.0"
 @dataclass(kw_only=True)
 class VariableInAtomicSwcTypeInstanceRef:
     """
-    :ivar port_prototype_ref: This is the port providing the paramter or
-        the entry point to the parameter structure.
+    :ivar port_prototype_ref: This is the port providing the parameter
+        or the entry point to the parameter structure.
     :ivar root_variable_data_prototype_ref:
-    :ivar context_data_prototype_ref: This ist the context in a
+    :ivar context_data_prototype_ref: This is the context in a
         compositeDataType.
     :ivar target_data_prototype_ref: This is the target of the instance
         ref. Note that it shall be one of

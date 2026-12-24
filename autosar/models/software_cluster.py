@@ -12,12 +12,11 @@ from .admin_data import (
     VariationPoint,
 )
 from .ar_element_subtypes_enum import ArElementSubtypesEnum
+from .artifact_checksum import ArtifactChecksum
+from .artifact_locator import ArtifactLocator
 from .category_string import CategoryString
 from .crypto_service_certificate_subtypes_enum import (
     CryptoServiceCertificateSubtypesEnum,
-)
-from .diagnostic_contribution_set_subtypes_enum import (
-    DiagnosticContributionSetSubtypesEnum,
 )
 from .documentation_subtypes_enum import DocumentationSubtypesEnum
 from .fibex_element_subtypes_enum import FibexElementSubtypesEnum
@@ -37,8 +36,11 @@ from .software_cluster_dependency_formula import (
 from .software_cluster_design_subtypes_enum import (
     SoftwareClusterDesignSubtypesEnum,
 )
-from .software_cluster_doip_diagnostic_address import (
-    SoftwareClusterDoipDiagnosticAddress,
+from .software_cluster_diagnostic_deployment_props_subtypes_enum import (
+    SoftwareClusterDiagnosticDeploymentPropsSubtypesEnum,
+)
+from .software_cluster_installation_behavior_enum import (
+    SoftwareClusterInstallationBehaviorEnum,
 )
 from .string import String
 from .strong_revision_label_string import StrongRevisionLabelString
@@ -82,7 +84,17 @@ class SoftwareCluster:
         Values). These are not intended as documentation but are mere
         design notes.
     :ivar variation_point: This element was generated/modified due to an
-        atpVariation stereotype.
+        atpVariation stereotype. Applicable for: ARPackage.element Not
+        Applicable for:
+        DiagnosticMasterToSlaveEventMappingSet.masterToSlaveEventMapping
+        Not Applicable for: FlexrayArTpChannel.pduPool
+    :ivar artifact_checksums: This aggregation carries the checksums for
+        artifacts contained in the enclosing SoftwareCluster. Please
+        note that the value of these checksums is only applicable at the
+        time of configuration.
+    :ivar artifact_locators: This aggregation represents the artifact
+        locations that are relevant in the context of the enclosing
+        SoftwareCluster
     :ivar claimed_function_group_refs: Each SoftwareCluster can reserve
         the usage of a given functionGroup such that no other
         SoftwareCluster is allowed to use it
@@ -105,16 +117,15 @@ class SoftwareCluster:
     :ivar design_refs: This reference represents the identification of
         all SoftwareClusterDesigns applicable for the enclosing
         SoftwareCluster.
-    :ivar diagnostic_addresss: This aggregation represents the
-        collection of diagnostic addresses that apply for the
-        SoftwareCluster.
-    :ivar diagnostic_extract_ref: This reference represents the
-        definition of the diagnostic extract applicable to the
-        referencing SoftwareCluster
+    :ivar diagnostic_deployment_props_ref: This reference identifies the
+        applicable SoftwareClusterDiagnosticDeploymentProps that are
+        applicable for the referencing SoftwareCluster.
+    :ivar installation_behavior: This attribute controls the behavior of
+        the SoftwareCluster in terms of installation.
     :ivar license_refs: This attribute allows for the inclusion of the
-        the full text of a license of the enclosing SoftwareCluster. In
-        many cases open source licenses require the inclusion of the
-        full license text to any software that is released under the
+        full text of a license of the enclosing SoftwareCluster. In many
+        cases open source licenses require the inclusion of the full
+        license text to any software that is released under the
         respective license.
     :ivar module_instantiation_refs: This reference identifies
         AdaptiveModuleInstantiations that need to be included with the
@@ -234,6 +245,22 @@ class SoftwareCluster:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
+    artifact_checksums: SoftwareCluster.ArtifactChecksums | None = field(
+        default=None,
+        metadata={
+            "name": "ARTIFACT-CHECKSUMS",
+            "type": "Element",
+            "namespace": "http://autosar.org/schema/r4.0",
+        },
+    )
+    artifact_locators: SoftwareCluster.ArtifactLocators | None = field(
+        default=None,
+        metadata={
+            "name": "ARTIFACT-LOCATORS",
+            "type": "Element",
+            "namespace": "http://autosar.org/schema/r4.0",
+        },
+    )
     claimed_function_group_refs: (
         SoftwareCluster.ClaimedFunctionGroupRefs | None
     ) = field(
@@ -308,19 +335,21 @@ class SoftwareCluster:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    diagnostic_addresss: SoftwareCluster.DiagnosticAddresss | None = field(
+    diagnostic_deployment_props_ref: (
+        SoftwareCluster.DiagnosticDeploymentPropsRef | None
+    ) = field(
         default=None,
         metadata={
-            "name": "DIAGNOSTIC-ADDRESSS",
+            "name": "DIAGNOSTIC-DEPLOYMENT-PROPS-REF",
             "type": "Element",
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    diagnostic_extract_ref: SoftwareCluster.DiagnosticExtractRef | None = (
+    installation_behavior: SoftwareClusterInstallationBehaviorEnum | None = (
         field(
             default=None,
             metadata={
-                "name": "DIAGNOSTIC-EXTRACT-REF",
+                "name": "INSTALLATION-BEHAVIOR",
                 "type": "Element",
                 "namespace": "http://autosar.org/schema/r4.0",
             },
@@ -424,6 +453,28 @@ class SoftwareCluster:
             default_factory=list,
             metadata={
                 "name": "ANNOTATION",
+                "type": "Element",
+                "namespace": "http://autosar.org/schema/r4.0",
+            },
+        )
+
+    @dataclass(kw_only=True)
+    class ArtifactChecksums:
+        artifact_checksum: list[ArtifactChecksum] = field(
+            default_factory=list,
+            metadata={
+                "name": "ARTIFACT-CHECKSUM",
+                "type": "Element",
+                "namespace": "http://autosar.org/schema/r4.0",
+            },
+        )
+
+    @dataclass(kw_only=True)
+    class ArtifactLocators:
+        artifact_locator: list[ArtifactLocator] = field(
+            default_factory=list,
+            metadata={
+                "name": "ARTIFACT-LOCATOR",
                 "type": "Element",
                 "namespace": "http://autosar.org/schema/r4.0",
             },
@@ -560,21 +611,8 @@ class SoftwareCluster:
             )
 
     @dataclass(kw_only=True)
-    class DiagnosticAddresss:
-        software_cluster_doip_diagnostic_address: list[
-            SoftwareClusterDoipDiagnosticAddress
-        ] = field(
-            default_factory=list,
-            metadata={
-                "name": "SOFTWARE-CLUSTER-DOIP-DIAGNOSTIC-ADDRESS",
-                "type": "Element",
-                "namespace": "http://autosar.org/schema/r4.0",
-            },
-        )
-
-    @dataclass(kw_only=True)
-    class DiagnosticExtractRef(Ref):
-        dest: DiagnosticContributionSetSubtypesEnum = field(
+    class DiagnosticDeploymentPropsRef(Ref):
+        dest: SoftwareClusterDiagnosticDeploymentPropsSubtypesEnum = field(
             metadata={
                 "name": "DEST",
                 "type": "Attribute",

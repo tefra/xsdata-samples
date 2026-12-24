@@ -15,10 +15,10 @@ __NAMESPACE__ = "http://autosar.org/schema/r4.0"
 @dataclass(kw_only=True)
 class InstantiationTimingEventProps:
     """
-    This meta class represents the ability to refine a timing event for
+    This meta-class represents the ability to refine a timing event for
     particular instances of a software component.
 
-    This supports then an instance specific timing.
+    This approach supports an instance specific timing.
 
     :ivar refined_event_iref: This instance ref denotes the Timing Event
         for which the period shall be refined on an instance level.
@@ -26,7 +26,8 @@ class InstantiationTimingEventProps:
         contribute to the splitkey of aggregations that are
         &lt;&lt;atpSplitable&gt;&gt;.
     :ivar variation_point: This element was generated/modified due to an
-        atpVariation stereotype.
+        atpVariation stereotype. Applicable for:
+        CompositionSwComponentType.instantiationRTEEventProps
     :ivar period: This attribute represents the value of the refined
         activation period.
     :ivar s: Checksum calculated by the user's tool environment for an

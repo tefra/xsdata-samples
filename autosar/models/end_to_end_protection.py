@@ -59,9 +59,7 @@ class EndToEndProtection:
         ISignalIPdu - ISignalGroup pair this EndToEndProtection shall
         apply. In case several ISignalGroups are used to transport the
         data (e.g. fan-out in the RTE) there may exist several
-        EndToEndProtectionISignalIPdu definitions. The upper
-        multiplicity of this role has been increased to * due to
-        resolving an atpVariation stereotype. The previous value was -1.
+        EndToEndProtectionISignalIPdu definitions.
     :ivar end_to_end_protection_variable_prototypes: Defines to which
         VariableDataPrototypes in the roles of one sender and one or
         more receivers this EndToEndprotection applies. It shall be
@@ -75,11 +73,10 @@ class EndToEndProtection:
         by the superior E2E transformer approach (which is fully
         standardized by AUTOSAR). Hence, new projects (without legacy
         constraints due to carry-over parts) shall use the fully
-        standardized E2E transformer approach. The upper multiplicity of
-        this role has been increased to * due to resolving an
-        atpVariation stereotype. The previous value was -1.
+        standardized E2E transformer approach.
     :ivar variation_point: This element was generated/modified due to an
-        atpVariation stereotype.
+        atpVariation stereotype. Applicable for:
+        EndToEndProtectionSet.endToEndProtection
     :ivar s: Checksum calculated by the user's tool environment for an
         ArObject. May be used in an own tool environment to determine if
         an ArObject has changed. The checksum has no semantic meaning

@@ -6,12 +6,12 @@ from .admin_data import (
     AdminData,
     Annotation,
     DocumentationBlock,
+    VariationPoint,
 )
 from .category_string import CategoryString
 from .identifier import Identifier
 from .multi_language_overview_paragraph import MultiLanguageOverviewParagraph
 from .multilanguage_long_name import MultilanguageLongName
-from .positive_integer import PositiveInteger
 from .short_name_fragment import ShortNameFragment
 from .time_value import TimeValue
 
@@ -49,12 +49,14 @@ class RecoveryNotification:
         defining a model element (e.g. the ECU Configuration Parameter
         Values). These are not intended as documentation but are mere
         design notes.
-    :ivar recovery_notification_retry: Number of times Platform Health
-        management tries sends a notification to State Management again
-        before triggering a watchdog reaction.
+    :ivar variation_point: This element was generated/modified due to an
+        atpVariation stereotype. Applicable for: ARPackage.element Not
+        Applicable for:
+        DiagnosticMasterToSlaveEventMappingSet.masterToSlaveEventMapping
+        Not Applicable for: FlexrayArTpChannel.pduPool
     :ivar recovery_notification_timeout: The maximum acceptable amount
         of time (in seconds), Platform Health Management waits for an
-        acknowledgment by State Management after sending the
+        acknowledgement by State Management after sending the
         notification.
     :ivar s: Checksum calculated by the user's tool environment for an
         ArObject. May be used in an own tool environment to determine if
@@ -153,10 +155,10 @@ class RecoveryNotification:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    recovery_notification_retry: PositiveInteger | None = field(
+    variation_point: VariationPoint | None = field(
         default=None,
         metadata={
-            "name": "RECOVERY-NOTIFICATION-RETRY",
+            "name": "VARIATION-POINT",
             "type": "Element",
             "namespace": "http://autosar.org/schema/r4.0",
         },

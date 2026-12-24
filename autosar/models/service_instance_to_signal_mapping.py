@@ -9,6 +9,7 @@ from .admin_data import (
     AdminData,
     Annotation,
     DocumentationBlock,
+    VariationPoint,
 )
 from .category_string import CategoryString
 from .identifier import Identifier
@@ -22,8 +23,14 @@ from .signal_based_event_element_to_i_signal_triggering_mapping import (
 from .signal_based_field_to_i_signal_triggering_mapping import (
     SignalBasedFieldToISignalTriggeringMapping,
 )
+from .signal_based_fire_and_forget_method_to_i_signal_triggering_mapping import (
+    SignalBasedFireAndForgetMethodToISignalTriggeringMapping,
+)
 from .signal_based_method_to_i_signal_triggering_mapping import (
     SignalBasedMethodToISignalTriggeringMapping,
+)
+from .signal_based_trigger_to_i_signal_triggering_mapping import (
+    SignalBasedTriggerToISignalTriggeringMapping,
 )
 
 __NAMESPACE__ = "http://autosar.org/schema/r4.0"
@@ -61,13 +68,23 @@ class ServiceInstanceToSignalMapping:
         defining a model element (e.g. the ECU Configuration Parameter
         Values). These are not intended as documentation but are mere
         design notes.
+    :ivar variation_point: This element was generated/modified due to an
+        atpVariation stereotype. Applicable for: ARPackage.element Not
+        Applicable for:
+        DiagnosticMasterToSlaveEventMappingSet.masterToSlaveEventMapping
+        Not Applicable for: FlexrayArTpChannel.pduPool
     :ivar event_element_mappings: Mapping of an event or an element
         inside of the event to an ISignalTriggering.
     :ivar field_mappings: Mapping of a field to ISignalTriggerings.
-    :ivar method_mapping: Mapping of a method to ISignalTriggerings.
+    :ivar fire_and_forget_method_mappings: Mapping of an
+        ISignalTriggering being part of a fire and forget message to a
+        ClientServerOperation.
+    :ivar method_mappings: Mapping of a method to ISignalTriggerings.
     :ivar service_instance_ref: Reference to a ServiceInstance from
         which the corresponding ServiceInterface elements will be
         transported in the signal-based way over a communication medium.
+    :ivar trigger_mappings: Mapping of a trigger to an
+        ISignalTriggering.
     :ivar s: Checksum calculated by the user's tool environment for an
         ArObject. May be used in an own tool environment to determine if
         an ArObject has changed. The checksum has no semantic meaning
@@ -165,6 +182,14 @@ class ServiceInstanceToSignalMapping:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
+    variation_point: VariationPoint | None = field(
+        default=None,
+        metadata={
+            "name": "VARIATION-POINT",
+            "type": "Element",
+            "namespace": "http://autosar.org/schema/r4.0",
+        },
+    )
     event_element_mappings: (
         ServiceInstanceToSignalMapping.EventElementMappings | None
     ) = field(
@@ -185,13 +210,25 @@ class ServiceInstanceToSignalMapping:
             },
         )
     )
-    method_mapping: SignalBasedMethodToISignalTriggeringMapping | None = field(
+    fire_and_forget_method_mappings: (
+        ServiceInstanceToSignalMapping.FireAndForgetMethodMappings | None
+    ) = field(
         default=None,
         metadata={
-            "name": "METHOD-MAPPING",
+            "name": "FIRE-AND-FORGET-METHOD-MAPPINGS",
             "type": "Element",
             "namespace": "http://autosar.org/schema/r4.0",
         },
+    )
+    method_mappings: ServiceInstanceToSignalMapping.MethodMappings | None = (
+        field(
+            default=None,
+            metadata={
+                "name": "METHOD-MAPPINGS",
+                "type": "Element",
+                "namespace": "http://autosar.org/schema/r4.0",
+            },
+        )
     )
     service_instance_ref: (
         ServiceInstanceToSignalMapping.ServiceInstanceRef | None
@@ -202,6 +239,16 @@ class ServiceInstanceToSignalMapping:
             "type": "Element",
             "namespace": "http://autosar.org/schema/r4.0",
         },
+    )
+    trigger_mappings: ServiceInstanceToSignalMapping.TriggerMappings | None = (
+        field(
+            default=None,
+            metadata={
+                "name": "TRIGGER-MAPPINGS",
+                "type": "Element",
+                "namespace": "http://autosar.org/schema/r4.0",
+            },
+        )
     )
     s: str | None = field(
         default=None,
@@ -275,10 +322,49 @@ class ServiceInstanceToSignalMapping:
         )
 
     @dataclass(kw_only=True)
+    class FireAndForgetMethodMappings:
+        signal_based_fire_and_forget_method_to_i_signal_triggering_mapping: list[
+            SignalBasedFireAndForgetMethodToISignalTriggeringMapping
+        ] = field(
+            default_factory=list,
+            metadata={
+                "name": "SIGNAL-BASED-FIRE-AND-FORGET-METHOD-TO-I-SIGNAL-TRIGGERING-MAPPING",
+                "type": "Element",
+                "namespace": "http://autosar.org/schema/r4.0",
+            },
+        )
+
+    @dataclass(kw_only=True)
+    class MethodMappings:
+        signal_based_method_to_i_signal_triggering_mapping: list[
+            SignalBasedMethodToISignalTriggeringMapping
+        ] = field(
+            default_factory=list,
+            metadata={
+                "name": "SIGNAL-BASED-METHOD-TO-I-SIGNAL-TRIGGERING-MAPPING",
+                "type": "Element",
+                "namespace": "http://autosar.org/schema/r4.0",
+            },
+        )
+
+    @dataclass(kw_only=True)
     class ServiceInstanceRef(Ref):
         dest: AdaptivePlatformServiceInstanceSubtypesEnum = field(
             metadata={
                 "name": "DEST",
                 "type": "Attribute",
             }
+        )
+
+    @dataclass(kw_only=True)
+    class TriggerMappings:
+        signal_based_trigger_to_i_signal_triggering_mapping: list[
+            SignalBasedTriggerToISignalTriggeringMapping
+        ] = field(
+            default_factory=list,
+            metadata={
+                "name": "SIGNAL-BASED-TRIGGER-TO-I-SIGNAL-TRIGGERING-MAPPING",
+                "type": "Element",
+                "namespace": "http://autosar.org/schema/r4.0",
+            },
         )

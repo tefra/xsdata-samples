@@ -32,10 +32,12 @@ class BswVariableAccess:
     :ivar accessed_variable_ref: The data accessed via the BSW
         Scheduler.
     :ivar context_limitation_refs: The existence of this reference
-        indicates that the variable is recevied resp. sent only in the
+        indicates that the variable is received resp. sent only in the
         context of the referred BswDistinguishedPartitions.
     :ivar variation_point: This element was generated/modified due to an
-        atpVariation stereotype.
+        atpVariation stereotype. Applicable for:
+        BswModuleEntity.dataReceivePoint Applicable for:
+        BswModuleEntity.dataSendPoint
     :ivar s: Checksum calculated by the user's tool environment for an
         ArObject. May be used in an own tool environment to determine if
         an ArObject has changed. The checksum has no semantic meaning

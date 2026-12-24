@@ -54,7 +54,10 @@ from .td_event_swc_internal_behavior_reference import (
 from .td_event_trigger import TdEventTrigger
 from .td_event_tt_can_cycle_start import TdEventTtCanCycleStart
 from .td_event_variable_data_prototype import TdEventVariableDataPrototype
+from .td_event_vfb_port_group import TdEventVfbPortGroup
 from .td_event_vfb_reference import TdEventVfbReference
+from .tdlet_zone_clock import TdletZoneClock
+from .timing_clock_sync_accuracy import TimingClockSyncAccuracy
 from .timing_condition import TimingCondition
 from .timing_description_event_chain import TimingDescriptionEventChain
 from .timing_extension_resource import TimingExtensionResource
@@ -98,20 +101,30 @@ class SwcTiming:
         Values). These are not intended as documentation but are mere
         design notes.
     :ivar variation_point: This element was generated/modified due to an
-        atpVariation stereotype.
+        atpVariation stereotype. Applicable for: ARPackage.element Not
+        Applicable for:
+        DiagnosticMasterToSlaveEventMappingSet.masterToSlaveEventMapping
+        Not Applicable for: FlexrayArTpChannel.pduPool
+    :ivar timing_clocks: A list of abstract model Clocks.
+    :ivar timing_clock_sync_accuracys: A list of accuracies - which may
+        be used to specify synchronizations from one model clock to
+        another model clock.
     :ivar timing_conditions: The timing condition specifies a specific
-        condition. The upper multiplicity of this role has been
-        increased to * due to resolving an atpVariation stereotype. The
-        previous value was -1.
-    :ivar timing_descriptions: The upper multiplicity of this role has
-        been increased to * due to resolving an atpVariation stereotype.
-        The previous value was -1.
-    :ivar timing_guarantees: The upper multiplicity of this role has
-        been increased to * due to resolving an atpVariation stereotype.
-        The previous value was -1.
-    :ivar timing_requirements: The upper multiplicity of this role has
-        been increased to * due to resolving an atpVariation stereotype.
-        The previous value was -1.
+        condition.
+    :ivar timing_descriptions: The timing descriptions that belong to a
+        specific timing specification. In order to support different
+        timing description variants within a timing specification, the
+        aggregation is marked with the stereotype "atpVariation".
+    :ivar timing_guarantees: The timing constraints that belong to a
+        specific timing specification in the role of a timing guarantee.
+        In order to support different timing constraint variants within
+        a timing specification, the aggregation is marked with the
+        stereotype "atpVariation".
+    :ivar timing_requirements: The timing constraints that belong to a
+        specific timing specification in the role of a timing
+        requirement. In order to support different timing constraint
+        variants within a timing specification, the aggregation is
+        marked with the stereotype "atpVariation".
     :ivar timing_resource: The timing resource contains all instance
         references referred from within a timing condition formula of a
         timing view.
@@ -226,6 +239,24 @@ class SwcTiming:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
+    timing_clocks: SwcTiming.TimingClocks | None = field(
+        default=None,
+        metadata={
+            "name": "TIMING-CLOCKS",
+            "type": "Element",
+            "namespace": "http://autosar.org/schema/r4.0",
+        },
+    )
+    timing_clock_sync_accuracys: SwcTiming.TimingClockSyncAccuracys | None = (
+        field(
+            default=None,
+            metadata={
+                "name": "TIMING-CLOCK-SYNC-ACCURACYS",
+                "type": "Element",
+                "namespace": "http://autosar.org/schema/r4.0",
+            },
+        )
+    )
     timing_conditions: SwcTiming.TimingConditions | None = field(
         default=None,
         metadata={
@@ -322,6 +353,28 @@ class SwcTiming:
             default_factory=list,
             metadata={
                 "name": "ANNOTATION",
+                "type": "Element",
+                "namespace": "http://autosar.org/schema/r4.0",
+            },
+        )
+
+    @dataclass(kw_only=True)
+    class TimingClocks:
+        tdlet_zone_clock: list[TdletZoneClock] = field(
+            default_factory=list,
+            metadata={
+                "name": "TDLET-ZONE-CLOCK",
+                "type": "Element",
+                "namespace": "http://autosar.org/schema/r4.0",
+            },
+        )
+
+    @dataclass(kw_only=True)
+    class TimingClockSyncAccuracys:
+        timing_clock_sync_accuracy: list[TimingClockSyncAccuracy] = field(
+            default_factory=list,
+            metadata={
+                "name": "TIMING-CLOCK-SYNC-ACCURACY",
                 "type": "Element",
                 "namespace": "http://autosar.org/schema/r4.0",
             },
@@ -514,6 +567,14 @@ class SwcTiming:
             default_factory=list,
             metadata={
                 "name": "TD-EVENT-VARIABLE-DATA-PROTOTYPE",
+                "type": "Element",
+                "namespace": "http://autosar.org/schema/r4.0",
+            },
+        )
+        td_event_vfb_port_group: list[TdEventVfbPortGroup] = field(
+            default_factory=list,
+            metadata={
+                "name": "TD-EVENT-VFB-PORT-GROUP",
                 "type": "Element",
                 "namespace": "http://autosar.org/schema/r4.0",
             },

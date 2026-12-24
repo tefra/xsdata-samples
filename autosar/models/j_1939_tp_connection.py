@@ -7,9 +7,11 @@ from .boolean import Boolean
 from .i_pdu_subtypes_enum import IPduSubtypesEnum
 from .j_1939_tp_node_subtypes_enum import J1939TpNodeSubtypesEnum
 from .j_1939_tp_pg import J1939TpPg
+from .j_1939_tp_protocol_type_enum import J1939TpProtocolTypeEnum
 from .n_pdu_subtypes_enum import NPduSubtypesEnum
 from .positive_integer import PositiveInteger
 from .ref import Ref
+from .time_value import TimeValue
 from .tp_connection_ident import TpConnectionIdent
 
 __NAMESPACE__ = "http://autosar.org/schema/r4.0"
@@ -26,6 +28,17 @@ class J1939TpConnection:
 
     :ivar ident: This adds the ability to become referrable to
         TpConnection.
+    :ivar accept_variable_da: The TP message is accepted independently
+        of the actually used destination address (DA). Otherwise, only
+        the destination address configured as receiver.tpAddress is
+        accepted. Only derived for the receiving ECU.
+    :ivar accept_variable_sa: The TP message is accepted independently
+        of the actually used source address (SA). Otherwise, only the
+        source address configured as transmitter.tpAddress is accepted.
+        Only derived for the receiving ECU.
+    :ivar bam_timing: Timing of TP.DT frames of a BAM transmission.
+        Range 10ms to 50ms, if not configured 50ms are assumed. Relevant
+        for tpProtocolTypes bam, bam_cmdt, fd_bam, and fd_bam_cmdt.
     :ivar broadcast: BAM (Broadcast Announce Message)  is a broadcast
         protocol. If this attribute is set to true broadcast is used.
         Since address FF is the only broadcast address, there's no
@@ -58,6 +71,7 @@ class J1939TpConnection:
     :ivar retry: Enable support for protocol retry.
     :ivar tp_pgs: J1939 messages (parameter groups, PGs) that can be
         transferred via this connection.
+    :ivar tp_protocol_type: Protocol type used by the J1939TpConnection
     :ivar tp_sdu_refs: Please note that this reference is deprecated and
         will be removed in the future. This reference is replaced by the
         J1939TpPg.tpSdu reference. Old description: Reference to IPdus
@@ -67,8 +81,20 @@ class J1939TpConnection:
         Nevertheless the J1939TpConnection must not reference a NPdu
         with this tpSdu reference.
     :ivar transmitter_ref: The source of the TP connection.
+    :ivar tx_pdu_priority: If configured, TP.CM and TP.DT frames shall
+        be sent with this priority instead of the default priority 7.
+        Range 0 to 7.
+    :ivar use_variable_da: The TP message is sent with variable
+        destination address (DA). Otherwise, the destination address
+        configured as receiver.tpAddress is always used. Only derived
+        for the transmitting ECU.
+    :ivar use_variable_sa: The TP message is sent with variable source
+        address (SA). Otherwise, the source address configured as
+        transmitter.tpAddress is always used. Only derived for the
+        transmitting ECU.
     :ivar variation_point: This element was generated/modified due to an
-        atpVariation stereotype.
+        atpVariation stereotype. Applicable for:
+        J1939TpConfig.tpConnection
     :ivar s: Checksum calculated by the user's tool environment for an
         ArObject. May be used in an own tool environment to determine if
         an ArObject has changed. The checksum has no semantic meaning
@@ -88,6 +114,30 @@ class J1939TpConnection:
         default=None,
         metadata={
             "name": "IDENT",
+            "type": "Element",
+            "namespace": "http://autosar.org/schema/r4.0",
+        },
+    )
+    accept_variable_da: Boolean | None = field(
+        default=None,
+        metadata={
+            "name": "ACCEPT-VARIABLE-DA",
+            "type": "Element",
+            "namespace": "http://autosar.org/schema/r4.0",
+        },
+    )
+    accept_variable_sa: Boolean | None = field(
+        default=None,
+        metadata={
+            "name": "ACCEPT-VARIABLE-SA",
+            "type": "Element",
+            "namespace": "http://autosar.org/schema/r4.0",
+        },
+    )
+    bam_timing: TimeValue | None = field(
+        default=None,
+        metadata={
+            "name": "BAM-TIMING",
             "type": "Element",
             "namespace": "http://autosar.org/schema/r4.0",
         },
@@ -188,6 +238,14 @@ class J1939TpConnection:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
+    tp_protocol_type: J1939TpProtocolTypeEnum | None = field(
+        default=None,
+        metadata={
+            "name": "TP-PROTOCOL-TYPE",
+            "type": "Element",
+            "namespace": "http://autosar.org/schema/r4.0",
+        },
+    )
     tp_sdu_refs: J1939TpConnection.TpSduRefs | None = field(
         default=None,
         metadata={
@@ -200,6 +258,30 @@ class J1939TpConnection:
         default=None,
         metadata={
             "name": "TRANSMITTER-REF",
+            "type": "Element",
+            "namespace": "http://autosar.org/schema/r4.0",
+        },
+    )
+    tx_pdu_priority: PositiveInteger | None = field(
+        default=None,
+        metadata={
+            "name": "TX-PDU-PRIORITY",
+            "type": "Element",
+            "namespace": "http://autosar.org/schema/r4.0",
+        },
+    )
+    use_variable_da: Boolean | None = field(
+        default=None,
+        metadata={
+            "name": "USE-VARIABLE-DA",
+            "type": "Element",
+            "namespace": "http://autosar.org/schema/r4.0",
+        },
+    )
+    use_variable_sa: Boolean | None = field(
+        default=None,
+        metadata={
+            "name": "USE-VARIABLE-SA",
             "type": "Element",
             "namespace": "http://autosar.org/schema/r4.0",
         },

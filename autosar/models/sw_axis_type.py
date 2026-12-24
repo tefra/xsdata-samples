@@ -55,7 +55,10 @@ class SwAxisType:
         Values). These are not intended as documentation but are mere
         design notes.
     :ivar variation_point: This element was generated/modified due to an
-        atpVariation stereotype.
+        atpVariation stereotype. Applicable for: ARPackage.element Not
+        Applicable for:
+        DiagnosticMasterToSlaveEventMappingSet.masterToSlaveEventMapping
+        Not Applicable for: FlexrayArTpChannel.pduPool
     :ivar sw_generic_axis_desc: Associated axis description in textual
         form.
     :ivar sw_generic_axis_param_types: Parameters for this calculation

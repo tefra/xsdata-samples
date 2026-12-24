@@ -9,10 +9,15 @@ from .admin_data import (
     VariationPoint,
 )
 from .any_instance_ref import AnyInstanceRef
+from .autosar_data_prototype_subtypes_enum import (
+    AutosarDataPrototypeSubtypesEnum,
+)
+from .bsw_implementation_subtypes_enum import BswImplementationSubtypesEnum
 from .category_string import CategoryString
 from .identifier import Identifier
 from .multi_language_overview_paragraph import MultiLanguageOverviewParagraph
 from .multilanguage_long_name import MultilanguageLongName
+from .ref import Ref
 from .rte_plugin_props import RtePluginProps
 from .short_name_fragment import ShortNameFragment
 from .sw_data_def_props import SwDataDefProps
@@ -60,6 +65,13 @@ class FlatInstanceDescriptor:
         defining a model element (e.g. the ECU Configuration Parameter
         Values). These are not intended as documentation but are mere
         design notes.
+    :ivar bsw_implementation_ref: Reference to BswImplementation that
+        defines the context for the AutosarDataPrototype that is
+        referenced by FlatInstanceDescriptor.dataPrototype.
+    :ivar data_prototype_ref: Reference to a DataPrototype that is
+        defined in the BswInternalBehavior in the context of a
+        BswImplementation that is defined by the
+        FlatInstanceDescriptor.bswImplementation reference.
     :ivar role: The role denotes the particular role of the downstream
         memory location described by this FlatInstanceDescriptor. It
         applies to use case where one upstream object results in
@@ -69,21 +81,28 @@ class FlatInstanceDescriptor:
     :ivar rte_plugin_props: The properties of a communication graph with
         respect to the utilization of RTE Implementation Plug-in.
     :ivar sw_data_def_props: The properties of this
-        FlatInstanceDescriptor.
+        FlatInstanceDescriptor. This aggregation contains a variation
+        point although it is not variant. Therefore, this variation
+        point shall not exist in models. See constr_2638.
     :ivar upstream_reference_iref: Refers to the instance in the context
-        of an "upstream" descriptions, wich could be the system or
-        system extract description, the basic software module
-        description or (if a flat map is used in preliminary context) a
-        description of an atomic component or composition. This
-        reference is optional in case the flat map is used in ECU
-        context. The reference shall be such that it uniquely defines
-        the object instance in the given context. For example, if a data
-        prototype is declared as a role within an SwcInternalBehavior,
-        it is not enough to state the SwcInternalBehavior as context and
-        the aggregated data prototype as target. In addition, the
-        reference shall also include the complete path identifying the
-        instance of the component prototype that contains the particular
-        instance of SwcInternalBehavior.
+        of an "upstream" description, which could be: the
+        SYSTEM_DESCRIPTION, or SYSTEM_EXTRACT, or
+        ECU_SYSTEM_DESCRIPTION, or SW_CLUSTER_SYSTEM_DESCRIPTION, or the
+        basic software module description (in this case only the target
+        reference of the AnyInstanceRef is needed), or (if a flat map is
+        used in preliminary context) a description of an atomic
+        component or composition. This reference is optional in case the
+        flat map is used in ECU context. The reference shall be such
+        that it uniquely defines the object instance in the given
+        context. For example, if a data prototype is declared as a role
+        within an SwcInternal Behavior, it is not enough to state the
+        SwcInternal Behavior as context and the aggregated data
+        prototype as target. In addition, the reference shall also
+        include the complete path identifying the instance of the
+        component prototype that contains the particular instance of Swc
+        InternalBehavior. This aggregation contains a variation point
+        although it is not variant. Therefore, this variation point
+        shall not exist in models. See constr_2638.
     :ivar ecu_extract_reference_iref: Refers to the instance in the ECU
         extract. This is valid only, if the FlatMap is used in the
         context of an ECU extract. The reference shall be such that it
@@ -94,9 +113,11 @@ class FlatInstanceDescriptor:
         reference shall also include the complete path identifying
         instance of the component prototype and the
         AtomicSoftwareComponentType, which is refered by the particular
-        SwcInternalBehavior.
+        SwcInternalBehavior. This aggregation contains a variation point
+        although it is not variant. Therefore, this variation point
+        shall not exist in models. See constr_2638.
     :ivar variation_point: This element was generated/modified due to an
-        atpVariation stereotype.
+        atpVariation stereotype. Applicable for: FlatMap.instance
     :ivar s: Checksum calculated by the user's tool environment for an
         ArObject. May be used in an own tool environment to determine if
         an ArObject has changed. The checksum has no semantic meaning
@@ -194,6 +215,24 @@ class FlatInstanceDescriptor:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
+    bsw_implementation_ref: (
+        FlatInstanceDescriptor.BswImplementationRef | None
+    ) = field(
+        default=None,
+        metadata={
+            "name": "BSW-IMPLEMENTATION-REF",
+            "type": "Element",
+            "namespace": "http://autosar.org/schema/r4.0",
+        },
+    )
+    data_prototype_ref: FlatInstanceDescriptor.DataPrototypeRef | None = field(
+        default=None,
+        metadata={
+            "name": "DATA-PROTOTYPE-REF",
+            "type": "Element",
+            "namespace": "http://autosar.org/schema/r4.0",
+        },
+    )
     role: Identifier | None = field(
         default=None,
         metadata={
@@ -285,4 +324,22 @@ class FlatInstanceDescriptor:
                 "type": "Element",
                 "namespace": "http://autosar.org/schema/r4.0",
             },
+        )
+
+    @dataclass(kw_only=True)
+    class BswImplementationRef(Ref):
+        dest: BswImplementationSubtypesEnum = field(
+            metadata={
+                "name": "DEST",
+                "type": "Attribute",
+            }
+        )
+
+    @dataclass(kw_only=True)
+    class DataPrototypeRef(Ref):
+        dest: AutosarDataPrototypeSubtypesEnum = field(
+            metadata={
+                "name": "DEST",
+                "type": "Attribute",
+            }
         )

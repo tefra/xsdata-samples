@@ -7,14 +7,24 @@ __NAMESPACE__ = "http://autosar.org/schema/r4.0"
 
 class LatencyConstraintTypeEnumSimple(StrEnum):
     """
-    :cvar AGE: In this case, the latency constraint is seen from the
-        perspective of the response event of the associated event chain.
-        Given a certain response event, the age interval of the latest
-        stimulus is constrained.
-    :cvar REACTION: In this case, the latency constraint is seen from
-        the perspective of the stimulus event of the associated event
-        chain. Given a certain stimulus event, the reaction interval of
-        the first response is constrained.
+    :cvar AGE: The [ARMetaClass{LatencyTimingConstraint}] is seen from
+        the perspective of the
+        [ARMetaClassRole{response}{TimingDescriptionEventChain}] event
+        of the [ARMetaClassRole{scope}{LatencyTimingConstraint}]. Given
+        a certain
+        [ARMetaClassRole{response}{TimingDescriptionEventChain}] event,
+        the age interval of the latest
+        [ARMetaClassRole{stimulus}{TimingDescriptionEventChain}] is
+        constrained.
+    :cvar REACTION: The [ARMetaClass{LatencyTimingConstraint}] is seen
+        from the perspective of the
+        [ARMetaClassRole{stimulus}{TimingDescriptionEventChain}] event
+        of the [ARMetaClassRole{scope}{LatencyTimingConstraint}]. Given
+        a certain
+        [ARMetaClassRole{stimulus}{TimingDescriptionEventChain}] event,
+        the reaction interval of the first
+        [ARMetaClassRole{response}{TimingDescriptionEventChain}] is
+        constrained.
     """
 
     AGE = "AGE"

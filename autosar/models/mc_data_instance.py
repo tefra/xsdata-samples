@@ -103,13 +103,17 @@ class McDataInstance:
         how the RTE uses this data instance. Use Case: Rapid Prototyping
     :ivar mc_data_assignments: An assignment between McDataInstances.
         This supports the indication of related McDataElement
-        implementing the of „RP global buffer", „RP global measurement
-        buffer", „RP enabler flag".
+        implementing the of "RP global buffer", "RP global measurement
+        buffer", "RP enabler flag". This aggregation contains a
+        variation point although it is not variant. Therefore, this
+        variation point shall not exist in models. See constr_2638.
     :ivar resulting_properties: These are the generated properties
         resulting from decisions taken by the RTE  generator for the
         actually implemented data instance. Only those properties are
         relevant here, which are needed for the measurement and
-        calibration system.
+        calibration system. This aggregation contains a variation point
+        although it is not variant. Therefore, this variation point
+        shall not exist in models. See constr_2638.
     :ivar resulting_rpt_sw_prototyping_access: Describes the implemented
         accessibility of data and modes by the rapid prototyping
         tooling.
@@ -122,9 +126,7 @@ class McDataInstance:
     :ivar sub_elements: This relation indicates, that the target element
         is part of a "struct" which is given by the source element. This
         information will be used by the final generator to set up the
-        correct addressing scheme. The upper multiplicity of this role
-        has been increased to * due to resolving an atpVariation
-        stereotype. The previous value was -1.
+        correct addressing scheme.
     :ivar symbol: This String is used to determine the memory address
         during final generation of the MC configuration data (e.g. "A2L"
         file) . It shall be the name of the element in the programming
@@ -141,7 +143,10 @@ class McDataInstance:
         instance represents an element (e.g. a single array element)
         which has no name in the linker map.
     :ivar variation_point: This element was generated/modified due to an
-        atpVariation stereotype.
+        atpVariation stereotype. Applicable for:
+        McDataInstance.subElement Applicable for:
+        McSupportData.mcParameterInstance Applicable for:
+        McSupportData.mcVariableInstance
     :ivar s: Checksum calculated by the user's tool environment for an
         ArObject. May be used in an own tool environment to determine if
         an ArObject has changed. The checksum has no semantic meaning

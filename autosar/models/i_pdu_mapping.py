@@ -31,7 +31,7 @@ class IPduMapping:
         mapping.
     :ivar target_i_pdu: Target destination of the referencing mapping.
     :ivar variation_point: This element was generated/modified due to an
-        atpVariation stereotype.
+        atpVariation stereotype. Applicable for: Gateway.iPduMapping
     :ivar s: Checksum calculated by the user's tool environment for an
         ArObject. May be used in an own tool environment to determine if
         an ArObject has changed. The checksum has no semantic meaning

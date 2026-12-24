@@ -20,7 +20,10 @@ class SdServerConfig:
         name/value pairs conveying additional information about the
         named service. Capability records shall only be existing if the
         respective SdServerConfig is composed by a
-        ProvidedServiceInstance (see constr_3259).
+        ProvidedServiceInstance (see constr_3259). This aggregation
+        contains a variation point although it is not variant.
+        Therefore, this variation point shall not exist in models. See
+        constr_2638.
     :ivar initial_offer_behavior: Controls offer behavior of the server.
     :ivar offer_cyclic_delay: Optional attribute to define cyclic
         offers. Cyclic offer is active, if the delay is set (in

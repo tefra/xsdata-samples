@@ -40,7 +40,9 @@ class PortPrototypeBlueprintInitValue:
     :ivar data_prototype_ref: This is the data prototype for which the
         init value applies
     :ivar value: This is the init value for the particular data
-        prototype.
+        prototype. This aggregation contains a variation point although
+        it is not variant. Therefore, this variation point shall not
+        exist in models. See constr_2638.
     :ivar s: Checksum calculated by the user's tool environment for an
         ArObject. May be used in an own tool environment to determine if
         an ArObject has changed. The checksum has no semantic meaning

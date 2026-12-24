@@ -23,7 +23,7 @@ class Std:
     :ivar short_name_fragments: This specifies how the
         Referrable.shortName is composed of several shortNameFragments.
     :ivar long_name_1: This specifies the long name of the object. The
-        role is longName1 for compatibilty to ASAM FSX
+        role is longName1 for compatibiilty to ASAM FSX
     :ivar subtitle: This represents the subtitle of the standard.
     :ivar state: This represents  version and state of a standard. Kept
         as a string.

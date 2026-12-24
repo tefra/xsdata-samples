@@ -7,14 +7,18 @@ from .admin_data import (
     Annotation,
     DocumentationBlock,
 )
+from .alive_supervision import AliveSupervision
 from .category_string import CategoryString
+from .checkpoint_transition import CheckpointTransition
+from .deadline_supervision import DeadlineSupervision
 from .identifier import Identifier
-from .local_supervision_subtypes_enum import LocalSupervisionSubtypesEnum
+from .logical_supervision import LogicalSupervision
 from .multi_language_overview_paragraph import MultiLanguageOverviewParagraph
 from .multilanguage_long_name import MultilanguageLongName
-from .positive_integer import PositiveInteger
-from .ref import Ref
+from .no_checkpoint_supervision import NoCheckpointSupervision
+from .no_supervision import NoSupervision
 from .short_name_fragment import ShortNameFragment
+from .supervision_mode import SupervisionMode
 from .time_value import TimeValue
 
 __NAMESPACE__ = "http://autosar.org/schema/r4.0"
@@ -23,8 +27,9 @@ __NAMESPACE__ = "http://autosar.org/schema/r4.0"
 @dataclass(kw_only=True)
 class GlobalSupervision:
     """
-    This element defines a collection of LocalSupervisions in order to
-    provide a aggregated supervision state.
+    This element defines a collection of AliveSupervisions,
+    DeadlineSupervisions, and LogicalSupervisions in order to provide an
+    aggregated supervision state.
 
     :ivar short_name: This specifies an identifying shortName for the
         object. It needs to be unique within its context and is intended
@@ -51,13 +56,23 @@ class GlobalSupervision:
         defining a model element (e.g. the ECU Configuration Parameter
         Values). These are not intended as documentation but are mere
         design notes.
-    :ivar expired_supervision_cycles_tolerance: Defines the acceptable
-        amount of cycles with EXPIRED supervision status of this
-        GlobalSupervision before it is considered STOPPED.
-    :ivar local_supervision_refs: Reference to the LocalSupervisions
-        which are used to derive the status of this GlobalSupervision.
-    :ivar supervision_cycle: Defines at which cycle the
-        GlobalSupervision shall be executed.
+    :ivar alive_supervisions: Collection of AliveSupervisions in the
+        context of this GlobalSupervision.
+    :ivar deadline_supervisions: Collection of DeadlineSupervisions in
+        the context of this GlobalSupervision.
+    :ivar expired_supervision_tolerance: Defines the acceptable amount
+        of time with EXPIRED supervision status before the
+        GlobalSupervision is considered STOPPED.
+    :ivar logical_supervisions: Collection of LogicalSupervisions in the
+        context of this GlobalSupervision.
+    :ivar no_checkpoint_supervisions: Definition of No Checkpoint
+        Supervision.
+    :ivar no_supervisions: Collection of NoSupervisions in the context
+        of this GlobalSupervision.
+    :ivar supervision_modes: Collection of SupervisionModes in the
+        context of this GlobalSupervision.
+    :ivar transitions: Collection of CheckpointTransitions in the
+        context of this GlobalSupervision.
     :ivar s: Checksum calculated by the user's tool environment for an
         ArObject. May be used in an own tool environment to determine if
         an ArObject has changed. The checksum has no semantic meaning
@@ -153,28 +168,70 @@ class GlobalSupervision:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    expired_supervision_cycles_tolerance: PositiveInteger | None = field(
+    alive_supervisions: GlobalSupervision.AliveSupervisions | None = field(
         default=None,
         metadata={
-            "name": "EXPIRED-SUPERVISION-CYCLES-TOLERANCE",
+            "name": "ALIVE-SUPERVISIONS",
             "type": "Element",
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    local_supervision_refs: GlobalSupervision.LocalSupervisionRefs | None = (
+    deadline_supervisions: GlobalSupervision.DeadlineSupervisions | None = (
         field(
             default=None,
             metadata={
-                "name": "LOCAL-SUPERVISION-REFS",
+                "name": "DEADLINE-SUPERVISIONS",
                 "type": "Element",
                 "namespace": "http://autosar.org/schema/r4.0",
             },
         )
     )
-    supervision_cycle: TimeValue | None = field(
+    expired_supervision_tolerance: TimeValue | None = field(
         default=None,
         metadata={
-            "name": "SUPERVISION-CYCLE",
+            "name": "EXPIRED-SUPERVISION-TOLERANCE",
+            "type": "Element",
+            "namespace": "http://autosar.org/schema/r4.0",
+        },
+    )
+    logical_supervisions: GlobalSupervision.LogicalSupervisions | None = field(
+        default=None,
+        metadata={
+            "name": "LOGICAL-SUPERVISIONS",
+            "type": "Element",
+            "namespace": "http://autosar.org/schema/r4.0",
+        },
+    )
+    no_checkpoint_supervisions: (
+        GlobalSupervision.NoCheckpointSupervisions | None
+    ) = field(
+        default=None,
+        metadata={
+            "name": "NO-CHECKPOINT-SUPERVISIONS",
+            "type": "Element",
+            "namespace": "http://autosar.org/schema/r4.0",
+        },
+    )
+    no_supervisions: GlobalSupervision.NoSupervisions | None = field(
+        default=None,
+        metadata={
+            "name": "NO-SUPERVISIONS",
+            "type": "Element",
+            "namespace": "http://autosar.org/schema/r4.0",
+        },
+    )
+    supervision_modes: GlobalSupervision.SupervisionModes | None = field(
+        default=None,
+        metadata={
+            "name": "SUPERVISION-MODES",
+            "type": "Element",
+            "namespace": "http://autosar.org/schema/r4.0",
+        },
+    )
+    transitions: GlobalSupervision.Transitions | None = field(
+        default=None,
+        metadata={
+            "name": "TRANSITIONS",
             "type": "Element",
             "namespace": "http://autosar.org/schema/r4.0",
         },
@@ -225,23 +282,78 @@ class GlobalSupervision:
         )
 
     @dataclass(kw_only=True)
-    class LocalSupervisionRefs:
-        local_supervision_ref: list[
-            GlobalSupervision.LocalSupervisionRefs.LocalSupervisionRef
-        ] = field(
+    class AliveSupervisions:
+        alive_supervision: list[AliveSupervision] = field(
             default_factory=list,
             metadata={
-                "name": "LOCAL-SUPERVISION-REF",
+                "name": "ALIVE-SUPERVISION",
                 "type": "Element",
                 "namespace": "http://autosar.org/schema/r4.0",
             },
         )
 
-        @dataclass(kw_only=True)
-        class LocalSupervisionRef(Ref):
-            dest: LocalSupervisionSubtypesEnum = field(
-                metadata={
-                    "name": "DEST",
-                    "type": "Attribute",
-                }
-            )
+    @dataclass(kw_only=True)
+    class DeadlineSupervisions:
+        deadline_supervision: list[DeadlineSupervision] = field(
+            default_factory=list,
+            metadata={
+                "name": "DEADLINE-SUPERVISION",
+                "type": "Element",
+                "namespace": "http://autosar.org/schema/r4.0",
+            },
+        )
+
+    @dataclass(kw_only=True)
+    class LogicalSupervisions:
+        logical_supervision: list[LogicalSupervision] = field(
+            default_factory=list,
+            metadata={
+                "name": "LOGICAL-SUPERVISION",
+                "type": "Element",
+                "namespace": "http://autosar.org/schema/r4.0",
+            },
+        )
+
+    @dataclass(kw_only=True)
+    class NoCheckpointSupervisions:
+        no_checkpoint_supervision: list[NoCheckpointSupervision] = field(
+            default_factory=list,
+            metadata={
+                "name": "NO-CHECKPOINT-SUPERVISION",
+                "type": "Element",
+                "namespace": "http://autosar.org/schema/r4.0",
+            },
+        )
+
+    @dataclass(kw_only=True)
+    class NoSupervisions:
+        no_supervision: list[NoSupervision] = field(
+            default_factory=list,
+            metadata={
+                "name": "NO-SUPERVISION",
+                "type": "Element",
+                "namespace": "http://autosar.org/schema/r4.0",
+            },
+        )
+
+    @dataclass(kw_only=True)
+    class SupervisionModes:
+        supervision_mode: list[SupervisionMode] = field(
+            default_factory=list,
+            metadata={
+                "name": "SUPERVISION-MODE",
+                "type": "Element",
+                "namespace": "http://autosar.org/schema/r4.0",
+            },
+        )
+
+    @dataclass(kw_only=True)
+    class Transitions:
+        checkpoint_transition: list[CheckpointTransition] = field(
+            default_factory=list,
+            metadata={
+                "name": "CHECKPOINT-TRANSITION",
+                "type": "Element",
+                "namespace": "http://autosar.org/schema/r4.0",
+            },
+        )

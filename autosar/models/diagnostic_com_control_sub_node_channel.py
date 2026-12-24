@@ -5,6 +5,9 @@ from dataclasses import dataclass, field
 from .communication_cluster_subtypes_enum import (
     CommunicationClusterSubtypesEnum,
 )
+from .ethernet_physical_channel_subtypes_enum import (
+    EthernetPhysicalChannelSubtypesEnum,
+)
 from .positive_integer import PositiveInteger
 from .ref import Ref
 
@@ -19,11 +22,13 @@ class DiagnosticComControlSubNodeChannel:
     service "communication control".
 
     :ivar sub_node_channel_ref: This represents the affected
-        CommunicationClusters in the role subNodeChannel
+        CommunicationCluster in the role subNodeChannel
     :ivar sub_node_number: This represents the applicable subNode
         number. The value corresponds to the request message parameter
         nodeIdentificationNumber of diagnostic service
         CommunicationControl (0x28).
+    :ivar sub_node_physical_channel_ref: This represents the affected
+        sub-node EthernetPhysicalChannel.
     :ivar s: Checksum calculated by the user's tool environment for an
         ArObject. May be used in an own tool environment to determine if
         an ArObject has changed. The checksum has no semantic meaning
@@ -57,6 +62,16 @@ class DiagnosticComControlSubNodeChannel:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
+    sub_node_physical_channel_ref: (
+        DiagnosticComControlSubNodeChannel.SubNodePhysicalChannelRef | None
+    ) = field(
+        default=None,
+        metadata={
+            "name": "SUB-NODE-PHYSICAL-CHANNEL-REF",
+            "type": "Element",
+            "namespace": "http://autosar.org/schema/r4.0",
+        },
+    )
     s: str | None = field(
         default=None,
         metadata={
@@ -76,6 +91,15 @@ class DiagnosticComControlSubNodeChannel:
     @dataclass(kw_only=True)
     class SubNodeChannelRef(Ref):
         dest: CommunicationClusterSubtypesEnum = field(
+            metadata={
+                "name": "DEST",
+                "type": "Attribute",
+            }
+        )
+
+    @dataclass(kw_only=True)
+    class SubNodePhysicalChannelRef(Ref):
+        dest: EthernetPhysicalChannelSubtypesEnum = field(
             metadata={
                 "name": "DEST",
                 "type": "Attribute",

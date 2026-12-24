@@ -15,14 +15,14 @@ __NAMESPACE__ = "http://autosar.org/schema/r4.0"
 @dataclass(kw_only=True)
 class UserDefinedTransformationComSpecProps:
     """
-    The UserDefinedTransformationComSpecProps is used to specify port
-    specific configuration properties for custom transformers.
+    The [ARTechTerm{UserDefinedTransformationComSpecProps}] is used to
+    specify port specific configuration properties for custom transformers.
 
     :ivar desc: This represents a general but brief (one paragraph)
         description what the object in question is about. It is only one
         paragraph! Desc is intended to be collected into overview
         tables. This property helps a human reader to identify the
-        object in question. More elaborate documentation, (in particlar
+        object in question. More elaborate documentation, (in particular
         how the object is built or used) should go to "introduction".
     :ivar category: The category is a keyword that specializes the
         semantics of the Describable. It affects the expected existence

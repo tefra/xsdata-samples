@@ -13,7 +13,6 @@ from .blueprint_policy_not_modifiable import BlueprintPolicyNotModifiable
 from .blueprint_policy_single import BlueprintPolicySingle
 from .category_string import CategoryString
 from .client_com_spec import ClientComSpec
-from .crypto_r_port_com_spec import CryptoRPortComSpec
 from .field_sender_com_spec import FieldSenderComSpec
 from .identifier import Identifier
 from .mode_switch_receiver_com_spec import ModeSwitchReceiverComSpec
@@ -27,6 +26,7 @@ from .nv_require_com_spec import NvRequireComSpec
 from .parameter_provide_com_spec import ParameterProvideComSpec
 from .parameter_require_com_spec import ParameterRequireComSpec
 from .persistency_data_required_com_spec import PersistencyDataRequiredComSpec
+from .persistency_file_required_com_spec import PersistencyFileRequiredComSpec
 from .port_interface_subtypes_enum import PortInterfaceSubtypesEnum
 from .port_prototype_blueprint_init_value import (
     PortPrototypeBlueprintInitValue,
@@ -79,9 +79,12 @@ class PortPrototypeBlueprint:
         Values). These are not intended as documentation but are mere
         design notes.
     :ivar variation_point: This element was generated/modified due to an
-        atpVariation stereotype.
+        atpVariation stereotype. Applicable for: ARPackage.element Not
+        Applicable for:
+        DiagnosticMasterToSlaveEventMappingSet.masterToSlaveEventMapping
+        Not Applicable for: FlexrayArTpChannel.pduPool
     :ivar blueprint_policys: This role indicates whether the
-        blueprintable element will be modifiable or not motifiable.
+        blueprintable element will be modifiable or not modifiable.
     :ivar short_name_pattern: This attribute represents the pattern
         which shall be used to build the shortName of the derived
         elements. As of now it is modeled as a String.  In general it
@@ -418,14 +421,6 @@ class PortPrototypeBlueprint:
                 "namespace": "http://autosar.org/schema/r4.0",
             },
         )
-        crypto_r_port_com_spec: list[CryptoRPortComSpec] = field(
-            default_factory=list,
-            metadata={
-                "name": "CRYPTO-R-PORT-COM-SPEC",
-                "type": "Element",
-                "namespace": "http://autosar.org/schema/r4.0",
-            },
-        )
         mode_switch_receiver_com_spec: list[ModeSwitchReceiverComSpec] = field(
             default_factory=list,
             metadata={
@@ -464,6 +459,16 @@ class PortPrototypeBlueprint:
             default_factory=list,
             metadata={
                 "name": "PERSISTENCY-DATA-REQUIRED-COM-SPEC",
+                "type": "Element",
+                "namespace": "http://autosar.org/schema/r4.0",
+            },
+        )
+        persistency_file_required_com_spec: list[
+            PersistencyFileRequiredComSpec
+        ] = field(
+            default_factory=list,
+            metadata={
+                "name": "PERSISTENCY-FILE-REQUIRED-COM-SPEC",
                 "type": "Element",
                 "namespace": "http://autosar.org/schema/r4.0",
             },

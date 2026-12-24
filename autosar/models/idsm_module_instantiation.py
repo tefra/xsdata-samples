@@ -20,6 +20,7 @@ from .security_event_mapping_subtypes_enum import (
 )
 from .short_name_fragment import ShortNameFragment
 from .time_base_resource_ref_conditional import TimeBaseResourceRefConditional
+from .time_base_resource_subtypes_enum import TimeBaseResourceSubtypesEnum
 
 __NAMESPACE__ = "http://autosar.org/schema/r4.0"
 
@@ -55,7 +56,9 @@ class IdsmModuleInstantiation:
         defining a model element (e.g. the ECU Configuration Parameter
         Values). These are not intended as documentation but are mere
         design notes.
-    :ivar network_interface_ref: This association contains the network
+    :ivar ids_time_base_refs: This reference identifies the applicable
+        time base resource.
+    :ivar network_interface_refs: This association contains the network
         configuration that shall be applied to an instance of an IDS
         entity.
     :ivar time_bases: This reference identifies the applicable time base
@@ -160,12 +163,20 @@ class IdsmModuleInstantiation:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    network_interface_ref: (
-        IdsmModuleInstantiation.NetworkInterfaceRef | None
+    ids_time_base_refs: IdsmModuleInstantiation.IdsTimeBaseRefs | None = field(
+        default=None,
+        metadata={
+            "name": "IDS-TIME-BASE-REFS",
+            "type": "Element",
+            "namespace": "http://autosar.org/schema/r4.0",
+        },
+    )
+    network_interface_refs: (
+        IdsmModuleInstantiation.NetworkInterfaceRefs | None
     ) = field(
         default=None,
         metadata={
-            "name": "NETWORK-INTERFACE-REF",
+            "name": "NETWORK-INTERFACE-REFS",
             "type": "Element",
             "namespace": "http://autosar.org/schema/r4.0",
         },
@@ -234,13 +245,50 @@ class IdsmModuleInstantiation:
         )
 
     @dataclass(kw_only=True)
-    class NetworkInterfaceRef(Ref):
-        dest: PlatformModuleEthernetEndpointConfigurationSubtypesEnum = field(
+    class IdsTimeBaseRefs:
+        ids_time_base_ref: list[
+            IdsmModuleInstantiation.IdsTimeBaseRefs.IdsTimeBaseRef
+        ] = field(
+            default_factory=list,
             metadata={
-                "name": "DEST",
-                "type": "Attribute",
-            }
+                "name": "IDS-TIME-BASE-REF",
+                "type": "Element",
+                "namespace": "http://autosar.org/schema/r4.0",
+            },
         )
+
+        @dataclass(kw_only=True)
+        class IdsTimeBaseRef(Ref):
+            dest: TimeBaseResourceSubtypesEnum = field(
+                metadata={
+                    "name": "DEST",
+                    "type": "Attribute",
+                }
+            )
+
+    @dataclass(kw_only=True)
+    class NetworkInterfaceRefs:
+        network_interface_ref: list[
+            IdsmModuleInstantiation.NetworkInterfaceRefs.NetworkInterfaceRef
+        ] = field(
+            default_factory=list,
+            metadata={
+                "name": "NETWORK-INTERFACE-REF",
+                "type": "Element",
+                "namespace": "http://autosar.org/schema/r4.0",
+            },
+        )
+
+        @dataclass(kw_only=True)
+        class NetworkInterfaceRef(Ref):
+            dest: PlatformModuleEthernetEndpointConfigurationSubtypesEnum = (
+                field(
+                    metadata={
+                        "name": "DEST",
+                        "type": "Attribute",
+                    }
+                )
+            )
 
     @dataclass(kw_only=True)
     class TimeBases:

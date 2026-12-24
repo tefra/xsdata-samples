@@ -9,6 +9,7 @@ from .admin_data import (
 )
 from .boolean import Boolean
 from .category_string import CategoryString
+from .client_server_operation_com_props import ClientServerOperationComProps
 from .data_com_props import DataComProps
 from .identifier import Identifier
 from .multi_language_overview_paragraph import MultiLanguageOverviewParagraph
@@ -65,6 +66,11 @@ class CpSoftwareClusterCommunicationResource:
     :ivar com_props: This aggregation supports the further qualification
         of the enclosing CpSoftwareClusterCommunicationRecource by means
         of additional attributes depending on the nature of the
+        CpSoftwareClusterCommunicationRecource.
+    :ivar communication_resource_props: This aggregation supports the
+        further qualification of the enclosing
+        CpSoftwareClusterCommunicationRecource by means of additional
+        attributes depending on the nature of the
         CpSoftwareClusterCommunicationRecource.
     :ivar s: Checksum calculated by the user's tool environment for an
         ArObject. May be used in an own tool environment to determine if
@@ -199,6 +205,17 @@ class CpSoftwareClusterCommunicationResource:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
+    communication_resource_props: (
+        CpSoftwareClusterCommunicationResource.CommunicationResourceProps
+        | None
+    ) = field(
+        default=None,
+        metadata={
+            "name": "COMMUNICATION-RESOURCE-PROPS",
+            "type": "Element",
+            "namespace": "http://autosar.org/schema/r4.0",
+        },
+    )
     s: str | None = field(
         default=None,
         metadata={
@@ -255,4 +272,25 @@ class CpSoftwareClusterCommunicationResource:
                     "namespace": "http://autosar.org/schema/r4.0",
                 },
             )
+        )
+
+    @dataclass(kw_only=True)
+    class CommunicationResourceProps:
+        client_server_operation_com_props: (
+            ClientServerOperationComProps | None
+        ) = field(
+            default=None,
+            metadata={
+                "name": "CLIENT-SERVER-OPERATION-COM-PROPS",
+                "type": "Element",
+                "namespace": "http://autosar.org/schema/r4.0",
+            },
+        )
+        data_com_props: DataComProps | None = field(
+            default=None,
+            metadata={
+                "name": "DATA-COM-PROPS",
+                "type": "Element",
+                "namespace": "http://autosar.org/schema/r4.0",
+            },
         )

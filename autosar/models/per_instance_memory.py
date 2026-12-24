@@ -57,14 +57,18 @@ class PerInstanceMemory:
         design notes.
     :ivar init_value: Specifies initial value(s) of the
         PerInstanceMemory
-    :ivar sw_data_def_props: This represents the ability to to allocate
-        RAM at specific memory sections, for example, to support the RAM
-        Block recovery strategy by mapping to uninitialized RAM.
+    :ivar sw_data_def_props: This represents the ability to allocate RAM
+        at specific memory sections, for example, to support the RAM
+        Block recovery strategy by mapping to uninitialized RAM. This
+        aggregation contains a variation point although it is not
+        variant. Therefore, this variation point shall not exist in
+        models. See constr_2638.
     :ivar type_value: The name of the "C"-type
     :ivar type_definition: A definition of the type with the syntax of a
         'C' typedef.
     :ivar variation_point: This element was generated/modified due to an
-        atpVariation stereotype.
+        atpVariation stereotype. Applicable for:
+        SwcInternalBehavior.perInstanceMemory
     :ivar s: Checksum calculated by the user's tool environment for an
         ArObject. May be used in an own tool environment to determine if
         an ArObject has changed. The checksum has no semantic meaning

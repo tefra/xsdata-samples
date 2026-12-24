@@ -33,7 +33,8 @@ class BswSynchronousServerCallPoint:
         indicates that the call point is used only in the context of the
         referred BswDistinguishedPartitions.
     :ivar variation_point: This element was generated/modified due to an
-        atpVariation stereotype.
+        atpVariation stereotype. Applicable for:
+        BswModuleEntity.callPoint
     :ivar called_entry_ref: The entry to be called.
     :ivar called_from_within_exclusive_area_ref: This indicates that the
         call point is located at the deepest level inside one or more

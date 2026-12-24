@@ -27,7 +27,7 @@ __NAMESPACE__ = "http://autosar.org/schema/r4.0"
 @dataclass(kw_only=True)
 class DataWriteCompletedEvent:
     """
-    This event is raised if an implicit write access was successful or an
+    This event is raised when an implicit write access was successful or an
     error occurred.
 
     :ivar short_name: This specifies an identifying shortName for the
@@ -63,11 +63,15 @@ class DataWriteCompletedEvent:
         ExecutableEntityActivationReason.
     :ivar disabled_mode_irefs: Reference to the Modes that disable the
         Event.
-    :ivar start_on_event_ref: RunnableEntity starts when the
-        corresponding RTEEvent occurs.
+    :ivar start_on_event_ref: The referenced
+        [ARMetaClass{RunnableEntity}] starts when the corresponding
+        [ARMetaClass{RTEEvent}] is raised.
     :ivar variation_point: This element was generated/modified due to an
-        atpVariation stereotype.
-    :ivar event_source_ref: The variable access that triggers the event.
+        atpVariation stereotype. Applicable for:
+        SwcInternalBehavior.event
+    :ivar event_source_ref: The referenced [ARMetaClass{VariableAccess}]
+        raises this [ARTechTerm{DataWriteCompletedEvent}] when the
+        implicit write access was successful or an error occurred.
     :ivar s: Checksum calculated by the user's tool environment for an
         ArObject. May be used in an own tool environment to determine if
         an ArObject has changed. The checksum has no semantic meaning

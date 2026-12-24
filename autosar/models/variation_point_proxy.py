@@ -2,6 +2,9 @@ from __future__ import annotations
 
 from dataclasses import dataclass, field
 
+from .abstract_implementation_data_type_subtypes_enum import (
+    AbstractImplementationDataTypeSubtypesEnum,
+)
 from .admin_data import (
     AdminData,
     Annotation,
@@ -19,14 +22,14 @@ from .diagnostic_indicator_type_enum_value_variation_point import (
 from .diagnostic_test_result_update_enum_value_variation_point import (
     DiagnosticTestResultUpdateEnumValueVariationPoint,
 )
+from .diagnostic_uds_severity_enum_value_variation_point import (
+    DiagnosticUdsSeverityEnumValueVariationPoint,
+)
 from .diagnostic_wwh_obd_dtc_class_enum_value_variation_point import (
     DiagnosticWwhObdDtcClassEnumValueVariationPoint,
 )
 from .float_value_variation_point import FloatValueVariationPoint
 from .identifier import Identifier
-from .implementation_data_type_subtypes_enum import (
-    ImplementationDataTypeSubtypesEnum,
-)
 from .integer_value_variation_point import IntegerValueVariationPoint
 from .limit import Limit
 from .multi_language_overview_paragraph import MultiLanguageOverviewParagraph
@@ -290,7 +293,7 @@ class VariationPointProxy:
 
     @dataclass(kw_only=True)
     class ImplementationDataTypeRef(Ref):
-        dest: ImplementationDataTypeSubtypesEnum = field(
+        dest: AbstractImplementationDataTypeSubtypesEnum = field(
             metadata={
                 "name": "DEST",
                 "type": "Attribute",
@@ -355,6 +358,16 @@ class VariationPointProxy:
             default=None,
             metadata={
                 "name": "DIAGNOSTIC-TEST-RESULT-UPDATE-ENUM-VALUE-VARIATION-POINT",
+                "type": "Element",
+                "namespace": "http://autosar.org/schema/r4.0",
+            },
+        )
+        diagnostic_uds_severity_enum_value_variation_point: (
+            DiagnosticUdsSeverityEnumValueVariationPoint | None
+        ) = field(
+            default=None,
+            metadata={
+                "name": "DIAGNOSTIC-UDS-SEVERITY-ENUM-VALUE-VARIATION-POINT",
                 "type": "Element",
                 "namespace": "http://autosar.org/schema/r4.0",
             },

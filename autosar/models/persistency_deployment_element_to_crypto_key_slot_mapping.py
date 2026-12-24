@@ -56,7 +56,13 @@ class PersistencyDeploymentElementToCryptoKeySlotMapping:
         Values). These are not intended as documentation but are mere
         design notes.
     :ivar variation_point: This element was generated/modified due to an
-        atpVariation stereotype.
+        atpVariation stereotype. Applicable for: ARPackage.element Not
+        Applicable for:
+        DiagnosticMasterToSlaveEventMappingSet.masterToSlaveEventMapping
+        Not Applicable for: FlexrayArTpChannel.pduPool
+    :ivar crypto_algorithm_string: This attribute defines the
+        cryptographic algorithm used for hashing, encryption,
+        decryption, signature/MAC verification, or MAC generation.
     :ivar crypto_key_slot_ref: This reference represents the mapped
         CryptoKeySlot.
     :ivar key_slot_usage: This attribute defines the role of the keySlot
@@ -169,6 +175,14 @@ class PersistencyDeploymentElementToCryptoKeySlotMapping:
         default=None,
         metadata={
             "name": "VARIATION-POINT",
+            "type": "Element",
+            "namespace": "http://autosar.org/schema/r4.0",
+        },
+    )
+    crypto_algorithm_string: String | None = field(
+        default=None,
+        metadata={
+            "name": "CRYPTO-ALGORITHM-STRING",
             "type": "Element",
             "namespace": "http://autosar.org/schema/r4.0",
         },

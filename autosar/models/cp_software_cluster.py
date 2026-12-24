@@ -15,6 +15,7 @@ from .composition_sw_component_type_ref_conditional import (
 from .identifier import Identifier
 from .multi_language_overview_paragraph import MultiLanguageOverviewParagraph
 from .multilanguage_long_name import MultilanguageLongName
+from .positive_integer import PositiveInteger
 from .short_name_fragment import ShortNameFragment
 from .sw_component_prototype_assignment import SwComponentPrototypeAssignment
 
@@ -57,11 +58,14 @@ class CpSoftwareCluster:
         Values). These are not intended as documentation but are mere
         design notes.
     :ivar variation_point: This element was generated/modified due to an
-        atpVariation stereotype.
-    :ivar sw_component_assignments: This is the colllection of
-        SwComponentPrototypeAssignments The upper multiplicity of this
-        role has been increased to * due to resolving an atpVariation
-        stereotype. The previous value was -1.
+        atpVariation stereotype. Applicable for: ARPackage.element Not
+        Applicable for:
+        DiagnosticMasterToSlaveEventMappingSet.masterToSlaveEventMapping
+        Not Applicable for: FlexrayArTpChannel.pduPool
+    :ivar software_cluster_id: This attribute represents the value of
+        the id of the corresponding CP software cluster.
+    :ivar sw_component_assignments: This is the collection of
+        SwComponentPrototypeAssignments
     :ivar sw_compositions: Software Components in the context of a
         CompositionSwComponentType belonging to this CP Software
         Cluster. This reference can be used to describe the belonging
@@ -168,6 +172,14 @@ class CpSoftwareCluster:
         default=None,
         metadata={
             "name": "VARIATION-POINT",
+            "type": "Element",
+            "namespace": "http://autosar.org/schema/r4.0",
+        },
+    )
+    software_cluster_id: PositiveInteger | None = field(
+        default=None,
+        metadata={
+            "name": "SOFTWARE-CLUSTER-ID",
             "type": "Element",
             "namespace": "http://autosar.org/schema/r4.0",
         },

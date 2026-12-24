@@ -24,8 +24,15 @@ __NAMESPACE__ = "http://autosar.org/schema/r4.0"
 @dataclass(kw_only=True)
 class TraceableTable:
     """
-    This meta-class represents the ability to denote a traceable table item
-    such as requirements etc..
+    This meta-class represents a table which can be referenced in order to
+    establish requirements tracing.
+
+    It supports specific kinds of tracing such as requirements /
+    constraints. The following approach applies: *
+    [ARMetaClassRole{shortName}{Referrable}]: represents the tag for
+    tracing * [ARMetaClassRole{longName}{MultilanguageReferrable}]:
+    represents the headline * [ARMetaClassRole{category}{Identifiable}]:
+    represents the kind of the tagged table.
 
     :ivar short_name: This specifies an identifying shortName for the
         object. It needs to be unique within its context and is intended
@@ -52,11 +59,15 @@ class TraceableTable:
         defining a model element (e.g. the ECU Configuration Parameter
         Values). These are not intended as documentation but are mere
         design notes.
-    :ivar trace_refs: This assocation represents the ability to trace to
-        upstream requirements / constraints. This supports for example
-        the bottom up tracing ProjectObjectives &lt;- MainRequirements
-        &lt;- Features &lt;- RequirementSpecs &lt;- BSW/AI
-    :ivar table: This represents a table with a traceable table.
+    :ivar trace_refs: This association represents the ability to trace
+        to upstream requirements / constraints. This supports for
+        example  the bottom up tracing ProjectObjectives &lt;-
+        MainRequirements &lt;- Features &lt;- RequirementSpecs &lt;-
+        BSW/AI
+    :ivar table: This represents a table with a traceable table. This
+        aggregation contains a variation point although it is not
+        variant. Therefore, this variation point shall not exist in
+        models. See constr_2638.
     :ivar s: Checksum calculated by the user's tool environment for an
         ArObject. May be used in an own tool environment to determine if
         an ArObject has changed. The checksum has no semantic meaning

@@ -10,7 +10,6 @@ from .admin_data import (
 )
 from .boolean import Boolean
 from .category_string import CategoryString
-from .deterministic_client_subtypes_enum import DeterministicClientSubtypesEnum
 from .executable_subtypes_enum import ExecutableSubtypesEnum
 from .identifier import Identifier
 from .mode_declaration_group_prototype import ModeDeclarationGroupPrototype
@@ -33,7 +32,7 @@ __NAMESPACE__ = "http://autosar.org/schema/r4.0"
 class Process:
     """
     This meta-class provides information required to execute the referenced
-    executable.
+    [ARMetaClass{Executable}].
 
     :ivar short_name: This specifies an identifying shortName for the
         object. It needs to be unique within its context and is intended
@@ -61,16 +60,17 @@ class Process:
         Values). These are not intended as documentation but are mere
         design notes.
     :ivar variation_point: This element was generated/modified due to an
-        atpVariation stereotype.
+        atpVariation stereotype. Applicable for: ARPackage.element Not
+        Applicable for:
+        DiagnosticMasterToSlaveEventMappingSet.masterToSlaveEventMapping
+        Not Applicable for: FlexrayArTpChannel.pduPool
     :ivar design_ref: This reference represents the identification of
         the design-time representation for the Process that owns the
         reference.
-    :ivar deterministic_client_ref: This reference adds further
-        execution characteristics for deterministic clients.
-    :ivar executable_ref: Reference to executable that is executed in
+    :ivar executable_refs: Reference to executable that is executed in
         the process.
     :ivar function_cluster_affiliation: This attribute specifies which
-        functional cluster the process is affiliated with.
+        functional cluster the Process is affiliated with.
     :ivar number_of_restart_attempts: This attribute defines how often a
         process shall be restarted if the start fails.
         numberOfRestartAttempts = "0" OR Attribute not existing, start
@@ -78,10 +78,17 @@ class Process:
     :ivar pre_mapping: This attribute describes whether the executable
         is preloaded into the memory.
     :ivar process_state_machine: Set of Process States that are defined
-        for the process.
+        for the process. This attribute is used to support the modeling
+        of execution dependencies that utilize the condition of process
+        state. Please note that the process states may not be modeled
+        arbitrarily at any stage of the AUTOSAR workflow because the
+        supported states are standardized in the context of the SWS
+        Execution Management [cite{AP-SWS-ExecutionManagement}]. This
+        aggregation contains a variation point although it is not
+        variant. Therefore, this variation point shall not exist in
+        models. See constr_2638.
     :ivar security_event_refs: The reference identifies the collection
-        of SecurityEvents that can be reported by the enclosing
-        SoftwareCluster.
+        of SecurityEvents that can be reported by the Process.
     :ivar state_dependent_startup_configs: Applicable startup
         configurations.
     :ivar s: Checksum calculated by the user's tool environment for an
@@ -195,18 +202,10 @@ class Process:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    deterministic_client_ref: Process.DeterministicClientRef | None = field(
+    executable_refs: Process.ExecutableRefs | None = field(
         default=None,
         metadata={
-            "name": "DETERMINISTIC-CLIENT-REF",
-            "type": "Element",
-            "namespace": "http://autosar.org/schema/r4.0",
-        },
-    )
-    executable_ref: Process.ExecutableRef | None = field(
-        default=None,
-        metadata={
-            "name": "EXECUTABLE-REF",
+            "name": "EXECUTABLE-REFS",
             "type": "Element",
             "namespace": "http://autosar.org/schema/r4.0",
         },
@@ -316,22 +315,24 @@ class Process:
         )
 
     @dataclass(kw_only=True)
-    class DeterministicClientRef(Ref):
-        dest: DeterministicClientSubtypesEnum = field(
+    class ExecutableRefs:
+        executable_ref: list[Process.ExecutableRefs.ExecutableRef] = field(
+            default_factory=list,
             metadata={
-                "name": "DEST",
-                "type": "Attribute",
-            }
+                "name": "EXECUTABLE-REF",
+                "type": "Element",
+                "namespace": "http://autosar.org/schema/r4.0",
+            },
         )
 
-    @dataclass(kw_only=True)
-    class ExecutableRef(Ref):
-        dest: ExecutableSubtypesEnum = field(
-            metadata={
-                "name": "DEST",
-                "type": "Attribute",
-            }
-        )
+        @dataclass(kw_only=True)
+        class ExecutableRef(Ref):
+            dest: ExecutableSubtypesEnum = field(
+                metadata={
+                    "name": "DEST",
+                    "type": "Attribute",
+                }
+            )
 
     @dataclass(kw_only=True)
     class SecurityEventRefs:

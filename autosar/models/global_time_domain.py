@@ -33,7 +33,13 @@ from .network_segment_identification import NetworkSegmentIdentification
 from .pdu_triggering_ref_conditional import PduTriggeringRefConditional
 from .pdu_triggering_subtypes_enum import PduTriggeringSubtypesEnum
 from .positive_integer import PositiveInteger
+from .positive_integer_value_variation_point import (
+    PositiveIntegerValueVariationPoint,
+)
 from .ref import Ref
+from .sec_oc_secure_com_props_ref_conditional import (
+    SecOcSecureComPropsRefConditional,
+)
 from .short_name_fragment import ShortNameFragment
 from .time_value import TimeValue
 from .user_defined_global_time_master import UserDefinedGlobalTimeMaster
@@ -73,7 +79,10 @@ class GlobalTimeDomain:
         Values). These are not intended as documentation but are mere
         design notes.
     :ivar variation_point: This element was generated/modified due to an
-        atpVariation stereotype.
+        atpVariation stereotype. Applicable for: ARPackage.element Not
+        Applicable for:
+        DiagnosticMasterToSlaveEventMappingSet.masterToSlaveEventMapping
+        Not Applicable for: FlexrayArTpChannel.pduPool
     :ivar communication_cluster_refs: This represents the collection of
         CommunicationClusters that shall implement the GlobalTimeDomain
         in terms of communication of global time information.
@@ -86,9 +95,7 @@ class GlobalTimeDomain:
         This is only relevant for selected bus systems Unit:seconds
     :ivar gateways: A GlobalTimeGateway may exist in the context of a
         GlobalTimeDomain to actively update the global time information
-        as it is routed from one GlobalTimeDomain to another. The upper
-        multiplicity of this role has been increased to * due to
-        resolving an atpVariation stereotype. The previous value was -1.
+        as it is routed from one GlobalTimeDomain to another.
     :ivar global_time_correction_props: Defintion of attributes for rate
         and offset correction.
     :ivar global_time_domain_propertys: Additional properties of the
@@ -96,7 +103,9 @@ class GlobalTimeDomain:
         increased to * due to resolving an atpVariation stereotype. The
         previous value was 1.
     :ivar global_time_domain_props: Additional properties of the
-        GlobalTimeDomain
+        GlobalTimeDomain This aggregation contains a variation point
+        although it is not variant. Therefore, this variation point
+        shall not exist in models. See constr_2638.
     :ivar global_time_masters: This represents the single master of a
         GlobalTimeDomain. A GlobalTimeDomain may have no
         GlobalTimeDomain.master, e.g. when it gets its time from a GPS
@@ -114,10 +123,22 @@ class GlobalTimeDomain:
         can declare one or more other global time domains as its
         subDomains. This property was modified due to atpVariation
         (DirectedAssociationPattern).
+    :ivar icv_freshness_value_id: This attribute defines the Id of the
+        Freshness Value for the Integrity Check Value (ICV) calculation
+        and verification.
+    :ivar icv_secure_com_propss: Reference to a SecureComProps
+        definition to be used for the Integrity Check Value (ICV)
+        calculation and verification. This property was modified due to
+        atpVariation (DirectedAssociationPattern).
     :ivar master: This represents the single master of a
         GlobalTimeDomain. A GlobalTimeDomain may have no
         GlobalTimeDomain.master, e.g. when it gets its time from a GPS
-        receiver.
+        receiver. This aggregation contains a variation point although
+        it is not variant. Therefore, this variation point shall not
+        exist in models. See constr_2638.
+    :ivar max_progression_mismatch_threshold: This attribute defines the
+        maximum allowed difference between local time and fallback time
+        of the time base in seconds.
     :ivar network_segment_id: Defines the numerical identification of a
         GlobalTime sub domain.
     :ivar offset_time_domain_ref: Reference to a synchronized time
@@ -131,9 +152,7 @@ class GlobalTimeDomain:
     :ivar slaves: This represents the collections of slaves of the
         GlobalTimeDomain. A GlobalTimeDomain may have no
         GlobalTimeDomain.slaves, e.g. when it propagates its time
-        directly to sub domains. The upper multiplicity of this role has
-        been increased to * due to resolving an atpVariation stereotype.
-        The previous value was -1.
+        directly to sub domains.
     :ivar sub_domain_refs: By this means it is possible to create a
         hierarchy of subDomains where one global time domain can declare
         one or more other global time domains as its subDomains.
@@ -264,7 +283,7 @@ class GlobalTimeDomain:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    domain_id: PositiveInteger | None = field(
+    domain_id: PositiveIntegerValueVariationPoint | None = field(
         default=None,
         metadata={
             "name": "DOMAIN-ID",
@@ -352,10 +371,34 @@ class GlobalTimeDomain:
             },
         )
     )
+    icv_freshness_value_id: PositiveInteger | None = field(
+        default=None,
+        metadata={
+            "name": "ICV-FRESHNESS-VALUE-ID",
+            "type": "Element",
+            "namespace": "http://autosar.org/schema/r4.0",
+        },
+    )
+    icv_secure_com_propss: GlobalTimeDomain.IcvSecureComPropss | None = field(
+        default=None,
+        metadata={
+            "name": "ICV-SECURE-COM-PROPSS",
+            "type": "Element",
+            "namespace": "http://autosar.org/schema/r4.0",
+        },
+    )
     master: GlobalTimeDomain.Master | None = field(
         default=None,
         metadata={
             "name": "MASTER",
+            "type": "Element",
+            "namespace": "http://autosar.org/schema/r4.0",
+        },
+    )
+    max_progression_mismatch_threshold: TimeValue | None = field(
+        default=None,
+        metadata={
+            "name": "MAX-PROGRESSION-MISMATCH-THRESHOLD",
             "type": "Element",
             "namespace": "http://autosar.org/schema/r4.0",
         },
@@ -613,6 +656,19 @@ class GlobalTimeDomain:
             default_factory=list,
             metadata={
                 "name": "GLOBAL-TIME-DOMAIN-REF-CONDITIONAL",
+                "type": "Element",
+                "namespace": "http://autosar.org/schema/r4.0",
+            },
+        )
+
+    @dataclass(kw_only=True)
+    class IcvSecureComPropss:
+        sec_oc_secure_com_props_ref_conditional: list[
+            SecOcSecureComPropsRefConditional
+        ] = field(
+            default_factory=list,
+            metadata={
+                "name": "SEC-OC-SECURE-COM-PROPS-REF-CONDITIONAL",
                 "type": "Element",
                 "namespace": "http://autosar.org/schema/r4.0",
             },

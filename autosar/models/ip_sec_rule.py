@@ -94,7 +94,7 @@ class IpSecRule:
         type of IP traffic needs to be secured using IPsec and how that
         traffic is secured.
     :ivar pre_shared_key_ref: This reference identifies the applicable
-        cryptograhic key used for authentication.
+        cryptographic key used for authentication.
     :ivar priority: This attribute defines the priority of the IPSecRule
         (SPD entry). The processing of entries is based on priority,
         starting with the highest priority "0".

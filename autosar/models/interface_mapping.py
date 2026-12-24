@@ -11,7 +11,7 @@ from .admin_data import (
 from .category_string import CategoryString
 from .event_mapping import EventMapping
 from .field_mapping import FieldMapping
-from .fire_and_forget_mapping import FireAndForgetMapping
+from .fire_and_forget_method_mapping import FireAndForgetMethodMapping
 from .identifier import Identifier
 from .method_mapping import MethodMapping
 from .multi_language_overview_paragraph import MultiLanguageOverviewParagraph
@@ -53,20 +53,23 @@ class InterfaceMapping:
         defining a model element (e.g. the ECU Configuration Parameter
         Values). These are not intended as documentation but are mere
         design notes.
+    :ivar variation_point: This element was generated/modified due to an
+        atpVariation stereotype. Applicable for: ARPackage.element Not
+        Applicable for:
+        DiagnosticMasterToSlaveEventMappingSet.masterToSlaveEventMapping
+        Not Applicable for: FlexrayArTpChannel.pduPool
     :ivar event_mappings: Mapping of a VariableDataPrototype in a
         SenderReceiverInterface to an Event in a ServiceInterface.
     :ivar field_mappings: Mapping of a Field in a ServiceInterface to
         ClientServerOperations that represent the getter and setter
         methods and to a VariableDataPrototype that represents the
         notifier in the Field.
-    :ivar fire_and_forget_mappings: Mapping of a Fire&amp;Forget Method
-        that is located in a ServiceInterface to a VariableDataPrototype
-        in a SenderReceiverInterface or to a Trigger in a
-        TriggerInterface.
+    :ivar fire_and_forget_method_mappings: Mapping of a Fire&amp;Forget
+        Method that is located in a ServiceInterface to a
+        VariableDataPrototype in a SenderReceiverInterface or to a
+        Trigger in a TriggerInterface.
     :ivar method_mappings: Mapping of a ClientServerOperation in a
         ClientServerInterface to a Method in a ServiceInterface.
-    :ivar variation_point: This element was generated/modified due to an
-        atpVariation stereotype.
     :ivar s: Checksum calculated by the user's tool environment for an
         ArObject. May be used in an own tool environment to determine if
         an ArObject has changed. The checksum has no semantic meaning
@@ -162,6 +165,14 @@ class InterfaceMapping:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
+    variation_point: VariationPoint | None = field(
+        default=None,
+        metadata={
+            "name": "VARIATION-POINT",
+            "type": "Element",
+            "namespace": "http://autosar.org/schema/r4.0",
+        },
+    )
     event_mappings: InterfaceMapping.EventMappings | None = field(
         default=None,
         metadata={
@@ -178,28 +189,20 @@ class InterfaceMapping:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    fire_and_forget_mappings: InterfaceMapping.FireAndForgetMappings | None = (
-        field(
-            default=None,
-            metadata={
-                "name": "FIRE-AND-FORGET-MAPPINGS",
-                "type": "Element",
-                "namespace": "http://autosar.org/schema/r4.0",
-            },
-        )
+    fire_and_forget_method_mappings: (
+        InterfaceMapping.FireAndForgetMethodMappings | None
+    ) = field(
+        default=None,
+        metadata={
+            "name": "FIRE-AND-FORGET-METHOD-MAPPINGS",
+            "type": "Element",
+            "namespace": "http://autosar.org/schema/r4.0",
+        },
     )
     method_mappings: InterfaceMapping.MethodMappings | None = field(
         default=None,
         metadata={
             "name": "METHOD-MAPPINGS",
-            "type": "Element",
-            "namespace": "http://autosar.org/schema/r4.0",
-        },
-    )
-    variation_point: VariationPoint | None = field(
-        default=None,
-        metadata={
-            "name": "VARIATION-POINT",
             "type": "Element",
             "namespace": "http://autosar.org/schema/r4.0",
         },
@@ -272,14 +275,16 @@ class InterfaceMapping:
         )
 
     @dataclass(kw_only=True)
-    class FireAndForgetMappings:
-        fire_and_forget_mapping: list[FireAndForgetMapping] = field(
-            default_factory=list,
-            metadata={
-                "name": "FIRE-AND-FORGET-MAPPING",
-                "type": "Element",
-                "namespace": "http://autosar.org/schema/r4.0",
-            },
+    class FireAndForgetMethodMappings:
+        fire_and_forget_method_mapping: list[FireAndForgetMethodMapping] = (
+            field(
+                default_factory=list,
+                metadata={
+                    "name": "FIRE-AND-FORGET-METHOD-MAPPING",
+                    "type": "Element",
+                    "namespace": "http://autosar.org/schema/r4.0",
+                },
+            )
         )
 
     @dataclass(kw_only=True)

@@ -20,7 +20,12 @@ class EndToEndDescription:
         concrete E2E profile. The applicable values are specified in a
         semantic constraint and determine the applicable attributes of
         EndToEndDescription.
-    :ivar data_ids:
+    :ivar data_ids: This represents a unique numerical identifier. Note:
+        ID is used for protection against masquerading. The details
+        concerning the maximum number of values (this information is
+        specific for each E2E profile) applicable for this attribute are
+        controlled by a semantic constraint that depends on the category
+        of the EndToEndProtection.
     :ivar data_id_mode: There are three inclusion modes how the implicit
         two-byte Data ID is included in the one-byte CRC: * dataIDMode =
         0: Two bytes are included in the CRC (double ID configuration)
@@ -185,15 +190,6 @@ class EndToEndDescription:
 
     @dataclass(kw_only=True)
     class DataIds:
-        """
-        :ivar data_id: This represents a unique numerical identifier.
-            Note: ID is used for protection against masquerading. The
-            details concerning the maximum number of values (this
-            information is specific for each E2E profile) applicable for
-            this attribute are controlled by a semantic constraint that
-            depends on the category of the EndToEndProtection.
-        """
-
         data_id: list[PositiveInteger] = field(
             default_factory=list,
             metadata={

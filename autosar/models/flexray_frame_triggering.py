@@ -67,7 +67,8 @@ class FlexrayFrameTriggering:
     :ivar pdu_triggerings: This property was modified due to
         atpVariation (DirectedAssociationPattern).
     :ivar variation_point: This element was generated/modified due to an
-        atpVariation stereotype.
+        atpVariation stereotype. Applicable for:
+        PhysicalChannel.frameTriggering
     :ivar absolutely_scheduled_timings: Specification of a sending
         behaviour where the exact time for the frames transmission is
         guaranteed.

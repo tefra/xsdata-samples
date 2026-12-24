@@ -54,17 +54,18 @@ class BulkNvDataDescriptor:
         Values). These are not intended as documentation but are mere
         design notes.
     :ivar bulk_nv_block: This aggregation represents the actual bulk
-        NVBlock.
+        NVBlock. This aggregation contains a variation point although it
+        is not variant. Therefore, this variation point shall not exist
+        in models. See constr_2638.
     :ivar nv_block_data_mappings: Defines the mapping between the
         VariableDataPrototypes in the NvBlockComponents ports and the
         VariableDataPrototypes of the non-volatile memory. The
         aggregation of NvBlockDataMapping is subject to variability with
         the purpose to support the conditional existence of nv data
-        ports. The upper multiplicity of this role has been increased to
-        * due to resolving an atpVariation stereotype. The previous
-        value was -1.
+        ports.
     :ivar variation_point: This element was generated/modified due to an
-        atpVariation stereotype.
+        atpVariation stereotype. Applicable for:
+        NvBlockSwComponentType.bulkNvDataDescriptor
     :ivar s: Checksum calculated by the user's tool environment for an
         ArObject. May be used in an own tool environment to determine if
         an ArObject has changed. The checksum has no semantic meaning

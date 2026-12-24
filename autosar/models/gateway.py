@@ -55,18 +55,28 @@ class Gateway:
         Values). These are not intended as documentation but are mere
         design notes.
     :ivar variation_point: This element was generated/modified due to an
-        atpVariation stereotype.
+        atpVariation stereotype. Applicable for: ARPackage.element Not
+        Applicable for:
+        DiagnosticMasterToSlaveEventMappingSet.masterToSlaveEventMapping
+        Not Applicable for: FlexrayArTpChannel.pduPool
     :ivar ecu_ref: Reference to one ECU instance that implements the
         gateway.
-    :ivar frame_mappings: The upper multiplicity of this role has been
-        increased to * due to resolving an atpVariation stereotype. The
-        previous value was -1.
-    :ivar i_pdu_mappings: The upper multiplicity of this role has been
-        increased to * due to resolving an atpVariation stereotype. The
-        previous value was -1.
-    :ivar signal_mappings: The upper multiplicity of this role has been
-        increased to * due to resolving an atpVariation stereotype. The
-        previous value was -1.
+    :ivar frame_mappings: Frame Gateway: The entire source frame is
+        mapped as it is onto the target frame (what in general is only
+        possible inside of a common platform). In this case source and
+        target frame should be the identical object. atpVariation: If
+        frames are variable in clusters, the gateway frame mapping needs
+        to be variable, too.
+    :ivar i_pdu_mappings: IPdu Gateway: Arranges those IPdus that are
+        transferred by the gateway from one channel to the other in
+        pairs and defines the mapping between them. atpVariation: If
+        PDUs are variable in clusters, the gateway PDU mapping needs to
+        be variable, too.
+    :ivar signal_mappings: Signal Gateway: Arranges those signals that
+        are transferred by the gateway from one channel to the other in
+        pairs and defines the mapping between them. atpVariation: If
+        signals are variable in clusters, the gateway signal mapping
+        needs to be variable, too.
     :ivar s: Checksum calculated by the user's tool environment for an
         ArObject. May be used in an own tool environment to determine if
         an ArObject has changed. The checksum has no semantic meaning

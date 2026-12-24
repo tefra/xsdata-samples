@@ -17,6 +17,7 @@ from .identifier import Identifier
 from .mode_interface_mapping import ModeInterfaceMapping
 from .multi_language_overview_paragraph import MultiLanguageOverviewParagraph
 from .multilanguage_long_name import MultilanguageLongName
+from .service_interface_mapping import ServiceInterfaceMapping
 from .short_name_fragment import ShortNameFragment
 from .string import String
 from .trigger_interface_mapping import TriggerInterfaceMapping
@@ -30,7 +31,7 @@ __NAMESPACE__ = "http://autosar.org/schema/r4.0"
 @dataclass(kw_only=True)
 class PortInterfaceMappingSet:
     """
-    Specifies a set of (one or more) PortInterfaceMappings.
+    Specifies a set of (one or more) [ARMetaClass{PortInterfaceMapping}]s.
 
     :ivar short_name: This specifies an identifying shortName for the
         object. It needs to be unique within its context and is intended
@@ -58,9 +59,12 @@ class PortInterfaceMappingSet:
         Values). These are not intended as documentation but are mere
         design notes.
     :ivar variation_point: This element was generated/modified due to an
-        atpVariation stereotype.
+        atpVariation stereotype. Applicable for: ARPackage.element Not
+        Applicable for:
+        DiagnosticMasterToSlaveEventMappingSet.masterToSlaveEventMapping
+        Not Applicable for: FlexrayArTpChannel.pduPool
     :ivar blueprint_policys: This role indicates whether the
-        blueprintable element will be modifiable or not motifiable.
+        blueprintable element will be modifiable or not modifiable.
     :ivar short_name_pattern: This attribute represents the pattern
         which shall be used to build the shortName of the derived
         elements. As of now it is modeled as a String.  In general it
@@ -70,12 +74,12 @@ class PortInterfaceMappingSet:
         is marked as obsolete. Use the xml attribute namePattern instead
         as it applies to Identifier and CIdentifier (shortName, symbol
         etc.)
-    :ivar port_interface_mappings: Specifies one PortInterfaceMapping to
-        support the connection of Ports typed by two different
-        PortInterfaces with PortInterface elements having unequal names
-        and/or unequal semantic (resolution or range). The upper
-        multiplicity of this role has been increased to * due to
-        resolving an atpVariation stereotype. The previous value was -1.
+    :ivar port_interface_mappings: Specifies one
+        [ARTechTerm{PortInterfaceMapping}] to support the connection of
+        [ARMetaClass{PortPrototype}]s typed by two different
+        [ARMetaClass{PortInterface}]s with [ARMetaClass{PortInterface}]
+        elements having unequal names and/or unequal semantic
+        (resolution or range).
     :ivar s: Checksum calculated by the user's tool environment for an
         ArObject. May be used in an own tool environment to determine if
         an ArObject has changed. The checksum has no semantic meaning
@@ -297,6 +301,14 @@ class PortInterfaceMappingSet:
             default_factory=list,
             metadata={
                 "name": "MODE-INTERFACE-MAPPING",
+                "type": "Element",
+                "namespace": "http://autosar.org/schema/r4.0",
+            },
+        )
+        service_interface_mapping: list[ServiceInterfaceMapping] = field(
+            default_factory=list,
+            metadata={
+                "name": "SERVICE-INTERFACE-MAPPING",
                 "type": "Element",
                 "namespace": "http://autosar.org/schema/r4.0",
             },

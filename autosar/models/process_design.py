@@ -9,9 +9,6 @@ from .admin_data import (
     VariationPoint,
 )
 from .category_string import CategoryString
-from .deterministic_client_resource_needs import (
-    DeterministicClientResourceNeeds,
-)
 from .executable_subtypes_enum import ExecutableSubtypesEnum
 from .identifier import Identifier
 from .multi_language_overview_paragraph import MultiLanguageOverviewParagraph
@@ -57,11 +54,11 @@ class ProcessDesign:
         Values). These are not intended as documentation but are mere
         design notes.
     :ivar variation_point: This element was generated/modified due to an
-        atpVariation stereotype.
-    :ivar deterministic_client_resource_needss: This aggregation
-        represents the collection of applicable resource needs for the
-        design of deterministic clients.
-    :ivar executable_ref: Reference to executable that is executed in
+        atpVariation stereotype. Applicable for: ARPackage.element Not
+        Applicable for:
+        DiagnosticMasterToSlaveEventMappingSet.masterToSlaveEventMapping
+        Not Applicable for: FlexrayArTpChannel.pduPool
+    :ivar executable_refs: Reference to executable that is executed in
         the process.
     :ivar s: Checksum calculated by the user's tool environment for an
         ArObject. May be used in an own tool environment to determine if
@@ -166,20 +163,10 @@ class ProcessDesign:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    deterministic_client_resource_needss: (
-        ProcessDesign.DeterministicClientResourceNeedss | None
-    ) = field(
+    executable_refs: ProcessDesign.ExecutableRefs | None = field(
         default=None,
         metadata={
-            "name": "DETERMINISTIC-CLIENT-RESOURCE-NEEDSS",
-            "type": "Element",
-            "namespace": "http://autosar.org/schema/r4.0",
-        },
-    )
-    executable_ref: ProcessDesign.ExecutableRef | None = field(
-        default=None,
-        metadata={
-            "name": "EXECUTABLE-REF",
+            "name": "EXECUTABLE-REFS",
             "type": "Element",
             "namespace": "http://autosar.org/schema/r4.0",
         },
@@ -230,23 +217,23 @@ class ProcessDesign:
         )
 
     @dataclass(kw_only=True)
-    class DeterministicClientResourceNeedss:
-        deterministic_client_resource_needs: list[
-            DeterministicClientResourceNeeds
-        ] = field(
-            default_factory=list,
-            metadata={
-                "name": "DETERMINISTIC-CLIENT-RESOURCE-NEEDS",
-                "type": "Element",
-                "namespace": "http://autosar.org/schema/r4.0",
-            },
+    class ExecutableRefs:
+        executable_ref: list[ProcessDesign.ExecutableRefs.ExecutableRef] = (
+            field(
+                default_factory=list,
+                metadata={
+                    "name": "EXECUTABLE-REF",
+                    "type": "Element",
+                    "namespace": "http://autosar.org/schema/r4.0",
+                },
+            )
         )
 
-    @dataclass(kw_only=True)
-    class ExecutableRef(Ref):
-        dest: ExecutableSubtypesEnum = field(
-            metadata={
-                "name": "DEST",
-                "type": "Attribute",
-            }
-        )
+        @dataclass(kw_only=True)
+        class ExecutableRef(Ref):
+            dest: ExecutableSubtypesEnum = field(
+                metadata={
+                    "name": "DEST",
+                    "type": "Attribute",
+                }
+            )

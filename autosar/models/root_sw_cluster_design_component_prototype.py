@@ -49,8 +49,8 @@ class RootSwClusterDesignComponentPrototype:
         defining a model element (e.g. the ECU Configuration Parameter
         Values). These are not intended as documentation but are mere
         design notes.
-    :ivar application_type_ref: This SwComponentType acts as the Type of
-        the RootSwClusterDesignComponentPrototype.
+    :ivar application_type_tref: This SwComponentType acts as the Type
+        of the RootSwClusterDesignComponentPrototype.
     :ivar s: Checksum calculated by the user's tool environment for an
         ArObject. May be used in an own tool environment to determine if
         an ArObject has changed. The checksum has no semantic meaning
@@ -150,12 +150,12 @@ class RootSwClusterDesignComponentPrototype:
             },
         )
     )
-    application_type_ref: (
-        RootSwClusterDesignComponentPrototype.ApplicationTypeRef | None
+    application_type_tref: (
+        RootSwClusterDesignComponentPrototype.ApplicationTypeTref | None
     ) = field(
         default=None,
         metadata={
-            "name": "APPLICATION-TYPE-REF",
+            "name": "APPLICATION-TYPE-TREF",
             "type": "Element",
             "namespace": "http://autosar.org/schema/r4.0",
         },
@@ -206,7 +206,7 @@ class RootSwClusterDesignComponentPrototype:
         )
 
     @dataclass(kw_only=True)
-    class ApplicationTypeRef(Ref):
+    class ApplicationTypeTref(Ref):
         dest: SwComponentTypeSubtypesEnum = field(
             metadata={
                 "name": "DEST",

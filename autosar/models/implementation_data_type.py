@@ -59,7 +59,7 @@ class ImplementationDataType:
         Values). These are not intended as documentation but are mere
         design notes.
     :ivar blueprint_policys: This role indicates whether the
-        blueprintable element will be modifiable or not motifiable.
+        blueprintable element will be modifiable or not modifiable.
     :ivar short_name_pattern: This attribute represents the pattern
         which shall be used to build the shortName of the derived
         elements. As of now it is modeled as a String.  In general it
@@ -70,23 +70,28 @@ class ImplementationDataType:
         as it applies to Identifier and CIdentifier (shortName, symbol
         etc.)
     :ivar variation_point: This element was generated/modified due to an
-        atpVariation stereotype.
+        atpVariation stereotype. Applicable for: ARPackage.element Not
+        Applicable for:
+        DiagnosticMasterToSlaveEventMappingSet.masterToSlaveEventMapping
+        Not Applicable for: FlexrayArTpChannel.pduPool
     :ivar sw_data_def_props: The properties of this AutosarDataType.
+        This aggregation contains a variation point although it is not
+        variant. Therefore, this variation point shall not exist in
+        models. See constr_2638.
     :ivar dynamic_array_size_profile: Specifies the profile which the
         array will follow in case this data type is a variable size
         array.
     :ivar is_struct_with_optional_element: This attribute is only valid
-        if the attribute category is set to STRUCTURE. If set to True,
+        if the attribute category is set to STRUCTURE. If set to true,
         this attribute indicates that the ImplementationDataType has
         been created with the intention to define at least one element
         of the structure as optional.
     :ivar sub_elements: Specifies an element of an array, struct, or
-        union data type. The aggregation of ImplementionDataTypeElement
-        is subject to variability with the purpose to support the
-        conditional existence of elements inside a
-        ImplementationDataType representing a structure. The upper
-        multiplicity of this role has been increased to * due to
-        resolving an atpVariation stereotype. The previous value was -1.
+        union data type. The aggregation of
+        [ARMetaClass{ImplementationDataTypeElement}] is subject to
+        variability with the purpose to support the conditional
+        existence of elements inside a
+        [ARMetaClass{ImplementationDataType}] representing a structure.
     :ivar symbol_props: This represents the SymbolProps for the
         ImplementationDataType.
     :ivar type_emitter: This attribute is used to control which part of

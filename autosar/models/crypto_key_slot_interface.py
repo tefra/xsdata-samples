@@ -12,6 +12,7 @@ from .blueprint_policy_list import BlueprintPolicyList
 from .blueprint_policy_not_modifiable import BlueprintPolicyNotModifiable
 from .blueprint_policy_single import BlueprintPolicySingle
 from .boolean import Boolean
+from .boolean_value_variation_point import BooleanValueVariationPoint
 from .category_string import CategoryString
 from .crypto_key_slot_allowed_modification import (
     CryptoKeySlotAllowedModification,
@@ -37,7 +38,7 @@ __NAMESPACE__ = "http://autosar.org/schema/r4.0"
 class CryptoKeySlotInterface:
     """
     This meta-class provides the ability to define a PortInterface for
-    Crypto Key Slots.
+    '''using and modifying''' Crypto Key Slots.
 
     :ivar short_name: This specifies an identifying shortName for the
         object. It needs to be unique within its context and is intended
@@ -65,9 +66,12 @@ class CryptoKeySlotInterface:
         Values). These are not intended as documentation but are mere
         design notes.
     :ivar variation_point: This element was generated/modified due to an
-        atpVariation stereotype.
+        atpVariation stereotype. Applicable for: ARPackage.element Not
+        Applicable for:
+        DiagnosticMasterToSlaveEventMappingSet.masterToSlaveEventMapping
+        Not Applicable for: FlexrayArTpChannel.pduPool
     :ivar blueprint_policys: This role indicates whether the
-        blueprintable element will be modifiable or not motifiable.
+        blueprintable element will be modifiable or not modifiable.
     :ivar short_name_pattern: This attribute represents the pattern
         which shall be used to build the shortName of the derived
         elements. As of now it is modeled as a String.  In general it
@@ -77,14 +81,16 @@ class CryptoKeySlotInterface:
         is marked as obsolete. Use the xml attribute namePattern instead
         as it applies to Identifier and CIdentifier (shortName, symbol
         etc.)
-    :ivar is_service: This flag is set if the PortInterface is to be
-        used for communication between an * ApplicationSwComponentType
-        or * ServiceProxySwComponentType or *
-        SensorActuatorSwComponentType or *
-        ComplexDeviceDriverSwComponentType * ServiceSwComponentType *
-        EcuAbstractionSwComponentType and a ServiceSwComponentType
-        (namely an AUTOSAR Service) located on the same ECU. Otherwise
-        the flag is not set.
+    :ivar is_service: This flag is set if the
+        [ARTechTerm{PortInterface}] is to be used for communication
+        between an * [ARMetaClass{ApplicationSwComponentType}] or *
+        [ARMetaClass{ServiceProxySwComponentType}] or *
+        [ARMetaClass{SensorActuatorSwComponentType}] or *
+        [ARMetaClass{ComplexDeviceDriverSwComponentType}] *
+        [ARMetaClass{ServiceSwComponentType}] *
+        [ARMetaClass{EcuAbstractionSwComponentType}] and a
+        [ARMetaClass{ServiceSwComponentType}] (namely an AUTOSAR
+        Service) located on the same ECU. Otherwise the flag is not set.
     :ivar namespaces: This represents the SymbolProps used for the
         definition of a hierarchical namespace applicable for the
         generation of code artifacts out of the definition of a
@@ -241,7 +247,7 @@ class CryptoKeySlotInterface:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    is_service: Boolean | None = field(
+    is_service: BooleanValueVariationPoint | None = field(
         default=None,
         metadata={
             "name": "IS-SERVICE",

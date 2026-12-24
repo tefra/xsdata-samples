@@ -69,26 +69,57 @@ class SwDataDefProps:
 
     One could consider this class as a "pattern of inheritance by
     aggregation". The properties can be applied to all objects of all
-    classes in which SwDataDefProps is aggregated.
-    @RESTRICT_TO_STANDARD:CP:AP! Note that not all of the attributes or
-    associated elements are useful all of the time. Hence, the process
-    definition (e.g. expressed with an OCL or a Document Control Instance
-    MSR-DCI) has the task of implementing limitations. SwDataDefProps
-    covers various aspects: * Structure of the data element for calibration
-    use cases: is it a single value, a curve, or a map, but also the
-    recordLayouts which specify how such elements are mapped/converted to
-    the DataTypes in the programming language (or in AUTOSAR). This is
-    mainly expressed by properties like swRecordLayout and swCalprmAxisSet
-    * Implementation aspects, mainly expressed by swImplPolicy,
-    swVariableAccessImplPolicy, swAddrMethod, swPointerTagetProps,
-    baseType, implementationDataType and additionalNativeTypeQualifier *
-    Access policy for the MCD system, mainly expressed by
-    swCalibrationAccess * Semantics of the data element, mainly expressed
-    by compuMethod and/or unit, dataConstr, invalidValue * Code generation
-    policy provided by swRecordLayout @END_RESTRICT_TO_STANDARD!
+    classes in which SwDataDefProps is aggregated. '''begin restrict to CP
+    AP''' Note that not all of the attributes or associated elements are
+    useful all of the time. Hence, the process definition (e.g. expressed
+    with an OCL or a Document Control Instance MSR-DCI) has the task of
+    implementing limitations. SwDataDefProps covers various aspects: *
+    Structure of the data element for calibration use cases: is it a single
+    value, a curve, or a map, but also the recordLayouts which specify how
+    such elements are mapped/converted to the DataTypes in the programming
+    language (or in AUTOSAR). This is mainly expressed by properties like
+    swRecordLayout and swCalprmAxisSet * Implementation aspects, mainly
+    expressed by swImplPolicy, swVariableAccessImplPolicy, swAddrMethod,
+    swPointerTagetProps, baseType, implementationDataType and
+    additionalNativeTypeQualifier * Access policy for the MCD system,
+    mainly expressed by swCalibrationAccess * Semantics of the data
+    element, mainly expressed by compuMethod and/or unit, dataConstr,
+    invalidValue * Code generation policy provided by swRecordLayout '''end
+    restrict to CP AP'''.
 
     :ivar sw_data_def_props_variants: This element was
         generated/modified due to an atpVariation stereotype.
+    :ivar variation_point: This element was generated/modified due to an
+        atpVariation stereotype. Applicable for:
+        DltArgumentProps.networkRepresentation Not Applicable for:
+        AutosarDataType.swDataDefProps Not Applicable for:
+        CompositeNetworkRepresentation.networkRepresentation Not
+        Applicable for: CppImplementationDataTypeElement.swDataDefProps
+        Not Applicable for: DataPrototype.swDataDefProps Not Applicable
+        for: DataPrototypeTransformationProps.networkRepresentationProps
+        Not Applicable for: DiagnosticDataElement.swDataDefProps Not
+        Applicable for: DiagnosticEnvDataElementCondition.swDataDefProps
+        Not Applicable for:
+        DiagnosticExtendedDataRecordElement.swDataDefProps Not
+        Applicable for:
+        DiagnosticSovdPrimitiveContentElement.swDataDefProps Not
+        Applicable for: DltArgument.networkRepresentation Not Applicable
+        for: FlatInstanceDescriptor.swDataDefProps Not Applicable for:
+        ImplementationDataTypeElement.swDataDefProps Not Applicable for:
+        InstantiationDataDefProps.swDataDefProps Not Applicable for:
+        ISignal.networkRepresentationProps Not Applicable for:
+        McDataInstance.resultingProperties Not Applicable for:
+        ParameterAccess.swDataDefProps Not Applicable for:
+        PerInstanceMemory.swDataDefProps Not Applicable for:
+        ReceiverComSpec.networkRepresentation Not Applicable for:
+        SecurityEventContextDataElement.networkRepresentation Not
+        Applicable for: SenderComSpec.networkRepresentation Not
+        Applicable for:
+        SomeipDataPrototypeTransformationProps.networkRepresentation Not
+        Applicable for: SwPointerTargetProps.swDataDefProps Not
+        Applicable for: SwServiceArg.swDataDefProps Not Applicable for:
+        SwSystemconst.swDataDefProps Not Applicable for:
+        SystemSignal.physicalProps
     :ivar s: Checksum calculated by the user's tool environment for an
         ArObject. May be used in an own tool environment to determine if
         an ArObject has changed. The checksum has no semantic meaning
@@ -110,6 +141,14 @@ class SwDataDefProps:
         default=None,
         metadata={
             "name": "SW-DATA-DEF-PROPS-VARIANTS",
+            "type": "Element",
+            "namespace": "http://autosar.org/schema/r4.0",
+        },
+    )
+    variation_point: VariationPoint | None = field(
+        default=None,
+        metadata={
+            "name": "VARIATION-POINT",
             "type": "Element",
             "namespace": "http://autosar.org/schema/r4.0",
         },
@@ -157,9 +196,10 @@ class SwPointerTargetProps:
         In case of a data pointer, it shall specify the category of the
         referenced data. * In case of a function pointer, it could be
         used to denote the category of the referenced BswModuleEntry.
-        Since currently no categories for BswModuleEntry are defined it
-        will be empty.
     :ivar sw_data_def_props: The properties of the target data type.
+        This aggregation contains a variation point although it is not
+        variant. Therefore, this variation point shall not exist in
+        models. See constr_2638.
     :ivar function_pointer_signature_ref: The referenced BswModuleEntry
         serves as the signature of a function pointer definition.
         Primary use case: function pointer passed as argument to other
@@ -256,9 +296,9 @@ class SwDataDefPropsConditional:
         specified that several DataPrototypes shall be located in the
         same memory without already specifying the memory section
         itself.
-    :ivar sw_alignment: The attribute describes the intended alignment
-        of the DataPrototype. If the attribute is not defined the
-        alignment is determined by the swBaseType size and the
+    :ivar sw_alignment: The attribute describes the intended typical
+        alignment of the DataPrototype. If the attribute is not defined
+        the alignment is determined by the swBaseType size and the
         memoryAllocationKeywordPolicy of the referenced SwAddrMethod.
     :ivar base_type_ref: Base type associated with the containing data
         object.
@@ -321,7 +361,9 @@ class SwDataDefPropsConditional:
         needs to be related to the interpolation routine which needs to
         be invoked.
     :ivar invalid_value: Optional value to express invalidity of the
-        actual data element.
+        actual data element. This aggregation contains a variation point
+        although it is not variant. Therefore, this variation point
+        shall not exist in models. See constr_2638.
     :ivar mc_function: Specifies the name of a "Function" (in the sense
         of the MC system) to which this data object belongs. This
         corresponds to the Function in ASAM MCD 2MC /ASAP2 which defines

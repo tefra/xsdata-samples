@@ -7,6 +7,10 @@ __NAMESPACE__ = "http://autosar.org/schema/r4.0"
 
 class DataTypePolicyEnumSimple(StrEnum):
     """
+    :cvar DDS_SERVICE: This literal indicates that this ISignal is used
+        to transport a message as part of a service for Dds.
+    :cvar DDS_SIGNAL: This literal indicates that this ISignal is used
+        to transport a signal based signal for Dds.
     :cvar LEGACY: In case the System Description doesn't use a complete
         Software Component Description (VFB View) this value can be
         chosen. This supports the inclusion of legacy signals. The
@@ -34,6 +38,8 @@ class DataTypePolicyEnumSimple(StrEnum):
         UINT8_N over the bus.
     """
 
+    DDS_SERVICE = "DDS-SERVICE"
+    DDS_SIGNAL = "DDS-SIGNAL"
     LEGACY = "LEGACY"
     NETWORK_REPRESENTATION_FROM_COM_SPEC = (
         "NETWORK-REPRESENTATION-FROM-COM-SPEC"

@@ -24,7 +24,8 @@ class BswSchedulerNamePrefix:
     :ivar symbol: The symbol to be used as (depending on the concrete
         case) either a complete replacement or a prefix.
     :ivar variation_point: This element was generated/modified due to an
-        atpVariation stereotype.
+        atpVariation stereotype. Applicable for:
+        BswInternalBehavior.schedulerNamePrefix
     :ivar s: Checksum calculated by the user's tool environment for an
         ArObject. May be used in an own tool environment to determine if
         an ArObject has changed. The checksum has no semantic meaning

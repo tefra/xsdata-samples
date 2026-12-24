@@ -6,6 +6,7 @@ from .admin_data import (
     AdminData,
     Annotation,
     DocumentationBlock,
+    VariationPoint,
 )
 from .category_string import CategoryString
 from .client_server_operation_subtypes_enum import (
@@ -53,8 +54,28 @@ class SomeipMethodDeployment:
         defining a model element (e.g. the ECU Configuration Parameter
         Values). These are not intended as documentation but are mere
         design notes.
+    :ivar minimum_send_interval: Minimum time between two consecutive
+        transmissions of a service instance element (event, field,
+        trigger or method call). Unit: seconds
     :ivar method_ref: Reference to a method that is deployed to a
         middleware transport layer.
+    :ivar variation_point: This element was generated/modified due to an
+        atpVariation stereotype. Applicable for:
+        ServiceInterfaceDeployment.methodDeployment Not Applicable for:
+        SomeipFieldDeployment.get Not Applicable for:
+        SomeipFieldDeployment.set Not Applicable for:
+        UserDefinedFieldDeployment.get Not Applicable for:
+        UserDefinedFieldDeployment.set
+    :ivar burst_size_request: Specifies the number of segments for the
+        Method Call that shall be transmitted in a burst ignoring
+        separationTime. SeparationTime will then only be applied between
+        bursts. If not configured, SeparationTime will be applied
+        between all frames.
+    :ivar burst_size_response: Specifies the number of segments for the
+        Method Response that shall be transmitted in a burst ignoring
+        separationTime. SeparationTime will then only be applied between
+        bursts. If not configured, SeparationTime will be applied
+        between all frames.
     :ivar maximum_segment_length_request: This attribute describes the
         length in bytes of one SOME/IP segment into which the Method
         Call Message will be divided. This length field includes 8 bytes
@@ -76,6 +97,12 @@ class SomeipMethodDeployment:
     :ivar method_id: Unique Identifier within a ServiceInterface that
         identifies the Method in SOME/IP. This Identifier is sent as
         part of the Message ID in SOME/IP messages.
+    :ivar segment_reception_timeout_time_request: Timer to monitor the
+        successful reception of segments (in seconds) in SOME/IP for the
+        Method Call.
+    :ivar segment_reception_timeout_time_response: Timer to monitor the
+        successful reception of segments (in seconds) in SOME/IP for the
+        Method Response.
     :ivar separation_time_request: Sets the duration of the minimum time
         in seconds SOME/IP shall wait between the transmissions of
         segments into which the Method Call Message will be divided.
@@ -181,10 +208,42 @@ class SomeipMethodDeployment:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
+    minimum_send_interval: TimeValue | None = field(
+        default=None,
+        metadata={
+            "name": "MINIMUM-SEND-INTERVAL",
+            "type": "Element",
+            "namespace": "http://autosar.org/schema/r4.0",
+        },
+    )
     method_ref: SomeipMethodDeployment.MethodRef | None = field(
         default=None,
         metadata={
             "name": "METHOD-REF",
+            "type": "Element",
+            "namespace": "http://autosar.org/schema/r4.0",
+        },
+    )
+    variation_point: VariationPoint | None = field(
+        default=None,
+        metadata={
+            "name": "VARIATION-POINT",
+            "type": "Element",
+            "namespace": "http://autosar.org/schema/r4.0",
+        },
+    )
+    burst_size_request: PositiveInteger | None = field(
+        default=None,
+        metadata={
+            "name": "BURST-SIZE-REQUEST",
+            "type": "Element",
+            "namespace": "http://autosar.org/schema/r4.0",
+        },
+    )
+    burst_size_response: PositiveInteger | None = field(
+        default=None,
+        metadata={
+            "name": "BURST-SIZE-RESPONSE",
             "type": "Element",
             "namespace": "http://autosar.org/schema/r4.0",
         },
@@ -209,6 +268,22 @@ class SomeipMethodDeployment:
         default=None,
         metadata={
             "name": "METHOD-ID",
+            "type": "Element",
+            "namespace": "http://autosar.org/schema/r4.0",
+        },
+    )
+    segment_reception_timeout_time_request: TimeValue | None = field(
+        default=None,
+        metadata={
+            "name": "SEGMENT-RECEPTION-TIMEOUT-TIME-REQUEST",
+            "type": "Element",
+            "namespace": "http://autosar.org/schema/r4.0",
+        },
+    )
+    segment_reception_timeout_time_response: TimeValue | None = field(
+        default=None,
+        metadata={
+            "name": "SEGMENT-RECEPTION-TIMEOUT-TIME-RESPONSE",
             "type": "Element",
             "namespace": "http://autosar.org/schema/r4.0",
         },

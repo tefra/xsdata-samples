@@ -3,7 +3,9 @@ from __future__ import annotations
 from dataclasses import dataclass, field
 
 from .integer import Integer
+from .lin_configurable_frame import LinConfigurableFrame
 from .lin_error_response import LinErrorResponse
+from .lin_ordered_configurable_frame import LinOrderedConfigurableFrame
 from .lin_slave_config_ident import LinSlaveConfigIdent
 from .lin_slave_subtypes_enum import LinSlaveSubtypesEnum
 from .positive_integer import PositiveInteger
@@ -32,8 +34,14 @@ class LinSlaveConfig:
     :ivar ident: This adds the ability to become referrable to
         LinSlaveConfig.
     :ivar initial_nad: Initial NAD of the LIN slave.
+    :ivar lin_configurable_frames: List of all frames that are processed
+        by the slave node
     :ivar lin_error_response: Each slave node shall publish one response
         error in one of its transmitted unconditional frames.
+    :ivar lin_ordered_configurable_frames: List of all frames
+        (unconditional frames, event-triggered frames and sporadic
+        frames) processed by the slave node. This element is necessary
+        for the LIN 2.1 Assign-Frame-PID-Range command.
     :ivar lin_slave_ecu_ref: Reference to the LinSlaveEcu.
     :ivar protocol_version: Version specifier for a communication
         protocol. Protocol version of the LinMaster and the LinSlaves
@@ -87,10 +95,30 @@ class LinSlaveConfig:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
+    lin_configurable_frames: LinSlaveConfig.LinConfigurableFrames | None = (
+        field(
+            default=None,
+            metadata={
+                "name": "LIN-CONFIGURABLE-FRAMES",
+                "type": "Element",
+                "namespace": "http://autosar.org/schema/r4.0",
+            },
+        )
+    )
     lin_error_response: LinErrorResponse | None = field(
         default=None,
         metadata={
             "name": "LIN-ERROR-RESPONSE",
+            "type": "Element",
+            "namespace": "http://autosar.org/schema/r4.0",
+        },
+    )
+    lin_ordered_configurable_frames: (
+        LinSlaveConfig.LinOrderedConfigurableFrames | None
+    ) = field(
+        default=None,
+        metadata={
+            "name": "LIN-ORDERED-CONFIGURABLE-FRAMES",
             "type": "Element",
             "namespace": "http://autosar.org/schema/r4.0",
         },
@@ -142,6 +170,30 @@ class LinSlaveConfig:
             "pattern": r"([0-9]{4}-[0-9]{2}-[0-9]{2})(T[0-9]{2}:[0-9]{2}:[0-9]{2}(Z|([+\-][0-9]{2}:[0-9]{2})))?",
         },
     )
+
+    @dataclass(kw_only=True)
+    class LinConfigurableFrames:
+        lin_configurable_frame: list[LinConfigurableFrame] = field(
+            default_factory=list,
+            metadata={
+                "name": "LIN-CONFIGURABLE-FRAME",
+                "type": "Element",
+                "namespace": "http://autosar.org/schema/r4.0",
+            },
+        )
+
+    @dataclass(kw_only=True)
+    class LinOrderedConfigurableFrames:
+        lin_ordered_configurable_frame: list[LinOrderedConfigurableFrame] = (
+            field(
+                default_factory=list,
+                metadata={
+                    "name": "LIN-ORDERED-CONFIGURABLE-FRAME",
+                    "type": "Element",
+                    "namespace": "http://autosar.org/schema/r4.0",
+                },
+            )
+        )
 
     @dataclass(kw_only=True)
     class LinSlaveEcuRef(Ref):

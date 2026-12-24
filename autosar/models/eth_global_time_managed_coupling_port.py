@@ -4,6 +4,7 @@ from dataclasses import dataclass, field
 
 from .boolean import Boolean
 from .coupling_port_subtypes_enum import CouplingPortSubtypesEnum
+from .global_time_port_role_enum import GlobalTimePortRoleEnum
 from .ref import Ref
 from .time_value import TimeValue
 
@@ -18,6 +19,10 @@ class EthGlobalTimeManagedCouplingPort:
 
     :ivar coupling_port_ref: Defines which CouplingPort is managed by
         this EthGlobalTimeManagedCouplingPort.
+    :ivar global_time_port_role: This attribute defines the port
+        behavior.
+    :ivar global_time_tx_period: This attribute defines the TX period in
+        seconds
     :ivar pdelay_latency_threshold: Threshold for calculated Pdelay. If
         a measured Pdelay exceeds pdelayLatencyThreshold, the measured
         Pdelay value is discarded.
@@ -51,6 +56,22 @@ class EthGlobalTimeManagedCouplingPort:
         default=None,
         metadata={
             "name": "COUPLING-PORT-REF",
+            "type": "Element",
+            "namespace": "http://autosar.org/schema/r4.0",
+        },
+    )
+    global_time_port_role: GlobalTimePortRoleEnum | None = field(
+        default=None,
+        metadata={
+            "name": "GLOBAL-TIME-PORT-ROLE",
+            "type": "Element",
+            "namespace": "http://autosar.org/schema/r4.0",
+        },
+    )
+    global_time_tx_period: TimeValue | None = field(
+        default=None,
+        metadata={
+            "name": "GLOBAL-TIME-TX-PERIOD",
             "type": "Element",
             "namespace": "http://autosar.org/schema/r4.0",
         },

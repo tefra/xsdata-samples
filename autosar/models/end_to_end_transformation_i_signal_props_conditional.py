@@ -9,6 +9,9 @@ from .data_prototype_transformation_props import (
 )
 from .positive_integer import PositiveInteger
 from .ref import Ref
+from .transformation_i_signal_props_ident import (
+    TransformationISignalPropsIdent,
+)
 from .transformation_technology_subtypes_enum import (
     TransformationTechnologySubtypesEnum,
 )
@@ -27,10 +30,18 @@ class EndToEndTransformationISignalPropsConditional:
         the responsibility of the application.
     :ivar data_prototype_transformation_propss: Fine granular modeling
         of TransfromationProps on the level of DataPrototypes.
+    :ivar ident: This adds the ability to add a shortName to
+        TransformationISignalProps. Please note that the short-name
+        needs to be provided if the splitable mechanism is used.
     :ivar transformer_ref: Reference to the TransformationTechnology
         description that contains transformer specific and ISignal
         independent configuration properties.
-    :ivar data_ids:
+    :ivar data_ids: This represents a unique numerical identifier. Note:
+        ID is used for protection against masquerading. The details
+        concerning the maximum number of values (this information is
+        specific for each E2E profile) applicable for this attribute are
+        controlled by a semantic constraint that depends on the category
+        of the EndToEndProtection.
     :ivar data_length: Length of payload and E2E header in bits.
     :ivar max_data_length: Maximum length of payload and E2E header in
         bits.
@@ -76,6 +87,14 @@ class EndToEndTransformationISignalPropsConditional:
         default=None,
         metadata={
             "name": "DATA-PROTOTYPE-TRANSFORMATION-PROPSS",
+            "type": "Element",
+            "namespace": "http://autosar.org/schema/r4.0",
+        },
+    )
+    ident: TransformationISignalPropsIdent | None = field(
+        default=None,
+        metadata={
+            "name": "IDENT",
             "type": "Element",
             "namespace": "http://autosar.org/schema/r4.0",
         },
@@ -180,15 +199,6 @@ class EndToEndTransformationISignalPropsConditional:
 
     @dataclass(kw_only=True)
     class DataIds:
-        """
-        :ivar data_id: This represents a unique numerical identifier.
-            Note: ID is used for protection against masquerading. The
-            details concerning the maximum number of values (this
-            information is specific for each E2E profile) applicable for
-            this attribute are controlled by a semantic constraint that
-            depends on the category of the EndToEndProtection.
-        """
-
         data_id: list[PositiveInteger] = field(
             default_factory=list,
             metadata={

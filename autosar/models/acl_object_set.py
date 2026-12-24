@@ -65,9 +65,12 @@ class AclObjectSet:
         Values). These are not intended as documentation but are mere
         design notes.
     :ivar variation_point: This element was generated/modified due to an
-        atpVariation stereotype.
+        atpVariation stereotype. Applicable for: ARPackage.element Not
+        Applicable for:
+        DiagnosticMasterToSlaveEventMappingSet.masterToSlaveEventMapping
+        Not Applicable for: FlexrayArTpChannel.pduPool
     :ivar blueprint_policys: This role indicates whether the
-        blueprintable element will be modifiable or not motifiable.
+        blueprintable element will be modifiable or not modifiable.
     :ivar short_name_pattern: This attribute represents the pattern
         which shall be used to build the shortName of the derived
         elements. As of now it is modeled as a String.  In general it
@@ -77,7 +80,8 @@ class AclObjectSet:
         is marked as obsolete. Use the xml attribute namePattern instead
         as it applies to Identifier and CIdentifier (shortName, symbol
         etc.)
-    :ivar acl_object_classs:
+    :ivar acl_object_classs: This specifies that the considered objects
+        as instances of the denoted meta class.
     :ivar acl_scope: this indicates the scope of the referenced objects.
     :ivar collection_ref: This indicates that the relevant objects are
         specified via a collection.
@@ -362,11 +366,6 @@ class AclObjectSet:
 
     @dataclass(kw_only=True)
     class AclObjectClasss:
-        """
-        :ivar acl_object_class: This specifies that the considered
-            objects as instances of the denoted meta class.
-        """
-
         acl_object_class: list[ReferrableSubtypesEnum] = field(
             default_factory=list,
             metadata={

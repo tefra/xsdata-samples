@@ -27,7 +27,8 @@ class SwcToEcuMappingConstraint:
     :ivar introduction: This represents introductory documentation about
         the mapping constraint.
     :ivar variation_point: This element was generated/modified due to an
-        atpVariation stereotype.
+        atpVariation stereotype. Applicable for:
+        SystemMapping.mappingConstraint
     :ivar component_iref: Reference to SwComponentPrototypes for which
         the dedicated or exclusive mapping is defined.
     :ivar ecu_instance_refs: If the dedicated mapping is described, the

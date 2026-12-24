@@ -18,7 +18,7 @@ class TlsPskIdentity:
     key.
 
     :ivar pre_shared_key_ref: This reference identifies the applicable
-        cryptograhic key.
+        cryptographic key.
     :ivar psk_identity: This attribute provides the key identification.
     :ivar psk_identity_hint: This attribute provides the identity hint
         for a pre-shared key.

@@ -59,7 +59,8 @@ class RoughEstimateHeapUsage:
     :ivar software_context: Contains details about the software context
         this heap usage is provided for.
     :ivar variation_point: This element was generated/modified due to an
-        atpVariation stereotype.
+        atpVariation stereotype. Applicable for:
+        ResourceConsumption.heapUsage
     :ivar memory_consumption: Rough estimate of the heap usage. Unit:
         byte.
     :ivar s: Checksum calculated by the user's tool environment for an

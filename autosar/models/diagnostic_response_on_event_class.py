@@ -8,6 +8,7 @@ from .admin_data import (
     DocumentationBlock,
     VariationPoint,
 )
+from .boolean import Boolean
 from .category_string import CategoryString
 from .diagnostic_access_permission_subtypes_enum import (
     DiagnosticAccessPermissionSubtypesEnum,
@@ -15,9 +16,13 @@ from .diagnostic_access_permission_subtypes_enum import (
 from .diagnostic_access_permission_validity_enum import (
     DiagnosticAccessPermissionValidityEnum,
 )
+from .diagnostic_store_event_support_enum import (
+    DiagnosticStoreEventSupportEnum,
+)
 from .identifier import Identifier
 from .multi_language_overview_paragraph import MultiLanguageOverviewParagraph
 from .multilanguage_long_name import MultilanguageLongName
+from .positive_integer import PositiveInteger
 from .ref import Ref
 from .short_name_fragment import ShortNameFragment
 from .time_value import TimeValue
@@ -28,7 +33,7 @@ __NAMESPACE__ = "http://autosar.org/schema/r4.0"
 @dataclass(kw_only=True)
 class DiagnosticResponseOnEventClass:
     """
-    This represents the ability to define common properties for alle
+    This represents the ability to define common properties for all
     instances of the "Response on Event" diagnostic service.
 
     :ivar short_name: This specifies an identifying shortName for the
@@ -57,7 +62,10 @@ class DiagnosticResponseOnEventClass:
         Values). These are not intended as documentation but are mere
         design notes.
     :ivar variation_point: This element was generated/modified due to an
-        atpVariation stereotype.
+        atpVariation stereotype. Applicable for: ARPackage.element Not
+        Applicable for:
+        DiagnosticMasterToSlaveEventMappingSet.masterToSlaveEventMapping
+        Not Applicable for: FlexrayArTpChannel.pduPool
     :ivar access_permission_ref: This represents the collection of
         DiagnosticAccessPermissions that allow for the execution of the
         referencing DiagnosticServiceClass.
@@ -65,6 +73,27 @@ class DiagnosticResponseOnEventClass:
         clarifying the validity of the accessPermission reference.
     :ivar inter_message_time: Provide the minimum time in seconds
         between two consecutive  transmissions of an ROE event.
+    :ivar max_num_change_of_data_identfier_events: The maximum number of
+        events that can be simultaneously configured with sub function
+        onChangeOfDataIdentifier.
+    :ivar max_num_comparision_of_value_events: The maximum number of
+        events that can be simultaneously configured with sub function
+        onComparisonOfValues.
+    :ivar max_number_of_stored_dtc_status_changed_events: The maximum
+        number of DTCs that can be stored as DTCs with change status
+        within one ResponseOnEventSchedulerRate interval.
+    :ivar max_supported_did_length: The maximum number of measurable
+        data bytes allowed for each DID that is used for comparison or
+        data change.
+    :ivar response_on_event_scheduler_rate: The call rate of the
+        periodic scheduler to compare the values of the DataIdentifier
+        (DID) or to detect DTC status changes.
+    :ivar store_event_enabled: Specifies if the storeEvent functionality
+        of the ResponseOnEvent diagnostic service shall be supported or
+        not. If set to true, the storeEvent functionality is available.
+        If set to false the storeEvent functionality is not available.
+    :ivar store_event_support: Defines how a specific event shall be
+        handled.
     :ivar s: Checksum calculated by the user's tool environment for an
         ArObject. May be used in an own tool environment to determine if
         an ArObject has changed. The checksum has no semantic meaning
@@ -194,6 +223,64 @@ class DiagnosticResponseOnEventClass:
         default=None,
         metadata={
             "name": "INTER-MESSAGE-TIME",
+            "type": "Element",
+            "namespace": "http://autosar.org/schema/r4.0",
+        },
+    )
+    max_num_change_of_data_identfier_events: PositiveInteger | None = field(
+        default=None,
+        metadata={
+            "name": "MAX-NUM-CHANGE-OF-DATA-IDENTFIER-EVENTS",
+            "type": "Element",
+            "namespace": "http://autosar.org/schema/r4.0",
+        },
+    )
+    max_num_comparision_of_value_events: PositiveInteger | None = field(
+        default=None,
+        metadata={
+            "name": "MAX-NUM-COMPARISION-OF-VALUE-EVENTS",
+            "type": "Element",
+            "namespace": "http://autosar.org/schema/r4.0",
+        },
+    )
+    max_number_of_stored_dtc_status_changed_events: PositiveInteger | None = (
+        field(
+            default=None,
+            metadata={
+                "name": "MAX-NUMBER-OF-STORED-DTC-STATUS-CHANGED-EVENTS",
+                "type": "Element",
+                "namespace": "http://autosar.org/schema/r4.0",
+            },
+        )
+    )
+    max_supported_did_length: PositiveInteger | None = field(
+        default=None,
+        metadata={
+            "name": "MAX-SUPPORTED-DID-LENGTH",
+            "type": "Element",
+            "namespace": "http://autosar.org/schema/r4.0",
+        },
+    )
+    response_on_event_scheduler_rate: TimeValue | None = field(
+        default=None,
+        metadata={
+            "name": "RESPONSE-ON-EVENT-SCHEDULER-RATE",
+            "type": "Element",
+            "namespace": "http://autosar.org/schema/r4.0",
+        },
+    )
+    store_event_enabled: Boolean | None = field(
+        default=None,
+        metadata={
+            "name": "STORE-EVENT-ENABLED",
+            "type": "Element",
+            "namespace": "http://autosar.org/schema/r4.0",
+        },
+    )
+    store_event_support: DiagnosticStoreEventSupportEnum | None = field(
+        default=None,
+        metadata={
+            "name": "STORE-EVENT-SUPPORT",
             "type": "Element",
             "namespace": "http://autosar.org/schema/r4.0",
         },

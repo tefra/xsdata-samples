@@ -37,7 +37,7 @@ __NAMESPACE__ = "http://autosar.org/schema/r4.0"
 @dataclass(kw_only=True)
 class NvBlockDescriptor:
     """
-    Specifies the properties of exactly on NVRAM Block.
+    Specifies the properties of exactly one NVRAM Block.
 
     :ivar short_name: This specifies an identifying shortName for the
         object. It needs to be unique within its context and is intended
@@ -71,11 +71,9 @@ class NvBlockDescriptor:
         RTE for each individual kind of notification defined by the
         "role". The aggregation of RoleBasedPortAssignment is subject to
         variability with the purpose to support the conditional
-        existence of ports. The upper multiplicity of this role has been
-        increased to * due to resolving an atpVariation stereotype. The
-        previous value was -1.
+        existence of ports.
     :ivar constant_value_mapping_refs: Reference to the
-        ConstanSpecificationMapping to be applied for the particular
+        ConstantSpecificationMapping to be applied for the particular
         NVRAM Block
     :ivar data_type_mapping_refs: Reference to the DataTypeMapping to be
         applied for the particular NVRAM Block.
@@ -85,21 +83,15 @@ class NvBlockDescriptor:
         NvBlockSwComponentType. The aggregation of
         InstantiationDataDefProps is subject to variability with the
         purpose to support the conditional existence of ports, component
-        internal memory objects and those attributes. The upper
-        multiplicity of this role has been increased to * due to
-        resolving an atpVariation stereotype. The previous value was -1.
+        internal memory objects and those attributes.
     :ivar mode_switch_event_triggered_activitys: This represents the
         collection of ModeSwitchEventTriggeredActivities related to the
-        enclosing NvBlockDescriptor. The upper multiplicity of this role
-        has been increased to * due to resolving an atpVariation
-        stereotype. The previous value was -1.
+        enclosing NvBlockDescriptor.
     :ivar nv_block_data_mappings: Defines the mapping between the
         VariableDataPrototypes in the NvBlockComponents ports and the
         VariableDataPrototypes of the RAM Block. The aggregation of
         NvBlockDataMapping is subject to variability with the purpose to
-        support the conditional existence of nv data ports. The upper
-        multiplicity of this role has been increased to * due to
-        resolving an atpVariation stereotype. The previous value was -1.
+        support the conditional existence of nv data ports.
     :ivar nv_block_needs: Specifies the abstract needs on the
         configuration of the NVRAM Manager for the single NVRAM Block
         described by this NvBlockDescriptor. In addition, it may define
@@ -109,19 +101,32 @@ class NvBlockDescriptor:
         aggregation because the RTE will allocate just one block anyway.
         In a different context, however, they do make sense.
     :ivar ram_block: Defines the RAM Block of the NVRAM Block provided
-        by NvBlockSwComponentType.
+        by NvBlockSwComponentType. This aggregation contains a variation
+        point although it is not variant. Therefore, this variation
+        point shall not exist in models. See constr_2638.
     :ivar rom_block: Defines the ROM Block of the NVRAM Block provided
-        by NvBlockSwComponentType.
+        by NvBlockSwComponentType. This aggregation contains a variation
+        point although it is not variant. Therefore, this variation
+        point shall not exist in models. See constr_2638.
     :ivar support_dirty_flag: Specifies whether calling of NvM functions
         for writing and/or status control of potentially modified RAM
         Blocks to NV memory shall be controlled by the RTE.
     :ivar timing_event_ref: this reference can be taken to identify the
         TimingEvent to be used by the RTE for implementing a cyclic
         writing strategy for this block
+    :ivar writing_strategys: This attribute allows for assigning a
+        specific writing strategy for an incoming AutosarDataPrototype.
+        This aggregation contains a variation point although it is not
+        variant. Therefore, this variation point shall not exist in
+        models. See constr_2638.
     :ivar writing_strategy_role: This attribute allows for assigning a
         specific writing strategy for an incoming AutosarDataPrototype.
+        This aggregation contains a variation point although it is not
+        variant. Therefore, this variation point shall not exist in
+        models. See constr_2638.
     :ivar variation_point: This element was generated/modified due to an
-        atpVariation stereotype.
+        atpVariation stereotype. Applicable for:
+        NvBlockSwComponentType.nvBlockDescriptor
     :ivar s: Checksum calculated by the user's tool environment for an
         ArObject. May be used in an own tool environment to determine if
         an ArObject has changed. The checksum has no semantic meaning
@@ -315,6 +320,14 @@ class NvBlockDescriptor:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
+    writing_strategys: NvBlockDescriptor.WritingStrategys | None = field(
+        default=None,
+        metadata={
+            "name": "WRITING-STRATEGYS",
+            "type": "Element",
+            "namespace": "http://autosar.org/schema/r4.0",
+        },
+    )
     writing_strategy_role: RoleBasedDataAssignment | None = field(
         default=None,
         metadata={
@@ -473,4 +486,15 @@ class NvBlockDescriptor:
                 "name": "DEST",
                 "type": "Attribute",
             }
+        )
+
+    @dataclass(kw_only=True)
+    class WritingStrategys:
+        role_based_data_assignment: list[RoleBasedDataAssignment] = field(
+            default_factory=list,
+            metadata={
+                "name": "ROLE-BASED-DATA-ASSIGNMENT",
+                "type": "Element",
+                "namespace": "http://autosar.org/schema/r4.0",
+            },
         )

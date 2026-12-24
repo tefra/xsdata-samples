@@ -19,7 +19,8 @@ class SwComponentPrototypeAssignment:
         describe the belonging SWCs if the CP Software Cluster is
         described in the context of a System,
     :ivar variation_point: This element was generated/modified due to an
-        atpVariation stereotype.
+        atpVariation stereotype. Applicable for:
+        CpSoftwareCluster.swComponentAssignment
     :ivar s: Checksum calculated by the user's tool environment for an
         ArObject. May be used in an own tool environment to determine if
         an ArObject has changed. The checksum has no semantic meaning

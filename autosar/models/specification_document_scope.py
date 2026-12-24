@@ -64,7 +64,7 @@ class SpecificationDocumentScope:
     :ivar custom_documentation_ref: reference to a custom defined
         specification.
     :ivar document_element_scopes: An element with a name or ID that is
-        specified in the Spcification Document.
+        specified in the Specification Document.
     :ivar s: Checksum calculated by the user's tool environment for an
         ArObject. May be used in an own tool environment to determine if
         an ArObject has changed. The checksum has no semantic meaning

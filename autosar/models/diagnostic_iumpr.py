@@ -10,6 +10,7 @@ from .admin_data import (
 )
 from .category_string import CategoryString
 from .diagnostic_event_subtypes_enum import DiagnosticEventSubtypesEnum
+from .diagnostic_iumpr_kind_enum import DiagnosticIumprKindEnum
 from .identifier import Identifier
 from .multi_language_overview_paragraph import MultiLanguageOverviewParagraph
 from .multilanguage_long_name import MultilanguageLongName
@@ -22,7 +23,7 @@ __NAMESPACE__ = "http://autosar.org/schema/r4.0"
 @dataclass(kw_only=True)
 class DiagnosticIumpr:
     """
-    This meta-class represents he ability to model the in-us monitor
+    This meta-class represents the ability to model the in-use monitor
     performance ratio.
 
     The latter computes to the number of times a fault could have been
@@ -55,9 +56,14 @@ class DiagnosticIumpr:
         Values). These are not intended as documentation but are mere
         design notes.
     :ivar variation_point: This element was generated/modified due to an
-        atpVariation stereotype.
+        atpVariation stereotype. Applicable for: ARPackage.element Not
+        Applicable for:
+        DiagnosticMasterToSlaveEventMappingSet.masterToSlaveEventMapping
+        Not Applicable for: FlexrayArTpChannel.pduPool
     :ivar event_ref: This reference represents the DiagnosticEvent that
-        corresoponds to the IUMPR computation.
+        corresponds to the IUMPR computation.
+    :ivar ratio_kind: This attribute controls the behavior of how the
+        ratio is calculated.
     :ivar s: Checksum calculated by the user's tool environment for an
         ArObject. May be used in an own tool environment to determine if
         an ArObject has changed. The checksum has no semantic meaning
@@ -165,6 +171,14 @@ class DiagnosticIumpr:
         default=None,
         metadata={
             "name": "EVENT-REF",
+            "type": "Element",
+            "namespace": "http://autosar.org/schema/r4.0",
+        },
+    )
+    ratio_kind: DiagnosticIumprKindEnum | None = field(
+        default=None,
+        metadata={
+            "name": "RATIO-KIND",
             "type": "Element",
             "namespace": "http://autosar.org/schema/r4.0",
         },

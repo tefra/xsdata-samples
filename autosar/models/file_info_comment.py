@@ -15,7 +15,9 @@ class FileInfoComment:
 
     :ivar sdgs: This property allows to keep special data which is not
         represented by the standard model. It can be utilized to keep
-        e.g. tool specific data.
+        e.g. tool specific data. This aggregation contains a variation
+        point although it is not variant. Therefore, this variation
+        point shall not exist in models. See constr_2638.
     :ivar s: Checksum calculated by the user's tool environment for an
         ArObject. May be used in an own tool environment to determine if
         an ArObject has changed. The checksum has no semantic meaning

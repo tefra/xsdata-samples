@@ -50,7 +50,18 @@ class E2EProfileCompatibilityProps:
         Values). These are not intended as documentation but are mere
         design notes.
     :ivar variation_point: This element was generated/modified due to an
-        atpVariation stereotype.
+        atpVariation stereotype. Applicable for: ARPackage.element Not
+        Applicable for:
+        DiagnosticMasterToSlaveEventMappingSet.masterToSlaveEventMapping
+        Not Applicable for: FlexrayArTpChannel.pduPool
+    :ivar combined_no_data_init_count: E2E State machine behavior
+        concerning counting of detected counter errors and missing
+        messages in states NODATA and INIT * value = 0 (false) or not
+        defined: counting of detected counter errors and missing
+        messages in states NODATA and INIT are counted per state
+        separated (Autosar R23-11 or former behavior) * value = 1
+        (true): counting of detected counter errors and missing messages
+        in states NODATA and INIT are counted in total
     :ivar transit_to_invalid_extended: E2E State machine behavior
         concerning transition from NODATA/INIT to INVALID value=0
         (false): no direct transition from NODATA to INVALID, no
@@ -160,6 +171,14 @@ class E2EProfileCompatibilityProps:
         default=None,
         metadata={
             "name": "VARIATION-POINT",
+            "type": "Element",
+            "namespace": "http://autosar.org/schema/r4.0",
+        },
+    )
+    combined_no_data_init_count: Boolean | None = field(
+        default=None,
+        metadata={
+            "name": "COMBINED-NO-DATA-INIT-COUNT",
             "type": "Element",
             "namespace": "http://autosar.org/schema/r4.0",
         },

@@ -39,7 +39,9 @@ class NvBlockDataMapping:
         a PRPortPrototype of the NvBlockSwComponentType providing write
         and read access to the RAM Block.
     :ivar variation_point: This element was generated/modified due to an
-        atpVariation stereotype.
+        atpVariation stereotype. Applicable for:
+        BulkNvDataDescriptor.nvBlockDataMapping Applicable for:
+        NvBlockDescriptor.nvBlockDataMapping
     :ivar s: Checksum calculated by the user's tool environment for an
         ArObject. May be used in an own tool environment to determine if
         an ArObject has changed. The checksum has no semantic meaning

@@ -54,7 +54,10 @@ class ComSecOcToCryptoKeySlotMapping:
         Values). These are not intended as documentation but are mere
         design notes.
     :ivar variation_point: This element was generated/modified due to an
-        atpVariation stereotype.
+        atpVariation stereotype. Applicable for: ARPackage.element Not
+        Applicable for:
+        DiagnosticMasterToSlaveEventMappingSet.masterToSlaveEventMapping
+        Not Applicable for: FlexrayArTpChannel.pduPool
     :ivar crypto_key_slot_ref: Reference to the CryptoKeySlot in the
         Crypto Stack.
     :ivar service_element_secure_com_config_ref: Reference to the

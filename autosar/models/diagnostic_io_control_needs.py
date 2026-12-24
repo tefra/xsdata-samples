@@ -59,7 +59,10 @@ class DiagnosticIoControlNeeds:
         defining a model element (e.g. the ECU Configuration Parameter
         Values). These are not intended as documentation but are mere
         design notes.
-    :ivar audiences:
+    :ivar audiences: This specifies the intended audience for the
+        diagnostic object. Note that this is not only for the
+        documentation but also subsequent audience specific
+        implementation.
     :ivar diag_requirement: This denotes the requirement identifier to
         which the object can be linked to. Note that with the
         implementation of a generic tracing concept in AUTOSAR this
@@ -76,13 +79,13 @@ class DiagnosticIoControlNeeds:
         a function developer has received a particular requirement from
         the OEM or from a standardization body.
     :ivar freeze_current_state_supported: This attribute determines, if
-        the referenced port  supports temporary freezing of  I/O value.
+        the referenced port supports temporary freezing of I/O value.
     :ivar reset_to_default_supported: This represents a flag for the
         existence of the ResetToDefault operation in the service
         interface.
     :ivar short_term_adjustment_supported: This attribute determines, if
-        the referenced port  supports temporarily setting  of  I/O value
-        to a specific value provided by the diagnostic tester.
+        the referenced port supports temporarily setting of I/O value to
+        a specific value provided by the diagnostic tester.
     :ivar s: Checksum calculated by the user's tool environment for an
         ArObject. May be used in an own tool environment to determine if
         an ArObject has changed. The checksum has no semantic meaning
@@ -291,13 +294,6 @@ class DiagnosticIoControlNeeds:
 
     @dataclass(kw_only=True)
     class Audiences:
-        """
-        :ivar audience: This specifies the intended audience for the
-            diagnostic object. Note that this is not only for the
-            documentation but also subsequent audience specific
-            implementation.
-        """
-
         audience: list[DiagnosticAudienceEnum] = field(
             default_factory=list,
             metadata={

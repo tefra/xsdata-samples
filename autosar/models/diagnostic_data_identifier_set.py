@@ -9,6 +9,9 @@ from .admin_data import (
     VariationPoint,
 )
 from .category_string import CategoryString
+from .diagnostic_data_identifier_ref_conditional import (
+    DiagnosticDataIdentifierRefConditional,
+)
 from .diagnostic_data_identifier_subtypes_enum import (
     DiagnosticDataIdentifierSubtypesEnum,
 )
@@ -53,9 +56,15 @@ class DiagnosticDataIdentifierSet:
         Values). These are not intended as documentation but are mere
         design notes.
     :ivar variation_point: This element was generated/modified due to an
-        atpVariation stereotype.
-    :ivar data_identifier_refs: Reference to an orderd list of Data
+        atpVariation stereotype. Applicable for: ARPackage.element Not
+        Applicable for:
+        DiagnosticMasterToSlaveEventMappingSet.masterToSlaveEventMapping
+        Not Applicable for: FlexrayArTpChannel.pduPool
+    :ivar data_identifier_refs: Reference to an ordered list of Data
         Identifiers.
+    :ivar diagnostic_data_identifiers: Reference to an ordered list of
+        Data Identifiers. This property was modified due to atpVariation
+        (DirectedAssociationPattern).
     :ivar s: Checksum calculated by the user's tool environment for an
         ArObject. May be used in an own tool environment to determine if
         an ArObject has changed. The checksum has no semantic meaning
@@ -171,6 +180,16 @@ class DiagnosticDataIdentifierSet:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
+    diagnostic_data_identifiers: (
+        DiagnosticDataIdentifierSet.DiagnosticDataIdentifiers | None
+    ) = field(
+        default=None,
+        metadata={
+            "name": "DIAGNOSTIC-DATA-IDENTIFIERS",
+            "type": "Element",
+            "namespace": "http://autosar.org/schema/r4.0",
+        },
+    )
     s: str | None = field(
         default=None,
         metadata={
@@ -237,3 +256,16 @@ class DiagnosticDataIdentifierSet:
                     "type": "Attribute",
                 }
             )
+
+    @dataclass(kw_only=True)
+    class DiagnosticDataIdentifiers:
+        diagnostic_data_identifier_ref_conditional: list[
+            DiagnosticDataIdentifierRefConditional
+        ] = field(
+            default_factory=list,
+            metadata={
+                "name": "DIAGNOSTIC-DATA-IDENTIFIER-REF-CONDITIONAL",
+                "type": "Element",
+                "namespace": "http://autosar.org/schema/r4.0",
+            },
+        )

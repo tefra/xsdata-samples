@@ -41,9 +41,12 @@ __NAMESPACE__ = "http://autosar.org/schema/r4.0"
 @dataclass(kw_only=True)
 class ParameterDataPrototype:
     """
-    A parameter element used for parameter interface and internal behavior,
-    supporting signal like parameter and characteristic value communication
-    patterns and parameter and characteristic value definition.
+    A [ARTechTerm{ParameterDataPrototype}] represents a formalized generic
+    piece of information that is typically immutable by the application
+    software layer, but mutable by measurement and calibration tools.
+    [ARTechTerm{ParameterDataPrototype}] is used in various contexts and
+    the specific context gives the otherwise generic
+    [ARTechTerm{ParameterDataPrototype}] a dedicated semantics.
 
     :ivar short_name: This specifies an identifying shortName for the
         object. It needs to be unique within its context and is intended
@@ -71,12 +74,23 @@ class ParameterDataPrototype:
         Values). These are not intended as documentation but are mere
         design notes.
     :ivar sw_data_def_props: This property allows to specify data
-        definition properties which apply on data prototype level.
+        definition properties which apply on data prototype level. This
+        aggregation contains a variation point although it is not
+        variant. Therefore, this variation point shall not exist in
+        models. See constr_2638.
     :ivar type_tref: This represents the corresponding data type.
     :ivar init_value: Specifies initial value(s) of the
-        ParameterDataPrototype
+        ParameterDataPrototype This aggregation contains a variation
+        point although it is not variant. Therefore, this variation
+        point shall not exist in models. See constr_2638.
     :ivar variation_point: This element was generated/modified due to an
-        atpVariation stereotype.
+        atpVariation stereotype. Applicable for:
+        BswInternalBehavior.perInstanceParameter Applicable for:
+        InternalBehavior.constantMemory Applicable for:
+        SwcInternalBehavior.perInstanceParameter Applicable for:
+        SwcInternalBehavior.sharedParameter Not Applicable for:
+        NvBlockDescriptor.romBlock Not Applicable for:
+        ParameterInterface.parameter
     :ivar s: Checksum calculated by the user's tool environment for an
         ArObject. May be used in an own tool environment to determine if
         an ArObject has changed. The checksum has no semantic meaning

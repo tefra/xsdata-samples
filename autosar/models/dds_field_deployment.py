@@ -6,6 +6,7 @@ from .admin_data import (
     AdminData,
     Annotation,
     DocumentationBlock,
+    VariationPoint,
 )
 from .category_string import CategoryString
 from .dds_event_deployment import DdsEventDeployment
@@ -15,6 +16,7 @@ from .multi_language_overview_paragraph import MultiLanguageOverviewParagraph
 from .multilanguage_long_name import MultilanguageLongName
 from .ref import Ref
 from .short_name_fragment import ShortNameFragment
+from .time_value import TimeValue
 
 __NAMESPACE__ = "http://autosar.org/schema/r4.0"
 
@@ -49,10 +51,18 @@ class DdsFieldDeployment:
         defining a model element (e.g. the ECU Configuration Parameter
         Values). These are not intended as documentation but are mere
         design notes.
+    :ivar minimum_send_interval: Minimum time between two consecutive
+        transmissions of a service instance element (event, field,
+        trigger or method call). Unit: seconds
     :ivar field_ref: Reference to a Field that is deployed to a
         middleware transport layer.
+    :ivar variation_point: This element was generated/modified due to an
+        atpVariation stereotype. Applicable for:
+        ServiceInterfaceDeployment.fieldDeployment
     :ivar notifier: This aggregation represents the settings of the
-        notifier.
+        notifier. This aggregation contains a variation point although
+        it is not variant. Therefore, this variation point shall not
+        exist in models. See constr_2638.
     :ivar s: Checksum calculated by the user's tool environment for an
         ArObject. May be used in an own tool environment to determine if
         an ArObject has changed. The checksum has no semantic meaning
@@ -148,10 +158,26 @@ class DdsFieldDeployment:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
+    minimum_send_interval: TimeValue | None = field(
+        default=None,
+        metadata={
+            "name": "MINIMUM-SEND-INTERVAL",
+            "type": "Element",
+            "namespace": "http://autosar.org/schema/r4.0",
+        },
+    )
     field_ref: DdsFieldDeployment.FieldRef | None = field(
         default=None,
         metadata={
             "name": "FIELD-REF",
+            "type": "Element",
+            "namespace": "http://autosar.org/schema/r4.0",
+        },
+    )
+    variation_point: VariationPoint | None = field(
+        default=None,
+        metadata={
+            "name": "VARIATION-POINT",
             "type": "Element",
             "namespace": "http://autosar.org/schema/r4.0",
         },

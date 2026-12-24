@@ -51,19 +51,14 @@ class RptExecutableEntity:
         Values). These are not intended as documentation but are mere
         design notes.
     :ivar rpt_executable_entity_events: ExecutableEntity event instance
-        activation the owning RptExecutableEntity. The upper
-        multiplicity of this role has been increased to * due to
-        resolving an atpVariation stereotype. The previous value was -1.
-    :ivar rpt_reads: read access to a variable The upper multiplicity of
-        this role has been increased to * due to resolving an
-        atpVariation stereotype. The previous value was -1.
-    :ivar rpt_writes: write access to a variable The upper multiplicity
-        of this role has been increased to * due to resolving an
-        atpVariation stereotype. The previous value was -1.
+        activation the owning RptExecutableEntity.
+    :ivar rpt_reads: read access to a variable
+    :ivar rpt_writes: write access to a variable
     :ivar symbol: The symbol describing this ExecutableEntity's entry
         point.
     :ivar variation_point: This element was generated/modified due to an
-        atpVariation stereotype.
+        atpVariation stereotype. Applicable for:
+        RptComponent.rptExecutableEntity
     :ivar s: Checksum calculated by the user's tool environment for an
         ArObject. May be used in an own tool environment to determine if
         an ArObject has changed. The checksum has no semantic meaning

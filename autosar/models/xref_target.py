@@ -21,7 +21,7 @@ class XrefTarget:
     :ivar short_name_fragments: This specifies how the
         Referrable.shortName is composed of several shortNameFragments.
     :ivar long_name_1: This specifies the long name of the object. The
-        role is longName1 for compatibilty to ASAM FSX
+        role is longName1 for compatibiilty to ASAM FSX
     :ivar s: Checksum calculated by the user's tool environment for an
         ArObject. May be used in an own tool environment to determine if
         an ArObject has changed. The checksum has no semantic meaning

@@ -18,6 +18,9 @@ from .multi_language_overview_paragraph import MultiLanguageOverviewParagraph
 from .multilanguage_long_name import MultilanguageLongName
 from .pdu_subtypes_enum import PduSubtypesEnum
 from .ref import Ref
+from .sec_oc_crypto_service_mapping_ref_conditional import (
+    SecOcCryptoServiceMappingRefConditional,
+)
 from .sec_oc_crypto_service_mapping_subtypes_enum import (
     SecOcCryptoServiceMappingSubtypesEnum,
 )
@@ -82,12 +85,19 @@ class PduTriggering:
         also referenced SecuredIPdu. Obviously, this reference is only
         applicable if the Pdutriggering also references a SecuredIPdu in
         the role iPdu.
+    :ivar sec_oc_crypto_service_mappings: This reference identifies the
+        crypto profile applicable to  the usage (send, receive) of the
+        also referenced SecuredIPdu. Obviously, this reference is only
+        applicable if the Pdutriggering also references a SecuredIPdu in
+        the role iPdu. This property was modified due to atpVariation
+        (DirectedAssociationPattern).
     :ivar trigger_i_pdu_send_conditions: Defines the trigger for the
         Com_TriggerIPDUSend API call. Only if all defined
         TriggerIPduSendConditions evaluate to true (AND associated) the
         Com_TriggerIPDUSend API shall be called.
     :ivar variation_point: This element was generated/modified due to an
-        atpVariation stereotype.
+        atpVariation stereotype. Applicable for:
+        PhysicalChannel.pduTriggering
     :ivar s: Checksum calculated by the user's tool environment for an
         ArObject. May be used in an own tool environment to determine if
         an ArObject has changed. The checksum has no semantic meaning
@@ -217,6 +227,16 @@ class PduTriggering:
             },
         )
     )
+    sec_oc_crypto_service_mappings: (
+        PduTriggering.SecOcCryptoServiceMappings | None
+    ) = field(
+        default=None,
+        metadata={
+            "name": "SEC-OC-CRYPTO-SERVICE-MAPPINGS",
+            "type": "Element",
+            "namespace": "http://autosar.org/schema/r4.0",
+        },
+    )
     trigger_i_pdu_send_conditions: (
         PduTriggering.TriggerIPduSendConditions | None
     ) = field(
@@ -329,6 +349,19 @@ class PduTriggering:
                 "name": "DEST",
                 "type": "Attribute",
             }
+        )
+
+    @dataclass(kw_only=True)
+    class SecOcCryptoServiceMappings:
+        sec_oc_crypto_service_mapping_ref_conditional: list[
+            SecOcCryptoServiceMappingRefConditional
+        ] = field(
+            default_factory=list,
+            metadata={
+                "name": "SEC-OC-CRYPTO-SERVICE-MAPPING-REF-CONDITIONAL",
+                "type": "Element",
+                "namespace": "http://autosar.org/schema/r4.0",
+            },
         )
 
     @dataclass(kw_only=True)

@@ -55,24 +55,20 @@ class EcucContainerValue:
         defining a model element (e.g. the ECU Configuration Parameter
         Values). These are not intended as documentation but are mere
         design notes.
-    :ivar index: Used to support the specification of ordering of
-        parameter values.
+    :ivar index: Used to support the creation of collections where the
+        order has a semantic relevance.
     :ivar definition_ref: Reference to the definition of this Container
         in the ECU Configuration Parameter Definition.
     :ivar parameter_values: Aggregates all ECU Configuration Values
-        within this Container. atpVariation: [RS_ECUC_00079] The upper
-        multiplicity of this role has been increased to * due to
-        resolving an atpVariation stereotype. The previous value was -1.
+        within this Container.
     :ivar reference_values: Aggregates all References with this
-        container. atpVariation: [RS_ECUC_00079] The upper multiplicity
-        of this role has been increased to * due to resolving an
-        atpVariation stereotype. The previous value was -1.
+        container.
     :ivar sub_containers: Aggregates all sub-containers within this
-        container. atpVariation: [RS_ECUC_00078] The upper multiplicity
-        of this role has been increased to * due to resolving an
-        atpVariation stereotype. The previous value was -1.
+        container.
     :ivar variation_point: This element was generated/modified due to an
-        atpVariation stereotype.
+        atpVariation stereotype. Applicable for:
+        EcucContainerValue.subContainer Applicable for:
+        EcucModuleConfigurationValues.container
     :ivar s: Checksum calculated by the user's tool environment for an
         ArObject. May be used in an own tool environment to determine if
         an ArObject has changed. The checksum has no semantic meaning

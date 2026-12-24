@@ -59,9 +59,12 @@ class AclPermission:
         Values). These are not intended as documentation but are mere
         design notes.
     :ivar variation_point: This element was generated/modified due to an
-        atpVariation stereotype.
+        atpVariation stereotype. Applicable for: ARPackage.element Not
+        Applicable for:
+        DiagnosticMasterToSlaveEventMappingSet.masterToSlaveEventMapping
+        Not Applicable for: FlexrayArTpChannel.pduPool
     :ivar blueprint_policys: This role indicates whether the
-        blueprintable element will be modifiable or not motifiable.
+        blueprintable element will be modifiable or not modifiable.
     :ivar short_name_pattern: This attribute represents the pattern
         which shall be used to build the shortName of the derived
         elements. As of now it is modeled as a String.  In general it
@@ -71,7 +74,11 @@ class AclPermission:
         is marked as obsolete. Use the xml attribute namePattern instead
         as it applies to Identifier and CIdentifier (shortName, symbol
         etc.)
-    :ivar acl_contexts:
+    :ivar acl_contexts: This attribute is intended to specify the
+        context under which the AclPemission is applicable. The values
+        are subject to mutual agreement between the involved
+        stakeholders. For examples the values can be the names of
+        binding times.
     :ivar acl_object_refs: This denotes an object to which the
         AclPermission applies.
     :ivar acl_operation_refs: This denotes an operation which is granted
@@ -315,14 +322,6 @@ class AclPermission:
 
     @dataclass(kw_only=True)
     class AclContexts:
-        """
-        :ivar acl_context: This attribute is intended to specify the
-            context under which the AclPemission is applicable. The
-            values are subject to mutual agreement between the involved
-            stakeholders. For examples the values can be the names of
-            binding times.
-        """
-
         acl_context: list[NmtokenString] = field(
             default_factory=list,
             metadata={

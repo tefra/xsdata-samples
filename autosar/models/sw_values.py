@@ -17,21 +17,19 @@ class SwValues:
     This meta-class represents a list of values.
 
     These values can either be the input values of a curve (abscissa
-    values) or the associated values (ordinate values). In case of
-    multidimensional structures, the values are ordered such that the
-    lowest index runs the fastest. In particular for maps and cuboids etc.
-    the resulting long value list can be subsectioned using ValueGroup. But
-    the processing needs to be done as if vg is not there. Note that
-    numerical values and textual values should not be mixed.
+    values) or the associated values (ordinate values). For
+    multidimensional structures, the values are ordered such that they
+    follow the memory layout, see [TPS_SWCT_01882] In particular for maps
+    and cuboids etc. the resulting long value list can be subsectioned
+    using ValueGroup. But the processing needs to be done as if vg is not
+    there. Note that numerical values and textual values should not be
+    mixed.
 
-    :ivar vtf: Thias aggregation represents the ability to provide a
+    :ivar vtf: This aggregation represents the ability to provide a
         value that is either numerical or text which existence is
-        subject to variability. From the formal point of view, the
-        aggregation needs to have the multiplicity 1 because SwValues is
-        modelled with stereotype &lt;&lt;atpMixed&gt;&gt;. Nevertheless,
-        the existence of vtf is optional and subject to constraints. The
-        upper multiplicity of this role has been increased to * due to
-        resolving an atpVariation stereotype. The previous value was 1.
+        subject to variability. The upper multiplicity of this role has
+        been increased to * due to resolving an atpVariation stereotype.
+        The previous value was 1.
     :ivar vf: This allows to specify the value as VariationPoint. It is
         distinguished to non variant for sake of compatibility to ASAM
         CDF 2.0.

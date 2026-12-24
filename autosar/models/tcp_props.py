@@ -18,8 +18,8 @@ class TcpProps:
     :ivar tcp_congestion_avoidance_enabled: Enables (TRUE) or disables
         (FALSE) support of TCP congestion avoidance algorithm according
         to IETF RFC 5681.
-    :ivar tcp_delayed_ack_timeout: The maximal time an acknowledgment is
-        delayed for transmission in seconds.
+    :ivar tcp_delayed_ack_timeout: The maximal time an acknowledgement
+        is delayed for transmission in seconds.
     :ivar tcp_fast_recovery_enabled: Enables (TRUE) or disables (FALSE)
         support of TCP Fast Recovery according to IETF RFC 5681.
     :ivar tcp_fast_retransmit_enabled: Enables (TRUE) or disables
@@ -62,7 +62,7 @@ class TcpProps:
     :ivar tcp_syn_received_timeout: Timeout in [s] to complete a
         remotely initiated TCP connection establishment, i.e. maximum
         time waiting in SYN-RECEIVED for a confirming connection request
-        acknowledgment after having both received and sent a connection
+        acknowledgement after having both received and sent a connection
         request.
     :ivar tcp_ttl: Default Time-to-live value of outgoing TCP packets.
     :ivar s: Checksum calculated by the user's tool environment for an

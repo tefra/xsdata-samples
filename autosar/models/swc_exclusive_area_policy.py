@@ -26,7 +26,8 @@ class SwcExclusiveAreaPolicy:
     :ivar exclusive_area_ref: This reference represents the
         ExclusiveArea for which the policy applies.
     :ivar variation_point: This element was generated/modified due to an
-        atpVariation stereotype.
+        atpVariation stereotype. Applicable for:
+        SwcInternalBehavior.exclusiveAreaPolicy
     :ivar s: Checksum calculated by the user's tool environment for an
         ArObject. May be used in an own tool environment to determine if
         an ArObject has changed. The checksum has no semantic meaning

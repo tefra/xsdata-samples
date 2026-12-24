@@ -31,10 +31,13 @@ __NAMESPACE__ = "http://autosar.org/schema/r4.0"
 @dataclass(kw_only=True)
 class NvRequireComSpec:
     """
-    Communication attributes of RPortPrototypes with respect to Nv data
-    communication on the required side.
+    Communication attributes of [ARMetaClass{RPortPrototype}]s with respect
+    to Nv data communication on the required side.
 
-    :ivar init_value: The initial value owned by the NvComSpec
+    :ivar init_value: The initial value owned by the NvComSpec This
+        aggregation contains a variation point although it is not
+        variant. Therefore, this variation point shall not exist in
+        models. See constr_2638.
     :ivar variable_ref: The VariableDataPrototype the ComSpec applies
         for.
     :ivar s: Checksum calculated by the user's tool environment for an

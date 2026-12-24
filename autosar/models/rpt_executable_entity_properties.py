@@ -15,14 +15,14 @@ class RptExecutableEntityProperties:
     Describes the code preparation for rapid prototyping at
     ExecutableEntity invocation.
 
-    :ivar max_rpt_event_id: Highest RPT event id useable for RTE
+    :ivar max_rpt_event_id: Highest RPT event id usable for RTE
         generated service points. This attribute is relevant, if
         dedicated id range shall be applied to the ExecutableEntitys of
         a software component or specific ExecutableEntitys.
-    :ivar min_rpt_event_id: Lowest RPT event id useable for RTE
-        generated service points. This attribute is relevant, if
-        dedicated id range shall be applied to the ExecutableEntitys of
-        a software component or specific ExecutableEntitys.
+    :ivar min_rpt_event_id: Lowest RPT event id usable for RTE generated
+        service points. This attribute is relevant, if dedicated id
+        range shall be applied to the ExecutableEntitys of a software
+        component or specific ExecutableEntitys.
     :ivar rpt_execution_control: This attribute specifies the rapid
         prototyping control of the executable
     :ivar rpt_service_point: Enables generation of service points by the

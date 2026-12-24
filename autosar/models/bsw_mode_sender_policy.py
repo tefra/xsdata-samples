@@ -32,7 +32,8 @@ class BswModeSenderPolicy:
         shall be greater or equal to 0. Setting the value of queueLength
         to 0 implies non-queued communication.
     :ivar variation_point: This element was generated/modified due to an
-        atpVariation stereotype.
+        atpVariation stereotype. Applicable for:
+        BswInternalBehavior.modeSenderPolicy
     :ivar s: Checksum calculated by the user's tool environment for an
         ArObject. May be used in an own tool environment to determine if
         an ArObject has changed. The checksum has no semantic meaning

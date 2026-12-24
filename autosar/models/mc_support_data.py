@@ -25,17 +25,11 @@ class McSupportData:
 
     :ivar emulation_supports: Describes the calibration method used by
         the RTE. This information is not needed for A2L generation, but
-        to setup software emulation in the ECU. The upper multiplicity
-        of this role has been increased to * due to resolving an
-        atpVariation stereotype. The previous value was -1.
+        to setup software emulation in the ECU.
     :ivar mc_parameter_instances: A data instance to be used for
-        calibration. The upper multiplicity of this role has been
-        increased to * due to resolving an atpVariation stereotype. The
-        previous value was -1.
+        calibration.
     :ivar mc_variable_instances: A data instance to be used for
-        measurement. The upper multiplicity of this role has been
-        increased to * due to resolving an atpVariation stereotype. The
-        previous value was -1.
+        measurement.
     :ivar measurable_system_constant_values_refs: Sets of system
         constant values to be transferred to the MCD system, because the
         system constants have been specified with "swCalibrationAccess"

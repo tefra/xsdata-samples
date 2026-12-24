@@ -1,0 +1,3407 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ns0:AUTOSAR xmlns:ns0="http://autosar.org/schema/r4.0">
+  <ns0:AR-PACKAGES>
+    <ns0:AR-PACKAGE>
+      <ns0:SHORT-NAME>AUTOSAR</ns0:SHORT-NAME>
+      <ns0:LONG-NAME>
+        <ns0:L-4 L="EN">AUTOSAR</ns0:L-4>
+      </ns0:LONG-NAME>
+      <ns0:AR-PACKAGES>
+        <ns0:AR-PACKAGE>
+          <ns0:SHORT-NAME>AISpecification</ns0:SHORT-NAME>
+          <ns0:LONG-NAME>
+            <ns0:L-4 L="EN">AISpecification</ns0:L-4>
+          </ns0:LONG-NAME>
+          <ns0:AR-PACKAGES>
+            <ns0:AR-PACKAGE>
+              <ns0:SHORT-NAME>DataConstrs_Blueprint</ns0:SHORT-NAME>
+              <ns0:CATEGORY>BLUEPRINT</ns0:CATEGORY>
+              <ns0:REFERENCE-BASES>
+                <ns0:REFERENCE-BASE>
+                  <ns0:SHORT-LABEL>Units_obsolete</ns0:SHORT-LABEL>
+                  <ns0:PACKAGE-REF DEST="AR-PACKAGE">/AUTOSAR/AISpecification/Units_obsolete</ns0:PACKAGE-REF>
+                </ns0:REFERENCE-BASE>
+                <ns0:REFERENCE-BASE>
+                  <ns0:SHORT-LABEL>Units</ns0:SHORT-LABEL>
+                  <ns0:PACKAGE-REF DEST="AR-PACKAGE">/AUTOSAR/PhysicalUnits/Units_Blueprint</ns0:PACKAGE-REF>
+                </ns0:REFERENCE-BASE>
+              </ns0:REFERENCE-BASES>
+              <ns0:ELEMENTS>
+                <ns0:DATA-CONSTR>
+                  <ns0:SHORT-NAME>A1</ns0:SHORT-NAME>
+                  <ns0:DATA-CONSTR-RULES>
+                    <ns0:DATA-CONSTR-RULE>
+                      <ns0:PHYS-CONSTRS>
+                        <ns0:LOWER-LIMIT INTERVAL-TYPE="CLOSED">-18</ns0:LOWER-LIMIT>
+                        <ns0:UPPER-LIMIT INTERVAL-TYPE="CLOSED">18</ns0:UPPER-LIMIT>
+                        <ns0:UNIT-REF BASE="Units" DEST="UNIT">MtrPerSecSqd</ns0:UNIT-REF>
+                      </ns0:PHYS-CONSTRS>
+                    </ns0:DATA-CONSTR-RULE>
+                  </ns0:DATA-CONSTR-RULES>
+                </ns0:DATA-CONSTR>
+                <ns0:DATA-CONSTR>
+                  <ns0:SHORT-NAME>A10</ns0:SHORT-NAME>
+                  <ns0:DATA-CONSTR-RULES>
+                    <ns0:DATA-CONSTR-RULE>
+                      <ns0:PHYS-CONSTRS>
+                        <ns0:LOWER-LIMIT INTERVAL-TYPE="CLOSED">-20.48</ns0:LOWER-LIMIT>
+                        <ns0:UPPER-LIMIT INTERVAL-TYPE="CLOSED">20.48</ns0:UPPER-LIMIT>
+                        <ns0:UNIT-REF BASE="Units" DEST="UNIT">MtrPerSecSqd</ns0:UNIT-REF>
+                      </ns0:PHYS-CONSTRS>
+                    </ns0:DATA-CONSTR-RULE>
+                  </ns0:DATA-CONSTR-RULES>
+                </ns0:DATA-CONSTR>
+                <ns0:DATA-CONSTR>
+                  <ns0:SHORT-NAME>A11</ns0:SHORT-NAME>
+                  <ns0:DATA-CONSTR-RULES>
+                    <ns0:DATA-CONSTR-RULE>
+                      <ns0:PHYS-CONSTRS>
+                        <ns0:LOWER-LIMIT INTERVAL-TYPE="CLOSED">-99</ns0:LOWER-LIMIT>
+                        <ns0:UPPER-LIMIT INTERVAL-TYPE="CLOSED">99</ns0:UPPER-LIMIT>
+                        <ns0:UNIT-REF BASE="Units" DEST="UNIT">MtrPerSecSqd</ns0:UNIT-REF>
+                      </ns0:PHYS-CONSTRS>
+                    </ns0:DATA-CONSTR-RULE>
+                  </ns0:DATA-CONSTR-RULES>
+                </ns0:DATA-CONSTR>
+                <ns0:DATA-CONSTR>
+                  <ns0:SHORT-NAME>A12</ns0:SHORT-NAME>
+                  <ns0:DATA-CONSTR-RULES>
+                    <ns0:DATA-CONSTR-RULE>
+                      <ns0:PHYS-CONSTRS>
+                        <ns0:LOWER-LIMIT INTERVAL-TYPE="CLOSED">-981</ns0:LOWER-LIMIT>
+                        <ns0:UPPER-LIMIT INTERVAL-TYPE="CLOSED">981</ns0:UPPER-LIMIT>
+                        <ns0:UNIT-REF BASE="Units" DEST="UNIT">MtrPerSecSqd</ns0:UNIT-REF>
+                      </ns0:PHYS-CONSTRS>
+                    </ns0:DATA-CONSTR-RULE>
+                  </ns0:DATA-CONSTR-RULES>
+                </ns0:DATA-CONSTR>
+                <ns0:DATA-CONSTR>
+                  <ns0:SHORT-NAME>A13</ns0:SHORT-NAME>
+                  <ns0:DATA-CONSTR-RULES>
+                    <ns0:DATA-CONSTR-RULE>
+                      <ns0:PHYS-CONSTRS>
+                        <ns0:LOWER-LIMIT INTERVAL-TYPE="CLOSED">-1962</ns0:LOWER-LIMIT>
+                        <ns0:UPPER-LIMIT INTERVAL-TYPE="CLOSED">1962</ns0:UPPER-LIMIT>
+                        <ns0:UNIT-REF BASE="Units" DEST="UNIT">MtrPerSecSqd</ns0:UNIT-REF>
+                      </ns0:PHYS-CONSTRS>
+                    </ns0:DATA-CONSTR-RULE>
+                  </ns0:DATA-CONSTR-RULES>
+                </ns0:DATA-CONSTR>
+                <ns0:DATA-CONSTR>
+                  <ns0:SHORT-NAME>A14</ns0:SHORT-NAME>
+                  <ns0:DATA-CONSTR-RULES>
+                    <ns0:DATA-CONSTR-RULE>
+                      <ns0:PHYS-CONSTRS>
+                        <ns0:LOWER-LIMIT INTERVAL-TYPE="CLOSED">-7848</ns0:LOWER-LIMIT>
+                        <ns0:UPPER-LIMIT INTERVAL-TYPE="CLOSED">7848</ns0:UPPER-LIMIT>
+                        <ns0:UNIT-REF BASE="Units" DEST="UNIT">MtrPerSecSqd</ns0:UNIT-REF>
+                      </ns0:PHYS-CONSTRS>
+                    </ns0:DATA-CONSTR-RULE>
+                  </ns0:DATA-CONSTR-RULES>
+                </ns0:DATA-CONSTR>
+                <ns0:DATA-CONSTR>
+                  <ns0:SHORT-NAME>A2</ns0:SHORT-NAME>
+                  <ns0:DATA-CONSTR-RULES>
+                    <ns0:DATA-CONSTR-RULE>
+                      <ns0:PHYS-CONSTRS>
+                        <ns0:LOWER-LIMIT INTERVAL-TYPE="CLOSED">-30</ns0:LOWER-LIMIT>
+                        <ns0:UPPER-LIMIT INTERVAL-TYPE="CLOSED">30</ns0:UPPER-LIMIT>
+                        <ns0:UNIT-REF BASE="Units" DEST="UNIT">MtrPerSecSqd</ns0:UNIT-REF>
+                      </ns0:PHYS-CONSTRS>
+                    </ns0:DATA-CONSTR-RULE>
+                  </ns0:DATA-CONSTR-RULES>
+                </ns0:DATA-CONSTR>
+                <ns0:DATA-CONSTR>
+                  <ns0:SHORT-NAME>A3</ns0:SHORT-NAME>
+                  <ns0:DATA-CONSTR-RULES>
+                    <ns0:DATA-CONSTR-RULE>
+                      <ns0:PHYS-CONSTRS>
+                        <ns0:LOWER-LIMIT INTERVAL-TYPE="CLOSED">-8.5</ns0:LOWER-LIMIT>
+                        <ns0:UPPER-LIMIT INTERVAL-TYPE="CLOSED">8.5</ns0:UPPER-LIMIT>
+                        <ns0:UNIT-REF BASE="Units" DEST="UNIT">MtrPerSecSqd</ns0:UNIT-REF>
+                      </ns0:PHYS-CONSTRS>
+                    </ns0:DATA-CONSTR-RULE>
+                  </ns0:DATA-CONSTR-RULES>
+                </ns0:DATA-CONSTR>
+                <ns0:DATA-CONSTR>
+                  <ns0:SHORT-NAME>A4</ns0:SHORT-NAME>
+                  <ns0:DATA-CONSTR-RULES>
+                    <ns0:DATA-CONSTR-RULE>
+                      <ns0:PHYS-CONSTRS>
+                        <ns0:LOWER-LIMIT INTERVAL-TYPE="CLOSED">-18</ns0:LOWER-LIMIT>
+                        <ns0:UPPER-LIMIT INTERVAL-TYPE="CLOSED">18</ns0:UPPER-LIMIT>
+                        <ns0:UNIT-REF BASE="Units" DEST="UNIT">MtrPerSecSqd</ns0:UNIT-REF>
+                      </ns0:PHYS-CONSTRS>
+                    </ns0:DATA-CONSTR-RULE>
+                  </ns0:DATA-CONSTR-RULES>
+                </ns0:DATA-CONSTR>
+                <ns0:DATA-CONSTR>
+                  <ns0:SHORT-NAME>A5</ns0:SHORT-NAME>
+                  <ns0:DATA-CONSTR-RULES>
+                    <ns0:DATA-CONSTR-RULE>
+                      <ns0:PHYS-CONSTRS>
+                        <ns0:LOWER-LIMIT INTERVAL-TYPE="CLOSED">-200</ns0:LOWER-LIMIT>
+                        <ns0:UPPER-LIMIT INTERVAL-TYPE="CLOSED">200</ns0:UPPER-LIMIT>
+                        <ns0:UNIT-REF BASE="Units" DEST="UNIT">MtrPerSecSqd</ns0:UNIT-REF>
+                      </ns0:PHYS-CONSTRS>
+                    </ns0:DATA-CONSTR-RULE>
+                  </ns0:DATA-CONSTR-RULES>
+                </ns0:DATA-CONSTR>
+                <ns0:DATA-CONSTR>
+                  <ns0:SHORT-NAME>A7</ns0:SHORT-NAME>
+                  <ns0:DATA-CONSTR-RULES>
+                    <ns0:DATA-CONSTR-RULE>
+                      <ns0:PHYS-CONSTRS>
+                        <ns0:LOWER-LIMIT INTERVAL-TYPE="CLOSED">0</ns0:LOWER-LIMIT>
+                        <ns0:UPPER-LIMIT INTERVAL-TYPE="CLOSED">2.55</ns0:UPPER-LIMIT>
+                        <ns0:UNIT-REF BASE="Units" DEST="UNIT">MtrPerSecSqd</ns0:UNIT-REF>
+                      </ns0:PHYS-CONSTRS>
+                    </ns0:DATA-CONSTR-RULE>
+                  </ns0:DATA-CONSTR-RULES>
+                </ns0:DATA-CONSTR>
+                <ns0:DATA-CONSTR>
+                  <ns0:SHORT-NAME>A8</ns0:SHORT-NAME>
+                  <ns0:DATA-CONSTR-RULES>
+                    <ns0:DATA-CONSTR-RULE>
+                      <ns0:PHYS-CONSTRS>
+                        <ns0:LOWER-LIMIT INTERVAL-TYPE="CLOSED">-1178</ns0:LOWER-LIMIT>
+                        <ns0:UPPER-LIMIT INTERVAL-TYPE="CLOSED">1178</ns0:UPPER-LIMIT>
+                        <ns0:UNIT-REF BASE="Units" DEST="UNIT">MtrPerSecSqd</ns0:UNIT-REF>
+                      </ns0:PHYS-CONSTRS>
+                    </ns0:DATA-CONSTR-RULE>
+                  </ns0:DATA-CONSTR-RULES>
+                </ns0:DATA-CONSTR>
+                <ns0:DATA-CONSTR>
+                  <ns0:SHORT-NAME>A9</ns0:SHORT-NAME>
+                  <ns0:DATA-CONSTR-RULES>
+                    <ns0:DATA-CONSTR-RULE>
+                      <ns0:PHYS-CONSTRS>
+                        <ns0:LOWER-LIMIT INTERVAL-TYPE="CLOSED">-4710</ns0:LOWER-LIMIT>
+                        <ns0:UPPER-LIMIT INTERVAL-TYPE="CLOSED">4710</ns0:UPPER-LIMIT>
+                        <ns0:UNIT-REF BASE="Units" DEST="UNIT">MtrPerSecSqd</ns0:UNIT-REF>
+                      </ns0:PHYS-CONSTRS>
+                    </ns0:DATA-CONSTR-RULE>
+                  </ns0:DATA-CONSTR-RULES>
+                </ns0:DATA-CONSTR>
+                <ns0:DATA-CONSTR>
+                  <ns0:SHORT-NAME>AckSt1</ns0:SHORT-NAME>
+                  <ns0:DATA-CONSTR-RULES>
+                    <ns0:DATA-CONSTR-RULE>
+                      <ns0:INTERNAL-CONSTRS>
+                        <ns0:LOWER-LIMIT INTERVAL-TYPE="CLOSED">0</ns0:LOWER-LIMIT>
+                        <ns0:UPPER-LIMIT INTERVAL-TYPE="CLOSED">1</ns0:UPPER-LIMIT>
+                      </ns0:INTERNAL-CONSTRS>
+                    </ns0:DATA-CONSTR-RULE>
+                  </ns0:DATA-CONSTR-RULES>
+                </ns0:DATA-CONSTR>
+                <ns0:DATA-CONSTR>
+                  <ns0:SHORT-NAME>AckSts1</ns0:SHORT-NAME>
+                  <ns0:DATA-CONSTR-RULES>
+                    <ns0:DATA-CONSTR-RULE>
+                      <ns0:INTERNAL-CONSTRS>
+                        <ns0:LOWER-LIMIT INTERVAL-TYPE="CLOSED">0</ns0:LOWER-LIMIT>
+                        <ns0:UPPER-LIMIT INTERVAL-TYPE="CLOSED">1</ns0:UPPER-LIMIT>
+                      </ns0:INTERNAL-CONSTRS>
+                    </ns0:DATA-CONSTR-RULE>
+                  </ns0:DATA-CONSTR-RULES>
+                </ns0:DATA-CONSTR>
+                <ns0:DATA-CONSTR>
+                  <ns0:SHORT-NAME>Ag1</ns0:SHORT-NAME>
+                  <ns0:DATA-CONSTR-RULES>
+                    <ns0:DATA-CONSTR-RULE>
+                      <ns0:PHYS-CONSTRS>
+                        <ns0:LOWER-LIMIT INTERVAL-TYPE="CLOSED">-0.5</ns0:LOWER-LIMIT>
+                        <ns0:UPPER-LIMIT INTERVAL-TYPE="CLOSED">0.5</ns0:UPPER-LIMIT>
+                        <ns0:UNIT-REF BASE="Units" DEST="UNIT">Rad</ns0:UNIT-REF>
+                      </ns0:PHYS-CONSTRS>
+                    </ns0:DATA-CONSTR-RULE>
+                  </ns0:DATA-CONSTR-RULES>
+                </ns0:DATA-CONSTR>
+                <ns0:DATA-CONSTR>
+                  <ns0:SHORT-NAME>Ag2</ns0:SHORT-NAME>
+                  <ns0:DATA-CONSTR-RULES>
+                    <ns0:DATA-CONSTR-RULE>
+                      <ns0:PHYS-CONSTRS>
+                        <ns0:LOWER-LIMIT INTERVAL-TYPE="CLOSED">-1.5</ns0:LOWER-LIMIT>
+                        <ns0:UPPER-LIMIT INTERVAL-TYPE="CLOSED">1.5</ns0:UPPER-LIMIT>
+                        <ns0:UNIT-REF BASE="Units" DEST="UNIT">Rad</ns0:UNIT-REF>
+                      </ns0:PHYS-CONSTRS>
+                    </ns0:DATA-CONSTR-RULE>
+                  </ns0:DATA-CONSTR-RULES>
+                </ns0:DATA-CONSTR>
+                <ns0:DATA-CONSTR>
+                  <ns0:SHORT-NAME>Ag3</ns0:SHORT-NAME>
+                  <ns0:DATA-CONSTR-RULES>
+                    <ns0:DATA-CONSTR-RULE>
+                      <ns0:PHYS-CONSTRS>
+                        <ns0:LOWER-LIMIT INTERVAL-TYPE="CLOSED">-1.571</ns0:LOWER-LIMIT>
+                        <ns0:UPPER-LIMIT INTERVAL-TYPE="CLOSED">1.571</ns0:UPPER-LIMIT>
+                        <ns0:UNIT-REF BASE="Units" DEST="UNIT">Rad</ns0:UNIT-REF>
+                      </ns0:PHYS-CONSTRS>
+                    </ns0:DATA-CONSTR-RULE>
+                  </ns0:DATA-CONSTR-RULES>
+                </ns0:DATA-CONSTR>
+                <ns0:DATA-CONSTR>
+                  <ns0:SHORT-NAME>Ag4</ns0:SHORT-NAME>
+                  <ns0:DATA-CONSTR-RULES>
+                    <ns0:DATA-CONSTR-RULE>
+                      <ns0:PHYS-CONSTRS>
+                        <ns0:LOWER-LIMIT INTERVAL-TYPE="CLOSED">-14.5</ns0:LOWER-LIMIT>
+                        <ns0:UPPER-LIMIT INTERVAL-TYPE="CLOSED">14.5</ns0:UPPER-LIMIT>
+                        <ns0:UNIT-REF BASE="Units" DEST="UNIT">Rad</ns0:UNIT-REF>
+                      </ns0:PHYS-CONSTRS>
+                    </ns0:DATA-CONSTR-RULE>
+                  </ns0:DATA-CONSTR-RULES>
+                </ns0:DATA-CONSTR>
+                <ns0:DATA-CONSTR>
+                  <ns0:SHORT-NAME>Ag5</ns0:SHORT-NAME>
+                  <ns0:DATA-CONSTR-RULES>
+                    <ns0:DATA-CONSTR-RULE>
+                      <ns0:PHYS-CONSTRS>
+                        <ns0:LOWER-LIMIT INTERVAL-TYPE="CLOSED">-870</ns0:LOWER-LIMIT>
+                        <ns0:UPPER-LIMIT INTERVAL-TYPE="CLOSED">870</ns0:UPPER-LIMIT>
+                        <ns0:UNIT-REF BASE="Units" DEST="UNIT">Rad</ns0:UNIT-REF>
+                      </ns0:PHYS-CONSTRS>
+                    </ns0:DATA-CONSTR-RULE>
+                  </ns0:DATA-CONSTR-RULES>
+                </ns0:DATA-CONSTR>
+                <ns0:DATA-CONSTR>
+                  <ns0:SHORT-NAME>Ag6</ns0:SHORT-NAME>
+                  <ns0:DATA-CONSTR-RULES>
+                    <ns0:DATA-CONSTR-RULE>
+                      <ns0:PHYS-CONSTRS>
+                        <ns0:LOWER-LIMIT INTERVAL-TYPE="CLOSED">-1.57079632679489</ns0:LOWER-LIMIT>
+                        <ns0:UPPER-LIMIT INTERVAL-TYPE="CLOSED">1.57079632679489</ns0:UPPER-LIMIT>
+                        <ns0:UNIT-REF BASE="Units" DEST="UNIT">Rad</ns0:UNIT-REF>
+                      </ns0:PHYS-CONSTRS>
+                    </ns0:DATA-CONSTR-RULE>
+                  </ns0:DATA-CONSTR-RULES>
+                </ns0:DATA-CONSTR>
+                <ns0:DATA-CONSTR>
+                  <ns0:SHORT-NAME>AgA1</ns0:SHORT-NAME>
+                  <ns0:DATA-CONSTR-RULES>
+                    <ns0:DATA-CONSTR-RULE>
+                      <ns0:PHYS-CONSTRS>
+                        <ns0:LOWER-LIMIT INTERVAL-TYPE="CLOSED">-1000</ns0:LOWER-LIMIT>
+                        <ns0:UPPER-LIMIT INTERVAL-TYPE="CLOSED">1000</ns0:UPPER-LIMIT>
+                        <ns0:UNIT-REF BASE="Units" DEST="UNIT">RadPerSecSqd</ns0:UNIT-REF>
+                      </ns0:PHYS-CONSTRS>
+                    </ns0:DATA-CONSTR-RULE>
+                  </ns0:DATA-CONSTR-RULES>
+                </ns0:DATA-CONSTR>
+                <ns0:DATA-CONSTR>
+                  <ns0:SHORT-NAME>AgA2</ns0:SHORT-NAME>
+                  <ns0:DATA-CONSTR-RULES>
+                    <ns0:DATA-CONSTR-RULE>
+                      <ns0:PHYS-CONSTRS>
+                        <ns0:LOWER-LIMIT INTERVAL-TYPE="CLOSED">-75</ns0:LOWER-LIMIT>
+                        <ns0:UPPER-LIMIT INTERVAL-TYPE="CLOSED">75</ns0:UPPER-LIMIT>
+                        <ns0:UNIT-REF BASE="Units" DEST="UNIT">RadPerSecSqd</ns0:UNIT-REF>
+                      </ns0:PHYS-CONSTRS>
+                    </ns0:DATA-CONSTR-RULE>
+                  </ns0:DATA-CONSTR-RULES>
+                </ns0:DATA-CONSTR>
+                <ns0:DATA-CONSTR>
+                  <ns0:SHORT-NAME>AgSpd1</ns0:SHORT-NAME>
+                  <ns0:DATA-CONSTR-RULES>
+                    <ns0:DATA-CONSTR-RULE>
+                      <ns0:PHYS-CONSTRS>
+                        <ns0:LOWER-LIMIT INTERVAL-TYPE="CLOSED">-50</ns0:LOWER-LIMIT>
+                        <ns0:UPPER-LIMIT INTERVAL-TYPE="CLOSED">50</ns0:UPPER-LIMIT>
+                        <ns0:UNIT-REF BASE="Units" DEST="UNIT">RadPerSec</ns0:UNIT-REF>
+                      </ns0:PHYS-CONSTRS>
+                    </ns0:DATA-CONSTR-RULE>
+                  </ns0:DATA-CONSTR-RULES>
+                </ns0:DATA-CONSTR>
+                <ns0:DATA-CONSTR>
+                  <ns0:SHORT-NAME>AgSpd2</ns0:SHORT-NAME>
+                  <ns0:DATA-CONSTR-RULES>
+                    <ns0:DATA-CONSTR-RULE>
+                      <ns0:PHYS-CONSTRS>
+                        <ns0:LOWER-LIMIT INTERVAL-TYPE="CLOSED">-5</ns0:LOWER-LIMIT>
+                        <ns0:UPPER-LIMIT INTERVAL-TYPE="CLOSED">5</ns0:UPPER-LIMIT>
+                        <ns0:UNIT-REF BASE="Units" DEST="UNIT">RadPerSec</ns0:UNIT-REF>
+                      </ns0:PHYS-CONSTRS>
+                    </ns0:DATA-CONSTR-RULE>
+                  </ns0:DATA-CONSTR-RULES>
+                </ns0:DATA-CONSTR>
+                <ns0:DATA-CONSTR>
+                  <ns0:SHORT-NAME>AgSpd3</ns0:SHORT-NAME>
+                  <ns0:DATA-CONSTR-RULES>
+                    <ns0:DATA-CONSTR-RULE>
+                      <ns0:PHYS-CONSTRS>
+                        <ns0:LOWER-LIMIT INTERVAL-TYPE="CLOSED">-5</ns0:LOWER-LIMIT>
+                        <ns0:UPPER-LIMIT INTERVAL-TYPE="CLOSED">5</ns0:UPPER-LIMIT>
+                        <ns0:UNIT-REF BASE="Units" DEST="UNIT">RadPerSec</ns0:UNIT-REF>
+                      </ns0:PHYS-CONSTRS>
+                    </ns0:DATA-CONSTR-RULE>
+                  </ns0:DATA-CONSTR-RULES>
+                </ns0:DATA-CONSTR>
+                <ns0:DATA-CONSTR>
+                  <ns0:SHORT-NAME>AgSpd4</ns0:SHORT-NAME>
+                  <ns0:DATA-CONSTR-RULES>
+                    <ns0:DATA-CONSTR-RULE>
+                      <ns0:PHYS-CONSTRS>
+                        <ns0:LOWER-LIMIT INTERVAL-TYPE="CLOSED">-10</ns0:LOWER-LIMIT>
+                        <ns0:UPPER-LIMIT INTERVAL-TYPE="CLOSED">10</ns0:UPPER-LIMIT>
+                        <ns0:UNIT-REF BASE="Units" DEST="UNIT">RadPerSec</ns0:UNIT-REF>
+                      </ns0:PHYS-CONSTRS>
+                    </ns0:DATA-CONSTR-RULE>
+                  </ns0:DATA-CONSTR-RULES>
+                </ns0:DATA-CONSTR>
+                <ns0:DATA-CONSTR>
+                  <ns0:SHORT-NAME>AgSpd5</ns0:SHORT-NAME>
+                  <ns0:DATA-CONSTR-RULES>
+                    <ns0:DATA-CONSTR-RULE>
+                      <ns0:PHYS-CONSTRS>
+                        <ns0:LOWER-LIMIT INTERVAL-TYPE="CLOSED">-628</ns0:LOWER-LIMIT>
+                        <ns0:UPPER-LIMIT INTERVAL-TYPE="CLOSED">628</ns0:UPPER-LIMIT>
+                        <ns0:UNIT-REF BASE="Units" DEST="UNIT">RadPerSec</ns0:UNIT-REF>
+                      </ns0:PHYS-CONSTRS>
+                    </ns0:DATA-CONSTR-RULE>
+                  </ns0:DATA-CONSTR-RULES>
+                </ns0:DATA-CONSTR>
+                <ns0:DATA-CONSTR>
+                  <ns0:SHORT-NAME>AgSpd6</ns0:SHORT-NAME>
+                  <ns0:DATA-CONSTR-RULES>
+                    <ns0:DATA-CONSTR-RULE>
+                      <ns0:PHYS-CONSTRS>
+                        <ns0:LOWER-LIMIT INTERVAL-TYPE="CLOSED">0</ns0:LOWER-LIMIT>
+                        <ns0:UPPER-LIMIT INTERVAL-TYPE="CLOSED">500</ns0:UPPER-LIMIT>
+                        <ns0:UNIT-REF BASE="Units" DEST="UNIT">RadPerSec</ns0:UNIT-REF>
+                      </ns0:PHYS-CONSTRS>
+                    </ns0:DATA-CONSTR-RULE>
+                  </ns0:DATA-CONSTR-RULES>
+                </ns0:DATA-CONSTR>
+                <ns0:DATA-CONSTR>
+                  <ns0:SHORT-NAME>AgSpd7</ns0:SHORT-NAME>
+                  <ns0:DATA-CONSTR-RULES>
+                    <ns0:DATA-CONSTR-RULE>
+                      <ns0:PHYS-CONSTRS>
+                        <ns0:LOWER-LIMIT INTERVAL-TYPE="CLOSED">-1</ns0:LOWER-LIMIT>
+                        <ns0:UPPER-LIMIT INTERVAL-TYPE="CLOSED">1</ns0:UPPER-LIMIT>
+                        <ns0:UNIT-REF BASE="Units" DEST="UNIT">RadPerSec</ns0:UNIT-REF>
+                      </ns0:PHYS-CONSTRS>
+                    </ns0:DATA-CONSTR-RULE>
+                  </ns0:DATA-CONSTR-RULES>
+                </ns0:DATA-CONSTR>
+                <ns0:DATA-CONSTR>
+                  <ns0:SHORT-NAME>AgSpd8</ns0:SHORT-NAME>
+                  <ns0:DATA-CONSTR-RULES>
+                    <ns0:DATA-CONSTR-RULE>
+                      <ns0:PHYS-CONSTRS>
+                        <ns0:LOWER-LIMIT INTERVAL-TYPE="CLOSED">-8</ns0:LOWER-LIMIT>
+                        <ns0:UPPER-LIMIT INTERVAL-TYPE="CLOSED">8</ns0:UPPER-LIMIT>
+                        <ns0:UNIT-REF BASE="Units" DEST="UNIT">RadPerSec</ns0:UNIT-REF>
+                      </ns0:PHYS-CONSTRS>
+                    </ns0:DATA-CONSTR-RULE>
+                  </ns0:DATA-CONSTR-RULES>
+                </ns0:DATA-CONSTR>
+                <ns0:DATA-CONSTR>
+                  <ns0:SHORT-NAME>AlrmSt1</ns0:SHORT-NAME>
+                  <ns0:DATA-CONSTR-RULES>
+                    <ns0:DATA-CONSTR-RULE>
+                      <ns0:INTERNAL-CONSTRS>
+                        <ns0:LOWER-LIMIT INTERVAL-TYPE="CLOSED">0</ns0:LOWER-LIMIT>
+                        <ns0:UPPER-LIMIT INTERVAL-TYPE="CLOSED">3</ns0:UPPER-LIMIT>
+                      </ns0:INTERNAL-CONSTRS>
+                    </ns0:DATA-CONSTR-RULE>
+                  </ns0:DATA-CONSTR-RULES>
+                </ns0:DATA-CONSTR>
+                <ns0:DATA-CONSTR>
+                  <ns0:SHORT-NAME>AlrmSts1</ns0:SHORT-NAME>
+                  <ns0:DATA-CONSTR-RULES>
+                    <ns0:DATA-CONSTR-RULE>
+                      <ns0:INTERNAL-CONSTRS>
+                        <ns0:LOWER-LIMIT INTERVAL-TYPE="CLOSED">0</ns0:LOWER-LIMIT>
+                        <ns0:UPPER-LIMIT INTERVAL-TYPE="CLOSED">3</ns0:UPPER-LIMIT>
+                      </ns0:INTERNAL-CONSTRS>
+                    </ns0:DATA-CONSTR-RULE>
+                  </ns0:DATA-CONSTR-RULES>
+                </ns0:DATA-CONSTR>
+                <ns0:DATA-CONSTR>
+                  <ns0:SHORT-NAME>ArmingTyp2</ns0:SHORT-NAME>
+                  <ns0:DATA-CONSTR-RULES>
+                    <ns0:DATA-CONSTR-RULE>
+                      <ns0:INTERNAL-CONSTRS>
+                        <ns0:LOWER-LIMIT INTERVAL-TYPE="CLOSED">0</ns0:LOWER-LIMIT>
+                        <ns0:UPPER-LIMIT INTERVAL-TYPE="CLOSED">3</ns0:UPPER-LIMIT>
+                      </ns0:INTERNAL-CONSTRS>
+                    </ns0:DATA-CONSTR-RULE>
+                  </ns0:DATA-CONSTR-RULES>
+                </ns0:DATA-CONSTR>
+                <ns0:DATA-CONSTR>
+                  <ns0:SHORT-NAME>ArmingTyp3</ns0:SHORT-NAME>
+                  <ns0:DATA-CONSTR-RULES>
+                    <ns0:DATA-CONSTR-RULE>
+                      <ns0:INTERNAL-CONSTRS>
+                        <ns0:LOWER-LIMIT INTERVAL-TYPE="CLOSED">0</ns0:LOWER-LIMIT>
+                        <ns0:UPPER-LIMIT INTERVAL-TYPE="CLOSED">1</ns0:UPPER-LIMIT>
+                      </ns0:INTERNAL-CONSTRS>
+                    </ns0:DATA-CONSTR-RULE>
+                  </ns0:DATA-CONSTR-RULES>
+                </ns0:DATA-CONSTR>
+                <ns0:DATA-CONSTR>
+                  <ns0:SHORT-NAME>AvlSt1</ns0:SHORT-NAME>
+                  <ns0:DATA-CONSTR-RULES>
+                    <ns0:DATA-CONSTR-RULE>
+                      <ns0:INTERNAL-CONSTRS>
+                        <ns0:LOWER-LIMIT INTERVAL-TYPE="CLOSED">0</ns0:LOWER-LIMIT>
+                        <ns0:UPPER-LIMIT INTERVAL-TYPE="CLOSED">3</ns0:UPPER-LIMIT>
+                      </ns0:INTERNAL-CONSTRS>
+                    </ns0:DATA-CONSTR-RULE>
+                  </ns0:DATA-CONSTR-RULES>
+                </ns0:DATA-CONSTR>
+                <ns0:DATA-CONSTR>
+                  <ns0:SHORT-NAME>AvlSts1</ns0:SHORT-NAME>
+                  <ns0:DATA-CONSTR-RULES>
+                    <ns0:DATA-CONSTR-RULE>
+                      <ns0:INTERNAL-CONSTRS>
+                        <ns0:LOWER-LIMIT INTERVAL-TYPE="CLOSED">0</ns0:LOWER-LIMIT>
+                        <ns0:UPPER-LIMIT INTERVAL-TYPE="CLOSED">3</ns0:UPPER-LIMIT>
+                      </ns0:INTERNAL-CONSTRS>
+                    </ns0:DATA-CONSTR-RULE>
+                  </ns0:DATA-CONSTR-RULES>
+                </ns0:DATA-CONSTR>
+                <ns0:DATA-CONSTR>
+                  <ns0:SHORT-NAME>AxisTyp1</ns0:SHORT-NAME>
+                  <ns0:DATA-CONSTR-RULES>
+                    <ns0:DATA-CONSTR-RULE>
+                      <ns0:INTERNAL-CONSTRS>
+                        <ns0:LOWER-LIMIT INTERVAL-TYPE="CLOSED">0</ns0:LOWER-LIMIT>
+                        <ns0:UPPER-LIMIT INTERVAL-TYPE="CLOSED">2</ns0:UPPER-LIMIT>
+                      </ns0:INTERNAL-CONSTRS>
+                    </ns0:DATA-CONSTR-RULE>
+                  </ns0:DATA-CONSTR-RULES>
+                </ns0:DATA-CONSTR>
+                <ns0:DATA-CONSTR>
+                  <ns0:SHORT-NAME>BltLockSt1</ns0:SHORT-NAME>
+                  <ns0:DATA-CONSTR-RULES>
+                    <ns0:DATA-CONSTR-RULE>
+                      <ns0:INTERNAL-CONSTRS>
+                        <ns0:LOWER-LIMIT INTERVAL-TYPE="CLOSED">0</ns0:LOWER-LIMIT>
+                        <ns0:UPPER-LIMIT INTERVAL-TYPE="CLOSED">1</ns0:UPPER-LIMIT>
+                      </ns0:INTERNAL-CONSTRS>
+                    </ns0:DATA-CONSTR-RULE>
+                  </ns0:DATA-CONSTR-RULES>
+                </ns0:DATA-CONSTR>
+                <ns0:DATA-CONSTR>
+                  <ns0:SHORT-NAME>BltLockSt2</ns0:SHORT-NAME>
+                  <ns0:DATA-CONSTR-RULES>
+                    <ns0:DATA-CONSTR-RULE>
+                      <ns0:INTERNAL-CONSTRS>
+                        <ns0:LOWER-LIMIT INTERVAL-TYPE="CLOSED">0</ns0:LOWER-LIMIT>
+                        <ns0:UPPER-LIMIT INTERVAL-TYPE="CLOSED">2</ns0:UPPER-LIMIT>
+                      </ns0:INTERNAL-CONSTRS>
+                    </ns0:DATA-CONSTR-RULE>
+                  </ns0:DATA-CONSTR-RULES>
+                </ns0:DATA-CONSTR>
+                <ns0:DATA-CONSTR>
+                  <ns0:SHORT-NAME>BodyLvlCtrl1</ns0:SHORT-NAME>
+                  <ns0:DATA-CONSTR-RULES>
+                    <ns0:DATA-CONSTR-RULE>
+                      <ns0:INTERNAL-CONSTRS>
+                        <ns0:LOWER-LIMIT INTERVAL-TYPE="CLOSED">0</ns0:LOWER-LIMIT>
+                        <ns0:UPPER-LIMIT INTERVAL-TYPE="CLOSED">2</ns0:UPPER-LIMIT>
+                      </ns0:INTERNAL-CONSTRS>
+                    </ns0:DATA-CONSTR-RULE>
+                  </ns0:DATA-CONSTR-RULES>
+                </ns0:DATA-CONSTR>
+                <ns0:DATA-CONSTR>
+                  <ns0:SHORT-NAME>BodyLvlMod1</ns0:SHORT-NAME>
+                  <ns0:DATA-CONSTR-RULES>
+                    <ns0:DATA-CONSTR-RULE>
+                      <ns0:INTERNAL-CONSTRS>
+                        <ns0:LOWER-LIMIT INTERVAL-TYPE="CLOSED">0</ns0:LOWER-LIMIT>
+                        <ns0:UPPER-LIMIT INTERVAL-TYPE="CLOSED">2</ns0:UPPER-LIMIT>
+                      </ns0:INTERNAL-CONSTRS>
+                    </ns0:DATA-CONSTR-RULE>
+                  </ns0:DATA-CONSTR-RULES>
+                </ns0:DATA-CONSTR>
+                <ns0:DATA-CONSTR>
+                  <ns0:SHORT-NAME>BrkActrMod1</ns0:SHORT-NAME>
+                  <ns0:DATA-CONSTR-RULES>
+                    <ns0:DATA-CONSTR-RULE>
+                      <ns0:INTERNAL-CONSTRS>
+                        <ns0:LOWER-LIMIT INTERVAL-TYPE="CLOSED">0</ns0:LOWER-LIMIT>
+                        <ns0:UPPER-LIMIT INTERVAL-TYPE="CLOSED">4</ns0:UPPER-LIMIT>
+                      </ns0:INTERNAL-CONSTRS>
+                    </ns0:DATA-CONSTR-RULE>
+                  </ns0:DATA-CONSTR-RULES>
+                </ns0:DATA-CONSTR>
+                <ns0:DATA-CONSTR>
+                  <ns0:SHORT-NAME>BrkActrSatn1</ns0:SHORT-NAME>
+                  <ns0:DATA-CONSTR-RULES>
+                    <ns0:DATA-CONSTR-RULE>
+                      <ns0:INTERNAL-CONSTRS>
+                        <ns0:LOWER-LIMIT INTERVAL-TYPE="CLOSED">0</ns0:LOWER-LIMIT>
+                        <ns0:UPPER-LIMIT INTERVAL-TYPE="CLOSED">1</ns0:UPPER-LIMIT>
+                      </ns0:INTERNAL-CONSTRS>
+                    </ns0:DATA-CONSTR-RULE>
+                  </ns0:DATA-CONSTR-RULES>
+                </ns0:DATA-CONSTR>
+                <ns0:DATA-CONSTR>
+                  <ns0:SHORT-NAME>BrkMod1</ns0:SHORT-NAME>
+                  <ns0:DATA-CONSTR-RULES>
+                    <ns0:DATA-CONSTR-RULE>
+                      <ns0:INTERNAL-CONSTRS>
+                        <ns0:LOWER-LIMIT INTERVAL-TYPE="CLOSED">0</ns0:LOWER-LIMIT>
+                        <ns0:UPPER-LIMIT INTERVAL-TYPE="CLOSED">1</ns0:UPPER-LIMIT>
+                      </ns0:INTERNAL-CONSTRS>
+                    </ns0:DATA-CONSTR-RULE>
+                  </ns0:DATA-CONSTR-RULES>
+                </ns0:DATA-CONSTR>
+                <ns0:DATA-CONSTR>
+                  <ns0:SHORT-NAME>BrkReqTyp1</ns0:SHORT-NAME>
+                  <ns0:DATA-CONSTR-RULES>
+                    <ns0:DATA-CONSTR-RULE>
+                      <ns0:INTERNAL-CONSTRS>
+                        <ns0:LOWER-LIMIT INTERVAL-TYPE="CLOSED">0</ns0:LOWER-LIMIT>
+                        <ns0:UPPER-LIMIT INTERVAL-TYPE="CLOSED">2</ns0:UPPER-LIMIT>
+                      </ns0:INTERNAL-CONSTRS>
+                    </ns0:DATA-CONSTR-RULE>
+                  </ns0:DATA-CONSTR-RULES>
+                </ns0:DATA-CONSTR>
+                <ns0:DATA-CONSTR>
+                  <ns0:SHORT-NAME>BrkReqTyp2</ns0:SHORT-NAME>
+                  <ns0:DATA-CONSTR-RULES>
+                    <ns0:DATA-CONSTR-RULE>
+                      <ns0:INTERNAL-CONSTRS>
+                        <ns0:LOWER-LIMIT INTERVAL-TYPE="CLOSED">0</ns0:LOWER-LIMIT>
+                        <ns0:UPPER-LIMIT INTERVAL-TYPE="CLOSED">2</ns0:UPPER-LIMIT>
+                      </ns0:INTERNAL-CONSTRS>
+                    </ns0:DATA-CONSTR-RULE>
+                  </ns0:DATA-CONSTR-RULES>
+                </ns0:DATA-CONSTR>
+                <ns0:DATA-CONSTR>
+                  <ns0:SHORT-NAME>BucdSt1</ns0:SHORT-NAME>
+                  <ns0:DATA-CONSTR-RULES>
+                    <ns0:DATA-CONSTR-RULE>
+                      <ns0:INTERNAL-CONSTRS>
+                        <ns0:LOWER-LIMIT INTERVAL-TYPE="CLOSED">0</ns0:LOWER-LIMIT>
+                        <ns0:UPPER-LIMIT INTERVAL-TYPE="CLOSED">3</ns0:UPPER-LIMIT>
+                      </ns0:INTERNAL-CONSTRS>
+                    </ns0:DATA-CONSTR-RULE>
+                  </ns0:DATA-CONSTR-RULES>
+                </ns0:DATA-CONSTR>
+                <ns0:DATA-CONSTR>
+                  <ns0:SHORT-NAME>CalSt1</ns0:SHORT-NAME>
+                  <ns0:DATA-CONSTR-RULES>
+                    <ns0:DATA-CONSTR-RULE>
+                      <ns0:INTERNAL-CONSTRS>
+                        <ns0:LOWER-LIMIT INTERVAL-TYPE="CLOSED">0</ns0:LOWER-LIMIT>
+                        <ns0:UPPER-LIMIT INTERVAL-TYPE="CLOSED">3</ns0:UPPER-LIMIT>
+                      </ns0:INTERNAL-CONSTRS>
+                    </ns0:DATA-CONSTR-RULE>
+                  </ns0:DATA-CONSTR-RULES>
+                </ns0:DATA-CONSTR>
+                <ns0:DATA-CONSTR>
+                  <ns0:SHORT-NAME>CalSts1</ns0:SHORT-NAME>
+                  <ns0:DATA-CONSTR-RULES>
+                    <ns0:DATA-CONSTR-RULE>
+                      <ns0:INTERNAL-CONSTRS>
+                        <ns0:LOWER-LIMIT INTERVAL-TYPE="CLOSED">0</ns0:LOWER-LIMIT>
+                        <ns0:UPPER-LIMIT INTERVAL-TYPE="CLOSED">3</ns0:UPPER-LIMIT>
+                      </ns0:INTERNAL-CONSTRS>
+                    </ns0:DATA-CONSTR-RULE>
+                  </ns0:DATA-CONSTR-RULES>
+                </ns0:DATA-CONSTR>
+                <ns0:DATA-CONSTR>
+                  <ns0:SHORT-NAME>ChdProtnCmd1</ns0:SHORT-NAME>
+                  <ns0:DATA-CONSTR-RULES>
+                    <ns0:DATA-CONSTR-RULE>
+                      <ns0:INTERNAL-CONSTRS>
+                        <ns0:LOWER-LIMIT INTERVAL-TYPE="CLOSED">0</ns0:LOWER-LIMIT>
+                        <ns0:UPPER-LIMIT INTERVAL-TYPE="CLOSED">2</ns0:UPPER-LIMIT>
+                      </ns0:INTERNAL-CONSTRS>
+                    </ns0:DATA-CONSTR-RULE>
+                  </ns0:DATA-CONSTR-RULES>
+                </ns0:DATA-CONSTR>
+                <ns0:DATA-CONSTR>
+                  <ns0:SHORT-NAME>ChgInfo1</ns0:SHORT-NAME>
+                  <ns0:DATA-CONSTR-RULES>
+                    <ns0:DATA-CONSTR-RULE>
+                      <ns0:INTERNAL-CONSTRS>
+                        <ns0:LOWER-LIMIT INTERVAL-TYPE="CLOSED">0</ns0:LOWER-LIMIT>
+                        <ns0:UPPER-LIMIT INTERVAL-TYPE="CLOSED">1</ns0:UPPER-LIMIT>
+                      </ns0:INTERNAL-CONSTRS>
+                    </ns0:DATA-CONSTR-RULE>
+                  </ns0:DATA-CONSTR-RULES>
+                </ns0:DATA-CONSTR>
+                <ns0:DATA-CONSTR>
+                  <ns0:SHORT-NAME>CluSt1</ns0:SHORT-NAME>
+                  <ns0:DATA-CONSTR-RULES>
+                    <ns0:DATA-CONSTR-RULE>
+                      <ns0:INTERNAL-CONSTRS>
+                        <ns0:LOWER-LIMIT INTERVAL-TYPE="CLOSED">0</ns0:LOWER-LIMIT>
+                        <ns0:UPPER-LIMIT INTERVAL-TYPE="CLOSED">3</ns0:UPPER-LIMIT>
+                      </ns0:INTERNAL-CONSTRS>
+                    </ns0:DATA-CONSTR-RULE>
+                  </ns0:DATA-CONSTR-RULES>
+                </ns0:DATA-CONSTR>
+                <ns0:DATA-CONSTR>
+                  <ns0:SHORT-NAME>CornrMkr1</ns0:SHORT-NAME>
+                  <ns0:DATA-CONSTR-RULES>
+                    <ns0:DATA-CONSTR-RULE>
+                      <ns0:INTERNAL-CONSTRS>
+                        <ns0:LOWER-LIMIT INTERVAL-TYPE="CLOSED">0</ns0:LOWER-LIMIT>
+                        <ns0:UPPER-LIMIT INTERVAL-TYPE="CLOSED">2</ns0:UPPER-LIMIT>
+                      </ns0:INTERNAL-CONSTRS>
+                    </ns0:DATA-CONSTR-RULE>
+                  </ns0:DATA-CONSTR-RULES>
+                </ns0:DATA-CONSTR>
+                <ns0:DATA-CONSTR>
+                  <ns0:SHORT-NAME>CptInfo1</ns0:SHORT-NAME>
+                  <ns0:DATA-CONSTR-RULES>
+                    <ns0:DATA-CONSTR-RULE>
+                      <ns0:INTERNAL-CONSTRS>
+                        <ns0:LOWER-LIMIT INTERVAL-TYPE="CLOSED">0</ns0:LOWER-LIMIT>
+                        <ns0:UPPER-LIMIT INTERVAL-TYPE="CLOSED">2</ns0:UPPER-LIMIT>
+                      </ns0:INTERNAL-CONSTRS>
+                    </ns0:DATA-CONSTR-RULE>
+                  </ns0:DATA-CONSTR-RULES>
+                </ns0:DATA-CONSTR>
+                <ns0:DATA-CONSTR>
+                  <ns0:SHORT-NAME>CrashSt1</ns0:SHORT-NAME>
+                  <ns0:DATA-CONSTR-RULES>
+                    <ns0:DATA-CONSTR-RULE>
+                      <ns0:INTERNAL-CONSTRS>
+                        <ns0:LOWER-LIMIT INTERVAL-TYPE="CLOSED">0</ns0:LOWER-LIMIT>
+                        <ns0:UPPER-LIMIT INTERVAL-TYPE="CLOSED">2</ns0:UPPER-LIMIT>
+                      </ns0:INTERNAL-CONSTRS>
+                    </ns0:DATA-CONSTR-RULE>
+                  </ns0:DATA-CONSTR-RULES>
+                </ns0:DATA-CONSTR>
+                <ns0:DATA-CONSTR>
+                  <ns0:SHORT-NAME>CrashSts1</ns0:SHORT-NAME>
+                  <ns0:DATA-CONSTR-RULES>
+                    <ns0:DATA-CONSTR-RULE>
+                      <ns0:INTERNAL-CONSTRS>
+                        <ns0:LOWER-LIMIT INTERVAL-TYPE="CLOSED">0</ns0:LOWER-LIMIT>
+                        <ns0:UPPER-LIMIT INTERVAL-TYPE="CLOSED">2</ns0:UPPER-LIMIT>
+                      </ns0:INTERNAL-CONSTRS>
+                    </ns0:DATA-CONSTR-RULE>
+                  </ns0:DATA-CONSTR-RULES>
+                </ns0:DATA-CONSTR>
+                <ns0:DATA-CONSTR>
+                  <ns0:SHORT-NAME>CrsCtrlAndAccSwtSt1</ns0:SHORT-NAME>
+                  <ns0:DATA-CONSTR-RULES>
+                    <ns0:DATA-CONSTR-RULE>
+                      <ns0:INTERNAL-CONSTRS>
+                        <ns0:LOWER-LIMIT INTERVAL-TYPE="CLOSED">0</ns0:LOWER-LIMIT>
+                        <ns0:UPPER-LIMIT INTERVAL-TYPE="CLOSED">2</ns0:UPPER-LIMIT>
+                      </ns0:INTERNAL-CONSTRS>
+                    </ns0:DATA-CONSTR-RULE>
+                  </ns0:DATA-CONSTR-RULES>
+                </ns0:DATA-CONSTR>
+                <ns0:DATA-CONSTR>
+                  <ns0:SHORT-NAME>CrsCtrlAndAccSwtSts1</ns0:SHORT-NAME>
+                  <ns0:DATA-CONSTR-RULES>
+                    <ns0:DATA-CONSTR-RULE>
+                      <ns0:INTERNAL-CONSTRS>
+                        <ns0:LOWER-LIMIT INTERVAL-TYPE="CLOSED">0</ns0:LOWER-LIMIT>
+                        <ns0:UPPER-LIMIT INTERVAL-TYPE="CLOSED">2</ns0:UPPER-LIMIT>
+                      </ns0:INTERNAL-CONSTRS>
+                    </ns0:DATA-CONSTR-RULE>
+                  </ns0:DATA-CONSTR-RULES>
+                </ns0:DATA-CONSTR>
+                <ns0:DATA-CONSTR>
+                  <ns0:SHORT-NAME>Crvt1</ns0:SHORT-NAME>
+                  <ns0:DATA-CONSTR-RULES>
+                    <ns0:DATA-CONSTR-RULE>
+                      <ns0:PHYS-CONSTRS>
+                        <ns0:LOWER-LIMIT INTERVAL-TYPE="CLOSED">-0.1</ns0:LOWER-LIMIT>
+                        <ns0:UPPER-LIMIT INTERVAL-TYPE="CLOSED">0.1</ns0:UPPER-LIMIT>
+                        <ns0:UNIT-REF BASE="Units" DEST="UNIT">PerMtr</ns0:UNIT-REF>
+                      </ns0:PHYS-CONSTRS>
+                    </ns0:DATA-CONSTR-RULE>
+                  </ns0:DATA-CONSTR-RULES>
+                </ns0:DATA-CONSTR>
+                <ns0:DATA-CONSTR>
+                  <ns0:SHORT-NAME>CtrlSt1</ns0:SHORT-NAME>
+                  <ns0:DATA-CONSTR-RULES>
+                    <ns0:DATA-CONSTR-RULE>
+                      <ns0:INTERNAL-CONSTRS>
+                        <ns0:LOWER-LIMIT INTERVAL-TYPE="CLOSED">0</ns0:LOWER-LIMIT>
+                        <ns0:UPPER-LIMIT INTERVAL-TYPE="CLOSED">1</ns0:UPPER-LIMIT>
+                      </ns0:INTERNAL-CONSTRS>
+                    </ns0:DATA-CONSTR-RULE>
+                  </ns0:DATA-CONSTR-RULES>
+                </ns0:DATA-CONSTR>
+                <ns0:DATA-CONSTR>
+                  <ns0:SHORT-NAME>CtrlSts1</ns0:SHORT-NAME>
+                  <ns0:DATA-CONSTR-RULES>
+                    <ns0:DATA-CONSTR-RULE>
+                      <ns0:INTERNAL-CONSTRS>
+                        <ns0:LOWER-LIMIT INTERVAL-TYPE="CLOSED">0</ns0:LOWER-LIMIT>
+                        <ns0:UPPER-LIMIT INTERVAL-TYPE="CLOSED">1</ns0:UPPER-LIMIT>
+                      </ns0:INTERNAL-CONSTRS>
+                    </ns0:DATA-CONSTR-RULE>
+                  </ns0:DATA-CONSTR-RULES>
+                </ns0:DATA-CONSTR>
+                <ns0:DATA-CONSTR>
+                  <ns0:SHORT-NAME>DamprCoeff1</ns0:SHORT-NAME>
+                  <ns0:DATA-CONSTR-RULES>
+                    <ns0:DATA-CONSTR-RULE>
+                      <ns0:PHYS-CONSTRS>
+                        <ns0:LOWER-LIMIT INTERVAL-TYPE="CLOSED">-10000</ns0:LOWER-LIMIT>
+                        <ns0:UPPER-LIMIT INTERVAL-TYPE="CLOSED">10000</ns0:UPPER-LIMIT>
+                        <ns0:UNIT-REF BASE="Units" DEST="UNIT">NwtSecPerMtr</ns0:UNIT-REF>
+                      </ns0:PHYS-CONSTRS>
+                    </ns0:DATA-CONSTR-RULE>
+                  </ns0:DATA-CONSTR-RULES>
+                </ns0:DATA-CONSTR>
+                <ns0:DATA-CONSTR>
+                  <ns0:SHORT-NAME>Day1</ns0:SHORT-NAME>
+                  <ns0:DATA-CONSTR-RULES>
+                    <ns0:DATA-CONSTR-RULE>
+                      <ns0:PHYS-CONSTRS>
+                        <ns0:LOWER-LIMIT INTERVAL-TYPE="CLOSED">1</ns0:LOWER-LIMIT>
+                        <ns0:UPPER-LIMIT INTERVAL-TYPE="CLOSED">31</ns0:UPPER-LIMIT>
+                        <ns0:UNIT-REF BASE="Units" DEST="UNIT">NoUnit</ns0:UNIT-REF>
+                      </ns0:PHYS-CONSTRS>
+                    </ns0:DATA-CONSTR-RULE>
+                  </ns0:DATA-CONSTR-RULES>
+                </ns0:DATA-CONSTR>
+                <ns0:DATA-CONSTR>
+                  <ns0:SHORT-NAME>DetnSt1</ns0:SHORT-NAME>
+                  <ns0:DATA-CONSTR-RULES>
+                    <ns0:DATA-CONSTR-RULE>
+                      <ns0:INTERNAL-CONSTRS>
+                        <ns0:LOWER-LIMIT INTERVAL-TYPE="CLOSED">0</ns0:LOWER-LIMIT>
+                        <ns0:UPPER-LIMIT INTERVAL-TYPE="CLOSED">1</ns0:UPPER-LIMIT>
+                      </ns0:INTERNAL-CONSTRS>
+                    </ns0:DATA-CONSTR-RULE>
+                  </ns0:DATA-CONSTR-RULES>
+                </ns0:DATA-CONSTR>
+                <ns0:DATA-CONSTR>
+                  <ns0:SHORT-NAME>DetnSts1</ns0:SHORT-NAME>
+                  <ns0:DATA-CONSTR-RULES>
+                    <ns0:DATA-CONSTR-RULE>
+                      <ns0:INTERNAL-CONSTRS>
+                        <ns0:LOWER-LIMIT INTERVAL-TYPE="CLOSED">0</ns0:LOWER-LIMIT>
+                        <ns0:UPPER-LIMIT INTERVAL-TYPE="CLOSED">1</ns0:UPPER-LIMIT>
+                      </ns0:INTERNAL-CONSTRS>
+                    </ns0:DATA-CONSTR-RULE>
+                  </ns0:DATA-CONSTR-RULES>
+                </ns0:DATA-CONSTR>
+                <ns0:DATA-CONSTR>
+                  <ns0:SHORT-NAME>DevErrSt1</ns0:SHORT-NAME>
+                  <ns0:DATA-CONSTR-RULES>
+                    <ns0:DATA-CONSTR-RULE>
+                      <ns0:INTERNAL-CONSTRS>
+                        <ns0:LOWER-LIMIT INTERVAL-TYPE="CLOSED">0</ns0:LOWER-LIMIT>
+                        <ns0:UPPER-LIMIT INTERVAL-TYPE="CLOSED">2</ns0:UPPER-LIMIT>
+                      </ns0:INTERNAL-CONSTRS>
+                    </ns0:DATA-CONSTR-RULE>
+                  </ns0:DATA-CONSTR-RULES>
+                </ns0:DATA-CONSTR>
+                <ns0:DATA-CONSTR>
+                  <ns0:SHORT-NAME>DevErrSt2</ns0:SHORT-NAME>
+                  <ns0:DATA-CONSTR-RULES>
+                    <ns0:DATA-CONSTR-RULE>
+                      <ns0:INTERNAL-CONSTRS>
+                        <ns0:LOWER-LIMIT INTERVAL-TYPE="CLOSED">0</ns0:LOWER-LIMIT>
+                        <ns0:UPPER-LIMIT INTERVAL-TYPE="CLOSED">1</ns0:UPPER-LIMIT>
+                      </ns0:INTERNAL-CONSTRS>
+                    </ns0:DATA-CONSTR-RULE>
+                  </ns0:DATA-CONSTR-RULES>
+                </ns0:DATA-CONSTR>
+                <ns0:DATA-CONSTR>
+                  <ns0:SHORT-NAME>DevErrSt3</ns0:SHORT-NAME>
+                  <ns0:DATA-CONSTR-RULES>
+                    <ns0:DATA-CONSTR-RULE>
+                      <ns0:INTERNAL-CONSTRS>
+                        <ns0:LOWER-LIMIT INTERVAL-TYPE="CLOSED">0</ns0:LOWER-LIMIT>
+                        <ns0:UPPER-LIMIT INTERVAL-TYPE="CLOSED">1</ns0:UPPER-LIMIT>
+                      </ns0:INTERNAL-CONSTRS>
+                    </ns0:DATA-CONSTR-RULE>
+                  </ns0:DATA-CONSTR-RULES>
+                </ns0:DATA-CONSTR>
+                <ns0:DATA-CONSTR>
+                  <ns0:SHORT-NAME>DevErrSt4</ns0:SHORT-NAME>
+                  <ns0:DATA-CONSTR-RULES>
+                    <ns0:DATA-CONSTR-RULE>
+                      <ns0:INTERNAL-CONSTRS>
+                        <ns0:LOWER-LIMIT INTERVAL-TYPE="CLOSED">0</ns0:LOWER-LIMIT>
+                        <ns0:UPPER-LIMIT INTERVAL-TYPE="CLOSED">2</ns0:UPPER-LIMIT>
+                      </ns0:INTERNAL-CONSTRS>
+                    </ns0:DATA-CONSTR-RULE>
+                  </ns0:DATA-CONSTR-RULES>
+                </ns0:DATA-CONSTR>
+                <ns0:DATA-CONSTR>
+                  <ns0:SHORT-NAME>DevErrSts1</ns0:SHORT-NAME>
+                  <ns0:DATA-CONSTR-RULES>
+                    <ns0:DATA-CONSTR-RULE>
+                      <ns0:INTERNAL-CONSTRS>
+                        <ns0:LOWER-LIMIT INTERVAL-TYPE="CLOSED">0</ns0:LOWER-LIMIT>
+                        <ns0:UPPER-LIMIT INTERVAL-TYPE="CLOSED">2</ns0:UPPER-LIMIT>
+                      </ns0:INTERNAL-CONSTRS>
+                    </ns0:DATA-CONSTR-RULE>
+                  </ns0:DATA-CONSTR-RULES>
+                </ns0:DATA-CONSTR>
+                <ns0:DATA-CONSTR>
+                  <ns0:SHORT-NAME>DevErrSts2</ns0:SHORT-NAME>
+                  <ns0:DATA-CONSTR-RULES>
+                    <ns0:DATA-CONSTR-RULE>
+                      <ns0:INTERNAL-CONSTRS>
+                        <ns0:LOWER-LIMIT INTERVAL-TYPE="CLOSED">0</ns0:LOWER-LIMIT>
+                        <ns0:UPPER-LIMIT INTERVAL-TYPE="CLOSED">1</ns0:UPPER-LIMIT>
+                      </ns0:INTERNAL-CONSTRS>
+                    </ns0:DATA-CONSTR-RULE>
+                  </ns0:DATA-CONSTR-RULES>
+                </ns0:DATA-CONSTR>
+                <ns0:DATA-CONSTR>
+                  <ns0:SHORT-NAME>DevErrSts3</ns0:SHORT-NAME>
+                  <ns0:DATA-CONSTR-RULES>
+                    <ns0:DATA-CONSTR-RULE>
+                      <ns0:INTERNAL-CONSTRS>
+                        <ns0:LOWER-LIMIT INTERVAL-TYPE="CLOSED">0</ns0:LOWER-LIMIT>
+                        <ns0:UPPER-LIMIT INTERVAL-TYPE="CLOSED">1</ns0:UPPER-LIMIT>
+                      </ns0:INTERNAL-CONSTRS>
+                    </ns0:DATA-CONSTR-RULE>
+                  </ns0:DATA-CONSTR-RULES>
+                </ns0:DATA-CONSTR>
+                <ns0:DATA-CONSTR>
+                  <ns0:SHORT-NAME>DevErrSts4</ns0:SHORT-NAME>
+                  <ns0:DATA-CONSTR-RULES>
+                    <ns0:DATA-CONSTR-RULE>
+                      <ns0:INTERNAL-CONSTRS>
+                        <ns0:LOWER-LIMIT INTERVAL-TYPE="CLOSED">0</ns0:LOWER-LIMIT>
+                        <ns0:UPPER-LIMIT INTERVAL-TYPE="CLOSED">2</ns0:UPPER-LIMIT>
+                      </ns0:INTERNAL-CONSTRS>
+                    </ns0:DATA-CONSTR-RULE>
+                  </ns0:DATA-CONSTR-RULES>
+                </ns0:DATA-CONSTR>
+                <ns0:DATA-CONSTR>
+                  <ns0:SHORT-NAME>DevSt4</ns0:SHORT-NAME>
+                  <ns0:DATA-CONSTR-RULES>
+                    <ns0:DATA-CONSTR-RULE>
+                      <ns0:INTERNAL-CONSTRS>
+                        <ns0:LOWER-LIMIT INTERVAL-TYPE="CLOSED">0</ns0:LOWER-LIMIT>
+                        <ns0:UPPER-LIMIT INTERVAL-TYPE="CLOSED">2</ns0:UPPER-LIMIT>
+                      </ns0:INTERNAL-CONSTRS>
+                    </ns0:DATA-CONSTR-RULE>
+                  </ns0:DATA-CONSTR-RULES>
+                </ns0:DATA-CONSTR>
+                <ns0:DATA-CONSTR>
+                  <ns0:SHORT-NAME>DevSt5</ns0:SHORT-NAME>
+                  <ns0:DATA-CONSTR-RULES>
+                    <ns0:DATA-CONSTR-RULE>
+                      <ns0:INTERNAL-CONSTRS>
+                        <ns0:LOWER-LIMIT INTERVAL-TYPE="CLOSED">0</ns0:LOWER-LIMIT>
+                        <ns0:UPPER-LIMIT INTERVAL-TYPE="CLOSED">2</ns0:UPPER-LIMIT>
+                      </ns0:INTERNAL-CONSTRS>
+                    </ns0:DATA-CONSTR-RULE>
+                  </ns0:DATA-CONSTR-RULES>
+                </ns0:DATA-CONSTR>
+                <ns0:DATA-CONSTR>
+                  <ns0:SHORT-NAME>DevSt6</ns0:SHORT-NAME>
+                  <ns0:DATA-CONSTR-RULES>
+                    <ns0:DATA-CONSTR-RULE>
+                      <ns0:INTERNAL-CONSTRS>
+                        <ns0:LOWER-LIMIT INTERVAL-TYPE="CLOSED">0</ns0:LOWER-LIMIT>
+                        <ns0:UPPER-LIMIT INTERVAL-TYPE="CLOSED">3</ns0:UPPER-LIMIT>
+                      </ns0:INTERNAL-CONSTRS>
+                    </ns0:DATA-CONSTR-RULE>
+                  </ns0:DATA-CONSTR-RULES>
+                </ns0:DATA-CONSTR>
+                <ns0:DATA-CONSTR>
+                  <ns0:SHORT-NAME>DevSt7</ns0:SHORT-NAME>
+                  <ns0:DATA-CONSTR-RULES>
+                    <ns0:DATA-CONSTR-RULE>
+                      <ns0:INTERNAL-CONSTRS>
+                        <ns0:LOWER-LIMIT INTERVAL-TYPE="CLOSED">0</ns0:LOWER-LIMIT>
+                        <ns0:UPPER-LIMIT INTERVAL-TYPE="CLOSED">4</ns0:UPPER-LIMIT>
+                      </ns0:INTERNAL-CONSTRS>
+                    </ns0:DATA-CONSTR-RULE>
+                  </ns0:DATA-CONSTR-RULES>
+                </ns0:DATA-CONSTR>
+                <ns0:DATA-CONSTR>
+                  <ns0:SHORT-NAME>DevSts4</ns0:SHORT-NAME>
+                  <ns0:DATA-CONSTR-RULES>
+                    <ns0:DATA-CONSTR-RULE>
+                      <ns0:INTERNAL-CONSTRS>
+                        <ns0:LOWER-LIMIT INTERVAL-TYPE="CLOSED">0</ns0:LOWER-LIMIT>
+                        <ns0:UPPER-LIMIT INTERVAL-TYPE="CLOSED">2</ns0:UPPER-LIMIT>
+                      </ns0:INTERNAL-CONSTRS>
+                    </ns0:DATA-CONSTR-RULE>
+                  </ns0:DATA-CONSTR-RULES>
+                </ns0:DATA-CONSTR>
+                <ns0:DATA-CONSTR>
+                  <ns0:SHORT-NAME>DevSts5</ns0:SHORT-NAME>
+                  <ns0:DATA-CONSTR-RULES>
+                    <ns0:DATA-CONSTR-RULE>
+                      <ns0:INTERNAL-CONSTRS>
+                        <ns0:LOWER-LIMIT INTERVAL-TYPE="CLOSED">0</ns0:LOWER-LIMIT>
+                        <ns0:UPPER-LIMIT INTERVAL-TYPE="CLOSED">2</ns0:UPPER-LIMIT>
+                      </ns0:INTERNAL-CONSTRS>
+                    </ns0:DATA-CONSTR-RULE>
+                  </ns0:DATA-CONSTR-RULES>
+                </ns0:DATA-CONSTR>
+                <ns0:DATA-CONSTR>
+                  <ns0:SHORT-NAME>DevSts6</ns0:SHORT-NAME>
+                  <ns0:DATA-CONSTR-RULES>
+                    <ns0:DATA-CONSTR-RULE>
+                      <ns0:INTERNAL-CONSTRS>
+                        <ns0:LOWER-LIMIT INTERVAL-TYPE="CLOSED">0</ns0:LOWER-LIMIT>
+                        <ns0:UPPER-LIMIT INTERVAL-TYPE="CLOSED">3</ns0:UPPER-LIMIT>
+                      </ns0:INTERNAL-CONSTRS>
+                    </ns0:DATA-CONSTR-RULE>
+                  </ns0:DATA-CONSTR-RULES>
+                </ns0:DATA-CONSTR>
+                <ns0:DATA-CONSTR>
+                  <ns0:SHORT-NAME>DevSts7</ns0:SHORT-NAME>
+                  <ns0:DATA-CONSTR-RULES>
+                    <ns0:DATA-CONSTR-RULE>
+                      <ns0:INTERNAL-CONSTRS>
+                        <ns0:LOWER-LIMIT INTERVAL-TYPE="CLOSED">0</ns0:LOWER-LIMIT>
+                        <ns0:UPPER-LIMIT INTERVAL-TYPE="CLOSED">4</ns0:UPPER-LIMIT>
+                      </ns0:INTERNAL-CONSTRS>
+                    </ns0:DATA-CONSTR-RULE>
+                  </ns0:DATA-CONSTR-RULES>
+                </ns0:DATA-CONSTR>
+                <ns0:DATA-CONSTR>
+                  <ns0:SHORT-NAME>DoorHndlSt1</ns0:SHORT-NAME>
+                  <ns0:DATA-CONSTR-RULES>
+                    <ns0:DATA-CONSTR-RULE>
+                      <ns0:INTERNAL-CONSTRS>
+                        <ns0:LOWER-LIMIT INTERVAL-TYPE="CLOSED">0</ns0:LOWER-LIMIT>
+                        <ns0:UPPER-LIMIT INTERVAL-TYPE="CLOSED">2</ns0:UPPER-LIMIT>
+                      </ns0:INTERNAL-CONSTRS>
+                    </ns0:DATA-CONSTR-RULE>
+                  </ns0:DATA-CONSTR-RULES>
+                </ns0:DATA-CONSTR>
+                <ns0:DATA-CONSTR>
+                  <ns0:SHORT-NAME>DoorHndlSts1</ns0:SHORT-NAME>
+                  <ns0:DATA-CONSTR-RULES>
+                    <ns0:DATA-CONSTR-RULE>
+                      <ns0:INTERNAL-CONSTRS>
+                        <ns0:LOWER-LIMIT INTERVAL-TYPE="CLOSED">0</ns0:LOWER-LIMIT>
+                        <ns0:UPPER-LIMIT INTERVAL-TYPE="CLOSED">2</ns0:UPPER-LIMIT>
+                      </ns0:INTERNAL-CONSTRS>
+                    </ns0:DATA-CONSTR-RULE>
+                  </ns0:DATA-CONSTR-RULES>
+                </ns0:DATA-CONSTR>
+                <ns0:DATA-CONSTR>
+                  <ns0:SHORT-NAME>DoorSt1</ns0:SHORT-NAME>
+                  <ns0:DATA-CONSTR-RULES>
+                    <ns0:DATA-CONSTR-RULE>
+                      <ns0:INTERNAL-CONSTRS>
+                        <ns0:LOWER-LIMIT INTERVAL-TYPE="CLOSED">0</ns0:LOWER-LIMIT>
+                        <ns0:UPPER-LIMIT INTERVAL-TYPE="CLOSED">4</ns0:UPPER-LIMIT>
+                      </ns0:INTERNAL-CONSTRS>
+                    </ns0:DATA-CONSTR-RULE>
+                  </ns0:DATA-CONSTR-RULES>
+                </ns0:DATA-CONSTR>
+                <ns0:DATA-CONSTR>
+                  <ns0:SHORT-NAME>DoorSts1</ns0:SHORT-NAME>
+                  <ns0:DATA-CONSTR-RULES>
+                    <ns0:DATA-CONSTR-RULE>
+                      <ns0:INTERNAL-CONSTRS>
+                        <ns0:LOWER-LIMIT INTERVAL-TYPE="CLOSED">0</ns0:LOWER-LIMIT>
+                        <ns0:UPPER-LIMIT INTERVAL-TYPE="CLOSED">4</ns0:UPPER-LIMIT>
+                      </ns0:INTERNAL-CONSTRS>
+                    </ns0:DATA-CONSTR-RULE>
+                  </ns0:DATA-CONSTR-RULES>
+                </ns0:DATA-CONSTR>
+                <ns0:DATA-CONSTR>
+                  <ns0:SHORT-NAME>DynPpty1</ns0:SHORT-NAME>
+                  <ns0:DATA-CONSTR-RULES>
+                    <ns0:DATA-CONSTR-RULE>
+                      <ns0:INTERNAL-CONSTRS>
+                        <ns0:LOWER-LIMIT INTERVAL-TYPE="CLOSED">0</ns0:LOWER-LIMIT>
+                        <ns0:UPPER-LIMIT INTERVAL-TYPE="CLOSED">5</ns0:UPPER-LIMIT>
+                      </ns0:INTERNAL-CONSTRS>
+                    </ns0:DATA-CONSTR-RULE>
+                  </ns0:DATA-CONSTR-RULES>
+                </ns0:DATA-CONSTR>
+                <ns0:DATA-CONSTR>
+                  <ns0:SHORT-NAME>EgyMngtSt1</ns0:SHORT-NAME>
+                  <ns0:DATA-CONSTR-RULES>
+                    <ns0:DATA-CONSTR-RULE>
+                      <ns0:INTERNAL-CONSTRS>
+                        <ns0:LOWER-LIMIT INTERVAL-TYPE="CLOSED">0</ns0:LOWER-LIMIT>
+                        <ns0:UPPER-LIMIT INTERVAL-TYPE="CLOSED">10</ns0:UPPER-LIMIT>
+                      </ns0:INTERNAL-CONSTRS>
+                    </ns0:DATA-CONSTR-RULE>
+                  </ns0:DATA-CONSTR-RULES>
+                </ns0:DATA-CONSTR>
+                <ns0:DATA-CONSTR>
+                  <ns0:SHORT-NAME>EgyMngtSts1</ns0:SHORT-NAME>
+                  <ns0:DATA-CONSTR-RULES>
+                    <ns0:DATA-CONSTR-RULE>
+                      <ns0:INTERNAL-CONSTRS>
+                        <ns0:LOWER-LIMIT INTERVAL-TYPE="CLOSED">0</ns0:LOWER-LIMIT>
+                        <ns0:UPPER-LIMIT INTERVAL-TYPE="CLOSED">10</ns0:UPPER-LIMIT>
+                      </ns0:INTERNAL-CONSTRS>
+                    </ns0:DATA-CONSTR-RULE>
+                  </ns0:DATA-CONSTR-RULES>
+                </ns0:DATA-CONSTR>
+                <ns0:DATA-CONSTR>
+                  <ns0:SHORT-NAME>EnagSt1</ns0:SHORT-NAME>
+                  <ns0:DATA-CONSTR-RULES>
+                    <ns0:DATA-CONSTR-RULE>
+                      <ns0:INTERNAL-CONSTRS>
+                        <ns0:LOWER-LIMIT INTERVAL-TYPE="CLOSED">0</ns0:LOWER-LIMIT>
+                        <ns0:UPPER-LIMIT INTERVAL-TYPE="CLOSED">1</ns0:UPPER-LIMIT>
+                      </ns0:INTERNAL-CONSTRS>
+                    </ns0:DATA-CONSTR-RULE>
+                  </ns0:DATA-CONSTR-RULES>
+                </ns0:DATA-CONSTR>
+                <ns0:DATA-CONSTR>
+                  <ns0:SHORT-NAME>EngRunngDir1</ns0:SHORT-NAME>
+                  <ns0:LONG-NAME>
+                    <ns0:L-4 L="EN">Engine Running Direction</ns0:L-4>
+                  </ns0:LONG-NAME>
+                  <ns0:DATA-CONSTR-RULES>
+                    <ns0:DATA-CONSTR-RULE>
+                      <ns0:INTERNAL-CONSTRS>
+                        <ns0:LOWER-LIMIT INTERVAL-TYPE="CLOSED">0</ns0:LOWER-LIMIT>
+                        <ns0:UPPER-LIMIT INTERVAL-TYPE="CLOSED">3</ns0:UPPER-LIMIT>
+                      </ns0:INTERNAL-CONSTRS>
+                    </ns0:DATA-CONSTR-RULE>
+                  </ns0:DATA-CONSTR-RULES>
+                </ns0:DATA-CONSTR>
+                <ns0:DATA-CONSTR>
+                  <ns0:SHORT-NAME>EngStrtRemReq1</ns0:SHORT-NAME>
+                  <ns0:DATA-CONSTR-RULES>
+                    <ns0:DATA-CONSTR-RULE>
+                      <ns0:INTERNAL-CONSTRS>
+                        <ns0:LOWER-LIMIT INTERVAL-TYPE="CLOSED">0</ns0:LOWER-LIMIT>
+                        <ns0:UPPER-LIMIT INTERVAL-TYPE="CLOSED">1</ns0:UPPER-LIMIT>
+                      </ns0:INTERNAL-CONSTRS>
+                    </ns0:DATA-CONSTR-RULE>
+                  </ns0:DATA-CONSTR-RULES>
+                </ns0:DATA-CONSTR>
+                <ns0:DATA-CONSTR>
+                  <ns0:SHORT-NAME>EntryEasy1</ns0:SHORT-NAME>
+                  <ns0:DATA-CONSTR-RULES>
+                    <ns0:DATA-CONSTR-RULE>
+                      <ns0:INTERNAL-CONSTRS>
+                        <ns0:LOWER-LIMIT INTERVAL-TYPE="CLOSED">0</ns0:LOWER-LIMIT>
+                        <ns0:UPPER-LIMIT INTERVAL-TYPE="CLOSED">4</ns0:UPPER-LIMIT>
+                      </ns0:INTERNAL-CONSTRS>
+                    </ns0:DATA-CONSTR-RULE>
+                  </ns0:DATA-CONSTR-RULES>
+                </ns0:DATA-CONSTR>
+                <ns0:DATA-CONSTR>
+                  <ns0:SHORT-NAME>EpbBtnCtrlSt1</ns0:SHORT-NAME>
+                  <ns0:DATA-CONSTR-RULES>
+                    <ns0:DATA-CONSTR-RULE>
+                      <ns0:INTERNAL-CONSTRS>
+                        <ns0:LOWER-LIMIT INTERVAL-TYPE="CLOSED">0</ns0:LOWER-LIMIT>
+                        <ns0:UPPER-LIMIT INTERVAL-TYPE="CLOSED">4</ns0:UPPER-LIMIT>
+                      </ns0:INTERNAL-CONSTRS>
+                    </ns0:DATA-CONSTR-RULE>
+                  </ns0:DATA-CONSTR-RULES>
+                </ns0:DATA-CONSTR>
+                <ns0:DATA-CONSTR>
+                  <ns0:SHORT-NAME>EpbBtnCtrlSts1</ns0:SHORT-NAME>
+                  <ns0:DATA-CONSTR-RULES>
+                    <ns0:DATA-CONSTR-RULE>
+                      <ns0:INTERNAL-CONSTRS>
+                        <ns0:LOWER-LIMIT INTERVAL-TYPE="CLOSED">0</ns0:LOWER-LIMIT>
+                        <ns0:UPPER-LIMIT INTERVAL-TYPE="CLOSED">4</ns0:UPPER-LIMIT>
+                      </ns0:INTERNAL-CONSTRS>
+                    </ns0:DATA-CONSTR-RULE>
+                  </ns0:DATA-CONSTR-RULES>
+                </ns0:DATA-CONSTR>
+                <ns0:DATA-CONSTR>
+                  <ns0:SHORT-NAME>F1</ns0:SHORT-NAME>
+                  <ns0:DATA-CONSTR-RULES>
+                    <ns0:DATA-CONSTR-RULE>
+                      <ns0:PHYS-CONSTRS>
+                        <ns0:LOWER-LIMIT INTERVAL-TYPE="CLOSED">-2500</ns0:LOWER-LIMIT>
+                        <ns0:UPPER-LIMIT INTERVAL-TYPE="CLOSED">2500</ns0:UPPER-LIMIT>
+                        <ns0:UNIT-REF BASE="Units" DEST="UNIT">Nwt</ns0:UNIT-REF>
+                      </ns0:PHYS-CONSTRS>
+                    </ns0:DATA-CONSTR-RULE>
+                  </ns0:DATA-CONSTR-RULES>
+                </ns0:DATA-CONSTR>
+                <ns0:DATA-CONSTR>
+                  <ns0:SHORT-NAME>F2</ns0:SHORT-NAME>
+                  <ns0:DATA-CONSTR-RULES>
+                    <ns0:DATA-CONSTR-RULE>
+                      <ns0:PHYS-CONSTRS>
+                        <ns0:LOWER-LIMIT INTERVAL-TYPE="CLOSED">-20000</ns0:LOWER-LIMIT>
+                        <ns0:UPPER-LIMIT INTERVAL-TYPE="CLOSED">20000</ns0:UPPER-LIMIT>
+                        <ns0:UNIT-REF BASE="Units" DEST="UNIT">Nwt</ns0:UNIT-REF>
+                      </ns0:PHYS-CONSTRS>
+                    </ns0:DATA-CONSTR-RULE>
+                  </ns0:DATA-CONSTR-RULES>
+                </ns0:DATA-CONSTR>
+                <ns0:DATA-CONSTR>
+                  <ns0:SHORT-NAME>F3</ns0:SHORT-NAME>
+                  <ns0:DATA-CONSTR-RULES>
+                    <ns0:DATA-CONSTR-RULE>
+                      <ns0:PHYS-CONSTRS>
+                        <ns0:LOWER-LIMIT INTERVAL-TYPE="CLOSED">-150000</ns0:LOWER-LIMIT>
+                        <ns0:UPPER-LIMIT INTERVAL-TYPE="CLOSED">150000</ns0:UPPER-LIMIT>
+                        <ns0:UNIT-REF BASE="Units" DEST="UNIT">Nwt</ns0:UNIT-REF>
+                      </ns0:PHYS-CONSTRS>
+                    </ns0:DATA-CONSTR-RULE>
+                  </ns0:DATA-CONSTR-RULES>
+                </ns0:DATA-CONSTR>
+                <ns0:DATA-CONSTR>
+                  <ns0:SHORT-NAME>Fac1</ns0:SHORT-NAME>
+                  <ns0:DATA-CONSTR-RULES>
+                    <ns0:DATA-CONSTR-RULE>
+                      <ns0:PHYS-CONSTRS>
+                        <ns0:LOWER-LIMIT INTERVAL-TYPE="CLOSED">-32</ns0:LOWER-LIMIT>
+                        <ns0:UPPER-LIMIT INTERVAL-TYPE="CLOSED">31.9990234375</ns0:UPPER-LIMIT>
+                        <ns0:UNIT-REF BASE="Units" DEST="UNIT">NoUnit</ns0:UNIT-REF>
+                      </ns0:PHYS-CONSTRS>
+                    </ns0:DATA-CONSTR-RULE>
+                  </ns0:DATA-CONSTR-RULES>
+                </ns0:DATA-CONSTR>
+                <ns0:DATA-CONSTR>
+                  <ns0:SHORT-NAME>Fac3</ns0:SHORT-NAME>
+                  <ns0:DATA-CONSTR-RULES>
+                    <ns0:DATA-CONSTR-RULE>
+                      <ns0:PHYS-CONSTRS>
+                        <ns0:LOWER-LIMIT INTERVAL-TYPE="CLOSED">0.7</ns0:LOWER-LIMIT>
+                        <ns0:UPPER-LIMIT INTERVAL-TYPE="CLOSED">1.2</ns0:UPPER-LIMIT>
+                        <ns0:UNIT-REF BASE="Units" DEST="UNIT">NoUnit</ns0:UNIT-REF>
+                      </ns0:PHYS-CONSTRS>
+                    </ns0:DATA-CONSTR-RULE>
+                  </ns0:DATA-CONSTR-RULES>
+                </ns0:DATA-CONSTR>
+                <ns0:DATA-CONSTR>
+                  <ns0:SHORT-NAME>Fac4</ns0:SHORT-NAME>
+                  <ns0:DATA-CONSTR-RULES>
+                    <ns0:DATA-CONSTR-RULE>
+                      <ns0:PHYS-CONSTRS>
+                        <ns0:LOWER-LIMIT INTERVAL-TYPE="CLOSED">0</ns0:LOWER-LIMIT>
+                        <ns0:UPPER-LIMIT INTERVAL-TYPE="CLOSED">1</ns0:UPPER-LIMIT>
+                        <ns0:UNIT-REF BASE="Units" DEST="UNIT">NoUnit</ns0:UNIT-REF>
+                      </ns0:PHYS-CONSTRS>
+                    </ns0:DATA-CONSTR-RULE>
+                  </ns0:DATA-CONSTR-RULES>
+                </ns0:DATA-CONSTR>
+                <ns0:DATA-CONSTR>
+                  <ns0:SHORT-NAME>Fac5</ns0:SHORT-NAME>
+                  <ns0:DATA-CONSTR-RULES>
+                    <ns0:DATA-CONSTR-RULE>
+                      <ns0:PHYS-CONSTRS>
+                        <ns0:LOWER-LIMIT INTERVAL-TYPE="CLOSED">0</ns0:LOWER-LIMIT>
+                        <ns0:UPPER-LIMIT INTERVAL-TYPE="CLOSED">127.9921875</ns0:UPPER-LIMIT>
+                        <ns0:UNIT-REF BASE="Units" DEST="UNIT">NoUnit</ns0:UNIT-REF>
+                      </ns0:PHYS-CONSTRS>
+                    </ns0:DATA-CONSTR-RULE>
+                  </ns0:DATA-CONSTR-RULES>
+                </ns0:DATA-CONSTR>
+                <ns0:DATA-CONSTR>
+                  <ns0:SHORT-NAME>Fac7</ns0:SHORT-NAME>
+                  <ns0:DATA-CONSTR-RULES>
+                    <ns0:DATA-CONSTR-RULE>
+                      <ns0:PHYS-CONSTRS>
+                        <ns0:LOWER-LIMIT INTERVAL-TYPE="CLOSED">0</ns0:LOWER-LIMIT>
+                        <ns0:UPPER-LIMIT INTERVAL-TYPE="CLOSED">1</ns0:UPPER-LIMIT>
+                        <ns0:UNIT-REF BASE="Units" DEST="UNIT">NoUnit</ns0:UNIT-REF>
+                      </ns0:PHYS-CONSTRS>
+                    </ns0:DATA-CONSTR-RULE>
+                  </ns0:DATA-CONSTR-RULES>
+                </ns0:DATA-CONSTR>
+                <ns0:DATA-CONSTR>
+                  <ns0:SHORT-NAME>Fixa1</ns0:SHORT-NAME>
+                  <ns0:DATA-CONSTR-RULES>
+                    <ns0:DATA-CONSTR-RULE>
+                      <ns0:INTERNAL-CONSTRS>
+                        <ns0:LOWER-LIMIT INTERVAL-TYPE="CLOSED">0</ns0:LOWER-LIMIT>
+                        <ns0:UPPER-LIMIT INTERVAL-TYPE="CLOSED">1</ns0:UPPER-LIMIT>
+                      </ns0:INTERNAL-CONSTRS>
+                    </ns0:DATA-CONSTR-RULE>
+                  </ns0:DATA-CONSTR-RULES>
+                </ns0:DATA-CONSTR>
+                <ns0:DATA-CONSTR>
+                  <ns0:SHORT-NAME>Flg1</ns0:SHORT-NAME>
+                  <ns0:DATA-CONSTR-RULES>
+                    <ns0:DATA-CONSTR-RULE>
+                      <ns0:INTERNAL-CONSTRS>
+                        <ns0:LOWER-LIMIT INTERVAL-TYPE="CLOSED">0</ns0:LOWER-LIMIT>
+                        <ns0:UPPER-LIMIT INTERVAL-TYPE="CLOSED">1</ns0:UPPER-LIMIT>
+                      </ns0:INTERNAL-CONSTRS>
+                    </ns0:DATA-CONSTR-RULE>
+                  </ns0:DATA-CONSTR-RULES>
+                </ns0:DATA-CONSTR>
+                <ns0:DATA-CONSTR>
+                  <ns0:SHORT-NAME>FricCoeff1</ns0:SHORT-NAME>
+                  <ns0:DATA-CONSTR-RULES>
+                    <ns0:DATA-CONSTR-RULE>
+                      <ns0:PHYS-CONSTRS>
+                        <ns0:LOWER-LIMIT INTERVAL-TYPE="CLOSED">0</ns0:LOWER-LIMIT>
+                        <ns0:UPPER-LIMIT INTERVAL-TYPE="CLOSED">2</ns0:UPPER-LIMIT>
+                        <ns0:UNIT-REF BASE="Units" DEST="UNIT">NoUnit</ns0:UNIT-REF>
+                      </ns0:PHYS-CONSTRS>
+                    </ns0:DATA-CONSTR-RULE>
+                  </ns0:DATA-CONSTR-RULES>
+                </ns0:DATA-CONSTR>
+                <ns0:DATA-CONSTR>
+                  <ns0:SHORT-NAME>Frq1</ns0:SHORT-NAME>
+                  <ns0:DATA-CONSTR-RULES>
+                    <ns0:DATA-CONSTR-RULE>
+                      <ns0:PHYS-CONSTRS>
+                        <ns0:LOWER-LIMIT INTERVAL-TYPE="CLOSED">0</ns0:LOWER-LIMIT>
+                        <ns0:UPPER-LIMIT INTERVAL-TYPE="CLOSED">100</ns0:UPPER-LIMIT>
+                        <ns0:UNIT-REF BASE="Units" DEST="UNIT">Hz</ns0:UNIT-REF>
+                      </ns0:PHYS-CONSTRS>
+                    </ns0:DATA-CONSTR-RULE>
+                  </ns0:DATA-CONSTR-RULES>
+                </ns0:DATA-CONSTR>
+                <ns0:DATA-CONSTR>
+                  <ns0:SHORT-NAME>Frq2</ns0:SHORT-NAME>
+                  <ns0:DATA-CONSTR-RULES>
+                    <ns0:DATA-CONSTR-RULE>
+                      <ns0:PHYS-CONSTRS>
+                        <ns0:LOWER-LIMIT INTERVAL-TYPE="CLOSED">0.5</ns0:LOWER-LIMIT>
+                        <ns0:UPPER-LIMIT INTERVAL-TYPE="CLOSED">20</ns0:UPPER-LIMIT>
+                        <ns0:UNIT-REF BASE="Units" DEST="UNIT">KiloHz</ns0:UNIT-REF>
+                      </ns0:PHYS-CONSTRS>
+                    </ns0:DATA-CONSTR-RULE>
+                  </ns0:DATA-CONSTR-RULES>
+                </ns0:DATA-CONSTR>
+                <ns0:DATA-CONSTR>
+                  <ns0:SHORT-NAME>GearShiftPrevn1</ns0:SHORT-NAME>
+                  <ns0:DATA-CONSTR-RULES>
+                    <ns0:DATA-CONSTR-RULE>
+                      <ns0:INTERNAL-CONSTRS>
+                        <ns0:LOWER-LIMIT INTERVAL-TYPE="CLOSED">0</ns0:LOWER-LIMIT>
+                        <ns0:UPPER-LIMIT INTERVAL-TYPE="CLOSED">3</ns0:UPPER-LIMIT>
+                      </ns0:INTERNAL-CONSTRS>
+                    </ns0:DATA-CONSTR-RULE>
+                  </ns0:DATA-CONSTR-RULES>
+                </ns0:DATA-CONSTR>
+                <ns0:DATA-CONSTR>
+                  <ns0:SHORT-NAME>GearSt1</ns0:SHORT-NAME>
+                  <ns0:DATA-CONSTR-RULES>
+                    <ns0:DATA-CONSTR-RULE>
+                      <ns0:INTERNAL-CONSTRS>
+                        <ns0:LOWER-LIMIT INTERVAL-TYPE="CLOSED">-2</ns0:LOWER-LIMIT>
+                        <ns0:UPPER-LIMIT INTERVAL-TYPE="CLOSED">27</ns0:UPPER-LIMIT>
+                      </ns0:INTERNAL-CONSTRS>
+                    </ns0:DATA-CONSTR-RULE>
+                  </ns0:DATA-CONSTR-RULES>
+                </ns0:DATA-CONSTR>
+                <ns0:DATA-CONSTR>
+                  <ns0:SHORT-NAME>HldOnDmdSt1</ns0:SHORT-NAME>
+                  <ns0:DATA-CONSTR-RULES>
+                    <ns0:DATA-CONSTR-RULE>
+                      <ns0:INTERNAL-CONSTRS>
+                        <ns0:LOWER-LIMIT INTERVAL-TYPE="CLOSED">0</ns0:LOWER-LIMIT>
+                        <ns0:UPPER-LIMIT INTERVAL-TYPE="CLOSED">2</ns0:UPPER-LIMIT>
+                      </ns0:INTERNAL-CONSTRS>
+                    </ns0:DATA-CONSTR-RULE>
+                  </ns0:DATA-CONSTR-RULES>
+                </ns0:DATA-CONSTR>
+                <ns0:DATA-CONSTR>
+                  <ns0:SHORT-NAME>HomeCmngAndHomeLvngReq1</ns0:SHORT-NAME>
+                  <ns0:DATA-CONSTR-RULES>
+                    <ns0:DATA-CONSTR-RULE>
+                      <ns0:INTERNAL-CONSTRS>
+                        <ns0:LOWER-LIMIT INTERVAL-TYPE="CLOSED">0</ns0:LOWER-LIMIT>
+                        <ns0:UPPER-LIMIT INTERVAL-TYPE="CLOSED">2</ns0:UPPER-LIMIT>
+                      </ns0:INTERNAL-CONSTRS>
+                    </ns0:DATA-CONSTR-RULE>
+                  </ns0:DATA-CONSTR-RULES>
+                </ns0:DATA-CONSTR>
+                <ns0:DATA-CONSTR>
+                  <ns0:SHORT-NAME>Hr1</ns0:SHORT-NAME>
+                  <ns0:DATA-CONSTR-RULES>
+                    <ns0:DATA-CONSTR-RULE>
+                      <ns0:PHYS-CONSTRS>
+                        <ns0:LOWER-LIMIT INTERVAL-TYPE="CLOSED">0</ns0:LOWER-LIMIT>
+                        <ns0:UPPER-LIMIT INTERVAL-TYPE="CLOSED">23</ns0:UPPER-LIMIT>
+                        <ns0:UNIT-REF BASE="Units" DEST="UNIT">NoUnit</ns0:UNIT-REF>
+                      </ns0:PHYS-CONSTRS>
+                    </ns0:DATA-CONSTR-RULE>
+                  </ns0:DATA-CONSTR-RULES>
+                </ns0:DATA-CONSTR>
+                <ns0:DATA-CONSTR>
+                  <ns0:SHORT-NAME>ImobSt1</ns0:SHORT-NAME>
+                  <ns0:DATA-CONSTR-RULES>
+                    <ns0:DATA-CONSTR-RULE>
+                      <ns0:INTERNAL-CONSTRS>
+                        <ns0:LOWER-LIMIT INTERVAL-TYPE="CLOSED">0</ns0:LOWER-LIMIT>
+                        <ns0:UPPER-LIMIT INTERVAL-TYPE="CLOSED">6</ns0:UPPER-LIMIT>
+                      </ns0:INTERNAL-CONSTRS>
+                    </ns0:DATA-CONSTR-RULE>
+                  </ns0:DATA-CONSTR-RULES>
+                </ns0:DATA-CONSTR>
+                <ns0:DATA-CONSTR>
+                  <ns0:SHORT-NAME>ImobSts1</ns0:SHORT-NAME>
+                  <ns0:DATA-CONSTR-RULES>
+                    <ns0:DATA-CONSTR-RULE>
+                      <ns0:INTERNAL-CONSTRS>
+                        <ns0:LOWER-LIMIT INTERVAL-TYPE="CLOSED">0</ns0:LOWER-LIMIT>
+                        <ns0:UPPER-LIMIT INTERVAL-TYPE="CLOSED">6</ns0:UPPER-LIMIT>
+                      </ns0:INTERNAL-CONSTRS>
+                    </ns0:DATA-CONSTR-RULE>
+                  </ns0:DATA-CONSTR-RULES>
+                </ns0:DATA-CONSTR>
+                <ns0:DATA-CONSTR>
+                  <ns0:SHORT-NAME>ImobnWirelsReq1</ns0:SHORT-NAME>
+                  <ns0:DATA-CONSTR-RULES>
+                    <ns0:DATA-CONSTR-RULE>
+                      <ns0:INTERNAL-CONSTRS>
+                        <ns0:LOWER-LIMIT INTERVAL-TYPE="CLOSED">0</ns0:LOWER-LIMIT>
+                        <ns0:UPPER-LIMIT INTERVAL-TYPE="CLOSED">3</ns0:UPPER-LIMIT>
+                      </ns0:INTERNAL-CONSTRS>
+                    </ns0:DATA-CONSTR-RULE>
+                  </ns0:DATA-CONSTR-RULES>
+                </ns0:DATA-CONSTR>
+                <ns0:DATA-CONSTR>
+                  <ns0:SHORT-NAME>ImpctSt1</ns0:SHORT-NAME>
+                  <ns0:DATA-CONSTR-RULES>
+                    <ns0:DATA-CONSTR-RULE>
+                      <ns0:INTERNAL-CONSTRS>
+                        <ns0:LOWER-LIMIT INTERVAL-TYPE="CLOSED">0</ns0:LOWER-LIMIT>
+                        <ns0:UPPER-LIMIT INTERVAL-TYPE="CLOSED">1</ns0:UPPER-LIMIT>
+                      </ns0:INTERNAL-CONSTRS>
+                    </ns0:DATA-CONSTR-RULE>
+                  </ns0:DATA-CONSTR-RULES>
+                </ns0:DATA-CONSTR>
+                <ns0:DATA-CONSTR>
+                  <ns0:SHORT-NAME>ImpctSts1</ns0:SHORT-NAME>
+                  <ns0:DATA-CONSTR-RULES>
+                    <ns0:DATA-CONSTR-RULE>
+                      <ns0:INTERNAL-CONSTRS>
+                        <ns0:LOWER-LIMIT INTERVAL-TYPE="CLOSED">0</ns0:LOWER-LIMIT>
+                        <ns0:UPPER-LIMIT INTERVAL-TYPE="CLOSED">1</ns0:UPPER-LIMIT>
+                      </ns0:INTERNAL-CONSTRS>
+                    </ns0:DATA-CONSTR-RULE>
+                  </ns0:DATA-CONSTR-RULES>
+                </ns0:DATA-CONSTR>
+                <ns0:DATA-CONSTR>
+                  <ns0:SHORT-NAME>InOut1</ns0:SHORT-NAME>
+                  <ns0:DATA-CONSTR-RULES>
+                    <ns0:DATA-CONSTR-RULE>
+                      <ns0:INTERNAL-CONSTRS>
+                        <ns0:LOWER-LIMIT INTERVAL-TYPE="CLOSED">0</ns0:LOWER-LIMIT>
+                        <ns0:UPPER-LIMIT INTERVAL-TYPE="CLOSED">1</ns0:UPPER-LIMIT>
+                      </ns0:INTERNAL-CONSTRS>
+                    </ns0:DATA-CONSTR-RULE>
+                  </ns0:DATA-CONSTR-RULES>
+                </ns0:DATA-CONSTR>
+                <ns0:DATA-CONSTR>
+                  <ns0:SHORT-NAME>IndcrForStop1</ns0:SHORT-NAME>
+                  <ns0:DATA-CONSTR-RULES>
+                    <ns0:DATA-CONSTR-RULE>
+                      <ns0:INTERNAL-CONSTRS>
+                        <ns0:LOWER-LIMIT INTERVAL-TYPE="CLOSED">0</ns0:LOWER-LIMIT>
+                        <ns0:UPPER-LIMIT INTERVAL-TYPE="CLOSED">2</ns0:UPPER-LIMIT>
+                      </ns0:INTERNAL-CONSTRS>
+                    </ns0:DATA-CONSTR-RULE>
+                  </ns0:DATA-CONSTR-RULES>
+                </ns0:DATA-CONSTR>
+                <ns0:DATA-CONSTR>
+                  <ns0:SHORT-NAME>IndcrSt1</ns0:SHORT-NAME>
+                  <ns0:DATA-CONSTR-RULES>
+                    <ns0:DATA-CONSTR-RULE>
+                      <ns0:INTERNAL-CONSTRS>
+                        <ns0:LOWER-LIMIT INTERVAL-TYPE="CLOSED">0</ns0:LOWER-LIMIT>
+                        <ns0:UPPER-LIMIT INTERVAL-TYPE="CLOSED">3</ns0:UPPER-LIMIT>
+                      </ns0:INTERNAL-CONSTRS>
+                    </ns0:DATA-CONSTR-RULE>
+                  </ns0:DATA-CONSTR-RULES>
+                </ns0:DATA-CONSTR>
+                <ns0:DATA-CONSTR>
+                  <ns0:SHORT-NAME>IndcrSts1</ns0:SHORT-NAME>
+                  <ns0:DATA-CONSTR-RULES>
+                    <ns0:DATA-CONSTR-RULE>
+                      <ns0:INTERNAL-CONSTRS>
+                        <ns0:LOWER-LIMIT INTERVAL-TYPE="CLOSED">0</ns0:LOWER-LIMIT>
+                        <ns0:UPPER-LIMIT INTERVAL-TYPE="CLOSED">3</ns0:UPPER-LIMIT>
+                      </ns0:INTERNAL-CONSTRS>
+                    </ns0:DATA-CONSTR-RULE>
+                  </ns0:DATA-CONSTR-RULES>
+                </ns0:DATA-CONSTR>
+                <ns0:DATA-CONSTR>
+                  <ns0:SHORT-NAME>IndcrTypExt1</ns0:SHORT-NAME>
+                  <ns0:DATA-CONSTR-RULES>
+                    <ns0:DATA-CONSTR-RULE>
+                      <ns0:INTERNAL-CONSTRS>
+                        <ns0:LOWER-LIMIT INTERVAL-TYPE="CLOSED">0</ns0:LOWER-LIMIT>
+                        <ns0:UPPER-LIMIT INTERVAL-TYPE="CLOSED">4</ns0:UPPER-LIMIT>
+                      </ns0:INTERNAL-CONSTRS>
+                    </ns0:DATA-CONSTR-RULE>
+                  </ns0:DATA-CONSTR-RULES>
+                </ns0:DATA-CONSTR>
+                <ns0:DATA-CONSTR>
+                  <ns0:SHORT-NAME>IntrLiReq1</ns0:SHORT-NAME>
+                  <ns0:DATA-CONSTR-RULES>
+                    <ns0:DATA-CONSTR-RULE>
+                      <ns0:INTERNAL-CONSTRS>
+                        <ns0:LOWER-LIMIT INTERVAL-TYPE="CLOSED">0</ns0:LOWER-LIMIT>
+                        <ns0:UPPER-LIMIT INTERVAL-TYPE="CLOSED">4</ns0:UPPER-LIMIT>
+                      </ns0:INTERNAL-CONSTRS>
+                    </ns0:DATA-CONSTR-RULE>
+                  </ns0:DATA-CONSTR-RULES>
+                </ns0:DATA-CONSTR>
+                <ns0:DATA-CONSTR>
+                  <ns0:SHORT-NAME>InvldVld1</ns0:SHORT-NAME>
+                  <ns0:DATA-CONSTR-RULES>
+                    <ns0:DATA-CONSTR-RULE>
+                      <ns0:INTERNAL-CONSTRS>
+                        <ns0:LOWER-LIMIT INTERVAL-TYPE="CLOSED">0</ns0:LOWER-LIMIT>
+                        <ns0:UPPER-LIMIT INTERVAL-TYPE="CLOSED">1</ns0:UPPER-LIMIT>
+                      </ns0:INTERNAL-CONSTRS>
+                    </ns0:DATA-CONSTR-RULE>
+                  </ns0:DATA-CONSTR-RULES>
+                </ns0:DATA-CONSTR>
+                <ns0:DATA-CONSTR>
+                  <ns0:SHORT-NAME>InvldVld2</ns0:SHORT-NAME>
+                  <ns0:DATA-CONSTR-RULES>
+                    <ns0:DATA-CONSTR-RULE>
+                      <ns0:INTERNAL-CONSTRS>
+                        <ns0:LOWER-LIMIT INTERVAL-TYPE="CLOSED">0</ns0:LOWER-LIMIT>
+                        <ns0:UPPER-LIMIT INTERVAL-TYPE="CLOSED">1</ns0:UPPER-LIMIT>
+                      </ns0:INTERNAL-CONSTRS>
+                    </ns0:DATA-CONSTR-RULE>
+                  </ns0:DATA-CONSTR-RULES>
+                </ns0:DATA-CONSTR>
+                <ns0:DATA-CONSTR>
+                  <ns0:SHORT-NAME>Jerk1</ns0:SHORT-NAME>
+                  <ns0:DATA-CONSTR-RULES>
+                    <ns0:DATA-CONSTR-RULE>
+                      <ns0:PHYS-CONSTRS>
+                        <ns0:LOWER-LIMIT INTERVAL-TYPE="CLOSED">-30</ns0:LOWER-LIMIT>
+                        <ns0:UPPER-LIMIT INTERVAL-TYPE="CLOSED">30</ns0:UPPER-LIMIT>
+                        <ns0:UNIT-REF BASE="Units" DEST="UNIT">MtrPerSecCubd</ns0:UNIT-REF>
+                      </ns0:PHYS-CONSTRS>
+                    </ns0:DATA-CONSTR-RULE>
+                  </ns0:DATA-CONSTR-RULES>
+                </ns0:DATA-CONSTR>
+                <ns0:DATA-CONSTR>
+                  <ns0:SHORT-NAME>KeyCmd1</ns0:SHORT-NAME>
+                  <ns0:DATA-CONSTR-RULES>
+                    <ns0:DATA-CONSTR-RULE>
+                      <ns0:INTERNAL-CONSTRS>
+                        <ns0:LOWER-LIMIT INTERVAL-TYPE="CLOSED">0</ns0:LOWER-LIMIT>
+                        <ns0:UPPER-LIMIT INTERVAL-TYPE="CLOSED">2</ns0:UPPER-LIMIT>
+                      </ns0:INTERNAL-CONSTRS>
+                    </ns0:DATA-CONSTR-RULE>
+                  </ns0:DATA-CONSTR-RULES>
+                </ns0:DATA-CONSTR>
+                <ns0:DATA-CONSTR>
+                  <ns0:SHORT-NAME>KeyInsertSt1</ns0:SHORT-NAME>
+                  <ns0:DATA-CONSTR-RULES>
+                    <ns0:DATA-CONSTR-RULE>
+                      <ns0:INTERNAL-CONSTRS>
+                        <ns0:LOWER-LIMIT INTERVAL-TYPE="CLOSED">0</ns0:LOWER-LIMIT>
+                        <ns0:UPPER-LIMIT INTERVAL-TYPE="CLOSED">1</ns0:UPPER-LIMIT>
+                      </ns0:INTERNAL-CONSTRS>
+                    </ns0:DATA-CONSTR-RULE>
+                  </ns0:DATA-CONSTR-RULES>
+                </ns0:DATA-CONSTR>
+                <ns0:DATA-CONSTR>
+                  <ns0:SHORT-NAME>KeyInsertSts1</ns0:SHORT-NAME>
+                  <ns0:DATA-CONSTR-RULES>
+                    <ns0:DATA-CONSTR-RULE>
+                      <ns0:INTERNAL-CONSTRS>
+                        <ns0:LOWER-LIMIT INTERVAL-TYPE="CLOSED">0</ns0:LOWER-LIMIT>
+                        <ns0:UPPER-LIMIT INTERVAL-TYPE="CLOSED">1</ns0:UPPER-LIMIT>
+                      </ns0:INTERNAL-CONSTRS>
+                    </ns0:DATA-CONSTR-RULE>
+                  </ns0:DATA-CONSTR-RULES>
+                </ns0:DATA-CONSTR>
+                <ns0:DATA-CONSTR>
+                  <ns0:SHORT-NAME>KeySt1</ns0:SHORT-NAME>
+                  <ns0:DATA-CONSTR-RULES>
+                    <ns0:DATA-CONSTR-RULE>
+                      <ns0:INTERNAL-CONSTRS>
+                        <ns0:LOWER-LIMIT INTERVAL-TYPE="CLOSED">0</ns0:LOWER-LIMIT>
+                        <ns0:UPPER-LIMIT INTERVAL-TYPE="CLOSED">4</ns0:UPPER-LIMIT>
+                      </ns0:INTERNAL-CONSTRS>
+                    </ns0:DATA-CONSTR-RULE>
+                  </ns0:DATA-CONSTR-RULES>
+                </ns0:DATA-CONSTR>
+                <ns0:DATA-CONSTR>
+                  <ns0:SHORT-NAME>KeySts1</ns0:SHORT-NAME>
+                  <ns0:DATA-CONSTR-RULES>
+                    <ns0:DATA-CONSTR-RULE>
+                      <ns0:INTERNAL-CONSTRS>
+                        <ns0:LOWER-LIMIT INTERVAL-TYPE="CLOSED">0</ns0:LOWER-LIMIT>
+                        <ns0:UPPER-LIMIT INTERVAL-TYPE="CLOSED">4</ns0:UPPER-LIMIT>
+                      </ns0:INTERNAL-CONSTRS>
+                    </ns0:DATA-CONSTR-RULE>
+                  </ns0:DATA-CONSTR-RULES>
+                </ns0:DATA-CONSTR>
+                <ns0:DATA-CONSTR>
+                  <ns0:SHORT-NAME>LeRi1</ns0:SHORT-NAME>
+                  <ns0:DATA-CONSTR-RULES>
+                    <ns0:DATA-CONSTR-RULE>
+                      <ns0:INTERNAL-CONSTRS>
+                        <ns0:LOWER-LIMIT INTERVAL-TYPE="CLOSED">0</ns0:LOWER-LIMIT>
+                        <ns0:UPPER-LIMIT INTERVAL-TYPE="CLOSED">1</ns0:UPPER-LIMIT>
+                      </ns0:INTERNAL-CONSTRS>
+                    </ns0:DATA-CONSTR-RULE>
+                  </ns0:DATA-CONSTR-RULES>
+                </ns0:DATA-CONSTR>
+                <ns0:DATA-CONSTR>
+                  <ns0:SHORT-NAME>Len1</ns0:SHORT-NAME>
+                  <ns0:DATA-CONSTR-RULES>
+                    <ns0:DATA-CONSTR-RULE>
+                      <ns0:PHYS-CONSTRS>
+                        <ns0:LOWER-LIMIT INTERVAL-TYPE="CLOSED">-0.2</ns0:LOWER-LIMIT>
+                        <ns0:UPPER-LIMIT INTERVAL-TYPE="CLOSED">0.2</ns0:UPPER-LIMIT>
+                        <ns0:UNIT-REF BASE="Units" DEST="UNIT">Mtr</ns0:UNIT-REF>
+                      </ns0:PHYS-CONSTRS>
+                    </ns0:DATA-CONSTR-RULE>
+                  </ns0:DATA-CONSTR-RULES>
+                </ns0:DATA-CONSTR>
+                <ns0:DATA-CONSTR>
+                  <ns0:SHORT-NAME>Len10</ns0:SHORT-NAME>
+                  <ns0:DATA-CONSTR-RULES>
+                    <ns0:DATA-CONSTR-RULE>
+                      <ns0:PHYS-CONSTRS>
+                        <ns0:LOWER-LIMIT INTERVAL-TYPE="CLOSED">-125</ns0:LOWER-LIMIT>
+                        <ns0:UPPER-LIMIT INTERVAL-TYPE="CLOSED">125</ns0:UPPER-LIMIT>
+                        <ns0:UNIT-REF BASE="Units" DEST="UNIT">Mtr</ns0:UNIT-REF>
+                      </ns0:PHYS-CONSTRS>
+                    </ns0:DATA-CONSTR-RULE>
+                  </ns0:DATA-CONSTR-RULES>
+                </ns0:DATA-CONSTR>
+                <ns0:DATA-CONSTR>
+                  <ns0:SHORT-NAME>Len11</ns0:SHORT-NAME>
+                  <ns0:DATA-CONSTR-RULES>
+                    <ns0:DATA-CONSTR-RULE>
+                      <ns0:PHYS-CONSTRS>
+                        <ns0:LOWER-LIMIT INTERVAL-TYPE="CLOSED">0</ns0:LOWER-LIMIT>
+                        <ns0:UPPER-LIMIT INTERVAL-TYPE="CLOSED">40.96</ns0:UPPER-LIMIT>
+                        <ns0:UNIT-REF BASE="Units" DEST="UNIT">Mtr</ns0:UNIT-REF>
+                      </ns0:PHYS-CONSTRS>
+                    </ns0:DATA-CONSTR-RULE>
+                  </ns0:DATA-CONSTR-RULES>
+                </ns0:DATA-CONSTR>
+                <ns0:DATA-CONSTR>
+                  <ns0:SHORT-NAME>Len14</ns0:SHORT-NAME>
+                  <ns0:DATA-CONSTR-RULES>
+                    <ns0:DATA-CONSTR-RULE>
+                      <ns0:PHYS-CONSTRS>
+                        <ns0:LOWER-LIMIT INTERVAL-TYPE="CLOSED">0</ns0:LOWER-LIMIT>
+                        <ns0:UPPER-LIMIT INTERVAL-TYPE="CLOSED">6</ns0:UPPER-LIMIT>
+                        <ns0:UNIT-REF BASE="Units" DEST="UNIT">Mtr</ns0:UNIT-REF>
+                      </ns0:PHYS-CONSTRS>
+                    </ns0:DATA-CONSTR-RULE>
+                  </ns0:DATA-CONSTR-RULES>
+                </ns0:DATA-CONSTR>
+                <ns0:DATA-CONSTR>
+                  <ns0:SHORT-NAME>Len3</ns0:SHORT-NAME>
+                  <ns0:DATA-CONSTR-RULES>
+                    <ns0:DATA-CONSTR-RULE>
+                      <ns0:PHYS-CONSTRS>
+                        <ns0:LOWER-LIMIT INTERVAL-TYPE="CLOSED">-0.3</ns0:LOWER-LIMIT>
+                        <ns0:UPPER-LIMIT INTERVAL-TYPE="CLOSED">0.3</ns0:UPPER-LIMIT>
+                        <ns0:UNIT-REF BASE="Units" DEST="UNIT">Mtr</ns0:UNIT-REF>
+                      </ns0:PHYS-CONSTRS>
+                    </ns0:DATA-CONSTR-RULE>
+                  </ns0:DATA-CONSTR-RULES>
+                </ns0:DATA-CONSTR>
+                <ns0:DATA-CONSTR>
+                  <ns0:SHORT-NAME>Len4</ns0:SHORT-NAME>
+                  <ns0:DATA-CONSTR-RULES>
+                    <ns0:DATA-CONSTR-RULE>
+                      <ns0:PHYS-CONSTRS>
+                        <ns0:LOWER-LIMIT INTERVAL-TYPE="CLOSED">-0.3</ns0:LOWER-LIMIT>
+                        <ns0:UPPER-LIMIT INTERVAL-TYPE="CLOSED">0.3</ns0:UPPER-LIMIT>
+                        <ns0:UNIT-REF BASE="Units" DEST="UNIT">Mtr</ns0:UNIT-REF>
+                      </ns0:PHYS-CONSTRS>
+                    </ns0:DATA-CONSTR-RULE>
+                  </ns0:DATA-CONSTR-RULES>
+                </ns0:DATA-CONSTR>
+                <ns0:DATA-CONSTR>
+                  <ns0:SHORT-NAME>Len5</ns0:SHORT-NAME>
+                  <ns0:DATA-CONSTR-RULES>
+                    <ns0:DATA-CONSTR-RULE>
+                      <ns0:PHYS-CONSTRS>
+                        <ns0:LOWER-LIMIT INTERVAL-TYPE="CLOSED">0</ns0:LOWER-LIMIT>
+                        <ns0:UPPER-LIMIT INTERVAL-TYPE="CLOSED">4</ns0:UPPER-LIMIT>
+                        <ns0:UNIT-REF BASE="Units" DEST="UNIT">Mtr</ns0:UNIT-REF>
+                      </ns0:PHYS-CONSTRS>
+                    </ns0:DATA-CONSTR-RULE>
+                  </ns0:DATA-CONSTR-RULES>
+                </ns0:DATA-CONSTR>
+                <ns0:DATA-CONSTR>
+                  <ns0:SHORT-NAME>Len6</ns0:SHORT-NAME>
+                  <ns0:DATA-CONSTR-RULES>
+                    <ns0:DATA-CONSTR-RULE>
+                      <ns0:PHYS-CONSTRS>
+                        <ns0:LOWER-LIMIT INTERVAL-TYPE="CLOSED">0</ns0:LOWER-LIMIT>
+                        <ns0:UPPER-LIMIT INTERVAL-TYPE="CLOSED">1000000</ns0:UPPER-LIMIT>
+                        <ns0:UNIT-REF BASE="Units" DEST="UNIT">KiloMtr</ns0:UNIT-REF>
+                      </ns0:PHYS-CONSTRS>
+                    </ns0:DATA-CONSTR-RULE>
+                  </ns0:DATA-CONSTR-RULES>
+                </ns0:DATA-CONSTR>
+                <ns0:DATA-CONSTR>
+                  <ns0:SHORT-NAME>Len7</ns0:SHORT-NAME>
+                  <ns0:DATA-CONSTR-RULES>
+                    <ns0:DATA-CONSTR-RULE>
+                      <ns0:PHYS-CONSTRS>
+                        <ns0:LOWER-LIMIT INTERVAL-TYPE="CLOSED">-500</ns0:LOWER-LIMIT>
+                        <ns0:UPPER-LIMIT INTERVAL-TYPE="CLOSED">500</ns0:UPPER-LIMIT>
+                        <ns0:UNIT-REF BASE="Units" DEST="UNIT">Mtr</ns0:UNIT-REF>
+                      </ns0:PHYS-CONSTRS>
+                    </ns0:DATA-CONSTR-RULE>
+                  </ns0:DATA-CONSTR-RULES>
+                </ns0:DATA-CONSTR>
+                <ns0:DATA-CONSTR>
+                  <ns0:SHORT-NAME>LiOnWarn1</ns0:SHORT-NAME>
+                  <ns0:DATA-CONSTR-RULES>
+                    <ns0:DATA-CONSTR-RULE>
+                      <ns0:INTERNAL-CONSTRS>
+                        <ns0:LOWER-LIMIT INTERVAL-TYPE="CLOSED">0</ns0:LOWER-LIMIT>
+                        <ns0:UPPER-LIMIT INTERVAL-TYPE="CLOSED">2</ns0:UPPER-LIMIT>
+                      </ns0:INTERNAL-CONSTRS>
+                    </ns0:DATA-CONSTR-RULE>
+                  </ns0:DATA-CONSTR-RULES>
+                </ns0:DATA-CONSTR>
+                <ns0:DATA-CONSTR>
+                  <ns0:SHORT-NAME>LockActvn1</ns0:SHORT-NAME>
+                  <ns0:DATA-CONSTR-RULES>
+                    <ns0:DATA-CONSTR-RULE>
+                      <ns0:INTERNAL-CONSTRS>
+                        <ns0:LOWER-LIMIT INTERVAL-TYPE="CLOSED">0</ns0:LOWER-LIMIT>
+                        <ns0:UPPER-LIMIT INTERVAL-TYPE="CLOSED">3</ns0:UPPER-LIMIT>
+                      </ns0:INTERNAL-CONSTRS>
+                    </ns0:DATA-CONSTR-RULE>
+                  </ns0:DATA-CONSTR-RULES>
+                </ns0:DATA-CONSTR>
+                <ns0:DATA-CONSTR>
+                  <ns0:SHORT-NAME>LockSt1</ns0:SHORT-NAME>
+                  <ns0:DATA-CONSTR-RULES>
+                    <ns0:DATA-CONSTR-RULE>
+                      <ns0:INTERNAL-CONSTRS>
+                        <ns0:LOWER-LIMIT INTERVAL-TYPE="CLOSED">0</ns0:LOWER-LIMIT>
+                        <ns0:UPPER-LIMIT INTERVAL-TYPE="CLOSED">4</ns0:UPPER-LIMIT>
+                      </ns0:INTERNAL-CONSTRS>
+                    </ns0:DATA-CONSTR-RULE>
+                  </ns0:DATA-CONSTR-RULES>
+                </ns0:DATA-CONSTR>
+                <ns0:DATA-CONSTR>
+                  <ns0:SHORT-NAME>LockSt2</ns0:SHORT-NAME>
+                  <ns0:DATA-CONSTR-RULES>
+                    <ns0:DATA-CONSTR-RULE>
+                      <ns0:INTERNAL-CONSTRS>
+                        <ns0:LOWER-LIMIT INTERVAL-TYPE="CLOSED">0</ns0:LOWER-LIMIT>
+                        <ns0:UPPER-LIMIT INTERVAL-TYPE="CLOSED">4</ns0:UPPER-LIMIT>
+                      </ns0:INTERNAL-CONSTRS>
+                    </ns0:DATA-CONSTR-RULE>
+                  </ns0:DATA-CONSTR-RULES>
+                </ns0:DATA-CONSTR>
+                <ns0:DATA-CONSTR>
+                  <ns0:SHORT-NAME>LockStOfSteerCol1</ns0:SHORT-NAME>
+                  <ns0:DATA-CONSTR-RULES>
+                    <ns0:DATA-CONSTR-RULE>
+                      <ns0:INTERNAL-CONSTRS>
+                        <ns0:LOWER-LIMIT INTERVAL-TYPE="CLOSED">0</ns0:LOWER-LIMIT>
+                        <ns0:UPPER-LIMIT INTERVAL-TYPE="CLOSED">3</ns0:UPPER-LIMIT>
+                      </ns0:INTERNAL-CONSTRS>
+                    </ns0:DATA-CONSTR-RULE>
+                  </ns0:DATA-CONSTR-RULES>
+                </ns0:DATA-CONSTR>
+                <ns0:DATA-CONSTR>
+                  <ns0:SHORT-NAME>LockSts1</ns0:SHORT-NAME>
+                  <ns0:DATA-CONSTR-RULES>
+                    <ns0:DATA-CONSTR-RULE>
+                      <ns0:INTERNAL-CONSTRS>
+                        <ns0:LOWER-LIMIT INTERVAL-TYPE="CLOSED">0</ns0:LOWER-LIMIT>
+                        <ns0:UPPER-LIMIT INTERVAL-TYPE="CLOSED">4</ns0:UPPER-LIMIT>
+                      </ns0:INTERNAL-CONSTRS>
+                    </ns0:DATA-CONSTR-RULE>
+                  </ns0:DATA-CONSTR-RULES>
+                </ns0:DATA-CONSTR>
+                <ns0:DATA-CONSTR>
+                  <ns0:SHORT-NAME>LockSts2</ns0:SHORT-NAME>
+                  <ns0:DATA-CONSTR-RULES>
+                    <ns0:DATA-CONSTR-RULE>
+                      <ns0:INTERNAL-CONSTRS>
+                        <ns0:LOWER-LIMIT INTERVAL-TYPE="CLOSED">0</ns0:LOWER-LIMIT>
+                        <ns0:UPPER-LIMIT INTERVAL-TYPE="CLOSED">4</ns0:UPPER-LIMIT>
+                      </ns0:INTERNAL-CONSTRS>
+                    </ns0:DATA-CONSTR-RULE>
+                  </ns0:DATA-CONSTR-RULES>
+                </ns0:DATA-CONSTR>
+                <ns0:DATA-CONSTR>
+                  <ns0:SHORT-NAME>LockStsOfSteerCol1</ns0:SHORT-NAME>
+                  <ns0:DATA-CONSTR-RULES>
+                    <ns0:DATA-CONSTR-RULE>
+                      <ns0:INTERNAL-CONSTRS>
+                        <ns0:LOWER-LIMIT INTERVAL-TYPE="CLOSED">0</ns0:LOWER-LIMIT>
+                        <ns0:UPPER-LIMIT INTERVAL-TYPE="CLOSED">3</ns0:UPPER-LIMIT>
+                      </ns0:INTERNAL-CONSTRS>
+                    </ns0:DATA-CONSTR-RULE>
+                  </ns0:DATA-CONSTR-RULES>
+                </ns0:DATA-CONSTR>
+                <ns0:DATA-CONSTR>
+                  <ns0:SHORT-NAME>LockTrigSrc1</ns0:SHORT-NAME>
+                  <ns0:DATA-CONSTR-RULES>
+                    <ns0:DATA-CONSTR-RULE>
+                      <ns0:INTERNAL-CONSTRS>
+                        <ns0:LOWER-LIMIT INTERVAL-TYPE="CLOSED">0</ns0:LOWER-LIMIT>
+                        <ns0:UPPER-LIMIT INTERVAL-TYPE="CLOSED">11</ns0:UPPER-LIMIT>
+                      </ns0:INTERNAL-CONSTRS>
+                    </ns0:DATA-CONSTR-RULE>
+                  </ns0:DATA-CONSTR-RULES>
+                </ns0:DATA-CONSTR>
+                <ns0:DATA-CONSTR>
+                  <ns0:SHORT-NAME>LockUnlckReq1</ns0:SHORT-NAME>
+                  <ns0:DATA-CONSTR-RULES>
+                    <ns0:DATA-CONSTR-RULE>
+                      <ns0:INTERNAL-CONSTRS>
+                        <ns0:LOWER-LIMIT INTERVAL-TYPE="CLOSED">0</ns0:LOWER-LIMIT>
+                        <ns0:UPPER-LIMIT INTERVAL-TYPE="CLOSED">2</ns0:UPPER-LIMIT>
+                      </ns0:INTERNAL-CONSTRS>
+                    </ns0:DATA-CONSTR-RULE>
+                  </ns0:DATA-CONSTR-RULES>
+                </ns0:DATA-CONSTR>
+                <ns0:DATA-CONSTR>
+                  <ns0:SHORT-NAME>LockgCenReq1</ns0:SHORT-NAME>
+                  <ns0:DATA-CONSTR-RULES>
+                    <ns0:DATA-CONSTR-RULE>
+                      <ns0:INTERNAL-CONSTRS>
+                        <ns0:LOWER-LIMIT INTERVAL-TYPE="CLOSED">0</ns0:LOWER-LIMIT>
+                        <ns0:UPPER-LIMIT INTERVAL-TYPE="CLOSED">6</ns0:UPPER-LIMIT>
+                      </ns0:INTERNAL-CONSTRS>
+                    </ns0:DATA-CONSTR-RULE>
+                  </ns0:DATA-CONSTR-RULES>
+                </ns0:DATA-CONSTR>
+                <ns0:DATA-CONSTR>
+                  <ns0:SHORT-NAME>LockgCenReqSrc1</ns0:SHORT-NAME>
+                  <ns0:DATA-CONSTR-RULES>
+                    <ns0:DATA-CONSTR-RULE>
+                      <ns0:INTERNAL-CONSTRS>
+                        <ns0:LOWER-LIMIT INTERVAL-TYPE="CLOSED">0</ns0:LOWER-LIMIT>
+                        <ns0:UPPER-LIMIT INTERVAL-TYPE="CLOSED">10</ns0:UPPER-LIMIT>
+                      </ns0:INTERNAL-CONSTRS>
+                    </ns0:DATA-CONSTR-RULE>
+                  </ns0:DATA-CONSTR-RULES>
+                </ns0:DATA-CONSTR>
+                <ns0:DATA-CONSTR>
+                  <ns0:SHORT-NAME>M1</ns0:SHORT-NAME>
+                  <ns0:DATA-CONSTR-RULES>
+                    <ns0:DATA-CONSTR-RULE>
+                      <ns0:PHYS-CONSTRS>
+                        <ns0:LOWER-LIMIT INTERVAL-TYPE="CLOSED">0</ns0:LOWER-LIMIT>
+                        <ns0:UPPER-LIMIT INTERVAL-TYPE="CLOSED">10000</ns0:UPPER-LIMIT>
+                        <ns0:UNIT-REF BASE="Units" DEST="UNIT">KiloGr</ns0:UNIT-REF>
+                      </ns0:PHYS-CONSTRS>
+                    </ns0:DATA-CONSTR-RULE>
+                  </ns0:DATA-CONSTR-RULES>
+                </ns0:DATA-CONSTR>
+                <ns0:DATA-CONSTR>
+                  <ns0:SHORT-NAME>M2</ns0:SHORT-NAME>
+                  <ns0:DATA-CONSTR-RULES>
+                    <ns0:DATA-CONSTR-RULE>
+                      <ns0:PHYS-CONSTRS>
+                        <ns0:LOWER-LIMIT INTERVAL-TYPE="CLOSED">0</ns0:LOWER-LIMIT>
+                        <ns0:UPPER-LIMIT INTERVAL-TYPE="CLOSED">250</ns0:UPPER-LIMIT>
+                        <ns0:UNIT-REF BASE="Units" DEST="UNIT">KiloGr</ns0:UNIT-REF>
+                      </ns0:PHYS-CONSTRS>
+                    </ns0:DATA-CONSTR-RULE>
+                  </ns0:DATA-CONSTR-RULES>
+                </ns0:DATA-CONSTR>
+                <ns0:DATA-CONSTR>
+                  <ns0:SHORT-NAME>MemBtn1</ns0:SHORT-NAME>
+                  <ns0:DATA-CONSTR-RULES>
+                    <ns0:DATA-CONSTR-RULE>
+                      <ns0:INTERNAL-CONSTRS>
+                        <ns0:LOWER-LIMIT INTERVAL-TYPE="CLOSED">0</ns0:LOWER-LIMIT>
+                        <ns0:UPPER-LIMIT INTERVAL-TYPE="CLOSED">5</ns0:UPPER-LIMIT>
+                      </ns0:INTERNAL-CONSTRS>
+                    </ns0:DATA-CONSTR-RULE>
+                  </ns0:DATA-CONSTR-RULES>
+                </ns0:DATA-CONSTR>
+                <ns0:DATA-CONSTR>
+                  <ns0:SHORT-NAME>Mins1</ns0:SHORT-NAME>
+                  <ns0:DATA-CONSTR-RULES>
+                    <ns0:DATA-CONSTR-RULE>
+                      <ns0:PHYS-CONSTRS>
+                        <ns0:LOWER-LIMIT INTERVAL-TYPE="CLOSED">0</ns0:LOWER-LIMIT>
+                        <ns0:UPPER-LIMIT INTERVAL-TYPE="CLOSED">59</ns0:UPPER-LIMIT>
+                        <ns0:UNIT-REF BASE="Units" DEST="UNIT">NoUnit</ns0:UNIT-REF>
+                      </ns0:PHYS-CONSTRS>
+                    </ns0:DATA-CONSTR-RULE>
+                  </ns0:DATA-CONSTR-RULES>
+                </ns0:DATA-CONSTR>
+                <ns0:DATA-CONSTR>
+                  <ns0:SHORT-NAME>MirrTyp1</ns0:SHORT-NAME>
+                  <ns0:DATA-CONSTR-RULES>
+                    <ns0:DATA-CONSTR-RULE>
+                      <ns0:INTERNAL-CONSTRS>
+                        <ns0:LOWER-LIMIT INTERVAL-TYPE="CLOSED">0</ns0:LOWER-LIMIT>
+                        <ns0:UPPER-LIMIT INTERVAL-TYPE="CLOSED">3</ns0:UPPER-LIMIT>
+                      </ns0:INTERNAL-CONSTRS>
+                    </ns0:DATA-CONSTR-RULE>
+                  </ns0:DATA-CONSTR-RULES>
+                </ns0:DATA-CONSTR>
+                <ns0:DATA-CONSTR>
+                  <ns0:SHORT-NAME>MoveSt1</ns0:SHORT-NAME>
+                  <ns0:DATA-CONSTR-RULES>
+                    <ns0:DATA-CONSTR-RULE>
+                      <ns0:INTERNAL-CONSTRS>
+                        <ns0:LOWER-LIMIT INTERVAL-TYPE="CLOSED">0</ns0:LOWER-LIMIT>
+                        <ns0:UPPER-LIMIT INTERVAL-TYPE="CLOSED">2</ns0:UPPER-LIMIT>
+                      </ns0:INTERNAL-CONSTRS>
+                    </ns0:DATA-CONSTR-RULE>
+                  </ns0:DATA-CONSTR-RULES>
+                </ns0:DATA-CONSTR>
+                <ns0:DATA-CONSTR>
+                  <ns0:SHORT-NAME>MoveSts1</ns0:SHORT-NAME>
+                  <ns0:DATA-CONSTR-RULES>
+                    <ns0:DATA-CONSTR-RULE>
+                      <ns0:INTERNAL-CONSTRS>
+                        <ns0:LOWER-LIMIT INTERVAL-TYPE="CLOSED">0</ns0:LOWER-LIMIT>
+                        <ns0:UPPER-LIMIT INTERVAL-TYPE="CLOSED">2</ns0:UPPER-LIMIT>
+                      </ns0:INTERNAL-CONSTRS>
+                    </ns0:DATA-CONSTR-RULE>
+                  </ns0:DATA-CONSTR-RULES>
+                </ns0:DATA-CONSTR>
+                <ns0:DATA-CONSTR>
+                  <ns0:SHORT-NAME>MovmtTyp1</ns0:SHORT-NAME>
+                  <ns0:DATA-CONSTR-RULES>
+                    <ns0:DATA-CONSTR-RULE>
+                      <ns0:INTERNAL-CONSTRS>
+                        <ns0:LOWER-LIMIT INTERVAL-TYPE="CLOSED">0</ns0:LOWER-LIMIT>
+                        <ns0:UPPER-LIMIT INTERVAL-TYPE="CLOSED">2</ns0:UPPER-LIMIT>
+                      </ns0:INTERNAL-CONSTRS>
+                    </ns0:DATA-CONSTR-RULE>
+                  </ns0:DATA-CONSTR-RULES>
+                </ns0:DATA-CONSTR>
+                <ns0:DATA-CONSTR>
+                  <ns0:SHORT-NAME>Mth1</ns0:SHORT-NAME>
+                  <ns0:DATA-CONSTR-RULES>
+                    <ns0:DATA-CONSTR-RULE>
+                      <ns0:PHYS-CONSTRS>
+                        <ns0:LOWER-LIMIT INTERVAL-TYPE="CLOSED">1</ns0:LOWER-LIMIT>
+                        <ns0:UPPER-LIMIT INTERVAL-TYPE="CLOSED">12</ns0:UPPER-LIMIT>
+                        <ns0:UNIT-REF BASE="Units" DEST="UNIT">NoUnit</ns0:UNIT-REF>
+                      </ns0:PHYS-CONSTRS>
+                    </ns0:DATA-CONSTR-RULE>
+                  </ns0:DATA-CONSTR-RULES>
+                </ns0:DATA-CONSTR>
+                <ns0:DATA-CONSTR>
+                  <ns0:SHORT-NAME>N1</ns0:SHORT-NAME>
+                  <ns0:DATA-CONSTR-RULES>
+                    <ns0:DATA-CONSTR-RULE>
+                      <ns0:PHYS-CONSTRS>
+                        <ns0:LOWER-LIMIT INTERVAL-TYPE="CLOSED">0</ns0:LOWER-LIMIT>
+                        <ns0:UPPER-LIMIT INTERVAL-TYPE="CLOSED">16383.5</ns0:UPPER-LIMIT>
+                        <ns0:UNIT-REF BASE="Units" DEST="UNIT">Rpm</ns0:UNIT-REF>
+                      </ns0:PHYS-CONSTRS>
+                    </ns0:DATA-CONSTR-RULE>
+                  </ns0:DATA-CONSTR-RULES>
+                </ns0:DATA-CONSTR>
+                <ns0:DATA-CONSTR>
+                  <ns0:SHORT-NAME>N2</ns0:SHORT-NAME>
+                  <ns0:DATA-CONSTR-RULES>
+                    <ns0:DATA-CONSTR-RULE>
+                      <ns0:PHYS-CONSTRS>
+                        <ns0:LOWER-LIMIT INTERVAL-TYPE="CLOSED">-16384</ns0:LOWER-LIMIT>
+                        <ns0:UPPER-LIMIT INTERVAL-TYPE="CLOSED">16383.5</ns0:UPPER-LIMIT>
+                        <ns0:UNIT-REF BASE="Units" DEST="UNIT">Rpm</ns0:UNIT-REF>
+                      </ns0:PHYS-CONSTRS>
+                    </ns0:DATA-CONSTR-RULE>
+                  </ns0:DATA-CONSTR-RULES>
+                </ns0:DATA-CONSTR>
+                <ns0:DATA-CONSTR>
+                  <ns0:SHORT-NAME>NGrdt1</ns0:SHORT-NAME>
+                  <ns0:DATA-CONSTR-RULES>
+                    <ns0:DATA-CONSTR-RULE>
+                      <ns0:PHYS-CONSTRS>
+                        <ns0:LOWER-LIMIT INTERVAL-TYPE="CLOSED">-30000</ns0:LOWER-LIMIT>
+                        <ns0:UPPER-LIMIT INTERVAL-TYPE="CLOSED">30000</ns0:UPPER-LIMIT>
+                        <ns0:UNIT-REF BASE="Units" DEST="UNIT">RpmPerSec</ns0:UNIT-REF>
+                      </ns0:PHYS-CONSTRS>
+                    </ns0:DATA-CONSTR-RULE>
+                  </ns0:DATA-CONSTR-RULES>
+                </ns0:DATA-CONSTR>
+                <ns0:DATA-CONSTR>
+                  <ns0:SHORT-NAME>Nr1</ns0:SHORT-NAME>
+                  <ns0:DATA-CONSTR-RULES>
+                    <ns0:DATA-CONSTR-RULE>
+                      <ns0:PHYS-CONSTRS>
+                        <ns0:LOWER-LIMIT INTERVAL-TYPE="CLOSED">-16</ns0:LOWER-LIMIT>
+                        <ns0:UPPER-LIMIT INTERVAL-TYPE="CLOSED">15</ns0:UPPER-LIMIT>
+                        <ns0:UNIT-REF BASE="Units" DEST="UNIT">NoUnit</ns0:UNIT-REF>
+                      </ns0:PHYS-CONSTRS>
+                    </ns0:DATA-CONSTR-RULE>
+                  </ns0:DATA-CONSTR-RULES>
+                </ns0:DATA-CONSTR>
+                <ns0:DATA-CONSTR>
+                  <ns0:SHORT-NAME>Nr10</ns0:SHORT-NAME>
+                  <ns0:DATA-CONSTR-RULES>
+                    <ns0:DATA-CONSTR-RULE>
+                      <ns0:PHYS-CONSTRS>
+                        <ns0:LOWER-LIMIT INTERVAL-TYPE="CLOSED">0</ns0:LOWER-LIMIT>
+                        <ns0:UPPER-LIMIT INTERVAL-TYPE="CLOSED">512</ns0:UPPER-LIMIT>
+                        <ns0:UNIT-REF BASE="Units" DEST="UNIT">NoUnit</ns0:UNIT-REF>
+                      </ns0:PHYS-CONSTRS>
+                    </ns0:DATA-CONSTR-RULE>
+                  </ns0:DATA-CONSTR-RULES>
+                </ns0:DATA-CONSTR>
+                <ns0:DATA-CONSTR>
+                  <ns0:SHORT-NAME>Nr2</ns0:SHORT-NAME>
+                  <ns0:DATA-CONSTR-RULES>
+                    <ns0:DATA-CONSTR-RULE>
+                      <ns0:PHYS-CONSTRS>
+                        <ns0:LOWER-LIMIT INTERVAL-TYPE="CLOSED">0</ns0:LOWER-LIMIT>
+                        <ns0:UPPER-LIMIT INTERVAL-TYPE="CLOSED">255</ns0:UPPER-LIMIT>
+                        <ns0:UNIT-REF BASE="Units" DEST="UNIT">NoUnit</ns0:UNIT-REF>
+                      </ns0:PHYS-CONSTRS>
+                    </ns0:DATA-CONSTR-RULE>
+                  </ns0:DATA-CONSTR-RULES>
+                </ns0:DATA-CONSTR>
+                <ns0:DATA-CONSTR>
+                  <ns0:SHORT-NAME>Nr3</ns0:SHORT-NAME>
+                  <ns0:DATA-CONSTR-RULES>
+                    <ns0:DATA-CONSTR-RULE>
+                      <ns0:PHYS-CONSTRS>
+                        <ns0:LOWER-LIMIT INTERVAL-TYPE="CLOSED">0</ns0:LOWER-LIMIT>
+                        <ns0:UPPER-LIMIT INTERVAL-TYPE="CLOSED">65535</ns0:UPPER-LIMIT>
+                        <ns0:UNIT-REF BASE="Units" DEST="UNIT">NoUnit</ns0:UNIT-REF>
+                      </ns0:PHYS-CONSTRS>
+                    </ns0:DATA-CONSTR-RULE>
+                  </ns0:DATA-CONSTR-RULES>
+                </ns0:DATA-CONSTR>
+                <ns0:DATA-CONSTR>
+                  <ns0:SHORT-NAME>Nr4</ns0:SHORT-NAME>
+                  <ns0:DATA-CONSTR-RULES>
+                    <ns0:DATA-CONSTR-RULE>
+                      <ns0:PHYS-CONSTRS>
+                        <ns0:LOWER-LIMIT INTERVAL-TYPE="CLOSED">-128</ns0:LOWER-LIMIT>
+                        <ns0:UPPER-LIMIT INTERVAL-TYPE="CLOSED">127</ns0:UPPER-LIMIT>
+                        <ns0:UNIT-REF BASE="Units" DEST="UNIT">NoUnit</ns0:UNIT-REF>
+                      </ns0:PHYS-CONSTRS>
+                    </ns0:DATA-CONSTR-RULE>
+                  </ns0:DATA-CONSTR-RULES>
+                </ns0:DATA-CONSTR>
+                <ns0:DATA-CONSTR>
+                  <ns0:SHORT-NAME>Nr5</ns0:SHORT-NAME>
+                  <ns0:DATA-CONSTR-RULES>
+                    <ns0:DATA-CONSTR-RULE>
+                      <ns0:PHYS-CONSTRS>
+                        <ns0:LOWER-LIMIT INTERVAL-TYPE="CLOSED">0</ns0:LOWER-LIMIT>
+                        <ns0:UPPER-LIMIT INTERVAL-TYPE="CLOSED">7</ns0:UPPER-LIMIT>
+                        <ns0:UNIT-REF BASE="Units" DEST="UNIT">NoUnit</ns0:UNIT-REF>
+                      </ns0:PHYS-CONSTRS>
+                    </ns0:DATA-CONSTR-RULE>
+                  </ns0:DATA-CONSTR-RULES>
+                </ns0:DATA-CONSTR>
+                <ns0:DATA-CONSTR>
+                  <ns0:SHORT-NAME>Nr6</ns0:SHORT-NAME>
+                  <ns0:DATA-CONSTR-RULES>
+                    <ns0:DATA-CONSTR-RULE>
+                      <ns0:PHYS-CONSTRS>
+                        <ns0:LOWER-LIMIT INTERVAL-TYPE="CLOSED">0</ns0:LOWER-LIMIT>
+                        <ns0:UPPER-LIMIT INTERVAL-TYPE="CLOSED">31</ns0:UPPER-LIMIT>
+                        <ns0:UNIT-REF BASE="Units" DEST="UNIT">NoUnit</ns0:UNIT-REF>
+                      </ns0:PHYS-CONSTRS>
+                    </ns0:DATA-CONSTR-RULE>
+                  </ns0:DATA-CONSTR-RULES>
+                </ns0:DATA-CONSTR>
+                <ns0:DATA-CONSTR>
+                  <ns0:SHORT-NAME>Nr7</ns0:SHORT-NAME>
+                  <ns0:DATA-CONSTR-RULES>
+                    <ns0:DATA-CONSTR-RULE>
+                      <ns0:PHYS-CONSTRS>
+                        <ns0:LOWER-LIMIT INTERVAL-TYPE="CLOSED">0</ns0:LOWER-LIMIT>
+                        <ns0:UPPER-LIMIT INTERVAL-TYPE="CLOSED">3</ns0:UPPER-LIMIT>
+                        <ns0:UNIT-REF BASE="Units" DEST="UNIT">NoUnit</ns0:UNIT-REF>
+                      </ns0:PHYS-CONSTRS>
+                    </ns0:DATA-CONSTR-RULE>
+                  </ns0:DATA-CONSTR-RULES>
+                </ns0:DATA-CONSTR>
+                <ns0:DATA-CONSTR>
+                  <ns0:SHORT-NAME>Nr8</ns0:SHORT-NAME>
+                  <ns0:DATA-CONSTR-RULES>
+                    <ns0:DATA-CONSTR-RULE>
+                      <ns0:PHYS-CONSTRS>
+                        <ns0:LOWER-LIMIT INTERVAL-TYPE="CLOSED">0</ns0:LOWER-LIMIT>
+                        <ns0:UPPER-LIMIT INTERVAL-TYPE="CLOSED">4294967295</ns0:UPPER-LIMIT>
+                        <ns0:UNIT-REF BASE="Units" DEST="UNIT">NoUnit</ns0:UNIT-REF>
+                      </ns0:PHYS-CONSTRS>
+                    </ns0:DATA-CONSTR-RULE>
+                  </ns0:DATA-CONSTR-RULES>
+                </ns0:DATA-CONSTR>
+                <ns0:DATA-CONSTR>
+                  <ns0:SHORT-NAME>Nr9</ns0:SHORT-NAME>
+                  <ns0:DATA-CONSTR-RULES>
+                    <ns0:DATA-CONSTR-RULE>
+                      <ns0:PHYS-CONSTRS>
+                        <ns0:LOWER-LIMIT INTERVAL-TYPE="CLOSED">-8</ns0:LOWER-LIMIT>
+                        <ns0:UPPER-LIMIT INTERVAL-TYPE="CLOSED">7</ns0:UPPER-LIMIT>
+                        <ns0:UNIT-REF BASE="Units" DEST="UNIT">NoUnit</ns0:UNIT-REF>
+                      </ns0:PHYS-CONSTRS>
+                    </ns0:DATA-CONSTR-RULE>
+                  </ns0:DATA-CONSTR-RULES>
+                </ns0:DATA-CONSTR>
+                <ns0:DATA-CONSTR>
+                  <ns0:SHORT-NAME>ObjClassn1</ns0:SHORT-NAME>
+                  <ns0:DATA-CONSTR-RULES>
+                    <ns0:DATA-CONSTR-RULE>
+                      <ns0:INTERNAL-CONSTRS>
+                        <ns0:LOWER-LIMIT INTERVAL-TYPE="CLOSED">0</ns0:LOWER-LIMIT>
+                        <ns0:UPPER-LIMIT INTERVAL-TYPE="CLOSED">4</ns0:UPPER-LIMIT>
+                      </ns0:INTERNAL-CONSTRS>
+                    </ns0:DATA-CONSTR-RULE>
+                  </ns0:DATA-CONSTR-RULES>
+                </ns0:DATA-CONSTR>
+                <ns0:DATA-CONSTR>
+                  <ns0:SHORT-NAME>ObstclDstInPrkgSegSt1</ns0:SHORT-NAME>
+                  <ns0:DATA-CONSTR-RULES>
+                    <ns0:DATA-CONSTR-RULE>
+                      <ns0:INTERNAL-CONSTRS>
+                        <ns0:LOWER-LIMIT INTERVAL-TYPE="CLOSED">0</ns0:LOWER-LIMIT>
+                        <ns0:UPPER-LIMIT INTERVAL-TYPE="CLOSED">2</ns0:UPPER-LIMIT>
+                      </ns0:INTERNAL-CONSTRS>
+                    </ns0:DATA-CONSTR-RULE>
+                  </ns0:DATA-CONSTR-RULES>
+                </ns0:DATA-CONSTR>
+                <ns0:DATA-CONSTR>
+                  <ns0:SHORT-NAME>ObstclDstInPrkgSegSts1</ns0:SHORT-NAME>
+                  <ns0:DATA-CONSTR-RULES>
+                    <ns0:DATA-CONSTR-RULE>
+                      <ns0:INTERNAL-CONSTRS>
+                        <ns0:LOWER-LIMIT INTERVAL-TYPE="CLOSED">0</ns0:LOWER-LIMIT>
+                        <ns0:UPPER-LIMIT INTERVAL-TYPE="CLOSED">2</ns0:UPPER-LIMIT>
+                      </ns0:INTERNAL-CONSTRS>
+                    </ns0:DATA-CONSTR-RULE>
+                  </ns0:DATA-CONSTR-RULES>
+                </ns0:DATA-CONSTR>
+                <ns0:DATA-CONSTR>
+                  <ns0:SHORT-NAME>OccptClass1</ns0:SHORT-NAME>
+                  <ns0:DATA-CONSTR-RULES>
+                    <ns0:DATA-CONSTR-RULE>
+                      <ns0:INTERNAL-CONSTRS>
+                        <ns0:LOWER-LIMIT INTERVAL-TYPE="CLOSED">0</ns0:LOWER-LIMIT>
+                        <ns0:UPPER-LIMIT INTERVAL-TYPE="CLOSED">5</ns0:UPPER-LIMIT>
+                      </ns0:INTERNAL-CONSTRS>
+                    </ns0:DATA-CONSTR-RULE>
+                  </ns0:DATA-CONSTR-RULES>
+                </ns0:DATA-CONSTR>
+                <ns0:DATA-CONSTR>
+                  <ns0:SHORT-NAME>OccptOutOfPos1</ns0:SHORT-NAME>
+                  <ns0:DATA-CONSTR-RULES>
+                    <ns0:DATA-CONSTR-RULE>
+                      <ns0:INTERNAL-CONSTRS>
+                        <ns0:LOWER-LIMIT INTERVAL-TYPE="CLOSED">0</ns0:LOWER-LIMIT>
+                        <ns0:UPPER-LIMIT INTERVAL-TYPE="CLOSED">2</ns0:UPPER-LIMIT>
+                      </ns0:INTERNAL-CONSTRS>
+                    </ns0:DATA-CONSTR-RULE>
+                  </ns0:DATA-CONSTR-RULES>
+                </ns0:DATA-CONSTR>
+                <ns0:DATA-CONSTR>
+                  <ns0:SHORT-NAME>OccptPresSt1</ns0:SHORT-NAME>
+                  <ns0:DATA-CONSTR-RULES>
+                    <ns0:DATA-CONSTR-RULE>
+                      <ns0:INTERNAL-CONSTRS>
+                        <ns0:LOWER-LIMIT INTERVAL-TYPE="CLOSED">0</ns0:LOWER-LIMIT>
+                        <ns0:UPPER-LIMIT INTERVAL-TYPE="CLOSED">1</ns0:UPPER-LIMIT>
+                      </ns0:INTERNAL-CONSTRS>
+                    </ns0:DATA-CONSTR-RULE>
+                  </ns0:DATA-CONSTR-RULES>
+                </ns0:DATA-CONSTR>
+                <ns0:DATA-CONSTR>
+                  <ns0:SHORT-NAME>OnOff1</ns0:SHORT-NAME>
+                  <ns0:DATA-CONSTR-RULES>
+                    <ns0:DATA-CONSTR-RULE>
+                      <ns0:INTERNAL-CONSTRS>
+                        <ns0:LOWER-LIMIT INTERVAL-TYPE="CLOSED">0</ns0:LOWER-LIMIT>
+                        <ns0:UPPER-LIMIT INTERVAL-TYPE="CLOSED">1</ns0:UPPER-LIMIT>
+                      </ns0:INTERNAL-CONSTRS>
+                    </ns0:DATA-CONSTR-RULE>
+                  </ns0:DATA-CONSTR-RULES>
+                </ns0:DATA-CONSTR>
+                <ns0:DATA-CONSTR>
+                  <ns0:SHORT-NAME>OnOff2</ns0:SHORT-NAME>
+                  <ns0:DATA-CONSTR-RULES>
+                    <ns0:DATA-CONSTR-RULE>
+                      <ns0:INTERNAL-CONSTRS>
+                        <ns0:LOWER-LIMIT INTERVAL-TYPE="CLOSED">0</ns0:LOWER-LIMIT>
+                        <ns0:UPPER-LIMIT INTERVAL-TYPE="CLOSED">1</ns0:UPPER-LIMIT>
+                      </ns0:INTERNAL-CONSTRS>
+                    </ns0:DATA-CONSTR-RULE>
+                  </ns0:DATA-CONSTR-RULES>
+                </ns0:DATA-CONSTR>
+                <ns0:DATA-CONSTR>
+                  <ns0:SHORT-NAME>OpendClsd1</ns0:SHORT-NAME>
+                  <ns0:DATA-CONSTR-RULES>
+                    <ns0:DATA-CONSTR-RULE>
+                      <ns0:INTERNAL-CONSTRS>
+                        <ns0:LOWER-LIMIT INTERVAL-TYPE="CLOSED">0</ns0:LOWER-LIMIT>
+                        <ns0:UPPER-LIMIT INTERVAL-TYPE="CLOSED">1</ns0:UPPER-LIMIT>
+                      </ns0:INTERNAL-CONSTRS>
+                    </ns0:DATA-CONSTR-RULE>
+                  </ns0:DATA-CONSTR-RULES>
+                </ns0:DATA-CONSTR>
+                <ns0:DATA-CONSTR>
+                  <ns0:SHORT-NAME>Oper1</ns0:SHORT-NAME>
+                  <ns0:DATA-CONSTR-RULES>
+                    <ns0:DATA-CONSTR-RULE>
+                      <ns0:INTERNAL-CONSTRS>
+                        <ns0:LOWER-LIMIT INTERVAL-TYPE="CLOSED">0</ns0:LOWER-LIMIT>
+                        <ns0:UPPER-LIMIT INTERVAL-TYPE="CLOSED">2</ns0:UPPER-LIMIT>
+                      </ns0:INTERNAL-CONSTRS>
+                    </ns0:DATA-CONSTR-RULE>
+                  </ns0:DATA-CONSTR-RULES>
+                </ns0:DATA-CONSTR>
+                <ns0:DATA-CONSTR>
+                  <ns0:SHORT-NAME>OperModSt1</ns0:SHORT-NAME>
+                  <ns0:DATA-CONSTR-RULES>
+                    <ns0:DATA-CONSTR-RULE>
+                      <ns0:INTERNAL-CONSTRS>
+                        <ns0:LOWER-LIMIT INTERVAL-TYPE="CLOSED">0</ns0:LOWER-LIMIT>
+                        <ns0:UPPER-LIMIT INTERVAL-TYPE="CLOSED">15</ns0:UPPER-LIMIT>
+                      </ns0:INTERNAL-CONSTRS>
+                    </ns0:DATA-CONSTR-RULE>
+                  </ns0:DATA-CONSTR-RULES>
+                </ns0:DATA-CONSTR>
+                <ns0:DATA-CONSTR>
+                  <ns0:SHORT-NAME>OperModSts1</ns0:SHORT-NAME>
+                  <ns0:DATA-CONSTR-RULES>
+                    <ns0:DATA-CONSTR-RULE>
+                      <ns0:INTERNAL-CONSTRS>
+                        <ns0:LOWER-LIMIT INTERVAL-TYPE="CLOSED">0</ns0:LOWER-LIMIT>
+                        <ns0:UPPER-LIMIT INTERVAL-TYPE="CLOSED">15</ns0:UPPER-LIMIT>
+                      </ns0:INTERNAL-CONSTRS>
+                    </ns0:DATA-CONSTR-RULE>
+                  </ns0:DATA-CONSTR-RULES>
+                </ns0:DATA-CONSTR>
+                <ns0:DATA-CONSTR>
+                  <ns0:SHORT-NAME>OutdBriSt1</ns0:SHORT-NAME>
+                  <ns0:DATA-CONSTR-RULES>
+                    <ns0:DATA-CONSTR-RULE>
+                      <ns0:INTERNAL-CONSTRS>
+                        <ns0:LOWER-LIMIT INTERVAL-TYPE="CLOSED">0</ns0:LOWER-LIMIT>
+                        <ns0:UPPER-LIMIT INTERVAL-TYPE="CLOSED">7</ns0:UPPER-LIMIT>
+                      </ns0:INTERNAL-CONSTRS>
+                    </ns0:DATA-CONSTR-RULE>
+                  </ns0:DATA-CONSTR-RULES>
+                </ns0:DATA-CONSTR>
+                <ns0:DATA-CONSTR>
+                  <ns0:SHORT-NAME>OutdBriSts1</ns0:SHORT-NAME>
+                  <ns0:DATA-CONSTR-RULES>
+                    <ns0:DATA-CONSTR-RULE>
+                      <ns0:INTERNAL-CONSTRS>
+                        <ns0:LOWER-LIMIT INTERVAL-TYPE="CLOSED">0</ns0:LOWER-LIMIT>
+                        <ns0:UPPER-LIMIT INTERVAL-TYPE="CLOSED">7</ns0:UPPER-LIMIT>
+                      </ns0:INTERNAL-CONSTRS>
+                    </ns0:DATA-CONSTR-RULE>
+                  </ns0:DATA-CONSTR-RULES>
+                </ns0:DATA-CONSTR>
+                <ns0:DATA-CONSTR>
+                  <ns0:SHORT-NAME>OvrdnSt1</ns0:SHORT-NAME>
+                  <ns0:DATA-CONSTR-RULES>
+                    <ns0:DATA-CONSTR-RULE>
+                      <ns0:INTERNAL-CONSTRS>
+                        <ns0:LOWER-LIMIT INTERVAL-TYPE="CLOSED">0</ns0:LOWER-LIMIT>
+                        <ns0:UPPER-LIMIT INTERVAL-TYPE="CLOSED">1</ns0:UPPER-LIMIT>
+                      </ns0:INTERNAL-CONSTRS>
+                    </ns0:DATA-CONSTR-RULE>
+                  </ns0:DATA-CONSTR-RULES>
+                </ns0:DATA-CONSTR>
+                <ns0:DATA-CONSTR>
+                  <ns0:SHORT-NAME>OvrdnSts1</ns0:SHORT-NAME>
+                  <ns0:DATA-CONSTR-RULES>
+                    <ns0:DATA-CONSTR-RULE>
+                      <ns0:INTERNAL-CONSTRS>
+                        <ns0:LOWER-LIMIT INTERVAL-TYPE="CLOSED">0</ns0:LOWER-LIMIT>
+                        <ns0:UPPER-LIMIT INTERVAL-TYPE="CLOSED">1</ns0:UPPER-LIMIT>
+                      </ns0:INTERNAL-CONSTRS>
+                    </ns0:DATA-CONSTR-RULE>
+                  </ns0:DATA-CONSTR-RULES>
+                </ns0:DATA-CONSTR>
+                <ns0:DATA-CONSTR>
+                  <ns0:SHORT-NAME>P1</ns0:SHORT-NAME>
+                  <ns0:DATA-CONSTR-RULES>
+                    <ns0:DATA-CONSTR-RULE>
+                      <ns0:PHYS-CONSTRS>
+                        <ns0:LOWER-LIMIT INTERVAL-TYPE="CLOSED">0</ns0:LOWER-LIMIT>
+                        <ns0:UPPER-LIMIT INTERVAL-TYPE="CLOSED">10</ns0:UPPER-LIMIT>
+                        <ns0:UNIT-REF BASE="Units" DEST="UNIT">Bar</ns0:UNIT-REF>
+                      </ns0:PHYS-CONSTRS>
+                    </ns0:DATA-CONSTR-RULE>
+                  </ns0:DATA-CONSTR-RULES>
+                </ns0:DATA-CONSTR>
+                <ns0:DATA-CONSTR>
+                  <ns0:SHORT-NAME>P4</ns0:SHORT-NAME>
+                  <ns0:DATA-CONSTR-RULES>
+                    <ns0:DATA-CONSTR-RULE>
+                      <ns0:PHYS-CONSTRS>
+                        <ns0:LOWER-LIMIT INTERVAL-TYPE="CLOSED">0</ns0:LOWER-LIMIT>
+                        <ns0:UPPER-LIMIT INTERVAL-TYPE="CLOSED">1275</ns0:UPPER-LIMIT>
+                        <ns0:UNIT-REF BASE="Units" DEST="UNIT">HectoPa</ns0:UNIT-REF>
+                      </ns0:PHYS-CONSTRS>
+                    </ns0:DATA-CONSTR-RULE>
+                  </ns0:DATA-CONSTR-RULES>
+                </ns0:DATA-CONSTR>
+                <ns0:DATA-CONSTR>
+                  <ns0:SHORT-NAME>P5</ns0:SHORT-NAME>
+                  <ns0:DATA-CONSTR-RULES>
+                    <ns0:DATA-CONSTR-RULE>
+                      <ns0:PHYS-CONSTRS>
+                        <ns0:LOWER-LIMIT INTERVAL-TYPE="CLOSED">-536870912</ns0:LOWER-LIMIT>
+                        <ns0:UPPER-LIMIT INTERVAL-TYPE="CLOSED">536854528</ns0:UPPER-LIMIT>
+                        <ns0:UNIT-REF BASE="Units" DEST="UNIT">Pa</ns0:UNIT-REF>
+                      </ns0:PHYS-CONSTRS>
+                    </ns0:DATA-CONSTR-RULE>
+                  </ns0:DATA-CONSTR-RULES>
+                </ns0:DATA-CONSTR>
+                <ns0:DATA-CONSTR>
+                  <ns0:SHORT-NAME>P6</ns0:SHORT-NAME>
+                  <ns0:DATA-CONSTR-RULES>
+                    <ns0:DATA-CONSTR-RULE>
+                      <ns0:PHYS-CONSTRS>
+                        <ns0:LOWER-LIMIT INTERVAL-TYPE="CLOSED">-1048576</ns0:LOWER-LIMIT>
+                        <ns0:UPPER-LIMIT INTERVAL-TYPE="CLOSED">1048544</ns0:UPPER-LIMIT>
+                        <ns0:UNIT-REF BASE="Units" DEST="UNIT">Pa</ns0:UNIT-REF>
+                      </ns0:PHYS-CONSTRS>
+                    </ns0:DATA-CONSTR-RULE>
+                  </ns0:DATA-CONSTR-RULES>
+                </ns0:DATA-CONSTR>
+                <ns0:DATA-CONSTR>
+                  <ns0:SHORT-NAME>P7</ns0:SHORT-NAME>
+                  <ns0:DATA-CONSTR-RULES>
+                    <ns0:DATA-CONSTR-RULE>
+                      <ns0:PHYS-CONSTRS>
+                        <ns0:LOWER-LIMIT INTERVAL-TYPE="CLOSED">-536870912</ns0:LOWER-LIMIT>
+                        <ns0:UPPER-LIMIT INTERVAL-TYPE="CLOSED">536854528</ns0:UPPER-LIMIT>
+                        <ns0:UNIT-REF BASE="Units" DEST="UNIT">Pa</ns0:UNIT-REF>
+                      </ns0:PHYS-CONSTRS>
+                    </ns0:DATA-CONSTR-RULE>
+                  </ns0:DATA-CONSTR-RULES>
+                </ns0:DATA-CONSTR>
+                <ns0:DATA-CONSTR>
+                  <ns0:SHORT-NAME>Perc1</ns0:SHORT-NAME>
+                  <ns0:DATA-CONSTR-RULES>
+                    <ns0:DATA-CONSTR-RULE>
+                      <ns0:PHYS-CONSTRS>
+                        <ns0:LOWER-LIMIT INTERVAL-TYPE="CLOSED">0</ns0:LOWER-LIMIT>
+                        <ns0:UPPER-LIMIT INTERVAL-TYPE="CLOSED">100</ns0:UPPER-LIMIT>
+                        <ns0:UNIT-REF BASE="Units" DEST="UNIT">Perc</ns0:UNIT-REF>
+                      </ns0:PHYS-CONSTRS>
+                    </ns0:DATA-CONSTR-RULE>
+                  </ns0:DATA-CONSTR-RULES>
+                </ns0:DATA-CONSTR>
+                <ns0:DATA-CONSTR>
+                  <ns0:SHORT-NAME>Perc10</ns0:SHORT-NAME>
+                  <ns0:DATA-CONSTR-RULES>
+                    <ns0:DATA-CONSTR-RULE>
+                      <ns0:PHYS-CONSTRS>
+                        <ns0:LOWER-LIMIT INTERVAL-TYPE="CLOSED">-327.68</ns0:LOWER-LIMIT>
+                        <ns0:UPPER-LIMIT INTERVAL-TYPE="CLOSED">327.67</ns0:UPPER-LIMIT>
+                        <ns0:UNIT-REF BASE="Units" DEST="UNIT">Perc</ns0:UNIT-REF>
+                      </ns0:PHYS-CONSTRS>
+                    </ns0:DATA-CONSTR-RULE>
+                  </ns0:DATA-CONSTR-RULES>
+                </ns0:DATA-CONSTR>
+                <ns0:DATA-CONSTR>
+                  <ns0:SHORT-NAME>Perc11</ns0:SHORT-NAME>
+                  <ns0:DATA-CONSTR-RULES>
+                    <ns0:DATA-CONSTR-RULE>
+                      <ns0:PHYS-CONSTRS>
+                        <ns0:LOWER-LIMIT INTERVAL-TYPE="CLOSED">-327.68</ns0:LOWER-LIMIT>
+                        <ns0:UPPER-LIMIT INTERVAL-TYPE="CLOSED">327.67</ns0:UPPER-LIMIT>
+                        <ns0:UNIT-REF BASE="Units" DEST="UNIT">Perc</ns0:UNIT-REF>
+                      </ns0:PHYS-CONSTRS>
+                    </ns0:DATA-CONSTR-RULE>
+                  </ns0:DATA-CONSTR-RULES>
+                </ns0:DATA-CONSTR>
+                <ns0:DATA-CONSTR>
+                  <ns0:SHORT-NAME>Perc2</ns0:SHORT-NAME>
+                  <ns0:DATA-CONSTR-RULES>
+                    <ns0:DATA-CONSTR-RULE>
+                      <ns0:PHYS-CONSTRS>
+                        <ns0:LOWER-LIMIT INTERVAL-TYPE="CLOSED">0</ns0:LOWER-LIMIT>
+                        <ns0:UPPER-LIMIT INTERVAL-TYPE="CLOSED">100</ns0:UPPER-LIMIT>
+                        <ns0:UNIT-REF BASE="Units" DEST="UNIT">Perc</ns0:UNIT-REF>
+                      </ns0:PHYS-CONSTRS>
+                    </ns0:DATA-CONSTR-RULE>
+                  </ns0:DATA-CONSTR-RULES>
+                </ns0:DATA-CONSTR>
+                <ns0:DATA-CONSTR>
+                  <ns0:SHORT-NAME>Perc6</ns0:SHORT-NAME>
+                  <ns0:DATA-CONSTR-RULES>
+                    <ns0:DATA-CONSTR-RULE>
+                      <ns0:PHYS-CONSTRS>
+                        <ns0:LOWER-LIMIT INTERVAL-TYPE="CLOSED">-128</ns0:LOWER-LIMIT>
+                        <ns0:UPPER-LIMIT INTERVAL-TYPE="CLOSED">127</ns0:UPPER-LIMIT>
+                        <ns0:UNIT-REF BASE="Units" DEST="UNIT">Perc</ns0:UNIT-REF>
+                      </ns0:PHYS-CONSTRS>
+                    </ns0:DATA-CONSTR-RULE>
+                  </ns0:DATA-CONSTR-RULES>
+                </ns0:DATA-CONSTR>
+                <ns0:DATA-CONSTR>
+                  <ns0:SHORT-NAME>Perc7</ns0:SHORT-NAME>
+                  <ns0:DATA-CONSTR-RULES>
+                    <ns0:DATA-CONSTR-RULE>
+                      <ns0:PHYS-CONSTRS>
+                        <ns0:LOWER-LIMIT INTERVAL-TYPE="CLOSED">0</ns0:LOWER-LIMIT>
+                        <ns0:UPPER-LIMIT INTERVAL-TYPE="CLOSED">1001</ns0:UPPER-LIMIT>
+                        <ns0:UNIT-REF BASE="Units" DEST="UNIT">Perc</ns0:UNIT-REF>
+                      </ns0:PHYS-CONSTRS>
+                    </ns0:DATA-CONSTR-RULE>
+                  </ns0:DATA-CONSTR-RULES>
+                </ns0:DATA-CONSTR>
+                <ns0:DATA-CONSTR>
+                  <ns0:SHORT-NAME>Perc8</ns0:SHORT-NAME>
+                  <ns0:DATA-CONSTR-RULES>
+                    <ns0:DATA-CONSTR-RULE>
+                      <ns0:PHYS-CONSTRS>
+                        <ns0:LOWER-LIMIT INTERVAL-TYPE="CLOSED">-5</ns0:LOWER-LIMIT>
+                        <ns0:UPPER-LIMIT INTERVAL-TYPE="CLOSED">15</ns0:UPPER-LIMIT>
+                        <ns0:UNIT-REF BASE="Units" DEST="UNIT">Perc</ns0:UNIT-REF>
+                      </ns0:PHYS-CONSTRS>
+                    </ns0:DATA-CONSTR-RULE>
+                  </ns0:DATA-CONSTR-RULES>
+                </ns0:DATA-CONSTR>
+                <ns0:DATA-CONSTR>
+                  <ns0:SHORT-NAME>Perc9</ns0:SHORT-NAME>
+                  <ns0:DATA-CONSTR-RULES>
+                    <ns0:DATA-CONSTR-RULE>
+                      <ns0:PHYS-CONSTRS>
+                        <ns0:LOWER-LIMIT INTERVAL-TYPE="CLOSED">0</ns0:LOWER-LIMIT>
+                        <ns0:UPPER-LIMIT INTERVAL-TYPE="CLOSED">100.1</ns0:UPPER-LIMIT>
+                        <ns0:UNIT-REF BASE="Units" DEST="UNIT">Perc</ns0:UNIT-REF>
+                      </ns0:PHYS-CONSTRS>
+                    </ns0:DATA-CONSTR-RULE>
+                  </ns0:DATA-CONSTR-RULES>
+                </ns0:DATA-CONSTR>
+                <ns0:DATA-CONSTR>
+                  <ns0:SHORT-NAME>PercGrdt1</ns0:SHORT-NAME>
+                  <ns0:DATA-CONSTR-RULES>
+                    <ns0:DATA-CONSTR-RULE>
+                      <ns0:PHYS-CONSTRS>
+                        <ns0:LOWER-LIMIT INTERVAL-TYPE="CLOSED">-1000</ns0:LOWER-LIMIT>
+                        <ns0:UPPER-LIMIT INTERVAL-TYPE="CLOSED">1000</ns0:UPPER-LIMIT>
+                        <ns0:UNIT-REF BASE="Units" DEST="UNIT">PercPerSec</ns0:UNIT-REF>
+                      </ns0:PHYS-CONSTRS>
+                    </ns0:DATA-CONSTR-RULE>
+                  </ns0:DATA-CONSTR-RULES>
+                </ns0:DATA-CONSTR>
+                <ns0:DATA-CONSTR>
+                  <ns0:SHORT-NAME>PitchovrMod1</ns0:SHORT-NAME>
+                  <ns0:DATA-CONSTR-RULES>
+                    <ns0:DATA-CONSTR-RULE>
+                      <ns0:INTERNAL-CONSTRS>
+                        <ns0:LOWER-LIMIT INTERVAL-TYPE="CLOSED">0</ns0:LOWER-LIMIT>
+                        <ns0:UPPER-LIMIT INTERVAL-TYPE="CLOSED">2</ns0:UPPER-LIMIT>
+                      </ns0:INTERNAL-CONSTRS>
+                    </ns0:DATA-CONSTR-RULE>
+                  </ns0:DATA-CONSTR-RULES>
+                </ns0:DATA-CONSTR>
+                <ns0:DATA-CONSTR>
+                  <ns0:SHORT-NAME>PrkgLiIndcn1</ns0:SHORT-NAME>
+                  <ns0:DATA-CONSTR-RULES>
+                    <ns0:DATA-CONSTR-RULE>
+                      <ns0:INTERNAL-CONSTRS>
+                        <ns0:LOWER-LIMIT INTERVAL-TYPE="CLOSED">0</ns0:LOWER-LIMIT>
+                        <ns0:UPPER-LIMIT INTERVAL-TYPE="CLOSED">3</ns0:UPPER-LIMIT>
+                      </ns0:INTERNAL-CONSTRS>
+                    </ns0:DATA-CONSTR-RULE>
+                  </ns0:DATA-CONSTR-RULES>
+                </ns0:DATA-CONSTR>
+                <ns0:DATA-CONSTR>
+                  <ns0:SHORT-NAME>ProfPenSt1</ns0:SHORT-NAME>
+                  <ns0:DATA-CONSTR-RULES>
+                    <ns0:DATA-CONSTR-RULE>
+                      <ns0:INTERNAL-CONSTRS>
+                        <ns0:LOWER-LIMIT INTERVAL-TYPE="CLOSED">0</ns0:LOWER-LIMIT>
+                        <ns0:UPPER-LIMIT INTERVAL-TYPE="CLOSED">15</ns0:UPPER-LIMIT>
+                      </ns0:INTERNAL-CONSTRS>
+                    </ns0:DATA-CONSTR-RULE>
+                  </ns0:DATA-CONSTR-RULES>
+                </ns0:DATA-CONSTR>
+                <ns0:DATA-CONSTR>
+                  <ns0:SHORT-NAME>ProfPenSts1</ns0:SHORT-NAME>
+                  <ns0:DATA-CONSTR-RULES>
+                    <ns0:DATA-CONSTR-RULE>
+                      <ns0:INTERNAL-CONSTRS>
+                        <ns0:LOWER-LIMIT INTERVAL-TYPE="CLOSED">0</ns0:LOWER-LIMIT>
+                        <ns0:UPPER-LIMIT INTERVAL-TYPE="CLOSED">15</ns0:UPPER-LIMIT>
+                      </ns0:INTERNAL-CONSTRS>
+                    </ns0:DATA-CONSTR-RULE>
+                  </ns0:DATA-CONSTR-RULES>
+                </ns0:DATA-CONSTR>
+                <ns0:DATA-CONSTR>
+                  <ns0:SHORT-NAME>PsdNotPsd1</ns0:SHORT-NAME>
+                  <ns0:DATA-CONSTR-RULES>
+                    <ns0:DATA-CONSTR-RULE>
+                      <ns0:INTERNAL-CONSTRS>
+                        <ns0:LOWER-LIMIT INTERVAL-TYPE="CLOSED">0</ns0:LOWER-LIMIT>
+                        <ns0:UPPER-LIMIT INTERVAL-TYPE="CLOSED">1</ns0:UPPER-LIMIT>
+                      </ns0:INTERNAL-CONSTRS>
+                    </ns0:DATA-CONSTR-RULE>
+                  </ns0:DATA-CONSTR-RULES>
+                </ns0:DATA-CONSTR>
+                <ns0:DATA-CONSTR>
+                  <ns0:SHORT-NAME>PtIntvModTqCluFastReqTyp1</ns0:SHORT-NAME>
+                  <ns0:LONG-NAME>
+                    <ns0:L-4 L="EN">Powertrain Torque Clutch Fast Intervention Mode Type 1</ns0:L-4>
+                  </ns0:LONG-NAME>
+                  <ns0:DATA-CONSTR-RULES>
+                    <ns0:DATA-CONSTR-RULE>
+                      <ns0:INTERNAL-CONSTRS>
+                        <ns0:LOWER-LIMIT INTERVAL-TYPE="CLOSED">0</ns0:LOWER-LIMIT>
+                        <ns0:UPPER-LIMIT INTERVAL-TYPE="CLOSED">6</ns0:UPPER-LIMIT>
+                      </ns0:INTERNAL-CONSTRS>
+                    </ns0:DATA-CONSTR-RULE>
+                  </ns0:DATA-CONSTR-RULES>
+                </ns0:DATA-CONSTR>
+                <ns0:DATA-CONSTR>
+                  <ns0:SHORT-NAME>PtTqCluMaxFastIntvModTyp1</ns0:SHORT-NAME>
+                  <ns0:LONG-NAME/>
+                  <ns0:DATA-CONSTR-RULES>
+                    <ns0:DATA-CONSTR-RULE>
+                      <ns0:PHYS-CONSTRS>
+                        <ns0:LOWER-LIMIT INTERVAL-TYPE="CLOSED">0</ns0:LOWER-LIMIT>
+                        <ns0:UPPER-LIMIT INTERVAL-TYPE="CLOSED">3</ns0:UPPER-LIMIT>
+                        <ns0:UNIT-REF BASE="Units" DEST="UNIT">NoUnit</ns0:UNIT-REF>
+                      </ns0:PHYS-CONSTRS>
+                    </ns0:DATA-CONSTR-RULE>
+                  </ns0:DATA-CONSTR-RULES>
+                </ns0:DATA-CONSTR>
+                <ns0:DATA-CONSTR>
+                  <ns0:SHORT-NAME>PullAidCmd1</ns0:SHORT-NAME>
+                  <ns0:DATA-CONSTR-RULES>
+                    <ns0:DATA-CONSTR-RULE>
+                      <ns0:INTERNAL-CONSTRS>
+                        <ns0:LOWER-LIMIT INTERVAL-TYPE="CLOSED">0</ns0:LOWER-LIMIT>
+                        <ns0:UPPER-LIMIT INTERVAL-TYPE="CLOSED">2</ns0:UPPER-LIMIT>
+                      </ns0:INTERNAL-CONSTRS>
+                    </ns0:DATA-CONSTR-RULE>
+                  </ns0:DATA-CONSTR-RULES>
+                </ns0:DATA-CONSTR>
+                <ns0:DATA-CONSTR>
+                  <ns0:SHORT-NAME>RainSenSnvty1</ns0:SHORT-NAME>
+                  <ns0:DATA-CONSTR-RULES>
+                    <ns0:DATA-CONSTR-RULE>
+                      <ns0:INTERNAL-CONSTRS>
+                        <ns0:LOWER-LIMIT INTERVAL-TYPE="CLOSED">0</ns0:LOWER-LIMIT>
+                        <ns0:UPPER-LIMIT INTERVAL-TYPE="CLOSED">7</ns0:UPPER-LIMIT>
+                      </ns0:INTERNAL-CONSTRS>
+                    </ns0:DATA-CONSTR-RULE>
+                  </ns0:DATA-CONSTR-RULES>
+                </ns0:DATA-CONSTR>
+                <ns0:DATA-CONSTR>
+                  <ns0:SHORT-NAME>Ramp1</ns0:SHORT-NAME>
+                  <ns0:DATA-CONSTR-RULES>
+                    <ns0:DATA-CONSTR-RULE>
+                      <ns0:INTERNAL-CONSTRS>
+                        <ns0:LOWER-LIMIT INTERVAL-TYPE="CLOSED">0</ns0:LOWER-LIMIT>
+                        <ns0:UPPER-LIMIT INTERVAL-TYPE="CLOSED">7</ns0:UPPER-LIMIT>
+                      </ns0:INTERNAL-CONSTRS>
+                    </ns0:DATA-CONSTR-RULE>
+                  </ns0:DATA-CONSTR-RULES>
+                </ns0:DATA-CONSTR>
+                <ns0:DATA-CONSTR>
+                  <ns0:SHORT-NAME>ReqSt1</ns0:SHORT-NAME>
+                  <ns0:DATA-CONSTR-RULES>
+                    <ns0:DATA-CONSTR-RULE>
+                      <ns0:INTERNAL-CONSTRS>
+                        <ns0:LOWER-LIMIT INTERVAL-TYPE="CLOSED">0</ns0:LOWER-LIMIT>
+                        <ns0:UPPER-LIMIT INTERVAL-TYPE="CLOSED">1</ns0:UPPER-LIMIT>
+                      </ns0:INTERNAL-CONSTRS>
+                    </ns0:DATA-CONSTR-RULE>
+                  </ns0:DATA-CONSTR-RULES>
+                </ns0:DATA-CONSTR>
+                <ns0:DATA-CONSTR>
+                  <ns0:SHORT-NAME>ReqSt2</ns0:SHORT-NAME>
+                  <ns0:DATA-CONSTR-RULES>
+                    <ns0:DATA-CONSTR-RULE>
+                      <ns0:INTERNAL-CONSTRS>
+                        <ns0:LOWER-LIMIT INTERVAL-TYPE="CLOSED">0</ns0:LOWER-LIMIT>
+                        <ns0:UPPER-LIMIT INTERVAL-TYPE="CLOSED">1</ns0:UPPER-LIMIT>
+                      </ns0:INTERNAL-CONSTRS>
+                    </ns0:DATA-CONSTR-RULE>
+                  </ns0:DATA-CONSTR-RULES>
+                </ns0:DATA-CONSTR>
+                <ns0:DATA-CONSTR>
+                  <ns0:SHORT-NAME>ReqSts1</ns0:SHORT-NAME>
+                  <ns0:DATA-CONSTR-RULES>
+                    <ns0:DATA-CONSTR-RULE>
+                      <ns0:INTERNAL-CONSTRS>
+                        <ns0:LOWER-LIMIT INTERVAL-TYPE="CLOSED">0</ns0:LOWER-LIMIT>
+                        <ns0:UPPER-LIMIT INTERVAL-TYPE="CLOSED">1</ns0:UPPER-LIMIT>
+                      </ns0:INTERNAL-CONSTRS>
+                    </ns0:DATA-CONSTR-RULE>
+                  </ns0:DATA-CONSTR-RULES>
+                </ns0:DATA-CONSTR>
+                <ns0:DATA-CONSTR>
+                  <ns0:SHORT-NAME>ReqSts2</ns0:SHORT-NAME>
+                  <ns0:DATA-CONSTR-RULES>
+                    <ns0:DATA-CONSTR-RULE>
+                      <ns0:INTERNAL-CONSTRS>
+                        <ns0:LOWER-LIMIT INTERVAL-TYPE="CLOSED">0</ns0:LOWER-LIMIT>
+                        <ns0:UPPER-LIMIT INTERVAL-TYPE="CLOSED">1</ns0:UPPER-LIMIT>
+                      </ns0:INTERNAL-CONSTRS>
+                    </ns0:DATA-CONSTR-RULE>
+                  </ns0:DATA-CONSTR-RULES>
+                </ns0:DATA-CONSTR>
+                <ns0:DATA-CONSTR>
+                  <ns0:SHORT-NAME>RngUnlimd</ns0:SHORT-NAME>
+                  <ns0:LONG-NAME>
+                    <ns0:L-4 L="EN">Range Unlimited</ns0:L-4>
+                  </ns0:LONG-NAME>
+                  <ns0:DATA-CONSTR-RULES>
+                    <ns0:DATA-CONSTR-RULE>
+                      <ns0:PHYS-CONSTRS>
+                        <ns0:LOWER-LIMIT INTERVAL-TYPE="CLOSED">-INF</ns0:LOWER-LIMIT>
+                        <ns0:UPPER-LIMIT INTERVAL-TYPE="CLOSED">+INF</ns0:UPPER-LIMIT>
+                      </ns0:PHYS-CONSTRS>
+                    </ns0:DATA-CONSTR-RULE>
+                  </ns0:DATA-CONSTR-RULES>
+                </ns0:DATA-CONSTR>
+                <ns0:DATA-CONSTR>
+                  <ns0:SHORT-NAME>RoadSt1</ns0:SHORT-NAME>
+                  <ns0:DATA-CONSTR-RULES>
+                    <ns0:DATA-CONSTR-RULE>
+                      <ns0:INTERNAL-CONSTRS>
+                        <ns0:LOWER-LIMIT INTERVAL-TYPE="CLOSED">0</ns0:LOWER-LIMIT>
+                        <ns0:UPPER-LIMIT INTERVAL-TYPE="CLOSED">1</ns0:UPPER-LIMIT>
+                      </ns0:INTERNAL-CONSTRS>
+                    </ns0:DATA-CONSTR-RULE>
+                  </ns0:DATA-CONSTR-RULES>
+                </ns0:DATA-CONSTR>
+                <ns0:DATA-CONSTR>
+                  <ns0:SHORT-NAME>RoadSts1</ns0:SHORT-NAME>
+                  <ns0:DATA-CONSTR-RULES>
+                    <ns0:DATA-CONSTR-RULE>
+                      <ns0:INTERNAL-CONSTRS>
+                        <ns0:LOWER-LIMIT INTERVAL-TYPE="CLOSED">0</ns0:LOWER-LIMIT>
+                        <ns0:UPPER-LIMIT INTERVAL-TYPE="CLOSED">1</ns0:UPPER-LIMIT>
+                      </ns0:INTERNAL-CONSTRS>
+                    </ns0:DATA-CONSTR-RULE>
+                  </ns0:DATA-CONSTR-RULES>
+                </ns0:DATA-CONSTR>
+                <ns0:DATA-CONSTR>
+                  <ns0:SHORT-NAME>RollovrMod1</ns0:SHORT-NAME>
+                  <ns0:DATA-CONSTR-RULES>
+                    <ns0:DATA-CONSTR-RULE>
+                      <ns0:INTERNAL-CONSTRS>
+                        <ns0:LOWER-LIMIT INTERVAL-TYPE="CLOSED">0</ns0:LOWER-LIMIT>
+                        <ns0:UPPER-LIMIT INTERVAL-TYPE="CLOSED">2</ns0:UPPER-LIMIT>
+                      </ns0:INTERNAL-CONSTRS>
+                    </ns0:DATA-CONSTR-RULE>
+                  </ns0:DATA-CONSTR-RULES>
+                </ns0:DATA-CONSTR>
+                <ns0:DATA-CONSTR>
+                  <ns0:SHORT-NAME>SeatBltRmnWarnSt1</ns0:SHORT-NAME>
+                  <ns0:DATA-CONSTR-RULES>
+                    <ns0:DATA-CONSTR-RULE>
+                      <ns0:INTERNAL-CONSTRS>
+                        <ns0:LOWER-LIMIT INTERVAL-TYPE="CLOSED">0</ns0:LOWER-LIMIT>
+                        <ns0:UPPER-LIMIT INTERVAL-TYPE="CLOSED">4</ns0:UPPER-LIMIT>
+                      </ns0:INTERNAL-CONSTRS>
+                    </ns0:DATA-CONSTR-RULE>
+                  </ns0:DATA-CONSTR-RULES>
+                </ns0:DATA-CONSTR>
+                <ns0:DATA-CONSTR>
+                  <ns0:SHORT-NAME>Sec1</ns0:SHORT-NAME>
+                  <ns0:DATA-CONSTR-RULES>
+                    <ns0:DATA-CONSTR-RULE>
+                      <ns0:PHYS-CONSTRS>
+                        <ns0:LOWER-LIMIT INTERVAL-TYPE="CLOSED">0</ns0:LOWER-LIMIT>
+                        <ns0:UPPER-LIMIT INTERVAL-TYPE="CLOSED">59</ns0:UPPER-LIMIT>
+                        <ns0:UNIT-REF BASE="Units" DEST="UNIT">NoUnit</ns0:UNIT-REF>
+                      </ns0:PHYS-CONSTRS>
+                    </ns0:DATA-CONSTR-RULE>
+                  </ns0:DATA-CONSTR-RULES>
+                </ns0:DATA-CONSTR>
+                <ns0:DATA-CONSTR>
+                  <ns0:SHORT-NAME>Spd1</ns0:SHORT-NAME>
+                  <ns0:DATA-CONSTR-RULES>
+                    <ns0:DATA-CONSTR-RULE>
+                      <ns0:PHYS-CONSTRS>
+                        <ns0:LOWER-LIMIT INTERVAL-TYPE="CLOSED">0</ns0:LOWER-LIMIT>
+                        <ns0:UPPER-LIMIT INTERVAL-TYPE="CLOSED">125</ns0:UPPER-LIMIT>
+                        <ns0:UNIT-REF BASE="Units" DEST="UNIT">MtrPerSec</ns0:UNIT-REF>
+                      </ns0:PHYS-CONSTRS>
+                    </ns0:DATA-CONSTR-RULE>
+                  </ns0:DATA-CONSTR-RULES>
+                </ns0:DATA-CONSTR>
+                <ns0:DATA-CONSTR>
+                  <ns0:SHORT-NAME>Spd2</ns0:SHORT-NAME>
+                  <ns0:DATA-CONSTR-RULES>
+                    <ns0:DATA-CONSTR-RULE>
+                      <ns0:PHYS-CONSTRS>
+                        <ns0:LOWER-LIMIT INTERVAL-TYPE="CLOSED">-50</ns0:LOWER-LIMIT>
+                        <ns0:UPPER-LIMIT INTERVAL-TYPE="CLOSED">50</ns0:UPPER-LIMIT>
+                        <ns0:UNIT-REF BASE="Units" DEST="UNIT">MtrPerSec</ns0:UNIT-REF>
+                      </ns0:PHYS-CONSTRS>
+                    </ns0:DATA-CONSTR-RULE>
+                  </ns0:DATA-CONSTR-RULES>
+                </ns0:DATA-CONSTR>
+                <ns0:DATA-CONSTR>
+                  <ns0:SHORT-NAME>Spd3</ns0:SHORT-NAME>
+                  <ns0:DATA-CONSTR-RULES>
+                    <ns0:DATA-CONSTR-RULE>
+                      <ns0:PHYS-CONSTRS>
+                        <ns0:LOWER-LIMIT INTERVAL-TYPE="CLOSED">0</ns0:LOWER-LIMIT>
+                        <ns0:UPPER-LIMIT INTERVAL-TYPE="CLOSED">125</ns0:UPPER-LIMIT>
+                        <ns0:UNIT-REF BASE="Units" DEST="UNIT">MtrPerSec</ns0:UNIT-REF>
+                      </ns0:PHYS-CONSTRS>
+                    </ns0:DATA-CONSTR-RULE>
+                  </ns0:DATA-CONSTR-RULES>
+                </ns0:DATA-CONSTR>
+                <ns0:DATA-CONSTR>
+                  <ns0:SHORT-NAME>Spd4</ns0:SHORT-NAME>
+                  <ns0:DATA-CONSTR-RULES>
+                    <ns0:DATA-CONSTR-RULE>
+                      <ns0:PHYS-CONSTRS>
+                        <ns0:LOWER-LIMIT INTERVAL-TYPE="CLOSED">0</ns0:LOWER-LIMIT>
+                        <ns0:UPPER-LIMIT INTERVAL-TYPE="CLOSED">125</ns0:UPPER-LIMIT>
+                        <ns0:UNIT-REF BASE="Units" DEST="UNIT">MtrPerSec</ns0:UNIT-REF>
+                      </ns0:PHYS-CONSTRS>
+                    </ns0:DATA-CONSTR-RULE>
+                  </ns0:DATA-CONSTR-RULES>
+                </ns0:DATA-CONSTR>
+                <ns0:DATA-CONSTR>
+                  <ns0:SHORT-NAME>Spd5</ns0:SHORT-NAME>
+                  <ns0:DATA-CONSTR-RULES>
+                    <ns0:DATA-CONSTR-RULE>
+                      <ns0:PHYS-CONSTRS>
+                        <ns0:LOWER-LIMIT INTERVAL-TYPE="CLOSED">-128</ns0:LOWER-LIMIT>
+                        <ns0:UPPER-LIMIT INTERVAL-TYPE="CLOSED">128</ns0:UPPER-LIMIT>
+                        <ns0:UNIT-REF BASE="Units" DEST="UNIT">MtrPerSec</ns0:UNIT-REF>
+                      </ns0:PHYS-CONSTRS>
+                    </ns0:DATA-CONSTR-RULE>
+                  </ns0:DATA-CONSTR-RULES>
+                </ns0:DATA-CONSTR>
+                <ns0:DATA-CONSTR>
+                  <ns0:SHORT-NAME>Spd6</ns0:SHORT-NAME>
+                  <ns0:DATA-CONSTR-RULES>
+                    <ns0:DATA-CONSTR-RULE>
+                      <ns0:PHYS-CONSTRS>
+                        <ns0:LOWER-LIMIT INTERVAL-TYPE="CLOSED">-30</ns0:LOWER-LIMIT>
+                        <ns0:UPPER-LIMIT INTERVAL-TYPE="CLOSED">30</ns0:UPPER-LIMIT>
+                        <ns0:UNIT-REF BASE="Units" DEST="UNIT">MtrPerSec</ns0:UNIT-REF>
+                      </ns0:PHYS-CONSTRS>
+                    </ns0:DATA-CONSTR-RULE>
+                  </ns0:DATA-CONSTR-RULES>
+                </ns0:DATA-CONSTR>
+                <ns0:DATA-CONSTR>
+                  <ns0:SHORT-NAME>SprgCoeff1</ns0:SHORT-NAME>
+                  <ns0:DATA-CONSTR-RULES>
+                    <ns0:DATA-CONSTR-RULE>
+                      <ns0:PHYS-CONSTRS>
+                        <ns0:LOWER-LIMIT INTERVAL-TYPE="CLOSED">-150000</ns0:LOWER-LIMIT>
+                        <ns0:UPPER-LIMIT INTERVAL-TYPE="CLOSED">150000</ns0:UPPER-LIMIT>
+                        <ns0:UNIT-REF BASE="Units" DEST="UNIT">NwtPerMtr</ns0:UNIT-REF>
+                      </ns0:PHYS-CONSTRS>
+                    </ns0:DATA-CONSTR-RULE>
+                  </ns0:DATA-CONSTR-RULES>
+                </ns0:DATA-CONSTR>
+                <ns0:DATA-CONSTR>
+                  <ns0:SHORT-NAME>StOfObjMeasd1</ns0:SHORT-NAME>
+                  <ns0:DATA-CONSTR-RULES>
+                    <ns0:DATA-CONSTR-RULE>
+                      <ns0:INTERNAL-CONSTRS>
+                        <ns0:LOWER-LIMIT INTERVAL-TYPE="CLOSED">0</ns0:LOWER-LIMIT>
+                        <ns0:UPPER-LIMIT INTERVAL-TYPE="CLOSED">3</ns0:UPPER-LIMIT>
+                      </ns0:INTERNAL-CONSTRS>
+                    </ns0:DATA-CONSTR-RULE>
+                  </ns0:DATA-CONSTR-RULES>
+                </ns0:DATA-CONSTR>
+                <ns0:DATA-CONSTR>
+                  <ns0:SHORT-NAME>StabrSt1</ns0:SHORT-NAME>
+                  <ns0:DATA-CONSTR-RULES>
+                    <ns0:DATA-CONSTR-RULE>
+                      <ns0:INTERNAL-CONSTRS>
+                        <ns0:LOWER-LIMIT INTERVAL-TYPE="CLOSED">0</ns0:LOWER-LIMIT>
+                        <ns0:UPPER-LIMIT INTERVAL-TYPE="CLOSED">4</ns0:UPPER-LIMIT>
+                      </ns0:INTERNAL-CONSTRS>
+                    </ns0:DATA-CONSTR-RULE>
+                  </ns0:DATA-CONSTR-RULES>
+                </ns0:DATA-CONSTR>
+                <ns0:DATA-CONSTR>
+                  <ns0:SHORT-NAME>StabrSts1</ns0:SHORT-NAME>
+                  <ns0:DATA-CONSTR-RULES>
+                    <ns0:DATA-CONSTR-RULE>
+                      <ns0:INTERNAL-CONSTRS>
+                        <ns0:LOWER-LIMIT INTERVAL-TYPE="CLOSED">0</ns0:LOWER-LIMIT>
+                        <ns0:UPPER-LIMIT INTERVAL-TYPE="CLOSED">4</ns0:UPPER-LIMIT>
+                      </ns0:INTERNAL-CONSTRS>
+                    </ns0:DATA-CONSTR-RULE>
+                  </ns0:DATA-CONSTR-RULES>
+                </ns0:DATA-CONSTR>
+                <ns0:DATA-CONSTR>
+                  <ns0:SHORT-NAME>SteerMod1</ns0:SHORT-NAME>
+                  <ns0:DATA-CONSTR-RULES>
+                    <ns0:DATA-CONSTR-RULE>
+                      <ns0:INTERNAL-CONSTRS>
+                        <ns0:LOWER-LIMIT INTERVAL-TYPE="CLOSED">0</ns0:LOWER-LIMIT>
+                        <ns0:UPPER-LIMIT INTERVAL-TYPE="CLOSED">4</ns0:UPPER-LIMIT>
+                      </ns0:INTERNAL-CONSTRS>
+                    </ns0:DATA-CONSTR-RULE>
+                  </ns0:DATA-CONSTR-RULES>
+                </ns0:DATA-CONSTR>
+                <ns0:DATA-CONSTR>
+                  <ns0:SHORT-NAME>SteerVehStabyCtrlMod1</ns0:SHORT-NAME>
+                  <ns0:DATA-CONSTR-RULES>
+                    <ns0:DATA-CONSTR-RULE>
+                      <ns0:INTERNAL-CONSTRS>
+                        <ns0:LOWER-LIMIT INTERVAL-TYPE="CLOSED">0</ns0:LOWER-LIMIT>
+                        <ns0:UPPER-LIMIT INTERVAL-TYPE="CLOSED">1</ns0:UPPER-LIMIT>
+                      </ns0:INTERNAL-CONSTRS>
+                    </ns0:DATA-CONSTR-RULE>
+                  </ns0:DATA-CONSTR-RULES>
+                </ns0:DATA-CONSTR>
+                <ns0:DATA-CONSTR>
+                  <ns0:SHORT-NAME>StgOfSeatClima1</ns0:SHORT-NAME>
+                  <ns0:DATA-CONSTR-RULES>
+                    <ns0:DATA-CONSTR-RULE>
+                      <ns0:INTERNAL-CONSTRS>
+                        <ns0:LOWER-LIMIT INTERVAL-TYPE="CLOSED">0</ns0:LOWER-LIMIT>
+                        <ns0:UPPER-LIMIT INTERVAL-TYPE="CLOSED">6</ns0:UPPER-LIMIT>
+                      </ns0:INTERNAL-CONSTRS>
+                    </ns0:DATA-CONSTR-RULE>
+                  </ns0:DATA-CONSTR-RULES>
+                </ns0:DATA-CONSTR>
+                <ns0:DATA-CONSTR>
+                  <ns0:SHORT-NAME>StsOfObjMeasd1</ns0:SHORT-NAME>
+                  <ns0:DATA-CONSTR-RULES>
+                    <ns0:DATA-CONSTR-RULE>
+                      <ns0:INTERNAL-CONSTRS>
+                        <ns0:LOWER-LIMIT INTERVAL-TYPE="CLOSED">0</ns0:LOWER-LIMIT>
+                        <ns0:UPPER-LIMIT INTERVAL-TYPE="CLOSED">3</ns0:UPPER-LIMIT>
+                      </ns0:INTERNAL-CONSTRS>
+                    </ns0:DATA-CONSTR-RULE>
+                  </ns0:DATA-CONSTR-RULES>
+                </ns0:DATA-CONSTR>
+                <ns0:DATA-CONSTR>
+                  <ns0:SHORT-NAME>SuspMod1</ns0:SHORT-NAME>
+                  <ns0:DATA-CONSTR-RULES>
+                    <ns0:DATA-CONSTR-RULE>
+                      <ns0:INTERNAL-CONSTRS>
+                        <ns0:LOWER-LIMIT INTERVAL-TYPE="CLOSED">0</ns0:LOWER-LIMIT>
+                        <ns0:UPPER-LIMIT INTERVAL-TYPE="CLOSED">3</ns0:UPPER-LIMIT>
+                      </ns0:INTERNAL-CONSTRS>
+                    </ns0:DATA-CONSTR-RULE>
+                  </ns0:DATA-CONSTR-RULES>
+                </ns0:DATA-CONSTR>
+                <ns0:DATA-CONSTR>
+                  <ns0:SHORT-NAME>T1</ns0:SHORT-NAME>
+                  <ns0:DATA-CONSTR-RULES>
+                    <ns0:DATA-CONSTR-RULE>
+                      <ns0:PHYS-CONSTRS>
+                        <ns0:LOWER-LIMIT INTERVAL-TYPE="CLOSED">-70</ns0:LOWER-LIMIT>
+                        <ns0:UPPER-LIMIT INTERVAL-TYPE="CLOSED">125</ns0:UPPER-LIMIT>
+                        <ns0:UNIT-REF BASE="Units" DEST="UNIT">DegCgrd</ns0:UNIT-REF>
+                      </ns0:PHYS-CONSTRS>
+                    </ns0:DATA-CONSTR-RULE>
+                  </ns0:DATA-CONSTR-RULES>
+                </ns0:DATA-CONSTR>
+                <ns0:DATA-CONSTR>
+                  <ns0:SHORT-NAME>T3</ns0:SHORT-NAME>
+                  <ns0:DATA-CONSTR-RULES>
+                    <ns0:DATA-CONSTR-RULE>
+                      <ns0:PHYS-CONSTRS>
+                        <ns0:LOWER-LIMIT INTERVAL-TYPE="CLOSED">-50</ns0:LOWER-LIMIT>
+                        <ns0:UPPER-LIMIT INTERVAL-TYPE="CLOSED">200</ns0:UPPER-LIMIT>
+                        <ns0:UNIT-REF BASE="Units" DEST="UNIT">DegCgrd</ns0:UNIT-REF>
+                      </ns0:PHYS-CONSTRS>
+                    </ns0:DATA-CONSTR-RULE>
+                  </ns0:DATA-CONSTR-RULES>
+                </ns0:DATA-CONSTR>
+                <ns0:DATA-CONSTR>
+                  <ns0:SHORT-NAME>T4</ns0:SHORT-NAME>
+                  <ns0:DATA-CONSTR-RULES>
+                    <ns0:DATA-CONSTR-RULE>
+                      <ns0:PHYS-CONSTRS>
+                        <ns0:LOWER-LIMIT INTERVAL-TYPE="CLOSED">-40</ns0:LOWER-LIMIT>
+                        <ns0:UPPER-LIMIT INTERVAL-TYPE="CLOSED">213</ns0:UPPER-LIMIT>
+                        <ns0:UNIT-REF BASE="Units" DEST="UNIT">DegCgrd</ns0:UNIT-REF>
+                      </ns0:PHYS-CONSTRS>
+                    </ns0:DATA-CONSTR-RULE>
+                  </ns0:DATA-CONSTR-RULES>
+                </ns0:DATA-CONSTR>
+                <ns0:DATA-CONSTR>
+                  <ns0:SHORT-NAME>T5</ns0:SHORT-NAME>
+                  <ns0:DATA-CONSTR-RULES>
+                    <ns0:DATA-CONSTR-RULE>
+                      <ns0:PHYS-CONSTRS>
+                        <ns0:LOWER-LIMIT INTERVAL-TYPE="CLOSED">-3276.8</ns0:LOWER-LIMIT>
+                        <ns0:UPPER-LIMIT INTERVAL-TYPE="CLOSED">3276.7</ns0:UPPER-LIMIT>
+                        <ns0:UNIT-REF BASE="Units" DEST="UNIT">KelvinAbslt</ns0:UNIT-REF>
+                      </ns0:PHYS-CONSTRS>
+                    </ns0:DATA-CONSTR-RULE>
+                  </ns0:DATA-CONSTR-RULES>
+                </ns0:DATA-CONSTR>
+                <ns0:DATA-CONSTR>
+                  <ns0:SHORT-NAME>T6</ns0:SHORT-NAME>
+                  <ns0:DATA-CONSTR-RULES>
+                    <ns0:DATA-CONSTR-RULE>
+                      <ns0:PHYS-CONSTRS>
+                        <ns0:LOWER-LIMIT INTERVAL-TYPE="CLOSED">-3276.8</ns0:LOWER-LIMIT>
+                        <ns0:UPPER-LIMIT INTERVAL-TYPE="CLOSED">3276.7</ns0:UPPER-LIMIT>
+                        <ns0:UNIT-REF BASE="Units" DEST="UNIT">KelvinAbslt</ns0:UNIT-REF>
+                      </ns0:PHYS-CONSTRS>
+                    </ns0:DATA-CONSTR-RULE>
+                  </ns0:DATA-CONSTR-RULES>
+                </ns0:DATA-CONSTR>
+                <ns0:DATA-CONSTR>
+                  <ns0:SHORT-NAME>T7</ns0:SHORT-NAME>
+                  <ns0:DATA-CONSTR-RULES>
+                    <ns0:DATA-CONSTR-RULE>
+                      <ns0:PHYS-CONSTRS>
+                        <ns0:LOWER-LIMIT INTERVAL-TYPE="CLOSED">-70</ns0:LOWER-LIMIT>
+                        <ns0:UPPER-LIMIT INTERVAL-TYPE="CLOSED">213</ns0:UPPER-LIMIT>
+                        <ns0:UNIT-REF BASE="Units" DEST="UNIT">DegCgrd</ns0:UNIT-REF>
+                      </ns0:PHYS-CONSTRS>
+                    </ns0:DATA-CONSTR-RULE>
+                  </ns0:DATA-CONSTR-RULES>
+                </ns0:DATA-CONSTR>
+                <ns0:DATA-CONSTR>
+                  <ns0:SHORT-NAME>TSt1</ns0:SHORT-NAME>
+                  <ns0:DATA-CONSTR-RULES>
+                    <ns0:DATA-CONSTR-RULE>
+                      <ns0:INTERNAL-CONSTRS>
+                        <ns0:LOWER-LIMIT INTERVAL-TYPE="CLOSED">0</ns0:LOWER-LIMIT>
+                        <ns0:UPPER-LIMIT INTERVAL-TYPE="CLOSED">1</ns0:UPPER-LIMIT>
+                      </ns0:INTERNAL-CONSTRS>
+                    </ns0:DATA-CONSTR-RULE>
+                  </ns0:DATA-CONSTR-RULES>
+                </ns0:DATA-CONSTR>
+                <ns0:DATA-CONSTR>
+                  <ns0:SHORT-NAME>TSts1</ns0:SHORT-NAME>
+                  <ns0:DATA-CONSTR-RULES>
+                    <ns0:DATA-CONSTR-RULE>
+                      <ns0:INTERNAL-CONSTRS>
+                        <ns0:LOWER-LIMIT INTERVAL-TYPE="CLOSED">0</ns0:LOWER-LIMIT>
+                        <ns0:UPPER-LIMIT INTERVAL-TYPE="CLOSED">1</ns0:UPPER-LIMIT>
+                      </ns0:INTERNAL-CONSTRS>
+                    </ns0:DATA-CONSTR-RULE>
+                  </ns0:DATA-CONSTR-RULES>
+                </ns0:DATA-CONSTR>
+                <ns0:DATA-CONSTR>
+                  <ns0:SHORT-NAME>TerminalPosnMod1</ns0:SHORT-NAME>
+                  <ns0:DATA-CONSTR-RULES>
+                    <ns0:DATA-CONSTR-RULE>
+                      <ns0:INTERNAL-CONSTRS>
+                        <ns0:LOWER-LIMIT INTERVAL-TYPE="CLOSED">0</ns0:LOWER-LIMIT>
+                        <ns0:UPPER-LIMIT INTERVAL-TYPE="CLOSED">3</ns0:UPPER-LIMIT>
+                      </ns0:INTERNAL-CONSTRS>
+                    </ns0:DATA-CONSTR-RULE>
+                  </ns0:DATA-CONSTR-RULES>
+                </ns0:DATA-CONSTR>
+                <ns0:DATA-CONSTR>
+                  <ns0:SHORT-NAME>Ti2</ns0:SHORT-NAME>
+                  <ns0:DATA-CONSTR-RULES>
+                    <ns0:DATA-CONSTR-RULE>
+                      <ns0:PHYS-CONSTRS>
+                        <ns0:LOWER-LIMIT INTERVAL-TYPE="CLOSED">0</ns0:LOWER-LIMIT>
+                        <ns0:UPPER-LIMIT INTERVAL-TYPE="CLOSED">3.1</ns0:UPPER-LIMIT>
+                        <ns0:UNIT-REF BASE="Units" DEST="UNIT">Sec</ns0:UNIT-REF>
+                      </ns0:PHYS-CONSTRS>
+                    </ns0:DATA-CONSTR-RULE>
+                  </ns0:DATA-CONSTR-RULES>
+                </ns0:DATA-CONSTR>
+                <ns0:DATA-CONSTR>
+                  <ns0:SHORT-NAME>Ti3</ns0:SHORT-NAME>
+                  <ns0:DATA-CONSTR-RULES>
+                    <ns0:DATA-CONSTR-RULE>
+                      <ns0:PHYS-CONSTRS>
+                        <ns0:LOWER-LIMIT INTERVAL-TYPE="CLOSED">0</ns0:LOWER-LIMIT>
+                        <ns0:UPPER-LIMIT INTERVAL-TYPE="CLOSED">65.535</ns0:UPPER-LIMIT>
+                        <ns0:UNIT-REF BASE="Units" DEST="UNIT">Sec</ns0:UNIT-REF>
+                      </ns0:PHYS-CONSTRS>
+                    </ns0:DATA-CONSTR-RULE>
+                  </ns0:DATA-CONSTR-RULES>
+                </ns0:DATA-CONSTR>
+                <ns0:DATA-CONSTR>
+                  <ns0:SHORT-NAME>Ti4</ns0:SHORT-NAME>
+                  <ns0:DATA-CONSTR-RULES>
+                    <ns0:DATA-CONSTR-RULE>
+                      <ns0:PHYS-CONSTRS>
+                        <ns0:LOWER-LIMIT INTERVAL-TYPE="CLOSED">0</ns0:LOWER-LIMIT>
+                        <ns0:UPPER-LIMIT INTERVAL-TYPE="CLOSED">0.01638375</ns0:UPPER-LIMIT>
+                        <ns0:UNIT-REF BASE="Units" DEST="UNIT">Sec</ns0:UNIT-REF>
+                      </ns0:PHYS-CONSTRS>
+                    </ns0:DATA-CONSTR-RULE>
+                  </ns0:DATA-CONSTR-RULES>
+                </ns0:DATA-CONSTR>
+                <ns0:DATA-CONSTR>
+                  <ns0:SHORT-NAME>TirePMonWarnSt1</ns0:SHORT-NAME>
+                  <ns0:DATA-CONSTR-RULES>
+                    <ns0:DATA-CONSTR-RULE>
+                      <ns0:INTERNAL-CONSTRS>
+                        <ns0:LOWER-LIMIT INTERVAL-TYPE="CLOSED">0</ns0:LOWER-LIMIT>
+                        <ns0:UPPER-LIMIT INTERVAL-TYPE="CLOSED">1</ns0:UPPER-LIMIT>
+                      </ns0:INTERNAL-CONSTRS>
+                    </ns0:DATA-CONSTR-RULE>
+                  </ns0:DATA-CONSTR-RULES>
+                </ns0:DATA-CONSTR>
+                <ns0:DATA-CONSTR>
+                  <ns0:SHORT-NAME>TirePMonWarnSt2</ns0:SHORT-NAME>
+                  <ns0:DATA-CONSTR-RULES>
+                    <ns0:DATA-CONSTR-RULE>
+                      <ns0:INTERNAL-CONSTRS>
+                        <ns0:LOWER-LIMIT INTERVAL-TYPE="CLOSED">0</ns0:LOWER-LIMIT>
+                        <ns0:UPPER-LIMIT INTERVAL-TYPE="CLOSED">5</ns0:UPPER-LIMIT>
+                      </ns0:INTERNAL-CONSTRS>
+                    </ns0:DATA-CONSTR-RULE>
+                  </ns0:DATA-CONSTR-RULES>
+                </ns0:DATA-CONSTR>
+                <ns0:DATA-CONSTR>
+                  <ns0:SHORT-NAME>TirePMonWarnSt3</ns0:SHORT-NAME>
+                  <ns0:DATA-CONSTR-RULES>
+                    <ns0:DATA-CONSTR-RULE>
+                      <ns0:INTERNAL-CONSTRS>
+                        <ns0:LOWER-LIMIT INTERVAL-TYPE="CLOSED">0</ns0:LOWER-LIMIT>
+                        <ns0:UPPER-LIMIT INTERVAL-TYPE="CLOSED">2</ns0:UPPER-LIMIT>
+                      </ns0:INTERNAL-CONSTRS>
+                    </ns0:DATA-CONSTR-RULE>
+                  </ns0:DATA-CONSTR-RULES>
+                </ns0:DATA-CONSTR>
+                <ns0:DATA-CONSTR>
+                  <ns0:SHORT-NAME>TirePMonWarnSts1</ns0:SHORT-NAME>
+                  <ns0:DATA-CONSTR-RULES>
+                    <ns0:DATA-CONSTR-RULE>
+                      <ns0:INTERNAL-CONSTRS>
+                        <ns0:LOWER-LIMIT INTERVAL-TYPE="CLOSED">0</ns0:LOWER-LIMIT>
+                        <ns0:UPPER-LIMIT INTERVAL-TYPE="CLOSED">1</ns0:UPPER-LIMIT>
+                      </ns0:INTERNAL-CONSTRS>
+                    </ns0:DATA-CONSTR-RULE>
+                  </ns0:DATA-CONSTR-RULES>
+                </ns0:DATA-CONSTR>
+                <ns0:DATA-CONSTR>
+                  <ns0:SHORT-NAME>TirePMonWarnSts2</ns0:SHORT-NAME>
+                  <ns0:DATA-CONSTR-RULES>
+                    <ns0:DATA-CONSTR-RULE>
+                      <ns0:INTERNAL-CONSTRS>
+                        <ns0:LOWER-LIMIT INTERVAL-TYPE="CLOSED">0</ns0:LOWER-LIMIT>
+                        <ns0:UPPER-LIMIT INTERVAL-TYPE="CLOSED">5</ns0:UPPER-LIMIT>
+                      </ns0:INTERNAL-CONSTRS>
+                    </ns0:DATA-CONSTR-RULE>
+                  </ns0:DATA-CONSTR-RULES>
+                </ns0:DATA-CONSTR>
+                <ns0:DATA-CONSTR>
+                  <ns0:SHORT-NAME>TirePMonWarnSts3</ns0:SHORT-NAME>
+                  <ns0:DATA-CONSTR-RULES>
+                    <ns0:DATA-CONSTR-RULE>
+                      <ns0:INTERNAL-CONSTRS>
+                        <ns0:LOWER-LIMIT INTERVAL-TYPE="CLOSED">0</ns0:LOWER-LIMIT>
+                        <ns0:UPPER-LIMIT INTERVAL-TYPE="CLOSED">2</ns0:UPPER-LIMIT>
+                      </ns0:INTERNAL-CONSTRS>
+                    </ns0:DATA-CONSTR-RULE>
+                  </ns0:DATA-CONSTR-RULES>
+                </ns0:DATA-CONSTR>
+                <ns0:DATA-CONSTR>
+                  <ns0:SHORT-NAME>Tq1</ns0:SHORT-NAME>
+                  <ns0:DATA-CONSTR-RULES>
+                    <ns0:DATA-CONSTR-RULE>
+                      <ns0:PHYS-CONSTRS>
+                        <ns0:LOWER-LIMIT INTERVAL-TYPE="CLOSED">-30</ns0:LOWER-LIMIT>
+                        <ns0:UPPER-LIMIT INTERVAL-TYPE="CLOSED">30</ns0:UPPER-LIMIT>
+                        <ns0:UNIT-REF BASE="Units" DEST="UNIT">NwtMtr</ns0:UNIT-REF>
+                      </ns0:PHYS-CONSTRS>
+                    </ns0:DATA-CONSTR-RULE>
+                  </ns0:DATA-CONSTR-RULES>
+                </ns0:DATA-CONSTR>
+                <ns0:DATA-CONSTR>
+                  <ns0:SHORT-NAME>Tq10</ns0:SHORT-NAME>
+                  <ns0:DATA-CONSTR-RULES>
+                    <ns0:DATA-CONSTR-RULE>
+                      <ns0:PHYS-CONSTRS>
+                        <ns0:LOWER-LIMIT INTERVAL-TYPE="CLOSED">0</ns0:LOWER-LIMIT>
+                        <ns0:UPPER-LIMIT INTERVAL-TYPE="CLOSED">20000</ns0:UPPER-LIMIT>
+                        <ns0:UNIT-REF BASE="Units" DEST="UNIT">NwtMtr</ns0:UNIT-REF>
+                      </ns0:PHYS-CONSTRS>
+                    </ns0:DATA-CONSTR-RULE>
+                  </ns0:DATA-CONSTR-RULES>
+                </ns0:DATA-CONSTR>
+                <ns0:DATA-CONSTR>
+                  <ns0:SHORT-NAME>Tq12</ns0:SHORT-NAME>
+                  <ns0:DATA-CONSTR-RULES>
+                    <ns0:DATA-CONSTR-RULE>
+                      <ns0:PHYS-CONSTRS>
+                        <ns0:LOWER-LIMIT INTERVAL-TYPE="CLOSED">0</ns0:LOWER-LIMIT>
+                        <ns0:UPPER-LIMIT INTERVAL-TYPE="CLOSED">60000</ns0:UPPER-LIMIT>
+                        <ns0:UNIT-REF BASE="Units" DEST="UNIT">NwtMtr</ns0:UNIT-REF>
+                      </ns0:PHYS-CONSTRS>
+                    </ns0:DATA-CONSTR-RULE>
+                  </ns0:DATA-CONSTR-RULES>
+                </ns0:DATA-CONSTR>
+                <ns0:DATA-CONSTR>
+                  <ns0:SHORT-NAME>Tq13</ns0:SHORT-NAME>
+                  <ns0:DATA-CONSTR-RULES>
+                    <ns0:DATA-CONSTR-RULE>
+                      <ns0:PHYS-CONSTRS>
+                        <ns0:LOWER-LIMIT INTERVAL-TYPE="CLOSED">-10000</ns0:LOWER-LIMIT>
+                        <ns0:UPPER-LIMIT INTERVAL-TYPE="CLOSED">10000</ns0:UPPER-LIMIT>
+                        <ns0:UNIT-REF BASE="Units" DEST="UNIT">NwtMtr</ns0:UNIT-REF>
+                      </ns0:PHYS-CONSTRS>
+                    </ns0:DATA-CONSTR-RULE>
+                  </ns0:DATA-CONSTR-RULES>
+                </ns0:DATA-CONSTR>
+                <ns0:DATA-CONSTR>
+                  <ns0:SHORT-NAME>Tq14</ns0:SHORT-NAME>
+                  <ns0:DATA-CONSTR-RULES>
+                    <ns0:DATA-CONSTR-RULE>
+                      <ns0:PHYS-CONSTRS>
+                        <ns0:LOWER-LIMIT INTERVAL-TYPE="CLOSED">0</ns0:LOWER-LIMIT>
+                        <ns0:UPPER-LIMIT INTERVAL-TYPE="CLOSED">10000</ns0:UPPER-LIMIT>
+                        <ns0:UNIT-REF BASE="Units" DEST="UNIT">NwtMtr</ns0:UNIT-REF>
+                      </ns0:PHYS-CONSTRS>
+                    </ns0:DATA-CONSTR-RULE>
+                  </ns0:DATA-CONSTR-RULES>
+                </ns0:DATA-CONSTR>
+                <ns0:DATA-CONSTR>
+                  <ns0:SHORT-NAME>Tq15</ns0:SHORT-NAME>
+                  <ns0:DATA-CONSTR-RULES>
+                    <ns0:DATA-CONSTR-RULE>
+                      <ns0:PHYS-CONSTRS>
+                        <ns0:LOWER-LIMIT INTERVAL-TYPE="CLOSED">-10</ns0:LOWER-LIMIT>
+                        <ns0:UPPER-LIMIT INTERVAL-TYPE="CLOSED">10</ns0:UPPER-LIMIT>
+                        <ns0:UNIT-REF BASE="Units" DEST="UNIT">NwtMtr</ns0:UNIT-REF>
+                      </ns0:PHYS-CONSTRS>
+                    </ns0:DATA-CONSTR-RULE>
+                  </ns0:DATA-CONSTR-RULES>
+                </ns0:DATA-CONSTR>
+                <ns0:DATA-CONSTR>
+                  <ns0:SHORT-NAME>Tq16</ns0:SHORT-NAME>
+                  <ns0:DATA-CONSTR-RULES>
+                    <ns0:DATA-CONSTR-RULE>
+                      <ns0:PHYS-CONSTRS>
+                        <ns0:LOWER-LIMIT INTERVAL-TYPE="CLOSED">-2048</ns0:LOWER-LIMIT>
+                        <ns0:UPPER-LIMIT INTERVAL-TYPE="CLOSED">2045</ns0:UPPER-LIMIT>
+                        <ns0:UNIT-REF BASE="Units" DEST="UNIT">NwtMtr</ns0:UNIT-REF>
+                      </ns0:PHYS-CONSTRS>
+                    </ns0:DATA-CONSTR-RULE>
+                  </ns0:DATA-CONSTR-RULES>
+                </ns0:DATA-CONSTR>
+                <ns0:DATA-CONSTR>
+                  <ns0:SHORT-NAME>Tq2</ns0:SHORT-NAME>
+                  <ns0:DATA-CONSTR-RULES>
+                    <ns0:DATA-CONSTR-RULE>
+                      <ns0:PHYS-CONSTRS>
+                        <ns0:LOWER-LIMIT INTERVAL-TYPE="CLOSED">-20000</ns0:LOWER-LIMIT>
+                        <ns0:UPPER-LIMIT INTERVAL-TYPE="CLOSED">20000</ns0:UPPER-LIMIT>
+                        <ns0:UNIT-REF BASE="Units" DEST="UNIT">NwtMtr</ns0:UNIT-REF>
+                      </ns0:PHYS-CONSTRS>
+                    </ns0:DATA-CONSTR-RULE>
+                  </ns0:DATA-CONSTR-RULES>
+                </ns0:DATA-CONSTR>
+                <ns0:DATA-CONSTR>
+                  <ns0:SHORT-NAME>Tq3</ns0:SHORT-NAME>
+                  <ns0:DATA-CONSTR-RULES>
+                    <ns0:DATA-CONSTR-RULE>
+                      <ns0:PHYS-CONSTRS>
+                        <ns0:LOWER-LIMIT INTERVAL-TYPE="CLOSED">0</ns0:LOWER-LIMIT>
+                        <ns0:UPPER-LIMIT INTERVAL-TYPE="CLOSED">20000</ns0:UPPER-LIMIT>
+                        <ns0:UNIT-REF BASE="Units" DEST="UNIT">NwtMtr</ns0:UNIT-REF>
+                      </ns0:PHYS-CONSTRS>
+                    </ns0:DATA-CONSTR-RULE>
+                  </ns0:DATA-CONSTR-RULES>
+                </ns0:DATA-CONSTR>
+                <ns0:DATA-CONSTR>
+                  <ns0:SHORT-NAME>Tq4</ns0:SHORT-NAME>
+                  <ns0:DATA-CONSTR-RULES>
+                    <ns0:DATA-CONSTR-RULE>
+                      <ns0:PHYS-CONSTRS>
+                        <ns0:LOWER-LIMIT INTERVAL-TYPE="CLOSED">0</ns0:LOWER-LIMIT>
+                        <ns0:UPPER-LIMIT INTERVAL-TYPE="CLOSED">80000</ns0:UPPER-LIMIT>
+                        <ns0:UNIT-REF BASE="Units" DEST="UNIT">NwtMtr</ns0:UNIT-REF>
+                      </ns0:PHYS-CONSTRS>
+                    </ns0:DATA-CONSTR-RULE>
+                  </ns0:DATA-CONSTR-RULES>
+                </ns0:DATA-CONSTR>
+                <ns0:DATA-CONSTR>
+                  <ns0:SHORT-NAME>Tq5</ns0:SHORT-NAME>
+                  <ns0:DATA-CONSTR-RULES>
+                    <ns0:DATA-CONSTR-RULE>
+                      <ns0:PHYS-CONSTRS>
+                        <ns0:LOWER-LIMIT INTERVAL-TYPE="CLOSED">-2048</ns0:LOWER-LIMIT>
+                        <ns0:UPPER-LIMIT INTERVAL-TYPE="CLOSED">2047.9375</ns0:UPPER-LIMIT>
+                        <ns0:UNIT-REF BASE="Units" DEST="UNIT">NwtMtr</ns0:UNIT-REF>
+                      </ns0:PHYS-CONSTRS>
+                    </ns0:DATA-CONSTR-RULE>
+                  </ns0:DATA-CONSTR-RULES>
+                </ns0:DATA-CONSTR>
+                <ns0:DATA-CONSTR>
+                  <ns0:SHORT-NAME>Tq6</ns0:SHORT-NAME>
+                  <ns0:DATA-CONSTR-RULES>
+                    <ns0:DATA-CONSTR-RULE>
+                      <ns0:PHYS-CONSTRS>
+                        <ns0:LOWER-LIMIT INTERVAL-TYPE="CLOSED">-2048</ns0:LOWER-LIMIT>
+                        <ns0:UPPER-LIMIT INTERVAL-TYPE="CLOSED">0</ns0:UPPER-LIMIT>
+                        <ns0:UNIT-REF BASE="Units" DEST="UNIT">NwtMtr</ns0:UNIT-REF>
+                      </ns0:PHYS-CONSTRS>
+                    </ns0:DATA-CONSTR-RULE>
+                  </ns0:DATA-CONSTR-RULES>
+                </ns0:DATA-CONSTR>
+                <ns0:DATA-CONSTR>
+                  <ns0:SHORT-NAME>Tq7</ns0:SHORT-NAME>
+                  <ns0:DATA-CONSTR-RULES>
+                    <ns0:DATA-CONSTR-RULE>
+                      <ns0:PHYS-CONSTRS>
+                        <ns0:LOWER-LIMIT INTERVAL-TYPE="CLOSED">-131072</ns0:LOWER-LIMIT>
+                        <ns0:UPPER-LIMIT INTERVAL-TYPE="CLOSED">131071.9375</ns0:UPPER-LIMIT>
+                        <ns0:UNIT-REF BASE="Units" DEST="UNIT">NwtMtr</ns0:UNIT-REF>
+                      </ns0:PHYS-CONSTRS>
+                    </ns0:DATA-CONSTR-RULE>
+                  </ns0:DATA-CONSTR-RULES>
+                </ns0:DATA-CONSTR>
+                <ns0:DATA-CONSTR>
+                  <ns0:SHORT-NAME>TqGrdt1</ns0:SHORT-NAME>
+                  <ns0:DATA-CONSTR-RULES>
+                    <ns0:DATA-CONSTR-RULE>
+                      <ns0:PHYS-CONSTRS>
+                        <ns0:LOWER-LIMIT INTERVAL-TYPE="CLOSED">0</ns0:LOWER-LIMIT>
+                        <ns0:UPPER-LIMIT INTERVAL-TYPE="CLOSED">1000000</ns0:UPPER-LIMIT>
+                        <ns0:UNIT-REF BASE="Units" DEST="UNIT">NwtMtrPerSec</ns0:UNIT-REF>
+                      </ns0:PHYS-CONSTRS>
+                    </ns0:DATA-CONSTR-RULE>
+                  </ns0:DATA-CONSTR-RULES>
+                </ns0:DATA-CONSTR>
+                <ns0:DATA-CONSTR>
+                  <ns0:SHORT-NAME NAME-PATTERN="{anyName}">TrsmIntvModReqForTqCluReqForShiftIntvTyp1</ns0:SHORT-NAME>
+                  <ns0:LONG-NAME>
+                    <ns0:L-4 L="EN">Transmission Torque Clutch Request for Fast Intervention Mode Type 1</ns0:L-4>
+                  </ns0:LONG-NAME>
+                  <ns0:DATA-CONSTR-RULES>
+                    <ns0:DATA-CONSTR-RULE>
+                      <ns0:INTERNAL-CONSTRS>
+                        <ns0:LOWER-LIMIT INTERVAL-TYPE="CLOSED">0</ns0:LOWER-LIMIT>
+                        <ns0:UPPER-LIMIT INTERVAL-TYPE="CLOSED">6</ns0:UPPER-LIMIT>
+                      </ns0:INTERNAL-CONSTRS>
+                    </ns0:DATA-CONSTR-RULE>
+                  </ns0:DATA-CONSTR-RULES>
+                </ns0:DATA-CONSTR>
+                <ns0:DATA-CONSTR>
+                  <ns0:SHORT-NAME>TrsmPosnGearLvr1</ns0:SHORT-NAME>
+                  <ns0:DATA-CONSTR-RULES>
+                    <ns0:DATA-CONSTR-RULE>
+                      <ns0:INTERNAL-CONSTRS>
+                        <ns0:LOWER-LIMIT INTERVAL-TYPE="CLOSED">0</ns0:LOWER-LIMIT>
+                        <ns0:UPPER-LIMIT INTERVAL-TYPE="CLOSED">7</ns0:UPPER-LIMIT>
+                      </ns0:INTERNAL-CONSTRS>
+                    </ns0:DATA-CONSTR-RULE>
+                  </ns0:DATA-CONSTR-RULES>
+                </ns0:DATA-CONSTR>
+                <ns0:DATA-CONSTR>
+                  <ns0:SHORT-NAME>TrsmPwrSt1</ns0:SHORT-NAME>
+                  <ns0:DATA-CONSTR-RULES>
+                    <ns0:DATA-CONSTR-RULE>
+                      <ns0:INTERNAL-CONSTRS>
+                        <ns0:LOWER-LIMIT INTERVAL-TYPE="CLOSED">0</ns0:LOWER-LIMIT>
+                        <ns0:UPPER-LIMIT INTERVAL-TYPE="CLOSED">6</ns0:UPPER-LIMIT>
+                      </ns0:INTERNAL-CONSTRS>
+                    </ns0:DATA-CONSTR-RULE>
+                  </ns0:DATA-CONSTR-RULES>
+                </ns0:DATA-CONSTR>
+                <ns0:DATA-CONSTR>
+                  <ns0:SHORT-NAME NAME-PATTERN="{anyName}">TrsmPwrStCtrl1</ns0:SHORT-NAME>
+                  <ns0:LONG-NAME>
+                    <ns0:L-4 L="EN">Control State of Power Transmission</ns0:L-4>
+                  </ns0:LONG-NAME>
+                  <ns0:DATA-CONSTR-RULES>
+                    <ns0:DATA-CONSTR-RULE>
+                      <ns0:INTERNAL-CONSTRS>
+                        <ns0:LOWER-LIMIT INTERVAL-TYPE="CLOSED">0</ns0:LOWER-LIMIT>
+                        <ns0:UPPER-LIMIT INTERVAL-TYPE="CLOSED">8</ns0:UPPER-LIMIT>
+                      </ns0:INTERNAL-CONSTRS>
+                    </ns0:DATA-CONSTR-RULE>
+                  </ns0:DATA-CONSTR-RULES>
+                </ns0:DATA-CONSTR>
+                <ns0:DATA-CONSTR>
+                  <ns0:SHORT-NAME>TrsmTqReqMaxMinTyp1</ns0:SHORT-NAME>
+                  <ns0:DATA-CONSTR-RULES>
+                    <ns0:DATA-CONSTR-RULE>
+                      <ns0:PHYS-CONSTRS>
+                        <ns0:LOWER-LIMIT INTERVAL-TYPE="CLOSED">0</ns0:LOWER-LIMIT>
+                        <ns0:UPPER-LIMIT INTERVAL-TYPE="CLOSED">1</ns0:UPPER-LIMIT>
+                        <ns0:UNIT-REF BASE="Units" DEST="UNIT">NoUnit</ns0:UNIT-REF>
+                      </ns0:PHYS-CONSTRS>
+                    </ns0:DATA-CONSTR-RULE>
+                  </ns0:DATA-CONSTR-RULES>
+                </ns0:DATA-CONSTR>
+                <ns0:DATA-CONSTR>
+                  <ns0:SHORT-NAME>TrsmTqReqTyp1</ns0:SHORT-NAME>
+                  <ns0:DATA-CONSTR-RULES>
+                    <ns0:DATA-CONSTR-RULE>
+                      <ns0:INTERNAL-CONSTRS>
+                        <ns0:LOWER-LIMIT INTERVAL-TYPE="CLOSED">0</ns0:LOWER-LIMIT>
+                        <ns0:UPPER-LIMIT INTERVAL-TYPE="CLOSED">7</ns0:UPPER-LIMIT>
+                      </ns0:INTERNAL-CONSTRS>
+                    </ns0:DATA-CONSTR-RULE>
+                  </ns0:DATA-CONSTR-RULES>
+                </ns0:DATA-CONSTR>
+                <ns0:DATA-CONSTR>
+                  <ns0:SHORT-NAME>TrsmTqReqTyp2</ns0:SHORT-NAME>
+                  <ns0:DATA-CONSTR-RULES>
+                    <ns0:DATA-CONSTR-RULE>
+                      <ns0:INTERNAL-CONSTRS>
+                        <ns0:LOWER-LIMIT INTERVAL-TYPE="CLOSED">0</ns0:LOWER-LIMIT>
+                        <ns0:UPPER-LIMIT INTERVAL-TYPE="CLOSED">4</ns0:UPPER-LIMIT>
+                      </ns0:INTERNAL-CONSTRS>
+                    </ns0:DATA-CONSTR-RULE>
+                  </ns0:DATA-CONSTR-RULES>
+                </ns0:DATA-CONSTR>
+                <ns0:DATA-CONSTR>
+                  <ns0:SHORT-NAME>TrsmTyp1</ns0:SHORT-NAME>
+                  <ns0:DATA-CONSTR-RULES>
+                    <ns0:DATA-CONSTR-RULE>
+                      <ns0:INTERNAL-CONSTRS>
+                        <ns0:LOWER-LIMIT INTERVAL-TYPE="CLOSED">0</ns0:LOWER-LIMIT>
+                        <ns0:UPPER-LIMIT INTERVAL-TYPE="CLOSED">4</ns0:UPPER-LIMIT>
+                      </ns0:INTERNAL-CONSTRS>
+                    </ns0:DATA-CONSTR-RULE>
+                  </ns0:DATA-CONSTR-RULES>
+                </ns0:DATA-CONSTR>
+                <ns0:DATA-CONSTR>
+                  <ns0:SHORT-NAME>U1</ns0:SHORT-NAME>
+                  <ns0:DATA-CONSTR-RULES>
+                    <ns0:DATA-CONSTR-RULE>
+                      <ns0:PHYS-CONSTRS>
+                        <ns0:LOWER-LIMIT INTERVAL-TYPE="CLOSED">0</ns0:LOWER-LIMIT>
+                        <ns0:UPPER-LIMIT INTERVAL-TYPE="CLOSED">25.2</ns0:UPPER-LIMIT>
+                        <ns0:UNIT-REF BASE="Units" DEST="UNIT">Volt</ns0:UNIT-REF>
+                      </ns0:PHYS-CONSTRS>
+                    </ns0:DATA-CONSTR-RULE>
+                  </ns0:DATA-CONSTR-RULES>
+                </ns0:DATA-CONSTR>
+                <ns0:DATA-CONSTR>
+                  <ns0:SHORT-NAME>UsrReqForWipg1</ns0:SHORT-NAME>
+                  <ns0:DATA-CONSTR-RULES>
+                    <ns0:DATA-CONSTR-RULE>
+                      <ns0:INTERNAL-CONSTRS>
+                        <ns0:LOWER-LIMIT INTERVAL-TYPE="CLOSED">0</ns0:LOWER-LIMIT>
+                        <ns0:UPPER-LIMIT INTERVAL-TYPE="CLOSED">4</ns0:UPPER-LIMIT>
+                      </ns0:INTERNAL-CONSTRS>
+                    </ns0:DATA-CONSTR-RULE>
+                  </ns0:DATA-CONSTR-RULES>
+                </ns0:DATA-CONSTR>
+                <ns0:DATA-CONSTR>
+                  <ns0:SHORT-NAME>VehHldSt1</ns0:SHORT-NAME>
+                  <ns0:DATA-CONSTR-RULES>
+                    <ns0:DATA-CONSTR-RULE>
+                      <ns0:INTERNAL-CONSTRS>
+                        <ns0:LOWER-LIMIT INTERVAL-TYPE="CLOSED">0</ns0:LOWER-LIMIT>
+                        <ns0:UPPER-LIMIT INTERVAL-TYPE="CLOSED">2</ns0:UPPER-LIMIT>
+                      </ns0:INTERNAL-CONSTRS>
+                    </ns0:DATA-CONSTR-RULE>
+                  </ns0:DATA-CONSTR-RULES>
+                </ns0:DATA-CONSTR>
+                <ns0:DATA-CONSTR>
+                  <ns0:SHORT-NAME>VehMod1</ns0:SHORT-NAME>
+                  <ns0:DATA-CONSTR-RULES>
+                    <ns0:DATA-CONSTR-RULE>
+                      <ns0:INTERNAL-CONSTRS>
+                        <ns0:LOWER-LIMIT INTERVAL-TYPE="CLOSED">0</ns0:LOWER-LIMIT>
+                        <ns0:UPPER-LIMIT INTERVAL-TYPE="CLOSED">2</ns0:UPPER-LIMIT>
+                      </ns0:INTERNAL-CONSTRS>
+                    </ns0:DATA-CONSTR-RULE>
+                  </ns0:DATA-CONSTR-RULES>
+                </ns0:DATA-CONSTR>
+                <ns0:DATA-CONSTR>
+                  <ns0:SHORT-NAME>VehMtnSt1</ns0:SHORT-NAME>
+                  <ns0:DATA-CONSTR-RULES>
+                    <ns0:DATA-CONSTR-RULE>
+                      <ns0:INTERNAL-CONSTRS>
+                        <ns0:LOWER-LIMIT INTERVAL-TYPE="CLOSED">0</ns0:LOWER-LIMIT>
+                        <ns0:UPPER-LIMIT INTERVAL-TYPE="CLOSED">3</ns0:UPPER-LIMIT>
+                      </ns0:INTERNAL-CONSTRS>
+                    </ns0:DATA-CONSTR-RULE>
+                  </ns0:DATA-CONSTR-RULES>
+                </ns0:DATA-CONSTR>
+                <ns0:DATA-CONSTR>
+                  <ns0:SHORT-NAME>WhlRotlDirMeasd1</ns0:SHORT-NAME>
+                  <ns0:DATA-CONSTR-RULES>
+                    <ns0:DATA-CONSTR-RULE>
+                      <ns0:INTERNAL-CONSTRS>
+                        <ns0:LOWER-LIMIT INTERVAL-TYPE="CLOSED">0</ns0:LOWER-LIMIT>
+                        <ns0:UPPER-LIMIT INTERVAL-TYPE="CLOSED">3</ns0:UPPER-LIMIT>
+                      </ns0:INTERNAL-CONSTRS>
+                    </ns0:DATA-CONSTR-RULE>
+                  </ns0:DATA-CONSTR-RULES>
+                </ns0:DATA-CONSTR>
+                <ns0:DATA-CONSTR>
+                  <ns0:SHORT-NAME>WhlRotlDirStd1</ns0:SHORT-NAME>
+                  <ns0:DATA-CONSTR-RULES>
+                    <ns0:DATA-CONSTR-RULE>
+                      <ns0:INTERNAL-CONSTRS>
+                        <ns0:LOWER-LIMIT INTERVAL-TYPE="CLOSED">0</ns0:LOWER-LIMIT>
+                        <ns0:UPPER-LIMIT INTERVAL-TYPE="CLOSED">3</ns0:UPPER-LIMIT>
+                      </ns0:INTERNAL-CONSTRS>
+                    </ns0:DATA-CONSTR-RULE>
+                  </ns0:DATA-CONSTR-RULES>
+                </ns0:DATA-CONSTR>
+                <ns0:DATA-CONSTR>
+                  <ns0:SHORT-NAME>Wipg1</ns0:SHORT-NAME>
+                  <ns0:DATA-CONSTR-RULES>
+                    <ns0:DATA-CONSTR-RULE>
+                      <ns0:INTERNAL-CONSTRS>
+                        <ns0:LOWER-LIMIT INTERVAL-TYPE="CLOSED">0</ns0:LOWER-LIMIT>
+                        <ns0:UPPER-LIMIT INTERVAL-TYPE="CLOSED">17</ns0:UPPER-LIMIT>
+                      </ns0:INTERNAL-CONSTRS>
+                    </ns0:DATA-CONSTR-RULE>
+                  </ns0:DATA-CONSTR-RULES>
+                </ns0:DATA-CONSTR>
+                <ns0:DATA-CONSTR>
+                  <ns0:SHORT-NAME>WipgSpdIntl1</ns0:SHORT-NAME>
+                  <ns0:DATA-CONSTR-RULES>
+                    <ns0:DATA-CONSTR-RULE>
+                      <ns0:INTERNAL-CONSTRS>
+                        <ns0:LOWER-LIMIT INTERVAL-TYPE="CLOSED">0</ns0:LOWER-LIMIT>
+                        <ns0:UPPER-LIMIT INTERVAL-TYPE="CLOSED">7</ns0:UPPER-LIMIT>
+                      </ns0:INTERNAL-CONSTRS>
+                    </ns0:DATA-CONSTR-RULE>
+                  </ns0:DATA-CONSTR-RULES>
+                </ns0:DATA-CONSTR>
+                <ns0:DATA-CONSTR>
+                  <ns0:SHORT-NAME>WiprPosnMeasd1</ns0:SHORT-NAME>
+                  <ns0:DATA-CONSTR-RULES>
+                    <ns0:DATA-CONSTR-RULE>
+                      <ns0:INTERNAL-CONSTRS>
+                        <ns0:LOWER-LIMIT INTERVAL-TYPE="CLOSED">0</ns0:LOWER-LIMIT>
+                        <ns0:UPPER-LIMIT INTERVAL-TYPE="CLOSED">5</ns0:UPPER-LIMIT>
+                      </ns0:INTERNAL-CONSTRS>
+                    </ns0:DATA-CONSTR-RULE>
+                  </ns0:DATA-CONSTR-RULES>
+                </ns0:DATA-CONSTR>
+                <ns0:DATA-CONSTR>
+                  <ns0:SHORT-NAME>WiprPosnReqd1</ns0:SHORT-NAME>
+                  <ns0:DATA-CONSTR-RULES>
+                    <ns0:DATA-CONSTR-RULE>
+                      <ns0:INTERNAL-CONSTRS>
+                        <ns0:LOWER-LIMIT INTERVAL-TYPE="CLOSED">0</ns0:LOWER-LIMIT>
+                        <ns0:UPPER-LIMIT INTERVAL-TYPE="CLOSED">4</ns0:UPPER-LIMIT>
+                      </ns0:INTERNAL-CONSTRS>
+                    </ns0:DATA-CONSTR-RULE>
+                  </ns0:DATA-CONSTR-RULES>
+                </ns0:DATA-CONSTR>
+                <ns0:DATA-CONSTR>
+                  <ns0:SHORT-NAME>WshrFldLvlLo1</ns0:SHORT-NAME>
+                  <ns0:DATA-CONSTR-RULES>
+                    <ns0:DATA-CONSTR-RULE>
+                      <ns0:INTERNAL-CONSTRS>
+                        <ns0:LOWER-LIMIT INTERVAL-TYPE="CLOSED">0</ns0:LOWER-LIMIT>
+                        <ns0:UPPER-LIMIT INTERVAL-TYPE="CLOSED">2</ns0:UPPER-LIMIT>
+                      </ns0:INTERNAL-CONSTRS>
+                    </ns0:DATA-CONSTR-RULE>
+                  </ns0:DATA-CONSTR-RULES>
+                </ns0:DATA-CONSTR>
+                <ns0:DATA-CONSTR>
+                  <ns0:SHORT-NAME>Yr1</ns0:SHORT-NAME>
+                  <ns0:DATA-CONSTR-RULES>
+                    <ns0:DATA-CONSTR-RULE>
+                      <ns0:PHYS-CONSTRS>
+                        <ns0:LOWER-LIMIT INTERVAL-TYPE="CLOSED">0</ns0:LOWER-LIMIT>
+                        <ns0:UPPER-LIMIT INTERVAL-TYPE="CLOSED">99</ns0:UPPER-LIMIT>
+                        <ns0:UNIT-REF BASE="Units" DEST="UNIT">NoUnit</ns0:UNIT-REF>
+                      </ns0:PHYS-CONSTRS>
+                    </ns0:DATA-CONSTR-RULE>
+                  </ns0:DATA-CONSTR-RULES>
+                </ns0:DATA-CONSTR>
+              </ns0:ELEMENTS>
+            </ns0:AR-PACKAGE>
+          </ns0:AR-PACKAGES>
+        </ns0:AR-PACKAGE>
+      </ns0:AR-PACKAGES>
+    </ns0:AR-PACKAGE>
+  </ns0:AR-PACKAGES>
+</ns0:AUTOSAR>

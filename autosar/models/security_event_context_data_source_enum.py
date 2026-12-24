@@ -12,6 +12,9 @@ __NAMESPACE__ = "http://autosar.org/schema/r4.0"
 @dataclass(kw_only=True)
 class SecurityEventContextDataSourceEnum:
     """
+    This enumeration controls the elements used to creating the resulting
+    qualified security event.
+
     :ivar value:
     :ivar s: Checksum calculated by the user's tool environment for an
         ArObject. May be used in an own tool environment to determine if

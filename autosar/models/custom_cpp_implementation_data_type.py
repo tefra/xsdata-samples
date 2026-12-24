@@ -71,7 +71,7 @@ class CustomCppImplementationDataType:
         Values). These are not intended as documentation but are mere
         design notes.
     :ivar blueprint_policys: This role indicates whether the
-        blueprintable element will be modifiable or not motifiable.
+        blueprintable element will be modifiable or not modifiable.
     :ivar short_name_pattern: This attribute represents the pattern
         which shall be used to build the shortName of the derived
         elements. As of now it is modeled as a String.  In general it
@@ -82,8 +82,14 @@ class CustomCppImplementationDataType:
         as it applies to Identifier and CIdentifier (shortName, symbol
         etc.)
     :ivar variation_point: This element was generated/modified due to an
-        atpVariation stereotype.
+        atpVariation stereotype. Applicable for: ARPackage.element Not
+        Applicable for:
+        DiagnosticMasterToSlaveEventMappingSet.masterToSlaveEventMapping
+        Not Applicable for: FlexrayArTpChannel.pduPool
     :ivar sw_data_def_props: The properties of this AutosarDataType.
+        This aggregation contains a variation point although it is not
+        variant. Therefore, this variation point shall not exist in
+        models. See constr_2638.
     :ivar array_size: This attribute can be used to specify the array
         size if the enclosing CppImplementationDataType has array
         semantics.
@@ -93,7 +99,7 @@ class CustomCppImplementationDataType:
         namespace for the enclosing CppImplementationDataType.
     :ivar sub_elements: This represents the collection of sub-elements
         of the enclosing CppImplementationDataType
-    :ivar template_arguments: This aggreation allows for the
+    :ivar template_arguments: This aggregation allows for the
         specification of properties of template arguments
     :ivar type_emitter: This attribute can be taken to control how the
         respective CppImplementationDataType is contributed to the

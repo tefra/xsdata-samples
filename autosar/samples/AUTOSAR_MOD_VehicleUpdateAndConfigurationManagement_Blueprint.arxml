@@ -1,0 +1,2935 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<AUTOSAR xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xml="http://www.w3.org/XML/1998/namespace" xmlns="http://autosar.org/schema/r4.0" xsi:schemaLocation="http://autosar.org/schema/r4.0 AUTOSAR_00054.xsd">
+  <!--    AUTOSAR General Blueprints    -->
+  <!--   
+    Document Owner:                 AUTOSAR
+    Document Responsibility:        AUTOSAR
+    Document Identification Number: 931
+    Document Status:                published
+    Part of AUTOSAR Standard:       Adaptive Platform
+    Part of Standard Release:       R25-11
+    Date:                           2025-11-27
+   -->
+  <!--Disclaimer
+
+This work (specification and/or software implementation) and the material
+contained in it, as released by AUTOSAR, is for the purpose of information
+only. AUTOSAR and the companies that have contributed to it shall not be liable
+for any use of the work.
+
+The material contained in this work is protected by copyright and other types
+of intellectual property rights. The commercial exploitation of the material
+contained in this work requires a license to such intellectual property rights.
+
+This work may be utilized or reproduced without any modification, in any form
+or by any means, for informational purposes only. For any other purpose, no
+part of the work may be utilized or reproduced, in any form or by any means,
+without permission in writing from the publisher.
+
+The work has been developed for automotive applications only. It has neither
+been developed, nor tested for non-automotive applications.
+
+The word AUTOSAR and the AUTOSAR logo are registered trademarks.
+-->
+  <ADMIN-DATA>
+    <LANGUAGE>EN</LANGUAGE>
+    <USED-LANGUAGES>
+      <L-10 L="EN" xml:space="default">English</L-10>
+    </USED-LANGUAGES>
+  </ADMIN-DATA>
+  <AR-PACKAGES>
+    <AR-PACKAGE>
+      <SHORT-NAME>AUTOSAR</SHORT-NAME>
+      <AR-PACKAGES>
+        <AR-PACKAGE>
+          <SHORT-NAME>VehicleUpdateAndConfigurationManagement</SHORT-NAME>
+          <AR-PACKAGES>
+            <AR-PACKAGE>
+              <SHORT-NAME>AdaptiveApplicationSwComponentTypes_Blueprint</SHORT-NAME>
+              <CATEGORY>BLUEPRINT</CATEGORY>
+              <ELEMENTS>
+                <ADAPTIVE-APPLICATION-SW-COMPONENT-TYPE>
+                  <SHORT-NAME>VPKGMGR</SHORT-NAME>
+                  <PORTS>
+                    <P-PORT-PROTOTYPE>
+                      <SHORT-NAME>VehicleDriverApplicationInterface</SHORT-NAME>
+                      <DESC>
+                        <L-2 L="EN">To be used by Vehicle Driver Interface Adaptive Application in order to interact with human user.</L-2>
+                      </DESC>
+                      <INTRODUCTION>
+                        <TRACE>
+                          <SHORT-NAME>SWS_VUCM_00180</SHORT-NAME>
+                          <TRACE-REFS>
+                            <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_VUCM_00038</TRACE-REF>
+                            <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_VUCM_00043</TRACE-REF>
+                          </TRACE-REFS>
+                        </TRACE>
+                      </INTRODUCTION>
+                    </P-PORT-PROTOTYPE>
+                    <P-PORT-PROTOTYPE>
+                      <SHORT-NAME>VehiclePackageManagement</SHORT-NAME>
+                      <DESC>
+                        <L-2 L="EN">Provide services like receiving and dispatching packages, provide history and status of update campaigns, generally used by OTA Client.</L-2>
+                      </DESC>
+                      <INTRODUCTION>
+                        <TRACE>
+                          <SHORT-NAME>SWS_VUCM_00178</SHORT-NAME>
+                          <TRACE-REFS>
+                            <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_VUCM_00035</TRACE-REF>
+                          </TRACE-REFS>
+                        </TRACE>
+                      </INTRODUCTION>
+                    </P-PORT-PROTOTYPE>
+                    <P-PORT-PROTOTYPE>
+                      <SHORT-NAME>VehicleStateManagerInterface</SHORT-NAME>
+                      <DESC>
+                        <L-2 L="EN">To receive the vehicle safety states from Vehicle State Manager Adaptive Application.</L-2>
+                      </DESC>
+                      <INTRODUCTION>
+                        <TRACE>
+                          <SHORT-NAME>SWS_VUCM_00179</SHORT-NAME>
+                          <TRACE-REFS>
+                            <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_VUCM_00037</TRACE-REF>
+                            <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_VUCM_00043</TRACE-REF>
+                          </TRACE-REFS>
+                        </TRACE>
+                      </INTRODUCTION>
+                    </P-PORT-PROTOTYPE>
+                    <R-PORT-PROTOTYPE>
+                      <SHORT-NAME>PackageManagement</SHORT-NAME>
+                      <DESC>
+                        <L-2 L="EN">Provides for the Adaptive Platform Machine services like receiving, processing and activating Software Packages. Also providing update history, status and Software Package and Software Cluster information.</L-2>
+                      </DESC>
+                      <INTRODUCTION>
+                        <TRACE>
+                          <SHORT-NAME>SWS_VUCM_01021</SHORT-NAME>
+                          <TRACE-REFS>
+                            <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_VUCM_00035</TRACE-REF>
+                            <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_VUCM_00036</TRACE-REF>
+                            <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_VUCM_00043</TRACE-REF>
+                          </TRACE-REFS>
+                        </TRACE>
+                      </INTRODUCTION>
+                      <REQUIRED-INTERFACE-TREF DEST="SERVICE-INTERFACE">/AUTOSAR/UpdateAndConfigurationManagement/ServiceInterfaces_Blueprint/PackageManagement</REQUIRED-INTERFACE-TREF>
+                    </R-PORT-PROTOTYPE>
+                  </PORTS>
+                </ADAPTIVE-APPLICATION-SW-COMPONENT-TYPE>
+              </ELEMENTS>
+            </AR-PACKAGE>
+            <AR-PACKAGE>
+              <SHORT-NAME>ApApplicationErrors_Blueprint</SHORT-NAME>
+              <CATEGORY>BLUEPRINT</CATEGORY>
+              <ELEMENTS>
+                <AP-APPLICATION-ERROR-DOMAIN>
+                  <SHORT-NAME>VUcm</SHORT-NAME>
+                  <INTRODUCTION>
+                    <TRACE>
+                      <SHORT-NAME>SWS_VUCM_00136</SHORT-NAME>
+                      <TRACE-REFS>
+                        <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_VUCM_00039</TRACE-REF>
+                        <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_VUCM_00043</TRACE-REF>
+                      </TRACE-REFS>
+                    </TRACE>
+                  </INTRODUCTION>
+                  <VALUE>0x8000000000000701</VALUE>
+                </AP-APPLICATION-ERROR-DOMAIN>
+                <AP-APPLICATION-ERROR>
+                  <SHORT-NAME>kAuthenticationFailed</SHORT-NAME>
+                  <DESC>
+                    <L-2 L="EN">Package authentication failed.</L-2>
+                  </DESC>
+                  <ERROR-CODE>8</ERROR-CODE>
+                  <ERROR-DOMAIN-REF DEST="AP-APPLICATION-ERROR-DOMAIN">/AUTOSAR/VehicleUpdateAndConfigurationManagement/ApApplicationErrors_Blueprint/VUcm</ERROR-DOMAIN-REF>
+                </AP-APPLICATION-ERROR>
+                <AP-APPLICATION-ERROR>
+                  <SHORT-NAME>kBlockInconsistent</SHORT-NAME>
+                  <DESC>
+                    <L-2 L="EN">Consistency check for transferred block failed.</L-2>
+                  </DESC>
+                  <ERROR-CODE>25</ERROR-CODE>
+                  <ERROR-DOMAIN-REF DEST="AP-APPLICATION-ERROR-DOMAIN">/AUTOSAR/VehicleUpdateAndConfigurationManagement/ApApplicationErrors_Blueprint/VUcm</ERROR-DOMAIN-REF>
+                </AP-APPLICATION-ERROR>
+                <AP-APPLICATION-ERROR>
+                  <SHORT-NAME>kBusyWithCampaign</SHORT-NAME>
+                  <DESC>
+                    <L-2 L="EN">Campaign has already started.</L-2>
+                  </DESC>
+                  <ERROR-CODE>34</ERROR-CODE>
+                  <ERROR-DOMAIN-REF DEST="AP-APPLICATION-ERROR-DOMAIN">/AUTOSAR/VehicleUpdateAndConfigurationManagement/ApApplicationErrors_Blueprint/VUcm</ERROR-DOMAIN-REF>
+                </AP-APPLICATION-ERROR>
+                <AP-APPLICATION-ERROR>
+                  <SHORT-NAME>kCancelFailed</SHORT-NAME>
+                  <DESC>
+                    <L-2 L="EN">Cancel failed.</L-2>
+                  </DESC>
+                  <ERROR-CODE>16</ERROR-CODE>
+                  <ERROR-DOMAIN-REF DEST="AP-APPLICATION-ERROR-DOMAIN">/AUTOSAR/VehicleUpdateAndConfigurationManagement/ApApplicationErrors_Blueprint/VUcm</ERROR-DOMAIN-REF>
+                </AP-APPLICATION-ERROR>
+                <AP-APPLICATION-ERROR>
+                  <SHORT-NAME>kDeltaIncompatible</SHORT-NAME>
+                  <DESC>
+                    <L-2 L="EN">Delta package dependency check failed.</L-2>
+                  </DESC>
+                  <ERROR-CODE>29</ERROR-CODE>
+                  <ERROR-DOMAIN-REF DEST="AP-APPLICATION-ERROR-DOMAIN">/AUTOSAR/VehicleUpdateAndConfigurationManagement/ApApplicationErrors_Blueprint/VUcm</ERROR-DOMAIN-REF>
+                </AP-APPLICATION-ERROR>
+                <AP-APPLICATION-ERROR>
+                  <SHORT-NAME>kPackageVersionIncompatible</SHORT-NAME>
+                  <DESC>
+                    <L-2 L="EN">The version of the Software or Vehicle Package to be processed is not compatible with the current version of UCM or V-UCM.</L-2>
+                  </DESC>
+                  <ERROR-CODE>24</ERROR-CODE>
+                  <ERROR-DOMAIN-REF DEST="AP-APPLICATION-ERROR-DOMAIN">/AUTOSAR/VehicleUpdateAndConfigurationManagement/ApApplicationErrors_Blueprint/VUcm</ERROR-DOMAIN-REF>
+                </AP-APPLICATION-ERROR>
+                <AP-APPLICATION-ERROR>
+                  <SHORT-NAME>kBlockIncorrect</SHORT-NAME>
+                  <DESC>
+                    <L-2 L="EN">The same block number is received twice.</L-2>
+                  </DESC>
+                  <ERROR-CODE>2</ERROR-CODE>
+                  <ERROR-DOMAIN-REF DEST="AP-APPLICATION-ERROR-DOMAIN">/AUTOSAR/VehicleUpdateAndConfigurationManagement/ApApplicationErrors_Blueprint/VUcm</ERROR-DOMAIN-REF>
+                </AP-APPLICATION-ERROR>
+                <AP-APPLICATION-ERROR>
+                  <SHORT-NAME>kBlockSizeIncorrect</SHORT-NAME>
+                  <DESC>
+                    <L-2 L="EN">The size of the block exceeds the provided block size from TransferStart or TransferVehiclePackage.</L-2>
+                  </DESC>
+                  <ERROR-CODE>30</ERROR-CODE>
+                  <ERROR-DOMAIN-REF DEST="AP-APPLICATION-ERROR-DOMAIN">/AUTOSAR/VehicleUpdateAndConfigurationManagement/ApApplicationErrors_Blueprint/VUcm</ERROR-DOMAIN-REF>
+                </AP-APPLICATION-ERROR>
+                <AP-APPLICATION-ERROR>
+                  <SHORT-NAME>kSizeIncorrect</SHORT-NAME>
+                  <DESC>
+                    <L-2 L="EN">The size of the Software or Vehicle Package exceeds the provided size in TransferStart.</L-2>
+                  </DESC>
+                  <ERROR-CODE>3</ERROR-CODE>
+                  <ERROR-DOMAIN-REF DEST="AP-APPLICATION-ERROR-DOMAIN">/AUTOSAR/VehicleUpdateAndConfigurationManagement/ApApplicationErrors_Blueprint/VUcm</ERROR-DOMAIN-REF>
+                </AP-APPLICATION-ERROR>
+                <AP-APPLICATION-ERROR>
+                  <SHORT-NAME>kDataInsufficient</SHORT-NAME>
+                  <DESC>
+                    <L-2 L="EN">TransferExit has been called but total transferred data size does not match expected data size provided with TransferStart call.</L-2>
+                  </DESC>
+                  <ERROR-CODE>6</ERROR-CODE>
+                  <ERROR-DOMAIN-REF DEST="AP-APPLICATION-ERROR-DOMAIN">/AUTOSAR/VehicleUpdateAndConfigurationManagement/ApApplicationErrors_Blueprint/VUcm</ERROR-DOMAIN-REF>
+                </AP-APPLICATION-ERROR>
+                <AP-APPLICATION-ERROR>
+                  <SHORT-NAME>kMemoryInsufficient</SHORT-NAME>
+                  <DESC>
+                    <L-2 L="EN">Insufficient memory to perform operation.</L-2>
+                  </DESC>
+                  <ERROR-CODE>1</ERROR-CODE>
+                  <ERROR-DOMAIN-REF DEST="AP-APPLICATION-ERROR-DOMAIN">/AUTOSAR/VehicleUpdateAndConfigurationManagement/ApApplicationErrors_Blueprint/VUcm</ERROR-DOMAIN-REF>
+                </AP-APPLICATION-ERROR>
+                <AP-APPLICATION-ERROR>
+                  <SHORT-NAME>kChecksumDescriptionInvalid</SHORT-NAME>
+                  <DESC>
+                    <L-2 L="EN">Checksum attribute not recognised.</L-2>
+                  </DESC>
+                  <ERROR-CODE>35</ERROR-CODE>
+                  <ERROR-DOMAIN-REF DEST="AP-APPLICATION-ERROR-DOMAIN">/AUTOSAR/VehicleUpdateAndConfigurationManagement/ApApplicationErrors_Blueprint/VUcm</ERROR-DOMAIN-REF>
+                </AP-APPLICATION-ERROR>
+                <AP-APPLICATION-ERROR>
+                  <SHORT-NAME>kPackageManifestInvalid</SHORT-NAME>
+                  <DESC>
+                    <L-2 L="EN">Package manifest could not be read.</L-2>
+                  </DESC>
+                  <ERROR-CODE>13</ERROR-CODE>
+                  <ERROR-DOMAIN-REF DEST="AP-APPLICATION-ERROR-DOMAIN">/AUTOSAR/VehicleUpdateAndConfigurationManagement/ApApplicationErrors_Blueprint/VUcm</ERROR-DOMAIN-REF>
+                </AP-APPLICATION-ERROR>
+                <AP-APPLICATION-ERROR>
+                  <SHORT-NAME>kTransferIdInvalid</SHORT-NAME>
+                  <DESC>
+                    <L-2 L="EN">The Transfer ID is invalid.</L-2>
+                  </DESC>
+                  <ERROR-CODE>4</ERROR-CODE>
+                  <ERROR-DOMAIN-REF DEST="AP-APPLICATION-ERROR-DOMAIN">/AUTOSAR/VehicleUpdateAndConfigurationManagement/ApApplicationErrors_Blueprint/VUcm</ERROR-DOMAIN-REF>
+                </AP-APPLICATION-ERROR>
+                <AP-APPLICATION-ERROR>
+                  <SHORT-NAME>kDependencyMissing</SHORT-NAME>
+                  <DESC>
+                    <L-2 L="EN">Activation is not allowed because dependencies are missing.</L-2>
+                  </DESC>
+                  <ERROR-CODE>21</ERROR-CODE>
+                  <ERROR-DOMAIN-REF DEST="AP-APPLICATION-ERROR-DOMAIN">/AUTOSAR/VehicleUpdateAndConfigurationManagement/ApApplicationErrors_Blueprint/VUcm</ERROR-DOMAIN-REF>
+                </AP-APPLICATION-ERROR>
+                <AP-APPLICATION-ERROR>
+                  <SHORT-NAME>kNewCampaignDisabled</SHORT-NAME>
+                  <DESC>
+                    <L-2 L="EN">New campaigns are disabled, calling AllowCampaign will enable new campaigns.</L-2>
+                  </DESC>
+                  <ERROR-CODE>31</ERROR-CODE>
+                  <ERROR-DOMAIN-REF DEST="AP-APPLICATION-ERROR-DOMAIN">/AUTOSAR/VehicleUpdateAndConfigurationManagement/ApApplicationErrors_Blueprint/VUcm</ERROR-DOMAIN-REF>
+                </AP-APPLICATION-ERROR>
+                <AP-APPLICATION-ERROR>
+                  <SHORT-NAME>kNotAbleToRevertPackages</SHORT-NAME>
+                  <DESC>
+                    <L-2 L="EN">RevertProcessedSwPackages failed.</L-2>
+                  </DESC>
+                  <ERROR-CODE>15</ERROR-CODE>
+                  <ERROR-DOMAIN-REF DEST="AP-APPLICATION-ERROR-DOMAIN">/AUTOSAR/VehicleUpdateAndConfigurationManagement/ApApplicationErrors_Blueprint/VUcm</ERROR-DOMAIN-REF>
+                </AP-APPLICATION-ERROR>
+                <AP-APPLICATION-ERROR>
+                  <SHORT-NAME>kOldVersion</SHORT-NAME>
+                  <DESC>
+                    <L-2 L="EN">Software Package version is too old.</L-2>
+                  </DESC>
+                  <ERROR-CODE>9</ERROR-CODE>
+                  <ERROR-DOMAIN-REF DEST="AP-APPLICATION-ERROR-DOMAIN">/AUTOSAR/VehicleUpdateAndConfigurationManagement/ApApplicationErrors_Blueprint/VUcm</ERROR-DOMAIN-REF>
+                </AP-APPLICATION-ERROR>
+                <AP-APPLICATION-ERROR>
+                  <SHORT-NAME>kOperationNotPermitted</SHORT-NAME>
+                  <DESC>
+                    <L-2 L="EN">The operation is not supported in the current context.</L-2>
+                  </DESC>
+                  <ERROR-CODE>5</ERROR-CODE>
+                  <ERROR-DOMAIN-REF DEST="AP-APPLICATION-ERROR-DOMAIN">/AUTOSAR/VehicleUpdateAndConfigurationManagement/ApApplicationErrors_Blueprint/VUcm</ERROR-DOMAIN-REF>
+                </AP-APPLICATION-ERROR>
+                <AP-APPLICATION-ERROR>
+                  <SHORT-NAME>kPackageInconsistent</SHORT-NAME>
+                  <DESC>
+                    <L-2 L="EN">Package integrity check failed.</L-2>
+                  </DESC>
+                  <ERROR-CODE>7</ERROR-CODE>
+                  <ERROR-DOMAIN-REF DEST="AP-APPLICATION-ERROR-DOMAIN">/AUTOSAR/VehicleUpdateAndConfigurationManagement/ApApplicationErrors_Blueprint/VUcm</ERROR-DOMAIN-REF>
+                </AP-APPLICATION-ERROR>
+                <AP-APPLICATION-ERROR>
+                  <SHORT-NAME>kPrepareUpdateFailed</SHORT-NAME>
+                  <DESC>
+                    <L-2 L="EN">Error during update preparation step.</L-2>
+                  </DESC>
+                  <ERROR-CODE>19</ERROR-CODE>
+                  <ERROR-DOMAIN-REF DEST="AP-APPLICATION-ERROR-DOMAIN">/AUTOSAR/VehicleUpdateAndConfigurationManagement/ApApplicationErrors_Blueprint/VUcm</ERROR-DOMAIN-REF>
+                </AP-APPLICATION-ERROR>
+                <AP-APPLICATION-ERROR>
+                  <SHORT-NAME>kProcessedSoftwarePackageInconsistent</SHORT-NAME>
+                  <DESC>
+                    <L-2 L="EN">The processed Software Package integrity check has failed.</L-2>
+                  </DESC>
+                  <ERROR-CODE>23</ERROR-CODE>
+                  <ERROR-DOMAIN-REF DEST="AP-APPLICATION-ERROR-DOMAIN">/AUTOSAR/VehicleUpdateAndConfigurationManagement/ApApplicationErrors_Blueprint/VUcm</ERROR-DOMAIN-REF>
+                </AP-APPLICATION-ERROR>
+                <AP-APPLICATION-ERROR>
+                  <SHORT-NAME>kProcessSwPackageCanceled</SHORT-NAME>
+                  <DESC>
+                    <L-2 L="EN">The processing operation has been interrupted by a Cancel() call.</L-2>
+                  </DESC>
+                  <ERROR-CODE>22</ERROR-CODE>
+                  <ERROR-DOMAIN-REF DEST="AP-APPLICATION-ERROR-DOMAIN">/AUTOSAR/VehicleUpdateAndConfigurationManagement/ApApplicationErrors_Blueprint/VUcm</ERROR-DOMAIN-REF>
+                </AP-APPLICATION-ERROR>
+                <AP-APPLICATION-ERROR>
+                  <SHORT-NAME>kServiceBusy</SHORT-NAME>
+                  <DESC>
+                    <L-2 L="EN">Another processing is already ongoing and therefore the current processing request has to be rejected.</L-2>
+                  </DESC>
+                  <ERROR-CODE>12</ERROR-CODE>
+                  <ERROR-DOMAIN-REF DEST="AP-APPLICATION-ERROR-DOMAIN">/AUTOSAR/VehicleUpdateAndConfigurationManagement/ApApplicationErrors_Blueprint/VUcm</ERROR-DOMAIN-REF>
+                </AP-APPLICATION-ERROR>
+                <AP-APPLICATION-ERROR>
+                  <SHORT-NAME>kSoftwareClusterMissing</SHORT-NAME>
+                  <DESC>
+                    <L-2 L="EN">The Software Cluster is not present in the Machine.</L-2>
+                  </DESC>
+                  <ERROR-CODE>37</ERROR-CODE>
+                  <ERROR-DOMAIN-REF DEST="AP-APPLICATION-ERROR-DOMAIN">/AUTOSAR/VehicleUpdateAndConfigurationManagement/ApApplicationErrors_Blueprint/VUcm</ERROR-DOMAIN-REF>
+                </AP-APPLICATION-ERROR>
+                <AP-APPLICATION-ERROR>
+                  <SHORT-NAME>kSwclRemovalDenied</SHORT-NAME>
+                  <DESC>
+                    <L-2 L="EN">Attempt to remove PLATFORM_CORE Software Cluster.</L-2>
+                  </DESC>
+                  <ERROR-CODE>39</ERROR-CODE>
+                  <ERROR-DOMAIN-REF DEST="AP-APPLICATION-ERROR-DOMAIN">/AUTOSAR/VehicleUpdateAndConfigurationManagement/ApApplicationErrors_Blueprint/VUcm</ERROR-DOMAIN-REF>
+                </AP-APPLICATION-ERROR>
+                <AP-APPLICATION-ERROR>
+                  <SHORT-NAME>kTransferFailed</SHORT-NAME>
+                  <DESC>
+                    <L-2 L="EN">UCM cannot persist transferred block.</L-2>
+                  </DESC>
+                  <ERROR-CODE>38</ERROR-CODE>
+                  <ERROR-DOMAIN-REF DEST="AP-APPLICATION-ERROR-DOMAIN">/AUTOSAR/VehicleUpdateAndConfigurationManagement/ApApplicationErrors_Blueprint/VUcm</ERROR-DOMAIN-REF>
+                </AP-APPLICATION-ERROR>
+                <AP-APPLICATION-ERROR>
+                  <SHORT-NAME>kPackageUnexpected</SHORT-NAME>
+                  <DESC>
+                    <L-2 L="EN">The Software Package name does not correspond to the RequestedPackage field value.</L-2>
+                  </DESC>
+                  <ERROR-CODE>32</ERROR-CODE>
+                  <ERROR-DOMAIN-REF DEST="AP-APPLICATION-ERROR-DOMAIN">/AUTOSAR/VehicleUpdateAndConfigurationManagement/ApApplicationErrors_Blueprint/VUcm</ERROR-DOMAIN-REF>
+                </AP-APPLICATION-ERROR>
+                <AP-APPLICATION-ERROR>
+                  <SHORT-NAME>kPackageFormatUnsupported</SHORT-NAME>
+                  <DESC>
+                    <L-2 L="EN">The Vehicle Package or Software Package archiving format is not supported.</L-2>
+                  </DESC>
+                  <ERROR-CODE>40</ERROR-CODE>
+                  <ERROR-DOMAIN-REF DEST="AP-APPLICATION-ERROR-DOMAIN">/AUTOSAR/VehicleUpdateAndConfigurationManagement/ApApplicationErrors_Blueprint/VUcm</ERROR-DOMAIN-REF>
+                </AP-APPLICATION-ERROR>
+                <AP-APPLICATION-ERROR>
+                  <SHORT-NAME>kUpdateSessionRejected</SHORT-NAME>
+                  <DESC>
+                    <L-2 L="EN">Start of an update session was rejected by State Management</L-2>
+                  </DESC>
+                  <ERROR-CODE>33</ERROR-CODE>
+                  <ERROR-DOMAIN-REF DEST="AP-APPLICATION-ERROR-DOMAIN">/AUTOSAR/VehicleUpdateAndConfigurationManagement/ApApplicationErrors_Blueprint/VUcm</ERROR-DOMAIN-REF>
+                </AP-APPLICATION-ERROR>
+                <AP-APPLICATION-ERROR>
+                  <SHORT-NAME>kVerificationFailed</SHORT-NAME>
+                  <DESC>
+                    <L-2 L="EN">State Management returned verification failure</L-2>
+                  </DESC>
+                  <ERROR-CODE>36</ERROR-CODE>
+                  <ERROR-DOMAIN-REF DEST="AP-APPLICATION-ERROR-DOMAIN">/AUTOSAR/VehicleUpdateAndConfigurationManagement/ApApplicationErrors_Blueprint/VUcm</ERROR-DOMAIN-REF>
+                </AP-APPLICATION-ERROR>
+                <AP-APPLICATION-ERROR>
+                  <SHORT-NAME>kUCMNotAvailableOnTheNetwork</SHORT-NAME>
+                  <DESC>
+                    <L-2 L="EN">UCM subordinate not available on the network</L-2>
+                  </DESC>
+                  <ERROR-CODE>42</ERROR-CODE>
+                  <ERROR-DOMAIN-REF DEST="AP-APPLICATION-ERROR-DOMAIN">/AUTOSAR/VehicleUpdateAndConfigurationManagement/ApApplicationErrors_Blueprint/VUcm</ERROR-DOMAIN-REF>
+                </AP-APPLICATION-ERROR>
+              </ELEMENTS>
+            </AR-PACKAGE>
+            <AR-PACKAGE>
+              <SHORT-NAME>CompositionSwComponentTypes_Blueprint</SHORT-NAME>
+              <CATEGORY>BLUEPRINT</CATEGORY>
+              <ELEMENTS>
+                <COMPOSITION-SW-COMPONENT-TYPE>
+                  <SHORT-NAME>VUCM</SHORT-NAME>
+                  <COMPONENTS>
+                    <SW-COMPONENT-PROTOTYPE>
+                      <SHORT-NAME>VPKGMGR</SHORT-NAME>
+                      <TYPE-TREF DEST="ADAPTIVE-APPLICATION-SW-COMPONENT-TYPE">/AUTOSAR/VehicleUpdateAndConfigurationManagement/AdaptiveApplicationSwComponentTypes_Blueprint/VPKGMGR</TYPE-TREF>
+                    </SW-COMPONENT-PROTOTYPE>
+                  </COMPONENTS>
+                </COMPOSITION-SW-COMPONENT-TYPE>
+              </ELEMENTS>
+            </AR-PACKAGE>
+            <AR-PACKAGE>
+              <SHORT-NAME>CompuMethods_Blueprint</SHORT-NAME>
+              <CATEGORY>BLUEPRINT</CATEGORY>
+              <ELEMENTS>
+                <COMPU-METHOD>
+                  <SHORT-NAME>CampaignStateType</SHORT-NAME>
+                  <CATEGORY>TEXTTABLE</CATEGORY>
+                  <BLUEPRINT-POLICYS>
+                    <BLUEPRINT-POLICY-NOT-MODIFIABLE>
+                      <ATTRIBUTE-NAME>COMPU-INTERNAL-TO-PHYS</ATTRIBUTE-NAME>
+                    </BLUEPRINT-POLICY-NOT-MODIFIABLE>
+                  </BLUEPRINT-POLICYS>
+                  <COMPU-INTERNAL-TO-PHYS>
+                    <COMPU-SCALES>
+                      <COMPU-SCALE>
+                        <DESC>
+                          <L-2 L="EN">V-UCM is ready to start a software update campaign.</L-2>
+                        </DESC>
+                        <LOWER-LIMIT INTERVAL-TYPE="CLOSED">0x00</LOWER-LIMIT>
+                        <UPPER-LIMIT INTERVAL-TYPE="CLOSED">0x00</UPPER-LIMIT>
+                        <COMPU-CONST>
+                          <VT>kIdle</VT>
+                        </COMPU-CONST>
+                      </COMPU-SCALE>
+                      <COMPU-SCALE>
+                        <DESC>
+                          <L-2 L="EN">V-UCM is providing the list of installed SWCLs (GetSwClusterInfo) or computing the list of SWCLs to install (SwPackageInventory).</L-2>
+                        </DESC>
+                        <LOWER-LIMIT INTERVAL-TYPE="CLOSED">0x01</LOWER-LIMIT>
+                        <UPPER-LIMIT INTERVAL-TYPE="CLOSED">0x01</UPPER-LIMIT>
+                        <COMPU-CONST>
+                          <VT>kSyncing</VT>
+                        </COMPU-CONST>
+                      </COMPU-SCALE>
+                      <COMPU-SCALE>
+                        <DESC>
+                          <L-2 L="EN">A vehicle package is being transferred to V-UCM.</L-2>
+                        </DESC>
+                        <LOWER-LIMIT INTERVAL-TYPE="CLOSED">0x02</LOWER-LIMIT>
+                        <UPPER-LIMIT INTERVAL-TYPE="CLOSED">0x02</UPPER-LIMIT>
+                        <COMPU-CONST>
+                          <VT>kVehiclePackageTransferring</VT>
+                        </COMPU-CONST>
+                      </COMPU-SCALE>
+                      <COMPU-SCALE>
+                        <DESC>
+                          <L-2 L="EN">V-UCM is transferring software packages to the UCM subordinates.</L-2>
+                        </DESC>
+                        <LOWER-LIMIT INTERVAL-TYPE="CLOSED">0x03</LOWER-LIMIT>
+                        <UPPER-LIMIT INTERVAL-TYPE="CLOSED">0x03</UPPER-LIMIT>
+                        <COMPU-CONST>
+                          <VT>kSoftwarePackage_Transferring</VT>
+                        </COMPU-CONST>
+                      </COMPU-SCALE>
+                      <COMPU-SCALE>
+                        <DESC>
+                          <L-2 L="EN">The processing of software packages on UCM subordinates is ongoing. The transferring of software packages may still occur.</L-2>
+                        </DESC>
+                        <LOWER-LIMIT INTERVAL-TYPE="CLOSED">0x04</LOWER-LIMIT>
+                        <UPPER-LIMIT INTERVAL-TYPE="CLOSED">0x04</UPPER-LIMIT>
+                        <COMPU-CONST>
+                          <VT>kProcessing</VT>
+                        </COMPU-CONST>
+                      </COMPU-SCALE>
+                      <COMPU-SCALE>
+                        <DESC>
+                          <L-2 L="EN">The activation of SWCLs on UCM subordinates is ongoing.</L-2>
+                        </DESC>
+                        <LOWER-LIMIT INTERVAL-TYPE="CLOSED">0x05</LOWER-LIMIT>
+                        <UPPER-LIMIT INTERVAL-TYPE="CLOSED">0x05</UPPER-LIMIT>
+                        <COMPU-CONST>
+                          <VT>kActivating</VT>
+                        </COMPU-CONST>
+                      </COMPU-SCALE>
+                      <COMPU-SCALE>
+                        <DESC>
+                          <L-2 L="EN">V-UCM is performing post-activation checks (OEM specific).</L-2>
+                        </DESC>
+                        <LOWER-LIMIT INTERVAL-TYPE="CLOSED">0x06</LOWER-LIMIT>
+                        <UPPER-LIMIT INTERVAL-TYPE="CLOSED">0x06</UPPER-LIMIT>
+                        <COMPU-CONST>
+                          <VT>kVehicleChecking</VT>
+                        </COMPU-CONST>
+                      </COMPU-SCALE>
+                      <COMPU-SCALE>
+                        <DESC>
+                          <L-2 L="EN">V-UCM is rolling-back the activated SWCLs on the UCM subordinates.</L-2>
+                        </DESC>
+                        <LOWER-LIMIT INTERVAL-TYPE="CLOSED">0x07</LOWER-LIMIT>
+                        <UPPER-LIMIT INTERVAL-TYPE="CLOSED">0x07</UPPER-LIMIT>
+                        <COMPU-CONST>
+                          <VT>kCancelling</VT>
+                        </COMPU-CONST>
+                      </COMPU-SCALE>
+                      <COMPU-SCALE>
+                        <DESC>
+                          <L-2 L="EN">One UCM failed to revert changes introduced with processed packages.</L-2>
+                        </DESC>
+                        <LOWER-LIMIT INTERVAL-TYPE="CLOSED">0x08</LOWER-LIMIT>
+                        <UPPER-LIMIT INTERVAL-TYPE="CLOSED">0x08</UPPER-LIMIT>
+                        <COMPU-CONST>
+                          <VT>kRollingBackFailed</VT>
+                        </COMPU-CONST>
+                      </COMPU-SCALE>
+                    </COMPU-SCALES>
+                  </COMPU-INTERNAL-TO-PHYS>
+                </COMPU-METHOD>
+                <COMPU-METHOD>
+                  <SHORT-NAME>TransferStateType</SHORT-NAME>
+                  <CATEGORY>TEXTTABLE</CATEGORY>
+                  <BLUEPRINT-POLICYS>
+                    <BLUEPRINT-POLICY-NOT-MODIFIABLE>
+                      <ATTRIBUTE-NAME>COMPU-INTERNAL-TO-PHYS</ATTRIBUTE-NAME>
+                    </BLUEPRINT-POLICY-NOT-MODIFIABLE>
+                  </BLUEPRINT-POLICYS>
+                  <COMPU-INTERNAL-TO-PHYS>
+                    <COMPU-SCALES>
+                      <COMPU-SCALE>
+                        <DESC>
+                          <L-2 L="EN">V-UCM is ready to start a software update campaign.</L-2>
+                        </DESC>
+                        <LOWER-LIMIT INTERVAL-TYPE="CLOSED">0x00</LOWER-LIMIT>
+                        <UPPER-LIMIT INTERVAL-TYPE="CLOSED">0x00</UPPER-LIMIT>
+                        <COMPU-CONST>
+                          <VT>kIdle</VT>
+                        </COMPU-CONST>
+                      </COMPU-SCALE>
+                      <COMPU-SCALE>
+                        <DESC>
+                          <L-2 L="EN">V-UCM is providing the list of installed SWCLs (GetSwClusterInfo) or computing the list of SWCLs to install (SwPackageInventory).</L-2>
+                        </DESC>
+                        <LOWER-LIMIT INTERVAL-TYPE="CLOSED">0x01</LOWER-LIMIT>
+                        <UPPER-LIMIT INTERVAL-TYPE="CLOSED">0x01</UPPER-LIMIT>
+                        <COMPU-CONST>
+                          <VT>kSyncing</VT>
+                        </COMPU-CONST>
+                      </COMPU-SCALE>
+                      <COMPU-SCALE>
+                        <DESC>
+                          <L-2 L="EN">Vehicle or Software Packages are being transferred.</L-2>
+                        </DESC>
+                        <LOWER-LIMIT INTERVAL-TYPE="CLOSED">0x02</LOWER-LIMIT>
+                        <UPPER-LIMIT INTERVAL-TYPE="CLOSED">0x02</UPPER-LIMIT>
+                        <COMPU-CONST>
+                          <VT>kTransferring</VT>
+                        </COMPU-CONST>
+                      </COMPU-SCALE>
+                      <COMPU-SCALE>
+                        <DESC>
+                          <L-2 L="EN">Software Clusters are being updated in the vehicle.</L-2>
+                        </DESC>
+                        <LOWER-LIMIT INTERVAL-TYPE="CLOSED">0x03</LOWER-LIMIT>
+                        <UPPER-LIMIT INTERVAL-TYPE="CLOSED">0x03</UPPER-LIMIT>
+                        <COMPU-CONST>
+                          <VT>kUpdating</VT>
+                        </COMPU-CONST>
+                      </COMPU-SCALE>
+                      <COMPU-SCALE>
+                        <DESC>
+                          <L-2 L="EN">An error occurred, campaign is being cancelled, reverting changes.</L-2>
+                        </DESC>
+                        <LOWER-LIMIT INTERVAL-TYPE="CLOSED">0x04</LOWER-LIMIT>
+                        <UPPER-LIMIT INTERVAL-TYPE="CLOSED">0x04</UPPER-LIMIT>
+                        <COMPU-CONST>
+                          <VT>kCancelling</VT>
+                        </COMPU-CONST>
+                      </COMPU-SCALE>
+                      <COMPU-SCALE>
+                        <DESC>
+                          <L-2 L="EN">One UCM failed to revert changes introduced with processed packages.</L-2>
+                        </DESC>
+                        <LOWER-LIMIT INTERVAL-TYPE="CLOSED">0x05</LOWER-LIMIT>
+                        <UPPER-LIMIT INTERVAL-TYPE="CLOSED">0x05</UPPER-LIMIT>
+                        <COMPU-CONST>
+                          <VT>kRollingBackFailed</VT>
+                        </COMPU-CONST>
+                      </COMPU-SCALE>
+                    </COMPU-SCALES>
+                  </COMPU-INTERNAL-TO-PHYS>
+                </COMPU-METHOD>
+                <COMPU-METHOD>
+                  <SHORT-NAME>SafetyStateType</SHORT-NAME>
+                  <CATEGORY>TEXTTABLE</CATEGORY>
+                  <BLUEPRINT-POLICYS>
+                    <BLUEPRINT-POLICY-NOT-MODIFIABLE>
+                      <ATTRIBUTE-NAME>COMPU-INTERNAL-TO-PHYS</ATTRIBUTE-NAME>
+                    </BLUEPRINT-POLICY-NOT-MODIFIABLE>
+                  </BLUEPRINT-POLICYS>
+                  <COMPU-INTERNAL-TO-PHYS>
+                    <COMPU-SCALES>
+                      <COMPU-SCALE>
+                        <DESC>
+                          <L-2 L="EN">Safe Safety State.</L-2>
+                        </DESC>
+                        <LOWER-LIMIT INTERVAL-TYPE="CLOSED">0x00</LOWER-LIMIT>
+                        <UPPER-LIMIT INTERVAL-TYPE="CLOSED">0x00</UPPER-LIMIT>
+                        <COMPU-CONST>
+                          <VT>Safe</VT>
+                        </COMPU-CONST>
+                      </COMPU-SCALE>
+                      <COMPU-SCALE>
+                        <DESC>
+                          <L-2 L="EN">Not safe Safety State.</L-2>
+                        </DESC>
+                        <LOWER-LIMIT INTERVAL-TYPE="CLOSED">0x01</LOWER-LIMIT>
+                        <UPPER-LIMIT INTERVAL-TYPE="CLOSED">0x01</UPPER-LIMIT>
+                        <COMPU-CONST>
+                          <VT>NotSafe</VT>
+                        </COMPU-CONST>
+                      </COMPU-SCALE>
+                      <COMPU-SCALE>
+                        <DESC>
+                          <L-2 L="EN">Unsupported Safety State.</L-2>
+                        </DESC>
+                        <LOWER-LIMIT INTERVAL-TYPE="CLOSED">0x02</LOWER-LIMIT>
+                        <UPPER-LIMIT INTERVAL-TYPE="CLOSED">0x02</UPPER-LIMIT>
+                        <COMPU-CONST>
+                          <VT>NotSupported</VT>
+                        </COMPU-CONST>
+                      </COMPU-SCALE>
+                    </COMPU-SCALES>
+                  </COMPU-INTERNAL-TO-PHYS>
+                </COMPU-METHOD>
+                <COMPU-METHOD>
+                  <SHORT-NAME>SoftwarePackageStepType</SHORT-NAME>
+                  <CATEGORY>TEXTTABLE</CATEGORY>
+                  <BLUEPRINT-POLICYS>
+                    <BLUEPRINT-POLICY-NOT-MODIFIABLE>
+                      <ATTRIBUTE-NAME>COMPU-INTERNAL-TO-PHYS</ATTRIBUTE-NAME>
+                    </BLUEPRINT-POLICY-NOT-MODIFIABLE>
+                  </BLUEPRINT-POLICYS>
+                  <COMPU-INTERNAL-TO-PHYS>
+                    <COMPU-SCALES>
+                      <COMPU-SCALE>
+                        <DESC>
+                          <L-2 L="EN">Software Package transfer</L-2>
+                        </DESC>
+                        <LOWER-LIMIT INTERVAL-TYPE="CLOSED">0x00</LOWER-LIMIT>
+                        <UPPER-LIMIT INTERVAL-TYPE="CLOSED">0x00</UPPER-LIMIT>
+                        <COMPU-CONST>
+                          <VT>kTransfer</VT>
+                        </COMPU-CONST>
+                      </COMPU-SCALE>
+                      <COMPU-SCALE>
+                        <DESC>
+                          <L-2 L="EN">Software Package processing</L-2>
+                        </DESC>
+                        <LOWER-LIMIT INTERVAL-TYPE="CLOSED">0x01</LOWER-LIMIT>
+                        <UPPER-LIMIT INTERVAL-TYPE="CLOSED">0x01</UPPER-LIMIT>
+                        <COMPU-CONST>
+                          <VT>kProcess</VT>
+                        </COMPU-CONST>
+                      </COMPU-SCALE>
+                      <COMPU-SCALE>
+                        <DESC>
+                          <L-2 L="EN">Software Cluster activation</L-2>
+                        </DESC>
+                        <LOWER-LIMIT INTERVAL-TYPE="CLOSED">0x02</LOWER-LIMIT>
+                        <UPPER-LIMIT INTERVAL-TYPE="CLOSED">0x02</UPPER-LIMIT>
+                        <COMPU-CONST>
+                          <VT>kActivate</VT>
+                        </COMPU-CONST>
+                      </COMPU-SCALE>
+                    </COMPU-SCALES>
+                  </COMPU-INTERNAL-TO-PHYS>
+                </COMPU-METHOD>
+                <COMPU-METHOD>
+                  <SHORT-NAME>VUCMResolutionType</SHORT-NAME>
+                  <CATEGORY>TEXTTABLE</CATEGORY>
+                  <BLUEPRINT-POLICYS>
+                    <BLUEPRINT-POLICY-NOT-MODIFIABLE>
+                      <ATTRIBUTE-NAME>COMPU-INTERNAL-TO-PHYS</ATTRIBUTE-NAME>
+                    </BLUEPRINT-POLICY-NOT-MODIFIABLE>
+                  </BLUEPRINT-POLICYS>
+                  <COMPU-INTERNAL-TO-PHYS>
+                    <COMPU-SCALES>
+                      <COMPU-SCALE>
+                        <DESC>
+                          <L-2 L="EN">Successful campaign</L-2>
+                        </DESC>
+                        <LOWER-LIMIT INTERVAL-TYPE="CLOSED">0x00</LOWER-LIMIT>
+                        <UPPER-LIMIT INTERVAL-TYPE="CLOSED">0x00</UPPER-LIMIT>
+                        <COMPU-CONST>
+                          <VT>kSuccess</VT>
+                        </COMPU-CONST>
+                      </COMPU-SCALE>
+                      <COMPU-SCALE>
+                        <DESC>
+                          <L-2 L="EN">UCM error</L-2>
+                        </DESC>
+                        <LOWER-LIMIT INTERVAL-TYPE="CLOSED">0x01</LOWER-LIMIT>
+                        <UPPER-LIMIT INTERVAL-TYPE="CLOSED">0x01</UPPER-LIMIT>
+                        <COMPU-CONST>
+                          <VT>kUCMError</VT>
+                        </COMPU-CONST>
+                      </COMPU-SCALE>
+                      <COMPU-SCALE>
+                        <DESC>
+                          <L-2 L="EN">Vehicle Package manifest is invalid</L-2>
+                        </DESC>
+                        <LOWER-LIMIT INTERVAL-TYPE="CLOSED">0x02</LOWER-LIMIT>
+                        <UPPER-LIMIT INTERVAL-TYPE="CLOSED">0x02</UPPER-LIMIT>
+                        <COMPU-CONST>
+                          <VT>kInvalidVehiclePackageManifest</VT>
+                        </COMPU-CONST>
+                      </COMPU-SCALE>
+                      <COMPU-SCALE>
+                        <DESC>
+                          <L-2 L="EN">UCM subordinate not reachable</L-2>
+                        </DESC>
+                        <LOWER-LIMIT INTERVAL-TYPE="CLOSED">0x03</LOWER-LIMIT>
+                        <UPPER-LIMIT INTERVAL-TYPE="CLOSED">0x03</UPPER-LIMIT>
+                        <COMPU-CONST>
+                          <VT>kUCMNotAvailableOnTheNetwork</VT>
+                        </COMPU-CONST>
+                      </COMPU-SCALE>
+                      <COMPU-SCALE>
+                        <DESC>
+                          <L-2 L="EN">Communication error with Vehicle State Manager</L-2>
+                        </DESC>
+                        <LOWER-LIMIT INTERVAL-TYPE="CLOSED">0x04</LOWER-LIMIT>
+                        <UPPER-LIMIT INTERVAL-TYPE="CLOSED">0x04</UPPER-LIMIT>
+                        <COMPU-CONST>
+                          <VT>kVehicleStateManagerCommunicationError</VT>
+                        </COMPU-CONST>
+                      </COMPU-SCALE>
+                      <COMPU-SCALE>
+                        <DESC>
+                          <L-2 L="EN">Communication error with Vehicle Driver Interface</L-2>
+                        </DESC>
+                        <LOWER-LIMIT INTERVAL-TYPE="CLOSED">0x05</LOWER-LIMIT>
+                        <UPPER-LIMIT INTERVAL-TYPE="CLOSED">0x05</UPPER-LIMIT>
+                        <COMPU-CONST>
+                          <VT>kVehicleDriverInterfaceCommunicationError</VT>
+                        </COMPU-CONST>
+                      </COMPU-SCALE>
+                      <COMPU-SCALE>
+                        <DESC>
+                          <L-2 L="EN">Campaign was cancelled</L-2>
+                        </DESC>
+                        <LOWER-LIMIT INTERVAL-TYPE="CLOSED">0x06</LOWER-LIMIT>
+                        <UPPER-LIMIT INTERVAL-TYPE="CLOSED">0x06</UPPER-LIMIT>
+                        <COMPU-CONST>
+                          <VT>kCampaignCancelled</VT>
+                        </COMPU-CONST>
+                      </COMPU-SCALE>
+                      <COMPU-SCALE>
+                        <DESC>
+                          <L-2 L="EN">Safety condition not supported by Vehicle Driver Interface Adaptive Application</L-2>
+                        </DESC>
+                        <LOWER-LIMIT INTERVAL-TYPE="CLOSED">0x07</LOWER-LIMIT>
+                        <UPPER-LIMIT INTERVAL-TYPE="CLOSED">0x07</UPPER-LIMIT>
+                        <COMPU-CONST>
+                          <VT>kUnsupportedSafetyCondition</VT>
+                        </COMPU-CONST>
+                      </COMPU-SCALE>
+                      <COMPU-SCALE>
+                        <DESC>
+                          <L-2 L="EN">One UCM failed to revert changes introduced with processed packages.</L-2>
+                        </DESC>
+                        <LOWER-LIMIT INTERVAL-TYPE="CLOSED">0x08</LOWER-LIMIT>
+                        <UPPER-LIMIT INTERVAL-TYPE="CLOSED">0x08</UPPER-LIMIT>
+                        <COMPU-CONST>
+                          <VT>kRollingBackFailed</VT>
+                        </COMPU-CONST>
+                      </COMPU-SCALE>
+                    </COMPU-SCALES>
+                  </COMPU-INTERNAL-TO-PHYS>
+                </COMPU-METHOD>
+                <COMPU-METHOD>
+                  <SHORT-NAME>DependencyRoleType</SHORT-NAME>
+                  <CATEGORY>TEXTTABLE</CATEGORY>
+                  <BLUEPRINT-POLICYS>
+                    <BLUEPRINT-POLICY-NOT-MODIFIABLE>
+                      <ATTRIBUTE-NAME>COMPU-INTERNAL-TO-PHYS</ATTRIBUTE-NAME>
+                    </BLUEPRINT-POLICY-NOT-MODIFIABLE>
+                  </BLUEPRINT-POLICYS>
+                  <COMPU-INTERNAL-TO-PHYS>
+                    <COMPU-SCALES>
+                      <COMPU-SCALE>
+                        <DESC>
+                          <L-2 L="EN">depends of</L-2>
+                        </DESC>
+                        <LOWER-LIMIT INTERVAL-TYPE="CLOSED">0x00</LOWER-LIMIT>
+                        <UPPER-LIMIT INTERVAL-TYPE="CLOSED">0x00</UPPER-LIMIT>
+                        <COMPU-CONST>
+                          <VT>kDependOn</VT>
+                        </COMPU-CONST>
+                      </COMPU-SCALE>
+                      <COMPU-SCALE>
+                        <DESC>
+                          <L-2 L="EN">conflicts to</L-2>
+                        </DESC>
+                        <LOWER-LIMIT INTERVAL-TYPE="CLOSED">0x01</LOWER-LIMIT>
+                        <UPPER-LIMIT INTERVAL-TYPE="CLOSED">0x01</UPPER-LIMIT>
+                        <COMPU-CONST>
+                          <VT>kConflictsTo</VT>
+                        </COMPU-CONST>
+                      </COMPU-SCALE>
+                    </COMPU-SCALES>
+                  </COMPU-INTERNAL-TO-PHYS>
+                </COMPU-METHOD>
+                <COMPU-METHOD>
+                  <SHORT-NAME>LogicalOperationType</SHORT-NAME>
+                  <CATEGORY>TEXTTABLE</CATEGORY>
+                  <BLUEPRINT-POLICYS>
+                    <BLUEPRINT-POLICY-NOT-MODIFIABLE>
+                      <ATTRIBUTE-NAME>COMPU-INTERNAL-TO-PHYS</ATTRIBUTE-NAME>
+                    </BLUEPRINT-POLICY-NOT-MODIFIABLE>
+                  </BLUEPRINT-POLICYS>
+                  <COMPU-INTERNAL-TO-PHYS>
+                    <COMPU-SCALES>
+                      <COMPU-SCALE>
+                        <DESC>
+                          <L-2 L="EN">Logical AND</L-2>
+                        </DESC>
+                        <LOWER-LIMIT INTERVAL-TYPE="CLOSED">0x00</LOWER-LIMIT>
+                        <UPPER-LIMIT INTERVAL-TYPE="CLOSED">0x00</UPPER-LIMIT>
+                        <COMPU-CONST>
+                          <VT>kLogicalAnd</VT>
+                        </COMPU-CONST>
+                      </COMPU-SCALE>
+                      <COMPU-SCALE>
+                        <DESC>
+                          <L-2 L="EN">Logical OR</L-2>
+                        </DESC>
+                        <LOWER-LIMIT INTERVAL-TYPE="CLOSED">0x01</LOWER-LIMIT>
+                        <UPPER-LIMIT INTERVAL-TYPE="CLOSED">0x01</UPPER-LIMIT>
+                        <COMPU-CONST>
+                          <VT>kLogicalOr</VT>
+                        </COMPU-CONST>
+                      </COMPU-SCALE>
+                    </COMPU-SCALES>
+                  </COMPU-INTERNAL-TO-PHYS>
+                </COMPU-METHOD>
+                <COMPU-METHOD>
+                  <SHORT-NAME>DependencyOperatorType</SHORT-NAME>
+                  <CATEGORY>TEXTTABLE</CATEGORY>
+                  <BLUEPRINT-POLICYS>
+                    <BLUEPRINT-POLICY-NOT-MODIFIABLE>
+                      <ATTRIBUTE-NAME>COMPU-INTERNAL-TO-PHYS</ATTRIBUTE-NAME>
+                    </BLUEPRINT-POLICY-NOT-MODIFIABLE>
+                  </BLUEPRINT-POLICYS>
+                  <COMPU-INTERNAL-TO-PHYS>
+                    <COMPU-SCALES>
+                      <COMPU-SCALE>
+                        <DESC>
+                          <L-2 L="EN">Greater than</L-2>
+                        </DESC>
+                        <LOWER-LIMIT INTERVAL-TYPE="CLOSED">0x00</LOWER-LIMIT>
+                        <UPPER-LIMIT INTERVAL-TYPE="CLOSED">0x00</UPPER-LIMIT>
+                        <COMPU-CONST>
+                          <VT>kGreaterThan</VT>
+                        </COMPU-CONST>
+                      </COMPU-SCALE>
+                      <COMPU-SCALE>
+                        <DESC>
+                          <L-2 L="EN">Equal</L-2>
+                        </DESC>
+                        <LOWER-LIMIT INTERVAL-TYPE="CLOSED">0x01</LOWER-LIMIT>
+                        <UPPER-LIMIT INTERVAL-TYPE="CLOSED">0x01</UPPER-LIMIT>
+                        <COMPU-CONST>
+                          <VT>kEqual</VT>
+                        </COMPU-CONST>
+                      </COMPU-SCALE>
+                      <COMPU-SCALE>
+                        <DESC>
+                          <L-2 L="EN">Less than</L-2>
+                        </DESC>
+                        <LOWER-LIMIT INTERVAL-TYPE="CLOSED">0x02</LOWER-LIMIT>
+                        <UPPER-LIMIT INTERVAL-TYPE="CLOSED">0x02</UPPER-LIMIT>
+                        <COMPU-CONST>
+                          <VT>kLessThan</VT>
+                        </COMPU-CONST>
+                      </COMPU-SCALE>
+                      <COMPU-SCALE>
+                        <DESC>
+                          <L-2 L="EN">Greater than or equal</L-2>
+                        </DESC>
+                        <LOWER-LIMIT INTERVAL-TYPE="CLOSED">0x03</LOWER-LIMIT>
+                        <UPPER-LIMIT INTERVAL-TYPE="CLOSED">0x03</UPPER-LIMIT>
+                        <COMPU-CONST>
+                          <VT>kGreaterThanOrEqual</VT>
+                        </COMPU-CONST>
+                      </COMPU-SCALE>
+                      <COMPU-SCALE>
+                        <DESC>
+                          <L-2 L="EN">Less than or equal</L-2>
+                        </DESC>
+                        <LOWER-LIMIT INTERVAL-TYPE="CLOSED">0x04</LOWER-LIMIT>
+                        <UPPER-LIMIT INTERVAL-TYPE="CLOSED">0x04</UPPER-LIMIT>
+                        <COMPU-CONST>
+                          <VT>kLessThanOrEqual</VT>
+                        </COMPU-CONST>
+                      </COMPU-SCALE>
+                    </COMPU-SCALES>
+                  </COMPU-INTERNAL-TO-PHYS>
+                </COMPU-METHOD>
+              </ELEMENTS>
+            </AR-PACKAGE>
+            <AR-PACKAGE>
+              <SHORT-NAME>DataConstrs_Blueprint</SHORT-NAME>
+              <CATEGORY>BLUEPRINT</CATEGORY>
+              <ELEMENTS>
+                <DATA-CONSTR>
+                  <SHORT-NAME>CampaignStateType</SHORT-NAME>
+                  <DATA-CONSTR-RULES>
+                    <DATA-CONSTR-RULE>
+                      <INTERNAL-CONSTRS>
+                        <LOWER-LIMIT>0x00</LOWER-LIMIT>
+                        <UPPER-LIMIT>0x08</UPPER-LIMIT>
+                      </INTERNAL-CONSTRS>
+                    </DATA-CONSTR-RULE>
+                  </DATA-CONSTR-RULES>
+                </DATA-CONSTR>
+                <DATA-CONSTR>
+                  <SHORT-NAME>SafetyStateType</SHORT-NAME>
+                  <DATA-CONSTR-RULES>
+                    <DATA-CONSTR-RULE>
+                      <INTERNAL-CONSTRS>
+                        <LOWER-LIMIT>0x00</LOWER-LIMIT>
+                        <UPPER-LIMIT>0x02</UPPER-LIMIT>
+                      </INTERNAL-CONSTRS>
+                    </DATA-CONSTR-RULE>
+                  </DATA-CONSTR-RULES>
+                </DATA-CONSTR>
+                <DATA-CONSTR>
+                  <SHORT-NAME>SoftwarePackageStepType</SHORT-NAME>
+                  <DATA-CONSTR-RULES>
+                    <DATA-CONSTR-RULE>
+                      <INTERNAL-CONSTRS>
+                        <LOWER-LIMIT>0x00</LOWER-LIMIT>
+                        <UPPER-LIMIT>0x02</UPPER-LIMIT>
+                      </INTERNAL-CONSTRS>
+                    </DATA-CONSTR-RULE>
+                  </DATA-CONSTR-RULES>
+                </DATA-CONSTR>
+                <DATA-CONSTR>
+                  <SHORT-NAME>VUCMResolutionType</SHORT-NAME>
+                  <DATA-CONSTR-RULES>
+                    <DATA-CONSTR-RULE>
+                      <INTERNAL-CONSTRS>
+                        <LOWER-LIMIT>0x00</LOWER-LIMIT>
+                        <UPPER-LIMIT>0x06</UPPER-LIMIT>
+                      </INTERNAL-CONSTRS>
+                    </DATA-CONSTR-RULE>
+                  </DATA-CONSTR-RULES>
+                </DATA-CONSTR>
+                <DATA-CONSTR>
+                  <SHORT-NAME>TransferStateType</SHORT-NAME>
+                  <DATA-CONSTR-RULES>
+                    <DATA-CONSTR-RULE>
+                      <INTERNAL-CONSTRS>
+                        <LOWER-LIMIT>0x00</LOWER-LIMIT>
+                        <UPPER-LIMIT>0x05</UPPER-LIMIT>
+                      </INTERNAL-CONSTRS>
+                    </DATA-CONSTR-RULE>
+                  </DATA-CONSTR-RULES>
+                </DATA-CONSTR>
+              </ELEMENTS>
+            </AR-PACKAGE>
+            <AR-PACKAGE>
+              <SHORT-NAME>ImplementationDataTypes_Blueprint</SHORT-NAME>
+              <ELEMENTS>
+                <STD-CPP-IMPLEMENTATION-DATA-TYPE>
+                  <SHORT-NAME>CampaignStateType</SHORT-NAME>
+                  <DESC>
+                    <L-2 L="EN">Represents the status of Campaign.</L-2>
+                  </DESC>
+                  <CATEGORY>TYPE_REFERENCE</CATEGORY>
+                  <INTRODUCTION>
+                    <TRACE>
+                      <SHORT-NAME>SWS_VUCM_01177</SHORT-NAME>
+                      <TRACE-REFS>
+                        <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_VUCM_00035</TRACE-REF>
+                        <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_VUCM_00042</TRACE-REF>
+                      </TRACE-REFS>
+                    </TRACE>
+                  </INTRODUCTION>
+                  <SW-DATA-DEF-PROPS>
+                    <SW-DATA-DEF-PROPS-VARIANTS>
+                      <SW-DATA-DEF-PROPS-CONDITIONAL>
+                        <COMPU-METHOD-REF DEST="COMPU-METHOD">/AUTOSAR/VehicleUpdateAndConfigurationManagement/CompuMethods_Blueprint/CampaignStateType</COMPU-METHOD-REF>
+                        <DATA-CONSTR-REF DEST="DATA-CONSTR">/AUTOSAR/VehicleUpdateAndConfigurationManagement/DataConstrs_Blueprint/CampaignStateType</DATA-CONSTR-REF>
+                      </SW-DATA-DEF-PROPS-CONDITIONAL>
+                    </SW-DATA-DEF-PROPS-VARIANTS>
+                  </SW-DATA-DEF-PROPS>
+                  <NAMESPACES>
+                    <SYMBOL-PROPS>
+                      <SHORT-NAME>ara</SHORT-NAME>
+                      <SYMBOL>ara</SYMBOL>
+                    </SYMBOL-PROPS>
+                    <SYMBOL-PROPS>
+                      <SHORT-NAME>vucm</SHORT-NAME>
+                      <SYMBOL>vucm</SYMBOL>
+                    </SYMBOL-PROPS>
+                  </NAMESPACES>
+                  <TYPE-REFERENCE-REF DEST="STD-CPP-IMPLEMENTATION-DATA-TYPE">/AUTOSAR/StdTypes/uint8_t</TYPE-REFERENCE-REF>
+                </STD-CPP-IMPLEMENTATION-DATA-TYPE>
+                <STD-CPP-IMPLEMENTATION-DATA-TYPE>
+                  <SHORT-NAME>CampaignStateProgressInfoType</SHORT-NAME>
+                  <DESC>
+                    <L-2 L="EN">Provides state and progress information of the work done in current campaign. The progress is set to a value representing the progress between 0% and 100% (0x00 ... 0x64). The estimatedDuration is set in seconds, where 0 determines that no estimation is available if the progress in not equal to 100%. The campaignState is set to the current state of the V-UCM state machine.</L-2>
+                  </DESC>
+                  <CATEGORY>STRUCTURE</CATEGORY>
+                  <INTRODUCTION>
+                    <TRACE>
+                      <SHORT-NAME>SWS_VUCM_01022</SHORT-NAME>
+                      <TRACE-REFS>
+                        <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_VUCM_00035</TRACE-REF>
+                        <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_VUCM_00042</TRACE-REF>
+                      </TRACE-REFS>
+                    </TRACE>
+                  </INTRODUCTION>
+                  <NAMESPACES>
+                    <SYMBOL-PROPS>
+                      <SHORT-NAME>ara</SHORT-NAME>
+                      <SYMBOL>ara</SYMBOL>
+                    </SYMBOL-PROPS>
+                    <SYMBOL-PROPS>
+                      <SHORT-NAME>vucm</SHORT-NAME>
+                      <SYMBOL>vucm</SYMBOL>
+                    </SYMBOL-PROPS>
+                  </NAMESPACES>
+                  <SUB-ELEMENTS>
+                    <CPP-IMPLEMENTATION-DATA-TYPE-ELEMENT>
+                      <SHORT-NAME>campaignState</SHORT-NAME>
+                      <DESC>
+                        <L-2 L="EN">Represents the status of Campaign.</L-2>
+                      </DESC>
+                      <TYPE-REFERENCE>
+                        <INPLACE>false</INPLACE>
+                        <TYPE-REFERENCE-REF DEST="STD-CPP-IMPLEMENTATION-DATA-TYPE">/AUTOSAR/VehicleUpdateAndConfigurationManagement/ImplementationDataTypes_Blueprint/CampaignStateType</TYPE-REFERENCE-REF>
+                      </TYPE-REFERENCE>
+                    </CPP-IMPLEMENTATION-DATA-TYPE-ELEMENT>
+                    <CPP-IMPLEMENTATION-DATA-TYPE-ELEMENT>
+                      <SHORT-NAME>progress</SHORT-NAME>
+                      <DESC>
+                        <L-2 L="EN">The progress information (0% - 100%) of the current active state in the Package Management state machine.</L-2>
+                      </DESC>
+                      <TYPE-REFERENCE>
+                        <INPLACE>false</INPLACE>
+                        <TYPE-REFERENCE-REF DEST="STD-CPP-IMPLEMENTATION-DATA-TYPE">/AUTOSAR/StdTypes/uint8_t</TYPE-REFERENCE-REF>
+                      </TYPE-REFERENCE>
+                    </CPP-IMPLEMENTATION-DATA-TYPE-ELEMENT>
+                    <CPP-IMPLEMENTATION-DATA-TYPE-ELEMENT>
+                      <SHORT-NAME>estimatedDuration</SHORT-NAME>
+                      <DESC>
+                        <L-2 L="EN">The estimated duration in seconds, where 0 determines that no estimation is available if the progress is not equal to 100%</L-2>
+                      </DESC>
+                      <TYPE-REFERENCE>
+                        <INPLACE>false</INPLACE>
+                        <TYPE-REFERENCE-REF DEST="STD-CPP-IMPLEMENTATION-DATA-TYPE">/AUTOSAR/StdTypes/uint32_t</TYPE-REFERENCE-REF>
+                      </TYPE-REFERENCE>
+                    </CPP-IMPLEMENTATION-DATA-TYPE-ELEMENT>
+                  </SUB-ELEMENTS>
+                </STD-CPP-IMPLEMENTATION-DATA-TYPE>
+                <STD-CPP-IMPLEMENTATION-DATA-TYPE>
+                  <SHORT-NAME>TransferStateType</SHORT-NAME>
+                  <DESC>
+                    <L-2 L="EN">Represents the state of an update from OTA Client perspective.</L-2>
+                  </DESC>
+                  <CATEGORY>TYPE_REFERENCE</CATEGORY>
+                  <INTRODUCTION>
+                    <TRACE>
+                      <SHORT-NAME>SWS_VUCM_01178</SHORT-NAME>
+                      <TRACE-REFS>
+                        <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_VUCM_00035</TRACE-REF>
+                        <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_VUCM_00042</TRACE-REF>
+                      </TRACE-REFS>
+                    </TRACE>
+                  </INTRODUCTION>
+                  <SW-DATA-DEF-PROPS>
+                    <SW-DATA-DEF-PROPS-VARIANTS>
+                      <SW-DATA-DEF-PROPS-CONDITIONAL>
+                        <COMPU-METHOD-REF DEST="COMPU-METHOD">/AUTOSAR/VehicleUpdateAndConfigurationManagement/CompuMethods_Blueprint/TransferStateType</COMPU-METHOD-REF>
+                        <DATA-CONSTR-REF DEST="DATA-CONSTR">/AUTOSAR/VehicleUpdateAndConfigurationManagement/DataConstrs_Blueprint/TransferStateType</DATA-CONSTR-REF>
+                      </SW-DATA-DEF-PROPS-CONDITIONAL>
+                    </SW-DATA-DEF-PROPS-VARIANTS>
+                  </SW-DATA-DEF-PROPS>
+                  <NAMESPACES>
+                    <SYMBOL-PROPS>
+                      <SHORT-NAME>ara</SHORT-NAME>
+                      <SYMBOL>ara</SYMBOL>
+                    </SYMBOL-PROPS>
+                    <SYMBOL-PROPS>
+                      <SHORT-NAME>vucm</SHORT-NAME>
+                      <SYMBOL>vucm</SYMBOL>
+                    </SYMBOL-PROPS>
+                  </NAMESPACES>
+                  <TYPE-REFERENCE-REF DEST="STD-CPP-IMPLEMENTATION-DATA-TYPE">/AUTOSAR/StdTypes/uint8_t</TYPE-REFERENCE-REF>
+                </STD-CPP-IMPLEMENTATION-DATA-TYPE>
+                <STD-CPP-IMPLEMENTATION-DATA-TYPE>
+                  <SHORT-NAME>SafetyConditionType</SHORT-NAME>
+                  <DESC>
+                    <L-2 L="EN">The type of the Safety Conditions.</L-2>
+                  </DESC>
+                  <CATEGORY>STRING</CATEGORY>
+                  <INTRODUCTION>
+                    <TRACE>
+                      <SHORT-NAME>SWS_VUCM_01114</SHORT-NAME>
+                      <TRACE-REFS>
+                        <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_VUCM_00037</TRACE-REF>
+                      </TRACE-REFS>
+                    </TRACE>
+                  </INTRODUCTION>
+                  <NAMESPACES>
+                    <SYMBOL-PROPS>
+                      <SHORT-NAME>ara</SHORT-NAME>
+                      <SYMBOL>ara</SYMBOL>
+                    </SYMBOL-PROPS>
+                    <SYMBOL-PROPS>
+                      <SHORT-NAME>vucm</SHORT-NAME>
+                      <SYMBOL>vucm</SYMBOL>
+                    </SYMBOL-PROPS>
+                  </NAMESPACES>
+                </STD-CPP-IMPLEMENTATION-DATA-TYPE>
+                <STD-CPP-IMPLEMENTATION-DATA-TYPE>
+                  <SHORT-NAME>VehicleConditionCollectionType</SHORT-NAME>
+                  <DESC>
+                    <L-2 L="EN">Represents a dynamic size array of vehicle safety conditions.</L-2>
+                  </DESC>
+                  <CATEGORY>VECTOR</CATEGORY>
+                  <INTRODUCTION>
+                    <TRACE>
+                      <SHORT-NAME>SWS_VUCM_01309</SHORT-NAME>
+                      <TRACE-REFS>
+                        <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_VUCM_00037</TRACE-REF>
+                      </TRACE-REFS>
+                    </TRACE>
+                  </INTRODUCTION>
+                  <NAMESPACES>
+                    <SYMBOL-PROPS>
+                      <SHORT-NAME>ara</SHORT-NAME>
+                      <SYMBOL>ara</SYMBOL>
+                    </SYMBOL-PROPS>
+                    <SYMBOL-PROPS>
+                      <SHORT-NAME>vucm</SHORT-NAME>
+                      <SYMBOL>vucm</SYMBOL>
+                    </SYMBOL-PROPS>
+                  </NAMESPACES>
+                  <TEMPLATE-ARGUMENTS>
+                    <CPP-TEMPLATE-ARGUMENT>
+                      <TEMPLATE-TYPE-REF DEST="STD-CPP-IMPLEMENTATION-DATA-TYPE">/AUTOSAR/VehicleUpdateAndConfigurationManagement/ImplementationDataTypes_Blueprint/VehicleConditionType</TEMPLATE-TYPE-REF>
+                    </CPP-TEMPLATE-ARGUMENT>
+                  </TEMPLATE-ARGUMENTS>
+                </STD-CPP-IMPLEMENTATION-DATA-TYPE>
+                <STD-CPP-IMPLEMENTATION-DATA-TYPE>
+                  <SHORT-NAME>VehicleConditionType</SHORT-NAME>
+                  <DESC>
+                    <L-2 L="EN">Safety state of one safety condition.</L-2>
+                  </DESC>
+                  <CATEGORY>STRUCTURE</CATEGORY>
+                  <INTRODUCTION>
+                    <TRACE>
+                      <SHORT-NAME>SWS_VUCM_01310</SHORT-NAME>
+                      <TRACE-REFS>
+                        <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_VUCM_00037</TRACE-REF>
+                      </TRACE-REFS>
+                    </TRACE>
+                  </INTRODUCTION>
+                  <NAMESPACES>
+                    <SYMBOL-PROPS>
+                      <SHORT-NAME>ara</SHORT-NAME>
+                      <SYMBOL>ara</SYMBOL>
+                    </SYMBOL-PROPS>
+                    <SYMBOL-PROPS>
+                      <SHORT-NAME>vucm</SHORT-NAME>
+                      <SYMBOL>vucm</SYMBOL>
+                    </SYMBOL-PROPS>
+                  </NAMESPACES>
+                  <SUB-ELEMENTS>
+                    <CPP-IMPLEMENTATION-DATA-TYPE-ELEMENT>
+                      <SHORT-NAME>condition</SHORT-NAME>
+                      <DESC>
+                        <L-2 L="EN">vehicle safety condition</L-2>
+                      </DESC>
+                      <TYPE-REFERENCE>
+                        <INPLACE>false</INPLACE>
+                        <TYPE-REFERENCE-REF DEST="STD-CPP-IMPLEMENTATION-DATA-TYPE">/AUTOSAR/VehicleUpdateAndConfigurationManagement/ImplementationDataTypes_Blueprint/SafetyConditionType</TYPE-REFERENCE-REF>
+                      </TYPE-REFERENCE>
+                    </CPP-IMPLEMENTATION-DATA-TYPE-ELEMENT>
+                    <CPP-IMPLEMENTATION-DATA-TYPE-ELEMENT>
+                      <SHORT-NAME>state</SHORT-NAME>
+                      <DESC>
+                        <L-2 L="EN">safety state corresponding to its safety condition</L-2>
+                      </DESC>
+                      <TYPE-REFERENCE>
+                        <INPLACE>false</INPLACE>
+                        <TYPE-REFERENCE-REF DEST="STD-CPP-IMPLEMENTATION-DATA-TYPE">/AUTOSAR/VehicleUpdateAndConfigurationManagement/ImplementationDataTypes_Blueprint/SafetyStateType</TYPE-REFERENCE-REF>
+                      </TYPE-REFERENCE>
+                    </CPP-IMPLEMENTATION-DATA-TYPE-ELEMENT>
+                  </SUB-ELEMENTS>
+                </STD-CPP-IMPLEMENTATION-DATA-TYPE>
+                <STD-CPP-IMPLEMENTATION-DATA-TYPE>
+                  <SHORT-NAME>SafetyStateType</SHORT-NAME>
+                  <DESC>
+                    <L-2 L="EN">Represents the vehicle safety state.</L-2>
+                  </DESC>
+                  <CATEGORY>TYPE_REFERENCE</CATEGORY>
+                  <INTRODUCTION>
+                    <TRACE>
+                      <SHORT-NAME>SWS_VUCM_01138</SHORT-NAME>
+                      <TRACE-REFS>
+                        <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_VUCM_00037</TRACE-REF>
+                      </TRACE-REFS>
+                    </TRACE>
+                  </INTRODUCTION>
+                  <SW-DATA-DEF-PROPS>
+                    <SW-DATA-DEF-PROPS-VARIANTS>
+                      <SW-DATA-DEF-PROPS-CONDITIONAL>
+                        <COMPU-METHOD-REF DEST="COMPU-METHOD">/AUTOSAR/VehicleUpdateAndConfigurationManagement/CompuMethods_Blueprint/SafetyStateType</COMPU-METHOD-REF>
+                        <DATA-CONSTR-REF DEST="DATA-CONSTR">/AUTOSAR/VehicleUpdateAndConfigurationManagement/DataConstrs_Blueprint/SafetyStateType</DATA-CONSTR-REF>
+                      </SW-DATA-DEF-PROPS-CONDITIONAL>
+                    </SW-DATA-DEF-PROPS-VARIANTS>
+                  </SW-DATA-DEF-PROPS>
+                  <NAMESPACES>
+                    <SYMBOL-PROPS>
+                      <SHORT-NAME>ara</SHORT-NAME>
+                      <SYMBOL>ara</SYMBOL>
+                    </SYMBOL-PROPS>
+                    <SYMBOL-PROPS>
+                      <SHORT-NAME>vucm</SHORT-NAME>
+                      <SYMBOL>vucm</SYMBOL>
+                    </SYMBOL-PROPS>
+                  </NAMESPACES>
+                  <TYPE-REFERENCE-REF DEST="STD-CPP-IMPLEMENTATION-DATA-TYPE">/AUTOSAR/StdTypes/uint8_t</TYPE-REFERENCE-REF>
+                </STD-CPP-IMPLEMENTATION-DATA-TYPE>
+                <STD-CPP-IMPLEMENTATION-DATA-TYPE>
+                  <SHORT-NAME>SwNameVersionVectorType</SHORT-NAME>
+                  <DESC>
+                    <L-2 L="EN">Represents a dynamic size array of Software Name and Version</L-2>
+                  </DESC>
+                  <CATEGORY>VECTOR</CATEGORY>
+                  <INTRODUCTION>
+                    <TRACE>
+                      <SHORT-NAME>SWS_VUCM_00177</SHORT-NAME>
+                      <TRACE-REFS>
+                        <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_VUCM_00037</TRACE-REF>
+                      </TRACE-REFS>
+                    </TRACE>
+                  </INTRODUCTION>
+                  <NAMESPACES>
+                    <SYMBOL-PROPS>
+                      <SHORT-NAME>ara</SHORT-NAME>
+                      <SYMBOL>ara</SYMBOL>
+                    </SYMBOL-PROPS>
+                    <SYMBOL-PROPS>
+                      <SHORT-NAME>vucm</SHORT-NAME>
+                      <SYMBOL>vucm</SYMBOL>
+                    </SYMBOL-PROPS>
+                  </NAMESPACES>
+                  <TEMPLATE-ARGUMENTS>
+                    <CPP-TEMPLATE-ARGUMENT>
+                      <TEMPLATE-TYPE-REF DEST="STD-CPP-IMPLEMENTATION-DATA-TYPE">/AUTOSAR/UpdateAndConfigurationManagement/ImplementationDataTypes_Blueprint/SwNameVersionType</TEMPLATE-TYPE-REF>
+                    </CPP-TEMPLATE-ARGUMENT>
+                  </TEMPLATE-ARGUMENTS>
+                </STD-CPP-IMPLEMENTATION-DATA-TYPE>
+                <STD-CPP-IMPLEMENTATION-DATA-TYPE>
+                  <SHORT-NAME>SwPackageDescType</SHORT-NAME>
+                  <DESC>
+                    <L-2 L="EN">Contains general information related to SoftwarePackage that can be used by Human Interface.</L-2>
+                  </DESC>
+                  <CATEGORY>STRUCTURE</CATEGORY>
+                  <INTRODUCTION>
+                    <TRACE>
+                      <SHORT-NAME>SWS_VUCM_00268</SHORT-NAME>
+                      <TRACE-REFS>
+                        <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_VUCM_00033</TRACE-REF>
+                      </TRACE-REFS>
+                    </TRACE>
+                  </INTRODUCTION>
+                  <NAMESPACES>
+                    <SYMBOL-PROPS>
+                      <SHORT-NAME>ara</SHORT-NAME>
+                      <SYMBOL>ara</SYMBOL>
+                    </SYMBOL-PROPS>
+                    <SYMBOL-PROPS>
+                      <SHORT-NAME>vucm</SHORT-NAME>
+                      <SYMBOL>vucm</SYMBOL>
+                    </SYMBOL-PROPS>
+                  </NAMESPACES>
+                  <SUB-ELEMENTS>
+                    <CPP-IMPLEMENTATION-DATA-TYPE-ELEMENT>
+                      <SHORT-NAME>swDesc</SHORT-NAME>
+                      <DESC>
+                        <L-2 L="EN">Contains information related to SoftwareCluster.</L-2>
+                      </DESC>
+                      <TYPE-REFERENCE>
+                        <INPLACE>false</INPLACE>
+                        <TYPE-REFERENCE-REF DEST="STD-CPP-IMPLEMENTATION-DATA-TYPE">/AUTOSAR/UpdateAndConfigurationManagement/ImplementationDataTypes_Blueprint/SwNameVersionType</TYPE-REFERENCE-REF>
+                      </TYPE-REFERENCE>
+                    </CPP-IMPLEMENTATION-DATA-TYPE-ELEMENT>
+                    <CPP-IMPLEMENTATION-DATA-TYPE-ELEMENT>
+                      <SHORT-NAME>packageAction</SHORT-NAME>
+                      <DESC>
+                        <L-2 L="EN">The UCM action.</L-2>
+                      </DESC>
+                      <TYPE-REFERENCE>
+                        <INPLACE>false</INPLACE>
+                        <TYPE-REFERENCE-REF DEST="STD-CPP-IMPLEMENTATION-DATA-TYPE">/AUTOSAR/UpdateAndConfigurationManagement/ImplementationDataTypes_Blueprint/ActionType</TYPE-REFERENCE-REF>
+                      </TYPE-REFERENCE>
+                    </CPP-IMPLEMENTATION-DATA-TYPE-ELEMENT>
+                    <CPP-IMPLEMENTATION-DATA-TYPE-ELEMENT>
+                      <SHORT-NAME>duration</SHORT-NAME>
+                      <DESC>
+                        <L-2 L="EN">Expected duration in seconds of the update/install/remove of Software Package in standard conditions.</L-2>
+                      </DESC>
+                      <TYPE-REFERENCE>
+                        <INPLACE>false</INPLACE>
+                        <TYPE-REFERENCE-REF DEST="STD-CPP-IMPLEMENTATION-DATA-TYPE">/AUTOSAR/StdTypes/uint32_t</TYPE-REFERENCE-REF>
+                      </TYPE-REFERENCE>
+                    </CPP-IMPLEMENTATION-DATA-TYPE-ELEMENT>
+                    <CPP-IMPLEMENTATION-DATA-TYPE-ELEMENT>
+                      <SHORT-NAME>typeApproval</SHORT-NAME>
+                      <DESC>
+                        <L-2 L="EN">TypeApproval carries the homologation information that may be specific for a given country.</L-2>
+                      </DESC>
+                      <TYPE-REFERENCE>
+                        <INPLACE>false</INPLACE>
+                        <TYPE-REFERENCE-REF DEST="STD-CPP-IMPLEMENTATION-DATA-TYPE">/AUTOSAR/UpdateAndConfigurationManagement/ImplementationDataTypes_Blueprint/StringType</TYPE-REFERENCE-REF>
+                      </TYPE-REFERENCE>
+                    </CPP-IMPLEMENTATION-DATA-TYPE-ELEMENT>
+                    <CPP-IMPLEMENTATION-DATA-TYPE-ELEMENT>
+                      <SHORT-NAME>license</SHORT-NAME>
+                      <DESC>
+                        <L-2 L="EN">License has the full text of a license of the enclosing SoftwareCluster.</L-2>
+                      </DESC>
+                      <TYPE-REFERENCE>
+                        <INPLACE>false</INPLACE>
+                        <TYPE-REFERENCE-REF DEST="STD-CPP-IMPLEMENTATION-DATA-TYPE">/AUTOSAR/UpdateAndConfigurationManagement/ImplementationDataTypes_Blueprint/StringType</TYPE-REFERENCE-REF>
+                      </TYPE-REFERENCE>
+                    </CPP-IMPLEMENTATION-DATA-TYPE-ELEMENT>
+                    <CPP-IMPLEMENTATION-DATA-TYPE-ELEMENT>
+                      <SHORT-NAME>releaseNotes</SHORT-NAME>
+                      <DESC>
+                        <L-2 L="EN">ReleaseNotes for the explanations of changes since the previous version.</L-2>
+                      </DESC>
+                      <TYPE-REFERENCE>
+                        <INPLACE>false</INPLACE>
+                        <TYPE-REFERENCE-REF DEST="STD-CPP-IMPLEMENTATION-DATA-TYPE">/AUTOSAR/UpdateAndConfigurationManagement/ImplementationDataTypes_Blueprint/StringType</TYPE-REFERENCE-REF>
+                      </TYPE-REFERENCE>
+                    </CPP-IMPLEMENTATION-DATA-TYPE-ELEMENT>
+                    <CPP-IMPLEMENTATION-DATA-TYPE-ELEMENT>
+                      <SHORT-NAME>size</SHORT-NAME>
+                      <DESC>
+                        <L-2 L="EN">Size of compressed Software Package or of Software Cluster.</L-2>
+                      </DESC>
+                      <TYPE-REFERENCE>
+                        <INPLACE>false</INPLACE>
+                        <TYPE-REFERENCE-REF DEST="STD-CPP-IMPLEMENTATION-DATA-TYPE">/AUTOSAR/StdTypes/uint64_t</TYPE-REFERENCE-REF>
+                      </TYPE-REFERENCE>
+                    </CPP-IMPLEMENTATION-DATA-TYPE-ELEMENT>
+                  </SUB-ELEMENTS>
+                </STD-CPP-IMPLEMENTATION-DATA-TYPE>
+                <STD-CPP-IMPLEMENTATION-DATA-TYPE>
+                  <SHORT-NAME>SwPackageDescVectorType</SHORT-NAME>
+                  <DESC>
+                    <L-2 L="EN">Represents a dynamic size array of SwPackageDescType.</L-2>
+                  </DESC>
+                  <CATEGORY>VECTOR</CATEGORY>
+                  <INTRODUCTION>
+                    <TRACE>
+                      <SHORT-NAME>SWS_VUCM_00269</SHORT-NAME>
+                      <TRACE-REFS>
+                        <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_VUCM_00033</TRACE-REF>
+                      </TRACE-REFS>
+                    </TRACE>
+                  </INTRODUCTION>
+                  <NAMESPACES>
+                    <SYMBOL-PROPS>
+                      <SHORT-NAME>ara</SHORT-NAME>
+                      <SYMBOL>ara</SYMBOL>
+                    </SYMBOL-PROPS>
+                    <SYMBOL-PROPS>
+                      <SHORT-NAME>vucm</SHORT-NAME>
+                      <SYMBOL>vucm</SYMBOL>
+                    </SYMBOL-PROPS>
+                  </NAMESPACES>
+                  <TEMPLATE-ARGUMENTS>
+                    <CPP-TEMPLATE-ARGUMENT>
+                      <TEMPLATE-TYPE-REF DEST="STD-CPP-IMPLEMENTATION-DATA-TYPE">/AUTOSAR/VehicleUpdateAndConfigurationManagement/ImplementationDataTypes_Blueprint/SwPackageDescType</TEMPLATE-TYPE-REF>
+                    </CPP-TEMPLATE-ARGUMENT>
+                  </TEMPLATE-ARGUMENTS>
+                </STD-CPP-IMPLEMENTATION-DATA-TYPE>
+                <STD-CPP-IMPLEMENTATION-DATA-TYPE>
+                  <SHORT-NAME>VehiclePackageDescriptionType</SHORT-NAME>
+                  <DESC>
+                    <L-2 L="EN">Contains the general information from the Vehicle Package that can be used by Human Interface.</L-2>
+                  </DESC>
+                  <CATEGORY>STRUCTURE</CATEGORY>
+                  <INTRODUCTION>
+                    <TRACE>
+                      <SHORT-NAME>SWS_VUCM_01140</SHORT-NAME>
+                      <TRACE-REFS>
+                        <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_VUCM_00033</TRACE-REF>
+                      </TRACE-REFS>
+                    </TRACE>
+                  </INTRODUCTION>
+                  <NAMESPACES>
+                    <SYMBOL-PROPS>
+                      <SHORT-NAME>ara</SHORT-NAME>
+                      <SYMBOL>ara</SYMBOL>
+                    </SYMBOL-PROPS>
+                    <SYMBOL-PROPS>
+                      <SHORT-NAME>vucm</SHORT-NAME>
+                      <SYMBOL>vucm</SYMBOL>
+                    </SYMBOL-PROPS>
+                  </NAMESPACES>
+                  <SUB-ELEMENTS>
+                    <CPP-IMPLEMENTATION-DATA-TYPE-ELEMENT>
+                      <SHORT-NAME>estimatedDurationOfCampaign</SHORT-NAME>
+                      <DESC>
+                        <L-2 L="EN">Estimation in seconds of about how long the campaign is going to take, based on the Vehicle Package.</L-2>
+                      </DESC>
+                      <TYPE-REFERENCE>
+                        <INPLACE>false</INPLACE>
+                        <TYPE-REFERENCE-REF DEST="STD-CPP-IMPLEMENTATION-DATA-TYPE">/AUTOSAR/StdTypes/uint64_t</TYPE-REFERENCE-REF>
+                      </TYPE-REFERENCE>
+                    </CPP-IMPLEMENTATION-DATA-TYPE-ELEMENT>
+                    <CPP-IMPLEMENTATION-DATA-TYPE-ELEMENT>
+                      <SHORT-NAME>purposeOfUpdate</SHORT-NAME>
+                      <DESC>
+                        <L-2 L="EN">Description of campaign update purpose, based on Vehicle Package content.</L-2>
+                      </DESC>
+                      <TYPE-REFERENCE>
+                        <INPLACE>false</INPLACE>
+                        <TYPE-REFERENCE-REF DEST="STD-CPP-IMPLEMENTATION-DATA-TYPE">/AUTOSAR/UpdateAndConfigurationManagement/ImplementationDataTypes_Blueprint/StringType</TYPE-REFERENCE-REF>
+                      </TYPE-REFERENCE>
+                    </CPP-IMPLEMENTATION-DATA-TYPE-ELEMENT>
+                    <CPP-IMPLEMENTATION-DATA-TYPE-ELEMENT>
+                      <SHORT-NAME>swPackageDesc</SHORT-NAME>
+                      <DESC>
+                        <L-2 L="EN">General information of the Software Packages that are part of current campaign handled by V-UCM.</L-2>
+                      </DESC>
+                      <TYPE-REFERENCE>
+                        <INPLACE>false</INPLACE>
+                        <TYPE-REFERENCE-REF DEST="STD-CPP-IMPLEMENTATION-DATA-TYPE">/AUTOSAR/VehicleUpdateAndConfigurationManagement/ImplementationDataTypes_Blueprint/SwPackageDescVectorType</TYPE-REFERENCE-REF>
+                      </TYPE-REFERENCE>
+                    </CPP-IMPLEMENTATION-DATA-TYPE-ELEMENT>
+                  </SUB-ELEMENTS>
+                </STD-CPP-IMPLEMENTATION-DATA-TYPE>
+                <STD-CPP-IMPLEMENTATION-DATA-TYPE>
+                  <SHORT-NAME>VehicleUCMInfo</SHORT-NAME>
+                  <DESC>
+                    <L-2 L="EN">Represents version information of Vehicle UCM and a dynamic size array of UCM subordinates Identifer and Version.</L-2>
+                  </DESC>
+                  <CATEGORY>STRUCTURE</CATEGORY>
+                  <INTRODUCTION>
+                    <TRACE>
+                      <SHORT-NAME>SWS_VUCM_00307</SHORT-NAME>
+                      <TRACE-REFS>
+                        <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_VUCM_00035</TRACE-REF>
+                      </TRACE-REFS>
+                    </TRACE>
+                  </INTRODUCTION>
+                  <NAMESPACES>
+                    <SYMBOL-PROPS>
+                      <SHORT-NAME>ara</SHORT-NAME>
+                      <SYMBOL>ara</SYMBOL>
+                    </SYMBOL-PROPS>
+                    <SYMBOL-PROPS>
+                      <SHORT-NAME>vucm</SHORT-NAME>
+                      <SYMBOL>vucm</SYMBOL>
+                    </SYMBOL-PROPS>
+                  </NAMESPACES>
+                  <SUB-ELEMENTS>
+                    <CPP-IMPLEMENTATION-DATA-TYPE-ELEMENT>
+                      <SHORT-NAME>vehicleUCMVersion</SHORT-NAME>
+                      <DESC>
+                        <L-2 L="EN">Vehicle UCM version</L-2>
+                      </DESC>
+                      <TYPE-REFERENCE>
+                        <INPLACE>false</INPLACE>
+                        <TYPE-REFERENCE-REF DEST="STD-CPP-IMPLEMENTATION-DATA-TYPE">/AUTOSAR/UpdateAndConfigurationManagement/ImplementationDataTypes_Blueprint/StrongRevisionLabelString</TYPE-REFERENCE-REF>
+                      </TYPE-REFERENCE>
+                    </CPP-IMPLEMENTATION-DATA-TYPE-ELEMENT>
+                    <CPP-IMPLEMENTATION-DATA-TYPE-ELEMENT>
+                      <SHORT-NAME>ucmsInfoVector</SHORT-NAME>
+                      <DESC>
+                        <L-2 L="EN">Vector of UCMs identifiers and versions</L-2>
+                      </DESC>
+                      <TYPE-REFERENCE>
+                        <INPLACE>false</INPLACE>
+                        <TYPE-REFERENCE-REF DEST="STD-CPP-IMPLEMENTATION-DATA-TYPE">/AUTOSAR/VehicleUpdateAndConfigurationManagement/ImplementationDataTypes_Blueprint/UCMIdentifiersAndVersionsType</TYPE-REFERENCE-REF>
+                      </TYPE-REFERENCE>
+                    </CPP-IMPLEMENTATION-DATA-TYPE-ELEMENT>
+                  </SUB-ELEMENTS>
+                </STD-CPP-IMPLEMENTATION-DATA-TYPE>
+                <STD-CPP-IMPLEMENTATION-DATA-TYPE>
+                  <SHORT-NAME>UCMIdentifiersAndVersionsType</SHORT-NAME>
+                  <DESC>
+                    <L-2 L="EN">Represents a vector of UCM Module Instantiation numbers and versions of UCMs.</L-2>
+                  </DESC>
+                  <CATEGORY>VECTOR</CATEGORY>
+                  <INTRODUCTION>
+                    <TRACE>
+                      <SHORT-NAME>SWS_VUCM_00308</SHORT-NAME>
+                      <TRACE-REFS>
+                        <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_VUCM_00035</TRACE-REF>
+                      </TRACE-REFS>
+                    </TRACE>
+                  </INTRODUCTION>
+                  <NAMESPACES>
+                    <SYMBOL-PROPS>
+                      <SHORT-NAME>ara</SHORT-NAME>
+                      <SYMBOL>ara</SYMBOL>
+                    </SYMBOL-PROPS>
+                    <SYMBOL-PROPS>
+                      <SHORT-NAME>vucm</SHORT-NAME>
+                      <SYMBOL>vucm</SYMBOL>
+                    </SYMBOL-PROPS>
+                  </NAMESPACES>
+                  <TEMPLATE-ARGUMENTS>
+                    <CPP-TEMPLATE-ARGUMENT>
+                      <TEMPLATE-TYPE-REF DEST="STD-CPP-IMPLEMENTATION-DATA-TYPE">/AUTOSAR/UpdateAndConfigurationManagement/ImplementationDataTypes_Blueprint/UCMIdentifierAndVersionType</TEMPLATE-TYPE-REF>
+                    </CPP-TEMPLATE-ARGUMENT>
+                  </TEMPLATE-ARGUMENTS>
+                </STD-CPP-IMPLEMENTATION-DATA-TYPE>
+                <STD-CPP-IMPLEMENTATION-DATA-TYPE>
+                  <SHORT-NAME>CampaignHistoryType</SHORT-NAME>
+                  <DESC>
+                    <L-2 L="EN">Campaign history</L-2>
+                  </DESC>
+                  <CATEGORY>STRUCTURE</CATEGORY>
+                  <INTRODUCTION>
+                    <TRACE>
+                      <SHORT-NAME>SWS_VUCM_00251</SHORT-NAME>
+                      <TRACE-REFS>
+                        <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_VUCM_00034</TRACE-REF>
+                      </TRACE-REFS>
+                    </TRACE>
+                  </INTRODUCTION>
+                  <NAMESPACES>
+                    <SYMBOL-PROPS>
+                      <SHORT-NAME>ara</SHORT-NAME>
+                      <SYMBOL>ara</SYMBOL>
+                    </SYMBOL-PROPS>
+                    <SYMBOL-PROPS>
+                      <SHORT-NAME>vucm</SHORT-NAME>
+                      <SYMBOL>vucm</SYMBOL>
+                    </SYMBOL-PROPS>
+                  </NAMESPACES>
+                  <SUB-ELEMENTS>
+                    <CPP-IMPLEMENTATION-DATA-TYPE-ELEMENT>
+                      <SHORT-NAME>campaignResult</SHORT-NAME>
+                      <DESC>
+                        <L-2 L="EN">Campaign Resolution</L-2>
+                      </DESC>
+                      <TYPE-REFERENCE>
+                        <INPLACE>false</INPLACE>
+                        <TYPE-REFERENCE-REF DEST="STD-CPP-IMPLEMENTATION-DATA-TYPE">/AUTOSAR/VehicleUpdateAndConfigurationManagement/ImplementationDataTypes_Blueprint/CampaignResultType</TYPE-REFERENCE-REF>
+                      </TYPE-REFERENCE>
+                    </CPP-IMPLEMENTATION-DATA-TYPE-ELEMENT>
+                    <CPP-IMPLEMENTATION-DATA-TYPE-ELEMENT>
+                      <SHORT-NAME>historyVector</SHORT-NAME>
+                      <DESC>
+                        <L-2 L="EN">History Vector</L-2>
+                      </DESC>
+                      <TYPE-REFERENCE>
+                        <INPLACE>false</INPLACE>
+                        <TYPE-REFERENCE-REF DEST="STD-CPP-IMPLEMENTATION-DATA-TYPE">/AUTOSAR/VehicleUpdateAndConfigurationManagement/ImplementationDataTypes_Blueprint/UCMHistoryVectorType</TYPE-REFERENCE-REF>
+                      </TYPE-REFERENCE>
+                    </CPP-IMPLEMENTATION-DATA-TYPE-ELEMENT>
+                    <CPP-IMPLEMENTATION-DATA-TYPE-ELEMENT>
+                      <SHORT-NAME>repository</SHORT-NAME>
+                      <DESC>
+                        <L-2 L="EN">VehiclePackage.repository UriString value contained in vehicle package</L-2>
+                      </DESC>
+                      <TYPE-REFERENCE>
+                        <INPLACE>false</INPLACE>
+                        <TYPE-REFERENCE-REF DEST="STD-CPP-IMPLEMENTATION-DATA-TYPE">/AUTOSAR/UpdateAndConfigurationManagement/ImplementationDataTypes_Blueprint/UriString</TYPE-REFERENCE-REF>
+                      </TYPE-REFERENCE>
+                    </CPP-IMPLEMENTATION-DATA-TYPE-ELEMENT>
+                  </SUB-ELEMENTS>
+                </STD-CPP-IMPLEMENTATION-DATA-TYPE>
+                <STD-CPP-IMPLEMENTATION-DATA-TYPE>
+                  <SHORT-NAME>CampaignHistoryVectorType</SHORT-NAME>
+                  <DESC>
+                    <L-2 L="EN">Represents a list of Campaign history</L-2>
+                  </DESC>
+                  <CATEGORY>VECTOR</CATEGORY>
+                  <INTRODUCTION>
+                    <TRACE>
+                      <SHORT-NAME>SWS_VUCM_00296</SHORT-NAME>
+                      <TRACE-REFS>
+                        <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_VUCM_00034</TRACE-REF>
+                      </TRACE-REFS>
+                    </TRACE>
+                  </INTRODUCTION>
+                  <NAMESPACES>
+                    <SYMBOL-PROPS>
+                      <SHORT-NAME>ara</SHORT-NAME>
+                      <SYMBOL>ara</SYMBOL>
+                    </SYMBOL-PROPS>
+                    <SYMBOL-PROPS>
+                      <SHORT-NAME>vucm</SHORT-NAME>
+                      <SYMBOL>vucm</SYMBOL>
+                    </SYMBOL-PROPS>
+                  </NAMESPACES>
+                  <TEMPLATE-ARGUMENTS>
+                    <CPP-TEMPLATE-ARGUMENT>
+                      <TEMPLATE-TYPE-REF DEST="STD-CPP-IMPLEMENTATION-DATA-TYPE">/AUTOSAR/VehicleUpdateAndConfigurationManagement/ImplementationDataTypes_Blueprint/CampaignHistoryType</TEMPLATE-TYPE-REF>
+                    </CPP-TEMPLATE-ARGUMENT>
+                  </TEMPLATE-ARGUMENTS>
+                </STD-CPP-IMPLEMENTATION-DATA-TYPE>
+                <STD-CPP-IMPLEMENTATION-DATA-TYPE>
+                  <SHORT-NAME>UCMHistoryVectorType</SHORT-NAME>
+                  <DESC>
+                    <L-2 L="EN">Vector of UCM sub histories</L-2>
+                  </DESC>
+                  <CATEGORY>VECTOR</CATEGORY>
+                  <INTRODUCTION>
+                    <TRACE>
+                      <SHORT-NAME>SWS_VUCM_00254</SHORT-NAME>
+                      <TRACE-REFS>
+                        <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_VUCM_00034</TRACE-REF>
+                      </TRACE-REFS>
+                    </TRACE>
+                  </INTRODUCTION>
+                  <NAMESPACES>
+                    <SYMBOL-PROPS>
+                      <SHORT-NAME>ara</SHORT-NAME>
+                      <SYMBOL>ara</SYMBOL>
+                    </SYMBOL-PROPS>
+                    <SYMBOL-PROPS>
+                      <SHORT-NAME>vucm</SHORT-NAME>
+                      <SYMBOL>vucm</SYMBOL>
+                    </SYMBOL-PROPS>
+                  </NAMESPACES>
+                  <TEMPLATE-ARGUMENTS>
+                    <CPP-TEMPLATE-ARGUMENT>
+                      <TEMPLATE-TYPE-REF DEST="STD-CPP-IMPLEMENTATION-DATA-TYPE">/AUTOSAR/VehicleUpdateAndConfigurationManagement/ImplementationDataTypes_Blueprint/UCMHistoryType</TEMPLATE-TYPE-REF>
+                    </CPP-TEMPLATE-ARGUMENT>
+                  </TEMPLATE-ARGUMENTS>
+                </STD-CPP-IMPLEMENTATION-DATA-TYPE>
+                <STD-CPP-IMPLEMENTATION-DATA-TYPE>
+                  <SHORT-NAME>UCMHistoryType</SHORT-NAME>
+                  <DESC>
+                    <L-2 L="EN">History of an UCM</L-2>
+                  </DESC>
+                  <CATEGORY>STRUCTURE</CATEGORY>
+                  <INTRODUCTION>
+                    <TRACE>
+                      <SHORT-NAME>SWS_VUCM_00290</SHORT-NAME>
+                      <TRACE-REFS>
+                        <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_VUCM_00034</TRACE-REF>
+                      </TRACE-REFS>
+                    </TRACE>
+                  </INTRODUCTION>
+                  <NAMESPACES>
+                    <SYMBOL-PROPS>
+                      <SHORT-NAME>ara</SHORT-NAME>
+                      <SYMBOL>ara</SYMBOL>
+                    </SYMBOL-PROPS>
+                    <SYMBOL-PROPS>
+                      <SHORT-NAME>vucm</SHORT-NAME>
+                      <SYMBOL>vucm</SYMBOL>
+                    </SYMBOL-PROPS>
+                  </NAMESPACES>
+                  <SUB-ELEMENTS>
+                    <CPP-IMPLEMENTATION-DATA-TYPE-ELEMENT>
+                      <SHORT-NAME>ucmId</SHORT-NAME>
+                      <DESC>
+                        <L-2 L="EN">UCM's identifier</L-2>
+                      </DESC>
+                      <TYPE-REFERENCE>
+                        <INPLACE>false</INPLACE>
+                        <TYPE-REFERENCE-REF DEST="STD-CPP-IMPLEMENTATION-DATA-TYPE">/AUTOSAR/UpdateAndConfigurationManagement/ImplementationDataTypes_Blueprint/UCMIdentifierType</TYPE-REFERENCE-REF>
+                      </TYPE-REFERENCE>
+                    </CPP-IMPLEMENTATION-DATA-TYPE-ELEMENT>
+                    <CPP-IMPLEMENTATION-DATA-TYPE-ELEMENT>
+                      <SHORT-NAME>historyVector</SHORT-NAME>
+                      <DESC>
+                        <L-2 L="EN">History of an UCM</L-2>
+                      </DESC>
+                      <TYPE-REFERENCE>
+                        <INPLACE>false</INPLACE>
+                        <TYPE-REFERENCE-REF DEST="STD-CPP-IMPLEMENTATION-DATA-TYPE">/AUTOSAR/UpdateAndConfigurationManagement/ImplementationDataTypes_Blueprint/HistoryVectorType</TYPE-REFERENCE-REF>
+                      </TYPE-REFERENCE>
+                    </CPP-IMPLEMENTATION-DATA-TYPE-ELEMENT>
+                  </SUB-ELEMENTS>
+                </STD-CPP-IMPLEMENTATION-DATA-TYPE>
+                <STD-CPP-IMPLEMENTATION-DATA-TYPE>
+                  <SHORT-NAME>UCMStepErrorVectorType</SHORT-NAME>
+                  <DESC>
+                    <L-2 L="EN">Vector of UCM's errors</L-2>
+                  </DESC>
+                  <CATEGORY>VECTOR</CATEGORY>
+                  <INTRODUCTION>
+                    <TRACE>
+                      <SHORT-NAME>SWS_VUCM_00291</SHORT-NAME>
+                      <TRACE-REFS>
+                        <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_VUCM_00034</TRACE-REF>
+                      </TRACE-REFS>
+                    </TRACE>
+                  </INTRODUCTION>
+                  <NAMESPACES>
+                    <SYMBOL-PROPS>
+                      <SHORT-NAME>ara</SHORT-NAME>
+                      <SYMBOL>ara</SYMBOL>
+                    </SYMBOL-PROPS>
+                    <SYMBOL-PROPS>
+                      <SHORT-NAME>vucm</SHORT-NAME>
+                      <SYMBOL>vucm</SYMBOL>
+                    </SYMBOL-PROPS>
+                  </NAMESPACES>
+                  <TEMPLATE-ARGUMENTS>
+                    <CPP-TEMPLATE-ARGUMENT>
+                      <TEMPLATE-TYPE-REF DEST="STD-CPP-IMPLEMENTATION-DATA-TYPE">/AUTOSAR/VehicleUpdateAndConfigurationManagement/ImplementationDataTypes_Blueprint/UCMStepErrorType</TEMPLATE-TYPE-REF>
+                    </CPP-TEMPLATE-ARGUMENT>
+                  </TEMPLATE-ARGUMENTS>
+                </STD-CPP-IMPLEMENTATION-DATA-TYPE>
+                <STD-CPP-IMPLEMENTATION-DATA-TYPE>
+                  <SHORT-NAME>UCMStepErrorType</SHORT-NAME>
+                  <DESC>
+                    <L-2 L="EN">UCM Error</L-2>
+                  </DESC>
+                  <CATEGORY>STRUCTURE</CATEGORY>
+                  <INTRODUCTION>
+                    <TRACE>
+                      <SHORT-NAME>SWS_VUCM_00253</SHORT-NAME>
+                      <TRACE-REFS>
+                        <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_VUCM_00034</TRACE-REF>
+                      </TRACE-REFS>
+                    </TRACE>
+                  </INTRODUCTION>
+                  <NAMESPACES>
+                    <SYMBOL-PROPS>
+                      <SHORT-NAME>ara</SHORT-NAME>
+                      <SYMBOL>ara</SYMBOL>
+                    </SYMBOL-PROPS>
+                    <SYMBOL-PROPS>
+                      <SHORT-NAME>vucm</SHORT-NAME>
+                      <SYMBOL>vucm</SYMBOL>
+                    </SYMBOL-PROPS>
+                  </NAMESPACES>
+                  <SUB-ELEMENTS>
+                    <CPP-IMPLEMENTATION-DATA-TYPE-ELEMENT>
+                      <SHORT-NAME>ucmId</SHORT-NAME>
+                      <DESC>
+                        <L-2 L="EN">UCM's identifier</L-2>
+                      </DESC>
+                      <TYPE-REFERENCE>
+                        <INPLACE>false</INPLACE>
+                        <TYPE-REFERENCE-REF DEST="STD-CPP-IMPLEMENTATION-DATA-TYPE">/AUTOSAR/UpdateAndConfigurationManagement/ImplementationDataTypes_Blueprint/UCMIdentifierType</TYPE-REFERENCE-REF>
+                      </TYPE-REFERENCE>
+                    </CPP-IMPLEMENTATION-DATA-TYPE-ELEMENT>
+                    <CPP-IMPLEMENTATION-DATA-TYPE-ELEMENT>
+                      <SHORT-NAME>softwarePackageStep</SHORT-NAME>
+                      <DESC>
+                        <L-2 L="EN">Error occured at this Software Package Step as modelled in Vehicle Package</L-2>
+                      </DESC>
+                      <TYPE-REFERENCE>
+                        <INPLACE>false</INPLACE>
+                        <TYPE-REFERENCE-REF DEST="STD-CPP-IMPLEMENTATION-DATA-TYPE">/AUTOSAR/VehicleUpdateAndConfigurationManagement/ImplementationDataTypes_Blueprint/SoftwarePackageStepType</TYPE-REFERENCE-REF>
+                      </TYPE-REFERENCE>
+                    </CPP-IMPLEMENTATION-DATA-TYPE-ELEMENT>
+                    <CPP-IMPLEMENTATION-DATA-TYPE-ELEMENT>
+                      <SHORT-NAME>returnedError</SHORT-NAME>
+                      <DESC>
+                        <L-2 L="EN">Error returned from Ucm</L-2>
+                      </DESC>
+                      <TYPE-REFERENCE>
+                        <INPLACE>false</INPLACE>
+                        <TYPE-REFERENCE-REF DEST="STD-CPP-IMPLEMENTATION-DATA-TYPE">/AUTOSAR/StdTypes/uint8_t</TYPE-REFERENCE-REF>
+                      </TYPE-REFERENCE>
+                    </CPP-IMPLEMENTATION-DATA-TYPE-ELEMENT>
+                  </SUB-ELEMENTS>
+                </STD-CPP-IMPLEMENTATION-DATA-TYPE>
+                <STD-CPP-IMPLEMENTATION-DATA-TYPE>
+                  <SHORT-NAME>CampaignResultType</SHORT-NAME>
+                  <DESC>
+                    <L-2 L="EN">Campaign Resolution. UCM gets time from Time Sync Functional Cluster via UcmToTimeBaseResourceMapping.timeBaseResource</L-2>
+                  </DESC>
+                  <CATEGORY>STRUCTURE</CATEGORY>
+                  <INTRODUCTION>
+                    <TRACE>
+                      <SHORT-NAME>SWS_VUCM_00252</SHORT-NAME>
+                      <TRACE-REFS>
+                        <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_VUCM_00034</TRACE-REF>
+                      </TRACE-REFS>
+                    </TRACE>
+                  </INTRODUCTION>
+                  <NAMESPACES>
+                    <SYMBOL-PROPS>
+                      <SHORT-NAME>ara</SHORT-NAME>
+                      <SYMBOL>ara</SYMBOL>
+                    </SYMBOL-PROPS>
+                    <SYMBOL-PROPS>
+                      <SHORT-NAME>vucm</SHORT-NAME>
+                      <SYMBOL>vucm</SYMBOL>
+                    </SYMBOL-PROPS>
+                  </NAMESPACES>
+                  <SUB-ELEMENTS>
+                    <CPP-IMPLEMENTATION-DATA-TYPE-ELEMENT>
+                      <SHORT-NAME>campaignResolution</SHORT-NAME>
+                      <DESC>
+                        <L-2 L="EN">Campaign Resoluton</L-2>
+                      </DESC>
+                      <TYPE-REFERENCE>
+                        <INPLACE>false</INPLACE>
+                        <TYPE-REFERENCE-REF DEST="STD-CPP-IMPLEMENTATION-DATA-TYPE">/AUTOSAR/VehicleUpdateAndConfigurationManagement/ImplementationDataTypes_Blueprint/VUCMResolutionVectorType</TYPE-REFERENCE-REF>
+                      </TYPE-REFERENCE>
+                    </CPP-IMPLEMENTATION-DATA-TYPE-ELEMENT>
+                    <CPP-IMPLEMENTATION-DATA-TYPE-ELEMENT>
+                      <SHORT-NAME>UCMStepError</SHORT-NAME>
+                      <DESC>
+                        <L-2 L="EN">Error from UCM at what Software Package Step</L-2>
+                      </DESC>
+                      <TYPE-REFERENCE>
+                        <INPLACE>false</INPLACE>
+                        <TYPE-REFERENCE-REF DEST="STD-CPP-IMPLEMENTATION-DATA-TYPE">/AUTOSAR/VehicleUpdateAndConfigurationManagement/ImplementationDataTypes_Blueprint/UCMStepErrorVectorType</TYPE-REFERENCE-REF>
+                      </TYPE-REFERENCE>
+                    </CPP-IMPLEMENTATION-DATA-TYPE-ELEMENT>
+                    <CPP-IMPLEMENTATION-DATA-TYPE-ELEMENT>
+                      <SHORT-NAME>campaignStartTime</SHORT-NAME>
+                      <DESC>
+                        <L-2 L="EN">Time stamp corresponding to TransferVehiclePackage() call</L-2>
+                      </DESC>
+                      <TYPE-REFERENCE>
+                        <INPLACE>false</INPLACE>
+                        <TYPE-REFERENCE-REF DEST="STD-CPP-IMPLEMENTATION-DATA-TYPE">/AUTOSAR/StdTypes/uint64_t</TYPE-REFERENCE-REF>
+                      </TYPE-REFERENCE>
+                    </CPP-IMPLEMENTATION-DATA-TYPE-ELEMENT>
+                    <CPP-IMPLEMENTATION-DATA-TYPE-ELEMENT>
+                      <SHORT-NAME>campaignResolutionTime</SHORT-NAME>
+                      <DESC>
+                        <L-2 L="EN">Time stamp corresponding to time entering kIdle except from kSyncingTime stamp corresponding to TransferVehiclePackage() call</L-2>
+                      </DESC>
+                      <TYPE-REFERENCE>
+                        <INPLACE>false</INPLACE>
+                        <TYPE-REFERENCE-REF DEST="STD-CPP-IMPLEMENTATION-DATA-TYPE">/AUTOSAR/StdTypes/uint64_t</TYPE-REFERENCE-REF>
+                      </TYPE-REFERENCE>
+                    </CPP-IMPLEMENTATION-DATA-TYPE-ELEMENT>
+                    <CPP-IMPLEMENTATION-DATA-TYPE-ELEMENT>
+                      <SHORT-NAME>driverNotified</SHORT-NAME>
+                      <DESC>
+                        <L-2 L="EN">Driver was notified during campaign</L-2>
+                      </DESC>
+                      <TYPE-REFERENCE>
+                        <INPLACE>false</INPLACE>
+                        <TYPE-REFERENCE-REF DEST="STD-CPP-IMPLEMENTATION-DATA-TYPE">/AUTOSAR/StdTypes/bool</TYPE-REFERENCE-REF>
+                      </TYPE-REFERENCE>
+                    </CPP-IMPLEMENTATION-DATA-TYPE-ELEMENT>
+                  </SUB-ELEMENTS>
+                </STD-CPP-IMPLEMENTATION-DATA-TYPE>
+                <STD-CPP-IMPLEMENTATION-DATA-TYPE>
+                  <SHORT-NAME>SoftwarePackageStepType</SHORT-NAME>
+                  <DESC>
+                    <L-2 L="EN">UCM Software Package step at which error occurred</L-2>
+                  </DESC>
+                  <CATEGORY>TYPE_REFERENCE</CATEGORY>
+                  <INTRODUCTION>
+                    <TRACE>
+                      <SHORT-NAME>SWS_VUCM_00255</SHORT-NAME>
+                      <TRACE-REFS>
+                        <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_VUCM_00034</TRACE-REF>
+                      </TRACE-REFS>
+                    </TRACE>
+                  </INTRODUCTION>
+                  <SW-DATA-DEF-PROPS>
+                    <SW-DATA-DEF-PROPS-VARIANTS>
+                      <SW-DATA-DEF-PROPS-CONDITIONAL>
+                        <COMPU-METHOD-REF DEST="COMPU-METHOD">/AUTOSAR/VehicleUpdateAndConfigurationManagement/CompuMethods_Blueprint/SoftwarePackageStepType</COMPU-METHOD-REF>
+                        <DATA-CONSTR-REF DEST="DATA-CONSTR">/AUTOSAR/VehicleUpdateAndConfigurationManagement/DataConstrs_Blueprint/SoftwarePackageStepType</DATA-CONSTR-REF>
+                      </SW-DATA-DEF-PROPS-CONDITIONAL>
+                    </SW-DATA-DEF-PROPS-VARIANTS>
+                  </SW-DATA-DEF-PROPS>
+                  <NAMESPACES>
+                    <SYMBOL-PROPS>
+                      <SHORT-NAME>ara</SHORT-NAME>
+                      <SYMBOL>ara</SYMBOL>
+                    </SYMBOL-PROPS>
+                    <SYMBOL-PROPS>
+                      <SHORT-NAME>vucm</SHORT-NAME>
+                      <SYMBOL>vucm</SYMBOL>
+                    </SYMBOL-PROPS>
+                  </NAMESPACES>
+                  <TYPE-REFERENCE-REF DEST="STD-CPP-IMPLEMENTATION-DATA-TYPE">/AUTOSAR/StdTypes/uint8_t</TYPE-REFERENCE-REF>
+                </STD-CPP-IMPLEMENTATION-DATA-TYPE>
+                <STD-CPP-IMPLEMENTATION-DATA-TYPE>
+                  <SHORT-NAME>VUCMResolutionVectorType</SHORT-NAME>
+                  <DESC>
+                    <L-2 L="EN">Vector of V-UCM errors</L-2>
+                  </DESC>
+                  <CATEGORY>VECTOR</CATEGORY>
+                  <INTRODUCTION>
+                    <TRACE>
+                      <SHORT-NAME>SWS_VUCM_00304</SHORT-NAME>
+                      <TRACE-REFS>
+                        <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_VUCM_00034</TRACE-REF>
+                      </TRACE-REFS>
+                    </TRACE>
+                  </INTRODUCTION>
+                  <NAMESPACES>
+                    <SYMBOL-PROPS>
+                      <SHORT-NAME>ara</SHORT-NAME>
+                      <SYMBOL>ara</SYMBOL>
+                    </SYMBOL-PROPS>
+                    <SYMBOL-PROPS>
+                      <SHORT-NAME>vucm</SHORT-NAME>
+                      <SYMBOL>vucm</SYMBOL>
+                    </SYMBOL-PROPS>
+                  </NAMESPACES>
+                  <TEMPLATE-ARGUMENTS>
+                    <CPP-TEMPLATE-ARGUMENT>
+                      <TEMPLATE-TYPE-REF DEST="STD-CPP-IMPLEMENTATION-DATA-TYPE">/AUTOSAR/VehicleUpdateAndConfigurationManagement/ImplementationDataTypes_Blueprint/VUCMResolutionType</TEMPLATE-TYPE-REF>
+                    </CPP-TEMPLATE-ARGUMENT>
+                  </TEMPLATE-ARGUMENTS>
+                </STD-CPP-IMPLEMENTATION-DATA-TYPE>
+                <STD-CPP-IMPLEMENTATION-DATA-TYPE>
+                  <SHORT-NAME>VUCMResolutionType</SHORT-NAME>
+                  <DESC>
+                    <L-2 L="EN">Campaign resolution</L-2>
+                  </DESC>
+                  <CATEGORY>TYPE_REFERENCE</CATEGORY>
+                  <INTRODUCTION>
+                    <TRACE>
+                      <SHORT-NAME>SWS_VUCM_00256</SHORT-NAME>
+                      <TRACE-REFS>
+                        <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_VUCM_00034</TRACE-REF>
+                      </TRACE-REFS>
+                    </TRACE>
+                  </INTRODUCTION>
+                  <SW-DATA-DEF-PROPS>
+                    <SW-DATA-DEF-PROPS-VARIANTS>
+                      <SW-DATA-DEF-PROPS-CONDITIONAL>
+                        <COMPU-METHOD-REF DEST="COMPU-METHOD">/AUTOSAR/VehicleUpdateAndConfigurationManagement/CompuMethods_Blueprint/VUCMResolutionType</COMPU-METHOD-REF>
+                        <DATA-CONSTR-REF DEST="DATA-CONSTR">/AUTOSAR/VehicleUpdateAndConfigurationManagement/DataConstrs_Blueprint/VUCMResolutionType</DATA-CONSTR-REF>
+                      </SW-DATA-DEF-PROPS-CONDITIONAL>
+                    </SW-DATA-DEF-PROPS-VARIANTS>
+                  </SW-DATA-DEF-PROPS>
+                  <NAMESPACES>
+                    <SYMBOL-PROPS>
+                      <SHORT-NAME>ara</SHORT-NAME>
+                      <SYMBOL>ara</SYMBOL>
+                    </SYMBOL-PROPS>
+                    <SYMBOL-PROPS>
+                      <SHORT-NAME>vucm</SHORT-NAME>
+                      <SYMBOL>vucm</SYMBOL>
+                    </SYMBOL-PROPS>
+                  </NAMESPACES>
+                  <TYPE-REFERENCE-REF DEST="STD-CPP-IMPLEMENTATION-DATA-TYPE">/AUTOSAR/StdTypes/uint8_t</TYPE-REFERENCE-REF>
+                </STD-CPP-IMPLEMENTATION-DATA-TYPE>
+              </ELEMENTS>
+            </AR-PACKAGE>
+            <AR-PACKAGE>
+              <SHORT-NAME>LifeCycleInfoSets</SHORT-NAME>
+              <ELEMENTS>
+                <LIFE-CYCLE-INFO-SET>
+                  <SHORT-NAME>Requirements</SHORT-NAME>
+                  <DEFAULT-LC-STATE-REF DEST="LIFE-CYCLE-STATE">/AUTOSAR/GenDef/LifeCycleStateDefinitionGroups/AutosarLifeCycleStates/valid</DEFAULT-LC-STATE-REF>
+                  <USED-LIFE-CYCLE-STATE-DEFINITION-GROUP-REF DEST="LIFE-CYCLE-STATE-DEFINITION-GROUP">/AUTOSAR/GenDef/LifeCycleStateDefinitionGroups/AutosarLifeCycleStates</USED-LIFE-CYCLE-STATE-DEFINITION-GROUP-REF>
+                </LIFE-CYCLE-INFO-SET>
+              </ELEMENTS>
+            </AR-PACKAGE>
+            <AR-PACKAGE>
+              <SHORT-NAME>ServiceInterfaces_Blueprint</SHORT-NAME>
+              <CATEGORY>BLUEPRINT</CATEGORY>
+              <ELEMENTS>
+                <SERVICE-INTERFACE>
+                  <SHORT-NAME>VehicleDriverApplicationInterface</SHORT-NAME>
+                  <INTRODUCTION>
+                    <TRACE>
+                      <SHORT-NAME>SWS_VUCM_00182</SHORT-NAME>
+                      <TRACE-REFS>
+                        <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_VUCM_00033</TRACE-REF>
+                        <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_VUCM_00034</TRACE-REF>
+                        <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_VUCM_00038</TRACE-REF>
+                        <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_VUCM_00043</TRACE-REF>
+                      </TRACE-REFS>
+                    </TRACE>
+                  </INTRODUCTION>
+                  <IS-SERVICE>true</IS-SERVICE>
+                  <NAMESPACES>
+                    <SYMBOL-PROPS>
+                      <SHORT-NAME>ara</SHORT-NAME>
+                      <SYMBOL>ara</SYMBOL>
+                    </SYMBOL-PROPS>
+                    <SYMBOL-PROPS>
+                      <SHORT-NAME>vucm</SHORT-NAME>
+                      <SYMBOL>vucm</SYMBOL>
+                    </SYMBOL-PROPS>
+                  </NAMESPACES>
+                  <MAJOR-VERSION>1</MAJOR-VERSION>
+                  <MINOR-VERSION>0</MINOR-VERSION>
+                  <FIELDS>
+                    <FIELD>
+                      <SHORT-NAME>ApprovalRequired</SHORT-NAME>
+                      <DESC>
+                        <L-2 L="EN">Flag to inform Adaptive Application if approval from Vehicle Driver is required at current state based on Vehicle Package Manifest.</L-2>
+                      </DESC>
+                      <INTRODUCTION>
+                        <TRACE>
+                          <SHORT-NAME>SWS_VUCM_01142</SHORT-NAME>
+                          <TRACE-REFS>
+                            <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_VUCM_00038</TRACE-REF>
+                            <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_VUCM_00043</TRACE-REF>
+                          </TRACE-REFS>
+                        </TRACE>
+                      </INTRODUCTION>
+                      <TYPE-TREF DEST="STD-CPP-IMPLEMENTATION-DATA-TYPE">/AUTOSAR/StdTypes/bool</TYPE-TREF>
+                      <HAS-GETTER>true</HAS-GETTER>
+                      <HAS-NOTIFIER>true</HAS-NOTIFIER>
+                      <HAS-SETTER>false</HAS-SETTER>
+                    </FIELD>
+                    <FIELD>
+                      <SHORT-NAME>CampaignState</SHORT-NAME>
+                      <DESC>
+                        <L-2 L="EN">The current status of Campaign.</L-2>
+                      </DESC>
+                      <INTRODUCTION>
+                        <TRACE>
+                          <SHORT-NAME>SWS_VUCM_01143</SHORT-NAME>
+                          <TRACE-REFS>
+                            <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_VUCM_00035</TRACE-REF>
+                            <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_VUCM_00036</TRACE-REF>
+                            <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_VUCM_00042</TRACE-REF>
+                            <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_VUCM_00043</TRACE-REF>
+                          </TRACE-REFS>
+                        </TRACE>
+                      </INTRODUCTION>
+                      <TYPE-TREF DEST="STD-CPP-IMPLEMENTATION-DATA-TYPE">/AUTOSAR/VehicleUpdateAndConfigurationManagement/ImplementationDataTypes_Blueprint/CampaignStateProgressInfoType</TYPE-TREF>
+                      <HAS-GETTER>true</HAS-GETTER>
+                      <HAS-NOTIFIER>true</HAS-NOTIFIER>
+                      <HAS-SETTER>false</HAS-SETTER>
+                    </FIELD>
+                    <FIELD>
+                      <SHORT-NAME>VehicleConditionCollection</SHORT-NAME>
+                      <DESC>
+                        <L-2 L="EN">A set of safety conditions along with its corresponding states.</L-2>
+                      </DESC>
+                      <INTRODUCTION>
+                        <TRACE>
+                          <SHORT-NAME>SWS_VUCM_01144</SHORT-NAME>
+                          <TRACE-REFS>
+                            <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_VUCM_00038</TRACE-REF>
+                            <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_VUCM_00043</TRACE-REF>
+                          </TRACE-REFS>
+                        </TRACE>
+                      </INTRODUCTION>
+                      <TYPE-TREF DEST="STD-CPP-IMPLEMENTATION-DATA-TYPE">/AUTOSAR/VehicleUpdateAndConfigurationManagement/ImplementationDataTypes_Blueprint/VehicleConditionCollectionType</TYPE-TREF>
+                      <HAS-GETTER>true</HAS-GETTER>
+                      <HAS-NOTIFIER>true</HAS-NOTIFIER>
+                      <HAS-SETTER>false</HAS-SETTER>
+                    </FIELD>
+                  </FIELDS>
+                  <METHODS>
+                    <CLIENT-SERVER-OPERATION>
+                      <SHORT-NAME>CancelCampaign</SHORT-NAME>
+                      <DESC>
+                        <L-2 L="EN">This method aborts an ongoing campaign processing of a Vehicle Package.</L-2>
+                      </DESC>
+                      <INTRODUCTION>
+                        <TRACE>
+                          <SHORT-NAME>SWS_VUCM_01145</SHORT-NAME>
+                          <TRACE-REFS>
+                            <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_VUCM_00035</TRACE-REF>
+                            <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_VUCM_00037</TRACE-REF>
+                            <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_VUCM_00043</TRACE-REF>
+                          </TRACE-REFS>
+                        </TRACE>
+                      </INTRODUCTION>
+                      <ARGUMENTS>
+                        <ARGUMENT-DATA-PROTOTYPE>
+                          <SHORT-NAME>disableCampaign</SHORT-NAME>
+                          <DESC>
+                            <L-2 L="EN">To forbid new campaign</L-2>
+                          </DESC>
+                          <TYPE-TREF DEST="STD-CPP-IMPLEMENTATION-DATA-TYPE">/AUTOSAR/StdTypes/bool</TYPE-TREF>
+                          <DIRECTION>IN</DIRECTION>
+                        </ARGUMENT-DATA-PROTOTYPE>
+                      </ARGUMENTS>
+                      <FIRE-AND-FORGET>false</FIRE-AND-FORGET>
+                      <POSSIBLE-AP-ERROR-REFS>
+                        <POSSIBLE-AP-ERROR-REF DEST="AP-APPLICATION-ERROR">/AUTOSAR/VehicleUpdateAndConfigurationManagement/ApApplicationErrors_Blueprint/kOperationNotPermitted</POSSIBLE-AP-ERROR-REF>
+                        <POSSIBLE-AP-ERROR-REF DEST="AP-APPLICATION-ERROR">/AUTOSAR/VehicleUpdateAndConfigurationManagement/ApApplicationErrors_Blueprint/kCancelFailed</POSSIBLE-AP-ERROR-REF>
+                      </POSSIBLE-AP-ERROR-REFS>
+                    </CLIENT-SERVER-OPERATION>
+                    <CLIENT-SERVER-OPERATION>
+                      <SHORT-NAME>AllowCampaign</SHORT-NAME>
+                      <DESC>
+                        <L-2 L="EN">To allow a new campaign to start</L-2>
+                      </DESC>
+                      <INTRODUCTION>
+                        <TRACE>
+                          <SHORT-NAME>SWS_VUCM_01146</SHORT-NAME>
+                          <TRACE-REFS>
+                            <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_VUCM_00035</TRACE-REF>
+                            <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_VUCM_00037</TRACE-REF>
+                            <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_VUCM_00043</TRACE-REF>
+                          </TRACE-REFS>
+                        </TRACE>
+                      </INTRODUCTION>
+                      <FIRE-AND-FORGET>false</FIRE-AND-FORGET>
+                    </CLIENT-SERVER-OPERATION>
+                    <CLIENT-SERVER-OPERATION>
+                      <SHORT-NAME>Approve</SHORT-NAME>
+                      <DESC>
+                        <L-2 L="EN">Called by Adaptive Application to inform V-UCM of the driver's notification approval</L-2>
+                      </DESC>
+                      <INTRODUCTION>
+                        <TRACE>
+                          <SHORT-NAME>SWS_VUCM_01147</SHORT-NAME>
+                          <TRACE-REFS>
+                            <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_VUCM_00038</TRACE-REF>
+                            <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_VUCM_00043</TRACE-REF>
+                          </TRACE-REFS>
+                        </TRACE>
+                      </INTRODUCTION>
+                      <FIRE-AND-FORGET>false</FIRE-AND-FORGET>
+                    </CLIENT-SERVER-OPERATION>
+                    <CLIENT-SERVER-OPERATION>
+                      <SHORT-NAME>ReportUnsupportedSafetyConditions</SHORT-NAME>
+                      <DESC>
+                        <L-2 L="EN">Called by Adaptive Application to inform V-UCM on all unsupported safety conditions</L-2>
+                      </DESC>
+                      <INTRODUCTION>
+                        <TRACE>
+                          <SHORT-NAME>SWS_VUCM_01148</SHORT-NAME>
+                          <TRACE-REFS>
+                            <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_VUCM_00038</TRACE-REF>
+                            <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_VUCM_00043</TRACE-REF>
+                          </TRACE-REFS>
+                        </TRACE>
+                      </INTRODUCTION>
+                      <ARGUMENTS>
+                        <ARGUMENT-DATA-PROTOTYPE>
+                          <SHORT-NAME>UnsupportedSafetyConditions</SHORT-NAME>
+                          <DESC>
+                            <L-2 L="EN">The list of all unsupported safety conditions</L-2>
+                          </DESC>
+                          <TYPE-TREF DEST="STD-CPP-IMPLEMENTATION-DATA-TYPE">/AUTOSAR/VehicleUpdateAndConfigurationManagement/ImplementationDataTypes_Blueprint/VehicleConditionCollectionType</TYPE-TREF>
+                          <DIRECTION>IN</DIRECTION>
+                        </ARGUMENT-DATA-PROTOTYPE>
+                      </ARGUMENTS>
+                      <FIRE-AND-FORGET>false</FIRE-AND-FORGET>
+                    </CLIENT-SERVER-OPERATION>
+                    <CLIENT-SERVER-OPERATION>
+                      <SHORT-NAME>GetCampaignHistory</SHORT-NAME>
+                      <DESC>
+                        <L-2 L="EN">Getter method to retrieve all actions that have been performed by V-UCM.</L-2>
+                      </DESC>
+                      <INTRODUCTION>
+                        <TRACE>
+                          <SHORT-NAME>SWS_VUCM_01149</SHORT-NAME>
+                          <TRACE-REFS>
+                            <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_VUCM_00034</TRACE-REF>
+                          </TRACE-REFS>
+                        </TRACE>
+                      </INTRODUCTION>
+                      <ARGUMENTS>
+                        <ARGUMENT-DATA-PROTOTYPE>
+                          <SHORT-NAME>timestampGE</SHORT-NAME>
+                          <DESC>
+                            <L-2 L="EN">Earliest timestamp (inclusive)</L-2>
+                          </DESC>
+                          <TYPE-TREF DEST="STD-CPP-IMPLEMENTATION-DATA-TYPE">/AUTOSAR/StdTypes/uint64_t</TYPE-TREF>
+                          <DIRECTION>IN</DIRECTION>
+                        </ARGUMENT-DATA-PROTOTYPE>
+                        <ARGUMENT-DATA-PROTOTYPE>
+                          <SHORT-NAME>timestampLT</SHORT-NAME>
+                          <DESC>
+                            <L-2 L="EN">Latest timestamp (exclusive)</L-2>
+                          </DESC>
+                          <TYPE-TREF DEST="STD-CPP-IMPLEMENTATION-DATA-TYPE">/AUTOSAR/StdTypes/uint64_t</TYPE-TREF>
+                          <DIRECTION>IN</DIRECTION>
+                        </ARGUMENT-DATA-PROTOTYPE>
+                        <ARGUMENT-DATA-PROTOTYPE>
+                          <SHORT-NAME>history</SHORT-NAME>
+                          <DESC>
+                            <L-2 L="EN">The history of all actions that have been performed by V-UCM.</L-2>
+                          </DESC>
+                          <TYPE-TREF DEST="STD-CPP-IMPLEMENTATION-DATA-TYPE">/AUTOSAR/VehicleUpdateAndConfigurationManagement/ImplementationDataTypes_Blueprint/CampaignHistoryVectorType</TYPE-TREF>
+                          <DIRECTION>OUT</DIRECTION>
+                        </ARGUMENT-DATA-PROTOTYPE>
+                      </ARGUMENTS>
+                      <FIRE-AND-FORGET>false</FIRE-AND-FORGET>
+                      <POSSIBLE-AP-ERROR-REFS>
+                        <POSSIBLE-AP-ERROR-REF DEST="AP-APPLICATION-ERROR">/AUTOSAR/VehicleUpdateAndConfigurationManagement/ApApplicationErrors_Blueprint/kUCMNotAvailableOnTheNetwork</POSSIBLE-AP-ERROR-REF>
+                      </POSSIBLE-AP-ERROR-REFS>
+                    </CLIENT-SERVER-OPERATION>
+                    <CLIENT-SERVER-OPERATION>
+                      <SHORT-NAME>GetSwClusterInfo</SHORT-NAME>
+                      <DESC>
+                        <L-2 L="EN">This method returns the information of the Software Clusters present in the Adaptive Platform, aggregated from UCM Subordinates or Flashing Adapters.</L-2>
+                      </DESC>
+                      <INTRODUCTION>
+                        <TRACE>
+                          <SHORT-NAME>SWS_VUCM_01150</SHORT-NAME>
+                          <TRACE-REFS>
+                            <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_VUCM_00033</TRACE-REF>
+                          </TRACE-REFS>
+                        </TRACE>
+                      </INTRODUCTION>
+                      <ARGUMENTS>
+                        <ARGUMENT-DATA-PROTOTYPE>
+                          <SHORT-NAME>swInfo</SHORT-NAME>
+                          <DESC>
+                            <L-2 L="EN">List of installed SoftwareClusters that are in state kPresent.</L-2>
+                          </DESC>
+                          <TYPE-TREF DEST="STD-CPP-IMPLEMENTATION-DATA-TYPE">/AUTOSAR/UpdateAndConfigurationManagement/ImplementationDataTypes_Blueprint/SwClusterInfoVectorType</TYPE-TREF>
+                          <DIRECTION>OUT</DIRECTION>
+                        </ARGUMENT-DATA-PROTOTYPE>
+                      </ARGUMENTS>
+                      <FIRE-AND-FORGET>false</FIRE-AND-FORGET>
+                      <POSSIBLE-AP-ERROR-REFS>
+                        <POSSIBLE-AP-ERROR-REF DEST="AP-APPLICATION-ERROR">/AUTOSAR/VehicleUpdateAndConfigurationManagement/ApApplicationErrors_Blueprint/kUCMNotAvailableOnTheNetwork</POSSIBLE-AP-ERROR-REF>
+                      </POSSIBLE-AP-ERROR-REFS>
+                    </CLIENT-SERVER-OPERATION>
+                    <CLIENT-SERVER-OPERATION>
+                      <SHORT-NAME>GetSwPackageDescription</SHORT-NAME>
+                      <DESC>
+                        <L-2 L="EN">This method returns the general information of the Software Packages that are part of current campaign handled by V-UCM.</L-2>
+                      </DESC>
+                      <INTRODUCTION>
+                        <TRACE>
+                          <SHORT-NAME>SWS_VUCM_01151</SHORT-NAME>
+                          <TRACE-REFS>
+                            <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_VUCM_00033</TRACE-REF>
+                          </TRACE-REFS>
+                        </TRACE>
+                      </INTRODUCTION>
+                      <ARGUMENTS>
+                        <ARGUMENT-DATA-PROTOTYPE>
+                          <SHORT-NAME>packages</SHORT-NAME>
+                          <DESC>
+                            <L-2 L="EN">List of Software Packages.</L-2>
+                          </DESC>
+                          <TYPE-TREF DEST="STD-CPP-IMPLEMENTATION-DATA-TYPE">/AUTOSAR/VehicleUpdateAndConfigurationManagement/ImplementationDataTypes_Blueprint/SwPackageDescVectorType</TYPE-TREF>
+                          <DIRECTION>OUT</DIRECTION>
+                        </ARGUMENT-DATA-PROTOTYPE>
+                      </ARGUMENTS>
+                      <FIRE-AND-FORGET>false</FIRE-AND-FORGET>
+                    </CLIENT-SERVER-OPERATION>
+                    <CLIENT-SERVER-OPERATION>
+                      <SHORT-NAME>GetVehiclePackageDescription</SHORT-NAME>
+                      <DESC>
+                        <L-2 L="EN">This method returns the Vehicle Package relevant for communication with user according to UN ECE 156.</L-2>
+                      </DESC>
+                      <INTRODUCTION>
+                        <TRACE>
+                          <SHORT-NAME>SWS_VUCM_01152</SHORT-NAME>
+                          <TRACE-REFS>
+                            <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_VUCM_00033</TRACE-REF>
+                          </TRACE-REFS>
+                        </TRACE>
+                      </INTRODUCTION>
+                      <ARGUMENTS>
+                        <ARGUMENT-DATA-PROTOTYPE>
+                          <SHORT-NAME>vehiclePackageDescription</SHORT-NAME>
+                          <DESC>
+                            <L-2 L="EN">Vehicle Package metadata.</L-2>
+                          </DESC>
+                          <TYPE-TREF DEST="STD-CPP-IMPLEMENTATION-DATA-TYPE">/AUTOSAR/VehicleUpdateAndConfigurationManagement/ImplementationDataTypes_Blueprint/VehiclePackageDescriptionType</TYPE-TREF>
+                          <DIRECTION>OUT</DIRECTION>
+                        </ARGUMENT-DATA-PROTOTYPE>
+                      </ARGUMENTS>
+                      <FIRE-AND-FORGET>false</FIRE-AND-FORGET>
+                    </CLIENT-SERVER-OPERATION>
+                  </METHODS>
+                </SERVICE-INTERFACE>
+                <SERVICE-INTERFACE>
+                  <SHORT-NAME>VehiclePackageManagement</SHORT-NAME>
+                  <INTRODUCTION>
+                    <TRACE>
+                      <SHORT-NAME>SWS_VUCM_00181</SHORT-NAME>
+                      <TRACE-REFS>
+                        <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_VUCM_00033</TRACE-REF>
+                        <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_VUCM_00034</TRACE-REF>
+                        <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_VUCM_00035</TRACE-REF>
+                        <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_VUCM_00039</TRACE-REF>
+                        <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_VUCM_00042</TRACE-REF>
+                        <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_VUCM_00043</TRACE-REF>
+                      </TRACE-REFS>
+                    </TRACE>
+                  </INTRODUCTION>
+                  <IS-SERVICE>true</IS-SERVICE>
+                  <NAMESPACES>
+                    <SYMBOL-PROPS>
+                      <SHORT-NAME>ara</SHORT-NAME>
+                      <SYMBOL>ara</SYMBOL>
+                    </SYMBOL-PROPS>
+                    <SYMBOL-PROPS>
+                      <SHORT-NAME>vucm</SHORT-NAME>
+                      <SYMBOL>vucm</SYMBOL>
+                    </SYMBOL-PROPS>
+                  </NAMESPACES>
+                  <MAJOR-VERSION>1</MAJOR-VERSION>
+                  <MINOR-VERSION>0</MINOR-VERSION>
+                  <FIELDS>
+                    <FIELD>
+                      <SHORT-NAME>TransferState</SHORT-NAME>
+                      <DESC>
+                        <L-2 L="EN">The current status of Campaign from an OTA Client perspective.</L-2>
+                      </DESC>
+                      <INTRODUCTION>
+                        <TRACE>
+                          <SHORT-NAME>SWS_VUCM_01156</SHORT-NAME>
+                          <TRACE-REFS>
+                            <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_VUCM_00035</TRACE-REF>
+                            <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_VUCM_00036</TRACE-REF>
+                            <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_VUCM_00042</TRACE-REF>
+                            <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_VUCM_00043</TRACE-REF>
+                          </TRACE-REFS>
+                        </TRACE>
+                      </INTRODUCTION>
+                      <TYPE-TREF DEST="STD-CPP-IMPLEMENTATION-DATA-TYPE">/AUTOSAR/VehicleUpdateAndConfigurationManagement/ImplementationDataTypes_Blueprint/TransferStateType</TYPE-TREF>
+                      <HAS-GETTER>true</HAS-GETTER>
+                      <HAS-NOTIFIER>true</HAS-NOTIFIER>
+                      <HAS-SETTER>false</HAS-SETTER>
+                    </FIELD>
+                    <FIELD>
+                      <SHORT-NAME>CampaignState</SHORT-NAME>
+                      <DESC>
+                        <L-2 L="EN">The current status of Campaign.</L-2>
+                      </DESC>
+                      <INTRODUCTION>
+                        <TRACE>
+                          <SHORT-NAME>SWS_VUCM_01157</SHORT-NAME>
+                          <TRACE-REFS>
+                            <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_VUCM_00035</TRACE-REF>
+                            <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_VUCM_00036</TRACE-REF>
+                            <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_VUCM_00042</TRACE-REF>
+                            <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_VUCM_00043</TRACE-REF>
+                          </TRACE-REFS>
+                        </TRACE>
+                      </INTRODUCTION>
+                      <TYPE-TREF DEST="STD-CPP-IMPLEMENTATION-DATA-TYPE">/AUTOSAR/VehicleUpdateAndConfigurationManagement/ImplementationDataTypes_Blueprint/CampaignStateProgressInfoType</TYPE-TREF>
+                      <HAS-GETTER>true</HAS-GETTER>
+                      <HAS-NOTIFIER>true</HAS-NOTIFIER>
+                      <HAS-SETTER>false</HAS-SETTER>
+                    </FIELD>
+                    <FIELD>
+                      <SHORT-NAME>RequestedPackage</SHORT-NAME>
+                      <DESC>
+                        <L-2 L="EN">Software Package to be transferred to V-UCM, containing Software Package name and version as defined in Vehicle Package.</L-2>
+                      </DESC>
+                      <INTRODUCTION>
+                        <TRACE>
+                          <SHORT-NAME>SWS_VUCM_01158</SHORT-NAME>
+                          <TRACE-REFS>
+                            <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_VUCM_00043</TRACE-REF>
+                          </TRACE-REFS>
+                        </TRACE>
+                      </INTRODUCTION>
+                      <TYPE-TREF DEST="STD-CPP-IMPLEMENTATION-DATA-TYPE">/AUTOSAR/UpdateAndConfigurationManagement/ImplementationDataTypes_Blueprint/SwNameVersionType</TYPE-TREF>
+                      <HAS-GETTER>true</HAS-GETTER>
+                      <HAS-NOTIFIER>true</HAS-NOTIFIER>
+                      <HAS-SETTER>false</HAS-SETTER>
+                    </FIELD>
+                    <FIELD>
+                      <SHORT-NAME>VehicleConditionCollection</SHORT-NAME>
+                      <DESC>
+                        <L-2 L="EN">A set of safety conditions along with their corresponding states.</L-2>
+                      </DESC>
+                      <INTRODUCTION>
+                        <TRACE>
+                          <SHORT-NAME>SWS_VUCM_01159</SHORT-NAME>
+                          <TRACE-REFS>
+                            <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_VUCM_00038</TRACE-REF>
+                            <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_VUCM_00043</TRACE-REF>
+                          </TRACE-REFS>
+                        </TRACE>
+                      </INTRODUCTION>
+                      <TYPE-TREF DEST="STD-CPP-IMPLEMENTATION-DATA-TYPE">/AUTOSAR/VehicleUpdateAndConfigurationManagement/ImplementationDataTypes_Blueprint/VehicleConditionCollectionType</TYPE-TREF>
+                      <HAS-GETTER>true</HAS-GETTER>
+                      <HAS-NOTIFIER>true</HAS-NOTIFIER>
+                      <HAS-SETTER>false</HAS-SETTER>
+                    </FIELD>
+                  </FIELDS>
+                  <METHODS>
+                    <CLIENT-SERVER-OPERATION>
+                      <SHORT-NAME>CancelCampaign</SHORT-NAME>
+                      <DESC>
+                        <L-2 L="EN">This method aborts an ongoing campaign processing of a Vehicle Package.</L-2>
+                      </DESC>
+                      <INTRODUCTION>
+                        <TRACE>
+                          <SHORT-NAME>SWS_VUCM_01160</SHORT-NAME>
+                          <TRACE-REFS>
+                            <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_VUCM_00035</TRACE-REF>
+                            <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_VUCM_00037</TRACE-REF>
+                            <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_VUCM_00043</TRACE-REF>
+                          </TRACE-REFS>
+                        </TRACE>
+                      </INTRODUCTION>
+                      <ARGUMENTS>
+                        <ARGUMENT-DATA-PROTOTYPE>
+                          <SHORT-NAME>disableCampaign</SHORT-NAME>
+                          <DESC>
+                            <L-2 L="EN">To forbid new campaign</L-2>
+                          </DESC>
+                          <TYPE-TREF DEST="STD-CPP-IMPLEMENTATION-DATA-TYPE">/AUTOSAR/StdTypes/bool</TYPE-TREF>
+                          <DIRECTION>IN</DIRECTION>
+                        </ARGUMENT-DATA-PROTOTYPE>
+                      </ARGUMENTS>
+                      <FIRE-AND-FORGET>false</FIRE-AND-FORGET>
+                      <POSSIBLE-AP-ERROR-REFS>
+                        <POSSIBLE-AP-ERROR-REF DEST="AP-APPLICATION-ERROR">/AUTOSAR/VehicleUpdateAndConfigurationManagement/ApApplicationErrors_Blueprint/kOperationNotPermitted</POSSIBLE-AP-ERROR-REF>
+                        <POSSIBLE-AP-ERROR-REF DEST="AP-APPLICATION-ERROR">/AUTOSAR/VehicleUpdateAndConfigurationManagement/ApApplicationErrors_Blueprint/kCancelFailed</POSSIBLE-AP-ERROR-REF>
+                      </POSSIBLE-AP-ERROR-REFS>
+                    </CLIENT-SERVER-OPERATION>
+                    <CLIENT-SERVER-OPERATION>
+                      <SHORT-NAME>AllowCampaign</SHORT-NAME>
+                      <DESC>
+                        <L-2 L="EN">To allow a new campaign to start</L-2>
+                      </DESC>
+                      <INTRODUCTION>
+                        <TRACE>
+                          <SHORT-NAME>SWS_VUCM_01161</SHORT-NAME>
+                          <TRACE-REFS>
+                            <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_VUCM_00035</TRACE-REF>
+                            <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_VUCM_00037</TRACE-REF>
+                            <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_VUCM_00043</TRACE-REF>
+                          </TRACE-REFS>
+                        </TRACE>
+                      </INTRODUCTION>
+                      <FIRE-AND-FORGET>false</FIRE-AND-FORGET>
+                    </CLIENT-SERVER-OPERATION>
+                    <CLIENT-SERVER-OPERATION>
+                      <SHORT-NAME>DeleteTransfer</SHORT-NAME>
+                      <DESC>
+                        <L-2 L="EN">Delete a transferred Software or Vehicle Package.</L-2>
+                      </DESC>
+                      <INTRODUCTION>
+                        <TRACE>
+                          <SHORT-NAME>SWS_VUCM_01162</SHORT-NAME>
+                          <TRACE-REFS>
+                            <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_VUCM_00043</TRACE-REF>
+                          </TRACE-REFS>
+                        </TRACE>
+                      </INTRODUCTION>
+                      <ARGUMENTS>
+                        <ARGUMENT-DATA-PROTOTYPE>
+                          <SHORT-NAME>id</SHORT-NAME>
+                          <DESC>
+                            <L-2 L="EN">Transfer ID of the currently running request.</L-2>
+                          </DESC>
+                          <TYPE-TREF DEST="STD-CPP-IMPLEMENTATION-DATA-TYPE">/AUTOSAR/UpdateAndConfigurationManagement/ImplementationDataTypes_Blueprint/TransferIdType</TYPE-TREF>
+                          <DIRECTION>IN</DIRECTION>
+                        </ARGUMENT-DATA-PROTOTYPE>
+                      </ARGUMENTS>
+                      <FIRE-AND-FORGET>false</FIRE-AND-FORGET>
+                      <POSSIBLE-AP-ERROR-REFS>
+                        <POSSIBLE-AP-ERROR-REF DEST="AP-APPLICATION-ERROR">/AUTOSAR/VehicleUpdateAndConfigurationManagement/ApApplicationErrors_Blueprint/kTransferIdInvalid</POSSIBLE-AP-ERROR-REF>
+                        <POSSIBLE-AP-ERROR-REF DEST="AP-APPLICATION-ERROR">/AUTOSAR/VehicleUpdateAndConfigurationManagement/ApApplicationErrors_Blueprint/kOperationNotPermitted</POSSIBLE-AP-ERROR-REF>
+                      </POSSIBLE-AP-ERROR-REFS>
+                    </CLIENT-SERVER-OPERATION>
+                    <CLIENT-SERVER-OPERATION>
+                      <SHORT-NAME>GetCampaignHistory</SHORT-NAME>
+                      <DESC>
+                        <L-2 L="EN">Getter method to retrieve all actions that have been performed by V-UCM.</L-2>
+                      </DESC>
+                      <INTRODUCTION>
+                        <TRACE>
+                          <SHORT-NAME>SWS_VUCM_01167</SHORT-NAME>
+                          <TRACE-REFS>
+                            <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_VUCM_00034</TRACE-REF>
+                          </TRACE-REFS>
+                        </TRACE>
+                      </INTRODUCTION>
+                      <ARGUMENTS>
+                        <ARGUMENT-DATA-PROTOTYPE>
+                          <SHORT-NAME>timestampGE</SHORT-NAME>
+                          <DESC>
+                            <L-2 L="EN">Earliest timestamp (inclusive)</L-2>
+                          </DESC>
+                          <TYPE-TREF DEST="STD-CPP-IMPLEMENTATION-DATA-TYPE">/AUTOSAR/StdTypes/uint64_t</TYPE-TREF>
+                          <DIRECTION>IN</DIRECTION>
+                        </ARGUMENT-DATA-PROTOTYPE>
+                        <ARGUMENT-DATA-PROTOTYPE>
+                          <SHORT-NAME>timestampLT</SHORT-NAME>
+                          <DESC>
+                            <L-2 L="EN">Latest timestamp (exclusive)</L-2>
+                          </DESC>
+                          <TYPE-TREF DEST="STD-CPP-IMPLEMENTATION-DATA-TYPE">/AUTOSAR/StdTypes/uint64_t</TYPE-TREF>
+                          <DIRECTION>IN</DIRECTION>
+                        </ARGUMENT-DATA-PROTOTYPE>
+                        <ARGUMENT-DATA-PROTOTYPE>
+                          <SHORT-NAME>campaignHistory</SHORT-NAME>
+                          <DESC>
+                            <L-2 L="EN">The history of all actions that have been performed by V-UCM.</L-2>
+                          </DESC>
+                          <TYPE-TREF DEST="STD-CPP-IMPLEMENTATION-DATA-TYPE">/AUTOSAR/VehicleUpdateAndConfigurationManagement/ImplementationDataTypes_Blueprint/CampaignHistoryVectorType</TYPE-TREF>
+                          <DIRECTION>OUT</DIRECTION>
+                        </ARGUMENT-DATA-PROTOTYPE>
+                      </ARGUMENTS>
+                      <FIRE-AND-FORGET>false</FIRE-AND-FORGET>
+                      <POSSIBLE-AP-ERROR-REFS>
+                        <POSSIBLE-AP-ERROR-REF DEST="AP-APPLICATION-ERROR">/AUTOSAR/VehicleUpdateAndConfigurationManagement/ApApplicationErrors_Blueprint/kUCMNotAvailableOnTheNetwork</POSSIBLE-AP-ERROR-REF>
+                      </POSSIBLE-AP-ERROR-REFS>
+                    </CLIENT-SERVER-OPERATION>
+                    <CLIENT-SERVER-OPERATION>
+                      <SHORT-NAME>GetSwClusterInfo</SHORT-NAME>
+                      <DESC>
+                        <L-2 L="EN">This method returns the information of the Software Clusters present in the Adaptive Platform, aggregated from UCM Subordinates or Flashing Adapters.</L-2>
+                      </DESC>
+                      <INTRODUCTION>
+                        <TRACE>
+                          <SHORT-NAME>SWS_VUCM_01168</SHORT-NAME>
+                          <TRACE-REFS>
+                            <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_VUCM_00033</TRACE-REF>
+                          </TRACE-REFS>
+                        </TRACE>
+                      </INTRODUCTION>
+                      <ARGUMENTS>
+                        <ARGUMENT-DATA-PROTOTYPE>
+                          <SHORT-NAME>swInfo</SHORT-NAME>
+                          <DESC>
+                            <L-2 L="EN">List of installed SoftwareClusters that are in state kPresent.</L-2>
+                          </DESC>
+                          <TYPE-TREF DEST="STD-CPP-IMPLEMENTATION-DATA-TYPE">/AUTOSAR/UpdateAndConfigurationManagement/ImplementationDataTypes_Blueprint/SwClusterInfoVectorType</TYPE-TREF>
+                          <DIRECTION>OUT</DIRECTION>
+                        </ARGUMENT-DATA-PROTOTYPE>
+                      </ARGUMENTS>
+                      <FIRE-AND-FORGET>false</FIRE-AND-FORGET>
+                      <POSSIBLE-AP-ERROR-REFS>
+                        <POSSIBLE-AP-ERROR-REF DEST="AP-APPLICATION-ERROR">/AUTOSAR/VehicleUpdateAndConfigurationManagement/ApApplicationErrors_Blueprint/kUCMNotAvailableOnTheNetwork</POSSIBLE-AP-ERROR-REF>
+                      </POSSIBLE-AP-ERROR-REFS>
+                    </CLIENT-SERVER-OPERATION>
+                    <CLIENT-SERVER-OPERATION>
+                      <SHORT-NAME>GetSwPackages</SHORT-NAME>
+                      <DESC>
+                        <L-2 L="EN">This method returns the Software Packages that are part of current campaign handled by V-UCM.</L-2>
+                      </DESC>
+                      <INTRODUCTION>
+                        <TRACE>
+                          <SHORT-NAME>SWS_VUCM_01169</SHORT-NAME>
+                          <TRACE-REFS>
+                            <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_VUCM_00033</TRACE-REF>
+                            <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_VUCM_00042</TRACE-REF>
+                          </TRACE-REFS>
+                        </TRACE>
+                      </INTRODUCTION>
+                      <ARGUMENTS>
+                        <ARGUMENT-DATA-PROTOTYPE>
+                          <SHORT-NAME>packages</SHORT-NAME>
+                          <DESC>
+                            <L-2 L="EN">List of Software Packages.</L-2>
+                          </DESC>
+                          <TYPE-TREF DEST="STD-CPP-IMPLEMENTATION-DATA-TYPE">/AUTOSAR/UpdateAndConfigurationManagement/ImplementationDataTypes_Blueprint/SwPackageInfoVectorType</TYPE-TREF>
+                          <DIRECTION>OUT</DIRECTION>
+                        </ARGUMENT-DATA-PROTOTYPE>
+                      </ARGUMENTS>
+                      <FIRE-AND-FORGET>false</FIRE-AND-FORGET>
+                      <POSSIBLE-AP-ERROR-REFS>
+                        <POSSIBLE-AP-ERROR-REF DEST="AP-APPLICATION-ERROR">/AUTOSAR/VehicleUpdateAndConfigurationManagement/ApApplicationErrors_Blueprint/kUCMNotAvailableOnTheNetwork</POSSIBLE-AP-ERROR-REF>
+                      </POSSIBLE-AP-ERROR-REFS>
+                    </CLIENT-SERVER-OPERATION>
+                    <CLIENT-SERVER-OPERATION>
+                      <SHORT-NAME>GetVehicleUCMInfo</SHORT-NAME>
+                      <DESC>
+                        <L-2 L="EN">This method returns Vehicle UCM version and list of UCM Indentifiers and Versions.</L-2>
+                      </DESC>
+                      <INTRODUCTION>
+                        <TRACE>
+                          <SHORT-NAME>SWS_VUCM_01170</SHORT-NAME>
+                          <TRACE-REFS>
+                            <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_VUCM_00033</TRACE-REF>
+                          </TRACE-REFS>
+                        </TRACE>
+                      </INTRODUCTION>
+                      <ARGUMENTS>
+                        <ARGUMENT-DATA-PROTOTYPE>
+                          <SHORT-NAME>vehicleUCMInfo</SHORT-NAME>
+                          <DESC>
+                            <L-2 L="EN">version of available Vehicle UCM and UCM subordinates.</L-2>
+                          </DESC>
+                          <TYPE-TREF DEST="STD-CPP-IMPLEMENTATION-DATA-TYPE">/AUTOSAR/VehicleUpdateAndConfigurationManagement/ImplementationDataTypes_Blueprint/VehicleUCMInfo</TYPE-TREF>
+                          <DIRECTION>OUT</DIRECTION>
+                        </ARGUMENT-DATA-PROTOTYPE>
+                      </ARGUMENTS>
+                      <FIRE-AND-FORGET>false</FIRE-AND-FORGET>
+                    </CLIENT-SERVER-OPERATION>
+                    <CLIENT-SERVER-OPERATION>
+                      <SHORT-NAME>SwPackageInventory</SHORT-NAME>
+                      <DESC>
+                        <L-2 L="EN"></L-2>
+                      </DESC>
+                      <INTRODUCTION>
+                        <TRACE>
+                          <SHORT-NAME>SWS_VUCM_01171</SHORT-NAME>
+                          <TRACE-REFS>
+                            <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_VUCM_00033</TRACE-REF>
+                          </TRACE-REFS>
+                        </TRACE>
+                      </INTRODUCTION>
+                      <ARGUMENTS>
+                        <ARGUMENT-DATA-PROTOTYPE>
+                          <SHORT-NAME>availableSoftwarePackages</SHORT-NAME>
+                          <DESC>
+                            <L-2 L="EN">List of available Software Packages in Backend corresponding to VIN.</L-2>
+                          </DESC>
+                          <TYPE-TREF DEST="STD-CPP-IMPLEMENTATION-DATA-TYPE">/AUTOSAR/VehicleUpdateAndConfigurationManagement/ImplementationDataTypes_Blueprint/SwNameVersionVectorType</TYPE-TREF>
+                          <DIRECTION>IN</DIRECTION>
+                        </ARGUMENT-DATA-PROTOTYPE>
+                        <ARGUMENT-DATA-PROTOTYPE>
+                          <SHORT-NAME>requiredSoftwarePackages</SHORT-NAME>
+                          <DESC>
+                            <L-2 L="EN">List of Software Packages to be sent to V-UCM.</L-2>
+                          </DESC>
+                          <TYPE-TREF DEST="STD-CPP-IMPLEMENTATION-DATA-TYPE">/AUTOSAR/VehicleUpdateAndConfigurationManagement/ImplementationDataTypes_Blueprint/SwNameVersionVectorType</TYPE-TREF>
+                          <DIRECTION>OUT</DIRECTION>
+                        </ARGUMENT-DATA-PROTOTYPE>
+                      </ARGUMENTS>
+                      <FIRE-AND-FORGET>false</FIRE-AND-FORGET>
+                      <POSSIBLE-AP-ERROR-REFS>
+                        <POSSIBLE-AP-ERROR-REF DEST="AP-APPLICATION-ERROR">/AUTOSAR/VehicleUpdateAndConfigurationManagement/ApApplicationErrors_Blueprint/kUCMNotAvailableOnTheNetwork</POSSIBLE-AP-ERROR-REF>
+                      </POSSIBLE-AP-ERROR-REFS>
+                    </CLIENT-SERVER-OPERATION>
+                    <CLIENT-SERVER-OPERATION>
+                      <SHORT-NAME>TransferData</SHORT-NAME>
+                      <DESC>
+                        <L-2 L="EN">Block-wise transfer of a Software or Vehicle Package to V-UCM.</L-2>
+                      </DESC>
+                      <INTRODUCTION>
+                        <TRACE>
+                          <SHORT-NAME>SWS_VUCM_01163</SHORT-NAME>
+                          <TRACE-REFS>
+                            <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_VUCM_00043</TRACE-REF>
+                          </TRACE-REFS>
+                        </TRACE>
+                      </INTRODUCTION>
+                      <ARGUMENTS>
+                        <ARGUMENT-DATA-PROTOTYPE>
+                          <SHORT-NAME>id</SHORT-NAME>
+                          <DESC>
+                            <L-2 L="EN">Transfer ID.</L-2>
+                          </DESC>
+                          <TYPE-TREF DEST="STD-CPP-IMPLEMENTATION-DATA-TYPE">/AUTOSAR/UpdateAndConfigurationManagement/ImplementationDataTypes_Blueprint/TransferIdType</TYPE-TREF>
+                          <DIRECTION>IN</DIRECTION>
+                        </ARGUMENT-DATA-PROTOTYPE>
+                        <ARGUMENT-DATA-PROTOTYPE>
+                          <SHORT-NAME>data</SHORT-NAME>
+                          <DESC>
+                            <L-2 L="EN">Data block of the Software or Vehicle Package.</L-2>
+                          </DESC>
+                          <TYPE-TREF DEST="STD-CPP-IMPLEMENTATION-DATA-TYPE">/AUTOSAR/UpdateAndConfigurationManagement/ImplementationDataTypes_Blueprint/ByteVectorType</TYPE-TREF>
+                          <DIRECTION>IN</DIRECTION>
+                        </ARGUMENT-DATA-PROTOTYPE>
+                        <ARGUMENT-DATA-PROTOTYPE>
+                          <SHORT-NAME>blockCounter</SHORT-NAME>
+                          <DESC>
+                            <L-2 L="EN">Block counter value of the current block.</L-2>
+                          </DESC>
+                          <TYPE-TREF DEST="STD-CPP-IMPLEMENTATION-DATA-TYPE">/AUTOSAR/StdTypes/uint64_t</TYPE-TREF>
+                          <DIRECTION>IN</DIRECTION>
+                        </ARGUMENT-DATA-PROTOTYPE>
+                      </ARGUMENTS>
+                      <FIRE-AND-FORGET>false</FIRE-AND-FORGET>
+                      <POSSIBLE-AP-ERROR-REFS>
+                        <POSSIBLE-AP-ERROR-REF DEST="AP-APPLICATION-ERROR">/AUTOSAR/VehicleUpdateAndConfigurationManagement/ApApplicationErrors_Blueprint/kOperationNotPermitted</POSSIBLE-AP-ERROR-REF>
+                        <POSSIBLE-AP-ERROR-REF DEST="AP-APPLICATION-ERROR">/AUTOSAR/VehicleUpdateAndConfigurationManagement/ApApplicationErrors_Blueprint/kTransferIdInvalid</POSSIBLE-AP-ERROR-REF>
+                        <POSSIBLE-AP-ERROR-REF DEST="AP-APPLICATION-ERROR">/AUTOSAR/VehicleUpdateAndConfigurationManagement/ApApplicationErrors_Blueprint/kBlockIncorrect</POSSIBLE-AP-ERROR-REF>
+                        <POSSIBLE-AP-ERROR-REF DEST="AP-APPLICATION-ERROR">/AUTOSAR/VehicleUpdateAndConfigurationManagement/ApApplicationErrors_Blueprint/kBlockSizeIncorrect</POSSIBLE-AP-ERROR-REF>
+                        <POSSIBLE-AP-ERROR-REF DEST="AP-APPLICATION-ERROR">/AUTOSAR/VehicleUpdateAndConfigurationManagement/ApApplicationErrors_Blueprint/kSizeIncorrect</POSSIBLE-AP-ERROR-REF>
+                        <POSSIBLE-AP-ERROR-REF DEST="AP-APPLICATION-ERROR">/AUTOSAR/VehicleUpdateAndConfigurationManagement/ApApplicationErrors_Blueprint/kMemoryInsufficient</POSSIBLE-AP-ERROR-REF>
+                        <POSSIBLE-AP-ERROR-REF DEST="AP-APPLICATION-ERROR">/AUTOSAR/VehicleUpdateAndConfigurationManagement/ApApplicationErrors_Blueprint/kTransferFailed</POSSIBLE-AP-ERROR-REF>
+                        <POSSIBLE-AP-ERROR-REF DEST="AP-APPLICATION-ERROR">/AUTOSAR/VehicleUpdateAndConfigurationManagement/ApApplicationErrors_Blueprint/kBlockInconsistent</POSSIBLE-AP-ERROR-REF>
+                        <POSSIBLE-AP-ERROR-REF DEST="AP-APPLICATION-ERROR">/AUTOSAR/VehicleUpdateAndConfigurationManagement/ApApplicationErrors_Blueprint/kPackageFormatUnsupported</POSSIBLE-AP-ERROR-REF>
+                        <POSSIBLE-AP-ERROR-REF DEST="AP-APPLICATION-ERROR">/AUTOSAR/VehicleUpdateAndConfigurationManagement/ApApplicationErrors_Blueprint/kAuthenticationFailed</POSSIBLE-AP-ERROR-REF>
+                        <POSSIBLE-AP-ERROR-REF DEST="AP-APPLICATION-ERROR">/AUTOSAR/VehicleUpdateAndConfigurationManagement/ApApplicationErrors_Blueprint/kPackageManifestInvalid</POSSIBLE-AP-ERROR-REF>
+                        <POSSIBLE-AP-ERROR-REF DEST="AP-APPLICATION-ERROR">/AUTOSAR/VehicleUpdateAndConfigurationManagement/ApApplicationErrors_Blueprint/kPackageVersionIncompatible</POSSIBLE-AP-ERROR-REF>
+                        <POSSIBLE-AP-ERROR-REF DEST="AP-APPLICATION-ERROR">/AUTOSAR/VehicleUpdateAndConfigurationManagement/ApApplicationErrors_Blueprint/kPackageInconsistent</POSSIBLE-AP-ERROR-REF>
+                        <POSSIBLE-AP-ERROR-REF DEST="AP-APPLICATION-ERROR">/AUTOSAR/VehicleUpdateAndConfigurationManagement/ApApplicationErrors_Blueprint/kOldVersion</POSSIBLE-AP-ERROR-REF>
+                      </POSSIBLE-AP-ERROR-REFS>
+                    </CLIENT-SERVER-OPERATION>
+                    <CLIENT-SERVER-OPERATION>
+                      <SHORT-NAME>TransferExit</SHORT-NAME>
+                      <DESC>
+                        <L-2 L="EN">Finish the transfer of a Software or Vehicle Package to V-UCM.</L-2>
+                      </DESC>
+                      <INTRODUCTION>
+                        <TRACE>
+                          <SHORT-NAME>SWS_VUCM_01164</SHORT-NAME>
+                          <TRACE-REFS>
+                            <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_VUCM_00043</TRACE-REF>
+                          </TRACE-REFS>
+                        </TRACE>
+                      </INTRODUCTION>
+                      <ARGUMENTS>
+                        <ARGUMENT-DATA-PROTOTYPE>
+                          <SHORT-NAME>id</SHORT-NAME>
+                          <DESC>
+                            <L-2 L="EN">Transfer ID of the currently running request.</L-2>
+                          </DESC>
+                          <TYPE-TREF DEST="STD-CPP-IMPLEMENTATION-DATA-TYPE">/AUTOSAR/UpdateAndConfigurationManagement/ImplementationDataTypes_Blueprint/TransferIdType</TYPE-TREF>
+                          <DIRECTION>IN</DIRECTION>
+                        </ARGUMENT-DATA-PROTOTYPE>
+                      </ARGUMENTS>
+                      <FIRE-AND-FORGET>false</FIRE-AND-FORGET>
+                      <POSSIBLE-AP-ERROR-REFS>
+                        <POSSIBLE-AP-ERROR-REF DEST="AP-APPLICATION-ERROR">/AUTOSAR/VehicleUpdateAndConfigurationManagement/ApApplicationErrors_Blueprint/kOperationNotPermitted</POSSIBLE-AP-ERROR-REF>
+                        <POSSIBLE-AP-ERROR-REF DEST="AP-APPLICATION-ERROR">/AUTOSAR/VehicleUpdateAndConfigurationManagement/ApApplicationErrors_Blueprint/kTransferIdInvalid</POSSIBLE-AP-ERROR-REF>
+                        <POSSIBLE-AP-ERROR-REF DEST="AP-APPLICATION-ERROR">/AUTOSAR/VehicleUpdateAndConfigurationManagement/ApApplicationErrors_Blueprint/kDataInsufficient</POSSIBLE-AP-ERROR-REF>
+                        <POSSIBLE-AP-ERROR-REF DEST="AP-APPLICATION-ERROR">/AUTOSAR/VehicleUpdateAndConfigurationManagement/ApApplicationErrors_Blueprint/kAuthenticationFailed</POSSIBLE-AP-ERROR-REF>
+                        <POSSIBLE-AP-ERROR-REF DEST="AP-APPLICATION-ERROR">/AUTOSAR/VehicleUpdateAndConfigurationManagement/ApApplicationErrors_Blueprint/kPackageFormatUnsupported</POSSIBLE-AP-ERROR-REF>
+                        <POSSIBLE-AP-ERROR-REF DEST="AP-APPLICATION-ERROR">/AUTOSAR/VehicleUpdateAndConfigurationManagement/ApApplicationErrors_Blueprint/kPackageInconsistent</POSSIBLE-AP-ERROR-REF>
+                        <POSSIBLE-AP-ERROR-REF DEST="AP-APPLICATION-ERROR">/AUTOSAR/VehicleUpdateAndConfigurationManagement/ApApplicationErrors_Blueprint/kPackageVersionIncompatible</POSSIBLE-AP-ERROR-REF>
+                        <POSSIBLE-AP-ERROR-REF DEST="AP-APPLICATION-ERROR">/AUTOSAR/VehicleUpdateAndConfigurationManagement/ApApplicationErrors_Blueprint/kPackageManifestInvalid</POSSIBLE-AP-ERROR-REF>
+                        <POSSIBLE-AP-ERROR-REF DEST="AP-APPLICATION-ERROR">/AUTOSAR/VehicleUpdateAndConfigurationManagement/ApApplicationErrors_Blueprint/kDependencyMissing</POSSIBLE-AP-ERROR-REF>
+                        <POSSIBLE-AP-ERROR-REF DEST="AP-APPLICATION-ERROR">/AUTOSAR/VehicleUpdateAndConfigurationManagement/ApApplicationErrors_Blueprint/kOldVersion</POSSIBLE-AP-ERROR-REF>
+                      </POSSIBLE-AP-ERROR-REFS>
+                    </CLIENT-SERVER-OPERATION>
+                    <CLIENT-SERVER-OPERATION>
+                      <SHORT-NAME>TransferStart</SHORT-NAME>
+                      <DESC>
+                        <L-2 L="EN">Start the transfer of a Software Package. The name of the Software Package to be transferred to V-UCM must be provided. V-UCM will generate a Transfer ID for subsequent calls to TransferData, TransferExit, DeleteTransfer. Size of Software Package to be used to transfer to UCM subordinate is available in the Vehicle Package and its contained Software Package Manifests.</L-2>
+                      </DESC>
+                      <INTRODUCTION>
+                        <TRACE>
+                          <SHORT-NAME>SWS_VUCM_01165</SHORT-NAME>
+                          <TRACE-REFS>
+                            <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_VUCM_00043</TRACE-REF>
+                          </TRACE-REFS>
+                        </TRACE>
+                      </INTRODUCTION>
+                      <ARGUMENTS>
+                        <ARGUMENT-DATA-PROTOTYPE>
+                          <SHORT-NAME>softwarePackageName</SHORT-NAME>
+                          <DESC>
+                            <L-2 L="EN">Software Package Short Name of the Software Package to be transferred.</L-2>
+                          </DESC>
+                          <TYPE-TREF DEST="STD-CPP-IMPLEMENTATION-DATA-TYPE">/AUTOSAR/UpdateAndConfigurationManagement/ImplementationDataTypes_Blueprint/SwPackageNameType</TYPE-TREF>
+                          <DIRECTION>IN</DIRECTION>
+                        </ARGUMENT-DATA-PROTOTYPE>
+                        <ARGUMENT-DATA-PROTOTYPE>
+                          <SHORT-NAME>id</SHORT-NAME>
+                          <DESC>
+                            <L-2 L="EN">Return TransferId.</L-2>
+                          </DESC>
+                          <TYPE-TREF DEST="STD-CPP-IMPLEMENTATION-DATA-TYPE">/AUTOSAR/UpdateAndConfigurationManagement/ImplementationDataTypes_Blueprint/TransferIdType</TYPE-TREF>
+                          <DIRECTION>OUT</DIRECTION>
+                        </ARGUMENT-DATA-PROTOTYPE>
+                        <ARGUMENT-DATA-PROTOTYPE>
+                          <SHORT-NAME>blockSize</SHORT-NAME>
+                          <DESC>
+                            <L-2 L="EN">Size of the blocks to be received with TransferData method.</L-2>
+                          </DESC>
+                          <TYPE-TREF DEST="STD-CPP-IMPLEMENTATION-DATA-TYPE">/AUTOSAR/StdTypes/uint32_t</TYPE-TREF>
+                          <DIRECTION>OUT</DIRECTION>
+                        </ARGUMENT-DATA-PROTOTYPE>
+                      </ARGUMENTS>
+                      <FIRE-AND-FORGET>false</FIRE-AND-FORGET>
+                      <POSSIBLE-AP-ERROR-REFS>
+                        <POSSIBLE-AP-ERROR-REF DEST="AP-APPLICATION-ERROR">/AUTOSAR/VehicleUpdateAndConfigurationManagement/ApApplicationErrors_Blueprint/kPackageUnexpected</POSSIBLE-AP-ERROR-REF>
+                        <POSSIBLE-AP-ERROR-REF DEST="AP-APPLICATION-ERROR">/AUTOSAR/VehicleUpdateAndConfigurationManagement/ApApplicationErrors_Blueprint/kMemoryInsufficient</POSSIBLE-AP-ERROR-REF>
+                      </POSSIBLE-AP-ERROR-REFS>
+                    </CLIENT-SERVER-OPERATION>
+                    <CLIENT-SERVER-OPERATION>
+                      <SHORT-NAME>TransferVehiclePackage</SHORT-NAME>
+                      <DESC>
+                        <L-2 L="EN">Start the transfer of a Vehicle Package. The size of the Vehicle Package to be transferred to V-UCM must be provided. V-UCM will generate a Transfer ID for subsequent calls to TransferData, TransferExit, ProcessSwPackage, DeleteTransfer. This call starts a new campaign.</L-2>
+                      </DESC>
+                      <INTRODUCTION>
+                        <TRACE>
+                          <SHORT-NAME>SWS_VUCM_01166</SHORT-NAME>
+                          <TRACE-REFS>
+                            <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_VUCM_00043</TRACE-REF>
+                          </TRACE-REFS>
+                        </TRACE>
+                      </INTRODUCTION>
+                      <ARGUMENTS>
+                        <ARGUMENT-DATA-PROTOTYPE>
+                          <SHORT-NAME>size</SHORT-NAME>
+                          <DESC>
+                            <L-2 L="EN">Size (in bytes) of the Vehicle Package to be transferred.</L-2>
+                          </DESC>
+                          <TYPE-TREF DEST="STD-CPP-IMPLEMENTATION-DATA-TYPE">/AUTOSAR/StdTypes/uint64_t</TYPE-TREF>
+                          <DIRECTION>IN</DIRECTION>
+                        </ARGUMENT-DATA-PROTOTYPE>
+                        <ARGUMENT-DATA-PROTOTYPE>
+                          <SHORT-NAME>id</SHORT-NAME>
+                          <DESC>
+                            <L-2 L="EN">Return TransferId.</L-2>
+                          </DESC>
+                          <TYPE-TREF DEST="STD-CPP-IMPLEMENTATION-DATA-TYPE">/AUTOSAR/UpdateAndConfigurationManagement/ImplementationDataTypes_Blueprint/TransferIdType</TYPE-TREF>
+                          <DIRECTION>OUT</DIRECTION>
+                        </ARGUMENT-DATA-PROTOTYPE>
+                        <ARGUMENT-DATA-PROTOTYPE>
+                          <SHORT-NAME>blockSize</SHORT-NAME>
+                          <DESC>
+                            <L-2 L="EN">Size of the blocks to be received with TransferData method.</L-2>
+                          </DESC>
+                          <TYPE-TREF DEST="STD-CPP-IMPLEMENTATION-DATA-TYPE">/AUTOSAR/StdTypes/uint32_t</TYPE-TREF>
+                          <DIRECTION>OUT</DIRECTION>
+                        </ARGUMENT-DATA-PROTOTYPE>
+                      </ARGUMENTS>
+                      <FIRE-AND-FORGET>false</FIRE-AND-FORGET>
+                      <POSSIBLE-AP-ERROR-REFS>
+                        <POSSIBLE-AP-ERROR-REF DEST="AP-APPLICATION-ERROR">/AUTOSAR/VehicleUpdateAndConfigurationManagement/ApApplicationErrors_Blueprint/kBusyWithCampaign</POSSIBLE-AP-ERROR-REF>
+                        <POSSIBLE-AP-ERROR-REF DEST="AP-APPLICATION-ERROR">/AUTOSAR/VehicleUpdateAndConfigurationManagement/ApApplicationErrors_Blueprint/kNewCampaignDisabled</POSSIBLE-AP-ERROR-REF>
+                        <POSSIBLE-AP-ERROR-REF DEST="AP-APPLICATION-ERROR">/AUTOSAR/VehicleUpdateAndConfigurationManagement/ApApplicationErrors_Blueprint/kMemoryInsufficient</POSSIBLE-AP-ERROR-REF>
+                      </POSSIBLE-AP-ERROR-REFS>
+                    </CLIENT-SERVER-OPERATION>
+                  </METHODS>
+                </SERVICE-INTERFACE>
+                <SERVICE-INTERFACE>
+                  <SHORT-NAME>VehicleStateManagerInterface</SHORT-NAME>
+                  <INTRODUCTION>
+                    <TRACE>
+                      <SHORT-NAME>SWS_VUCM_00183</SHORT-NAME>
+                      <TRACE-REFS>
+                        <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_VUCM_00035</TRACE-REF>
+                        <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_VUCM_00037</TRACE-REF>
+                      </TRACE-REFS>
+                    </TRACE>
+                  </INTRODUCTION>
+                  <IS-SERVICE>true</IS-SERVICE>
+                  <NAMESPACES>
+                    <SYMBOL-PROPS>
+                      <SHORT-NAME>ara</SHORT-NAME>
+                      <SYMBOL>ara</SYMBOL>
+                    </SYMBOL-PROPS>
+                    <SYMBOL-PROPS>
+                      <SHORT-NAME>vucm</SHORT-NAME>
+                      <SYMBOL>vucm</SYMBOL>
+                    </SYMBOL-PROPS>
+                  </NAMESPACES>
+                  <MAJOR-VERSION>1</MAJOR-VERSION>
+                  <MINOR-VERSION>0</MINOR-VERSION>
+                  <FIELDS>
+                    <FIELD>
+                      <SHORT-NAME>CampaignState</SHORT-NAME>
+                      <DESC>
+                        <L-2 L="EN">The current status of Campaign.</L-2>
+                      </DESC>
+                      <INTRODUCTION>
+                        <TRACE>
+                          <SHORT-NAME>SWS_VUCM_01172</SHORT-NAME>
+                          <TRACE-REFS>
+                            <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_VUCM_00035</TRACE-REF>
+                            <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_VUCM_00036</TRACE-REF>
+                            <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_VUCM_00042</TRACE-REF>
+                            <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_VUCM_00043</TRACE-REF>
+                          </TRACE-REFS>
+                        </TRACE>
+                      </INTRODUCTION>
+                      <TYPE-TREF DEST="STD-CPP-IMPLEMENTATION-DATA-TYPE">/AUTOSAR/VehicleUpdateAndConfigurationManagement/ImplementationDataTypes_Blueprint/CampaignStateType</TYPE-TREF>
+                      <HAS-GETTER>true</HAS-GETTER>
+                      <HAS-NOTIFIER>true</HAS-NOTIFIER>
+                      <HAS-SETTER>false</HAS-SETTER>
+                    </FIELD>
+                    <FIELD>
+                      <SHORT-NAME>VehicleConditionCollection</SHORT-NAME>
+                      <DESC>
+                        <L-2 L="EN">A set of safety conditions, for which values are available in the Vehicle Package, to be computed by the Vehicle State Manager Adaptive Application, along with its corresponding computed state.</L-2>
+                      </DESC>
+                      <INTRODUCTION>
+                        <TRACE>
+                          <SHORT-NAME>SWS_VUCM_01173</SHORT-NAME>
+                          <TRACE-REFS>
+                            <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_VUCM_00038</TRACE-REF>
+                            <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_VUCM_00043</TRACE-REF>
+                          </TRACE-REFS>
+                        </TRACE>
+                      </INTRODUCTION>
+                      <TYPE-TREF DEST="STD-CPP-IMPLEMENTATION-DATA-TYPE">/AUTOSAR/VehicleUpdateAndConfigurationManagement/ImplementationDataTypes_Blueprint/VehicleConditionCollectionType</TYPE-TREF>
+                      <HAS-GETTER>true</HAS-GETTER>
+                      <HAS-NOTIFIER>true</HAS-NOTIFIER>
+                      <HAS-SETTER>false</HAS-SETTER>
+                    </FIELD>
+                  </FIELDS>
+                  <METHODS>
+                    <CLIENT-SERVER-OPERATION>
+                      <SHORT-NAME>PublishSafetyState</SHORT-NAME>
+                      <DESC>
+                        <L-2 L="EN">Method called by Vehicle State Manager Adaptive Application when safety state is changed</L-2>
+                      </DESC>
+                      <INTRODUCTION>
+                        <TRACE>
+                          <SHORT-NAME>SWS_VUCM_01174</SHORT-NAME>
+                          <TRACE-REFS>
+                            <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_VUCM_00037</TRACE-REF>
+                            <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_VUCM_00043</TRACE-REF>
+                          </TRACE-REFS>
+                        </TRACE>
+                      </INTRODUCTION>
+                      <ARGUMENTS>
+                        <ARGUMENT-DATA-PROTOTYPE>
+                          <SHORT-NAME>safetyStates</SHORT-NAME>
+                          <DESC>
+                            <L-2 L="EN">Safety conditions computed by the Vehicle State Manager Adaptive Application.</L-2>
+                          </DESC>
+                          <TYPE-TREF DEST="STD-CPP-IMPLEMENTATION-DATA-TYPE">/AUTOSAR/VehicleUpdateAndConfigurationManagement/ImplementationDataTypes_Blueprint/VehicleConditionCollectionType</TYPE-TREF>
+                          <DIRECTION>IN</DIRECTION>
+                        </ARGUMENT-DATA-PROTOTYPE>
+                      </ARGUMENTS>
+                      <FIRE-AND-FORGET>false</FIRE-AND-FORGET>
+                    </CLIENT-SERVER-OPERATION>
+                    <CLIENT-SERVER-OPERATION>
+                      <SHORT-NAME>VehicleCheck</SHORT-NAME>
+                      <DESC>
+                        <L-2 L="EN">Method for Vehicle State Manager to inform V-UCM of vehicle check resolution</L-2>
+                      </DESC>
+                      <INTRODUCTION>
+                        <TRACE>
+                          <SHORT-NAME>SWS_VUCM_01179</SHORT-NAME>
+                          <TRACE-REFS>
+                            <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_VUCM_00037</TRACE-REF>
+                          </TRACE-REFS>
+                        </TRACE>
+                      </INTRODUCTION>
+                      <ARGUMENTS>
+                        <ARGUMENT-DATA-PROTOTYPE>
+                          <SHORT-NAME>vehicleCheckResolution</SHORT-NAME>
+                          <DESC>
+                            <L-2 L="EN">Vehicle check resolution. True if check succeeded.</L-2>
+                          </DESC>
+                          <TYPE-TREF DEST="STD-CPP-IMPLEMENTATION-DATA-TYPE">/AUTOSAR/StdTypes/bool</TYPE-TREF>
+                          <DIRECTION>IN</DIRECTION>
+                        </ARGUMENT-DATA-PROTOTYPE>
+                      </ARGUMENTS>
+                      <FIRE-AND-FORGET>false</FIRE-AND-FORGET>
+                    </CLIENT-SERVER-OPERATION>
+                  </METHODS>
+                </SERVICE-INTERFACE>
+              </ELEMENTS>
+            </AR-PACKAGE>
+          </AR-PACKAGES>
+        </AR-PACKAGE>
+      </AR-PACKAGES>
+    </AR-PACKAGE>
+  </AR-PACKAGES>
+</AUTOSAR>

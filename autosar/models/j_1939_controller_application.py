@@ -50,7 +50,10 @@ class J1939ControllerApplication:
         Values). These are not intended as documentation but are mere
         design notes.
     :ivar variation_point: This element was generated/modified due to an
-        atpVariation stereotype.
+        atpVariation stereotype. Applicable for: ARPackage.element Not
+        Applicable for:
+        DiagnosticMasterToSlaveEventMappingSet.masterToSlaveEventMapping
+        Not Applicable for: FlexrayArTpChannel.pduPool
     :ivar function_id: This attribute represents the numerical function
         id of the J1939 controller application.
     :ivar sw_component_prototype_iref: This represents the

@@ -8,6 +8,9 @@ from .admin_data import (
     DocumentationBlock,
 )
 from .category_string import CategoryString
+from .crypto_elliptic_curve_props_subtypes_enum import (
+    CryptoEllipticCurvePropsSubtypesEnum,
+)
 from .crypto_service_certificate_subtypes_enum import (
     CryptoServiceCertificateSubtypesEnum,
 )
@@ -15,12 +18,17 @@ from .crypto_service_key_subtypes_enum import CryptoServiceKeySubtypesEnum
 from .crypto_service_primitive_subtypes_enum import (
     CryptoServicePrimitiveSubtypesEnum,
 )
+from .crypto_signature_scheme_subtypes_enum import (
+    CryptoSignatureSchemeSubtypesEnum,
+)
 from .identifier import Identifier
 from .multi_language_overview_paragraph import MultiLanguageOverviewParagraph
 from .multilanguage_long_name import MultilanguageLongName
 from .positive_integer import PositiveInteger
 from .ref import Ref
 from .short_name_fragment import ShortNameFragment
+from .string import String
+from .tls_crypto_cipher_suite_props import TlsCryptoCipherSuiteProps
 from .tls_psk_identity import TlsPskIdentity
 from .tls_version_enum import TlsVersionEnum
 
@@ -59,25 +67,42 @@ class TlsCryptoCipherSuite:
         defining a model element (e.g. the ECU Configuration Parameter
         Values). These are not intended as documentation but are mere
         design notes.
+    :ivar authentication_key_ref: This reference identifies the private
+        key or pre-shared key used for authentication.
     :ivar authentication_ref: This reference identifies the crypto
         service primitive for the generation and verification of MACs.
     :ivar certificate_ref: This reference identifies the applicable
-        certificate.
+        local certificate.
+    :ivar cipher_suite_id: Identification of the CipherSuite according
+        to the IANA assignments list.
+    :ivar cipher_suite_short_label: Name of the CipherSuite according to
+        the IANA assignments list.
+    :ivar elliptic_curve_refs: This references point to the properties
+        of elliptic curves.
     :ivar encryption_ref: This reference identifies the crypto service
         primitive for the execution of encryption.
+    :ivar key_exchange_authentication_refs: This reference identifies
+        the crypto service primitives for the generation and
+        verification of signatures during the key exchange algorithm.
     :ivar key_exchange_refs: This reference identifies the individual
         (i.e. per cipher suite) crypto service primitive for the
         execution of key exchange during the handshake phase.
     :ivar pre_shared_key_ref: This reference identifies the applicable
-        cryptograhic key if the handshake is based on the existence of a
-        pre-shared key (PSK)
+        cryptographic key if the handshake is based on the existence of
+        a pre-shared key (PSK)
     :ivar priority: This attribute identifies the priority of the cipher
         suite. Range: 1..65535. Lower values represent higher
         priorities.
+    :ivar props: The aggregated TlsCryptoCipherSuiteProps provide
+        details for the TLS Cipher Suite.
     :ivar psk_identity: Pre-shared key identity shared during the
         handshake among the communication parties, to establish a TLS
         connection if the handshake is based on the existence of a pre-
         shared key.
+    :ivar remote_certificate_ref: This reference identifies the
+        applicable remote certificate.
+    :ivar signature_scheme_refs: This reference points to the properties
+        of a TLS Signature Scheme.
     :ivar version: This attribute supports the definition of the
         applicable version of TLS.
     :ivar s: Checksum calculated by the user's tool environment for an
@@ -177,6 +202,16 @@ class TlsCryptoCipherSuite:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
+    authentication_key_ref: (
+        TlsCryptoCipherSuite.AuthenticationKeyRef | None
+    ) = field(
+        default=None,
+        metadata={
+            "name": "AUTHENTICATION-KEY-REF",
+            "type": "Element",
+            "namespace": "http://autosar.org/schema/r4.0",
+        },
+    )
     authentication_ref: TlsCryptoCipherSuite.AuthenticationRef | None = field(
         default=None,
         metadata={
@@ -193,10 +228,44 @@ class TlsCryptoCipherSuite:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
+    cipher_suite_id: PositiveInteger | None = field(
+        default=None,
+        metadata={
+            "name": "CIPHER-SUITE-ID",
+            "type": "Element",
+            "namespace": "http://autosar.org/schema/r4.0",
+        },
+    )
+    cipher_suite_short_label: String | None = field(
+        default=None,
+        metadata={
+            "name": "CIPHER-SUITE-SHORT-LABEL",
+            "type": "Element",
+            "namespace": "http://autosar.org/schema/r4.0",
+        },
+    )
+    elliptic_curve_refs: TlsCryptoCipherSuite.EllipticCurveRefs | None = field(
+        default=None,
+        metadata={
+            "name": "ELLIPTIC-CURVE-REFS",
+            "type": "Element",
+            "namespace": "http://autosar.org/schema/r4.0",
+        },
+    )
     encryption_ref: TlsCryptoCipherSuite.EncryptionRef | None = field(
         default=None,
         metadata={
             "name": "ENCRYPTION-REF",
+            "type": "Element",
+            "namespace": "http://autosar.org/schema/r4.0",
+        },
+    )
+    key_exchange_authentication_refs: (
+        TlsCryptoCipherSuite.KeyExchangeAuthenticationRefs | None
+    ) = field(
+        default=None,
+        metadata={
+            "name": "KEY-EXCHANGE-AUTHENTICATION-REFS",
             "type": "Element",
             "namespace": "http://autosar.org/schema/r4.0",
         },
@@ -225,6 +294,14 @@ class TlsCryptoCipherSuite:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
+    props: TlsCryptoCipherSuiteProps | None = field(
+        default=None,
+        metadata={
+            "name": "PROPS",
+            "type": "Element",
+            "namespace": "http://autosar.org/schema/r4.0",
+        },
+    )
     psk_identity: TlsPskIdentity | None = field(
         default=None,
         metadata={
@@ -232,6 +309,26 @@ class TlsCryptoCipherSuite:
             "type": "Element",
             "namespace": "http://autosar.org/schema/r4.0",
         },
+    )
+    remote_certificate_ref: (
+        TlsCryptoCipherSuite.RemoteCertificateRef | None
+    ) = field(
+        default=None,
+        metadata={
+            "name": "REMOTE-CERTIFICATE-REF",
+            "type": "Element",
+            "namespace": "http://autosar.org/schema/r4.0",
+        },
+    )
+    signature_scheme_refs: TlsCryptoCipherSuite.SignatureSchemeRefs | None = (
+        field(
+            default=None,
+            metadata={
+                "name": "SIGNATURE-SCHEME-REFS",
+                "type": "Element",
+                "namespace": "http://autosar.org/schema/r4.0",
+            },
+        )
     )
     version: TlsVersionEnum | None = field(
         default=None,
@@ -287,6 +384,15 @@ class TlsCryptoCipherSuite:
         )
 
     @dataclass(kw_only=True)
+    class AuthenticationKeyRef(Ref):
+        dest: CryptoServiceKeySubtypesEnum = field(
+            metadata={
+                "name": "DEST",
+                "type": "Attribute",
+            }
+        )
+
+    @dataclass(kw_only=True)
     class AuthenticationRef(Ref):
         dest: CryptoServicePrimitiveSubtypesEnum = field(
             metadata={
@@ -305,6 +411,28 @@ class TlsCryptoCipherSuite:
         )
 
     @dataclass(kw_only=True)
+    class EllipticCurveRefs:
+        elliptic_curve_ref: list[
+            TlsCryptoCipherSuite.EllipticCurveRefs.EllipticCurveRef
+        ] = field(
+            default_factory=list,
+            metadata={
+                "name": "ELLIPTIC-CURVE-REF",
+                "type": "Element",
+                "namespace": "http://autosar.org/schema/r4.0",
+            },
+        )
+
+        @dataclass(kw_only=True)
+        class EllipticCurveRef(Ref):
+            dest: CryptoEllipticCurvePropsSubtypesEnum = field(
+                metadata={
+                    "name": "DEST",
+                    "type": "Attribute",
+                }
+            )
+
+    @dataclass(kw_only=True)
     class EncryptionRef(Ref):
         dest: CryptoServicePrimitiveSubtypesEnum = field(
             metadata={
@@ -312,6 +440,28 @@ class TlsCryptoCipherSuite:
                 "type": "Attribute",
             }
         )
+
+    @dataclass(kw_only=True)
+    class KeyExchangeAuthenticationRefs:
+        key_exchange_authentication_ref: list[
+            TlsCryptoCipherSuite.KeyExchangeAuthenticationRefs.KeyExchangeAuthenticationRef
+        ] = field(
+            default_factory=list,
+            metadata={
+                "name": "KEY-EXCHANGE-AUTHENTICATION-REF",
+                "type": "Element",
+                "namespace": "http://autosar.org/schema/r4.0",
+            },
+        )
+
+        @dataclass(kw_only=True)
+        class KeyExchangeAuthenticationRef(Ref):
+            dest: CryptoServicePrimitiveSubtypesEnum = field(
+                metadata={
+                    "name": "DEST",
+                    "type": "Attribute",
+                }
+            )
 
     @dataclass(kw_only=True)
     class KeyExchangeRefs:
@@ -343,3 +493,34 @@ class TlsCryptoCipherSuite:
                 "type": "Attribute",
             }
         )
+
+    @dataclass(kw_only=True)
+    class RemoteCertificateRef(Ref):
+        dest: CryptoServiceCertificateSubtypesEnum = field(
+            metadata={
+                "name": "DEST",
+                "type": "Attribute",
+            }
+        )
+
+    @dataclass(kw_only=True)
+    class SignatureSchemeRefs:
+        signature_scheme_ref: list[
+            TlsCryptoCipherSuite.SignatureSchemeRefs.SignatureSchemeRef
+        ] = field(
+            default_factory=list,
+            metadata={
+                "name": "SIGNATURE-SCHEME-REF",
+                "type": "Element",
+                "namespace": "http://autosar.org/schema/r4.0",
+            },
+        )
+
+        @dataclass(kw_only=True)
+        class SignatureSchemeRef(Ref):
+            dest: CryptoSignatureSchemeSubtypesEnum = field(
+                metadata={
+                    "name": "DEST",
+                    "type": "Attribute",
+                }
+            )

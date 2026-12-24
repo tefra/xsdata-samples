@@ -15,6 +15,7 @@ from .category_string import CategoryString
 from .communication_connector_subtypes_enum import (
     CommunicationConnectorSubtypesEnum,
 )
+from .dds_secure_com_props_subtypes_enum import DdsSecureComPropsSubtypesEnum
 from .identifier import Identifier
 from .multi_language_overview_paragraph import MultiLanguageOverviewParagraph
 from .multilanguage_long_name import MultilanguageLongName
@@ -60,23 +61,28 @@ class DdsServiceInstanceToMachineMapping:
         Values). These are not intended as documentation but are mere
         design notes.
     :ivar variation_point: This element was generated/modified due to an
-        atpVariation stereotype.
+        atpVariation stereotype. Applicable for: ARPackage.element Not
+        Applicable for:
+        DiagnosticMasterToSlaveEventMappingSet.masterToSlaveEventMapping
+        Not Applicable for: FlexrayArTpChannel.pduPool
     :ivar communication_connector_ref: Reference to the Machine to which
         the ServiceInstance is mapped.
     :ivar sec_oc_com_props_for_multicast_refs: Reference to
         communication security configuration settings that are valid for
         the udp multicast endpoint (Port + Multicast IP Address) defined
         by the ServiceInstanceToMachineMapping.
-    :ivar secure_com_props_for_tcp_refs: Reference to communication
+    :ivar secure_com_props_for_tcp_ref: Reference to communication
         security configuration settings that are valid for the tcp
         unicast endpoint (Tcp Port + Unicast IP Address) defined by the
         ServiceInstanceToMachineMapping.
-    :ivar secure_com_props_for_udp_refs: Reference to communication
+    :ivar secure_com_props_for_udp_ref: Reference to communication
         security configuration settings that are valid for the udp
         unicast endpoint (Udp Port + Unicast IP Address) defined by the
         ServiceInstanceToMachineMapping.
     :ivar service_instance_refs: Reference to a ServiceInstance that is
         mapped to the Machine.
+    :ivar secure_com_props_for_dds_ref: Reference to SecureComProps
+        applicable to the service instance.
     :ivar s: Checksum calculated by the user's tool environment for an
         ArObject. May be used in an own tool environment to determine if
         an ArObject has changed. The checksum has no semantic meaning
@@ -202,22 +208,22 @@ class DdsServiceInstanceToMachineMapping:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    secure_com_props_for_tcp_refs: (
-        DdsServiceInstanceToMachineMapping.SecureComPropsForTcpRefs | None
+    secure_com_props_for_tcp_ref: (
+        DdsServiceInstanceToMachineMapping.SecureComPropsForTcpRef | None
     ) = field(
         default=None,
         metadata={
-            "name": "SECURE-COM-PROPS-FOR-TCP-REFS",
+            "name": "SECURE-COM-PROPS-FOR-TCP-REF",
             "type": "Element",
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    secure_com_props_for_udp_refs: (
-        DdsServiceInstanceToMachineMapping.SecureComPropsForUdpRefs | None
+    secure_com_props_for_udp_ref: (
+        DdsServiceInstanceToMachineMapping.SecureComPropsForUdpRef | None
     ) = field(
         default=None,
         metadata={
-            "name": "SECURE-COM-PROPS-FOR-UDP-REFS",
+            "name": "SECURE-COM-PROPS-FOR-UDP-REF",
             "type": "Element",
             "namespace": "http://autosar.org/schema/r4.0",
         },
@@ -228,6 +234,16 @@ class DdsServiceInstanceToMachineMapping:
         default=None,
         metadata={
             "name": "SERVICE-INSTANCE-REFS",
+            "type": "Element",
+            "namespace": "http://autosar.org/schema/r4.0",
+        },
+    )
+    secure_com_props_for_dds_ref: (
+        DdsServiceInstanceToMachineMapping.SecureComPropsForDdsRef | None
+    ) = field(
+        default=None,
+        metadata={
+            "name": "SECURE-COM-PROPS-FOR-DDS-REF",
             "type": "Element",
             "namespace": "http://autosar.org/schema/r4.0",
         },
@@ -309,48 +325,22 @@ class DdsServiceInstanceToMachineMapping:
             )
 
     @dataclass(kw_only=True)
-    class SecureComPropsForTcpRefs:
-        secure_com_props_for_tcp_ref: list[
-            DdsServiceInstanceToMachineMapping.SecureComPropsForTcpRefs.SecureComPropsForTcpRef
-        ] = field(
-            default_factory=list,
+    class SecureComPropsForTcpRef(Ref):
+        dest: SecureComPropsSubtypesEnum = field(
             metadata={
-                "name": "SECURE-COM-PROPS-FOR-TCP-REF",
-                "type": "Element",
-                "namespace": "http://autosar.org/schema/r4.0",
-            },
+                "name": "DEST",
+                "type": "Attribute",
+            }
         )
-
-        @dataclass(kw_only=True)
-        class SecureComPropsForTcpRef(Ref):
-            dest: SecureComPropsSubtypesEnum = field(
-                metadata={
-                    "name": "DEST",
-                    "type": "Attribute",
-                }
-            )
 
     @dataclass(kw_only=True)
-    class SecureComPropsForUdpRefs:
-        secure_com_props_for_udp_ref: list[
-            DdsServiceInstanceToMachineMapping.SecureComPropsForUdpRefs.SecureComPropsForUdpRef
-        ] = field(
-            default_factory=list,
+    class SecureComPropsForUdpRef(Ref):
+        dest: SecureComPropsSubtypesEnum = field(
             metadata={
-                "name": "SECURE-COM-PROPS-FOR-UDP-REF",
-                "type": "Element",
-                "namespace": "http://autosar.org/schema/r4.0",
-            },
+                "name": "DEST",
+                "type": "Attribute",
+            }
         )
-
-        @dataclass(kw_only=True)
-        class SecureComPropsForUdpRef(Ref):
-            dest: SecureComPropsSubtypesEnum = field(
-                metadata={
-                    "name": "DEST",
-                    "type": "Attribute",
-                }
-            )
 
     @dataclass(kw_only=True)
     class ServiceInstanceRefs:
@@ -373,3 +363,12 @@ class DdsServiceInstanceToMachineMapping:
                     "type": "Attribute",
                 }
             )
+
+    @dataclass(kw_only=True)
+    class SecureComPropsForDdsRef(Ref):
+        dest: DdsSecureComPropsSubtypesEnum = field(
+            metadata={
+                "name": "DEST",
+                "type": "Attribute",
+            }
+        )

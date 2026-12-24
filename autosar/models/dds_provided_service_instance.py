@@ -11,6 +11,12 @@ from .admin_data import (
 from .category_string import CategoryString
 from .dds_event_qos_props import DdsEventQosProps
 from .dds_field_qos_props import DdsFieldQosProps
+from .dds_service_instance_discovery_type_enum import (
+    DdsServiceInstanceDiscoveryTypeEnum,
+)
+from .dds_service_instance_resource_identifier_type_enum import (
+    DdsServiceInstanceResourceIdentifierTypeEnum,
+)
 from .end_2_end_event_protection_props import End2EndEventProtectionProps
 from .end_2_end_method_protection_props import End2EndMethodProtectionProps
 from .identifier import Identifier
@@ -64,7 +70,10 @@ class DdsProvidedServiceInstance:
         Values). These are not intended as documentation but are mere
         design notes.
     :ivar variation_point: This element was generated/modified due to an
-        atpVariation stereotype.
+        atpVariation stereotype. Applicable for: ARPackage.element Not
+        Applicable for:
+        DiagnosticMasterToSlaveEventMappingSet.masterToSlaveEventMapping
+        Not Applicable for: FlexrayArTpChannel.pduPool
     :ivar e_2_e_event_protection_propss: This aggregation allows to
         protect an event or a field notifier that is defined inside of
         the ServiceInterface that is referenced by the ServiceInstance
@@ -83,10 +92,13 @@ class DdsProvidedServiceInstance:
         the service instance.
     :ivar domain_id: This attribute identifies the DDS Domain the
         Service Instance shall join.
+    :ivar discovery_type: Discovery protocol.
     :ivar event_qos_propss: List of configuration properties for the
         Events that are provided by the Service Instance.
     :ivar field_notifier_qos_propss: List of configuration properties
         for Field notifiers that are provided by the Service Instance.
+    :ivar resource_identifier_type: Type of resource identification
+        scheme.
     :ivar service_instance_id: Identification number that is used by DDS
         to identify DomainParticipants associated with an instance of
         the service.
@@ -251,6 +263,14 @@ class DdsProvidedServiceInstance:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
+    discovery_type: DdsServiceInstanceDiscoveryTypeEnum | None = field(
+        default=None,
+        metadata={
+            "name": "DISCOVERY-TYPE",
+            "type": "Element",
+            "namespace": "http://autosar.org/schema/r4.0",
+        },
+    )
     event_qos_propss: DdsProvidedServiceInstance.EventQosPropss | None = field(
         default=None,
         metadata={
@@ -265,6 +285,16 @@ class DdsProvidedServiceInstance:
         default=None,
         metadata={
             "name": "FIELD-NOTIFIER-QOS-PROPSS",
+            "type": "Element",
+            "namespace": "http://autosar.org/schema/r4.0",
+        },
+    )
+    resource_identifier_type: (
+        DdsServiceInstanceResourceIdentifierTypeEnum | None
+    ) = field(
+        default=None,
+        metadata={
+            "name": "RESOURCE-IDENTIFIER-TYPE",
             "type": "Element",
             "namespace": "http://autosar.org/schema/r4.0",
         },

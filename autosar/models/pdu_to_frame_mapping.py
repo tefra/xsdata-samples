@@ -90,7 +90,7 @@ class PduToFrameMapping:
         0 (least significant bit). The most significant bit in byte 0 is
         bit 7.
     :ivar variation_point: This element was generated/modified due to an
-        atpVariation stereotype.
+        atpVariation stereotype. Applicable for: Frame.pduToFrameMapping
     :ivar s: Checksum calculated by the user's tool environment for an
         ArObject. May be used in an own tool environment to determine if
         an ArObject has changed. The checksum has no semantic meaning

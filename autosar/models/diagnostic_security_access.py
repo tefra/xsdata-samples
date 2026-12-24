@@ -24,6 +24,7 @@ from .multilanguage_long_name import MultilanguageLongName
 from .positive_integer import PositiveInteger
 from .ref import Ref
 from .short_name_fragment import ShortNameFragment
+from .time_value import TimeValue
 
 __NAMESPACE__ = "http://autosar.org/schema/r4.0"
 
@@ -60,7 +61,10 @@ class DiagnosticSecurityAccess:
         Values). These are not intended as documentation but are mere
         design notes.
     :ivar variation_point: This element was generated/modified due to an
-        atpVariation stereotype.
+        atpVariation stereotype. Applicable for: ARPackage.element Not
+        Applicable for:
+        DiagnosticMasterToSlaveEventMappingSet.masterToSlaveEventMapping
+        Not Applicable for: FlexrayArTpChannel.pduPool
     :ivar access_permission_ref: This represents the collection of
         DiagnosticAccessPermissions that allow for the execution of the
         referencing DiagnosticServiceInstance..
@@ -71,6 +75,9 @@ class DiagnosticSecurityAccess:
         concrete class. Thereby, the reference represents the ability to
         access shared attributes among all DiagnosticSecurityAccess in
         the given context.
+    :ivar security_delay_time_on_boot: Start delay timer on power on in
+        seconds. This delay indicates the time after ECU boot power-on
+        where no security access request is accepted.
     :ivar security_level_ref: This reference identifies the applicable
         security level for the security access.
     :ivar s: Checksum calculated by the user's tool environment for an
@@ -202,6 +209,14 @@ class DiagnosticSecurityAccess:
         default=None,
         metadata={
             "name": "SECURITY-ACCESS-CLASS-REF",
+            "type": "Element",
+            "namespace": "http://autosar.org/schema/r4.0",
+        },
+    )
+    security_delay_time_on_boot: TimeValue | None = field(
+        default=None,
+        metadata={
+            "name": "SECURITY-DELAY-TIME-ON-BOOT",
             "type": "Element",
             "namespace": "http://autosar.org/schema/r4.0",
         },

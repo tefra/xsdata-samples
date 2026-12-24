@@ -18,7 +18,7 @@ class Tgroup:
         the table. There shall be one entry for each column.
     :ivar thead: This represents the heading of the table section. The
         heading is usually repeated at the beginning of each new page.
-    :ivar tfoot: This represents the footer of the table segement. This
+    :ivar tfoot: This represents the footer of the table segment. This
         segment is printed at the end of the table or before a page
         break.
     :ivar tbody: This is the main part of the table segment, called the
