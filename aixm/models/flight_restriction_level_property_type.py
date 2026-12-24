@@ -10,7 +10,7 @@ __NAMESPACE__ = "http://www.aixm.aero/schema/5.1.1"
 
 @dataclass(kw_only=True)
 class FlightRestrictionLevelPropertyType(AbstractAixmpropertyType):
-    flight_restriction_level: FlightRestrictionLevel = field(
+    flight_restriction_level: FlightRestrictionLevel | None = field(
         metadata={
             "name": "FlightRestrictionLevel",
             "type": "Element",

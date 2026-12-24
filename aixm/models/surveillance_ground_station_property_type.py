@@ -10,7 +10,7 @@ __NAMESPACE__ = "http://www.aixm.aero/schema/5.1.1"
 
 @dataclass(kw_only=True)
 class SurveillanceGroundStationPropertyType(AbstractAixmpropertyType):
-    surveillance_ground_station: SurveillanceGroundStation = field(
+    surveillance_ground_station: SurveillanceGroundStation | None = field(
         metadata={
             "name": "SurveillanceGroundStation",
             "type": "Element",

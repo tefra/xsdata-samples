@@ -10,7 +10,7 @@ __NAMESPACE__ = "http://www.aixm.aero/schema/5.1.1"
 
 @dataclass(kw_only=True)
 class TimesheetPropertyType(AbstractAixmpropertyType):
-    timesheet: Timesheet = field(
+    timesheet: Timesheet | None = field(
         metadata={
             "name": "Timesheet",
             "type": "Element",

@@ -10,7 +10,7 @@ __NAMESPACE__ = "http://www.aixm.aero/schema/5.1.1"
 
 @dataclass(kw_only=True)
 class NavigationAreaSectorPropertyType(AbstractAixmpropertyType):
-    navigation_area_sector: NavigationAreaSector = field(
+    navigation_area_sector: NavigationAreaSector | None = field(
         metadata={
             "name": "NavigationAreaSector",
             "type": "Element",

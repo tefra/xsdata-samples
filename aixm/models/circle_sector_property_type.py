@@ -10,7 +10,7 @@ __NAMESPACE__ = "http://www.aixm.aero/schema/5.1.1"
 
 @dataclass(kw_only=True)
 class CircleSectorPropertyType(AbstractAixmpropertyType):
-    circle_sector: CircleSector = field(
+    circle_sector: CircleSector | None = field(
         metadata={
             "name": "CircleSector",
             "type": "Element",

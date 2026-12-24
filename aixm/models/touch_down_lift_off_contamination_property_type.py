@@ -12,10 +12,12 @@ __NAMESPACE__ = "http://www.aixm.aero/schema/5.1.1"
 
 @dataclass(kw_only=True)
 class TouchDownLiftOffContaminationPropertyType(AbstractAixmpropertyType):
-    touch_down_lift_off_contamination: TouchDownLiftOffContamination = field(
-        metadata={
-            "name": "TouchDownLiftOffContamination",
-            "type": "Element",
-            "namespace": "http://www.aixm.aero/schema/5.1.1",
-        }
+    touch_down_lift_off_contamination: TouchDownLiftOffContamination | None = (
+        field(
+            metadata={
+                "name": "TouchDownLiftOffContamination",
+                "type": "Element",
+                "namespace": "http://www.aixm.aero/schema/5.1.1",
+            }
+        )
     )

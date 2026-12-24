@@ -10,7 +10,7 @@ __NAMESPACE__ = "http://www.aixm.aero/schema/5.1.1"
 
 @dataclass(kw_only=True)
 class ObstaclePlacementPropertyType(AbstractAixmpropertyType):
-    obstacle_placement: ObstaclePlacement = field(
+    obstacle_placement: ObstaclePlacement | None = field(
         metadata={
             "name": "ObstaclePlacement",
             "type": "Element",

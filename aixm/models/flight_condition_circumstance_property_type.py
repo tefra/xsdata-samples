@@ -12,7 +12,7 @@ __NAMESPACE__ = "http://www.aixm.aero/schema/5.1.1"
 
 @dataclass(kw_only=True)
 class FlightConditionCircumstancePropertyType(AbstractAixmpropertyType):
-    flight_condition_circumstance: FlightConditionCircumstance = field(
+    flight_condition_circumstance: FlightConditionCircumstance | None = field(
         metadata={
             "name": "FlightConditionCircumstance",
             "type": "Element",

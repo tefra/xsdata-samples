@@ -112,6 +112,7 @@
               <aixm:roleMilitaryTraining nilReason="inapplicable" xsi:nil="true"/>
             </aixm:EnRouteSegmentPoint>
           </aixm:holdingPoint>
+          <aixm:extent xsi:nil="true"/>
           <aixm:annotation xsi:nil="true"/>
         </aixm:HoldingPatternTimeSlice>
       </aixm:timeSlice>
@@ -170,6 +171,7 @@
               <aixm:roleMilitaryTraining nilReason="inapplicable" xsi:nil="true"/>
             </aixm:EnRouteSegmentPoint>
           </aixm:holdingPoint>
+          <aixm:extent xsi:nil="true"/>
           <aixm:annotation xsi:nil="true"/>
         </aixm:HoldingPatternTimeSlice>
       </aixm:timeSlice>
@@ -228,6 +230,7 @@
               <aixm:roleMilitaryTraining nilReason="inapplicable" xsi:nil="true"/>
             </aixm:EnRouteSegmentPoint>
           </aixm:holdingPoint>
+          <aixm:extent xsi:nil="true"/>
           <aixm:annotation xsi:nil="true"/>
         </aixm:HoldingPatternTimeSlice>
       </aixm:timeSlice>
@@ -286,6 +289,7 @@
               <aixm:roleMilitaryTraining nilReason="inapplicable" xsi:nil="true"/>
             </aixm:EnRouteSegmentPoint>
           </aixm:holdingPoint>
+          <aixm:extent xsi:nil="true"/>
           <aixm:annotation xsi:nil="true"/>
         </aixm:HoldingPatternTimeSlice>
       </aixm:timeSlice>
@@ -344,6 +348,7 @@
               <aixm:roleMilitaryTraining nilReason="inapplicable" xsi:nil="true"/>
             </aixm:EnRouteSegmentPoint>
           </aixm:holdingPoint>
+          <aixm:extent xsi:nil="true"/>
           <aixm:annotation xsi:nil="true"/>
         </aixm:HoldingPatternTimeSlice>
       </aixm:timeSlice>
@@ -402,6 +407,7 @@
               <aixm:roleMilitaryTraining nilReason="inapplicable" xsi:nil="true"/>
             </aixm:EnRouteSegmentPoint>
           </aixm:holdingPoint>
+          <aixm:extent xsi:nil="true"/>
           <aixm:annotation xsi:nil="true"/>
         </aixm:HoldingPatternTimeSlice>
       </aixm:timeSlice>
@@ -460,6 +466,7 @@
               <aixm:roleMilitaryTraining nilReason="inapplicable" xsi:nil="true"/>
             </aixm:EnRouteSegmentPoint>
           </aixm:holdingPoint>
+          <aixm:extent xsi:nil="true"/>
           <aixm:annotation xsi:nil="true"/>
         </aixm:HoldingPatternTimeSlice>
       </aixm:timeSlice>
@@ -518,6 +525,7 @@
               <aixm:roleMilitaryTraining nilReason="inapplicable" xsi:nil="true"/>
             </aixm:EnRouteSegmentPoint>
           </aixm:holdingPoint>
+          <aixm:extent xsi:nil="true"/>
           <aixm:annotation xsi:nil="true"/>
         </aixm:HoldingPatternTimeSlice>
       </aixm:timeSlice>
@@ -576,6 +584,7 @@
               <aixm:roleMilitaryTraining nilReason="inapplicable" xsi:nil="true"/>
             </aixm:EnRouteSegmentPoint>
           </aixm:holdingPoint>
+          <aixm:extent xsi:nil="true"/>
           <aixm:annotation xsi:nil="true"/>
         </aixm:HoldingPatternTimeSlice>
       </aixm:timeSlice>
@@ -634,6 +643,7 @@
               <aixm:roleMilitaryTraining nilReason="inapplicable" xsi:nil="true"/>
             </aixm:EnRouteSegmentPoint>
           </aixm:holdingPoint>
+          <aixm:extent xsi:nil="true"/>
           <aixm:annotation xsi:nil="true"/>
         </aixm:HoldingPatternTimeSlice>
       </aixm:timeSlice>
@@ -692,6 +702,7 @@
               <aixm:roleMilitaryTraining nilReason="inapplicable" xsi:nil="true"/>
             </aixm:EnRouteSegmentPoint>
           </aixm:holdingPoint>
+          <aixm:extent xsi:nil="true"/>
           <aixm:annotation xsi:nil="true"/>
         </aixm:HoldingPatternTimeSlice>
       </aixm:timeSlice>
@@ -750,6 +761,7 @@
               <aixm:roleMilitaryTraining nilReason="inapplicable" xsi:nil="true"/>
             </aixm:EnRouteSegmentPoint>
           </aixm:holdingPoint>
+          <aixm:extent xsi:nil="true"/>
           <aixm:annotation xsi:nil="true"/>
         </aixm:HoldingPatternTimeSlice>
       </aixm:timeSlice>
@@ -808,6 +820,7 @@
               <aixm:roleMilitaryTraining nilReason="inapplicable" xsi:nil="true"/>
             </aixm:EnRouteSegmentPoint>
           </aixm:holdingPoint>
+          <aixm:extent xsi:nil="true"/>
           <aixm:annotation xsi:nil="true"/>
         </aixm:HoldingPatternTimeSlice>
       </aixm:timeSlice>
@@ -866,6 +879,7 @@
               <aixm:roleMilitaryTraining nilReason="inapplicable" xsi:nil="true"/>
             </aixm:EnRouteSegmentPoint>
           </aixm:holdingPoint>
+          <aixm:extent xsi:nil="true"/>
           <aixm:annotation xsi:nil="true"/>
         </aixm:HoldingPatternTimeSlice>
       </aixm:timeSlice>
@@ -924,6 +938,7 @@
               <aixm:roleMilitaryTraining nilReason="inapplicable" xsi:nil="true"/>
             </aixm:EnRouteSegmentPoint>
           </aixm:holdingPoint>
+          <aixm:extent xsi:nil="true"/>
           <aixm:annotation xsi:nil="true"/>
         </aixm:HoldingPatternTimeSlice>
       </aixm:timeSlice>
@@ -982,6 +997,7 @@
               <aixm:roleMilitaryTraining nilReason="inapplicable" xsi:nil="true"/>
             </aixm:EnRouteSegmentPoint>
           </aixm:holdingPoint>
+          <aixm:extent xsi:nil="true"/>
           <aixm:annotation xsi:nil="true"/>
         </aixm:HoldingPatternTimeSlice>
       </aixm:timeSlice>
@@ -1040,6 +1056,7 @@
               <aixm:roleMilitaryTraining nilReason="inapplicable" xsi:nil="true"/>
             </aixm:EnRouteSegmentPoint>
           </aixm:holdingPoint>
+          <aixm:extent xsi:nil="true"/>
           <aixm:annotation xsi:nil="true"/>
         </aixm:HoldingPatternTimeSlice>
       </aixm:timeSlice>
@@ -1098,6 +1115,7 @@
               <aixm:roleMilitaryTraining nilReason="inapplicable" xsi:nil="true"/>
             </aixm:EnRouteSegmentPoint>
           </aixm:holdingPoint>
+          <aixm:extent xsi:nil="true"/>
           <aixm:annotation xsi:nil="true"/>
         </aixm:HoldingPatternTimeSlice>
       </aixm:timeSlice>
@@ -1156,6 +1174,7 @@
               <aixm:roleMilitaryTraining nilReason="inapplicable" xsi:nil="true"/>
             </aixm:EnRouteSegmentPoint>
           </aixm:holdingPoint>
+          <aixm:extent xsi:nil="true"/>
           <aixm:annotation xsi:nil="true"/>
         </aixm:HoldingPatternTimeSlice>
       </aixm:timeSlice>
@@ -1214,6 +1233,7 @@
               <aixm:roleMilitaryTraining nilReason="inapplicable" xsi:nil="true"/>
             </aixm:EnRouteSegmentPoint>
           </aixm:holdingPoint>
+          <aixm:extent xsi:nil="true"/>
           <aixm:annotation xsi:nil="true"/>
         </aixm:HoldingPatternTimeSlice>
       </aixm:timeSlice>
@@ -1269,6 +1289,10 @@
           </aixm:outboundLegSpan_endDistance>
           <aixm:holdingPoint>
             <aixm:EnRouteSegmentPoint gml:id="id_9831e124-d203-494e-a040-107e9c21cf6c_1_0_B_6">
+              <aixm:reportingATC xsi:nil="true"/>
+              <aixm:flyOver xsi:nil="true"/>
+              <aixm:waypoint xsi:nil="true"/>
+              <aixm:radarGuidance xsi:nil="true"/>
               <aixm:facilityMakeup>
                 <aixm:PointReference gml:id="id_9831e124-d203-494e-a040-107e9c21cf6c_1_0_B_7">
                   <aixm:role>RAD_DME</aixm:role>
@@ -1295,6 +1319,7 @@
               <aixm:roleMilitaryTraining nilReason="inapplicable" xsi:nil="true"/>
             </aixm:EnRouteSegmentPoint>
           </aixm:holdingPoint>
+          <aixm:extent xsi:nil="true"/>
           <aixm:annotation xsi:nil="true"/>
         </aixm:HoldingPatternTimeSlice>
       </aixm:timeSlice>
@@ -1362,6 +1387,7 @@
               <aixm:roleMilitaryTraining nilReason="inapplicable" xsi:nil="true"/>
             </aixm:EnRouteSegmentPoint>
           </aixm:holdingPoint>
+          <aixm:extent xsi:nil="true"/>
           <aixm:annotation xsi:nil="true"/>
         </aixm:HoldingPatternTimeSlice>
       </aixm:timeSlice>
@@ -1429,6 +1455,7 @@
               <aixm:roleMilitaryTraining nilReason="inapplicable" xsi:nil="true"/>
             </aixm:EnRouteSegmentPoint>
           </aixm:holdingPoint>
+          <aixm:extent xsi:nil="true"/>
           <aixm:annotation xsi:nil="true"/>
         </aixm:HoldingPatternTimeSlice>
       </aixm:timeSlice>
@@ -1496,6 +1523,7 @@
               <aixm:roleMilitaryTraining nilReason="inapplicable" xsi:nil="true"/>
             </aixm:EnRouteSegmentPoint>
           </aixm:holdingPoint>
+          <aixm:extent xsi:nil="true"/>
           <aixm:annotation xsi:nil="true"/>
         </aixm:HoldingPatternTimeSlice>
       </aixm:timeSlice>

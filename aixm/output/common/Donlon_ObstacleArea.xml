@@ -21,6 +21,7 @@
             </gml:TimePeriod>
           </aixm:featureLifetime>
           <aixm:type>AREA1</aixm:type>
+          <aixm:obstructionIdSurfaceCondition xsi:nil="true"/>
           <aixm:reference_ownerOrganisation xlink:href="urn:uuid:709c64da-44e4-47c7-9d57-326a04cbdd3c" xlink:title="REPUBLIC OF DONLON EA STATE"/>
           <aixm:surfaceExtent>
             <aixm:Surface gml:id="id_89fd008d-5cdb-4279-8229-2fb1f23aacae_1_0_B_3" srsName="urn:ogc:def:crs:EPSG::4326">
@@ -81,7 +82,9 @@
             </gml:TimePeriod>
           </aixm:featureLifetime>
           <aixm:type>OTHER:AREA2A</aixm:type>
+          <aixm:obstructionIdSurfaceCondition xsi:nil="true"/>
           <aixm:reference_ownerRunway xlink:href="urn:uuid:c8455a6b-9319-4bb7-b797-08e644342d64" xlink:title="RDN EADD RWY 09L"/>
+          <aixm:surfaceExtent xsi:nil="true"/>
           <aixm:obstacle xlink:href="urn:uuid:c9bc6ea4-2b5e-4a71-af8a-eec2e4ff3dc3" xlink:title="OBST-EADD-1005 Navaid GP 27R"/>
           <aixm:obstacle xlink:href="urn:uuid:558fefd0-5749-4b8e-9f5a-930dc6c00e68" xlink:title="OBST-EADD-1015 Navaid GP 09L"/>
           <aixm:annotation>
@@ -120,7 +123,9 @@
             </gml:TimePeriod>
           </aixm:featureLifetime>
           <aixm:type>OTHER:AREA2A</aixm:type>
+          <aixm:obstructionIdSurfaceCondition xsi:nil="true"/>
           <aixm:reference_ownerRunway xlink:href="urn:uuid:5d6513d4-a62a-49e1-9e26-0b8cbf320daf" xlink:title="RDN EADD RWY 09R"/>
+          <aixm:surfaceExtent xsi:nil="true"/>
           <aixm:obstacle xsi:nil="true"/>
           <aixm:annotation>
             <aixm:Note gml:id="id_a904988c-d039-40ef-b67d-2a493bcf2593_1_0_B_3">
@@ -158,7 +163,9 @@
             </gml:TimePeriod>
           </aixm:featureLifetime>
           <aixm:type>OTHER:AREA2B</aixm:type>
+          <aixm:obstructionIdSurfaceCondition xsi:nil="true"/>
           <aixm:reference_ownerRunway xlink:href="urn:uuid:c8455a6b-9319-4bb7-b797-08e644342d64" xlink:title="RDN EADD RWY 09L"/>
+          <aixm:surfaceExtent xsi:nil="true"/>
           <aixm:obstacle xlink:href="urn:uuid:83985f79-91f0-4f79-b9ba-87251e67ae9d" xlink:title="OBST-EADD-1004 Navaid NDB SCONE"/>
           <aixm:annotation xsi:nil="true"/>
         </aixm:ObstacleAreaTimeSlice>
@@ -186,7 +193,9 @@
             </gml:TimePeriod>
           </aixm:featureLifetime>
           <aixm:type>OTHER:AREA2B</aixm:type>
+          <aixm:obstructionIdSurfaceCondition xsi:nil="true"/>
           <aixm:reference_ownerRunway xlink:href="urn:uuid:b802d439-e9f3-49f9-96e1-0153b837e113" xlink:title="RDN EADD RWY 27R"/>
+          <aixm:surfaceExtent xsi:nil="true"/>
           <aixm:obstacle xlink:href="urn:uuid:8a6626f9-0739-4ec2-ae56-4a8af45ec9fe" xlink:title="OBST-EADD-1006 Railroad"/>
           <aixm:obstacle xlink:href="urn:uuid:1371b29a-2ba6-44c8-8da3-711e5488fdb7" xlink:title="OBST-EADD-1007 Building"/>
           <aixm:obstacle xlink:href="urn:uuid:cd0bfb54-81b9-491e-880b-7f85fe2dbfb8" xlink:title="OBST-EADD-1008 Natural Highpoint"/>
@@ -216,7 +225,9 @@
             </gml:TimePeriod>
           </aixm:featureLifetime>
           <aixm:type>OTHER:AREA2B</aixm:type>
+          <aixm:obstructionIdSurfaceCondition xsi:nil="true"/>
           <aixm:reference_ownerRunway xlink:href="urn:uuid:5d6513d4-a62a-49e1-9e26-0b8cbf320daf" xlink:title="RDN EADD RWY 09R"/>
+          <aixm:surfaceExtent xsi:nil="true"/>
           <aixm:obstacle xsi:nil="true"/>
           <aixm:annotation xsi:nil="true"/>
         </aixm:ObstacleAreaTimeSlice>
@@ -244,7 +255,9 @@
             </gml:TimePeriod>
           </aixm:featureLifetime>
           <aixm:type>OTHER:AREA2B</aixm:type>
+          <aixm:obstructionIdSurfaceCondition xsi:nil="true"/>
           <aixm:reference_ownerRunway xlink:href="urn:uuid:ee6019d6-29f7-404d-8cee-b6819f325aed" xlink:title="RDN EADD RWY 27L"/>
+          <aixm:surfaceExtent xsi:nil="true"/>
           <aixm:obstacle xsi:nil="true"/>
           <aixm:annotation xsi:nil="true"/>
         </aixm:ObstacleAreaTimeSlice>
@@ -272,7 +285,9 @@
             </gml:TimePeriod>
           </aixm:featureLifetime>
           <aixm:type>OTHER:AREA2C</aixm:type>
+          <aixm:obstructionIdSurfaceCondition xsi:nil="true"/>
           <aixm:reference_ownerRunway xlink:href="urn:uuid:c8455a6b-9319-4bb7-b797-08e644342d64" xlink:title="RDN EADD RWY 09L"/>
+          <aixm:surfaceExtent xsi:nil="true"/>
           <aixm:obstacle xlink:href="urn:uuid:df421db4-3698-4003-9d71-93ca57e70ffc" xlink:title="OBST-EADD-1002 Crane"/>
           <aixm:annotation>
             <aixm:Note gml:id="id_ba6f57f6-268f-42c3-89e8-8962b6abea24_1_0_B_3">
@@ -310,7 +325,9 @@
             </gml:TimePeriod>
           </aixm:featureLifetime>
           <aixm:type>OTHER:AREA2C</aixm:type>
+          <aixm:obstructionIdSurfaceCondition xsi:nil="true"/>
           <aixm:reference_ownerRunway xlink:href="urn:uuid:5d6513d4-a62a-49e1-9e26-0b8cbf320daf" xlink:title="EADD RWY 09R"/>
+          <aixm:surfaceExtent xsi:nil="true"/>
           <aixm:obstacle xlink:href="urn:uuid:df421db4-3698-4003-9d71-93ca57e70ffc" xlink:title="OBST-EADD-1002 Crane"/>
           <aixm:annotation>
             <aixm:Note gml:id="id_f1e23aa6-fbaf-4660-ad58-62baea68d7cc_1_0_B_3">
@@ -348,7 +365,9 @@
             </gml:TimePeriod>
           </aixm:featureLifetime>
           <aixm:type>OTHER:AREA2D</aixm:type>
+          <aixm:obstructionIdSurfaceCondition xsi:nil="true"/>
           <aixm:reference_ownerAirport xlink:href="urn:uuid:1b54b2d6-a5ff-4e57-94c2-f4047a381c64" xlink:title="EADD DONLON/INTL."/>
+          <aixm:surfaceExtent xsi:nil="true"/>
           <aixm:obstacle xlink:href="urn:uuid:499c5bb4-de1e-49fc-8db1-11ffa84406d6" xlink:title="OBST-EADD-1017 Windmill farms DONLON NORTHEAST I"/>
           <aixm:annotation xsi:nil="true"/>
         </aixm:ObstacleAreaTimeSlice>
@@ -376,7 +395,9 @@
             </gml:TimePeriod>
           </aixm:featureLifetime>
           <aixm:type>AREA3</aixm:type>
+          <aixm:obstructionIdSurfaceCondition xsi:nil="true"/>
           <aixm:reference_ownerAirport xlink:href="urn:uuid:1b54b2d6-a5ff-4e57-94c2-f4047a381c64" xlink:title="EADD DONLON/INTL."/>
+          <aixm:surfaceExtent xsi:nil="true"/>
           <aixm:obstacle xlink:href="urn:uuid:66e649c8-aaba-4fac-9432-7ee33f90e2d5" xlink:title="OBST-EADD-1001 Windsock"/>
           <aixm:obstacle xlink:href="urn:uuid:c9bc6ea4-2b5e-4a71-af8a-eec2e4ff3dc3" xlink:title="OBST-EADD-1005 Navaid GP 27R"/>
           <aixm:obstacle xlink:href="urn:uuid:d22653bd-826d-411c-b8d3-838eba2a8325" xlink:title="OBST-EADD-1009 Building TOWER EADD"/>
@@ -411,7 +432,9 @@
             </gml:TimePeriod>
           </aixm:featureLifetime>
           <aixm:type>AREA4</aixm:type>
+          <aixm:obstructionIdSurfaceCondition xsi:nil="true"/>
           <aixm:reference_ownerRunway xlink:href="urn:uuid:b802d439-e9f3-49f9-96e1-0153b837e113" xlink:title="RDN EADD RWY 27R"/>
+          <aixm:surfaceExtent xsi:nil="true"/>
           <aixm:obstacle xlink:href="urn:uuid:8a6626f9-0739-4ec2-ae56-4a8af45ec9fe" xlink:title="OBST-EADD-1006 Railroad"/>
           <aixm:annotation xsi:nil="true"/>
         </aixm:ObstacleAreaTimeSlice>

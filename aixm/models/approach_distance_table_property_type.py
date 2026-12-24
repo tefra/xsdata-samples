@@ -10,7 +10,7 @@ __NAMESPACE__ = "http://www.aixm.aero/schema/5.1.1"
 
 @dataclass(kw_only=True)
 class ApproachDistanceTablePropertyType(AbstractAixmpropertyType):
-    approach_distance_table: ApproachDistanceTable = field(
+    approach_distance_table: ApproachDistanceTable | None = field(
         metadata={
             "name": "ApproachDistanceTable",
             "type": "Element",

@@ -10,7 +10,7 @@ __NAMESPACE__ = "http://www.aixm.aero/schema/5.1.1"
 
 @dataclass(kw_only=True)
 class DirectFlightSegmentPropertyType(AbstractAixmpropertyType):
-    direct_flight_segment: DirectFlightSegment = field(
+    direct_flight_segment: DirectFlightSegment | None = field(
         metadata={
             "name": "DirectFlightSegment",
             "type": "Element",

@@ -10,7 +10,7 @@ __NAMESPACE__ = "http://www.aixm.aero/schema/5.1.1"
 
 @dataclass(kw_only=True)
 class MinimaPropertyType(AbstractAixmpropertyType):
-    minima: Minima = field(
+    minima: Minima | None = field(
         metadata={
             "name": "Minima",
             "type": "Element",

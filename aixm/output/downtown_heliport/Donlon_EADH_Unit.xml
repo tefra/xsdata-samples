@@ -25,9 +25,10 @@
           <aixm:compliantICAO>YES</aixm:compliantICAO>
           <aixm:designator>EADH-FIC</aixm:designator>
           <aixm:military>CIVIL</aixm:military>
+          <aixm:position nilReason="unknown" xsi:nil="true"/>
           <aixm:airportLocation xlink:href="urn:uuid:dd062d88-3e64-4a5d-bebd-89476db9ebea" xlink:title="EADH DONLON DOWNTOWN HELIPORT"/>
           <aixm:ownerOrganisation xlink:href="urn:uuid:74efb6ba-a52a-46c0-a16b-03860d356882" xlink:title="DONLON DOWNTOWN HELIPORT AUTHORITY EA-EADH ORG"/>
-          <aixm:contact xsi:nil="true"/>
+          <aixm:contact nilReason="unknown" xsi:nil="true"/>
           <aixm:relatedUnit xsi:nil="true"/>
           <aixm:availability>
             <aixm:UnitAvailability gml:id="id_e325d7c2-22cf-47ee-9710-a5ce1792a951_1_0_B_3">

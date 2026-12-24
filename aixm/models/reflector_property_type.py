@@ -10,7 +10,7 @@ __NAMESPACE__ = "http://www.aixm.aero/schema/5.1.1"
 
 @dataclass(kw_only=True)
 class ReflectorPropertyType(AbstractAixmpropertyType):
-    reflector: Reflector = field(
+    reflector: Reflector | None = field(
         metadata={
             "name": "Reflector",
             "type": "Element",

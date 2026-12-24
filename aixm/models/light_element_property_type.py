@@ -10,7 +10,7 @@ __NAMESPACE__ = "http://www.aixm.aero/schema/5.1.1"
 
 @dataclass(kw_only=True)
 class LightElementPropertyType(AbstractAixmpropertyType):
-    light_element: LightElement = field(
+    light_element: LightElement | None = field(
         metadata={
             "name": "LightElement",
             "type": "Element",

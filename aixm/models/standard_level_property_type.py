@@ -10,7 +10,7 @@ __NAMESPACE__ = "http://www.aixm.aero/schema/5.1.1"
 
 @dataclass(kw_only=True)
 class StandardLevelPropertyType(AbstractAixmpropertyType):
-    standard_level: StandardLevel = field(
+    standard_level: StandardLevel | None = field(
         metadata={
             "name": "StandardLevel",
             "type": "Element",

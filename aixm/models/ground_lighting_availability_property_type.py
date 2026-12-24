@@ -10,7 +10,7 @@ __NAMESPACE__ = "http://www.aixm.aero/schema/5.1.1"
 
 @dataclass(kw_only=True)
 class GroundLightingAvailabilityPropertyType(AbstractAixmpropertyType):
-    ground_lighting_availability: GroundLightingAvailability = field(
+    ground_lighting_availability: GroundLightingAvailability | None = field(
         metadata={
             "name": "GroundLightingAvailability",
             "type": "Element",

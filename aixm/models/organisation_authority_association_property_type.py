@@ -12,12 +12,12 @@ __NAMESPACE__ = "http://www.aixm.aero/schema/5.1.1"
 
 @dataclass(kw_only=True)
 class OrganisationAuthorityAssociationPropertyType(AbstractAixmpropertyType):
-    organisation_authority_association: OrganisationAuthorityAssociation = (
-        field(
-            metadata={
-                "name": "OrganisationAuthorityAssociation",
-                "type": "Element",
-                "namespace": "http://www.aixm.aero/schema/5.1.1",
-            }
-        )
+    organisation_authority_association: (
+        OrganisationAuthorityAssociation | None
+    ) = field(
+        metadata={
+            "name": "OrganisationAuthorityAssociation",
+            "type": "Element",
+            "namespace": "http://www.aixm.aero/schema/5.1.1",
+        }
     )

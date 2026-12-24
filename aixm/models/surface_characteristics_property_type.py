@@ -10,7 +10,7 @@ __NAMESPACE__ = "http://www.aixm.aero/schema/5.1.1"
 
 @dataclass(kw_only=True)
 class SurfaceCharacteristicsPropertyType(AbstractAixmpropertyType):
-    surface_characteristics: SurfaceCharacteristics = field(
+    surface_characteristics: SurfaceCharacteristics | None = field(
         metadata={
             "name": "SurfaceCharacteristics",
             "type": "Element",

@@ -10,7 +10,7 @@ __NAMESPACE__ = "http://www.aixm.aero/schema/5.1.1"
 
 @dataclass(kw_only=True)
 class RoutePortionPropertyType(AbstractAixmpropertyType):
-    route_portion: RoutePortion = field(
+    route_portion: RoutePortion | None = field(
         metadata={
             "name": "RoutePortion",
             "type": "Element",

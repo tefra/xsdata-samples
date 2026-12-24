@@ -14,7 +14,9 @@ __NAMESPACE__ = "http://www.aixm.aero/schema/5.1.1"
 class AuthorityForSpecialNavigationSystemPropertyType(
     AbstractAixmpropertyType
 ):
-    authority_for_special_navigation_system: AuthorityForSpecialNavigationSystem = field(
+    authority_for_special_navigation_system: (
+        AuthorityForSpecialNavigationSystem | None
+    ) = field(
         metadata={
             "name": "AuthorityForSpecialNavigationSystem",
             "type": "Element",

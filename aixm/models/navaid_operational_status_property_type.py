@@ -10,7 +10,7 @@ __NAMESPACE__ = "http://www.aixm.aero/schema/5.1.1"
 
 @dataclass(kw_only=True)
 class NavaidOperationalStatusPropertyType(AbstractAixmpropertyType):
-    navaid_operational_status: NavaidOperationalStatus = field(
+    navaid_operational_status: NavaidOperationalStatus | None = field(
         metadata={
             "name": "NavaidOperationalStatus",
             "type": "Element",

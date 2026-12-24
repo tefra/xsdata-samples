@@ -69,6 +69,7 @@
           <aixm:militaryTrainingType nilReason="withheld" xsi:nil="true"/>
           <aixm:annotation>
             <aixm:Note gml:id="id_15fd9700-52d8-489c-974e-67eb6b0c3099_1_0_B_3">
+              <aixm:propertyName xsi:nil="true"/>
               <aixm:purpose>REMARK</aixm:purpose>
               <aixm:translatedNote>
                 <aixm:LinguisticNote gml:id="id_15fd9700-52d8-489c-974e-67eb6b0c3099_1_0_B_4">

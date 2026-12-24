@@ -28,3 +28,9 @@ class DurationFacetResultItemType(RangeFacetResultItem):
             "namespace": "urn:vpro:api:2013",
         },
     )
+    count: int | None = field(
+        metadata={
+            "type": "Element",
+            "namespace": "urn:vpro:api:2013",
+        }
+    )

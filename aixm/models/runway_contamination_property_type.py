@@ -10,7 +10,7 @@ __NAMESPACE__ = "http://www.aixm.aero/schema/5.1.1"
 
 @dataclass(kw_only=True)
 class RunwayContaminationPropertyType(AbstractAixmpropertyType):
-    runway_contamination: RunwayContamination = field(
+    runway_contamination: RunwayContamination | None = field(
         metadata={
             "name": "RunwayContamination",
             "type": "Element",

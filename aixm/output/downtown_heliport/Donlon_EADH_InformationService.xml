@@ -24,6 +24,7 @@
           <aixm:rank>PRIMARY</aixm:rank>
           <aixm:compliantICAO>YES</aixm:compliantICAO>
           <aixm:name>DONLON HELIPORT FIS</aixm:name>
+          <aixm:location nilReason="unknown" xsi:nil="true"/>
           <aixm:serviceProvider xlink:href="urn:uuid:1c1dd242-1a59-4fba-ac39-63de791c0afa" xlink:title="UNIT DONLON FIS"/>
           <aixm:call-sign>
             <aixm:CallsignDetail gml:id="id_5d8a2514-45f6-46c5-a043-b783d7d2999b_1_0_B_3">
@@ -33,7 +34,7 @@
             </aixm:CallsignDetail>
           </aixm:call-sign>
           <aixm:radioCommunication xlink:href="urn:uuid:99c2b65e-a7ac-534d-aae0-0c3a2c62fe61" xlink:title="RCC DONLON FIS 118.300MHz"/>
-          <aixm:groundCommunication xsi:nil="true"/>
+          <aixm:groundCommunication nilReason="unknown" xsi:nil="true"/>
           <aixm:availability>
             <aixm:ServiceOperationalStatus gml:id="id_5d8a2514-45f6-46c5-a043-b783d7d2999b_1_0_B_4">
               <aixm:timeInterval xsi:nil="true"/>

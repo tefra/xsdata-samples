@@ -30,7 +30,7 @@
           <aixm:selectiveCall>NO</aixm:selectiveCall>
           <aixm:flightChecked>YES</aixm:flightChecked>
           <aixm:trafficDirection>BIDIRECTIONAL</aixm:trafficDirection>
-          <aixm:location xsi:nil="true"/>
+          <aixm:location nilReason="unknown" xsi:nil="true"/>
           <aixm:availability>
             <aixm:RadioCommunicationOperationalStatus gml:id="id_2d84237e-f232-446b-a15b-fdbe0a265f07_1_0_B_3">
               <aixm:timeInterval>
@@ -84,7 +84,7 @@
           <aixm:selectiveCall>NO</aixm:selectiveCall>
           <aixm:flightChecked>YES</aixm:flightChecked>
           <aixm:trafficDirection>BIDIRECTIONAL</aixm:trafficDirection>
-          <aixm:location xsi:nil="true"/>
+          <aixm:location nilReason="unknown" xsi:nil="true"/>
           <aixm:availability>
             <aixm:RadioCommunicationOperationalStatus gml:id="id_91f9a7c8-0698-4094-af1f-a7e6ad5f38a6_1_0_B_3">
               <aixm:timeInterval>
@@ -133,11 +133,12 @@
           <aixm:frequencyTransmission uom="KHZ">4689.5</aixm:frequencyTransmission>
           <aixm:frequencyReception uom="KHZ">4689.5</aixm:frequencyReception>
           <aixm:channel nilReason="inapplicable" xsi:nil="true"/>
+          <aixm:logon xsi:nil="true"/>
           <aixm:emissionType nilReason="unknown" xsi:nil="true"/>
           <aixm:selectiveCall>YES</aixm:selectiveCall>
           <aixm:flightChecked>YES</aixm:flightChecked>
           <aixm:trafficDirection>BIDIRECTIONAL</aixm:trafficDirection>
-          <aixm:location xsi:nil="true"/>
+          <aixm:location nilReason="unknown" xsi:nil="true"/>
           <aixm:availability>
             <aixm:RadioCommunicationOperationalStatus gml:id="id_5b2ac4dc-9f80-4e5b-a260-067535a64a1c_1_0_B_3">
               <aixm:timeInterval>
@@ -191,7 +192,7 @@
           <aixm:selectiveCall>NO</aixm:selectiveCall>
           <aixm:flightChecked>YES</aixm:flightChecked>
           <aixm:trafficDirection>BIDIRECTIONAL</aixm:trafficDirection>
-          <aixm:location xsi:nil="true"/>
+          <aixm:location nilReason="unknown" xsi:nil="true"/>
           <aixm:availability>
             <aixm:RadioCommunicationOperationalStatus gml:id="id_b7b24520-9506-4fe6-b6df-7a30a119114e_1_0_B_3">
               <aixm:timeInterval>
@@ -245,7 +246,7 @@
           <aixm:selectiveCall nilReason="unknown" xsi:nil="true"/>
           <aixm:flightChecked>YES</aixm:flightChecked>
           <aixm:trafficDirection>BIDIRECTIONAL</aixm:trafficDirection>
-          <aixm:location xsi:nil="true"/>
+          <aixm:location nilReason="unknown" xsi:nil="true"/>
           <aixm:availability>
             <aixm:RadioCommunicationOperationalStatus gml:id="id_b276b8b8-b8af-40a1-a06f-9db1ff52690e_1_0_B_3">
               <aixm:timeInterval>
@@ -362,7 +363,7 @@
           <aixm:selectiveCall>NO</aixm:selectiveCall>
           <aixm:flightChecked>YES</aixm:flightChecked>
           <aixm:trafficDirection>BIDIRECTIONAL</aixm:trafficDirection>
-          <aixm:location xsi:nil="true"/>
+          <aixm:location nilReason="unknown" xsi:nil="true"/>
           <aixm:availability>
             <aixm:RadioCommunicationOperationalStatus gml:id="id_91a97213-dffb-434b-83ad-07360a86b290_1_0_B_3">
               <aixm:timeInterval>
@@ -416,7 +417,7 @@
           <aixm:selectiveCall>NO</aixm:selectiveCall>
           <aixm:flightChecked>YES</aixm:flightChecked>
           <aixm:trafficDirection>BIDIRECTIONAL</aixm:trafficDirection>
-          <aixm:location xsi:nil="true"/>
+          <aixm:location nilReason="unknown" xsi:nil="true"/>
           <aixm:availability>
             <aixm:RadioCommunicationOperationalStatus gml:id="id_131e5575-b486-4885-862b-90a233e1753a_1_0_B_3">
               <aixm:timeInterval xsi:nil="true"/>

@@ -10,7 +10,7 @@ __NAMESPACE__ = "http://www.aixm.aero/schema/5.1.1"
 
 @dataclass(kw_only=True)
 class FinalProfilePropertyType(AbstractAixmpropertyType):
-    final_profile: FinalProfile = field(
+    final_profile: FinalProfile | None = field(
         metadata={
             "name": "FinalProfile",
             "type": "Element",

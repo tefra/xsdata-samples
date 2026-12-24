@@ -10,7 +10,7 @@ __NAMESPACE__ = "http://www.aixm.aero/schema/5.1.1"
 
 @dataclass(kw_only=True)
 class AerialRefuellingPointPropertyType(AbstractAixmpropertyType):
-    aerial_refuelling_point: AerialRefuellingPoint = field(
+    aerial_refuelling_point: AerialRefuellingPoint | None = field(
         metadata={
             "name": "AerialRefuellingPoint",
             "type": "Element",

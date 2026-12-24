@@ -10,7 +10,7 @@ __NAMESPACE__ = "http://www.aixm.aero/schema/5.1.1"
 
 @dataclass(kw_only=True)
 class ApronContaminationPropertyType(AbstractAixmpropertyType):
-    apron_contamination: ApronContamination = field(
+    apron_contamination: ApronContamination | None = field(
         metadata={
             "name": "ApronContamination",
             "type": "Element",

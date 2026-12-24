@@ -10,7 +10,7 @@ __NAMESPACE__ = "http://www.aixm.aero/schema/5.1.1"
 
 @dataclass(kw_only=True)
 class UnitDependencyPropertyType(AbstractAixmpropertyType):
-    unit_dependency: UnitDependency = field(
+    unit_dependency: UnitDependency | None = field(
         metadata={
             "name": "UnitDependency",
             "type": "Element",

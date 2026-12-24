@@ -10,7 +10,7 @@ __NAMESPACE__ = "http://www.aixm.aero/schema/5.1.1"
 
 @dataclass(kw_only=True)
 class PointReferencePropertyType(AbstractAixmpropertyType):
-    point_reference: PointReference = field(
+    point_reference: PointReference | None = field(
         metadata={
             "name": "PointReference",
             "type": "Element",

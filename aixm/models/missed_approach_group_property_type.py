@@ -10,7 +10,7 @@ __NAMESPACE__ = "http://www.aixm.aero/schema/5.1.1"
 
 @dataclass(kw_only=True)
 class MissedApproachGroupPropertyType(AbstractAixmpropertyType):
-    missed_approach_group: MissedApproachGroup = field(
+    missed_approach_group: MissedApproachGroup | None = field(
         metadata={
             "name": "MissedApproachGroup",
             "type": "Element",

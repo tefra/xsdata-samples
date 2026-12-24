@@ -10,7 +10,7 @@ __NAMESPACE__ = "http://www.aixm.aero/schema/5.1.1"
 
 @dataclass(kw_only=True)
 class ApproachTimingTablePropertyType(AbstractAixmpropertyType):
-    approach_timing_table: ApproachTimingTable = field(
+    approach_timing_table: ApproachTimingTable | None = field(
         metadata={
             "name": "ApproachTimingTable",
             "type": "Element",

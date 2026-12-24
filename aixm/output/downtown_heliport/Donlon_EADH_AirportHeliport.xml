@@ -46,7 +46,7 @@
           <aixm:abandoned>NO</aixm:abandoned>
           <aixm:certificationDate>2009-01-01</aixm:certificationDate>
           <aixm:certificationExpirationDate nilReason="inapplicable" xsi:nil="true"/>
-          <aixm:contaminant xsi:nil="true"/>
+          <aixm:contaminant nilReason="inapplicable" xsi:nil="true"/>
           <aixm:servedCity>
             <aixm:City gml:id="id_5b40a54b-955b-4117-a38f-a10566be5b06_1_0_B_3">
               <aixm:name>DONLON</aixm:name>
@@ -72,6 +72,7 @@
               <aixm:verticalAccuracy uom="M">0.1</aixm:verticalAccuracy>
             </aixm:ElevatedPoint>
           </aixm:ARP>
+          <aixm:aviationBoundary nilReason="unknown" xsi:nil="true"/>
           <aixm:altimeterSource xsi:nil="true"/>
           <aixm:contact>
             <aixm:ContactInformation gml:id="id_5b40a54b-955b-4117-a38f-a10566be5b06_1_0_B_6">
@@ -79,7 +80,7 @@
               <aixm:title>HELIPORT OPERATOR</aixm:title>
               <aixm:address>
                 <aixm:PostalAddress gml:id="id_5b40a54b-955b-4117-a38f-a10566be5b06_1_0_B_7">
-                  <aixm:timeInterval xsi:nil="true"/>
+                  <aixm:timeInterval nilReason="inapplicable" xsi:nil="true"/>
                   <aixm:annotation xsi:nil="true"/>
                   <aixm:specialDateAuthority xsi:nil="true"/>
                   <aixm:deliveryPoint>924 Riverside St.</aixm:deliveryPoint>
@@ -91,7 +92,7 @@
               </aixm:address>
               <aixm:networkNode>
                 <aixm:OnlineContact gml:id="id_5b40a54b-955b-4117-a38f-a10566be5b06_1_0_B_8">
-                  <aixm:timeInterval xsi:nil="true"/>
+                  <aixm:timeInterval nilReason="inapplicable" xsi:nil="true"/>
                   <aixm:annotation xsi:nil="true"/>
                   <aixm:specialDateAuthority xsi:nil="true"/>
                   <aixm:network>INTERNET</aixm:network>
@@ -102,7 +103,7 @@
               </aixm:networkNode>
               <aixm:networkNode>
                 <aixm:OnlineContact gml:id="id_5b40a54b-955b-4117-a38f-a10566be5b06_1_0_B_9">
-                  <aixm:timeInterval xsi:nil="true"/>
+                  <aixm:timeInterval nilReason="inapplicable" xsi:nil="true"/>
                   <aixm:annotation xsi:nil="true"/>
                   <aixm:specialDateAuthority xsi:nil="true"/>
                   <aixm:network>AFTN</aixm:network>
@@ -113,7 +114,7 @@
               </aixm:networkNode>
               <aixm:phoneFax>
                 <aixm:TelephoneContact gml:id="id_5b40a54b-955b-4117-a38f-a10566be5b06_1_0_B_10">
-                  <aixm:timeInterval xsi:nil="true"/>
+                  <aixm:timeInterval nilReason="inapplicable" xsi:nil="true"/>
                   <aixm:annotation xsi:nil="true"/>
                   <aixm:specialDateAuthority xsi:nil="true"/>
                   <aixm:voice>06958238</aixm:voice>
@@ -173,7 +174,7 @@
                 <aixm:AirportHeliportUsage gml:id="id_5b40a54b-955b-4117-a38f-a10566be5b06_1_0_B_16">
                   <aixm:type>PERMIT</aixm:type>
                   <aixm:priorPermission nilReason="inapplicable" xsi:nil="true"/>
-                  <aixm:contact xsi:nil="true"/>
+                  <aixm:contact nilReason="inapplicable" xsi:nil="true"/>
                   <aixm:selection>
                     <aixm:ConditionCombination gml:id="id_5b40a54b-955b-4117-a38f-a10566be5b06_1_0_B_17">
                       <aixm:timeInterval xsi:nil="true"/>
@@ -336,7 +337,7 @@
                 <aixm:AirportHeliportUsage gml:id="id_5b40a54b-955b-4117-a38f-a10566be5b06_1_0_B_35">
                   <aixm:type>FORBID</aixm:type>
                   <aixm:priorPermission nilReason="inapplicable" xsi:nil="true"/>
-                  <aixm:contact xsi:nil="true"/>
+                  <aixm:contact nilReason="inapplicable" xsi:nil="true"/>
                   <aixm:selection>
                     <aixm:ConditionCombination gml:id="id_5b40a54b-955b-4117-a38f-a10566be5b06_1_0_B_36">
                       <aixm:timeInterval xsi:nil="true"/>
@@ -355,7 +356,7 @@
                           <aixm:purpose>ALL</aixm:purpose>
                         </aixm:FlightCharacteristic>
                       </aixm:flight>
-                      <aixm:subCondition xsi:nil="true"/>
+                      <aixm:subCondition nilReason="inapplicable" xsi:nil="true"/>
                     </aixm:ConditionCombination>
                   </aixm:selection>
                   <aixm:annotation xsi:nil="true"/>

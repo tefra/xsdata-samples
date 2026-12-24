@@ -10,7 +10,7 @@ __NAMESPACE__ = "http://www.aixm.aero/schema/5.1.1"
 
 @dataclass(kw_only=True)
 class ElevatedPointPropertyType(AbstractAixmpropertyType):
-    elevated_point: ElevatedPoint = field(
+    elevated_point: ElevatedPoint | None = field(
         metadata={
             "name": "ElevatedPoint",
             "type": "Element",

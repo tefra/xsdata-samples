@@ -12,7 +12,7 @@ __NAMESPACE__ = "http://www.aixm.aero/schema/5.1.1"
 
 @dataclass(kw_only=True)
 class RunwayDeclaredDistanceValuePropertyType(AbstractAixmpropertyType):
-    runway_declared_distance_value: RunwayDeclaredDistanceValue = field(
+    runway_declared_distance_value: RunwayDeclaredDistanceValue | None = field(
         metadata={
             "name": "RunwayDeclaredDistanceValue",
             "type": "Element",

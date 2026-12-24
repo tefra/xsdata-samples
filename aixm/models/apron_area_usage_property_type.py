@@ -10,7 +10,7 @@ __NAMESPACE__ = "http://www.aixm.aero/schema/5.1.1"
 
 @dataclass(kw_only=True)
 class ApronAreaUsagePropertyType(AbstractAixmpropertyType):
-    apron_area_usage: ApronAreaUsage = field(
+    apron_area_usage: ApronAreaUsage | None = field(
         metadata={
             "name": "ApronAreaUsage",
             "type": "Element",

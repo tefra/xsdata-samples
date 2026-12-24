@@ -165,7 +165,7 @@ class AllFalse:
             "namespace": "urn:hl7-org:sdtc",
         },
     )
-    id: Ii = field(
+    id: Ii | None = field(
         metadata={
             "type": "Element",
             "namespace": "urn:hl7-org:sdtc",
@@ -230,7 +230,7 @@ class AllTrue:
             "namespace": "urn:hl7-org:sdtc",
         },
     )
-    id: Ii = field(
+    id: Ii | None = field(
         metadata={
             "type": "Element",
             "namespace": "urn:hl7-org:sdtc",
@@ -295,7 +295,7 @@ class AtLeastOneFalse:
             "namespace": "urn:hl7-org:sdtc",
         },
     )
-    id: Ii = field(
+    id: Ii | None = field(
         metadata={
             "type": "Element",
             "namespace": "urn:hl7-org:sdtc",
@@ -360,7 +360,7 @@ class AtLeastOneTrue:
             "namespace": "urn:hl7-org:sdtc",
         },
     )
-    id: Ii = field(
+    id: Ii | None = field(
         metadata={
             "type": "Element",
             "namespace": "urn:hl7-org:sdtc",
@@ -425,7 +425,7 @@ class OnlyOneFalse:
             "namespace": "urn:hl7-org:sdtc",
         },
     )
-    id: Ii = field(
+    id: Ii | None = field(
         metadata={
             "type": "Element",
             "namespace": "urn:hl7-org:sdtc",
@@ -490,7 +490,7 @@ class OnlyOneTrue:
             "namespace": "urn:hl7-org:sdtc",
         },
     )
-    id: Ii = field(
+    id: Ii | None = field(
         metadata={
             "type": "Element",
             "namespace": "urn:hl7-org:sdtc",

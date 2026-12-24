@@ -10,7 +10,7 @@ __NAMESPACE__ = "http://www.aixm.aero/schema/5.1.1"
 
 @dataclass(kw_only=True)
 class NavaidEquipmentMonitoringPropertyType(AbstractAixmpropertyType):
-    navaid_equipment_monitoring: NavaidEquipmentMonitoring = field(
+    navaid_equipment_monitoring: NavaidEquipmentMonitoring | None = field(
         metadata={
             "name": "NavaidEquipmentMonitoring",
             "type": "Element",

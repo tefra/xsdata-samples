@@ -10,7 +10,7 @@ __NAMESPACE__ = "http://www.aixm.aero/schema/5.1.1"
 
 @dataclass(kw_only=True)
 class HoldingPatternDistancePropertyType(AbstractAixmpropertyType):
-    holding_pattern_distance: HoldingPatternDistance = field(
+    holding_pattern_distance: HoldingPatternDistance | None = field(
         metadata={
             "name": "HoldingPatternDistance",
             "type": "Element",

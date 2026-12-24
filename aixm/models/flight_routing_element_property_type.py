@@ -10,7 +10,7 @@ __NAMESPACE__ = "http://www.aixm.aero/schema/5.1.1"
 
 @dataclass(kw_only=True)
 class FlightRoutingElementPropertyType(AbstractAixmpropertyType):
-    flight_routing_element: FlightRoutingElement = field(
+    flight_routing_element: FlightRoutingElement | None = field(
         metadata={
             "name": "FlightRoutingElement",
             "type": "Element",

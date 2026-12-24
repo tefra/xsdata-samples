@@ -24,10 +24,11 @@
           <aixm:rank>PRIMARY</aixm:rank>
           <aixm:compliantICAO>YES</aixm:compliantICAO>
           <aixm:name>DONLON RESCUE</aixm:name>
+          <aixm:location nilReason="unknown" xsi:nil="true"/>
           <aixm:serviceProvider xlink:href="urn:uuid:c1bbe653-e5b1-4bfe-b510-3ada3272305a" xlink:title="UNIT DONLON RCC"/>
-          <aixm:call-sign xsi:nil="true"/>
+          <aixm:call-sign nilReason="unknown" xsi:nil="true"/>
           <aixm:radioCommunication xsi:nil="true"/>
-          <aixm:groundCommunication xsi:nil="true"/>
+          <aixm:groundCommunication nilReason="unknown" xsi:nil="true"/>
           <aixm:availability>
             <aixm:ServiceOperationalStatus gml:id="id_bddb57a2-a09c-4c0f-ad07-5cffc7aa3ac4_1_0_B_3">
               <aixm:timeInterval xsi:nil="true"/>

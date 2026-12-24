@@ -24,6 +24,7 @@
           <aixm:rank>PRIMARY</aixm:rank>
           <aixm:compliantICAO>YES</aixm:compliantICAO>
           <aixm:name>AMSWELL ACC</aixm:name>
+          <aixm:location nilReason="unknown" xsi:nil="true"/>
           <aixm:serviceProvider xlink:href="urn:uuid:1c1dd242-1a59-4fba-ac39-63de791c0afd" xlink:title="UNIT AMSWELL ACC"/>
           <aixm:call-sign>
             <aixm:CallsignDetail gml:id="id_dfb32716-e79e-4f8a-8bdd-6dd8acd7416d_1_0_B_3">
@@ -36,7 +37,7 @@
           <aixm:radioCommunication xlink:href="urn:uuid:d02978c7-abb5-44ab-93a9-4337b634529b" xlink:title="RCC AMSWELL MIL 117.900MHZ"/>
           <aixm:radioCommunication xlink:href="urn:uuid:69d1db03-7135-4bd5-8177-9a98e9a72742" xlink:title="RCC AMSWELL EMERG 121.500MHZ"/>
           <aixm:radioCommunication xlink:href="urn:uuid:80b0ad9d-1c1a-4f51-be25-7a6a74d17856" xlink:title="RCC AMSWELL-ACC EURnetwork 4689.5KHZ"/>
-          <aixm:groundCommunication xsi:nil="true"/>
+          <aixm:groundCommunication nilReason="unknown" xsi:nil="true"/>
           <aixm:availability>
             <aixm:ServiceOperationalStatus gml:id="id_dfb32716-e79e-4f8a-8bdd-6dd8acd7416d_1_0_B_4">
               <aixm:timeInterval>
@@ -204,6 +205,7 @@
           <aixm:rank>PRIMARY</aixm:rank>
           <aixm:compliantICAO>YES</aixm:compliantICAO>
           <aixm:name>DONLON APPROACH</aixm:name>
+          <aixm:location nilReason="unknown" xsi:nil="true"/>
           <aixm:serviceProvider xlink:href="urn:uuid:653f3b01-e5b1-442b-9fbc-efcade81e78e" xlink:title="UNIT DONLON APP"/>
           <aixm:call-sign>
             <aixm:CallsignDetail gml:id="id_044bfcc2-6005-4805-8858-96809a541c01_1_0_B_3">
@@ -215,7 +217,7 @@
           <aixm:radioCommunication xlink:href="urn:uuid:90126b3f-26aa-44a8-b809-3ea1f787753b" xlink:title="RCC DONLON-INTL APP 119.100MHZ"/>
           <aixm:radioCommunication xlink:href="urn:uuid:d02978c7-abb5-44ab-93a9-4337b634529b" xlink:title="RCC AMSWELL MIL 117.900MHZ"/>
           <aixm:radioCommunication xlink:href="urn:uuid:69d1db03-7135-4bd5-8177-9a98e9a72742" xlink:title="RCC AMSWELL EMERG 121.500MHZ"/>
-          <aixm:groundCommunication xsi:nil="true"/>
+          <aixm:groundCommunication nilReason="unknown" xsi:nil="true"/>
           <aixm:availability>
             <aixm:ServiceOperationalStatus gml:id="id_044bfcc2-6005-4805-8858-96809a541c01_1_0_B_4">
               <aixm:timeInterval>

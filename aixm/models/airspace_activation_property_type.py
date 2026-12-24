@@ -10,7 +10,7 @@ __NAMESPACE__ = "http://www.aixm.aero/schema/5.1.1"
 
 @dataclass(kw_only=True)
 class AirspaceActivationPropertyType(AbstractAixmpropertyType):
-    airspace_activation: AirspaceActivation = field(
+    airspace_activation: AirspaceActivation | None = field(
         metadata={
             "name": "AirspaceActivation",
             "type": "Element",
