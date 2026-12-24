@@ -1,3 +1,4 @@
+import hashlib
 from pathlib import Path
 
 import pytest
@@ -9,9 +10,8 @@ here = Path(__file__).parent
 output = here.joinpath("output")
 functions = here.joinpath("NeTEx/examples/functions")
 samples = [str(sample.relative_to(functions)) for sample in functions.rglob("*.xml")]
-schema = here.joinpath("NeTEx/xsd/NeTEx_publication.xsd")
-
-validator = etree.XMLSchema(etree.parse(str(schema)))
+schemas = here.joinpath("NeTEx/xsd")
+checksum = output.joinpath("validated.sha256")
 
 
 @pytest.mark.parametrize("sample", samples)
@@ -30,4 +30,22 @@ def test_bindings(sample, xml_parser, xml_serializer, code_serializer):
     else:
         expected.write_text(result + "\n")
 
-    validator.assertValid(etree.fromstring(result.encode()))
+
+def test_outputs_are_valid():
+    # Compiling the schema takes about 20 seconds, skip it when neither
+    # the schemas nor the outputs changed since the last validation
+    outputs = [output.joinpath(sample) for sample in samples]
+    digest = hashlib.sha256()
+    for path in sorted([*schemas.rglob("*.xsd"), *outputs]):
+        digest.update(path.relative_to(here).as_posix().encode())
+        digest.update(path.read_bytes())
+
+    current = digest.hexdigest()
+    if checksum.exists() and checksum.read_text().strip() == current:
+        return
+
+    validator = etree.XMLSchema(etree.parse(str(schemas / "NeTEx_publication.xsd")))
+    for path in outputs:
+        validator.assertValid(etree.parse(str(path)))
+
+    checksum.write_text(current + "\n")
