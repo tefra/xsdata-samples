@@ -53,7 +53,7 @@
                 <Ident>3000</Ident>
               </Identifier>
             </PartyID>
-            <NameAddress AddressTypeCoded="NotApplicable">
+            <NameAddress>
               <Name1>ABC Enterprises</Name1>
               <POBox POBoxPostalCode="249"/>
               <PostalCode>20012</PostalCode>
@@ -92,7 +92,7 @@
                 <Ident>BCVND</Ident>
               </Identifier>
             </PartyID>
-            <NameAddress AddressTypeCoded="NotApplicable">
+            <NameAddress>
               <Name1>Dunn Manufacturing</Name1>
               <Department>Order Department</Department>
               <PostalCode>95006</PostalCode>
@@ -159,7 +159,7 @@
             <TransportLocation>
               <Location>
                 <LocationQualifierCoded>School</LocationQualifierCoded>
-                <NameAddress AddressTypeCoded="NotApplicable">
+                <NameAddress>
                   <Name1>Bay Side</Name1>
                 </NameAddress>
               </Location>
@@ -209,7 +209,7 @@
         </ASNBaseItemDetail>
         <ASNLineItemListOfAllowOrCharge>
           <ListOfAllowOrCharge>
-            <AllowOrCharge SeqNo="1">
+            <AllowOrCharge>
               <IndicatorCoded>ChargeLineItems</IndicatorCoded>
               <BasisCoded>Quantity</BasisCoded>
               <MethodOfHandlingCoded>ChargeToBePaidByCustomer</MethodOfHandlingCoded>
@@ -264,7 +264,7 @@
         </ASNBaseItemDetail>
         <ASNLineItemListOfAllowOrCharge>
           <ListOfAllowOrCharge>
-            <AllowOrCharge SeqNo="1">
+            <AllowOrCharge>
               <IndicatorCoded>ChargeLineItems</IndicatorCoded>
               <BasisCoded>Quantity</BasisCoded>
               <MethodOfHandlingCoded>ChargeToBePaidByCustomer</MethodOfHandlingCoded>

@@ -29,7 +29,7 @@ from ubl.models.common.ubl_common_aggregate_components_2_5 import PostalAddress
 from ubl.models.common.ubl_common_aggregate_components_2_5 import Price
 from ubl.models.common.ubl_common_aggregate_components_2_5 import SellersItemIdentification
 from ubl.models.common.ubl_common_aggregate_components_2_5 import SignatoryParty
-from ubl.models.common.ubl_common_aggregate_components_2_5 import Signature
+from ubl.models.common.ubl_common_aggregate_components_2_5 import Signature as Signature_2
 from ubl.models.common.ubl_common_aggregate_components_2_5 import TaxCategory
 from ubl.models.common.ubl_common_aggregate_components_2_5 import TaxScheme
 from ubl.models.common.ubl_common_aggregate_components_2_5 import TaxSubtotal
@@ -78,7 +78,7 @@ from ubl.models.common.ubl_common_basic_components_2_5 import ProfileId
 from ubl.models.common.ubl_common_basic_components_2_5 import RegistrationName
 from ubl.models.common.ubl_common_basic_components_2_5 import SalesOrderId
 from ubl.models.common.ubl_common_basic_components_2_5 import SalesOrderLineId
-from ubl.models.common.ubl_common_basic_components_2_5 import SignatureMethod
+from ubl.models.common.ubl_common_basic_components_2_5 import SignatureMethod as SignatureMethod_2
 from ubl.models.common.ubl_common_basic_components_2_5 import StreetName
 from ubl.models.common.ubl_common_basic_components_2_5 import SupplierAssignedAccountId
 from ubl.models.common.ubl_common_basic_components_2_5 import TaxAmount
@@ -319,11 +319,11 @@ obj = Invoice(
         )
     ),
     signature=(
-        Signature(
+        Signature_2(
             id=Id(
                 value='urn:oasis:names:specification:ubl:signature:Invoice'
             ),
-            signature_method=SignatureMethod(
+            signature_method=SignatureMethod_2(
                 value='urn:oasis:names:specification:ubl:dsig:enveloped'
             ),
             signatory_party=SignatoryParty(

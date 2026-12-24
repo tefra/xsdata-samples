@@ -14,7 +14,11 @@ class GeoLocationSearchType:
     class Meta:
         name = "geoLocationSearchType"
 
-    value: str = field()
+    value: str | None = field(
+        metadata={
+            "nillable": True,
+        }
+    )
     owner: OwnerTypeEnum | None = field(
         default=None,
         metadata={

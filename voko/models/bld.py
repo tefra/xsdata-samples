@@ -46,7 +46,6 @@ class Bld:
         default=BldTip.IMG,
         metadata={
             "type": "Attribute",
-            "required": True,
         },
     )
     mrk: str | None = field(

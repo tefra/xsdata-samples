@@ -24,7 +24,7 @@
               <Ident>DE321</Ident>
             </Identifier>
           </PartyID>
-          <NameAddress AddressTypeCoded="NotApplicable">
+          <NameAddress>
             <Name1>DJK Corporation</Name1>
             <Street>1832 Valencia</Street>
             <StreetSupplement1>Suite 149</StreetSupplement1>
@@ -65,7 +65,7 @@
               <Ident>39212</Ident>
             </Identifier>
           </PartyID>
-          <NameAddress AddressTypeCoded="NotApplicable">
+          <NameAddress>
             <Name1>Generic Products</Name1>
             <POBox>43421</POBox>
             <PostalCode>60614</PostalCode>

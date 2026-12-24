@@ -69,7 +69,7 @@
           </Identifier>
         </ListOfIdentifier>
         <MDFBusiness>true</MDFBusiness>
-        <NameAddress AddressTypeCoded="NotApplicable" AddressTypeCodedOther="string">
+        <NameAddress AddressTypeCodedOther="string">
           <ExternalAddressID>string of characters</ExternalAddressID>
           <Name1>string of characters</Name1>
           <Name2>string of characters</Name2>
@@ -157,7 +157,7 @@
           </Identifier>
         </ListOfIdentifier>
         <MDFBusiness>true</MDFBusiness>
-        <NameAddress AddressTypeCoded="NotApplicable" AddressTypeCodedOther="string">
+        <NameAddress AddressTypeCodedOther="string">
           <ExternalAddressID>string of characters</ExternalAddressID>
           <Name1>string of characters</Name1>
           <Name2>string of characters</Name2>
@@ -272,7 +272,7 @@
                   </Identifier>
                 </ListOfIdentifier>
                 <MDFBusiness>true</MDFBusiness>
-                <NameAddress AddressTypeCoded="NotApplicable" AddressTypeCodedOther="string">
+                <NameAddress AddressTypeCodedOther="string">
                   <ExternalAddressID>string of characters</ExternalAddressID>
                   <Name1>string of characters</Name1>
                   <City>string of characters</City>

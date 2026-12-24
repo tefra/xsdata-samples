@@ -3,7 +3,7 @@ from __future__ import annotations
 from dataclasses import dataclass, field
 from decimal import Decimal
 from enum import StrEnum
-from typing import Any
+from typing import Any, ForwardRef
 
 from .voc import (
     AddressPartType,
@@ -1177,76 +1177,6 @@ class Bn(AnynonNull):
 
 
 @dataclass(kw_only=True)
-class Ed(Bin):
-    """
-    Data that is primarily intended for human interpretation or for further
-    machine processing is outside the scope of HL7.
-
-    This includes unformatted or formatted written language, multimedia
-    data, or structured information as defined by a different standard
-    (e.g., XML-signatures.) Instead of the data itself, an ED may contain
-    only a reference (see TEL.) Note that the ST data type is a
-    specialization of when the is text/plain.
-
-    :ivar media_type: Identifies the type of the encapsulated data and
-        identifies a method to interpret or render the data.
-    :ivar language: For character based information the language
-        property specifies the human language of the text.
-    :ivar compression: Indicates whether the raw byte data is
-        compressed, and what compression algorithm was used.
-    :ivar integrity_check: The integrity check is a short binary value
-        representing a cryptographically strong checksum that is
-        calculated over the binary data. The purpose of this property,
-        when communicated with a reference is for anyone to validate
-        later whether the reference still resolved to the same data that
-        the reference resolved to when the encapsulated data value with
-        reference was created.
-    :ivar integrity_check_algorithm: Specifies the algorithm used to
-        compute the integrityCheck value.
-    """
-
-    class Meta:
-        name = "ED"
-
-    media_type: str = field(
-        default="text/plain",
-        metadata={
-            "name": "mediaType",
-            "type": "Attribute",
-            "pattern": r"[^\s]+",
-        },
-    )
-    language: str | None = field(
-        default=None,
-        metadata={
-            "type": "Attribute",
-            "pattern": r"[^\s]+",
-        },
-    )
-    compression: CompressionAlgorithm | None = field(
-        default=None,
-        metadata={
-            "type": "Attribute",
-        },
-    )
-    integrity_check: bytes | None = field(
-        default=None,
-        metadata={
-            "name": "integrityCheck",
-            "type": "Attribute",
-            "format": "base64",
-        },
-    )
-    integrity_check_algorithm: IntegrityCheckAlgorithm = field(
-        default=IntegrityCheckAlgorithm.SHA_1,
-        metadata={
-            "name": "integrityCheckAlgorithm",
-            "type": "Attribute",
-        },
-    )
-
-
-@dataclass(kw_only=True)
 class Int(Qty):
     """
     Integer numbers (-1,0,1,2, 100, 3398129, etc.) are precise numbers that
@@ -1477,123 +1407,6 @@ class ThumbnailExplicit:
                     "namespace": "urn:hl7-org:v3",
                 },
             ),
-        },
-    )
-
-
-@dataclass(kw_only=True)
-class Cd(AnyType):
-    """
-    A concept descriptor represents any kind of concept usually by giving a
-    code defined in a code system.
-
-    A concept descriptor can contain the original text or phrase that
-    served as the basis of the coding and one or more translations into
-    different coding systems. A concept descriptor can also contain
-    qualifiers to describe, e.g., the concept of a "left foot" as a
-    postcoordinated term built from the primary code "FOOT" and the
-    qualifier "LEFT". In exceptional cases, the concept descriptor need not
-    contain a code but only the original text describing that concept.
-
-    :ivar original_text: The text or phrase used as the basis for the
-        coding.
-    :ivar qualifier: Specifies additional codes that increase the
-        specificity of the primary code.
-    :ivar translation: A set of other concept descriptors that translate
-        this concept descriptor into other code systems.
-    :ivar code: The plain code symbol defined by the code system. For
-        example, "784.0" is the code symbol of the ICD-9 code "784.0"
-        for headache.
-    :ivar code_system: Specifies the code system that defines the code.
-    :ivar code_system_name: A common name of the coding system.
-    :ivar code_system_version: If applicable, a version descriptor
-        defined specifically for the given code system.
-    :ivar display_name: A name or title for the code, under which the
-        sending system shows the code value to its users.
-    :ivar value_set:
-    :ivar value_set_version:
-    """
-
-    class Meta:
-        name = "CD"
-
-    original_text: Ed | None = field(
-        default=None,
-        metadata={
-            "name": "originalText",
-            "type": "Element",
-            "namespace": "urn:hl7-org:v3",
-        },
-    )
-    qualifier: list[Cr] = field(
-        default_factory=list,
-        metadata={
-            "type": "Element",
-            "namespace": "urn:hl7-org:v3",
-        },
-    )
-    translation: list[Cd] = field(
-        default_factory=list,
-        metadata={
-            "type": "Element",
-            "namespace": "urn:hl7-org:v3",
-        },
-    )
-    code: str | None = field(
-        default=None,
-        metadata={
-            "type": "Attribute",
-            "pattern": r"[^\s]+",
-        },
-    )
-    code_system: str | None = field(
-        default=None,
-        metadata={
-            "name": "codeSystem",
-            "type": "Attribute",
-            "pattern": r"[0-2](\.(0|[1-9][0-9]*))*",
-        },
-    )
-    code_system_name: str | None = field(
-        default=None,
-        metadata={
-            "name": "codeSystemName",
-            "type": "Attribute",
-            "min_length": 1,
-        },
-    )
-    code_system_version: str | None = field(
-        default=None,
-        metadata={
-            "name": "codeSystemVersion",
-            "type": "Attribute",
-            "min_length": 1,
-        },
-    )
-    display_name: str | None = field(
-        default=None,
-        metadata={
-            "name": "displayName",
-            "type": "Attribute",
-            "min_length": 1,
-        },
-    )
-    value_set: str | None = field(
-        default=None,
-        metadata={
-            "name": "valueSet",
-            "type": "Attribute",
-            "namespace": "urn:hl7-org:sdtc",
-            "pattern": r"[0-2](\.(0|[1-9][0-9]*))*",
-        },
-    )
-    value_set_version: str | None = field(
-        default=None,
-        metadata={
-            "name": "valueSetVersion",
-            "type": "Attribute",
-            "namespace": "urn:hl7-org:sdtc",
-            "min_length": 1,
         },
     )
 
@@ -1899,56 +1712,6 @@ class ScExplicit:
 
 
 @dataclass(kw_only=True)
-class St(Ed):
-    """
-    The character string data type stands for text data, primarily intended
-    for machine processing (e.g., sorting, querying, indexing, etc.) Used
-    for names, symbols, and formal expressions.
-    """
-
-    class Meta:
-        name = "ST"
-
-    representation: BinaryDataEncoding = field(
-        init=False,
-        default=BinaryDataEncoding.TXT,
-        metadata={
-            "type": "Attribute",
-        },
-    )
-    media_type: str = field(
-        init=False,
-        default="text/plain",
-        metadata={
-            "name": "mediaType",
-            "type": "Attribute",
-            "pattern": r"[^\s]+",
-        },
-    )
-    compression: Any = field(
-        init=False,
-        default=None,
-        metadata={
-            "type": "Ignore",
-        },
-    )
-    integrity_check: Any = field(
-        init=False,
-        default=None,
-        metadata={
-            "type": "Ignore",
-        },
-    )
-    integrity_check_algorithm: Any = field(
-        init=False,
-        default=None,
-        metadata={
-            "type": "Ignore",
-        },
-    )
-
-
-@dataclass(kw_only=True)
 class StExplicit:
     """
     The character string data type stands for text data, primarily intended
@@ -2064,6 +1827,523 @@ class SxcmTs(Ts):
 
 
 @dataclass(kw_only=True)
+class PqrExplicit:
+    """
+    A representation of a physical quantity in a unit from any code system.
+
+    Used to show alternative representation for a physical quantity.
+
+    :ivar original_text: The text or phrase used as the basis for the
+        coding.
+    :ivar null_flavor: An exceptional value expressing missing
+        information and possibly the reason why the information is
+        missing.
+    :ivar code: The plain code symbol defined by the code system. For
+        example, "784.0" is the code symbol of the ICD-9 code "784.0"
+        for headache.
+    :ivar code_system: Specifies the code system that defines the code.
+    :ivar code_system_name: A common name of the coding system.
+    :ivar code_system_version: If applicable, a version descriptor
+        defined specifically for the given code system.
+    :ivar display_name: A name or title for the code, under which the
+        sending system shows the code value to its users.
+    :ivar value: The magnitude of the measurement value in terms of the
+        unit specified in the code.
+    """
+
+    class Meta:
+        name = "PQR_explicit"
+
+    original_text: EdExplicit | None = field(
+        default=None,
+        metadata={
+            "name": "originalText",
+            "type": "Element",
+            "namespace": "urn:hl7-org:v3",
+        },
+    )
+    null_flavor: NullFlavor | None = field(
+        default=None,
+        metadata={
+            "name": "nullFlavor",
+            "type": "Attribute",
+        },
+    )
+    code: str | None = field(
+        default=None,
+        metadata={
+            "type": "Attribute",
+            "pattern": r"[^\s]+",
+        },
+    )
+    code_system: str | None = field(
+        default=None,
+        metadata={
+            "name": "codeSystem",
+            "type": "Attribute",
+            "pattern": r"[0-2](\.(0|[1-9][0-9]*))*",
+        },
+    )
+    code_system_name: str | None = field(
+        default=None,
+        metadata={
+            "name": "codeSystemName",
+            "type": "Attribute",
+            "min_length": 1,
+        },
+    )
+    code_system_version: str | None = field(
+        default=None,
+        metadata={
+            "name": "codeSystemVersion",
+            "type": "Attribute",
+            "min_length": 1,
+        },
+    )
+    display_name: str | None = field(
+        default=None,
+        metadata={
+            "name": "displayName",
+            "type": "Attribute",
+            "min_length": 1,
+        },
+    )
+    value: Decimal | float | None = field(
+        default=None,
+        metadata={
+            "type": "Attribute",
+        },
+    )
+
+
+@dataclass(kw_only=True)
+class Tel(Url):
+    """
+    A telephone number (voice or fax), e-mail address, or other locator for
+    a resource (information or service) mediated by telecommunication
+    equipment.
+
+    The address is specified as a URL qualified by time specification and
+    use codes that help in deciding which address to use for a given time
+    and purpose.
+
+    :ivar useable_period: Specifies the periods of time during which the
+        telecommunication address can be used.  For a telephone number,
+        this can indicate the time of day in which the party can be
+        reached on that telephone. For a web address, it may specify a
+        time range in which the web content is promised to be available
+        under the given address.
+    :ivar use: One or more codes advising a system or user which
+        telecommunication address in a set of like addresses to select
+        for a given telecommunication need.
+    """
+
+    class Meta:
+        name = "TEL"
+
+    useable_period: list[SxcmTs] = field(
+        default_factory=list,
+        metadata={
+            "name": "useablePeriod",
+            "type": "Element",
+            "namespace": "urn:hl7-org:v3",
+        },
+    )
+    use: list[TelecommunicationAddressUse] = field(
+        default_factory=list,
+        metadata={
+            "type": "Attribute",
+            "tokens": True,
+        },
+    )
+
+
+@dataclass(kw_only=True)
+class Ed(Bin):
+    """
+    Data that is primarily intended for human interpretation or for further
+    machine processing is outside the scope of HL7.
+
+    This includes unformatted or formatted written language, multimedia
+    data, or structured information as defined by a different standard
+    (e.g., XML-signatures.) Instead of the data itself, an ED may contain
+    only a reference (see TEL.) Note that the ST data type is a
+    specialization of when the is text/plain.
+
+    :ivar media_type: Identifies the type of the encapsulated data and
+        identifies a method to interpret or render the data.
+    :ivar language: For character based information the language
+        property specifies the human language of the text.
+    :ivar compression: Indicates whether the raw byte data is
+        compressed, and what compression algorithm was used.
+    :ivar integrity_check: The integrity check is a short binary value
+        representing a cryptographically strong checksum that is
+        calculated over the binary data. The purpose of this property,
+        when communicated with a reference is for anyone to validate
+        later whether the reference still resolved to the same data that
+        the reference resolved to when the encapsulated data value with
+        reference was created.
+    :ivar integrity_check_algorithm: Specifies the algorithm used to
+        compute the integrityCheck value.
+    :ivar content:
+    """
+
+    class Meta:
+        name = "ED"
+
+    media_type: str = field(
+        default="text/plain",
+        metadata={
+            "name": "mediaType",
+            "type": "Attribute",
+            "pattern": r"[^\s]+",
+        },
+    )
+    language: str | None = field(
+        default=None,
+        metadata={
+            "type": "Attribute",
+            "pattern": r"[^\s]+",
+        },
+    )
+    compression: CompressionAlgorithm | None = field(
+        default=None,
+        metadata={
+            "type": "Attribute",
+        },
+    )
+    integrity_check: bytes | None = field(
+        default=None,
+        metadata={
+            "name": "integrityCheck",
+            "type": "Attribute",
+            "format": "base64",
+        },
+    )
+    integrity_check_algorithm: IntegrityCheckAlgorithm = field(
+        default=IntegrityCheckAlgorithm.SHA_1,
+        metadata={
+            "name": "integrityCheckAlgorithm",
+            "type": "Attribute",
+        },
+    )
+    content: list[object] = field(
+        default_factory=list,
+        metadata={
+            "type": "Wildcard",
+            "namespace": "##any",
+            "mixed": True,
+            "choices": (
+                {
+                    "name": "reference",
+                    "type": Tel,
+                    "namespace": "urn:hl7-org:v3",
+                },
+                {
+                    "name": "thumbnail",
+                    "type": ForwardRef("Thumbnail"),
+                    "namespace": "urn:hl7-org:v3",
+                },
+            ),
+        },
+    )
+
+
+@dataclass(kw_only=True)
+class PqExplicit:
+    """
+    A dimensioned quantity expressing the result of a measurement act.
+
+    :ivar translation: An alternative representation of the same
+        physical quantity expressed in a different unit, of a different
+        unit code system and possibly with a different value.
+    :ivar null_flavor: An exceptional value expressing missing
+        information and possibly the reason why the information is
+        missing.
+    :ivar value: The magnitude of the quantity measured in terms of the
+        unit.
+    :ivar unit: The unit of measure specified in the Unified Code for
+        Units of Measure (UCUM) [http://aurora.rg.iupui.edu/UCUM].
+    """
+
+    class Meta:
+        name = "PQ_explicit"
+
+    translation: list[PqrExplicit] = field(
+        default_factory=list,
+        metadata={
+            "type": "Element",
+            "namespace": "urn:hl7-org:v3",
+        },
+    )
+    null_flavor: NullFlavor | None = field(
+        default=None,
+        metadata={
+            "name": "nullFlavor",
+            "type": "Attribute",
+        },
+    )
+    value: Decimal | float | None = field(
+        default=None,
+        metadata={
+            "type": "Attribute",
+        },
+    )
+    unit: str = field(
+        default="1",
+        metadata={
+            "type": "Attribute",
+            "pattern": r"[^\s]+",
+        },
+    )
+
+
+@dataclass(kw_only=True)
+class Cd(AnyType):
+    """
+    A concept descriptor represents any kind of concept usually by giving a
+    code defined in a code system.
+
+    A concept descriptor can contain the original text or phrase that
+    served as the basis of the coding and one or more translations into
+    different coding systems. A concept descriptor can also contain
+    qualifiers to describe, e.g., the concept of a "left foot" as a
+    postcoordinated term built from the primary code "FOOT" and the
+    qualifier "LEFT". In exceptional cases, the concept descriptor need not
+    contain a code but only the original text describing that concept.
+
+    :ivar original_text: The text or phrase used as the basis for the
+        coding.
+    :ivar qualifier: Specifies additional codes that increase the
+        specificity of the primary code.
+    :ivar translation: A set of other concept descriptors that translate
+        this concept descriptor into other code systems.
+    :ivar code: The plain code symbol defined by the code system. For
+        example, "784.0" is the code symbol of the ICD-9 code "784.0"
+        for headache.
+    :ivar code_system: Specifies the code system that defines the code.
+    :ivar code_system_name: A common name of the coding system.
+    :ivar code_system_version: If applicable, a version descriptor
+        defined specifically for the given code system.
+    :ivar display_name: A name or title for the code, under which the
+        sending system shows the code value to its users.
+    :ivar value_set:
+    :ivar value_set_version:
+    """
+
+    class Meta:
+        name = "CD"
+
+    original_text: Ed | None = field(
+        default=None,
+        metadata={
+            "name": "originalText",
+            "type": "Element",
+            "namespace": "urn:hl7-org:v3",
+        },
+    )
+    qualifier: list[Cr] = field(
+        default_factory=list,
+        metadata={
+            "type": "Element",
+            "namespace": "urn:hl7-org:v3",
+        },
+    )
+    translation: list[Cd] = field(
+        default_factory=list,
+        metadata={
+            "type": "Element",
+            "namespace": "urn:hl7-org:v3",
+        },
+    )
+    code: str | None = field(
+        default=None,
+        metadata={
+            "type": "Attribute",
+            "pattern": r"[^\s]+",
+        },
+    )
+    code_system: str | None = field(
+        default=None,
+        metadata={
+            "name": "codeSystem",
+            "type": "Attribute",
+            "pattern": r"[0-2](\.(0|[1-9][0-9]*))*",
+        },
+    )
+    code_system_name: str | None = field(
+        default=None,
+        metadata={
+            "name": "codeSystemName",
+            "type": "Attribute",
+            "min_length": 1,
+        },
+    )
+    code_system_version: str | None = field(
+        default=None,
+        metadata={
+            "name": "codeSystemVersion",
+            "type": "Attribute",
+            "min_length": 1,
+        },
+    )
+    display_name: str | None = field(
+        default=None,
+        metadata={
+            "name": "displayName",
+            "type": "Attribute",
+            "min_length": 1,
+        },
+    )
+    value_set: str | None = field(
+        default=None,
+        metadata={
+            "name": "valueSet",
+            "type": "Attribute",
+            "namespace": "urn:hl7-org:sdtc",
+            "pattern": r"[0-2](\.(0|[1-9][0-9]*))*",
+        },
+    )
+    value_set_version: str | None = field(
+        default=None,
+        metadata={
+            "name": "valueSetVersion",
+            "type": "Attribute",
+            "namespace": "urn:hl7-org:sdtc",
+            "min_length": 1,
+        },
+    )
+
+
+@dataclass(kw_only=True)
+class IvlTsExplicit:
+    """
+    :ivar low: The low limit of the interval.
+    :ivar width: The difference between high and low boundary. The
+        purpose of distinguishing a width property is to handle all
+        cases of incomplete information symmetrically. In any interval
+        representation only two of the three properties high, low, and
+        width need to be stated and the third can be derived.
+    :ivar high: The high limit of the interval.
+    :ivar center: The arithmetic mean of the interval (low plus high
+        divided by 2). The purpose of distinguishing the center as a
+        semantic property is for conversions of intervals from and to
+        point values.
+    :ivar null_flavor: An exceptional value expressing missing
+        information and possibly the reason why the information is
+        missing.
+    :ivar value:
+    :ivar operator: A code specifying whether the set component is
+        included (union) or excluded (set-difference) from the set, or
+        other set operations with the current set component and the set
+        as constructed from the representation stream up to the current
+        point.
+    """
+
+    class Meta:
+        name = "IVL_TS_explicit"
+
+    low: IvxbTsExplicit | None = field(
+        default=None,
+        metadata={
+            "type": "Element",
+            "namespace": "urn:hl7-org:v3",
+        },
+    )
+    width: PqExplicit | None = field(
+        default=None,
+        metadata={
+            "type": "Element",
+            "namespace": "urn:hl7-org:v3",
+        },
+    )
+    high: IvxbTsExplicit | None = field(
+        default=None,
+        metadata={
+            "type": "Element",
+            "namespace": "urn:hl7-org:v3",
+        },
+    )
+    center: TsExplicit | None = field(
+        default=None,
+        metadata={
+            "type": "Element",
+            "namespace": "urn:hl7-org:v3",
+        },
+    )
+    null_flavor: NullFlavor | None = field(
+        default=None,
+        metadata={
+            "name": "nullFlavor",
+            "type": "Attribute",
+        },
+    )
+    value: str | None = field(
+        default=None,
+        metadata={
+            "type": "Attribute",
+            "pattern": r"[0-9]{1,8}|([0-9]{9,14}|[0-9]{14,14}\.[0-9]+)([+\-][0-9]{1,4})?",
+        },
+    )
+    operator: SetOperator = field(
+        default=SetOperator.I,
+        metadata={
+            "type": "Attribute",
+        },
+    )
+
+
+@dataclass(kw_only=True)
+class St(Ed):
+    """
+    The character string data type stands for text data, primarily intended
+    for machine processing (e.g., sorting, querying, indexing, etc.) Used
+    for names, symbols, and formal expressions.
+    """
+
+    class Meta:
+        name = "ST"
+
+    representation: BinaryDataEncoding = field(
+        init=False,
+        default=BinaryDataEncoding.TXT,
+        metadata={
+            "type": "Attribute",
+        },
+    )
+    media_type: str = field(
+        init=False,
+        default="text/plain",
+        metadata={
+            "name": "mediaType",
+            "type": "Attribute",
+            "pattern": r"[^\s]+",
+        },
+    )
+    compression: Any = field(
+        init=False,
+        default=None,
+        metadata={
+            "type": "Ignore",
+        },
+    )
+    integrity_check: Any = field(
+        init=False,
+        default=None,
+        metadata={
+            "type": "Ignore",
+        },
+    )
+    integrity_check_algorithm: Any = field(
+        init=False,
+        default=None,
+        metadata={
+            "type": "Ignore",
+        },
+    )
+
+
+@dataclass(kw_only=True)
 class Thumbnail(Ed):
     """
     A thumbnail is an abbreviated rendition of the full data.
@@ -2168,41 +2448,28 @@ class Enxp(St):
 
 
 @dataclass(kw_only=True)
-class PqrExplicit:
+class EnExplicit:
     """
-    A representation of a physical quantity in a unit from any code system.
+    A name for a person.
 
-    Used to show alternative representation for a physical quantity.
+    A sequence of name parts, such as given name or family name, prefix,
+    suffix, etc. PN differs from EN because the qualifier type cannot
+    include LS (Legal Status).
 
-    :ivar original_text: The text or phrase used as the basis for the
-        coding.
     :ivar null_flavor: An exceptional value expressing missing
         information and possibly the reason why the information is
         missing.
-    :ivar code: The plain code symbol defined by the code system. For
-        example, "784.0" is the code symbol of the ICD-9 code "784.0"
-        for headache.
-    :ivar code_system: Specifies the code system that defines the code.
-    :ivar code_system_name: A common name of the coding system.
-    :ivar code_system_version: If applicable, a version descriptor
-        defined specifically for the given code system.
-    :ivar display_name: A name or title for the code, under which the
-        sending system shows the code value to its users.
-    :ivar value: The magnitude of the measurement value in terms of the
-        unit specified in the code.
+    :ivar use: A set of codes advising a system or user which name in a
+        set of like names to select for a given purpose. A name without
+        specific use code might be a default name useful for any
+        purpose, but a name with a specific use code would be preferred
+        for that respective purpose.
+    :ivar content:
     """
 
     class Meta:
-        name = "PQR_explicit"
+        name = "EN_explicit"
 
-    original_text: EdExplicit | None = field(
-        default=None,
-        metadata={
-            "name": "originalText",
-            "type": "Element",
-            "namespace": "urn:hl7-org:v3",
-        },
-    )
     null_flavor: NullFlavor | None = field(
         default=None,
         metadata={
@@ -2210,49 +2477,199 @@ class PqrExplicit:
             "type": "Attribute",
         },
     )
-    code: str | None = field(
-        default=None,
+    use: list[EntityNameUse] = field(
+        default_factory=list,
         metadata={
             "type": "Attribute",
-            "pattern": r"[^\s]+",
+            "tokens": True,
         },
     )
-    code_system: str | None = field(
-        default=None,
+    content: list[object] = field(
+        default_factory=list,
         metadata={
-            "name": "codeSystem",
-            "type": "Attribute",
-            "pattern": r"[0-2](\.(0|[1-9][0-9]*))*",
+            "type": "Wildcard",
+            "namespace": "##any",
+            "mixed": True,
+            "choices": (
+                {
+                    "name": "delimiter",
+                    "type": EnExplicitDelimiter,
+                    "namespace": "urn:hl7-org:v3",
+                },
+                {
+                    "name": "family",
+                    "type": EnExplicitFamily,
+                    "namespace": "urn:hl7-org:v3",
+                },
+                {
+                    "name": "given",
+                    "type": EnExplicitGiven,
+                    "namespace": "urn:hl7-org:v3",
+                },
+                {
+                    "name": "prefix",
+                    "type": EnExplicitPrefix,
+                    "namespace": "urn:hl7-org:v3",
+                },
+                {
+                    "name": "suffix",
+                    "type": EnExplicitSuffix,
+                    "namespace": "urn:hl7-org:v3",
+                },
+                {
+                    "name": "validTime",
+                    "type": IvlTsExplicit,
+                    "namespace": "urn:hl7-org:v3",
+                },
+            ),
         },
     )
-    code_system_name: str | None = field(
+
+
+@dataclass(kw_only=True)
+class OnExplicit:
+    """
+    A name for a person.
+
+    A sequence of name parts, such as given name or family name, prefix,
+    suffix, etc. PN differs from EN because the qualifier type cannot
+    include LS (Legal Status).
+
+    :ivar null_flavor: An exceptional value expressing missing
+        information and possibly the reason why the information is
+        missing.
+    :ivar use: A set of codes advising a system or user which name in a
+        set of like names to select for a given purpose. A name without
+        specific use code might be a default name useful for any
+        purpose, but a name with a specific use code would be preferred
+        for that respective purpose.
+    :ivar content:
+    """
+
+    class Meta:
+        name = "ON_explicit"
+
+    null_flavor: NullFlavor | None = field(
         default=None,
         metadata={
-            "name": "codeSystemName",
+            "name": "nullFlavor",
             "type": "Attribute",
-            "min_length": 1,
         },
     )
-    code_system_version: str | None = field(
-        default=None,
+    use: list[EntityNameUse] = field(
+        default_factory=list,
         metadata={
-            "name": "codeSystemVersion",
             "type": "Attribute",
-            "min_length": 1,
+            "tokens": True,
         },
     )
-    display_name: str | None = field(
-        default=None,
+    content: list[object] = field(
+        default_factory=list,
         metadata={
-            "name": "displayName",
-            "type": "Attribute",
-            "min_length": 1,
+            "type": "Wildcard",
+            "namespace": "##any",
+            "mixed": True,
+            "choices": (
+                {
+                    "name": "delimiter",
+                    "type": EnExplicitDelimiter,
+                    "namespace": "urn:hl7-org:v3",
+                },
+                {
+                    "name": "prefix",
+                    "type": EnExplicitPrefix,
+                    "namespace": "urn:hl7-org:v3",
+                },
+                {
+                    "name": "suffix",
+                    "type": EnExplicitSuffix,
+                    "namespace": "urn:hl7-org:v3",
+                },
+                {
+                    "name": "validTime",
+                    "type": IvlTsExplicit,
+                    "namespace": "urn:hl7-org:v3",
+                },
+            ),
         },
     )
-    value: Decimal | float | None = field(
+
+
+@dataclass(kw_only=True)
+class PnExplicit:
+    """
+    A name for a person.
+
+    A sequence of name parts, such as given name or family name, prefix,
+    suffix, etc. PN differs from EN because the qualifier type cannot
+    include LS (Legal Status).
+
+    :ivar null_flavor: An exceptional value expressing missing
+        information and possibly the reason why the information is
+        missing.
+    :ivar use: A set of codes advising a system or user which name in a
+        set of like names to select for a given purpose. A name without
+        specific use code might be a default name useful for any
+        purpose, but a name with a specific use code would be preferred
+        for that respective purpose.
+    :ivar content:
+    """
+
+    class Meta:
+        name = "PN_explicit"
+
+    null_flavor: NullFlavor | None = field(
         default=None,
         metadata={
+            "name": "nullFlavor",
             "type": "Attribute",
+        },
+    )
+    use: list[EntityNameUse] = field(
+        default_factory=list,
+        metadata={
+            "type": "Attribute",
+            "tokens": True,
+        },
+    )
+    content: list[object] = field(
+        default_factory=list,
+        metadata={
+            "type": "Wildcard",
+            "namespace": "##any",
+            "mixed": True,
+            "choices": (
+                {
+                    "name": "delimiter",
+                    "type": EnExplicitDelimiter,
+                    "namespace": "urn:hl7-org:v3",
+                },
+                {
+                    "name": "family",
+                    "type": EnExplicitFamily,
+                    "namespace": "urn:hl7-org:v3",
+                },
+                {
+                    "name": "given",
+                    "type": EnExplicitGiven,
+                    "namespace": "urn:hl7-org:v3",
+                },
+                {
+                    "name": "prefix",
+                    "type": EnExplicitPrefix,
+                    "namespace": "urn:hl7-org:v3",
+                },
+                {
+                    "name": "suffix",
+                    "type": EnExplicitSuffix,
+                    "namespace": "urn:hl7-org:v3",
+                },
+                {
+                    "name": "validTime",
+                    "type": IvlTsExplicit,
+                    "namespace": "urn:hl7-org:v3",
+                },
+            ),
         },
     )
 
@@ -2316,48 +2733,6 @@ class Sc(St):
             "name": "displayName",
             "type": "Attribute",
             "min_length": 1,
-        },
-    )
-
-
-@dataclass(kw_only=True)
-class Tel(Url):
-    """
-    A telephone number (voice or fax), e-mail address, or other locator for
-    a resource (information or service) mediated by telecommunication
-    equipment.
-
-    The address is specified as a URL qualified by time specification and
-    use codes that help in deciding which address to use for a given time
-    and purpose.
-
-    :ivar useable_period: Specifies the periods of time during which the
-        telecommunication address can be used.  For a telephone number,
-        this can indicate the time of day in which the party can be
-        reached on that telephone. For a web address, it may specify a
-        time range in which the web content is promised to be available
-        under the given address.
-    :ivar use: One or more codes advising a system or user which
-        telecommunication address in a set of like addresses to select
-        for a given telecommunication need.
-    """
-
-    class Meta:
-        name = "TEL"
-
-    useable_period: list[SxcmTs] = field(
-        default_factory=list,
-        metadata={
-            "name": "useablePeriod",
-            "type": "Element",
-            "namespace": "urn:hl7-org:v3",
-        },
-    )
-    use: list[TelecommunicationAddressUse] = field(
-        default_factory=list,
-        metadata={
-            "type": "Attribute",
-            "tokens": True,
         },
     )
 
@@ -2445,55 +2820,6 @@ class EivlEvent(Ce):
             "name": "codeSystemName",
             "type": "Attribute",
             "min_length": 1,
-        },
-    )
-
-
-@dataclass(kw_only=True)
-class PqExplicit:
-    """
-    A dimensioned quantity expressing the result of a measurement act.
-
-    :ivar translation: An alternative representation of the same
-        physical quantity expressed in a different unit, of a different
-        unit code system and possibly with a different value.
-    :ivar null_flavor: An exceptional value expressing missing
-        information and possibly the reason why the information is
-        missing.
-    :ivar value: The magnitude of the quantity measured in terms of the
-        unit.
-    :ivar unit: The unit of measure specified in the Unified Code for
-        Units of Measure (UCUM) [http://aurora.rg.iupui.edu/UCUM].
-    """
-
-    class Meta:
-        name = "PQ_explicit"
-
-    translation: list[PqrExplicit] = field(
-        default_factory=list,
-        metadata={
-            "type": "Element",
-            "namespace": "urn:hl7-org:v3",
-        },
-    )
-    null_flavor: NullFlavor | None = field(
-        default=None,
-        metadata={
-            "name": "nullFlavor",
-            "type": "Attribute",
-        },
-    )
-    value: Decimal | float | None = field(
-        default=None,
-        metadata={
-            "type": "Attribute",
-        },
-    )
-    unit: str = field(
-        default="1",
-        metadata={
-            "type": "Attribute",
-            "pattern": r"[^\s]+",
         },
     )
 
@@ -3309,84 +3635,6 @@ class Cs(Cv):
 
 
 @dataclass(kw_only=True)
-class IvlTsExplicit:
-    """
-    :ivar low: The low limit of the interval.
-    :ivar width: The difference between high and low boundary. The
-        purpose of distinguishing a width property is to handle all
-        cases of incomplete information symmetrically. In any interval
-        representation only two of the three properties high, low, and
-        width need to be stated and the third can be derived.
-    :ivar high: The high limit of the interval.
-    :ivar center: The arithmetic mean of the interval (low plus high
-        divided by 2). The purpose of distinguishing the center as a
-        semantic property is for conversions of intervals from and to
-        point values.
-    :ivar null_flavor: An exceptional value expressing missing
-        information and possibly the reason why the information is
-        missing.
-    :ivar value:
-    :ivar operator: A code specifying whether the set component is
-        included (union) or excluded (set-difference) from the set, or
-        other set operations with the current set component and the set
-        as constructed from the representation stream up to the current
-        point.
-    """
-
-    class Meta:
-        name = "IVL_TS_explicit"
-
-    low: IvxbTsExplicit | None = field(
-        default=None,
-        metadata={
-            "type": "Element",
-            "namespace": "urn:hl7-org:v3",
-        },
-    )
-    width: PqExplicit | None = field(
-        default=None,
-        metadata={
-            "type": "Element",
-            "namespace": "urn:hl7-org:v3",
-        },
-    )
-    high: IvxbTsExplicit | None = field(
-        default=None,
-        metadata={
-            "type": "Element",
-            "namespace": "urn:hl7-org:v3",
-        },
-    )
-    center: TsExplicit | None = field(
-        default=None,
-        metadata={
-            "type": "Element",
-            "namespace": "urn:hl7-org:v3",
-        },
-    )
-    null_flavor: NullFlavor | None = field(
-        default=None,
-        metadata={
-            "name": "nullFlavor",
-            "type": "Attribute",
-        },
-    )
-    value: str | None = field(
-        default=None,
-        metadata={
-            "type": "Attribute",
-            "pattern": r"[0-9]{1,8}|([0-9]{9,14}|[0-9]{14,14}\.[0-9]+)([+\-][0-9]{1,4})?",
-        },
-    )
-    operator: SetOperator = field(
-        default=SetOperator.I,
-        metadata={
-            "type": "Attribute",
-        },
-    )
-
-
-@dataclass(kw_only=True)
 class Pqr(Cv):
     """
     A representation of a physical quantity in a unit from any code system.
@@ -3521,233 +3769,6 @@ class CdExplicit(AnyType):
             "type": "Attribute",
             "namespace": "urn:hl7-org:sdtc",
             "min_length": 1,
-        },
-    )
-
-
-@dataclass(kw_only=True)
-class EnExplicit:
-    """
-    A name for a person.
-
-    A sequence of name parts, such as given name or family name, prefix,
-    suffix, etc. PN differs from EN because the qualifier type cannot
-    include LS (Legal Status).
-
-    :ivar null_flavor: An exceptional value expressing missing
-        information and possibly the reason why the information is
-        missing.
-    :ivar use: A set of codes advising a system or user which name in a
-        set of like names to select for a given purpose. A name without
-        specific use code might be a default name useful for any
-        purpose, but a name with a specific use code would be preferred
-        for that respective purpose.
-    :ivar content:
-    """
-
-    class Meta:
-        name = "EN_explicit"
-
-    null_flavor: NullFlavor | None = field(
-        default=None,
-        metadata={
-            "name": "nullFlavor",
-            "type": "Attribute",
-        },
-    )
-    use: list[EntityNameUse] = field(
-        default_factory=list,
-        metadata={
-            "type": "Attribute",
-            "tokens": True,
-        },
-    )
-    content: list[object] = field(
-        default_factory=list,
-        metadata={
-            "type": "Wildcard",
-            "namespace": "##any",
-            "mixed": True,
-            "choices": (
-                {
-                    "name": "delimiter",
-                    "type": EnExplicitDelimiter,
-                    "namespace": "urn:hl7-org:v3",
-                },
-                {
-                    "name": "family",
-                    "type": EnExplicitFamily,
-                    "namespace": "urn:hl7-org:v3",
-                },
-                {
-                    "name": "given",
-                    "type": EnExplicitGiven,
-                    "namespace": "urn:hl7-org:v3",
-                },
-                {
-                    "name": "prefix",
-                    "type": EnExplicitPrefix,
-                    "namespace": "urn:hl7-org:v3",
-                },
-                {
-                    "name": "suffix",
-                    "type": EnExplicitSuffix,
-                    "namespace": "urn:hl7-org:v3",
-                },
-                {
-                    "name": "validTime",
-                    "type": IvlTsExplicit,
-                    "namespace": "urn:hl7-org:v3",
-                },
-            ),
-        },
-    )
-
-
-@dataclass(kw_only=True)
-class OnExplicit:
-    """
-    A name for a person.
-
-    A sequence of name parts, such as given name or family name, prefix,
-    suffix, etc. PN differs from EN because the qualifier type cannot
-    include LS (Legal Status).
-
-    :ivar null_flavor: An exceptional value expressing missing
-        information and possibly the reason why the information is
-        missing.
-    :ivar use: A set of codes advising a system or user which name in a
-        set of like names to select for a given purpose. A name without
-        specific use code might be a default name useful for any
-        purpose, but a name with a specific use code would be preferred
-        for that respective purpose.
-    :ivar content:
-    """
-
-    class Meta:
-        name = "ON_explicit"
-
-    null_flavor: NullFlavor | None = field(
-        default=None,
-        metadata={
-            "name": "nullFlavor",
-            "type": "Attribute",
-        },
-    )
-    use: list[EntityNameUse] = field(
-        default_factory=list,
-        metadata={
-            "type": "Attribute",
-            "tokens": True,
-        },
-    )
-    content: list[object] = field(
-        default_factory=list,
-        metadata={
-            "type": "Wildcard",
-            "namespace": "##any",
-            "mixed": True,
-            "choices": (
-                {
-                    "name": "delimiter",
-                    "type": EnExplicitDelimiter,
-                    "namespace": "urn:hl7-org:v3",
-                },
-                {
-                    "name": "prefix",
-                    "type": EnExplicitPrefix,
-                    "namespace": "urn:hl7-org:v3",
-                },
-                {
-                    "name": "suffix",
-                    "type": EnExplicitSuffix,
-                    "namespace": "urn:hl7-org:v3",
-                },
-                {
-                    "name": "validTime",
-                    "type": IvlTsExplicit,
-                    "namespace": "urn:hl7-org:v3",
-                },
-            ),
-        },
-    )
-
-
-@dataclass(kw_only=True)
-class PnExplicit:
-    """
-    A name for a person.
-
-    A sequence of name parts, such as given name or family name, prefix,
-    suffix, etc. PN differs from EN because the qualifier type cannot
-    include LS (Legal Status).
-
-    :ivar null_flavor: An exceptional value expressing missing
-        information and possibly the reason why the information is
-        missing.
-    :ivar use: A set of codes advising a system or user which name in a
-        set of like names to select for a given purpose. A name without
-        specific use code might be a default name useful for any
-        purpose, but a name with a specific use code would be preferred
-        for that respective purpose.
-    :ivar content:
-    """
-
-    class Meta:
-        name = "PN_explicit"
-
-    null_flavor: NullFlavor | None = field(
-        default=None,
-        metadata={
-            "name": "nullFlavor",
-            "type": "Attribute",
-        },
-    )
-    use: list[EntityNameUse] = field(
-        default_factory=list,
-        metadata={
-            "type": "Attribute",
-            "tokens": True,
-        },
-    )
-    content: list[object] = field(
-        default_factory=list,
-        metadata={
-            "type": "Wildcard",
-            "namespace": "##any",
-            "mixed": True,
-            "choices": (
-                {
-                    "name": "delimiter",
-                    "type": EnExplicitDelimiter,
-                    "namespace": "urn:hl7-org:v3",
-                },
-                {
-                    "name": "family",
-                    "type": EnExplicitFamily,
-                    "namespace": "urn:hl7-org:v3",
-                },
-                {
-                    "name": "given",
-                    "type": EnExplicitGiven,
-                    "namespace": "urn:hl7-org:v3",
-                },
-                {
-                    "name": "prefix",
-                    "type": EnExplicitPrefix,
-                    "namespace": "urn:hl7-org:v3",
-                },
-                {
-                    "name": "suffix",
-                    "type": EnExplicitSuffix,
-                    "namespace": "urn:hl7-org:v3",
-                },
-                {
-                    "name": "validTime",
-                    "type": IvlTsExplicit,
-                    "namespace": "urn:hl7-org:v3",
-                },
-            ),
         },
     )
 

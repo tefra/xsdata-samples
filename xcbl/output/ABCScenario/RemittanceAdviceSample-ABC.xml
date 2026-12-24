@@ -91,7 +91,7 @@
             <Ident>3000</Ident>
           </Identifier>
         </PartyID>
-        <NameAddress AddressTypeCoded="NotApplicable">
+        <NameAddress>
           <Name1>ABC Enterprises</Name1>
           <POBox POBoxPostalCode="249">	</POBox>
           <PostalCode>20012</PostalCode>
@@ -129,7 +129,7 @@
               <Ident>BCVND</Ident>
             </Identifier>
           </PartyID>
-          <NameAddress AddressTypeCoded="NotApplicable">
+          <NameAddress>
             <Name1>Dunn Manufacturing</Name1>
             <Department>Order Department</Department>
             <PostalCode>95006</PostalCode>

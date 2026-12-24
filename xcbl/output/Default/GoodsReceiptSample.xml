@@ -82,7 +82,7 @@
           <LineItemTypeCoded>Item</LineItemTypeCoded>
         </LineItemType>
         <ParentItemNumber>
-          <LineItemNumberReference LineItemNumTypeCoded="Buyer">22345</LineItemNumberReference>
+          <LineItemNumberReference>22345</LineItemNumberReference>
         </ParentItemNumber>
         <ItemIdentifiers>
           <PartNumbers>

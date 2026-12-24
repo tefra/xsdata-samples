@@ -18,7 +18,7 @@
             <Ident>ABB-1010</Ident>
           </Identifier>
         </PartyID>
-        <NameAddress AddressTypeCoded="NotApplicable">
+        <NameAddress>
           <Name1>ABB Cornerstone Company</Name1>
           <Street>45 Terrance Blvd.</Street>
           <Floor>7th</Floor>
@@ -49,7 +49,7 @@
             <Ident>ABB-1010</Ident>
           </Identifier>
         </PartyID>
-        <NameAddress AddressTypeCoded="NotApplicable">
+        <NameAddress>
           <Name1>ABB Cornerstone Company</Name1>
           <Street>45 Terrance Blvd.</Street>
           <Floor>7th</Floor>

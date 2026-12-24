@@ -40,7 +40,7 @@
               <Ident>string of characters</Ident>
             </Identifier>
           </PartyID>
-          <NameAddress AddressTypeCoded="NotApplicable">
+          <NameAddress>
             <Name1>string of characters</Name1>
             <City>string of characters</City>
             <Country>

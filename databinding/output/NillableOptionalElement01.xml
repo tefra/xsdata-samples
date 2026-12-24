@@ -5,7 +5,6 @@
     <ex:echoNillableOptionalElement>
       <ex:nillableOptionalMiddleName>
         <ex:firstName>Paul</ex:firstName>
-        <ex:middleName xsi:nil="true"/>
         <ex:lastName>Downey</ex:lastName>
       </ex:nillableOptionalMiddleName>
     </ex:echoNillableOptionalElement>

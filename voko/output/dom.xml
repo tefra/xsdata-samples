@@ -151,10 +151,10 @@
       <ref cel="palac.0o">palaco</ref>,
       <ref cel="vila.0o">vilao</ref>
         </refgrp>
-        <refgrp tip="vid">
+        <refgrp>
           <ref cel="ej.0">-ej</ref>
         </refgrp>
-        <refgrp tip="vid">
+        <refgrp>
           <ref cel="best.dom0o">dombesto</ref>
         </refgrp>
         <trd lng="br">ti</trd>
@@ -208,7 +208,7 @@
       <trd>房 <pr>fáng</pr>
           </trd>
         </trdgrp>
-        <bld lok="https://upload.wikimedia.org/wikipedia/commons/thumb/c/cd/1923_villa_ritning.jpg/330px-1923_villa_ritning.jpg" prm="PD" tip="img">desegno de sveda loĝdomo
+        <bld lok="https://upload.wikimedia.org/wikipedia/commons/thumb/c/cd/1923_villa_ritning.jpg/330px-1923_villa_ritning.jpg" prm="PD">desegno de sveda loĝdomo
         <fnt>
             <aut>http://www.lansmuseum.a.se/</aut>
             <lok>
@@ -441,7 +441,7 @@
             </fnt>?
       </ekz>
         </dif>
-        <refgrp tip="vid">
+        <refgrp>
           <ref cel="barak.0o">barako</ref>,
       <ref cel="dom.0eto.KOMUNE">dometo</ref>,
       <ref cel="kaban.0o">kabano</ref>
@@ -638,7 +638,7 @@
             </fnt>.
       </ekz>
         </dif>
-        <refgrp tip="vid">
+        <refgrp>
           <ref cel="kort.0ego">kortego</ref>,
       <ref cel="palac.0o">palaco</ref>,
       <ref cel="vila.0o">vilao</ref>
@@ -747,7 +747,7 @@
             </fnt>.
       </ekz>
         </dif>
-        <refgrp tip="vid">
+        <refgrp>
           <ref cel="kaban.0o">kabano</ref>
         </refgrp>
       </snc>
@@ -995,7 +995,7 @@
             </fnt>?
       </ekz>
         </dif>
-        <refgrp tip="vid">
+        <refgrp>
           <ref cel="aparta.0o.hotela">apartamento<sncref/>
           </ref>,
       <ref cel="dom.somer0o">somerdomo</ref>
@@ -1160,7 +1160,7 @@
             </fnt>.
       </ekz>
         </dif>
-        <refgrp tip="vid">
+        <refgrp>
           <ref cel="auxt.logx0o.AUT">loĝaŭto</ref>
         </refgrp>
       </snc>
@@ -1242,7 +1242,7 @@
             </fnt>.
       </ekz>
         </dif>
-        <refgrp tip="vid">
+        <refgrp>
           <ref cel="cxaled.0o">ĉaledo</ref>,
       <ref cel="dacx.0o">daĉo</ref>
         </refgrp>

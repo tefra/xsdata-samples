@@ -495,6 +495,7 @@ class SlistPq(AnyType):
             "type": "Element",
             "namespace": "urn:hl7-org:v3",
             "tokens": True,
+            "required": True,
         },
     )
 
@@ -532,6 +533,7 @@ class SlistTs(AnyType):
             "type": "Element",
             "namespace": "urn:hl7-org:v3",
             "tokens": True,
+            "required": True,
         },
     )
 

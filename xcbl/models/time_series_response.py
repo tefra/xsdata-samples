@@ -1246,7 +1246,6 @@ class NameAddress:
         metadata={
             "name": "AddressTypeCoded",
             "type": "Attribute",
-            "required": True,
         },
     )
     address_type_coded_other: str | None = field(

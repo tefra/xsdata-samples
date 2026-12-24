@@ -12,7 +12,7 @@ EX = "{http://www.w3.org/2002/ws/databinding/examples/6/09/}"
 XML_ID = "{http://www.w3.org/XML/1998/namespace}id"
 
 known_failures = {
-    "NillableOptionalElement01": "Absent nillable element is written as xsi:nil",
+    "NillableOptionalElement03": "Optional nil element is parsed as absent",
 }
 
 

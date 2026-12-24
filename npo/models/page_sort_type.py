@@ -13,7 +13,11 @@ class PageSortType:
     class Meta:
         name = "pageSortType"
 
-    value: PageSortTypeEnum = field()
+    value: PageSortTypeEnum | None = field(
+        metadata={
+            "nillable": True,
+        }
+    )
     order: OrderTypeEnum | None = field(
         default=None,
         metadata={
