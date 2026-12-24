@@ -1,0 +1,32 @@
+from __future__ import annotations
+
+from dataclasses import dataclass, field
+
+from datexii.models.extension_type import ExtensionType
+from datexii.models.road_maintenance_type_enum_2 import (
+    RoadMaintenanceTypeEnum2,
+)
+from datexii.models.roadworks import Roadworks
+
+__NAMESPACE__ = "http://datex2.eu/schema/3/situation"
+
+
+@dataclass(kw_only=True)
+class MaintenanceWorks(Roadworks):
+    road_maintenance_type: list[RoadMaintenanceTypeEnum2] = field(
+        default_factory=list,
+        metadata={
+            "name": "roadMaintenanceType",
+            "type": "Element",
+            "namespace": "http://datex2.eu/schema/3/situation",
+            "min_occurs": 1,
+        },
+    )
+    maintenance_works_extension: ExtensionType | None = field(
+        default=None,
+        metadata={
+            "name": "_maintenanceWorksExtension",
+            "type": "Element",
+            "namespace": "http://datex2.eu/schema/3/situation",
+        },
+    )

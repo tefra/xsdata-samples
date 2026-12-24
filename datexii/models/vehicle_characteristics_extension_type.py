@@ -1,0 +1,33 @@
+from __future__ import annotations
+
+from dataclasses import dataclass, field
+
+from datexii.models.vehicle_characteristics_extended import (
+    VehicleCharacteristicsExtended,
+)
+
+__NAMESPACE__ = "http://datex2.eu/schema/3/common"
+
+
+@dataclass(kw_only=True)
+class VehicleCharacteristicsExtensionType:
+    class Meta:
+        name = "_VehicleCharacteristicsExtensionType"
+
+    vehicle_characteristics_extended: VehicleCharacteristicsExtended | None = (
+        field(
+            default=None,
+            metadata={
+                "name": "vehicleCharacteristicsExtended",
+                "type": "Element",
+                "namespace": "http://datex2.eu/schema/3/common",
+            },
+        )
+    )
+    other_element: list[object] = field(
+        default_factory=list,
+        metadata={
+            "type": "Wildcard",
+            "namespace": "##other",
+        },
+    )
