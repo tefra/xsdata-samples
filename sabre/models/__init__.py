@@ -1,16 +1,12 @@
 from sabre.models.action_code_type import ActionCodeType
 from sabre.models.address_type import AddressType
-from sabre.models.address_type_share_market_ind import (
-    AddressTypeShareMarketInd,
-)
-from sabre.models.address_type_share_synch_ind import AddressTypeShareSynchInd
 from sabre.models.adv_res_ticketing_type import AdvResTicketingType
 from sabre.models.air_fee_type import AirFeeType
+from sabre.models.air_itinerary_pricing_info_exchange_attribute_group_reissue_exchange import (
+    AirItineraryPricingInfoExchangeAttributeGroupReissueExchange,
+)
 from sabre.models.air_itinerary_pricing_info_type import (
     AirItineraryPricingInfoType,
-)
-from sabre.models.air_itinerary_pricing_info_type_reissue_exchange import (
-    AirItineraryPricingInfoTypeReissueExchange,
 )
 from sabre.models.air_itinerary_pricing_info_type_spanish_family_discount_indicator import (
     AirItineraryPricingInfoTypeSpanishFamilyDiscountIndicator,
@@ -19,13 +15,6 @@ from sabre.models.air_itinerary_type import AirItineraryType
 from sabre.models.air_search_prefs_type import AirSearchPrefsType
 from sabre.models.air_tax_type import AirTaxType
 from sabre.models.air_traveler_type import AirTravelerType
-from sabre.models.air_traveler_type_gender import AirTravelerTypeGender
-from sabre.models.air_traveler_type_share_market_ind import (
-    AirTravelerTypeShareMarketInd,
-)
-from sabre.models.air_traveler_type_share_synch_ind import (
-    AirTravelerTypeShareSynchInd,
-)
 from sabre.models.air_trip_type import AirTripType
 from sabre.models.airline_lowest_fares_type import AirlineLowestFaresType
 from sabre.models.airline_type import AirlineType
@@ -74,15 +63,6 @@ from sabre.models.coupon_offer_type import CouponOfferType
 from sabre.models.currency_amount_type import CurrencyAmountType
 from sabre.models.currency_conversions_type import CurrencyConversionsType
 from sabre.models.cust_loyalty_type import CustLoyaltyType
-from sabre.models.cust_loyalty_type_share_market_ind import (
-    CustLoyaltyTypeShareMarketInd,
-)
-from sabre.models.cust_loyalty_type_share_synch_ind import (
-    CustLoyaltyTypeShareSynchInd,
-)
-from sabre.models.cust_loyalty_type_single_vendor_ind import (
-    CustLoyaltyTypeSingleVendorInd,
-)
 from sabre.models.customer_type_value import CustomerTypeValue
 from sabre.models.date_range_type import DateRangeType
 from sabre.models.date_time_type import DateTimeType
@@ -90,16 +70,7 @@ from sabre.models.departure_days_type import DepartureDaysType
 from sabre.models.departure_or_arrival import DepartureOrArrival
 from sabre.models.diversity_control_type import DiversityControlType
 from sabre.models.document_type import DocumentType
-from sabre.models.document_type_gender import DocumentTypeGender
-from sabre.models.document_type_share_market_ind import (
-    DocumentTypeShareMarketInd,
-)
-from sabre.models.document_type_share_synch_ind import (
-    DocumentTypeShareSynchInd,
-)
 from sabre.models.email_type import EmailType
-from sabre.models.email_type_share_market_ind import EmailTypeShareMarketInd
-from sabre.models.email_type_share_synch_ind import EmailTypeShareSynchInd
 from sabre.models.equipment_type import EquipmentType
 from sabre.models.equipment_type_pref import EquipmentTypePref
 from sabre.models.error_type import ErrorType
@@ -148,6 +119,7 @@ from sabre.models.flight_stops_as_connections_type import (
 from sabre.models.flight_type_pref_type import FlightTypePrefType
 from sabre.models.flight_type_type import FlightTypeType
 from sabre.models.free_text_type import FreeTextType
+from sabre.models.gender_group_gender import GenderGroupGender
 from sabre.models.global_date_time_type import GlobalDateTimeType
 from sabre.models.governing_carrier_override_type import (
     GoverningCarrierOverrideType,
@@ -180,18 +152,12 @@ from sabre.models.origin_destination_option_type import (
     OriginDestinationOptionType,
 )
 from sabre.models.ota_air_low_fare_search_rq import OtaAirLowFareSearchRq
-from sabre.models.ota_air_low_fare_search_rq_target import (
-    OtaAirLowFareSearchRqTarget,
-)
-from sabre.models.ota_air_low_fare_search_rq_transaction_status_code import (
-    OtaAirLowFareSearchRqTransactionStatusCode,
-)
 from sabre.models.ota_air_low_fare_search_rs import OtaAirLowFareSearchRs
-from sabre.models.ota_air_low_fare_search_rs_target import (
-    OtaAirLowFareSearchRsTarget,
+from sabre.models.ota_payload_std_attributes_target import (
+    OtaPayloadStdAttributesTarget,
 )
-from sabre.models.ota_air_low_fare_search_rs_transaction_status_code import (
-    OtaAirLowFareSearchRsTransactionStatusCode,
+from sabre.models.ota_payload_std_attributes_transaction_status_code import (
+    OtaPayloadStdAttributesTransactionStatusCode,
 )
 from sabre.models.outbound_or_inbound import OutboundOrInbound
 from sabre.models.override_date_time_type import OverrideDateTimeType
@@ -201,12 +167,6 @@ from sabre.models.penalty_applicability import PenaltyApplicability
 from sabre.models.penalty_application import PenaltyApplication
 from sabre.models.penalty_type import PenaltyType
 from sabre.models.person_name_type import PersonNameType
-from sabre.models.person_name_type_share_market_ind import (
-    PersonNameTypeShareMarketInd,
-)
-from sabre.models.person_name_type_share_synch_ind import (
-    PersonNameTypeShareSynchInd,
-)
 from sabre.models.plus_up_type import PlusUpType
 from sabre.models.point_of_sale_override_type import PointOfSaleOverrideType
 from sabre.models.point_of_ticketing_override_type import (
@@ -220,6 +180,12 @@ from sabre.models.price_request_information_type import (
 )
 from sabre.models.priced_itineraries_type import PricedItinerariesType
 from sabre.models.priced_itinerary_type import PricedItineraryType
+from sabre.models.privacy_group_share_market_ind import (
+    PrivacyGroupShareMarketInd,
+)
+from sabre.models.privacy_group_share_synch_ind import (
+    PrivacyGroupShareSynchInd,
+)
 from sabre.models.processing_message_type import ProcessingMessageType
 from sabre.models.ptcfare_breakdown_type import PtcfareBreakdownType
 from sabre.models.ptcfare_breakdown_type_reissue_exchange import (
@@ -239,6 +205,9 @@ from sabre.models.seat_status_sim_type import SeatStatusSimType
 from sabre.models.segment_type_code import SegmentTypeCode
 from sabre.models.selling_fare_data_type import SellingFareDataType
 from sabre.models.side_trip_type import SideTripType
+from sabre.models.single_vendor_ind_group_single_vendor_ind import (
+    SingleVendorIndGroupSingleVendorInd,
+)
 from sabre.models.source_booking_channel_type import SourceBookingChannelType
 from sabre.models.source_type import SourceType
 from sabre.models.spanish_family_discount_level import (
@@ -253,12 +222,6 @@ from sabre.models.surcharges_type import SurchargesType
 from sabre.models.tax_code_amount_type import TaxCodeAmountType
 from sabre.models.tax_code_type import TaxCodeType
 from sabre.models.telephone_type import TelephoneType
-from sabre.models.telephone_type_share_market_ind import (
-    TelephoneTypeShareMarketInd,
-)
-from sabre.models.telephone_type_share_synch_ind import (
-    TelephoneTypeShareSynchInd,
-)
 from sabre.models.ticket_distrib_pref_type import TicketDistribPrefType
 from sabre.models.ticket_pricing_type import TicketPricingType
 from sabre.models.ticket_type import TicketType
@@ -291,20 +254,15 @@ from sabre.models.xofares_type import XofaresType
 __all__ = [
     "ActionCodeType",
     "AddressType",
-    "AddressTypeShareMarketInd",
-    "AddressTypeShareSynchInd",
     "AdvResTicketingType",
     "AirFeeType",
+    "AirItineraryPricingInfoExchangeAttributeGroupReissueExchange",
     "AirItineraryPricingInfoType",
-    "AirItineraryPricingInfoTypeReissueExchange",
     "AirItineraryPricingInfoTypeSpanishFamilyDiscountIndicator",
     "AirItineraryType",
     "AirSearchPrefsType",
     "AirTaxType",
     "AirTravelerType",
-    "AirTravelerTypeGender",
-    "AirTravelerTypeShareMarketInd",
-    "AirTravelerTypeShareSynchInd",
     "AirTripType",
     "AirlineLowestFaresType",
     "AirlineType",
@@ -341,9 +299,6 @@ __all__ = [
     "CurrencyAmountType",
     "CurrencyConversionsType",
     "CustLoyaltyType",
-    "CustLoyaltyTypeShareMarketInd",
-    "CustLoyaltyTypeShareSynchInd",
-    "CustLoyaltyTypeSingleVendorInd",
     "CustomerTypeValue",
     "DateRangeType",
     "DateTimeType",
@@ -351,12 +306,7 @@ __all__ = [
     "DepartureOrArrival",
     "DiversityControlType",
     "DocumentType",
-    "DocumentTypeGender",
-    "DocumentTypeShareMarketInd",
-    "DocumentTypeShareSynchInd",
     "EmailType",
-    "EmailTypeShareMarketInd",
-    "EmailTypeShareSynchInd",
     "EquipmentType",
     "EquipmentTypePref",
     "ErrorType",
@@ -389,6 +339,7 @@ __all__ = [
     "FlightTypePrefType",
     "FlightTypeType",
     "FreeTextType",
+    "GenderGroupGender",
     "GlobalDateTimeType",
     "GoverningCarrierOverrideType",
     "HandlingMarkupSummaryType",
@@ -411,11 +362,9 @@ __all__ = [
     "OriginDestinationInformationType",
     "OriginDestinationOptionType",
     "OtaAirLowFareSearchRq",
-    "OtaAirLowFareSearchRqTarget",
-    "OtaAirLowFareSearchRqTransactionStatusCode",
     "OtaAirLowFareSearchRs",
-    "OtaAirLowFareSearchRsTarget",
-    "OtaAirLowFareSearchRsTransactionStatusCode",
+    "OtaPayloadStdAttributesTarget",
+    "OtaPayloadStdAttributesTransactionStatusCode",
     "OutboundOrInbound",
     "OverrideDateTimeType",
     "PassengerStatusType",
@@ -424,8 +373,6 @@ __all__ = [
     "PenaltyApplication",
     "PenaltyType",
     "PersonNameType",
-    "PersonNameTypeShareMarketInd",
-    "PersonNameTypeShareSynchInd",
     "PlusUpType",
     "PointOfSaleOverrideType",
     "PointOfTicketingOverrideType",
@@ -435,6 +382,8 @@ __all__ = [
     "PriceRequestInformationType",
     "PricedItinerariesType",
     "PricedItineraryType",
+    "PrivacyGroupShareMarketInd",
+    "PrivacyGroupShareSynchInd",
     "ProcessingMessageType",
     "PtcfareBreakdownType",
     "PtcfareBreakdownTypeReissueExchange",
@@ -452,6 +401,7 @@ __all__ = [
     "SegmentTypeCode",
     "SellingFareDataType",
     "SideTripType",
+    "SingleVendorIndGroupSingleVendorInd",
     "SourceBookingChannelType",
     "SourceType",
     "SpanishFamilyDiscountLevel",
@@ -464,8 +414,6 @@ __all__ = [
     "TaxCodeAmountType",
     "TaxCodeType",
     "TelephoneType",
-    "TelephoneTypeShareMarketInd",
-    "TelephoneTypeShareSynchInd",
     "TicketDistribPrefType",
     "TicketPricingType",
     "TicketType",

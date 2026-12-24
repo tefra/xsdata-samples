@@ -19,7 +19,7 @@ from ipxact.models.left import Left
 from ipxact.models.model import Model
 from ipxact.models.model_type import ModelType
 from ipxact.models.parameter import Parameter
-from ipxact.models.parameter_type_resolve import ParameterTypeResolve
+from ipxact.models.parameter_resolve_att_resolve import ParameterResolveAttResolve
 from ipxact.models.parameters import Parameters
 from ipxact.models.port import Port
 from ipxact.models.port_wire_type import PortWireType
@@ -195,7 +195,7 @@ obj = Component(
                             parameter_id='mMasterAddr',
                             prompt='Least mapped LSB of the mirroredMaster address',
                             type_value=FormatType.LONGINT,
-                            resolve=ParameterTypeResolve.USER
+                            resolve=ParameterResolveAttResolve.USER
                         ),
                         Parameter(
                             name='mMasterSteer',
@@ -208,7 +208,7 @@ obj = Component(
                             config_groups=[
                                 'requiredConfig',
                             ],
-                            resolve=ParameterTypeResolve.USER
+                            resolve=ParameterResolveAttResolve.USER
                         ),
                     ]
                 )
@@ -396,7 +396,7 @@ obj = Component(
                             parameter_id='mSlave0Addr',
                             prompt='Least mapped LSB of the mirroredSlave 0 address',
                             type_value=FormatType.LONGINT,
-                            resolve=ParameterTypeResolve.USER
+                            resolve=ParameterResolveAttResolve.USER
                         ),
                         Parameter(
                             name='remap0Base',
@@ -409,7 +409,7 @@ obj = Component(
                                 'requiredConfig',
                             ],
                             type_value=FormatType.LONGINT,
-                            resolve=ParameterTypeResolve.USER
+                            resolve=ParameterResolveAttResolve.USER
                         ),
                         Parameter(
                             name='remap0Range',
@@ -422,7 +422,7 @@ obj = Component(
                                 'requiredConfig',
                             ],
                             type_value=FormatType.LONGINT,
-                            resolve=ParameterTypeResolve.USER
+                            resolve=ParameterResolveAttResolve.USER
                         ),
                         Parameter(
                             name='mSlave0Steer',
@@ -435,7 +435,7 @@ obj = Component(
                             config_groups=[
                                 'requiredConfig',
                             ],
-                            resolve=ParameterTypeResolve.USER
+                            resolve=ParameterResolveAttResolve.USER
                         ),
                     ]
                 )
@@ -623,7 +623,7 @@ obj = Component(
                             parameter_id='mSlave1Addr',
                             prompt='Least mapped LSB of the mirroredSlave 1 address',
                             type_value=FormatType.LONGINT,
-                            resolve=ParameterTypeResolve.USER
+                            resolve=ParameterResolveAttResolve.USER
                         ),
                         Parameter(
                             name='remap1Base',
@@ -636,7 +636,7 @@ obj = Component(
                                 'requiredConfig',
                             ],
                             type_value=FormatType.LONGINT,
-                            resolve=ParameterTypeResolve.USER
+                            resolve=ParameterResolveAttResolve.USER
                         ),
                         Parameter(
                             name='remap1Range',
@@ -649,7 +649,7 @@ obj = Component(
                                 'requiredConfig',
                             ],
                             type_value=FormatType.LONGINT,
-                            resolve=ParameterTypeResolve.USER
+                            resolve=ParameterResolveAttResolve.USER
                         ),
                         Parameter(
                             name='mSlave1Steer',
@@ -662,7 +662,7 @@ obj = Component(
                             config_groups=[
                                 'requiredConfig',
                             ],
-                            resolve=ParameterTypeResolve.USER
+                            resolve=ParameterResolveAttResolve.USER
                         ),
                     ]
                 )
@@ -1415,7 +1415,7 @@ obj = Component(
                 config_groups=[
                     'requiredConfig',
                 ],
-                resolve=ParameterTypeResolve.USER
+                resolve=ParameterResolveAttResolve.USER
             ),
             Parameter(
                 name='ms0width',
@@ -1427,7 +1427,7 @@ obj = Component(
                 config_groups=[
                     'requiredConfig',
                 ],
-                resolve=ParameterTypeResolve.USER
+                resolve=ParameterResolveAttResolve.USER
             ),
             Parameter(
                 name='ms1width',
@@ -1439,7 +1439,7 @@ obj = Component(
                 config_groups=[
                     'requiredConfig',
                 ],
-                resolve=ParameterTypeResolve.USER
+                resolve=ParameterResolveAttResolve.USER
             ),
         ]
     )

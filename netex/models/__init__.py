@@ -6140,8 +6140,8 @@ from .point_of_interest_refs_rel_structure import (
     PointOfInterestRefsRelStructure,
 )
 from .point_of_interest_space import PointOfInterestSpace
-from .point_of_interest_space_access_space_type import (
-    PointOfInterestSpaceAccessSpaceType,
+from .point_of_interest_space_descriptor_group_access_space_type import (
+    PointOfInterestSpaceDescriptorGroupAccessSpaceType,
 )
 from .point_of_interest_space_ref import PointOfInterestSpaceRef
 from .point_of_interest_space_ref_structure import (
@@ -6152,9 +6152,6 @@ from .point_of_interest_space_type_enumeration import (
 )
 from .point_of_interest_space_version_structure import (
     PointOfInterestSpaceVersionStructure,
-)
-from .point_of_interest_space_version_structure_access_space_type import (
-    PointOfInterestSpaceVersionStructureAccessSpaceType,
 )
 from .point_of_interest_spaces_rel_structure import (
     PointOfInterestSpacesRelStructure,
@@ -12988,12 +12985,11 @@ __all__ = [
     "PointOfInterestRefStructure",
     "PointOfInterestRefsRelStructure",
     "PointOfInterestSpace",
-    "PointOfInterestSpaceAccessSpaceType",
+    "PointOfInterestSpaceDescriptorGroupAccessSpaceType",
     "PointOfInterestSpaceRef",
     "PointOfInterestSpaceRefStructure",
     "PointOfInterestSpaceTypeEnumeration",
     "PointOfInterestSpaceVersionStructure",
-    "PointOfInterestSpaceVersionStructureAccessSpaceType",
     "PointOfInterestSpacesRelStructure",
     "PointOfInterestVehicleEntrance",
     "PointOfInterestVehicleEntranceRef",

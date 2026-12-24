@@ -2,7 +2,9 @@ from __future__ import annotations
 
 from dataclasses import dataclass, field
 
-from crossref.models.org.w3.pkg_1998.math.math_ml.none_value import NoneValue
+from crossref.models.org.w3.pkg_1998.math.math_ml.common_pres_att_mathbackground import (
+    CommonPresAttMathbackground,
+)
 
 __NAMESPACE__ = "http://www.w3.org/1998/Math/MathML"
 
@@ -65,7 +67,7 @@ class NoneType:
             "pattern": r"\s*((#[0-9a-fA-F]{3}([0-9a-fA-F]{3})?)|[aA][qQ][uU][aA]|[bB][lL][aA][cC][kK]|[bB][lL][uU][eE]|[fF][uU][cC][hH][sS][iI][aA]|[gG][rR][aA][yY]|[gG][rR][eE][eE][nN]|[lL][iI][mM][eE]|[mM][aA][rR][oO][oO][nN]|[nN][aA][vV][yY]|[oO][lL][iI][vV][eE]|[pP][uU][rR][pP][lL][eE]|[rR][eE][dD]|[sS][iI][lL][vV][eE][rR]|[tT][eE][aA][lL]|[wW][hH][iI][tT][eE]|[yY][eE][lL][lL][oO][wW])\s*",
         },
     )
-    mathbackground: str | NoneValue | None = field(
+    mathbackground: str | CommonPresAttMathbackground | None = field(
         default=None,
         metadata={
             "type": "Attribute",

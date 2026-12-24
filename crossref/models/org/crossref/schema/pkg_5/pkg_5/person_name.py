@@ -6,22 +6,22 @@ from crossref.models.org.crossref.schema.pkg_5.pkg_5.affiliations import (
     Affiliations,
 )
 from crossref.models.org.crossref.schema.pkg_5.pkg_5.alt_name import AltName
+from crossref.models.org.crossref.schema.pkg_5.pkg_5.contributor_atts_contributor_role import (
+    ContributorAttsContributorRole,
+)
+from crossref.models.org.crossref.schema.pkg_5.pkg_5.contributor_atts_name_style import (
+    ContributorAttsNameStyle,
+)
+from crossref.models.org.crossref.schema.pkg_5.pkg_5.contributor_atts_sequence import (
+    ContributorAttsSequence,
+)
 from crossref.models.org.crossref.schema.pkg_5.pkg_5.given_name import (
     GivenName,
 )
+from crossref.models.org.crossref.schema.pkg_5.pkg_5.language_atts_language import (
+    LanguageAttsLanguage,
+)
 from crossref.models.org.crossref.schema.pkg_5.pkg_5.orcid import Orcid
-from crossref.models.org.crossref.schema.pkg_5.pkg_5.person_name_contributor_role import (
-    PersonNameContributorRole,
-)
-from crossref.models.org.crossref.schema.pkg_5.pkg_5.person_name_language import (
-    PersonNameLanguage,
-)
-from crossref.models.org.crossref.schema.pkg_5.pkg_5.person_name_name_style import (
-    PersonNameNameStyle,
-)
-from crossref.models.org.crossref.schema.pkg_5.pkg_5.person_name_sequence import (
-    PersonNameSequence,
-)
 from crossref.models.org.crossref.schema.pkg_5.pkg_5.role import Role
 from crossref.models.org.crossref.schema.pkg_5.pkg_5.suffix import Suffix
 from crossref.models.org.crossref.schema.pkg_5.pkg_5.surname import Surname
@@ -83,26 +83,26 @@ class PersonName:
             "type": "Element",
         },
     )
-    sequence: PersonNameSequence | None = field(
+    sequence: ContributorAttsSequence | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    contributor_role: PersonNameContributorRole | None = field(
+    contributor_role: ContributorAttsContributorRole | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    name_style: PersonNameNameStyle | None = field(
+    name_style: ContributorAttsNameStyle | None = field(
         default=None,
         metadata={
             "name": "name-style",
             "type": "Attribute",
         },
     )
-    language: PersonNameLanguage | None = field(
+    language: LanguageAttsLanguage | None = field(
         default=None,
         metadata={
             "type": "Attribute",

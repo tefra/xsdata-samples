@@ -8,15 +8,15 @@ from ipxact.models.description import Description
 from ipxact.models.display_name import DisplayName
 from ipxact.models.kind import Kind
 from ipxact.models.library_ref_type import LibraryRefType
-from ipxact.models.on_initiator_initiative import OnInitiatorInitiative
-from ipxact.models.on_system_initiative import OnSystemInitiative
-from ipxact.models.on_target_initiative import OnTargetInitiative
 from ipxact.models.packets import Packets
 from ipxact.models.parameters import Parameters
 from ipxact.models.presence import Presence
 from ipxact.models.protocol import Protocol
 from ipxact.models.qualifier_type import QualifierType
 from ipxact.models.short_description import ShortDescription
+from ipxact.models.transactional_port_initiative import (
+    TransactionalPortInitiative,
+)
 from ipxact.models.unsigned_positive_int_expression import (
     UnsignedPositiveIntExpression,
 )
@@ -330,7 +330,7 @@ class AbstractionDefinition:
                             "type": "Element",
                         },
                     )
-                    initiative: OnSystemInitiative | None = field(
+                    initiative: TransactionalPortInitiative | None = field(
                         default=None,
                         metadata={
                             "type": "Element",
@@ -384,7 +384,7 @@ class AbstractionDefinition:
                             "type": "Element",
                         },
                     )
-                    initiative: OnInitiatorInitiative | None = field(
+                    initiative: TransactionalPortInitiative | None = field(
                         default=None,
                         metadata={
                             "type": "Element",
@@ -431,7 +431,7 @@ class AbstractionDefinition:
                             "type": "Element",
                         },
                     )
-                    initiative: OnTargetInitiative | None = field(
+                    initiative: TransactionalPortInitiative | None = field(
                         default=None,
                         metadata={
                             "type": "Element",

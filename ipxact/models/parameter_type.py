@@ -6,9 +6,11 @@ from ipxact.models.configurable_arrays import ConfigurableArrays
 from ipxact.models.description import Description
 from ipxact.models.display_name import DisplayName
 from ipxact.models.format_type import FormatType
-from ipxact.models.parameter_type_prefix import ParameterTypePrefix
-from ipxact.models.parameter_type_resolve import ParameterTypeResolve
-from ipxact.models.parameter_type_unit import ParameterTypeUnit
+from ipxact.models.parameter_att_prefix import ParameterAttPrefix
+from ipxact.models.parameter_att_unit import ParameterAttUnit
+from ipxact.models.parameter_resolve_att_resolve import (
+    ParameterResolveAttResolve,
+)
 from ipxact.models.short_description import ShortDescription
 from ipxact.models.sign_type import SignType
 from ipxact.models.value import Value
@@ -201,20 +203,20 @@ class ParameterType:
             "type": "Attribute",
         },
     )
-    prefix: ParameterTypePrefix | None = field(
+    prefix: ParameterAttPrefix | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    unit: ParameterTypeUnit | None = field(
+    unit: ParameterAttUnit | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    resolve: ParameterTypeResolve = field(
-        default=ParameterTypeResolve.IMMEDIATE,
+    resolve: ParameterResolveAttResolve = field(
+        default=ParameterResolveAttResolve.IMMEDIATE,
         metadata={
             "type": "Attribute",
         },

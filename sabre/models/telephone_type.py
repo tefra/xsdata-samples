@@ -2,11 +2,11 @@ from __future__ import annotations
 
 from dataclasses import dataclass, field
 
-from sabre.models.telephone_type_share_market_ind import (
-    TelephoneTypeShareMarketInd,
+from sabre.models.privacy_group_share_market_ind import (
+    PrivacyGroupShareMarketInd,
 )
-from sabre.models.telephone_type_share_synch_ind import (
-    TelephoneTypeShareSynchInd,
+from sabre.models.privacy_group_share_synch_ind import (
+    PrivacyGroupShareSynchInd,
 )
 
 __NAMESPACE__ = "http://www.opentravel.org/OTA/2003/05"
@@ -39,14 +39,14 @@ class TelephoneType:
             formatted.
     """
 
-    share_synch_ind: TelephoneTypeShareSynchInd | None = field(
+    share_synch_ind: PrivacyGroupShareSynchInd | None = field(
         default=None,
         metadata={
             "name": "ShareSynchInd",
             "type": "Attribute",
         },
     )
-    share_market_ind: TelephoneTypeShareMarketInd | None = field(
+    share_market_ind: PrivacyGroupShareMarketInd | None = field(
         default=None,
         metadata={
             "name": "ShareMarketInd",

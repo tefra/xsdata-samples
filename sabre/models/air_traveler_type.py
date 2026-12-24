@@ -5,18 +5,18 @@ from dataclasses import dataclass, field
 from xsdata.models.datatype import XmlDate
 
 from sabre.models.address_type import AddressType
-from sabre.models.air_traveler_type_gender import AirTravelerTypeGender
-from sabre.models.air_traveler_type_share_market_ind import (
-    AirTravelerTypeShareMarketInd,
-)
-from sabre.models.air_traveler_type_share_synch_ind import (
-    AirTravelerTypeShareSynchInd,
-)
 from sabre.models.cust_loyalty_type import CustLoyaltyType
 from sabre.models.document_type import DocumentType
 from sabre.models.email_type import EmailType
+from sabre.models.gender_group_gender import GenderGroupGender
 from sabre.models.passenger_type_quantity_type import PassengerTypeQuantityType
 from sabre.models.person_name_type import PersonNameType
+from sabre.models.privacy_group_share_market_ind import (
+    PrivacyGroupShareMarketInd,
+)
+from sabre.models.privacy_group_share_synch_ind import (
+    PrivacyGroupShareSynchInd,
+)
 from sabre.models.telephone_type import TelephoneType
 from sabre.models.traveler_ref_number_type import TravelerRefNumberType
 from sabre.models.unique_id_type import UniqueIdType
@@ -143,21 +143,21 @@ class AirTravelerType:
             "namespace": "http://www.opentravel.org/OTA/2003/05",
         },
     )
-    gender: AirTravelerTypeGender | None = field(
+    gender: GenderGroupGender | None = field(
         default=None,
         metadata={
             "name": "Gender",
             "type": "Attribute",
         },
     )
-    share_synch_ind: AirTravelerTypeShareSynchInd | None = field(
+    share_synch_ind: PrivacyGroupShareSynchInd | None = field(
         default=None,
         metadata={
             "name": "ShareSynchInd",
             "type": "Attribute",
         },
     )
-    share_market_ind: AirTravelerTypeShareMarketInd | None = field(
+    share_market_ind: PrivacyGroupShareMarketInd | None = field(
         default=None,
         metadata={
             "name": "ShareMarketInd",

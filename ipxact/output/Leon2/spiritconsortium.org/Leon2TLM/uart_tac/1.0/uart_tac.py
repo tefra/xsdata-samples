@@ -32,7 +32,7 @@ from ipxact.models.model_type import ModelType
 from ipxact.models.module_parameter_type import ModuleParameterType
 from ipxact.models.module_parameter_type_usage_type import ModuleParameterTypeUsageType
 from ipxact.models.parameter import Parameter
-from ipxact.models.parameter_type_resolve import ParameterTypeResolve
+from ipxact.models.parameter_resolve_att_resolve import ParameterResolveAttResolve
 from ipxact.models.parameters import Parameters
 from ipxact.models.port import Port
 from ipxact.models.port_access_handle import PortAccessHandle
@@ -579,7 +579,7 @@ obj = Component(
                 config_groups=[
                     'requiredConfig',
                 ],
-                resolve=ParameterTypeResolve.GENERATED
+                resolve=ParameterResolveAttResolve.GENERATED
             ),
             Parameter(
                 name='resetOnInitialize',
@@ -592,7 +592,7 @@ obj = Component(
                     'requiredConfig',
                 ],
                 type_value=FormatType.BIT,
-                resolve=ParameterTypeResolve.USER
+                resolve=ParameterResolveAttResolve.USER
             ),
             Parameter(
                 name='debug_level',
@@ -605,7 +605,7 @@ obj = Component(
                     'requiredConfig',
                 ],
                 type_value=FormatType.LONGINT,
-                resolve=ParameterTypeResolve.USER
+                resolve=ParameterResolveAttResolve.USER
             ),
             Parameter(
                 name='endianness',
@@ -618,7 +618,7 @@ obj = Component(
                 config_groups=[
                     'requiredConfig',
                 ],
-                resolve=ParameterTypeResolve.USER
+                resolve=ParameterResolveAttResolve.USER
             ),
         ]
     )

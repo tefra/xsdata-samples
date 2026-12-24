@@ -8,7 +8,7 @@ class LangValue(StrEnum):
     VALUE = ""
 
 
-class OtherHeiIdValue(StrEnum):
+class OtherHeiIdType(StrEnum):
     """
     :cvar PREVIOUS_SCHAC: A previously used SCHAC identifier. Servers
         MUST provide all SCHAC identifiers their HEI have used in the
@@ -164,7 +164,7 @@ class OtherHeiId:
         target_namespace = "https://github.com/erasmus-without-paper/ewp-specs-api-registry/tree/stable-v1"
 
     value: str = field()
-    type_value: OtherHeiIdValue = field(
+    type_value: OtherHeiIdType = field(
         metadata={
             "name": "type",
             "type": "Attribute",

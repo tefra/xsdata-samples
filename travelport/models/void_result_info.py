@@ -2,8 +2,8 @@ from __future__ import annotations
 
 from dataclasses import dataclass, field
 
-from travelport.models.void_result_info_document_type import (
-    VoidResultInfoDocumentType,
+from travelport.models.attr_document_document_type import (
+    AttrDocumentDocumentType,
 )
 
 __NAMESPACE__ = "http://www.travelport.com/schema/air_v52_0"
@@ -46,7 +46,7 @@ class VoidResultInfo:
             "max_length": 13,
         },
     )
-    document_type: VoidResultInfoDocumentType | None = field(
+    document_type: AttrDocumentDocumentType | None = field(
         default=None,
         metadata={
             "name": "DocumentType",

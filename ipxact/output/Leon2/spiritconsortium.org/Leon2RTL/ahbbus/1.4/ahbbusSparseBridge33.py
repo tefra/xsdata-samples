@@ -7,7 +7,7 @@ from ipxact.models.component import Component
 from ipxact.models.configurable_library_ref_type import ConfigurableLibraryRefType
 from ipxact.models.format_type import FormatType
 from ipxact.models.parameter import Parameter
-from ipxact.models.parameter_type_resolve import ParameterTypeResolve
+from ipxact.models.parameter_resolve_att_resolve import ParameterResolveAttResolve
 from ipxact.models.parameters import Parameters
 from ipxact.models.signed_longint_expression import SignedLongintExpression
 from ipxact.models.transparent_bridge import TransparentBridge
@@ -156,7 +156,7 @@ obj = Component(
                             ),
                             parameter_id='masterBase0',
                             type_value=FormatType.LONGINT,
-                            resolve=ParameterTypeResolve.GENERATED
+                            resolve=ParameterResolveAttResolve.GENERATED
                         ),
                     ]
                 )
@@ -198,7 +198,7 @@ obj = Component(
                             ),
                             parameter_id='masterBase1',
                             type_value=FormatType.LONGINT,
-                            resolve=ParameterTypeResolve.GENERATED
+                            resolve=ParameterResolveAttResolve.GENERATED
                         ),
                     ]
                 )
@@ -240,7 +240,7 @@ obj = Component(
                             ),
                             parameter_id='masterBase2',
                             type_value=FormatType.LONGINT,
-                            resolve=ParameterTypeResolve.GENERATED
+                            resolve=ParameterResolveAttResolve.GENERATED
                         ),
                     ]
                 )
@@ -266,7 +266,7 @@ obj = Component(
                             ),
                             parameter_id='masterRange0',
                             type_value=FormatType.LONGINT,
-                            resolve=ParameterTypeResolve.GENERATED
+                            resolve=ParameterResolveAttResolve.GENERATED
                         ),
                     ]
                 )
@@ -288,7 +288,7 @@ obj = Component(
                             ),
                             parameter_id='masterRange1',
                             type_value=FormatType.LONGINT,
-                            resolve=ParameterTypeResolve.GENERATED
+                            resolve=ParameterResolveAttResolve.GENERATED
                         ),
                     ]
                 )
@@ -310,7 +310,7 @@ obj = Component(
                             ),
                             parameter_id='masterRange2',
                             type_value=FormatType.LONGINT,
-                            resolve=ParameterTypeResolve.GENERATED
+                            resolve=ParameterResolveAttResolve.GENERATED
                         ),
                     ]
                 )

@@ -2,8 +2,12 @@ from __future__ import annotations
 
 from dataclasses import dataclass, field
 
-from sabre.models.email_type_share_market_ind import EmailTypeShareMarketInd
-from sabre.models.email_type_share_synch_ind import EmailTypeShareSynchInd
+from sabre.models.privacy_group_share_market_ind import (
+    PrivacyGroupShareMarketInd,
+)
+from sabre.models.privacy_group_share_synch_ind import (
+    PrivacyGroupShareSynchInd,
+)
 
 __NAMESPACE__ = "http://www.opentravel.org/OTA/2003/05"
 
@@ -29,14 +33,14 @@ class EmailType:
             "max_length": 128,
         }
     )
-    share_synch_ind: EmailTypeShareSynchInd | None = field(
+    share_synch_ind: PrivacyGroupShareSynchInd | None = field(
         default=None,
         metadata={
             "name": "ShareSynchInd",
             "type": "Attribute",
         },
     )
-    share_market_ind: EmailTypeShareMarketInd | None = field(
+    share_market_ind: PrivacyGroupShareMarketInd | None = field(
         default=None,
         metadata={
             "name": "ShareMarketInd",

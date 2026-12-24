@@ -27,7 +27,7 @@ from ipxact.models.model import Model
 from ipxact.models.model_type import ModelType
 from ipxact.models.module_parameter_type import ModuleParameterType
 from ipxact.models.parameter import Parameter
-from ipxact.models.parameter_type_resolve import ParameterTypeResolve
+from ipxact.models.parameter_resolve_att_resolve import ParameterResolveAttResolve
 from ipxact.models.parameters import Parameters
 from ipxact.models.port import Port
 from ipxact.models.port_wire_type import PortWireType
@@ -315,7 +315,7 @@ obj = Component(
                 ),
                 parameter_id='range',
                 prompt='Depth of memory:',
-                resolve=ParameterTypeResolve.USER
+                resolve=ParameterResolveAttResolve.USER
             ),
             Parameter(
                 name='ADDRESS_BYTES',
@@ -324,7 +324,7 @@ obj = Component(
                 ),
                 parameter_id='bytes',
                 prompt='Number of address bytes in the I2C packet:',
-                resolve=ParameterTypeResolve.USER
+                resolve=ParameterResolveAttResolve.USER
             ),
         ]
     )

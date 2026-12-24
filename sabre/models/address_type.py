@@ -2,11 +2,13 @@ from __future__ import annotations
 
 from dataclasses import dataclass, field
 
-from sabre.models.address_type_share_market_ind import (
-    AddressTypeShareMarketInd,
-)
-from sabre.models.address_type_share_synch_ind import AddressTypeShareSynchInd
 from sabre.models.country_name_type import CountryNameType
+from sabre.models.privacy_group_share_market_ind import (
+    PrivacyGroupShareMarketInd,
+)
+from sabre.models.privacy_group_share_synch_ind import (
+    PrivacyGroupShareSynchInd,
+)
 from sabre.models.state_prov_type import StateProvType
 from sabre.models.street_nmbr_type import StreetNmbrType
 
@@ -117,14 +119,14 @@ class AddressType:
             "type": "Attribute",
         },
     )
-    share_synch_ind: AddressTypeShareSynchInd | None = field(
+    share_synch_ind: PrivacyGroupShareSynchInd | None = field(
         default=None,
         metadata={
             "name": "ShareSynchInd",
             "type": "Attribute",
         },
     )
-    share_market_ind: AddressTypeShareMarketInd | None = field(
+    share_market_ind: PrivacyGroupShareMarketInd | None = field(
         default=None,
         metadata={
             "name": "ShareMarketInd",

@@ -556,12 +556,6 @@ from travelport.models.air_ticketing_port_type_service_output import (
 )
 from travelport.models.air_ticketing_req import AirTicketingReq
 from travelport.models.air_ticketing_rsp import AirTicketingRsp
-from travelport.models.air_tier_1 import AirTier1
-from travelport.models.air_tier_2 import AirTier2
-from travelport.models.air_tier_3 import AirTier3
-from travelport.models.air_tier_4 import AirTier4
-from travelport.models.air_tier_5 import AirTier5
-from travelport.models.air_tier_6 import AirTier6
 from travelport.models.air_update import AirUpdate
 from travelport.models.air_upsell_add import AirUpsellAdd
 from travelport.models.air_upsell_criteria import AirUpsellCriteria
@@ -667,6 +661,18 @@ from travelport.models.associated_remark_1 import AssociatedRemark1
 from travelport.models.associated_remark_2 import AssociatedRemark2
 from travelport.models.associated_remark_3 import AssociatedRemark3
 from travelport.models.associated_remark_4 import AssociatedRemark4
+from travelport.models.attr_document_document_type import (
+    AttrDocumentDocumentType,
+)
+from travelport.models.attr_flex_shopping_tier_1 import AttrFlexShoppingTier1
+from travelport.models.attr_flex_shopping_tier_2 import AttrFlexShoppingTier2
+from travelport.models.attr_flex_shopping_tier_3 import AttrFlexShoppingTier3
+from travelport.models.attr_flex_shopping_tier_4 import AttrFlexShoppingTier4
+from travelport.models.attr_flex_shopping_tier_5 import AttrFlexShoppingTier5
+from travelport.models.attr_flex_shopping_tier_6 import AttrFlexShoppingTier6
+from travelport.models.attr_vehicle_vendor_location_type import (
+    AttrVehicleVendorLocationType,
+)
 from travelport.models.audit_data import AuditData
 from travelport.models.auto_pricing_info import AutoPricingInfo
 from travelport.models.auto_seat_assignment import AutoSeatAssignment
@@ -5697,9 +5703,6 @@ from travelport.models.type_vehicle_types import TypeVehicleTypes
 from travelport.models.type_vehicle_vendor_location import (
     TypeVehicleVendorLocation,
 )
-from travelport.models.type_vehicle_vendor_location_type import (
-    TypeVehicleVendorLocationType,
-)
 from travelport.models.type_vendor_location_1 import TypeVendorLocation1
 from travelport.models.type_vendor_location_2 import TypeVendorLocation2
 from travelport.models.type_vendor_location_3 import TypeVendorLocation3
@@ -6173,14 +6176,8 @@ from travelport.models.vendor_location_4 import VendorLocation4
 from travelport.models.vendor_location_5 import VendorLocation5
 from travelport.models.vendor_location_6 import VendorLocation6
 from travelport.models.void_document_info import VoidDocumentInfo
-from travelport.models.void_document_info_document_type import (
-    VoidDocumentInfoDocumentType,
-)
 from travelport.models.void_failure_info import VoidFailureInfo
 from travelport.models.void_result_info import VoidResultInfo
-from travelport.models.void_result_info_document_type import (
-    VoidResultInfoDocumentType,
-)
 from travelport.models.waiver_code import WaiverCode
 from travelport.models.whole_number_restriction_1 import (
     WholeNumberRestriction1,
@@ -6541,12 +6538,6 @@ __all__ = [
     "AirTicketingPortTypeServiceOutput",
     "AirTicketingReq",
     "AirTicketingRsp",
-    "AirTier1",
-    "AirTier2",
-    "AirTier3",
-    "AirTier4",
-    "AirTier5",
-    "AirTier6",
     "AirUpdate",
     "AirUpsellAdd",
     "AirUpsellCriteria",
@@ -6616,6 +6607,14 @@ __all__ = [
     "AssociatedRemark2",
     "AssociatedRemark3",
     "AssociatedRemark4",
+    "AttrDocumentDocumentType",
+    "AttrFlexShoppingTier1",
+    "AttrFlexShoppingTier2",
+    "AttrFlexShoppingTier3",
+    "AttrFlexShoppingTier4",
+    "AttrFlexShoppingTier5",
+    "AttrFlexShoppingTier6",
+    "AttrVehicleVendorLocationType",
     "AuditData",
     "AutoPricingInfo",
     "AutoSeatAssignment",
@@ -9866,7 +9865,6 @@ __all__ = [
     "TypeVehicleTransmission",
     "TypeVehicleTypes",
     "TypeVehicleVendorLocation",
-    "TypeVehicleVendorLocationType",
     "TypeVendorLocation1",
     "TypeVendorLocation2",
     "TypeVendorLocation3",
@@ -10100,10 +10098,8 @@ __all__ = [
     "VendorLocation5",
     "VendorLocation6",
     "VoidDocumentInfo",
-    "VoidDocumentInfoDocumentType",
     "VoidFailureInfo",
     "VoidResultInfo",
-    "VoidResultInfoDocumentType",
     "WaiverCode",
     "WholeNumberRestriction1",
     "WholeNumberRestriction2",

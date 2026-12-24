@@ -2,9 +2,11 @@ from __future__ import annotations
 
 from dataclasses import dataclass, field
 
-from crossref.models.org.crossref.schema.pkg_5.pkg_5.role_type import RoleType
-from crossref.models.org.crossref.schema.pkg_5.pkg_5.role_vocab import (
-    RoleVocab,
+from crossref.models.org.crossref.schema.pkg_5.pkg_5.roles_atts_type import (
+    RolesAttsType,
+)
+from crossref.models.org.crossref.schema.pkg_5.pkg_5.roles_atts_vocab import (
+    RolesAttsVocab,
 )
 
 __NAMESPACE__ = "http://www.crossref.org/schema/5.5.0"
@@ -21,14 +23,14 @@ class Role:
         name = "role"
         namespace = "http://www.crossref.org/schema/5.5.0"
 
-    type_value: RoleType | None = field(
+    type_value: RolesAttsType | None = field(
         default=None,
         metadata={
             "name": "type",
             "type": "Attribute",
         },
     )
-    vocab: RoleVocab = field(
+    vocab: RolesAttsVocab = field(
         metadata={
             "type": "Attribute",
         }

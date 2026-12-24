@@ -32,8 +32,8 @@ from crossref.models.org.crossref.schema.pkg_5.pkg_5.intent_statement import (
 from crossref.models.org.crossref.schema.pkg_5.pkg_5.item_number import (
     ItemNumber,
 )
-from crossref.models.org.crossref.schema.pkg_5.pkg_5.pending_publication_language import (
-    PendingPublicationLanguage,
+from crossref.models.org.crossref.schema.pkg_5.pkg_5.language_atts_language import (
+    LanguageAttsLanguage,
 )
 from crossref.models.org.crossref.schema.pkg_5.pkg_5.publication import (
     Publication,
@@ -147,7 +147,7 @@ class PendingPublication:
             "type": "Element",
         }
     )
-    language: PendingPublicationLanguage | None = field(
+    language: LanguageAttsLanguage | None = field(
         default=None,
         metadata={
             "type": "Attribute",

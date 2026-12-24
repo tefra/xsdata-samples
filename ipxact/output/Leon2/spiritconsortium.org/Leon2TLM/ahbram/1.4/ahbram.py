@@ -31,7 +31,7 @@ from ipxact.models.model_type import ModelType
 from ipxact.models.module_parameter_type import ModuleParameterType
 from ipxact.models.module_parameter_type_usage_type import ModuleParameterTypeUsageType
 from ipxact.models.parameter import Parameter
-from ipxact.models.parameter_type_resolve import ParameterTypeResolve
+from ipxact.models.parameter_resolve_att_resolve import ParameterResolveAttResolve
 from ipxact.models.parameters import Parameters
 from ipxact.models.port import Port
 from ipxact.models.port_transactional_type import PortTransactionalType
@@ -235,7 +235,7 @@ obj = Component(
                                         'immediate',
                                     ],
                                     type_value=FormatType.LONGINT,
-                                    resolve=ParameterTypeResolve.USER
+                                    resolve=ParameterResolveAttResolve.USER
                                 ),
                             ]
                         ),
@@ -485,7 +485,7 @@ obj = Component(
                     'requiredConfig',
                 ],
                 type_value=FormatType.LONGINT,
-                resolve=ParameterTypeResolve.USER
+                resolve=ParameterResolveAttResolve.USER
             ),
         ]
     )

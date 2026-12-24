@@ -27,20 +27,20 @@ from crossref.models.org.crossref.schema.pkg_5.pkg_5.citation_list import (
 from crossref.models.org.crossref.schema.pkg_5.pkg_5.component_list import (
     ComponentList,
 )
-from crossref.models.org.crossref.schema.pkg_5.pkg_5.conference_paper_language import (
-    ConferencePaperLanguage,
-)
-from crossref.models.org.crossref.schema.pkg_5.pkg_5.conference_paper_publication_type import (
-    ConferencePaperPublicationType,
-)
 from crossref.models.org.crossref.schema.pkg_5.pkg_5.contributors import (
     Contributors,
 )
 from crossref.models.org.crossref.schema.pkg_5.pkg_5.crossmark import Crossmark
 from crossref.models.org.crossref.schema.pkg_5.pkg_5.doi_data import DoiData
+from crossref.models.org.crossref.schema.pkg_5.pkg_5.language_atts_language import (
+    LanguageAttsLanguage,
+)
 from crossref.models.org.crossref.schema.pkg_5.pkg_5.pages import Pages
 from crossref.models.org.crossref.schema.pkg_5.pkg_5.publication_date import (
     PublicationDate,
+)
+from crossref.models.org.crossref.schema.pkg_5.pkg_5.publication_type_atts_publication_type import (
+    PublicationTypeAttsPublicationType,
 )
 from crossref.models.org.crossref.schema.pkg_5.pkg_5.publisher_item import (
     PublisherItem,
@@ -181,13 +181,13 @@ class ConferencePaper:
             "type": "Element",
         },
     )
-    publication_type: ConferencePaperPublicationType = field(
-        default=ConferencePaperPublicationType.FULL_TEXT,
+    publication_type: PublicationTypeAttsPublicationType = field(
+        default=PublicationTypeAttsPublicationType.FULL_TEXT,
         metadata={
             "type": "Attribute",
         },
     )
-    language: ConferencePaperLanguage | None = field(
+    language: LanguageAttsLanguage | None = field(
         default=None,
         metadata={
             "type": "Attribute",

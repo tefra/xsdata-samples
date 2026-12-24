@@ -7,7 +7,7 @@ from ipxact.models.component import Component
 from ipxact.models.configurable_library_ref_type import ConfigurableLibraryRefType
 from ipxact.models.format_type import FormatType
 from ipxact.models.parameter import Parameter
-from ipxact.models.parameter_type_resolve import ParameterTypeResolve
+from ipxact.models.parameter_resolve_att_resolve import ParameterResolveAttResolve
 from ipxact.models.parameters import Parameters
 from ipxact.models.unsigned_longint_expression import UnsignedLongintExpression
 from ipxact.models.unsigned_positive_longint_expression import UnsignedPositiveLongintExpression
@@ -90,7 +90,7 @@ obj = Component(
                                 'requiredConfig',
                             ],
                             type_value=FormatType.LONGINT,
-                            resolve=ParameterTypeResolve.GENERATED
+                            resolve=ParameterResolveAttResolve.GENERATED
                         ),
                         Parameter(
                             name='range_slv0_mirror',
@@ -103,7 +103,7 @@ obj = Component(
                                 'requiredConfig',
                             ],
                             type_value=FormatType.LONGINT,
-                            resolve=ParameterTypeResolve.GENERATED
+                            resolve=ParameterResolveAttResolve.GENERATED
                         ),
                     ]
                 )

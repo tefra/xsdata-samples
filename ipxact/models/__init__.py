@@ -222,13 +222,6 @@ from ipxact.models.modified_write_value import ModifiedWriteValue
 from ipxact.models.modified_write_value_type import ModifiedWriteValueType
 from ipxact.models.module_parameter_arrays import ModuleParameterArrays
 from ipxact.models.module_parameter_type import ModuleParameterType
-from ipxact.models.module_parameter_type_prefix import (
-    ModuleParameterTypePrefix,
-)
-from ipxact.models.module_parameter_type_resolve import (
-    ModuleParameterTypeResolve,
-)
-from ipxact.models.module_parameter_type_unit import ModuleParameterTypeUnit
 from ipxact.models.module_parameter_type_usage_type import (
     ModuleParameterTypeUsageType,
 )
@@ -236,17 +229,16 @@ from ipxact.models.monitor_interconnection import MonitorInterconnection
 from ipxact.models.monitor_interface_mode import MonitorInterfaceMode
 from ipxact.models.monitor_interface_type import MonitorInterfaceType
 from ipxact.models.name_value_pair_type import NameValuePairType
-from ipxact.models.on_initiator_initiative import OnInitiatorInitiative
-from ipxact.models.on_system_initiative import OnSystemInitiative
-from ipxact.models.on_target_initiative import OnTargetInitiative
 from ipxact.models.other_clock_driver import OtherClockDriver
 from ipxact.models.other_clocks import OtherClocks
 from ipxact.models.packets import Packets
 from ipxact.models.parameter import Parameter
+from ipxact.models.parameter_att_prefix import ParameterAttPrefix
+from ipxact.models.parameter_att_unit import ParameterAttUnit
+from ipxact.models.parameter_resolve_att_resolve import (
+    ParameterResolveAttResolve,
+)
 from ipxact.models.parameter_type import ParameterType
-from ipxact.models.parameter_type_prefix import ParameterTypePrefix
-from ipxact.models.parameter_type_resolve import ParameterTypeResolve
-from ipxact.models.parameter_type_unit import ParameterTypeUnit
 from ipxact.models.parameters import Parameters
 from ipxact.models.part_select import PartSelect
 from ipxact.models.path_segment_type import PathSegmentType
@@ -320,6 +312,9 @@ from ipxact.models.testable_test_constraint import TestableTestConstraint
 from ipxact.models.timing_constraint import TimingConstraint
 from ipxact.models.trans_type_def import TransTypeDef
 from ipxact.models.trans_type_defs import TransTypeDefs
+from ipxact.models.transactional_port_initiative import (
+    TransactionalPortInitiative,
+)
 from ipxact.models.transactional_power_constraint_type import (
     TransactionalPowerConstraintType,
 )
@@ -560,25 +555,19 @@ __all__ = [
     "ModifiedWriteValueType",
     "ModuleParameterArrays",
     "ModuleParameterType",
-    "ModuleParameterTypePrefix",
-    "ModuleParameterTypeResolve",
-    "ModuleParameterTypeUnit",
     "ModuleParameterTypeUsageType",
     "MonitorInterconnection",
     "MonitorInterfaceMode",
     "MonitorInterfaceType",
     "NameValuePairType",
-    "OnInitiatorInitiative",
-    "OnSystemInitiative",
-    "OnTargetInitiative",
     "OtherClockDriver",
     "OtherClocks",
     "Packets",
     "Parameter",
+    "ParameterAttPrefix",
+    "ParameterAttUnit",
+    "ParameterResolveAttResolve",
     "ParameterType",
-    "ParameterTypePrefix",
-    "ParameterTypeResolve",
-    "ParameterTypeUnit",
     "Parameters",
     "PartSelect",
     "PathSegmentType",
@@ -651,6 +640,7 @@ __all__ = [
     "TimingConstraint",
     "TransTypeDef",
     "TransTypeDefs",
+    "TransactionalPortInitiative",
     "TransactionalPowerConstraintType",
     "TransparentBridge",
     "TransportMethodType",

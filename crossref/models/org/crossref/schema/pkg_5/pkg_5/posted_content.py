@@ -37,8 +37,8 @@ from crossref.models.org.crossref.schema.pkg_5.pkg_5.institution import (
 from crossref.models.org.crossref.schema.pkg_5.pkg_5.item_number import (
     ItemNumber,
 )
-from crossref.models.org.crossref.schema.pkg_5.pkg_5.posted_content_language import (
-    PostedContentLanguage,
+from crossref.models.org.crossref.schema.pkg_5.pkg_5.language_atts_language import (
+    LanguageAttsLanguage,
 )
 from crossref.models.org.crossref.schema.pkg_5.pkg_5.posted_content_type import (
     PostedContentType,
@@ -190,7 +190,7 @@ class PostedContent:
             "type": "Attribute",
         },
     )
-    language: PostedContentLanguage | None = field(
+    language: LanguageAttsLanguage | None = field(
         default=None,
         metadata={
             "type": "Attribute",

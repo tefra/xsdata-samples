@@ -3,9 +3,6 @@ from __future__ import annotations
 from dataclasses import dataclass, field
 
 from crossref.models.org.crossref.access_indicators.program import Program
-from crossref.models.org.crossref.schema.pkg_5.pkg_5.component_language import (
-    ComponentLanguage,
-)
 from crossref.models.org.crossref.schema.pkg_5.pkg_5.component_parent_relation import (
     ComponentParentRelation,
 )
@@ -18,6 +15,9 @@ from crossref.models.org.crossref.schema.pkg_5.pkg_5.description import (
 from crossref.models.org.crossref.schema.pkg_5.pkg_5.doi import Doi
 from crossref.models.org.crossref.schema.pkg_5.pkg_5.doi_data import DoiData
 from crossref.models.org.crossref.schema.pkg_5.pkg_5.format import Format
+from crossref.models.org.crossref.schema.pkg_5.pkg_5.language_atts_language import (
+    LanguageAttsLanguage,
+)
 from crossref.models.org.crossref.schema.pkg_5.pkg_5.publication_date import (
     PublicationDate,
 )
@@ -101,7 +101,7 @@ class Component:
             "type": "Attribute",
         },
     )
-    language: ComponentLanguage | None = field(
+    language: LanguageAttsLanguage | None = field(
         default=None,
         metadata={
             "type": "Attribute",
