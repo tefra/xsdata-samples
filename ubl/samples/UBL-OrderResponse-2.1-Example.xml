@@ -5,7 +5,7 @@
   <cbc:ProfileID schemeAgencyID="BII" schemeID="Profile">urn:www.cenbii.eu:profile:BIIXYZ:ver1.0</cbc:ProfileID>
   <cbc:ID>7</cbc:ID>
   <cbc:IssueDate>2010-01-21</cbc:IssueDate>
-  <cbc:IssueTime>12:30:00</cbc:IssueTime>
+  <cbc:IssueTime>12:30:00Z</cbc:IssueTime>
   <cbc:Note>Information text for the whole order response</cbc:Note>
   <cbc:DocumentCurrencyCode>SEK</cbc:DocumentCurrencyCode>
   <cac:OrderReference>
@@ -40,14 +40,18 @@
     <cac:LineItem>
       <cbc:ID>1</cbc:ID>
       <cbc:LineStatusCode listAgencyID="UBL" listName="Line Status">NoStatus</cbc:LineStatusCode>
-      <cac:Item/>
+      <cac:Item>
+        <cbc:Description>Red paint</cbc:Description>
+      </cac:Item>
     </cac:LineItem>
   </cac:OrderLine>
   <cac:OrderLine>
     <cac:LineItem>
       <cbc:ID>2</cbc:ID>
       <cbc:LineStatusCode listAgencyID="UBL" listName="Line Status">Disputed</cbc:LineStatusCode>
-      <cac:Item/>
+      <cac:Item>
+        <cbc:Description>Very good pencils for red paint.</cbc:Description>
+      </cac:Item>
     </cac:LineItem>
   </cac:OrderLine>
 </OrderResponse>

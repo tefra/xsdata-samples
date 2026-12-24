@@ -141,7 +141,7 @@
 		</cac:NotificationRequirement>
 		<cac:NotificationRequirement>
 			<cbc:NotificationTypeCode>ITEM_CONDITION_DEVIATIONS</cbc:NotificationTypeCode>
-			<!--A Transportation Status notifying about the item condition deviation (e.g. damaged goods) should
+			<!--A Transportation Status notifying about the item condition deviation (e.g. damaged goods) should 
 			be issued at a maximum of 10 minutes after the deviation is discovered-->
 			<cbc:PostEventNotificationDurationMeasure unitCode="MIN">10</cbc:PostEventNotificationDurationMeasure>
 			<cac:NotifyParty>
@@ -171,7 +171,7 @@
 		<cbc:GrossVolumeMeasure unitCode="MTQ">78</cbc:GrossVolumeMeasure>
 		<cbc:LoadingLengthMeasure unitCode="MTR">12</cbc:LoadingLengthMeasure>
 		<cbc:HazardousRiskIndicator>false</cbc:HazardousRiskIndicator>
-		<cbc:TotalTransportHandlingUnitQuantity>2</cbc:TotalTransportHandlingUnitQuantity>
+		<cbc:TotalTransportHandlingUnitQuantity>2</cbc:TotalTransportHandlingUnitQuantity>		
 		<cac:ConsolidatedShipment>
 			<cbc:ID>GSIN_1</cbc:ID>
 		</cac:ConsolidatedShipment>
@@ -322,7 +322,7 @@
 					<cbc:AttributeID>Width</cbc:AttributeID>
 					<cbc:Measure unitCode="MTR">2.44</cbc:Measure>
 				</cac:MeasurementDimension>
-				<cac:Package>
+				<cac:Package>					
 					<cbc:ID>CON_P_2</cbc:ID>
 					<cbc:Quantity>10</cbc:Quantity>
 					<cbc:PackagingTypeCode>PL</cbc:PackagingTypeCode>

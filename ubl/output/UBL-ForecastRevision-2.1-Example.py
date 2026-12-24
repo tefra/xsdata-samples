@@ -1,59 +1,59 @@
 from decimal import Decimal
-from ubl.models.common.ubl_common_aggregate_components_2_1 import AddressLine
-from ubl.models.common.ubl_common_aggregate_components_2_1 import BuyerCustomerParty
-from ubl.models.common.ubl_common_aggregate_components_2_1 import BuyersItemIdentification
-from ubl.models.common.ubl_common_aggregate_components_2_1 import Contact
-from ubl.models.common.ubl_common_aggregate_components_2_1 import Country
-from ubl.models.common.ubl_common_aggregate_components_2_1 import ForecastPeriod
-from ubl.models.common.ubl_common_aggregate_components_2_1 import ForecastRevisionLine
-from ubl.models.common.ubl_common_aggregate_components_2_1 import Item
-from ubl.models.common.ubl_common_aggregate_components_2_1 import Party
-from ubl.models.common.ubl_common_aggregate_components_2_1 import PartyIdentification
-from ubl.models.common.ubl_common_aggregate_components_2_1 import PartyName
-from ubl.models.common.ubl_common_aggregate_components_2_1 import PartyTaxScheme
-from ubl.models.common.ubl_common_aggregate_components_2_1 import PostalAddress
-from ubl.models.common.ubl_common_aggregate_components_2_1 import ReceiverParty
-from ubl.models.common.ubl_common_aggregate_components_2_1 import SalesItem
-from ubl.models.common.ubl_common_aggregate_components_2_1 import SellerSupplierParty
-from ubl.models.common.ubl_common_aggregate_components_2_1 import SellersItemIdentification
-from ubl.models.common.ubl_common_aggregate_components_2_1 import SenderParty
-from ubl.models.common.ubl_common_aggregate_components_2_1 import TaxScheme
-from ubl.models.common.ubl_common_basic_components_2_1 import AdjustmentReasonCode
-from ubl.models.common.ubl_common_basic_components_2_1 import BuildingName
-from ubl.models.common.ubl_common_basic_components_2_1 import BuildingNumber
-from ubl.models.common.ubl_common_basic_components_2_1 import CityName
-from ubl.models.common.ubl_common_basic_components_2_1 import CompanyId
-from ubl.models.common.ubl_common_basic_components_2_1 import CopyIndicator
-from ubl.models.common.ubl_common_basic_components_2_1 import CountrySubentity
-from ubl.models.common.ubl_common_basic_components_2_1 import Description
-from ubl.models.common.ubl_common_basic_components_2_1 import ElectronicMail
-from ubl.models.common.ubl_common_basic_components_2_1 import EndDate
-from ubl.models.common.ubl_common_basic_components_2_1 import ExemptionReason
-from ubl.models.common.ubl_common_basic_components_2_1 import Id
-from ubl.models.common.ubl_common_basic_components_2_1 import IdentificationCode
-from ubl.models.common.ubl_common_basic_components_2_1 import IssueDate
-from ubl.models.common.ubl_common_basic_components_2_1 import IssueTime
-from ubl.models.common.ubl_common_basic_components_2_1 import Line
-from ubl.models.common.ubl_common_basic_components_2_1 import Name
-from ubl.models.common.ubl_common_basic_components_2_1 import Note
-from ubl.models.common.ubl_common_basic_components_2_1 import PostalZone
-from ubl.models.common.ubl_common_basic_components_2_1 import ProfileId
-from ubl.models.common.ubl_common_basic_components_2_1 import PurposeCode
-from ubl.models.common.ubl_common_basic_components_2_1 import Quantity
-from ubl.models.common.ubl_common_basic_components_2_1 import RegistrationName
-from ubl.models.common.ubl_common_basic_components_2_1 import RevisedForecastLineId
-from ubl.models.common.ubl_common_basic_components_2_1 import RevisionStatusCode
-from ubl.models.common.ubl_common_basic_components_2_1 import SequenceNumberId
-from ubl.models.common.ubl_common_basic_components_2_1 import SourceForecastIssueDate
-from ubl.models.common.ubl_common_basic_components_2_1 import SourceForecastIssueTime
-from ubl.models.common.ubl_common_basic_components_2_1 import StartDate
-from ubl.models.common.ubl_common_basic_components_2_1 import StreetName
-from ubl.models.common.ubl_common_basic_components_2_1 import TaxTypeCode
-from ubl.models.common.ubl_common_basic_components_2_1 import Telefax
-from ubl.models.common.ubl_common_basic_components_2_1 import Telephone
-from ubl.models.common.ubl_common_basic_components_2_1 import UblversionId
-from ubl.models.common.ubl_common_basic_components_2_1 import Uuid
-from ubl.models.maindoc.ubl_forecast_revision_2_1 import ForecastRevision
+from ubl.models.common.ubl_common_aggregate_components_2_5 import AddressLine
+from ubl.models.common.ubl_common_aggregate_components_2_5 import BuyerCustomerParty
+from ubl.models.common.ubl_common_aggregate_components_2_5 import BuyersItemIdentification
+from ubl.models.common.ubl_common_aggregate_components_2_5 import Contact
+from ubl.models.common.ubl_common_aggregate_components_2_5 import Country
+from ubl.models.common.ubl_common_aggregate_components_2_5 import ForecastPeriod
+from ubl.models.common.ubl_common_aggregate_components_2_5 import ForecastRevisionLine
+from ubl.models.common.ubl_common_aggregate_components_2_5 import Item
+from ubl.models.common.ubl_common_aggregate_components_2_5 import Party
+from ubl.models.common.ubl_common_aggregate_components_2_5 import PartyIdentification
+from ubl.models.common.ubl_common_aggregate_components_2_5 import PartyName
+from ubl.models.common.ubl_common_aggregate_components_2_5 import PartyTaxScheme
+from ubl.models.common.ubl_common_aggregate_components_2_5 import PostalAddress
+from ubl.models.common.ubl_common_aggregate_components_2_5 import ReceiverParty
+from ubl.models.common.ubl_common_aggregate_components_2_5 import SalesItem
+from ubl.models.common.ubl_common_aggregate_components_2_5 import SellerSupplierParty
+from ubl.models.common.ubl_common_aggregate_components_2_5 import SellersItemIdentification
+from ubl.models.common.ubl_common_aggregate_components_2_5 import SenderParty
+from ubl.models.common.ubl_common_aggregate_components_2_5 import TaxScheme
+from ubl.models.common.ubl_common_basic_components_2_5 import AdjustmentReasonCode
+from ubl.models.common.ubl_common_basic_components_2_5 import BuildingName
+from ubl.models.common.ubl_common_basic_components_2_5 import BuildingNumber
+from ubl.models.common.ubl_common_basic_components_2_5 import CityName
+from ubl.models.common.ubl_common_basic_components_2_5 import CompanyId
+from ubl.models.common.ubl_common_basic_components_2_5 import CopyIndicator
+from ubl.models.common.ubl_common_basic_components_2_5 import CountrySubentity
+from ubl.models.common.ubl_common_basic_components_2_5 import Description
+from ubl.models.common.ubl_common_basic_components_2_5 import ElectronicMail
+from ubl.models.common.ubl_common_basic_components_2_5 import EndDate
+from ubl.models.common.ubl_common_basic_components_2_5 import ExemptionReason
+from ubl.models.common.ubl_common_basic_components_2_5 import Id
+from ubl.models.common.ubl_common_basic_components_2_5 import IdentificationCode
+from ubl.models.common.ubl_common_basic_components_2_5 import IssueDate
+from ubl.models.common.ubl_common_basic_components_2_5 import IssueTime
+from ubl.models.common.ubl_common_basic_components_2_5 import Line
+from ubl.models.common.ubl_common_basic_components_2_5 import Name
+from ubl.models.common.ubl_common_basic_components_2_5 import Note
+from ubl.models.common.ubl_common_basic_components_2_5 import PostalZone
+from ubl.models.common.ubl_common_basic_components_2_5 import ProfileId
+from ubl.models.common.ubl_common_basic_components_2_5 import PurposeCode
+from ubl.models.common.ubl_common_basic_components_2_5 import Quantity
+from ubl.models.common.ubl_common_basic_components_2_5 import RegistrationName
+from ubl.models.common.ubl_common_basic_components_2_5 import RevisedForecastLineId
+from ubl.models.common.ubl_common_basic_components_2_5 import RevisionStatusCode
+from ubl.models.common.ubl_common_basic_components_2_5 import SequenceNumberId
+from ubl.models.common.ubl_common_basic_components_2_5 import SourceForecastIssueDate
+from ubl.models.common.ubl_common_basic_components_2_5 import SourceForecastIssueTime
+from ubl.models.common.ubl_common_basic_components_2_5 import StartDate
+from ubl.models.common.ubl_common_basic_components_2_5 import StreetName
+from ubl.models.common.ubl_common_basic_components_2_5 import TaxTypeCode
+from ubl.models.common.ubl_common_basic_components_2_5 import Telefax
+from ubl.models.common.ubl_common_basic_components_2_5 import Telephone
+from ubl.models.common.ubl_common_basic_components_2_5 import UblversionId
+from ubl.models.common.ubl_common_basic_components_2_5 import Uuid
+from ubl.models.maindoc.ubl_forecast_revision_2_5 import ForecastRevision
 from xsdata.models.datatype import XmlDate
 from xsdata.models.datatype import XmlTime
 
@@ -78,7 +78,7 @@ obj = ForecastRevision(
         value=XmlDate(2002, 2, 10)
     ),
     issue_time=IssueTime(
-        value=XmlTime(12, 0, 1, 0)
+        value=XmlTime(12, 0, 1, 0, 0)
     ),
     note=(
         Note(
@@ -118,8 +118,10 @@ obj = ForecastRevision(
             ),
         ),
         postal_address=PostalAddress(
-            street_name=StreetName(
-                value='Busy Street'
+            street_name=(
+                StreetName(
+                    value='Busy Street'
+                ),
             ),
             building_name=BuildingName(
                 value='Thereabouts'
@@ -127,19 +129,27 @@ obj = ForecastRevision(
             building_number=BuildingNumber(
                 value='56A'
             ),
-            city_name=CityName(
-                value='Farthing'
+            city_name=(
+                CityName(
+                    value='Farthing'
+                ),
             ),
-            postal_zone=PostalZone(
-                value='AA99 1BB'
+            postal_zone=(
+                PostalZone(
+                    value='AA99 1BB'
+                ),
             ),
-            country_subentity=CountrySubentity(
-                value='Heremouthshire'
+            country_subentity=(
+                CountrySubentity(
+                    value='Heremouthshire'
+                ),
             ),
             address_line=(
                 AddressLine(
-                    line=Line(
-                        value='The Roundabout'
+                    line=(
+                        Line(
+                            value='The Roundabout'
+                        ),
                     )
                 ),
             ),
@@ -203,8 +213,10 @@ obj = ForecastRevision(
             ),
         ),
         postal_address=PostalAddress(
-            street_name=StreetName(
-                value='Avon Way'
+            street_name=(
+                StreetName(
+                    value='Avon Way'
+                ),
             ),
             building_name=BuildingName(
                 value='Thereabouts'
@@ -212,19 +224,27 @@ obj = ForecastRevision(
             building_number=BuildingNumber(
                 value='56A'
             ),
-            city_name=CityName(
-                value='Bridgtow'
+            city_name=(
+                CityName(
+                    value='Bridgtow'
+                ),
             ),
-            postal_zone=PostalZone(
-                value='ZZ99 1ZZ'
+            postal_zone=(
+                PostalZone(
+                    value='ZZ99 1ZZ'
+                ),
             ),
-            country_subentity=CountrySubentity(
-                value='Avon'
+            country_subentity=(
+                CountrySubentity(
+                    value='Avon'
+                ),
             ),
             address_line=(
                 AddressLine(
-                    line=Line(
-                        value='3rd Floor, Room 5'
+                    line=(
+                        Line(
+                            value='3rd Floor, Room 5'
+                        ),
                     )
                 ),
             ),
@@ -297,16 +317,16 @@ obj = ForecastRevision(
     forecast_revision_line=(
         ForecastRevisionLine(
             id=Id(
-                value=''
+                value='FRL1'
             ),
             revised_forecast_line_id=RevisedForecastLineId(
-                value=''
+                value='RFL1'
             ),
             source_forecast_issue_date=SourceForecastIssueDate(
                 value=XmlDate(2005, 2, 17)
             ),
             source_forecast_issue_time=SourceForecastIssueTime(
-                value=XmlTime(10, 0, 0, 0)
+                value=XmlTime(10, 0, 0, 0, 0)
             ),
             adjustment_reason_code=AdjustmentReasonCode(
                 value='REVISED_PROMOTION'
@@ -330,8 +350,10 @@ obj = ForecastRevision(
                             value='Acme beeswax'
                         ),
                     ),
-                    name=Name(
-                        value='beeswax'
+                    name=(
+                        Name(
+                            value='beeswax'
+                        ),
                     ),
                     buyers_item_identification=BuyersItemIdentification(
                         id=Id(

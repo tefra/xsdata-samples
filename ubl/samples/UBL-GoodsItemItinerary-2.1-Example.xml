@@ -43,7 +43,7 @@
 		</cac:TransportEquipmentSeal>
 		<cac:Package>
 			<cbc:Quantity>10</cbc:Quantity>
-			<cbc:PackagingTypeCode>PX</cbc:PackagingTypeCode>
+			<cbc:PackagingTypeCode>PX</cbc:PackagingTypeCode>     
 			<cac:GoodsItem>
 				<cac:Item>
 					<cac:CommodityClassification>
@@ -51,7 +51,7 @@
 					</cac:CommodityClassification>
 				</cac:Item>
 			</cac:GoodsItem>
-		</cac:Package>
+		</cac:Package>    
 	</cac:ReferencedTransportEquipment>
 	<cac:ReferencedTransportEquipment>
 		<cbc:ID>2</cbc:ID>
@@ -61,7 +61,7 @@
 		</cac:TransportEquipmentSeal>
 				<cac:Package>
 			<cbc:Quantity>10</cbc:Quantity>
-			<cbc:PackagingTypeCode>PX</cbc:PackagingTypeCode>
+			<cbc:PackagingTypeCode>PX</cbc:PackagingTypeCode>     
 			<cac:GoodsItem>
 				<cac:Item>
 					<cac:CommodityClassification>
@@ -69,7 +69,7 @@
 					</cac:CommodityClassification>
 				</cac:Item>
 			</cac:GoodsItem>
-		</cac:Package>
+		</cac:Package>    
 	</cac:ReferencedTransportEquipment>
 	<cac:TransportationSegment>
 		<cbc:SequenceNumeric>1</cbc:SequenceNumeric>
@@ -116,7 +116,7 @@
 						<cbc:ID>NTT_TE_2</cbc:ID>
 						<cbc:TransportEquipmentTypeCode>RR</cbc:TransportEquipmentTypeCode>
 						<cbc:TraceID>12345678914565</cbc:TraceID>
-					</cac:ContainedInTransportEquipment>
+					</cac:ContainedInTransportEquipment>	
 					<cac:Package>
 						<cbc:ID>CON_2</cbc:ID>
 						<cbc:Quantity>10</cbc:Quantity>
@@ -212,7 +212,7 @@
 						<cbc:ID>NEC_TE_2</cbc:ID>
 						<cbc:TransportEquipmentTypeCode>RR</cbc:TransportEquipmentTypeCode>
 						<cbc:TraceID>12345678914543</cbc:TraceID>
-					</cac:ContainedInTransportEquipment>
+					</cac:ContainedInTransportEquipment>	
 					<cac:Package>
 						<cbc:ID>CON_2</cbc:ID>
 						<cbc:Quantity>10</cbc:Quantity>

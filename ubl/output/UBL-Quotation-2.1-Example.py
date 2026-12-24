@@ -1,63 +1,63 @@
 from decimal import Decimal
-from ubl.models.common.ubl_common_aggregate_components_2_1 import AddressLine
-from ubl.models.common.ubl_common_aggregate_components_2_1 import Contact
-from ubl.models.common.ubl_common_aggregate_components_2_1 import Country
-from ubl.models.common.ubl_common_aggregate_components_2_1 import Delivery
-from ubl.models.common.ubl_common_aggregate_components_2_1 import DeliveryAddress
-from ubl.models.common.ubl_common_aggregate_components_2_1 import DeliveryTerms
-from ubl.models.common.ubl_common_aggregate_components_2_1 import Item
-from ubl.models.common.ubl_common_aggregate_components_2_1 import LineItem
-from ubl.models.common.ubl_common_aggregate_components_2_1 import OriginatorCustomerParty
-from ubl.models.common.ubl_common_aggregate_components_2_1 import Party
-from ubl.models.common.ubl_common_aggregate_components_2_1 import PartyIdentification
-from ubl.models.common.ubl_common_aggregate_components_2_1 import PartyLegalEntity
-from ubl.models.common.ubl_common_aggregate_components_2_1 import PartyName
-from ubl.models.common.ubl_common_aggregate_components_2_1 import PartyTaxScheme
-from ubl.models.common.ubl_common_aggregate_components_2_1 import PostalAddress
-from ubl.models.common.ubl_common_aggregate_components_2_1 import Price
-from ubl.models.common.ubl_common_aggregate_components_2_1 import QuotationLine
-from ubl.models.common.ubl_common_aggregate_components_2_1 import QuotedMonetaryTotal
-from ubl.models.common.ubl_common_aggregate_components_2_1 import RequestForQuotationDocumentReference
-from ubl.models.common.ubl_common_aggregate_components_2_1 import RequestedDeliveryPeriod
-from ubl.models.common.ubl_common_aggregate_components_2_1 import SellerSupplierParty
-from ubl.models.common.ubl_common_aggregate_components_2_1 import TaxScheme
-from ubl.models.common.ubl_common_aggregate_components_2_1 import ValidityPeriod
-from ubl.models.common.ubl_common_basic_components_2_1 import AddressFormatCode
-from ubl.models.common.ubl_common_basic_components_2_1 import BaseQuantity
-from ubl.models.common.ubl_common_basic_components_2_1 import BuildingNumber
-from ubl.models.common.ubl_common_basic_components_2_1 import CityName
-from ubl.models.common.ubl_common_basic_components_2_1 import CompanyId
-from ubl.models.common.ubl_common_basic_components_2_1 import CopyIndicator
-from ubl.models.common.ubl_common_basic_components_2_1 import CustomerAssignedAccountId
-from ubl.models.common.ubl_common_basic_components_2_1 import CustomizationId
-from ubl.models.common.ubl_common_basic_components_2_1 import Description
-from ubl.models.common.ubl_common_basic_components_2_1 import EndDate
-from ubl.models.common.ubl_common_basic_components_2_1 import EndTime
-from ubl.models.common.ubl_common_basic_components_2_1 import EndpointId
-from ubl.models.common.ubl_common_basic_components_2_1 import Id
-from ubl.models.common.ubl_common_basic_components_2_1 import IdentificationCode
-from ubl.models.common.ubl_common_basic_components_2_1 import IssueDate
-from ubl.models.common.ubl_common_basic_components_2_1 import IssueTime
-from ubl.models.common.ubl_common_basic_components_2_1 import Line
-from ubl.models.common.ubl_common_basic_components_2_1 import LineExtensionAmount
-from ubl.models.common.ubl_common_basic_components_2_1 import Name
-from ubl.models.common.ubl_common_basic_components_2_1 import Note
-from ubl.models.common.ubl_common_basic_components_2_1 import PayableAmount
-from ubl.models.common.ubl_common_basic_components_2_1 import PostalZone
-from ubl.models.common.ubl_common_basic_components_2_1 import PriceAmount
-from ubl.models.common.ubl_common_basic_components_2_1 import ProfileId
-from ubl.models.common.ubl_common_basic_components_2_1 import Quantity
-from ubl.models.common.ubl_common_basic_components_2_1 import RegistrationName
-from ubl.models.common.ubl_common_basic_components_2_1 import SpecialTerms
-from ubl.models.common.ubl_common_basic_components_2_1 import StartDate
-from ubl.models.common.ubl_common_basic_components_2_1 import StartTime
-from ubl.models.common.ubl_common_basic_components_2_1 import StreetName
-from ubl.models.common.ubl_common_basic_components_2_1 import TaxExclusiveAmount
-from ubl.models.common.ubl_common_basic_components_2_1 import TaxInclusiveAmount
-from ubl.models.common.ubl_common_basic_components_2_1 import TotalTaxAmount
-from ubl.models.common.ubl_common_basic_components_2_1 import UblversionId
-from ubl.models.common.ubl_common_basic_components_2_1 import Uuid
-from ubl.models.maindoc.ubl_quotation_2_1 import Quotation
+from ubl.models.common.ubl_common_aggregate_components_2_5 import AddressLine
+from ubl.models.common.ubl_common_aggregate_components_2_5 import Contact
+from ubl.models.common.ubl_common_aggregate_components_2_5 import Country
+from ubl.models.common.ubl_common_aggregate_components_2_5 import Delivery
+from ubl.models.common.ubl_common_aggregate_components_2_5 import DeliveryAddress
+from ubl.models.common.ubl_common_aggregate_components_2_5 import DeliveryTerms
+from ubl.models.common.ubl_common_aggregate_components_2_5 import Item
+from ubl.models.common.ubl_common_aggregate_components_2_5 import LineItem
+from ubl.models.common.ubl_common_aggregate_components_2_5 import OriginatorCustomerParty
+from ubl.models.common.ubl_common_aggregate_components_2_5 import Party
+from ubl.models.common.ubl_common_aggregate_components_2_5 import PartyIdentification
+from ubl.models.common.ubl_common_aggregate_components_2_5 import PartyLegalEntity
+from ubl.models.common.ubl_common_aggregate_components_2_5 import PartyName
+from ubl.models.common.ubl_common_aggregate_components_2_5 import PartyTaxScheme
+from ubl.models.common.ubl_common_aggregate_components_2_5 import PostalAddress
+from ubl.models.common.ubl_common_aggregate_components_2_5 import Price
+from ubl.models.common.ubl_common_aggregate_components_2_5 import QuotationLine
+from ubl.models.common.ubl_common_aggregate_components_2_5 import QuotedMonetaryTotal
+from ubl.models.common.ubl_common_aggregate_components_2_5 import RequestForQuotationDocumentReference
+from ubl.models.common.ubl_common_aggregate_components_2_5 import RequestedDeliveryPeriod
+from ubl.models.common.ubl_common_aggregate_components_2_5 import SellerSupplierParty
+from ubl.models.common.ubl_common_aggregate_components_2_5 import TaxScheme
+from ubl.models.common.ubl_common_aggregate_components_2_5 import ValidityPeriod
+from ubl.models.common.ubl_common_basic_components_2_5 import AddressFormatCode
+from ubl.models.common.ubl_common_basic_components_2_5 import BaseQuantity
+from ubl.models.common.ubl_common_basic_components_2_5 import BuildingNumber
+from ubl.models.common.ubl_common_basic_components_2_5 import CityName
+from ubl.models.common.ubl_common_basic_components_2_5 import CompanyId
+from ubl.models.common.ubl_common_basic_components_2_5 import CopyIndicator
+from ubl.models.common.ubl_common_basic_components_2_5 import CustomerAssignedAccountId
+from ubl.models.common.ubl_common_basic_components_2_5 import CustomizationId
+from ubl.models.common.ubl_common_basic_components_2_5 import Description
+from ubl.models.common.ubl_common_basic_components_2_5 import EndDate
+from ubl.models.common.ubl_common_basic_components_2_5 import EndTime
+from ubl.models.common.ubl_common_basic_components_2_5 import EndpointId
+from ubl.models.common.ubl_common_basic_components_2_5 import Id
+from ubl.models.common.ubl_common_basic_components_2_5 import IdentificationCode
+from ubl.models.common.ubl_common_basic_components_2_5 import IssueDate
+from ubl.models.common.ubl_common_basic_components_2_5 import IssueTime
+from ubl.models.common.ubl_common_basic_components_2_5 import Line
+from ubl.models.common.ubl_common_basic_components_2_5 import LineExtensionAmount
+from ubl.models.common.ubl_common_basic_components_2_5 import Name
+from ubl.models.common.ubl_common_basic_components_2_5 import Note
+from ubl.models.common.ubl_common_basic_components_2_5 import PayableAmount
+from ubl.models.common.ubl_common_basic_components_2_5 import PostalZone
+from ubl.models.common.ubl_common_basic_components_2_5 import PriceAmount
+from ubl.models.common.ubl_common_basic_components_2_5 import ProfileId
+from ubl.models.common.ubl_common_basic_components_2_5 import Quantity
+from ubl.models.common.ubl_common_basic_components_2_5 import RegistrationName
+from ubl.models.common.ubl_common_basic_components_2_5 import SpecialTerms
+from ubl.models.common.ubl_common_basic_components_2_5 import StartDate
+from ubl.models.common.ubl_common_basic_components_2_5 import StartTime
+from ubl.models.common.ubl_common_basic_components_2_5 import StreetName
+from ubl.models.common.ubl_common_basic_components_2_5 import TaxExclusiveAmount
+from ubl.models.common.ubl_common_basic_components_2_5 import TaxInclusiveAmount
+from ubl.models.common.ubl_common_basic_components_2_5 import TotalTaxAmount
+from ubl.models.common.ubl_common_basic_components_2_5 import UblversionId
+from ubl.models.common.ubl_common_basic_components_2_5 import Uuid
+from ubl.models.maindoc.ubl_quotation_2_5 import Quotation
 from xsdata.models.datatype import XmlDate
 from xsdata.models.datatype import XmlTime
 
@@ -144,17 +144,23 @@ obj = Quotation(
                     list_id='urn:oioubl:codelist:addressformatcode-1.1',
                     list_agency_id='320'
                 ),
-                street_name=StreetName(
-                    value='Arne Jacobsens Allé'
+                street_name=(
+                    StreetName(
+                        value='Arne Jacobsens Allé'
+                    ),
                 ),
                 building_number=BuildingNumber(
                     value='15'
                 ),
-                city_name=CityName(
-                    value='København S'
+                city_name=(
+                    CityName(
+                        value='København S'
+                    ),
                 ),
-                postal_zone=PostalZone(
-                    value='2300'
+                postal_zone=(
+                    PostalZone(
+                        value='2300'
+                    ),
                 ),
                 country=Country(
                     identification_code=IdentificationCode(
@@ -222,17 +228,23 @@ obj = Quotation(
                     list_id='urn:oioubl:codelist:addressformatcode-1.1',
                     list_agency_id='320'
                 ),
-                street_name=StreetName(
-                    value='Bernstorffsvej'
+                street_name=(
+                    StreetName(
+                        value='Bernstorffsvej'
+                    ),
                 ),
                 building_number=BuildingNumber(
                     value='161'
                 ),
-                city_name=CityName(
-                    value='Charlottenlund'
+                city_name=(
+                    CityName(
+                        value='Charlottenlund'
+                    ),
                 ),
-                postal_zone=PostalZone(
-                    value='2920'
+                postal_zone=(
+                    PostalZone(
+                        value='2920'
+                    ),
                 ),
                 country=Country(
                     identification_code=IdentificationCode(
@@ -287,27 +299,37 @@ obj = Quotation(
                     list_id='urn:oioubl:codelist:addressformatcode-1.1',
                     list_agency_id='320'
                 ),
-                street_name=StreetName(
-                    value='Bernstorffsvej'
+                street_name=(
+                    StreetName(
+                        value='Bernstorffsvej'
+                    ),
                 ),
                 building_number=BuildingNumber(
                     value='161'
                 ),
-                city_name=CityName(
-                    value='Charlottenlund'
+                city_name=(
+                    CityName(
+                        value='Charlottenlund'
+                    ),
                 ),
-                postal_zone=PostalZone(
-                    value='2920'
+                postal_zone=(
+                    PostalZone(
+                        value='2920'
+                    ),
                 ),
                 address_line=(
                     AddressLine(
-                        line=Line(
-                            value='IT-afdelingen'
+                        line=(
+                            Line(
+                                value='IT-afdelingen'
+                            ),
                         )
                     ),
                     AddressLine(
-                        line=Line(
-                            value='1. sal'
+                        line=(
+                            Line(
+                                value='1. sal'
+                            ),
                         )
                     ),
                 ),
@@ -400,8 +422,10 @@ obj = Quotation(
                             value='Stationær computer'
                         ),
                     ),
-                    name=Name(
-                        value='Dell PrecisionTM  T3400'
+                    name=(
+                        Name(
+                            value='Dell PrecisionTM  T3400'
+                        ),
                     )
                 )
             )
@@ -447,8 +471,10 @@ obj = Quotation(
                             value='Fladskærm'
                         ),
                     ),
-                    name=Name(
-                        value='FP/BL 1908WFP'
+                    name=(
+                        Name(
+                            value='FP/BL 1908WFP'
+                        ),
                     )
                 )
             )
@@ -494,8 +520,10 @@ obj = Quotation(
                             value='Mus'
                         ),
                     ),
-                    name=Name(
-                        value='Dell Quietkey USB-tastatur, sort - Dansk (QWERTY)'
+                    name=(
+                        Name(
+                            value='Dell Quietkey USB-tastatur, sort - Dansk (QWERTY)'
+                        ),
                     )
                 )
             )
@@ -541,8 +569,10 @@ obj = Quotation(
                             value='Tastatur'
                         ),
                     ),
-                    name=Name(
-                        value='Dell Quietkey USB-tastatur, sort - Dansk (QWERTY)'
+                    name=(
+                        Name(
+                            value='Dell Quietkey USB-tastatur, sort - Dansk (QWERTY)'
+                        ),
                     )
                 )
             )

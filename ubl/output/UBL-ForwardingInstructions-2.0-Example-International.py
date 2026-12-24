@@ -1,76 +1,76 @@
 from decimal import Decimal
-from ubl.models.common.ubl_common_aggregate_components_2_1 import AddressLine
-from ubl.models.common.ubl_common_aggregate_components_2_1 import BuyersItemIdentification
-from ubl.models.common.ubl_common_aggregate_components_2_1 import ConsigneeParty
-from ubl.models.common.ubl_common_aggregate_components_2_1 import Consignment
-from ubl.models.common.ubl_common_aggregate_components_2_1 import ConsignorParty
-from ubl.models.common.ubl_common_aggregate_components_2_1 import Contact
-from ubl.models.common.ubl_common_aggregate_components_2_1 import Country
-from ubl.models.common.ubl_common_aggregate_components_2_1 import DeliveryLocation
-from ubl.models.common.ubl_common_aggregate_components_2_1 import DeliveryTerms
-from ubl.models.common.ubl_common_aggregate_components_2_1 import FinalDeliveryParty
-from ubl.models.common.ubl_common_aggregate_components_2_1 import FinalDestinationCountry
-from ubl.models.common.ubl_common_aggregate_components_2_1 import FreightAllowanceCharge
-from ubl.models.common.ubl_common_aggregate_components_2_1 import FreightForwarderParty
-from ubl.models.common.ubl_common_aggregate_components_2_1 import GoodsItem
-from ubl.models.common.ubl_common_aggregate_components_2_1 import Item
-from ubl.models.common.ubl_common_aggregate_components_2_1 import NotifyParty
-from ubl.models.common.ubl_common_aggregate_components_2_1 import OriginalDepartureCountry
-from ubl.models.common.ubl_common_aggregate_components_2_1 import PartyName
-from ubl.models.common.ubl_common_aggregate_components_2_1 import PostalAddress
-from ubl.models.common.ubl_common_aggregate_components_2_1 import SellersItemIdentification
-from ubl.models.common.ubl_common_aggregate_components_2_1 import Shipment
-from ubl.models.common.ubl_common_basic_components_2_1 import AllowanceChargeReason
-from ubl.models.common.ubl_common_basic_components_2_1 import AllowanceChargeReasonCode
-from ubl.models.common.ubl_common_basic_components_2_1 import Amount
-from ubl.models.common.ubl_common_basic_components_2_1 import BaseAmount
-from ubl.models.common.ubl_common_basic_components_2_1 import BuildingName
-from ubl.models.common.ubl_common_basic_components_2_1 import BuildingNumber
-from ubl.models.common.ubl_common_basic_components_2_1 import ChargeIndicator
-from ubl.models.common.ubl_common_basic_components_2_1 import CityName
-from ubl.models.common.ubl_common_basic_components_2_1 import CountrySubentity
-from ubl.models.common.ubl_common_basic_components_2_1 import CountrySubentityCode
-from ubl.models.common.ubl_common_basic_components_2_1 import CustomizationId
-from ubl.models.common.ubl_common_basic_components_2_1 import CustomsStatusCode
-from ubl.models.common.ubl_common_basic_components_2_1 import CustomsTariffQuantity
-from ubl.models.common.ubl_common_basic_components_2_1 import DeclaredCustomsValueAmount
-from ubl.models.common.ubl_common_basic_components_2_1 import DeclaredStatisticsValueAmount
-from ubl.models.common.ubl_common_basic_components_2_1 import Description
-from ubl.models.common.ubl_common_basic_components_2_1 import ElectronicMail
-from ubl.models.common.ubl_common_basic_components_2_1 import FreeOnBoardValueAmount
-from ubl.models.common.ubl_common_basic_components_2_1 import GrossVolumeMeasure
-from ubl.models.common.ubl_common_basic_components_2_1 import GrossWeightMeasure
-from ubl.models.common.ubl_common_basic_components_2_1 import HazardousRiskIndicator
-from ubl.models.common.ubl_common_basic_components_2_1 import Id
-from ubl.models.common.ubl_common_basic_components_2_1 import IdentificationCode
-from ubl.models.common.ubl_common_basic_components_2_1 import InsuranceValueAmount
-from ubl.models.common.ubl_common_basic_components_2_1 import IssueDate
-from ubl.models.common.ubl_common_basic_components_2_1 import IssueTime
-from ubl.models.common.ubl_common_basic_components_2_1 import Line
-from ubl.models.common.ubl_common_basic_components_2_1 import MultiplierFactorNumeric
-from ubl.models.common.ubl_common_basic_components_2_1 import Name
-from ubl.models.common.ubl_common_basic_components_2_1 import NetNetWeightMeasure
-from ubl.models.common.ubl_common_basic_components_2_1 import NetVolumeMeasure
-from ubl.models.common.ubl_common_basic_components_2_1 import NetWeightMeasure
-from ubl.models.common.ubl_common_basic_components_2_1 import PostalZone
-from ubl.models.common.ubl_common_basic_components_2_1 import Postbox
-from ubl.models.common.ubl_common_basic_components_2_1 import ProfileId
-from ubl.models.common.ubl_common_basic_components_2_1 import Quantity
-from ubl.models.common.ubl_common_basic_components_2_1 import RequiredCustomsId
-from ubl.models.common.ubl_common_basic_components_2_1 import SequenceNumberId
-from ubl.models.common.ubl_common_basic_components_2_1 import SequenceNumeric
-from ubl.models.common.ubl_common_basic_components_2_1 import SpecialInstructions
-from ubl.models.common.ubl_common_basic_components_2_1 import StreetName
-from ubl.models.common.ubl_common_basic_components_2_1 import TariffCode
-from ubl.models.common.ubl_common_basic_components_2_1 import TariffDescription
-from ubl.models.common.ubl_common_basic_components_2_1 import Telefax
-from ubl.models.common.ubl_common_basic_components_2_1 import Telephone
-from ubl.models.common.ubl_common_basic_components_2_1 import TotalGoodsItemQuantity
-from ubl.models.common.ubl_common_basic_components_2_1 import TotalTransportHandlingUnitQuantity
-from ubl.models.common.ubl_common_basic_components_2_1 import UblversionId
-from ubl.models.common.ubl_common_basic_components_2_1 import Uuid
-from ubl.models.common.ubl_common_basic_components_2_1 import ValueAmount
-from ubl.models.maindoc.ubl_forwarding_instructions_2_1 import ForwardingInstructions
+from ubl.models.common.ubl_common_aggregate_components_2_5 import AddressLine
+from ubl.models.common.ubl_common_aggregate_components_2_5 import BuyersItemIdentification
+from ubl.models.common.ubl_common_aggregate_components_2_5 import ConsigneeParty
+from ubl.models.common.ubl_common_aggregate_components_2_5 import Consignment
+from ubl.models.common.ubl_common_aggregate_components_2_5 import ConsignorParty
+from ubl.models.common.ubl_common_aggregate_components_2_5 import Contact
+from ubl.models.common.ubl_common_aggregate_components_2_5 import Country
+from ubl.models.common.ubl_common_aggregate_components_2_5 import DeliveryLocation
+from ubl.models.common.ubl_common_aggregate_components_2_5 import DeliveryTerms
+from ubl.models.common.ubl_common_aggregate_components_2_5 import FinalDeliveryParty
+from ubl.models.common.ubl_common_aggregate_components_2_5 import FinalDestinationCountry
+from ubl.models.common.ubl_common_aggregate_components_2_5 import FreightAllowanceCharge
+from ubl.models.common.ubl_common_aggregate_components_2_5 import FreightForwarderParty
+from ubl.models.common.ubl_common_aggregate_components_2_5 import GoodsItem
+from ubl.models.common.ubl_common_aggregate_components_2_5 import Item
+from ubl.models.common.ubl_common_aggregate_components_2_5 import NotifyParty
+from ubl.models.common.ubl_common_aggregate_components_2_5 import OriginalDepartureCountry
+from ubl.models.common.ubl_common_aggregate_components_2_5 import PartyName
+from ubl.models.common.ubl_common_aggregate_components_2_5 import PostalAddress
+from ubl.models.common.ubl_common_aggregate_components_2_5 import SellersItemIdentification
+from ubl.models.common.ubl_common_aggregate_components_2_5 import Shipment
+from ubl.models.common.ubl_common_basic_components_2_5 import AllowanceChargeReason
+from ubl.models.common.ubl_common_basic_components_2_5 import AllowanceChargeReasonCode
+from ubl.models.common.ubl_common_basic_components_2_5 import Amount
+from ubl.models.common.ubl_common_basic_components_2_5 import BaseAmount
+from ubl.models.common.ubl_common_basic_components_2_5 import BuildingName
+from ubl.models.common.ubl_common_basic_components_2_5 import BuildingNumber
+from ubl.models.common.ubl_common_basic_components_2_5 import ChargeIndicator
+from ubl.models.common.ubl_common_basic_components_2_5 import CityName
+from ubl.models.common.ubl_common_basic_components_2_5 import CountrySubentity
+from ubl.models.common.ubl_common_basic_components_2_5 import CountrySubentityCode
+from ubl.models.common.ubl_common_basic_components_2_5 import CustomizationId
+from ubl.models.common.ubl_common_basic_components_2_5 import CustomsStatusCode
+from ubl.models.common.ubl_common_basic_components_2_5 import CustomsTariffQuantity
+from ubl.models.common.ubl_common_basic_components_2_5 import DeclaredCustomsValueAmount
+from ubl.models.common.ubl_common_basic_components_2_5 import DeclaredStatisticsValueAmount
+from ubl.models.common.ubl_common_basic_components_2_5 import Description
+from ubl.models.common.ubl_common_basic_components_2_5 import ElectronicMail
+from ubl.models.common.ubl_common_basic_components_2_5 import FreeOnBoardValueAmount
+from ubl.models.common.ubl_common_basic_components_2_5 import GrossVolumeMeasure
+from ubl.models.common.ubl_common_basic_components_2_5 import GrossWeightMeasure
+from ubl.models.common.ubl_common_basic_components_2_5 import HazardousRiskIndicator
+from ubl.models.common.ubl_common_basic_components_2_5 import Id
+from ubl.models.common.ubl_common_basic_components_2_5 import IdentificationCode
+from ubl.models.common.ubl_common_basic_components_2_5 import InsuranceValueAmount
+from ubl.models.common.ubl_common_basic_components_2_5 import IssueDate
+from ubl.models.common.ubl_common_basic_components_2_5 import IssueTime
+from ubl.models.common.ubl_common_basic_components_2_5 import Line
+from ubl.models.common.ubl_common_basic_components_2_5 import MultiplierFactorNumeric
+from ubl.models.common.ubl_common_basic_components_2_5 import Name
+from ubl.models.common.ubl_common_basic_components_2_5 import NetNetWeightMeasure
+from ubl.models.common.ubl_common_basic_components_2_5 import NetVolumeMeasure
+from ubl.models.common.ubl_common_basic_components_2_5 import NetWeightMeasure
+from ubl.models.common.ubl_common_basic_components_2_5 import PostalZone
+from ubl.models.common.ubl_common_basic_components_2_5 import Postbox
+from ubl.models.common.ubl_common_basic_components_2_5 import ProfileId
+from ubl.models.common.ubl_common_basic_components_2_5 import Quantity
+from ubl.models.common.ubl_common_basic_components_2_5 import RequiredCustomsId
+from ubl.models.common.ubl_common_basic_components_2_5 import SequenceNumberId
+from ubl.models.common.ubl_common_basic_components_2_5 import SequenceNumeric
+from ubl.models.common.ubl_common_basic_components_2_5 import SpecialInstructions
+from ubl.models.common.ubl_common_basic_components_2_5 import StreetName
+from ubl.models.common.ubl_common_basic_components_2_5 import TariffCode
+from ubl.models.common.ubl_common_basic_components_2_5 import TariffDescription
+from ubl.models.common.ubl_common_basic_components_2_5 import Telefax
+from ubl.models.common.ubl_common_basic_components_2_5 import Telephone
+from ubl.models.common.ubl_common_basic_components_2_5 import TotalGoodsItemQuantity
+from ubl.models.common.ubl_common_basic_components_2_5 import TotalTransportHandlingUnitQuantity
+from ubl.models.common.ubl_common_basic_components_2_5 import UblversionId
+from ubl.models.common.ubl_common_basic_components_2_5 import Uuid
+from ubl.models.common.ubl_common_basic_components_2_5 import ValueAmount
+from ubl.models.maindoc.ubl_forwarding_instructions_2_5 import ForwardingInstructions
 from xsdata.models.datatype import XmlDate
 from xsdata.models.datatype import XmlTime
 
@@ -106,8 +106,10 @@ obj = ForwardingInstructions(
             ),
         ),
         postal_address=PostalAddress(
-            street_name=StreetName(
-                value='Boston Road'
+            street_name=(
+                StreetName(
+                    value='Boston Road'
+                ),
             ),
             building_name=BuildingName(
                 value='Suite M-102'
@@ -115,14 +117,20 @@ obj = ForwardingInstructions(
             building_number=BuildingNumber(
                 value='630'
             ),
-            city_name=CityName(
-                value='Billerica'
+            city_name=(
+                CityName(
+                    value='Billerica'
+                ),
             ),
-            postal_zone=PostalZone(
-                value='01821'
+            postal_zone=(
+                PostalZone(
+                    value='01821'
+                ),
             ),
-            country_subentity=CountrySubentity(
-                value='Massachusetts'
+            country_subentity=(
+                CountrySubentity(
+                    value='Massachusetts'
+                ),
             ),
             country_subentity_code=CountrySubentityCode(
                 value='MA'
@@ -160,11 +168,15 @@ obj = ForwardingInstructions(
             postbox=Postbox(
                 value='99043'
             ),
-            city_name=CityName(
-                value='Boston'
+            city_name=(
+                CityName(
+                    value='Boston'
+                ),
             ),
-            postal_zone=PostalZone(
-                value='02210'
+            postal_zone=(
+                PostalZone(
+                    value='02210'
+                ),
             ),
             country_subentity_code=CountrySubentityCode(
                 value='MA'
@@ -262,8 +274,10 @@ obj = ForwardingInstructions(
                         ),
                     ),
                     postal_address=PostalAddress(
-                        street_name=StreetName(
-                            value='Avon Way'
+                        street_name=(
+                            StreetName(
+                                value='Avon Way'
+                            ),
                         ),
                         building_name=BuildingName(
                             value='Thereabouts'
@@ -271,19 +285,27 @@ obj = ForwardingInstructions(
                         building_number=BuildingNumber(
                             value='56A'
                         ),
-                        city_name=CityName(
-                            value='Bridgtow'
+                        city_name=(
+                            CityName(
+                                value='Bridgtow'
+                            ),
                         ),
-                        postal_zone=PostalZone(
-                            value='ZZ99 1ZZ'
+                        postal_zone=(
+                            PostalZone(
+                                value='ZZ99 1ZZ'
+                            ),
                         ),
-                        country_subentity=CountrySubentity(
-                            value='Avon'
+                        country_subentity=(
+                            CountrySubentity(
+                                value='Avon'
+                            ),
                         ),
                         address_line=(
                             AddressLine(
-                                line=Line(
-                                    value='3rd Floor, Room 5'
+                                line=(
+                                    Line(
+                                        value='3rd Floor, Room 5'
+                                    ),
                                 )
                             ),
                         ),
@@ -317,8 +339,10 @@ obj = ForwardingInstructions(
                         ),
                     ),
                     postal_address=PostalAddress(
-                        street_name=StreetName(
-                            value='Avon Way'
+                        street_name=(
+                            StreetName(
+                                value='Avon Way'
+                            ),
                         ),
                         building_name=BuildingName(
                             value='Thereabouts'
@@ -326,19 +350,27 @@ obj = ForwardingInstructions(
                         building_number=BuildingNumber(
                             value='56A'
                         ),
-                        city_name=CityName(
-                            value='Bridgtow'
+                        city_name=(
+                            CityName(
+                                value='Bridgtow'
+                            ),
                         ),
-                        postal_zone=PostalZone(
-                            value='ZZ99 1ZZ'
+                        postal_zone=(
+                            PostalZone(
+                                value='ZZ99 1ZZ'
+                            ),
                         ),
-                        country_subentity=CountrySubentity(
-                            value='Avon'
+                        country_subentity=(
+                            CountrySubentity(
+                                value='Avon'
+                            ),
                         ),
                         address_line=(
                             AddressLine(
-                                line=Line(
-                                    value='3rd Floor, Room 5'
+                                line=(
+                                    Line(
+                                        value='3rd Floor, Room 5'
+                                    ),
                                 )
                             ),
                         ),
@@ -372,8 +404,10 @@ obj = ForwardingInstructions(
                         ),
                     ),
                     postal_address=PostalAddress(
-                        street_name=StreetName(
-                            value='Avon Way'
+                        street_name=(
+                            StreetName(
+                                value='Avon Way'
+                            ),
                         ),
                         building_name=BuildingName(
                             value='Thereabouts'
@@ -381,19 +415,27 @@ obj = ForwardingInstructions(
                         building_number=BuildingNumber(
                             value='56A'
                         ),
-                        city_name=CityName(
-                            value='Bridgtow'
+                        city_name=(
+                            CityName(
+                                value='Bridgtow'
+                            ),
                         ),
-                        postal_zone=PostalZone(
-                            value='ZZ99 1ZZ'
+                        postal_zone=(
+                            PostalZone(
+                                value='ZZ99 1ZZ'
+                            ),
                         ),
-                        country_subentity=CountrySubentity(
-                            value='Avon'
+                        country_subentity=(
+                            CountrySubentity(
+                                value='Avon'
+                            ),
                         ),
                         address_line=(
                             AddressLine(
-                                line=Line(
-                                    value='3rd Floor, Room 5'
+                                line=(
+                                    Line(
+                                        value='3rd Floor, Room 5'
+                                    ),
                                 )
                             ),
                         ),
@@ -568,8 +610,10 @@ obj = ForwardingInstructions(
                                 value='Beeswax'
                             ),
                         ),
-                        name=Name(
-                            value='Acme Beeswax'
+                        name=(
+                            Name(
+                                value='Acme Beeswax'
+                            ),
                         ),
                         buyers_item_identification=BuyersItemIdentification(
                             id=Id(

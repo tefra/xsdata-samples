@@ -1,43 +1,43 @@
-from ubl.models.common.ubl_common_aggregate_components_2_1 import AddressLine
-from ubl.models.common.ubl_common_aggregate_components_2_1 import BuyerCustomerParty
-from ubl.models.common.ubl_common_aggregate_components_2_1 import Contact
-from ubl.models.common.ubl_common_aggregate_components_2_1 import Country
-from ubl.models.common.ubl_common_aggregate_components_2_1 import DespatchDocumentReference
-from ubl.models.common.ubl_common_aggregate_components_2_1 import OrderReference
-from ubl.models.common.ubl_common_aggregate_components_2_1 import Party
-from ubl.models.common.ubl_common_aggregate_components_2_1 import PartyName
-from ubl.models.common.ubl_common_aggregate_components_2_1 import PartyTaxScheme
-from ubl.models.common.ubl_common_aggregate_components_2_1 import PostalAddress
-from ubl.models.common.ubl_common_aggregate_components_2_1 import ReceiptDocumentReference
-from ubl.models.common.ubl_common_aggregate_components_2_1 import SellerSupplierParty
-from ubl.models.common.ubl_common_aggregate_components_2_1 import TaxScheme
-from ubl.models.common.ubl_common_basic_components_2_1 import BuildingName
-from ubl.models.common.ubl_common_basic_components_2_1 import BuildingNumber
-from ubl.models.common.ubl_common_basic_components_2_1 import CancellationNote
-from ubl.models.common.ubl_common_basic_components_2_1 import CityName
-from ubl.models.common.ubl_common_basic_components_2_1 import CompanyId
-from ubl.models.common.ubl_common_basic_components_2_1 import CopyIndicator
-from ubl.models.common.ubl_common_basic_components_2_1 import CountrySubentity
-from ubl.models.common.ubl_common_basic_components_2_1 import CustomerAssignedAccountId
-from ubl.models.common.ubl_common_basic_components_2_1 import ElectronicMail
-from ubl.models.common.ubl_common_basic_components_2_1 import ExemptionReason
-from ubl.models.common.ubl_common_basic_components_2_1 import Id
-from ubl.models.common.ubl_common_basic_components_2_1 import IdentificationCode
-from ubl.models.common.ubl_common_basic_components_2_1 import IssueDate
-from ubl.models.common.ubl_common_basic_components_2_1 import Line
-from ubl.models.common.ubl_common_basic_components_2_1 import Name
-from ubl.models.common.ubl_common_basic_components_2_1 import Note
-from ubl.models.common.ubl_common_basic_components_2_1 import PostalZone
-from ubl.models.common.ubl_common_basic_components_2_1 import RegistrationName
-from ubl.models.common.ubl_common_basic_components_2_1 import SalesOrderId
-from ubl.models.common.ubl_common_basic_components_2_1 import StreetName
-from ubl.models.common.ubl_common_basic_components_2_1 import SupplierAssignedAccountId
-from ubl.models.common.ubl_common_basic_components_2_1 import TaxTypeCode
-from ubl.models.common.ubl_common_basic_components_2_1 import Telefax
-from ubl.models.common.ubl_common_basic_components_2_1 import Telephone
-from ubl.models.common.ubl_common_basic_components_2_1 import UblversionId
-from ubl.models.common.ubl_common_basic_components_2_1 import Uuid
-from ubl.models.maindoc.ubl_fulfilment_cancellation_2_1 import FulfilmentCancellation
+from ubl.models.common.ubl_common_aggregate_components_2_5 import AddressLine
+from ubl.models.common.ubl_common_aggregate_components_2_5 import BuyerCustomerParty
+from ubl.models.common.ubl_common_aggregate_components_2_5 import Contact
+from ubl.models.common.ubl_common_aggregate_components_2_5 import Country
+from ubl.models.common.ubl_common_aggregate_components_2_5 import DespatchDocumentReference
+from ubl.models.common.ubl_common_aggregate_components_2_5 import OrderReference
+from ubl.models.common.ubl_common_aggregate_components_2_5 import Party
+from ubl.models.common.ubl_common_aggregate_components_2_5 import PartyName
+from ubl.models.common.ubl_common_aggregate_components_2_5 import PartyTaxScheme
+from ubl.models.common.ubl_common_aggregate_components_2_5 import PostalAddress
+from ubl.models.common.ubl_common_aggregate_components_2_5 import ReceiptDocumentReference
+from ubl.models.common.ubl_common_aggregate_components_2_5 import SellerSupplierParty
+from ubl.models.common.ubl_common_aggregate_components_2_5 import TaxScheme
+from ubl.models.common.ubl_common_basic_components_2_5 import BuildingName
+from ubl.models.common.ubl_common_basic_components_2_5 import BuildingNumber
+from ubl.models.common.ubl_common_basic_components_2_5 import CancellationNote
+from ubl.models.common.ubl_common_basic_components_2_5 import CityName
+from ubl.models.common.ubl_common_basic_components_2_5 import CompanyId
+from ubl.models.common.ubl_common_basic_components_2_5 import CopyIndicator
+from ubl.models.common.ubl_common_basic_components_2_5 import CountrySubentity
+from ubl.models.common.ubl_common_basic_components_2_5 import CustomerAssignedAccountId
+from ubl.models.common.ubl_common_basic_components_2_5 import ElectronicMail
+from ubl.models.common.ubl_common_basic_components_2_5 import ExemptionReason
+from ubl.models.common.ubl_common_basic_components_2_5 import Id
+from ubl.models.common.ubl_common_basic_components_2_5 import IdentificationCode
+from ubl.models.common.ubl_common_basic_components_2_5 import IssueDate
+from ubl.models.common.ubl_common_basic_components_2_5 import Line
+from ubl.models.common.ubl_common_basic_components_2_5 import Name
+from ubl.models.common.ubl_common_basic_components_2_5 import Note
+from ubl.models.common.ubl_common_basic_components_2_5 import PostalZone
+from ubl.models.common.ubl_common_basic_components_2_5 import RegistrationName
+from ubl.models.common.ubl_common_basic_components_2_5 import SalesOrderId
+from ubl.models.common.ubl_common_basic_components_2_5 import StreetName
+from ubl.models.common.ubl_common_basic_components_2_5 import SupplierAssignedAccountId
+from ubl.models.common.ubl_common_basic_components_2_5 import TaxTypeCode
+from ubl.models.common.ubl_common_basic_components_2_5 import Telefax
+from ubl.models.common.ubl_common_basic_components_2_5 import Telephone
+from ubl.models.common.ubl_common_basic_components_2_5 import UblversionId
+from ubl.models.common.ubl_common_basic_components_2_5 import Uuid
+from ubl.models.maindoc.ubl_fulfilment_cancellation_2_5 import FulfilmentCancellation
 from xsdata.models.datatype import XmlDate
 
 
@@ -122,8 +122,10 @@ obj = FulfilmentCancellation(
                 ),
             ),
             postal_address=PostalAddress(
-                street_name=StreetName(
-                    value='Avon Way'
+                street_name=(
+                    StreetName(
+                        value='Avon Way'
+                    ),
                 ),
                 building_name=BuildingName(
                     value='Thereabouts'
@@ -131,19 +133,27 @@ obj = FulfilmentCancellation(
                 building_number=BuildingNumber(
                     value='56A'
                 ),
-                city_name=CityName(
-                    value='Bridgtow'
+                city_name=(
+                    CityName(
+                        value='Bridgtow'
+                    ),
                 ),
-                postal_zone=PostalZone(
-                    value='ZZ99 1ZZ'
+                postal_zone=(
+                    PostalZone(
+                        value='ZZ99 1ZZ'
+                    ),
                 ),
-                country_subentity=CountrySubentity(
-                    value='Avon'
+                country_subentity=(
+                    CountrySubentity(
+                        value='Avon'
+                    ),
                 ),
                 address_line=(
                     AddressLine(
-                        line=Line(
-                            value='3rd Floor, Room 5'
+                        line=(
+                            Line(
+                                value='3rd Floor, Room 5'
+                            ),
                         )
                     ),
                 ),
@@ -205,8 +215,10 @@ obj = FulfilmentCancellation(
                 ),
             ),
             postal_address=PostalAddress(
-                street_name=StreetName(
-                    value='Busy Street'
+                street_name=(
+                    StreetName(
+                        value='Busy Street'
+                    ),
                 ),
                 building_name=BuildingName(
                     value='Thereabouts'
@@ -214,19 +226,27 @@ obj = FulfilmentCancellation(
                 building_number=BuildingNumber(
                     value='56A'
                 ),
-                city_name=CityName(
-                    value='Farthing'
+                city_name=(
+                    CityName(
+                        value='Farthing'
+                    ),
                 ),
-                postal_zone=PostalZone(
-                    value='AA99 1BB'
+                postal_zone=(
+                    PostalZone(
+                        value='AA99 1BB'
+                    ),
                 ),
-                country_subentity=CountrySubentity(
-                    value='Heremouthshire'
+                country_subentity=(
+                    CountrySubentity(
+                        value='Heremouthshire'
+                    ),
                 ),
                 address_line=(
                     AddressLine(
-                        line=Line(
-                            value='The Roundabout'
+                        line=(
+                            Line(
+                                value='The Roundabout'
+                            ),
                         )
                     ),
                 ),

@@ -7,14 +7,14 @@
        <dummy1:AnExtension xmlns:dummy1="urn:X-dummy1">
        </dummy1:AnExtension>
      </ext:ExtensionContent>
-   </ext:UBLExtension>
+   </ext:UBLExtension> 
    <ext:UBLExtension>
      <ext:ExtensionURI>dummy2</ext:ExtensionURI>
      <ext:ExtensionContent>
        <dummy2:AnotherExtension xmlns:dummy2="urn:X-dummy2">
        </dummy2:AnotherExtension>
      </ext:ExtensionContent>
-   </ext:UBLExtension>
+   </ext:UBLExtension> 
   <ext:UBLExtension xmlns:sig="urn:oasis:names:specification:ubl:schema:xsd:CommonSignatureComponents-2" xmlns:sac="urn:oasis:names:specification:ubl:schema:xsd:SignatureAggregateComponents-2" xmlns:sbc="urn:oasis:names:specification:ubl:schema:xsd:SignatureBasicComponents-2">
     <ext:ExtensionContent>
       <sig:UBLDocumentSignatures>
@@ -58,9 +58,9 @@ AQAB
 </ds:RSAKeyValue>
 </ds:KeyValue>
     <ds:X509Data>
-
-
-
+      
+      
+      
     <ds:X509Certificate>MIICcTCCAdoCCQDzGe/d5rwBKzANBgkqhkiG9w0BAQUFADB9MQswCQYDVQQGEwJV
 UzEWMBQGA1UECAwNTWFzc2FjaHVzZXR0czETMBEGA1UEBwwKQnVybGluZ3RvbjEO
 MAwGA1UECgwFT0FTSVMxIDAeBgNVBAsMF1VCTCBUZWNobmljYWwgQ29tbWl0dGVl

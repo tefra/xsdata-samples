@@ -1,93 +1,93 @@
 from decimal import Decimal
-from ubl.models.common.ubl_common_aggregate_components_2_1 import Address
-from ubl.models.common.ubl_common_aggregate_components_2_1 import CommodityClassification
-from ubl.models.common.ubl_common_aggregate_components_2_1 import ConsigneeParty
-from ubl.models.common.ubl_common_aggregate_components_2_1 import Consignment
-from ubl.models.common.ubl_common_aggregate_components_2_1 import ConsignorParty
-from ubl.models.common.ubl_common_aggregate_components_2_1 import ConsolidatedShipment
-from ubl.models.common.ubl_common_aggregate_components_2_1 import Contact
-from ubl.models.common.ubl_common_aggregate_components_2_1 import ContractDocumentReference
-from ubl.models.common.ubl_common_aggregate_components_2_1 import Country
-from ubl.models.common.ubl_common_aggregate_components_2_1 import DeliveryLocation
-from ubl.models.common.ubl_common_aggregate_components_2_1 import DeliveryTerms
-from ubl.models.common.ubl_common_aggregate_components_2_1 import FinalDestinationCountry
-from ubl.models.common.ubl_common_aggregate_components_2_1 import FromLocation
-from ubl.models.common.ubl_common_aggregate_components_2_1 import GoodsItem
-from ubl.models.common.ubl_common_aggregate_components_2_1 import Item
-from ubl.models.common.ubl_common_aggregate_components_2_1 import Location
-from ubl.models.common.ubl_common_aggregate_components_2_1 import MainTransportationService
-from ubl.models.common.ubl_common_aggregate_components_2_1 import MeasurementDimension
-from ubl.models.common.ubl_common_aggregate_components_2_1 import NotificationRequirement
-from ubl.models.common.ubl_common_aggregate_components_2_1 import NotifyParty
-from ubl.models.common.ubl_common_aggregate_components_2_1 import OriginalDepartureCountry
-from ubl.models.common.ubl_common_aggregate_components_2_1 import Package
-from ubl.models.common.ubl_common_aggregate_components_2_1 import PartyIdentification
-from ubl.models.common.ubl_common_aggregate_components_2_1 import PartyName
-from ubl.models.common.ubl_common_aggregate_components_2_1 import Period
-from ubl.models.common.ubl_common_aggregate_components_2_1 import PostalAddress
-from ubl.models.common.ubl_common_aggregate_components_2_1 import ReceiverParty
-from ubl.models.common.ubl_common_aggregate_components_2_1 import RequestedDeliveryTransportEvent
-from ubl.models.common.ubl_common_aggregate_components_2_1 import RequestedPickupTransportEvent
-from ubl.models.common.ubl_common_aggregate_components_2_1 import SenderParty
-from ubl.models.common.ubl_common_aggregate_components_2_1 import ServiceEndTimePeriod
-from ubl.models.common.ubl_common_aggregate_components_2_1 import ToLocation
-from ubl.models.common.ubl_common_aggregate_components_2_1 import TransportContract
-from ubl.models.common.ubl_common_aggregate_components_2_1 import TransportEquipment
-from ubl.models.common.ubl_common_aggregate_components_2_1 import TransportExecutionTerms
-from ubl.models.common.ubl_common_aggregate_components_2_1 import TransportHandlingUnit
-from ubl.models.common.ubl_common_aggregate_components_2_1 import TransportServiceDescriptionDocumentReference
-from ubl.models.common.ubl_common_aggregate_components_2_1 import TransportServiceProviderParty
-from ubl.models.common.ubl_common_aggregate_components_2_1 import TransportServiceProviderResponseDeadlinePeriod
-from ubl.models.common.ubl_common_aggregate_components_2_1 import TransportUserParty
-from ubl.models.common.ubl_common_basic_components_2_1 import AttributeId
-from ubl.models.common.ubl_common_basic_components_2_1 import CargoTypeCode
-from ubl.models.common.ubl_common_basic_components_2_1 import CityName
-from ubl.models.common.ubl_common_basic_components_2_1 import Description
-from ubl.models.common.ubl_common_basic_components_2_1 import DocumentDescription
-from ubl.models.common.ubl_common_basic_components_2_1 import DocumentStatusCode
-from ubl.models.common.ubl_common_basic_components_2_1 import DocumentType
-from ubl.models.common.ubl_common_basic_components_2_1 import DocumentTypeCode
-from ubl.models.common.ubl_common_basic_components_2_1 import ElectronicMail
-from ubl.models.common.ubl_common_basic_components_2_1 import EndDate
-from ubl.models.common.ubl_common_basic_components_2_1 import EndTime
-from ubl.models.common.ubl_common_basic_components_2_1 import EndpointId
-from ubl.models.common.ubl_common_basic_components_2_1 import FullnessIndicationCode
-from ubl.models.common.ubl_common_basic_components_2_1 import GrossVolumeMeasure
-from ubl.models.common.ubl_common_basic_components_2_1 import GrossWeightMeasure
-from ubl.models.common.ubl_common_basic_components_2_1 import HazardousRiskIndicator
-from ubl.models.common.ubl_common_basic_components_2_1 import Id
-from ubl.models.common.ubl_common_basic_components_2_1 import IdentificationCode
-from ubl.models.common.ubl_common_basic_components_2_1 import IssueDate
-from ubl.models.common.ubl_common_basic_components_2_1 import IssueTime
-from ubl.models.common.ubl_common_basic_components_2_1 import LoadingLengthMeasure
-from ubl.models.common.ubl_common_basic_components_2_1 import LocationTypeCode
-from ubl.models.common.ubl_common_basic_components_2_1 import Measure
-from ubl.models.common.ubl_common_basic_components_2_1 import Name
-from ubl.models.common.ubl_common_basic_components_2_1 import NetWeightMeasure
-from ubl.models.common.ubl_common_basic_components_2_1 import Note
-from ubl.models.common.ubl_common_basic_components_2_1 import NotificationTypeCode
-from ubl.models.common.ubl_common_basic_components_2_1 import PackagingTypeCode
-from ubl.models.common.ubl_common_basic_components_2_1 import PostEventNotificationDurationMeasure
-from ubl.models.common.ubl_common_basic_components_2_1 import PostalZone
-from ubl.models.common.ubl_common_basic_components_2_1 import PowerIndicator
-from ubl.models.common.ubl_common_basic_components_2_1 import Quantity
-from ubl.models.common.ubl_common_basic_components_2_1 import RefrigeratedIndicator
-from ubl.models.common.ubl_common_basic_components_2_1 import ReturnabilityIndicator
-from ubl.models.common.ubl_common_basic_components_2_1 import ShippingMarks
-from ubl.models.common.ubl_common_basic_components_2_1 import StartDate
-from ubl.models.common.ubl_common_basic_components_2_1 import StartTime
-from ubl.models.common.ubl_common_basic_components_2_1 import StreetName
-from ubl.models.common.ubl_common_basic_components_2_1 import Telephone
-from ubl.models.common.ubl_common_basic_components_2_1 import TotalGoodsItemQuantity
-from ubl.models.common.ubl_common_basic_components_2_1 import TotalPackageQuantity
-from ubl.models.common.ubl_common_basic_components_2_1 import TotalTransportHandlingUnitQuantity
-from ubl.models.common.ubl_common_basic_components_2_1 import TransportEquipmentTypeCode
-from ubl.models.common.ubl_common_basic_components_2_1 import TransportHandlingUnitTypeCode
-from ubl.models.common.ubl_common_basic_components_2_1 import TransportServiceCode
-from ubl.models.common.ubl_common_basic_components_2_1 import TransportationServiceDescription
-from ubl.models.common.ubl_common_basic_components_2_1 import UblversionId
-from ubl.models.common.ubl_common_basic_components_2_1 import VersionId
-from ubl.models.maindoc.ubl_transport_execution_plan_request_2_1 import TransportExecutionPlanRequest
+from ubl.models.common.ubl_common_aggregate_components_2_5 import Address
+from ubl.models.common.ubl_common_aggregate_components_2_5 import CommodityClassification
+from ubl.models.common.ubl_common_aggregate_components_2_5 import ConsigneeParty
+from ubl.models.common.ubl_common_aggregate_components_2_5 import Consignment
+from ubl.models.common.ubl_common_aggregate_components_2_5 import ConsignorParty
+from ubl.models.common.ubl_common_aggregate_components_2_5 import ConsolidatedShipment
+from ubl.models.common.ubl_common_aggregate_components_2_5 import Contact
+from ubl.models.common.ubl_common_aggregate_components_2_5 import ContractDocumentReference
+from ubl.models.common.ubl_common_aggregate_components_2_5 import Country
+from ubl.models.common.ubl_common_aggregate_components_2_5 import DeliveryLocation
+from ubl.models.common.ubl_common_aggregate_components_2_5 import DeliveryTerms
+from ubl.models.common.ubl_common_aggregate_components_2_5 import FinalDestinationCountry
+from ubl.models.common.ubl_common_aggregate_components_2_5 import FromLocation
+from ubl.models.common.ubl_common_aggregate_components_2_5 import GoodsItem
+from ubl.models.common.ubl_common_aggregate_components_2_5 import Item
+from ubl.models.common.ubl_common_aggregate_components_2_5 import Location
+from ubl.models.common.ubl_common_aggregate_components_2_5 import MainTransportationService
+from ubl.models.common.ubl_common_aggregate_components_2_5 import MeasurementDimension
+from ubl.models.common.ubl_common_aggregate_components_2_5 import NotificationRequirement
+from ubl.models.common.ubl_common_aggregate_components_2_5 import NotifyParty
+from ubl.models.common.ubl_common_aggregate_components_2_5 import OriginalDepartureCountry
+from ubl.models.common.ubl_common_aggregate_components_2_5 import Package
+from ubl.models.common.ubl_common_aggregate_components_2_5 import PartyIdentification
+from ubl.models.common.ubl_common_aggregate_components_2_5 import PartyName
+from ubl.models.common.ubl_common_aggregate_components_2_5 import Period
+from ubl.models.common.ubl_common_aggregate_components_2_5 import PostalAddress
+from ubl.models.common.ubl_common_aggregate_components_2_5 import ReceiverParty
+from ubl.models.common.ubl_common_aggregate_components_2_5 import RequestedDeliveryTransportEvent
+from ubl.models.common.ubl_common_aggregate_components_2_5 import RequestedPickupTransportEvent
+from ubl.models.common.ubl_common_aggregate_components_2_5 import SenderParty
+from ubl.models.common.ubl_common_aggregate_components_2_5 import ServiceEndTimePeriod
+from ubl.models.common.ubl_common_aggregate_components_2_5 import ToLocation
+from ubl.models.common.ubl_common_aggregate_components_2_5 import TransportContract
+from ubl.models.common.ubl_common_aggregate_components_2_5 import TransportEquipment
+from ubl.models.common.ubl_common_aggregate_components_2_5 import TransportExecutionTerms
+from ubl.models.common.ubl_common_aggregate_components_2_5 import TransportHandlingUnit
+from ubl.models.common.ubl_common_aggregate_components_2_5 import TransportServiceDescriptionDocumentReference
+from ubl.models.common.ubl_common_aggregate_components_2_5 import TransportServiceProviderParty
+from ubl.models.common.ubl_common_aggregate_components_2_5 import TransportServiceProviderResponseDeadlinePeriod
+from ubl.models.common.ubl_common_aggregate_components_2_5 import TransportUserParty
+from ubl.models.common.ubl_common_basic_components_2_5 import AttributeId
+from ubl.models.common.ubl_common_basic_components_2_5 import CargoTypeCode
+from ubl.models.common.ubl_common_basic_components_2_5 import CityName
+from ubl.models.common.ubl_common_basic_components_2_5 import Description
+from ubl.models.common.ubl_common_basic_components_2_5 import DocumentDescription
+from ubl.models.common.ubl_common_basic_components_2_5 import DocumentStatusCode
+from ubl.models.common.ubl_common_basic_components_2_5 import DocumentType
+from ubl.models.common.ubl_common_basic_components_2_5 import DocumentTypeCode
+from ubl.models.common.ubl_common_basic_components_2_5 import ElectronicMail
+from ubl.models.common.ubl_common_basic_components_2_5 import EndDate
+from ubl.models.common.ubl_common_basic_components_2_5 import EndTime
+from ubl.models.common.ubl_common_basic_components_2_5 import EndpointId
+from ubl.models.common.ubl_common_basic_components_2_5 import FullnessIndicationCode
+from ubl.models.common.ubl_common_basic_components_2_5 import GrossVolumeMeasure
+from ubl.models.common.ubl_common_basic_components_2_5 import GrossWeightMeasure
+from ubl.models.common.ubl_common_basic_components_2_5 import HazardousRiskIndicator
+from ubl.models.common.ubl_common_basic_components_2_5 import Id
+from ubl.models.common.ubl_common_basic_components_2_5 import IdentificationCode
+from ubl.models.common.ubl_common_basic_components_2_5 import IssueDate
+from ubl.models.common.ubl_common_basic_components_2_5 import IssueTime
+from ubl.models.common.ubl_common_basic_components_2_5 import LoadingLengthMeasure
+from ubl.models.common.ubl_common_basic_components_2_5 import LocationTypeCode
+from ubl.models.common.ubl_common_basic_components_2_5 import Measure
+from ubl.models.common.ubl_common_basic_components_2_5 import Name
+from ubl.models.common.ubl_common_basic_components_2_5 import NetWeightMeasure
+from ubl.models.common.ubl_common_basic_components_2_5 import Note
+from ubl.models.common.ubl_common_basic_components_2_5 import NotificationTypeCode
+from ubl.models.common.ubl_common_basic_components_2_5 import PackagingTypeCode
+from ubl.models.common.ubl_common_basic_components_2_5 import PostEventNotificationDurationMeasure
+from ubl.models.common.ubl_common_basic_components_2_5 import PostalZone
+from ubl.models.common.ubl_common_basic_components_2_5 import PowerIndicator
+from ubl.models.common.ubl_common_basic_components_2_5 import Quantity
+from ubl.models.common.ubl_common_basic_components_2_5 import RefrigeratedIndicator
+from ubl.models.common.ubl_common_basic_components_2_5 import ReturnabilityIndicator
+from ubl.models.common.ubl_common_basic_components_2_5 import ShippingMarks
+from ubl.models.common.ubl_common_basic_components_2_5 import StartDate
+from ubl.models.common.ubl_common_basic_components_2_5 import StartTime
+from ubl.models.common.ubl_common_basic_components_2_5 import StreetName
+from ubl.models.common.ubl_common_basic_components_2_5 import Telephone
+from ubl.models.common.ubl_common_basic_components_2_5 import TotalGoodsItemQuantity
+from ubl.models.common.ubl_common_basic_components_2_5 import TotalPackageQuantity
+from ubl.models.common.ubl_common_basic_components_2_5 import TotalTransportHandlingUnitQuantity
+from ubl.models.common.ubl_common_basic_components_2_5 import TransportEquipmentTypeCode
+from ubl.models.common.ubl_common_basic_components_2_5 import TransportHandlingUnitTypeCode
+from ubl.models.common.ubl_common_basic_components_2_5 import TransportServiceCode
+from ubl.models.common.ubl_common_basic_components_2_5 import TransportationServiceDescription
+from ubl.models.common.ubl_common_basic_components_2_5 import UblversionId
+from ubl.models.common.ubl_common_basic_components_2_5 import VersionId
+from ubl.models.maindoc.ubl_transport_execution_plan_request_2_5 import TransportExecutionPlanRequest
 from xsdata.models.datatype import XmlDate
 from xsdata.models.datatype import XmlTime
 
@@ -249,8 +249,10 @@ obj = TransportExecutionPlanRequest(
                 document_type_code=DocumentTypeCode(
                     value='315'
                 ),
-                document_type=DocumentType(
-                    value='Contract'
+                document_type=(
+                    DocumentType(
+                        value='Contract'
+                    ),
                 ),
                 document_description=(
                     DocumentDescription(
@@ -298,14 +300,20 @@ obj = TransportExecutionPlanRequest(
                 scheme_name='UN/LOCODE',
                 scheme_agency_name='UN'
             ),
-            street_name=StreetName(
-                value='Neuer Wandrahm 4'
+            street_name=(
+                StreetName(
+                    value='Neuer Wandrahm 4'
+                ),
             ),
-            city_name=CityName(
-                value='Hamburg'
+            city_name=(
+                CityName(
+                    value='Hamburg'
+                ),
             ),
-            postal_zone=PostalZone(
-                value='29400'
+            postal_zone=(
+                PostalZone(
+                    value='29400'
+                ),
             ),
             country=Country(
                 identification_code=IdentificationCode(
@@ -319,14 +327,20 @@ obj = TransportExecutionPlanRequest(
             value='7'
         ),
         address=Address(
-            street_name=StreetName(
-                value='Grosse strasse 34'
+            street_name=(
+                StreetName(
+                    value='Grosse strasse 34'
+                ),
             ),
-            city_name=CityName(
-                value='Nurnberg'
+            city_name=(
+                CityName(
+                    value='Nurnberg'
+                ),
             ),
-            postal_zone=PostalZone(
-                value='28400'
+            postal_zone=(
+                PostalZone(
+                    value='28400'
+                ),
             ),
             country=Country(
                 identification_code=IdentificationCode(
@@ -344,8 +358,10 @@ obj = TransportExecutionPlanRequest(
                 ),
                 delivery_location=DeliveryLocation(
                     address=Address(
-                        city_name=CityName(
-                            value='Hamburg'
+                        city_name=(
+                            CityName(
+                                value='Hamburg'
+                            ),
                         )
                     )
                 )
@@ -487,14 +503,20 @@ obj = TransportExecutionPlanRequest(
                             scheme_name='UN/LOCODE',
                             scheme_agency_name='UN'
                         ),
-                        street_name=StreetName(
-                            value='Neuer Wandrahm 4'
+                        street_name=(
+                            StreetName(
+                                value='Neuer Wandrahm 4'
+                            ),
                         ),
-                        city_name=CityName(
-                            value='Hamburg'
+                        city_name=(
+                            CityName(
+                                value='Hamburg'
+                            ),
                         ),
-                        postal_zone=PostalZone(
-                            value='29400'
+                        postal_zone=(
+                            PostalZone(
+                                value='29400'
+                            ),
                         ),
                         country=Country(
                             identification_code=IdentificationCode(
@@ -523,14 +545,20 @@ obj = TransportExecutionPlanRequest(
             requested_delivery_transport_event=RequestedDeliveryTransportEvent(
                 location=Location(
                     address=Address(
-                        street_name=StreetName(
-                            value='Grosse strasse 34'
+                        street_name=(
+                            StreetName(
+                                value='Grosse strasse 34'
+                            ),
                         ),
-                        city_name=CityName(
-                            value='Nurnberg'
+                        city_name=(
+                            CityName(
+                                value='Nurnberg'
+                            ),
                         ),
-                        postal_zone=PostalZone(
-                            value='28400'
+                        postal_zone=(
+                            PostalZone(
+                                value='28400'
+                            ),
                         ),
                         country=Country(
                             identification_code=IdentificationCode(

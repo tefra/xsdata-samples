@@ -1,54 +1,54 @@
 from decimal import Decimal
-from ubl.models.common.ubl_common_aggregate_components_2_1 import AccountingCustomerParty
-from ubl.models.common.ubl_common_aggregate_components_2_1 import AccountingSupplierParty
-from ubl.models.common.ubl_common_aggregate_components_2_1 import BillingReference
-from ubl.models.common.ubl_common_aggregate_components_2_1 import Contact
-from ubl.models.common.ubl_common_aggregate_components_2_1 import Country
-from ubl.models.common.ubl_common_aggregate_components_2_1 import InvoiceDocumentReference
-from ubl.models.common.ubl_common_aggregate_components_2_1 import LegalMonetaryTotal
-from ubl.models.common.ubl_common_aggregate_components_2_1 import Party
-from ubl.models.common.ubl_common_aggregate_components_2_1 import PartyIdentification
-from ubl.models.common.ubl_common_aggregate_components_2_1 import PartyLegalEntity
-from ubl.models.common.ubl_common_aggregate_components_2_1 import PartyName
-from ubl.models.common.ubl_common_aggregate_components_2_1 import PartyTaxScheme
-from ubl.models.common.ubl_common_aggregate_components_2_1 import Person
-from ubl.models.common.ubl_common_aggregate_components_2_1 import PostalAddress
-from ubl.models.common.ubl_common_aggregate_components_2_1 import RegistrationAddress
-from ubl.models.common.ubl_common_aggregate_components_2_1 import ReminderLine
-from ubl.models.common.ubl_common_aggregate_components_2_1 import TaxScheme
-from ubl.models.common.ubl_common_basic_components_2_1 import AdditionalStreetName
-from ubl.models.common.ubl_common_basic_components_2_1 import AllowanceTotalAmount
-from ubl.models.common.ubl_common_basic_components_2_1 import BuildingNumber
-from ubl.models.common.ubl_common_basic_components_2_1 import ChargeTotalAmount
-from ubl.models.common.ubl_common_basic_components_2_1 import CityName
-from ubl.models.common.ubl_common_basic_components_2_1 import CompanyId
-from ubl.models.common.ubl_common_basic_components_2_1 import CountrySubentity
-from ubl.models.common.ubl_common_basic_components_2_1 import CountrySubentityCode
-from ubl.models.common.ubl_common_basic_components_2_1 import Department
-from ubl.models.common.ubl_common_basic_components_2_1 import ElectronicMail
-from ubl.models.common.ubl_common_basic_components_2_1 import EndpointId
-from ubl.models.common.ubl_common_basic_components_2_1 import FamilyName
-from ubl.models.common.ubl_common_basic_components_2_1 import FirstName
-from ubl.models.common.ubl_common_basic_components_2_1 import Id
-from ubl.models.common.ubl_common_basic_components_2_1 import IdentificationCode
-from ubl.models.common.ubl_common_basic_components_2_1 import IssueDate
-from ubl.models.common.ubl_common_basic_components_2_1 import JobTitle
-from ubl.models.common.ubl_common_basic_components_2_1 import LineExtensionAmount
-from ubl.models.common.ubl_common_basic_components_2_1 import MiddleName
-from ubl.models.common.ubl_common_basic_components_2_1 import Name
-from ubl.models.common.ubl_common_basic_components_2_1 import PayableAmount
-from ubl.models.common.ubl_common_basic_components_2_1 import PayableRoundingAmount
-from ubl.models.common.ubl_common_basic_components_2_1 import PostalZone
-from ubl.models.common.ubl_common_basic_components_2_1 import Postbox
-from ubl.models.common.ubl_common_basic_components_2_1 import PrepaidAmount
-from ubl.models.common.ubl_common_basic_components_2_1 import RegistrationName
-from ubl.models.common.ubl_common_basic_components_2_1 import StreetName
-from ubl.models.common.ubl_common_basic_components_2_1 import TaxExclusiveAmount
-from ubl.models.common.ubl_common_basic_components_2_1 import TaxInclusiveAmount
-from ubl.models.common.ubl_common_basic_components_2_1 import Telefax
-from ubl.models.common.ubl_common_basic_components_2_1 import Telephone
-from ubl.models.common.ubl_common_basic_components_2_1 import UblversionId
-from ubl.models.maindoc.ubl_reminder_2_1 import Reminder
+from ubl.models.common.ubl_common_aggregate_components_2_5 import AccountingCustomerParty
+from ubl.models.common.ubl_common_aggregate_components_2_5 import AccountingSupplierParty
+from ubl.models.common.ubl_common_aggregate_components_2_5 import BillingReference
+from ubl.models.common.ubl_common_aggregate_components_2_5 import Contact
+from ubl.models.common.ubl_common_aggregate_components_2_5 import Country
+from ubl.models.common.ubl_common_aggregate_components_2_5 import InvoiceDocumentReference
+from ubl.models.common.ubl_common_aggregate_components_2_5 import LegalMonetaryTotal
+from ubl.models.common.ubl_common_aggregate_components_2_5 import Party
+from ubl.models.common.ubl_common_aggregate_components_2_5 import PartyIdentification
+from ubl.models.common.ubl_common_aggregate_components_2_5 import PartyLegalEntity
+from ubl.models.common.ubl_common_aggregate_components_2_5 import PartyName
+from ubl.models.common.ubl_common_aggregate_components_2_5 import PartyTaxScheme
+from ubl.models.common.ubl_common_aggregate_components_2_5 import Person
+from ubl.models.common.ubl_common_aggregate_components_2_5 import PostalAddress
+from ubl.models.common.ubl_common_aggregate_components_2_5 import RegistrationAddress
+from ubl.models.common.ubl_common_aggregate_components_2_5 import ReminderLine
+from ubl.models.common.ubl_common_aggregate_components_2_5 import TaxScheme
+from ubl.models.common.ubl_common_basic_components_2_5 import AdditionalStreetName
+from ubl.models.common.ubl_common_basic_components_2_5 import AllowanceTotalAmount
+from ubl.models.common.ubl_common_basic_components_2_5 import BuildingNumber
+from ubl.models.common.ubl_common_basic_components_2_5 import ChargeTotalAmount
+from ubl.models.common.ubl_common_basic_components_2_5 import CityName
+from ubl.models.common.ubl_common_basic_components_2_5 import CompanyId
+from ubl.models.common.ubl_common_basic_components_2_5 import CountrySubentity
+from ubl.models.common.ubl_common_basic_components_2_5 import CountrySubentityCode
+from ubl.models.common.ubl_common_basic_components_2_5 import Department
+from ubl.models.common.ubl_common_basic_components_2_5 import ElectronicMail
+from ubl.models.common.ubl_common_basic_components_2_5 import EndpointId
+from ubl.models.common.ubl_common_basic_components_2_5 import FamilyName
+from ubl.models.common.ubl_common_basic_components_2_5 import FirstName
+from ubl.models.common.ubl_common_basic_components_2_5 import Id
+from ubl.models.common.ubl_common_basic_components_2_5 import IdentificationCode
+from ubl.models.common.ubl_common_basic_components_2_5 import IssueDate
+from ubl.models.common.ubl_common_basic_components_2_5 import JobTitle
+from ubl.models.common.ubl_common_basic_components_2_5 import LineExtensionAmount
+from ubl.models.common.ubl_common_basic_components_2_5 import MiddleName
+from ubl.models.common.ubl_common_basic_components_2_5 import Name
+from ubl.models.common.ubl_common_basic_components_2_5 import PayableAmount
+from ubl.models.common.ubl_common_basic_components_2_5 import PayableRoundingAmount
+from ubl.models.common.ubl_common_basic_components_2_5 import PostalZone
+from ubl.models.common.ubl_common_basic_components_2_5 import Postbox
+from ubl.models.common.ubl_common_basic_components_2_5 import PrepaidAmount
+from ubl.models.common.ubl_common_basic_components_2_5 import RegistrationName
+from ubl.models.common.ubl_common_basic_components_2_5 import StreetName
+from ubl.models.common.ubl_common_basic_components_2_5 import TaxExclusiveAmount
+from ubl.models.common.ubl_common_basic_components_2_5 import TaxInclusiveAmount
+from ubl.models.common.ubl_common_basic_components_2_5 import Telefax
+from ubl.models.common.ubl_common_basic_components_2_5 import Telephone
+from ubl.models.common.ubl_common_basic_components_2_5 import UblversionId
+from ubl.models.maindoc.ubl_reminder_2_5 import Reminder
 from xsdata.models.datatype import XmlDate
 
 
@@ -93,11 +93,15 @@ obj = Reminder(
                 postbox=Postbox(
                     value='5467'
                 ),
-                street_name=StreetName(
-                    value='Main street'
+                street_name=(
+                    StreetName(
+                        value='Main street'
+                    ),
                 ),
-                additional_street_name=AdditionalStreetName(
-                    value='Suite 123'
+                additional_street_name=(
+                    AdditionalStreetName(
+                        value='Suite 123'
+                    ),
                 ),
                 building_number=BuildingNumber(
                     value='1'
@@ -105,11 +109,15 @@ obj = Reminder(
                 department=Department(
                     value='Revenue department'
                 ),
-                city_name=CityName(
-                    value='Big city'
+                city_name=(
+                    CityName(
+                        value='Big city'
+                    ),
                 ),
-                postal_zone=PostalZone(
-                    value='54321'
+                postal_zone=(
+                    PostalZone(
+                        value='54321'
+                    ),
                 ),
                 country_subentity_code=CountrySubentityCode(
                     value='RegionA'
@@ -149,11 +157,15 @@ obj = Reminder(
                         scheme_agency_id='ZZZ'
                     ),
                     registration_address=RegistrationAddress(
-                        city_name=CityName(
-                            value='Big city'
+                        city_name=(
+                            CityName(
+                                value='Big city'
+                            ),
                         ),
-                        country_subentity=CountrySubentity(
-                            value='RegionA'
+                        country_subentity=(
+                            CountrySubentity(
+                                value='RegionA'
+                            ),
                         ),
                         country=Country(
                             identification_code=IdentificationCode(
@@ -223,11 +235,15 @@ obj = Reminder(
                 postbox=Postbox(
                     value='123'
                 ),
-                street_name=StreetName(
-                    value='Anystreet'
+                street_name=(
+                    StreetName(
+                        value='Anystreet'
+                    ),
                 ),
-                additional_street_name=AdditionalStreetName(
-                    value='Back door'
+                additional_street_name=(
+                    AdditionalStreetName(
+                        value='Back door'
+                    ),
                 ),
                 building_number=BuildingNumber(
                     value='8'
@@ -235,14 +251,20 @@ obj = Reminder(
                 department=Department(
                     value='Accounting department'
                 ),
-                city_name=CityName(
-                    value='Anytown'
+                city_name=(
+                    CityName(
+                        value='Anytown'
+                    ),
                 ),
-                postal_zone=PostalZone(
-                    value='101'
+                postal_zone=(
+                    PostalZone(
+                        value='101'
+                    ),
                 ),
-                country_subentity=CountrySubentity(
-                    value='RegionB'
+                country_subentity=(
+                    CountrySubentity(
+                        value='RegionB'
+                    ),
                 ),
                 country=Country(
                     identification_code=IdentificationCode(
@@ -279,11 +301,15 @@ obj = Reminder(
                         scheme_agency_id='ZZZ'
                     ),
                     registration_address=RegistrationAddress(
-                        city_name=CityName(
-                            value='Mainplace'
+                        city_name=(
+                            CityName(
+                                value='Mainplace'
+                            ),
                         ),
-                        country_subentity=CountrySubentity(
-                            value='RegionB'
+                        country_subentity=(
+                            CountrySubentity(
+                                value='RegionB'
+                            ),
                         ),
                         country=Country(
                             identification_code=IdentificationCode(
