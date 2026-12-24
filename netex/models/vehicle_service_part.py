@@ -1,6 +1,6 @@
 from __future__ import annotations
 
-from dataclasses import dataclass
+from dataclasses import dataclass, field
 
 from .vehicle_service_part_version_structure import (
     VehicleServicePartVersionStructure,
@@ -13,3 +13,9 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 class VehicleServicePart(VehicleServicePartVersionStructure):
     class Meta:
         namespace = "http://www.netex.org.uk/netex"
+
+    id: str = field(
+        metadata={
+            "type": "Attribute",
+        }
+    )

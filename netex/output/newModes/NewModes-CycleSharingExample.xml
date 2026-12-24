@@ -62,7 +62,7 @@
               <roles>
                 <ResponsibilityRoleAssignment id="mb:tariff_data@creates" version="any">
                   <DataRoleType>creates</DataRoleType>
-                  <StakeholderRoleType>FareManagement</StakeholderRoleType>
+                  <StakeholderRoleType>fareManagement</StakeholderRoleType>
                   <ResponsibleOrganisationRef version="any" ref="noc:MBIKE">Metrobike</ResponsibleOrganisationRef>
                 </ResponsibilityRoleAssignment>
               </roles>
@@ -72,7 +72,7 @@
               <roles>
                 <ResponsibilityRoleAssignment id="mb:network_data@creates" version="any">
                   <DataRoleType>creates</DataRoleType>
-                  <StakeholderRoleType>Planning</StakeholderRoleType>
+                  <StakeholderRoleType>planning</StakeholderRoleType>
                   <ResponsibleOrganisationRef version="any" ref="noc:MBIKE">Metrobike</ResponsibleOrganisationRef>
                 </ResponsibilityRoleAssignment>
               </roles>
@@ -178,8 +178,8 @@
               <Name>Pedal cycle</Name>
               <ReversingDirection>false</ReversingDirection>
               <SelfPropelled>false</SelfPropelled>
-              <PropulsionType>human</PropulsionType>
-              <FuelType>none</FuelType>
+              <PropulsionTypes>human</PropulsionTypes>
+              <FuelTypes>none</FuelTypes>
               <TransportMode>selfDrive</TransportMode>
               <PassengerCapacity id="pedal_cycle" version="any">
                 <SeatingCapacity>1</SeatingCapacity>
@@ -195,8 +195,8 @@
               <Name>Electric cycle</Name>
               <ReversingDirection>false</ReversingDirection>
               <SelfPropelled>true</SelfPropelled>
-              <PropulsionType>electricAssist</PropulsionType>
-              <FuelType>battery</FuelType>
+              <PropulsionTypes>electricAssist</PropulsionTypes>
+              <FuelTypes>battery</FuelTypes>
               <MaximumRange>15</MaximumRange>
               <TransportMode>selfDrive</TransportMode>
               <PassengerCapacity id="electric_cycle" version="any">
@@ -233,7 +233,7 @@
               <Name>New Model Bike v2</Name>
               <SimpleVehicleTypeRef version="any" ref="electric_cycle"/>
               <equipmentProfiles>
-                <ChargingEquipmentProfileRef version="any" ref="ebike_charging"/>
+                <RechargingEquipmentProfileRef version="any" ref="ebike_charging"/>
               </equipmentProfiles>
               <CycleModelProfileRef version="any" ref="boneKitB"/>
             </VehicleModel>
@@ -254,14 +254,14 @@
                 </VehicleEquipmentProfileMember>
               </vehicleEquipmentProfileMembers>
             </VehicleEquipmentProfile>
-            <ChargingEquipmentProfile id="ebike_charging" version="any">
-              <CouplingType>plug</CouplingType>
+            <RechargingEquipmentProfile id="ebike_charging" version="any">
+              <PowerCouplingType>plug</PowerCouplingType>
               <PlugType>type2</PlugType>
               <CurrentType>1-PhaseAC</CurrentType>
               <MaximumChargingPower>240</MaximumChargingPower>
               <PreparationDuration>PT1M</PreparationDuration>
               <FinalisationDuration>PT1M</FinalisationDuration>
-            </ChargingEquipmentProfile>
+            </RechargingEquipmentProfile>
           </vehicleEquipmentProfiles>
           <vehicleModelProfiles>
             <CycleModelProfile id="boneKitA" version="any">
@@ -343,26 +343,27 @@
               <parkingAreas>
                 <VehicleSharingParkingArea id="bike_station_alpha_A1" version="any">
                   <equipmentPlaces>
-                    <EquipmentPlace id="bike_station_alpha_A1@rack" version="any"/>
+                    <EquipmentPlace id="bike_station_alpha_A1@rack" version="any">
+                      <placeEquipments>
+                        <VehicleReleaseEquipment id="bike_station_alpha_A1@rack_1" version="any">
+                          <LocalControl>true</LocalControl>
+                          <LockingMechanism>dock</LockingMechanism>
+                        </VehicleReleaseEquipment>
+                        <CycleStorageEquipment id="bike_station_alpha_A1@rack_2" version="any">
+                          <NumberOfSpaces>10</NumberOfSpaces>
+                          <CycleStorageType>docks</CycleStorageType>
+                        </CycleStorageEquipment>
+                        <TicketingEquipment id="bike_station_alpha" version="any">
+                          <Name>Ticket Machine s at Bike Station Alpha</Name>
+                          <TicketMachines>true</TicketMachines>
+                          <NumberOfMachines>2</NumberOfMachines>
+                          <TicketingFacilityList>ticketMachines</TicketingFacilityList>
+                          <PaymentMethods>debitCard creditCard contactlessPaymentCard epayDevice epayAccount</PaymentMethods>
+                          <TicketTypesAvailable>standard</TicketTypesAvailable>
+                        </TicketingEquipment>
+                      </placeEquipments>
+                    </EquipmentPlace>
                   </equipmentPlaces>
-                  <placeEquipments>
-                    <VehicleReleaseEquipment id="bike_station_alpha_A1@rack" version="any">
-                      <LocalControl>true</LocalControl>
-                      <LockingMechanism>dock</LockingMechanism>
-                    </VehicleReleaseEquipment>
-                    <CycleStorageEquipment id="bike_station_alpha_A1@rack" version="any">
-                      <NumberOfSpaces>10</NumberOfSpaces>
-                      <CycleStorageType>docks</CycleStorageType>
-                    </CycleStorageEquipment>
-                    <TicketingEquipment id="bike_station_alpha" version="any">
-                      <Name>Ticket Machine s at Bike Station Alpha</Name>
-                      <TicketMachines>true</TicketMachines>
-                      <NumberOfMachines>2</NumberOfMachines>
-                      <TicketingFacilityList>ticketMachines</TicketingFacilityList>
-                      <PaymentMethods>debitCard creditCard contactlessPaymentCard epayDevice epayAccount</PaymentMethods>
-                      <TicketTypesAvailable>standard</TicketTypesAvailable>
-                    </TicketingEquipment>
-                  </placeEquipments>
                   <TotalCapacity>10</TotalCapacity>
                   <bays>
                     <MonitoredVehicleSharingParkingBay id="bike_station_alpha_A1@01" version="any">
@@ -396,7 +397,7 @@
                           <LockingMechanism>dock</LockingMechanism>
                         </VehicleReleaseEquipment>
                         <RefuellingEquipment id="bike_station_alpha_A1@09" version="any">
-                          <FuelType>electricity</FuelType>
+                          <FuelTypes>electricity</FuelTypes>
                         </RefuellingEquipment>
                       </placeEquipments>
                       <ParkingVehicleType>pedalCycle</ParkingVehicleType>
@@ -413,7 +414,7 @@
                           <LockingMechanism>dock</LockingMechanism>
                         </VehicleReleaseEquipment>
                         <RefuellingEquipment id="bike_station_alpha_A1@10" version="any">
-                          <FuelType>electricity</FuelType>
+                          <FuelTypes>electricity</FuelTypes>
                         </RefuellingEquipment>
                       </placeEquipments>
                       <ParkingVehicleType>pedalCycle</ParkingVehicleType>
@@ -458,11 +459,11 @@
                     <EquipmentPlace id="bike_station_beta_B1@rack" version="any"/>
                   </equipmentPlaces>
                   <placeEquipments>
-                    <CycleStorageEquipment id="bike_station_beta_B1@rack" version="any">
+                    <CycleStorageEquipment id="bike_station_beta_B1@rack_2" version="any">
                       <NumberOfSpaces>10</NumberOfSpaces>
                       <CycleStorageType>docks</CycleStorageType>
                     </CycleStorageEquipment>
-                    <TicketingEquipment id="bike_station_beta_B1@rack" version="any">
+                    <TicketingEquipment id="bike_station_beta_B1@rack_ticketing" version="any">
                       <Name>Ticket Machine at Bike Station Beta</Name>
                       <TicketMachines>true</TicketMachines>
                       <NumberOfMachines>1</NumberOfMachines>
@@ -484,12 +485,12 @@
                     </MonitoredVehicleSharingParkingBay>
                     <MonitoredVehicleSharingParkingBay id="bike_station_beta_B1@04" version="any">
                       <placeEquipments>
-                        <VehicleReleaseEquipment id="bike_station_beta_B1@04" version="any">
+                        <VehicleReleaseEquipment id="bike_station_beta_B1@04_release" version="any">
                           <LocalControl>true</LocalControl>
                           <LockingMechanism>dock</LockingMechanism>
                         </VehicleReleaseEquipment>
-                        <RefuellingEquipment id="bike_station_beta_B1@04" version="any">
-                          <FuelType>electricity</FuelType>
+                        <RefuellingEquipment id="bike_station_beta_B1@04_charge" version="any">
+                          <FuelTypes>electricity</FuelTypes>
                         </RefuellingEquipment>
                       </placeEquipments>
                       <ParkingVehicleType>pedalCycle</ParkingVehicleType>
@@ -498,12 +499,12 @@
                     </MonitoredVehicleSharingParkingBay>
                     <MonitoredVehicleSharingParkingBay id="bike_station_beta_B1@05" version="any">
                       <placeEquipments>
-                        <VehicleReleaseEquipment id="bike_station_beta_B1@05" version="any">
+                        <VehicleReleaseEquipment id="bike_station_beta_B1@05_rack" version="any">
                           <LocalControl>true</LocalControl>
                           <LockingMechanism>dock</LockingMechanism>
                         </VehicleReleaseEquipment>
-                        <RefuellingEquipment id="bike_station_beta_B1@05" version="any">
-                          <FuelType>electricity</FuelType>
+                        <RefuellingEquipment id="bike_station_beta_B1@05_charge" version="any">
+                          <FuelTypes>electricity</FuelTypes>
                         </RefuellingEquipment>
                       </placeEquipments>
                       <ParkingVehicleType>pedalCycle</ParkingVehicleType>
@@ -751,11 +752,11 @@
             </OnlineService>
           </onlineServices>
           <vehicleMeetingPlaceAssignments>
-            <VehicleSharingPlaceAssignment id="metrobik@bike_station_alpha_A1@rack" version="any" order="1">
+            <VehicleSharingPlaceAssignment id="metrobike@bike_station_alpha_A1@rack-1" version="any">
               <VehicleSharingServiceRef version="any" ref="metrobike"/>
               <VehicleSharingParkingAreaRef version="any" ref="bike_station_alpha_A1"/>
             </VehicleSharingPlaceAssignment>
-            <VehicleSharingPlaceAssignment id="bike_station_beta" version="any" order="1">
+            <VehicleSharingPlaceAssignment id="bike_station_beta-1" version="any">
               <VehicleSharingServiceRef version="any" ref="metrobike"/>
               <VehicleSharingParkingAreaRef version="any" ref="bike_station_beta_B1"/>
             </VehicleSharingPlaceAssignment>
@@ -857,7 +858,7 @@
                 <FareStructureElement id="metrobike@single_session@access" version="any">
                   <Name>Anywhere in Zone</Name>
                   <TypeOfFareStructureElementRef ref="fxc:access"/>
-                  <GenericParameterAssignment id="metrobike@single_session@access" version="any" order="1">
+                  <GenericParameterAssignment id="metrobike@single_session@access-01" version="any">
                     <TypeOfAccessRightAssignmentRef ref="fxc:can_access" versionRef="EXTERNAL"/>
                     <ValidityParameterGroupingType>AND</ValidityParameterGroupingType>
                     <validityParameters>
@@ -870,36 +871,36 @@
                   <Name>Any where in Zone</Name>
                   <TypeOfFareStructureElementRef ref="fxc:access_when"/>
                   <fareStructureElementsInSequence>
-                    <FareStructureElementInSequence id="metrobike@single_session@durations" version="any" order="1">
+                    <FareStructureElementInSequence id="metrobike@single_session@durations-1" version="any">
                       <IsFirstInSequence>true</IsFirstInSequence>
                       <MinimumAccess>1</MinimumAccess>
                       <MaximumAccess>1</MaximumAccess>
-                      <GenericParameterAssignment id="metrobike@single_session@durations@M0+M45" version="any" order="1">
+                      <GenericParameterAssignment id="metrobike@single_session@durations@M0+M45-01" version="any">
                         <TypeOfAccessRightAssignmentRef ref="fxc:can_access_during" versionRef="EXTERNAL"/>
                         <TimeIntervalRef version="any" ref="metrobike@M0+M45"/>
                       </GenericParameterAssignment>
                     </FareStructureElementInSequence>
-                    <FareStructureElementInSequence id="metrobike@single_session@durations" version="any" order="2">
+                    <FareStructureElementInSequence id="metrobike@single_session@durations-2" version="any">
                       <MinimumAccess>0</MinimumAccess>
                       <MaximumAccess>1</MaximumAccess>
-                      <GenericParameterAssignment id="metrobike@single_session@durations@M45+M90" version="any" order="1">
+                      <GenericParameterAssignment id="metrobike@single_session@durations@M45+M90-01" version="any">
                         <TypeOfAccessRightAssignmentRef ref="fxc:can_access_during" versionRef="EXTERNAL"/>
                         <TimeIntervalRef version="any" ref="metrobike@M45+M90"/>
                       </GenericParameterAssignment>
                     </FareStructureElementInSequence>
-                    <FareStructureElementInSequence id="metrobike@single_session@durations" version="any" order="3">
+                    <FareStructureElementInSequence id="metrobike@single_session@durations-3" version="any">
                       <MinimumAccess>0</MinimumAccess>
                       <MaximumAccess>4</MaximumAccess>
-                      <GenericParameterAssignment id="metrobike@single_session@durations@M90-eachM60" version="any" order="1">
+                      <GenericParameterAssignment id="metrobike@single_session@durations@M90-eachM60-01" version="any">
                         <TypeOfAccessRightAssignmentRef ref="fxc:can_access_during" versionRef="EXTERNAL"/>
                         <TimeIntervalRef version="any" ref="metrobike@M90-eachM60"/>
                       </GenericParameterAssignment>
                     </FareStructureElementInSequence>
-                    <FareStructureElementInSequence id="metrobike@single_session@durations@M600+" version="any" order="4">
+                    <FareStructureElementInSequence id="metrobike@single_session@durations@M600+-4" version="any">
                       <IsLastInSequence>true</IsLastInSequence>
                       <MinimumAccess>0</MinimumAccess>
                       <MaximumAccess>1</MaximumAccess>
-                      <GenericParameterAssignment id="metrobike@single_session@durations" version="any" order="1">
+                      <GenericParameterAssignment id="metrobike@single_session@durations-01" version="any">
                         <TypeOfAccessRightAssignmentRef ref="fxc:can_access_during" versionRef="EXTERNAL"/>
                         <TimeIntervalRef version="any" ref="metrobike@M600+"/>
                       </GenericParameterAssignment>
@@ -909,7 +910,7 @@
                 <FareStructureElement id="metrobike@single_session@eligibility" version="any">
                   <Name>Eligible user types</Name>
                   <TypeOfFareStructureElementRef ref="fxc:eligibility" versionRef="EXTERNAL"/>
-                  <GenericParameterAssignment id="metrobike@single_session@eligibility" version="any" order="1">
+                  <GenericParameterAssignment id="metrobike@single_session@eligibility-1" version="any">
                     <TypeOfAccessRightAssignmentRef ref="fxc:eligible" versionRef="EXTERNAL"/>
                     <limitations>
                       <UserProfile id="notATot" version="any">
@@ -923,7 +924,7 @@
                 <FareStructureElement id="metrobike@single_session@conditions_of_travel" version="any">
                   <Name>Conditions on travel</Name>
                   <TypeOfFareStructureElementRef ref="fxc:travel_conditions" versionRef="EXTERNAL"/>
-                  <GenericParameterAssignment id="metrobike@single_session@conditions_of_travel" version="any" order="1">
+                  <GenericParameterAssignment id="metrobike@single_session@conditions_of_travel-1" version="any">
                     <Name>Conditions of travel</Name>
                     <TypeOfAccessRightAssignmentRef ref="fxc:condition_of_use" versionRef="EXTERNAL"/>
                     <LimitationGroupingType>AND</LimitationGroupingType>
@@ -951,7 +952,7 @@
                 <FareStructureElement id="metrobike@single_session@conditions_of_sale" version="any">
                   <Name>Conditions of sale</Name>
                   <TypeOfFareStructureElementRef ref="fxc:sale_conditions" versionRef="EXTERNAL"/>
-                  <GenericParameterAssignment id="metrobike@single_session@conditions_of_sale" version="any" order="1">
+                  <GenericParameterAssignment id="metrobike@single_session@conditions_of_sale-1" version="any">
                     <Name>Conditions of sale</Name>
                     <TypeOfAccessRightAssignmentRef ref="fxc:condition_of_sale" versionRef="EXTERNAL"/>
                     <LimitationGroupingType>AND</LimitationGroupingType>
@@ -1016,7 +1017,7 @@
                 </ValidableElement>
               </validableElements>
               <accessRightsInProduct>
-                <AccessRightInProduct id="metrobike@single_session" version="any" order="1">
+                <AccessRightInProduct id="metrobike@single_session-1" version="any">
                   <ValidableElementRef version="any" ref="metrobike@single_session@travel"/>
                 </AccessRightInProduct>
               </accessRightsInProduct>
@@ -1079,7 +1080,7 @@
               <BrandingRef version="any" ref="myBrand"/>
               <Name>Metrobike membership</Name>
               <salesOfferPackageElements>
-                <SalesOfferPackageElement id="metrobike_online@membership-SOP@mobile_app" version="any" order="1">
+                <SalesOfferPackageElement id="metrobike_online@membership-SOP@mobile_app" version="any">
                   <TypeOfTravelDocumentRef version="any" ref="mobile_application_data"/>
                   <SaleDiscountRightRef version="any" ref="metrobike_online@membership"/>
                 </SalesOfferPackageElement>
@@ -1089,7 +1090,7 @@
               <BrandingRef version="any" ref="myBrand"/>
               <Name>Metrobike one-session purchase from ticket machine</Name>
               <distributionAssignments>
-                <DistributionAssignment id="metrobike@single_session-SOP@p-ticket@onStreet" version="any" order="1">
+                <DistributionAssignment id="metrobike@single_session-SOP@p-ticket@onStreet-1" version="any">
                   <Name>On street ticket machine</Name>
                   <DistributionChannelRef version="any" ref="ticket_machine"/>
                   <DistributionChannelType>atStop</DistributionChannelType>
@@ -1099,7 +1100,7 @@
                 </DistributionAssignment>
               </distributionAssignments>
               <salesOfferPackageElements>
-                <SalesOfferPackageElement id="metrobike@single_session-SOP@p-ticket" version="any" order="1">
+                <SalesOfferPackageElement id="metrobike@single_session-SOP@p-ticket" version="any">
                   <TypeOfTravelDocumentRef version="any" ref="printed_ticket"/>
                   <PreassignedFareProductRef version="any" ref="metrobike@single_session"/>
                 </SalesOfferPackageElement>
@@ -1112,7 +1113,7 @@
                 <RequiresAccount>true</RequiresAccount>
               </ConditionSummary>
               <validityParameterAssignments>
-                <GenericParameterAssignment id="metrobike@single_session-SOP@mobileApp" version="any" order="1">
+                <GenericParameterAssignment id="metrobike@single_session-SOP@mobileApp-1" version="any">
                   <Name>Must be Registered member of floggit</Name>
                   <limitations>
                     <EntitlementRequired id="metrobike@single_session-SOP@mobileApp@registered" version="any">
@@ -1128,7 +1129,7 @@
                 </GenericParameterAssignment>
               </validityParameterAssignments>
               <distributionAssignments>
-                <DistributionAssignment id="metrobike@single_session-SOP@mobileApp" version="any" order="1">
+                <DistributionAssignment id="metrobike@single_session-SOP@mobileApp-1" version="any">
                   <Name>By Mobile app</Name>
                   <DistributionChannelRef version="any" ref="mobile_application"/>
                   <DistributionChannelType>mobileDevice</DistributionChannelType>
@@ -1137,7 +1138,7 @@
                 </DistributionAssignment>
               </distributionAssignments>
               <salesOfferPackageElements>
-                <SalesOfferPackageElement id="metrobike@single_session-SOP@mobileApp" version="any" order="1">
+                <SalesOfferPackageElement id="metrobike@single_session-SOP@mobileApp" version="any">
                   <TypeOfTravelDocumentRef version="any" ref="mobile_application_data"/>
                   <PreassignedFareProductRef version="any" ref="metrobike@single_session"/>
                 </SalesOfferPackageElement>
@@ -1170,7 +1171,7 @@
                 <FareStructureElement id="metrobike@day_pass@access" version="any">
                   <Name>Any where in Zone</Name>
                   <TypeOfFareStructureElementRef ref="fxc:access"/>
-                  <GenericParameterAssignment id="metrobike@day_pass@@access" version="any" order="1">
+                  <GenericParameterAssignment id="metrobike@day_pass@@access-01" version="any">
                     <TypeOfAccessRightAssignmentRef ref="fxc:can_access" versionRef="EXTERNAL"/>
                     <ValidityParameterGroupingType>AND</ValidityParameterGroupingType>
                     <validityParameters>
@@ -1187,7 +1188,7 @@
                 <FareStructureElement id="metrobike@day_pass@eligibility" version="any">
                   <Name>Eligible user types</Name>
                   <TypeOfFareStructureElementRef ref="fxc:eligibility" versionRef="EXTERNAL"/>
-                  <GenericParameterAssignment id="metrobike@day_pass@eligibility" version="any" order="1">
+                  <GenericParameterAssignment id="metrobike@day_pass@eligibility-1" version="any">
                     <TypeOfAccessRightAssignmentRef ref="fxc:eligible" versionRef="EXTERNAL"/>
                     <limitations>
                       <UserProfileRef version="any" ref="notATot"/>
@@ -1198,7 +1199,7 @@
                 <FareStructureElement id="metrobike@day_pass@conditions_of_travel" version="any">
                   <Name>COnditions on travel</Name>
                   <TypeOfFareStructureElementRef ref="fxc:travel_conditions" versionRef="EXTERNAL"/>
-                  <GenericParameterAssignment id="metrobike@day_pass@conditions_of_travel" version="any" order="1">
+                  <GenericParameterAssignment id="metrobike@day_pass@conditions_of_travel-1" version="any">
                     <Name>Conditions of travel</Name>
                     <TypeOfAccessRightAssignmentRef ref="fxc:condition_of_use" versionRef="EXTERNAL"/>
                     <LimitationGroupingType>AND</LimitationGroupingType>
@@ -1252,7 +1253,7 @@
                 </ValidableElement>
               </validableElements>
               <accessRightsInProduct>
-                <AccessRightInProduct id="metrobike@day_pass" version="any" order="1">
+                <AccessRightInProduct id="metrobike@day_pass-1" version="any">
                   <ValidableElementRef version="any" ref="metrobike@day_pass@travel"/>
                 </AccessRightInProduct>
               </accessRightsInProduct>
@@ -1267,7 +1268,7 @@
                 <RequiresAccount>true</RequiresAccount>
               </ConditionSummary>
               <validityParameterAssignments>
-                <GenericParameterAssignment id="metrobike@day_pass-SOP@mobileApp" version="any" order="1">
+                <GenericParameterAssignment id="metrobike@day_pass-SOP@mobileApp-1" version="any">
                   <Name>Registered member of floggit </Name>
                   <limitations>
                     <EntitlementRequired id="metrobike_registered" version="any">
@@ -1283,7 +1284,7 @@
                 </GenericParameterAssignment>
               </validityParameterAssignments>
               <distributionAssignments>
-                <DistributionAssignment id="metrobike@day_pass-SOP@mobileApp" version="any" order="1">
+                <DistributionAssignment id="metrobike@day_pass-SOP@mobileApp-1" version="any">
                   <Name>By Mobile app</Name>
                   <DistributionChannelRef version="any" ref="mobile_application"/>
                   <DistributionChannelType>mobileDevice</DistributionChannelType>
@@ -1292,7 +1293,7 @@
                 </DistributionAssignment>
               </distributionAssignments>
               <salesOfferPackageElements>
-                <SalesOfferPackageElement id="metrobike@day_pass-SOP@mobileApp" version="any" order="1">
+                <SalesOfferPackageElement id="metrobike@day_pass-SOP@mobileApp" version="any">
                   <TypeOfTravelDocumentRef version="any" ref="mobile_application_data"/>
                   <PreassignedFareProductRef version="any" ref="metrobike@day_pass"/>
                 </SalesOfferPackageElement>
@@ -1435,12 +1436,12 @@
       <frames>
         <MobilityJourneyFrame id="mbt:sample_transactions" version="1.2">
           <vehicleAccessCredentials>
-            <VehicleAccessCredentialsAssignment id="mbt:Anon001@trans069@purchase_single_session@one_time" version="any" order="1">
+            <VehicleAccessCredentialsAssignment id="mbt:Anon001@trans069@purchase_single_session@one_time" version="any">
               <VehicleSharingServiceRef version="any" ref="metrobike"/>
               <VehicleRef version="any" ref="C01"/>
               <ServiceAccessCodeRef version="any" ref="mbt:Anon001@027@purchase_single_session"/>
             </VehicleAccessCredentialsAssignment>
-            <VehicleAccessCredentialsAssignment id="mbt:Cust444@trans005@purchase_day_pass" version="any" order="1">
+            <VehicleAccessCredentialsAssignment id="mbt:Cust444@trans005@purchase_day_pass" version="any">
               <VehicleSharingServiceRef version="any" ref="metrobike"/>
               <MobileDeviceRef ref="mbt:317867122222" versionRef="External"/>
               <ServiceAccessCodeRef version="any" ref="mbt:Good@Cust444@005@purchase_day_pass"/>
@@ -1644,12 +1645,14 @@
                           <TravelSpecificationSummaryView>
                             <Start>2020-02-28T13:00:00</Start>
                             <OperatorRef version="any" ref="noc:MBIKE"/>
-                            <VehicleSharingServiceRef version="any" ref="metrobike"/>
                           </TravelSpecificationSummaryView>
                           <specificParameterAssignments>
-                            <SpecificParameterAssignment id="mbt:Cust444@contract001@t001@purchase_member" version="any" order="1">
+                            <SpecificParameterAssignment id="mbt:Cust444@contract001@t001@purchase_member-1" version="any">
                               <Name>Join as member</Name>
                               <SaleDiscountRightRef version="any" ref="metrobike_online@membership"/>
+                              <validityParameters>
+                                <VehicleSharingServiceRef version="any" ref="metrobike"/>
+                              </validityParameters>
                             </SpecificParameterAssignment>
                           </specificParameterAssignments>
                         </OfferedTravelSpecification>
@@ -1674,10 +1677,9 @@
                           <TravelSpecificationSummaryView>
                             <Start>2020-10-08T11:07:00</Start>
                             <Duration>P1D</Duration>
-                            <VehicleSharingServiceRef version="any" ref="metrobike"/>
                           </TravelSpecificationSummaryView>
                           <specificParameterAssignments>
-                            <SpecificParameterAssignment id="mbt:Cust444@trans005@purchase_day_pass" version="any" order="1">
+                            <SpecificParameterAssignment id="mbt:Cust444@trans005@purchase_day_pass-1" version="any">
                               <Name>Single ride</Name>
                               <ValidableElementRef version="any" ref="metrobike@day_pass@travel"/>
                               <PreassignedFareProductRef version="any" ref="metrobike@day_pass"/>
@@ -1691,6 +1693,7 @@
                                 <DistributionChannelRef version="any" ref="mobile_application"/>
                                 <FulfilmentMethodRef version="any" ref="mobile_device"/>
                                 <OnlineServiceOperatorRef version="any" ref="floggit"/>
+                                <VehicleSharingServiceRef version="any" ref="metrobike"/>
                               </validityParameters>
                               <TimeIntervalRef version="any" ref="metrobike@1D"/>
                             </SpecificParameterAssignment>
@@ -1734,10 +1737,9 @@
                         <Duration>PT45M</Duration>
                         <OperatorRef version="any" ref="noc:MBIKE"/>
                         <UserProfileRef version="any" ref="notATot"/>
-                        <VehicleSharingServiceRef version="any" ref="metrobike"/>
                       </TravelSpecificationSummaryView>
                       <specificParameterAssignments>
-                        <SpecificParameterAssignment id="mbt:Anon001@trans069@purchase_single_session@checkout" version="any" order="1">
+                        <SpecificParameterAssignment id="mbt:Anon001@trans069@purchase_single_session@checkout-1" version="any">
                           <Name>One off cycle hire</Name>
                           <ValidableElementRef version="any" ref="metrobike@single_session@travel"/>
                           <PreassignedFareProductRef version="any" ref="metrobike@single_session"/>
@@ -1760,6 +1762,7 @@
                             <DistributionChannelRef version="any" ref="ticket_machine"/>
                             <FulfilmentMethodRef version="any" ref="collect_from_machine"/>
                             <VehicleSharingParkingAreaRef version="any" ref="bike_station_alpha_A1"/>
+                            <VehicleSharingServiceRef version="any" ref="metrobike"/>
                             <MonitoredVehicleSharingParkingBayRef version="any" ref="bike_station_alpha_A1@10"/>
                           </validityParameters>
                           <TimeIntervalRef version="any" ref="metrobike@M0+M45"/>
@@ -1792,14 +1795,14 @@
                       <SalesTransactionRef version="any" ref="mbt:Anon001@trans069@purchase_single_session@return"/>
                       <Amount>7.00</Amount>
                       <ruleStepResults>
-                        <RuleStepResult id="mbt:Anon001@trans069@purchase_single_session@return" order="1">
+                        <RuleStepResult id="mbt:Anon001@trans069@purchase_single_session@return-1">
                           <TimeIntervalPriceRef version="any" ref="metrobike@M45+M90"/>
                           <Amount>3.00</Amount>
                           <AdjustmentAmount>3.00</AdjustmentAmount>
                           <PricingRuleRef version="any" ref="cumulative_total"/>
                           <Narrative>46 minutes to 90 minutes</Narrative>
                         </RuleStepResult>
-                        <RuleStepResult id="mbt:Anon001@trans069@purchase_single_session@return" order="2">
+                        <RuleStepResult id="mbt:Anon001@trans069@purchase_single_session@return-2">
                           <TimeIntervalPriceRef version="any" ref="metrobike@M90-eachM60"/>
                           <Amount>4.00</Amount>
                           <AdjustmentAmount>8.00</AdjustmentAmount>
@@ -1817,10 +1820,9 @@
                         <Duration>PT45M</Duration>
                         <OperatorRef version="any" ref="noc:MBIKE"/>
                         <UserProfileRef version="any" ref="notATot"/>
-                        <VehicleSharingServiceRef version="any" ref="metrobike"/>
                       </TravelSpecificationSummaryView>
                       <specificParameterAssignments>
-                        <SpecificParameterAssignment id="mbt:Anon001@trans069@purchase_single_session@return" version="any" order="1">
+                        <SpecificParameterAssignment id="mbt:Anon001@trans069@purchase_single_session@return-1" version="any">
                           <Name>One off cycle hire - return</Name>
                           <ValidableElementRef version="any" ref="metrobike@single_session@travel"/>
                           <PreassignedFareProductRef version="any" ref="metrobike@single_session"/>
@@ -1838,6 +1840,7 @@
                             <VehicleRef version="any" ref="C01"/>
                             <DistributionChannelRef version="any" ref="online"/>
                             <MonitoredVehicleSharingParkingBayRef version="any" ref="bike_station_beta_B1@04"/>
+                            <VehicleSharingServiceRef version="any" ref="metrobike"/>
                           </validityParameters>
                           <TimeIntervalRef version="any" ref="metrobike@M90-eachM60"/>
                         </SpecificParameterAssignment>
@@ -1861,7 +1864,7 @@
               <CustomerRef version="any" ref="mbt:Cust444"/>
               <CustomerAccountRef version="any" ref="mbt:Cust444@AC7651"/>
               <customerPurchasePackageElements>
-                <CustomerPurchasePackageElement id="mbt:Good@Cust444@001" created="2020-02-28T13:00:00" version="any" order="1">
+                <CustomerPurchasePackageElement id="mbt:Good@Cust444@001-1" created="2020-02-28T13:00:00" version="any">
                   <SalesOfferPackageElementRef version="any" ref="metrobike_online@membership-SOP@mobile_app"/>
                 </CustomerPurchasePackageElement>
               </customerPurchasePackageElements>
@@ -1878,7 +1881,7 @@
               <CustomerRef version="any" ref="mbt:Cust444"/>
               <CustomerAccountRef version="any" ref="mbt:Cust444@AC7651"/>
               <customerPurchasePackageElements>
-                <CustomerPurchasePackageElement id="mbt:Good@Cust444@005" created="2020-10-08T11:07:00" version="any" order="1">
+                <CustomerPurchasePackageElement id="mbt:Good@Cust444@005-1" created="2020-10-08T11:07:00" version="any">
                   <SalesOfferPackageElementRef version="any" ref="metrobike@day_pass-SOP@mobileApp"/>
                   <elementAccesses>
                     <CustomerPurchasePackageElementAccess id="mbt:Good@Cust444@005@02" created="2020-10-08T11:07:00" version="any">
@@ -1892,7 +1895,7 @@
                     </CustomerPurchasePackageElementAccess>
                   </elementAccesses>
                   <validityParameterAssignments>
-                    <CustomerPurchaseParameterAssignment id="mbt:Good@Cust444@005" version="any" order="1">
+                    <CustomerPurchaseParameterAssignment id="mbt:Good@Cust444@005-1" version="any">
                       <validityParameters>
                         <VehicleSharingRef version="any" ref="cycle_share"/>
                         <OperatorRef version="any" ref="noc:MBIKE"/>
@@ -1921,7 +1924,7 @@
                   <TypeOfTravelDocumentRef version="any" ref="mobile_application_data"/>
                   <CustomerPurchasePackageRef version="any" ref="mbt:Good@Cust444@005"/>
                   <AccessCode>9876</AccessCode>
-                  <VehicleAccessCredentialsAssignmentRef version="any" ref="mbt:Cust444@trans005@purchase_day_pase"/>
+                  <VehicleAccessCredentialsAssignmentRef version="any" ref="mbt:Cust444@trans005@purchase_day_pass"/>
                 </ServiceAccessCode>
               </travelDocuments>
               <MobileDeviceRef ref="mbt:317867122222" versionRef="external"/>
@@ -1935,13 +1938,13 @@
               <Name>Single session cycle use</Name>
               <CustomerRef ref="mbt:Anon001" versionRef="EXTERNAL"/>
               <customerPurchasePackageElements>
-                <CustomerPurchasePackageElement id="mbt:Anon001@027" created="2020-12-08T12:01:00" version="any" order="1">
+                <CustomerPurchasePackageElement id="mbt:Anon001@027-1" created="2020-12-08T12:01:00" version="any">
                   <SalesOfferPackageElementRef version="any" ref="metrobike@day_pass-SOP@mobileApp"/>
                   <elementAccesses>
                     <CustomerPurchasePackageElementAccess id="mbt:Anon001@027@001" created="2020-12-08T12:01:00" version="any">
                       <MarkedAs>activated</MarkedAs>
                       <validityParameterAssignments>
-                        <CustomerPurchaseParameterAssignment id="mbt:Anon001@027@001" created="2020-12-08T12:01:00" version="any" order="1">
+                        <CustomerPurchaseParameterAssignment id="mbt:Anon001@027@001" created="2020-12-08T12:01:00" version="any">
                           <Name>Checkout from station alpha_a1_001</Name>
                           <validityParameters>
                             <MonitoredVehicleSharingParkingBayRef version="any" ref="bike_station_alpha_A1@01"/>
@@ -1952,7 +1955,7 @@
                     <CustomerPurchasePackageElementAccess id="mbt:Anon001@027@002" created="2020-12-08T14:47:00" version="any">
                       <MarkedAs>used</MarkedAs>
                       <validityParameterAssignments>
-                        <CustomerPurchaseParameterAssignment id="mbt:Anon001@027@002" created="2020-12-08T14:47:00" version="any" order="1">
+                        <CustomerPurchaseParameterAssignment id="mbt:Anon001@027@002" created="2020-12-08T14:47:00" version="any">
                           <Name>Check back in to station beta_b1_004</Name>
                           <validityParameters>
                             <MonitoredVehicleSharingParkingBayRef version="any" ref="bike_station_beta_B1@04"/>
@@ -1962,7 +1965,7 @@
                     </CustomerPurchasePackageElementAccess>
                   </elementAccesses>
                   <validityParameterAssignments>
-                    <CustomerPurchaseParameterAssignment id="mbt:Anon001@027" version="any" order="1">
+                    <CustomerPurchaseParameterAssignment id="mbt:Anon001@027-1" version="any">
                       <validityParameters>
                         <VehicleSharingRef version="any" ref="cycle_share"/>
                         <OperatorRef version="any" ref="noc:MBIKE"/>

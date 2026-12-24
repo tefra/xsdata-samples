@@ -263,7 +263,7 @@ class CellPriceStructure:
             ),
         },
     )
-    discounting_rule_ref_or_pricing_rule_ref_or_pricing_rule: (
+    discounting_rule_ref_or_pricing_rule_ref_or_pricing_rule_dummy: (
         LimitingRuleRef
         | DiscountingRuleRef
         | PricingRuleRef

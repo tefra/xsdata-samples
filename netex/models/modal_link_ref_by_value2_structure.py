@@ -4,6 +4,7 @@ from dataclasses import dataclass, field
 
 from xsdata.models.datatype import XmlDateTime
 
+from .name_of_class import NameOfClass
 from .point_ref_structure import PointRefStructure
 from .type_of_link_ref import TypeOfLinkRef
 from .vehicle_mode import VehicleMode
@@ -43,7 +44,7 @@ class ModalLinkRefByValue2Structure:
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    name_of_class: str | None = field(
+    name_of_class: NameOfClass | None = field(
         default=None,
         metadata={
             "name": "nameOfClass",

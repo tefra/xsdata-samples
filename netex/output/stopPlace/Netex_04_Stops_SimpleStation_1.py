@@ -11,11 +11,12 @@ from netex.models.accessibility_assessment import AccessibilityAssessment
 from netex.models.accessibility_limitation import AccessibilityLimitation
 from netex.models.accessibility_limitations_rel_structure import AccessibilityLimitationsRelStructure
 from netex.models.all_modes_enumeration import AllModesEnumeration
-from netex.models.all_vehicle_modes_of_transport_enumeration import AllVehicleModesOfTransportEnumeration
+from netex.models.all_public_transport_modes_enumeration import AllPublicTransportModesEnumeration
 from netex.models.alternative_name import AlternativeName
 from netex.models.alternative_names_rel_structure import AlternativeNamesRelStructure
 from netex.models.audible_signals_available import AudibleSignalsAvailable
 from netex.models.availability_condition_ref import AvailabilityConditionRef
+from netex.models.border_type_enumeration import BorderTypeEnumeration
 from netex.models.check_constraint import CheckConstraint
 from netex.models.check_constraint_delay import CheckConstraintDelay
 from netex.models.check_constraint_delays_rel_structure import CheckConstraintDelaysRelStructure
@@ -59,6 +60,8 @@ from netex.models.equipment_positions_rel_structure import EquipmentPositionsRel
 from netex.models.equipment_ref import EquipmentRef
 from netex.models.equipments_rel_structure import EquipmentsRelStructure
 from netex.models.escalator_free_access import EscalatorFreeAccess
+from netex.models.flooring_status_enumeration import FlooringStatusEnumeration
+from netex.models.flooring_type_enumeration import FlooringTypeEnumeration
 from netex.models.gated_enumeration import GatedEnumeration
 from netex.models.general_sign import GeneralSign
 from netex.models.general_version_frame_structure import CompositeFrame
@@ -87,10 +90,10 @@ from netex.models.operator_ref_structure import OperatorRefStructure
 from netex.models.organisation_type_enumeration import OrganisationTypeEnumeration
 from netex.models.organisations_in_frame_rel_structure import OrganisationsInFrameRelStructure
 from netex.models.participant_ref import ParticipantRef
+from netex.models.passage_type_enumeration import PassageTypeEnumeration
 from netex.models.passenger_stop_assignment import PassengerStopAssignment
 from netex.models.path_direction_enumeration import PathDirectionEnumeration
 from netex.models.path_heading_enumeration import PathHeadingEnumeration
-from netex.models.path_link_end_structure import PathLinkEndStructure
 from netex.models.path_link_in_sequence import PathLinkInSequence
 from netex.models.path_link_ref import PathLinkRef
 from netex.models.path_links_in_sequence_rel_structure import PathLinksInSequenceRelStructure
@@ -99,9 +102,9 @@ from netex.models.place_equipments_rel_structure import PlaceEquipmentsRelStruct
 from netex.models.place_sign import PlaceSign
 from netex.models.point_ref_structure import PointRefStructure
 from netex.models.pos import Pos
-from netex.models.private_code_structure import PrivateCodeStructure
 from netex.models.properties_of_day_rel_structure import PropertiesOfDayRelStructure
 from netex.models.property_of_day import PropertyOfDay
+from netex.models.public_code_structure import PublicCodeStructure
 from netex.models.publication_delivery import PublicationDelivery
 from netex.models.publication_request_structure import PublicationRequestStructure
 from netex.models.quay import Quay
@@ -128,6 +131,7 @@ from netex.models.simple_point_version_structure import SimplePointVersionStruct
 from netex.models.site_entrances_rel_structure import SiteEntrancesRelStructure
 from netex.models.site_frame import SiteFrame
 from netex.models.site_path_link import SitePathLink
+from netex.models.site_path_link_end_structure import SitePathLinkEndStructure
 from netex.models.site_path_links_rel_structure import SitePathLinksRelStructure
 from netex.models.step_free_access import StepFreeAccess
 from netex.models.stop_assignments_in_frame_rel_structure import StopAssignmentsInFrameRelStructure
@@ -137,9 +141,12 @@ from netex.models.stop_place_entrance_ref_structure import StopPlaceEntranceRefS
 from netex.models.stop_place_ref import StopPlaceRef
 from netex.models.stop_places_in_frame_rel_structure import StopPlacesInFrameRelStructure
 from netex.models.stop_type_enumeration import StopTypeEnumeration
+from netex.models.tactile_guiding_strip_status_enumeration import TactileGuidingStripStatusEnumeration
+from netex.models.tactile_warning_strip_enumeration import TactileWarningStripEnumeration
 from netex.models.ticketing_equipment import TicketingEquipment
 from netex.models.ticketing_service_facility_enumeration import TicketingServiceFacilityEnumeration
 from netex.models.ticketing_service_facility_list import TicketingServiceFacilityList
+from netex.models.tilt_type_enumeration import TiltTypeEnumeration
 from netex.models.topographic_place import TopographicPlace
 from netex.models.topographic_place_descriptor_versioned_child_structure import TopographicPlaceDescriptorVersionedChildStructure
 from netex.models.topographic_place_ref import TopographicPlaceRef
@@ -151,11 +158,11 @@ from netex.models.topographic_places_in_frame_rel_structure import TopographicPl
 from netex.models.transfer_duration_structure import TransferDurationStructure
 from netex.models.transfers_in_frame_rel_structure import TransfersInFrameRelStructure
 from netex.models.transition_enumeration import TransitionEnumeration
-from netex.models.vehicle_mode_enumeration import VehicleModeEnumeration
 from netex.models.version_frame_defaults_structure import VersionFrameDefaultsStructure
 from netex.models.visual_signs_available import VisualSignsAvailable
 from netex.models.wheelchair_access import WheelchairAccess
 from netex.models.zone_ref_structure import ZoneRefStructure
+from xsdata.formats.dataclass.models.generics import DerivedElement
 from xsdata.models.datatype import XmlDate
 from xsdata.models.datatype import XmlDateTime
 from xsdata.models.datatype import XmlDuration
@@ -194,7 +201,9 @@ obj = PublicationDelivery(
     ),
     publication_refresh_interval=XmlDuration("P3M"),
     description=MultilingualString(
-        value='Simple Stop pair On street example'
+        content=[
+            'Simple Stop pair On street example',
+        ]
     ),
     data_objects=DataObjectsRelStructure(
         choice=[
@@ -219,13 +228,21 @@ obj = PublicationDelivery(
                             id='zbt',
                             xmlns='zbt',
                             xmlns_url='http://www.zillerthalerbahn.at/',
-                            description='ZillerthalerBahn namesapce'
+                            description=MultilingualString(
+                                content=[
+                                    'ZillerthalerBahn namesapce',
+                                ]
+                            )
                         ),
                         Codespace(
                             id='topat',
                             xmlns='topat',
                             xmlns_url='http://www.osos.at',
-                            description='Austrian locality data'
+                            description=MultilingualString(
+                                content=[
+                                    'Austrian locality data',
+                                ]
+                            )
                         ),
                     ]
                 ),
@@ -254,7 +271,7 @@ obj = PublicationDelivery(
                                 to_date=XmlDate(2011, 12, 17)
                             ),
                             day_types=DayTypesInFrameRelStructure(
-                                day_type=[
+                                day_type_dummy=[
                                     DayType(
                                         id='zbt:DT001Open_MF',
                                         version='any',
@@ -417,7 +434,7 @@ obj = PublicationDelivery(
                                         id='zbt:AC_02_CC_Opening',
                                         version='01',
                                         day_types=DayTypesRelStructure(
-                                            day_type_ref_or_day_type=[
+                                            day_type_ref_or_day_type_dummy=[
                                                 DayTypeRef(
                                                     value='',
                                                     version='any',
@@ -435,7 +452,7 @@ obj = PublicationDelivery(
                                         id='zbt:AC_01_Main_Opening',
                                         version='01',
                                         day_types=DayTypesRelStructure(
-                                            day_type_ref_or_day_type=[
+                                            day_type_ref_or_day_type_dummy=[
                                                 DayTypeRef(
                                                     value='',
                                                     version='any',
@@ -462,25 +479,35 @@ obj = PublicationDelivery(
                                         id='topat:E0034695',
                                         version='01',
                                         name=MultilingualString(
-                                            value='Reid Im Zillerthal'
+                                            content=[
+                                                'Reid Im Zillerthal',
+                                            ]
                                         ),
                                         description=MultilingualString(
-                                            value='Reid'
+                                            content=[
+                                                'Reid',
+                                            ]
                                         ),
                                         descriptor=TopographicPlaceDescriptorVersionedChildStructure(
                                             id='topat:E0034695',
                                             version='01',
                                             name=MultilingualString(
-                                                value='Reid im Zillerthal',
-                                                lang='de'
+                                                lang='de',
+                                                content=[
+                                                    'Reid im Zillerthal',
+                                                ]
                                             ),
                                             short_name=MultilingualString(
-                                                value='Reid',
-                                                lang='de'
+                                                lang='de',
+                                                content=[
+                                                    'Reid',
+                                                ]
                                             ),
                                             qualify=TopographicPlaceDescriptorVersionedChildStructure.Qualify(
                                                 qualifier_name=MultilingualString(
-                                                    value='Tyrol'
+                                                    content=[
+                                                        'Tyrol',
+                                                    ]
                                                 ),
                                                 topographic_place_ref=TopographicPlaceRef(
                                                     value='',
@@ -505,14 +532,18 @@ obj = PublicationDelivery(
                                         id='topat:E0034',
                                         version='01',
                                         name=MultilingualString(
-                                            value='Tyrol'
+                                            content=[
+                                                'Tyrol',
+                                            ]
                                         ),
                                         descriptor=TopographicPlaceDescriptorVersionedChildStructure(
                                             id='topat:E0034',
                                             version='01',
                                             name=MultilingualString(
-                                                value='Tyrol',
-                                                lang='de'
+                                                lang='de',
+                                                content=[
+                                                    'Tyrol',
+                                                ]
                                             )
                                         ),
                                         topographic_place_type=TopographicPlaceTypeEnumeration.PROVINCE,
@@ -532,10 +563,14 @@ obj = PublicationDelivery(
                                         modification=ModificationEnumeration.REVISE,
                                         version='01',
                                         name=MultilingualString(
-                                            value='Bahnhof Ried'
+                                            content=[
+                                                'Bahnhof Ried',
+                                            ]
                                         ),
                                         short_name=MultilingualString(
-                                            value='Ried'
+                                            content=[
+                                                'Ried',
+                                            ]
                                         ),
                                         centroid=SimplePointVersionStructure(
                                             location=LocationStructure2(
@@ -553,7 +588,9 @@ obj = PublicationDelivery(
                                             created=XmlDateTime(2010, 5, 17, 9, 30, 47, 0, 0),
                                             version='01',
                                             road_name=MultilingualString(
-                                                value='Kleiried'
+                                                content=[
+                                                    'Kleiried',
+                                                ]
                                             )
                                         ),
                                         accessibility_assessment=AccessibilityAssessment(
@@ -562,6 +599,8 @@ obj = PublicationDelivery(
                                             mobility_impaired_access=LimitationStatusEnumeration.TRUE,
                                             limitations=AccessibilityLimitationsRelStructure(
                                                 accessibility_limitation=AccessibilityLimitation(
+                                                    id='ztb:bh0023',
+                                                    version='any',
                                                     wheelchair_access=WheelchairAccess(
                                                         value=LimitationStatusEnumeration.TRUE
                                                     ),
@@ -594,15 +633,21 @@ obj = PublicationDelivery(
                                                     version='01',
                                                     type_of_name='label',
                                                     name=MultilingualString(
-                                                        value='Ried im Zillertal'
+                                                        content=[
+                                                            'Ried im Zillertal',
+                                                        ]
                                                     ),
                                                     short_name=MultilingualString(
-                                                        value='Ried',
-                                                        lang='de'
+                                                        lang='de',
+                                                        content=[
+                                                            'Ried',
+                                                        ]
                                                     ),
                                                     qualifier_name=MultilingualString(
-                                                        value='Tyrol',
-                                                        lang='de'
+                                                        lang='de',
+                                                        content=[
+                                                            'Tyrol',
+                                                        ]
                                                     )
                                                 ),
                                                 AlternativeName(
@@ -613,12 +658,16 @@ obj = PublicationDelivery(
                                                     name_type=NameTypeEnumeration.TRANSLATION,
                                                     type_of_name='label',
                                                     name=MultilingualString(
-                                                        value='Rail Station Ried im Zillertal',
-                                                        lang='en'
+                                                        lang='en',
+                                                        content=[
+                                                            'Rail Station Ried im Zillertal',
+                                                        ]
                                                     ),
                                                     qualifier_name=MultilingualString(
-                                                        value='Tyrol',
-                                                        lang='en'
+                                                        lang='en',
+                                                        content=[
+                                                            'Tyrol',
+                                                        ]
                                                     )
                                                 ),
                                             ]
@@ -643,14 +692,19 @@ obj = PublicationDelivery(
                                                     created=XmlDateTime(2010, 4, 17, 9, 30, 47, 0, 0),
                                                     version='01',
                                                     name=MultilingualString(
-                                                        value='Erde '
+                                                        content=[
+                                                            'Erde ',
+                                                        ]
                                                     ),
-                                                    public_code='E'
+                                                    public_code=PublicCodeStructure(
+                                                        value='E'
+                                                    ),
+                                                    relative_level_order=0
                                                 ),
                                             ]
                                         ),
                                         entrances=SiteEntrancesRelStructure(
-                                            entrance_ref_or_parking_entrance_ref_or_entrance=[
+                                            parking_entrance_ref_or_entrance_ref_or_entrance=[
                                                 StopPlaceEntrance(
                                                     id='ztb:bh0023@A1-E1',
                                                     validity_conditions_or_valid_between=[
@@ -667,11 +721,15 @@ obj = PublicationDelivery(
                                                     created=XmlDateTime(2010, 5, 17, 9, 30, 47, 0, 0),
                                                     version='01',
                                                     name=MultilingualString(
-                                                        value='Main Entrance from street'
+                                                        content=[
+                                                            'Main Entrance from street',
+                                                        ]
                                                     ),
                                                     description=MultilingualString(
-                                                        value='External Entrance to  Ticket Hall from forecourt',
-                                                        lang='en'
+                                                        lang='en',
+                                                        content=[
+                                                            'External Entrance to  Ticket Hall from forecourt',
+                                                        ]
                                                     ),
                                                     parent_zone_ref=ZoneRefStructure(
                                                         value='',
@@ -703,8 +761,10 @@ obj = PublicationDelivery(
                                                         ]
                                                     ),
                                                     label=MultilingualString(
-                                                        value='Eingang',
-                                                        lang='de'
+                                                        lang='de',
+                                                        content=[
+                                                            'Eingang',
+                                                        ]
                                                     ),
                                                     entrance_type=EntranceEnumeration.OPEN_DOOR,
                                                     is_external=True,
@@ -729,11 +789,15 @@ obj = PublicationDelivery(
                                                     created=XmlDateTime(2010, 5, 17, 9, 30, 47, 0, 0),
                                                     version='01',
                                                     name=MultilingualString(
-                                                        value='Entrance to platform 1 from Ticket hall '
+                                                        content=[
+                                                            'Entrance to platform 1 from Ticket hall ',
+                                                        ]
                                                     ),
                                                     description=MultilingualString(
-                                                        value=' Entrance to  Ticket Hall from platform 1',
-                                                        lang='en'
+                                                        lang='en',
+                                                        content=[
+                                                            ' Entrance to  Ticket Hall from platform 1',
+                                                        ]
                                                     ),
                                                     parent_zone_ref=ZoneRefStructure(
                                                         value='',
@@ -757,8 +821,10 @@ obj = PublicationDelivery(
                                                         ]
                                                     ),
                                                     label=MultilingualString(
-                                                        value='Ausgang',
-                                                        lang='de'
+                                                        lang='de',
+                                                        content=[
+                                                            'Ausgang',
+                                                        ]
                                                     ),
                                                     entrance_type=EntranceEnumeration.OPEN_DOOR,
                                                     is_external=True,
@@ -772,11 +838,15 @@ obj = PublicationDelivery(
                                                     created=XmlDateTime(2010, 5, 17, 9, 30, 47, 0, 0),
                                                     version='01',
                                                     name=MultilingualString(
-                                                        value='Entrance to track  crossing from platorm  l '
+                                                        content=[
+                                                            'Entrance to track  crossing from platorm  l ',
+                                                        ]
                                                     ),
                                                     description=MultilingualString(
-                                                        value='platform 1 Entrance to crossing over tracks to platform 2',
-                                                        lang='en'
+                                                        lang='en',
+                                                        content=[
+                                                            'platform 1 Entrance to crossing over tracks to platform 2',
+                                                        ]
                                                     ),
                                                     parent_zone_ref=ZoneRefStructure(
                                                         value='',
@@ -817,11 +887,15 @@ obj = PublicationDelivery(
                                                     created=XmlDateTime(2010, 5, 17, 9, 30, 47, 0, 0),
                                                     version='01',
                                                     name=MultilingualString(
-                                                        value='platform 2 Entrance to track  crossing from platorm  l '
+                                                        content=[
+                                                            'platform 2 Entrance to track  crossing from platorm  l ',
+                                                        ]
                                                     ),
                                                     description=MultilingualString(
-                                                        value=' Entrance to crossing over tracks from platform2',
-                                                        lang='en'
+                                                        lang='en',
+                                                        content=[
+                                                            ' Entrance to crossing over tracks from platform2',
+                                                        ]
                                                     ),
                                                     parent_zone_ref=ZoneRefStructure(
                                                         value='',
@@ -852,8 +926,10 @@ obj = PublicationDelivery(
                                                 ),
                                             ]
                                         ),
-                                        public_code='1564',
-                                        transport_mode=AllVehicleModesOfTransportEnumeration.RAIL,
+                                        public_code=PublicCodeStructure(
+                                            value='1564'
+                                        ),
+                                        transport_mode=AllPublicTransportModesEnumeration.RAIL,
                                         stop_place_type=StopTypeEnumeration.RAIL_STATION,
                                         served_places=TopographicPlaceRefsRelStructure(
                                             topographic_place_ref=[
@@ -871,10 +947,14 @@ obj = PublicationDelivery(
                                                     created=XmlDateTime(2010, 4, 17, 9, 30, 47, 0, 0),
                                                     version='01',
                                                     name=MultilingualString(
-                                                        value='Bahnsteig 1'
+                                                        content=[
+                                                            'Bahnsteig 1',
+                                                        ]
                                                     ),
                                                     description=MultilingualString(
-                                                        value='Bahnsteig 1  adjacent to ticket hall'
+                                                        content=[
+                                                            'Bahnsteig 1  adjacent to ticket hall',
+                                                        ]
                                                     ),
                                                     centroid=SimplePointVersionStructure(
                                                         location=LocationStructure2(
@@ -910,7 +990,9 @@ obj = PublicationDelivery(
                                                                                 ref='ztb:bh0023@Rail@Q1@Sign_01'
                                                                             ),
                                                                             description=MultilingualString(
-                                                                                value='Station name Sign on Platform 1,   10 metres from platform entrance'
+                                                                                content=[
+                                                                                    'Station name Sign on Platform 1,   10 metres from platform entrance',
+                                                                                ]
                                                                             ),
                                                                             reference_point_ref=PointRefStructure(
                                                                                 value='',
@@ -928,12 +1010,14 @@ obj = PublicationDelivery(
                                                                                 ref='ztb:bh0023@Rail@Q1@Sign_02'
                                                                             ),
                                                                             description=MultilingualString(
-                                                                                value='ExitSigtn  on Platform 1,  5 metres from platform entrance'
+                                                                                content=[
+                                                                                    'ExitSigtn  on Platform 1,  5 metres from platform entrance',
+                                                                                ]
                                                                             ),
                                                                             reference_point_ref=PointRefStructure(
                                                                                 value='',
                                                                                 version='any',
-                                                                                ref='tbd:bh0023@A1-E2@Sign_011'
+                                                                                ref='tbd:bh0023@A1-E2@Sign_01'
                                                                             ),
                                                                             xoffset=Decimal(5),
                                                                             yoffset=Decimal(0)
@@ -949,7 +1033,9 @@ obj = PublicationDelivery(
                                                                             width=Decimal(2),
                                                                             height_from_floor=Decimal('1.5'),
                                                                             place_name=MultilingualString(
-                                                                                value='Reid'
+                                                                                content=[
+                                                                                    'Reid',
+                                                                                ]
                                                                             )
                                                                         ),
                                                                         GeneralSign(
@@ -959,7 +1045,9 @@ obj = PublicationDelivery(
                                                                             width=Decimal(2),
                                                                             height_from_floor=Decimal('1.5'),
                                                                             content=MultilingualString(
-                                                                                value='Ausgang'
+                                                                                content=[
+                                                                                    'Ausgang',
+                                                                                ]
                                                                             )
                                                                         ),
                                                                     ]
@@ -968,7 +1056,9 @@ obj = PublicationDelivery(
                                                         ]
                                                     ),
                                                     label=MultilingualString(
-                                                        value='1'
+                                                        content=[
+                                                            '1',
+                                                        ]
                                                     ),
                                                     quay_type=QuayTypeEnumeration.RAIL_PLATFORM
                                                 ),
@@ -977,10 +1067,14 @@ obj = PublicationDelivery(
                                                     created=XmlDateTime(2010, 4, 17, 9, 30, 47, 0, 0),
                                                     version='01',
                                                     name=MultilingualString(
-                                                        value='Platform 2'
+                                                        content=[
+                                                            'Platform 2',
+                                                        ]
                                                     ),
                                                     description=MultilingualString(
-                                                        value='Platform 2, reached by crossing tracks from platform 1'
+                                                        content=[
+                                                            'Platform 2, reached by crossing tracks from platform 1',
+                                                        ]
                                                     ),
                                                     centroid=SimplePointVersionStructure(
                                                         location=LocationStructure2(
@@ -1016,7 +1110,9 @@ obj = PublicationDelivery(
                                                                                 ref='ztb:bh0023@Rail@Q2@Sign1'
                                                                             ),
                                                                             description=MultilingualString(
-                                                                                value='Station name Sign on Platform 1  "10 metres from platform entrance'
+                                                                                content=[
+                                                                                    'Station name Sign on Platform 1  "10 metres from platform entrance',
+                                                                                ]
                                                                             ),
                                                                             reference_point_ref=PointRefStructure(
                                                                                 value='',
@@ -1037,7 +1133,9 @@ obj = PublicationDelivery(
                                                                             width=Decimal(2),
                                                                             height_from_floor=Decimal('1.5'),
                                                                             place_name=MultilingualString(
-                                                                                value='Reid'
+                                                                                content=[
+                                                                                    'Reid',
+                                                                                ]
                                                                             )
                                                                         ),
                                                                     ]
@@ -1046,7 +1144,9 @@ obj = PublicationDelivery(
                                                         ]
                                                     ),
                                                     label=MultilingualString(
-                                                        value='2'
+                                                        content=[
+                                                            '2',
+                                                        ]
                                                     ),
                                                     quay_type=QuayTypeEnumeration.RAIL_PLATFORM
                                                 ),
@@ -1059,10 +1159,14 @@ obj = PublicationDelivery(
                                                     created=XmlDateTime(2010, 5, 17, 9, 30, 47, 0, 0),
                                                     version='01',
                                                     name=MultilingualString(
-                                                        value='Ticket Hall'
+                                                        content=[
+                                                            'Ticket Hall',
+                                                        ]
                                                     ),
                                                     description=MultilingualString(
-                                                        value='Main Ticket hall with with Entrance from forecourt'
+                                                        content=[
+                                                            'Main Ticket hall with with Entrance from forecourt',
+                                                        ]
                                                     ),
                                                     accessibility_assessment=AccessibilityAssessment(
                                                         id='ztb:bh0023@A1',
@@ -1071,6 +1175,7 @@ obj = PublicationDelivery(
                                                         mobility_impaired_access=LimitationStatusEnumeration.TRUE,
                                                         limitations=AccessibilityLimitationsRelStructure(
                                                             accessibility_limitation=AccessibilityLimitation(
+                                                                id='ztb:bh0023@A1',
                                                                 created=XmlDateTime(2010, 5, 17, 9, 30, 47, 0, 0),
                                                                 version='01',
                                                                 wheelchair_access=WheelchairAccess(
@@ -1111,7 +1216,7 @@ obj = PublicationDelivery(
                                                                             id='ztb:bh0023@A1@EqP01_01',
                                                                             version='any',
                                                                             vehicle_modes=[
-                                                                                AllModesEnumeration.RAIL,
+                                                                                AllPublicTransportModesEnumeration.RAIL,
                                                                             ],
                                                                             ticket_machines=True,
                                                                             ticketing_service_facility_list=TicketingServiceFacilityList(
@@ -1132,7 +1237,7 @@ obj = PublicationDelivery(
                                                         ]
                                                     ),
                                                     entrances=SiteEntrancesRelStructure(
-                                                        entrance_ref_or_parking_entrance_ref_or_entrance=[
+                                                        parking_entrance_ref_or_entrance_ref_or_entrance=[
                                                             EntranceRef(
                                                                 value='',
                                                                 version='01',
@@ -1152,10 +1257,14 @@ obj = PublicationDelivery(
                                                     created=XmlDateTime(2010, 5, 17, 9, 30, 47, 0, 0),
                                                     version='01',
                                                     name=MultilingualString(
-                                                        value='Area in front  outside of station  '
+                                                        content=[
+                                                            'Area in front  outside of station  ',
+                                                        ]
                                                     ),
                                                     description=MultilingualString(
-                                                        value='Areas in front of station'
+                                                        content=[
+                                                            'Areas in front of station',
+                                                        ]
                                                     ),
                                                     accessibility_assessment=AccessibilityAssessment(
                                                         id='ztb:bh0023@A2',
@@ -1164,6 +1273,7 @@ obj = PublicationDelivery(
                                                         mobility_impaired_access=LimitationStatusEnumeration.TRUE,
                                                         limitations=AccessibilityLimitationsRelStructure(
                                                             accessibility_limitation=AccessibilityLimitation(
+                                                                id='ztb:bh0023@A2',
                                                                 created=XmlDateTime(2010, 5, 17, 9, 30, 47, 0, 0),
                                                                 version='01',
                                                                 wheelchair_access=WheelchairAccess(
@@ -1196,10 +1306,14 @@ obj = PublicationDelivery(
                                                     created=XmlDateTime(2010, 5, 17, 9, 30, 47, 0, 0),
                                                     version='01',
                                                     name=MultilingualString(
-                                                        value='Barrow Crossing   over tracks'
+                                                        content=[
+                                                            'Barrow Crossing   over tracks',
+                                                        ]
                                                     ),
                                                     description=MultilingualString(
-                                                        value='Crossing over tracks'
+                                                        content=[
+                                                            'Crossing over tracks',
+                                                        ]
                                                     ),
                                                     accessibility_assessment=AccessibilityAssessment(
                                                         id='ztb:bh0023@AX3',
@@ -1208,6 +1322,7 @@ obj = PublicationDelivery(
                                                         mobility_impaired_access=LimitationStatusEnumeration.TRUE,
                                                         limitations=AccessibilityLimitationsRelStructure(
                                                             accessibility_limitation=AccessibilityLimitation(
+                                                                id='ztb:bh0023@AX3',
                                                                 created=XmlDateTime(2010, 5, 17, 9, 30, 47, 0, 0),
                                                                 version='01',
                                                                 wheelchair_access=WheelchairAccess(
@@ -1244,14 +1359,16 @@ obj = PublicationDelivery(
                                                                 id='ztb:bh0023@AX3',
                                                                 version='any',
                                                                 name=MultilingualString(
-                                                                    value='Barrow crossing'
+                                                                    content=[
+                                                                        'Barrow crossing',
+                                                                    ]
                                                                 ),
                                                                 crossing_type=CrossingTypeEnumeration.BARROW_CROSSING
                                                             ),
                                                         ]
                                                     ),
                                                     entrances=SiteEntrancesRelStructure(
-                                                        entrance_ref_or_parking_entrance_ref_or_entrance=[
+                                                        parking_entrance_ref_or_entrance_ref_or_entrance=[
                                                             EntranceRef(
                                                                 value='',
                                                                 version='01',
@@ -1269,17 +1386,19 @@ obj = PublicationDelivery(
                                             ]
                                         ),
                                         path_links=SitePathLinksRelStructure(
-                                            path_link_ref_or_site_path_link=[
+                                            site_path_link_ref_or_site_path_link=[
                                                 SitePathLink(
                                                     id='ztb:bh0023@lnk_A1-E1+Bus-Q1',
                                                     created=XmlDateTime(2010, 5, 17, 9, 30, 47, 0, 0),
                                                     version='any',
                                                     name=MultilingualString(
-                                                        value='Main entrance to bus stop to'
+                                                        content=[
+                                                            'Main entrance to bus stop to',
+                                                        ]
                                                     ),
                                                     distance=Decimal(10),
-                                                    from_value=PathLinkEndStructure(
-                                                        place_ref=AccessSpaceRefStructure(
+                                                    from_value=SitePathLinkEndStructure(
+                                                        choice=AccessSpaceRefStructure(
                                                             value='',
                                                             version='01',
                                                             ref='ztb:bh0023@A1'
@@ -1289,14 +1408,16 @@ obj = PublicationDelivery(
                                                             version='01',
                                                             ref='ztb:bh0023@Lvl_0'
                                                         ),
-                                                        entrance_ref=EntranceRefStructure(
-                                                            value='',
-                                                            version='01',
-                                                            ref='ztb:bh0023@A1-E1'
-                                                        )
+                                                        entrance_ref=[
+                                                            EntranceRefStructure(
+                                                                value='',
+                                                                version='01',
+                                                                ref='ztb:bh0023@A1-E1'
+                                                            ),
+                                                        ]
                                                     ),
-                                                    to=PathLinkEndStructure(
-                                                        place_ref=QuayRefStructure(
+                                                    to=SitePathLinkEndStructure(
+                                                        choice=QuayRefStructure(
                                                             value='',
                                                             version='01',
                                                             ref='ztb:bh0024_Rail@Q1'
@@ -1336,6 +1457,18 @@ obj = PublicationDelivery(
                                                     number_of_steps=0,
                                                     allowed_use=PathDirectionEnumeration.TWO_WAY,
                                                     transition=TransitionEnumeration.LEVEL,
+                                                    tilt_angle=5,
+                                                    tilt_type=TiltTypeEnumeration.MEDIUM_LEFT_TILT,
+                                                    access_feature_type=AccessFeatureEnumeration.BARRIER,
+                                                    passage_type=PassageTypeEnumeration.CORRIDOR,
+                                                    flooring_type=FlooringTypeEnumeration.CONCRETE,
+                                                    flooring_status=FlooringStatusEnumeration.GOOD,
+                                                    right_side_border=BorderTypeEnumeration.BARRIER,
+                                                    left_side_border=BorderTypeEnumeration.EARTH,
+                                                    tactile_warning_strip=TactileWarningStripEnumeration.TACTILE_STRIP_AT_END,
+                                                    tactile_warning_strip_contrast=True,
+                                                    tactile_guiding_strip=True,
+                                                    tactile_guiding_strip_status=TactileGuidingStripStatusEnumeration.GOOD_AND_CONTRASTED,
                                                     maximum_flow_per_minute=200,
                                                     transfer_duration=TransferDurationStructure(
                                                         default_duration=XmlDuration("PT1M"),
@@ -1354,11 +1487,13 @@ obj = PublicationDelivery(
                                                     created=XmlDateTime(2010, 5, 17, 9, 30, 47, 0, 0),
                                                     version='any',
                                                     name=MultilingualString(
-                                                        value='Tthrough hall to platform1 '
+                                                        content=[
+                                                            'Tthrough hall to platform1 ',
+                                                        ]
                                                     ),
                                                     distance=Decimal(5),
-                                                    from_value=PathLinkEndStructure(
-                                                        place_ref=AccessSpaceRefStructure(
+                                                    from_value=SitePathLinkEndStructure(
+                                                        choice=AccessSpaceRefStructure(
                                                             value='',
                                                             version='01',
                                                             ref='ztb:bh0023@A1'
@@ -1368,14 +1503,16 @@ obj = PublicationDelivery(
                                                             version='01',
                                                             ref='ztb:bh0023@Lvl_0'
                                                         ),
-                                                        entrance_ref=EntranceRefStructure(
-                                                            value='',
-                                                            version='01',
-                                                            ref='ztb:bh0023@A1-E1'
-                                                        )
+                                                        entrance_ref=[
+                                                            EntranceRefStructure(
+                                                                value='',
+                                                                version='01',
+                                                                ref='ztb:bh0023@A1-E1'
+                                                            ),
+                                                        ]
                                                     ),
-                                                    to=PathLinkEndStructure(
-                                                        place_ref=AccessSpaceRefStructure(
+                                                    to=SitePathLinkEndStructure(
+                                                        choice=AccessSpaceRefStructure(
                                                             value='',
                                                             version='01',
                                                             ref='ztb:bh0023@A1'
@@ -1385,11 +1522,13 @@ obj = PublicationDelivery(
                                                             version='01',
                                                             ref='ztb:bh0023@Lvl_0'
                                                         ),
-                                                        entrance_ref=EntranceRefStructure(
-                                                            value='',
-                                                            version='01',
-                                                            ref='ztb:bh0023@A1-E2'
-                                                        )
+                                                        entrance_ref=[
+                                                            EntranceRefStructure(
+                                                                value='',
+                                                                version='01',
+                                                                ref='ztb:bh0023@A1-E2'
+                                                            ),
+                                                        ]
                                                     ),
                                                     accessibility_assessment_ref_or_accessibility_assessment=AccessibilityAssessment(
                                                         id='ztb:bh0023@lnk_A1-E1+A1-E2',
@@ -1455,11 +1594,13 @@ obj = PublicationDelivery(
                                                     created=XmlDateTime(2010, 5, 17, 9, 30, 47, 0, 0),
                                                     version='any',
                                                     name=MultilingualString(
-                                                        value='Along platform1 to barrow crossing entrance'
+                                                        content=[
+                                                            'Along platform1 to barrow crossing entrance',
+                                                        ]
                                                     ),
                                                     distance=Decimal(5),
-                                                    from_value=PathLinkEndStructure(
-                                                        place_ref=AccessSpaceRefStructure(
+                                                    from_value=SitePathLinkEndStructure(
+                                                        choice=AccessSpaceRefStructure(
                                                             value='',
                                                             version='01',
                                                             ref='ztb:bh0023@A1'
@@ -1469,14 +1610,20 @@ obj = PublicationDelivery(
                                                             version='01',
                                                             ref='ztb:bh0023@Lvl_0'
                                                         ),
-                                                        entrance_ref=StopPlaceEntranceRefStructure(
-                                                            value='',
-                                                            version='01',
-                                                            ref='ztb:bh0023@A1-E2'
-                                                        )
+                                                        entrance_ref=[
+                                                            DerivedElement(
+                                                                qname='{http://www.netex.org.uk/netex}EntranceRef',
+                                                                value=StopPlaceEntranceRefStructure(
+                                                                    value='',
+                                                                    version='01',
+                                                                    ref='ztb:bh0023@A1-E2'
+                                                                ),
+                                                                type='{http://www.netex.org.uk/netex}StopPlaceEntranceRefStructure'
+                                                            ),
+                                                        ]
                                                     ),
-                                                    to=PathLinkEndStructure(
-                                                        place_ref=QuayRefStructure(
+                                                    to=SitePathLinkEndStructure(
+                                                        choice=QuayRefStructure(
                                                             value='',
                                                             version='01',
                                                             ref='ztb:bh0023@Rail@Q1'
@@ -1486,11 +1633,17 @@ obj = PublicationDelivery(
                                                             version='01',
                                                             ref='ztb:bh0023@Lvl_0'
                                                         ),
-                                                        entrance_ref=StopPlaceEntranceRefStructure(
-                                                            value='',
-                                                            version='01',
-                                                            ref='ztb:bh0023@Rail@Q1-E1tr'
-                                                        )
+                                                        entrance_ref=[
+                                                            DerivedElement(
+                                                                qname='{http://www.netex.org.uk/netex}EntranceRef',
+                                                                value=StopPlaceEntranceRefStructure(
+                                                                    value='',
+                                                                    version='01',
+                                                                    ref='ztb:bh0023@Rail@Q1-E1tr'
+                                                                ),
+                                                                type='{http://www.netex.org.uk/netex}StopPlaceEntranceRefStructure'
+                                                            ),
+                                                        ]
                                                     ),
                                                     accessibility_assessment_ref_or_accessibility_assessment=AccessibilityAssessment(
                                                         id='ztb:bh0023@lnk_A1-E2+Rail@Q1-E2tr',
@@ -1556,11 +1709,13 @@ obj = PublicationDelivery(
                                                     created=XmlDateTime(2010, 5, 17, 9, 30, 47, 0, 0),
                                                     version='any',
                                                     name=MultilingualString(
-                                                        value='Crossing over tracks from platform 1 to platform 2'
+                                                        content=[
+                                                            'Crossing over tracks from platform 1 to platform 2',
+                                                        ]
                                                     ),
                                                     distance=Decimal(10),
-                                                    from_value=PathLinkEndStructure(
-                                                        place_ref=QuayRefStructure(
+                                                    from_value=SitePathLinkEndStructure(
+                                                        choice=QuayRefStructure(
                                                             value='',
                                                             version='01',
                                                             ref='ztb:bh0023@Rail@Q1'
@@ -1570,14 +1725,16 @@ obj = PublicationDelivery(
                                                             version='01',
                                                             ref='ztb:bh0023@Lvl_0'
                                                         ),
-                                                        entrance_ref=EntranceRefStructure(
-                                                            value='',
-                                                            version='01',
-                                                            ref='ztb:bh0023@Rail@Q1-E1tr'
-                                                        )
+                                                        entrance_ref=[
+                                                            EntranceRefStructure(
+                                                                value='',
+                                                                version='01',
+                                                                ref='ztb:bh0023@Rail@Q1-E1tr'
+                                                            ),
+                                                        ]
                                                     ),
-                                                    to=PathLinkEndStructure(
-                                                        place_ref=QuayRefStructure(
+                                                    to=SitePathLinkEndStructure(
+                                                        choice=QuayRefStructure(
                                                             value='',
                                                             version='01',
                                                             ref='ztb:bh0023@Rail@Q1'
@@ -1587,11 +1744,13 @@ obj = PublicationDelivery(
                                                             version='01',
                                                             ref='ztb:bh0023@Lvl_0'
                                                         ),
-                                                        entrance_ref=EntranceRefStructure(
-                                                            value='',
-                                                            version='01',
-                                                            ref='ztb:bh0023@Rail@Q2-E1tr'
-                                                        )
+                                                        entrance_ref=[
+                                                            EntranceRefStructure(
+                                                                value='',
+                                                                version='01',
+                                                                ref='ztb:bh0023@Rail@Q2-E1tr'
+                                                            ),
+                                                        ]
                                                     ),
                                                     accessibility_assessment_ref_or_accessibility_assessment=AccessibilityAssessment(
                                                         id='ztb:bh0023@lnk_Rail@Q1-E1tr+Rail@Q2-E1tr',
@@ -1645,7 +1804,9 @@ obj = PublicationDelivery(
                                                     created=XmlDateTime(2010, 5, 17, 9, 30, 47, 0, 0),
                                                     version='01',
                                                     name=MultilingualString(
-                                                        value='Bus Stop 1 to Rail Tick Hall '
+                                                        content=[
+                                                            'Bus Stop 1 to Rail Tick Hall ',
+                                                        ]
                                                     ),
                                                     accessibility_assessment=AccessibilityAssessment(
                                                         id='ztb:NP_bh0023@Bus-Q1+Rail@Q2-E2trr',
@@ -1673,13 +1834,13 @@ obj = PublicationDelivery(
                                                             PathLinkInSequence(
                                                                 id='ztb:bh0023@Bus-Q1+Rail@Q2-E2tr-01',
                                                                 version='any',
-                                                                description=[
-                                                                    MultilingualString(
-                                                                        value='Bus stop to entrance (Reverse use of Link)'
-                                                                    ),
-                                                                ],
+                                                                description=MultilingualString(
+                                                                    content=[
+                                                                        'Bus stop to entrance (Reverse use of Link)',
+                                                                    ]
+                                                                ),
                                                                 order=1,
-                                                                path_link_ref=PathLinkRef(
+                                                                generic_path_link_ref=PathLinkRef(
                                                                     value='',
                                                                     version='any',
                                                                     ref='ztb:bh0023@lnk_A1-E1+Bus-Q1'
@@ -1696,7 +1857,9 @@ obj = PublicationDelivery(
                                                     created=XmlDateTime(2010, 5, 17, 9, 30, 47, 0, 0),
                                                     version='01',
                                                     name=MultilingualString(
-                                                        value='Rail Ticket Hall to bus Stop 1'
+                                                        content=[
+                                                            'Rail Ticket Hall to bus Stop 1',
+                                                        ]
                                                     ),
                                                     accessibility_assessment=AccessibilityAssessment(
                                                         id='ztb:NP_bh0023@A1+Bus-Q1',
@@ -1724,13 +1887,13 @@ obj = PublicationDelivery(
                                                             PathLinkInSequence(
                                                                 id='ztb:NP_bh0023@A1+Bus-Q-01',
                                                                 version='any',
-                                                                description=[
-                                                                    MultilingualString(
-                                                                        value='Bus stop to entrance (Forwards use of Link)'
-                                                                    ),
-                                                                ],
+                                                                description=MultilingualString(
+                                                                    content=[
+                                                                        'Bus stop to entrance (Forwards use of Link)',
+                                                                    ]
+                                                                ),
                                                                 order=1,
-                                                                path_link_ref=PathLinkRef(
+                                                                generic_path_link_ref=PathLinkRef(
                                                                     value='',
                                                                     version='any',
                                                                     ref='ztb:bh0023@lnk_A1-E1+Bus-Q1'
@@ -1747,7 +1910,9 @@ obj = PublicationDelivery(
                                                     created=XmlDateTime(2010, 5, 17, 9, 30, 47, 0, 0),
                                                     version='01',
                                                     name=MultilingualString(
-                                                        value='Rail Ticket Hall to Platform 1'
+                                                        content=[
+                                                            'Rail Ticket Hall to Platform 1',
+                                                        ]
                                                     ),
                                                     accessibility_assessment=AccessibilityAssessment(
                                                         id='ztb:NP_bh0023@A1+Rail@Q2',
@@ -1764,13 +1929,13 @@ obj = PublicationDelivery(
                                                             PathLinkInSequence(
                                                                 id='ztb:NP_bh0023@A1+Rail@Q1',
                                                                 version='any',
-                                                                description=[
-                                                                    MultilingualString(
-                                                                        value='From  ticket hall to platform 1'
-                                                                    ),
-                                                                ],
+                                                                description=MultilingualString(
+                                                                    content=[
+                                                                        'From  ticket hall to platform 1',
+                                                                    ]
+                                                                ),
                                                                 order=1,
-                                                                path_link_ref=PathLinkRef(
+                                                                generic_path_link_ref=PathLinkRef(
                                                                     value='',
                                                                     version='any',
                                                                     ref='ztb:bh0023@lnk_A1-E1+A1-E2'
@@ -1787,7 +1952,9 @@ obj = PublicationDelivery(
                                                     created=XmlDateTime(2010, 5, 17, 9, 30, 47, 0, 0),
                                                     version='01',
                                                     name=MultilingualString(
-                                                        value='Platform 1 to Rail Ticket Hall'
+                                                        content=[
+                                                            'Platform 1 to Rail Ticket Hall',
+                                                        ]
                                                     ),
                                                     accessibility_assessment=AccessibilityAssessment(
                                                         id='ztb:NP_bh0023@Rail@Q1+A1',
@@ -1804,13 +1971,13 @@ obj = PublicationDelivery(
                                                             PathLinkInSequence(
                                                                 id='ztb:NP_bh0023@Rail@Q1+A1',
                                                                 version='any',
-                                                                description=[
-                                                                    MultilingualString(
-                                                                        value='Reverse use: platform 1 to From  ticket hall '
-                                                                    ),
-                                                                ],
+                                                                description=MultilingualString(
+                                                                    content=[
+                                                                        'Reverse use: platform 1 to From  ticket hall ',
+                                                                    ]
+                                                                ),
                                                                 order=1,
-                                                                path_link_ref=PathLinkRef(
+                                                                generic_path_link_ref=PathLinkRef(
                                                                     value='',
                                                                     version='any',
                                                                     ref='ztb:bh0023@lnk_A1-E1+A1-E2'
@@ -1827,7 +1994,9 @@ obj = PublicationDelivery(
                                                     created=XmlDateTime(2010, 5, 17, 9, 30, 47, 0, 0),
                                                     version='01',
                                                     name=MultilingualString(
-                                                        value='Rail Ticket Hall to Platform 2'
+                                                        content=[
+                                                            'Rail Ticket Hall to Platform 2',
+                                                        ]
                                                     ),
                                                     accessibility_assessment=AccessibilityAssessment(
                                                         id='ztb:NP_bh0023@A1+Rail@Q2-E1tr',
@@ -1855,13 +2024,13 @@ obj = PublicationDelivery(
                                                             PathLinkInSequence(
                                                                 id='ztb:NP_bh0023@A1+Rail@Q2-02',
                                                                 version='any',
-                                                                description=[
-                                                                    MultilingualString(
-                                                                        value='Across ticket hall'
-                                                                    ),
-                                                                ],
+                                                                description=MultilingualString(
+                                                                    content=[
+                                                                        'Across ticket hall',
+                                                                    ]
+                                                                ),
                                                                 order=1,
-                                                                path_link_ref=PathLinkRef(
+                                                                generic_path_link_ref=PathLinkRef(
                                                                     value='',
                                                                     version='any',
                                                                     ref='ztb:bh0023@lnk_A1-E1+A1-E2'
@@ -1873,13 +2042,13 @@ obj = PublicationDelivery(
                                                             PathLinkInSequence(
                                                                 id='ztb:NP_bh0023@A1+Rail@Q2-03',
                                                                 version='any',
-                                                                description=[
-                                                                    MultilingualString(
-                                                                        value='Along platform 1 to crossing'
-                                                                    ),
-                                                                ],
+                                                                description=MultilingualString(
+                                                                    content=[
+                                                                        'Along platform 1 to crossing',
+                                                                    ]
+                                                                ),
                                                                 order=2,
-                                                                path_link_ref=PathLinkRef(
+                                                                generic_path_link_ref=PathLinkRef(
                                                                     value='',
                                                                     version='any',
                                                                     ref='ztb:bh0023@lnk_A1-E2+Rail@Q1-E1tr'
@@ -1891,13 +2060,13 @@ obj = PublicationDelivery(
                                                             PathLinkInSequence(
                                                                 id='ztb:NP_bh0023@A1+Rail@Q2-04',
                                                                 version='any',
-                                                                description=[
-                                                                    MultilingualString(
-                                                                        value='Crossing from platform 1 to platform 2'
-                                                                    ),
-                                                                ],
+                                                                description=MultilingualString(
+                                                                    content=[
+                                                                        'Crossing from platform 1 to platform 2',
+                                                                    ]
+                                                                ),
                                                                 order=3,
-                                                                path_link_ref=PathLinkRef(
+                                                                generic_path_link_ref=PathLinkRef(
                                                                     value='',
                                                                     version='any',
                                                                     ref='ztb:bh0023@lnk_Rail@Q1-E1tr+Rail@Q2-E1tr'
@@ -1914,7 +2083,9 @@ obj = PublicationDelivery(
                                                     created=XmlDateTime(2010, 5, 17, 9, 30, 47, 0, 0),
                                                     version='01',
                                                     name=MultilingualString(
-                                                        value='Platform 2 to Rail Ticket Hall '
+                                                        content=[
+                                                            'Platform 2 to Rail Ticket Hall ',
+                                                        ]
                                                     ),
                                                     accessibility_assessment=AccessibilityAssessment(
                                                         id='ztb:NP_bh0023@Rail@Q2+A1',
@@ -1942,13 +2113,13 @@ obj = PublicationDelivery(
                                                             PathLinkInSequence(
                                                                 id='ztb:NP_bh0023@Rail@Q2+A1-01',
                                                                 version='any',
-                                                                description=[
-                                                                    MultilingualString(
-                                                                        value='Crossing from platform 1 to platform 2'
-                                                                    ),
-                                                                ],
+                                                                description=MultilingualString(
+                                                                    content=[
+                                                                        'Crossing from platform 1 to platform 2',
+                                                                    ]
+                                                                ),
                                                                 order=1,
-                                                                path_link_ref=PathLinkRef(
+                                                                generic_path_link_ref=PathLinkRef(
                                                                     value='',
                                                                     version='any',
                                                                     ref='ztb:bh0023@lnk_Rail@Q1-E1tr+Rail@Q2-E1tr'
@@ -1960,13 +2131,13 @@ obj = PublicationDelivery(
                                                             PathLinkInSequence(
                                                                 id='ztb:NP_bh0023@Rail@Q2+A1-02',
                                                                 version='any',
-                                                                description=[
-                                                                    MultilingualString(
-                                                                        value='Along platform 1 to crossing'
-                                                                    ),
-                                                                ],
+                                                                description=MultilingualString(
+                                                                    content=[
+                                                                        'Along platform 1 to crossing',
+                                                                    ]
+                                                                ),
                                                                 order=2,
-                                                                path_link_ref=PathLinkRef(
+                                                                generic_path_link_ref=PathLinkRef(
                                                                     value='',
                                                                     version='any',
                                                                     ref='ztb:bh0023@lnk_A1-E2+Rail@Q1-E1tr'
@@ -1978,13 +2149,13 @@ obj = PublicationDelivery(
                                                             PathLinkInSequence(
                                                                 id='ztb:NP_bh0023@Rail@Q2+A1-03',
                                                                 version='any',
-                                                                description=[
-                                                                    MultilingualString(
-                                                                        value='Across ticket hall'
-                                                                    ),
-                                                                ],
+                                                                description=MultilingualString(
+                                                                    content=[
+                                                                        'Across ticket hall',
+                                                                    ]
+                                                                ),
                                                                 order=3,
-                                                                path_link_ref=PathLinkRef(
+                                                                generic_path_link_ref=PathLinkRef(
                                                                     value='',
                                                                     version='any',
                                                                     ref='ztb:bh0023@lnk_A1-E1+A1-E2'
@@ -2001,7 +2172,9 @@ obj = PublicationDelivery(
                                                     created=XmlDateTime(2010, 5, 17, 9, 30, 47, 0, 0),
                                                     version='01',
                                                     name=MultilingualString(
-                                                        value='Platform1 to Platform2'
+                                                        content=[
+                                                            'Platform1 to Platform2',
+                                                        ]
                                                     ),
                                                     accessibility_assessment=AccessibilityAssessment(
                                                         id='ztb:bh0023@Rail@Q1+Rail@Q2',
@@ -2052,13 +2225,13 @@ obj = PublicationDelivery(
                                                             PathLinkInSequence(
                                                                 id='ztb:bh0023@Rail@Q1+Rail@Q2_01',
                                                                 version='any',
-                                                                description=[
-                                                                    MultilingualString(
-                                                                        value='Crossing  from platform 1 to platform 2'
-                                                                    ),
-                                                                ],
+                                                                description=MultilingualString(
+                                                                    content=[
+                                                                        'Crossing  from platform 1 to platform 2',
+                                                                    ]
+                                                                ),
                                                                 order=1,
-                                                                path_link_ref=PathLinkRef(
+                                                                generic_path_link_ref=PathLinkRef(
                                                                     value='',
                                                                     version='any',
                                                                     ref='ztb:bh0023@lnk_Rail@Q1-E1tr+Rail@Q2-E1tr'
@@ -2075,7 +2248,9 @@ obj = PublicationDelivery(
                                                     created=XmlDateTime(2010, 5, 17, 9, 30, 47, 0, 0),
                                                     version='01',
                                                     name=MultilingualString(
-                                                        value='Platform 2 to Platform1'
+                                                        content=[
+                                                            'Platform 2 to Platform1',
+                                                        ]
                                                     ),
                                                     accessibility_assessment=AccessibilityAssessment(
                                                         id='ztb:bh0023@Rail@Q2+Rail@Q1',
@@ -2126,13 +2301,13 @@ obj = PublicationDelivery(
                                                             PathLinkInSequence(
                                                                 id='ztb:bh0023@Rail@Q2+Rail@Q1_01',
                                                                 version='any',
-                                                                description=[
-                                                                    MultilingualString(
-                                                                        value='Crossing  from platform 2 to platform 1 (Reverse use of Link'
-                                                                    ),
-                                                                ],
+                                                                description=MultilingualString(
+                                                                    content=[
+                                                                        'Crossing  from platform 2 to platform 1 (Reverse use of Link',
+                                                                    ]
+                                                                ),
                                                                 order=1,
-                                                                path_link_ref=PathLinkRef(
+                                                                generic_path_link_ref=PathLinkRef(
                                                                     value='',
                                                                     version='any',
                                                                     ref='ztb:bh0023@lnk_Rail@Q1-E1tr+Rail@Q2-E1tr'
@@ -2152,10 +2327,14 @@ obj = PublicationDelivery(
                                         created=XmlDateTime(2006, 9, 11, 15, 42, 0),
                                         version='01',
                                         name=MultilingualString(
-                                            value='Bahnhof Ried'
+                                            content=[
+                                                'Bahnhof Ried',
+                                            ]
                                         ),
                                         short_name=MultilingualString(
-                                            value='Bahnhof'
+                                            content=[
+                                                'Bahnhof',
+                                            ]
                                         ),
                                         centroid=SimplePointVersionStructure(
                                             location=LocationStructure2(
@@ -2172,7 +2351,9 @@ obj = PublicationDelivery(
                                             id='zbt:LRd_Addr_02',
                                             version='any',
                                             road_name=MultilingualString(
-                                                value='Kleiner Ried'
+                                                content=[
+                                                    'Kleiner Ried',
+                                                ]
                                             )
                                         ),
                                         accessibility_assessment=AccessibilityAssessment(
@@ -2188,7 +2369,7 @@ obj = PublicationDelivery(
                                                 ref='topat:E0034695'
                                             )
                                         ),
-                                        transport_mode=AllVehicleModesOfTransportEnumeration.BUS,
+                                        transport_mode=AllPublicTransportModesEnumeration.BUS,
                                         stop_place_type=StopTypeEnumeration.ONSTREET_BUS,
                                         quays=QuaysRelStructure(
                                             taxi_stand_ref_or_quay_ref_or_quay=[
@@ -2197,10 +2378,14 @@ obj = PublicationDelivery(
                                                     created=XmlDateTime(2010, 4, 17, 9, 30, 47, 0, 0),
                                                     version='01',
                                                     name=MultilingualString(
-                                                        value='Ried, Bahnhof  Bus'
+                                                        content=[
+                                                            'Ried, Bahnhof  Bus',
+                                                        ]
                                                     ),
                                                     description=MultilingualString(
-                                                        value='Stop outside the station '
+                                                        content=[
+                                                            'Stop outside the station ',
+                                                        ]
                                                     ),
                                                     centroid=SimplePointVersionStructure(
                                                         location=LocationStructure2(
@@ -2212,7 +2397,9 @@ obj = PublicationDelivery(
                                                         id='ztb:Rd_Addr_03',
                                                         version='any',
                                                         road_name=MultilingualString(
-                                                            value='Kleiner Ried'
+                                                            content=[
+                                                                'Kleiner Ried',
+                                                            ]
                                                         ),
                                                         bearing_compass=CompassBearing16Enumeration.W
                                                     ),
@@ -2225,14 +2412,20 @@ obj = PublicationDelivery(
                                                     boarding_use=True,
                                                     alighting_use=True,
                                                     label=MultilingualString(
-                                                        value='Halt A'
+                                                        content=[
+                                                            'Halt A',
+                                                        ]
                                                     ),
-                                                    public_code='1-2345',
+                                                    public_code=PublicCodeStructure(
+                                                        value='1-2345'
+                                                    ),
                                                     destinations=DestinationDisplayViewsRelStructure(
                                                         destination_display_ref_or_destination_display_view=[
                                                             DestinationDisplayView(
                                                                 name=MultilingualString(
-                                                                    value='normalizedString'
+                                                                    content=[
+                                                                        'normalizedString',
+                                                                    ]
                                                                 )
                                                             ),
                                                         ]
@@ -2264,11 +2457,13 @@ obj = PublicationDelivery(
                                         changed=XmlDateTime(2002, 12, 17, 9, 30, 47, 0, 0),
                                         version='032',
                                         name=MultilingualString(
-                                            value='Bahnhof Ried',
-                                            lang='de'
+                                            lang='de',
+                                            content=[
+                                                'Bahnhof Ried',
+                                            ]
                                         ),
                                         vehicle_modes=[
-                                            VehicleModeEnumeration.RAIL,
+                                            AllPublicTransportModesEnumeration.RAIL,
                                         ],
                                         for_alighting=True,
                                         for_boarding=True
@@ -2279,11 +2474,13 @@ obj = PublicationDelivery(
                                         changed=XmlDateTime(2002, 12, 17, 9, 30, 47, 0, 0),
                                         version='002',
                                         name=MultilingualString(
-                                            value='Bahnhof Ried Haltstelle',
-                                            lang='de'
+                                            lang='de',
+                                            content=[
+                                                'Bahnhof Ried Haltstelle',
+                                            ]
                                         ),
                                         vehicle_modes=[
-                                            VehicleModeEnumeration.BUS,
+                                            AllPublicTransportModesEnumeration.BUS,
                                         ],
                                         for_alighting=True,
                                         for_boarding=True
@@ -2298,7 +2495,9 @@ obj = PublicationDelivery(
                                         changed=XmlDateTime(2002, 12, 17, 9, 30, 47, 0, 0),
                                         version='032',
                                         name=MultilingualString(
-                                            value='Bahnhof Ried Bus to Train'
+                                            content=[
+                                                'Bahnhof Ried Bus to Train',
+                                            ]
                                         ),
                                         transfer_duration=TransferDurationStructure(
                                             default_duration=XmlDuration("PT3M")
@@ -2324,12 +2523,14 @@ obj = PublicationDelivery(
                                 ]
                             ),
                             stop_assignments=StopAssignmentsInFrameRelStructure(
-                                stop_assignment=[
+                                stop_assignment_or_passenger_boarding_position_assignment_dummy=[
                                     PassengerStopAssignment(
                                         id='ztb:psa_bh0023',
                                         version='any',
                                         description=MultilingualString(
-                                            value='Rail Assignment regardless of Platform '
+                                            content=[
+                                                'Rail Assignment regardless of Platform ',
+                                            ]
                                         ),
                                         order=1,
                                         fare_scheduled_stop_point_ref_or_scheduled_stop_point_ref_or_scheduled_stop_point=ScheduledStopPointRef(
@@ -2347,7 +2548,9 @@ obj = PublicationDelivery(
                                         id='ztb:psa_bh0023@Rail@Q1',
                                         version='any',
                                         description=MultilingualString(
-                                            value='Rail Assignment Platform 1'
+                                            content=[
+                                                'Rail Assignment Platform 1',
+                                            ]
                                         ),
                                         order=2,
                                         fare_scheduled_stop_point_ref_or_scheduled_stop_point_ref_or_scheduled_stop_point=ScheduledStopPointRef(
@@ -2370,7 +2573,9 @@ obj = PublicationDelivery(
                                         id='ztb:psa_bh0023@Rail@Q2',
                                         version='any',
                                         description=MultilingualString(
-                                            value='Rail Assignment Platform 2 '
+                                            content=[
+                                                'Rail Assignment Platform 2 ',
+                                            ]
                                         ),
                                         order=3,
                                         fare_scheduled_stop_point_ref_or_scheduled_stop_point_ref_or_scheduled_stop_point=ScheduledStopPointRef(
@@ -2406,7 +2611,9 @@ obj = PublicationDelivery(
                                         version='01',
                                         responsibility_set_ref_attribute='zbt:Resp01',
                                         name=MultilingualString(
-                                            value='Responsibility for Stop Data'
+                                            content=[
+                                                'Responsibility for Stop Data',
+                                            ]
                                         ),
                                         roles=ResponsibilityRoleAssignmentsRelStructure(
                                             responsibility_role_assignment=[
@@ -2415,7 +2622,9 @@ obj = PublicationDelivery(
                                                     created=XmlDateTime(2010, 5, 17, 9, 30, 47, 0, 0),
                                                     version='01',
                                                     description=MultilingualString(
-                                                        value='Zall Zillertal transport - Managed centrally'
+                                                        content=[
+                                                            'Zall Zillertal transport - Managed centrally',
+                                                        ]
                                                     ),
                                                     data_role_type=[
                                                         DataRoleTypeEnumeration.ALL,
@@ -2437,7 +2646,9 @@ obj = PublicationDelivery(
                                         version='01',
                                         responsibility_set_ref_attribute='zbt:Resp01',
                                         name=MultilingualString(
-                                            value='Responsibility for timetables'
+                                            content=[
+                                                'Responsibility for timetables',
+                                            ]
                                         ),
                                         roles=ResponsibilityRoleAssignmentsRelStructure(
                                             responsibility_role_assignment=[
@@ -2446,7 +2657,9 @@ obj = PublicationDelivery(
                                                     created=XmlDateTime(2010, 5, 17, 9, 30, 47, 0, 0),
                                                     version='01',
                                                     description=MultilingualString(
-                                                        value='Zall Zillertal transport - Managed centrally'
+                                                        content=[
+                                                            'Zall Zillertal transport - Managed centrally',
+                                                        ]
                                                     ),
                                                     data_role_type=[
                                                         DataRoleTypeEnumeration.ALL,
@@ -2463,24 +2676,32 @@ obj = PublicationDelivery(
                                 ]
                             ),
                             organisations=OrganisationsInFrameRelStructure(
-                                organisation_or_transport_organisation=[
+                                organisation_dummy_or_transport_organisation_dummy=[
                                     Operator(
                                         id='zbt:Org_ZTLB',
                                         version='any',
-                                        public_code=PrivateCodeStructure(
+                                        public_code=PublicCodeStructure(
                                             value='ZTB'
                                         ),
                                         name=MultilingualString(
-                                            value='Zillerthalerbahn'
+                                            content=[
+                                                'Zillerthalerbahn',
+                                            ]
                                         ),
                                         short_name=MultilingualString(
-                                            value='Z-Bahn '
+                                            content=[
+                                                'Z-Bahn ',
+                                            ]
                                         ),
                                         trading_name=MultilingualString(
-                                            value='Zillerthalerbahn GMBh'
+                                            content=[
+                                                'Zillerthalerbahn GMBh',
+                                            ]
                                         ),
                                         description=MultilingualString(
-                                            value='Responsible for Underground'
+                                            content=[
+                                                'Responsible for Underground',
+                                            ]
                                         ),
                                         organisation_type=[
                                             OrganisationTypeEnumeration.OPERATOR,

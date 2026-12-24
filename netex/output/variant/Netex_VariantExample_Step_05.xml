@@ -78,27 +78,26 @@
             </AvailabilityCondition>
           </validityConditions>
           <Name>ntwkf002  - Frame with SERVICE PATTERN for Normal conditions</Name>
-          <BaselineVersionFrameRef version="001" ref="mybus:GeneralFrame"/>
           <members>
-            <GeneralFrameMember id="mybus:GeneralFrameMember:ntwkf002_01" modification="revise">
+            <GeneralFrameMember id="mybus:GeneralFrameMember:ntwkf002_01" modification="revise" version="002">
               <ScheduledStopPointRef ref="mybus:ScheduledStopPoint:SSP0001A">EXTERNAL</ScheduledStopPointRef>
             </GeneralFrameMember>
-            <GeneralFrameMember id="mybus:GeneralFrameMember:ntwkf002_02" modification="revise">
+            <GeneralFrameMember id="mybus:GeneralFrameMember:ntwkf002_02" modification="revise" version="002">
               <ScheduledStopPointRef ref="mybus:ScheduledStopPoint:SSP0001B">EXTERNAL</ScheduledStopPointRef>
             </GeneralFrameMember>
-            <GeneralFrameMember id="mybus:GeneralFrameMember:ntwkf002_05" modification="revise">
+            <GeneralFrameMember id="mybus:GeneralFrameMember:ntwkf002_05" modification="revise" version="002">
               <ScheduledStopPointRef ref="mybus:ScheduledStopPoint:SSP0001C">EXTERNAL</ScheduledStopPointRef>
             </GeneralFrameMember>
-            <GeneralFrameMember id="mybus:ntwkf002_03" modification="revise">
+            <GeneralFrameMember id="mybus:ntwkf002_03" modification="revise" version="002">
               <DayTypeRef ref="mybus:DayType:DT001_MF">EXTERNAL</DayTypeRef>
             </GeneralFrameMember>
-            <GeneralFrameMember id="mybus:GeneralFrameMember:ntwkf002_04" modification="revise">
+            <GeneralFrameMember id="mybus:GeneralFrameMember:ntwkf002_04" modification="revise" version="002">
               <ServiceLinkRef version="001" ref="mybus:ServiceLink:SL_AtoB01"/>
             </GeneralFrameMember>
-            <GeneralFrameMember id="mybus:GeneralFrameMember:ntwkf002_06">
+            <GeneralFrameMember id="mybus:GeneralFrameMember:ntwkf002_06" version="002">
               <ServiceLinkRef version="001" ref="mybus:ServiceLink:SL_BtoC01"/>
             </GeneralFrameMember>
-            <GeneralFrameMember id="mybus:GeneralFrameMember:ntwkf002_07">
+            <GeneralFrameMember id="mybus:GeneralFrameMember:ntwkf002_07" version="002">
               <ServicePatternRef version="001" ref="mybus:ServicePattern:SP001"/>
             </GeneralFrameMember>
           </members>
@@ -107,7 +106,7 @@
           <validityConditions>
             <ValidityRuleParameter id="mybus:ValidityRuleParameter:VC_ntwkf003_002_icy" created="2010-05-18T10:30:47Z" version="any" responsibilitySetRef="mybus:ResponsibilitySet:RS_10">
               <Description>Use when Icy</Description>
-              <RuleObjectRef nameOfRefClass="Weather" ref="Myobj:Cur001">EXTERNAL</RuleObjectRef>
+              <RuleObjectRef ref="Myobj:Cur001">EXTERNAL</RuleObjectRef>
               <AttributeName>roadCondition</AttributeName>
               <ComparisonOperator>EQ</ComparisonOperator>
               <AttributeValue>icy</AttributeValue>
@@ -122,21 +121,20 @@
             </AvailabilityCondition>
           </validityConditions>
           <Name>ntwkf003 Different Frame  with a different condition - a different frame</Name>
-          <BaselineVersionFrameRef version="001" ref="mybus:GeneralFrame:ntwkf001"/>
           <members>
-            <GeneralFrameMember id="mybus:GeneralFrameMember:ntwkf003_01" modification="revise">
+            <GeneralFrameMember id="mybus:GeneralFrameMember:ntwkf003_01" modification="revise" version="002">
               <ScheduledStopPointRef ref="mybus:ScheduledStopPoint:SSP0001A"/>
             </GeneralFrameMember>
-            <GeneralFrameMember id="mybus:GeneralFrameMember:ntwkf003_05" modification="revise">
+            <GeneralFrameMember id="mybus:GeneralFrameMember:ntwkf003_05" modification="revise" version="002">
               <ScheduledStopPointRef ref="mybus:ScheduledStopPoint:SSP0001C"/>
             </GeneralFrameMember>
-            <GeneralFrameMember id="mybus:GeneralFrameMember:ntwkf003_03" modification="revise">
+            <GeneralFrameMember id="mybus:GeneralFrameMember:ntwkf003_03" modification="revise" version="002">
               <DayTypeRef ref="mybus:DayType:DT001_MF"/>
             </GeneralFrameMember>
-            <GeneralFrameMember id="mybus:GeneralFrameMember:ntwkf003_04" modification="revise">
+            <GeneralFrameMember id="mybus:GeneralFrameMember:ntwkf003_04" modification="revise" version="002">
               <ServiceLinkRef version="001" ref="mybus:ServiceLink:SL_AtoC01"/>
             </GeneralFrameMember>
-            <GeneralFrameMember id="mybus:GeneralFrameMember:ntwkf003_07">
+            <GeneralFrameMember id="mybus:GeneralFrameMember:ntwkf003_07" version="002">
               <ServicePatternRef ref="mybus:ServicePattern:SP002"/>
             </GeneralFrameMember>
           </members>

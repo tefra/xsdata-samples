@@ -3,13 +3,18 @@ from __future__ import annotations
 from dataclasses import dataclass, field
 
 from .boarding_position_ref_structure import BoardingPositionRefStructure
+from .deck_entrance_assignments_rel_structure import (
+    DeckEntranceAssignmentsRelStructure,
+)
 from .dynamic_stop_assignment_ref import DynamicStopAssignmentRef
 from .multilingual_string import MultilingualString
 from .passenger_stop_assignment_ref import PassengerStopAssignmentRef
+from .powered_train_ref import PoweredTrainRef
 from .stop_assignment_version_structure import StopAssignmentVersionStructure
 from .train_component_ref import TrainComponentRef
 from .train_component_view import TrainComponentView
 from .train_ref import TrainRef
+from .unpowered_train_ref import UnpoweredTrainRef
 from .vehicle_journey_stop_assignment_ref import (
     VehicleJourneyStopAssignmentRef,
 )
@@ -22,9 +27,9 @@ class TrainStopAssignmentVersionStructure(StopAssignmentVersionStructure):
     class Meta:
         name = "TrainStopAssignment_VersionStructure"
 
-    passenger_stop_assignment_ref: (
-        VehicleJourneyStopAssignmentRef
-        | DynamicStopAssignmentRef
+    vehicle_journey_stop_assignment_ref_or_passenger_stop_assignment_ref: (
+        DynamicStopAssignmentRef
+        | VehicleJourneyStopAssignmentRef
         | PassengerStopAssignmentRef
         | None
     ) = field(
@@ -33,13 +38,13 @@ class TrainStopAssignmentVersionStructure(StopAssignmentVersionStructure):
             "type": "Elements",
             "choices": (
                 {
-                    "name": "VehicleJourneyStopAssignmentRef",
-                    "type": VehicleJourneyStopAssignmentRef,
+                    "name": "DynamicStopAssignmentRef",
+                    "type": DynamicStopAssignmentRef,
                     "namespace": "http://www.netex.org.uk/netex",
                 },
                 {
-                    "name": "DynamicStopAssignmentRef",
-                    "type": DynamicStopAssignmentRef,
+                    "name": "VehicleJourneyStopAssignmentRef",
+                    "type": VehicleJourneyStopAssignmentRef,
                     "namespace": "http://www.netex.org.uk/netex",
                 },
                 {
@@ -50,12 +55,27 @@ class TrainStopAssignmentVersionStructure(StopAssignmentVersionStructure):
             ),
         },
     )
-    train_ref: TrainRef | None = field(
+    train_ref: UnpoweredTrainRef | PoweredTrainRef | TrainRef | None = field(
         default=None,
         metadata={
-            "name": "TrainRef",
-            "type": "Element",
-            "namespace": "http://www.netex.org.uk/netex",
+            "type": "Elements",
+            "choices": (
+                {
+                    "name": "UnpoweredTrainRef",
+                    "type": UnpoweredTrainRef,
+                    "namespace": "http://www.netex.org.uk/netex",
+                },
+                {
+                    "name": "PoweredTrainRef",
+                    "type": PoweredTrainRef,
+                    "namespace": "http://www.netex.org.uk/netex",
+                },
+                {
+                    "name": "TrainRef",
+                    "type": TrainRef,
+                    "namespace": "http://www.netex.org.uk/netex",
+                },
+            ),
         },
     )
     train_component_ref_or_train_component_view: (
@@ -94,6 +114,15 @@ class TrainStopAssignmentVersionStructure(StopAssignmentVersionStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
+    is_allowed: bool | None = field(
+        default=None,
+        metadata={
+            "name": "IsAllowed",
+            "type": "Element",
+            "namespace": "http://www.netex.org.uk/netex",
+            "empty_value": "true",
+        },
+    )
     entrance_to_vehicle: MultilingualString | None = field(
         default=None,
         metadata={
@@ -101,4 +130,14 @@ class TrainStopAssignmentVersionStructure(StopAssignmentVersionStructure):
             "type": "Element",
             "namespace": "http://www.netex.org.uk/netex",
         },
+    )
+    deck_entrance_assignments: DeckEntranceAssignmentsRelStructure | None = (
+        field(
+            default=None,
+            metadata={
+                "name": "deckEntranceAssignments",
+                "type": "Element",
+                "namespace": "http://www.netex.org.uk/netex",
+            },
+        )
     )

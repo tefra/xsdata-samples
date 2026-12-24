@@ -1,10 +1,15 @@
 from __future__ import annotations
 
+from collections.abc import Sequence
 from dataclasses import dataclass, field
+from typing import ForwardRef
 
 from .interchange_version_structure import InterchangeVersionStructure
 from .journey_pattern_ref_structure import JourneyPatternRefStructure
 from .scheduled_stop_point_ref_structure import ScheduledStopPointRefStructure
+from .service_journey_pattern_ref_structure import (
+    ServiceJourneyPatternRefStructure,
+)
 
 __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
@@ -48,17 +53,61 @@ class ServiceJourneyPatternInterchangeVersionStructure(
             "empty_value": "1",
         },
     )
-    from_journey_pattern_ref: JourneyPatternRefStructure = field(
+    choice: Sequence[
+        ServiceJourneyPatternInterchangeVersionStructure.FromJourneyPatternRef
+        | ServiceJourneyPatternInterchangeVersionStructure.ToJourneyPatternRef
+        | ServiceJourneyPatternInterchangeVersionStructure.FromServiceJourneyPatternRef
+        | ServiceJourneyPatternInterchangeVersionStructure.ToServiceJourneyPatternRef
+    ] = field(
+        default_factory=list,
         metadata={
-            "name": "FromJourneyPatternRef",
-            "type": "Element",
-            "namespace": "http://www.netex.org.uk/netex",
-        }
+            "type": "Elements",
+            "choices": (
+                {
+                    "name": "FromJourneyPatternRef",
+                    "type": ForwardRef(
+                        "ServiceJourneyPatternInterchangeVersionStructure.FromJourneyPatternRef"
+                    ),
+                    "namespace": "http://www.netex.org.uk/netex",
+                },
+                {
+                    "name": "ToJourneyPatternRef",
+                    "type": ForwardRef(
+                        "ServiceJourneyPatternInterchangeVersionStructure.ToJourneyPatternRef"
+                    ),
+                    "namespace": "http://www.netex.org.uk/netex",
+                },
+                {
+                    "name": "FromServiceJourneyPatternRef",
+                    "type": ForwardRef(
+                        "ServiceJourneyPatternInterchangeVersionStructure.FromServiceJourneyPatternRef"
+                    ),
+                    "namespace": "http://www.netex.org.uk/netex",
+                },
+                {
+                    "name": "ToServiceJourneyPatternRef",
+                    "type": ForwardRef(
+                        "ServiceJourneyPatternInterchangeVersionStructure.ToServiceJourneyPatternRef"
+                    ),
+                    "namespace": "http://www.netex.org.uk/netex",
+                },
+            ),
+            "max_occurs": 2,
+        },
     )
-    to_journey_pattern_ref: JourneyPatternRefStructure = field(
-        metadata={
-            "name": "ToJourneyPatternRef",
-            "type": "Element",
-            "namespace": "http://www.netex.org.uk/netex",
-        }
-    )
+
+    @dataclass(kw_only=True)
+    class FromJourneyPatternRef(JourneyPatternRefStructure):
+        pass
+
+    @dataclass(kw_only=True)
+    class ToJourneyPatternRef(JourneyPatternRefStructure):
+        pass
+
+    @dataclass(kw_only=True)
+    class FromServiceJourneyPatternRef(ServiceJourneyPatternRefStructure):
+        pass
+
+    @dataclass(kw_only=True)
+    class ToServiceJourneyPatternRef(ServiceJourneyPatternRefStructure):
+        pass

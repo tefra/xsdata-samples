@@ -1,0 +1,184 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<PublicationDelivery xmlns:xi="http://www.w3.org/2001/XInclude" xmlns="http://www.netex.org.uk/netex" xmlns:siri="http://www.siri.org.uk/siri" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <PublicationTimestamp>2010-12-17T09:30:47Z</PublicationTimestamp>
+  <ParticipantRef>SYS001</ParticipantRef>
+  <PublicationRequest>
+    <RequestTimestamp>2010-12-17T09:30:47Z</RequestTimestamp>
+    <ParticipantRef>SYS002</ParticipantRef>
+    <topics>
+      <NetworkFrameTopic>
+        <selectionValidityConditions>
+          <AvailabilityCondition id="hde:01" version="any">
+            <FromDate>2010-11-01T00:00:00Z</FromDate>
+          </AvailabilityCondition>
+        </selectionValidityConditions>
+        <TimetableFrameRef ref="hde:TIM_24o_FS_Outbound">REQUEST</TimetableFrameRef>
+      </NetworkFrameTopic>
+    </topics>
+  </PublicationRequest>
+  <PublicationRefreshInterval>P1M</PublicationRefreshInterval>
+  <Description>Example of simple Headwayal template timetable with three journeys</Description>
+  <dataObjects>
+    <CompositeFrame id="hde:CF_1" version="1">
+      <codespaces>
+        <Codespace id="mybus">
+          <Xmlns>mybus</Xmlns>
+          <XmlnsUrl>http://www.mybuses.eu/stuff</XmlnsUrl>
+          <Description>My buses</Description>
+        </Codespace>
+        <Codespace id="hde">
+          <Xmlns>hde</Xmlns>
+          <XmlnsUrl>http://www.halt.de/</XmlnsUrl>
+          <Description>Stop data  data</Description>
+        </Codespace>
+      </codespaces>
+      <FrameDefaults>
+        <DefaultCodespaceRef ref="mybus"/>
+      </FrameDefaults>
+      <frames>
+        <ServiceCalendarFrame id="hde:TIM_24o_FS_Outbound" version="any">
+          <Name/>
+          <ServiceCalendar id="hde:TIM_24o_FS_Outbound" version="any">
+            <dayTypes>
+              <DayType id="hde:DT_01MTWTFSS" version="any">
+                <Name>Everyday</Name>
+                <properties>
+                  <PropertyOfDay>
+                    <DaysOfWeek>Everyday</DaysOfWeek>
+                  </PropertyOfDay>
+                </properties>
+              </DayType>
+              <DayType id="hde:DT_01MTWTF" version="any">
+                <Name>Weekdays</Name>
+                <properties>
+                  <PropertyOfDay>
+                    <DaysOfWeek>Monday Tuesday Wednesday Thursday Friday</DaysOfWeek>
+                  </PropertyOfDay>
+                </properties>
+              </DayType>
+            </dayTypes>
+          </ServiceCalendar>
+        </ServiceCalendarFrame>
+        <TimetableFrame id="hde:TIM_24o_FS_Outbound" version="001">
+          <validityConditions>
+            <AvailabilityCondition id="hde:TIM_24o_FS_Outbound" version="any">
+              <Description>Sept to March</Description>
+              <FromDate>2010-11-01T00:00:00Z</FromDate>
+              <ToDate>2011-03-31T00:00:00Z</ToDate>
+            </AvailabilityCondition>
+          </validityConditions>
+          <Name>Winter timetable for route 234 outbound</Name>
+          <VehicleModes>bus</VehicleModes>
+          <vehicleJourneys>
+            <TemplateServiceJourney id="hde:tvjh_24o_01" version="any">
+              <DepartureTime>10:00:00Z</DepartureTime>
+              <dayTypes>
+                <DayTypeRef version="any" ref="hde:DT_01MTWTFSS"/>
+              </dayTypes>
+              <ServicePatternRef ref="hde:svp_24o">EXTERNAL</ServicePatternRef>
+              <LineRef version="any" ref="mybus:LN_234"/>
+              <calls>
+                <Call id="hde:tvjh_24o_02_001" version="any" order="1">
+                  <ScheduledStopPointRef version="any" ref="mybus:SSP_001"/>
+                  <Arrival>
+                    <ForAlighting>false</ForAlighting>
+                  </Arrival>
+                  <Departure>
+                    <Time>10:20:00Z</Time>
+                  </Departure>
+                </Call>
+                <Call id="hde:tvjh_24o_02_002" version="any" order="2">
+                  <ScheduledStopPointRef version="any" ref="mybus:SSP_002"/>
+                  <Arrival>
+                    <Time>11:20:00Z</Time>
+                  </Arrival>
+                  <Departure>
+                    <Time>11:22:00Z</Time>
+                    <WaitTime>PT2M</WaitTime>
+                  </Departure>
+                </Call>
+                <Call id="hde:tvjh_24o_02_003" version="any" order="3">
+                  <ScheduledStopPointRef version="any" ref="mybus:SSP_077"/>
+                  <Arrival>
+                    <Time>12:20:00Z</Time>
+                  </Arrival>
+                  <Departure>
+                    <ForBoarding>false</ForBoarding>
+                  </Departure>
+                </Call>
+              </calls>
+              <frequencyGroups>
+                <HeadwayJourneyGroup id="hde:hjg_24o_01" version="any">
+                  <Name>Regular Interval service between 10am and 12:00 pm</Name>
+                  <Description>About every 12 minutes</Description>
+                  <FirstArrivalTime>10:00:00</FirstArrivalTime>
+                  <LastArrivalTime>12:00:00</LastArrivalTime>
+                  <ScheduledHeadwayInterval>PT12M</ScheduledHeadwayInterval>
+                  <HeadwayDisplay>DisplayInsteadOfPassingTimes</HeadwayDisplay>
+                </HeadwayJourneyGroup>
+                <HeadwayJourneyGroup id="hde:hjg_24o_02" version="any">
+                  <Name>Regular Interval service between 12am and 18:00 pm</Name>
+                  <Description>About every 20 minutes</Description>
+                  <FirstDepartureTime>12:00:00</FirstDepartureTime>
+                  <LastDepartureTime>18:00:00</LastDepartureTime>
+                  <ScheduledHeadwayInterval>PT20M</ScheduledHeadwayInterval>
+                  <HeadwayDisplay>DisplayInsteadOfPassingTimes</HeadwayDisplay>
+                </HeadwayJourneyGroup>
+              </frequencyGroups>
+            </TemplateServiceJourney>
+          </vehicleJourneys>
+        </TimetableFrame>
+        <ServiceFrame id="mybus:svf_12" version="any">
+          <Name>Stops for Winter timetable for route 234</Name>
+          <lines>
+            <Line id="mybus:LN_234" version="any">
+              <Name>Line 234 Alpha to Charley Green</Name>
+              <ShortName>Line 234</ShortName>
+              <TransportMode>bus</TransportMode>
+              <PublicCode>234</PublicCode>
+            </Line>
+          </lines>
+          <scheduledStopPoints>
+            <ScheduledStopPoint id="mybus:SSP_001" version="any">
+              <Name>Alpha &amp; Castle</Name>
+              <Location>
+                <Longitude>53.0000</Longitude>
+                <Latitude>0.1000</Latitude>
+              </Location>
+              <TimingPointStatus>timingPoint</TimingPointStatus>
+              <ShortName>Alpha</ShortName>
+              <PublicCode>EANDC</PublicCode>
+              <StopType>onstreetBus</StopType>
+              <VehicleModes>bus</VehicleModes>
+            </ScheduledStopPoint>
+            <ScheduledStopPoint id="mybus:SSP_002" version="any">
+              <Name>Bravo Arch</Name>
+              <Location>
+                <Longitude>53.2000</Longitude>
+                <Latitude>0.2000</Latitude>
+              </Location>
+              <TimingPointStatus>timingPoint</TimingPointStatus>
+              <ShortName>Bravo Arch</ShortName>
+              <PublicCode>BRAV</PublicCode>
+              <StopType>onstreetBus</StopType>
+              <VehicleModes>bus</VehicleModes>
+            </ScheduledStopPoint>
+            <ScheduledStopPoint id="mybus:SSP_077" version="any">
+              <Name>Charley Green</Name>
+              <Location>
+                <Longitude>53.3000</Longitude>
+                <Latitude>0.3000</Latitude>
+              </Location>
+              <TimingPointStatus>timingPoint</TimingPointStatus>
+              <ShortName>Charley</ShortName>
+              <PublicCode>CHAS</PublicCode>
+              <StopType>onstreetBus</StopType>
+              <VehicleModes>bus</VehicleModes>
+            </ScheduledStopPoint>
+          </scheduledStopPoints>
+        </ServiceFrame>
+      </frames>
+    </CompositeFrame>
+  </dataObjects>
+</PublicationDelivery>
+

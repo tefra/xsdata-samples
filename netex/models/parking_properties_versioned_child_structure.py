@@ -15,6 +15,7 @@ from .parking_stay_enumeration import ParkingStayEnumeration
 from .parking_user_enumeration import ParkingUserEnumeration
 from .parking_vehicle_enumeration import ParkingVehicleEnumeration
 from .parking_visibility_enumeration import ParkingVisibilityEnumeration
+from .recharging_station_ref import RechargingStationRef
 from .transport_type_refs_rel_structure import TransportTypeRefsRelStructure
 
 __NAMESPACE__ = "http://www.netex.org.uk/netex"
@@ -33,12 +34,22 @@ class ParkingPropertiesVersionedChildStructure(VersionedChildStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    parking_ref: ParkingRef | None = field(
+    parking_ref: RechargingStationRef | ParkingRef | None = field(
         default=None,
         metadata={
-            "name": "ParkingRef",
-            "type": "Element",
-            "namespace": "http://www.netex.org.uk/netex",
+            "type": "Elements",
+            "choices": (
+                {
+                    "name": "RechargingStationRef",
+                    "type": RechargingStationRef,
+                    "namespace": "http://www.netex.org.uk/netex",
+                },
+                {
+                    "name": "ParkingRef",
+                    "type": ParkingRef,
+                    "namespace": "http://www.netex.org.uk/netex",
+                },
+            ),
         },
     )
     parking_user_types: Sequence[ParkingUserEnumeration] = field(
@@ -104,6 +115,14 @@ class ParkingPropertiesVersionedChildStructure(VersionedChildStructure):
         default=None,
         metadata={
             "name": "ParkingVisibility",
+            "type": "Element",
+            "namespace": "http://www.netex.org.uk/netex",
+        },
+    )
+    monitored_bays: bool | None = field(
+        default=None,
+        metadata={
+            "name": "MonitoredBays",
             "type": "Element",
             "namespace": "http://www.netex.org.uk/netex",
         },

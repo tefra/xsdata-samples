@@ -12,6 +12,7 @@ from .journey_part_positions_rel_structure import (
 )
 from .journey_part_ref_structure import JourneyPartRefStructure
 from .multilingual_string import MultilingualString
+from .occupancy_view_rel_structure import OccupancyViewRelStructure
 from .purpose_of_journey_partition_ref import PurposeOfJourneyPartitionRef
 from .scheduled_stop_point_ref_structure import ScheduledStopPointRefStructure
 from .service_facility_sets_rel_structure import (
@@ -19,6 +20,7 @@ from .service_facility_sets_rel_structure import (
 )
 from .train_block_part_ref import TrainBlockPartRef
 from .train_number_ref import TrainNumberRef
+from .type_of_product_category_ref import TypeOfProductCategoryRef
 from .vehicle_journey_ref_structure import VehicleJourneyRefStructure
 
 __NAMESPACE__ = "http://www.netex.org.uk/netex"
@@ -41,6 +43,14 @@ class JourneyPartVersionStructure(DataManagedObjectStructure):
         default=None,
         metadata={
             "name": "ParentJourneyRef",
+            "type": "Element",
+            "namespace": "http://www.netex.org.uk/netex",
+        },
+    )
+    day_offset_relative_to_main_part: int | None = field(
+        default=None,
+        metadata={
+            "name": "DayOffsetRelativeToMainPart",
             "type": "Element",
             "namespace": "http://www.netex.org.uk/netex",
         },
@@ -165,6 +175,21 @@ class JourneyPartVersionStructure(DataManagedObjectStructure):
         default=None,
         metadata={
             "name": "journeyPartPositions",
+            "type": "Element",
+            "namespace": "http://www.netex.org.uk/netex",
+        },
+    )
+    occupancies: OccupancyViewRelStructure | None = field(
+        default=None,
+        metadata={
+            "type": "Element",
+            "namespace": "http://www.netex.org.uk/netex",
+        },
+    )
+    type_of_product_category_ref: TypeOfProductCategoryRef | None = field(
+        default=None,
+        metadata={
+            "name": "TypeOfProductCategoryRef",
             "type": "Element",
             "namespace": "http://www.netex.org.uk/netex",
         },

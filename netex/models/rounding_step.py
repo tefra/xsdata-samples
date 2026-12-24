@@ -1,6 +1,6 @@
 from __future__ import annotations
 
-from dataclasses import dataclass
+from dataclasses import dataclass, field
 
 from .rounding_step_versioned_child_structure import (
     RoundingStepVersionedChildStructure,
@@ -13,3 +13,9 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 class RoundingStep(RoundingStepVersionedChildStructure):
     class Meta:
         namespace = "http://www.netex.org.uk/netex"
+
+    id: str = field(
+        metadata={
+            "type": "Attribute",
+        }
+    )

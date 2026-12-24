@@ -2,16 +2,18 @@ from __future__ import annotations
 
 from dataclasses import dataclass, field
 
-from .assignment_version_structure_1 import AssignmentVersionStructure1
+from .assignment_version_structure import AssignmentVersionStructure
+from .flexible_line_ref import FlexibleLineRef
 from .journey_pattern_ref_structure import JourneyPatternRefStructure
 from .journey_pattern_refs_rel_structure import JourneyPatternRefsRelStructure
+from .line_ref import LineRef
 from .scheduled_stop_point_ref_structure import ScheduledStopPointRefStructure
 
 __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 
 @dataclass(kw_only=True)
-class ServiceExclusionVersionStructure(AssignmentVersionStructure1):
+class ServiceExclusionVersionStructure(AssignmentVersionStructure):
     class Meta:
         name = "ServiceExclusion_VersionStructure"
 
@@ -48,4 +50,22 @@ class ServiceExclusionVersionStructure(AssignmentVersionStructure1):
                 "namespace": "http://www.netex.org.uk/netex",
             },
         )
+    )
+    line_ref: FlexibleLineRef | LineRef | None = field(
+        default=None,
+        metadata={
+            "type": "Elements",
+            "choices": (
+                {
+                    "name": "FlexibleLineRef",
+                    "type": FlexibleLineRef,
+                    "namespace": "http://www.netex.org.uk/netex",
+                },
+                {
+                    "name": "LineRef",
+                    "type": LineRef,
+                    "namespace": "http://www.netex.org.uk/netex",
+                },
+            ),
+        },
     )

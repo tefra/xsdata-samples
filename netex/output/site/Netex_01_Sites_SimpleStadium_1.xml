@@ -92,11 +92,13 @@
               <Name>Ground</Name>
               <ShortName>Ground</ShortName>
               <PublicCode>G</PublicCode>
+              <RelativeLevelOrder>1</RelativeLevelOrder>
             </Level>
             <Level id="tbd:POI_23_Lvl_02_upper" version="any">
               <Name>Upper Terrace</Name>
               <ShortName>Upper</ShortName>
               <PublicCode>T1</PublicCode>
+              <RelativeLevelOrder>2</RelativeLevelOrder>
             </Level>
           </levels>
           <entrances>
@@ -680,14 +682,14 @@
             </SitePathLink>
           </pathLinks>
           <pathJunctions>
-            <PathJunction id="tbd:POI_23_A1-J1" version="any">
+            <SitePathJunction id="tbd:POI_23_A1-J1" version="any">
               <Name>Branch in Entrance Hall A</Name>
               <ParentZoneRef version="any" ref="tbd:POI_23_A1"/>
-            </PathJunction>
-            <PathJunction id="tbd:POI_23_B1-J1" version="any">
+            </SitePathJunction>
+            <SitePathJunction id="tbd:POI_23_B1-J1" version="any">
               <Name>Branch in Entrance Hall B</Name>
               <ParentZoneRef version="any" ref="tbd:POI_23_B1"/>
-            </PathJunction>
+            </SitePathJunction>
           </pathJunctions>
           <accesses>
             <Access id="tbd:Access:POI_23_N1" version="any">
@@ -824,7 +826,7 @@
                   <onwardLinks>
                     <PathLinkInSequence id="tbd:POI_23_N2_A1-E1_to_A3_p01_01" version="any" order="1">
                       <Description>Entrance A</Description>
-                      <PathLinkRef version="any" ref="tbd:POI_23_pl_A1-E1_to_A1-J1" xsi:type="SitePathLinkRefStructure"/>
+                      <SitePathLinkRef version="any" ref="tbd:POI_23_pl_A1-E1_to_A1-J1"/>
                       <Reverse>true</Reverse>
                       <Heading>forward</Heading>
                       <Transition>level</Transition>
@@ -980,7 +982,7 @@
                   <onwardLinks>
                     <PathLinkInSequence id="tbd:POI_23_N2_B1-E1_to_B3_p01_01" version="any" order="1">
                       <Description>Entrance A</Description>
-                      <PathLinkRef version="any" ref="tbd:POI_23_pl_B1-E1_to_B1-J1" xsi:type="SitePathLinkRefStructure"/>
+                      <SitePathLinkRef version="any" ref="tbd:POI_23_pl_B1-E1_to_B1-J1"/>
                       <Reverse>true</Reverse>
                       <Heading>forward</Heading>
                       <Transition>level</Transition>

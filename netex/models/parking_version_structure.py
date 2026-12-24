@@ -2,6 +2,7 @@ from __future__ import annotations
 
 from collections.abc import Sequence
 from dataclasses import dataclass, field
+from decimal import Decimal
 
 from .accesses_rel_structure import AccessesRelStructure
 from .multilingual_string import MultilingualString
@@ -18,9 +19,10 @@ from .parking_properties_rel_structure import ParkingPropertiesRelStructure
 from .parking_reservation_enumeration import ParkingReservationEnumeration
 from .parking_type_enumeration import ParkingTypeEnumeration
 from .parking_vehicle_enumeration import ParkingVehicleEnumeration
-from .path_junctions_rel_structure import PathJunctionsRelStructure
 from .payment_by_mobile_structure import PaymentByMobileStructure
 from .payment_method_enumeration import PaymentMethodEnumeration
+from .public_code_structure import PublicCodeStructure
+from .site_path_junctions_rel_structure import SitePathJunctionsRelStructure
 from .site_path_links_rel_structure import SitePathLinksRelStructure
 from .site_version_structure import SiteVersionStructure
 from .transport_type_refs_rel_structure import TransportTypeRefsRelStructure
@@ -45,7 +47,7 @@ class ParkingVersionStructure(SiteVersionStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    path_junctions: PathJunctionsRelStructure | None = field(
+    path_junctions: SitePathJunctionsRelStructure | None = field(
         default=None,
         metadata={
             "name": "pathJunctions",
@@ -68,7 +70,7 @@ class ParkingVersionStructure(SiteVersionStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    public_code: str | None = field(
+    public_code: PublicCodeStructure | None = field(
         default=None,
         metadata={
             "name": "PublicCode",
@@ -170,6 +172,14 @@ class ParkingVersionStructure(SiteVersionStructure):
         default=None,
         metadata={
             "name": "RechargingAvailable",
+            "type": "Element",
+            "namespace": "http://www.netex.org.uk/netex",
+        },
+    )
+    maximum_power_available: Decimal | None = field(
+        default=None,
+        metadata={
+            "name": "MaximumPowerAvailable",
             "type": "Element",
             "namespace": "http://www.netex.org.uk/netex",
         },

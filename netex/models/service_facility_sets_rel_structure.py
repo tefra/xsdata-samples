@@ -4,6 +4,9 @@ from collections.abc import Sequence
 from dataclasses import dataclass, field
 
 from .containment_aggregation_structure import ContainmentAggregationStructure
+from .restricted_service_facility_set_ref import (
+    RestrictedServiceFacilitySetRef,
+)
 from .service_facility_set import ServiceFacilitySet
 from .service_facility_set_ref import ServiceFacilitySetRef
 
@@ -15,13 +18,20 @@ class ServiceFacilitySetsRelStructure(ContainmentAggregationStructure):
     class Meta:
         name = "serviceFacilitySets_RelStructure"
 
-    service_facility_set_ref_or_service_facility_set: Sequence[
-        ServiceFacilitySetRef | ServiceFacilitySet
+    restricted_service_facility_set_ref_or_service_facility_set_ref_or_service_facility_set: Sequence[
+        RestrictedServiceFacilitySetRef
+        | ServiceFacilitySetRef
+        | ServiceFacilitySet
     ] = field(
         default_factory=list,
         metadata={
             "type": "Elements",
             "choices": (
+                {
+                    "name": "RestrictedServiceFacilitySetRef",
+                    "type": RestrictedServiceFacilitySetRef,
+                    "namespace": "http://www.netex.org.uk/netex",
+                },
                 {
                     "name": "ServiceFacilitySetRef",
                     "type": ServiceFacilitySetRef,

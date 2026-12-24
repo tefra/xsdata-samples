@@ -1,6 +1,6 @@
 from __future__ import annotations
 
-from dataclasses import dataclass
+from dataclasses import dataclass, field
 
 from .type_of_fare_table_version_structure import (
     TypeOfFareTableVersionStructure,
@@ -13,3 +13,9 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 class TypeOfFareTable(TypeOfFareTableVersionStructure):
     class Meta:
         namespace = "http://www.netex.org.uk/netex"
+
+    id: str = field(
+        metadata={
+            "type": "Attribute",
+        }
+    )

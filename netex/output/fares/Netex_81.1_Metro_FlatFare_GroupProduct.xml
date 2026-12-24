@@ -34,7 +34,7 @@
         </Codespace>
         <Codespace id="myfares">
           <Xmlns>myfares</Xmlns>
-          <XmlnsUrl>http://www.myfares,com/fares</XmlnsUrl>
+          <XmlnsUrl>http://www.myfares.com/fares</XmlnsUrl>
           <Description>Fare data</Description>
         </Codespace>
       </codespaces>
@@ -54,7 +54,7 @@
               <TypeOfTariffRef version="ntx:v1.0" ref="ntx:flat"/>
               <fareStructureElements>
                 <FareStructureElement id="myfares:Flat@access" version="1.0">
-                  <GenericParameterAssignment id="myfares:Flat@access" version="1.0" order="1">
+                  <GenericParameterAssignment id="myfares:Flat@access-1" version="1.0">
                     <TypeOfAccessRightAssignmentRef version="ntx:v1.0" ref="ntx:can_access"/>
                     <ValidityParameterGroupingType>XOR</ValidityParameterGroupingType>
                     <validityParameters>
@@ -65,7 +65,7 @@
                 </FareStructureElement>
                 <FareStructureElement id="myfares:Flat@eligibility" version="1.0">
                   <Name>Eligible user types</Name>
-                  <GenericParameterAssignment id="myfares:Flat@eligibility" version="1.0" order="1">
+                  <GenericParameterAssignment id="myfares:Flat@eligibility-1" version="1.0">
                     <TypeOfAccessRightAssignmentRef version="ntx:v1.0" ref="ntx:eligible"/>
                     <LimitationGroupingType>XOR</LimitationGroupingType>
                     <limitations>
@@ -86,7 +86,7 @@
                 </FareStructureElement>
                 <FareStructureElement id="myfares:Flat@conditions_of_travel@single" version="1.0">
                   <Name>Conditions of travel</Name>
-                  <GenericParameterAssignment id="myfares:Flat@conditions_of_travel@single" version="1.0" order="1">
+                  <GenericParameterAssignment id="myfares:Flat@conditions_of_travel@single-1" version="1.0">
                     <Name>Conditions of travel</Name>
                     <TypeOfAccessRightAssignmentRef version="ntx:v1.0" ref="ntx:condition_of_use"/>
                     <LimitationGroupingType>AND</LimitationGroupingType>
@@ -110,7 +110,7 @@
                 </FareStructureElement>
                 <FareStructureElement id="myfares:Flat@conditions_of_travel@outbound" version="1.0">
                   <Name>Conditions of travel</Name>
-                  <GenericParameterAssignment id="myfares:Flat@conditions_of_travel@outbound" version="1.0" order="1">
+                  <GenericParameterAssignment id="myfares:Flat@conditions_of_travel@outbound-1" version="1.0">
                     <Name>Conditions of travel</Name>
                     <TypeOfAccessRightAssignmentRef version="ntx:v1.0" ref="ntx:condition_of_use"/>
                     <LimitationGroupingType>AND</LimitationGroupingType>
@@ -132,7 +132,7 @@
                 </FareStructureElement>
                 <FareStructureElement id="myfares:Flat@conditions_of_travel@inbound" version="1.0">
                   <Name>Conditions of travel</Name>
-                  <GenericParameterAssignment id="myfares:Flat@conditions_of_travel@inbound" version="1.0" order="1">
+                  <GenericParameterAssignment id="myfares:Flat@conditions_of_travel@inbound-1" version="1.0">
                     <Name>Conditions of travel</Name>
                     <TypeOfAccessRightAssignmentRef version="ntx:v1.0" ref="ntx:condition_of_use"/>
                     <LimitationGroupingType>AND</LimitationGroupingType>
@@ -174,7 +174,7 @@
                 </ValidableElement>
               </validableElements>
               <accessRightsInProduct>
-                <AccessRightInProduct id="myfares:Single_trip@travel" version="1.0" order="1">
+                <AccessRightInProduct id="myfares:Single_trip@travel-1" version="1.0">
                   <Name>First ride</Name>
                   <IsFirstInSequence>true</IsFirstInSequence>
                   <IsLastInSequence>true</IsLastInSequence>
@@ -205,13 +205,13 @@
                 </ValidableElement>
               </validableElements>
               <accessRightsInProduct>
-                <AccessRightInProduct id="myfares:Return_trip@travel" version="1.0" order="1">
+                <AccessRightInProduct id="myfares:Return_trip@travel-1" version="1.0">
                   <Name>Outbound  trip</Name>
                   <IsFirstInSequence>false</IsFirstInSequence>
                   <IsLastInSequence>true</IsLastInSequence>
                   <ValidableElementRef version="1.0" ref="myfares:Return_trip@travel@outbound"/>
                 </AccessRightInProduct>
-                <AccessRightInProduct id="myfares:Return_trip@travel" version="1.0" order="2">
+                <AccessRightInProduct id="myfares:Return_trip@travel-2" version="1.0">
                   <Name>Return tripe</Name>
                   <IsFirstInSequence>false</IsFirstInSequence>
                   <IsLastInSequence>true</IsLastInSequence>
@@ -224,7 +224,7 @@
             <SalesOfferPackage id="myfares:Single_trip-SOP@p-ticket@individual" version="1.0">
               <Name>Individual Single, Paper Ticket </Name>
               <validityParameterAssignments>
-                <GenericParameterAssignment id="myfares:Single_trip-SOP@p-ticket@individual" version="1.0" order="1">
+                <GenericParameterAssignment id="myfares:Single_trip-SOP@p-ticket@individual-1" version="1.0">
                   <TypeOfAccessRightAssignmentRef version="ntx:v1.0" ref="ntx:eligible"/>
                   <LimitationGroupingType>XOR</LimitationGroupingType>
                   <limitations>
@@ -234,7 +234,7 @@
                 </GenericParameterAssignment>
               </validityParameterAssignments>
               <salesOfferPackageElements>
-                <SalesOfferPackageElement id="myfares:Single_trip-SOP@p-ticket@individual" version="1.0" order="1">
+                <SalesOfferPackageElement id="myfares:Single_trip-SOP@p-ticket@individual-1" version="1.0">
                   <TypeOfTravelDocumentRef version="any" ref="myfares:paper_ticket"/>
                   <FareProductRef version="1.0" ref="myfares:Single_trip"/>
                 </SalesOfferPackageElement>
@@ -243,7 +243,7 @@
             <SalesOfferPackage id="myfares:Return_trip-SOP@p-ticket@individual" version="1.0">
               <Name>Individual Return, Paper Ticket </Name>
               <validityParameterAssignments>
-                <GenericParameterAssignment id="myfares:Return_trip-SOP@p-ticket@individual" version="1.0" order="1">
+                <GenericParameterAssignment id="myfares:Return_trip-SOP@p-ticket@individual-1" version="1.0">
                   <TypeOfAccessRightAssignmentRef version="ntx:v1.0" ref="ntx:eligible"/>
                   <LimitationGroupingType>XOR</LimitationGroupingType>
                   <limitations>
@@ -253,7 +253,7 @@
                 </GenericParameterAssignment>
               </validityParameterAssignments>
               <salesOfferPackageElements>
-                <SalesOfferPackageElement id="myfares:Return_trip-SOP@p-ticket@individual" version="1.0" order="1">
+                <SalesOfferPackageElement id="myfares:Return_trip-SOP@p-ticket@individual-1" version="1.0">
                   <TypeOfTravelDocumentRef version="any" ref="myfares:paper_ticket"/>
                   <FareProductRef version="1.0" ref="myfares:Return_trip"/>
                 </SalesOfferPackageElement>
@@ -262,7 +262,7 @@
             <SalesOfferPackage id="myfares:Single_trip-SOP@p-ticket@group" version="1.0">
               <Name>Group Single, Paper Ticket </Name>
               <validityParameterAssignments>
-                <GenericParameterAssignment id="myfares:Single_trip-SOP@p-ticket@group" version="1.0" order="1">
+                <GenericParameterAssignment id="myfares:Single_trip-SOP@p-ticket@group-1" version="1.0">
                   <TypeOfAccessRightAssignmentRef version="ntx:v1.0" ref="ntx:eligible"/>
                   <LimitationGroupingType>XOR</LimitationGroupingType>
                   <limitations>
@@ -271,7 +271,7 @@
                 </GenericParameterAssignment>
               </validityParameterAssignments>
               <salesOfferPackageElements>
-                <SalesOfferPackageElement id="myfares:Single_trip-SOP@p-tickett@group" version="1.0" order="1">
+                <SalesOfferPackageElement id="myfares:Single_trip-SOP@p-tickett@group-1" version="1.0">
                   <TypeOfTravelDocumentRef version="any" ref="myfares:paper_ticket"/>
                   <FareProductRef version="1.0" ref="myfares:Single_trip"/>
                 </SalesOfferPackageElement>
@@ -280,7 +280,7 @@
             <SalesOfferPackage id="myfares:Return_trip-SOP@p-ticket@group" version="1.0">
               <Name>Group Return , Paper Ticket </Name>
               <validityParameterAssignments>
-                <GenericParameterAssignment id="myfares:Return_trip-SOP@p-ticket@group" version="1.0" order="1">
+                <GenericParameterAssignment id="myfares:Return_trip-SOP@p-ticket@group-1" version="1.0">
                   <TypeOfAccessRightAssignmentRef version="ntx:v1.0" ref="ntx:eligible"/>
                   <LimitationGroupingType>XOR</LimitationGroupingType>
                   <limitations>
@@ -289,7 +289,7 @@
                 </GenericParameterAssignment>
               </validityParameterAssignments>
               <salesOfferPackageElements>
-                <SalesOfferPackageElement id="myfares:Return_trip-SOP@p-ticket@group" version="1.0" order="1">
+                <SalesOfferPackageElement id="myfares:Return_trip-SOP@p-ticket@group-1" version="1.0">
                   <TypeOfTravelDocumentRef version="any" ref="myfares:paper_ticket"/>
                   <FareProductRef version="1.0" ref="myfares:Return_trip"/>
                 </SalesOfferPackageElement>
@@ -297,7 +297,7 @@
             </SalesOfferPackage>
           </salesOfferPackages>
         </FareFrame>
-        <FareFrame id="myfares:DTA@Flat@prices" version="1.0">
+        <FarePriceFrame id="myfares:DTA@Flat@prices" version="1.0">
           <prerequisites>
             <FareFrameRef version="1.0" ref="myfares:DTA@Flat@products"/>
           </prerequisites>
@@ -339,7 +339,7 @@
               </members>
             </PriceGroup>
           </priceGroups>
-        </FareFrame>
+        </FarePriceFrame>
         <ResourceFrame id="mybus:DTA@Common_Resources" version="1.0">
           <Name>Common Resources</Name>
           <codespaces>

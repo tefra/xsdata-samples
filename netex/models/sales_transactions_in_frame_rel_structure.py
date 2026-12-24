@@ -3,8 +3,8 @@ from __future__ import annotations
 from collections.abc import Sequence
 from dataclasses import dataclass, field
 
+from .fare_contract_entries_rel_structure import SalesTransaction
 from .frame_containment_structure import FrameContainmentStructure
-from .sales_transaction import SalesTransaction
 
 __NAMESPACE__ = "http://www.netex.org.uk/netex"
 

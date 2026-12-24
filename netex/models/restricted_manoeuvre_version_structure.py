@@ -6,9 +6,11 @@ from .compound_train_ref import CompoundTrainRef
 from .infrastructure_link_restriction_version_structure import (
     InfrastructureLinkRestrictionVersionStructure,
 )
+from .powered_train_ref import PoweredTrainRef
 from .simple_vehicle_type_ref import SimpleVehicleTypeRef
 from .train_ref import TrainRef
 from .transport_type_ref import TransportTypeRef
+from .unpowered_train_ref import UnpoweredTrainRef
 from .vehicle_type_ref import VehicleTypeRef
 
 __NAMESPACE__ = "http://www.netex.org.uk/netex"
@@ -21,9 +23,11 @@ class RestrictedManoeuvreVersionStructure(
     class Meta:
         name = "RestrictedManoeuvre_VersionStructure"
 
-    transport_type_ref_or_vehicle_type_ref: (
+    transport_type_ref_or_vehicle_type_ref_or_train_ref: (
         SimpleVehicleTypeRef
         | CompoundTrainRef
+        | UnpoweredTrainRef
+        | PoweredTrainRef
         | TrainRef
         | VehicleTypeRef
         | TransportTypeRef
@@ -41,6 +45,16 @@ class RestrictedManoeuvreVersionStructure(
                 {
                     "name": "CompoundTrainRef",
                     "type": CompoundTrainRef,
+                    "namespace": "http://www.netex.org.uk/netex",
+                },
+                {
+                    "name": "UnpoweredTrainRef",
+                    "type": UnpoweredTrainRef,
+                    "namespace": "http://www.netex.org.uk/netex",
+                },
+                {
+                    "name": "PoweredTrainRef",
+                    "type": PoweredTrainRef,
                     "namespace": "http://www.netex.org.uk/netex",
                 },
                 {

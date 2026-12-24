@@ -27,7 +27,6 @@
         </AvailabilityCondition>
       </validityConditions>
       <Name>My Network  Version 4 One link has been removed. Baseline is version 3 as Links  needs exist</Name>
-      <BaselineVersionFrameRef ref="mybus:GeneralFrame:003">EXTERNAL</BaselineVersionFrameRef>
       <codespaces>
         <Codespace id="mybus">
           <Xmlns>mybus</Xmlns>
@@ -41,14 +40,18 @@
       </FrameDefaults>
       <members>
         <ScheduledStopPoint id="mybus:SSP0001A" created="2010-05-17T09:30:47Z" changed="2010-05-18T09:30:47Z" modification="revise" version="002">
+          <privateCodes>
+            <PrivateCode>mycodeA</PrivateCode>
+          </privateCodes>
           <Name>Haltstelle A - Museum</Name>
           <Description>Version two of stop A. Name is Changed</Description>
-          <PrivateCode>mycodeA</PrivateCode>
         </ScheduledStopPoint>
         <ScheduledStopPoint id="mybus:SSP0002B" created="2010-05-18T09:30:47Z" changed="2010-06-18T09:30:47Z" modification="revise" version="002">
+          <privateCodes>
+            <PrivateCode>mycodeB</PrivateCode>
+          </privateCodes>
           <Name>Haltstelle B</Name>
           <Description>Version two of stop B</Description>
-          <PrivateCode>mycodeB</PrivateCode>
         </ScheduledStopPoint>
         <ScheduledStopPoint id="mybus:SSP0003C" created="2010-05-21T10:30:51Z" version="001">
           <Name>Haltstelle C</Name>

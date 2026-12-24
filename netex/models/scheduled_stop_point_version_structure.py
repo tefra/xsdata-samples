@@ -3,12 +3,16 @@ from __future__ import annotations
 from collections.abc import Sequence
 from dataclasses import dataclass, field
 
+from .all_public_transport_modes_enumeration import (
+    AllPublicTransportModesEnumeration,
+)
 from .country_ref import CountryRef
 from .external_object_ref_structure import ExternalObjectRefStructure
 from .multilingual_string import MultilingualString
 from .presentation_structure import PresentationStructure
 from .private_code import PrivateCode
 from .private_code_structure import PrivateCodeStructure
+from .public_code_structure import PublicCodeStructure
 from .request_method_type_enumeration import RequestMethodTypeEnumeration
 from .stop_area_refs_rel_structure import StopAreaRefsRelStructure
 from .stop_type_enumeration import StopTypeEnumeration
@@ -16,7 +20,6 @@ from .tariff_zone_refs_rel_structure import TariffZoneRefsRelStructure
 from .timing_point_version_structure import TimingPointVersionStructure
 from .topographic_place_ref import TopographicPlaceRef
 from .topographic_place_view import TopographicPlaceView
-from .vehicle_mode_enumeration import VehicleModeEnumeration
 
 __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
@@ -82,7 +85,7 @@ class ScheduledStopPointVersionStructure(TimingPointVersionStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    public_code: PrivateCodeStructure | None = field(
+    public_code: PublicCodeStructure | None = field(
         default=None,
         metadata={
             "name": "PublicCode",
@@ -138,7 +141,7 @@ class ScheduledStopPointVersionStructure(TimingPointVersionStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    vehicle_modes: Sequence[VehicleModeEnumeration] = field(
+    vehicle_modes: Sequence[AllPublicTransportModesEnumeration] = field(
         default_factory=list,
         metadata={
             "name": "VehicleModes",
@@ -179,6 +182,26 @@ class ScheduledStopPointVersionStructure(TimingPointVersionStructure):
             "type": "Element",
             "namespace": "http://www.netex.org.uk/netex",
             "empty_value": "noneRequired",
+        },
+    )
+    boarding_request_method: Sequence[RequestMethodTypeEnumeration] = field(
+        default_factory=list,
+        metadata={
+            "name": "BoardingRequestMethod",
+            "type": "Element",
+            "namespace": "http://www.netex.org.uk/netex",
+            "empty_value": "noneRequired",
+            "tokens": True,
+        },
+    )
+    alighting_request_method: Sequence[RequestMethodTypeEnumeration] = field(
+        default_factory=list,
+        metadata={
+            "name": "AlightingRequestMethod",
+            "type": "Element",
+            "namespace": "http://www.netex.org.uk/netex",
+            "empty_value": "noneRequired",
+            "tokens": True,
         },
     )
     country_ref: CountryRef | None = field(

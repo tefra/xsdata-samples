@@ -1,9 +1,12 @@
-# [NeTEx](https://github.com/NeTEx-CEN/NeTEx) - Network Timetable EXchange
+# [NeTEx](https://github.com/TransmodelEcosystem/NeTEx) - Network Timetable EXchange
 
 ## Notes
 
+- Follows the stable `v2.0` branch
 - Auto generated models with clusters style and relative imports
 - Verify bindings from samples
+- NeTEx 2.0 restricts `nameOfRefClass` to a smaller enum in every reference type, mypy
+  sees them as unrelated types and the `assignment` check is off for this suite
 
 ## Invoke Commands
 

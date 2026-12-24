@@ -24,14 +24,14 @@ class EntranceRefsRelStructure(OneToManyRelationshipStructure):
     class Meta:
         name = "entranceRefs_RelStructure"
 
-    entrance_ref_or_parking_entrance_ref: Sequence[
-        StopPlaceVehicleEntranceRef
-        | StopPlaceEntranceRef
-        | ParkingEntranceForVehiclesRef
+    parking_entrance_ref_or_entrance_ref: Sequence[
+        ParkingEntranceForVehiclesRef
         | ParkingPassengerEntranceRef
         | ParkingEntranceRef
         | PointOfInterestVehicleEntranceRef
         | PointOfInterestEntranceRef
+        | StopPlaceVehicleEntranceRef
+        | StopPlaceEntranceRef
         | VehicleEntranceRef
         | EntranceRef
     ] = field(
@@ -39,16 +39,6 @@ class EntranceRefsRelStructure(OneToManyRelationshipStructure):
         metadata={
             "type": "Elements",
             "choices": (
-                {
-                    "name": "StopPlaceVehicleEntranceRef",
-                    "type": StopPlaceVehicleEntranceRef,
-                    "namespace": "http://www.netex.org.uk/netex",
-                },
-                {
-                    "name": "StopPlaceEntranceRef",
-                    "type": StopPlaceEntranceRef,
-                    "namespace": "http://www.netex.org.uk/netex",
-                },
                 {
                     "name": "ParkingEntranceForVehiclesRef",
                     "type": ParkingEntranceForVehiclesRef,
@@ -72,6 +62,16 @@ class EntranceRefsRelStructure(OneToManyRelationshipStructure):
                 {
                     "name": "PointOfInterestEntranceRef",
                     "type": PointOfInterestEntranceRef,
+                    "namespace": "http://www.netex.org.uk/netex",
+                },
+                {
+                    "name": "StopPlaceVehicleEntranceRef",
+                    "type": StopPlaceVehicleEntranceRef,
+                    "namespace": "http://www.netex.org.uk/netex",
+                },
+                {
+                    "name": "StopPlaceEntranceRef",
+                    "type": StopPlaceEntranceRef,
                     "namespace": "http://www.netex.org.uk/netex",
                 },
                 {

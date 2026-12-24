@@ -110,7 +110,7 @@
               <AccessibilityAssessment id="mybus:SSP_02456A" version="any">
                 <MobilityImpairedAccess>true</MobilityImpairedAccess>
                 <limitations>
-                  <AccessibilityLimitation>
+                  <AccessibilityLimitation id="mybus:SSP_02456A" version="any">
                     <WheelchairAccess>true</WheelchairAccess>
                     <StepFreeAccess>true</StepFreeAccess>
                   </AccessibilityLimitation>
@@ -127,6 +127,7 @@
                 <Level id="mybus:SSP_02456A_0" created="2010-04-17T09:30:47Z" version="01">
                   <Name>Erde </Name>
                   <PublicCode>E</PublicCode>
+                  <RelativeLevelOrder>0</RelativeLevelOrder>
                 </Level>
               </levels>
               <TransportMode>bus</TransportMode>
@@ -170,8 +171,10 @@
           </FrameDefaults>
           <scheduledStopPoints>
             <ScheduledStopPoint id="frtop:SSP0042A" created="2000-12-17T09:30:47Z" changed="2002-12-17T09:30:47Z" version="032">
+              <privateCodes>
+                <PrivateCode>legacy3452</PrivateCode>
+              </privateCodes>
               <Name>Poste, St Jean</Name>
-              <PrivateCode>legacy3452</PrivateCode>
               <VehicleModes>bus</VehicleModes>
               <ForAlighting>true</ForAlighting>
               <ForBoarding>true</ForBoarding>

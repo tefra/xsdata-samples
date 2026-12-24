@@ -1,6 +1,6 @@
 from __future__ import annotations
 
-from dataclasses import dataclass
+from dataclasses import dataclass, field
 
 from .vehicle_equipment_profile_member_version_structure import (
     VehicleEquipmentProfileMemberVersionStructure,
@@ -15,3 +15,9 @@ class VehicleEquipmentProfileMember(
 ):
     class Meta:
         namespace = "http://www.netex.org.uk/netex"
+
+    id: str = field(
+        metadata={
+            "type": "Attribute",
+        }
+    )

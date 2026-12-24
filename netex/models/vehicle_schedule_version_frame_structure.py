@@ -7,6 +7,7 @@ from .common_version_frame_structure import CommonVersionFrameStructure
 from .courses_of_journeys_in_frame_rel_structure import (
     CoursesOfJourneysInFrameRelStructure,
 )
+from .recharging_plans_rel_structure import RechargingPlansRelStructure
 from .relief_opportunities_in_frame_rel_structure import (
     ReliefOpportunitiesInFrameRelStructure,
 )
@@ -63,4 +64,12 @@ class VehicleScheduleVersionFrameStructure(CommonVersionFrameStructure):
                 "namespace": "http://www.netex.org.uk/netex",
             },
         )
+    )
+    recharging_plans: RechargingPlansRelStructure | None = field(
+        default=None,
+        metadata={
+            "name": "rechargingPlans",
+            "type": "Element",
+            "namespace": "http://www.netex.org.uk/netex",
+        },
     )

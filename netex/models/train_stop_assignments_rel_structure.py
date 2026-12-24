@@ -15,21 +15,21 @@ class TrainStopAssignmentsRelStructure(ContainmentAggregationStructure):
     class Meta:
         name = "trainStopAssignments_RelStructure"
 
-    train_stop_assignment_ref_or_train_stop_assignment: Sequence[
-        TrainStopAssignmentRef | TrainStopAssignment
+    train_stop_assignment_or_train_stop_assignment_ref: Sequence[
+        TrainStopAssignment | TrainStopAssignmentRef
     ] = field(
         default_factory=list,
         metadata={
             "type": "Elements",
             "choices": (
                 {
-                    "name": "TrainStopAssignmentRef",
-                    "type": TrainStopAssignmentRef,
+                    "name": "TrainStopAssignment",
+                    "type": TrainStopAssignment,
                     "namespace": "http://www.netex.org.uk/netex",
                 },
                 {
-                    "name": "TrainStopAssignment",
-                    "type": TrainStopAssignment,
+                    "name": "TrainStopAssignmentRef",
+                    "type": TrainStopAssignmentRef,
                     "namespace": "http://www.netex.org.uk/netex",
                 },
             ),

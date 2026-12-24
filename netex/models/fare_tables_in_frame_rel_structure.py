@@ -18,7 +18,7 @@ class FareTablesInFrameRelStructure(FrameContainmentStructure):
     class Meta:
         name = "fareTablesInFrame_RelStructure"
 
-    fare_table: Sequence[
+    fare_table_dummy: Sequence[
         StandardFareTable | FareTableInContext | FareTable
     ] = field(
         default_factory=list,

@@ -3,8 +3,8 @@ from __future__ import annotations
 from collections.abc import Sequence
 from dataclasses import dataclass, field
 
-from .charging_equipment_profile_ref import ChargingEquipmentProfileRef
 from .one_to_many_relationship_structure import OneToManyRelationshipStructure
+from .recharging_equipment_profile_ref import RechargingEquipmentProfileRef
 from .vehicle_equipment_profile_ref import VehicleEquipmentProfileRef
 
 __NAMESPACE__ = "http://www.netex.org.uk/netex"
@@ -16,15 +16,15 @@ class VehicleEquipmentProfileRefsRelStructure(OneToManyRelationshipStructure):
         name = "vehicleEquipmentProfileRefs_RelStructure"
 
     vehicle_equipment_profile_ref: Sequence[
-        ChargingEquipmentProfileRef | VehicleEquipmentProfileRef
+        RechargingEquipmentProfileRef | VehicleEquipmentProfileRef
     ] = field(
         default_factory=list,
         metadata={
             "type": "Elements",
             "choices": (
                 {
-                    "name": "ChargingEquipmentProfileRef",
-                    "type": ChargingEquipmentProfileRef,
+                    "name": "RechargingEquipmentProfileRef",
+                    "type": RechargingEquipmentProfileRef,
                     "namespace": "http://www.netex.org.uk/netex",
                 },
                 {

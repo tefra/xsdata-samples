@@ -15,11 +15,7 @@ from netex.models.scheduled_stop_point import ScheduledStopPoint
 from netex.models.scheduled_stop_points_in_frame_rel_structure import ScheduledStopPointsInFrameRelStructure
 from netex.models.service_frame import ServiceFrame
 from netex.models.service_frame_ref import ServiceFrameRef
-from netex.models.version import Version
 from netex.models.version_frame_defaults_structure import VersionFrameDefaultsStructure
-from netex.models.version_status_enumeration import VersionStatusEnumeration
-from netex.models.version_type_enumeration import VersionTypeEnumeration
-from netex.models.versions_rel_structure import VersionsRelStructure
 from xsdata.models.datatype import XmlDateTime
 from xsdata.models.datatype import XmlDuration
 
@@ -50,7 +46,9 @@ obj = PublicationDelivery(
     ),
     publication_refresh_interval=XmlDuration("P7D"),
     description=MultilingualString(
-        value='Netex basic Versioning Example Step 01'
+        content=[
+            'Netex basic Versioning Example Step 01',
+        ]
     ),
     data_objects=DataObjectsRelStructure(
         choice=[
@@ -63,7 +61,11 @@ obj = PublicationDelivery(
                             id='mybus',
                             xmlns='mybus',
                             xmlns_url='http://www.mybuses.eu/stuff',
-                            description='My buses'
+                            description=MultilingualString(
+                                content=[
+                                    'My buses',
+                                ]
+                            )
                         ),
                     ]
                 ),
@@ -77,20 +79,6 @@ obj = PublicationDelivery(
                         ref='mybus:RS_10'
                     )
                 ),
-                versions=VersionsRelStructure(
-                    version_ref_or_version=[
-                        Version(
-                            id='mybus:ntwkf001',
-                            created=XmlDateTime(2010, 5, 17, 9, 30, 47, 0, 0),
-                            version='002',
-                            status=VersionStatusEnumeration.VERSIONED,
-                            description=MultilingualString(
-                                value='Version 1 of Composite Frame '
-                            ),
-                            version_type=VersionTypeEnumeration.BASELINE
-                        ),
-                    ]
-                ),
                 frames=FramesRelStructure(
                     common_frame=[
                         ServiceFrame(
@@ -99,29 +87,8 @@ obj = PublicationDelivery(
                             version='001',
                             responsibility_set_ref_attribute='mybus:RS_10',
                             name=MultilingualString(
-                                value='My Network  (V1) '
-                            ),
-                            versions=VersionsRelStructure(
-                                version_ref_or_version=[
-                                    Version(
-                                        id='mybus:ntwkf001@service',
-                                        created=XmlDateTime(2010, 5, 17, 9, 30, 47, 0, 0),
-                                        version='001',
-                                        status=VersionStatusEnumeration.VERSIONED,
-                                        description=MultilingualString(
-                                            value='Version 1 of Service Frame '
-                                        ),
-                                        version_type=VersionTypeEnumeration.BASELINE
-                                    ),
-                                    Version(
-                                        id='mybus:SSP0001A',
-                                        created=XmlDateTime(2010, 5, 17, 9, 30, 47, 0, 0),
-                                        version='001',
-                                        status=VersionStatusEnumeration.VERSIONED,
-                                        description=MultilingualString(
-                                            value='Version 1 of StopPoint SSP001A '
-                                        )
-                                    ),
+                                content=[
+                                    'My Network  (V1) ',
                                 ]
                             ),
                             scheduled_stop_points=ScheduledStopPointsInFrameRelStructure(
@@ -132,10 +99,14 @@ obj = PublicationDelivery(
                                         version='001',
                                         responsibility_set_ref_attribute='mybus:RS_10',
                                         name=MultilingualString(
-                                            value='Haltstelle A'
+                                            content=[
+                                                'Haltstelle A',
+                                            ]
                                         ),
                                         description=MultilingualString(
-                                            value='Version one of stop A'
+                                            content=[
+                                                'Version one of stop A',
+                                            ]
                                         )
                                     ),
                                 ]

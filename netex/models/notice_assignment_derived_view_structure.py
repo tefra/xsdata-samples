@@ -6,6 +6,7 @@ from .derived_view_structure import DerivedViewStructure
 from .multilingual_string import MultilingualString
 from .notice_ref import NoticeRef
 from .private_code import PrivateCode
+from .public_code_structure import PublicCodeStructure
 from .publicity_channel_enumeration import PublicityChannelEnumeration
 from .type_of_notice_ref import TypeOfNoticeRef
 
@@ -74,7 +75,7 @@ class NoticeAssignmentDerivedViewStructure(DerivedViewStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    public_code: str | None = field(
+    public_code: PublicCodeStructure | None = field(
         default=None,
         metadata={
             "name": "PublicCode",

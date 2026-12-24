@@ -32,8 +32,14 @@ from .travel_documents_in_frame_rel_structure import (
 from .travel_specifications_in_frame_rel_structure import (
     TravelSpecificationsInFrameRelStructure,
 )
+from .types_of_retail_device_rel_structure import (
+    TypesOfRetailDeviceRelStructure,
+)
 from .types_of_travel_document_in_frame_rel_structure import (
     TypesOfTravelDocumentInFrameRelStructure,
+)
+from .vehicle_journey_spot_allocations_rel_structure import (
+    VehicleJourneySpotAllocationsRelStructure,
 )
 from .whitelists_in_frame_rel_structure import WhitelistsInFrameRelStructure
 
@@ -45,6 +51,14 @@ class SalesTransactionFrameVersionFrameStructure(CommonVersionFrameStructure):
     class Meta:
         name = "SalesTransactionFrame_VersionFrameStructure"
 
+    types_of_retail_device: TypesOfRetailDeviceRelStructure | None = field(
+        default=None,
+        metadata={
+            "name": "typesOfRetailDevice",
+            "type": "Element",
+            "namespace": "http://www.netex.org.uk/netex",
+        },
+    )
     retail_consortiums: RetailConsortiumsInFrameRelStructure | None = field(
         default=None,
         metadata={
@@ -150,6 +164,16 @@ class SalesTransactionFrameVersionFrameStructure(CommonVersionFrameStructure):
         default=None,
         metadata={
             "name": "customerPurchasePackages",
+            "type": "Element",
+            "namespace": "http://www.netex.org.uk/netex",
+        },
+    )
+    vehicle_journey_spot_allocations: (
+        VehicleJourneySpotAllocationsRelStructure | None
+    ) = field(
+        default=None,
+        metadata={
+            "name": "vehicleJourneySpotAllocations",
             "type": "Element",
             "namespace": "http://www.netex.org.uk/netex",
         },

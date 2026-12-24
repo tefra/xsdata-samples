@@ -16,7 +16,7 @@ class ReliefPointsInFrameRelStructure(ContainmentAggregationStructure):
     class Meta:
         name = "reliefPointsInFrame_RelStructure"
 
-    relief_point_or_parking_point: Sequence[
+    relief_point_dummy_or_parking_point_dummy: Sequence[
         ParkingPoint | GaragePoint | ReliefPoint
     ] = field(
         default_factory=list,

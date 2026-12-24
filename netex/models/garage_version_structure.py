@@ -38,7 +38,7 @@ class GarageVersionStructure(AddressablePlaceVersionStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    organisation_ref_or_other_organisation_ref_or_transport_organisation_ref: (
+    organisation_ref_dummy_or_other_organisation_ref_or_transport_organisation_ref: (
         RetailConsortiumRef
         | OnlineServiceOperatorRef
         | GeneralOrganisationRef

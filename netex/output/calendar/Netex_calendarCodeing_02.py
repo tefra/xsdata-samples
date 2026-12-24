@@ -43,7 +43,7 @@ obj = PublicationDelivery(
             network_frame_topic=[
                 NetworkFrameTopicStructure(
                     choice=NetworkFrameTopicStructure.SelectionValidityConditions(
-                        validity_condition=[
+                        validity_condition_dummy=[
                             AvailabilityCondition(
                                 id='hde:AvailabilityCondition:CAL_02',
                                 version='any',
@@ -63,7 +63,9 @@ obj = PublicationDelivery(
     ),
     publication_refresh_interval=XmlDuration("P1M"),
     description=MultilingualString(
-        value='Example  of compact and verobose service calendar'
+        content=[
+            'Example  of compact and verobose service calendar',
+        ]
     ),
     data_objects=DataObjectsRelStructure(
         choice=[
@@ -71,7 +73,9 @@ obj = PublicationDelivery(
                 id='hde:ServiceCalendarFrame:CAL_02',
                 version='any',
                 name=MultilingualString(
-                    value='Service Calendar Nov 2010 ALTERNATE MORE COMPACT Coding  '
+                    content=[
+                        'Service Calendar Nov 2010 ALTERNATE MORE COMPACT Coding  ',
+                    ]
                 ),
                 codespaces=CodespacesRelStructure(
                     codespace_ref_or_codespace=[
@@ -79,7 +83,11 @@ obj = PublicationDelivery(
                             id='hde_data',
                             xmlns='hde',
                             xmlns_url='http://www.halt.de/',
-                            description='Day typess'
+                            description=MultilingualString(
+                                content=[
+                                    'Day typess',
+                                ]
+                            )
                         ),
                     ]
                 ),
@@ -101,7 +109,9 @@ obj = PublicationDelivery(
                             id='hde:DayTypeAssignment:DayAsgn_2010-11-01',
                             version='any',
                             description=MultilingualString(
-                                value='Monday 2010-11-01'
+                                content=[
+                                    'Monday 2010-11-01',
+                                ]
                             ),
                             order=1,
                             choice=XmlDate(2010, 11, 1),
@@ -115,7 +125,9 @@ obj = PublicationDelivery(
                             id='hde:DayTypeAssignment:DayAsgn_2010-11-02',
                             version='any',
                             description=MultilingualString(
-                                value='Tuesday 2010-11-02'
+                                content=[
+                                    'Tuesday 2010-11-02',
+                                ]
                             ),
                             order=1,
                             choice=XmlDate(2010, 11, 2),
@@ -129,7 +141,9 @@ obj = PublicationDelivery(
                             id='hde:DayTypeAssignment:DayAsgn_2010-11-03',
                             version='any',
                             description=MultilingualString(
-                                value='Wednesday 2010-11-03'
+                                content=[
+                                    'Wednesday 2010-11-03',
+                                ]
                             ),
                             order=1,
                             choice=XmlDate(2010, 11, 3),
@@ -143,7 +157,9 @@ obj = PublicationDelivery(
                             id='hde:DayTypeAssignment:DayAsgn_2010-11-04',
                             version='any',
                             description=MultilingualString(
-                                value='Thusday 2010-11-04'
+                                content=[
+                                    'Thusday 2010-11-04',
+                                ]
                             ),
                             order=1,
                             choice=XmlDate(2010, 11, 4),
@@ -157,7 +173,9 @@ obj = PublicationDelivery(
                             id='hde:DayTypeAssignment:DayAsgn_2010-11-05',
                             version='any',
                             description=MultilingualString(
-                                value='MFriday 2010-11-05'
+                                content=[
+                                    'MFriday 2010-11-05',
+                                ]
                             ),
                             order=1,
                             choice=XmlDate(2010, 11, 5),
@@ -171,7 +189,9 @@ obj = PublicationDelivery(
                             id='hde:DayTypeAssignment:DayAsgn_2010-11-06',
                             version='any',
                             description=MultilingualString(
-                                value='Saturday 2010-11-06'
+                                content=[
+                                    'Saturday 2010-11-06',
+                                ]
                             ),
                             order=1,
                             choice=XmlDate(2010, 11, 6),
@@ -185,7 +205,9 @@ obj = PublicationDelivery(
                             id='hde:DayTypeAssignment:DayAsgn_2010-11-07',
                             version='any',
                             description=MultilingualString(
-                                value='Sunday 2010-11-07'
+                                content=[
+                                    'Sunday 2010-11-07',
+                                ]
                             ),
                             order=1,
                             choice=XmlDate(2010, 11, 7),
@@ -199,7 +221,9 @@ obj = PublicationDelivery(
                             id='hde:DayTypeAssignment:DayAsgn_2010-11-08',
                             version='any',
                             description=MultilingualString(
-                                value='Monday 2010-11-08'
+                                content=[
+                                    'Monday 2010-11-08',
+                                ]
                             ),
                             order=1,
                             choice=XmlDate(2010, 11, 8),
@@ -213,7 +237,9 @@ obj = PublicationDelivery(
                             id='hde:DayTypeAssignment:DayAsgn_2010-11-09',
                             version='any',
                             description=MultilingualString(
-                                value='Tuesday 2010-11-09'
+                                content=[
+                                    'Tuesday 2010-11-09',
+                                ]
                             ),
                             order=1,
                             choice=XmlDate(2010, 11, 9),
@@ -227,7 +253,9 @@ obj = PublicationDelivery(
                             id='hde:DayTypeAssignment:DayAsgn_2010-11-10',
                             version='any',
                             description=MultilingualString(
-                                value='Wednesday 2010-11-10'
+                                content=[
+                                    'Wednesday 2010-11-10',
+                                ]
                             ),
                             order=1,
                             choice=XmlDate(2010, 11, 10),
@@ -241,7 +269,9 @@ obj = PublicationDelivery(
                             id='hde:DayTypeAssignment:DayAsgn_2010-11-11',
                             version='any',
                             description=MultilingualString(
-                                value='Thusday 2010-11-11'
+                                content=[
+                                    'Thusday 2010-11-11',
+                                ]
                             ),
                             order=1,
                             choice=XmlDate(2010, 11, 11),
@@ -255,7 +285,9 @@ obj = PublicationDelivery(
                             id='hde:DayTypeAssignment:DayAsgn_2010-11-12',
                             version='any',
                             description=MultilingualString(
-                                value='MFriday 2010-11-12'
+                                content=[
+                                    'MFriday 2010-11-12',
+                                ]
                             ),
                             order=1,
                             choice=XmlDate(2010, 11, 12),
@@ -269,7 +301,9 @@ obj = PublicationDelivery(
                             id='hde:DayTypeAssignment:DayAsgn_2010-11-113',
                             version='any',
                             description=MultilingualString(
-                                value='Saturday 2010-11-13'
+                                content=[
+                                    'Saturday 2010-11-13',
+                                ]
                             ),
                             order=1,
                             choice=XmlDate(2010, 11, 13),
@@ -283,7 +317,9 @@ obj = PublicationDelivery(
                             id='hde:DayTypeAssignment:DayAsgn_2010-11-14',
                             version='any',
                             description=MultilingualString(
-                                value='Sunday 2010-11-14'
+                                content=[
+                                    'Sunday 2010-11-14',
+                                ]
                             ),
                             order=1,
                             choice=XmlDate(2010, 11, 14),
@@ -300,7 +336,9 @@ obj = PublicationDelivery(
                 id='hde:ServiceCalendarFrame:CAL_01',
                 version='any',
                 name=MultilingualString(
-                    value='Service Calendar Nov 2010 '
+                    content=[
+                        'Service Calendar Nov 2010 ',
+                    ]
                 ),
                 service_calendar=ServiceCalendar(
                     id='hde:ServiceCalendar:SC_01',
@@ -309,12 +347,14 @@ obj = PublicationDelivery(
                     to_date=XmlDate(2010, 11, 14)
                 ),
                 day_types=DayTypesInFrameRelStructure(
-                    day_type=[
+                    day_type_dummy=[
                         DayType(
                             id='hde:DayType:DT_01-MF-NH',
                             version='any',
                             name=MultilingualString(
-                                value='Weekdays unless a holiday'
+                                content=[
+                                    'Weekdays unless a holiday',
+                                ]
                             ),
                             properties=PropertiesOfDayRelStructure(
                                 property_of_day=[
@@ -337,7 +377,9 @@ obj = PublicationDelivery(
                             id='hde:DayType:DT_02-AA-NH',
                             version='any',
                             name=MultilingualString(
-                                value='Everyday unless a holiday'
+                                content=[
+                                    'Everyday unless a holiday',
+                                ]
                             ),
                             properties=PropertiesOfDayRelStructure(
                                 property_of_day=[
@@ -356,7 +398,9 @@ obj = PublicationDelivery(
                             id='hde:DayType:DT_03-WE-NH',
                             version='any',
                             name=MultilingualString(
-                                value='Weekends unless a holiday'
+                                content=[
+                                    'Weekends unless a holiday',
+                                ]
                             ),
                             properties=PropertiesOfDayRelStructure(
                                 property_of_day=[
@@ -376,7 +420,9 @@ obj = PublicationDelivery(
                             id='hde:DayType:DT_04-AA-NH',
                             version='any',
                             name=MultilingualString(
-                                value='Holidays'
+                                content=[
+                                    'Holidays',
+                                ]
                             ),
                             properties=PropertiesOfDayRelStructure(
                                 property_of_day=[
@@ -473,7 +519,9 @@ obj = PublicationDelivery(
                             id='hde:DayTypeAssignment:DayAsgn_2010-11-01b',
                             version='any',
                             description=MultilingualString(
-                                value='Monday 2010-11-01'
+                                content=[
+                                    'Monday 2010-11-01',
+                                ]
                             ),
                             order=1,
                             choice=OperatingDayRef(
@@ -491,7 +539,9 @@ obj = PublicationDelivery(
                             id='hde:DayTypeAssignment:DayAsgn_2010-11-02b',
                             version='any',
                             description=MultilingualString(
-                                value='Tuesday 2010-11-02'
+                                content=[
+                                    'Tuesday 2010-11-02',
+                                ]
                             ),
                             order=1,
                             choice=OperatingDayRef(
@@ -509,7 +559,9 @@ obj = PublicationDelivery(
                             id='hde:DayTypeAssignment:DayAsgn_2010-11-03b',
                             version='any',
                             description=MultilingualString(
-                                value='Wednesday 2010-11-03'
+                                content=[
+                                    'Wednesday 2010-11-03',
+                                ]
                             ),
                             order=1,
                             choice=OperatingDayRef(
@@ -527,7 +579,9 @@ obj = PublicationDelivery(
                             id='hde:DayTypeAssignment:DayAsgn_2010-11-04b',
                             version='any',
                             description=MultilingualString(
-                                value='Thusday 2010-11-04'
+                                content=[
+                                    'Thusday 2010-11-04',
+                                ]
                             ),
                             order=1,
                             choice=OperatingDayRef(
@@ -545,7 +599,9 @@ obj = PublicationDelivery(
                             id='hde:DayTypeAssignment:DayAsgn_2010-11-05b',
                             version='any',
                             description=MultilingualString(
-                                value='MFriday 2010-11-05'
+                                content=[
+                                    'MFriday 2010-11-05',
+                                ]
                             ),
                             order=1,
                             choice=OperatingDayRef(
@@ -563,7 +619,9 @@ obj = PublicationDelivery(
                             id='hde:DayTypeAssignment:DayAsgn_2010-11-06b',
                             version='any',
                             description=MultilingualString(
-                                value='Saturday 2010-11-06'
+                                content=[
+                                    'Saturday 2010-11-06',
+                                ]
                             ),
                             order=1,
                             choice=OperatingDayRef(
@@ -581,7 +639,9 @@ obj = PublicationDelivery(
                             id='hde:DayTypeAssignment:DayAsgn_2010-11-07b',
                             version='any',
                             description=MultilingualString(
-                                value='Sunday 2010-11-07'
+                                content=[
+                                    'Sunday 2010-11-07',
+                                ]
                             ),
                             order=1,
                             choice=OperatingDayRef(
@@ -599,7 +659,9 @@ obj = PublicationDelivery(
                             id='hde:DayTypeAssignment:DayAsgn_2010-11-08b',
                             version='any',
                             description=MultilingualString(
-                                value='Monday 2010-11-08'
+                                content=[
+                                    'Monday 2010-11-08',
+                                ]
                             ),
                             order=1,
                             choice=OperatingDayRef(
@@ -617,7 +679,9 @@ obj = PublicationDelivery(
                             id='hde:DayTypeAssignment:DayAsgn_2010-11-09b',
                             version='any',
                             description=MultilingualString(
-                                value='Tuesday 2010-11-09'
+                                content=[
+                                    'Tuesday 2010-11-09',
+                                ]
                             ),
                             order=1,
                             choice=OperatingDayRef(
@@ -635,7 +699,9 @@ obj = PublicationDelivery(
                             id='hde:DayTypeAssignment:DayAsgn_2010-11-10b',
                             version='any',
                             description=MultilingualString(
-                                value='Wednesday 2010-11-10'
+                                content=[
+                                    'Wednesday 2010-11-10',
+                                ]
                             ),
                             order=1,
                             choice=OperatingDayRef(
@@ -653,7 +719,9 @@ obj = PublicationDelivery(
                             id='hde:DayTypeAssignment:DayAsgn_2010-11-11b',
                             version='any',
                             description=MultilingualString(
-                                value='Thusday 2010-11-11'
+                                content=[
+                                    'Thusday 2010-11-11',
+                                ]
                             ),
                             order=1,
                             choice=OperatingDayRef(
@@ -671,7 +739,9 @@ obj = PublicationDelivery(
                             id='hde:DayTypeAssignment:DayAsgn_2010-11-12b',
                             version='any',
                             description=MultilingualString(
-                                value='MFriday 2010-11-12'
+                                content=[
+                                    'MFriday 2010-11-12',
+                                ]
                             ),
                             order=1,
                             choice=OperatingDayRef(
@@ -689,7 +759,9 @@ obj = PublicationDelivery(
                             id='hde:DayTypeAssignment:DayAsgn_2010-11-113b',
                             version='any',
                             description=MultilingualString(
-                                value='Saturday 2010-11-13'
+                                content=[
+                                    'Saturday 2010-11-13',
+                                ]
                             ),
                             order=1,
                             choice=OperatingDayRef(
@@ -707,7 +779,9 @@ obj = PublicationDelivery(
                             id='hde:DayTypeAssignment:DayAsgn_2010-11-14b',
                             version='any',
                             description=MultilingualString(
-                                value='Sunday 2010-11-14'
+                                content=[
+                                    'Sunday 2010-11-14',
+                                ]
                             ),
                             order=1,
                             choice=OperatingDayRef(

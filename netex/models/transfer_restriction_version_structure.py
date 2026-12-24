@@ -2,7 +2,7 @@ from __future__ import annotations
 
 from dataclasses import dataclass, field
 
-from .assignment_version_structure_1 import AssignmentVersionStructure1
+from .assignment_version_structure import AssignmentVersionStructure
 from .scheduled_stop_point_ref_structure import ScheduledStopPointRefStructure
 from .transfer_constraint_type_enumeration import (
     TransferConstraintTypeEnumeration,
@@ -13,7 +13,7 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 
 @dataclass(kw_only=True)
-class TransferRestrictionVersionStructure(AssignmentVersionStructure1):
+class TransferRestrictionVersionStructure(AssignmentVersionStructure):
     class Meta:
         name = "TransferRestriction_VersionStructure"
 

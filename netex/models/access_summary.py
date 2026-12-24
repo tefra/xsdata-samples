@@ -29,3 +29,8 @@ class AccessSummary(AccessSummaryVersionedChildStructure):
             "type": "Ignore",
         },
     )
+    id: str = field(
+        metadata={
+            "type": "Attribute",
+        }
+    )

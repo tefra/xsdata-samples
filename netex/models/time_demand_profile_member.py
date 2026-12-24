@@ -29,3 +29,8 @@ class TimeDemandProfileMember(TimeDemandProfileMemberVersionStructure):
             "type": "Ignore",
         },
     )
+    id: str = field(
+        metadata={
+            "type": "Attribute",
+        }
+    )

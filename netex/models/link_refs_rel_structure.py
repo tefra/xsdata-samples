@@ -5,10 +5,12 @@ from dataclasses import dataclass, field
 
 from .activation_link_ref import ActivationLinkRef
 from .activation_link_ref_by_value import ActivationLinkRefByValue
+from .deck_path_link_ref import DeckPathLinkRef
 from .line_link_ref import LineLinkRef
 from .line_link_ref_by_value import LineLinkRefByValue
 from .link_ref_by_value import LinkRefByValue
 from .modal_link_ref_by_value import ModalLinkRefByValue
+from .off_site_path_link_ref import OffSitePathLinkRef
 from .one_to_many_relationship_structure import OneToManyRelationshipStructure
 from .onward_vehicle_meeting_link_ref import OnwardVehicleMeetingLinkRef
 from .path_link_ref import PathLinkRef
@@ -21,6 +23,7 @@ from .route_link_ref import RouteLinkRef
 from .route_link_ref_by_value import RouteLinkRefByValue
 from .service_link_ref import ServiceLinkRef
 from .service_link_ref_by_value import ServiceLinkRefByValue
+from .site_path_link_ref import SitePathLinkRef
 from .timing_link_ref import TimingLinkRef
 from .timing_link_ref_by_value import TimingLinkRefByValue
 from .vehicle_meeting_link_ref import VehicleMeetingLinkRef
@@ -35,7 +38,7 @@ class LinkRefsRelStructure(OneToManyRelationshipStructure):
     class Meta:
         name = "linkRefs_RelStructure"
 
-    link_ref_or_infrastructure_link_ref_or_link_ref_by_value: Sequence[
+    choice: Sequence[
         OnwardVehicleMeetingLinkRef
         | VehicleMeetingLinkRef
         | ServiceLinkRef
@@ -45,8 +48,11 @@ class LinkRefsRelStructure(OneToManyRelationshipStructure):
         | RoadLinkRef
         | RailwayLinkRef
         | ActivationLinkRef
-        | PathLinkRef
         | RouteLinkRef
+        | DeckPathLinkRef
+        | OffSitePathLinkRef
+        | PathLinkRef
+        | SitePathLinkRef
         | ServiceLinkRefByValue
         | LineLinkRefByValue
         | TimingLinkRefByValue
@@ -55,8 +61,8 @@ class LinkRefsRelStructure(OneToManyRelationshipStructure):
         | RailwayLinkRefByValue
         | ActivationLinkRefByValue
         | ModalLinkRefByValue
-        | PathLinkRefByValue
         | RouteLinkRefByValue
+        | PathLinkRefByValue
         | LinkRefByValue
     ] = field(
         default_factory=list,
@@ -109,13 +115,28 @@ class LinkRefsRelStructure(OneToManyRelationshipStructure):
                     "namespace": "http://www.netex.org.uk/netex",
                 },
                 {
+                    "name": "RouteLinkRef",
+                    "type": RouteLinkRef,
+                    "namespace": "http://www.netex.org.uk/netex",
+                },
+                {
+                    "name": "DeckPathLinkRef",
+                    "type": DeckPathLinkRef,
+                    "namespace": "http://www.netex.org.uk/netex",
+                },
+                {
+                    "name": "OffSitePathLinkRef",
+                    "type": OffSitePathLinkRef,
+                    "namespace": "http://www.netex.org.uk/netex",
+                },
+                {
                     "name": "PathLinkRef",
                     "type": PathLinkRef,
                     "namespace": "http://www.netex.org.uk/netex",
                 },
                 {
-                    "name": "RouteLinkRef",
-                    "type": RouteLinkRef,
+                    "name": "SitePathLinkRef",
+                    "type": SitePathLinkRef,
                     "namespace": "http://www.netex.org.uk/netex",
                 },
                 {
@@ -159,13 +180,13 @@ class LinkRefsRelStructure(OneToManyRelationshipStructure):
                     "namespace": "http://www.netex.org.uk/netex",
                 },
                 {
-                    "name": "PathLinkRefByValue",
-                    "type": PathLinkRefByValue,
+                    "name": "RouteLinkRefByValue",
+                    "type": RouteLinkRefByValue,
                     "namespace": "http://www.netex.org.uk/netex",
                 },
                 {
-                    "name": "RouteLinkRefByValue",
-                    "type": RouteLinkRefByValue,
+                    "name": "PathLinkRefByValue",
+                    "type": PathLinkRefByValue,
                     "namespace": "http://www.netex.org.uk/netex",
                 },
                 {

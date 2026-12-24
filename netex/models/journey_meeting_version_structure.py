@@ -2,6 +2,7 @@ from __future__ import annotations
 
 from collections.abc import Sequence
 from dataclasses import dataclass, field
+from typing import ForwardRef
 
 from xsdata.models.datatype import XmlTime
 
@@ -12,20 +13,25 @@ from .dated_vehicle_journey_ref import DatedVehicleJourneyRef
 from .dead_run_ref import DeadRunRef
 from .entity_in_version_structure import DataManagedObjectStructure
 from .flexible_line_ref import FlexibleLineRef
+from .journey_ref_structure import JourneyRefStructure
 from .line_derived_view_structure import LineDerivedViewStructure
 from .line_ref import LineRef
 from .multilingual_string import MultilingualString
+from .normal_dated_vehicle_journey_ref import NormalDatedVehicleJourneyRef
 from .point_in_journey_pattern_ref_structure import (
     PointInJourneyPatternRefStructure,
 )
 from .reason_for_meeting_enumeration import ReasonForMeetingEnumeration
 from .scheduled_stop_point_ref_structure import ScheduledStopPointRefStructure
 from .service_journey_ref import ServiceJourneyRef
+from .service_journey_ref_structure import ServiceJourneyRefStructure
 from .single_journey_ref import SingleJourneyRef
 from .special_service_ref import SpecialServiceRef
+from .stop_point_in_journey_pattern_ref_structure import (
+    StopPointInJourneyPatternRefStructure,
+)
 from .template_service_journey_ref import TemplateServiceJourneyRef
 from .vehicle_journey_ref import VehicleJourneyRef
-from .vehicle_journey_ref_structure import VehicleJourneyRefStructure
 
 __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
@@ -51,38 +57,78 @@ class JourneyMeetingVersionStructure(DataManagedObjectStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    from_journey_ref: VehicleJourneyRefStructure = field(
+    choice: Sequence[
+        JourneyMeetingVersionStructure.FromJourneyRef
+        | JourneyMeetingVersionStructure.ToJourneyRef
+        | JourneyMeetingVersionStructure.FromPointInJourneyPatternRef
+        | JourneyMeetingVersionStructure.ToPointInJourneyPatternRef
+        | JourneyMeetingVersionStructure.FromServiceJourneyRef
+        | JourneyMeetingVersionStructure.ToServiceJourneyRef
+        | JourneyMeetingVersionStructure.FromStopPointInJourneyPatternRef
+        | JourneyMeetingVersionStructure.ToStopPointInJourneyPatternRef
+    ] = field(
+        default_factory=list,
         metadata={
-            "name": "FromJourneyRef",
-            "type": "Element",
-            "namespace": "http://www.netex.org.uk/netex",
-        }
-    )
-    to_journey_ref: VehicleJourneyRefStructure = field(
-        metadata={
-            "name": "ToJourneyRef",
-            "type": "Element",
-            "namespace": "http://www.netex.org.uk/netex",
-        }
-    )
-    from_point_in_journey_pattern_ref: (
-        PointInJourneyPatternRefStructure | None
-    ) = field(
-        default=None,
-        metadata={
-            "name": "FromPointInJourneyPatternRef",
-            "type": "Element",
-            "namespace": "http://www.netex.org.uk/netex",
-        },
-    )
-    to_point_in_journey_pattern_ref: (
-        PointInJourneyPatternRefStructure | None
-    ) = field(
-        default=None,
-        metadata={
-            "name": "ToPointInJourneyPatternRef",
-            "type": "Element",
-            "namespace": "http://www.netex.org.uk/netex",
+            "type": "Elements",
+            "choices": (
+                {
+                    "name": "FromJourneyRef",
+                    "type": ForwardRef(
+                        "JourneyMeetingVersionStructure.FromJourneyRef"
+                    ),
+                    "namespace": "http://www.netex.org.uk/netex",
+                },
+                {
+                    "name": "ToJourneyRef",
+                    "type": ForwardRef(
+                        "JourneyMeetingVersionStructure.ToJourneyRef"
+                    ),
+                    "namespace": "http://www.netex.org.uk/netex",
+                },
+                {
+                    "name": "FromPointInJourneyPatternRef",
+                    "type": ForwardRef(
+                        "JourneyMeetingVersionStructure.FromPointInJourneyPatternRef"
+                    ),
+                    "namespace": "http://www.netex.org.uk/netex",
+                },
+                {
+                    "name": "ToPointInJourneyPatternRef",
+                    "type": ForwardRef(
+                        "JourneyMeetingVersionStructure.ToPointInJourneyPatternRef"
+                    ),
+                    "namespace": "http://www.netex.org.uk/netex",
+                },
+                {
+                    "name": "FromServiceJourneyRef",
+                    "type": ForwardRef(
+                        "JourneyMeetingVersionStructure.FromServiceJourneyRef"
+                    ),
+                    "namespace": "http://www.netex.org.uk/netex",
+                },
+                {
+                    "name": "ToServiceJourneyRef",
+                    "type": ForwardRef(
+                        "JourneyMeetingVersionStructure.ToServiceJourneyRef"
+                    ),
+                    "namespace": "http://www.netex.org.uk/netex",
+                },
+                {
+                    "name": "FromStopPointInJourneyPatternRef",
+                    "type": ForwardRef(
+                        "JourneyMeetingVersionStructure.FromStopPointInJourneyPatternRef"
+                    ),
+                    "namespace": "http://www.netex.org.uk/netex",
+                },
+                {
+                    "name": "ToStopPointInJourneyPatternRef",
+                    "type": ForwardRef(
+                        "JourneyMeetingVersionStructure.ToStopPointInJourneyPatternRef"
+                    ),
+                    "namespace": "http://www.netex.org.uk/netex",
+                },
+            ),
+            "max_occurs": 4,
         },
     )
     description: MultilingualString | None = field(
@@ -159,8 +205,9 @@ class JourneyMeetingVersionStructure(DataManagedObjectStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    choice: (
+    choice_1: (
         SingleJourneyRef
+        | NormalDatedVehicleJourneyRef
         | DatedVehicleJourneyRef
         | DatedSpecialServiceRef
         | SpecialServiceRef
@@ -178,6 +225,11 @@ class JourneyMeetingVersionStructure(DataManagedObjectStructure):
                 {
                     "name": "SingleJourneyRef",
                     "type": SingleJourneyRef,
+                    "namespace": "http://www.netex.org.uk/netex",
+                },
+                {
+                    "name": "NormalDatedVehicleJourneyRef",
+                    "type": NormalDatedVehicleJourneyRef,
                     "namespace": "http://www.netex.org.uk/netex",
                 },
                 {
@@ -248,3 +300,39 @@ class JourneyMeetingVersionStructure(DataManagedObjectStructure):
             ),
         },
     )
+
+    @dataclass(kw_only=True)
+    class FromJourneyRef(JourneyRefStructure):
+        pass
+
+    @dataclass(kw_only=True)
+    class ToJourneyRef(JourneyRefStructure):
+        pass
+
+    @dataclass(kw_only=True)
+    class FromPointInJourneyPatternRef(PointInJourneyPatternRefStructure):
+        pass
+
+    @dataclass(kw_only=True)
+    class ToPointInJourneyPatternRef(PointInJourneyPatternRefStructure):
+        pass
+
+    @dataclass(kw_only=True)
+    class FromServiceJourneyRef(ServiceJourneyRefStructure):
+        pass
+
+    @dataclass(kw_only=True)
+    class ToServiceJourneyRef(ServiceJourneyRefStructure):
+        pass
+
+    @dataclass(kw_only=True)
+    class FromStopPointInJourneyPatternRef(
+        StopPointInJourneyPatternRefStructure
+    ):
+        pass
+
+    @dataclass(kw_only=True)
+    class ToStopPointInJourneyPatternRef(
+        StopPointInJourneyPatternRefStructure
+    ):
+        pass

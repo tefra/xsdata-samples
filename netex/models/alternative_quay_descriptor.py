@@ -17,13 +17,6 @@ class AlternativeQuayDescriptor(
     class Meta:
         namespace = "http://www.netex.org.uk/netex"
 
-    name_type: Any = field(
-        init=False,
-        default=None,
-        metadata={
-            "type": "Ignore",
-        },
-    )
     validity_conditions_or_valid_between: Any = field(
         init=False,
         default=None,
@@ -37,10 +30,4 @@ class AlternativeQuayDescriptor(
         metadata={
             "type": "Ignore",
         },
-    )
-    type_of_name: str = field(
-        metadata={
-            "name": "TypeOfName",
-            "type": "Element",
-        }
     )

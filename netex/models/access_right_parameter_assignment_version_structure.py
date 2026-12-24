@@ -4,7 +4,7 @@ from dataclasses import dataclass, field
 
 from .access_right_in_product_ref import AccessRightInProductRef
 from .amount_of_price_unit_product_ref import AmountOfPriceUnitProductRef
-from .assignment_version_structure_1 import AssignmentVersionStructure1
+from .assignment_version_structure import AssignmentVersionStructure
 from .capped_discount_right_ref import CappedDiscountRightRef
 from .charging_basis_enumeration import ChargingBasisEnumeration
 from .controllable_element_in_sequence_ref import (
@@ -16,6 +16,7 @@ from .distance_matrix_element_inverse_ref import (
 )
 from .distance_matrix_element_ref import DistanceMatrixElementRef
 from .distance_matrix_element_view import DistanceMatrixElementView
+from .dynamic_distance_matrix_element import DynamicDistanceMatrixElement
 from .fare_product_ref import FareProductRef
 from .fare_structure_element_in_sequence_ref import (
     FareStructureElementInSequenceRef,
@@ -49,7 +50,7 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class AccessRightParameterAssignmentVersionStructure(
-    AssignmentVersionStructure1
+    AssignmentVersionStructure
 ):
     class Meta:
         name = "AccessRightParameterAssignment_VersionStructure"
@@ -210,12 +211,24 @@ class AccessRightParameterAssignmentVersionStructure(
             ),
         },
     )
-    distance_matrix_element_ref: DistanceMatrixElementRef | None = field(
+    distance_matrix_element_ref_or_dynamic_distance_matrix_element: (
+        DistanceMatrixElementRef | DynamicDistanceMatrixElement | None
+    ) = field(
         default=None,
         metadata={
-            "name": "DistanceMatrixElementRef",
-            "type": "Element",
-            "namespace": "http://www.netex.org.uk/netex",
+            "type": "Elements",
+            "choices": (
+                {
+                    "name": "DistanceMatrixElementRef",
+                    "type": DistanceMatrixElementRef,
+                    "namespace": "http://www.netex.org.uk/netex",
+                },
+                {
+                    "name": "DynamicDistanceMatrixElement",
+                    "type": DynamicDistanceMatrixElement,
+                    "namespace": "http://www.netex.org.uk/netex",
+                },
+            ),
         },
     )
     distance_matrix_element_inverse_ref: (

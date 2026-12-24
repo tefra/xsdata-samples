@@ -14,6 +14,9 @@ from .boarding_position import BoardingPosition
 from .containment_aggregation_structure import ContainmentAggregationStructure
 from .country import Country
 from .crew_base import CrewBase
+from .deck import Deck
+from .deck_vehicle_entrance import DeckVehicleEntrance
+from .deck_window import DeckWindow
 from .entrance import Entrance
 from .equipment_place import EquipmentPlace
 from .fare_zone import FareZone
@@ -33,22 +36,30 @@ from .group_of_places import GroupOfPlaces
 from .group_of_points import GroupOfPoints
 from .group_of_services import GroupOfServices
 from .group_of_single_journeys import GroupOfSingleJourneys
+from .group_of_sites import GroupOfSites
 from .group_of_tariff_zones import GroupOfTariffZones
 from .group_of_timing_links import GroupOfTimingLinks
 from .hail_and_ride_area import HailAndRideArea
 from .headway_journey_group import HeadwayJourneyGroup
 from .layer import Layer
+from .luggage_spot import LuggageSpot
 from .mobility_service_constraint_zone import MobilityServiceConstraintZone
 from .monitored_vehicle_sharing_parking_bay import (
     MonitoredVehicleSharingParkingBay,
 )
 from .network import Network
+from .other_deck_entrance import OtherDeckEntrance
+from .other_deck_space import OtherDeckSpace
 from .parking import Parking
 from .parking_area import ParkingArea
 from .parking_bay import ParkingBay
 from .parking_component import ParkingComponent
 from .parking_entrance_for_vehicles import ParkingEntranceForVehicles
 from .parking_passenger_entrance import ParkingPassengerEntrance
+from .passenger_entrance import PassengerEntrance
+from .passenger_space import PassengerSpace
+from .passenger_spot import PassengerSpot
+from .passenger_vehicle_spot import PassengerVehicleSpot
 from .point_of_interest import PointOfInterest
 from .point_of_interest_entrance import PointOfInterestEntrance
 from .point_of_interest_space import PointOfInterestSpace
@@ -61,6 +72,8 @@ from .priceable_object_version_structure import (
     PriceGroup,
 )
 from .quay import Quay
+from .recharging_bay import RechargingBay
+from .recharging_station import RechargingStation
 from .rhythmical_journey_group import RhythmicalJourneyGroup
 from .road_address import RoadAddress
 from .routing_constraint_zone import RoutingConstraintZone
@@ -75,8 +88,7 @@ from .taxi_parking_area import TaxiParkingArea
 from .taxi_rank import TaxiRank
 from .taxi_stand import TaxiStand
 from .topographic_place import TopographicPlace
-from .vehicle_meeting_place_1 import VehicleMeetingPlace1
-from .vehicle_meeting_place_2 import VehicleMeetingPlace2
+from .vehicle_meeting_place import VehicleMeetingPlace
 from .vehicle_pooling_meeting_place import VehiclePoolingMeetingPlace
 from .vehicle_pooling_parking_area import VehiclePoolingParkingArea
 from .vehicle_pooling_parking_bay import VehiclePoolingParkingBay
@@ -108,19 +120,30 @@ class GroupOfEntitiesInFrameRelStructure(ContainmentAggregationStructure):
         | HeadwayJourneyGroup
         | CrewBase
         | GroupOfTimingLinks
+        | GroupOfSites
         | Network
         | GroupOfLines
         | GroupOfOperators
         | GroupOfPlaces
         | GroupOfLinkSequences
+        | Layer
         | GroupOfTariffZones
         | MobilityServiceConstraintZone
         | RoutingConstraintZone
         | StopArea
+        | Deck
+        | DeckWindow
+        | OtherDeckEntrance
+        | DeckVehicleEntrance
+        | PassengerEntrance
+        | OtherDeckSpace
+        | PassengerSpace
+        | LuggageSpot
+        | PassengerVehicleSpot
+        | PassengerSpot
         | AccessZone
-        | VehicleMeetingPlace1
+        | VehicleMeetingPlace
         | VehiclePoolingMeetingPlace
-        | VehicleMeetingPlace2
         | HailAndRideArea
         | FlexibleArea
         | FlexibleQuay
@@ -142,6 +165,7 @@ class GroupOfEntitiesInFrameRelStructure(ContainmentAggregationStructure):
         | MonitoredVehicleSharingParkingBay
         | VehiclePoolingParkingBay
         | VehicleSharingParkingBay
+        | RechargingBay
         | ParkingBay
         | PointOfInterestVehicleEntrance
         | PointOfInterestEntrance
@@ -151,6 +175,7 @@ class GroupOfEntitiesInFrameRelStructure(ContainmentAggregationStructure):
         | StopPlaceEntrance
         | Entrance
         | PointOfInterest
+        | RechargingStation
         | Parking
         | TaxiRank
         | StopPlace
@@ -168,7 +193,6 @@ class GroupOfEntitiesInFrameRelStructure(ContainmentAggregationStructure):
         | Zone
         | GroupOfLinks
         | GroupOfPoints
-        | Layer
         | GeneralGroupOfEntities
     ] = field(
         default_factory=list,
@@ -241,6 +265,11 @@ class GroupOfEntitiesInFrameRelStructure(ContainmentAggregationStructure):
                     "namespace": "http://www.netex.org.uk/netex",
                 },
                 {
+                    "name": "GroupOfSites",
+                    "type": GroupOfSites,
+                    "namespace": "http://www.netex.org.uk/netex",
+                },
+                {
                     "name": "Network",
                     "type": Network,
                     "namespace": "http://www.netex.org.uk/netex",
@@ -266,6 +295,11 @@ class GroupOfEntitiesInFrameRelStructure(ContainmentAggregationStructure):
                     "namespace": "http://www.netex.org.uk/netex",
                 },
                 {
+                    "name": "Layer",
+                    "type": Layer,
+                    "namespace": "http://www.netex.org.uk/netex",
+                },
+                {
                     "name": "GroupOfTariffZones",
                     "type": GroupOfTariffZones,
                     "namespace": "http://www.netex.org.uk/netex",
@@ -286,23 +320,68 @@ class GroupOfEntitiesInFrameRelStructure(ContainmentAggregationStructure):
                     "namespace": "http://www.netex.org.uk/netex",
                 },
                 {
+                    "name": "Deck",
+                    "type": Deck,
+                    "namespace": "http://www.netex.org.uk/netex",
+                },
+                {
+                    "name": "DeckWindow",
+                    "type": DeckWindow,
+                    "namespace": "http://www.netex.org.uk/netex",
+                },
+                {
+                    "name": "OtherDeckEntrance",
+                    "type": OtherDeckEntrance,
+                    "namespace": "http://www.netex.org.uk/netex",
+                },
+                {
+                    "name": "DeckVehicleEntrance",
+                    "type": DeckVehicleEntrance,
+                    "namespace": "http://www.netex.org.uk/netex",
+                },
+                {
+                    "name": "PassengerEntrance",
+                    "type": PassengerEntrance,
+                    "namespace": "http://www.netex.org.uk/netex",
+                },
+                {
+                    "name": "OtherDeckSpace",
+                    "type": OtherDeckSpace,
+                    "namespace": "http://www.netex.org.uk/netex",
+                },
+                {
+                    "name": "PassengerSpace",
+                    "type": PassengerSpace,
+                    "namespace": "http://www.netex.org.uk/netex",
+                },
+                {
+                    "name": "LuggageSpot",
+                    "type": LuggageSpot,
+                    "namespace": "http://www.netex.org.uk/netex",
+                },
+                {
+                    "name": "PassengerVehicleSpot",
+                    "type": PassengerVehicleSpot,
+                    "namespace": "http://www.netex.org.uk/netex",
+                },
+                {
+                    "name": "PassengerSpot",
+                    "type": PassengerSpot,
+                    "namespace": "http://www.netex.org.uk/netex",
+                },
+                {
                     "name": "AccessZone",
                     "type": AccessZone,
                     "namespace": "http://www.netex.org.uk/netex",
                 },
                 {
                     "name": "VehicleMeetingPlace",
-                    "type": VehicleMeetingPlace1,
+                    "type": VehicleMeetingPlace,
                     "namespace": "http://www.netex.org.uk/netex",
                 },
                 {
                     "name": "VehiclePoolingMeetingPlace",
                     "type": VehiclePoolingMeetingPlace,
-                    "namespace": "http://www.netex.org.uk/netex",
-                },
-                {
-                    "name": "VehicleMeetingPlace_",
-                    "type": VehicleMeetingPlace2,
                     "namespace": "http://www.netex.org.uk/netex",
                 },
                 {
@@ -411,6 +490,11 @@ class GroupOfEntitiesInFrameRelStructure(ContainmentAggregationStructure):
                     "namespace": "http://www.netex.org.uk/netex",
                 },
                 {
+                    "name": "RechargingBay",
+                    "type": RechargingBay,
+                    "namespace": "http://www.netex.org.uk/netex",
+                },
+                {
                     "name": "ParkingBay",
                     "type": ParkingBay,
                     "namespace": "http://www.netex.org.uk/netex",
@@ -453,6 +537,11 @@ class GroupOfEntitiesInFrameRelStructure(ContainmentAggregationStructure):
                 {
                     "name": "PointOfInterest",
                     "type": PointOfInterest,
+                    "namespace": "http://www.netex.org.uk/netex",
+                },
+                {
+                    "name": "RechargingStation",
+                    "type": RechargingStation,
                     "namespace": "http://www.netex.org.uk/netex",
                 },
                 {
@@ -538,11 +627,6 @@ class GroupOfEntitiesInFrameRelStructure(ContainmentAggregationStructure):
                 {
                     "name": "GroupOfPoints",
                     "type": GroupOfPoints,
-                    "namespace": "http://www.netex.org.uk/netex",
-                },
-                {
-                    "name": "Layer",
-                    "type": Layer,
                     "namespace": "http://www.netex.org.uk/netex",
                 },
                 {

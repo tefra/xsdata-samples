@@ -23,7 +23,7 @@ class GroupMembershipRefsRelStructure(OneToManyRelationshipStructure):
     class Meta:
         name = "groupMembershipRefs_RelStructure"
 
-    zone_ref_or_tariff_zone_ref: Sequence[
+    zone_ref_or_tariff_zone_ref_dummy: Sequence[
         MobilityServiceConstraintZoneRef
         | StopAreaRef
         | TransportAdministrativeZoneRef

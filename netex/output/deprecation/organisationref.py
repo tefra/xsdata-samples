@@ -1,5 +1,5 @@
 from decimal import Decimal
-from netex.models.all_vehicle_modes_of_transport_enumeration import AllVehicleModesOfTransportEnumeration
+from netex.models.all_public_transport_modes_enumeration import AllPublicTransportModesEnumeration
 from netex.models.data_objects_rel_structure import DataObjectsRelStructure
 from netex.models.general_version_frame_structure import GeneralFrame
 from netex.models.general_version_frame_structure import GeneralFrameMembersRelStructure
@@ -24,7 +24,9 @@ obj = PublicationDelivery(
     ),
     publication_refresh_interval=XmlDuration("P1Y"),
     description=MultilingualString(
-        value='Keeps OrganisationRef'
+        content=[
+            'Keeps OrganisationRef',
+        ]
     ),
     data_objects=DataObjectsRelStructure(
         choice=[
@@ -32,10 +34,14 @@ obj = PublicationDelivery(
                 id='AURIGE:TypeOfFrame:NETEX_ARRET-Le-Corbusier:LOC',
                 version='001',
                 name=MultilingualString(
-                    value='Frame NETEX_ARRET Le Corbusier'
+                    content=[
+                        'Frame NETEX_ARRET Le Corbusier',
+                    ]
                 ),
                 description=MultilingualString(
-                    value="Frame NETEX_ARRET pour l'exemple d'arrêt Le Corbusier"
+                    content=[
+                        "Frame NETEX_ARRET pour l'exemple d'arrêt Le Corbusier",
+                    ]
                 ),
                 members=GeneralFrameMembersRelStructure(
                     choice=[
@@ -43,10 +49,14 @@ obj = PublicationDelivery(
                             id='FR:78197:StopPlace:00001:LOC',
                             version='001',
                             name=MultilingualString(
-                                value='Le Corbusier'
+                                content=[
+                                    'Le Corbusier',
+                                ]
                             ),
                             description=MultilingualString(
-                                value='Pôle monomodal regroupant les arrêts monomodaux Le Corbusier, Lycée de Villaroy et Jules Michelet'
+                                content=[
+                                    'Pôle monomodal regroupant les arrêts monomodaux Le Corbusier, Lycée de Villaroy et Jules Michelet',
+                                ]
                             ),
                             centroid=SimplePointVersionStructure(
                                 location=LocationStructure2(
@@ -56,17 +66,21 @@ obj = PublicationDelivery(
                                 )
                             ),
                             cross_road=MultilingualString(
-                                value="Intersection Avenue de l'Europe, Rue Eugène Violet Le Duc et Rue Le Corbusier"
+                                content=[
+                                    "Intersection Avenue de l'Europe, Rue Eugène Violet Le Duc et Rue Le Corbusier",
+                                ]
                             ),
                             landmark=MultilingualString(
-                                value="Lycée Villaroy et Gymnase de l'Aviation"
+                                content=[
+                                    "Lycée Villaroy et Gymnase de l'Aviation",
+                                ]
                             ),
                             choice=OrganisationRef(
                                 value='',
                                 version='001',
                                 ref='AURIGE:Operator:768:LOC'
                             ),
-                            transport_mode=AllVehicleModesOfTransportEnumeration.BUS,
+                            transport_mode=AllPublicTransportModesEnumeration.BUS,
                             stop_place_type=StopTypeEnumeration.ONSTREET_BUS
                         ),
                         Operator(
@@ -74,7 +88,9 @@ obj = PublicationDelivery(
                             version='001',
                             company_number='768',
                             name=MultilingualString(
-                                value='SQYBUS'
+                                content=[
+                                    'SQYBUS',
+                                ]
                             ),
                             organisation_type=[
                                 OrganisationTypeEnumeration.OPERATOR,

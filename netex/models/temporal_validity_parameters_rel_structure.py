@@ -10,6 +10,8 @@ from .group_of_timebands_ref import GroupOfTimebandsRef
 from .one_to_many_relationship_structure import OneToManyRelationshipStructure
 from .operating_day_ref import OperatingDayRef
 from .operating_period_ref import OperatingPeriodRef
+from .service_calendar_ref import ServiceCalendarRef
+from .timeband_ref import TimebandRef
 from .uic_operating_period_ref import UicOperatingPeriodRef
 from .validity_condition_ref import ValidityConditionRef
 from .validity_rule_parameter_ref import ValidityRuleParameterRef
@@ -39,6 +41,15 @@ class TemporalValidityParametersRelStructure(OneToManyRelationshipStructure):
                     "namespace": "http://www.netex.org.uk/netex",
                 },
             ),
+        },
+    )
+    timeband_ref: Sequence[TimebandRef] = field(
+        default_factory=list,
+        metadata={
+            "name": "TimebandRef",
+            "type": "Element",
+            "namespace": "http://www.netex.org.uk/netex",
+            "sequence": 1,
         },
     )
     group_of_timebands_ref: Sequence[GroupOfTimebandsRef] = field(
@@ -77,6 +88,15 @@ class TemporalValidityParametersRelStructure(OneToManyRelationshipStructure):
                     "namespace": "http://www.netex.org.uk/netex",
                 },
             ),
+        },
+    )
+    service_calendar_ref: Sequence[ServiceCalendarRef] = field(
+        default_factory=list,
+        metadata={
+            "name": "ServiceCalendarRef",
+            "type": "Element",
+            "namespace": "http://www.netex.org.uk/netex",
+            "sequence": 1,
         },
     )
     validity_condition_ref: Sequence[

@@ -12,6 +12,8 @@ from .monitored_vehicle_sharing_parking_bay_ref import (
 )
 from .parking_bay import ParkingBay
 from .parking_bay_ref import ParkingBayRef
+from .recharging_bay import RechargingBay
+from .recharging_bay_ref import RechargingBayRef
 from .vehicle_pooling_parking_bay import VehiclePoolingParkingBay
 from .vehicle_pooling_parking_bay_ref import VehiclePoolingParkingBayRef
 from .vehicle_sharing_parking_bay import VehicleSharingParkingBay
@@ -25,14 +27,16 @@ class ParkingBaysRelStructure(ContainmentAggregationStructure):
     class Meta:
         name = "parkingBays_RelStructure"
 
-    parking_bay_ref_or_vehicle_sharing_parking_bay_ref_or_parking_bay: Sequence[
+    parking_bay_ref_or_vehicle_sharing_parking_bay_ref_or_parking_bay_dummy: Sequence[
         VehiclePoolingParkingBayRef
         | MonitoredVehicleSharingParkingBayRef
         | VehicleSharingParkingBayRef
+        | RechargingBayRef
         | ParkingBayRef
         | MonitoredVehicleSharingParkingBay
         | VehiclePoolingParkingBay
         | VehicleSharingParkingBay
+        | RechargingBay
         | ParkingBay
     ] = field(
         default_factory=list,
@@ -55,6 +59,11 @@ class ParkingBaysRelStructure(ContainmentAggregationStructure):
                     "namespace": "http://www.netex.org.uk/netex",
                 },
                 {
+                    "name": "RechargingBayRef",
+                    "type": RechargingBayRef,
+                    "namespace": "http://www.netex.org.uk/netex",
+                },
+                {
                     "name": "ParkingBayRef",
                     "type": ParkingBayRef,
                     "namespace": "http://www.netex.org.uk/netex",
@@ -72,6 +81,11 @@ class ParkingBaysRelStructure(ContainmentAggregationStructure):
                 {
                     "name": "VehicleSharingParkingBay",
                     "type": VehicleSharingParkingBay,
+                    "namespace": "http://www.netex.org.uk/netex",
+                },
+                {
+                    "name": "RechargingBay",
+                    "type": RechargingBay,
                     "namespace": "http://www.netex.org.uk/netex",
                 },
                 {

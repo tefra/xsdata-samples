@@ -2,6 +2,7 @@ from __future__ import annotations
 
 from dataclasses import dataclass, field
 
+from .name_of_class import NameOfClass
 from .type_of_value_version_structure import TypeOfValueVersionStructure
 
 __NAMESPACE__ = "http://www.netex.org.uk/netex"
@@ -12,7 +13,7 @@ class TypeOfEntityVersionStructure(TypeOfValueVersionStructure):
     class Meta:
         name = "TypeOfEntity_VersionStructure"
 
-    name_of_classified_entity_class: str | None = field(
+    name_of_classified_entity_class: NameOfClass | None = field(
         default=None,
         metadata={
             "name": "nameOfClassifiedEntityClass",

@@ -1,0 +1,14 @@
+from __future__ import annotations
+
+from dataclasses import dataclass
+
+from .equipment_version_structure import EquipmentVersionStructure
+
+__NAMESPACE__ = "http://www.netex.org.uk/netex"
+
+
+@dataclass(kw_only=True)
+class MobilityServiceDummy(EquipmentVersionStructure):
+    class Meta:
+        name = "MobilityService_Dummy"
+        namespace = "http://www.netex.org.uk/netex"

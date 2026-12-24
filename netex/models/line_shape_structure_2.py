@@ -3,15 +3,18 @@ from __future__ import annotations
 from dataclasses import dataclass, field
 
 from .activation_link_ref import ActivationLinkRef
+from .deck_path_link_ref import DeckPathLinkRef
 from .entity_in_version_structure import DataManagedObjectStructure
 from .line_link_ref import LineLinkRef
 from .multilingual_string import MultilingualString
+from .off_site_path_link_ref import OffSitePathLinkRef
 from .onward_vehicle_meeting_link_ref import OnwardVehicleMeetingLinkRef
 from .path_link_ref import PathLinkRef
 from .railway_link_ref import RailwayLinkRef
 from .road_link_ref import RoadLinkRef
 from .route_link_ref import RouteLinkRef
 from .service_link_ref import ServiceLinkRef
+from .site_path_link_ref import SitePathLinkRef
 from .timing_link_ref import TimingLinkRef
 from .vehicle_meeting_link_ref import VehicleMeetingLinkRef
 from .wire_link_ref import WireLinkRef
@@ -40,7 +43,7 @@ class LineShapeStructure2(DataManagedObjectStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    link_ref_or_infrastructure_link_ref: (
+    link_ref_or_infrastructure_link_ref_or_generic_path_link_ref: (
         OnwardVehicleMeetingLinkRef
         | VehicleMeetingLinkRef
         | ServiceLinkRef
@@ -50,8 +53,11 @@ class LineShapeStructure2(DataManagedObjectStructure):
         | RoadLinkRef
         | RailwayLinkRef
         | ActivationLinkRef
-        | PathLinkRef
         | RouteLinkRef
+        | DeckPathLinkRef
+        | OffSitePathLinkRef
+        | PathLinkRef
+        | SitePathLinkRef
         | None
     ) = field(
         default=None,
@@ -104,13 +110,28 @@ class LineShapeStructure2(DataManagedObjectStructure):
                     "namespace": "http://www.netex.org.uk/netex",
                 },
                 {
+                    "name": "RouteLinkRef",
+                    "type": RouteLinkRef,
+                    "namespace": "http://www.netex.org.uk/netex",
+                },
+                {
+                    "name": "DeckPathLinkRef",
+                    "type": DeckPathLinkRef,
+                    "namespace": "http://www.netex.org.uk/netex",
+                },
+                {
+                    "name": "OffSitePathLinkRef",
+                    "type": OffSitePathLinkRef,
+                    "namespace": "http://www.netex.org.uk/netex",
+                },
+                {
                     "name": "PathLinkRef",
                     "type": PathLinkRef,
                     "namespace": "http://www.netex.org.uk/netex",
                 },
                 {
-                    "name": "RouteLinkRef",
-                    "type": RouteLinkRef,
+                    "name": "SitePathLinkRef",
+                    "type": SitePathLinkRef,
                     "namespace": "http://www.netex.org.uk/netex",
                 },
             ),

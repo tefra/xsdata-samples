@@ -1,6 +1,6 @@
 from __future__ import annotations
 
-from dataclasses import dataclass
+from dataclasses import dataclass, field
 
 from .geographical_interval_price_versioned_child_structure import (
     GeographicalIntervalPriceVersionedChildStructure,
@@ -15,3 +15,9 @@ class GeographicalIntervalPrice(
 ):
     class Meta:
         namespace = "http://www.netex.org.uk/netex"
+
+    id: str = field(
+        metadata={
+            "type": "Attribute",
+        }
+    )

@@ -31,3 +31,8 @@ class CustomerPurchasePackageElementAccess(
             "type": "Ignore",
         },
     )
+    id: str = field(
+        metadata={
+            "type": "Attribute",
+        }
+    )

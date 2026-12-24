@@ -15,7 +15,7 @@ class RoutesInFrameRelStructure(ContainmentAggregationStructure):
     class Meta:
         name = "routesInFrame_RelStructure"
 
-    route: Sequence[FlexibleRoute | Route] = field(
+    route_dummy: Sequence[FlexibleRoute | Route] = field(
         default_factory=list,
         metadata={
             "type": "Elements",

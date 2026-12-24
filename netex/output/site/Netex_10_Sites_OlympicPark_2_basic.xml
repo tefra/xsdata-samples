@@ -303,6 +303,7 @@
                 <Level id="naptPoi:8100OPK_Lvl_01" created="2010-04-17T09:30:47Z" version="any">
                   <Name>Ground </Name>
                   <PublicCode>A</PublicCode>
+                  <RelativeLevelOrder>1</RelativeLevelOrder>
                 </Level>
               </levels>
               <entrances>
@@ -1965,63 +1966,63 @@
                   <pathLinksInSequence>
                     <PathLinkInSequence id="naptPoi:8100OPK_N1_l01" version="any" order="1">
                       <Description>Entrance to aquatics vicinity</Description>
-                      <PathLinkRef version="any" ref="naptPoi:8100OPK_E1_to_pj1" xsi:type="SitePathLinkRefStructure"/>
+                      <SitePathLinkRef version="any" ref="naptPoi:8100OPK_E1_to_pj1"/>
                       <Reverse>false</Reverse>
                       <Heading>forward</Heading>
                       <Transition>level</Transition>
                     </PathLinkInSequence>
                     <PathLinkInSequence id="naptPoi:8100OPK_N1_l02" version="any" order="2">
                       <Description>quatics vicinity to bridge 4</Description>
-                      <PathLinkRef ref="naptPoi:8100OPK_pj11_to_SPC_4" xsi:type="SitePathLinkRefStructure"/>
+                      <SitePathLinkRef version="any" ref="naptPoi:8100OPK_pj11_to_SPC_4"/>
                       <Reverse>false</Reverse>
                       <Heading>forward</Heading>
                       <Transition>level</Transition>
                     </PathLinkInSequence>
                     <PathLinkInSequence id="naptPoi:8100OPK_N1_l03" version="any" order="3">
                       <Description>from bridge 4 to Stadium vicinity </Description>
-                      <PathLinkRef version="any" ref="naptPoi:8100OPK_SPC_4_to_pj3" xsi:type="SitePathLinkRefStructure"/>
+                      <SitePathLinkRef version="any" ref="naptPoi:8100OPK_SPC_4_to_pj3"/>
                       <Reverse>false</Reverse>
                       <Heading>right</Heading>
                       <Transition>level</Transition>
                     </PathLinkInSequence>
                     <PathLinkInSequence id="naptPoi:8100OPK_N1_l04" version="any" order="4">
                       <Description>Stadium vicinity to Stadium vicinity </Description>
-                      <PathLinkRef version="any" ref="naptPoi:8100OPK_pj3_to_pj5" xsi:type="SitePathLinkRefStructure"/>
+                      <SitePathLinkRef version="any" ref="naptPoi:8100OPK_pj3_to_pj5"/>
                       <Reverse>false</Reverse>
                       <Heading>forward</Heading>
                       <Transition>level</Transition>
                     </PathLinkInSequence>
                     <PathLinkInSequence id="naptPoi:8100OPK_N1_l05" version="any" order="5">
                       <Description>Stadium vicinity to handball  area  vicinity ea</Description>
-                      <PathLinkRef version="any" ref="naptPoi:8100OPK_pj5_to_pj8" xsi:type="SitePathLinkRefStructure"/>
+                      <SitePathLinkRef version="any" ref="naptPoi:8100OPK_pj5_to_pj8"/>
                       <Reverse>false</Reverse>
                       <Heading>forward</Heading>
                       <Transition>level</Transition>
                     </PathLinkInSequence>
                     <PathLinkInSequence id="naptPoi:8100OPK_N1_l06" version="any" order="6">
                       <Description>Handball vicinity to haHockey  arvicinity ea</Description>
-                      <PathLinkRef version="any" ref="naptPoi:8100OPK_pj10_to_pj8" xsi:type="SitePathLinkRefStructure"/>
+                      <SitePathLinkRef version="any" ref="naptPoi:8100OPK_pj10_to_pj8"/>
                       <Reverse>true</Reverse>
                       <Heading>forward</Heading>
                       <Transition>level</Transition>
                     </PathLinkInSequence>
                     <PathLinkInSequence id="naptPoi:8100OPK_N1_l07" version="any" order="7">
                       <Description>hockey vicinity to bridge 2</Description>
-                      <PathLinkRef version="any" ref="naptPoi:8100OPK_pj10_to_SPC_4" xsi:type="SitePathLinkRefStructure"/>
+                      <SitePathLinkRef version="any" ref="naptPoi:8100OPK_pj10_to_SPC_4"/>
                       <Reverse>false</Reverse>
                       <Heading>right</Heading>
                       <Transition>level</Transition>
                     </PathLinkInSequence>
                     <PathLinkInSequence id="naptPoi:8100OPK_N1_l08" version="any" order="8">
                       <Description>bridge2  to velo vicinity </Description>
-                      <PathLinkRef version="any" ref="naptPoi:8100OPK_pj11_to_SPC_4" xsi:type="SitePathLinkRefStructure"/>
+                      <SitePathLinkRef version="any" ref="naptPoi:8100OPK_pj11_to_SPC_4"/>
                       <Reverse>false</Reverse>
                       <Heading>forward</Heading>
                       <Transition>level</Transition>
                     </PathLinkInSequence>
                     <PathLinkInSequence id="naptPoi:8100OPK_N1_l09" version="any" order="9">
                       <Description>to BMX</Description>
-                      <PathLinkRef version="any" ref="naptPoi:8100OPK_pj11_to_V8-E1" xsi:type="SitePathLinkRefStructure"/>
+                      <SitePathLinkRef version="any" ref="naptPoi:8100OPK_pj11_to_V8-E1"/>
                       <Reverse>true</Reverse>
                       <Heading>forward</Heading>
                       <Transition>level</Transition>
@@ -2215,63 +2216,63 @@
                   <pathLinksInSequence>
                     <PathLinkInSequence id="naptPoi:8100OPK_N2_l01" version="any" order="1">
                       <Description>to BMX</Description>
-                      <PathLinkRef version="any" ref="naptPoi:8100OPK_pj11_to_V8-E1" xsi:type="SitePathLinkRefStructure"/>
+                      <SitePathLinkRef version="any" ref="naptPoi:8100OPK_pj11_to_V8-E1"/>
                       <Reverse>false</Reverse>
                       <Heading>forward</Heading>
                       <Transition>level</Transition>
                     </PathLinkInSequence>
                     <PathLinkInSequence id="naptPoi:8100OPK_N2_l02" version="any" order="2">
                       <Description>bridge2  to velo vicinity </Description>
-                      <PathLinkRef version="any" ref="naptPoi:8100OPK_pj11_to_SPC_4" xsi:type="SitePathLinkRefStructure"/>
+                      <SitePathLinkRef version="any" ref="naptPoi:8100OPK_pj11_to_SPC_4"/>
                       <Reverse>true</Reverse>
                       <Heading>forward</Heading>
                       <Transition>level</Transition>
                     </PathLinkInSequence>
                     <PathLinkInSequence id="naptPoi:8100OPK_N2_l03" version="any" order="3">
                       <Description>hockey vicinity to bridge 2</Description>
-                      <PathLinkRef version="any" ref="naptPoi:8100OPK_pj10_to_SPC_4" xsi:type="SitePathLinkRefStructure"/>
+                      <SitePathLinkRef version="any" ref="naptPoi:8100OPK_pj10_to_SPC_4"/>
                       <Reverse>true</Reverse>
                       <Heading>forward</Heading>
                       <Transition>level</Transition>
                     </PathLinkInSequence>
                     <PathLinkInSequence id="naptPoi:8100OPK_N2_l04" version="any" order="4">
                       <Description>Handball vicinity to haHockey  arvicinity ea</Description>
-                      <PathLinkRef version="any" ref="naptPoi:8100OPK_pj10_to_pj8" xsi:type="SitePathLinkRefStructure"/>
+                      <SitePathLinkRef version="any" ref="naptPoi:8100OPK_pj10_to_pj8"/>
                       <Reverse>true</Reverse>
                       <Heading>left</Heading>
                       <Transition>level</Transition>
                     </PathLinkInSequence>
                     <PathLinkInSequence id="naptPoi:8100OPK_N2_l05" version="any" order="5">
                       <Description>Stadium vicinity to handball arvicinity ea</Description>
-                      <PathLinkRef version="any" ref="naptPoi:8100OPK_pj5_to_pj8" xsi:type="SitePathLinkRefStructure"/>
+                      <SitePathLinkRef version="any" ref="naptPoi:8100OPK_pj5_to_pj8"/>
                       <Reverse>false</Reverse>
                       <Heading>forward</Heading>
                       <Transition>level</Transition>
                     </PathLinkInSequence>
                     <PathLinkInSequence id="naptPoi:8100OPK_N2_l06" version="any" order="6">
                       <Description>Stadium vicinity to Stadium vicinity </Description>
-                      <PathLinkRef version="any" ref="naptPoi:8100OPK_pj3_to_pj5" xsi:type="SitePathLinkRefStructure"/>
+                      <SitePathLinkRef version="any" ref="naptPoi:8100OPK_pj3_to_pj5"/>
                       <Reverse>false</Reverse>
                       <Heading>forward</Heading>
                       <Transition>level</Transition>
                     </PathLinkInSequence>
                     <PathLinkInSequence id="naptPoi:8100OPK_N2_l07" version="any" order="7">
                       <Description>from bridge 4 to Stadium vicinity </Description>
-                      <PathLinkRef version="any" ref="naptPoi:8100OPK_SPC_4_to_pj3" xsi:type="SitePathLinkRefStructure"/>
+                      <SitePathLinkRef version="any" ref="naptPoi:8100OPK_SPC_4_to_pj3"/>
                       <Reverse>false</Reverse>
                       <Heading>left</Heading>
                       <Transition>level</Transition>
                     </PathLinkInSequence>
                     <PathLinkInSequence id="naptPoi:8100OPK_N2_l08" version="any" order="8">
                       <Description>quatics vicinity to bridge 4</Description>
-                      <PathLinkRef version="any" ref="naptPoi:8100OPK_pj11_to_SPC_4" xsi:type="SitePathLinkRefStructure"/>
+                      <SitePathLinkRef version="any" ref="naptPoi:8100OPK_pj11_to_SPC_4"/>
                       <Reverse>false</Reverse>
                       <Heading>forward</Heading>
                       <Transition>level</Transition>
                     </PathLinkInSequence>
                     <PathLinkInSequence id="naptPoi:8100OPK_N2_l09" version="any" order="9">
                       <Description>Entrance to aquatics vicinity</Description>
-                      <PathLinkRef version="any" ref="naptPoi:8100OPK_E1_to_pj1" xsi:type="SitePathLinkRefStructure"/>
+                      <SitePathLinkRef version="any" ref="naptPoi:8100OPK_E1_to_pj1"/>
                       <Reverse>false</Reverse>
                       <Heading>forward</Heading>
                       <Transition>level</Transition>

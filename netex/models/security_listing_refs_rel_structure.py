@@ -27,11 +27,11 @@ class SecurityListingRefsRelStructure(OneToManyRelationshipStructure):
 
     security_listing_ref: Sequence[
         TravelDocumentSecurityListingRef
-        | MediumAccessDeviceSecurityListingRef
         | RetailDeviceSecurityListingRef
         | CustomerAccountSecurityListingRef
         | FareContractSecurityListingRef
         | CustomerSecurityListingRef
+        | MediumAccessDeviceSecurityListingRef
     ] = field(
         default_factory=list,
         metadata={
@@ -40,11 +40,6 @@ class SecurityListingRefsRelStructure(OneToManyRelationshipStructure):
                 {
                     "name": "TravelDocumentSecurityListingRef",
                     "type": TravelDocumentSecurityListingRef,
-                    "namespace": "http://www.netex.org.uk/netex",
-                },
-                {
-                    "name": "MediumAccessDeviceSecurityListingRef",
-                    "type": MediumAccessDeviceSecurityListingRef,
                     "namespace": "http://www.netex.org.uk/netex",
                 },
                 {
@@ -65,6 +60,11 @@ class SecurityListingRefsRelStructure(OneToManyRelationshipStructure):
                 {
                     "name": "CustomerSecurityListingRef",
                     "type": CustomerSecurityListingRef,
+                    "namespace": "http://www.netex.org.uk/netex",
+                },
+                {
+                    "name": "MediumAccessDeviceSecurityListingRef",
+                    "type": MediumAccessDeviceSecurityListingRef,
                     "namespace": "http://www.netex.org.uk/netex",
                 },
             ),

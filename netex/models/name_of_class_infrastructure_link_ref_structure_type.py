@@ -1,0 +1,11 @@
+from __future__ import annotations
+
+from enum import StrEnum
+
+__NAMESPACE__ = "http://www.netex.org.uk/netex"
+
+
+class NameOfClassInfrastructureLinkRefStructureType(StrEnum):
+    RAILWAY_ELEMENT = "RailwayElement"
+    ROAD_ELEMENT = "RoadElement"
+    WIRE_ELEMENT = "WireElement"

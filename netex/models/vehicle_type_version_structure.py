@@ -59,6 +59,14 @@ class VehicleTypeVersionStructure(TransportTypeVersionStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
+    hoist_operating_radius: Decimal | None = field(
+        default=None,
+        metadata={
+            "name": "HoistOperatingRadius",
+            "type": "Element",
+            "namespace": "http://www.netex.org.uk/netex",
+        },
+    )
     boarding_height: Decimal | None = field(
         default=None,
         metadata={
@@ -111,6 +119,14 @@ class VehicleTypeVersionStructure(TransportTypeVersionStructure):
         default=None,
         metadata={
             "name": "FirstAxleHeight",
+            "type": "Element",
+            "namespace": "http://www.netex.org.uk/netex",
+        },
+    )
+    monitored: bool | None = field(
+        default=None,
+        metadata={
+            "name": "Monitored",
             "type": "Element",
             "namespace": "http://www.netex.org.uk/netex",
         },

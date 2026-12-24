@@ -1,6 +1,7 @@
 from __future__ import annotations
 
 from dataclasses import dataclass, field
+from decimal import Decimal
 
 from xsdata.models.datatype import XmlDateTime
 
@@ -8,6 +9,9 @@ from .driving_style_enumeration import DrivingStyleEnumeration
 from .entity_in_version_structure import DataManagedObjectStructure
 from .individual_traveller_ref import IndividualTravellerRef
 from .multilingual_string import MultilingualString
+from .reviews_rel_structure import ReviewsRelStructure
+from .tractive_rolling_stock_item_ref import TractiveRollingStockItemRef
+from .trailing_rolling_stock_item_ref import TrailingRollingStockItemRef
 from .vehicle_ref import VehicleRef
 
 __NAMESPACE__ = "http://www.netex.org.uk/netex"
@@ -26,12 +30,14 @@ class VehiclePoolingDriverInfoVersionStructure(DataManagedObjectStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    ranking: int | None = field(
+    ranking: Decimal | None = field(
         default=None,
         metadata={
             "name": "Ranking",
             "type": "Element",
             "namespace": "http://www.netex.org.uk/netex",
+            "min_inclusive": Decimal("1.0"),
+            "max_inclusive": Decimal("5.0"),
         },
     )
     last_trip_date: XmlDateTime | None = field(
@@ -98,10 +104,37 @@ class VehiclePoolingDriverInfoVersionStructure(DataManagedObjectStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    vehicle_ref: VehicleRef | None = field(
+    rolling_stock_item_ref_or_vehicle_ref: (
+        TrailingRollingStockItemRef
+        | TractiveRollingStockItemRef
+        | VehicleRef
+        | None
+    ) = field(
         default=None,
         metadata={
-            "name": "VehicleRef",
+            "type": "Elements",
+            "choices": (
+                {
+                    "name": "TrailingRollingStockItemRef",
+                    "type": TrailingRollingStockItemRef,
+                    "namespace": "http://www.netex.org.uk/netex",
+                },
+                {
+                    "name": "TractiveRollingStockItemRef",
+                    "type": TractiveRollingStockItemRef,
+                    "namespace": "http://www.netex.org.uk/netex",
+                },
+                {
+                    "name": "VehicleRef",
+                    "type": VehicleRef,
+                    "namespace": "http://www.netex.org.uk/netex",
+                },
+            ),
+        },
+    )
+    reviews: ReviewsRelStructure | None = field(
+        default=None,
+        metadata={
             "type": "Element",
             "namespace": "http://www.netex.org.uk/netex",
         },

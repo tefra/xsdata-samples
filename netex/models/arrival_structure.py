@@ -15,6 +15,9 @@ from .journey_meeting_views_rel_structure import (
 )
 from .journey_part_ref import JourneyPartRef
 from .notice_assignments_rel_structure import NoticeAssignmentsRelStructure
+from .passenger_at_stop_times_rel_structure import (
+    PassengerAtStopTimesRelStructure,
+)
 from .passenger_stop_assignment_ref import PassengerStopAssignmentRef
 from .quay_assignment_view import QuayAssignmentView
 from .service_journey_interchanges_rel_structure import (
@@ -126,8 +129,8 @@ class ArrivalStructure:
         },
     )
     choice: (
-        VehicleJourneyStopAssignmentRef
-        | DynamicStopAssignmentRef
+        DynamicStopAssignmentRef
+        | VehicleJourneyStopAssignmentRef
         | PassengerStopAssignmentRef
         | QuayAssignmentView
         | None
@@ -137,13 +140,13 @@ class ArrivalStructure:
             "type": "Elements",
             "choices": (
                 {
-                    "name": "VehicleJourneyStopAssignmentRef",
-                    "type": VehicleJourneyStopAssignmentRef,
+                    "name": "DynamicStopAssignmentRef",
+                    "type": DynamicStopAssignmentRef,
                     "namespace": "http://www.netex.org.uk/netex",
                 },
                 {
-                    "name": "DynamicStopAssignmentRef",
-                    "type": DynamicStopAssignmentRef,
+                    "name": "VehicleJourneyStopAssignmentRef",
+                    "type": VehicleJourneyStopAssignmentRef,
                     "namespace": "http://www.netex.org.uk/netex",
                 },
                 {
@@ -187,6 +190,14 @@ class ArrivalStructure:
         default=None,
         metadata={
             "name": "noticeAssignments",
+            "type": "Element",
+            "namespace": "http://www.netex.org.uk/netex",
+        },
+    )
+    passenger_at_stop_times: PassengerAtStopTimesRelStructure | None = field(
+        default=None,
+        metadata={
+            "name": "passengerAtStopTimes",
             "type": "Element",
             "namespace": "http://www.netex.org.uk/netex",
         },

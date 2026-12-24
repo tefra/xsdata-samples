@@ -21,6 +21,7 @@ from .series_constraint_refs_rel_structure import (
     SeriesConstraintRefsRelStructure,
 )
 from .series_type_enumeration import SeriesTypeEnumeration
+from .zones_in_series_rel_structure import ZonesInSeriesRelStructure
 
 __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
@@ -130,8 +131,16 @@ class SeriesConstraintVersionStructure(PriceableObjectVersionStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    journey_patterns: Sequence[JourneyPatternRefsRelStructure] = field(
+    zones_in_series: Sequence[ZonesInSeriesRelStructure] = field(
         default_factory=list,
+        metadata={
+            "name": "zonesInSeries",
+            "type": "Element",
+            "namespace": "http://www.netex.org.uk/netex",
+        },
+    )
+    journey_patterns: JourneyPatternRefsRelStructure | None = field(
+        default=None,
         metadata={
             "name": "journeyPatterns",
             "type": "Element",

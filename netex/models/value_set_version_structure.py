@@ -4,7 +4,8 @@ from dataclasses import dataclass, field
 
 from .entity_in_version_structure import DataManagedObjectStructure
 from .multilingual_string import MultilingualString
-from .types_of_value_structure import TypesOfValueStructure
+from .name_of_class import NameOfClass
+from .types_of_value_rel_structure import TypesOfValueRelStructure
 
 __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
@@ -22,14 +23,14 @@ class ValueSetVersionStructure(DataManagedObjectStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    values: TypesOfValueStructure | None = field(
+    values: TypesOfValueRelStructure | None = field(
         default=None,
         metadata={
             "type": "Element",
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    class_of_values: str | None = field(
+    class_of_values: NameOfClass | None = field(
         default=None,
         metadata={
             "name": "classOfValues",

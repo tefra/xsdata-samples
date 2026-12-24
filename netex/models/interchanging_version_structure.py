@@ -4,8 +4,8 @@ from dataclasses import dataclass, field
 
 from xsdata.models.datatype import XmlDuration
 
-from .all_vehicle_modes_of_transport_enumeration import (
-    AllVehicleModesOfTransportEnumeration,
+from .all_public_transport_modes_enumeration import (
+    AllPublicTransportModesEnumeration,
 )
 from .register_break_of_journey_enumeration import (
     RegisterBreakOfJourneyEnumeration,
@@ -28,7 +28,7 @@ class InterchangingVersionStructure(UsageParameterVersionStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    from_mode: AllVehicleModesOfTransportEnumeration | None = field(
+    from_mode: AllPublicTransportModesEnumeration | None = field(
         default=None,
         metadata={
             "name": "FromMode",
@@ -36,7 +36,7 @@ class InterchangingVersionStructure(UsageParameterVersionStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    to_mode: AllVehicleModesOfTransportEnumeration | None = field(
+    to_mode: AllPublicTransportModesEnumeration | None = field(
         default=None,
         metadata={
             "name": "ToMode",

@@ -64,7 +64,7 @@
               <roles>
                 <ResponsibilityRoleAssignment id="rd:tariff_data@creates" version="any">
                   <DataRoleType>creates</DataRoleType>
-                  <StakeholderRoleType>FareManagement</StakeholderRoleType>
+                  <StakeholderRoleType>fareManagement</StakeholderRoleType>
                   <ResponsibleOrganisationRef version="any" ref="noc:XRYD">noc:XRYD</ResponsibleOrganisationRef>
                 </ResponsibilityRoleAssignment>
               </roles>
@@ -74,7 +74,7 @@
               <roles>
                 <ResponsibilityRoleAssignment id="rd:network_data@creates" version="any">
                   <DataRoleType>creates</DataRoleType>
-                  <StakeholderRoleType>Planning</StakeholderRoleType>
+                  <StakeholderRoleType>planning</StakeholderRoleType>
                   <ResponsibleOrganisationRef version="any" ref="noc:XRYD">noc:XRYD</ResponsibleOrganisationRef>
                 </ResponsibilityRoleAssignment>
               </roles>
@@ -384,20 +384,22 @@
               <Name>Ryde car scharing scheme.</Name>
               <StartDate>2018-01-01</StartDate>
               <OperatorRef version="any" ref="noc:XRYD"/>
-              <ServiceBookingArrangements>
-                <BookingContact>
-                  <Url>https://www.ryde.eu/booking</Url>
-                </BookingContact>
-                <BookingMethods>mobileApp online</BookingMethods>
-                <BookingAccess>authorisedPublic</BookingAccess>
-                <BookWhen>advanceAndDayOfTravel</BookWhen>
-                <BuyWhen>onCheckOut</BuyWhen>
-                <MinimumBookingPeriod>PT2H</MinimumBookingPeriod>
-                <BookingUrl>https://www.ryde.eu/booking</BookingUrl>
-                <BookingNote>Booklings made using app. Bookings can be made up to two hour before travel. </BookingNote>
-                <DepositRequired>false</DepositRequired>
-                <BookingChargeType>none</BookingChargeType>
-              </ServiceBookingArrangements>
+              <serviceBookingArrangements>
+                <ServiceBookingArrangement id="ryde" version="any">
+                  <BookingContact>
+                    <Url>https://www.ryde.eu/booking</Url>
+                  </BookingContact>
+                  <BookingMethods>mobileApp online</BookingMethods>
+                  <BookingAccess>authorisedPublic</BookingAccess>
+                  <BookWhen>advanceAndDayOfTravel</BookWhen>
+                  <BuyWhen>onCheckOut</BuyWhen>
+                  <MinimumBookingPeriod>PT2H</MinimumBookingPeriod>
+                  <BookingUrl>https://www.ryde.eu/booking</BookingUrl>
+                  <BookingNote>Bookings made using app. Bookings can be made up to two hours before travel.</BookingNote>
+                  <DepositRequired>false</DepositRequired>
+                  <BookingChargeType>none</BookingChargeType>
+                </ServiceBookingArrangement>
+              </serviceBookingArrangements>
               <BookingRequired>true</BookingRequired>
               <RegistrationRequired>true</RegistrationRequired>
               <proposedByServices>
@@ -487,11 +489,11 @@
             </VehiclePoolingMeetingPlace>
           </vehicleMeetingPlaces>
           <vehicleMeetingPlaceAssignments>
-            <VehiclePoolingPlaceAssignment id="delta_park_and_ride" version="any" order="1">
+            <VehiclePoolingPlaceAssignment id="delta_park_and_ride-1" version="any">
               <CarPoolingServiceRef version="any" ref="ryde"/>
               <VehiclePoolingMeetingPlaceRef version="any" ref="delta_park_and_ride"/>
             </VehiclePoolingPlaceAssignment>
-            <VehiclePoolingPlaceAssignment id="delta_park_and_ride@A1" version="any" order="2">
+            <VehiclePoolingPlaceAssignment id="delta_park_and_ride@A1-2" version="any">
               <CarPoolingServiceRef version="any" ref="ryde"/>
               <VehiclePoolingMeetingPlaceRef version="any" ref="delta_park_and_ride"/>
               <VehiclePoolingParkingBayRef version="any" ref="delta_park_and_ride@A1@01"/>
@@ -518,7 +520,7 @@
                   <Name>A ride on the service -  </Name>
                   <TypeOfFareStructureElementRef ref="fxc:access" versionRef="EXTERNAL"/>
                   <DistanceMatrixElementRef version="any" ref="gamma_area+alphaville_centre"/>
-                  <GenericParameterAssignment id="ryde@single_trip@access" version="any" order="1">
+                  <GenericParameterAssignment id="ryde@single_trip@access-1" version="any">
                     <TypeOfAccessRightAssignmentRef ref="fxc:access" versionRef="EXTERNAL"/>
                     <validityParameters>
                       <OperatorRef version="any" ref="noc:XRYD"/>
@@ -529,13 +531,16 @@
                 <FareStructureElement id="ryde@single_trip@eligibility" version="any">
                   <Name>eligible user types</Name>
                   <TypeOfFareStructureElementRef ref="fxc:eligibility" versionRef="EXTERNAL"/>
-                  <GenericParameterAssignment id="ryde@single_trip@eligibility" version="any" order="1">
+                  <GenericParameterAssignment id="ryde@single_trip@eligibility-1" version="any">
                     <TypeOfAccessRightAssignmentRef ref="fxc:eligible" versionRef="EXTERNAL"/>
                     <limitations>
                       <VehiclePoolerProfile id="smoker" version="any">
                         <Name>Adult</Name>
                         <UserType>adult</UserType>
                         <MinimumAge>16</MinimumAge>
+                        <typesOfProofAcceptedRef>
+                          <TypeOfProofRef ref="id" versionRef="external"/>
+                        </typesOfProofAcceptedRef>
                         <SmokingAllowed>true</SmokingAllowed>
                         <PetsAllowed>true</PetsAllowed>
                         <DetourAccepted>false</DetourAccepted>
@@ -572,7 +577,7 @@
                 <FareStructureElement id="ryde@single_trip@conditions_of_travel" version="any">
                   <Name>COnditions on travel</Name>
                   <TypeOfFareStructureElementRef ref="fxc:travel_conditions" versionRef="EXTERNAL"/>
-                  <GenericParameterAssignment id="ryde@single_trip@conditions_of_travel" version="any" order="1">
+                  <GenericParameterAssignment id="ryde@single_trip@conditions_of_travel-1" version="any">
                     <Name>Conditions of travel</Name>
                     <TypeOfAccessRightAssignmentRef ref="fxc:condition_of_use" versionRef="EXTERNAL"/>
                     <LimitationGroupingType>AND</LimitationGroupingType>
@@ -593,7 +598,7 @@
                 <FareStructureElement id="ryde@single_trip@conditions_of_sale" version="any">
                   <Name>Conditions of sale</Name>
                   <TypeOfFareStructureElementRef ref="fxc:sale_conditions" versionRef="EXTERNAL"/>
-                  <GenericParameterAssignment id="ryde@single_trip@conditions_of_sale" version="any" order="1">
+                  <GenericParameterAssignment id="ryde@single_trip@conditions_of_sale-1" version="any">
                     <Name>Conditions of sale</Name>
                     <TypeOfAccessRightAssignmentRef ref="fxc:condition_of_sale" versionRef="EXTERNAL"/>
                     <LimitationGroupingType>AND</LimitationGroupingType>
@@ -609,7 +614,7 @@
                 <FareStructureElement id="ryde@single_trip@accommodation" version="any">
                   <Name>Accomodation</Name>
                   <TypeOfFareStructureElementRef ref="fxc:condition_of_travel" versionRef="EXTERNAL"/>
-                  <GenericParameterAssignment id="ryde@single_trip@facilities" version="any" order="1">
+                  <GenericParameterAssignment id="ryde@single_trip@facilities-1" version="any">
                     <Name>facilities</Name>
                     <TypeOfAccessRightAssignmentRef ref="fxc:condition_of_travel" versionRef="EXTERNAL"/>
                     <LimitationGroupingType>OR</LimitationGroupingType>
@@ -670,7 +675,7 @@
                 </ValidableElement>
               </validableElements>
               <accessRightsInProduct>
-                <AccessRightInProduct id="ryde@single_trip" version="any" order="1">
+                <AccessRightInProduct id="ryde@single_trip-1" version="any">
                   <ValidableElementRef version="any" ref="ryde@single_trip@travel"/>
                 </AccessRightInProduct>
               </accessRightsInProduct>
@@ -717,7 +722,7 @@
                 <RequiresAccount>true</RequiresAccount>
               </ConditionSummary>
               <distributionAssignments>
-                <DistributionAssignment id="ryde@membership-SOP@online" version="any" order="1">
+                <DistributionAssignment id="ryde@membership-SOP@online-1" version="any">
                   <Name>By Mobile app</Name>
                   <DistributionChannelRef version="any" ref="online"/>
                   <DistributionChannelType>online</DistributionChannelType>
@@ -726,7 +731,7 @@
                 </DistributionAssignment>
               </distributionAssignments>
               <salesOfferPackageElements>
-                <SalesOfferPackageElement id="ryde@membership-SOP@mobileApp" version="any" order="1">
+                <SalesOfferPackageElement id="ryde@membership-SOP@mobileApp" version="any">
                   <TypeOfTravelDocumentRef version="any" ref="mobile_application_data"/>
                   <ThirdPartyProductRef version="any" ref="ryde_online@membership"/>
                 </SalesOfferPackageElement>
@@ -739,7 +744,7 @@
                 <RequiresAccount>true</RequiresAccount>
               </ConditionSummary>
               <validityParameterAssignments>
-                <GenericParameterAssignment id="ryde@single_trip-SOP@mobileApp" version="any" order="1">
+                <GenericParameterAssignment id="ryde@single_trip-SOP@mobileApp-1" version="any">
                   <Name>Registered member of floggit </Name>
                   <limitations>
                     <EntitlementRequired id="ryde@single_trip-SOP@mobileApp@registered" version="any">
@@ -755,7 +760,7 @@
                 </GenericParameterAssignment>
               </validityParameterAssignments>
               <distributionAssignments>
-                <DistributionAssignment id="ryde@single_trip-SOP@mobileApp" version="any" order="1">
+                <DistributionAssignment id="ryde@single_trip-SOP@mobileApp-1" version="any">
                   <Name>By Mobile app</Name>
                   <DistributionChannelRef version="any" ref="mobile_application"/>
                   <DistributionChannelType>mobileDevice</DistributionChannelType>
@@ -764,7 +769,7 @@
                 </DistributionAssignment>
               </distributionAssignments>
               <salesOfferPackageElements>
-                <SalesOfferPackageElement id="ryde@single_trip-SOP@mobileApp" version="any" order="1">
+                <SalesOfferPackageElement id="ryde@single_trip-SOP@mobileApp" version="any">
                   <TypeOfTravelDocumentRef version="any" ref="mobile_application_data"/>
                   <PreassignedFareProductRef version="any" ref="ryde@single_trip"/>
                 </SalesOfferPackageElement>
@@ -824,8 +829,8 @@
           <vehicleTypes>
             <SimpleVehicleType id="fast_car" version="any">
               <SelfPropelled>true</SelfPropelled>
-              <PropulsionType>combustion</PropulsionType>
-              <FuelType>petrolUnleaded</FuelType>
+              <PropulsionTypes>combustion</PropulsionTypes>
+              <FuelTypes>petrolUnleaded</FuelTypes>
               <MaximumRange>400</MaximumRange>
               <LicenceRequirements>full</LicenceRequirements>
               <VehicleCategory>mediumCar</VehicleCategory>
@@ -881,11 +886,11 @@
               <Name>Path from Delta park and ride to Alphaville  hotel de ville.</Name>
               <Distance>25.00</Distance>
               <pointsInSequence>
-                <VehicleMeetingPointInPath id="rydt:Cust777@trans001@ride1234" version="any" order="1">
+                <VehicleMeetingPointInPath id="rydt:Cust777@trans001@ride1234-1" version="any">
                   <VehicleMeetingPointRef version="any" ref="gamma_area"/>
                   <OnwardVehicleMeetingLinkRef version="any" ref="gamma_area+alphaville_centre"/>
                 </VehicleMeetingPointInPath>
-                <VehicleMeetingPointInPath id="rydt:Cust777@trans001@ride1234" version="any" order="2">
+                <VehicleMeetingPointInPath id="rydt:Cust777@trans001@ride1234-2" version="any">
                   <VehicleMeetingPointRef version="any" ref="alphaville_centre"/>
                 </VehicleMeetingPointInPath>
               </pointsInSequence>
@@ -904,22 +909,22 @@
               <DepartureTime>07:00:00</DepartureTime>
               <OperatingDayRef version="any" ref="2020-08-10"/>
               <datedPassingTimes>
-                <TargetPassingTime id="rydt:Cust777@trans001@ride1234" version="any">
-                  <PointInSingleJourneyPathRef version="any" ref="rydt:Cust777@trans001@ride1234" order="1"/>
+                <TargetPassingTime id="rydt:Cust777@trans001@ride1234@070000" version="any">
+                  <PointInSingleJourneyPathRef version="any" ref="rydt:Cust777@trans001@ride1234-1"/>
                   <AimedDepartureTime>07:00:00</AimedDepartureTime>
                 </TargetPassingTime>
-                <TargetPassingTime id="rydt:Cust777@trans001@ride1234" version="any">
-                  <PointInSingleJourneyPathRef version="any" ref="rydt:Cust777@trans001@ride1234" order="2"/>
+                <TargetPassingTime id="rydt:Cust777@trans001@ride1234@091500" version="any">
+                  <PointInSingleJourneyPathRef version="any" ref="rydt:Cust777@trans001@ride1234-2"/>
                   <AimedArrivalTime>09:15:00</AimedArrivalTime>
                 </TargetPassingTime>
               </datedPassingTimes>
               <meetingPointAssignments>
-                <VehicleMeetingPointAssignment id="rydt:Cust777@trans001@ride1234" version="any" order="1">
+                <VehicleMeetingPointAssignment id="rydt:Cust777@trans001@ride1234-1" version="any">
                   <VehicleMeetingPointRef version="any" ref="gamma_area"/>
                   <VehiclePoolingParkingAreaRef version="any" ref="delta_park_and_ride@A1"/>
                   <Usage>pickUp</Usage>
                 </VehicleMeetingPointAssignment>
-                <VehicleMeetingPointAssignment id="rydt:Cust777@trans001@ride1234" version="any" order="2">
+                <VehicleMeetingPointAssignment id="rydt:Cust777@trans001@ride1234-2" version="any">
                   <VehicleMeetingPointRef version="any" ref="alphaville_centre"/>
                   <PointOfInterestRef version="any" ref="alphaville_hdv"/>
                   <Usage>setDown</Usage>
@@ -940,7 +945,7 @@
               <individualPassengerInfos>
                 <IndividualPassengerInfo id="rydt:Cust555-01" created="2020-02-28T13:00:00" changed="2020-08-10T09:55:00" version="any">
                   <IndividualTravellerRef version="any" ref="rydt:Cust555"/>
-                  <Ranking>9</Ranking>
+                  <Ranking>5</Ranking>
                   <LastTripDate>2020-08-10T07:00:00</LastTripDate>
                   <CommentsAbout>Never stopped talking, dog was sick everywhere</CommentsAbout>
                   <TravellingWithPet>true</TravellingWithPet>
@@ -1045,12 +1050,14 @@
                             <Start>2020-02-28T13:00:00</Start>
                             <OperatorRef version="any" ref="noc:XRYD"/>
                             <VehiclePoolerProfileRef version="any" ref="non_smoker"/>
-                            <CarPoolingServiceRef version="any" ref="ryde"/>
                           </TravelSpecificationSummaryView>
                           <specificParameterAssignments>
-                            <SpecificParameterAssignment id="rydt:Cust555@trans001@purchase_member" version="any" order="1">
+                            <SpecificParameterAssignment id="rydt:Cust555@trans001@purchase_member-1" version="any">
                               <Name>Join as member</Name>
                               <ThirdPartyProductRef version="any" ref="ryde_online@membership"/>
+                              <validityParameters>
+                                <CarPoolingServiceRef version="any" ref="ryde"/>
+                              </validityParameters>
                             </SpecificParameterAssignment>
                           </specificParameterAssignments>
                         </OfferedTravelSpecification>
@@ -1090,10 +1097,9 @@
                             <Duration>PT45M</Duration>
                             <OperatorRef version="any" ref="noc:XRYD"/>
                             <VehiclePoolerProfileRef version="any" ref="non_smoker"/>
-                            <CarPoolingServiceRef version="any" ref="ryde"/>
                           </TravelSpecificationSummaryView>
                           <specificParameterAssignments>
-                            <SpecificParameterAssignment id="rydt:Cust555@trans005@purchase_ride" version="any" order="1">
+                            <SpecificParameterAssignment id="rydt:Cust555@trans005@purchase_ride-1" version="any">
                               <Name>Single ride</Name>
                               <ValidableElementRef version="any" ref="ryde@single_trip@travel"/>
                               <PreassignedFareProductRef version="any" ref="ryde@single_trip"/>
@@ -1117,6 +1123,7 @@
                                 <FulfilmentMethodRef version="any" ref="mobile_device"/>
                                 <VehicleMeetingPointRef version="any" ref="alphaville_centre"/>
                                 <VehiclePoolingMeetingPlaceRef version="any" ref="town_hall"/>
+                                <CarPoolingServiceRef version="any" ref="ryde"/>
                               </validityParameters>
                             </SpecificParameterAssignment>
                           </specificParameterAssignments>
@@ -1189,12 +1196,14 @@
                             <Start>2019-01-05T12:00:00</Start>
                             <OperatorRef version="any" ref="noc:XRYD"/>
                             <VehiclePoolerProfileRef version="any" ref="non_smoker"/>
-                            <CarPoolingServiceRef version="any" ref="ryde"/>
                           </TravelSpecificationSummaryView>
                           <specificParameterAssignments>
-                            <SpecificParameterAssignment id="rydt:Cust777@trans001@purchase_member" version="any" order="1">
+                            <SpecificParameterAssignment id="rydt:Cust777@trans001@purchase_member-1" version="any">
                               <Name>Join as member</Name>
                               <ThirdPartyProductRef version="any" ref="ryde_online@membership"/>
+                              <validityParameters>
+                                <CarPoolingServiceRef version="any" ref="ryde"/>
+                              </validityParameters>
                             </SpecificParameterAssignment>
                           </specificParameterAssignments>
                         </OfferedTravelSpecification>
@@ -1224,10 +1233,9 @@
                             <Duration>PT45M</Duration>
                             <OperatorRef version="any" ref="noc:XRYD"/>
                             <VehiclePoolerProfileRef version="any" ref="non_smoker"/>
-                            <CarPoolingServiceRef version="any" ref="ryde"/>
                           </TravelSpecificationSummaryView>
                           <specificParameterAssignments>
-                            <SpecificParameterAssignment id="rydt:Cust777@trans005@offer_ride" version="any" order="1">
+                            <SpecificParameterAssignment id="rydt:Cust777@trans005@offer_ride-1" version="any">
                               <Name>Single ride</Name>
                               <ValidableElementRef version="any" ref="ryde@single_trip@travel"/>
                               <PreassignedFareProductRef version="any" ref="ryde@single_trip"/>
@@ -1246,6 +1254,7 @@
                                 <TypeOfTravelDocumentRef version="any" ref="mobile_application_data"/>
                                 <DistributionChannelRef version="any" ref="mobile_application"/>
                                 <FulfilmentMethodRef version="any" ref="mobile_device"/>
+                                <CarPoolingServiceRef version="any" ref="ryde"/>
                               </validityParameters>
                             </SpecificParameterAssignment>
                           </specificParameterAssignments>
@@ -1266,7 +1275,7 @@
                           <DistanceMatrixElementPriceRef version="any" ref="gamma_area+alphaville_centre"/>
                           <Amount>-8.00</Amount>
                           <ruleStepResults>
-                            <RuleStepResult id="rydt:Cust777@trans005@sell_ride" order="1">
+                            <RuleStepResult id="rydt:Cust777@trans005@sell_ride-1">
                               <Amount>-10</Amount>
                               <AdjustmentAmount>2.00</AdjustmentAmount>
                               <PricingRuleRef ref="ryde_fee"/>
@@ -1285,10 +1294,9 @@
                             <Duration>PT45M</Duration>
                             <OperatorRef version="any" ref="noc:XRYD"/>
                             <VehiclePoolerProfileRef version="any" ref="non_smoker"/>
-                            <CarPoolingServiceRef version="any" ref="ryde"/>
                           </TravelSpecificationSummaryView>
                           <specificParameterAssignments>
-                            <SpecificParameterAssignment id="rydt:Cust777@trans005@sell_ride" version="any" order="1">
+                            <SpecificParameterAssignment id="rydt:Cust777@trans005@sell_ride-1" version="any">
                               <Name>Single ride</Name>
                               <ValidableElementRef version="any" ref="ryde@single_trip@travel"/>
                               <PreassignedFareProductRef version="any" ref="ryde@single_trip"/>
@@ -1312,6 +1320,7 @@
                                 <FulfilmentMethodRef version="any" ref="mobile_device"/>
                                 <VehicleMeetingPointRef version="any" ref="alphaville_centre"/>
                                 <VehiclePoolingMeetingPlaceRef version="any" ref="town_hall"/>
+                                <CarPoolingServiceRef version="any" ref="ryde"/>
                               </validityParameters>
                             </SpecificParameterAssignment>
                           </specificParameterAssignments>
@@ -1362,7 +1371,7 @@
             <Blacklist id="rydt:Bad" version="any">
               <OperatorRef version="any" ref="noc:XRYD"/>
               <securityListings>
-                <MediumAccessDeviceSecurityListing id="rydt:Bad@visa@47594444555666" version="any" order="1">
+                <MediumAccessDeviceSecurityListing id="rydt:Bad@visa@47594444555666-1" version="any">
                   <EmvCardRef version="any" ref="visa:47594444555666"/>
                 </MediumAccessDeviceSecurityListing>
               </securityListings>
@@ -1373,19 +1382,19 @@
               <Name>Approved listimgs&gt;</Name>
               <OperatorRef version="any" ref="noc:XRYD"/>
               <securityListings>
-                <CustomerSecurityListing id="rydt:Good@Cust555" version="any" order="1">
+                <CustomerSecurityListing id="rydt:Good@Cust555-1" version="any">
                   <CustomerRef version="any" ref="rydt:Cust555"/>
                 </CustomerSecurityListing>
-                <MediumAccessDeviceSecurityListing id="rydt:Good@4178671234567" version="any" order="1">
+                <MediumAccessDeviceSecurityListing id="rydt:Good@4178671234567-1" version="any">
                   <MobileDeviceRef version="any" ref="rydt:4178671234567"/>
                 </MediumAccessDeviceSecurityListing>
-                <CustomerSecurityListing id="rydt:Good@Cust777" version="any" order="1">
+                <CustomerSecurityListing id="rydt:Good@Cust777-1" version="any">
                   <CustomerRef version="any" ref="rydt:Cust777"/>
                 </CustomerSecurityListing>
-                <MediumAccessDeviceSecurityListing id="rydt:Good@47594444555666" version="any" order="1">
+                <MediumAccessDeviceSecurityListing id="rydt:Good@47594444555666-1" version="any">
                   <EmvCardRef ref="mc:47594444555666" versionRef="ETXERNAL"/>
                 </MediumAccessDeviceSecurityListing>
-                <MediumAccessDeviceSecurityListing id="rydt:Good@3178672020202" version="any" order="1">
+                <MediumAccessDeviceSecurityListing id="rydt:Good@3178672020202-1" version="any">
                   <MobileDeviceRef version="any" ref="rydt:3178672020202"/>
                 </MediumAccessDeviceSecurityListing>
               </securityListings>
@@ -1401,7 +1410,7 @@
               <CustomerRef version="any" ref="rydt:Cust555"/>
               <CustomerAccountRef version="any" ref="rydt:Cust555@AC7651"/>
               <customerPurchasePackageElements>
-                <CustomerPurchasePackageElement id="rydt:CPP@Cust555@001" version="any" order="1">
+                <CustomerPurchasePackageElement id="rydt:CPP@Cust555@001-1" version="any">
                   <SalesOfferPackageElementRef version="any" ref="ryde@membership-SOP@mobileApp"/>
                 </CustomerPurchasePackageElement>
               </customerPurchasePackageElements>
@@ -1418,7 +1427,7 @@
                 <OfferedTravelSpecificationRef version="any" ref="rydt:Cust555@trans005@purchase_ride"/>
               </travelSpecifications>
               <customerPurchasePackageElements>
-                <CustomerPurchasePackageElement id="rydt:CPP@Cust555@005" created="2020-08-08T12:00:00" changed="2020-08-10T11:50:00" version="any" order="1">
+                <CustomerPurchasePackageElement id="rydt:CPP@Cust555@005-1" created="2020-08-08T12:00:00" changed="2020-08-10T11:50:00" version="any">
                   <SalesOfferPackageElementRef version="any" ref="ryde@single_trip-SOP@mobileApp"/>
                   <MarkedAs>used</MarkedAs>
                   <elementAccesses>
@@ -1428,7 +1437,7 @@
                     <CustomerPurchasePackageElementAccess id="rydt:CPP@Cust555@005@002" changed="2020-08-10T07:00:00" version="any">
                       <MarkedAs>activated</MarkedAs>
                       <validityParameterAssignments>
-                        <CustomerPurchaseParameterAssignment id="rydt:Cust555@trans005@002" version="any" order="1">
+                        <CustomerPurchaseParameterAssignment id="rydt:Cust555@trans005@002-1" version="any">
                           <Name>Pick up at designated point</Name>
                           <validityParameters>
                             <VehicleMeetingPointRef version="any" ref="gamma_area"/>
@@ -1441,7 +1450,7 @@
                     <CustomerPurchasePackageElementAccess id="rydt:CPP@Cust555@005@003" changed="2020-08-10T07:55:00" version="any">
                       <MarkedAs>used</MarkedAs>
                       <validityParameterAssignments>
-                        <CustomerPurchaseParameterAssignment id="rydt:Cust555@trans005@003" version="any" order="1">
+                        <CustomerPurchaseParameterAssignment id="rydt:Cust555@trans005@003-1" version="any">
                           <Name>Set down at designated point</Name>
                           <validityParameters>
                             <VehicleMeetingPointRef version="any" ref="alphaville_centre"/>
@@ -1452,7 +1461,7 @@
                     </CustomerPurchasePackageElementAccess>
                   </elementAccesses>
                   <validityParameterAssignments>
-                    <CustomerPurchaseParameterAssignment id="rydt:CPP@Cust555@005" version="any" order="1">
+                    <CustomerPurchaseParameterAssignment id="rydt:CPP@Cust555@005-1" version="any">
                       <limitations>
                         <VehiclePoolerProfileRef version="any" ref="non_smoker"/>
                       </limitations>
@@ -1494,7 +1503,7 @@
               <CustomerRef version="any" ref="rydt:Cust777"/>
               <CustomerAccountRef version="any" ref="rydt:Cust777@AC8145"/>
               <customerPurchasePackageElements>
-                <CustomerPurchasePackageElement id="rydt:CPP@Cust777@001" version="any" order="1">
+                <CustomerPurchasePackageElement id="rydt:CPP@Cust777@001-1" version="any">
                   <SalesOfferPackageElementRef version="any" ref="ryde@membership-SOP@mobileApp"/>
                 </CustomerPurchasePackageElement>
               </customerPurchasePackageElements>
@@ -1511,7 +1520,7 @@
                 <OfferedTravelSpecificationRef version="any" ref="rydt:Cust777@trans005@sell_ride"/>
               </travelSpecifications>
               <customerPurchasePackageElements>
-                <CustomerPurchasePackageElement id="rydt:CPP@Cust777@021" version="any" order="1">
+                <CustomerPurchasePackageElement id="rydt:CPP@Cust777@021-1" version="any">
                   <SalesOfferPackageElementRef version="any" ref="ryde@single_trip-SOP@mobileApp"/>
                   <elementAccesses>
                     <CustomerPurchasePackageElementAccess id="rydt:CPP@Cust777@005@001" created="2020-08-06T16:00:00" version="any">
@@ -1525,7 +1534,7 @@
                     </CustomerPurchasePackageElementAccess>
                   </elementAccesses>
                   <validityParameterAssignments>
-                    <CustomerPurchaseParameterAssignment id="rydt:CPP@Cust777@021" version="any" order="1">
+                    <CustomerPurchaseParameterAssignment id="rydt:CPP@Cust777@021-1" version="any">
                       <limitations>
                         <VehiclePoolerProfileRef version="any" ref="non_smoker"/>
                       </limitations>

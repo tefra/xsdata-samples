@@ -22,3 +22,8 @@ class StopPlaceVehicleEntrance(StopPlaceVehicleEntranceVersionStructure):
             "type": "Ignore",
         },
     )
+    id: str = field(
+        metadata={
+            "type": "Attribute",
+        }
+    )

@@ -62,7 +62,7 @@
               <roles>
                 <ResponsibilityRoleAssignment id="hjm:tariff_data@creates" version="any">
                   <DataRoleType>creates</DataRoleType>
-                  <StakeholderRoleType>FareManagement</StakeholderRoleType>
+                  <StakeholderRoleType>fareManagement</StakeholderRoleType>
                   <ResponsibleOrganisationRef version="any" ref="noc:HJM">noc:HJM</ResponsibleOrganisationRef>
                 </ResponsibilityRoleAssignment>
               </roles>
@@ -72,7 +72,7 @@
               <roles>
                 <ResponsibilityRoleAssignment id="hjm:network_data@creates" version="any">
                   <DataRoleType>creates</DataRoleType>
-                  <StakeholderRoleType>Planning</StakeholderRoleType>
+                  <StakeholderRoleType>planning</StakeholderRoleType>
                   <ResponsibleOrganisationRef version="any" ref="noc:HJM">noc:HJM</ResponsibleOrganisationRef>
                 </ResponsibilityRoleAssignment>
               </roles>
@@ -192,14 +192,15 @@
             <ServiceFacilitySet id="wifi" version="any">
               <PassengerCommsFacilityList>freeWifi</PassengerCommsFacilityList>
             </ServiceFacilitySet>
+            <ServiceFacilitySet id="GoF_based_set" version="any"/>
           </serviceFacilitySets>
           <vehicleTypes>
             <VehicleType id="stretch_limo" version="any">
               <Name>Strech limo</Name>
               <ReversingDirection>true</ReversingDirection>
               <SelfPropelled>true</SelfPropelled>
-              <PropulsionType>combustion</PropulsionType>
-              <FuelType>petrol</FuelType>
+              <PropulsionTypes>combustion electric</PropulsionTypes>
+              <FuelTypes>petrol battery</FuelTypes>
               <TransportMode>selfDrive</TransportMode>
               <PassengerCapacity id="stretch_limo" version="any">
                 <SeatingCapacity>7</SeatingCapacity>
@@ -213,6 +214,7 @@
                   <CateringFacilityList>bar</CateringFacilityList>
                   <PassengerCommsFacilityList>videoEntertainment publicWifi</PassengerCommsFacilityList>
                 </ServiceFacilitySet>
+                <RestrictedServiceFacilitySetRef version="any" ref="rsfsr"/>
               </facilities>
             </VehicleType>
           </vehicleTypes>
@@ -563,30 +565,40 @@
             <VehiclePoolingMeetingPlace id="alphaville_airport_set_down" version="any">
               <Name>Alphaville pick up</Name>
               <TopographicPlaceRef version="any" ref="belaire"> </TopographicPlaceRef>
-              <QuayRef version="any" ref="alphaville_gare@taxi_set_down"/>
+              <QuayRef version="any" ref="alphaville_aeroport@taxi_set_down"/>
             </VehiclePoolingMeetingPlace>
             <VehiclePoolingMeetingPlace id="alphaville_airport_pick_up" version="any">
               <Name>Alphaville pick up</Name>
               <TopographicPlaceRef version="any" ref="belaire"> </TopographicPlaceRef>
+              <QuayRef version="any" ref="alphaville_aeroport@taxi_pick_up"/>
+            </VehiclePoolingMeetingPlace>
+            <VehiclePoolingMeetingPlace id="alphaville_gare_set_down" version="any">
+              <Name>Alphaville gare pick up</Name>
+              <TopographicPlaceRef version="any" ref="alphaville"> </TopographicPlaceRef>
+              <QuayRef version="any" ref="alphaville_gare@taxi_set_down"/>
+            </VehiclePoolingMeetingPlace>
+            <VehiclePoolingMeetingPlace id="alphaville_gare_pick_up" version="any">
+              <Name>Alphaville gare pick up</Name>
+              <TopographicPlaceRef version="any" ref="alphaville"> </TopographicPlaceRef>
               <QuayRef version="any" ref="alphaville_gare@taxi_pick_up"/>
             </VehiclePoolingMeetingPlace>
           </vehicleMeetingPlaces>
           <vehicleMeetingPlaceAssignments>
-            <VehiclePoolingPlaceAssignment id="alphaville_airport_taxi_parking@pick_up" version="any" order="1">
+            <VehiclePoolingPlaceAssignment id="alphaville_airport_taxi_parking@pick_up-1" version="any">
               <ChauffeuredVehicleServiceRef version="any" ref="hj_cars"/>
               <VehiclePoolingMeetingPlaceRef version="any" ref="alphaville_airport_pick_up"/>
               <ParkingBayRef version="any" ref="alphaville_airport_taxi_parking@A1@chauff_1"/>
             </VehiclePoolingPlaceAssignment>
-            <VehiclePoolingPlaceAssignment id="alphaville_airport_taxi_parking@set_down" version="any" order="1">
+            <VehiclePoolingPlaceAssignment id="alphaville_airport_taxi_parking@set_down-1" version="any">
               <ChauffeuredVehicleServiceRef version="any" ref="hj_cars"/>
               <VehiclePoolingMeetingPlaceRef version="any" ref="alphaville_airport_set_down"/>
               <ParkingBayRef version="any" ref="alphaville_airport_taxi_parking@A1@chauff_2"/>
             </VehiclePoolingPlaceAssignment>
-            <VehiclePoolingPlaceAssignment id="alphaville_gare_taxi_parking@pick_up" version="any" order="1">
+            <VehiclePoolingPlaceAssignment id="alphaville_gare_taxi_parking@pick_up-1" version="any">
               <ChauffeuredVehicleServiceRef version="any" ref="hj_cars"/>
               <VehiclePoolingMeetingPlaceRef version="any" ref="alphaville_gare_pick_up"/>
             </VehiclePoolingPlaceAssignment>
-            <VehiclePoolingPlaceAssignment id="alphaville_gare_taxi_parking@set_down" version="any" order="1">
+            <VehiclePoolingPlaceAssignment id="alphaville_gare_taxi_parking@set_down-1" version="any">
               <ChauffeuredVehicleServiceRef version="any" ref="hj_cars"/>
               <VehiclePoolingMeetingPlaceRef version="any" ref="alphaville_gare_set_down"/>
             </VehiclePoolingPlaceAssignment>
@@ -611,7 +623,7 @@
                 <FareStructureElement id="home_james@prepriced_trip@access" version="any">
                   <Name>Access to one of the prepriced trips</Name>
                   <TypeOfFareStructureElementRef ref="fxc:access" versionRef="EXTERNAL"/>
-                  <GenericParameterAssignment id="home_james@prepriced_trip@access" version="any" order="1">
+                  <GenericParameterAssignment id="home_james@prepriced_trip@access-1" version="any">
                     <TypeOfAccessRightAssignmentRef ref="fxc:access" versionRef="EXTERNAL"/>
                     <ValidityParameterGroupingType>OR</ValidityParameterGroupingType>
                     <validityParameters>
@@ -627,7 +639,7 @@
                 <FareStructureElement id="home_james@prepriced_trip@eligibility" version="any">
                   <Name>Eligible user types</Name>
                   <TypeOfFareStructureElementRef ref="fxc:eligibility" versionRef="EXTERNAL"/>
-                  <GenericParameterAssignment id="home_james@prepriced_trip@eligibility" version="any" order="1">
+                  <GenericParameterAssignment id="home_james@prepriced_trip@eligibility-1" version="any">
                     <TypeOfAccessRightAssignmentRef ref="fxc:eligible" versionRef="EXTERNAL"/>
                     <limitations>
                       <UserProfile id="person" version="any">
@@ -652,7 +664,7 @@
                 <FareStructureElement id="home_james@prepriced_trip@conditions_of_travel" version="any">
                   <Name>COnditions on travel</Name>
                   <TypeOfFareStructureElementRef ref="fxc:travel_conditions" versionRef="EXTERNAL"/>
-                  <GenericParameterAssignment id="home_james@prepriced_trip@conditions_of_travel" version="any" order="1">
+                  <GenericParameterAssignment id="home_james@prepriced_trip@conditions_of_travel-1" version="any">
                     <Name>Conditions of travel</Name>
                     <TypeOfAccessRightAssignmentRef ref="fxc:condition_of_use" versionRef="EXTERNAL"/>
                     <LimitationGroupingType>AND</LimitationGroupingType>
@@ -673,7 +685,7 @@
                 <FareStructureElement id="home_james@prepriced_trip@conditions_of_sale" version="any">
                   <Name>Conditions of sale</Name>
                   <TypeOfFareStructureElementRef ref="fxc:sale_conditions" versionRef="EXTERNAL"/>
-                  <GenericParameterAssignment id="home_james@prepriced_trip@conditions_of_sale" version="any" order="1">
+                  <GenericParameterAssignment id="home_james@prepriced_trip@conditions_of_sale-1" version="any">
                     <Name>Conditions of sale</Name>
                     <TypeOfAccessRightAssignmentRef ref="fxc:condition_of_sale" versionRef="EXTERNAL"/>
                     <LimitationGroupingType>AND</LimitationGroupingType>
@@ -687,7 +699,7 @@
                 <FareStructureElement id="home_james@prepriced_trip@accommodation" version="any">
                   <Name>Conditions of sale</Name>
                   <TypeOfFareStructureElementRef ref="fxc:sale_conditions" versionRef="EXTERNAL"/>
-                  <GenericParameterAssignment id="home_james@prepriced_trip@facilities" version="any" order="1">
+                  <GenericParameterAssignment id="home_james@prepriced_trip@facilities-1" version="any">
                     <Name>facilities</Name>
                     <TypeOfAccessRightAssignmentRef ref="fxc:condition_of_travel" versionRef="EXTERNAL"/>
                     <LimitationGroupingType>OR</LimitationGroupingType>
@@ -742,7 +754,7 @@
                 </ValidableElement>
               </validableElements>
               <accessRightsInProduct>
-                <AccessRightInProduct id="home_james@prepriced_trip" version="any" order="1">
+                <AccessRightInProduct id="home_james@prepriced_trip-1" version="any">
                   <ValidableElementRef version="any" ref="home_james@prepriced_trip@travel"/>
                 </AccessRightInProduct>
               </accessRightsInProduct>
@@ -785,13 +797,13 @@
                 <RequiresAccount>true</RequiresAccount>
               </ConditionSummary>
               <distributionAssignments>
-                <DistributionAssignment id="home_james@prepriced_trip-SOP@online" version="any" order="1">
+                <DistributionAssignment id="home_james@prepriced_trip-SOP@online-1" version="any">
                   <DistributionChannelRef version="any" ref="online"/>
                   <DistributionChannelType>online</DistributionChannelType>
                   <TicketingServiceFacilityList>reservations purchase refund</TicketingServiceFacilityList>
                   <FulfilmentMethodRef version="any" ref="email"/>
                 </DistributionAssignment>
-                <DistributionAssignment id="home_james@prepriced_trip-SOP@call_centre" version="any" order="1">
+                <DistributionAssignment id="home_james@prepriced_trip-SOP@call_centre-1" version="any">
                   <DistributionChannelRef version="any" ref="call_centre"/>
                   <DistributionChannelType>telephone</DistributionChannelType>
                   <TicketingServiceFacilityList>reservations purchase refund</TicketingServiceFacilityList>
@@ -799,7 +811,7 @@
                 </DistributionAssignment>
               </distributionAssignments>
               <salesOfferPackageElements>
-                <SalesOfferPackageElement id="home_james@prepriced_trip-SOP@online" version="any" order="1">
+                <SalesOfferPackageElement id="home_james@prepriced_trip-SOP@online-1" version="any">
                   <TypeOfTravelDocumentRef version="any" ref="email_confirmation"/>
                   <PreassignedFareProductRef version="any" ref="home_james@prepriced_trip"/>
                 </SalesOfferPackageElement>
@@ -889,7 +901,7 @@
                 <FareStructureElement id="home_james@charter@access" version="any">
                   <Name>Access to one of the servic</Name>
                   <TypeOfFareStructureElementRef ref="fxc:access" versionRef="EXTERNAL"/>
-                  <GenericParameterAssignment id="home_james@charter@access" version="any" order="1">
+                  <GenericParameterAssignment id="home_james@charter@access-1" version="any">
                     <TypeOfAccessRightAssignmentRef ref="fxc:access" versionRef="EXTERNAL"/>
                     <ValidityParameterGroupingType>OR</ValidityParameterGroupingType>
                     <validityParameters>
@@ -900,7 +912,7 @@
                 <FareStructureElement id="home_james@charter@durations" version="any">
                   <Name>Access to one of the servic</Name>
                   <TypeOfFareStructureElementRef ref="fxc:can_access_when" versionRef="EXTERNAL"/>
-                  <GenericParameterAssignment id="home_james@charter@durations" version="any" order="1">
+                  <GenericParameterAssignment id="home_james@charter@durations-1" version="any">
                     <TypeOfAccessRightAssignmentRef ref="fxc:can_access_when" versionRef="EXTERNAL"/>
                     <ValidityParameterGroupingType>OR</ValidityParameterGroupingType>
                     <validityParameters>
@@ -911,7 +923,7 @@
                 <FareStructureElement id="home_james@charter@conditions_of_travel" version="any">
                   <Name>COnditions on travel</Name>
                   <TypeOfFareStructureElementRef ref="fxc:travel_conditions" versionRef="EXTERNAL"/>
-                  <GenericParameterAssignment id="home_james@charter@conditions_of_travel" version="any" order="1">
+                  <GenericParameterAssignment id="home_james@charter@conditions_of_travel-1" version="any">
                     <Name>Conditions of travel</Name>
                     <TypeOfAccessRightAssignmentRef ref="fxc:condition_of_use" versionRef="EXTERNAL"/>
                     <LimitationGroupingType>AND</LimitationGroupingType>
@@ -928,7 +940,7 @@
                 <FareStructureElement id="home_james@charter@conditions_of_sale" version="any">
                   <Name>Conditions of sale</Name>
                   <TypeOfFareStructureElementRef ref="fxc:sale_conditions" versionRef="EXTERNAL"/>
-                  <GenericParameterAssignment id="home_james@charter@conditions_of_sale" version="any" order="1">
+                  <GenericParameterAssignment id="home_james@charter@conditions_of_sale-1" version="any">
                     <Name>Conditions of sale</Name>
                     <TypeOfAccessRightAssignmentRef ref="fxc:condition_of_sale" versionRef="EXTERNAL"/>
                     <LimitationGroupingType>AND</LimitationGroupingType>
@@ -972,7 +984,7 @@
                 </ValidableElement>
               </validableElements>
               <accessRightsInProduct>
-                <AccessRightInProduct id="home_james@charter" version="any" order="1">
+                <AccessRightInProduct id="home_james@charter-1" version="any">
                   <ValidableElementRef version="any" ref="home_james@charter@travel"/>
                 </AccessRightInProduct>
               </accessRightsInProduct>
@@ -987,13 +999,13 @@
                 <RequiresAccount>true</RequiresAccount>
               </ConditionSummary>
               <distributionAssignments>
-                <DistributionAssignment id="home_james@charter-SOP@online" version="any" order="1">
+                <DistributionAssignment id="home_james@charter-SOP@online-1" version="any">
                   <DistributionChannelRef version="any" ref="online"/>
                   <DistributionChannelType>online</DistributionChannelType>
                   <TicketingServiceFacilityList>reservations purchase refund</TicketingServiceFacilityList>
                   <FulfilmentMethodRef version="any" ref="email"/>
                 </DistributionAssignment>
-                <DistributionAssignment id="home_james@charter-SOP@call_centre" version="any" order="1">
+                <DistributionAssignment id="home_james@charter-SOP@call_centre-1" version="any">
                   <DistributionChannelRef version="any" ref="call_centre"/>
                   <DistributionChannelType>telephone</DistributionChannelType>
                   <TicketingServiceFacilityList>reservations purchase refund</TicketingServiceFacilityList>
@@ -1001,7 +1013,7 @@
                 </DistributionAssignment>
               </distributionAssignments>
               <salesOfferPackageElements>
-                <SalesOfferPackageElement id="home_james@charter-SOP@online" version="any" order="1">
+                <SalesOfferPackageElement id="home_james@charter-SOP@online-1" version="any">
                   <TypeOfTravelDocumentRef version="any" ref="email_confirmation"/>
                   <PreassignedFareProductRef version="any" ref="home_james@charter"/>
                 </SalesOfferPackageElement>
@@ -1063,11 +1075,11 @@
               <Name>Path from Airportand   to Chez Ritter.</Name>
               <Distance>25.00</Distance>
               <pointsInSequence>
-                <VehicleMeetingPointInPath id="hmjt:anon@trans005@ride5163" version="any" order="1">
+                <VehicleMeetingPointInPath id="hmjt:anon@trans005@ride5163-1" version="any">
                   <VehicleMeetingPointRef version="any" ref="alphaville_airport"/>
                   <OnwardVehicleMeetingLinkRef version="any" ref="alphaville_airport+alphaville_centre"/>
                 </VehicleMeetingPointInPath>
-                <VehicleMeetingPointInPath id="hmjt:anon@trans005@ride5163" version="any" order="2">
+                <VehicleMeetingPointInPath id="hmjt:anon@trans005@ride5163-2" version="any">
                   <VehicleMeetingPointRef version="any" ref="alphaville_centre"/>
                 </VehicleMeetingPointInPath>
               </pointsInSequence>
@@ -1085,22 +1097,22 @@
               <DepartureTime>10:15:00</DepartureTime>
               <OperatingDayRef ref="opday_7656" versionRef="EXTERNAL"/>
               <datedPassingTimes>
-                <TargetPassingTime id="hjmt:anon@trans005@ride5163" version="any">
-                  <PointInSingleJourneyPathRef version="any" ref="hmjt:anon@trans005@ride5163" order="1"/>
+                <TargetPassingTime id="hjmt:anon@trans005@ride5163@101500" version="any">
+                  <PointInSingleJourneyPathRef version="any" ref="hmjt:anon@trans005@ride5163-1"/>
                   <AimedDepartureTime>10:15:00</AimedDepartureTime>
                 </TargetPassingTime>
-                <TargetPassingTime id="hjmt:anon@trans005@ride5163" version="any">
-                  <PointInSingleJourneyPathRef version="any" ref="hmjt:anon@trans005@ride5163" order="2"/>
+                <TargetPassingTime id="hjmt:anon@trans005@ride5163@111000" version="any">
+                  <PointInSingleJourneyPathRef version="any" ref="hmjt:anon@trans005@ride5163-2"/>
                   <AimedArrivalTime>11:10:00</AimedArrivalTime>
                 </TargetPassingTime>
               </datedPassingTimes>
               <meetingPointAssignments>
-                <VehicleMeetingPointAssignment id="hjmt:anon@trans005@ride5163" version="any" order="1">
+                <VehicleMeetingPointAssignment id="hjmt:anon@trans005@ride5163-1" version="any">
                   <VehicleMeetingPointRef version="any" ref="alphaville_airport"/>
                   <QuayRef version="any" ref="alphaville_aeroport@taxi_pick_up"/>
                   <Usage>pickUp</Usage>
                 </VehicleMeetingPointAssignment>
-                <VehicleMeetingPointAssignment id="hjmt:anon@trans005@ride5163" version="any" order="2">
+                <VehicleMeetingPointAssignment id="hjmt:anon@trans005@ride5163-2" version="any">
                   <VehicleMeetingPointRef version="any" ref="gamma_area"/>
                   <AddressablePlaceRef version="any" ref="chez_ritter"/>
                   <Usage>setDown</Usage>
@@ -1146,10 +1158,9 @@
                         <Start>2020-10-08T11:07:00</Start>
                         <Duration>PT60M</Duration>
                         <OperatorRef version="any" ref="noc:HJM"/>
-                        <ChauffeuredVehicleServiceRef version="any" ref="hj_cars"/>
                       </TravelSpecificationSummaryView>
                       <specificParameterAssignments>
-                        <SpecificParameterAssignment id="hjmt:anon@trans005@purchase_ride" version="any" order="1">
+                        <SpecificParameterAssignment id="hjmt:anon@trans005@purchase_ride-1" version="any">
                           <Name>Single ride</Name>
                           <ValidableElementRef version="any" ref="home_james@prepriced_trip@travel"/>
                           <PreassignedFareProductRef version="any" ref="home_james@prepriced_trip"/>
@@ -1182,6 +1193,14 @@
             </FareContract>
           </fareContracts>
         </SalesTransactionFrame>
+        <TimetableFrame id="tt1" version="any">
+          <restrictedServiceFacilitySets>
+            <RestrictedServiceFacilitySet id="rsfsr" version="any">
+              <ServiceFacilitySetRef version="any" ref="no_smoking"/>
+              <AvailabilityConditionRef version="any" ref="r1"/>
+            </RestrictedServiceFacilitySet>
+          </restrictedServiceFacilitySets>
+        </TimetableFrame>
       </frames>
     </CompositeFrame>
   </dataObjects>

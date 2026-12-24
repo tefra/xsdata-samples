@@ -6,7 +6,7 @@ from .entity_in_version_structure import DataManagedObjectStructure
 from .info_links_rel_structure import InfoLinksRelStructure
 from .multilingual_string import MultilingualString
 from .private_code import PrivateCode
-from .private_code_structure import PrivateCodeStructure
+from .public_code_structure import PublicCodeStructure
 from .type_of_equipment_ref import TypeOfEquipmentRef
 
 __NAMESPACE__ = "http://www.netex.org.uk/netex"
@@ -33,7 +33,7 @@ class EquipmentVersionStructure(DataManagedObjectStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    public_code: PrivateCodeStructure | None = field(
+    public_code: PublicCodeStructure | None = field(
         default=None,
         metadata={
             "name": "PublicCode",
@@ -71,7 +71,6 @@ class EquipmentVersionStructure(DataManagedObjectStructure):
             "name": "Note",
             "type": "Element",
             "namespace": "http://www.netex.org.uk/netex",
-            "empty_value": "false.",
         },
     )
     info_links: InfoLinksRelStructure | None = field(
@@ -86,6 +85,14 @@ class EquipmentVersionStructure(DataManagedObjectStructure):
         default=None,
         metadata={
             "name": "OutOfService",
+            "type": "Element",
+            "namespace": "http://www.netex.org.uk/netex",
+        },
+    )
+    monitored: bool | None = field(
+        default=None,
+        metadata={
+            "name": "Monitored",
             "type": "Element",
             "namespace": "http://www.netex.org.uk/netex",
         },

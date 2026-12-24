@@ -18,6 +18,7 @@ from .countries_in_frame_rel_structure import CountriesInFrameRelStructure
 from .flexible_stop_places_in_frame_rel_structure import (
     FlexibleStopPlacesInFrameRelStructure,
 )
+from .groups_of_sites_rel_structure import GroupsOfSitesRelStructure
 from .groups_of_stop_places_in_frame_rel_structure import (
     GroupsOfStopPlacesInFrameRelStructure,
 )
@@ -28,10 +29,6 @@ from .navigation_paths_in_frame_rel_structure import (
     NavigationPathsInFrameRelStructure,
 )
 from .parkings_in_frame_rel_structure import ParkingsInFrameRelStructure
-from .path_junctions_in_frame_rel_structure import (
-    PathJunctionsInFrameRelStructure,
-)
-from .path_links_in_frame_rel_structure import PathLinksInFrameRelStructure
 from .point_of_interest_classification_hierarchies_in_frame_rel_structure import (
     PointOfInterestClassificationHierarchiesInFrameRelStructure,
 )
@@ -41,8 +38,17 @@ from .point_of_interest_classifications_in_frame_rel_structure import (
 from .points_of_interest_in_frame_rel_structure import (
     PointsOfInterestInFrameRelStructure,
 )
+from .recharging_point_assignments_rel_structure import (
+    RechargingPointAssignmentsRelStructure,
+)
 from .site_facility_sets_in_frame_rel_structure import (
     SiteFacilitySetsInFrameRelStructure,
+)
+from .site_path_junctions_in_frame_rel_structure import (
+    SitePathJunctionsInFrameRelStructure,
+)
+from .site_path_links_in_frame_rel_structure import (
+    SitePathLinksInFrameRelStructure,
 )
 from .stop_places_in_frame_rel_structure import StopPlacesInFrameRelStructure
 from .tariff_zones_in_frame_rel_structure import TariffZonesInFrameRelStructure
@@ -84,6 +90,14 @@ class SiteVersionFrameStructure(CommonVersionFrameStructure):
     accesses: AccessesInFrameRelStructure | None = field(
         default=None,
         metadata={
+            "type": "Element",
+            "namespace": "http://www.netex.org.uk/netex",
+        },
+    )
+    groups_of_sites: GroupsOfSitesRelStructure | None = field(
+        default=None,
+        metadata={
+            "name": "groupsOfSites",
             "type": "Element",
             "namespace": "http://www.netex.org.uk/netex",
         },
@@ -145,7 +159,7 @@ class SiteVersionFrameStructure(CommonVersionFrameStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    path_links: PathLinksInFrameRelStructure | None = field(
+    path_links: SitePathLinksInFrameRelStructure | None = field(
         default=None,
         metadata={
             "name": "pathLinks",
@@ -153,7 +167,7 @@ class SiteVersionFrameStructure(CommonVersionFrameStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    path_junctions: PathJunctionsInFrameRelStructure | None = field(
+    path_junctions: SitePathJunctionsInFrameRelStructure | None = field(
         default=None,
         metadata={
             "name": "pathJunctions",
@@ -231,6 +245,16 @@ class SiteVersionFrameStructure(CommonVersionFrameStructure):
         default=None,
         metadata={
             "name": "siteFacilitySets",
+            "type": "Element",
+            "namespace": "http://www.netex.org.uk/netex",
+        },
+    )
+    recharging_point_assignments: (
+        RechargingPointAssignmentsRelStructure | None
+    ) = field(
+        default=None,
+        metadata={
+            "name": "rechargingPointAssignments",
             "type": "Element",
             "namespace": "http://www.netex.org.uk/netex",
         },

@@ -7,7 +7,8 @@ from netex.models.addresses_in_frame_rel_structure import AddressesInFrameRelStr
 from netex.models.air_submode import AirSubmode
 from netex.models.air_submode_enumeration import AirSubmodeEnumeration
 from netex.models.all_modes_enumeration import AllModesEnumeration
-from netex.models.all_vehicle_modes_of_transport_enumeration import AllVehicleModesOfTransportEnumeration
+from netex.models.all_public_transport_modes_enumeration import AllPublicTransportModesEnumeration
+from netex.models.availability_condition_ref import AvailabilityConditionRef
 from netex.models.booking_access_enumeration import BookingAccessEnumeration
 from netex.models.booking_arrangements_structure import BookingArrangementsStructure
 from netex.models.booking_charge_type_enumeration import BookingChargeTypeEnumeration
@@ -56,6 +57,7 @@ from netex.models.entity_in_version_structure import AvailabilityCondition
 from netex.models.entity_in_version_structure import ValidBetween
 from netex.models.fare_contract import FareContract
 from netex.models.fare_contract_entries_rel_structure import FareContractEntriesRelStructure
+from netex.models.fare_contract_entries_rel_structure import SalesTransaction
 from netex.models.fare_contracts_in_frame_rel_structure import FareContractsInFrameRelStructure
 from netex.models.fare_frame import FareFrame
 from netex.models.fare_frame_ref import FareFrameRef
@@ -81,6 +83,7 @@ from netex.models.general_version_frame_structure import FramesRelStructure
 from netex.models.generic_parameter_assignments_rel_structure import GenericParameterAssignment
 from netex.models.iana_country_tld_enumeration import IanaCountryTldEnumeration
 from netex.models.info_link import InfoLink
+from netex.models.info_link_structure import InfoLinkStructure
 from netex.models.info_links_rel_structure import InfoLinksRelStructure
 from netex.models.layer_ref import LayerRef
 from netex.models.location_structure_2 import LocationStructure2
@@ -94,6 +97,7 @@ from netex.models.mobility_service_refs_rel_structure import MobilityServiceRefs
 from netex.models.mobility_services_rel_structure import MobilityServicesRelStructure
 from netex.models.modes_of_operation_rel_structure import ModesOfOperationRelStructure
 from netex.models.multilingual_string import MultilingualString
+from netex.models.name_of_class import NameOfClass
 from netex.models.network_filter_by_value_structure import NetworkFilterByValueStructure
 from netex.models.network_frame_topic_structure import NetworkFrameTopicStructure
 from netex.models.nuisance_facility_enumeration import NuisanceFacilityEnumeration
@@ -156,18 +160,20 @@ from netex.models.responsibility_role_assignment import ResponsibilityRoleAssign
 from netex.models.responsibility_role_assignments_rel_structure import ResponsibilityRoleAssignmentsRelStructure
 from netex.models.responsibility_set import ResponsibilitySet
 from netex.models.responsibility_sets_in_frame_rel_structure import ResponsibilitySetsInFrameRelStructure
+from netex.models.restricted_service_facility_set import RestrictedServiceFacilitySet
+from netex.models.restricted_service_facility_set_ref import RestrictedServiceFacilitySetRef
+from netex.models.restricted_service_facility_sets_in_frame_rel_structure import RestrictedServiceFacilitySetsInFrameRelStructure
 from netex.models.sales_offer_package import SalesOfferPackage
 from netex.models.sales_offer_package_element import SalesOfferPackageElement
 from netex.models.sales_offer_package_elements_rel_structure import SalesOfferPackageElementsRelStructure
 from netex.models.sales_offer_package_ref import SalesOfferPackageRef
 from netex.models.sales_offer_packages_in_frame_rel_structure import SalesOfferPackagesInFrameRelStructure
-from netex.models.sales_transaction import SalesTransaction
 from netex.models.sales_transaction_frame import SalesTransactionFrame
 from netex.models.sales_transaction_ref import SalesTransactionRef
 from netex.models.scheduled_mode_of_operation_ref import ScheduledModeOfOperationRef
 from netex.models.scheduled_operation import ScheduledOperation
 from netex.models.scheduled_operation_type_enumeration import ScheduledOperationTypeEnumeration
-from netex.models.service_booking_arrangements_structure import ServiceBookingArrangementsStructure
+from netex.models.service_booking_arrangement_version_structure import ServiceBookingArrangementVersionStructure
 from netex.models.service_facility_set import ServiceFacilitySet
 from netex.models.service_facility_set_ref import ServiceFacilitySetRef
 from netex.models.service_facility_sets_in_frame_rel_structure import ServiceFacilitySetsInFrameRelStructure
@@ -213,6 +219,7 @@ from netex.models.time_interval_ref import TimeIntervalRef
 from netex.models.time_intervals_rel_structure import TimeIntervalsRelStructure
 from netex.models.time_unit import TimeUnit
 from netex.models.time_units_rel_structure import TimeUnitsRelStructure
+from netex.models.timetable_frame import TimetableFrame
 from netex.models.topographic_place import TopographicPlace
 from netex.models.topographic_place_descriptor_versioned_child_structure import TopographicPlaceDescriptorVersionedChildStructure
 from netex.models.topographic_place_ref import TopographicPlaceRef
@@ -221,7 +228,6 @@ from netex.models.topographic_place_refs_rel_structure import TopographicPlaceRe
 from netex.models.topographic_places_in_frame_rel_structure import TopographicPlacesInFrameRelStructure
 from netex.models.transport_organisation_version_structure import TransportOrganisationVersionStructure
 from netex.models.transport_submode import TransportSubmode
-from netex.models.transport_type_version_structure import TransportTypeVersionStructure
 from netex.models.travel_document import TravelDocument
 from netex.models.travel_documents_rel_structure import TravelDocumentsRelStructure
 from netex.models.travel_specification_summary_endpoint_structure import TravelSpecificationSummaryEndpointStructure
@@ -238,7 +244,7 @@ from netex.models.type_of_travel_document_ref import TypeOfTravelDocumentRef
 from netex.models.type_of_travel_document_refs_rel_structure import TypeOfTravelDocumentRefsRelStructure
 from netex.models.types_of_travel_document_in_frame_rel_structure import TypesOfTravelDocumentInFrameRelStructure
 from netex.models.types_of_value_in_frame_rel_structure import TypesOfValueInFrameRelStructure
-from netex.models.types_of_value_structure import TypesOfValueStructure
+from netex.models.types_of_value_rel_structure import TypesOfValueRelStructure
 from netex.models.usage_end_enumeration import UsageEndEnumeration
 from netex.models.usage_parameters_rel_structure import UsageParametersRelStructure
 from netex.models.usage_start_constraint_type_enumeration import UsageStartConstraintTypeEnumeration
@@ -260,14 +266,13 @@ from netex.models.vehicle_meeting_link_ref import VehicleMeetingLinkRef
 from netex.models.vehicle_meeting_links_in_frame_rel_structure import VehicleMeetingLinksInFrameRelStructure
 from netex.models.vehicle_meeting_places_rel_structure import VehicleMeetingPlacesRelStructure
 from netex.models.vehicle_meeting_point import VehicleMeetingPoint
-from netex.models.vehicle_meeting_point_assignment_1 import VehicleMeetingPointAssignment1
+from netex.models.vehicle_meeting_point_assignment import VehicleMeetingPointAssignment
 from netex.models.vehicle_meeting_point_assignments_rel_structure import VehicleMeetingPointAssignmentsRelStructure
 from netex.models.vehicle_meeting_point_in_path import VehicleMeetingPointInPath
 from netex.models.vehicle_meeting_point_ref import VehicleMeetingPointRef
 from netex.models.vehicle_meeting_point_ref_structure import VehicleMeetingPointRefStructure
 from netex.models.vehicle_meeting_points_in_frame_rel_structure import VehicleMeetingPointsInFrameRelStructure
 from netex.models.vehicle_meeting_points_in_sequence_rel_structure import VehicleMeetingPointsInSequenceRelStructure
-from netex.models.vehicle_mode_enumeration import VehicleModeEnumeration
 from netex.models.vehicle_model import VehicleModel
 from netex.models.vehicle_model_profiles_in_frame_rel_structure import VehicleModelProfilesInFrameRelStructure
 from netex.models.vehicle_model_ref import VehicleModelRef
@@ -303,13 +308,15 @@ obj = PublicationDelivery(
             value='SYS002'
         ),
         description=MultilingualString(
-            value='Request for hme james tariff'
+            content=[
+                'Request for hme james tariff',
+            ]
         ),
         topics=PublicationRequestStructure.Topics(
             network_frame_topic=[
                 NetworkFrameTopicStructure(
                     choice=NetworkFrameTopicStructure.SelectionValidityConditions(
-                        validity_condition=[
+                        validity_condition_dummy=[
                             AvailabilityCondition(
                                 id='r1',
                                 version='any',
@@ -344,7 +351,9 @@ obj = PublicationDelivery(
     ),
     publication_refresh_interval=XmlDuration("P1M"),
     description=MultilingualString(
-        value='Example  of simple point to point fares'
+        content=[
+            'Example  of simple point to point fares',
+        ]
     ),
     data_objects=DataObjectsRelStructure(
         choice=[
@@ -360,10 +369,14 @@ obj = PublicationDelivery(
                 version='1.0',
                 responsibility_set_ref_attribute='hjm:tariffs',
                 name=MultilingualString(
-                    value='Chauffered car  Example'
+                    content=[
+                        'Chauffered car  Example',
+                    ]
                 ),
                 description=MultilingualString(
-                    value='This is an example showing how one might encode  static aspects of a Chauffered car offering  "home james"  in NeTEx.  It includes some  prices.'
+                    content=[
+                        'This is an example showing how one might encode  static aspects of a Chauffered car offering  "home james"  in NeTEx.  It includes some  prices.',
+                    ]
                 ),
                 codespaces=CodespacesRelStructure(
                     codespace_ref_or_codespace=[
@@ -392,7 +405,9 @@ obj = PublicationDelivery(
                             version='1.0',
                             responsibility_set_ref_attribute='hjm:network_data',
                             name=MultilingualString(
-                                value='Home James  Operator specific  common resources'
+                                content=[
+                                    'Home James  Operator specific  common resources',
+                                ]
                             ),
                             codespaces=CodespacesRelStructure(
                                 codespace_ref_or_codespace=[
@@ -400,7 +415,11 @@ obj = PublicationDelivery(
                                         id='hjm_data',
                                         xmlns='rd',
                                         xmlns_url='http://www.home_james.eu/data',
-                                        description='ryde data'
+                                        description=MultilingualString(
+                                            content=[
+                                                'ryde data',
+                                            ]
+                                        )
                                     ),
                                 ]
                             ),
@@ -419,7 +438,9 @@ obj = PublicationDelivery(
                                         id='hjm:tariffs',
                                         version='any',
                                         name=MultilingualString(
-                                            value='Operator Tariffs'
+                                            content=[
+                                                'Operator Tariffs',
+                                            ]
                                         ),
                                         roles=ResponsibilityRoleAssignmentsRelStructure(
                                             responsibility_role_assignment=[
@@ -445,7 +466,9 @@ obj = PublicationDelivery(
                                         id='hjm:network_data',
                                         version='any',
                                         name=MultilingualString(
-                                            value='Operator data'
+                                            content=[
+                                                'Operator data',
+                                            ]
                                         ),
                                         roles=ResponsibilityRoleAssignmentsRelStructure(
                                             responsibility_role_assignment=[
@@ -475,59 +498,75 @@ obj = PublicationDelivery(
                                         id='AllBranding',
                                         version='any',
                                         name=MultilingualString(
-                                            value='Brandingr'
+                                            content=[
+                                                'Brandingr',
+                                            ]
                                         ),
-                                        values=TypesOfValueStructure(
+                                        values=TypesOfValueRelStructure(
                                             type_of_value_or_type_of_entity=[
                                                 Branding(
                                                     id='myBrand',
                                                     version='any',
                                                     name=MultilingualString(
-                                                        value='Home James'
+                                                        content=[
+                                                            'Home James',
+                                                        ]
                                                     ),
                                                     url='https://www.home_james.eu/static/images//logo.png'
                                                 ),
                                             ]
                                         ),
-                                        class_of_values='Branding'
+                                        class_of_values=NameOfClass.BRANDING
                                     ),
                                     ValueSet(
                                         id='TypeOfParking',
                                         version='any',
                                         name=MultilingualString(
-                                            value='Types Of Parking'
+                                            content=[
+                                                'Types Of Parking',
+                                            ]
                                         ),
-                                        values=TypesOfValueStructure(
+                                        values=TypesOfValueRelStructure(
                                             type_of_value_or_type_of_entity=[
                                                 TypeOfParking(
                                                     id='airport',
                                                     version='any',
                                                     name=MultilingualString(
-                                                        value='Airport Parking '
+                                                        content=[
+                                                            'Airport Parking ',
+                                                        ]
                                                     )
                                                 ),
                                             ]
                                         ),
-                                        class_of_values='TypeOfParking'
+                                        class_of_values=NameOfClass.TYPE_OF_PARKING
                                     ),
                                 ]
                             ),
                             organisations=OrganisationsInFrameRelStructure(
-                                organisation_or_transport_organisation=[
+                                organisation_dummy_or_transport_organisation_dummy=[
                                     Operator(
                                         id='noc:HJM',
                                         version='any',
                                         name=MultilingualString(
-                                            value='Home James Cars'
+                                            content=[
+                                                'Home James Cars',
+                                            ]
                                         ),
                                         short_name=MultilingualString(
-                                            value='Home James'
+                                            content=[
+                                                'Home James',
+                                            ]
                                         ),
                                         trading_name=MultilingualString(
-                                            value='HJ Driver services Ltd.'
+                                            content=[
+                                                'HJ Driver services Ltd.',
+                                            ]
                                         ),
                                         description=MultilingualString(
-                                            value='Chauffeured car service service'
+                                            content=[
+                                                'Chauffeured car service service',
+                                            ]
                                         ),
                                         contact_details=ContactStructure(
                                             phone='+32 1293 449191'
@@ -541,10 +580,14 @@ obj = PublicationDelivery(
                                         ),
                                         address=TransportOrganisationVersionStructure.Address(
                                             street=MultilingualString(
-                                                value='Alpha1'
+                                                content=[
+                                                    'Alpha1',
+                                                ]
                                             ),
                                             town=MultilingualString(
-                                                value='Metropolis'
+                                                content=[
+                                                    'Metropolis',
+                                                ]
                                             ),
                                             post_code='RH10 9UA',
                                             postal_region='Metroland'
@@ -563,13 +606,19 @@ obj = PublicationDelivery(
                                         id='floggit',
                                         version='any',
                                         name=MultilingualString(
-                                            value='Online transport services'
+                                            content=[
+                                                'Online transport services',
+                                            ]
                                         ),
                                         trading_name=MultilingualString(
-                                            value='Web Floggers SA'
+                                            content=[
+                                                'Web Floggers SA',
+                                            ]
                                         ),
                                         description=MultilingualString(
-                                            value='Thord  party providers of on;ine systems for HJ'
+                                            content=[
+                                                'Thord  party providers of on;ine systems for HJ',
+                                            ]
                                         ),
                                         contact_details=ContactStructure(
                                             email='barrowboy@floggit.com'
@@ -579,10 +628,14 @@ obj = PublicationDelivery(
                                         ],
                                         address=OnlineServiceOperatorVersionStructure.Address(
                                             street=MultilingualString(
-                                                value='Rue des Postes.'
+                                                content=[
+                                                    'Rue des Postes.',
+                                                ]
                                             ),
                                             town=MultilingualString(
-                                                value='Betaville'
+                                                content=[
+                                                    'Betaville',
+                                                ]
                                             ),
                                             postal_region='Metroland'
                                         )
@@ -590,15 +643,19 @@ obj = PublicationDelivery(
                                 ]
                             ),
                             modes_of_operation=ModesOfOperationRelStructure(
-                                mode_of_operation_or_alternative_mode_of_operation_or_conventional_mode_of_operation=[
+                                mode_of_operation_dummy_or_alternative_mode_of_operation_dummy_or_conventional_mode_of_operation_dummy=[
                                     VehiclePooling(
                                         id='chauffeured_car',
                                         version='any',
                                         name=MultilingualString(
-                                            value='Chauffeured car'
+                                            content=[
+                                                'Chauffeured car',
+                                            ]
                                         ),
                                         description=MultilingualString(
-                                            value='Prebooked car for  a period  or specific journey'
+                                            content=[
+                                                'Prebooked car for  a period  or specific journey',
+                                            ]
                                         ),
                                         submodes=SubmodesRelStructure(
                                             submode=[
@@ -618,7 +675,9 @@ obj = PublicationDelivery(
                                         id='scheduled_flights',
                                         version='any',
                                         name=MultilingualString(
-                                            value='Scheduled flights'
+                                            content=[
+                                                'Scheduled flights',
+                                            ]
                                         ),
                                         submodes=SubmodesRelStructure(
                                             submode=[
@@ -654,7 +713,9 @@ obj = PublicationDelivery(
                                         id='scheduled_trains',
                                         version='any',
                                         name=MultilingualString(
-                                            value='Scheduled trains'
+                                            content=[
+                                                'Scheduled trains',
+                                            ]
                                         ),
                                         submodes=SubmodesRelStructure(
                                             submode=[
@@ -717,23 +778,33 @@ obj = PublicationDelivery(
                                             ]
                                         )
                                     ),
+                                    ServiceFacilitySet(
+                                        id='GoF_based_set',
+                                        version='any'
+                                    ),
                                 ]
                             ),
                             vehicle_types=VehicleTypesInFrameRelStructure(
-                                choice=[
+                                transport_type_dummy_or_train_dummy=[
                                     VehicleType(
                                         id='stretch_limo',
                                         version='any',
                                         name=MultilingualString(
-                                            value='Strech limo'
+                                            content=[
+                                                'Strech limo',
+                                            ]
                                         ),
                                         reversing_direction=True,
                                         self_propelled=True,
-                                        propulsion_type=PropulsionTypeEnumeration.COMBUSTION,
-                                        fuel_type_or_type_of_fuel=TransportTypeVersionStructure.FuelType(
-                                            value=FuelTypeEnumeration.PETROL
-                                        ),
-                                        transport_mode=AllVehicleModesOfTransportEnumeration.SELF_DRIVE,
+                                        propulsion_types=[
+                                            PropulsionTypeEnumeration.COMBUSTION,
+                                            PropulsionTypeEnumeration.ELECTRIC,
+                                        ],
+                                        fuel_types=[
+                                            FuelTypeEnumeration.PETROL,
+                                            FuelTypeEnumeration.BATTERY,
+                                        ],
+                                        transport_mode=AllPublicTransportModesEnumeration.SELF_DRIVE,
                                         passenger_capacity=PassengerCapacityStructure(
                                             id='stretch_limo',
                                             version='any',
@@ -744,7 +815,7 @@ obj = PublicationDelivery(
                                         weight=Decimal(1000),
                                         first_axle_height=Decimal('0.25'),
                                         facilities=ServiceFacilitySetsRelStructure(
-                                            service_facility_set_ref_or_service_facility_set=[
+                                            restricted_service_facility_set_ref_or_service_facility_set_ref_or_service_facility_set=[
                                                 ServiceFacilitySet(
                                                     id='stretch_limo',
                                                     version='any',
@@ -760,6 +831,11 @@ obj = PublicationDelivery(
                                                         ]
                                                     )
                                                 ),
+                                                RestrictedServiceFacilitySetRef(
+                                                    value='',
+                                                    version='any',
+                                                    ref='rsfsr'
+                                                ),
                                             ]
                                         )
                                     ),
@@ -771,12 +847,16 @@ obj = PublicationDelivery(
                                         id='stretch_cadillac',
                                         version='any',
                                         name=MultilingualString(
-                                            value='Strech Cadillac'
+                                            content=[
+                                                'Strech Cadillac',
+                                            ]
                                         ),
                                         manufacturer=MultilingualString(
-                                            value='Cadillac'
+                                            content=[
+                                                'Cadillac',
+                                            ]
                                         ),
-                                        transport_type_ref_or_vehicle_type_ref=VehicleTypeRef(
+                                        transport_type_ref_or_vehicle_type_ref_or_train_ref=VehicleTypeRef(
                                             value='',
                                             version='any',
                                             ref='stretch_limo'
@@ -805,7 +885,9 @@ obj = PublicationDelivery(
                             version='1.0',
                             responsibility_set_ref_attribute='hjm:network_data',
                             name=MultilingualString(
-                                value='Places used by services.'
+                                content=[
+                                    'Places used by services.',
+                                ]
                             ),
                             prerequisites=VersionFrameRefsRelStructure(
                                 version_frame_ref=[
@@ -823,7 +905,9 @@ obj = PublicationDelivery(
                                         version='any',
                                         descriptor=TopographicPlaceDescriptorVersionedChildStructure(
                                             name=MultilingualString(
-                                                value='Pays de soleil'
+                                                content=[
+                                                    'Pays de soleil',
+                                                ]
                                             )
                                         )
                                     ),
@@ -831,7 +915,9 @@ obj = PublicationDelivery(
                                         id='alphaville',
                                         version='any',
                                         name=MultilingualString(
-                                            value='Alphaville, Pays de soleil'
+                                            content=[
+                                                'Alphaville, Pays de soleil',
+                                            ]
                                         ),
                                         centroid=SimplePointVersionStructure(
                                             location=LocationStructure2(
@@ -842,11 +928,15 @@ obj = PublicationDelivery(
                                         ),
                                         descriptor=TopographicPlaceDescriptorVersionedChildStructure(
                                             name=MultilingualString(
-                                                value='Alphaville'
+                                                content=[
+                                                    'Alphaville',
+                                                ]
                                             ),
                                             qualify=TopographicPlaceDescriptorVersionedChildStructure.Qualify(
                                                 qualifier_name=MultilingualString(
-                                                    value='en soleil'
+                                                    content=[
+                                                        'en soleil',
+                                                    ]
                                                 ),
                                                 topographic_place_ref=TopographicPlaceRef(
                                                     value='',
@@ -873,7 +963,9 @@ obj = PublicationDelivery(
                                         ),
                                         descriptor=TopographicPlaceDescriptorVersionedChildStructure(
                                             name=MultilingualString(
-                                                value='Belaire'
+                                                content=[
+                                                    'Belaire',
+                                                ]
                                             )
                                         ),
                                         parent_topographic_place_ref=TopographicPlaceRefStructure(
@@ -886,7 +978,9 @@ obj = PublicationDelivery(
                                         id='gamma_sur_mer',
                                         version='any',
                                         name=MultilingualString(
-                                            value='Gamma'
+                                            content=[
+                                                'Gamma',
+                                            ]
                                         ),
                                         centroid=SimplePointVersionStructure(
                                             location=LocationStructure2(
@@ -897,7 +991,9 @@ obj = PublicationDelivery(
                                         ),
                                         descriptor=TopographicPlaceDescriptorVersionedChildStructure(
                                             name=MultilingualString(
-                                                value='Gamma-sur-mer'
+                                                content=[
+                                                    'Gamma-sur-mer',
+                                                ]
                                             )
                                         ),
                                         parent_topographic_place_ref=TopographicPlaceRefStructure(
@@ -914,7 +1010,9 @@ obj = PublicationDelivery(
                                         id='chez_ritter',
                                         version='any',
                                         name=MultilingualString(
-                                            value='Chez Ritter'
+                                            content=[
+                                                'Chez Ritter',
+                                            ]
                                         ),
                                         centroid=SimplePointVersionStructure(
                                             location=LocationStructure2(
@@ -924,16 +1022,24 @@ obj = PublicationDelivery(
                                             )
                                         ),
                                         building_name=MultilingualString(
-                                            value='Chateau Ritter'
+                                            content=[
+                                                'Chateau Ritter',
+                                            ]
                                         ),
                                         street=MultilingualString(
-                                            value='Rue de Ritter'
+                                            content=[
+                                                'Rue de Ritter',
+                                            ]
                                         ),
                                         town=MultilingualString(
-                                            value='Gamma-sur-mer'
+                                            content=[
+                                                'Gamma-sur-mer',
+                                            ]
                                         ),
                                         province=MultilingualString(
-                                            value='Pays de soleil'
+                                            content=[
+                                                'Pays de soleil',
+                                            ]
                                         )
                                     ),
                                 ]
@@ -944,22 +1050,24 @@ obj = PublicationDelivery(
                                         id='alphaville_aeroport',
                                         version='any',
                                         name=MultilingualString(
-                                            value="Aeroporte Internationale d'Alphaville",
-                                            lang='fr'
+                                            lang='fr',
+                                            content=[
+                                                "Aeroporte Internationale d'Alphaville",
+                                            ]
                                         ),
                                         topographic_place_ref_or_topographic_place_view=TopographicPlaceRef(
                                             value='',
                                             version='any',
                                             ref='belaire'
                                         ),
-                                        transport_mode=AllVehicleModesOfTransportEnumeration.AIR,
+                                        transport_mode=AllPublicTransportModesEnumeration.AIR,
                                         mode_of_operation_ref_or_alternative_mode_of_operation_ref_or_conventional_mode_of_operation_ref=ScheduledModeOfOperationRef(
                                             value='',
                                             version='any',
                                             ref='scheduled_flights'
                                         ),
                                         other_transport_modes=[
-                                            VehicleModeEnumeration.RAIL,
+                                            AllPublicTransportModesEnumeration.RAIL,
                                         ],
                                         served_places=TopographicPlaceRefsRelStructure(
                                             topographic_place_ref=[
@@ -995,10 +1103,12 @@ obj = PublicationDelivery(
                                                     id='alphaville_aeroport@taxi_set_down',
                                                     version='any',
                                                     name=MultilingualString(
-                                                        value='set down Aeea'
+                                                        content=[
+                                                            'set down Aeea',
+                                                        ]
                                                     ),
                                                     covered=CoveredEnumeration.COVERED,
-                                                    transport_mode=AllVehicleModesOfTransportEnumeration.TAXI,
+                                                    transport_mode=AllPublicTransportModesEnumeration.TAXI,
                                                     boarding_use=False,
                                                     alighting_use=True
                                                 ),
@@ -1006,10 +1116,12 @@ obj = PublicationDelivery(
                                                     id='alphaville_aeroport@taxi_pick_up',
                                                     version='any',
                                                     name=MultilingualString(
-                                                        value='Pick up   Area'
+                                                        content=[
+                                                            'Pick up   Area',
+                                                        ]
                                                     ),
                                                     covered=CoveredEnumeration.COVERED,
-                                                    transport_mode=AllVehicleModesOfTransportEnumeration.TAXI,
+                                                    transport_mode=AllPublicTransportModesEnumeration.TAXI,
                                                     boarding_use=True,
                                                     alighting_use=False
                                                 ),
@@ -1020,15 +1132,17 @@ obj = PublicationDelivery(
                                         id='alphaville_gare',
                                         version='any',
                                         name=MultilingualString(
-                                            value="Gare d'Alphaville",
-                                            lang='fr'
+                                            lang='fr',
+                                            content=[
+                                                "Gare d'Alphaville",
+                                            ]
                                         ),
                                         topographic_place_ref_or_topographic_place_view=TopographicPlaceRef(
                                             value='',
                                             version='any',
                                             ref='alphaville'
                                         ),
-                                        transport_mode=AllVehicleModesOfTransportEnumeration.RAIL,
+                                        transport_mode=AllPublicTransportModesEnumeration.RAIL,
                                         mode_of_operation_ref_or_alternative_mode_of_operation_ref_or_conventional_mode_of_operation_ref=ScheduledModeOfOperationRef(
                                             value='',
                                             version='any',
@@ -1049,7 +1163,9 @@ obj = PublicationDelivery(
                                                     id='alphaville_gare@platform_1',
                                                     version='any',
                                                     name=MultilingualString(
-                                                        value='Platform 1'
+                                                        content=[
+                                                            'Platform 1',
+                                                        ]
                                                     ),
                                                     covered=CoveredEnumeration.INDOORS,
                                                     boarding_use=True,
@@ -1059,7 +1175,9 @@ obj = PublicationDelivery(
                                                     id='alphaville_gare@platform_2',
                                                     version='any',
                                                     name=MultilingualString(
-                                                        value='Platform 2'
+                                                        content=[
+                                                            'Platform 2',
+                                                        ]
                                                     ),
                                                     covered=CoveredEnumeration.INDOORS,
                                                     boarding_use=True,
@@ -1072,8 +1190,10 @@ obj = PublicationDelivery(
                                         id='alphaville_gare@taxi',
                                         version='any',
                                         name=MultilingualString(
-                                            value="Taxi Rank at the Gare d'Alphaville",
-                                            lang='fr'
+                                            lang='fr',
+                                            content=[
+                                                "Taxi Rank at the Gare d'Alphaville",
+                                            ]
                                         ),
                                         topographic_place_ref_or_topographic_place_view=TopographicPlaceRef(
                                             value='',
@@ -1090,14 +1210,16 @@ obj = PublicationDelivery(
                                             version='any',
                                             ref='alphaville'
                                         ),
-                                        transport_mode=AllVehicleModesOfTransportEnumeration.TAXI,
+                                        transport_mode=AllPublicTransportModesEnumeration.TAXI,
                                         quays=QuaysRelStructure(
                                             taxi_stand_ref_or_quay_ref_or_quay=[
                                                 Quay(
                                                     id='alphaville_gare@taxi_set_down',
                                                     version='any',
                                                     name=MultilingualString(
-                                                        value='Set down Aeea'
+                                                        content=[
+                                                            'Set down Aeea',
+                                                        ]
                                                     ),
                                                     covered=CoveredEnumeration.COVERED,
                                                     boarding_use=False,
@@ -1107,7 +1229,9 @@ obj = PublicationDelivery(
                                                     id='alphaville_gare@taxi_pick_up',
                                                     version='any',
                                                     name=MultilingualString(
-                                                        value='Pick up   Area'
+                                                        content=[
+                                                            'Pick up   Area',
+                                                        ]
                                                     ),
                                                     covered=CoveredEnumeration.COVERED,
                                                     boarding_use=True,
@@ -1124,10 +1248,12 @@ obj = PublicationDelivery(
                                         id='alphaville_hdv_taxi',
                                         version='any',
                                         name=MultilingualString(
-                                            value='Taxi Rank at Alphaville Hotel de Ville'
+                                            content=[
+                                                'Taxi Rank at Alphaville Hotel de Ville',
+                                            ]
                                         ),
                                         adjacent_sites=SiteRefsRelStructure(
-                                            stop_place_ref_or_site_ref=[
+                                            parking_ref_or_site_ref_or_stop_place_ref=[
                                                 PointOfInterestRef(
                                                     value='',
                                                     version='any',
@@ -1154,7 +1280,9 @@ obj = PublicationDelivery(
                                         id='alphaville_hdv',
                                         version='any',
                                         name=MultilingualString(
-                                            value='Alphaville Hotel de Ville'
+                                            content=[
+                                                'Alphaville Hotel de Ville',
+                                            ]
                                         ),
                                         centroid=SimplePointVersionStructure(
                                             location=LocationStructure2(
@@ -1173,19 +1301,25 @@ obj = PublicationDelivery(
                                 ]
                             ),
                             parkings=ParkingsInFrameRelStructure(
-                                parking=[
+                                parking_dummy=[
                                     Parking(
                                         id='alphaville_airport_taxi_parking',
                                         version='any',
                                         name=MultilingualString(
-                                            value='Alphaville Airport taxi parking',
-                                            lang='en'
+                                            lang='en',
+                                            content=[
+                                                'Alphaville Airport taxi parking',
+                                            ]
                                         ),
                                         cross_road=MultilingualString(
-                                            value='Delta road'
+                                            content=[
+                                                'Delta road',
+                                            ]
                                         ),
                                         landmark=MultilingualString(
-                                            value='Alphaville airports'
+                                            content=[
+                                                'Alphaville airports',
+                                            ]
                                         ),
                                         covered=CoveredEnumeration.OUTDOORS,
                                         topographic_place_ref_or_topographic_place_view=TopographicPlaceRef(
@@ -1208,31 +1342,39 @@ obj = PublicationDelivery(
                                             ParkingVehicleEnumeration.TAXI,
                                         ],
                                         parking_areas=ParkingAreasRelStructure(
-                                            parking_area_ref_or_parking_area=[
+                                            parking_area_ref_or_parking_area_dummy=[
                                                 TaxiParkingArea(
                                                     id='alphaville_airport_taxi_parking@A1',
                                                     version='any',
                                                     total_capacity=20,
                                                     bays=ParkingBaysRelStructure(
-                                                        parking_bay_ref_or_vehicle_sharing_parking_bay_ref_or_parking_bay=[
+                                                        parking_bay_ref_or_vehicle_sharing_parking_bay_ref_or_parking_bay_dummy=[
                                                             ParkingBay(
                                                                 id='alphaville_airport_taxi_parking@A1@chauff_1',
                                                                 version='any',
                                                                 name=MultilingualString(
-                                                                    value='Chauffeured service pickup Bay'
+                                                                    content=[
+                                                                        'Chauffeured service pickup Bay',
+                                                                    ]
                                                                 ),
                                                                 label=MultilingualString(
-                                                                    value='Chauffeur 1'
+                                                                    content=[
+                                                                        'Chauffeur 1',
+                                                                    ]
                                                                 )
                                                             ),
                                                             ParkingBay(
                                                                 id='alphaville_airport_taxi_parking@A1@chauff_2',
                                                                 version='any',
                                                                 name=MultilingualString(
-                                                                    value='Chauffeured service pickup Bay'
+                                                                    content=[
+                                                                        'Chauffeured service pickup Bay',
+                                                                    ]
                                                                 ),
                                                                 label=MultilingualString(
-                                                                    value='Chauffeur 1'
+                                                                    content=[
+                                                                        'Chauffeur 1',
+                                                                    ]
                                                                 )
                                                             ),
                                                         ]
@@ -1263,10 +1405,12 @@ obj = PublicationDelivery(
                                         id='MetrobikeFleet',
                                         version='any',
                                         name=MultilingualString(
-                                            value='The metrobike fleet'
+                                            content=[
+                                                'The metrobike fleet',
+                                            ]
                                         ),
                                         members=VehiclesRelStructure(
-                                            vehicle_ref_or_vehicle=[
+                                            choice=[
                                                 Vehicle(
                                                     id='SWK007',
                                                     version='any',
@@ -1276,7 +1420,7 @@ obj = PublicationDelivery(
                                                         version='any',
                                                         ref='noc:HJM'
                                                     ),
-                                                    transport_type_ref_or_vehicle_type_ref=VehicleTypeRef(
+                                                    transport_type_ref_or_vehicle_type_ref_or_train_ref=VehicleTypeRef(
                                                         value='',
                                                         version='any',
                                                         ref='stretch_limo'
@@ -1301,7 +1445,7 @@ obj = PublicationDelivery(
                                                         version='any',
                                                         ref='noc:HJM'
                                                     ),
-                                                    transport_type_ref_or_vehicle_type_ref=VehicleTypeRef(
+                                                    transport_type_ref_or_vehicle_type_ref_or_train_ref=VehicleTypeRef(
                                                         value='',
                                                         version='any',
                                                         ref='stretch_limo'
@@ -1323,7 +1467,7 @@ obj = PublicationDelivery(
                                 ]
                             ),
                             mobility_services=MobilityServicesRelStructure(
-                                mobility_service_or_common_vehicle_service_or_vehicle_pooling_service=[
+                                mobility_service_dummy_or_common_vehicle_service_dummy_or_vehicle_pooling_service_dummy=[
                                     ChauffeuredVehicleService(
                                         id='hj_cars',
                                         version='any',
@@ -1333,14 +1477,16 @@ obj = PublicationDelivery(
                                             ref='myBrand'
                                         ),
                                         name=MultilingualString(
-                                            value='Home James Cars.'
+                                            content=[
+                                                'Home James Cars.',
+                                            ]
                                         ),
-                                        organisation_ref_or_other_organisation_ref_or_transport_organisation_ref=OperatorRef(
+                                        organisation_ref_dummy_or_other_organisation_ref_or_transport_organisation_ref=OperatorRef(
                                             value='',
                                             version='any',
                                             ref='noc:HJM'
                                         ),
-                                        service_booking_arrangements=ServiceBookingArrangementsStructure(
+                                        service_booking_arrangements_or_service_booking_arrangements=ServiceBookingArrangementVersionStructure(
                                             booking_contact=ContactStructure(
                                                 phone='=31666777',
                                                 url='https://www.homeJames.eu/booking'
@@ -1356,9 +1502,13 @@ obj = PublicationDelivery(
                                             ],
                                             latest_booking_time=XmlTime(20, 0, 0, 0),
                                             minimum_booking_period=XmlDuration("P1D"),
-                                            booking_url='https://www.homeJames.eu/booking',
+                                            booking_url=InfoLinkStructure(
+                                                value='https://www.homeJames.eu/booking'
+                                            ),
                                             booking_note=MultilingualString(
-                                                value='Booklings made online or by pyone  Bookings can be made up to two hour before travel. '
+                                                content=[
+                                                    'Booklings made online or by pyone  Bookings can be made up to two hour before travel. ',
+                                                ]
                                             ),
                                             minimum_booking_duration=XmlDuration("PT2H"),
                                             deposit_required=True,
@@ -1389,9 +1539,11 @@ obj = PublicationDelivery(
                                         id='hjm_online',
                                         version='any',
                                         name=MultilingualString(
-                                            value='Online booking for HJ Cars'
+                                            content=[
+                                                'Online booking for HJ Cars',
+                                            ]
                                         ),
-                                        organisation_ref_or_other_organisation_ref_or_transport_organisation_ref=OnlineServiceOperatorRef(
+                                        organisation_ref_dummy_or_other_organisation_ref_or_transport_organisation_ref=OnlineServiceOperatorRef(
                                             value='',
                                             version='any',
                                             ref='floggit'
@@ -1414,7 +1566,9 @@ obj = PublicationDelivery(
                                         id='alphaville_airport',
                                         version='any',
                                         name=MultilingualString(
-                                            value='Pick up/Set down Alphaville airport'
+                                            content=[
+                                                'Pick up/Set down Alphaville airport',
+                                            ]
                                         ),
                                         location=LocationStructure2(
                                             longitude=Decimal('1.65250'),
@@ -1425,7 +1579,9 @@ obj = PublicationDelivery(
                                         id='gamma_area',
                                         version='any',
                                         name=MultilingualString(
-                                            value='Pick up/Set down Gamma area'
+                                            content=[
+                                                'Pick up/Set down Gamma area',
+                                            ]
                                         ),
                                         location=LocationStructure2(
                                             longitude=Decimal('1.45250'),
@@ -1436,7 +1592,9 @@ obj = PublicationDelivery(
                                         id='alphaville_centre',
                                         version='any',
                                         name=MultilingualString(
-                                            value='Pick up/Set down  in Alphaville centre'
+                                            content=[
+                                                'Pick up/Set down  in Alphaville centre',
+                                            ]
                                         ),
                                         location=LocationStructure2(
                                             longitude=Decimal('1.35250'),
@@ -1447,7 +1605,9 @@ obj = PublicationDelivery(
                                         id='alphaville_gare',
                                         version='any',
                                         name=MultilingualString(
-                                            value='Pick up/Set down  at Alphaville station'
+                                            content=[
+                                                'Pick up/Set down  at Alphaville station',
+                                            ]
                                         ),
                                         location=LocationStructure2(
                                             longitude=Decimal('1.36250'),
@@ -1551,12 +1711,14 @@ obj = PublicationDelivery(
                                 ]
                             ),
                             vehicle_meeting_places=VehicleMeetingPlacesRelStructure(
-                                vehicle_meeting_place=[
+                                vehicle_pooling_meeting_place=[
                                     VehiclePoolingMeetingPlace(
                                         id='alphaville_airport_set_down',
                                         version='any',
                                         name=MultilingualString(
-                                            value='Alphaville pick up'
+                                            content=[
+                                                'Alphaville pick up',
+                                            ]
                                         ),
                                         topographic_place_ref=TopographicPlaceRef(
                                             value=' ',
@@ -1566,19 +1728,59 @@ obj = PublicationDelivery(
                                         choice=QuayRef(
                                             value='',
                                             version='any',
-                                            ref='alphaville_gare@taxi_set_down'
+                                            ref='alphaville_aeroport@taxi_set_down'
                                         )
                                     ),
                                     VehiclePoolingMeetingPlace(
                                         id='alphaville_airport_pick_up',
                                         version='any',
                                         name=MultilingualString(
-                                            value='Alphaville pick up'
+                                            content=[
+                                                'Alphaville pick up',
+                                            ]
                                         ),
                                         topographic_place_ref=TopographicPlaceRef(
                                             value=' ',
                                             version='any',
                                             ref='belaire'
+                                        ),
+                                        choice=QuayRef(
+                                            value='',
+                                            version='any',
+                                            ref='alphaville_aeroport@taxi_pick_up'
+                                        )
+                                    ),
+                                    VehiclePoolingMeetingPlace(
+                                        id='alphaville_gare_set_down',
+                                        version='any',
+                                        name=MultilingualString(
+                                            content=[
+                                                'Alphaville gare pick up',
+                                            ]
+                                        ),
+                                        topographic_place_ref=TopographicPlaceRef(
+                                            value=' ',
+                                            version='any',
+                                            ref='alphaville'
+                                        ),
+                                        choice=QuayRef(
+                                            value='',
+                                            version='any',
+                                            ref='alphaville_gare@taxi_set_down'
+                                        )
+                                    ),
+                                    VehiclePoolingMeetingPlace(
+                                        id='alphaville_gare_pick_up',
+                                        version='any',
+                                        name=MultilingualString(
+                                            content=[
+                                                'Alphaville gare pick up',
+                                            ]
+                                        ),
+                                        topographic_place_ref=TopographicPlaceRef(
+                                            value=' ',
+                                            version='any',
+                                            ref='alphaville'
                                         ),
                                         choice=QuayRef(
                                             value='',
@@ -1591,9 +1793,8 @@ obj = PublicationDelivery(
                             vehicle_meeting_place_assignments=VehicleServicePlaceAssignmentsRelStructure(
                                 vehicle_sharing_place_assignment_or_vehicle_pooling_place_assignment_or_taxi_service_place_assignment=[
                                     VehiclePoolingPlaceAssignment(
-                                        id='alphaville_airport_taxi_parking@pick_up',
+                                        id='alphaville_airport_taxi_parking@pick_up-1',
                                         version='any',
-                                        order=1,
                                         vehicle_pooling_service_ref=ChauffeuredVehicleServiceRef(
                                             value='',
                                             version='any',
@@ -1611,9 +1812,8 @@ obj = PublicationDelivery(
                                         )
                                     ),
                                     VehiclePoolingPlaceAssignment(
-                                        id='alphaville_airport_taxi_parking@set_down',
+                                        id='alphaville_airport_taxi_parking@set_down-1',
                                         version='any',
-                                        order=1,
                                         vehicle_pooling_service_ref=ChauffeuredVehicleServiceRef(
                                             value='',
                                             version='any',
@@ -1631,9 +1831,8 @@ obj = PublicationDelivery(
                                         )
                                     ),
                                     VehiclePoolingPlaceAssignment(
-                                        id='alphaville_gare_taxi_parking@pick_up',
+                                        id='alphaville_gare_taxi_parking@pick_up-1',
                                         version='any',
-                                        order=1,
                                         vehicle_pooling_service_ref=ChauffeuredVehicleServiceRef(
                                             value='',
                                             version='any',
@@ -1646,9 +1845,8 @@ obj = PublicationDelivery(
                                         )
                                     ),
                                     VehiclePoolingPlaceAssignment(
-                                        id='alphaville_gare_taxi_parking@set_down',
+                                        id='alphaville_gare_taxi_parking@set_down-1',
                                         version='any',
-                                        order=1,
                                         vehicle_pooling_service_ref=ChauffeuredVehicleServiceRef(
                                             value='',
                                             version='any',
@@ -1669,7 +1867,9 @@ obj = PublicationDelivery(
                             version='1.0',
                             responsibility_set_ref_attribute='hjm:tariffs',
                             name=MultilingualString(
-                                value='ome James - Chaufferred car hire - prepriced trips'
+                                content=[
+                                    'ome James - Chaufferred car hire - prepriced trips',
+                                ]
                             ),
                             prerequisites=VersionFrameRefsRelStructure(
                                 version_frame_ref=[
@@ -1691,7 +1891,9 @@ obj = PublicationDelivery(
                                         id='home_james@prepriced_trip',
                                         version='any',
                                         name=MultilingualString(
-                                            value='Tariff for standard trips'
+                                            content=[
+                                                'Tariff for standard trips',
+                                            ]
                                         ),
                                         document_links=InfoLinksRelStructure(
                                             info_link=[
@@ -1725,7 +1927,9 @@ obj = PublicationDelivery(
                                                     id='home_james@prepriced_trip@access',
                                                     version='any',
                                                     name=MultilingualString(
-                                                        value='Access to one of the prepriced trips'
+                                                        content=[
+                                                            'Access to one of the prepriced trips',
+                                                        ]
                                                     ),
                                                     type_of_fare_structure_element_ref=TypeOfFareStructureElementRef(
                                                         value='',
@@ -1733,9 +1937,8 @@ obj = PublicationDelivery(
                                                         version_ref='EXTERNAL'
                                                     ),
                                                     validity_parameter_assignments_or_generic_parameter_assignment_or_generic_parameter_assignment_in_context=GenericParameterAssignment(
-                                                        id='home_james@prepriced_trip@access',
+                                                        id='home_james@prepriced_trip@access-1',
                                                         version='any',
-                                                        order=1,
                                                         type_of_access_right_assignment_ref=TypeOfAccessRightAssignmentRef(
                                                             value='',
                                                             ref='fxc:access',
@@ -1782,7 +1985,9 @@ obj = PublicationDelivery(
                                                     id='home_james@prepriced_trip@eligibility',
                                                     version='any',
                                                     name=MultilingualString(
-                                                        value='Eligible user types'
+                                                        content=[
+                                                            'Eligible user types',
+                                                        ]
                                                     ),
                                                     type_of_fare_structure_element_ref=TypeOfFareStructureElementRef(
                                                         value='',
@@ -1790,9 +1995,8 @@ obj = PublicationDelivery(
                                                         version_ref='EXTERNAL'
                                                     ),
                                                     validity_parameter_assignments_or_generic_parameter_assignment_or_generic_parameter_assignment_in_context=GenericParameterAssignment(
-                                                        id='home_james@prepriced_trip@eligibility',
+                                                        id='home_james@prepriced_trip@eligibility-1',
                                                         version='any',
-                                                        order=1,
                                                         type_of_access_right_assignment_ref=TypeOfAccessRightAssignmentRef(
                                                             value='',
                                                             ref='fxc:eligible',
@@ -1804,7 +2008,9 @@ obj = PublicationDelivery(
                                                                     id='person',
                                                                     version='any',
                                                                     name=MultilingualString(
-                                                                        value='Person'
+                                                                        content=[
+                                                                            'Person',
+                                                                        ]
                                                                     ),
                                                                     user_type=UserTypeEnumeration.ANYONE,
                                                                     minimum_age=6,
@@ -1828,7 +2034,9 @@ obj = PublicationDelivery(
                                                                     id='pet',
                                                                     version='any',
                                                                     name=MultilingualString(
-                                                                        value='Pet '
+                                                                        content=[
+                                                                            'Pet ',
+                                                                        ]
                                                                     ),
                                                                     user_type=UserTypeEnumeration.ANIMAL
                                                                 ),
@@ -1840,7 +2048,9 @@ obj = PublicationDelivery(
                                                     id='home_james@prepriced_trip@conditions_of_travel',
                                                     version='any',
                                                     name=MultilingualString(
-                                                        value='COnditions on travel'
+                                                        content=[
+                                                            'COnditions on travel',
+                                                        ]
                                                     ),
                                                     type_of_fare_structure_element_ref=TypeOfFareStructureElementRef(
                                                         value='',
@@ -1848,12 +2058,13 @@ obj = PublicationDelivery(
                                                         version_ref='EXTERNAL'
                                                     ),
                                                     validity_parameter_assignments_or_generic_parameter_assignment_or_generic_parameter_assignment_in_context=GenericParameterAssignment(
-                                                        id='home_james@prepriced_trip@conditions_of_travel',
+                                                        id='home_james@prepriced_trip@conditions_of_travel-1',
                                                         version='any',
                                                         name=MultilingualString(
-                                                            value='Conditions of travel'
+                                                            content=[
+                                                                'Conditions of travel',
+                                                            ]
                                                         ),
-                                                        order=1,
                                                         type_of_access_right_assignment_ref=TypeOfAccessRightAssignmentRef(
                                                             value='',
                                                             ref='fxc:condition_of_use',
@@ -1873,7 +2084,9 @@ obj = PublicationDelivery(
                                                                     id='home_james@prepriced_trip@frequency',
                                                                     version='any',
                                                                     name=MultilingualString(
-                                                                        value='One trip no transfers'
+                                                                        content=[
+                                                                            'One trip no transfers',
+                                                                        ]
                                                                     ),
                                                                     frequency_of_use_type=FrequencyOfUseTypeEnumeration.NONE,
                                                                     maximal_frequency=1
@@ -1886,7 +2099,9 @@ obj = PublicationDelivery(
                                                     id='home_james@prepriced_trip@conditions_of_sale',
                                                     version='any',
                                                     name=MultilingualString(
-                                                        value='Conditions of sale'
+                                                        content=[
+                                                            'Conditions of sale',
+                                                        ]
                                                     ),
                                                     type_of_fare_structure_element_ref=TypeOfFareStructureElementRef(
                                                         value='',
@@ -1894,12 +2109,13 @@ obj = PublicationDelivery(
                                                         version_ref='EXTERNAL'
                                                     ),
                                                     validity_parameter_assignments_or_generic_parameter_assignment_or_generic_parameter_assignment_in_context=GenericParameterAssignment(
-                                                        id='home_james@prepriced_trip@conditions_of_sale',
+                                                        id='home_james@prepriced_trip@conditions_of_sale-1',
                                                         version='any',
                                                         name=MultilingualString(
-                                                            value='Conditions of sale'
+                                                            content=[
+                                                                'Conditions of sale',
+                                                            ]
                                                         ),
-                                                        order=1,
                                                         type_of_access_right_assignment_ref=TypeOfAccessRightAssignmentRef(
                                                             value='',
                                                             ref='fxc:condition_of_sale',
@@ -1921,7 +2137,9 @@ obj = PublicationDelivery(
                                                     id='home_james@prepriced_trip@accommodation',
                                                     version='any',
                                                     name=MultilingualString(
-                                                        value='Conditions of sale'
+                                                        content=[
+                                                            'Conditions of sale',
+                                                        ]
                                                     ),
                                                     type_of_fare_structure_element_ref=TypeOfFareStructureElementRef(
                                                         value='',
@@ -1929,12 +2147,13 @@ obj = PublicationDelivery(
                                                         version_ref='EXTERNAL'
                                                     ),
                                                     validity_parameter_assignments_or_generic_parameter_assignment_or_generic_parameter_assignment_in_context=GenericParameterAssignment(
-                                                        id='home_james@prepriced_trip@facilities',
+                                                        id='home_james@prepriced_trip@facilities-1',
                                                         version='any',
                                                         name=MultilingualString(
-                                                            value='facilities'
+                                                            content=[
+                                                                'facilities',
+                                                            ]
                                                         ),
-                                                        order=1,
                                                         type_of_access_right_assignment_ref=TypeOfAccessRightAssignmentRef(
                                                             value='',
                                                             ref='fxc:condition_of_travel',
@@ -1942,7 +2161,7 @@ obj = PublicationDelivery(
                                                         ),
                                                         limitation_grouping_type=LogicalOperationEnumeration.OR,
                                                         validity_parameters=ValidityParametersRelStructure(
-                                                            facility_set_ref=[
+                                                            service_facility_set_ref_or_facility_set_ref=[
                                                                 ServiceFacilitySetRef(
                                                                     value='',
                                                                     version='any',
@@ -2007,15 +2226,17 @@ obj = PublicationDelivery(
                                 ]
                             ),
                             fare_products=FareProductsInFrameRelStructure(
-                                fare_product=[
+                                fare_product_dummy=[
                                     PreassignedFareProduct(
                                         id='home_james@prepriced_trip',
                                         version='any',
                                         name=MultilingualString(
-                                            value='One off trip for fixed price route '
+                                            content=[
+                                                'One off trip for fixed price route ',
+                                            ]
                                         ),
                                         charging_moment_type=ChargingMomentEnumeration.AT_END_OF_TRAVEL,
-                                        organisation_ref_or_other_organisation_ref_or_transport_organisation_ref=OperatorRef(
+                                        organisation_ref_dummy_or_other_organisation_ref_or_transport_organisation_ref=OperatorRef(
                                             value='',
                                             version='any',
                                             ref='noc:HJM'
@@ -2035,7 +2256,9 @@ obj = PublicationDelivery(
                                                     id='home_james@prepriced_trip@travel',
                                                     version='any',
                                                     name=MultilingualString(
-                                                        value='Single  ride'
+                                                        content=[
+                                                            'Single  ride',
+                                                        ]
                                                     ),
                                                     fare_structure_elements=FareStructureElementRefsRelStructure(
                                                         fare_structure_element_ref=[
@@ -2067,9 +2290,8 @@ obj = PublicationDelivery(
                                         access_rights_in_product=AccessRightsInProductRelStructure(
                                             access_right_in_product_ref_or_access_right_in_product=[
                                                 AccessRightInProduct(
-                                                    id='home_james@prepriced_trip',
+                                                    id='home_james@prepriced_trip-1',
                                                     version='any',
-                                                    order=1,
                                                     validable_element_ref=ValidableElementRef(
                                                         value='',
                                                         version='any',
@@ -2088,10 +2310,12 @@ obj = PublicationDelivery(
                                         id='online',
                                         version='any',
                                         name=MultilingualString(
-                                            value='Online'
+                                            content=[
+                                                'Online',
+                                            ]
                                         ),
                                         distribution_channel_type=DistributionChannelTypeEnumeration.ONLINE,
-                                        organisation_ref_or_other_organisation_ref_or_transport_organisation_ref=OnlineServiceOperatorRef(
+                                        organisation_ref_dummy_or_other_organisation_ref_or_transport_organisation_ref=OnlineServiceOperatorRef(
                                             value='',
                                             version='any',
                                             ref='floggit'
@@ -2108,10 +2332,12 @@ obj = PublicationDelivery(
                                         id='call_centre',
                                         version='any',
                                         name=MultilingualString(
-                                            value='MCall centre'
+                                            content=[
+                                                'MCall centre',
+                                            ]
                                         ),
                                         distribution_channel_type=DistributionChannelTypeEnumeration.TELEPHONE,
-                                        organisation_ref_or_other_organisation_ref_or_transport_organisation_ref=OperatorRef(
+                                        organisation_ref_dummy_or_other_organisation_ref_or_transport_organisation_ref=OperatorRef(
                                             value='',
                                             version='any',
                                             ref='noc:HJM'
@@ -2161,7 +2387,9 @@ obj = PublicationDelivery(
                                             ref='myBrand'
                                         ),
                                         name=MultilingualString(
-                                            value='One of prebooked, pay on completeion'
+                                            content=[
+                                                'One of prebooked, pay on completeion',
+                                            ]
                                         ),
                                         condition_summary=ConditionSummary(
                                             requires_account=True
@@ -2169,9 +2397,8 @@ obj = PublicationDelivery(
                                         distribution_assignments=DistributionAssignmentsRelStructure(
                                             distribution_assignment_ref_or_distribution_assignment=[
                                                 DistributionAssignment(
-                                                    id='home_james@prepriced_trip-SOP@online',
+                                                    id='home_james@prepriced_trip-SOP@online-1',
                                                     version='any',
-                                                    order=1,
                                                     all_distribution_channels_ref_or_group_of_distribution_channels_ref_or_distribution_channel_ref=DistributionChannelRef(
                                                         value='',
                                                         version='any',
@@ -2192,9 +2419,8 @@ obj = PublicationDelivery(
                                                     )
                                                 ),
                                                 DistributionAssignment(
-                                                    id='home_james@prepriced_trip-SOP@call_centre',
+                                                    id='home_james@prepriced_trip-SOP@call_centre-1',
                                                     version='any',
-                                                    order=1,
                                                     all_distribution_channels_ref_or_group_of_distribution_channels_ref_or_distribution_channel_ref=DistributionChannelRef(
                                                         value='',
                                                         version='any',
@@ -2219,7 +2445,7 @@ obj = PublicationDelivery(
                                         sales_offer_package_elements=SalesOfferPackageElementsRelStructure(
                                             sales_offer_package_element_ref_or_sales_offer_package_element=[
                                                 SalesOfferPackageElement(
-                                                    id='home_james@prepriced_trip-SOP@online',
+                                                    id='home_james@prepriced_trip-SOP@online-1',
                                                     version='any',
                                                     type_of_travel_document_ref=TypeOfTravelDocumentRef(
                                                         value='',
@@ -2230,8 +2456,7 @@ obj = PublicationDelivery(
                                                         value='',
                                                         version='any',
                                                         ref='home_james@prepriced_trip'
-                                                    ),
-                                                    order=1
+                                                    )
                                                 ),
                                             ]
                                         )
@@ -2257,12 +2482,14 @@ obj = PublicationDelivery(
                                 ]
                             ),
                             fare_tables=FareTablesInFrameRelStructure(
-                                fare_table=[
+                                fare_table_dummy=[
                                     FareTable(
                                         id='home_james@prepriced_trip',
                                         version='any',
                                         name=MultilingualString(
-                                            value='Home james  prepriced trip  use prices'
+                                            content=[
+                                                'Home james  prepriced trip  use prices',
+                                            ]
                                         ),
                                         prices_for=PriceableObjectRefsRelStructure(
                                             choice=[
@@ -2282,7 +2509,7 @@ obj = PublicationDelivery(
                                                 ),
                                             ]
                                         ),
-                                        organisation_ref_or_other_organisation_ref_or_transport_organisation_ref=OperatorRef(
+                                        organisation_ref_dummy_or_other_organisation_ref_or_transport_organisation_ref=OperatorRef(
                                             value='',
                                             version='any',
                                             ref='noc:HJM'
@@ -2295,7 +2522,7 @@ obj = PublicationDelivery(
                                             )
                                         ),
                                         prices=FarePricesRelStructure(
-                                            fare_price_ref_or_cell_ref_or_fare_price=[
+                                            fare_price_ref_or_cell_ref_dummy_or_fare_price_dummy=[
                                                 DistanceMatrixElementPrice(
                                                     id='gamma_area+alphaville_airport',
                                                     version='any',
@@ -2338,7 +2565,9 @@ obj = PublicationDelivery(
                             version='1.0',
                             responsibility_set_ref_attribute='hjm:tariffs',
                             name=MultilingualString(
-                                value='Home James - Chaufferred car hire by charter  period '
+                                content=[
+                                    'Home James - Chaufferred car hire by charter  period ',
+                                ]
                             ),
                             prerequisites=VersionFrameRefsRelStructure(
                                 version_frame_ref=[
@@ -2368,7 +2597,9 @@ obj = PublicationDelivery(
                                         id='home_james@charter',
                                         version='any',
                                         name=MultilingualString(
-                                            value='Tariff for time hired'
+                                            content=[
+                                                'Tariff for time hired',
+                                            ]
                                         ),
                                         document_links=InfoLinksRelStructure(
                                             info_link=[
@@ -2441,7 +2672,9 @@ obj = PublicationDelivery(
                                                     id='home_james@charter@access',
                                                     version='any',
                                                     name=MultilingualString(
-                                                        value='Access to one of the servic'
+                                                        content=[
+                                                            'Access to one of the servic',
+                                                        ]
                                                     ),
                                                     type_of_fare_structure_element_ref=TypeOfFareStructureElementRef(
                                                         value='',
@@ -2449,9 +2682,8 @@ obj = PublicationDelivery(
                                                         version_ref='EXTERNAL'
                                                     ),
                                                     validity_parameter_assignments_or_generic_parameter_assignment_or_generic_parameter_assignment_in_context=GenericParameterAssignment(
-                                                        id='home_james@charter@access',
+                                                        id='home_james@charter@access-1',
                                                         version='any',
-                                                        order=1,
                                                         type_of_access_right_assignment_ref=TypeOfAccessRightAssignmentRef(
                                                             value='',
                                                             ref='fxc:access',
@@ -2473,7 +2705,9 @@ obj = PublicationDelivery(
                                                     id='home_james@charter@durations',
                                                     version='any',
                                                     name=MultilingualString(
-                                                        value='Access to one of the servic'
+                                                        content=[
+                                                            'Access to one of the servic',
+                                                        ]
                                                     ),
                                                     type_of_fare_structure_element_ref=TypeOfFareStructureElementRef(
                                                         value='',
@@ -2481,9 +2715,8 @@ obj = PublicationDelivery(
                                                         version_ref='EXTERNAL'
                                                     ),
                                                     validity_parameter_assignments_or_generic_parameter_assignment_or_generic_parameter_assignment_in_context=GenericParameterAssignment(
-                                                        id='home_james@charter@durations',
+                                                        id='home_james@charter@durations-1',
                                                         version='any',
-                                                        order=1,
                                                         type_of_access_right_assignment_ref=TypeOfAccessRightAssignmentRef(
                                                             value='',
                                                             ref='fxc:can_access_when',
@@ -2505,7 +2738,9 @@ obj = PublicationDelivery(
                                                     id='home_james@charter@conditions_of_travel',
                                                     version='any',
                                                     name=MultilingualString(
-                                                        value='COnditions on travel'
+                                                        content=[
+                                                            'COnditions on travel',
+                                                        ]
                                                     ),
                                                     type_of_fare_structure_element_ref=TypeOfFareStructureElementRef(
                                                         value='',
@@ -2513,12 +2748,13 @@ obj = PublicationDelivery(
                                                         version_ref='EXTERNAL'
                                                     ),
                                                     validity_parameter_assignments_or_generic_parameter_assignment_or_generic_parameter_assignment_in_context=GenericParameterAssignment(
-                                                        id='home_james@charter@conditions_of_travel',
+                                                        id='home_james@charter@conditions_of_travel-1',
                                                         version='any',
                                                         name=MultilingualString(
-                                                            value='Conditions of travel'
+                                                            content=[
+                                                                'Conditions of travel',
+                                                            ]
                                                         ),
-                                                        order=1,
                                                         type_of_access_right_assignment_ref=TypeOfAccessRightAssignmentRef(
                                                             value='',
                                                             ref='fxc:condition_of_use',
@@ -2543,7 +2779,9 @@ obj = PublicationDelivery(
                                                     id='home_james@charter@conditions_of_sale',
                                                     version='any',
                                                     name=MultilingualString(
-                                                        value='Conditions of sale'
+                                                        content=[
+                                                            'Conditions of sale',
+                                                        ]
                                                     ),
                                                     type_of_fare_structure_element_ref=TypeOfFareStructureElementRef(
                                                         value='',
@@ -2551,12 +2789,13 @@ obj = PublicationDelivery(
                                                         version_ref='EXTERNAL'
                                                     ),
                                                     validity_parameter_assignments_or_generic_parameter_assignment_or_generic_parameter_assignment_in_context=GenericParameterAssignment(
-                                                        id='home_james@charter@conditions_of_sale',
+                                                        id='home_james@charter@conditions_of_sale-1',
                                                         version='any',
                                                         name=MultilingualString(
-                                                            value='Conditions of sale'
+                                                            content=[
+                                                                'Conditions of sale',
+                                                            ]
                                                         ),
-                                                        order=1,
                                                         type_of_access_right_assignment_ref=TypeOfAccessRightAssignmentRef(
                                                             value='',
                                                             ref='fxc:condition_of_sale',
@@ -2569,9 +2808,11 @@ obj = PublicationDelivery(
                                                                     id='home_james@charter@refunding',
                                                                     version='any',
                                                                     name=MultilingualString(
-                                                                        value='Can cancel up top 3 hours before'
+                                                                        content=[
+                                                                            'Can cancel up top 3 hours before',
+                                                                        ]
                                                                     ),
-                                                                    booking_arrangements=BookingArrangementsStructure(
+                                                                    booking_arrangements_or_booking_arrangements=BookingArrangementsStructure(
                                                                         minimum_booking_period=XmlDuration("PT3H")
                                                                     ),
                                                                     cancellation_allowed=True
@@ -2586,15 +2827,17 @@ obj = PublicationDelivery(
                                 ]
                             ),
                             fare_products=FareProductsInFrameRelStructure(
-                                fare_product=[
+                                fare_product_dummy=[
                                     PreassignedFareProduct(
                                         id='home_james@charter',
                                         version='any',
                                         name=MultilingualString(
-                                            value='One off trip for fixed price route '
+                                            content=[
+                                                'One off trip for fixed price route ',
+                                            ]
                                         ),
                                         charging_moment_type=ChargingMomentEnumeration.AT_END_OF_TRAVEL,
-                                        organisation_ref_or_other_organisation_ref_or_transport_organisation_ref=OperatorRef(
+                                        organisation_ref_dummy_or_other_organisation_ref_or_transport_organisation_ref=OperatorRef(
                                             value='',
                                             version='any',
                                             ref='noc:HJM'
@@ -2614,7 +2857,9 @@ obj = PublicationDelivery(
                                                     id='home_james@charter@travel',
                                                     version='any',
                                                     name=MultilingualString(
-                                                        value='Single  ride'
+                                                        content=[
+                                                            'Single  ride',
+                                                        ]
                                                     ),
                                                     fare_structure_elements=FareStructureElementRefsRelStructure(
                                                         fare_structure_element_ref=[
@@ -2646,9 +2891,8 @@ obj = PublicationDelivery(
                                         access_rights_in_product=AccessRightsInProductRelStructure(
                                             access_right_in_product_ref_or_access_right_in_product=[
                                                 AccessRightInProduct(
-                                                    id='home_james@charter',
+                                                    id='home_james@charter-1',
                                                     version='any',
-                                                    order=1,
                                                     validable_element_ref=ValidableElementRef(
                                                         value='',
                                                         version='any',
@@ -2672,7 +2916,9 @@ obj = PublicationDelivery(
                                             ref='myBrand'
                                         ),
                                         name=MultilingualString(
-                                            value='Chart for a specifed tome interval, pay on completion'
+                                            content=[
+                                                'Chart for a specifed tome interval, pay on completion',
+                                            ]
                                         ),
                                         condition_summary=ConditionSummary(
                                             requires_account=True
@@ -2680,9 +2926,8 @@ obj = PublicationDelivery(
                                         distribution_assignments=DistributionAssignmentsRelStructure(
                                             distribution_assignment_ref_or_distribution_assignment=[
                                                 DistributionAssignment(
-                                                    id='home_james@charter-SOP@online',
+                                                    id='home_james@charter-SOP@online-1',
                                                     version='any',
-                                                    order=1,
                                                     all_distribution_channels_ref_or_group_of_distribution_channels_ref_or_distribution_channel_ref=DistributionChannelRef(
                                                         value='',
                                                         version='any',
@@ -2703,9 +2948,8 @@ obj = PublicationDelivery(
                                                     )
                                                 ),
                                                 DistributionAssignment(
-                                                    id='home_james@charter-SOP@call_centre',
+                                                    id='home_james@charter-SOP@call_centre-1',
                                                     version='any',
-                                                    order=1,
                                                     all_distribution_channels_ref_or_group_of_distribution_channels_ref_or_distribution_channel_ref=DistributionChannelRef(
                                                         value='',
                                                         version='any',
@@ -2730,7 +2974,7 @@ obj = PublicationDelivery(
                                         sales_offer_package_elements=SalesOfferPackageElementsRelStructure(
                                             sales_offer_package_element_ref_or_sales_offer_package_element=[
                                                 SalesOfferPackageElement(
-                                                    id='home_james@charter-SOP@online',
+                                                    id='home_james@charter-SOP@online-1',
                                                     version='any',
                                                     type_of_travel_document_ref=TypeOfTravelDocumentRef(
                                                         value='',
@@ -2741,8 +2985,7 @@ obj = PublicationDelivery(
                                                         value='',
                                                         version='any',
                                                         ref='home_james@charter'
-                                                    ),
-                                                    order=1
+                                                    )
                                                 ),
                                             ]
                                         )
@@ -2768,12 +3011,14 @@ obj = PublicationDelivery(
                                 ]
                             ),
                             fare_tables=FareTablesInFrameRelStructure(
-                                fare_table=[
+                                fare_table_dummy=[
                                     FareTable(
                                         id='home_james@charter',
                                         version='any',
                                         name=MultilingualString(
-                                            value='Home james charter prices'
+                                            content=[
+                                                'Home james charter prices',
+                                            ]
                                         ),
                                         prices_for=PriceableObjectRefsRelStructure(
                                             choice=[
@@ -2793,7 +3038,7 @@ obj = PublicationDelivery(
                                                 ),
                                             ]
                                         ),
-                                        organisation_ref_or_other_organisation_ref_or_transport_organisation_ref=OperatorRef(
+                                        organisation_ref_dummy_or_other_organisation_ref_or_transport_organisation_ref=OperatorRef(
                                             value='',
                                             version='any',
                                             ref='noc:HJM'
@@ -2806,7 +3051,7 @@ obj = PublicationDelivery(
                                             )
                                         ),
                                         prices=FarePricesRelStructure(
-                                            fare_price_ref_or_cell_ref_or_fare_price=[
+                                            fare_price_ref_or_cell_ref_dummy_or_fare_price_dummy=[
                                                 TimeIntervalPrice(
                                                     id='charter@4H',
                                                     version='any',
@@ -2856,15 +3101,19 @@ obj = PublicationDelivery(
                             id='_data',
                             version='1.0',
                             name=MultilingualString(
-                                value='Transaction common resources'
+                                content=[
+                                    'Transaction common resources',
+                                ]
                             ),
                             vehicles=VehiclesInFrameRelStructure(
-                                train_element_or_vehicle=[
+                                vehicle=[
                                     Vehicle(
                                         id='db54278',
                                         version='any',
                                         name=MultilingualString(
-                                            value="Freddy's car"
+                                            content=[
+                                                "Freddy's car",
+                                            ]
                                         )
                                     ),
                                 ]
@@ -2879,15 +3128,16 @@ obj = PublicationDelivery(
                                         id='hmjt:anon@trans005@ride5163',
                                         version='any',
                                         name=MultilingualString(
-                                            value='Path from Airportand   to Chez Ritter.'
+                                            content=[
+                                                'Path from Airportand   to Chez Ritter.',
+                                            ]
                                         ),
                                         distance=Decimal('25.00'),
                                         points_in_sequence=VehicleMeetingPointsInSequenceRelStructure(
                                             vehicle_meeting_point_in_path=[
                                                 VehicleMeetingPointInPath(
-                                                    id='hmjt:anon@trans005@ride5163',
+                                                    id='hmjt:anon@trans005@ride5163-1',
                                                     version='any',
-                                                    order=1,
                                                     choice_1=VehicleMeetingPointRef(
                                                         value='',
                                                         version='any',
@@ -2900,9 +3150,8 @@ obj = PublicationDelivery(
                                                     )
                                                 ),
                                                 VehicleMeetingPointInPath(
-                                                    id='hmjt:anon@trans005@ride5163',
+                                                    id='hmjt:anon@trans005@ride5163-2',
                                                     version='any',
-                                                    order=2,
                                                     choice_1=VehicleMeetingPointRef(
                                                         value='',
                                                         version='any',
@@ -2920,9 +3169,11 @@ obj = PublicationDelivery(
                                         id='hjmt:anon@trans005@ride5163',
                                         version='any',
                                         name=MultilingualString(
-                                            value='Single journey from airport to Chez ritter'
+                                            content=[
+                                                'Single journey from airport to Chez ritter',
+                                            ]
                                         ),
-                                        transport_mode=AllVehicleModesOfTransportEnumeration.TAXI,
+                                        transport_mode=AllPublicTransportModesEnumeration.TAXI,
                                         transport_submode=TransportSubmode(
                                             choice=TaxiSubmode(
                                                 value=TaxiSubmodeEnumeration.CHARTER_TAXI
@@ -2933,7 +3184,7 @@ obj = PublicationDelivery(
                                             version='any',
                                             ref='hj_cars'
                                         ),
-                                        vehicle_ref=VehicleRef(
+                                        rolling_stock_item_ref_or_vehicle_ref=VehicleRef(
                                             value='',
                                             version='any',
                                             ref='SWK007'
@@ -2947,13 +3198,12 @@ obj = PublicationDelivery(
                                         dated_passing_times=TargetPassingTimesRelStructure(
                                             target_passing_time=[
                                                 TargetPassingTime(
-                                                    id='hjmt:anon@trans005@ride5163',
+                                                    id='hjmt:anon@trans005@ride5163@101500',
                                                     version='any',
                                                     point_in_journey_pattern_ref=PointInSingleJourneyPathRef(
                                                         value='',
                                                         version='any',
-                                                        ref='hmjt:anon@trans005@ride5163',
-                                                        order=1
+                                                        ref='hmjt:anon@trans005@ride5163-1'
                                                     ),
                                                     choice_1=[
                                                         TargetPassingTimeVersionedChildStructure.AimedDepartureTime(
@@ -2962,13 +3212,12 @@ obj = PublicationDelivery(
                                                     ]
                                                 ),
                                                 TargetPassingTime(
-                                                    id='hjmt:anon@trans005@ride5163',
+                                                    id='hjmt:anon@trans005@ride5163@111000',
                                                     version='any',
                                                     point_in_journey_pattern_ref=PointInSingleJourneyPathRef(
                                                         value='',
                                                         version='any',
-                                                        ref='hmjt:anon@trans005@ride5163',
-                                                        order=2
+                                                        ref='hmjt:anon@trans005@ride5163-2'
                                                     ),
                                                     choice_1=[
                                                         TargetPassingTimeVersionedChildStructure.AimedArrivalTime(
@@ -2980,10 +3229,9 @@ obj = PublicationDelivery(
                                         ),
                                         meeting_point_assignments=VehicleMeetingPointAssignmentsRelStructure(
                                             dynamic_vehicle_meeting_point_assignment_ref_or_vehicle_meeting_point_assignment_ref_or_vehicle_meeting_point_assignment=[
-                                                VehicleMeetingPointAssignment1(
-                                                    id='hjmt:anon@trans005@ride5163',
+                                                VehicleMeetingPointAssignment(
+                                                    id='hjmt:anon@trans005@ride5163-1',
                                                     version='any',
-                                                    order=1,
                                                     vehicle_meeting_point_ref=VehicleMeetingPointRef(
                                                         value='',
                                                         version='any',
@@ -2996,10 +3244,9 @@ obj = PublicationDelivery(
                                                     ),
                                                     usage=MeetingUsageEnumeration.PICK_UP
                                                 ),
-                                                VehicleMeetingPointAssignment1(
-                                                    id='hjmt:anon@trans005@ride5163',
+                                                VehicleMeetingPointAssignment(
+                                                    id='hjmt:anon@trans005@ride5163-2',
                                                     version='any',
-                                                    order=2,
                                                     vehicle_meeting_point_ref=VehicleMeetingPointRef(
                                                         value='',
                                                         version='any',
@@ -3022,7 +3269,9 @@ obj = PublicationDelivery(
                             id='hjmt:sample_transactions',
                             version='1.2',
                             name=MultilingualString(
-                                value='Home James  Sample Transactions'
+                                content=[
+                                    'Home James  Sample Transactions',
+                                ]
                             ),
                             codespaces=CodespacesRelStructure(
                                 codespace_ref_or_codespace=[
@@ -3034,7 +3283,11 @@ obj = PublicationDelivery(
                                         id='hmj_transactions',
                                         xmlns='hmjt',
                                         xmlns_url='http://www.homeJames.eu/transactions',
-                                        description='Operator transaction data'
+                                        description=MultilingualString(
+                                            content=[
+                                                'Operator transaction data',
+                                            ]
+                                        )
                                     ),
                                 ]
                             ),
@@ -3054,7 +3307,9 @@ obj = PublicationDelivery(
                                                     id='hjmt:anon@trans005@purchase_ride',
                                                     version='any',
                                                     name=MultilingualString(
-                                                        value='Buy Single   ride Adult'
+                                                        content=[
+                                                            'Buy Single   ride Adult',
+                                                        ]
                                                     ),
                                                     date=XmlDateTime(2020, 10, 8, 11, 7, 0),
                                                     type_of_fare_contract_entry_ref=TypeOfFareContractEntryRef(
@@ -3065,7 +3320,7 @@ obj = PublicationDelivery(
                                                     amount=Decimal('10.00'),
                                                     payment_method=PaymentMethodEnumeration.CASH,
                                                     travel_specifications=TravelSpecificationsRelStructure(
-                                                        travel_specification_ref_or_travel_specification=[
+                                                        travel_specification_ref_or_travel_specification_dummy=[
                                                             OfferedTravelSpecification(
                                                                 id='hjmt:anon@trans005@purchase_ride',
                                                                 version='any',
@@ -3075,7 +3330,7 @@ obj = PublicationDelivery(
                                                                     version='any',
                                                                     ref='hjmt:anon@trans005@purchase_ride'
                                                                 ),
-                                                                fare_price_ref_or_cell_ref=DistanceMatrixElementPriceRef(
+                                                                fare_price_ref_or_cell_ref_dummy=DistanceMatrixElementPriceRef(
                                                                     value='',
                                                                     version='any',
                                                                     ref='gamma_area+alphaville_airport'
@@ -3103,22 +3358,18 @@ obj = PublicationDelivery(
                                                                         value='',
                                                                         version='any',
                                                                         ref='noc:HJM'
-                                                                    ),
-                                                                    choice=ChauffeuredVehicleServiceRef(
-                                                                        value='',
-                                                                        version='any',
-                                                                        ref='hj_cars'
                                                                     )
                                                                 ),
                                                                 specific_parameter_assignments=SpecificParameterAssignmentsRelStructure(
                                                                     specific_parameter_assignment=[
                                                                         SpecificParameterAssignment(
-                                                                            id='hjmt:anon@trans005@purchase_ride',
+                                                                            id='hjmt:anon@trans005@purchase_ride-1',
                                                                             version='any',
                                                                             name=MultilingualString(
-                                                                                value='Single ride'
+                                                                                content=[
+                                                                                    'Single ride',
+                                                                                ]
                                                                             ),
-                                                                            order=1,
                                                                             validable_element_ref=ValidableElementRef(
                                                                                 value='',
                                                                                 version='any',
@@ -3154,7 +3405,7 @@ obj = PublicationDelivery(
                                                                                         ref='noc:HJM'
                                                                                     ),
                                                                                 ],
-                                                                                facility_set_ref=[
+                                                                                service_facility_set_ref_or_facility_set_ref=[
                                                                                     ServiceFacilitySetRef(
                                                                                         value='',
                                                                                         version='any',
@@ -3175,7 +3426,7 @@ obj = PublicationDelivery(
                                                                                         ref='hj_cars'
                                                                                     ),
                                                                                 ],
-                                                                                vehicle_ref=[
+                                                                                rolling_stock_item_ref_or_vehicle_ref=[
                                                                                     VehicleRef(
                                                                                         value='',
                                                                                         ref='CD886645',
@@ -3223,6 +3474,28 @@ obj = PublicationDelivery(
                                                     )
                                                 ),
                                             ]
+                                        )
+                                    ),
+                                ]
+                            )
+                        ),
+                        TimetableFrame(
+                            id='tt1',
+                            version='any',
+                            restricted_service_facility_sets=RestrictedServiceFacilitySetsInFrameRelStructure(
+                                restricted_service_facility_set_ref_or_restricted_service_facility_set=[
+                                    RestrictedServiceFacilitySet(
+                                        id='rsfsr',
+                                        version='any',
+                                        service_facility_set_ref=ServiceFacilitySetRef(
+                                            value='',
+                                            version='any',
+                                            ref='no_smoking'
+                                        ),
+                                        availability_condition_ref=AvailabilityConditionRef(
+                                            value='',
+                                            version='any',
+                                            ref='r1'
                                         )
                                     ),
                                 ]

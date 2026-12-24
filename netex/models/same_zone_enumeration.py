@@ -15,3 +15,4 @@ class SameZoneEnumeration(StrEnum):
     CONTAINING = "containing"
     EQUIVALENT = "equivalent"
     DIFFERENT = "different"
+    NEIGHBOURING = "neighbouring"

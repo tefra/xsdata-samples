@@ -2,12 +2,13 @@ from __future__ import annotations
 
 from dataclasses import dataclass, field
 
+from .booking_arrangements_rel_structure import BookingArrangementsRelStructure
 from .dead_run_journey_pattern_ref import DeadRunJourneyPatternRef
 from .derived_view_structure import DerivedViewStructure
 from .destination_display_ref import DestinationDisplayRef
 from .destination_display_view import DestinationDisplayView
 from .direction_ref import DirectionRef
-from .direction_type_enumeration import DirectionTypeEnumeration
+from .direction_type import DirectionType
 from .direction_view import DirectionView
 from .journey_pattern_ref import JourneyPatternRef
 from .notice_assignments_rel_structure import NoticeAssignmentsRelStructure
@@ -79,7 +80,7 @@ class JourneyPatternDerivedViewStructure(DerivedViewStructure):
             ),
         },
     )
-    direction_type: DirectionTypeEnumeration | None = field(
+    direction_type: DirectionType | None = field(
         default=None,
         metadata={
             "name": "DirectionType",
@@ -147,6 +148,14 @@ class JourneyPatternDerivedViewStructure(DerivedViewStructure):
         default=None,
         metadata={
             "name": "TimingPatternRef",
+            "type": "Element",
+            "namespace": "http://www.netex.org.uk/netex",
+        },
+    )
+    booking_arrangements: BookingArrangementsRelStructure | None = field(
+        default=None,
+        metadata={
+            "name": "bookingArrangements",
             "type": "Element",
             "namespace": "http://www.netex.org.uk/netex",
         },

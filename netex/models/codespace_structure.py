@@ -3,6 +3,7 @@ from __future__ import annotations
 from dataclasses import dataclass, field
 
 from .entity_structure import EntityStructure
+from .multilingual_string import MultilingualString
 
 __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
@@ -24,7 +25,7 @@ class CodespaceStructure(EntityStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    description: str | None = field(
+    description: MultilingualString | None = field(
         default=None,
         metadata={
             "name": "Description",

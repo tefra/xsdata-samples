@@ -67,3 +67,19 @@ class PassengerCapacityStructure(DataManagedObjectStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
+    pram_place_capacity: int | None = field(
+        default=None,
+        metadata={
+            "name": "PramPlaceCapacity",
+            "type": "Element",
+            "namespace": "http://www.netex.org.uk/netex",
+        },
+    )
+    bicycle_rack_capacity: int | None = field(
+        default=None,
+        metadata={
+            "name": "BicycleRackCapacity",
+            "type": "Element",
+            "namespace": "http://www.netex.org.uk/netex",
+        },
+    )

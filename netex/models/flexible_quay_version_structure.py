@@ -2,13 +2,14 @@ from __future__ import annotations
 
 from dataclasses import dataclass, field
 
-from .all_vehicle_modes_of_transport_enumeration import (
-    AllVehicleModesOfTransportEnumeration,
+from .all_public_transport_modes_enumeration import (
+    AllPublicTransportModesEnumeration,
 )
 from .alternative_names_rel_structure import AlternativeNamesRelStructure
 from .flexible_stop_place_ref import FlexibleStopPlaceRef
 from .multilingual_string import MultilingualString
 from .place_version_structure import PlaceVersionStructure
+from .public_code_structure import PublicCodeStructure
 
 __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
@@ -42,7 +43,7 @@ class FlexibleQuayVersionStructure(PlaceVersionStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    transport_mode: AllVehicleModesOfTransportEnumeration | None = field(
+    transport_mode: AllPublicTransportModesEnumeration | None = field(
         default=None,
         metadata={
             "name": "TransportMode",
@@ -68,7 +69,7 @@ class FlexibleQuayVersionStructure(PlaceVersionStructure):
             "empty_value": "true",
         },
     )
-    public_code: str | None = field(
+    public_code: PublicCodeStructure | None = field(
         default=None,
         metadata={
             "name": "PublicCode",

@@ -1,13 +1,18 @@
 from __future__ import annotations
 
 from dataclasses import dataclass, field
+from typing import ForwardRef
 
 from .derived_view_structure import DerivedViewStructure
 from .fare_classes import FareClasses
 from .multilingual_string import MultilingualString
+from .tractive_element_type_ref import TractiveElementTypeRef
+from .trailing_element_type_ref import TrailingElementTypeRef
 from .train_component_ref import TrainComponentRef
 from .train_element_ref import TrainElementRef
-from .train_element_type_enumeration import TrainElementTypeEnumeration
+from .train_element_type_type_enumeration import (
+    TrainElementTypeTypeEnumeration,
+)
 
 __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
@@ -41,12 +46,32 @@ class TrainComponentDerivedViewStructure(DerivedViewStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    train_element_ref: TrainElementRef | None = field(
+    trailing_element_type_ref_or_tractive_element_type_ref_or_train_element_ref: (
+        TrailingElementTypeRef
+        | TractiveElementTypeRef
+        | TrainElementRef
+        | None
+    ) = field(
         default=None,
         metadata={
-            "name": "TrainElementRef",
-            "type": "Element",
-            "namespace": "http://www.netex.org.uk/netex",
+            "type": "Elements",
+            "choices": (
+                {
+                    "name": "TrailingElementTypeRef",
+                    "type": TrailingElementTypeRef,
+                    "namespace": "http://www.netex.org.uk/netex",
+                },
+                {
+                    "name": "TractiveElementTypeRef",
+                    "type": TractiveElementTypeRef,
+                    "namespace": "http://www.netex.org.uk/netex",
+                },
+                {
+                    "name": "TrainElementRef",
+                    "type": TrainElementRef,
+                    "namespace": "http://www.netex.org.uk/netex",
+                },
+            ),
         },
     )
     fare_classes: FareClasses | None = field(
@@ -57,12 +82,30 @@ class TrainComponentDerivedViewStructure(DerivedViewStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    train_element_type: TrainElementTypeEnumeration | None = field(
+    train_element_type_type_or_train_element_type: (
+        TrainComponentDerivedViewStructure.TrainElementTypeType
+        | TrainComponentDerivedViewStructure.TrainElementType
+        | None
+    ) = field(
         default=None,
         metadata={
-            "name": "TrainElementType",
-            "type": "Element",
-            "namespace": "http://www.netex.org.uk/netex",
+            "type": "Elements",
+            "choices": (
+                {
+                    "name": "TrainElementTypeType",
+                    "type": ForwardRef(
+                        "TrainComponentDerivedViewStructure.TrainElementTypeType"
+                    ),
+                    "namespace": "http://www.netex.org.uk/netex",
+                },
+                {
+                    "name": "TrainElementType",
+                    "type": ForwardRef(
+                        "TrainComponentDerivedViewStructure.TrainElementType"
+                    ),
+                    "namespace": "http://www.netex.org.uk/netex",
+                },
+            ),
         },
     )
     order: int | None = field(
@@ -71,3 +114,11 @@ class TrainComponentDerivedViewStructure(DerivedViewStructure):
             "type": "Attribute",
         },
     )
+
+    @dataclass(kw_only=True)
+    class TrainElementTypeType:
+        value: TrainElementTypeTypeEnumeration = field()
+
+    @dataclass(kw_only=True)
+    class TrainElementType:
+        value: TrainElementTypeTypeEnumeration = field()

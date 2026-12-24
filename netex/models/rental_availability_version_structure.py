@@ -4,6 +4,7 @@ from dataclasses import dataclass, field
 
 from .log_entry_version_structure import LogEntryVersionStructure
 from .parking_ref import ParkingRef
+from .recharging_station_ref import RechargingStationRef
 
 __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
@@ -13,12 +14,23 @@ class RentalAvailabilityVersionStructure(LogEntryVersionStructure):
     class Meta:
         name = "RentalAvailability_VersionStructure"
 
-    parking_ref: ParkingRef = field(
+    parking_ref: RechargingStationRef | ParkingRef | None = field(
+        default=None,
         metadata={
-            "name": "ParkingRef",
-            "type": "Element",
-            "namespace": "http://www.netex.org.uk/netex",
-        }
+            "type": "Elements",
+            "choices": (
+                {
+                    "name": "RechargingStationRef",
+                    "type": RechargingStationRef,
+                    "namespace": "http://www.netex.org.uk/netex",
+                },
+                {
+                    "name": "ParkingRef",
+                    "type": ParkingRef,
+                    "namespace": "http://www.netex.org.uk/netex",
+                },
+            ),
+        },
     )
     is_operational: bool | None = field(
         default=None,

@@ -50,3 +50,8 @@ class VehicleStoppingPosition(VehicleStoppingPositionVersionStructure):
             "type": "Ignore",
         },
     )
+    id: str = field(
+        metadata={
+            "type": "Attribute",
+        }
+    )

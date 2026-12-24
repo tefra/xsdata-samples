@@ -6,7 +6,7 @@ from typing import ForwardRef
 
 from xsdata.models.datatype import XmlDateTime
 
-from .accepted_driver_permit import AcceptedDriverPermit
+from .accepted_driver_permits_rel_structure import AcceptedDriverPermit
 from .access import Access
 from .access_right_in_product import AccessRightInProduct
 from .access_right_parameter_assignment import AccessRightParameterAssignment
@@ -19,6 +19,7 @@ from .accountable_element import AccountableElement
 from .activation_assignment import ActivationAssignment
 from .activation_link import ActivationLink
 from .activation_point import ActivationPoint
+from .actual_vehicle_equipment import ActualVehicleEquipment
 from .additional_driver_option import AdditionalDriverOption
 from .addressable_place import AddressablePlace
 from .administrative_zones_rel_structure import (
@@ -34,10 +35,13 @@ from .assistance_service import AssistanceService
 from .authority import Authority
 from .battery_equipment import BatteryEquipment
 from .beacon_point import BeaconPoint
+from .bed_equipment import BedEquipment
 from .blacklist import Blacklist
 from .block import Block
 from .block_part import BlockPart
 from .boarding_position import BoardingPosition
+from .booking_arrangement import BookingArrangement
+from .booking_debit import BookingDebit
 from .border_point import BorderPoint
 from .branding import Branding
 from .cancelling import Cancelling
@@ -47,7 +51,6 @@ from .capping_rule_price import CappingRulePrice
 from .car_model_profile import CarModelProfile
 from .car_pooling_service import CarPoolingService
 from .catering_service import CateringService
-from .charging_equipment_profile import ChargingEquipmentProfile
 from .charging_moment import ChargingMoment
 from .charging_policy import ChargingPolicy
 from .chauffeured_vehicle_service import ChauffeuredVehicleService
@@ -69,6 +72,7 @@ from .compound_train import CompoundTrain
 from .connection import Connection
 from .contact import Contact
 from .containment_aggregation_structure import ContainmentAggregationStructure
+from .contract import Contract
 from .control_centre import ControlCentre
 from .controllable_element import ControllableElement
 from .controllable_element_in_sequence import ControllableElementInSequence
@@ -83,7 +87,6 @@ from .customer_account import CustomerAccount
 from .customer_account_security_listing import CustomerAccountSecurityListing
 from .customer_account_status import CustomerAccountStatus
 from .customer_payment_means import CustomerPaymentMeans
-from .customer_purchase_package import CustomerPurchasePackage
 from .customer_purchase_package_element import CustomerPurchasePackageElement
 from .customer_purchase_package_price import CustomerPurchasePackagePrice
 from .customer_purchase_parameter_assignment import (
@@ -101,6 +104,19 @@ from .dated_vehicle_journey import DatedVehicleJourney
 from .day_type_assignment import DayTypeAssignment
 from .dead_run import DeadRun
 from .dead_run_journey_pattern import DeadRunJourneyPattern
+from .deck import Deck
+from .deck_entrance_assignments_rel_structure import DeckEntranceAssignment
+from .deck_entrance_couple import DeckEntranceCouple
+from .deck_entrance_usage import DeckEntranceUsage
+from .deck_level import DeckLevel
+from .deck_navigation_path import DeckNavigationPath
+from .deck_path_junction import DeckPathJunction
+from .deck_path_link import DeckPathLink
+from .deck_place_in_sequence import DeckPlaceInSequence
+from .deck_plan import DeckPlan
+from .deck_plan_assignment import DeckPlanAssignment
+from .deck_vehicle_entrance import DeckVehicleEntrance
+from .deck_window import DeckWindow
 from .default_connection import DefaultConnection
 from .default_dead_run_run_time import DefaultDeadRunRunTime
 from .default_interchange import DefaultInterchange
@@ -121,6 +137,7 @@ from .driver_trip import DriverTrip
 from .driver_trip_time import DriverTripTime
 from .duty import Duty
 from .duty_part import DutyPart
+from .dynamic_distance_matrix_element import DynamicDistanceMatrixElement
 from .dynamic_stop_assignment import DynamicStopAssignment
 from .dynamic_vehicle_meeting_point_assignment import (
     DynamicVehicleMeetingPointAssignment,
@@ -146,6 +163,7 @@ from .entity_in_version_structure import (
 from .entity_structure import EntityStructure
 from .entrance import Entrance
 from .entrance_equipment import EntranceEquipment
+from .entrance_sensor import EntranceSensor
 from .equipment_place import EquipmentPlace
 from .equipment_position import EquipmentPosition
 from .escalator_equipment import EscalatorEquipment
@@ -153,14 +171,19 @@ from .estimated_passing_time import EstimatedPassingTime
 from .exchanging import Exchanging
 from .facility_requirement import FacilityRequirement
 from .fare_contract import FareContract
-from .fare_contract_entry import FareContractEntry
+from .fare_contract_entries_rel_structure import (
+    CustomerPurchasePackage,
+    SalesTransaction,
+)
 from .fare_contract_security_listing import FareContractSecurityListing
 from .fare_demand_factor import FareDemandFactor
 from .fare_element_in_sequence import FareElementInSequence
 from .fare_frame import FareFrame
 from .fare_interval import FareInterval
 from .fare_point_in_pattern import FarePointInPattern
+from .fare_price_frame import FarePriceFrame
 from .fare_product_price import FareProductPrice
+from .fare_product_sale_debit import FareProductSaleDebit
 from .fare_quota_factor import FareQuotaFactor
 from .fare_scheduled_stop_point import FareScheduledStopPoint
 from .fare_structure_element import FareStructureElement
@@ -211,6 +234,7 @@ from .group_of_points import GroupOfPoints
 from .group_of_sales_offer_packages import GroupOfSalesOfferPackages
 from .group_of_services import GroupOfServices
 from .group_of_single_journeys import GroupOfSingleJourneys
+from .group_of_sites import GroupOfSites
 from .group_of_tariff_zones import GroupOfTariffZones
 from .group_of_timebands import GroupOfTimebands
 from .group_of_timing_links import GroupOfTimingLinks
@@ -242,6 +266,7 @@ from .journey_wait_time import JourneyWaitTime
 from .layer import Layer
 from .left_luggage_service import LeftLuggageService
 from .level import Level
+from .level_in_structure import LevelInStructure
 from .lift_call_equipment import LiftCallEquipment
 from .lift_equipment import LiftEquipment
 from .limiting_rule import LimitingRule
@@ -258,6 +283,8 @@ from .lost_property_service import LostPropertyService
 from .luggage_allowance import LuggageAllowance
 from .luggage_locker_equipment import LuggageLockerEquipment
 from .luggage_service import LuggageService
+from .luggage_spot import LuggageSpot
+from .luggage_spot_equipment import LuggageSpotEquipment
 from .management_agent import ManagementAgent
 from .medium_access_device import MediumAccessDevice
 from .medium_access_device_security_listing import (
@@ -284,6 +311,8 @@ from .normal_dated_vehicle_journey import NormalDatedVehicleJourney
 from .notice import Notice
 from .notice_assignment import NoticeAssignment
 from .observed_passing_time import ObservedPassingTime
+from .off_site_path_link import OffSitePathLink
+from .offence_debit import OffenceDebit
 from .offered_travel_specification import OfferedTravelSpecification
 from .onboard_stay import OnboardStay
 from .online_service import OnlineService
@@ -295,6 +324,9 @@ from .operational_context import OperationalContext
 from .operator import Operator
 from .organisation_part import OrganisationPart
 from .organisational_unit import OrganisationalUnit
+from .other_debit import OtherDebit
+from .other_deck_entrance import OtherDeckEntrance
+from .other_deck_space import OtherDeckSpace
 from .other_organisation import OtherOrganisation
 from .overtaking_possibility import OvertakingPossibility
 from .parking import Parking
@@ -309,16 +341,25 @@ from .parking_passenger_entrance import ParkingPassengerEntrance
 from .parking_point import ParkingPoint
 from .parking_properties import ParkingProperties
 from .parking_tariff import ParkingTariff
+from .passenger_at_stop_time import PassengerAtStopTime
 from .passenger_beacon_equipment import PassengerBeaconEquipment
+from .passenger_boarding_position_assignment import (
+    PassengerBoardingPositionAssignment,
+)
 from .passenger_carrying_requirement import PassengerCarryingRequirement
 from .passenger_carrying_requirements_view import (
     PassengerCarryingRequirementsView,
 )
+from .passenger_entrance import PassengerEntrance
 from .passenger_information_equipment import PassengerInformationEquipment
 from .passenger_safety_equipment import PassengerSafetyEquipment
+from .passenger_space import PassengerSpace
+from .passenger_spot import PassengerSpot
+from .passenger_spot_allocation import PassengerSpotAllocation
 from .passenger_stop_assignment import PassengerStopAssignment
-from .passing_time import PassingTime
+from .passenger_vehicle_spot import PassengerVehicleSpot
 from .passing_time_view import PassingTimeView
+from .path_instruction import PathInstruction
 from .path_junction import PathJunction
 from .path_link import PathLink
 from .path_link_in_sequence import PathLinkInSequence
@@ -344,6 +385,7 @@ from .point_on_section import PointOnSection
 from .point_projection import PointProjection
 from .pool_of_vehicles import PoolOfVehicles
 from .postal_address import PostalAddress
+from .powered_train import PoweredTrain
 from .preassigned_fare_product import PreassignedFareProduct
 from .price_unit import PriceUnit
 from .priceable_object_version_structure import (
@@ -368,6 +410,12 @@ from .queueing_equipment import QueueingEquipment
 from .railway_element import RailwayElement
 from .railway_junction import RailwayJunction
 from .ramp_equipment import RampEquipment
+from .recharging_bay import RechargingBay
+from .recharging_equipment_profile import RechargingEquipmentProfile
+from .recharging_plan import RechargingPlan
+from .recharging_point_assignment import RechargingPointAssignment
+from .recharging_station import RechargingStation
+from .recharging_step import RechargingStep
 from .refuelling_equipment import RefuellingEquipment
 from .refunding import Refunding
 from .related_organisation import RelatedOrganisation
@@ -396,6 +444,7 @@ from .rhythmical_journey_group import RhythmicalJourneyGroup
 from .road_address import RoadAddress
 from .road_element import RoadElement
 from .road_junction import RoadJunction
+from .rolling_stock_inventory import RollingStockInventory
 from .rough_surface import RoughSurface
 from .round_trip import RoundTrip
 from .rounding import Rounding
@@ -418,22 +467,23 @@ from .sales_offer_package_entitlement_required import (
 )
 from .sales_offer_package_price import SalesOfferPackagePrice
 from .sales_offer_package_substitution import SalesOfferPackageSubstitution
-from .sales_transaction import SalesTransaction
 from .sales_transaction_frame import SalesTransactionFrame
 from .sanitary_equipment import SanitaryEquipment
 from .scheduled_operation import ScheduledOperation
 from .scheduled_stop_point import ScheduledStopPoint
 from .schematic_map import SchematicMap
+from .seat_equipment import SeatEquipment
 from .seating_equipment import SeatingEquipment
 from .sections_in_sequence_rel_structure import (
     JourneyPattern,
     SectionInSequence,
 )
+from .sensor_equipment import SensorEquipment
 from .series_constraint import SeriesConstraint
 from .series_constraint_price import SeriesConstraintPrice
 from .service_access_code import ServiceAccessCode
-from .service_access_right_1 import ServiceAccessRight1
-from .service_access_right_2 import ServiceAccessRight2
+from .service_access_right import ServiceAccessRight
+from .service_booking_arrangement import ServiceBookingArrangement
 from .service_calendar import ServiceCalendar
 from .service_calendar_frame import ServiceCalendarFrame
 from .service_exclusion import ServiceExclusion
@@ -457,13 +507,21 @@ from .single_journey import SingleJourney
 from .single_journey_path import SingleJourneyPath
 from .site_connection import SiteConnection
 from .site_frame import SiteFrame
+from .site_navigation_path import SiteNavigationPath
+from .site_path_junction import SitePathJunction
 from .site_path_link import SitePathLink
+from .site_structure import SiteStructure
 from .smartcard import Smartcard
 from .spatial_feature import SpatialFeature
 from .special_service import SpecialService
 from .specific_parameter_assignments_rel_structure import (
     SpecificParameterAssignment,
 )
+from .spot_affinity import SpotAffinity
+from .spot_column import SpotColumn
+from .spot_equipment import SpotEquipment
+from .spot_row import SpotRow
+from .spot_sensor import SpotSensor
 from .stair_flight import StairFlight
 from .staircase_equipment import StaircaseEquipment
 from .standard_fare_table import StandardFareTable
@@ -512,13 +570,17 @@ from .timing_point import TimingPoint
 from .timing_point_in_journey_pattern import TimingPointInJourneyPattern
 from .topographic_place import TopographicPlace
 from .topographic_projection import TopographicProjection
+from .tractive_rolling_stock_item import TractiveRollingStockItem
 from .traffic_control_point import TrafficControlPoint
+from .trailing_rolling_stock_item import TrailingRollingStockItem
 from .train import Train
 from .train_block import TrainBlock
 from .train_block_part import TrainBlockPart
 from .train_component import TrainComponent
 from .train_component_label_assignment import TrainComponentLabelAssignment
+from .train_component_stop_assignment import TrainComponentStopAssignment
 from .train_element import TrainElement
+from .train_element_type_dummy import TrainElementTypeDummy
 from .train_number import TrainNumber
 from .train_stop_assignment import TrainStopAssignment
 from .transfer_restriction import TransferRestriction
@@ -527,9 +589,9 @@ from .transport_type import TransportType
 from .travel_agent import TravelAgent
 from .travel_document import TravelDocument
 from .travel_document_security_listing import TravelDocumentSecurityListing
-from .travel_specification_1 import TravelSpecification1
-from .travel_specification_2 import TravelSpecification2
+from .travel_specification import TravelSpecification
 from .travelator_equipment import TravelatorEquipment
+from .trip_debit import TripDebit
 from .trolley_stand_equipment import TrolleyStandEquipment
 from .turnaround_time_limit_time import TurnaroundTimeLimitTime
 from .type_of_access_right_assignment import TypeOfAccessRightAssignment
@@ -539,6 +601,9 @@ from .type_of_codespace_assignment import TypeOfCodespaceAssignment
 from .type_of_concession import TypeOfConcession
 from .type_of_congestion import TypeOfCongestion
 from .type_of_customer_account import TypeOfCustomerAccount
+from .type_of_deck_entrance import TypeOfDeckEntrance
+from .type_of_deck_entrance_usage import TypeOfDeckEntranceUsage
+from .type_of_deck_space import TypeOfDeckSpace
 from .type_of_delivery_variant import TypeOfDeliveryVariant
 from .type_of_driver_permit import TypeOfDriverPermit
 from .type_of_entity import TypeOfEntity
@@ -557,6 +622,7 @@ from .type_of_journey_pattern import TypeOfJourneyPattern
 from .type_of_line import TypeOfLine
 from .type_of_link import TypeOfLink
 from .type_of_link_sequence import TypeOfLinkSequence
+from .type_of_locatable_spot import TypeOfLocatableSpot
 from .type_of_machine_readability import TypeOfMachineReadability
 from .type_of_medium_access_device import TypeOfMediumAccessDevice
 from .type_of_mobility_service import TypeOfMobilityService
@@ -579,6 +645,7 @@ from .type_of_projection import TypeOfProjection
 from .type_of_proof import TypeOfProof
 from .type_of_responsibility_role import TypeOfResponsibilityRole
 from .type_of_retail_device import TypeOfRetailDevice
+from .type_of_rolling_stock import TypeOfRollingStock
 from .type_of_sales_offer_package import TypeOfSalesOfferPackage
 from .type_of_security_list import TypeOfSecurityList
 from .type_of_service import TypeOfService
@@ -590,9 +657,11 @@ from .type_of_travel_document import TypeOfTravelDocument
 from .type_of_usage_parameter import TypeOfUsageParameter
 from .type_of_validity import TypeOfValidity
 from .type_of_version import TypeOfVersion
+from .type_of_wheelchair import TypeOfWheelchair
 from .type_of_zone import TypeOfZone
 from .types_of_frame_rel_structure import TypeOfFrame
 from .uic_operating_period import UicOperatingPeriod
+from .unpowered_train import UnpoweredTrain
 from .usage_discount_right import UsageDiscountRight
 from .usage_parameter_price import UsageParameterPrice
 from .usage_validity_period import UsageValidityPeriod
@@ -613,15 +682,14 @@ from .vehicle_journey import VehicleJourney
 from .vehicle_journey_headway import VehicleJourneyHeadway
 from .vehicle_journey_layover import VehicleJourneyLayover
 from .vehicle_journey_run_time import VehicleJourneyRunTime
+from .vehicle_journey_spot_allocation import VehicleJourneySpotAllocation
 from .vehicle_journey_stop_assignment import VehicleJourneyStopAssignment
 from .vehicle_journey_wait_time import VehicleJourneyWaitTime
 from .vehicle_manoeuvring_requirement import VehicleManoeuvringRequirement
 from .vehicle_meeting_link import VehicleMeetingLink
-from .vehicle_meeting_place_1 import VehicleMeetingPlace1
-from .vehicle_meeting_place_2 import VehicleMeetingPlace2
+from .vehicle_meeting_place import VehicleMeetingPlace
 from .vehicle_meeting_point import VehicleMeetingPoint
-from .vehicle_meeting_point_assignment_1 import VehicleMeetingPointAssignment1
-from .vehicle_meeting_point_assignment_2 import VehicleMeetingPointAssignment2
+from .vehicle_meeting_point_assignment import VehicleMeetingPointAssignment
 from .vehicle_meeting_point_in_path import VehicleMeetingPointInPath
 from .vehicle_model import VehicleModel
 from .vehicle_pooler_profile import VehiclePoolerProfile
@@ -639,8 +707,7 @@ from .vehicle_rental_service import VehicleRentalService
 from .vehicle_schedule_frame import VehicleScheduleFrame
 from .vehicle_service import VehicleService
 from .vehicle_service_part import VehicleServicePart
-from .vehicle_service_place_assignment_1 import VehicleServicePlaceAssignment1
-from .vehicle_service_place_assignment_2 import VehicleServicePlaceAssignment2
+from .vehicle_service_place_assignment import VehicleServicePlaceAssignment
 from .vehicle_sharing import VehicleSharing
 from .vehicle_sharing_parking_area import VehicleSharingParkingArea
 from .vehicle_sharing_parking_bay import VehicleSharingParkingBay
@@ -660,6 +727,7 @@ from .whitelist import Whitelist
 from .wire_element import WireElement
 from .wire_junction import WireJunction
 from .zone import Zone
+from .zone_in_series import ZoneInSeries
 from .zone_projection import ZoneProjection
 
 __NAMESPACE__ = "http://www.netex.org.uk/netex"
@@ -687,6 +755,7 @@ class EntitiesInVersionRelStructure(ContainmentAggregationStructure):
     choice: Sequence[
         VehicleTypeZoneRestriction
         | MediumApplicationInstance
+        | PassengerSpotAllocation
         | CustomerPaymentMeans
         | ResidentialQualificationEligibility
         | CommercialProfileEligibility
@@ -697,6 +766,7 @@ class EntitiesInVersionRelStructure(ContainmentAggregationStructure):
         | StartTimeAtStopPoint
         | ControllableElementInSequence
         | FareElementInSequence
+        | ZoneInSeries
         | Cell
         | CustomerPurchasePackagePrice
         | ParkingPrice
@@ -715,17 +785,18 @@ class EntitiesInVersionRelStructure(ContainmentAggregationStructure):
         | GeographicalIntervalPrice
         | GeographicalUnitPrice
         | SeriesConstraintPrice
+        | RechargingStep
         | DefaultDeadRunRunTime
         | DefaultServiceJourneyRunTime
         | TimeDemandProfileMember
         | JourneyPartPosition
+        | InterchangeRuleTiming
         | EstimatedPassingTime
         | ObservedPassingTime
         | TargetPassingTime
         | DatedPassingTime
+        | PassengerAtStopTime
         | TimetabledPassingTime
-        | PassingTime
-        | InterchangeRuleTiming
         | ParkingCapacity
         | ParkingProperties
         | VehicleTypePreference
@@ -746,6 +817,10 @@ class EntitiesInVersionRelStructure(ContainmentAggregationStructure):
         | JourneyLayover
         | JourneyRunTime
         | JourneyWaitTime
+        | DeckEntranceCouple
+        | DeckEntranceUsage
+        | SpotColumn
+        | SpotRow
         | MediumAccessDeviceSecurityListing
         | TravelDocumentSecurityListing
         | RetailDeviceSecurityListing
@@ -753,32 +828,34 @@ class EntitiesInVersionRelStructure(ContainmentAggregationStructure):
         | CustomerSecurityListing
         | CustomerAccountSecurityListing
         | VehicleEquipmentProfileMember
+        | LevelInStructure
         | StairFlight
         | OnboardStay
         | Accommodation
+        | PathInstruction
         | ServiceLinkInJourneyPattern
-        | PathLinkInSequence
         | LinkInJourneyPattern
         | TimingLinkInJourneyPattern
+        | PathLinkInSequence
         | VehicleMeetingPointInPath
         | FarePointInPattern
         | StopPointInJourneyPattern
-        | PlaceInSequence
         | PointInJourneyPattern
         | PointOnRoute
         | TimingPointInJourneyPattern
+        | DeckPlaceInSequence
+        | PlaceInSequence
         | PointOnLineSection
         | PointOnSection
         | SectionInSequence
         | LinkOnSection
+        | AccessibilityAssessment
         | CodespaceAssignment
         | RelatedOrganisation
         | PointOnLink
-        | AccessibilityAssessment
-        | AlternativeName
         | GroupConstraintMember
+        | AlternativeName
         | AlternativeText
-        | Fleet
         | IndividualPassengerInfo
         | VehiclePoolingDriverInfo
         | IndividualTraveller
@@ -788,15 +865,19 @@ class EntitiesInVersionRelStructure(ContainmentAggregationStructure):
         | EmvCard
         | MobileDevice
         | MediumAccessDevice
+        | OffenceDebit
+        | FareProductSaleDebit
+        | OtherDebit
+        | TripDebit
+        | BookingDebit
         | ServiceAccessCode
         | TravelDocument
+        | VehicleJourneySpotAllocation
         | CustomerAccount
         | SalesTransaction
         | OfferedTravelSpecification
         | RequestedTravelSpecification
-        | TravelSpecification1
-        | TravelSpecification2
-        | FareContractEntry
+        | TravelSpecification
         | FareContract
         | Customer
         | ParkingTariff
@@ -815,8 +896,7 @@ class EntitiesInVersionRelStructure(ContainmentAggregationStructure):
         | UsageDiscountRight
         | ThirdPartyProduct
         | SaleDiscountRight
-        | ServiceAccessRight1
-        | ServiceAccessRight2
+        | ServiceAccessRight
         | TimeInterval
         | FareQuotaFactor
         | FareDemandFactor
@@ -864,6 +944,7 @@ class EntitiesInVersionRelStructure(ContainmentAggregationStructure):
         | FareStructureElement
         | TimeStructureFactor
         | TimeUnit
+        | DynamicDistanceMatrixElement
         | DistanceMatrixElement
         | GeographicalStructureFactor
         | GeographicalUnit
@@ -878,6 +959,7 @@ class EntitiesInVersionRelStructure(ContainmentAggregationStructure):
         | MonthValidityOffset
         | Rounding
         | PricingParameterSet
+        | RechargingPlan
         | ReliefOpportunity
         | CourseOfJourneys
         | VehicleServicePart
@@ -893,8 +975,6 @@ class EntitiesInVersionRelStructure(ContainmentAggregationStructure):
         | AccountableElement
         | Duty
         | TimeDemandProfile
-        | VehicleTypeStopAssignment
-        | TrainComponentLabelAssignment
         | TrainNumber
         | FlexibleServiceProperties
         | JourneyPartCouple
@@ -905,6 +985,7 @@ class EntitiesInVersionRelStructure(ContainmentAggregationStructure):
         | ServiceJourneyInterchange
         | DefaultInterchange
         | JourneyMeeting
+        | TrainComponentLabelAssignment
         | SingleJourney
         | DatedSpecialService
         | NormalDatedVehicleJourney
@@ -918,20 +999,31 @@ class EntitiesInVersionRelStructure(ContainmentAggregationStructure):
         | VehicleJourney
         | PointOfInterestClassificationHierarchy
         | TimeDemandType
-        | VehicleJourneyStopAssignment
         | FlexibleStopAssignment
+        | DynamicStopAssignment
+        | VehicleJourneyStopAssignment
+        | VehicleTypeStopAssignment
         | NavigationPathAssignment
         | TrainStopAssignment
-        | DynamicStopAssignment
+        | PassengerBoardingPositionAssignment
+        | DeckEntranceAssignment
         | PassengerStopAssignment
+        | TrainComponentStopAssignment
         | LogicalDisplay
         | LineNetwork
         | ModeRestrictionAssessment
         | RouteInstruction
+        | Fleet
+        | RollingStockInventory
+        | TractiveRollingStockItem
+        | TrailingRollingStockItem
+        | Vehicle
+        | DeckLevel
+        | DeckPlan
+        | SpotAffinity
         | TrainComponent
         | TrainElement
-        | CompoundTrain
-        | Train
+        | TrainElementTypeDummy
         | CycleModelProfile
         | CarModelProfile
         | Whitelist
@@ -944,19 +1036,23 @@ class EntitiesInVersionRelStructure(ContainmentAggregationStructure):
         | VehicleRental
         | FlexibleOperation
         | ScheduledOperation
-        | ChargingEquipmentProfile
+        | RechargingEquipmentProfile
         | VehicleEquipmentProfile
         | VehicleModel
-        | Vehicle
         | PassengerCarryingRequirementsView
         | FacilityRequirement
         | VehicleManoeuvringRequirement
         | PassengerCarryingRequirement
         | AcceptedDriverPermit
+        | CompoundTrain
+        | UnpoweredTrain
+        | PoweredTrain
+        | Train
         | SimpleVehicleType
         | VehicleType
         | TransportType
         | EquipmentPosition
+        | SiteStructure
         | Level
         | AllowedLineDirection
         | DestinationDisplayVariant
@@ -965,6 +1061,8 @@ class EntitiesInVersionRelStructure(ContainmentAggregationStructure):
         | Line
         | DeliveryVariant
         | Notice
+        | ServiceBookingArrangement
+        | BookingArrangement
         | OperationalContext
         | OnlineService
         | VehicleRentalService
@@ -988,6 +1086,13 @@ class EntitiesInVersionRelStructure(ContainmentAggregationStructure):
         | TicketingService
         | RetailDevice
         | BatteryEquipment
+        | EntranceSensor
+        | SpotSensor
+        | SensorEquipment
+        | LuggageSpotEquipment
+        | BedEquipment
+        | SeatEquipment
+        | SpotEquipment
         | VehicleReleaseEquipment
         | RefuellingEquipment
         | VehicleChargingEquipment
@@ -1022,11 +1127,13 @@ class EntitiesInVersionRelStructure(ContainmentAggregationStructure):
         | TicketingEquipment
         | WheelchairVehicleEquipment
         | AccessVehicleEquipment
+        | ActualVehicleEquipment
         | ComplexFeature
         | SimpleFeature
         | SpatialFeature
         | SingleJourneyPath
         | ServicePattern
+        | SiteNavigationPath
         | NavigationPath
         | ServiceJourneyPattern
         | DeadRunJourneyPattern
@@ -1034,63 +1141,16 @@ class EntitiesInVersionRelStructure(ContainmentAggregationStructure):
         | FlexibleRoute
         | Route
         | TimingPattern
+        | DeckNavigationPath
         | Connection
         | DefaultConnection
         | SiteConnection
         | Access
-        | Contact
-        | ControlCentre
-        | OperatingDepartment
-        | OrganisationalUnit
-        | Department
-        | OrganisationPart
-        | RetailConsortium
-        | ServicedOrganisation
-        | GeneralOrganisation
-        | ManagementAgent
-        | TravelAgent
-        | OtherOrganisation
-        | OnlineServiceOperator
-        | Authority
-        | Operator
-        | VehicleMeetingLink
-        | ServiceLink
-        | SitePathLink
-        | PathLink
-        | RouteLink
-        | TimingLink
-        | WireElement
-        | RoadElement
-        | RailwayElement
-        | ActivationLink
-        | VehicleMeetingPoint
-        | BorderPoint
-        | FareScheduledStopPoint
-        | ScheduledStopPoint
-        | PathJunction
-        | RoutePoint
-        | ParkingPoint
-        | GaragePoint
-        | ReliefPoint
-        | TimingPoint
-        | WireJunction
-        | RoadJunction
-        | RailwayJunction
-        | TrafficControlPoint
-        | BeaconPoint
-        | ActivationPoint
-        | Point2
-        | LineShape
-        | TopographicProjection
-        | ZoneProjection
-        | ComplexFeatureProjection
-        | LinkSequenceProjection
-        | LinkProjection
-        | PointProjection
         | CompositeFrame
         | MobilityJourneyFrame
         | MobilityServiceFrame
         | SalesTransactionFrame
+        | FarePriceFrame
         | FareFrame
         | DriverScheduleFrame
         | VehicleScheduleFrame
@@ -1108,11 +1168,9 @@ class EntitiesInVersionRelStructure(ContainmentAggregationStructure):
         | VehicleSharingPlaceAssignment
         | VehiclePoolingPlaceAssignment
         | TaxiServicePlaceAssignment
-        | VehicleServicePlaceAssignment1
-        | VehicleServicePlaceAssignment2
+        | VehicleServicePlaceAssignment
         | DynamicVehicleMeetingPointAssignment
-        | VehicleMeetingPointAssignment1
-        | VehicleMeetingPointAssignment2
+        | VehicleMeetingPointAssignment
         | VehicleAccessCredentialsAssignment
         | DistributionAssignment
         | SalesOfferPackageSubstitution
@@ -1122,7 +1180,9 @@ class EntitiesInVersionRelStructure(ContainmentAggregationStructure):
         | GenericParameterAssignment
         | ValidityParameterAssignment
         | AccessRightParameterAssignment
+        | DeckPlanAssignment
         | JourneyAccounting
+        | RechargingPointAssignment
         | TimeDemandTypeAssignment
         | TransferRestriction
         | ServiceExclusion
@@ -1143,6 +1203,62 @@ class EntitiesInVersionRelStructure(ContainmentAggregationStructure):
         | FareDayType
         | OrganisationDayType
         | DayType
+        | Contract
+        | ResponsibilityRole
+        | ResponsibilitySet
+        | Contact
+        | ControlCentre
+        | OperatingDepartment
+        | OrganisationalUnit
+        | Department
+        | OrganisationPart
+        | RetailConsortium
+        | ServicedOrganisation
+        | GeneralOrganisation
+        | ManagementAgent
+        | TravelAgent
+        | OtherOrganisation
+        | OnlineServiceOperator
+        | Authority
+        | Operator
+        | VehicleMeetingLink
+        | ServiceLink
+        | RouteLink
+        | TimingLink
+        | WireElement
+        | RoadElement
+        | RailwayElement
+        | ActivationLink
+        | DeckPathLink
+        | PathLink
+        | SitePathLink
+        | OffSitePathLink
+        | VehicleMeetingPoint
+        | BorderPoint
+        | FareScheduledStopPoint
+        | ScheduledStopPoint
+        | RoutePoint
+        | ParkingPoint
+        | GaragePoint
+        | ReliefPoint
+        | TimingPoint
+        | WireJunction
+        | RoadJunction
+        | RailwayJunction
+        | TrafficControlPoint
+        | BeaconPoint
+        | ActivationPoint
+        | DeckPathJunction
+        | PathJunction
+        | SitePathJunction
+        | Point2
+        | LineShape
+        | TopographicProjection
+        | ZoneProjection
+        | ComplexFeatureProjection
+        | LinkSequenceProjection
+        | LinkProjection
+        | PointProjection
         | PoolOfVehicles
         | GroupOfSingleJourneys
         | GroupOfDistributionChannels
@@ -1156,19 +1272,30 @@ class EntitiesInVersionRelStructure(ContainmentAggregationStructure):
         | HeadwayJourneyGroup
         | CrewBase
         | GroupOfTimingLinks
+        | GroupOfSites
         | Network
         | GroupOfLines
         | GroupOfOperators
         | GroupOfPlaces
         | GroupOfLinkSequences
+        | Layer
         | GroupOfTariffZones
         | MobilityServiceConstraintZone
         | RoutingConstraintZone
         | StopArea
+        | Deck
+        | DeckWindow
+        | OtherDeckEntrance
+        | DeckVehicleEntrance
+        | PassengerEntrance
+        | OtherDeckSpace
+        | PassengerSpace
+        | LuggageSpot
+        | PassengerVehicleSpot
+        | PassengerSpot
         | AccessZone
-        | VehicleMeetingPlace1
+        | VehicleMeetingPlace
         | VehiclePoolingMeetingPlace
-        | VehicleMeetingPlace2
         | HailAndRideArea
         | FlexibleArea
         | FlexibleQuay
@@ -1190,6 +1317,7 @@ class EntitiesInVersionRelStructure(ContainmentAggregationStructure):
         | MonitoredVehicleSharingParkingBay
         | VehiclePoolingParkingBay
         | VehicleSharingParkingBay
+        | RechargingBay
         | ParkingBay
         | PointOfInterestVehicleEntrance
         | PointOfInterestEntrance
@@ -1199,6 +1327,7 @@ class EntitiesInVersionRelStructure(ContainmentAggregationStructure):
         | StopPlaceEntrance
         | Entrance
         | PointOfInterest
+        | RechargingStation
         | Parking
         | TaxiRank
         | StopPlace
@@ -1216,12 +1345,8 @@ class EntitiesInVersionRelStructure(ContainmentAggregationStructure):
         | Zone
         | GroupOfLinks
         | GroupOfPoints
-        | Layer
         | GeneralGroupOfEntities
-        | ResponsibilityRole
-        | ResponsibilitySet
         | ValueSet
-        | TypeOfFleet
         | ParkingBayStatus
         | TypeOfMediumAccessDevice
         | TypeOfMachineReadability
@@ -1238,16 +1363,22 @@ class EntitiesInVersionRelStructure(ContainmentAggregationStructure):
         | TypeOfParking
         | TypeOfServiceFeature
         | Direction
+        | TypeOfFleet
+        | TypeOfDeckEntranceUsage
+        | TypeOfDeckEntrance
+        | TypeOfDeckSpace
+        | TypeOfLocatableSpot
         | TypeOfSecurityList
         | TypeOfDriverPermit
         | PurposeOfEquipmentProfile
+        | TypeOfWheelchair
         | TypeOfProductCategory
         | TypeOfPaymentMethod
         | ClassOfUse
         | Submode
         | OpenTransportMode
-        | TypeOfCodespaceAssignment
         | TypeOfValidity
+        | TypeOfCodespaceAssignment
         | PurposeOfGrouping
         | Branding
         | DataSource
@@ -1269,6 +1400,7 @@ class EntitiesInVersionRelStructure(ContainmentAggregationStructure):
         | TypeOfPassengerInformationEquipment
         | TypeOfJourneyPattern
         | TypeOfActivation
+        | TypeOfRollingStock
         | TypeOfModeOfOperation
         | TypeOfPlug
         | TypeOfBatteryChemistry
@@ -1283,6 +1415,8 @@ class EntitiesInVersionRelStructure(ContainmentAggregationStructure):
         | TypeOfLinkSequence
         | TypeOfPlace
         | TypeOfTransfer
+        | TypeOfFrame
+        | TypeOfResponsibilityRole
         | TypeOfOperation
         | TypeOfOrganisationPart
         | TypeOfOrganisation
@@ -1290,8 +1424,6 @@ class EntitiesInVersionRelStructure(ContainmentAggregationStructure):
         | TypeOfLink
         | TypeOfPoint
         | TypeOfProjection
-        | TypeOfFrame
-        | TypeOfResponsibilityRole
         | TypeOfEntity
         | TypeOfVersion
         | PassingTimeView
@@ -1315,6 +1447,11 @@ class EntitiesInVersionRelStructure(ContainmentAggregationStructure):
                 {
                     "name": "MediumApplicationInstance",
                     "type": MediumApplicationInstance,
+                    "namespace": "http://www.netex.org.uk/netex",
+                },
+                {
+                    "name": "PassengerSpotAllocation",
+                    "type": PassengerSpotAllocation,
                     "namespace": "http://www.netex.org.uk/netex",
                 },
                 {
@@ -1365,6 +1502,11 @@ class EntitiesInVersionRelStructure(ContainmentAggregationStructure):
                 {
                     "name": "FareElementInSequence",
                     "type": FareElementInSequence,
+                    "namespace": "http://www.netex.org.uk/netex",
+                },
+                {
+                    "name": "ZoneInSeries",
+                    "type": ZoneInSeries,
                     "namespace": "http://www.netex.org.uk/netex",
                 },
                 {
@@ -1458,6 +1600,11 @@ class EntitiesInVersionRelStructure(ContainmentAggregationStructure):
                     "namespace": "http://www.netex.org.uk/netex",
                 },
                 {
+                    "name": "RechargingStep",
+                    "type": RechargingStep,
+                    "namespace": "http://www.netex.org.uk/netex",
+                },
+                {
                     "name": "DefaultDeadRunRunTime",
                     "type": DefaultDeadRunRunTime,
                     "namespace": "http://www.netex.org.uk/netex",
@@ -1475,6 +1622,11 @@ class EntitiesInVersionRelStructure(ContainmentAggregationStructure):
                 {
                     "name": "JourneyPartPosition",
                     "type": JourneyPartPosition,
+                    "namespace": "http://www.netex.org.uk/netex",
+                },
+                {
+                    "name": "InterchangeRuleTiming",
+                    "type": InterchangeRuleTiming,
                     "namespace": "http://www.netex.org.uk/netex",
                 },
                 {
@@ -1498,18 +1650,13 @@ class EntitiesInVersionRelStructure(ContainmentAggregationStructure):
                     "namespace": "http://www.netex.org.uk/netex",
                 },
                 {
+                    "name": "PassengerAtStopTime",
+                    "type": PassengerAtStopTime,
+                    "namespace": "http://www.netex.org.uk/netex",
+                },
+                {
                     "name": "TimetabledPassingTime",
                     "type": TimetabledPassingTime,
-                    "namespace": "http://www.netex.org.uk/netex",
-                },
-                {
-                    "name": "PassingTime",
-                    "type": PassingTime,
-                    "namespace": "http://www.netex.org.uk/netex",
-                },
-                {
-                    "name": "InterchangeRuleTiming",
-                    "type": InterchangeRuleTiming,
                     "namespace": "http://www.netex.org.uk/netex",
                 },
                 {
@@ -1613,6 +1760,26 @@ class EntitiesInVersionRelStructure(ContainmentAggregationStructure):
                     "namespace": "http://www.netex.org.uk/netex",
                 },
                 {
+                    "name": "DeckEntranceCouple",
+                    "type": DeckEntranceCouple,
+                    "namespace": "http://www.netex.org.uk/netex",
+                },
+                {
+                    "name": "DeckEntranceUsage",
+                    "type": DeckEntranceUsage,
+                    "namespace": "http://www.netex.org.uk/netex",
+                },
+                {
+                    "name": "SpotColumn",
+                    "type": SpotColumn,
+                    "namespace": "http://www.netex.org.uk/netex",
+                },
+                {
+                    "name": "SpotRow",
+                    "type": SpotRow,
+                    "namespace": "http://www.netex.org.uk/netex",
+                },
+                {
                     "name": "MediumAccessDeviceSecurityListing",
                     "type": MediumAccessDeviceSecurityListing,
                     "namespace": "http://www.netex.org.uk/netex",
@@ -1648,6 +1815,11 @@ class EntitiesInVersionRelStructure(ContainmentAggregationStructure):
                     "namespace": "http://www.netex.org.uk/netex",
                 },
                 {
+                    "name": "LevelInStructure",
+                    "type": LevelInStructure,
+                    "namespace": "http://www.netex.org.uk/netex",
+                },
+                {
                     "name": "StairFlight",
                     "type": StairFlight,
                     "namespace": "http://www.netex.org.uk/netex",
@@ -1663,13 +1835,13 @@ class EntitiesInVersionRelStructure(ContainmentAggregationStructure):
                     "namespace": "http://www.netex.org.uk/netex",
                 },
                 {
-                    "name": "ServiceLinkInJourneyPattern",
-                    "type": ServiceLinkInJourneyPattern,
+                    "name": "PathInstruction",
+                    "type": PathInstruction,
                     "namespace": "http://www.netex.org.uk/netex",
                 },
                 {
-                    "name": "PathLinkInSequence",
-                    "type": PathLinkInSequence,
+                    "name": "ServiceLinkInJourneyPattern",
+                    "type": ServiceLinkInJourneyPattern,
                     "namespace": "http://www.netex.org.uk/netex",
                 },
                 {
@@ -1680,6 +1852,11 @@ class EntitiesInVersionRelStructure(ContainmentAggregationStructure):
                 {
                     "name": "TimingLinkInJourneyPattern",
                     "type": TimingLinkInJourneyPattern,
+                    "namespace": "http://www.netex.org.uk/netex",
+                },
+                {
+                    "name": "PathLinkInSequence",
+                    "type": PathLinkInSequence,
                     "namespace": "http://www.netex.org.uk/netex",
                 },
                 {
@@ -1698,11 +1875,6 @@ class EntitiesInVersionRelStructure(ContainmentAggregationStructure):
                     "namespace": "http://www.netex.org.uk/netex",
                 },
                 {
-                    "name": "PlaceInSequence",
-                    "type": PlaceInSequence,
-                    "namespace": "http://www.netex.org.uk/netex",
-                },
-                {
                     "name": "PointInJourneyPattern",
                     "type": PointInJourneyPattern,
                     "namespace": "http://www.netex.org.uk/netex",
@@ -1715,6 +1887,16 @@ class EntitiesInVersionRelStructure(ContainmentAggregationStructure):
                 {
                     "name": "TimingPointInJourneyPattern",
                     "type": TimingPointInJourneyPattern,
+                    "namespace": "http://www.netex.org.uk/netex",
+                },
+                {
+                    "name": "DeckPlaceInSequence",
+                    "type": DeckPlaceInSequence,
+                    "namespace": "http://www.netex.org.uk/netex",
+                },
+                {
+                    "name": "PlaceInSequence",
+                    "type": PlaceInSequence,
                     "namespace": "http://www.netex.org.uk/netex",
                 },
                 {
@@ -1738,6 +1920,11 @@ class EntitiesInVersionRelStructure(ContainmentAggregationStructure):
                     "namespace": "http://www.netex.org.uk/netex",
                 },
                 {
+                    "name": "AccessibilityAssessment",
+                    "type": AccessibilityAssessment,
+                    "namespace": "http://www.netex.org.uk/netex",
+                },
+                {
                     "name": "CodespaceAssignment",
                     "type": CodespaceAssignment,
                     "namespace": "http://www.netex.org.uk/netex",
@@ -1753,8 +1940,8 @@ class EntitiesInVersionRelStructure(ContainmentAggregationStructure):
                     "namespace": "http://www.netex.org.uk/netex",
                 },
                 {
-                    "name": "AccessibilityAssessment",
-                    "type": AccessibilityAssessment,
+                    "name": "GroupConstraintMember",
+                    "type": GroupConstraintMember,
                     "namespace": "http://www.netex.org.uk/netex",
                 },
                 {
@@ -1763,18 +1950,8 @@ class EntitiesInVersionRelStructure(ContainmentAggregationStructure):
                     "namespace": "http://www.netex.org.uk/netex",
                 },
                 {
-                    "name": "GroupConstraintMember",
-                    "type": GroupConstraintMember,
-                    "namespace": "http://www.netex.org.uk/netex",
-                },
-                {
                     "name": "AlternativeText",
                     "type": AlternativeText,
-                    "namespace": "http://www.netex.org.uk/netex",
-                },
-                {
-                    "name": "Fleet",
-                    "type": Fleet,
                     "namespace": "http://www.netex.org.uk/netex",
                 },
                 {
@@ -1823,6 +2000,31 @@ class EntitiesInVersionRelStructure(ContainmentAggregationStructure):
                     "namespace": "http://www.netex.org.uk/netex",
                 },
                 {
+                    "name": "OffenceDebit",
+                    "type": OffenceDebit,
+                    "namespace": "http://www.netex.org.uk/netex",
+                },
+                {
+                    "name": "FareProductSaleDebit",
+                    "type": FareProductSaleDebit,
+                    "namespace": "http://www.netex.org.uk/netex",
+                },
+                {
+                    "name": "OtherDebit",
+                    "type": OtherDebit,
+                    "namespace": "http://www.netex.org.uk/netex",
+                },
+                {
+                    "name": "TripDebit",
+                    "type": TripDebit,
+                    "namespace": "http://www.netex.org.uk/netex",
+                },
+                {
+                    "name": "BookingDebit",
+                    "type": BookingDebit,
+                    "namespace": "http://www.netex.org.uk/netex",
+                },
+                {
                     "name": "ServiceAccessCode",
                     "type": ServiceAccessCode,
                     "namespace": "http://www.netex.org.uk/netex",
@@ -1830,6 +2032,11 @@ class EntitiesInVersionRelStructure(ContainmentAggregationStructure):
                 {
                     "name": "TravelDocument",
                     "type": TravelDocument,
+                    "namespace": "http://www.netex.org.uk/netex",
+                },
+                {
+                    "name": "VehicleJourneySpotAllocation",
+                    "type": VehicleJourneySpotAllocation,
                     "namespace": "http://www.netex.org.uk/netex",
                 },
                 {
@@ -1854,17 +2061,7 @@ class EntitiesInVersionRelStructure(ContainmentAggregationStructure):
                 },
                 {
                     "name": "TravelSpecification",
-                    "type": TravelSpecification1,
-                    "namespace": "http://www.netex.org.uk/netex",
-                },
-                {
-                    "name": "TravelSpecification_",
-                    "type": TravelSpecification2,
-                    "namespace": "http://www.netex.org.uk/netex",
-                },
-                {
-                    "name": "FareContractEntry_",
-                    "type": FareContractEntry,
+                    "type": TravelSpecification,
                     "namespace": "http://www.netex.org.uk/netex",
                 },
                 {
@@ -1959,12 +2156,7 @@ class EntitiesInVersionRelStructure(ContainmentAggregationStructure):
                 },
                 {
                     "name": "ServiceAccessRight",
-                    "type": ServiceAccessRight1,
-                    "namespace": "http://www.netex.org.uk/netex",
-                },
-                {
-                    "name": "ServiceAccessRight_",
-                    "type": ServiceAccessRight2,
+                    "type": ServiceAccessRight,
                     "namespace": "http://www.netex.org.uk/netex",
                 },
                 {
@@ -2203,6 +2395,11 @@ class EntitiesInVersionRelStructure(ContainmentAggregationStructure):
                     "namespace": "http://www.netex.org.uk/netex",
                 },
                 {
+                    "name": "DynamicDistanceMatrixElement",
+                    "type": DynamicDistanceMatrixElement,
+                    "namespace": "http://www.netex.org.uk/netex",
+                },
+                {
                     "name": "DistanceMatrixElement",
                     "type": DistanceMatrixElement,
                     "namespace": "http://www.netex.org.uk/netex",
@@ -2270,6 +2467,11 @@ class EntitiesInVersionRelStructure(ContainmentAggregationStructure):
                 {
                     "name": "PricingParameterSet",
                     "type": PricingParameterSet,
+                    "namespace": "http://www.netex.org.uk/netex",
+                },
+                {
+                    "name": "RechargingPlan",
+                    "type": RechargingPlan,
                     "namespace": "http://www.netex.org.uk/netex",
                 },
                 {
@@ -2348,16 +2550,6 @@ class EntitiesInVersionRelStructure(ContainmentAggregationStructure):
                     "namespace": "http://www.netex.org.uk/netex",
                 },
                 {
-                    "name": "VehicleTypeStopAssignment",
-                    "type": VehicleTypeStopAssignment,
-                    "namespace": "http://www.netex.org.uk/netex",
-                },
-                {
-                    "name": "TrainComponentLabelAssignment",
-                    "type": TrainComponentLabelAssignment,
-                    "namespace": "http://www.netex.org.uk/netex",
-                },
-                {
                     "name": "TrainNumber",
                     "type": TrainNumber,
                     "namespace": "http://www.netex.org.uk/netex",
@@ -2405,6 +2597,11 @@ class EntitiesInVersionRelStructure(ContainmentAggregationStructure):
                 {
                     "name": "JourneyMeeting",
                     "type": JourneyMeeting,
+                    "namespace": "http://www.netex.org.uk/netex",
+                },
+                {
+                    "name": "TrainComponentLabelAssignment",
+                    "type": TrainComponentLabelAssignment,
                     "namespace": "http://www.netex.org.uk/netex",
                 },
                 {
@@ -2473,13 +2670,23 @@ class EntitiesInVersionRelStructure(ContainmentAggregationStructure):
                     "namespace": "http://www.netex.org.uk/netex",
                 },
                 {
+                    "name": "FlexibleStopAssignment",
+                    "type": FlexibleStopAssignment,
+                    "namespace": "http://www.netex.org.uk/netex",
+                },
+                {
+                    "name": "DynamicStopAssignment",
+                    "type": DynamicStopAssignment,
+                    "namespace": "http://www.netex.org.uk/netex",
+                },
+                {
                     "name": "VehicleJourneyStopAssignment",
                     "type": VehicleJourneyStopAssignment,
                     "namespace": "http://www.netex.org.uk/netex",
                 },
                 {
-                    "name": "FlexibleStopAssignment",
-                    "type": FlexibleStopAssignment,
+                    "name": "VehicleTypeStopAssignment",
+                    "type": VehicleTypeStopAssignment,
                     "namespace": "http://www.netex.org.uk/netex",
                 },
                 {
@@ -2493,13 +2700,23 @@ class EntitiesInVersionRelStructure(ContainmentAggregationStructure):
                     "namespace": "http://www.netex.org.uk/netex",
                 },
                 {
-                    "name": "DynamicStopAssignment",
-                    "type": DynamicStopAssignment,
+                    "name": "PassengerBoardingPositionAssignment",
+                    "type": PassengerBoardingPositionAssignment,
+                    "namespace": "http://www.netex.org.uk/netex",
+                },
+                {
+                    "name": "DeckEntranceAssignment",
+                    "type": DeckEntranceAssignment,
                     "namespace": "http://www.netex.org.uk/netex",
                 },
                 {
                     "name": "PassengerStopAssignment",
                     "type": PassengerStopAssignment,
+                    "namespace": "http://www.netex.org.uk/netex",
+                },
+                {
+                    "name": "TrainComponentStopAssignment",
+                    "type": TrainComponentStopAssignment,
                     "namespace": "http://www.netex.org.uk/netex",
                 },
                 {
@@ -2523,6 +2740,46 @@ class EntitiesInVersionRelStructure(ContainmentAggregationStructure):
                     "namespace": "http://www.netex.org.uk/netex",
                 },
                 {
+                    "name": "Fleet",
+                    "type": Fleet,
+                    "namespace": "http://www.netex.org.uk/netex",
+                },
+                {
+                    "name": "RollingStockInventory",
+                    "type": RollingStockInventory,
+                    "namespace": "http://www.netex.org.uk/netex",
+                },
+                {
+                    "name": "TractiveRollingStockItem",
+                    "type": TractiveRollingStockItem,
+                    "namespace": "http://www.netex.org.uk/netex",
+                },
+                {
+                    "name": "TrailingRollingStockItem",
+                    "type": TrailingRollingStockItem,
+                    "namespace": "http://www.netex.org.uk/netex",
+                },
+                {
+                    "name": "Vehicle",
+                    "type": Vehicle,
+                    "namespace": "http://www.netex.org.uk/netex",
+                },
+                {
+                    "name": "DeckLevel",
+                    "type": DeckLevel,
+                    "namespace": "http://www.netex.org.uk/netex",
+                },
+                {
+                    "name": "DeckPlan",
+                    "type": DeckPlan,
+                    "namespace": "http://www.netex.org.uk/netex",
+                },
+                {
+                    "name": "SpotAffinity",
+                    "type": SpotAffinity,
+                    "namespace": "http://www.netex.org.uk/netex",
+                },
+                {
                     "name": "TrainComponent",
                     "type": TrainComponent,
                     "namespace": "http://www.netex.org.uk/netex",
@@ -2533,13 +2790,8 @@ class EntitiesInVersionRelStructure(ContainmentAggregationStructure):
                     "namespace": "http://www.netex.org.uk/netex",
                 },
                 {
-                    "name": "CompoundTrain",
-                    "type": CompoundTrain,
-                    "namespace": "http://www.netex.org.uk/netex",
-                },
-                {
-                    "name": "Train",
-                    "type": Train,
+                    "name": "TrainElementType_Dummy",
+                    "type": TrainElementTypeDummy,
                     "namespace": "http://www.netex.org.uk/netex",
                 },
                 {
@@ -2603,8 +2855,8 @@ class EntitiesInVersionRelStructure(ContainmentAggregationStructure):
                     "namespace": "http://www.netex.org.uk/netex",
                 },
                 {
-                    "name": "ChargingEquipmentProfile",
-                    "type": ChargingEquipmentProfile,
+                    "name": "RechargingEquipmentProfile",
+                    "type": RechargingEquipmentProfile,
                     "namespace": "http://www.netex.org.uk/netex",
                 },
                 {
@@ -2615,11 +2867,6 @@ class EntitiesInVersionRelStructure(ContainmentAggregationStructure):
                 {
                     "name": "VehicleModel",
                     "type": VehicleModel,
-                    "namespace": "http://www.netex.org.uk/netex",
-                },
-                {
-                    "name": "Vehicle",
-                    "type": Vehicle,
                     "namespace": "http://www.netex.org.uk/netex",
                 },
                 {
@@ -2648,6 +2895,26 @@ class EntitiesInVersionRelStructure(ContainmentAggregationStructure):
                     "namespace": "http://www.netex.org.uk/netex",
                 },
                 {
+                    "name": "CompoundTrain",
+                    "type": CompoundTrain,
+                    "namespace": "http://www.netex.org.uk/netex",
+                },
+                {
+                    "name": "UnpoweredTrain",
+                    "type": UnpoweredTrain,
+                    "namespace": "http://www.netex.org.uk/netex",
+                },
+                {
+                    "name": "PoweredTrain",
+                    "type": PoweredTrain,
+                    "namespace": "http://www.netex.org.uk/netex",
+                },
+                {
+                    "name": "Train",
+                    "type": Train,
+                    "namespace": "http://www.netex.org.uk/netex",
+                },
+                {
                     "name": "SimpleVehicleType",
                     "type": SimpleVehicleType,
                     "namespace": "http://www.netex.org.uk/netex",
@@ -2665,6 +2932,11 @@ class EntitiesInVersionRelStructure(ContainmentAggregationStructure):
                 {
                     "name": "EquipmentPosition",
                     "type": EquipmentPosition,
+                    "namespace": "http://www.netex.org.uk/netex",
+                },
+                {
+                    "name": "SiteStructure",
+                    "type": SiteStructure,
                     "namespace": "http://www.netex.org.uk/netex",
                 },
                 {
@@ -2705,6 +2977,16 @@ class EntitiesInVersionRelStructure(ContainmentAggregationStructure):
                 {
                     "name": "Notice",
                     "type": Notice,
+                    "namespace": "http://www.netex.org.uk/netex",
+                },
+                {
+                    "name": "ServiceBookingArrangement",
+                    "type": ServiceBookingArrangement,
+                    "namespace": "http://www.netex.org.uk/netex",
+                },
+                {
+                    "name": "BookingArrangement",
+                    "type": BookingArrangement,
                     "namespace": "http://www.netex.org.uk/netex",
                 },
                 {
@@ -2820,6 +3102,41 @@ class EntitiesInVersionRelStructure(ContainmentAggregationStructure):
                 {
                     "name": "BatteryEquipment",
                     "type": BatteryEquipment,
+                    "namespace": "http://www.netex.org.uk/netex",
+                },
+                {
+                    "name": "EntranceSensor",
+                    "type": EntranceSensor,
+                    "namespace": "http://www.netex.org.uk/netex",
+                },
+                {
+                    "name": "SpotSensor",
+                    "type": SpotSensor,
+                    "namespace": "http://www.netex.org.uk/netex",
+                },
+                {
+                    "name": "SensorEquipment",
+                    "type": SensorEquipment,
+                    "namespace": "http://www.netex.org.uk/netex",
+                },
+                {
+                    "name": "LuggageSpotEquipment",
+                    "type": LuggageSpotEquipment,
+                    "namespace": "http://www.netex.org.uk/netex",
+                },
+                {
+                    "name": "BedEquipment",
+                    "type": BedEquipment,
+                    "namespace": "http://www.netex.org.uk/netex",
+                },
+                {
+                    "name": "SeatEquipment",
+                    "type": SeatEquipment,
+                    "namespace": "http://www.netex.org.uk/netex",
+                },
+                {
+                    "name": "SpotEquipment",
+                    "type": SpotEquipment,
                     "namespace": "http://www.netex.org.uk/netex",
                 },
                 {
@@ -2993,6 +3310,11 @@ class EntitiesInVersionRelStructure(ContainmentAggregationStructure):
                     "namespace": "http://www.netex.org.uk/netex",
                 },
                 {
+                    "name": "ActualVehicleEquipment",
+                    "type": ActualVehicleEquipment,
+                    "namespace": "http://www.netex.org.uk/netex",
+                },
+                {
                     "name": "ComplexFeature",
                     "type": ComplexFeature,
                     "namespace": "http://www.netex.org.uk/netex",
@@ -3015,6 +3337,11 @@ class EntitiesInVersionRelStructure(ContainmentAggregationStructure):
                 {
                     "name": "ServicePattern",
                     "type": ServicePattern,
+                    "namespace": "http://www.netex.org.uk/netex",
+                },
+                {
+                    "name": "SiteNavigationPath",
+                    "type": SiteNavigationPath,
                     "namespace": "http://www.netex.org.uk/netex",
                 },
                 {
@@ -3053,6 +3380,11 @@ class EntitiesInVersionRelStructure(ContainmentAggregationStructure):
                     "namespace": "http://www.netex.org.uk/netex",
                 },
                 {
+                    "name": "DeckNavigationPath",
+                    "type": DeckNavigationPath,
+                    "namespace": "http://www.netex.org.uk/netex",
+                },
+                {
                     "name": "Connection",
                     "type": Connection,
                     "namespace": "http://www.netex.org.uk/netex",
@@ -3073,251 +3405,6 @@ class EntitiesInVersionRelStructure(ContainmentAggregationStructure):
                     "namespace": "http://www.netex.org.uk/netex",
                 },
                 {
-                    "name": "Contact",
-                    "type": Contact,
-                    "namespace": "http://www.netex.org.uk/netex",
-                },
-                {
-                    "name": "ControlCentre",
-                    "type": ControlCentre,
-                    "namespace": "http://www.netex.org.uk/netex",
-                },
-                {
-                    "name": "OperatingDepartment",
-                    "type": OperatingDepartment,
-                    "namespace": "http://www.netex.org.uk/netex",
-                },
-                {
-                    "name": "OrganisationalUnit",
-                    "type": OrganisationalUnit,
-                    "namespace": "http://www.netex.org.uk/netex",
-                },
-                {
-                    "name": "Department",
-                    "type": Department,
-                    "namespace": "http://www.netex.org.uk/netex",
-                },
-                {
-                    "name": "OrganisationPart",
-                    "type": OrganisationPart,
-                    "namespace": "http://www.netex.org.uk/netex",
-                },
-                {
-                    "name": "RetailConsortium",
-                    "type": RetailConsortium,
-                    "namespace": "http://www.netex.org.uk/netex",
-                },
-                {
-                    "name": "ServicedOrganisation",
-                    "type": ServicedOrganisation,
-                    "namespace": "http://www.netex.org.uk/netex",
-                },
-                {
-                    "name": "GeneralOrganisation",
-                    "type": GeneralOrganisation,
-                    "namespace": "http://www.netex.org.uk/netex",
-                },
-                {
-                    "name": "ManagementAgent",
-                    "type": ManagementAgent,
-                    "namespace": "http://www.netex.org.uk/netex",
-                },
-                {
-                    "name": "TravelAgent",
-                    "type": TravelAgent,
-                    "namespace": "http://www.netex.org.uk/netex",
-                },
-                {
-                    "name": "OtherOrganisation",
-                    "type": OtherOrganisation,
-                    "namespace": "http://www.netex.org.uk/netex",
-                },
-                {
-                    "name": "OnlineServiceOperator",
-                    "type": OnlineServiceOperator,
-                    "namespace": "http://www.netex.org.uk/netex",
-                },
-                {
-                    "name": "Authority",
-                    "type": Authority,
-                    "namespace": "http://www.netex.org.uk/netex",
-                },
-                {
-                    "name": "Operator",
-                    "type": Operator,
-                    "namespace": "http://www.netex.org.uk/netex",
-                },
-                {
-                    "name": "VehicleMeetingLink",
-                    "type": VehicleMeetingLink,
-                    "namespace": "http://www.netex.org.uk/netex",
-                },
-                {
-                    "name": "ServiceLink",
-                    "type": ServiceLink,
-                    "namespace": "http://www.netex.org.uk/netex",
-                },
-                {
-                    "name": "SitePathLink",
-                    "type": SitePathLink,
-                    "namespace": "http://www.netex.org.uk/netex",
-                },
-                {
-                    "name": "PathLink",
-                    "type": PathLink,
-                    "namespace": "http://www.netex.org.uk/netex",
-                },
-                {
-                    "name": "RouteLink",
-                    "type": RouteLink,
-                    "namespace": "http://www.netex.org.uk/netex",
-                },
-                {
-                    "name": "TimingLink",
-                    "type": TimingLink,
-                    "namespace": "http://www.netex.org.uk/netex",
-                },
-                {
-                    "name": "WireElement",
-                    "type": WireElement,
-                    "namespace": "http://www.netex.org.uk/netex",
-                },
-                {
-                    "name": "RoadElement",
-                    "type": RoadElement,
-                    "namespace": "http://www.netex.org.uk/netex",
-                },
-                {
-                    "name": "RailwayElement",
-                    "type": RailwayElement,
-                    "namespace": "http://www.netex.org.uk/netex",
-                },
-                {
-                    "name": "ActivationLink",
-                    "type": ActivationLink,
-                    "namespace": "http://www.netex.org.uk/netex",
-                },
-                {
-                    "name": "VehicleMeetingPoint",
-                    "type": VehicleMeetingPoint,
-                    "namespace": "http://www.netex.org.uk/netex",
-                },
-                {
-                    "name": "BorderPoint",
-                    "type": BorderPoint,
-                    "namespace": "http://www.netex.org.uk/netex",
-                },
-                {
-                    "name": "FareScheduledStopPoint",
-                    "type": FareScheduledStopPoint,
-                    "namespace": "http://www.netex.org.uk/netex",
-                },
-                {
-                    "name": "ScheduledStopPoint",
-                    "type": ScheduledStopPoint,
-                    "namespace": "http://www.netex.org.uk/netex",
-                },
-                {
-                    "name": "PathJunction",
-                    "type": PathJunction,
-                    "namespace": "http://www.netex.org.uk/netex",
-                },
-                {
-                    "name": "RoutePoint",
-                    "type": RoutePoint,
-                    "namespace": "http://www.netex.org.uk/netex",
-                },
-                {
-                    "name": "ParkingPoint",
-                    "type": ParkingPoint,
-                    "namespace": "http://www.netex.org.uk/netex",
-                },
-                {
-                    "name": "GaragePoint",
-                    "type": GaragePoint,
-                    "namespace": "http://www.netex.org.uk/netex",
-                },
-                {
-                    "name": "ReliefPoint",
-                    "type": ReliefPoint,
-                    "namespace": "http://www.netex.org.uk/netex",
-                },
-                {
-                    "name": "TimingPoint",
-                    "type": TimingPoint,
-                    "namespace": "http://www.netex.org.uk/netex",
-                },
-                {
-                    "name": "WireJunction",
-                    "type": WireJunction,
-                    "namespace": "http://www.netex.org.uk/netex",
-                },
-                {
-                    "name": "RoadJunction",
-                    "type": RoadJunction,
-                    "namespace": "http://www.netex.org.uk/netex",
-                },
-                {
-                    "name": "RailwayJunction",
-                    "type": RailwayJunction,
-                    "namespace": "http://www.netex.org.uk/netex",
-                },
-                {
-                    "name": "TrafficControlPoint",
-                    "type": TrafficControlPoint,
-                    "namespace": "http://www.netex.org.uk/netex",
-                },
-                {
-                    "name": "BeaconPoint",
-                    "type": BeaconPoint,
-                    "namespace": "http://www.netex.org.uk/netex",
-                },
-                {
-                    "name": "ActivationPoint",
-                    "type": ActivationPoint,
-                    "namespace": "http://www.netex.org.uk/netex",
-                },
-                {
-                    "name": "Point",
-                    "type": Point2,
-                    "namespace": "http://www.netex.org.uk/netex",
-                },
-                {
-                    "name": "LineShape",
-                    "type": LineShape,
-                    "namespace": "http://www.netex.org.uk/netex",
-                },
-                {
-                    "name": "TopographicProjection",
-                    "type": TopographicProjection,
-                    "namespace": "http://www.netex.org.uk/netex",
-                },
-                {
-                    "name": "ZoneProjection",
-                    "type": ZoneProjection,
-                    "namespace": "http://www.netex.org.uk/netex",
-                },
-                {
-                    "name": "ComplexFeatureProjection",
-                    "type": ComplexFeatureProjection,
-                    "namespace": "http://www.netex.org.uk/netex",
-                },
-                {
-                    "name": "LinkSequenceProjection",
-                    "type": LinkSequenceProjection,
-                    "namespace": "http://www.netex.org.uk/netex",
-                },
-                {
-                    "name": "LinkProjection",
-                    "type": LinkProjection,
-                    "namespace": "http://www.netex.org.uk/netex",
-                },
-                {
-                    "name": "PointProjection",
-                    "type": PointProjection,
-                    "namespace": "http://www.netex.org.uk/netex",
-                },
-                {
                     "name": "CompositeFrame",
                     "type": ForwardRef("CompositeFrame"),
                     "namespace": "http://www.netex.org.uk/netex",
@@ -3335,6 +3422,11 @@ class EntitiesInVersionRelStructure(ContainmentAggregationStructure):
                 {
                     "name": "SalesTransactionFrame",
                     "type": SalesTransactionFrame,
+                    "namespace": "http://www.netex.org.uk/netex",
+                },
+                {
+                    "name": "FarePriceFrame",
+                    "type": FarePriceFrame,
                     "namespace": "http://www.netex.org.uk/netex",
                 },
                 {
@@ -3424,12 +3516,7 @@ class EntitiesInVersionRelStructure(ContainmentAggregationStructure):
                 },
                 {
                     "name": "VehicleServicePlaceAssignment",
-                    "type": VehicleServicePlaceAssignment1,
-                    "namespace": "http://www.netex.org.uk/netex",
-                },
-                {
-                    "name": "VehicleServicePlaceAssignment_",
-                    "type": VehicleServicePlaceAssignment2,
+                    "type": VehicleServicePlaceAssignment,
                     "namespace": "http://www.netex.org.uk/netex",
                 },
                 {
@@ -3439,12 +3526,7 @@ class EntitiesInVersionRelStructure(ContainmentAggregationStructure):
                 },
                 {
                     "name": "VehicleMeetingPointAssignment",
-                    "type": VehicleMeetingPointAssignment1,
-                    "namespace": "http://www.netex.org.uk/netex",
-                },
-                {
-                    "name": "VehicleMeetingPointAssignment_",
-                    "type": VehicleMeetingPointAssignment2,
+                    "type": VehicleMeetingPointAssignment,
                     "namespace": "http://www.netex.org.uk/netex",
                 },
                 {
@@ -3493,8 +3575,18 @@ class EntitiesInVersionRelStructure(ContainmentAggregationStructure):
                     "namespace": "http://www.netex.org.uk/netex",
                 },
                 {
+                    "name": "DeckPlanAssignment",
+                    "type": DeckPlanAssignment,
+                    "namespace": "http://www.netex.org.uk/netex",
+                },
+                {
                     "name": "JourneyAccounting",
                     "type": JourneyAccounting,
+                    "namespace": "http://www.netex.org.uk/netex",
+                },
+                {
+                    "name": "RechargingPointAssignment",
+                    "type": RechargingPointAssignment,
                     "namespace": "http://www.netex.org.uk/netex",
                 },
                 {
@@ -3598,6 +3690,286 @@ class EntitiesInVersionRelStructure(ContainmentAggregationStructure):
                     "namespace": "http://www.netex.org.uk/netex",
                 },
                 {
+                    "name": "Contract",
+                    "type": Contract,
+                    "namespace": "http://www.netex.org.uk/netex",
+                },
+                {
+                    "name": "ResponsibilityRole",
+                    "type": ResponsibilityRole,
+                    "namespace": "http://www.netex.org.uk/netex",
+                },
+                {
+                    "name": "ResponsibilitySet",
+                    "type": ResponsibilitySet,
+                    "namespace": "http://www.netex.org.uk/netex",
+                },
+                {
+                    "name": "Contact",
+                    "type": Contact,
+                    "namespace": "http://www.netex.org.uk/netex",
+                },
+                {
+                    "name": "ControlCentre",
+                    "type": ControlCentre,
+                    "namespace": "http://www.netex.org.uk/netex",
+                },
+                {
+                    "name": "OperatingDepartment",
+                    "type": OperatingDepartment,
+                    "namespace": "http://www.netex.org.uk/netex",
+                },
+                {
+                    "name": "OrganisationalUnit",
+                    "type": OrganisationalUnit,
+                    "namespace": "http://www.netex.org.uk/netex",
+                },
+                {
+                    "name": "Department",
+                    "type": Department,
+                    "namespace": "http://www.netex.org.uk/netex",
+                },
+                {
+                    "name": "OrganisationPart",
+                    "type": OrganisationPart,
+                    "namespace": "http://www.netex.org.uk/netex",
+                },
+                {
+                    "name": "RetailConsortium",
+                    "type": RetailConsortium,
+                    "namespace": "http://www.netex.org.uk/netex",
+                },
+                {
+                    "name": "ServicedOrganisation",
+                    "type": ServicedOrganisation,
+                    "namespace": "http://www.netex.org.uk/netex",
+                },
+                {
+                    "name": "GeneralOrganisation",
+                    "type": GeneralOrganisation,
+                    "namespace": "http://www.netex.org.uk/netex",
+                },
+                {
+                    "name": "ManagementAgent",
+                    "type": ManagementAgent,
+                    "namespace": "http://www.netex.org.uk/netex",
+                },
+                {
+                    "name": "TravelAgent",
+                    "type": TravelAgent,
+                    "namespace": "http://www.netex.org.uk/netex",
+                },
+                {
+                    "name": "OtherOrganisation",
+                    "type": OtherOrganisation,
+                    "namespace": "http://www.netex.org.uk/netex",
+                },
+                {
+                    "name": "OnlineServiceOperator",
+                    "type": OnlineServiceOperator,
+                    "namespace": "http://www.netex.org.uk/netex",
+                },
+                {
+                    "name": "Authority",
+                    "type": Authority,
+                    "namespace": "http://www.netex.org.uk/netex",
+                },
+                {
+                    "name": "Operator",
+                    "type": Operator,
+                    "namespace": "http://www.netex.org.uk/netex",
+                },
+                {
+                    "name": "VehicleMeetingLink",
+                    "type": VehicleMeetingLink,
+                    "namespace": "http://www.netex.org.uk/netex",
+                },
+                {
+                    "name": "ServiceLink",
+                    "type": ServiceLink,
+                    "namespace": "http://www.netex.org.uk/netex",
+                },
+                {
+                    "name": "RouteLink",
+                    "type": RouteLink,
+                    "namespace": "http://www.netex.org.uk/netex",
+                },
+                {
+                    "name": "TimingLink",
+                    "type": TimingLink,
+                    "namespace": "http://www.netex.org.uk/netex",
+                },
+                {
+                    "name": "WireElement",
+                    "type": WireElement,
+                    "namespace": "http://www.netex.org.uk/netex",
+                },
+                {
+                    "name": "RoadElement",
+                    "type": RoadElement,
+                    "namespace": "http://www.netex.org.uk/netex",
+                },
+                {
+                    "name": "RailwayElement",
+                    "type": RailwayElement,
+                    "namespace": "http://www.netex.org.uk/netex",
+                },
+                {
+                    "name": "ActivationLink",
+                    "type": ActivationLink,
+                    "namespace": "http://www.netex.org.uk/netex",
+                },
+                {
+                    "name": "DeckPathLink",
+                    "type": DeckPathLink,
+                    "namespace": "http://www.netex.org.uk/netex",
+                },
+                {
+                    "name": "PathLink",
+                    "type": PathLink,
+                    "namespace": "http://www.netex.org.uk/netex",
+                },
+                {
+                    "name": "SitePathLink",
+                    "type": SitePathLink,
+                    "namespace": "http://www.netex.org.uk/netex",
+                },
+                {
+                    "name": "OffSitePathLink",
+                    "type": OffSitePathLink,
+                    "namespace": "http://www.netex.org.uk/netex",
+                },
+                {
+                    "name": "VehicleMeetingPoint",
+                    "type": VehicleMeetingPoint,
+                    "namespace": "http://www.netex.org.uk/netex",
+                },
+                {
+                    "name": "BorderPoint",
+                    "type": BorderPoint,
+                    "namespace": "http://www.netex.org.uk/netex",
+                },
+                {
+                    "name": "FareScheduledStopPoint",
+                    "type": FareScheduledStopPoint,
+                    "namespace": "http://www.netex.org.uk/netex",
+                },
+                {
+                    "name": "ScheduledStopPoint",
+                    "type": ScheduledStopPoint,
+                    "namespace": "http://www.netex.org.uk/netex",
+                },
+                {
+                    "name": "RoutePoint",
+                    "type": RoutePoint,
+                    "namespace": "http://www.netex.org.uk/netex",
+                },
+                {
+                    "name": "ParkingPoint",
+                    "type": ParkingPoint,
+                    "namespace": "http://www.netex.org.uk/netex",
+                },
+                {
+                    "name": "GaragePoint",
+                    "type": GaragePoint,
+                    "namespace": "http://www.netex.org.uk/netex",
+                },
+                {
+                    "name": "ReliefPoint",
+                    "type": ReliefPoint,
+                    "namespace": "http://www.netex.org.uk/netex",
+                },
+                {
+                    "name": "TimingPoint",
+                    "type": TimingPoint,
+                    "namespace": "http://www.netex.org.uk/netex",
+                },
+                {
+                    "name": "WireJunction",
+                    "type": WireJunction,
+                    "namespace": "http://www.netex.org.uk/netex",
+                },
+                {
+                    "name": "RoadJunction",
+                    "type": RoadJunction,
+                    "namespace": "http://www.netex.org.uk/netex",
+                },
+                {
+                    "name": "RailwayJunction",
+                    "type": RailwayJunction,
+                    "namespace": "http://www.netex.org.uk/netex",
+                },
+                {
+                    "name": "TrafficControlPoint",
+                    "type": TrafficControlPoint,
+                    "namespace": "http://www.netex.org.uk/netex",
+                },
+                {
+                    "name": "BeaconPoint",
+                    "type": BeaconPoint,
+                    "namespace": "http://www.netex.org.uk/netex",
+                },
+                {
+                    "name": "ActivationPoint",
+                    "type": ActivationPoint,
+                    "namespace": "http://www.netex.org.uk/netex",
+                },
+                {
+                    "name": "DeckPathJunction",
+                    "type": DeckPathJunction,
+                    "namespace": "http://www.netex.org.uk/netex",
+                },
+                {
+                    "name": "PathJunction",
+                    "type": PathJunction,
+                    "namespace": "http://www.netex.org.uk/netex",
+                },
+                {
+                    "name": "SitePathJunction",
+                    "type": SitePathJunction,
+                    "namespace": "http://www.netex.org.uk/netex",
+                },
+                {
+                    "name": "Point",
+                    "type": Point2,
+                    "namespace": "http://www.netex.org.uk/netex",
+                },
+                {
+                    "name": "LineShape",
+                    "type": LineShape,
+                    "namespace": "http://www.netex.org.uk/netex",
+                },
+                {
+                    "name": "TopographicProjection",
+                    "type": TopographicProjection,
+                    "namespace": "http://www.netex.org.uk/netex",
+                },
+                {
+                    "name": "ZoneProjection",
+                    "type": ZoneProjection,
+                    "namespace": "http://www.netex.org.uk/netex",
+                },
+                {
+                    "name": "ComplexFeatureProjection",
+                    "type": ComplexFeatureProjection,
+                    "namespace": "http://www.netex.org.uk/netex",
+                },
+                {
+                    "name": "LinkSequenceProjection",
+                    "type": LinkSequenceProjection,
+                    "namespace": "http://www.netex.org.uk/netex",
+                },
+                {
+                    "name": "LinkProjection",
+                    "type": LinkProjection,
+                    "namespace": "http://www.netex.org.uk/netex",
+                },
+                {
+                    "name": "PointProjection",
+                    "type": PointProjection,
+                    "namespace": "http://www.netex.org.uk/netex",
+                },
+                {
                     "name": "PoolOfVehicles",
                     "type": PoolOfVehicles,
                     "namespace": "http://www.netex.org.uk/netex",
@@ -3663,6 +4035,11 @@ class EntitiesInVersionRelStructure(ContainmentAggregationStructure):
                     "namespace": "http://www.netex.org.uk/netex",
                 },
                 {
+                    "name": "GroupOfSites",
+                    "type": GroupOfSites,
+                    "namespace": "http://www.netex.org.uk/netex",
+                },
+                {
                     "name": "Network",
                     "type": Network,
                     "namespace": "http://www.netex.org.uk/netex",
@@ -3688,6 +4065,11 @@ class EntitiesInVersionRelStructure(ContainmentAggregationStructure):
                     "namespace": "http://www.netex.org.uk/netex",
                 },
                 {
+                    "name": "Layer",
+                    "type": Layer,
+                    "namespace": "http://www.netex.org.uk/netex",
+                },
+                {
                     "name": "GroupOfTariffZones",
                     "type": GroupOfTariffZones,
                     "namespace": "http://www.netex.org.uk/netex",
@@ -3708,23 +4090,68 @@ class EntitiesInVersionRelStructure(ContainmentAggregationStructure):
                     "namespace": "http://www.netex.org.uk/netex",
                 },
                 {
+                    "name": "Deck",
+                    "type": Deck,
+                    "namespace": "http://www.netex.org.uk/netex",
+                },
+                {
+                    "name": "DeckWindow",
+                    "type": DeckWindow,
+                    "namespace": "http://www.netex.org.uk/netex",
+                },
+                {
+                    "name": "OtherDeckEntrance",
+                    "type": OtherDeckEntrance,
+                    "namespace": "http://www.netex.org.uk/netex",
+                },
+                {
+                    "name": "DeckVehicleEntrance",
+                    "type": DeckVehicleEntrance,
+                    "namespace": "http://www.netex.org.uk/netex",
+                },
+                {
+                    "name": "PassengerEntrance",
+                    "type": PassengerEntrance,
+                    "namespace": "http://www.netex.org.uk/netex",
+                },
+                {
+                    "name": "OtherDeckSpace",
+                    "type": OtherDeckSpace,
+                    "namespace": "http://www.netex.org.uk/netex",
+                },
+                {
+                    "name": "PassengerSpace",
+                    "type": PassengerSpace,
+                    "namespace": "http://www.netex.org.uk/netex",
+                },
+                {
+                    "name": "LuggageSpot",
+                    "type": LuggageSpot,
+                    "namespace": "http://www.netex.org.uk/netex",
+                },
+                {
+                    "name": "PassengerVehicleSpot",
+                    "type": PassengerVehicleSpot,
+                    "namespace": "http://www.netex.org.uk/netex",
+                },
+                {
+                    "name": "PassengerSpot",
+                    "type": PassengerSpot,
+                    "namespace": "http://www.netex.org.uk/netex",
+                },
+                {
                     "name": "AccessZone",
                     "type": AccessZone,
                     "namespace": "http://www.netex.org.uk/netex",
                 },
                 {
                     "name": "VehicleMeetingPlace",
-                    "type": VehicleMeetingPlace1,
+                    "type": VehicleMeetingPlace,
                     "namespace": "http://www.netex.org.uk/netex",
                 },
                 {
                     "name": "VehiclePoolingMeetingPlace",
                     "type": VehiclePoolingMeetingPlace,
-                    "namespace": "http://www.netex.org.uk/netex",
-                },
-                {
-                    "name": "VehicleMeetingPlace_",
-                    "type": VehicleMeetingPlace2,
                     "namespace": "http://www.netex.org.uk/netex",
                 },
                 {
@@ -3833,6 +4260,11 @@ class EntitiesInVersionRelStructure(ContainmentAggregationStructure):
                     "namespace": "http://www.netex.org.uk/netex",
                 },
                 {
+                    "name": "RechargingBay",
+                    "type": RechargingBay,
+                    "namespace": "http://www.netex.org.uk/netex",
+                },
+                {
                     "name": "ParkingBay",
                     "type": ParkingBay,
                     "namespace": "http://www.netex.org.uk/netex",
@@ -3875,6 +4307,11 @@ class EntitiesInVersionRelStructure(ContainmentAggregationStructure):
                 {
                     "name": "PointOfInterest",
                     "type": PointOfInterest,
+                    "namespace": "http://www.netex.org.uk/netex",
+                },
+                {
+                    "name": "RechargingStation",
+                    "type": RechargingStation,
                     "namespace": "http://www.netex.org.uk/netex",
                 },
                 {
@@ -3963,33 +4400,13 @@ class EntitiesInVersionRelStructure(ContainmentAggregationStructure):
                     "namespace": "http://www.netex.org.uk/netex",
                 },
                 {
-                    "name": "Layer",
-                    "type": Layer,
-                    "namespace": "http://www.netex.org.uk/netex",
-                },
-                {
                     "name": "GeneralGroupOfEntities",
                     "type": GeneralGroupOfEntities,
                     "namespace": "http://www.netex.org.uk/netex",
                 },
                 {
-                    "name": "ResponsibilityRole",
-                    "type": ResponsibilityRole,
-                    "namespace": "http://www.netex.org.uk/netex",
-                },
-                {
-                    "name": "ResponsibilitySet",
-                    "type": ResponsibilitySet,
-                    "namespace": "http://www.netex.org.uk/netex",
-                },
-                {
                     "name": "ValueSet",
                     "type": ValueSet,
-                    "namespace": "http://www.netex.org.uk/netex",
-                },
-                {
-                    "name": "TypeOfFleet",
-                    "type": TypeOfFleet,
                     "namespace": "http://www.netex.org.uk/netex",
                 },
                 {
@@ -4073,6 +4490,31 @@ class EntitiesInVersionRelStructure(ContainmentAggregationStructure):
                     "namespace": "http://www.netex.org.uk/netex",
                 },
                 {
+                    "name": "TypeOfFleet",
+                    "type": TypeOfFleet,
+                    "namespace": "http://www.netex.org.uk/netex",
+                },
+                {
+                    "name": "TypeOfDeckEntranceUsage",
+                    "type": TypeOfDeckEntranceUsage,
+                    "namespace": "http://www.netex.org.uk/netex",
+                },
+                {
+                    "name": "TypeOfDeckEntrance",
+                    "type": TypeOfDeckEntrance,
+                    "namespace": "http://www.netex.org.uk/netex",
+                },
+                {
+                    "name": "TypeOfDeckSpace",
+                    "type": TypeOfDeckSpace,
+                    "namespace": "http://www.netex.org.uk/netex",
+                },
+                {
+                    "name": "TypeOfLocatableSpot",
+                    "type": TypeOfLocatableSpot,
+                    "namespace": "http://www.netex.org.uk/netex",
+                },
+                {
                     "name": "TypeOfSecurityList",
                     "type": TypeOfSecurityList,
                     "namespace": "http://www.netex.org.uk/netex",
@@ -4085,6 +4527,11 @@ class EntitiesInVersionRelStructure(ContainmentAggregationStructure):
                 {
                     "name": "PurposeOfEquipmentProfile",
                     "type": PurposeOfEquipmentProfile,
+                    "namespace": "http://www.netex.org.uk/netex",
+                },
+                {
+                    "name": "TypeOfWheelchair",
+                    "type": TypeOfWheelchair,
                     "namespace": "http://www.netex.org.uk/netex",
                 },
                 {
@@ -4113,13 +4560,13 @@ class EntitiesInVersionRelStructure(ContainmentAggregationStructure):
                     "namespace": "http://www.netex.org.uk/netex",
                 },
                 {
-                    "name": "TypeOfCodespaceAssignment",
-                    "type": TypeOfCodespaceAssignment,
+                    "name": "TypeOfValidity",
+                    "type": TypeOfValidity,
                     "namespace": "http://www.netex.org.uk/netex",
                 },
                 {
-                    "name": "TypeOfValidity",
-                    "type": TypeOfValidity,
+                    "name": "TypeOfCodespaceAssignment",
+                    "type": TypeOfCodespaceAssignment,
                     "namespace": "http://www.netex.org.uk/netex",
                 },
                 {
@@ -4228,6 +4675,11 @@ class EntitiesInVersionRelStructure(ContainmentAggregationStructure):
                     "namespace": "http://www.netex.org.uk/netex",
                 },
                 {
+                    "name": "TypeOfRollingStock",
+                    "type": TypeOfRollingStock,
+                    "namespace": "http://www.netex.org.uk/netex",
+                },
+                {
                     "name": "TypeOfModeOfOperation",
                     "type": TypeOfModeOfOperation,
                     "namespace": "http://www.netex.org.uk/netex",
@@ -4298,6 +4750,16 @@ class EntitiesInVersionRelStructure(ContainmentAggregationStructure):
                     "namespace": "http://www.netex.org.uk/netex",
                 },
                 {
+                    "name": "TypeOfFrame",
+                    "type": TypeOfFrame,
+                    "namespace": "http://www.netex.org.uk/netex",
+                },
+                {
+                    "name": "TypeOfResponsibilityRole",
+                    "type": TypeOfResponsibilityRole,
+                    "namespace": "http://www.netex.org.uk/netex",
+                },
+                {
                     "name": "TypeOfOperation",
                     "type": TypeOfOperation,
                     "namespace": "http://www.netex.org.uk/netex",
@@ -4330,16 +4792,6 @@ class EntitiesInVersionRelStructure(ContainmentAggregationStructure):
                 {
                     "name": "TypeOfProjection",
                     "type": TypeOfProjection,
-                    "namespace": "http://www.netex.org.uk/netex",
-                },
-                {
-                    "name": "TypeOfFrame",
-                    "type": TypeOfFrame,
-                    "namespace": "http://www.netex.org.uk/netex",
-                },
-                {
-                    "name": "TypeOfResponsibilityRole",
-                    "type": TypeOfResponsibilityRole,
                     "namespace": "http://www.netex.org.uk/netex",
                 },
                 {
@@ -4406,6 +4858,7 @@ class FramesRelStructure(ContainmentAggregationStructure):
         MobilityJourneyFrame
         | MobilityServiceFrame
         | SalesTransactionFrame
+        | FarePriceFrame
         | FareFrame
         | DriverScheduleFrame
         | VehicleScheduleFrame
@@ -4434,6 +4887,11 @@ class FramesRelStructure(ContainmentAggregationStructure):
                 {
                     "name": "SalesTransactionFrame",
                     "type": SalesTransactionFrame,
+                    "namespace": "http://www.netex.org.uk/netex",
+                },
+                {
+                    "name": "FarePriceFrame",
+                    "type": FarePriceFrame,
                     "namespace": "http://www.netex.org.uk/netex",
                 },
                 {
@@ -4535,11 +4993,23 @@ class GeneralFrame(GeneralVersionFrameStructure):
     class Meta:
         namespace = "http://www.netex.org.uk/netex"
 
+    id: str = field(
+        metadata={
+            "type": "Attribute",
+        }
+    )
+
 
 @dataclass(kw_only=True)
 class CompositeFrame(CompositeVersionFrameStructure):
     class Meta:
         namespace = "http://www.netex.org.uk/netex"
+
+    id: str = field(
+        metadata={
+            "type": "Attribute",
+        }
+    )
 
 
 @dataclass(kw_only=True)
@@ -4556,7 +5026,6 @@ class GeneralFrameMembersRelStructure(ContainmentAggregationStructure):
 
     choice: Sequence[
         GeneralFrameMember
-        | Fleet
         | IndividualPassengerInfo
         | VehiclePoolingDriverInfo
         | IndividualTraveller
@@ -4566,15 +5035,19 @@ class GeneralFrameMembersRelStructure(ContainmentAggregationStructure):
         | EmvCard
         | MobileDevice
         | MediumAccessDevice
+        | OffenceDebit
+        | FareProductSaleDebit
+        | OtherDebit
+        | TripDebit
+        | BookingDebit
         | ServiceAccessCode
         | TravelDocument
+        | VehicleJourneySpotAllocation
         | CustomerAccount
         | SalesTransaction
         | OfferedTravelSpecification
         | RequestedTravelSpecification
-        | TravelSpecification1
-        | TravelSpecification2
-        | FareContractEntry
+        | TravelSpecification
         | FareContract
         | Customer
         | ParkingTariff
@@ -4593,8 +5066,7 @@ class GeneralFrameMembersRelStructure(ContainmentAggregationStructure):
         | UsageDiscountRight
         | ThirdPartyProduct
         | SaleDiscountRight
-        | ServiceAccessRight1
-        | ServiceAccessRight2
+        | ServiceAccessRight
         | TimeInterval
         | FareQuotaFactor
         | FareDemandFactor
@@ -4642,6 +5114,7 @@ class GeneralFrameMembersRelStructure(ContainmentAggregationStructure):
         | FareStructureElement
         | TimeStructureFactor
         | TimeUnit
+        | DynamicDistanceMatrixElement
         | DistanceMatrixElement
         | GeographicalStructureFactor
         | GeographicalUnit
@@ -4656,6 +5129,7 @@ class GeneralFrameMembersRelStructure(ContainmentAggregationStructure):
         | MonthValidityOffset
         | Rounding
         | PricingParameterSet
+        | RechargingPlan
         | ReliefOpportunity
         | CourseOfJourneys
         | VehicleServicePart
@@ -4671,8 +5145,6 @@ class GeneralFrameMembersRelStructure(ContainmentAggregationStructure):
         | AccountableElement
         | Duty
         | TimeDemandProfile
-        | VehicleTypeStopAssignment
-        | TrainComponentLabelAssignment
         | TrainNumber
         | FlexibleServiceProperties
         | JourneyPartCouple
@@ -4683,6 +5155,7 @@ class GeneralFrameMembersRelStructure(ContainmentAggregationStructure):
         | ServiceJourneyInterchange
         | DefaultInterchange
         | JourneyMeeting
+        | TrainComponentLabelAssignment
         | SingleJourney
         | DatedSpecialService
         | NormalDatedVehicleJourney
@@ -4696,20 +5169,31 @@ class GeneralFrameMembersRelStructure(ContainmentAggregationStructure):
         | VehicleJourney
         | PointOfInterestClassificationHierarchy
         | TimeDemandType
-        | VehicleJourneyStopAssignment
         | FlexibleStopAssignment
+        | DynamicStopAssignment
+        | VehicleJourneyStopAssignment
+        | VehicleTypeStopAssignment
         | NavigationPathAssignment
         | TrainStopAssignment
-        | DynamicStopAssignment
+        | PassengerBoardingPositionAssignment
+        | DeckEntranceAssignment
         | PassengerStopAssignment
+        | TrainComponentStopAssignment
         | LogicalDisplay
         | LineNetwork
         | ModeRestrictionAssessment
         | RouteInstruction
+        | Fleet
+        | RollingStockInventory
+        | TractiveRollingStockItem
+        | TrailingRollingStockItem
+        | Vehicle
+        | DeckLevel
+        | DeckPlan
+        | SpotAffinity
         | TrainComponent
         | TrainElement
-        | CompoundTrain
-        | Train
+        | TrainElementTypeDummy
         | CycleModelProfile
         | CarModelProfile
         | Whitelist
@@ -4722,19 +5206,23 @@ class GeneralFrameMembersRelStructure(ContainmentAggregationStructure):
         | VehicleRental
         | FlexibleOperation
         | ScheduledOperation
-        | ChargingEquipmentProfile
+        | RechargingEquipmentProfile
         | VehicleEquipmentProfile
         | VehicleModel
-        | Vehicle
         | PassengerCarryingRequirementsView
         | FacilityRequirement
         | VehicleManoeuvringRequirement
         | PassengerCarryingRequirement
         | AcceptedDriverPermit
+        | CompoundTrain
+        | UnpoweredTrain
+        | PoweredTrain
+        | Train
         | SimpleVehicleType
         | VehicleType
         | TransportType
         | EquipmentPosition
+        | SiteStructure
         | Level
         | AllowedLineDirection
         | DestinationDisplayVariant
@@ -4743,6 +5231,8 @@ class GeneralFrameMembersRelStructure(ContainmentAggregationStructure):
         | Line
         | DeliveryVariant
         | Notice
+        | ServiceBookingArrangement
+        | BookingArrangement
         | OperationalContext
         | OnlineService
         | VehicleRentalService
@@ -4766,6 +5256,13 @@ class GeneralFrameMembersRelStructure(ContainmentAggregationStructure):
         | TicketingService
         | RetailDevice
         | BatteryEquipment
+        | EntranceSensor
+        | SpotSensor
+        | SensorEquipment
+        | LuggageSpotEquipment
+        | BedEquipment
+        | SeatEquipment
+        | SpotEquipment
         | VehicleReleaseEquipment
         | RefuellingEquipment
         | VehicleChargingEquipment
@@ -4800,11 +5297,13 @@ class GeneralFrameMembersRelStructure(ContainmentAggregationStructure):
         | TicketingEquipment
         | WheelchairVehicleEquipment
         | AccessVehicleEquipment
+        | ActualVehicleEquipment
         | ComplexFeature
         | SimpleFeature
         | SpatialFeature
         | SingleJourneyPath
         | ServicePattern
+        | SiteNavigationPath
         | NavigationPath
         | ServiceJourneyPattern
         | DeadRunJourneyPattern
@@ -4812,63 +5311,16 @@ class GeneralFrameMembersRelStructure(ContainmentAggregationStructure):
         | FlexibleRoute
         | Route
         | TimingPattern
+        | DeckNavigationPath
         | Connection
         | DefaultConnection
         | SiteConnection
         | Access
-        | Contact
-        | ControlCentre
-        | OperatingDepartment
-        | OrganisationalUnit
-        | Department
-        | OrganisationPart
-        | RetailConsortium
-        | ServicedOrganisation
-        | GeneralOrganisation
-        | ManagementAgent
-        | TravelAgent
-        | OtherOrganisation
-        | OnlineServiceOperator
-        | Authority
-        | Operator
-        | VehicleMeetingLink
-        | ServiceLink
-        | SitePathLink
-        | PathLink
-        | RouteLink
-        | TimingLink
-        | WireElement
-        | RoadElement
-        | RailwayElement
-        | ActivationLink
-        | VehicleMeetingPoint
-        | BorderPoint
-        | FareScheduledStopPoint
-        | ScheduledStopPoint
-        | PathJunction
-        | RoutePoint
-        | ParkingPoint
-        | GaragePoint
-        | ReliefPoint
-        | TimingPoint
-        | WireJunction
-        | RoadJunction
-        | RailwayJunction
-        | TrafficControlPoint
-        | BeaconPoint
-        | ActivationPoint
-        | Point2
-        | LineShape
-        | TopographicProjection
-        | ZoneProjection
-        | ComplexFeatureProjection
-        | LinkSequenceProjection
-        | LinkProjection
-        | PointProjection
         | CompositeFrame
         | MobilityJourneyFrame
         | MobilityServiceFrame
         | SalesTransactionFrame
+        | FarePriceFrame
         | FareFrame
         | DriverScheduleFrame
         | VehicleScheduleFrame
@@ -4886,11 +5338,9 @@ class GeneralFrameMembersRelStructure(ContainmentAggregationStructure):
         | VehicleSharingPlaceAssignment
         | VehiclePoolingPlaceAssignment
         | TaxiServicePlaceAssignment
-        | VehicleServicePlaceAssignment1
-        | VehicleServicePlaceAssignment2
+        | VehicleServicePlaceAssignment
         | DynamicVehicleMeetingPointAssignment
-        | VehicleMeetingPointAssignment1
-        | VehicleMeetingPointAssignment2
+        | VehicleMeetingPointAssignment
         | VehicleAccessCredentialsAssignment
         | DistributionAssignment
         | SalesOfferPackageSubstitution
@@ -4900,7 +5350,9 @@ class GeneralFrameMembersRelStructure(ContainmentAggregationStructure):
         | GenericParameterAssignment
         | ValidityParameterAssignment
         | AccessRightParameterAssignment
+        | DeckPlanAssignment
         | JourneyAccounting
+        | RechargingPointAssignment
         | TimeDemandTypeAssignment
         | TransferRestriction
         | ServiceExclusion
@@ -4921,6 +5373,62 @@ class GeneralFrameMembersRelStructure(ContainmentAggregationStructure):
         | FareDayType
         | OrganisationDayType
         | DayType
+        | Contract
+        | ResponsibilityRole
+        | ResponsibilitySet
+        | Contact
+        | ControlCentre
+        | OperatingDepartment
+        | OrganisationalUnit
+        | Department
+        | OrganisationPart
+        | RetailConsortium
+        | ServicedOrganisation
+        | GeneralOrganisation
+        | ManagementAgent
+        | TravelAgent
+        | OtherOrganisation
+        | OnlineServiceOperator
+        | Authority
+        | Operator
+        | VehicleMeetingLink
+        | ServiceLink
+        | RouteLink
+        | TimingLink
+        | WireElement
+        | RoadElement
+        | RailwayElement
+        | ActivationLink
+        | DeckPathLink
+        | PathLink
+        | SitePathLink
+        | OffSitePathLink
+        | VehicleMeetingPoint
+        | BorderPoint
+        | FareScheduledStopPoint
+        | ScheduledStopPoint
+        | RoutePoint
+        | ParkingPoint
+        | GaragePoint
+        | ReliefPoint
+        | TimingPoint
+        | WireJunction
+        | RoadJunction
+        | RailwayJunction
+        | TrafficControlPoint
+        | BeaconPoint
+        | ActivationPoint
+        | DeckPathJunction
+        | PathJunction
+        | SitePathJunction
+        | Point2
+        | LineShape
+        | TopographicProjection
+        | ZoneProjection
+        | ComplexFeatureProjection
+        | LinkSequenceProjection
+        | LinkProjection
+        | PointProjection
         | PoolOfVehicles
         | GroupOfSingleJourneys
         | GroupOfDistributionChannels
@@ -4934,19 +5442,30 @@ class GeneralFrameMembersRelStructure(ContainmentAggregationStructure):
         | HeadwayJourneyGroup
         | CrewBase
         | GroupOfTimingLinks
+        | GroupOfSites
         | Network
         | GroupOfLines
         | GroupOfOperators
         | GroupOfPlaces
         | GroupOfLinkSequences
+        | Layer
         | GroupOfTariffZones
         | MobilityServiceConstraintZone
         | RoutingConstraintZone
         | StopArea
+        | Deck
+        | DeckWindow
+        | OtherDeckEntrance
+        | DeckVehicleEntrance
+        | PassengerEntrance
+        | OtherDeckSpace
+        | PassengerSpace
+        | LuggageSpot
+        | PassengerVehicleSpot
+        | PassengerSpot
         | AccessZone
-        | VehicleMeetingPlace1
+        | VehicleMeetingPlace
         | VehiclePoolingMeetingPlace
-        | VehicleMeetingPlace2
         | HailAndRideArea
         | FlexibleArea
         | FlexibleQuay
@@ -4968,6 +5487,7 @@ class GeneralFrameMembersRelStructure(ContainmentAggregationStructure):
         | MonitoredVehicleSharingParkingBay
         | VehiclePoolingParkingBay
         | VehicleSharingParkingBay
+        | RechargingBay
         | ParkingBay
         | PointOfInterestVehicleEntrance
         | PointOfInterestEntrance
@@ -4977,6 +5497,7 @@ class GeneralFrameMembersRelStructure(ContainmentAggregationStructure):
         | StopPlaceEntrance
         | Entrance
         | PointOfInterest
+        | RechargingStation
         | Parking
         | TaxiRank
         | StopPlace
@@ -4994,12 +5515,8 @@ class GeneralFrameMembersRelStructure(ContainmentAggregationStructure):
         | Zone
         | GroupOfLinks
         | GroupOfPoints
-        | Layer
         | GeneralGroupOfEntities
-        | ResponsibilityRole
-        | ResponsibilitySet
         | ValueSet
-        | TypeOfFleet
         | ParkingBayStatus
         | TypeOfMediumAccessDevice
         | TypeOfMachineReadability
@@ -5016,16 +5533,22 @@ class GeneralFrameMembersRelStructure(ContainmentAggregationStructure):
         | TypeOfParking
         | TypeOfServiceFeature
         | Direction
+        | TypeOfFleet
+        | TypeOfDeckEntranceUsage
+        | TypeOfDeckEntrance
+        | TypeOfDeckSpace
+        | TypeOfLocatableSpot
         | TypeOfSecurityList
         | TypeOfDriverPermit
         | PurposeOfEquipmentProfile
+        | TypeOfWheelchair
         | TypeOfProductCategory
         | TypeOfPaymentMethod
         | ClassOfUse
         | Submode
         | OpenTransportMode
-        | TypeOfCodespaceAssignment
         | TypeOfValidity
+        | TypeOfCodespaceAssignment
         | PurposeOfGrouping
         | Branding
         | DataSource
@@ -5047,6 +5570,7 @@ class GeneralFrameMembersRelStructure(ContainmentAggregationStructure):
         | TypeOfPassengerInformationEquipment
         | TypeOfJourneyPattern
         | TypeOfActivation
+        | TypeOfRollingStock
         | TypeOfModeOfOperation
         | TypeOfPlug
         | TypeOfBatteryChemistry
@@ -5061,6 +5585,8 @@ class GeneralFrameMembersRelStructure(ContainmentAggregationStructure):
         | TypeOfLinkSequence
         | TypeOfPlace
         | TypeOfTransfer
+        | TypeOfFrame
+        | TypeOfResponsibilityRole
         | TypeOfOperation
         | TypeOfOrganisationPart
         | TypeOfOrganisation
@@ -5068,8 +5594,6 @@ class GeneralFrameMembersRelStructure(ContainmentAggregationStructure):
         | TypeOfLink
         | TypeOfPoint
         | TypeOfProjection
-        | TypeOfFrame
-        | TypeOfResponsibilityRole
         | TypeOfEntity
         | TypeOfVersion
         | PassingTimeView
@@ -5089,11 +5613,6 @@ class GeneralFrameMembersRelStructure(ContainmentAggregationStructure):
                 {
                     "name": "GeneralFrameMember",
                     "type": GeneralFrameMember,
-                    "namespace": "http://www.netex.org.uk/netex",
-                },
-                {
-                    "name": "Fleet",
-                    "type": Fleet,
                     "namespace": "http://www.netex.org.uk/netex",
                 },
                 {
@@ -5142,6 +5661,31 @@ class GeneralFrameMembersRelStructure(ContainmentAggregationStructure):
                     "namespace": "http://www.netex.org.uk/netex",
                 },
                 {
+                    "name": "OffenceDebit",
+                    "type": OffenceDebit,
+                    "namespace": "http://www.netex.org.uk/netex",
+                },
+                {
+                    "name": "FareProductSaleDebit",
+                    "type": FareProductSaleDebit,
+                    "namespace": "http://www.netex.org.uk/netex",
+                },
+                {
+                    "name": "OtherDebit",
+                    "type": OtherDebit,
+                    "namespace": "http://www.netex.org.uk/netex",
+                },
+                {
+                    "name": "TripDebit",
+                    "type": TripDebit,
+                    "namespace": "http://www.netex.org.uk/netex",
+                },
+                {
+                    "name": "BookingDebit",
+                    "type": BookingDebit,
+                    "namespace": "http://www.netex.org.uk/netex",
+                },
+                {
                     "name": "ServiceAccessCode",
                     "type": ServiceAccessCode,
                     "namespace": "http://www.netex.org.uk/netex",
@@ -5149,6 +5693,11 @@ class GeneralFrameMembersRelStructure(ContainmentAggregationStructure):
                 {
                     "name": "TravelDocument",
                     "type": TravelDocument,
+                    "namespace": "http://www.netex.org.uk/netex",
+                },
+                {
+                    "name": "VehicleJourneySpotAllocation",
+                    "type": VehicleJourneySpotAllocation,
                     "namespace": "http://www.netex.org.uk/netex",
                 },
                 {
@@ -5173,17 +5722,7 @@ class GeneralFrameMembersRelStructure(ContainmentAggregationStructure):
                 },
                 {
                     "name": "TravelSpecification",
-                    "type": TravelSpecification1,
-                    "namespace": "http://www.netex.org.uk/netex",
-                },
-                {
-                    "name": "TravelSpecification_",
-                    "type": TravelSpecification2,
-                    "namespace": "http://www.netex.org.uk/netex",
-                },
-                {
-                    "name": "FareContractEntry_",
-                    "type": FareContractEntry,
+                    "type": TravelSpecification,
                     "namespace": "http://www.netex.org.uk/netex",
                 },
                 {
@@ -5278,12 +5817,7 @@ class GeneralFrameMembersRelStructure(ContainmentAggregationStructure):
                 },
                 {
                     "name": "ServiceAccessRight",
-                    "type": ServiceAccessRight1,
-                    "namespace": "http://www.netex.org.uk/netex",
-                },
-                {
-                    "name": "ServiceAccessRight_",
-                    "type": ServiceAccessRight2,
+                    "type": ServiceAccessRight,
                     "namespace": "http://www.netex.org.uk/netex",
                 },
                 {
@@ -5522,6 +6056,11 @@ class GeneralFrameMembersRelStructure(ContainmentAggregationStructure):
                     "namespace": "http://www.netex.org.uk/netex",
                 },
                 {
+                    "name": "DynamicDistanceMatrixElement",
+                    "type": DynamicDistanceMatrixElement,
+                    "namespace": "http://www.netex.org.uk/netex",
+                },
+                {
                     "name": "DistanceMatrixElement",
                     "type": DistanceMatrixElement,
                     "namespace": "http://www.netex.org.uk/netex",
@@ -5589,6 +6128,11 @@ class GeneralFrameMembersRelStructure(ContainmentAggregationStructure):
                 {
                     "name": "PricingParameterSet",
                     "type": PricingParameterSet,
+                    "namespace": "http://www.netex.org.uk/netex",
+                },
+                {
+                    "name": "RechargingPlan",
+                    "type": RechargingPlan,
                     "namespace": "http://www.netex.org.uk/netex",
                 },
                 {
@@ -5667,16 +6211,6 @@ class GeneralFrameMembersRelStructure(ContainmentAggregationStructure):
                     "namespace": "http://www.netex.org.uk/netex",
                 },
                 {
-                    "name": "VehicleTypeStopAssignment",
-                    "type": VehicleTypeStopAssignment,
-                    "namespace": "http://www.netex.org.uk/netex",
-                },
-                {
-                    "name": "TrainComponentLabelAssignment",
-                    "type": TrainComponentLabelAssignment,
-                    "namespace": "http://www.netex.org.uk/netex",
-                },
-                {
                     "name": "TrainNumber",
                     "type": TrainNumber,
                     "namespace": "http://www.netex.org.uk/netex",
@@ -5724,6 +6258,11 @@ class GeneralFrameMembersRelStructure(ContainmentAggregationStructure):
                 {
                     "name": "JourneyMeeting",
                     "type": JourneyMeeting,
+                    "namespace": "http://www.netex.org.uk/netex",
+                },
+                {
+                    "name": "TrainComponentLabelAssignment",
+                    "type": TrainComponentLabelAssignment,
                     "namespace": "http://www.netex.org.uk/netex",
                 },
                 {
@@ -5792,13 +6331,23 @@ class GeneralFrameMembersRelStructure(ContainmentAggregationStructure):
                     "namespace": "http://www.netex.org.uk/netex",
                 },
                 {
+                    "name": "FlexibleStopAssignment",
+                    "type": FlexibleStopAssignment,
+                    "namespace": "http://www.netex.org.uk/netex",
+                },
+                {
+                    "name": "DynamicStopAssignment",
+                    "type": DynamicStopAssignment,
+                    "namespace": "http://www.netex.org.uk/netex",
+                },
+                {
                     "name": "VehicleJourneyStopAssignment",
                     "type": VehicleJourneyStopAssignment,
                     "namespace": "http://www.netex.org.uk/netex",
                 },
                 {
-                    "name": "FlexibleStopAssignment",
-                    "type": FlexibleStopAssignment,
+                    "name": "VehicleTypeStopAssignment",
+                    "type": VehicleTypeStopAssignment,
                     "namespace": "http://www.netex.org.uk/netex",
                 },
                 {
@@ -5812,13 +6361,23 @@ class GeneralFrameMembersRelStructure(ContainmentAggregationStructure):
                     "namespace": "http://www.netex.org.uk/netex",
                 },
                 {
-                    "name": "DynamicStopAssignment",
-                    "type": DynamicStopAssignment,
+                    "name": "PassengerBoardingPositionAssignment",
+                    "type": PassengerBoardingPositionAssignment,
+                    "namespace": "http://www.netex.org.uk/netex",
+                },
+                {
+                    "name": "DeckEntranceAssignment",
+                    "type": DeckEntranceAssignment,
                     "namespace": "http://www.netex.org.uk/netex",
                 },
                 {
                     "name": "PassengerStopAssignment",
                     "type": PassengerStopAssignment,
+                    "namespace": "http://www.netex.org.uk/netex",
+                },
+                {
+                    "name": "TrainComponentStopAssignment",
+                    "type": TrainComponentStopAssignment,
                     "namespace": "http://www.netex.org.uk/netex",
                 },
                 {
@@ -5842,6 +6401,46 @@ class GeneralFrameMembersRelStructure(ContainmentAggregationStructure):
                     "namespace": "http://www.netex.org.uk/netex",
                 },
                 {
+                    "name": "Fleet",
+                    "type": Fleet,
+                    "namespace": "http://www.netex.org.uk/netex",
+                },
+                {
+                    "name": "RollingStockInventory",
+                    "type": RollingStockInventory,
+                    "namespace": "http://www.netex.org.uk/netex",
+                },
+                {
+                    "name": "TractiveRollingStockItem",
+                    "type": TractiveRollingStockItem,
+                    "namespace": "http://www.netex.org.uk/netex",
+                },
+                {
+                    "name": "TrailingRollingStockItem",
+                    "type": TrailingRollingStockItem,
+                    "namespace": "http://www.netex.org.uk/netex",
+                },
+                {
+                    "name": "Vehicle",
+                    "type": Vehicle,
+                    "namespace": "http://www.netex.org.uk/netex",
+                },
+                {
+                    "name": "DeckLevel",
+                    "type": DeckLevel,
+                    "namespace": "http://www.netex.org.uk/netex",
+                },
+                {
+                    "name": "DeckPlan",
+                    "type": DeckPlan,
+                    "namespace": "http://www.netex.org.uk/netex",
+                },
+                {
+                    "name": "SpotAffinity",
+                    "type": SpotAffinity,
+                    "namespace": "http://www.netex.org.uk/netex",
+                },
+                {
                     "name": "TrainComponent",
                     "type": TrainComponent,
                     "namespace": "http://www.netex.org.uk/netex",
@@ -5852,13 +6451,8 @@ class GeneralFrameMembersRelStructure(ContainmentAggregationStructure):
                     "namespace": "http://www.netex.org.uk/netex",
                 },
                 {
-                    "name": "CompoundTrain",
-                    "type": CompoundTrain,
-                    "namespace": "http://www.netex.org.uk/netex",
-                },
-                {
-                    "name": "Train",
-                    "type": Train,
+                    "name": "TrainElementType_Dummy",
+                    "type": TrainElementTypeDummy,
                     "namespace": "http://www.netex.org.uk/netex",
                 },
                 {
@@ -5922,8 +6516,8 @@ class GeneralFrameMembersRelStructure(ContainmentAggregationStructure):
                     "namespace": "http://www.netex.org.uk/netex",
                 },
                 {
-                    "name": "ChargingEquipmentProfile",
-                    "type": ChargingEquipmentProfile,
+                    "name": "RechargingEquipmentProfile",
+                    "type": RechargingEquipmentProfile,
                     "namespace": "http://www.netex.org.uk/netex",
                 },
                 {
@@ -5934,11 +6528,6 @@ class GeneralFrameMembersRelStructure(ContainmentAggregationStructure):
                 {
                     "name": "VehicleModel",
                     "type": VehicleModel,
-                    "namespace": "http://www.netex.org.uk/netex",
-                },
-                {
-                    "name": "Vehicle",
-                    "type": Vehicle,
                     "namespace": "http://www.netex.org.uk/netex",
                 },
                 {
@@ -5967,6 +6556,26 @@ class GeneralFrameMembersRelStructure(ContainmentAggregationStructure):
                     "namespace": "http://www.netex.org.uk/netex",
                 },
                 {
+                    "name": "CompoundTrain",
+                    "type": CompoundTrain,
+                    "namespace": "http://www.netex.org.uk/netex",
+                },
+                {
+                    "name": "UnpoweredTrain",
+                    "type": UnpoweredTrain,
+                    "namespace": "http://www.netex.org.uk/netex",
+                },
+                {
+                    "name": "PoweredTrain",
+                    "type": PoweredTrain,
+                    "namespace": "http://www.netex.org.uk/netex",
+                },
+                {
+                    "name": "Train",
+                    "type": Train,
+                    "namespace": "http://www.netex.org.uk/netex",
+                },
+                {
                     "name": "SimpleVehicleType",
                     "type": SimpleVehicleType,
                     "namespace": "http://www.netex.org.uk/netex",
@@ -5984,6 +6593,11 @@ class GeneralFrameMembersRelStructure(ContainmentAggregationStructure):
                 {
                     "name": "EquipmentPosition",
                     "type": EquipmentPosition,
+                    "namespace": "http://www.netex.org.uk/netex",
+                },
+                {
+                    "name": "SiteStructure",
+                    "type": SiteStructure,
                     "namespace": "http://www.netex.org.uk/netex",
                 },
                 {
@@ -6024,6 +6638,16 @@ class GeneralFrameMembersRelStructure(ContainmentAggregationStructure):
                 {
                     "name": "Notice",
                     "type": Notice,
+                    "namespace": "http://www.netex.org.uk/netex",
+                },
+                {
+                    "name": "ServiceBookingArrangement",
+                    "type": ServiceBookingArrangement,
+                    "namespace": "http://www.netex.org.uk/netex",
+                },
+                {
+                    "name": "BookingArrangement",
+                    "type": BookingArrangement,
                     "namespace": "http://www.netex.org.uk/netex",
                 },
                 {
@@ -6139,6 +6763,41 @@ class GeneralFrameMembersRelStructure(ContainmentAggregationStructure):
                 {
                     "name": "BatteryEquipment",
                     "type": BatteryEquipment,
+                    "namespace": "http://www.netex.org.uk/netex",
+                },
+                {
+                    "name": "EntranceSensor",
+                    "type": EntranceSensor,
+                    "namespace": "http://www.netex.org.uk/netex",
+                },
+                {
+                    "name": "SpotSensor",
+                    "type": SpotSensor,
+                    "namespace": "http://www.netex.org.uk/netex",
+                },
+                {
+                    "name": "SensorEquipment",
+                    "type": SensorEquipment,
+                    "namespace": "http://www.netex.org.uk/netex",
+                },
+                {
+                    "name": "LuggageSpotEquipment",
+                    "type": LuggageSpotEquipment,
+                    "namespace": "http://www.netex.org.uk/netex",
+                },
+                {
+                    "name": "BedEquipment",
+                    "type": BedEquipment,
+                    "namespace": "http://www.netex.org.uk/netex",
+                },
+                {
+                    "name": "SeatEquipment",
+                    "type": SeatEquipment,
+                    "namespace": "http://www.netex.org.uk/netex",
+                },
+                {
+                    "name": "SpotEquipment",
+                    "type": SpotEquipment,
                     "namespace": "http://www.netex.org.uk/netex",
                 },
                 {
@@ -6312,6 +6971,11 @@ class GeneralFrameMembersRelStructure(ContainmentAggregationStructure):
                     "namespace": "http://www.netex.org.uk/netex",
                 },
                 {
+                    "name": "ActualVehicleEquipment",
+                    "type": ActualVehicleEquipment,
+                    "namespace": "http://www.netex.org.uk/netex",
+                },
+                {
                     "name": "ComplexFeature",
                     "type": ComplexFeature,
                     "namespace": "http://www.netex.org.uk/netex",
@@ -6334,6 +6998,11 @@ class GeneralFrameMembersRelStructure(ContainmentAggregationStructure):
                 {
                     "name": "ServicePattern",
                     "type": ServicePattern,
+                    "namespace": "http://www.netex.org.uk/netex",
+                },
+                {
+                    "name": "SiteNavigationPath",
+                    "type": SiteNavigationPath,
                     "namespace": "http://www.netex.org.uk/netex",
                 },
                 {
@@ -6372,6 +7041,11 @@ class GeneralFrameMembersRelStructure(ContainmentAggregationStructure):
                     "namespace": "http://www.netex.org.uk/netex",
                 },
                 {
+                    "name": "DeckNavigationPath",
+                    "type": DeckNavigationPath,
+                    "namespace": "http://www.netex.org.uk/netex",
+                },
+                {
                     "name": "Connection",
                     "type": Connection,
                     "namespace": "http://www.netex.org.uk/netex",
@@ -6392,251 +7066,6 @@ class GeneralFrameMembersRelStructure(ContainmentAggregationStructure):
                     "namespace": "http://www.netex.org.uk/netex",
                 },
                 {
-                    "name": "Contact",
-                    "type": Contact,
-                    "namespace": "http://www.netex.org.uk/netex",
-                },
-                {
-                    "name": "ControlCentre",
-                    "type": ControlCentre,
-                    "namespace": "http://www.netex.org.uk/netex",
-                },
-                {
-                    "name": "OperatingDepartment",
-                    "type": OperatingDepartment,
-                    "namespace": "http://www.netex.org.uk/netex",
-                },
-                {
-                    "name": "OrganisationalUnit",
-                    "type": OrganisationalUnit,
-                    "namespace": "http://www.netex.org.uk/netex",
-                },
-                {
-                    "name": "Department",
-                    "type": Department,
-                    "namespace": "http://www.netex.org.uk/netex",
-                },
-                {
-                    "name": "OrganisationPart",
-                    "type": OrganisationPart,
-                    "namespace": "http://www.netex.org.uk/netex",
-                },
-                {
-                    "name": "RetailConsortium",
-                    "type": RetailConsortium,
-                    "namespace": "http://www.netex.org.uk/netex",
-                },
-                {
-                    "name": "ServicedOrganisation",
-                    "type": ServicedOrganisation,
-                    "namespace": "http://www.netex.org.uk/netex",
-                },
-                {
-                    "name": "GeneralOrganisation",
-                    "type": GeneralOrganisation,
-                    "namespace": "http://www.netex.org.uk/netex",
-                },
-                {
-                    "name": "ManagementAgent",
-                    "type": ManagementAgent,
-                    "namespace": "http://www.netex.org.uk/netex",
-                },
-                {
-                    "name": "TravelAgent",
-                    "type": TravelAgent,
-                    "namespace": "http://www.netex.org.uk/netex",
-                },
-                {
-                    "name": "OtherOrganisation",
-                    "type": OtherOrganisation,
-                    "namespace": "http://www.netex.org.uk/netex",
-                },
-                {
-                    "name": "OnlineServiceOperator",
-                    "type": OnlineServiceOperator,
-                    "namespace": "http://www.netex.org.uk/netex",
-                },
-                {
-                    "name": "Authority",
-                    "type": Authority,
-                    "namespace": "http://www.netex.org.uk/netex",
-                },
-                {
-                    "name": "Operator",
-                    "type": Operator,
-                    "namespace": "http://www.netex.org.uk/netex",
-                },
-                {
-                    "name": "VehicleMeetingLink",
-                    "type": VehicleMeetingLink,
-                    "namespace": "http://www.netex.org.uk/netex",
-                },
-                {
-                    "name": "ServiceLink",
-                    "type": ServiceLink,
-                    "namespace": "http://www.netex.org.uk/netex",
-                },
-                {
-                    "name": "SitePathLink",
-                    "type": SitePathLink,
-                    "namespace": "http://www.netex.org.uk/netex",
-                },
-                {
-                    "name": "PathLink",
-                    "type": PathLink,
-                    "namespace": "http://www.netex.org.uk/netex",
-                },
-                {
-                    "name": "RouteLink",
-                    "type": RouteLink,
-                    "namespace": "http://www.netex.org.uk/netex",
-                },
-                {
-                    "name": "TimingLink",
-                    "type": TimingLink,
-                    "namespace": "http://www.netex.org.uk/netex",
-                },
-                {
-                    "name": "WireElement",
-                    "type": WireElement,
-                    "namespace": "http://www.netex.org.uk/netex",
-                },
-                {
-                    "name": "RoadElement",
-                    "type": RoadElement,
-                    "namespace": "http://www.netex.org.uk/netex",
-                },
-                {
-                    "name": "RailwayElement",
-                    "type": RailwayElement,
-                    "namespace": "http://www.netex.org.uk/netex",
-                },
-                {
-                    "name": "ActivationLink",
-                    "type": ActivationLink,
-                    "namespace": "http://www.netex.org.uk/netex",
-                },
-                {
-                    "name": "VehicleMeetingPoint",
-                    "type": VehicleMeetingPoint,
-                    "namespace": "http://www.netex.org.uk/netex",
-                },
-                {
-                    "name": "BorderPoint",
-                    "type": BorderPoint,
-                    "namespace": "http://www.netex.org.uk/netex",
-                },
-                {
-                    "name": "FareScheduledStopPoint",
-                    "type": FareScheduledStopPoint,
-                    "namespace": "http://www.netex.org.uk/netex",
-                },
-                {
-                    "name": "ScheduledStopPoint",
-                    "type": ScheduledStopPoint,
-                    "namespace": "http://www.netex.org.uk/netex",
-                },
-                {
-                    "name": "PathJunction",
-                    "type": PathJunction,
-                    "namespace": "http://www.netex.org.uk/netex",
-                },
-                {
-                    "name": "RoutePoint",
-                    "type": RoutePoint,
-                    "namespace": "http://www.netex.org.uk/netex",
-                },
-                {
-                    "name": "ParkingPoint",
-                    "type": ParkingPoint,
-                    "namespace": "http://www.netex.org.uk/netex",
-                },
-                {
-                    "name": "GaragePoint",
-                    "type": GaragePoint,
-                    "namespace": "http://www.netex.org.uk/netex",
-                },
-                {
-                    "name": "ReliefPoint",
-                    "type": ReliefPoint,
-                    "namespace": "http://www.netex.org.uk/netex",
-                },
-                {
-                    "name": "TimingPoint",
-                    "type": TimingPoint,
-                    "namespace": "http://www.netex.org.uk/netex",
-                },
-                {
-                    "name": "WireJunction",
-                    "type": WireJunction,
-                    "namespace": "http://www.netex.org.uk/netex",
-                },
-                {
-                    "name": "RoadJunction",
-                    "type": RoadJunction,
-                    "namespace": "http://www.netex.org.uk/netex",
-                },
-                {
-                    "name": "RailwayJunction",
-                    "type": RailwayJunction,
-                    "namespace": "http://www.netex.org.uk/netex",
-                },
-                {
-                    "name": "TrafficControlPoint",
-                    "type": TrafficControlPoint,
-                    "namespace": "http://www.netex.org.uk/netex",
-                },
-                {
-                    "name": "BeaconPoint",
-                    "type": BeaconPoint,
-                    "namespace": "http://www.netex.org.uk/netex",
-                },
-                {
-                    "name": "ActivationPoint",
-                    "type": ActivationPoint,
-                    "namespace": "http://www.netex.org.uk/netex",
-                },
-                {
-                    "name": "Point",
-                    "type": Point2,
-                    "namespace": "http://www.netex.org.uk/netex",
-                },
-                {
-                    "name": "LineShape",
-                    "type": LineShape,
-                    "namespace": "http://www.netex.org.uk/netex",
-                },
-                {
-                    "name": "TopographicProjection",
-                    "type": TopographicProjection,
-                    "namespace": "http://www.netex.org.uk/netex",
-                },
-                {
-                    "name": "ZoneProjection",
-                    "type": ZoneProjection,
-                    "namespace": "http://www.netex.org.uk/netex",
-                },
-                {
-                    "name": "ComplexFeatureProjection",
-                    "type": ComplexFeatureProjection,
-                    "namespace": "http://www.netex.org.uk/netex",
-                },
-                {
-                    "name": "LinkSequenceProjection",
-                    "type": LinkSequenceProjection,
-                    "namespace": "http://www.netex.org.uk/netex",
-                },
-                {
-                    "name": "LinkProjection",
-                    "type": LinkProjection,
-                    "namespace": "http://www.netex.org.uk/netex",
-                },
-                {
-                    "name": "PointProjection",
-                    "type": PointProjection,
-                    "namespace": "http://www.netex.org.uk/netex",
-                },
-                {
                     "name": "CompositeFrame",
                     "type": CompositeFrame,
                     "namespace": "http://www.netex.org.uk/netex",
@@ -6654,6 +7083,11 @@ class GeneralFrameMembersRelStructure(ContainmentAggregationStructure):
                 {
                     "name": "SalesTransactionFrame",
                     "type": SalesTransactionFrame,
+                    "namespace": "http://www.netex.org.uk/netex",
+                },
+                {
+                    "name": "FarePriceFrame",
+                    "type": FarePriceFrame,
                     "namespace": "http://www.netex.org.uk/netex",
                 },
                 {
@@ -6743,12 +7177,7 @@ class GeneralFrameMembersRelStructure(ContainmentAggregationStructure):
                 },
                 {
                     "name": "VehicleServicePlaceAssignment",
-                    "type": VehicleServicePlaceAssignment1,
-                    "namespace": "http://www.netex.org.uk/netex",
-                },
-                {
-                    "name": "VehicleServicePlaceAssignment_",
-                    "type": VehicleServicePlaceAssignment2,
+                    "type": VehicleServicePlaceAssignment,
                     "namespace": "http://www.netex.org.uk/netex",
                 },
                 {
@@ -6758,12 +7187,7 @@ class GeneralFrameMembersRelStructure(ContainmentAggregationStructure):
                 },
                 {
                     "name": "VehicleMeetingPointAssignment",
-                    "type": VehicleMeetingPointAssignment1,
-                    "namespace": "http://www.netex.org.uk/netex",
-                },
-                {
-                    "name": "VehicleMeetingPointAssignment_",
-                    "type": VehicleMeetingPointAssignment2,
+                    "type": VehicleMeetingPointAssignment,
                     "namespace": "http://www.netex.org.uk/netex",
                 },
                 {
@@ -6812,8 +7236,18 @@ class GeneralFrameMembersRelStructure(ContainmentAggregationStructure):
                     "namespace": "http://www.netex.org.uk/netex",
                 },
                 {
+                    "name": "DeckPlanAssignment",
+                    "type": DeckPlanAssignment,
+                    "namespace": "http://www.netex.org.uk/netex",
+                },
+                {
                     "name": "JourneyAccounting",
                     "type": JourneyAccounting,
+                    "namespace": "http://www.netex.org.uk/netex",
+                },
+                {
+                    "name": "RechargingPointAssignment",
+                    "type": RechargingPointAssignment,
                     "namespace": "http://www.netex.org.uk/netex",
                 },
                 {
@@ -6917,6 +7351,286 @@ class GeneralFrameMembersRelStructure(ContainmentAggregationStructure):
                     "namespace": "http://www.netex.org.uk/netex",
                 },
                 {
+                    "name": "Contract",
+                    "type": Contract,
+                    "namespace": "http://www.netex.org.uk/netex",
+                },
+                {
+                    "name": "ResponsibilityRole",
+                    "type": ResponsibilityRole,
+                    "namespace": "http://www.netex.org.uk/netex",
+                },
+                {
+                    "name": "ResponsibilitySet",
+                    "type": ResponsibilitySet,
+                    "namespace": "http://www.netex.org.uk/netex",
+                },
+                {
+                    "name": "Contact",
+                    "type": Contact,
+                    "namespace": "http://www.netex.org.uk/netex",
+                },
+                {
+                    "name": "ControlCentre",
+                    "type": ControlCentre,
+                    "namespace": "http://www.netex.org.uk/netex",
+                },
+                {
+                    "name": "OperatingDepartment",
+                    "type": OperatingDepartment,
+                    "namespace": "http://www.netex.org.uk/netex",
+                },
+                {
+                    "name": "OrganisationalUnit",
+                    "type": OrganisationalUnit,
+                    "namespace": "http://www.netex.org.uk/netex",
+                },
+                {
+                    "name": "Department",
+                    "type": Department,
+                    "namespace": "http://www.netex.org.uk/netex",
+                },
+                {
+                    "name": "OrganisationPart",
+                    "type": OrganisationPart,
+                    "namespace": "http://www.netex.org.uk/netex",
+                },
+                {
+                    "name": "RetailConsortium",
+                    "type": RetailConsortium,
+                    "namespace": "http://www.netex.org.uk/netex",
+                },
+                {
+                    "name": "ServicedOrganisation",
+                    "type": ServicedOrganisation,
+                    "namespace": "http://www.netex.org.uk/netex",
+                },
+                {
+                    "name": "GeneralOrganisation",
+                    "type": GeneralOrganisation,
+                    "namespace": "http://www.netex.org.uk/netex",
+                },
+                {
+                    "name": "ManagementAgent",
+                    "type": ManagementAgent,
+                    "namespace": "http://www.netex.org.uk/netex",
+                },
+                {
+                    "name": "TravelAgent",
+                    "type": TravelAgent,
+                    "namespace": "http://www.netex.org.uk/netex",
+                },
+                {
+                    "name": "OtherOrganisation",
+                    "type": OtherOrganisation,
+                    "namespace": "http://www.netex.org.uk/netex",
+                },
+                {
+                    "name": "OnlineServiceOperator",
+                    "type": OnlineServiceOperator,
+                    "namespace": "http://www.netex.org.uk/netex",
+                },
+                {
+                    "name": "Authority",
+                    "type": Authority,
+                    "namespace": "http://www.netex.org.uk/netex",
+                },
+                {
+                    "name": "Operator",
+                    "type": Operator,
+                    "namespace": "http://www.netex.org.uk/netex",
+                },
+                {
+                    "name": "VehicleMeetingLink",
+                    "type": VehicleMeetingLink,
+                    "namespace": "http://www.netex.org.uk/netex",
+                },
+                {
+                    "name": "ServiceLink",
+                    "type": ServiceLink,
+                    "namespace": "http://www.netex.org.uk/netex",
+                },
+                {
+                    "name": "RouteLink",
+                    "type": RouteLink,
+                    "namespace": "http://www.netex.org.uk/netex",
+                },
+                {
+                    "name": "TimingLink",
+                    "type": TimingLink,
+                    "namespace": "http://www.netex.org.uk/netex",
+                },
+                {
+                    "name": "WireElement",
+                    "type": WireElement,
+                    "namespace": "http://www.netex.org.uk/netex",
+                },
+                {
+                    "name": "RoadElement",
+                    "type": RoadElement,
+                    "namespace": "http://www.netex.org.uk/netex",
+                },
+                {
+                    "name": "RailwayElement",
+                    "type": RailwayElement,
+                    "namespace": "http://www.netex.org.uk/netex",
+                },
+                {
+                    "name": "ActivationLink",
+                    "type": ActivationLink,
+                    "namespace": "http://www.netex.org.uk/netex",
+                },
+                {
+                    "name": "DeckPathLink",
+                    "type": DeckPathLink,
+                    "namespace": "http://www.netex.org.uk/netex",
+                },
+                {
+                    "name": "PathLink",
+                    "type": PathLink,
+                    "namespace": "http://www.netex.org.uk/netex",
+                },
+                {
+                    "name": "SitePathLink",
+                    "type": SitePathLink,
+                    "namespace": "http://www.netex.org.uk/netex",
+                },
+                {
+                    "name": "OffSitePathLink",
+                    "type": OffSitePathLink,
+                    "namespace": "http://www.netex.org.uk/netex",
+                },
+                {
+                    "name": "VehicleMeetingPoint",
+                    "type": VehicleMeetingPoint,
+                    "namespace": "http://www.netex.org.uk/netex",
+                },
+                {
+                    "name": "BorderPoint",
+                    "type": BorderPoint,
+                    "namespace": "http://www.netex.org.uk/netex",
+                },
+                {
+                    "name": "FareScheduledStopPoint",
+                    "type": FareScheduledStopPoint,
+                    "namespace": "http://www.netex.org.uk/netex",
+                },
+                {
+                    "name": "ScheduledStopPoint",
+                    "type": ScheduledStopPoint,
+                    "namespace": "http://www.netex.org.uk/netex",
+                },
+                {
+                    "name": "RoutePoint",
+                    "type": RoutePoint,
+                    "namespace": "http://www.netex.org.uk/netex",
+                },
+                {
+                    "name": "ParkingPoint",
+                    "type": ParkingPoint,
+                    "namespace": "http://www.netex.org.uk/netex",
+                },
+                {
+                    "name": "GaragePoint",
+                    "type": GaragePoint,
+                    "namespace": "http://www.netex.org.uk/netex",
+                },
+                {
+                    "name": "ReliefPoint",
+                    "type": ReliefPoint,
+                    "namespace": "http://www.netex.org.uk/netex",
+                },
+                {
+                    "name": "TimingPoint",
+                    "type": TimingPoint,
+                    "namespace": "http://www.netex.org.uk/netex",
+                },
+                {
+                    "name": "WireJunction",
+                    "type": WireJunction,
+                    "namespace": "http://www.netex.org.uk/netex",
+                },
+                {
+                    "name": "RoadJunction",
+                    "type": RoadJunction,
+                    "namespace": "http://www.netex.org.uk/netex",
+                },
+                {
+                    "name": "RailwayJunction",
+                    "type": RailwayJunction,
+                    "namespace": "http://www.netex.org.uk/netex",
+                },
+                {
+                    "name": "TrafficControlPoint",
+                    "type": TrafficControlPoint,
+                    "namespace": "http://www.netex.org.uk/netex",
+                },
+                {
+                    "name": "BeaconPoint",
+                    "type": BeaconPoint,
+                    "namespace": "http://www.netex.org.uk/netex",
+                },
+                {
+                    "name": "ActivationPoint",
+                    "type": ActivationPoint,
+                    "namespace": "http://www.netex.org.uk/netex",
+                },
+                {
+                    "name": "DeckPathJunction",
+                    "type": DeckPathJunction,
+                    "namespace": "http://www.netex.org.uk/netex",
+                },
+                {
+                    "name": "PathJunction",
+                    "type": PathJunction,
+                    "namespace": "http://www.netex.org.uk/netex",
+                },
+                {
+                    "name": "SitePathJunction",
+                    "type": SitePathJunction,
+                    "namespace": "http://www.netex.org.uk/netex",
+                },
+                {
+                    "name": "Point",
+                    "type": Point2,
+                    "namespace": "http://www.netex.org.uk/netex",
+                },
+                {
+                    "name": "LineShape",
+                    "type": LineShape,
+                    "namespace": "http://www.netex.org.uk/netex",
+                },
+                {
+                    "name": "TopographicProjection",
+                    "type": TopographicProjection,
+                    "namespace": "http://www.netex.org.uk/netex",
+                },
+                {
+                    "name": "ZoneProjection",
+                    "type": ZoneProjection,
+                    "namespace": "http://www.netex.org.uk/netex",
+                },
+                {
+                    "name": "ComplexFeatureProjection",
+                    "type": ComplexFeatureProjection,
+                    "namespace": "http://www.netex.org.uk/netex",
+                },
+                {
+                    "name": "LinkSequenceProjection",
+                    "type": LinkSequenceProjection,
+                    "namespace": "http://www.netex.org.uk/netex",
+                },
+                {
+                    "name": "LinkProjection",
+                    "type": LinkProjection,
+                    "namespace": "http://www.netex.org.uk/netex",
+                },
+                {
+                    "name": "PointProjection",
+                    "type": PointProjection,
+                    "namespace": "http://www.netex.org.uk/netex",
+                },
+                {
                     "name": "PoolOfVehicles",
                     "type": PoolOfVehicles,
                     "namespace": "http://www.netex.org.uk/netex",
@@ -6982,6 +7696,11 @@ class GeneralFrameMembersRelStructure(ContainmentAggregationStructure):
                     "namespace": "http://www.netex.org.uk/netex",
                 },
                 {
+                    "name": "GroupOfSites",
+                    "type": GroupOfSites,
+                    "namespace": "http://www.netex.org.uk/netex",
+                },
+                {
                     "name": "Network",
                     "type": Network,
                     "namespace": "http://www.netex.org.uk/netex",
@@ -7007,6 +7726,11 @@ class GeneralFrameMembersRelStructure(ContainmentAggregationStructure):
                     "namespace": "http://www.netex.org.uk/netex",
                 },
                 {
+                    "name": "Layer",
+                    "type": Layer,
+                    "namespace": "http://www.netex.org.uk/netex",
+                },
+                {
                     "name": "GroupOfTariffZones",
                     "type": GroupOfTariffZones,
                     "namespace": "http://www.netex.org.uk/netex",
@@ -7027,23 +7751,68 @@ class GeneralFrameMembersRelStructure(ContainmentAggregationStructure):
                     "namespace": "http://www.netex.org.uk/netex",
                 },
                 {
+                    "name": "Deck",
+                    "type": Deck,
+                    "namespace": "http://www.netex.org.uk/netex",
+                },
+                {
+                    "name": "DeckWindow",
+                    "type": DeckWindow,
+                    "namespace": "http://www.netex.org.uk/netex",
+                },
+                {
+                    "name": "OtherDeckEntrance",
+                    "type": OtherDeckEntrance,
+                    "namespace": "http://www.netex.org.uk/netex",
+                },
+                {
+                    "name": "DeckVehicleEntrance",
+                    "type": DeckVehicleEntrance,
+                    "namespace": "http://www.netex.org.uk/netex",
+                },
+                {
+                    "name": "PassengerEntrance",
+                    "type": PassengerEntrance,
+                    "namespace": "http://www.netex.org.uk/netex",
+                },
+                {
+                    "name": "OtherDeckSpace",
+                    "type": OtherDeckSpace,
+                    "namespace": "http://www.netex.org.uk/netex",
+                },
+                {
+                    "name": "PassengerSpace",
+                    "type": PassengerSpace,
+                    "namespace": "http://www.netex.org.uk/netex",
+                },
+                {
+                    "name": "LuggageSpot",
+                    "type": LuggageSpot,
+                    "namespace": "http://www.netex.org.uk/netex",
+                },
+                {
+                    "name": "PassengerVehicleSpot",
+                    "type": PassengerVehicleSpot,
+                    "namespace": "http://www.netex.org.uk/netex",
+                },
+                {
+                    "name": "PassengerSpot",
+                    "type": PassengerSpot,
+                    "namespace": "http://www.netex.org.uk/netex",
+                },
+                {
                     "name": "AccessZone",
                     "type": AccessZone,
                     "namespace": "http://www.netex.org.uk/netex",
                 },
                 {
                     "name": "VehicleMeetingPlace",
-                    "type": VehicleMeetingPlace1,
+                    "type": VehicleMeetingPlace,
                     "namespace": "http://www.netex.org.uk/netex",
                 },
                 {
                     "name": "VehiclePoolingMeetingPlace",
                     "type": VehiclePoolingMeetingPlace,
-                    "namespace": "http://www.netex.org.uk/netex",
-                },
-                {
-                    "name": "VehicleMeetingPlace_",
-                    "type": VehicleMeetingPlace2,
                     "namespace": "http://www.netex.org.uk/netex",
                 },
                 {
@@ -7152,6 +7921,11 @@ class GeneralFrameMembersRelStructure(ContainmentAggregationStructure):
                     "namespace": "http://www.netex.org.uk/netex",
                 },
                 {
+                    "name": "RechargingBay",
+                    "type": RechargingBay,
+                    "namespace": "http://www.netex.org.uk/netex",
+                },
+                {
                     "name": "ParkingBay",
                     "type": ParkingBay,
                     "namespace": "http://www.netex.org.uk/netex",
@@ -7194,6 +7968,11 @@ class GeneralFrameMembersRelStructure(ContainmentAggregationStructure):
                 {
                     "name": "PointOfInterest",
                     "type": PointOfInterest,
+                    "namespace": "http://www.netex.org.uk/netex",
+                },
+                {
+                    "name": "RechargingStation",
+                    "type": RechargingStation,
                     "namespace": "http://www.netex.org.uk/netex",
                 },
                 {
@@ -7282,33 +8061,13 @@ class GeneralFrameMembersRelStructure(ContainmentAggregationStructure):
                     "namespace": "http://www.netex.org.uk/netex",
                 },
                 {
-                    "name": "Layer",
-                    "type": Layer,
-                    "namespace": "http://www.netex.org.uk/netex",
-                },
-                {
                     "name": "GeneralGroupOfEntities",
                     "type": GeneralGroupOfEntities,
                     "namespace": "http://www.netex.org.uk/netex",
                 },
                 {
-                    "name": "ResponsibilityRole",
-                    "type": ResponsibilityRole,
-                    "namespace": "http://www.netex.org.uk/netex",
-                },
-                {
-                    "name": "ResponsibilitySet",
-                    "type": ResponsibilitySet,
-                    "namespace": "http://www.netex.org.uk/netex",
-                },
-                {
                     "name": "ValueSet",
                     "type": ValueSet,
-                    "namespace": "http://www.netex.org.uk/netex",
-                },
-                {
-                    "name": "TypeOfFleet",
-                    "type": TypeOfFleet,
                     "namespace": "http://www.netex.org.uk/netex",
                 },
                 {
@@ -7392,6 +8151,31 @@ class GeneralFrameMembersRelStructure(ContainmentAggregationStructure):
                     "namespace": "http://www.netex.org.uk/netex",
                 },
                 {
+                    "name": "TypeOfFleet",
+                    "type": TypeOfFleet,
+                    "namespace": "http://www.netex.org.uk/netex",
+                },
+                {
+                    "name": "TypeOfDeckEntranceUsage",
+                    "type": TypeOfDeckEntranceUsage,
+                    "namespace": "http://www.netex.org.uk/netex",
+                },
+                {
+                    "name": "TypeOfDeckEntrance",
+                    "type": TypeOfDeckEntrance,
+                    "namespace": "http://www.netex.org.uk/netex",
+                },
+                {
+                    "name": "TypeOfDeckSpace",
+                    "type": TypeOfDeckSpace,
+                    "namespace": "http://www.netex.org.uk/netex",
+                },
+                {
+                    "name": "TypeOfLocatableSpot",
+                    "type": TypeOfLocatableSpot,
+                    "namespace": "http://www.netex.org.uk/netex",
+                },
+                {
                     "name": "TypeOfSecurityList",
                     "type": TypeOfSecurityList,
                     "namespace": "http://www.netex.org.uk/netex",
@@ -7404,6 +8188,11 @@ class GeneralFrameMembersRelStructure(ContainmentAggregationStructure):
                 {
                     "name": "PurposeOfEquipmentProfile",
                     "type": PurposeOfEquipmentProfile,
+                    "namespace": "http://www.netex.org.uk/netex",
+                },
+                {
+                    "name": "TypeOfWheelchair",
+                    "type": TypeOfWheelchair,
                     "namespace": "http://www.netex.org.uk/netex",
                 },
                 {
@@ -7432,13 +8221,13 @@ class GeneralFrameMembersRelStructure(ContainmentAggregationStructure):
                     "namespace": "http://www.netex.org.uk/netex",
                 },
                 {
-                    "name": "TypeOfCodespaceAssignment",
-                    "type": TypeOfCodespaceAssignment,
+                    "name": "TypeOfValidity",
+                    "type": TypeOfValidity,
                     "namespace": "http://www.netex.org.uk/netex",
                 },
                 {
-                    "name": "TypeOfValidity",
-                    "type": TypeOfValidity,
+                    "name": "TypeOfCodespaceAssignment",
+                    "type": TypeOfCodespaceAssignment,
                     "namespace": "http://www.netex.org.uk/netex",
                 },
                 {
@@ -7547,6 +8336,11 @@ class GeneralFrameMembersRelStructure(ContainmentAggregationStructure):
                     "namespace": "http://www.netex.org.uk/netex",
                 },
                 {
+                    "name": "TypeOfRollingStock",
+                    "type": TypeOfRollingStock,
+                    "namespace": "http://www.netex.org.uk/netex",
+                },
+                {
                     "name": "TypeOfModeOfOperation",
                     "type": TypeOfModeOfOperation,
                     "namespace": "http://www.netex.org.uk/netex",
@@ -7617,6 +8411,16 @@ class GeneralFrameMembersRelStructure(ContainmentAggregationStructure):
                     "namespace": "http://www.netex.org.uk/netex",
                 },
                 {
+                    "name": "TypeOfFrame",
+                    "type": TypeOfFrame,
+                    "namespace": "http://www.netex.org.uk/netex",
+                },
+                {
+                    "name": "TypeOfResponsibilityRole",
+                    "type": TypeOfResponsibilityRole,
+                    "namespace": "http://www.netex.org.uk/netex",
+                },
+                {
                     "name": "TypeOfOperation",
                     "type": TypeOfOperation,
                     "namespace": "http://www.netex.org.uk/netex",
@@ -7649,16 +8453,6 @@ class GeneralFrameMembersRelStructure(ContainmentAggregationStructure):
                 {
                     "name": "TypeOfProjection",
                     "type": TypeOfProjection,
-                    "namespace": "http://www.netex.org.uk/netex",
-                },
-                {
-                    "name": "TypeOfFrame",
-                    "type": TypeOfFrame,
-                    "namespace": "http://www.netex.org.uk/netex",
-                },
-                {
-                    "name": "TypeOfResponsibilityRole",
-                    "type": TypeOfResponsibilityRole,
                     "namespace": "http://www.netex.org.uk/netex",
                 },
                 {

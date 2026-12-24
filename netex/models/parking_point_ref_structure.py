@@ -1,7 +1,10 @@
 from __future__ import annotations
 
-from dataclasses import dataclass
+from dataclasses import dataclass, field
 
+from .name_of_class_parking_point_ref_structure_type import (
+    NameOfClassParkingPointRefStructureType,
+)
 from .relief_point_ref_structure import ReliefPointRefStructure
 
 __NAMESPACE__ = "http://www.netex.org.uk/netex"
@@ -9,4 +12,10 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class ParkingPointRefStructure(ReliefPointRefStructure):
-    pass
+    name_of_ref_class: NameOfClassParkingPointRefStructureType = field(
+        default=NameOfClassParkingPointRefStructureType.PARKING_POINT,
+        metadata={
+            "name": "nameOfRefClass",
+            "type": "Attribute",
+        },
+    )

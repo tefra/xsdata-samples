@@ -5,13 +5,13 @@ from dataclasses import dataclass, field
 from .activated_equipment_ref_structure import ActivatedEquipmentRefStructure
 from .activation_link_ref_structure import ActivationLinkRefStructure
 from .activation_point_ref_structure import ActivationPointRefStructure
-from .assignment_version_structure_1 import AssignmentVersionStructure1
+from .assignment_version_structure import AssignmentVersionStructure
 
 __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 
 @dataclass(kw_only=True)
-class ActivationAssignmentVersionStructure(AssignmentVersionStructure1):
+class ActivationAssignmentVersionStructure(AssignmentVersionStructure):
     class Meta:
         name = "ActivationAssignment_VersionStructure"
 

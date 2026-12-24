@@ -47,6 +47,14 @@ class AccessVehicleEquipmentVersionStructure(
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
+    hoist_operating_radius: Decimal | None = field(
+        default=None,
+        metadata={
+            "name": "HoistOperatingRadius",
+            "type": "Element",
+            "namespace": "http://www.netex.org.uk/netex",
+        },
+    )
     ramp: bool | None = field(
         default=None,
         metadata={

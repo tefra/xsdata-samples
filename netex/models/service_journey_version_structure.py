@@ -33,10 +33,16 @@ from .line_view import LineView
 from .operational_context_ref import OperationalContextRef
 from .operator_ref import OperatorRef
 from .operator_view import OperatorView
+from .passenger_at_stop_times_rel_structure import (
+    PassengerAtStopTimesRelStructure,
+)
 from .passenger_carrying_requirement_ref import PassengerCarryingRequirementRef
 from .passenger_carrying_requirements_view import (
     PassengerCarryingRequirementsView,
 )
+from .powered_train_ref import PoweredTrainRef
+from .public_code_structure import PublicCodeStructure
+from .recharging_equipment_profile_ref import RechargingEquipmentProfileRef
 from .rhythmical_journey_group_ref import RhythmicalJourneyGroupRef
 from .route_ref import RouteRef
 from .service_alteration_enumeration import ServiceAlterationEnumeration
@@ -51,10 +57,14 @@ from .timetabled_passing_times_rel_structure import (
     TimetabledPassingTimesRelStructure,
 )
 from .timing_algorithm_type_ref import TimingAlgorithmTypeRef
+from .tractive_rolling_stock_item_ref import TractiveRollingStockItemRef
+from .trailing_rolling_stock_item_ref import TrailingRollingStockItemRef
 from .train_block_ref import TrainBlockRef
 from .train_number_refs_rel_structure import TrainNumberRefsRelStructure
 from .train_ref import TrainRef
 from .train_size import TrainSize
+from .unpowered_train_ref import UnpoweredTrainRef
+from .vehicle_equipment_profile_ref import VehicleEquipmentProfileRef
 from .vehicle_equipments_rel_structure import VehicleEquipmentsRelStructure
 from .vehicle_journey_layovers_rel_structure import (
     VehicleJourneyLayoversRelStructure,
@@ -65,6 +75,7 @@ from .vehicle_journey_run_times_rel_structure import (
 from .vehicle_journey_wait_times_rel_structure import (
     VehicleJourneyWaitTimesRelStructure,
 )
+from .vehicle_ref import VehicleRef
 from .vehicle_type_ref import VehicleTypeRef
 
 __NAMESPACE__ = "http://www.netex.org.uk/netex"
@@ -210,30 +221,93 @@ class ServiceJourneyVersionStructure(JourneyVersionStructure):
             ),
         },
     )
-    vehicle_type_ref: CompoundTrainRef | TrainRef | VehicleTypeRef | None = (
-        field(
-            default=None,
-            metadata={
-                "type": "Elements",
-                "choices": (
-                    {
-                        "name": "CompoundTrainRef",
-                        "type": CompoundTrainRef,
-                        "namespace": "http://www.netex.org.uk/netex",
-                    },
-                    {
-                        "name": "TrainRef",
-                        "type": TrainRef,
-                        "namespace": "http://www.netex.org.uk/netex",
-                    },
-                    {
-                        "name": "VehicleTypeRef",
-                        "type": VehicleTypeRef,
-                        "namespace": "http://www.netex.org.uk/netex",
-                    },
-                ),
-            },
-        )
+    vehicle_type_ref_or_train_ref: (
+        CompoundTrainRef
+        | UnpoweredTrainRef
+        | PoweredTrainRef
+        | TrainRef
+        | VehicleTypeRef
+        | None
+    ) = field(
+        default=None,
+        metadata={
+            "type": "Elements",
+            "choices": (
+                {
+                    "name": "CompoundTrainRef",
+                    "type": CompoundTrainRef,
+                    "namespace": "http://www.netex.org.uk/netex",
+                },
+                {
+                    "name": "UnpoweredTrainRef",
+                    "type": UnpoweredTrainRef,
+                    "namespace": "http://www.netex.org.uk/netex",
+                },
+                {
+                    "name": "PoweredTrainRef",
+                    "type": PoweredTrainRef,
+                    "namespace": "http://www.netex.org.uk/netex",
+                },
+                {
+                    "name": "TrainRef",
+                    "type": TrainRef,
+                    "namespace": "http://www.netex.org.uk/netex",
+                },
+                {
+                    "name": "VehicleTypeRef",
+                    "type": VehicleTypeRef,
+                    "namespace": "http://www.netex.org.uk/netex",
+                },
+            ),
+        },
+    )
+    vehicle_equipment_profile_ref: (
+        RechargingEquipmentProfileRef | VehicleEquipmentProfileRef | None
+    ) = field(
+        default=None,
+        metadata={
+            "type": "Elements",
+            "choices": (
+                {
+                    "name": "RechargingEquipmentProfileRef",
+                    "type": RechargingEquipmentProfileRef,
+                    "namespace": "http://www.netex.org.uk/netex",
+                },
+                {
+                    "name": "VehicleEquipmentProfileRef",
+                    "type": VehicleEquipmentProfileRef,
+                    "namespace": "http://www.netex.org.uk/netex",
+                },
+            ),
+        },
+    )
+    rolling_stock_item_ref_or_vehicle_ref: (
+        TrailingRollingStockItemRef
+        | TractiveRollingStockItemRef
+        | VehicleRef
+        | None
+    ) = field(
+        default=None,
+        metadata={
+            "type": "Elements",
+            "choices": (
+                {
+                    "name": "TrailingRollingStockItemRef",
+                    "type": TrailingRollingStockItemRef,
+                    "namespace": "http://www.netex.org.uk/netex",
+                },
+                {
+                    "name": "TractiveRollingStockItemRef",
+                    "type": TractiveRollingStockItemRef,
+                    "namespace": "http://www.netex.org.uk/netex",
+                },
+                {
+                    "name": "VehicleRef",
+                    "type": VehicleRef,
+                    "namespace": "http://www.netex.org.uk/netex",
+                },
+            ),
+        },
     )
     operational_context_ref: OperationalContextRef | None = field(
         default=None,
@@ -269,7 +343,7 @@ class ServiceJourneyVersionStructure(JourneyVersionStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    public_code: str | None = field(
+    public_code: PublicCodeStructure | None = field(
         default=None,
         metadata={
             "name": "PublicCode",
@@ -426,6 +500,14 @@ class ServiceJourneyVersionStructure(JourneyVersionStructure):
         default=None,
         metadata={
             "name": "passingTimes",
+            "type": "Element",
+            "namespace": "http://www.netex.org.uk/netex",
+        },
+    )
+    passenger_at_stop_times: PassengerAtStopTimesRelStructure | None = field(
+        default=None,
+        metadata={
+            "name": "passengerAtStopTimes",
             "type": "Element",
             "namespace": "http://www.netex.org.uk/netex",
         },

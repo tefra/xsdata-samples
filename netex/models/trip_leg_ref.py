@@ -2,12 +2,12 @@ from __future__ import annotations
 
 from dataclasses import dataclass
 
-from .trip_leg_ref_structure import TripLegRefStructure
+from .pt_ride_leg_ref_structure import PtRideLegRefStructure
 
 __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 
 @dataclass(kw_only=True)
-class TripLegRef(TripLegRefStructure):
+class TripLegRef(PtRideLegRefStructure):
     class Meta:
         namespace = "http://www.netex.org.uk/netex"

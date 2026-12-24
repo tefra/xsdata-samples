@@ -1,5 +1,5 @@
 from decimal import Decimal
-from netex.models.all_vehicle_modes_of_transport_enumeration import AllVehicleModesOfTransportEnumeration
+from netex.models.all_public_transport_modes_enumeration import AllPublicTransportModesEnumeration
 from netex.models.arrival_structure import ArrivalStructure
 from netex.models.block import Block
 from netex.models.block_part import BlockPart
@@ -78,9 +78,9 @@ from netex.models.point_ref_structure import PointRefStructure
 from netex.models.point_refs_rel_structure import PointRefsRelStructure
 from netex.models.points_in_journey_pattern_rel_structure import PointsInJourneyPatternRelStructure
 from netex.models.points_on_route_rel_structure import PointsOnRouteRelStructure
-from netex.models.private_code_structure import PrivateCodeStructure
 from netex.models.properties_of_day_rel_structure import PropertiesOfDayRelStructure
 from netex.models.property_of_day import PropertyOfDay
+from netex.models.public_code_structure import PublicCodeStructure
 from netex.models.publication_delivery import PublicationDelivery
 from netex.models.publication_request_structure import PublicationRequestStructure
 from netex.models.relief_points_in_frame_rel_structure import ReliefPointsInFrameRelStructure
@@ -136,7 +136,6 @@ from netex.models.timing_point_status_enumeration import TimingPointStatusEnumer
 from netex.models.timing_points_in_journey_pattern_rel_structure import TimingPointsInJourneyPatternRelStructure
 from netex.models.type_of_frame_ref import TypeOfFrameRef
 from netex.models.vehicle_journey_ref import VehicleJourneyRef
-from netex.models.vehicle_mode_enumeration import VehicleModeEnumeration
 from netex.models.vehicle_schedule_frame import VehicleScheduleFrame
 from netex.models.vehicle_service import VehicleService
 from netex.models.vehicle_service_part import VehicleServicePart
@@ -166,7 +165,7 @@ obj = PublicationDelivery(
             network_frame_topic=[
                 NetworkFrameTopicStructure(
                     choice=NetworkFrameTopicStructure.SelectionValidityConditions(
-                        validity_condition=[
+                        validity_condition_dummy=[
                             AvailabilityCondition(
                                 id='xj:cf_12',
                                 version='any',
@@ -184,7 +183,9 @@ obj = PublicationDelivery(
     ),
     publication_refresh_interval=XmlDuration("P1M"),
     description=MultilingualString(
-        value='Example  of simple vehicle schedule  frame with tblocks'
+        content=[
+            'Example  of simple vehicle schedule  frame with tblocks',
+        ]
     ),
     data_objects=DataObjectsRelStructure(
         choice=[
@@ -197,12 +198,14 @@ obj = PublicationDelivery(
                                 id='xj:Cnd001',
                                 version='any',
                                 description=MultilingualString(
-                                    value='Sept  to March'
+                                    content=[
+                                        'Sept  to March',
+                                    ]
                                 ),
                                 from_date=XmlDateTime(2010, 11, 1, 0, 0, 0, 0, 0),
                                 to_date=XmlDateTime(2011, 3, 31, 0, 0, 0, 0, 0),
                                 day_types=DayTypesRelStructure(
-                                    day_type_ref_or_day_type=[
+                                    day_type_ref_or_day_type_dummy=[
                                         DayTypeRef(
                                             value='',
                                             version='any',
@@ -225,13 +228,21 @@ obj = PublicationDelivery(
                             id='mybus',
                             xmlns='mybus',
                             xmlns_url='http://www.mybuses.eu/stuff',
-                            description='My buses'
+                            description=MultilingualString(
+                                content=[
+                                    'My buses',
+                                ]
+                            )
                         ),
                         Codespace(
                             id='xj',
                             xmlns='xj',
                             xmlns_url='http://www.borninabahn.de',
-                            description=' OtherStop data  data'
+                            description=MultilingualString(
+                                content=[
+                                    ' OtherStop data  data',
+                                ]
+                            )
                         ),
                         Codespace(
                             id='kx',
@@ -252,7 +263,9 @@ obj = PublicationDelivery(
                             id='xj:scf_01',
                             version='any',
                             name=MultilingualString(
-                                value='Servicie calendar  01  to 03 2011'
+                                content=[
+                                    'Servicie calendar  01  to 03 2011',
+                                ]
                             ),
                             service_calendar=ServiceCalendar(
                                 id='xj:sc_01',
@@ -260,7 +273,7 @@ obj = PublicationDelivery(
                                 from_date=XmlDate(2010, 11, 1),
                                 to_date=XmlDate(2011, 3, 31),
                                 day_types=DayTypesRelStructure(
-                                    day_type_ref_or_day_type=[
+                                    day_type_ref_or_day_type_dummy=[
                                         DayType(
                                             id='xj:DT_01',
                                             alternative_texts=AlternativeTextsRelStructure(
@@ -269,8 +282,10 @@ obj = PublicationDelivery(
                                                         id='xj:DT_01',
                                                         version='any',
                                                         text=MultilingualString(
-                                                            value='Tous les jours sauf pour les jours fériés',
-                                                            lang='fr'
+                                                            lang='fr',
+                                                            content=[
+                                                                'Tous les jours sauf pour les jours fériés',
+                                                            ]
                                                         ),
                                                         attribute_name='Name',
                                                         use_for_language='fr'
@@ -279,8 +294,10 @@ obj = PublicationDelivery(
                                                         id='xj:DT_01',
                                                         version='any',
                                                         text=MultilingualString(
-                                                            value='Jeden Tag außer an Feiertagen',
-                                                            lang='de'
+                                                            lang='de',
+                                                            content=[
+                                                                'Jeden Tag außer an Feiertagen',
+                                                            ]
                                                         ),
                                                         attribute_name='Name',
                                                         use_for_language='de'
@@ -289,8 +306,10 @@ obj = PublicationDelivery(
                                                         id='xj:DT_01',
                                                         version='any',
                                                         text=MultilingualString(
-                                                            value='Tutti i giorni eccetto i giorni festivi',
-                                                            lang='it'
+                                                            lang='it',
+                                                            content=[
+                                                                'Tutti i giorni eccetto i giorni festivi',
+                                                            ]
                                                         ),
                                                         attribute_name='Name',
                                                         use_for_language='it'
@@ -299,8 +318,10 @@ obj = PublicationDelivery(
                                                         id='xj:DT_01',
                                                         version='any',
                                                         text=MultilingualString(
-                                                            value='Varje dag utom helgdagar',
-                                                            lang='se'
+                                                            lang='se',
+                                                            content=[
+                                                                'Varje dag utom helgdagar',
+                                                            ]
                                                         ),
                                                         attribute_name='Name',
                                                         use_for_language='se'
@@ -309,8 +330,10 @@ obj = PublicationDelivery(
                                                         id='xj:DT_01',
                                                         version='any',
                                                         text=MultilingualString(
-                                                            value='Tous les jours',
-                                                            lang='fr'
+                                                            lang='fr',
+                                                            content=[
+                                                                'Tous les jours',
+                                                            ]
                                                         ),
                                                         attribute_name='ShortName',
                                                         use_for_language='fr'
@@ -319,8 +342,10 @@ obj = PublicationDelivery(
                                                         id='xj:DT_01',
                                                         version='any',
                                                         text=MultilingualString(
-                                                            value='Jeden Tag',
-                                                            lang='de'
+                                                            lang='de',
+                                                            content=[
+                                                                'Jeden Tag',
+                                                            ]
                                                         ),
                                                         attribute_name='ShortName',
                                                         use_for_language='de'
@@ -329,8 +354,10 @@ obj = PublicationDelivery(
                                                         id='xj:DT_01',
                                                         version='any',
                                                         text=MultilingualString(
-                                                            value='Ogni giorno',
-                                                            lang='it'
+                                                            lang='it',
+                                                            content=[
+                                                                'Ogni giorno',
+                                                            ]
                                                         ),
                                                         attribute_name='ShortName',
                                                         use_for_language='it'
@@ -339,8 +366,10 @@ obj = PublicationDelivery(
                                                         id='xj:DT_01',
                                                         version='any',
                                                         text=MultilingualString(
-                                                            value='Varje dag',
-                                                            lang='se'
+                                                            lang='se',
+                                                            content=[
+                                                                'Varje dag',
+                                                            ]
                                                         ),
                                                         attribute_name='ShortName',
                                                         use_for_language='se'
@@ -349,12 +378,16 @@ obj = PublicationDelivery(
                                             ),
                                             version='any',
                                             name=MultilingualString(
-                                                value='Everyday except for public holidays',
-                                                lang='en'
+                                                lang='en',
+                                                content=[
+                                                    'Everyday except for public holidays',
+                                                ]
                                             ),
                                             short_name=MultilingualString(
-                                                value='Every day',
-                                                lang='en'
+                                                lang='en',
+                                                content=[
+                                                    'Every day',
+                                                ]
                                             ),
                                             earliest_time=XmlTime(0, 0, 0, 0, 0),
                                             day_length=XmlDuration("PT24H"),
@@ -379,7 +412,9 @@ obj = PublicationDelivery(
                             id='kx:svf_12',
                             version='any',
                             name=MultilingualString(
-                                value='Winter timetable for route 12  '
+                                content=[
+                                    'Winter timetable for route 12  ',
+                                ]
                             ),
                             route_links=RouteLinksInFrameRelStructure(
                                 route_link=[
@@ -387,7 +422,9 @@ obj = PublicationDelivery(
                                         id='kx:rl_grg1-ssp_001',
                                         version='any',
                                         name=MultilingualString(
-                                            value='G1 to Alpha '
+                                            content=[
+                                                'G1 to Alpha ',
+                                            ]
                                         ),
                                         from_point_ref=RoutePointRefStructure(
                                             value='',
@@ -404,7 +441,9 @@ obj = PublicationDelivery(
                                         id='kx:rl_ssp_001-ssp_002',
                                         version='any',
                                         name=MultilingualString(
-                                            value='Alpha to Bravo'
+                                            content=[
+                                                'Alpha to Bravo',
+                                            ]
                                         ),
                                         from_point_ref=RoutePointRefStructure(
                                             value='',
@@ -421,7 +460,9 @@ obj = PublicationDelivery(
                                         id='kx:rl_ssp_002-ssp_077',
                                         version='any',
                                         name=MultilingualString(
-                                            value='Bravo to Charley'
+                                            content=[
+                                                'Bravo to Charley',
+                                            ]
                                         ),
                                         from_point_ref=RoutePointRefStructure(
                                             value='',
@@ -438,7 +479,9 @@ obj = PublicationDelivery(
                                         id='kx:rl_ssp_077-pkg1',
                                         version='any',
                                         name=MultilingualString(
-                                            value='Charley to P1 '
+                                            content=[
+                                                'Charley to P1 ',
+                                            ]
                                         ),
                                         from_point_ref=RoutePointRefStructure(
                                             value='',
@@ -455,7 +498,9 @@ obj = PublicationDelivery(
                                         id='kx:rl_pkg1-ssp_077',
                                         version='any',
                                         name=MultilingualString(
-                                            value='P1 to Charley'
+                                            content=[
+                                                'P1 to Charley',
+                                            ]
                                         ),
                                         from_point_ref=RoutePointRefStructure(
                                             value='',
@@ -472,7 +517,9 @@ obj = PublicationDelivery(
                                         id='kx:rl_ssp_077-ssp_002',
                                         version='any',
                                         name=MultilingualString(
-                                            value='Charley to Bravo '
+                                            content=[
+                                                'Charley to Bravo ',
+                                            ]
                                         ),
                                         from_point_ref=RoutePointRefStructure(
                                             value='',
@@ -489,7 +536,9 @@ obj = PublicationDelivery(
                                         id='kx:rl_ssp_002-ssp_001',
                                         version='any',
                                         name=MultilingualString(
-                                            value='Bravo to Alpha '
+                                            content=[
+                                                'Bravo to Alpha ',
+                                            ]
                                         ),
                                         from_point_ref=RoutePointRefStructure(
                                             value='',
@@ -506,7 +555,9 @@ obj = PublicationDelivery(
                                         id='kx:rl_ssp_001-grg1',
                                         version='any',
                                         name=MultilingualString(
-                                            value='Alpha to G1 '
+                                            content=[
+                                                'Alpha to G1 ',
+                                            ]
                                         ),
                                         from_point_ref=RoutePointRefStructure(
                                             value='',
@@ -522,12 +573,14 @@ obj = PublicationDelivery(
                                 ]
                             ),
                             routes=RoutesInFrameRelStructure(
-                                route=[
+                                route_dummy=[
                                     Route(
                                         id='kx:rt_24o',
                                         version='any',
                                         name=MultilingualString(
-                                            value='Route 12  outbound'
+                                            content=[
+                                                'Route 12  outbound',
+                                            ]
                                         ),
                                         line_ref=LineRef(
                                             value='',
@@ -616,7 +669,9 @@ obj = PublicationDelivery(
                                         id='kx:rt_24i',
                                         version='any',
                                         name=MultilingualString(
-                                            value='Route 12  inbound'
+                                            content=[
+                                                'Route 12  inbound',
+                                            ]
                                         ),
                                         line_ref=LineRef(
                                             value='',
@@ -704,22 +759,26 @@ obj = PublicationDelivery(
                                 ]
                             ),
                             lines=LinesInFrameRelStructure(
-                                line=[
+                                line_dummy=[
                                     Line(
                                         id='mybus:LN_24',
                                         version='any',
                                         name=MultilingualString(
-                                            value='Line 12'
+                                            content=[
+                                                'Line 12',
+                                            ]
                                         ),
-                                        transport_mode=AllVehicleModesOfTransportEnumeration.BUS
+                                        transport_mode=AllPublicTransportModesEnumeration.BUS
                                     ),
                                     Line(
                                         id='mybus:LN_24N',
                                         version='any',
                                         name=MultilingualString(
-                                            value='Line 12 Night'
+                                            content=[
+                                                'Line 12 Night',
+                                            ]
                                         ),
-                                        transport_mode=AllVehicleModesOfTransportEnumeration.BUS
+                                        transport_mode=AllPublicTransportModesEnumeration.BUS
                                     ),
                                 ]
                             ),
@@ -729,23 +788,35 @@ obj = PublicationDelivery(
                                         id='mybus:dst_31_charley',
                                         version='any',
                                         name=MultilingualString(
-                                            value='Charley'
+                                            content=[
+                                                'Charley',
+                                            ]
                                         ),
                                         short_name=MultilingualString(
-                                            value='Charley G'
+                                            content=[
+                                                'Charley G',
+                                            ]
                                         ),
-                                        public_code='Charley'
+                                        public_code=PublicCodeStructure(
+                                            value='Charley'
+                                        )
                                     ),
                                     DestinationDisplay(
                                         id='mybus:dst_45_alpha',
                                         version='any',
                                         name=MultilingualString(
-                                            value='Alpha & Castle'
+                                            content=[
+                                                'Alpha & Castle',
+                                            ]
                                         ),
                                         short_name=MultilingualString(
-                                            value='Alpha'
+                                            content=[
+                                                'Alpha',
+                                            ]
                                         ),
-                                        public_code='Alpha'
+                                        public_code=PublicCodeStructure(
+                                            value='Alpha'
+                                        )
                                     ),
                                 ]
                             ),
@@ -755,7 +826,9 @@ obj = PublicationDelivery(
                                         id='mybus:ssp_001',
                                         version='any',
                                         name=MultilingualString(
-                                            value='Alpha & Castle'
+                                            content=[
+                                                'Alpha & Castle',
+                                            ]
                                         ),
                                         location=LocationStructure2(
                                             longitude=Decimal('53.0000'),
@@ -763,21 +836,25 @@ obj = PublicationDelivery(
                                         ),
                                         timing_point_status=TimingPointStatusEnumeration.TIMING_POINT,
                                         short_name=MultilingualString(
-                                            value='Alpha'
+                                            content=[
+                                                'Alpha',
+                                            ]
                                         ),
-                                        public_code=PrivateCodeStructure(
+                                        public_code=PublicCodeStructure(
                                             value='ALPH'
                                         ),
                                         stop_type=StopTypeEnumeration.ONSTREET_BUS,
                                         vehicle_modes=[
-                                            VehicleModeEnumeration.BUS,
+                                            AllPublicTransportModesEnumeration.BUS,
                                         ]
                                     ),
                                     ScheduledStopPoint(
                                         id='mybus:ssp_002',
                                         version='any',
                                         name=MultilingualString(
-                                            value='Bravo'
+                                            content=[
+                                                'Bravo',
+                                            ]
                                         ),
                                         location=LocationStructure2(
                                             longitude=Decimal('53.2000'),
@@ -785,21 +862,25 @@ obj = PublicationDelivery(
                                         ),
                                         timing_point_status=TimingPointStatusEnumeration.TIMING_POINT,
                                         short_name=MultilingualString(
-                                            value='Bravo'
+                                            content=[
+                                                'Bravo',
+                                            ]
                                         ),
-                                        public_code=PrivateCodeStructure(
+                                        public_code=PublicCodeStructure(
                                             value='BRV'
                                         ),
                                         stop_type=StopTypeEnumeration.ONSTREET_BUS,
                                         vehicle_modes=[
-                                            VehicleModeEnumeration.BUS,
+                                            AllPublicTransportModesEnumeration.BUS,
                                         ]
                                     ),
                                     ScheduledStopPoint(
                                         id='mybus:ssp_077',
                                         version='any',
                                         name=MultilingualString(
-                                            value='Charley'
+                                            content=[
+                                                'Charley',
+                                            ]
                                         ),
                                         location=LocationStructure2(
                                             longitude=Decimal('53.3000'),
@@ -807,14 +888,16 @@ obj = PublicationDelivery(
                                         ),
                                         timing_point_status=TimingPointStatusEnumeration.TIMING_POINT,
                                         short_name=MultilingualString(
-                                            value='Charley'
+                                            content=[
+                                                'Charley',
+                                            ]
                                         ),
-                                        public_code=PrivateCodeStructure(
+                                        public_code=PublicCodeStructure(
                                             value='CHAS'
                                         ),
                                         stop_type=StopTypeEnumeration.ONSTREET_BUS,
                                         vehicle_modes=[
-                                            VehicleModeEnumeration.BUS,
+                                            AllPublicTransportModesEnumeration.BUS,
                                         ]
                                     ),
                                 ]
@@ -825,7 +908,9 @@ obj = PublicationDelivery(
                                         id='kx:sl_ssp_001_to_ssp_002',
                                         version='any',
                                         name=MultilingualString(
-                                            value='Alpha to Bravo'
+                                            content=[
+                                                'Alpha to Bravo',
+                                            ]
                                         ),
                                         from_point_ref=ScheduledStopPointRefStructure(
                                             value='',
@@ -842,7 +927,9 @@ obj = PublicationDelivery(
                                         id='kx:sl_ssp_002_to_ssp_077',
                                         version='any',
                                         name=MultilingualString(
-                                            value='Bravo to Charley'
+                                            content=[
+                                                'Bravo to Charley',
+                                            ]
                                         ),
                                         from_point_ref=ScheduledStopPointRefStructure(
                                             value='',
@@ -859,7 +946,9 @@ obj = PublicationDelivery(
                                         id='kx:sl_ssp_002_to_ssp_001',
                                         version='any',
                                         name=MultilingualString(
-                                            value='Bravo to Alpha '
+                                            content=[
+                                                'Bravo to Alpha ',
+                                            ]
                                         ),
                                         from_point_ref=ScheduledStopPointRefStructure(
                                             value='',
@@ -876,7 +965,9 @@ obj = PublicationDelivery(
                                         id='kx:sl_ssp_077_to_ssp_002',
                                         version='any',
                                         name=MultilingualString(
-                                            value='Charley to Bravo '
+                                            content=[
+                                                'Charley to Bravo ',
+                                            ]
                                         ),
                                         from_point_ref=ScheduledStopPointRefStructure(
                                             value='',
@@ -892,19 +983,23 @@ obj = PublicationDelivery(
                                 ]
                             ),
                             service_patterns=ServicePatternsInFrameRelStructure(
-                                service_pattern=[
+                                service_pattern_or_journey_pattern_view=[
                                     ServicePattern(
                                         id='kx:svp_24o',
                                         version='any',
                                         name=MultilingualString(
-                                            value='Alpha to Charley'
+                                            content=[
+                                                'Alpha to Charley',
+                                            ]
                                         ),
                                         route_ref_or_route_view=RouteRef(
                                             value='',
                                             version='any',
                                             ref='kx:rt_24o'
                                         ),
-                                        direction_type=DirectionTypeEnumeration.OUTBOUND,
+                                        direction_type=DirectionType(
+
+                                        ),
                                         journey_patterns=JourneyPatternRefsRelStructure(
                                             journey_pattern_ref=[
                                                 ServiceJourneyPatternRef(
@@ -979,14 +1074,18 @@ obj = PublicationDelivery(
                                         id='kx:svp_24i',
                                         version='any',
                                         name=MultilingualString(
-                                            value='Charley to ALpha'
+                                            content=[
+                                                'Charley to ALpha',
+                                            ]
                                         ),
                                         route_ref_or_route_view=RouteRef(
                                             value='',
                                             version='any',
                                             ref='kx:rt_24i'
                                         ),
-                                        direction_type=DirectionTypeEnumeration.INBOUND,
+                                        direction_type=DirectionType(
+                                            value=DirectionTypeEnumeration.INBOUND
+                                        ),
                                         journey_patterns=JourneyPatternRefsRelStructure(
                                             journey_pattern_ref=[
                                                 ServiceJourneyPatternRef(
@@ -1065,7 +1164,9 @@ obj = PublicationDelivery(
                                         id='kx:tl_ssp_001_to_ssp_077',
                                         version='any',
                                         name=MultilingualString(
-                                            value='Overalll Stop A to Stop C '
+                                            content=[
+                                                'Overalll Stop A to Stop C ',
+                                            ]
                                         ),
                                         from_point_ref=TimingPointRefStructure(
                                             value='',
@@ -1082,7 +1183,9 @@ obj = PublicationDelivery(
                                         id='kx:tl_grg1_to_ssp_001',
                                         version='any',
                                         name=MultilingualString(
-                                            value='G1 to A'
+                                            content=[
+                                                'G1 to A',
+                                            ]
                                         ),
                                         from_point_ref=TimingPointRefStructure(
                                             value='',
@@ -1099,7 +1202,9 @@ obj = PublicationDelivery(
                                         id='kx:tl_ssp_001_to_ssp_002',
                                         version='any',
                                         name=MultilingualString(
-                                            value='A to B'
+                                            content=[
+                                                'A to B',
+                                            ]
                                         ),
                                         from_point_ref=TimingPointRefStructure(
                                             value='',
@@ -1116,7 +1221,9 @@ obj = PublicationDelivery(
                                         id='kx:tl_ssp_002_to_ssp_077',
                                         version='any',
                                         name=MultilingualString(
-                                            value='B to  C'
+                                            content=[
+                                                'B to  C',
+                                            ]
                                         ),
                                         from_point_ref=TimingPointRefStructure(
                                             value='',
@@ -1133,7 +1240,9 @@ obj = PublicationDelivery(
                                         id='kx:tl_ssp_077_to_ssp_001',
                                         version='any',
                                         name=MultilingualString(
-                                            value='Overall Stop C  to Stop A'
+                                            content=[
+                                                'Overall Stop C  to Stop A',
+                                            ]
                                         ),
                                         from_point_ref=TimingPointRefStructure(
                                             value='',
@@ -1150,7 +1259,9 @@ obj = PublicationDelivery(
                                         id='kx:tl_ssp_077_to_pkg1',
                                         version='any',
                                         name=MultilingualString(
-                                            value='C to P1'
+                                            content=[
+                                                'C to P1',
+                                            ]
                                         ),
                                         from_point_ref=TimingPointRefStructure(
                                             value='',
@@ -1167,7 +1278,9 @@ obj = PublicationDelivery(
                                         id='kx:tl_pkg1_to_ssp_077',
                                         version='any',
                                         name=MultilingualString(
-                                            value='P1 to  C'
+                                            content=[
+                                                'P1 to  C',
+                                            ]
                                         ),
                                         from_point_ref=TimingPointRefStructure(
                                             value='',
@@ -1184,7 +1297,9 @@ obj = PublicationDelivery(
                                         id='kx:tl_ssp_077_to_ssp_002',
                                         version='any',
                                         name=MultilingualString(
-                                            value='C to B'
+                                            content=[
+                                                'C to B',
+                                            ]
                                         ),
                                         from_point_ref=TimingPointRefStructure(
                                             value='',
@@ -1201,7 +1316,9 @@ obj = PublicationDelivery(
                                         id='kx:tl_ssp_002_to_ssp_001',
                                         version='any',
                                         name=MultilingualString(
-                                            value='B to  A'
+                                            content=[
+                                                'B to  A',
+                                            ]
                                         ),
                                         from_point_ref=TimingPointRefStructure(
                                             value='',
@@ -1218,7 +1335,9 @@ obj = PublicationDelivery(
                                         id='kx:tl_ssp_001_to_grg1',
                                         version='any',
                                         name=MultilingualString(
-                                            value='A to G1'
+                                            content=[
+                                                'A to G1',
+                                            ]
                                         ),
                                         from_point_ref=TimingPointRefStructure(
                                             value='',
@@ -1239,7 +1358,9 @@ obj = PublicationDelivery(
                                         id='kx:tp_12o',
                                         version='any',
                                         name=MultilingualString(
-                                            value='Line 12 outbound TIMING PATTERN'
+                                            content=[
+                                                'Line 12 outbound TIMING PATTERN',
+                                            ]
                                         ),
                                         route_ref=RouteRefStructure(
                                             value='',
@@ -1298,7 +1419,9 @@ obj = PublicationDelivery(
                                         id='kx:tp_12i',
                                         version='any',
                                         name=MultilingualString(
-                                            value='Line 12 inbound TIMING PATTERN'
+                                            content=[
+                                                'Line 12 inbound TIMING PATTERN',
+                                            ]
                                         ),
                                         route_ref=RouteRefStructure(
                                             value='',
@@ -1356,19 +1479,23 @@ obj = PublicationDelivery(
                                 ]
                             ),
                             journey_patterns=JourneyPatternsInFrameRelStructure(
-                                journey_pattern=[
+                                journey_pattern_dummy=[
                                     ServiceJourneyPattern(
                                         id='kx:sjp_L24o',
                                         version='any',
                                         name=MultilingualString(
-                                            value='Line 12 outbound'
+                                            content=[
+                                                'Line 12 outbound',
+                                            ]
                                         ),
                                         route_ref_or_route_view=RouteRef(
                                             value='',
                                             version='any',
                                             ref='kx:rt_24o'
                                         ),
-                                        direction_type=DirectionTypeEnumeration.OUTBOUND,
+                                        direction_type=DirectionType(
+
+                                        ),
                                         destination_display_ref_or_destination_display_view=DestinationDisplayRef(
                                             value='',
                                             version='any',
@@ -1380,7 +1507,9 @@ obj = PublicationDelivery(
                                                     id='kx:jprt_sjp_L24o_ssp_001-ssp_002_tdt_45',
                                                     version='any',
                                                     name=MultilingualString(
-                                                        value='Ov erall Run Time from 001 to 077:  30 minutes'
+                                                        content=[
+                                                            'Ov erall Run Time from 001 to 077:  30 minutes',
+                                                        ]
                                                     ),
                                                     time_demand_type_ref_or_timeband_ref=TimeDemandTypeRef(
                                                         value='',
@@ -1402,7 +1531,9 @@ obj = PublicationDelivery(
                                                     id='kx:JourneyPatternLayover:jply_sjp_L24o_001',
                                                     version='any',
                                                     name=MultilingualString(
-                                                        value='Wait at Stop C'
+                                                        content=[
+                                                            'Wait at Stop C',
+                                                        ]
                                                     ),
                                                     time_demand_type_ref_or_timeband_ref=TimeDemandTypeRef(
                                                         value='',
@@ -1479,14 +1610,18 @@ obj = PublicationDelivery(
                                         id='kx:sjp_L24i',
                                         version='any',
                                         name=MultilingualString(
-                                            value='Line 12 inbound'
+                                            content=[
+                                                'Line 12 inbound',
+                                            ]
                                         ),
                                         route_ref_or_route_view=RouteRef(
                                             value='',
                                             version='any',
                                             ref='kx:rt_24i'
                                         ),
-                                        direction_type=DirectionTypeEnumeration.INBOUND,
+                                        direction_type=DirectionType(
+                                            value=DirectionTypeEnumeration.INBOUND
+                                        ),
                                         destination_display_ref_or_destination_display_view=DestinationDisplayRef(
                                             value='',
                                             version='any',
@@ -1498,7 +1633,9 @@ obj = PublicationDelivery(
                                                     id='kx:jprt_sjp_L24o_ssp_077-ssp_002_tdt_45',
                                                     version='any',
                                                     name=MultilingualString(
-                                                        value='Overall Time from 077 to 001:  30 minutes'
+                                                        content=[
+                                                            'Overall Time from 077 to 001:  30 minutes',
+                                                        ]
                                                     ),
                                                     time_demand_type_ref_or_timeband_ref=TimeDemandTypeRef(
                                                         value='',
@@ -1520,7 +1657,9 @@ obj = PublicationDelivery(
                                                     id='xj:jply_sjp_L24i_001',
                                                     version='any',
                                                     name=MultilingualString(
-                                                        value='Wait at Stop A'
+                                                        content=[
+                                                            'Wait at Stop A',
+                                                        ]
                                                     ),
                                                     time_demand_type_ref_or_timeband_ref=TimeDemandTypeRef(
                                                         value='',
@@ -1597,21 +1736,27 @@ obj = PublicationDelivery(
                                         id='kx:drjp_L24_01o',
                                         version='any',
                                         name=MultilingualString(
-                                            value='G1 to Start of Line 12'
+                                            content=[
+                                                'G1 to Start of Line 12',
+                                            ]
                                         ),
                                         route_ref_or_route_view=RouteRef(
                                             value='',
                                             version='any',
                                             ref='kx:rt_24o'
                                         ),
-                                        direction_type=DirectionTypeEnumeration.OUTBOUND,
+                                        direction_type=DirectionType(
+
+                                        ),
                                         run_times=JourneyPatternRunTimesRelStructure(
                                             journey_pattern_run_time_ref_or_journey_pattern_run_time=[
                                                 JourneyPatternRunTime(
                                                     id='kx:jprt_drjp_L24o_grg1-ssp_001_tdt_45',
                                                     version='any',
                                                     name=MultilingualString(
-                                                        value='Run Out Time from G1 to 001:  10 minutes'
+                                                        content=[
+                                                            'Run Out Time from G1 to 001:  10 minutes',
+                                                        ]
                                                     ),
                                                     time_demand_type_ref_or_timeband_ref=TimeDemandTypeRef(
                                                         value='',
@@ -1661,21 +1806,27 @@ obj = PublicationDelivery(
                                         id='kx:drjp_L24_02o',
                                         version='any',
                                         name=MultilingualString(
-                                            value='Stop C to P1'
+                                            content=[
+                                                'Stop C to P1',
+                                            ]
                                         ),
                                         route_ref_or_route_view=RouteRef(
                                             value='',
                                             version='any',
                                             ref='kx:rt_24o'
                                         ),
-                                        direction_type=DirectionTypeEnumeration.OUTBOUND,
+                                        direction_type=DirectionType(
+
+                                        ),
                                         run_times=JourneyPatternRunTimesRelStructure(
                                             journey_pattern_run_time_ref_or_journey_pattern_run_time=[
                                                 JourneyPatternRunTime(
                                                     id='kx:jprt_drjp_L24o_ssp_077-pkg1_tdt_45',
                                                     version='any',
                                                     name=MultilingualString(
-                                                        value='Run Time from 077 to P1:  5 minutes'
+                                                        content=[
+                                                            'Run Time from 077 to P1:  5 minutes',
+                                                        ]
                                                     ),
                                                     time_demand_type_ref_or_timeband_ref=TimeDemandTypeRef(
                                                         value='',
@@ -1725,21 +1876,27 @@ obj = PublicationDelivery(
                                         id='kx:drjp_L24_03i',
                                         version='any',
                                         name=MultilingualString(
-                                            value='P1 to Stop C  '
+                                            content=[
+                                                'P1 to Stop C  ',
+                                            ]
                                         ),
                                         route_ref_or_route_view=RouteRef(
                                             value='',
                                             version='any',
                                             ref='kx:rt_24i'
                                         ),
-                                        direction_type=DirectionTypeEnumeration.INBOUND,
+                                        direction_type=DirectionType(
+                                            value=DirectionTypeEnumeration.INBOUND
+                                        ),
                                         run_times=JourneyPatternRunTimesRelStructure(
                                             journey_pattern_run_time_ref_or_journey_pattern_run_time=[
                                                 JourneyPatternRunTime(
                                                     id='kx:jprt_sjp_L24i_pkg1-ssp_077_tdt_45',
                                                     version='any',
                                                     name=MultilingualString(
-                                                        value='Run Time from P1 to 077:  5 minutes'
+                                                        content=[
+                                                            'Run Time from P1 to 077:  5 minutes',
+                                                        ]
                                                     ),
                                                     time_demand_type_ref_or_timeband_ref=TimeDemandTypeRef(
                                                         value='',
@@ -1789,21 +1946,27 @@ obj = PublicationDelivery(
                                         id='kx:drjp_L24_04i',
                                         version='any',
                                         name=MultilingualString(
-                                            value='Stop A back to garage  '
+                                            content=[
+                                                'Stop A back to garage  ',
+                                            ]
                                         ),
                                         route_ref_or_route_view=RouteRef(
                                             value='',
                                             version='any',
                                             ref='kx:rt_24i'
                                         ),
-                                        direction_type=DirectionTypeEnumeration.INBOUND,
+                                        direction_type=DirectionType(
+                                            value=DirectionTypeEnumeration.INBOUND
+                                        ),
                                         run_times=JourneyPatternRunTimesRelStructure(
                                             journey_pattern_run_time_ref_or_journey_pattern_run_time=[
                                                 JourneyPatternRunTime(
                                                     id='kx:jprt_sjp_L24i_ssp_001-grg1_tdt_45',
                                                     version='any',
                                                     name=MultilingualString(
-                                                        value='Run Time from 001 to G1:  10 minutes'
+                                                        content=[
+                                                            'Run Time from 001 to G1:  10 minutes',
+                                                        ]
                                                     ),
                                                     time_demand_type_ref_or_timeband_ref=TimeDemandTypeRef(
                                                         value='',
@@ -1857,7 +2020,9 @@ obj = PublicationDelivery(
                                         id='kx:tdt_45_Day',
                                         version='any',
                                         name=MultilingualString(
-                                            value='Normal Time demand '
+                                            content=[
+                                                'Normal Time demand ',
+                                            ]
                                         ),
                                         run_times=JourneyRunTimesRelStructure(
                                             journey_run_time=[
@@ -1865,7 +2030,9 @@ obj = PublicationDelivery(
                                                     id='kx:jprt_sjp_L24o_ssp_001-ssp_002_tdt_45',
                                                     version='any',
                                                     name=MultilingualString(
-                                                        value='Run Time from 001 to 002:  10 minutes'
+                                                        content=[
+                                                            'Run Time from 001 to 002:  10 minutes',
+                                                        ]
                                                     ),
                                                     timing_link_ref=TimingLinkRef(
                                                         value='',
@@ -1878,7 +2045,9 @@ obj = PublicationDelivery(
                                                     id='kx:jprt_sjp_L24o_ssp_002-ssp_077_tdt_45',
                                                     version='any',
                                                     name=MultilingualString(
-                                                        value='Run Time from 002 to 007: 20 minutes'
+                                                        content=[
+                                                            'Run Time from 002 to 007: 20 minutes',
+                                                        ]
                                                     ),
                                                     timing_link_ref=TimingLinkRef(
                                                         value='',
@@ -1891,7 +2060,9 @@ obj = PublicationDelivery(
                                                     id='kx:jprt_sjp_L24o_ssp_077-ssp_002_tdt_45',
                                                     version='any',
                                                     name=MultilingualString(
-                                                        value='Time from 077 to 002:  20 minutes'
+                                                        content=[
+                                                            'Time from 077 to 002:  20 minutes',
+                                                        ]
                                                     ),
                                                     time_demand_type_ref_or_timeband_ref=TimeDemandTypeRef(
                                                         value='',
@@ -1909,7 +2080,9 @@ obj = PublicationDelivery(
                                                     id='kx:jprt_sjp_L24o_ssp_002-ssp_001_tdt_45',
                                                     version='any',
                                                     name=MultilingualString(
-                                                        value='Time from 002 to 001: 10 minutes'
+                                                        content=[
+                                                            'Time from 002 to 001: 10 minutes',
+                                                        ]
                                                     ),
                                                     time_demand_type_ref_or_timeband_ref=TimeDemandTypeRef(
                                                         value='',
@@ -1930,7 +2103,9 @@ obj = PublicationDelivery(
                                         id='kx:tdt_46_Night',
                                         version='any',
                                         name=MultilingualString(
-                                            value='Night Time demand '
+                                            content=[
+                                                'Night Time demand ',
+                                            ]
                                         )
                                     ),
                                 ]
@@ -1940,10 +2115,12 @@ obj = PublicationDelivery(
                             id='xj:ttf_12',
                             version='any',
                             name=MultilingualString(
-                                value='Winter timetable for route 12  '
+                                content=[
+                                    'Winter timetable for route 12  ',
+                                ]
                             ),
                             vehicle_modes=[
-                                VehicleModeEnumeration.BUS,
+                                AllPublicTransportModesEnumeration.BUS,
                             ],
                             vehicle_journeys=JourneysInFrameRelStructure(
                                 choice=[
@@ -1951,7 +2128,9 @@ obj = PublicationDelivery(
                                         id='xj:DeadRun:dr_L24_01o',
                                         version='any',
                                         name=MultilingualString(
-                                            value='1st Dead Run out from Garage in Day  service'
+                                            content=[
+                                                '1st Dead Run out from Garage in Day  service',
+                                            ]
                                         ),
                                         departure_time=XmlTime(11, 0, 0, 0, 0),
                                         day_types=DayTypeRefsRelStructure(
@@ -1987,6 +2166,7 @@ obj = PublicationDelivery(
                                             timetabled_passing_time=[
                                                 TimetabledPassingTime(
                                                     id='kx:tpt_dr_L24_01o_001',
+                                                    version='any',
                                                     point_in_journey_pattern_ref=TimingPointInJourneyPatternRef(
                                                         value='',
                                                         version='any',
@@ -1996,6 +2176,7 @@ obj = PublicationDelivery(
                                                 ),
                                                 TimetabledPassingTime(
                                                     id='kx:tpt_dr_L24_01o_002',
+                                                    version='any',
                                                     point_in_journey_pattern_ref=StopPointInJourneyPatternRef(
                                                         value='',
                                                         version='any',
@@ -2067,7 +2248,9 @@ obj = PublicationDelivery(
                                                 version='any',
                                                 ref='kx:rt_24o'
                                             ),
-                                            direction_type=DirectionTypeEnumeration.OUTBOUND,
+                                            direction_type=DirectionType(
+
+                                            ),
                                             destination_display_ref_or_destination_display_view=DestinationDisplayRef(
                                                 value='',
                                                 version='any',
@@ -2185,7 +2368,9 @@ obj = PublicationDelivery(
                                                 version='any',
                                                 ref='kx:rt_24i'
                                             ),
-                                            direction_type=DirectionTypeEnumeration.INBOUND,
+                                            direction_type=DirectionType(
+                                                value=DirectionTypeEnumeration.INBOUND
+                                            ),
                                             destination_display_ref_or_destination_display_view=DestinationDisplayRef(
                                                 value='',
                                                 version='any',
@@ -2298,7 +2483,9 @@ obj = PublicationDelivery(
                                                 version='any',
                                                 ref='kx:rt_24o'
                                             ),
-                                            direction_type=DirectionTypeEnumeration.OUTBOUND,
+                                            direction_type=DirectionType(
+
+                                            ),
                                             destination_display_ref_or_destination_display_view=DestinationDisplayRef(
                                                 value='',
                                                 version='any',
@@ -2373,7 +2560,9 @@ obj = PublicationDelivery(
                                         id='xj:DeadRun:dr_L24_03o',
                                         version='any',
                                         name=MultilingualString(
-                                            value='Drive to Parking for first wait  service'
+                                            content=[
+                                                'Drive to Parking for first wait  service',
+                                            ]
                                         ),
                                         departure_time=XmlTime(12, 50, 0, 0, 0),
                                         day_types=DayTypeRefsRelStructure(
@@ -2409,6 +2598,7 @@ obj = PublicationDelivery(
                                             timetabled_passing_time=[
                                                 TimetabledPassingTime(
                                                     id='kx:tpt_dr_L24_03o_001',
+                                                    version='any',
                                                     point_in_journey_pattern_ref=StopPointInJourneyPatternRef(
                                                         value='',
                                                         version='any',
@@ -2418,6 +2608,7 @@ obj = PublicationDelivery(
                                                 ),
                                                 TimetabledPassingTime(
                                                     id='kx:tpt_dr_L24_03o_002',
+                                                    version='any',
                                                     point_in_journey_pattern_ref=TimingPointInJourneyPatternRef(
                                                         value='',
                                                         version='any',
@@ -2450,7 +2641,9 @@ obj = PublicationDelivery(
                                         id='xj:DeadRun:dr_L24_04i',
                                         version='any',
                                         name=MultilingualString(
-                                            value='Return from Parking after first wait  service'
+                                            content=[
+                                                'Return from Parking after first wait  service',
+                                            ]
                                         ),
                                         departure_time=XmlTime(11, 0, 0, 0, 0),
                                         day_types=DayTypeRefsRelStructure(
@@ -2486,6 +2679,7 @@ obj = PublicationDelivery(
                                             timetabled_passing_time=[
                                                 TimetabledPassingTime(
                                                     id='kx:tpt_dr_L24_04i_001',
+                                                    version='any',
                                                     point_in_journey_pattern_ref=TimingPointInJourneyPatternRef(
                                                         value='',
                                                         version='any',
@@ -2495,6 +2689,7 @@ obj = PublicationDelivery(
                                                 ),
                                                 TimetabledPassingTime(
                                                     id='kx:tpt_dr_L24_04i_002',
+                                                    version='any',
                                                     point_in_journey_pattern_ref=StopPointInJourneyPatternRef(
                                                         value='',
                                                         version='any',
@@ -2565,7 +2760,9 @@ obj = PublicationDelivery(
                                                 version='any',
                                                 ref='kx:rt_24i'
                                             ),
-                                            direction_type=DirectionTypeEnumeration.INBOUND,
+                                            direction_type=DirectionType(
+                                                value=DirectionTypeEnumeration.INBOUND
+                                            ),
                                             destination_display_ref_or_destination_display_view=DestinationDisplayRef(
                                                 value='',
                                                 version='any',
@@ -2678,7 +2875,9 @@ obj = PublicationDelivery(
                                                 version='any',
                                                 ref='kx:rt_24o'
                                             ),
-                                            direction_type=DirectionTypeEnumeration.OUTBOUND,
+                                            direction_type=DirectionType(
+
+                                            ),
                                             destination_display_ref_or_destination_display_view=DestinationDisplayRef(
                                                 value='',
                                                 version='any',
@@ -2791,7 +2990,9 @@ obj = PublicationDelivery(
                                                 version='any',
                                                 ref='kx:rt_24i'
                                             ),
-                                            direction_type=DirectionTypeEnumeration.INBOUND,
+                                            direction_type=DirectionType(
+                                                value=DirectionTypeEnumeration.INBOUND
+                                            ),
                                             destination_display_ref_or_destination_display_view=DestinationDisplayRef(
                                                 value='',
                                                 version='any',
@@ -2904,7 +3105,9 @@ obj = PublicationDelivery(
                                                 version='any',
                                                 ref='kx:rt_24o'
                                             ),
-                                            direction_type=DirectionTypeEnumeration.OUTBOUND,
+                                            direction_type=DirectionType(
+
+                                            ),
                                             destination_display_ref_or_destination_display_view=DestinationDisplayRef(
                                                 value='',
                                                 version='any',
@@ -2979,7 +3182,9 @@ obj = PublicationDelivery(
                                         id='xj:DeadRun:dr_L24_07o',
                                         version='any',
                                         name=MultilingualString(
-                                            value='Drive to Parking for 2nd  wait  with Relief'
+                                            content=[
+                                                'Drive to Parking for 2nd  wait  with Relief',
+                                            ]
                                         ),
                                         departure_time=XmlTime(16, 25, 0, 0, 0),
                                         day_types=DayTypeRefsRelStructure(
@@ -3015,6 +3220,7 @@ obj = PublicationDelivery(
                                             timetabled_passing_time=[
                                                 TimetabledPassingTime(
                                                     id='kx:tpt_dr_L24_07o_001',
+                                                    version='any',
                                                     point_in_journey_pattern_ref=StopPointInJourneyPatternRef(
                                                         value='',
                                                         version='any',
@@ -3024,6 +3230,7 @@ obj = PublicationDelivery(
                                                 ),
                                                 TimetabledPassingTime(
                                                     id='kx:tpt_dr_L24_07o_002',
+                                                    version='any',
                                                     point_in_journey_pattern_ref=TimingPointInJourneyPatternRef(
                                                         value='',
                                                         version='any',
@@ -3056,7 +3263,9 @@ obj = PublicationDelivery(
                                         id='xj:DeadRun:dr_L24_08i',
                                         version='any',
                                         name=MultilingualString(
-                                            value='Return from Parking after 2nd  wait  with Relief'
+                                            content=[
+                                                'Return from Parking after 2nd  wait  with Relief',
+                                            ]
                                         ),
                                         departure_time=XmlTime(16, 50, 0, 0, 0),
                                         day_types=DayTypeRefsRelStructure(
@@ -3092,6 +3301,7 @@ obj = PublicationDelivery(
                                             timetabled_passing_time=[
                                                 TimetabledPassingTime(
                                                     id='kx:tpt_dr_L24_08i_001',
+                                                    version='any',
                                                     point_in_journey_pattern_ref=TimingPointInJourneyPatternRef(
                                                         value='',
                                                         version='any',
@@ -3101,6 +3311,7 @@ obj = PublicationDelivery(
                                                 ),
                                                 TimetabledPassingTime(
                                                     id='kx:tpt_dr_L24_08i_002',
+                                                    version='any',
                                                     point_in_journey_pattern_ref=StopPointInJourneyPatternRef(
                                                         value='',
                                                         version='any',
@@ -3171,7 +3382,9 @@ obj = PublicationDelivery(
                                                 version='any',
                                                 ref='kx:rt_24i'
                                             ),
-                                            direction_type=DirectionTypeEnumeration.INBOUND,
+                                            direction_type=DirectionType(
+                                                value=DirectionTypeEnumeration.INBOUND
+                                            ),
                                             destination_display_ref_or_destination_display_view=DestinationDisplayRef(
                                                 value='',
                                                 version='any',
@@ -3294,7 +3507,9 @@ obj = PublicationDelivery(
                                                 version='any',
                                                 ref='kx:rt_24o'
                                             ),
-                                            direction_type=DirectionTypeEnumeration.OUTBOUND,
+                                            direction_type=DirectionType(
+
+                                            ),
                                             destination_display_ref_or_destination_display_view=DestinationDisplayRef(
                                                 value='',
                                                 version='any',
@@ -3407,7 +3622,9 @@ obj = PublicationDelivery(
                                                 version='any',
                                                 ref='kx:rt_24i'
                                             ),
-                                            direction_type=DirectionTypeEnumeration.INBOUND,
+                                            direction_type=DirectionType(
+                                                value=DirectionTypeEnumeration.INBOUND
+                                            ),
                                             destination_display_ref_or_destination_display_view=DestinationDisplayRef(
                                                 value='',
                                                 version='any',
@@ -3482,7 +3699,9 @@ obj = PublicationDelivery(
                                         id='xj:DeadRun:dr_L24_10i',
                                         version='any',
                                         name=MultilingualString(
-                                            value='Return to Garage after Day Service'
+                                            content=[
+                                                'Return to Garage after Day Service',
+                                            ]
                                         ),
                                         departure_time=XmlTime(11, 0, 0, 0, 0),
                                         day_types=DayTypeRefsRelStructure(
@@ -3518,6 +3737,7 @@ obj = PublicationDelivery(
                                             timetabled_passing_time=[
                                                 TimetabledPassingTime(
                                                     id='kx:tpt_dr_L24_10i_001',
+                                                    version='any',
                                                     point_in_journey_pattern_ref=StopPointInJourneyPatternRef(
                                                         value='',
                                                         version='any',
@@ -3527,6 +3747,7 @@ obj = PublicationDelivery(
                                                 ),
                                                 TimetabledPassingTime(
                                                     id='kx:tpt_dr_L24_10i_002',
+                                                    version='any',
                                                     point_in_journey_pattern_ref=TimingPointInJourneyPatternRef(
                                                         value='',
                                                         version='any',
@@ -3559,7 +3780,9 @@ obj = PublicationDelivery(
                                         id='xj:DeadRun:dr_L24N_11o',
                                         version='any',
                                         name=MultilingualString(
-                                            value='1st Dead Run out from Garage to start Night   service'
+                                            content=[
+                                                '1st Dead Run out from Garage to start Night   service',
+                                            ]
                                         ),
                                         departure_time=XmlTime(20, 0, 0, 0, 0),
                                         day_types=DayTypeRefsRelStructure(
@@ -3595,6 +3818,7 @@ obj = PublicationDelivery(
                                             timetabled_passing_time=[
                                                 TimetabledPassingTime(
                                                     id='kx:tpt_dr_L24N_11o_001',
+                                                    version='any',
                                                     point_in_journey_pattern_ref=TimingPointInJourneyPatternRef(
                                                         value='',
                                                         version='any',
@@ -3604,6 +3828,7 @@ obj = PublicationDelivery(
                                                 ),
                                                 TimetabledPassingTime(
                                                     id='kx:tpt_dr_L24N_11o_002',
+                                                    version='any',
                                                     point_in_journey_pattern_ref=StopPointInJourneyPatternRef(
                                                         value='',
                                                         version='any',
@@ -3674,7 +3899,9 @@ obj = PublicationDelivery(
                                                 version='any',
                                                 ref='kx:rt_24o'
                                             ),
-                                            direction_type=DirectionTypeEnumeration.OUTBOUND,
+                                            direction_type=DirectionType(
+
+                                            ),
                                             destination_display_ref_or_destination_display_view=DestinationDisplayRef(
                                                 value='',
                                                 version='any',
@@ -3792,7 +4019,9 @@ obj = PublicationDelivery(
                                                 version='any',
                                                 ref='kx:rt_24i'
                                             ),
-                                            direction_type=DirectionTypeEnumeration.INBOUND,
+                                            direction_type=DirectionType(
+                                                value=DirectionTypeEnumeration.INBOUND
+                                            ),
                                             destination_display_ref_or_destination_display_view=DestinationDisplayRef(
                                                 value='',
                                                 version='any',
@@ -3867,7 +4096,9 @@ obj = PublicationDelivery(
                                         id='xj:DeadRun:dr_L24N_12i',
                                         version='any',
                                         name=MultilingualString(
-                                            value='Last Dead Run back from Garage in Night  service'
+                                            content=[
+                                                'Last Dead Run back from Garage in Night  service',
+                                            ]
                                         ),
                                         departure_time=XmlTime(21, 15, 0, 0, 0),
                                         day_types=DayTypeRefsRelStructure(
@@ -3902,7 +4133,8 @@ obj = PublicationDelivery(
                                         passing_times=TimetabledPassingTimesRelStructure(
                                             timetabled_passing_time=[
                                                 TimetabledPassingTime(
-                                                    id='kx:tpt_dr_L24_10i_001',
+                                                    id='kx:tpt_dr_L24_10i_001a',
+                                                    version='any',
                                                     point_in_journey_pattern_ref=StopPointInJourneyPatternRef(
                                                         value='',
                                                         version='any',
@@ -3911,7 +4143,8 @@ obj = PublicationDelivery(
                                                     departure_time=XmlTime(21, 15, 0, 0, 0)
                                                 ),
                                                 TimetabledPassingTime(
-                                                    id='kx:tpt_dr_L24_10i_002',
+                                                    id='kx:tpt_dr_L24_10i_002a',
+                                                    version='any',
                                                     point_in_journey_pattern_ref=TimingPointInJourneyPatternRef(
                                                         value='',
                                                         version='any',
@@ -3947,7 +4180,9 @@ obj = PublicationDelivery(
                             id='ops:VSF_23_O',
                             version='any',
                             name=MultilingualString(
-                                value='BLOCKS Winter timetable for VS Line 12 Example'
+                                content=[
+                                    'BLOCKS Winter timetable for VS Line 12 Example',
+                                ]
                             ),
                             blocks=BlocksInFrameRelStructure(
                                 block_or_compound_block_or_train_block=[
@@ -3955,11 +4190,13 @@ obj = PublicationDelivery(
                                         id='ops:blk_L24_01',
                                         version='any',
                                         description=MultilingualString(
-                                            value='First Block G1 out to  P1'
+                                            content=[
+                                                'First Block G1 out to  P1',
+                                            ]
                                         ),
                                         preparation_duration=XmlDuration("PT10M"),
                                         finishing_duration=XmlDuration("PT10H"),
-                                        vehicle_type_ref=VehicleTypeRef(
+                                        vehicle_type_ref_or_train_ref=VehicleTypeRef(
                                             value='',
                                             version='any',
                                             ref='xj:vt-447'
@@ -3978,7 +4215,9 @@ obj = PublicationDelivery(
                                                     id='ops:coj_L24_01',
                                                     version='any',
                                                     description=MultilingualString(
-                                                        value='>Run for Block 1  3 journeys  '
+                                                        content=[
+                                                            '>Run for Block 1  3 journeys  ',
+                                                        ]
                                                     ),
                                                     preparation_duration=XmlDuration("PT10M"),
                                                     start_time_in_block=XmlTime(11, 10, 0, 0),
@@ -4021,9 +4260,11 @@ obj = PublicationDelivery(
                                                     id='ops:BlockPart:blkpt_L24_01_01',
                                                     version='any',
                                                     description=MultilingualString(
-                                                        value='Block Part'
+                                                        content=[
+                                                            'Block Part',
+                                                        ]
                                                     ),
-                                                    vehicle_type_ref=VehicleTypeRef(
+                                                    vehicle_type_ref_or_train_ref=VehicleTypeRef(
                                                         value='',
                                                         version='any',
                                                         ref='xj:vt-447'
@@ -4037,11 +4278,13 @@ obj = PublicationDelivery(
                                         id='ops:blk_L24_02',
                                         version='any',
                                         description=MultilingualString(
-                                            value='Parking to Parking'
+                                            content=[
+                                                'Parking to Parking',
+                                            ]
                                         ),
                                         preparation_duration=XmlDuration("PT0M"),
                                         finishing_duration=XmlDuration("PT0M"),
-                                        vehicle_type_ref=VehicleTypeRef(
+                                        vehicle_type_ref_or_train_ref=VehicleTypeRef(
                                             value='',
                                             version='any',
                                             ref='xj:vt-447'
@@ -4060,7 +4303,9 @@ obj = PublicationDelivery(
                                                     id='ops:coj_L24_02',
                                                     version='any',
                                                     description=MultilingualString(
-                                                        value='Run for Block 2  + 4 journeys   '
+                                                        content=[
+                                                            'Run for Block 2  + 4 journeys   ',
+                                                        ]
                                                     ),
                                                     preparation_duration=XmlDuration("PT20M"),
                                                     start_time_in_block=XmlTime(13, 10, 0, 0),
@@ -4108,9 +4353,11 @@ obj = PublicationDelivery(
                                                     id='ops:BlockPart:blkpt_L24_02_01r',
                                                     version='any',
                                                     description=MultilingualString(
-                                                        value='P1 to P1'
+                                                        content=[
+                                                            'P1 to P1',
+                                                        ]
                                                     ),
-                                                    vehicle_type_ref=VehicleTypeRef(
+                                                    vehicle_type_ref_or_train_ref=VehicleTypeRef(
                                                         value='',
                                                         version='any',
                                                         ref='xj:vt-447'
@@ -4124,11 +4371,13 @@ obj = PublicationDelivery(
                                         id='ops:blk_L24_03',
                                         version='any',
                                         description=MultilingualString(
-                                            value='Parking back to G1'
+                                            content=[
+                                                'Parking back to G1',
+                                            ]
                                         ),
                                         preparation_duration=XmlDuration("PT10M"),
                                         finishing_duration=XmlDuration("PT0M"),
-                                        vehicle_type_ref=VehicleTypeRef(
+                                        vehicle_type_ref_or_train_ref=VehicleTypeRef(
                                             value='',
                                             version='any',
                                             ref='xj:vt-447'
@@ -4147,7 +4396,9 @@ obj = PublicationDelivery(
                                                     id='ops:coj_L24_03',
                                                     version='any',
                                                     description=MultilingualString(
-                                                        value='Run for Block 3 + 3 journeys '
+                                                        content=[
+                                                            'Run for Block 3 + 3 journeys ',
+                                                        ]
                                                     ),
                                                     preparation_duration=XmlDuration("PT0M"),
                                                     start_time_in_block=XmlTime(16, 55, 0, 0),
@@ -4190,9 +4441,11 @@ obj = PublicationDelivery(
                                                     id='ops:BlockPart:blkpt_L24_03_01r',
                                                     version='any',
                                                     description=MultilingualString(
-                                                        value='P1  back to to G1'
+                                                        content=[
+                                                            'P1  back to to G1',
+                                                        ]
                                                     ),
-                                                    vehicle_type_ref=VehicleTypeRef(
+                                                    vehicle_type_ref_or_train_ref=VehicleTypeRef(
                                                         value='',
                                                         version='any',
                                                         ref='xj:vt-447'
@@ -4206,11 +4459,13 @@ obj = PublicationDelivery(
                                         id='ops:blk_L24N_04',
                                         version='any',
                                         description=MultilingualString(
-                                            value='G1 Night back to G1'
+                                            content=[
+                                                'G1 Night back to G1',
+                                            ]
                                         ),
                                         preparation_duration=XmlDuration("PT10M"),
                                         finishing_duration=XmlDuration("PT0M"),
-                                        vehicle_type_ref=VehicleTypeRef(
+                                        vehicle_type_ref_or_train_ref=VehicleTypeRef(
                                             value='',
                                             version='any',
                                             ref='xj:vt-447'
@@ -4229,7 +4484,9 @@ obj = PublicationDelivery(
                                                     id='ops:coj_L24N_04',
                                                     version='any',
                                                     description=MultilingualString(
-                                                        value='Run for Block 4 +2  journeys '
+                                                        content=[
+                                                            'Run for Block 4 +2  journeys ',
+                                                        ]
                                                     ),
                                                     preparation_duration=XmlDuration("PT0M"),
                                                     start_time_in_block=XmlTime(20, 0, 0, 0),
@@ -4267,9 +4524,11 @@ obj = PublicationDelivery(
                                                     id='ops:BlockPart:blkpt_L24_04_01r',
                                                     version='any',
                                                     description=MultilingualString(
-                                                        value='G1 Night   back to to G1'
+                                                        content=[
+                                                            'G1 Night   back to to G1',
+                                                        ]
                                                     ),
-                                                    vehicle_type_ref=VehicleTypeRef(
+                                                    vehicle_type_ref_or_train_ref=VehicleTypeRef(
                                                         value='',
                                                         version='any',
                                                         ref='xj:vt-450'
@@ -4287,7 +4546,9 @@ obj = PublicationDelivery(
                                         id='ops:VehicleService:VS_L24_1',
                                         version='any',
                                         description=MultilingualString(
-                                            value='Line 12 Vehicle service'
+                                            content=[
+                                                'Line 12 Vehicle service',
+                                            ]
                                         ),
                                         vehicle_service_parts=VehicleServicePartsRelStructure(
                                             vehicle_service_part_ref_or_vehicle_service_part=[
@@ -4295,7 +4556,9 @@ obj = PublicationDelivery(
                                                     id='ops:VehicleService:VS_L24_1_01',
                                                     version='any',
                                                     description=MultilingualString(
-                                                        value='Vehicle service for  Line 12 Part 1 (Blocks 1 & 2 )'
+                                                        content=[
+                                                            'Vehicle service for  Line 12 Part 1 (Blocks 1 & 2 )',
+                                                        ]
                                                     ),
                                                     start_point_ref=GaragePointRefStructure(
                                                         value='',
@@ -4310,7 +4573,9 @@ obj = PublicationDelivery(
                                                     id='ops:VehicleService:VS_L24_1_02',
                                                     version='any',
                                                     description=MultilingualString(
-                                                        value='Night Vehicle service for Line 12 Part 2 ( Block 4) '
+                                                        content=[
+                                                            'Night Vehicle service for Line 12 Part 2 ( Block 4) ',
+                                                        ]
                                                     ),
                                                     start_point_ref=GaragePointRefStructure(
                                                         value='',
@@ -4331,7 +4596,9 @@ obj = PublicationDelivery(
                             id='xj:dtf_01',
                             version='any',
                             name=MultilingualString(
-                                value='Driver Scheudles for Line 1'
+                                content=[
+                                    'Driver Scheudles for Line 1',
+                                ]
                             ),
                             duties=DutiesInFrameRelStructure(
                                 duty=[
@@ -4339,7 +4606,7 @@ obj = PublicationDelivery(
                                         id='ops:Duty:dty_01',
                                         version='any',
                                         description=MultilingualString(
-                                            value=''
+
                                         ),
                                         duty_parts=DutyPartsRelStructure(
                                             duty_part_ref_or_duty_part=[
@@ -4401,7 +4668,9 @@ obj = PublicationDelivery(
                             id='xif:InfrastructureFrame:iff_01',
                             version='any',
                             name=MultilingualString(
-                                value='Infra  Frame with garage def'
+                                content=[
+                                    'Infra  Frame with garage def',
+                                ]
                             ),
                             garages=GaragesInFrameRelStructure(
                                 garage=[
@@ -4409,10 +4678,12 @@ obj = PublicationDelivery(
                                         id='mybus:Garage:grg1',
                                         version='any',
                                         name=MultilingualString(
-                                            value='Garage G1 '
+                                            content=[
+                                                'Garage G1 ',
+                                            ]
                                         ),
                                         description=MultilingualString(
-                                            value=''
+
                                         ),
                                         members=PointRefsRelStructure(
                                             choice=[
@@ -4427,33 +4698,41 @@ obj = PublicationDelivery(
                                 ]
                             ),
                             vehicle_and_crew_points=ReliefPointsInFrameRelStructure(
-                                relief_point_or_parking_point=[
+                                relief_point_dummy_or_parking_point_dummy=[
                                     GaragePoint(
                                         id='mybus:grgpt1',
                                         version='any',
                                         name=MultilingualString(
-                                            value='Garage Point in G1 (also a parking and relief point)'
+                                            content=[
+                                                'Garage Point in G1 (also a parking and relief point)',
+                                            ]
                                         )
                                     ),
                                     ParkingPoint(
                                         id='mybus:pkgpt1',
                                         version='any',
                                         name=MultilingualString(
-                                            value='Parking Point P1 (Also a relief point)'
+                                            content=[
+                                                'Parking Point P1 (Also a relief point)',
+                                            ]
                                         )
                                     ),
                                 ]
                             ),
                             vehicle_types=VehicleTypesInFrameRelStructure(
-                                choice=[
+                                transport_type_dummy_or_train_dummy=[
                                     VehicleType(
                                         id='xj:vt-447',
                                         created=XmlDateTime(2010, 12, 17, 9, 30, 47, 0, 0),
                                         version='any',
                                         name=MultilingualString(
-                                            value='Big red bus'
+                                            content=[
+                                                'Big red bus',
+                                            ]
                                         ),
                                         passenger_capacity=PassengerCapacityStructure(
+                                            id='xj:vt-447',
+                                            version='any',
                                             seating_capacity=50,
                                             standing_capacity=20,
                                             wheelchair_place_capacity=2
@@ -4465,9 +4744,13 @@ obj = PublicationDelivery(
                                         created=XmlDateTime(2010, 12, 17, 9, 30, 47, 0, 0),
                                         version='any',
                                         name=MultilingualString(
-                                            value='Small blue red bus'
+                                            content=[
+                                                'Small blue red bus',
+                                            ]
                                         ),
                                         passenger_capacity=PassengerCapacityStructure(
+                                            id='xj:vt-450',
+                                            version='any',
                                             seating_capacity=20,
                                             standing_capacity=120,
                                             wheelchair_place_capacity=0

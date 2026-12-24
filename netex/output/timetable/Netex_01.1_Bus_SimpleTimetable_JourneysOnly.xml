@@ -51,7 +51,7 @@
               <ShortName>Bravo Rd</ShortName>
               <PublicCode>BRAV</PublicCode>
               <variants>
-                <DestinationDisplayVariant>
+                <DestinationDisplayVariant id="mybus:Bravo-tts" version="any">
                   <DestinationDisplayVariantMediaType>textToSpeech</DestinationDisplayVariantMediaType>
                   <Name>Bravo</Name>
                   <vias>
@@ -162,6 +162,17 @@
                   </Arrival>
                   <Departure>
                     <Time>14:20:00Z</Time>
+                    <occupancies>
+                      <OccupancyView id="occ1" version="any">
+                        <OccupancyLevel>fewSeatsAvailable</OccupancyLevel>
+                        <OccupancyPercentage>40</OccupancyPercentage>
+                        <WheelchairsOnboardCount>1</WheelchairsOnboardCount>
+                        <GroupReservation>
+                          <NameOfGroup>a group</NameOfGroup>
+                          <NumberOfReservedSeats>4</NumberOfReservedSeats>
+                        </GroupReservation>
+                      </OccupancyView>
+                    </occupancies>
                   </Departure>
                 </Call>
                 <Call id="acs:sj_24o_01_002" version="any" order="2">
@@ -252,7 +263,9 @@
             <ServiceFacilitySet id="acs:sfs_24o_01" version="any">
               <ProvidedByRef ref="xyz:4567">EXTERNAL</ProvidedByRef>
               <AssistanceFacilityList>boardingAssistance conductor wheelchairAssistance</AssistanceFacilityList>
+              <ClimateControlList>airConditioning</ClimateControlList>
               <FareClasses>standardClass</FareClasses>
+              <LightingControlFacilityList>tintedWindows blinds curtains</LightingControlFacilityList>
               <MobilityFacilityList>stepFreeAccess suitableForWheelchairs</MobilityFacilityList>
               <NuisanceFacilityList>noSmoking</NuisanceFacilityList>
               <PassengerInformationFacilityList>nextStopIndicator realTimeConnections stopAnnouncements</PassengerInformationFacilityList>

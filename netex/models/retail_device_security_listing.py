@@ -1,6 +1,6 @@
 from __future__ import annotations
 
-from dataclasses import dataclass
+from dataclasses import dataclass, field
 
 from .retail_device_security_listing_versioned_child_structure import (
     RetailDeviceSecurityListingVersionedChildStructure,
@@ -15,3 +15,9 @@ class RetailDeviceSecurityListing(
 ):
     class Meta:
         namespace = "http://www.netex.org.uk/netex"
+
+    id: str = field(
+        metadata={
+            "type": "Attribute",
+        }
+    )

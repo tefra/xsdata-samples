@@ -9,6 +9,7 @@ from .multilingual_string import MultilingualString
 from .presentation_structure import PresentationStructure
 from .private_code import PrivateCode
 from .private_code_structure import PrivateCodeStructure
+from .public_code_structure import PublicCodeStructure
 from .scheduled_stop_point_ref import ScheduledStopPointRef
 from .stop_type_enumeration import StopTypeEnumeration
 from .type_of_point_ref import TypeOfPointRef
@@ -97,7 +98,7 @@ class ScheduledStopPointDerivedViewStructure(DerivedViewStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    public_code: PrivateCodeStructure | None = field(
+    public_code: PublicCodeStructure | None = field(
         default=None,
         metadata={
             "name": "PublicCode",

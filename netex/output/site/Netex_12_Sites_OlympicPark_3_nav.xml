@@ -309,6 +309,7 @@
                 <Level id="naptPoi:8100OPK_Lvl_01" created="2010-04-17T09:30:47Z" version="any">
                   <Name>Ground </Name>
                   <PublicCode>A</PublicCode>
+                  <RelativeLevelOrder>1</RelativeLevelOrder>
                 </Level>
               </levels>
               <entrances>

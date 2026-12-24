@@ -112,6 +112,17 @@ The Calendar is shown coded as
       <frames>
         <ResourceFrame id="mybus:svf_24" version="1">
           <Name>ValueSet for TypeOfFlexibleService</Name>
+          <contracts>
+            <Contract id="mytim:con_0123" version="any">
+              <ContractType>formal</ContractType>
+              <contractees>
+                <AuthorityRef ref="acs:Transport_Region_Omega" versionRef="any"/>
+              </contractees>
+              <contractors>
+                <OrganisationRef ref="acs:ACS" versionRef="any"/>
+              </contractors>
+            </Contract>
+          </contracts>
           <typesOfValue>
             <ValueSet nameOfClass="TypeOfFlexibleService" id="myvalueset" version="any">
               <values>
@@ -389,12 +400,12 @@ The Calendar is shown coded as
           <timingLinks>
             <TimingLink id="mybus:SSP_001+SSP_077" version="any">
               <Name>Overall timing Alpha  to  Charley reen</Name>
-              <FromPointRef version="any" ref="mybus:SSP_001" xsi:type="ScheduledStopPointRefStructure"/>
-              <ToPointRef version="any" ref="mybus:SSP_077" xsi:type="ScheduledStopPointRefStructure"/>
+              <FromPointRef nameOfRefClass="ScheduledStopPoint" version="any" ref="mybus:SSP_001"/>
+              <ToPointRef nameOfRefClass="ScheduledStopPoint" version="any" ref="mybus:SSP_077"/>
             </TimingLink>
             <TimingLink id="mybus:SSP_001+SSP_001_t1" version="any">
               <Name>After Alpha   t1</Name>
-              <FromPointRef version="any" ref="mybus:SSP_001" xsi:type="ScheduledStopPointRefStructure"/>
+              <FromPointRef nameOfRefClass="ScheduledStopPoint" version="any" ref="mybus:SSP_001"/>
               <ToPointRef version="any" ref="mybus:SSP_001_t1"/>
             </TimingLink>
             <TimingLink id="mybus:SSP_001_t1+SSP_001_t2" version="any">
@@ -405,17 +416,17 @@ The Calendar is shown coded as
             <TimingLink id="mybus:SSP_001_t2+SSP_002" version="any">
               <Name>After Alpha  t2 to Bravo</Name>
               <FromPointRef version="any" ref="mybus:SSP_001_t2"/>
-              <ToPointRef version="any" ref="mybus:SSP_002" xsi:type="ScheduledStopPointRefStructure"/>
+              <ToPointRef nameOfRefClass="ScheduledStopPoint" version="any" ref="mybus:SSP_002"/>
             </TimingLink>
             <TimingLink id="mybus:SSP_002+SSP_002_t3" version="any">
               <Name>Bravo to After Bravo t1</Name>
-              <FromPointRef version="any" ref="mybus:SSP_002" xsi:type="ScheduledStopPointRefStructure"/>
+              <FromPointRef nameOfRefClass="ScheduledStopPoint" version="any" ref="mybus:SSP_002"/>
               <ToPointRef version="any" ref="mybus:SSP_002_t3"/>
             </TimingLink>
             <TimingLink id="mybus:SSP_002_t3+SSP_077" version="any">
               <Name>After Bravo t1 to Charley</Name>
               <FromPointRef version="any" ref="mybus:SSP_002_t3"/>
-              <ToPointRef version="any" ref="mybus:SSP_077" xsi:type="ScheduledStopPointRefStructure"/>
+              <ToPointRef nameOfRefClass="ScheduledStopPoint" version="any" ref="mybus:SSP_077"/>
             </TimingLink>
           </timingLinks>
           <timingPatterns>
@@ -425,7 +436,7 @@ The Calendar is shown coded as
               <DirectionType>outbound</DirectionType>
               <pointsInSequence>
                 <TimingPointInJourneyPattern id="hde:tpijp_24o@01" version="any" order="1">
-                  <TimingPointRef version="any" ref="mybus:SSP_001" xsi:type="ScheduledStopPointRefStructure"/>
+                  <TimingPointRef nameOfRefClass="ScheduledStopPoint" version="any" ref="mybus:SSP_001"/>
                   <OnwardTimingLinkRef version="any" ref="mybus:SSP_001+SSP_001_t1"/>
                 </TimingPointInJourneyPattern>
                 <TimingPointInJourneyPattern id="hde:tpijp_24o@02" version="any" order="2">
@@ -537,12 +548,14 @@ The Calendar is shown coded as
               <journeyAccountings>
                 <JourneyAccounting id="mytim:sj_24o@01_01" version="any" order="1">
                   <AuthorityRef ref="txc:xshire" versionRef="EXTERNAL"/>
+                  <SupplyContractRef version="any" ref="mytim:con_0123"/>
                   <AccountingType>subsidy</AccountingType>
                   <Partial>false</Partial>
                   <Distance>20</Distance>
                 </JourneyAccounting>
                 <JourneyAccounting id="mytim:sj_24o@01_02" version="any" order="2">
                   <AuthorityRef ref="txc:xshire" versionRef="EXTERNAL"/>
+                  <SupplyContractRef version="any" ref="mytim:con_0123"/>
                   <AccountingType>contract</AccountingType>
                   <Partial>false</Partial>
                   <Distance>20</Distance>
@@ -550,7 +563,7 @@ The Calendar is shown coded as
               </journeyAccountings>
               <DepartureTime>14:20:00Z</DepartureTime>
               <ServicePatternRef version="any" ref="hde:svp_24o"/>
-              <BlockRef ref="mybus:BLK_24o5">EXTERNAL</BlockRef>
+              <BlockRef ref="mybus:BLK_24o5" versionRef="EXTERNAL"/>
               <LineRef version="any" ref="mybus:FL_24"/>
               <JourneyPatternView>
                 <RouteRef version="any" ref="mybus:RT_24o"/>
@@ -631,7 +644,7 @@ The Calendar is shown coded as
                   </Departure>
                 </Call>
               </calls>
-              <FlexibleServiceProperties id="hde:FlexibleServiceProperties:sj_24o@02" version="1">
+              <FlexibleServiceProperties id="hde:FlexibleServiceProperties:sj_24o@01" version="1">
                 <TypeOfFlexibleServiceRef version="any" ref="myfs"/>
                 <BookingMethods>online callOffice</BookingMethods>
                 <BookingAccess>public</BookingAccess>
@@ -645,7 +658,7 @@ The Calendar is shown coded as
                 <DayTypeRef version="any" ref="hde:DT_01-MF-NotHoliday"/>
               </dayTypes>
               <ServicePatternRef version="any" ref="hde:svp_24o"/>
-              <BlockRef ref="mybus:BLK_24o8">EXTERNAL</BlockRef>
+              <BlockRef ref="mybus:BLK_24o8" versionRef="EXTERNAL"/>
               <LineRef version="any" ref="mybus:FL_24"/>
               <JourneyPatternView>
                 <RouteRef version="any" ref="mybus:RT_24o"/>

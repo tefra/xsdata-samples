@@ -15,7 +15,7 @@ class LinesInFrameRelStructure(ContainmentAggregationStructure):
     class Meta:
         name = "linesInFrame_RelStructure"
 
-    line: Sequence[FlexibleLine | Line] = field(
+    line_dummy: Sequence[FlexibleLine | Line] = field(
         default_factory=list,
         metadata={
             "type": "Elements",

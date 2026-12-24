@@ -328,20 +328,20 @@
             </RoadElement>
           </elements>
           <restrictions>
-            <RestrictedManoeuvre id="hde:RM_01" created="2010-12-17T09:30:47Z" version="1.0" order="1">
+            <RestrictedManoeuvre id="hde:RM_01-1" created="2010-12-17T09:30:47Z" version="1.0">
               <Restricted>false</Restricted>
               <FromLinkRef version="1.0" ref="gis:rdJ001+rdJ003"/>
               <ToLinkRef version="1.0" ref="gis:rdJ003+rdJ004"/>
               <VehicleTypeRef version="1.0" ref="hde:VT001"/>
             </RestrictedManoeuvre>
-            <MeetingRestriction id="hde:RMT_02" created="2010-12-17T09:30:47Z" version="1.0" order="1">
+            <MeetingRestriction id="hde:RMT_02-1" created="2010-12-17T09:30:47Z" version="1.0">
               <Restricted>true</Restricted>
-              <FromLinkRef version="1.0" ref="gis:rrdJ022+rdJ021"/>
+              <FromLinkRef version="1.0" ref="gis:rdJ022+rdJ021"/>
               <ToLinkRef version="1.0" ref="gis:rdJ021+rdJ022"/>
               <ForVehicleTypeRef version="1.0" ref="hde:VT001"/>
               <AgainstVehicleTypeRef version="1.0" ref="hde:VT001"/>
             </MeetingRestriction>
-            <OvertakingPossibility id="hde:ROP_03" created="2010-12-17T09:30:47Z" version="1.0" order="1">
+            <OvertakingPossibility id="hde:ROP_03-1" created="2010-12-17T09:30:47Z" version="1.0">
               <Restricted>false</Restricted>
               <OvertakingOnLinkRef version="1.0" ref="gis:rdJ021+rdJ022"/>
               <OvertakingAtPointRef version="1.0" ref="gis:rdJ021"/>
@@ -352,7 +352,7 @@
           <vehicleTypes>
             <VehicleType id="hde:VT001" created="2010-12-17T09:30:47Z" version="1.0">
               <Name>Big red bus</Name>
-              <PassengerCapacity>
+              <PassengerCapacity id="hde:VT001" version="1.0">
                 <SeatingCapacity>50</SeatingCapacity>
                 <StandingCapacity>20</StandingCapacity>
                 <WheelchairPlaceCapacity>2</WheelchairPlaceCapacity>
@@ -472,7 +472,7 @@
               <LineRef version="any" ref="mybus:0066"/>
               <DirectionType>outbound</DirectionType>
               <pointsInSequence>
-                <PointOnRoute id="mybus:RPIS_001o" version="any" order="1">
+                <PointOnRoute id="mybus:RPIS_001o-0001" version="any">
                   <ScheduledStopPointRef version="032" ref="hde:SSP0001A"/>
                   <OnwardRouteLinkRef version="any" ref="hde:hde:RL_001o@SSP0001A+RteP021"/>
                   <routeInstructions>
@@ -487,30 +487,30 @@
                     </RouteInstruction>
                   </routeInstructions>
                 </PointOnRoute>
-                <PointOnRoute id="mybus:RPIS_001o" version="any" order="2">
+                <PointOnRoute id="mybus:RPIS_001o-0002" version="any">
                   <RoutePointRef version="any" ref="hde:RteP021"/>
                   <OnwardRouteLinkRef version="any" ref="hde:RL_001o@RteP021+SSP0002B_a"/>
                   <routeInstructions>
                     <RouteInstructionRef version="any" ref="ri1"/>
                   </routeInstructions>
                 </PointOnRoute>
-                <PointOnRoute id="mybus:RPIS_001o" version="any" order="3">
+                <PointOnRoute id="mybus:RPIS_001o-0003" version="any">
                   <ScheduledStopPointRef version="032" ref="hde:SSP0002B_a"/>
                   <OnwardRouteLinkRef version="any" ref="hde:RL_001o@SSP0001B_a+RteP022"/>
                 </PointOnRoute>
-                <PointOnRoute id="mybus:RPIS_001o" version="any" order="4">
+                <PointOnRoute id="mybus:RPIS_001o-0004" version="any">
                   <RoutePointRef version="any" ref="hde:RteP022"/>
                   <OnwardRouteLinkRef version="any" ref="hde:RL_001o@RteP022+RteP025"/>
                 </PointOnRoute>
-                <PointOnRoute id="mybus:RPIS_001o" version="any" order="5">
+                <PointOnRoute id="mybus:RPIS_001o-0005" version="any">
                   <RoutePointRef version="any" ref="hde:RteP025"/>
                   <OnwardRouteLinkRef version="any" ref="hde:RL_001o@RteP025+SSP0003C_a"/>
                 </PointOnRoute>
-                <PointOnRoute id="mybus:RPIS_001o" version="any" order="6">
+                <PointOnRoute id="mybus:RPIS_001o-0006" version="any">
                   <ScheduledStopPointRef version="015" ref="hde:SSP0003C_a"/>
                   <OnwardRouteLinkRef version="any" ref="hde:RL_001o@SSP0003C_a5+SSP0003D"/>
                 </PointOnRoute>
-                <PointOnRoute id="mybus:RPIS_001o" version="any" order="7">
+                <PointOnRoute id="mybus:RPIS_001o-0007" version="any">
                   <ScheduledStopPointRef version="015" ref="hde:SSP0004D"/>
                 </PointOnRoute>
               </pointsInSequence>
@@ -520,31 +520,31 @@
               <LineRef version="any" ref="mybus:0066"/>
               <DirectionType>inbound</DirectionType>
               <pointsInSequence>
-                <PointOnRoute id="mybus:RPIS_001i" version="any" order="1">
+                <PointOnRoute id="mybus:RPIS_001i-0001" version="any">
                   <ScheduledStopPointRef version="015" ref="hde:SSP0004D"/>
                   <OnwardRouteLinkRef version="any" ref="hde:RL_001i_01"/>
                 </PointOnRoute>
-                <PointOnRoute id="mybus:RPIS_001i" version="any" order="2">
+                <PointOnRoute id="mybus:RPIS_001i-0002" version="any">
                   <ScheduledStopPointRef version="015" ref="hde:SSP0003C_b"/>
                   <OnwardRouteLinkRef version="any" ref="hde:RL_001i_02"/>
                 </PointOnRoute>
-                <PointOnRoute id="mybus:RPIS_001i" version="any" order="3">
+                <PointOnRoute id="mybus:RPIS_001i-0003" version="any">
                   <RoutePointRef version="any" ref="hde:RteP025"/>
                   <OnwardRouteLinkRef version="any" ref="hde:RL_001i_03"/>
                 </PointOnRoute>
-                <PointOnRoute id="mybus:RPIS_001i" version="any" order="4">
+                <PointOnRoute id="mybus:RPIS_001i-0004" version="any">
                   <RoutePointRef version="any" ref="hde:RteP022"/>
                   <OnwardRouteLinkRef version="any" ref="hde:RL_001i_04"/>
                 </PointOnRoute>
-                <PointOnRoute id="mybus:RPIS_001i" version="any" order="5">
+                <PointOnRoute id="mybus:RPIS_001i-0005" version="any">
                   <ScheduledStopPointRef version="032" ref="hde:SSP0002B_b"/>
                   <OnwardRouteLinkRef version="any" ref="hde:RL_001i_05"/>
                 </PointOnRoute>
-                <PointOnRoute id="mybus:RPIS_001i" version="any" order="6">
+                <PointOnRoute id="mybus:RPIS_001i-0006" version="any">
                   <RoutePointRef version="any" ref="hde:RteP021"/>
                   <OnwardRouteLinkRef version="any" ref="hde:RL_001i_06"/>
                 </PointOnRoute>
-                <PointOnRoute id="mybus:RPIS_001i" version="any" order="7">
+                <PointOnRoute id="mybus:RPIS_001i-0007" version="any">
                   <ScheduledStopPointRef version="032" ref="hde:SSP0001A"/>
                 </PointOnRoute>
               </pointsInSequence>
@@ -554,31 +554,31 @@
               <LineRef version="any" ref="mybus:0066"/>
               <DirectionType>outbound</DirectionType>
               <pointsInSequence>
-                <PointOnRoute id="mybus:RPIS_002o" version="any" order="1">
+                <PointOnRoute id="mybus:RPIS_002o-0001" version="any">
                   <ScheduledStopPointRef version="032" ref="hde:SSP0001A"/>
                   <OnwardRouteLinkRef version="any" ref="hde:hde:RL_001o@SSP0001A+RteP021"/>
                 </PointOnRoute>
-                <PointOnRoute id="mybus:RPIS_002o" version="any" order="2">
+                <PointOnRoute id="mybus:RPIS_002o-0002" version="any">
                   <RoutePointRef version="any" ref="hde:RteP021"/>
                   <OnwardRouteLinkRef version="any" ref="hde:RL_001o@RteP021+SSP0002B_a"/>
                 </PointOnRoute>
-                <PointOnRoute id="mybus:RPIS_002o" version="any" order="3">
+                <PointOnRoute id="mybus:RPIS_002o-0003" version="any">
                   <ScheduledStopPointRef version="032" ref="hde:SSP0002B_a"/>
                   <OnwardRouteLinkRef version="any" ref="hde:RL_001o@SSP0001B_a+RteP022"/>
                 </PointOnRoute>
-                <PointOnRoute id="mybus:RPIS_002o" version="any" order="4">
+                <PointOnRoute id="mybus:RPIS_002o-0004" version="any">
                   <RoutePointRef version="any" ref="hde:RteP022"/>
                   <OnwardRouteLinkRef version="any" ref="hde:RL_001o@RteP022+RteP025"/>
                 </PointOnRoute>
-                <PointOnRoute id="mybus:RPIS_002o" version="any" order="5">
+                <PointOnRoute id="mybus:RPIS_002o-0005" version="any">
                   <RoutePointRef version="any" ref="hde:RteP025"/>
                   <OnwardRouteLinkRef version="any" ref="hde:RL_001o@RteP025+SSP0003C_a"/>
                 </PointOnRoute>
-                <PointOnRoute id="mybus:RPIS_002o" version="any" order="6">
+                <PointOnRoute id="mybus:RPIS_002o-0006" version="any">
                   <ScheduledStopPointRef version="015" ref="hde:SSP0003C_a"/>
                   <OnwardRouteLinkRef version="any" ref="hde:RL_002o_06"/>
                 </PointOnRoute>
-                <PointOnRoute id="mybus:RPIS_002o" version="any" order="7">
+                <PointOnRoute id="mybus:RPIS_002o-0007" version="any">
                   <ScheduledStopPointRef version="015" ref="hde:SSP0005E"/>
                 </PointOnRoute>
               </pointsInSequence>
@@ -588,31 +588,31 @@
               <LineRef version="any" ref="mybus:0066"/>
               <DirectionType>inbound</DirectionType>
               <pointsInSequence>
-                <PointOnRoute id="mybus:RPIS_002i_001" version="any" order="1">
+                <PointOnRoute id="mybus:RPIS_002i_001-0001" version="any">
                   <ScheduledStopPointRef version="015" ref="hde:SSP0005E"/>
                   <OnwardRouteLinkRef version="any" ref="hde:RL_002i_01"/>
                 </PointOnRoute>
-                <PointOnRoute id="mybus:RPIS_002i_002" version="any" order="2">
+                <PointOnRoute id="mybus:RPIS_002i_002-0002" version="any">
                   <ScheduledStopPointRef version="015" ref="hde:SSP0003C_b"/>
                   <OnwardRouteLinkRef version="any" ref="hde:RL_001i_02"/>
                 </PointOnRoute>
-                <PointOnRoute id="mybus:RPIS_002i_003" version="any" order="3">
+                <PointOnRoute id="mybus:RPIS_002i_003-0003" version="any">
                   <RoutePointRef version="any" ref="hde:RteP025"/>
                   <OnwardRouteLinkRef version="any" ref="hde:RL_001i_03"/>
                 </PointOnRoute>
-                <PointOnRoute id="mybus:RPIS_002i_004" version="any" order="4">
+                <PointOnRoute id="mybus:RPIS_002i_004-0004" version="any">
                   <RoutePointRef version="any" ref="hde:RteP022"/>
                   <OnwardRouteLinkRef version="any" ref="hde:RL_001i_04"/>
                 </PointOnRoute>
-                <PointOnRoute id="mybus:RPIS_002i_005" version="any" order="5">
+                <PointOnRoute id="mybus:RPIS_002i_005-0005" version="any">
                   <ScheduledStopPointRef version="032" ref="hde:SSP0002B_b"/>
                   <OnwardRouteLinkRef version="any" ref="hde:RL_001i_05"/>
                 </PointOnRoute>
-                <PointOnRoute id="mybus:RPIS_002i_006" version="any" order="6">
+                <PointOnRoute id="mybus:RPIS_002i_006-0006" version="any">
                   <RoutePointRef version="any" ref="hde:RteP021"/>
                   <OnwardRouteLinkRef version="any" ref="hde:RL_001i_06"/>
                 </PointOnRoute>
-                <PointOnRoute id="mybus:RPIS_002i_007" version="any" order="7">
+                <PointOnRoute id="mybus:RPIS_002i_007-0007" version="any">
                   <ScheduledStopPointRef version="032" ref="hde:SSP0001A"/>
                 </PointOnRoute>
               </pointsInSequence>
@@ -625,15 +625,15 @@
                 <LinkSequenceRef version="any" ref="hde:JP001o" xsi:type="JourneyPatternRefStructure"/>
               </usedIn>
               <pointsOnSection>
-                <PointOnSection id="hde:CSc001o_JP" version="1" order="1">
+                <PointOnSection id="hde:CSc001o_JP-1" version="1">
                   <ScheduledStopPointRef version="032" ref="hde:SSP0001A"/>
                   <ServiceLinkRef version="001" ref="hde:SL_SSP0001A-SSP0002B_a"/>
                 </PointOnSection>
-                <PointOnSection id="hde:CSc001o_JP" version="1" order="2">
+                <PointOnSection id="hde:CSc001o_JP-2" version="1">
                   <ScheduledStopPointRef version="032" ref="hde:SSP0002B_a"/>
                   <ServiceLinkRef version="001" ref="hde:SL_SSP0002B_a-SSP0003C_a"/>
                 </PointOnSection>
-                <PointOnSection id="hde:CSc001o_JP" version="1" order="3">
+                <PointOnSection id="hde:CSc001o_JP-3" version="1">
                   <ScheduledStopPointRef version="015" ref="hde:SSP0003C_a"/>
                 </PointOnSection>
               </pointsOnSection>
@@ -645,15 +645,15 @@
                 <LinkSequenceRef ref="hde:JP002i" xsi:type="JourneyPatternRefStructure"/>
               </usedIn>
               <pointsOnSection>
-                <PointOnSection id="hde:CSc001i_JP" version="1" order="1">
+                <PointOnSection id="hde:CSc001i_JP-1" version="1">
                   <ScheduledStopPointRef version="015" ref="hde:SSP0003C_a"/>
                   <ServiceLinkRef version="001" ref="hde:SL_SSP0003C_b-SSP0002B_b"/>
                 </PointOnSection>
-                <PointOnSection id="hde:CSc001i_JP" version="1" order="2">
+                <PointOnSection id="hde:CSc001i_JP-2" version="1">
                   <ScheduledStopPointRef version="032" ref="hde:SSP0002B_a"/>
                   <ServiceLinkRef version="001" ref="hde:SL_SSP0002B_b-SSP0001A"/>
                 </PointOnSection>
-                <PointOnSection id="hde:CSc001i_JP" version="1" order="3">
+                <PointOnSection id="hde:CSc001i_JP-3" version="1">
                   <ScheduledStopPointRef version="032" ref="hde:SSP0001A"/>
                 </PointOnSection>
               </pointsOnSection>
@@ -665,27 +665,27 @@
                 <RouteRef version="any" ref="hde:RT002o"/>
               </usedIn>
               <pointsOnSection>
-                <PointOnSection id="hde:CSc001o_Rt" version="1" order="1">
+                <PointOnSection id="hde:CSc001o_Rt-1" version="1">
                   <ScheduledStopPointRef version="032" ref="hde:SSP0001A"/>
                   <RouteLinkRef version="any" ref="hde:hde:RL_001o@SSP0001A+RteP021"/>
                 </PointOnSection>
-                <PointOnSection id="hde:CSc001o_Rt" version="1" order="2">
+                <PointOnSection id="hde:CSc001o_Rt-2" version="1">
                   <RoutePointRef version="any" ref="hde:RteP021"/>
                   <RouteLinkRef version="any" ref="hde:RL_001o@RteP021+SSP0002B_a"/>
                 </PointOnSection>
-                <PointOnSection id="hde:CSc001o_Rt" version="1" order="3">
+                <PointOnSection id="hde:CSc001o_Rt-3" version="1">
                   <ScheduledStopPointRef version="032" ref="hde:SSP0002B_a"/>
                   <RouteLinkRef version="any" ref="hde:RL_001o@SSP0001B_a+RteP022"/>
                 </PointOnSection>
-                <PointOnSection id="hde:CSc001o_Rt" version="1" order="4">
+                <PointOnSection id="hde:CSc001o_Rt-4" version="1">
                   <RoutePointRef version="any" ref="hde:RteP022"/>
                   <RouteLinkRef version="any" ref="hde:RL_001o@RteP022+RteP025"/>
                 </PointOnSection>
-                <PointOnSection id="hde:CSc001o_Rt" version="1" order="5">
+                <PointOnSection id="hde:CSc001o_Rt-5" version="1">
                   <RoutePointRef version="any" ref="hde:RteP025"/>
                   <RouteLinkRef version="any" ref="hde:RL_001o@RteP025+SSP0003C_a"/>
                 </PointOnSection>
-                <PointOnSection id="hde:CSc001o_Rt" version="1" order="6">
+                <PointOnSection id="hde:CSc001o_Rt-6" version="1">
                   <ScheduledStopPointRef version="015" ref="hde:SSP0003C_a"/>
                 </PointOnSection>
               </pointsOnSection>
@@ -697,27 +697,27 @@
                 <RouteRef version="any" ref="hde:RT002i"/>
               </usedIn>
               <pointsOnSection>
-                <PointOnSection id="hde:CSc001i_Rt" version="1" order="1">
+                <PointOnSection id="hde:CSc001i_Rt-1" version="1">
                   <ScheduledStopPointRef version="015" ref="hde:SSP0003C_b"/>
                   <RouteLinkRef version="any" ref="hde:RL_001i_02"/>
                 </PointOnSection>
-                <PointOnSection id="hde:CSc001i_Rt" version="1" order="2">
+                <PointOnSection id="hde:CSc001i_Rt-2" version="1">
                   <RoutePointRef version="any" ref="hde:RteP025"/>
                   <RouteLinkRef version="any" ref="hde:RL_001i_03"/>
                 </PointOnSection>
-                <PointOnSection id="hde:CSc001i_Rt" version="1" order="3">
+                <PointOnSection id="hde:CSc001i_Rt-3" version="1">
                   <RoutePointRef version="any" ref="hde:RteP022"/>
                   <RouteLinkRef version="any" ref="hde:RL_001i_04"/>
                 </PointOnSection>
-                <PointOnSection id="hde:CSc001i_Rt" version="1" order="4">
+                <PointOnSection id="hde:CSc001i_Rt-4" version="1">
                   <ScheduledStopPointRef version="032" ref="hde:SSP0002B_b"/>
                   <RouteLinkRef version="any" ref="hde:RL_001i_05"/>
                 </PointOnSection>
-                <PointOnSection id="hde:CSc001i_Rt" version="1" order="5">
+                <PointOnSection id="hde:CSc001i_Rt-5" version="1">
                   <RoutePointRef version="any" ref="hde:RteP021"/>
                   <RouteLinkRef version="any" ref="hde:RL_001i_06"/>
                 </PointOnSection>
-                <PointOnSection id="hde:CSc001i_Rt" version="1" order="6">
+                <PointOnSection id="hde:CSc001i_Rt-6" version="1">
                   <ScheduledStopPointRef version="032" ref="hde:SSP0001A"/>
                 </PointOnSection>
               </pointsOnSection>
@@ -844,35 +844,35 @@
               <Name>Aa - Ba - Ca - D</Name>
               <RouteRef version="any" ref="hde:RT001o"/>
               <pointsInSequence>
-                <StopPointInJourneyPattern id="hde:SvPip_001o_01" version="003" order="1">
+                <StopPointInJourneyPattern id="hde:SvPip_001o_01-1" version="003">
                   <ScheduledStopPointRef version="032" ref="hde:SSP0001A"/>
                   <ForAlighting>false</ForAlighting>
                   <ForBoarding>true</ForBoarding>
                 </StopPointInJourneyPattern>
-                <StopPointInJourneyPattern id="hde:SvPip_001o_02" version="003" order="2">
+                <StopPointInJourneyPattern id="hde:SvPip_001o_02-2" version="003">
                   <ScheduledStopPointRef version="032" ref="hde:SSP0002B_a"/>
                   <ForAlighting>true</ForAlighting>
                   <ForBoarding>true</ForBoarding>
                 </StopPointInJourneyPattern>
-                <StopPointInJourneyPattern id="hde:SvPip_hde:RL_001o@SSP0001B_a+RteP022" version="003" order="3">
+                <StopPointInJourneyPattern id="hde:SvPip_hde:RL_001o@SSP0001B_a+RteP022-3" version="003">
                   <ScheduledStopPointRef version="015" ref="hde:SSP0003C_a"/>
                   <ForAlighting>true</ForAlighting>
                   <ForBoarding>true</ForBoarding>
                 </StopPointInJourneyPattern>
-                <StopPointInJourneyPattern id="hde:SvPip_hde:RL_001o@RteP022+RteP025" version="003" order="4">
+                <StopPointInJourneyPattern id="hde:SvPip_hde:RL_001o@RteP022+RteP025-4" version="003">
                   <ScheduledStopPointRef version="015" ref="hde:SSP0004D"/>
                   <ForAlighting>true</ForAlighting>
                   <ForBoarding>false</ForBoarding>
                 </StopPointInJourneyPattern>
               </pointsInSequence>
               <linksInSequence>
-                <ServiceLinkInJourneyPattern id="hde:SvlLip_001o_01" version="any" order="1">
+                <ServiceLinkInJourneyPattern id="hde:SvlLip_001o_01-1" version="any">
                   <ServiceLinkRef version="001" ref="hde:SL_SSP0001A-SSP0002B_a"/>
                 </ServiceLinkInJourneyPattern>
-                <ServiceLinkInJourneyPattern id="hde:SvlLip_001o_02" version="any" order="2">
+                <ServiceLinkInJourneyPattern id="hde:SvlLip_001o_02-2" version="any">
                   <ServiceLinkRef version="001" ref="hde:SL_SSP0002B_a-SSP0003C_a"/>
                 </ServiceLinkInJourneyPattern>
-                <ServiceLinkInJourneyPattern id="hde:SvlLip_hde:RL_001o@SSP0001B_a+RteP022" version="any" order="3">
+                <ServiceLinkInJourneyPattern id="hde:SvlLip_hde:RL_001o@SSP0001B_a+RteP022-3" version="any">
                   <ServiceLinkRef version="001" ref="hde:SL_SSP0003C_a-SSP0004D"/>
                 </ServiceLinkInJourneyPattern>
               </linksInSequence>
@@ -881,35 +881,35 @@
               <Name>D - Cb - Bb - A</Name>
               <RouteRef version="any" ref="hde:RT001i"/>
               <pointsInSequence>
-                <StopPointInJourneyPattern id="hde:SvPip_001i_01" version="003" order="1">
+                <StopPointInJourneyPattern id="hde:SvPip_001i_01-1" version="003">
                   <ScheduledStopPointRef version="015" ref="hde:SSP0004D"/>
                   <ForAlighting>false</ForAlighting>
                   <ForBoarding>true</ForBoarding>
                 </StopPointInJourneyPattern>
-                <StopPointInJourneyPattern id="hde:SvPip_001i_02" version="003" order="2">
+                <StopPointInJourneyPattern id="hde:SvPip_001i_02-2" version="003">
                   <ScheduledStopPointRef version="015" ref="hde:SSP0003C_b"/>
                   <ForAlighting>true</ForAlighting>
                   <ForBoarding>true</ForBoarding>
                 </StopPointInJourneyPattern>
-                <StopPointInJourneyPattern id="hde:SvPip_001i_03" version="003" order="3">
+                <StopPointInJourneyPattern id="hde:SvPip_001i_03-3" version="003">
                   <ScheduledStopPointRef version="032" ref="hde:SSP0002B_b"/>
                   <ForAlighting>true</ForAlighting>
                   <ForBoarding>true</ForBoarding>
                 </StopPointInJourneyPattern>
-                <StopPointInJourneyPattern id="hde:SvPip_001i_04" version="003" order="4">
+                <StopPointInJourneyPattern id="hde:SvPip_001i_04-4" version="003">
                   <ScheduledStopPointRef version="032" ref="hde:SSP0001A"/>
                   <ForAlighting>true</ForAlighting>
                   <ForBoarding>false</ForBoarding>
                 </StopPointInJourneyPattern>
               </pointsInSequence>
               <linksInSequence>
-                <ServiceLinkInJourneyPattern id="hde:SvlLip_001i_01" version="any" order="1">
+                <ServiceLinkInJourneyPattern id="hde:SvlLip_001i_01-1" version="any">
                   <ServiceLinkRef version="001" ref="hde:SL_SSP0004D-SSP0003C_b"/>
                 </ServiceLinkInJourneyPattern>
-                <ServiceLinkInJourneyPattern id="hde:SvlLip_001i_02" version="any" order="2">
+                <ServiceLinkInJourneyPattern id="hde:SvlLip_001i_02-2" version="any">
                   <ServiceLinkRef version="001" ref="hde:SL_SSP0003C_b-SSP0002B_b"/>
                 </ServiceLinkInJourneyPattern>
-                <ServiceLinkInJourneyPattern id="hde:SvlLip_001i_03" version="any" order="3">
+                <ServiceLinkInJourneyPattern id="hde:SvlLip_001i_03-3" version="any">
                   <ServiceLinkRef version="001" ref="hde:SL_SSP0002B_b-SSP0001A"/>
                 </ServiceLinkInJourneyPattern>
               </linksInSequence>
@@ -918,35 +918,35 @@
               <Name>A - Ba - Ca - E</Name>
               <RouteRef version="any" ref="hde:RT002o"/>
               <pointsInSequence>
-                <StopPointInJourneyPattern id="hde:SvPip_002o_01" version="003" order="1">
+                <StopPointInJourneyPattern id="hde:SvPip_002o_01-1" version="003">
                   <ScheduledStopPointRef version="032" ref="hde:SSP0001A"/>
                   <ForAlighting>false</ForAlighting>
                   <ForBoarding>true</ForBoarding>
                 </StopPointInJourneyPattern>
-                <StopPointInJourneyPattern id="hde:SvPip_002o_02" version="003" order="2">
+                <StopPointInJourneyPattern id="hde:SvPip_002o_02-2" version="003">
                   <ScheduledStopPointRef version="032" ref="hde:SSP0002B_a"/>
                   <ForAlighting>true</ForAlighting>
                   <ForBoarding>true</ForBoarding>
                 </StopPointInJourneyPattern>
-                <StopPointInJourneyPattern id="hde:SvPip_002o_03" version="003" order="3">
+                <StopPointInJourneyPattern id="hde:SvPip_002o_03-3" version="003">
                   <ScheduledStopPointRef version="015" ref="hde:SSP0003C_a"/>
                   <ForAlighting>true</ForAlighting>
                   <ForBoarding>true</ForBoarding>
                 </StopPointInJourneyPattern>
-                <StopPointInJourneyPattern id="hde:SvPip_002o_04" version="003" order="4">
+                <StopPointInJourneyPattern id="hde:SvPip_002o_04-4" version="003">
                   <ScheduledStopPointRef version="015" ref="hde:SSP0005E"/>
                   <ForAlighting>true</ForAlighting>
                   <ForBoarding>false</ForBoarding>
                 </StopPointInJourneyPattern>
               </pointsInSequence>
               <linksInSequence>
-                <ServiceLinkInJourneyPattern id="hde:SvlLip_002o" version="any" order="1">
+                <ServiceLinkInJourneyPattern id="hde:SvlLip_002o-1" version="any">
                   <ServiceLinkRef version="001" ref="hde:SL_SSP0001A-SSP0002B_a"/>
                 </ServiceLinkInJourneyPattern>
-                <ServiceLinkInJourneyPattern id="hde:SvlLip_002o" version="any" order="2">
+                <ServiceLinkInJourneyPattern id="hde:SvlLip_002o-2" version="any">
                   <ServiceLinkRef version="001" ref="hde:SL_SSP0002B_a-SSP0003C_a"/>
                 </ServiceLinkInJourneyPattern>
-                <ServiceLinkInJourneyPattern id="hde:SvlLip_002o" version="any" order="3">
+                <ServiceLinkInJourneyPattern id="hde:SvlLip_002o-3" version="any">
                   <ServiceLinkRef version="001" ref="hde:SL_SSP0003C_a-SSP0005E"/>
                 </ServiceLinkInJourneyPattern>
               </linksInSequence>
@@ -955,78 +955,78 @@
               <Name>E - Cb - Bb - A</Name>
               <RouteRef version="any" ref="hde:RT002i"/>
               <pointsInSequence>
-                <StopPointInJourneyPattern id="hde:SvPip_002i_01" version="003" order="1">
+                <StopPointInJourneyPattern id="hde:SvPip_002i_01-1" version="003">
                   <ScheduledStopPointRef version="015" ref="hde:SSP0005E"/>
                   <ForAlighting>false</ForAlighting>
                   <ForBoarding>true</ForBoarding>
                 </StopPointInJourneyPattern>
-                <StopPointInJourneyPattern id="hde:SvPip_002i_02" version="003" order="2">
+                <StopPointInJourneyPattern id="hde:SvPip_002i_02-2" version="003">
                   <ScheduledStopPointRef version="015" ref="hde:SSP0003C_b"/>
                   <ForAlighting>true</ForAlighting>
                   <ForBoarding>true</ForBoarding>
                 </StopPointInJourneyPattern>
-                <StopPointInJourneyPattern id="hde:SvPip_002i_03" version="003" order="3">
+                <StopPointInJourneyPattern id="hde:SvPip_002i_03-3" version="003">
                   <ScheduledStopPointRef version="032" ref="hde:SSP0002B_b"/>
                   <ForAlighting>true</ForAlighting>
                   <ForBoarding>true</ForBoarding>
                 </StopPointInJourneyPattern>
-                <StopPointInJourneyPattern id="hde:SvPip_002i_04" version="003" order="4">
+                <StopPointInJourneyPattern id="hde:SvPip_002i_04-4" version="003">
                   <ScheduledStopPointRef version="032" ref="hde:SSP0001A"/>
                   <ForAlighting>true</ForAlighting>
                   <ForBoarding>false</ForBoarding>
                 </StopPointInJourneyPattern>
               </pointsInSequence>
               <linksInSequence>
-                <ServiceLinkInJourneyPattern id="hde:SvlLip_002i_01" version="any" order="1">
+                <ServiceLinkInJourneyPattern id="hde:SvlLip_002i_01-1" version="any">
                   <ServiceLinkRef version="001" ref="hde:SL_SSP0005E-SSP0003C_b"/>
                 </ServiceLinkInJourneyPattern>
-                <ServiceLinkInJourneyPattern id="hde:SvlLip_002i_02" version="any" order="2">
+                <ServiceLinkInJourneyPattern id="hde:SvlLip_002i_02-2" version="any">
                   <ServiceLinkRef version="001" ref="hde:SL_SSP0003C_b-SSP0002B_b"/>
                 </ServiceLinkInJourneyPattern>
-                <ServiceLinkInJourneyPattern id="hde:SvlLip_002i_03" version="any" order="3">
+                <ServiceLinkInJourneyPattern id="hde:SvlLip_002i_03-3" version="any">
                   <ServiceLinkRef version="001" ref="hde:SL_SSP0002B_b-SSP0001A"/>
                 </ServiceLinkInJourneyPattern>
               </linksInSequence>
             </ServicePattern>
           </servicePatterns>
           <stopAssignments>
-            <PassengerStopAssignment id="hde:PSA_01" version="any" order="1">
+            <PassengerStopAssignment id="hde:PSA_01-1" version="any">
               <Description>Bus Assignment A</Description>
               <ScheduledStopPointRef version="032" ref="hde:SSP0001A"/>
               <StopPlaceRef version="any" ref="mybus:SP001A"/>
               <QuayRef version="any" ref="mybus:Q_SP001A@1"/>
             </PassengerStopAssignment>
-            <PassengerStopAssignment id="hde:PSA_02" version="any" order="1">
+            <PassengerStopAssignment id="hde:PSA_02-1" version="any">
               <Description>Bus Assignment B</Description>
               <ScheduledStopPointRef version="032" ref="hde:SSP0002B_a"/>
               <StopPlaceRef version="any" ref="mybus:SP002B"/>
               <QuayRef version="any" ref="mybus:Q_SP002B@1"/>
             </PassengerStopAssignment>
-            <PassengerStopAssignment id="hde:PSA_03" version="any" order="2">
+            <PassengerStopAssignment id="hde:PSA_03-2" version="any">
               <Description>Bus Assignment B</Description>
               <ScheduledStopPointRef version="032" ref="hde:SSP0002B_b"/>
               <StopPlaceRef version="any" ref="mybus:SP002B"/>
               <QuayRef version="any" ref="mybus:Q_SP002B@2"/>
             </PassengerStopAssignment>
-            <PassengerStopAssignment id="hde:PSA_04" version="any" order="1">
+            <PassengerStopAssignment id="hde:PSA_04-1" version="any">
               <Description>Bus Assignment B</Description>
               <ScheduledStopPointRef version="015" ref="hde:SSP0003C_a"/>
               <StopPlaceRef version="any" ref="mybus:SP003C"/>
               <QuayRef version="any" ref="mybus:Q_SP002C@1"/>
             </PassengerStopAssignment>
-            <PassengerStopAssignment id="hde:PSA_05" version="any" order="2">
+            <PassengerStopAssignment id="hde:PSA_05-2" version="any">
               <Description>Bus Assignment B</Description>
               <ScheduledStopPointRef version="015" ref="hde:SSP0003C_b"/>
               <StopPlaceRef version="any" ref="mybus:SP003C"/>
               <QuayRef version="any" ref="mybus:Q_SP002C@2"/>
             </PassengerStopAssignment>
-            <PassengerStopAssignment id="hde:PSA_06" version="any" order="1">
+            <PassengerStopAssignment id="hde:PSA_06-1" version="any">
               <Description>Bus Assignment D</Description>
               <ScheduledStopPointRef version="015" ref="hde:SSP0004D"/>
               <StopPlaceRef version="any" ref="mybus:SP004D"/>
               <QuayRef version="any" ref="mybus:Q_SP004D_1"/>
             </PassengerStopAssignment>
-            <PassengerStopAssignment id="hde:PSA_07" version="any" order="1">
+            <PassengerStopAssignment id="hde:PSA_07-1" version="any">
               <Description>Bus Assignment E</Description>
               <ScheduledStopPointRef version="015" ref="hde:SSP0005E"/>
               <StopPlaceRef version="any" ref="mybus:SP005E"/>
@@ -1042,19 +1042,19 @@
               <DirectionType>outbound</DirectionType>
               <TimeDemandTypeRef version="any" ref="hde:TDT0001"/>
               <pointsInSequence>
-                <TimingPointInJourneyPattern id="TPIJP_TP001o_01" version="any" order="1">
+                <TimingPointInJourneyPattern id="TPIJP_TP001o_01-1" version="any">
                   <TimingPointRef version="032" ref="hde:SSP0001A"/>
                 </TimingPointInJourneyPattern>
-                <TimingPointInJourneyPattern id="TPIJP_TP001o_02" version="any" order="2">
+                <TimingPointInJourneyPattern id="TPIJP_TP001o_02-2" version="any">
                   <TimingPointRef version="032" ref="hde:SSP0002B_a"/>
                 </TimingPointInJourneyPattern>
-                <TimingPointInJourneyPattern id="TPIJP_TPhde:RL_001o@SSP0001B_a+RteP022" version="any" order="3">
+                <TimingPointInJourneyPattern id="TPIJP_TPhde:RL_001o@SSP0001B_a+RteP022-3" version="any">
                   <TimingPointRef version="015" ref="hde:TPT0051"/>
                 </TimingPointInJourneyPattern>
-                <TimingPointInJourneyPattern id="TPIJP_TPhde:RL_001o@RteP022+RteP025" version="any" order="4">
+                <TimingPointInJourneyPattern id="TPIJP_TPhde:RL_001o@RteP022+RteP025-4" version="any">
                   <TimingPointRef version="015" ref="hde:SSP0003C_a"/>
                 </TimingPointInJourneyPattern>
-                <TimingPointInJourneyPattern id="TPIJP_TPhde:RL_001o@RteP025+SSP0003C_a" version="any" order="5">
+                <TimingPointInJourneyPattern id="TPIJP_TPhde:RL_001o@RteP025+SSP0003C_a-5" version="any">
                   <TimingPointRef version="015" ref="hde:SSP0004D"/>
                 </TimingPointInJourneyPattern>
               </pointsInSequence>
@@ -1086,16 +1086,16 @@
               <DirectionType>outbound</DirectionType>
               <TimeDemandTypeRef version="any" ref="hde:TDT0002"/>
               <pointsInSequence>
-                <TimingPointInJourneyPattern id="TPIJP_TP001i_01" version="any" order="1">
+                <TimingPointInJourneyPattern id="TPIJP_TP001i_01-1" version="any">
                   <TimingPointRef version="015" ref="hde:SSP0004D"/>
                 </TimingPointInJourneyPattern>
-                <TimingPointInJourneyPattern id="TPIJP_TP001i_02" version="any" order="2">
+                <TimingPointInJourneyPattern id="TPIJP_TP001i_02-2" version="any">
                   <TimingPointRef version="015" ref="hde:SSP0003C_b"/>
                 </TimingPointInJourneyPattern>
-                <TimingPointInJourneyPattern id="TPIJP_TP001i_03" version="any" order="3">
+                <TimingPointInJourneyPattern id="TPIJP_TP001i_03-3" version="any">
                   <TimingPointRef version="032" ref="hde:SSP0002B_b"/>
                 </TimingPointInJourneyPattern>
-                <TimingPointInJourneyPattern id="TPIJP_TP001i_04" version="any" order="4">
+                <TimingPointInJourneyPattern id="TPIJP_TP001i_04-4" version="any">
                   <TimingPointRef version="032" ref="hde:SSP0001A"/>
                 </TimingPointInJourneyPattern>
               </pointsInSequence>
@@ -1122,19 +1122,19 @@
               <DirectionType>outbound</DirectionType>
               <TimeDemandTypeRef version="any" ref="hde:TDT0001"/>
               <pointsInSequence>
-                <TimingPointInJourneyPattern id="TPIJP_TP002o_01" version="any" order="1">
+                <TimingPointInJourneyPattern id="TPIJP_TP002o_01-1" version="any">
                   <TimingPointRef version="032" ref="hde:SSP0001A"/>
                 </TimingPointInJourneyPattern>
-                <TimingPointInJourneyPattern id="TPIJP_TP002o_02" version="any" order="2">
+                <TimingPointInJourneyPattern id="TPIJP_TP002o_02-2" version="any">
                   <TimingPointRef version="032" ref="hde:SSP0002B_a"/>
                 </TimingPointInJourneyPattern>
-                <TimingPointInJourneyPattern id="TPIJP_TP002o_03" version="any" order="3">
+                <TimingPointInJourneyPattern id="TPIJP_TP002o_03-3" version="any">
                   <TimingPointRef version="015" ref="hde:TPT0051"/>
                 </TimingPointInJourneyPattern>
-                <TimingPointInJourneyPattern id="TPIJP_TP002o_04" version="any" order="4">
+                <TimingPointInJourneyPattern id="TPIJP_TP002o_04-4" version="any">
                   <TimingPointRef version="015" ref="hde:SSP0003C_a"/>
                 </TimingPointInJourneyPattern>
-                <TimingPointInJourneyPattern id="TPIJP_TP02o_05" version="any" order="5">
+                <TimingPointInJourneyPattern id="TPIJP_TP02o_05-5" version="any">
                   <TimingPointRef version="015" ref="hde:SSP0005E"/>
                 </TimingPointInJourneyPattern>
               </pointsInSequence>
@@ -1166,16 +1166,16 @@
               <DirectionType>outbound</DirectionType>
               <TimeDemandTypeRef version="any" ref="hde:TDT0002"/>
               <pointsInSequence>
-                <TimingPointInJourneyPattern id="TPIJP_TP002i_01" version="any" order="1">
+                <TimingPointInJourneyPattern id="TPIJP_TP002i_01-1" version="any">
                   <TimingPointRef version="015" ref="hde:SSP0005E"/>
                 </TimingPointInJourneyPattern>
-                <TimingPointInJourneyPattern id="TPIJP_TP002i_02" version="any" order="2">
+                <TimingPointInJourneyPattern id="TPIJP_TP002i_02-2" version="any">
                   <TimingPointRef version="015" ref="hde:SSP0003C_b"/>
                 </TimingPointInJourneyPattern>
-                <TimingPointInJourneyPattern id="TPIJP_TP002i_03" version="any" order="3">
+                <TimingPointInJourneyPattern id="TPIJP_TP002i_03-3" version="any">
                   <TimingPointRef version="032" ref="hde:SSP0002B_b"/>
                 </TimingPointInJourneyPattern>
-                <TimingPointInJourneyPattern id="TPIJP_TP002i_04" version="any" order="4">
+                <TimingPointInJourneyPattern id="TPIJP_TP002i_04-4" version="any">
                   <TimingPointRef version="032" ref="hde:SSP0001A"/>
                 </TimingPointInJourneyPattern>
               </pointsInSequence>
@@ -1203,7 +1203,7 @@
               <RouteRef version="any" ref="hde:RT001o"/>
               <TimingPatternRef version="any" ref="hde:TP001o"/>
               <pointsInSequence>
-                <StopPointInJourneyPattern id="hde:PIP_JP001o_0001" version="any" order="1">
+                <StopPointInJourneyPattern id="hde:PIP_JP001o_0001-001" version="any">
                   <ScheduledStopPointRef version="032" ref="hde:SSP0001A"/>
                   <IsWaitPoint>true</IsWaitPoint>
                   <waitTimes>
@@ -1217,15 +1217,15 @@
                     </JourneyPatternWaitTime>
                   </waitTimes>
                 </StopPointInJourneyPattern>
-                <StopPointInJourneyPattern id="hde:PIP_JP001o_0002" version="any" order="2">
+                <StopPointInJourneyPattern id="hde:PIP_JP001o_0002-002" version="any">
                   <ScheduledStopPointRef version="032" ref="hde:SSP0002B_a"/>
                   <IsWaitPoint>false</IsWaitPoint>
                 </StopPointInJourneyPattern>
-                <TimingPointInJourneyPattern id="hde:PIP_JP001o_0003" version="any" order="3">
+                <TimingPointInJourneyPattern id="hde:PIP_JP001o_0003-003" version="any">
                   <TimingPointRef version="015" ref="hde:TPT0051"/>
                   <IsWaitPoint>false</IsWaitPoint>
                 </TimingPointInJourneyPattern>
-                <StopPointInJourneyPattern id="hde:PIP_JP001o_0004_01" version="any" order="4">
+                <StopPointInJourneyPattern id="hde:PIP_JP001o_0004_01-004" version="any">
                   <ScheduledStopPointRef version="015" ref="hde:SSP0003C_a"/>
                   <IsWaitPoint>true</IsWaitPoint>
                   <waitTimes>
@@ -1239,7 +1239,7 @@
                     </JourneyPatternWaitTime>
                   </waitTimes>
                 </StopPointInJourneyPattern>
-                <StopPointInJourneyPattern id="hde:PIP_JP001o_0004_02" version="any" order="4">
+                <StopPointInJourneyPattern id="hde:PIP_JP001o_0004_02-004" version="any">
                   <ScheduledStopPointRef version="015" ref="hde:SSP0004D"/>
                   <IsWaitPoint>true</IsWaitPoint>
                 </StopPointInJourneyPattern>
@@ -1249,7 +1249,7 @@
               <RouteRef version="any" ref="hde:RT001i"/>
               <TimingPatternRef version="any" ref="hde:TP001i"/>
               <pointsInSequence>
-                <StopPointInJourneyPattern id="hde:PIP_JP001i_0001" version="any" order="1">
+                <StopPointInJourneyPattern id="hde:PIP_JP001i_0001-001" version="any">
                   <ScheduledStopPointRef version="015" ref="hde:SSP0004D"/>
                   <IsWaitPoint>true</IsWaitPoint>
                   <waitTimes>
@@ -1263,7 +1263,7 @@
                     </JourneyPatternWaitTime>
                   </waitTimes>
                 </StopPointInJourneyPattern>
-                <StopPointInJourneyPattern id="hde:PIP_JP001i_0002" version="any" order="2">
+                <StopPointInJourneyPattern id="hde:PIP_JP001i_0002-002" version="any">
                   <ScheduledStopPointRef version="015" ref="hde:SSP0003C_b"/>
                   <IsWaitPoint>false</IsWaitPoint>
                   <waitTimes>
@@ -1273,11 +1273,11 @@
                     </JourneyPatternWaitTime>
                   </waitTimes>
                 </StopPointInJourneyPattern>
-                <StopPointInJourneyPattern id="hde:PIP_JP001i_0003" version="any" order="3">
+                <StopPointInJourneyPattern id="hde:PIP_JP001i_0003-003" version="any">
                   <ScheduledStopPointRef version="032" ref="hde:SSP0002B_b"/>
                   <IsWaitPoint>true</IsWaitPoint>
                 </StopPointInJourneyPattern>
-                <StopPointInJourneyPattern id="hde:PIP_JP001i_0004" version="any" order="4">
+                <StopPointInJourneyPattern id="hde:PIP_JP001i_0004-004" version="any">
                   <ScheduledStopPointRef version="032" ref="hde:SSP0001A"/>
                   <IsWaitPoint>true</IsWaitPoint>
                 </StopPointInJourneyPattern>
@@ -1287,7 +1287,7 @@
               <RouteRef version="any" ref="hde:RT001o"/>
               <TimingPatternRef version="any" ref="hde:TP002o"/>
               <pointsInSequence>
-                <StopPointInJourneyPattern id="hde:PIP_JP002o_0001" version="any" order="1">
+                <StopPointInJourneyPattern id="hde:PIP_JP002o_0001-001" version="any">
                   <ScheduledStopPointRef version="032" ref="hde:SSP0001A"/>
                   <IsWaitPoint>true</IsWaitPoint>
                   <waitTimes>
@@ -1301,7 +1301,7 @@
                     </JourneyPatternWaitTime>
                   </waitTimes>
                 </StopPointInJourneyPattern>
-                <StopPointInJourneyPattern id="hde:PIP_JP002o_0002" version="any" order="2">
+                <StopPointInJourneyPattern id="hde:PIP_JP002o_0002-002" version="any">
                   <ScheduledStopPointRef version="032" ref="hde:SSP0002B_a"/>
                   <IsWaitPoint>false</IsWaitPoint>
                   <waitTimes>
@@ -1311,15 +1311,15 @@
                     </JourneyPatternWaitTime>
                   </waitTimes>
                 </StopPointInJourneyPattern>
-                <TimingPointInJourneyPattern id="hde:PIP_JP002o_0003" version="any" order="3">
+                <TimingPointInJourneyPattern id="hde:PIP_JP002o_0003-003" version="any">
                   <TimingPointRef version="015" ref="hde:TPT0051"/>
                   <IsWaitPoint>false</IsWaitPoint>
                 </TimingPointInJourneyPattern>
-                <StopPointInJourneyPattern id="hde:PIP_JP002o_0004" version="any" order="4">
+                <StopPointInJourneyPattern id="hde:PIP_JP002o_0004-004" version="any">
                   <ScheduledStopPointRef version="015" ref="hde:SSP0003C_a"/>
                   <IsWaitPoint>true</IsWaitPoint>
                 </StopPointInJourneyPattern>
-                <StopPointInJourneyPattern id="hde:PIP_JP002o_0005" version="any" order="4">
+                <StopPointInJourneyPattern id="hde:PIP_JP002o_0005-004" version="any">
                   <ScheduledStopPointRef version="015" ref="hde:SSP0005E"/>
                   <IsWaitPoint>true</IsWaitPoint>
                 </StopPointInJourneyPattern>
@@ -1329,7 +1329,7 @@
               <RouteRef version="any" ref="hde:RT001i"/>
               <TimingPatternRef version="any" ref="hde:TP002i"/>
               <pointsInSequence>
-                <StopPointInJourneyPattern id="hde:PIP_JP002i_0001" version="any" order="1">
+                <StopPointInJourneyPattern id="hde:PIP_JP002i_0001-001" version="any">
                   <ScheduledStopPointRef version="015" ref="hde:SSP0004D"/>
                   <IsWaitPoint>true</IsWaitPoint>
                   <waitTimes>
@@ -1343,7 +1343,7 @@
                     </JourneyPatternWaitTime>
                   </waitTimes>
                 </StopPointInJourneyPattern>
-                <StopPointInJourneyPattern id="hde:PIP_JP002i_0002" version="any" order="2">
+                <StopPointInJourneyPattern id="hde:PIP_JP002i_0002-002" version="any">
                   <ScheduledStopPointRef version="015" ref="hde:SSP0003C_b"/>
                   <IsWaitPoint>false</IsWaitPoint>
                   <waitTimes>
@@ -1353,11 +1353,11 @@
                     </JourneyPatternWaitTime>
                   </waitTimes>
                 </StopPointInJourneyPattern>
-                <StopPointInJourneyPattern id="hde:PIP_JP002i_0003" version="any" order="3">
+                <StopPointInJourneyPattern id="hde:PIP_JP002i_0003-003" version="any">
                   <ScheduledStopPointRef version="032" ref="hde:SSP0002B_b"/>
                   <IsWaitPoint>true</IsWaitPoint>
                 </StopPointInJourneyPattern>
-                <StopPointInJourneyPattern id="hde:PIP_JP002i_0004" version="any" order="4">
+                <StopPointInJourneyPattern id="hde:PIP_JP002i_0004-004" version="any">
                   <ScheduledStopPointRef version="032" ref="hde:SSP0001A"/>
                   <IsWaitPoint>true</IsWaitPoint>
                 </StopPointInJourneyPattern>

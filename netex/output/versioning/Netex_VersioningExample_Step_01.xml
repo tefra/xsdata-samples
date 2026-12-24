@@ -27,27 +27,9 @@
         <DefaultCodespaceRef ref="mybus"/>
         <DefaultResponsibilitySetRef ref="mybus:RS_10">EXTERNAL</DefaultResponsibilitySetRef>
       </FrameDefaults>
-      <versions>
-        <Version id="mybus:ntwkf001" created="2010-05-17T09:30:47Z" version="002">
-          <Status>versioned</Status>
-          <Description>Version 1 of Composite Frame </Description>
-          <VersionType>baseline</VersionType>
-        </Version>
-      </versions>
       <frames>
         <ServiceFrame id="mybus:ntwkf001@service" created="2010-05-17T09:30:47Z" version="001" responsibilitySetRef="mybus:RS_10">
           <Name>My Network  (V1) </Name>
-          <versions>
-            <Version id="mybus:ntwkf001@service" created="2010-05-17T09:30:47Z" version="001">
-              <Status>versioned</Status>
-              <Description>Version 1 of Service Frame </Description>
-              <VersionType>baseline</VersionType>
-            </Version>
-            <Version id="mybus:SSP0001A" created="2010-05-17T09:30:47Z" version="001">
-              <Status>versioned</Status>
-              <Description>Version 1 of StopPoint SSP001A </Description>
-            </Version>
-          </versions>
           <scheduledStopPoints>
             <ScheduledStopPoint id="mybus:SSP0001A" created="2010-05-17T09:30:47Z" version="001" responsibilitySetRef="mybus:RS_10">
               <Name>Haltstelle A</Name>

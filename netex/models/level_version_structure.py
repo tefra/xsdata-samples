@@ -9,6 +9,8 @@ from .entity_in_version_structure import DataManagedObjectStructure
 from .multilingual_string import MultilingualString
 from .parking_ref import ParkingRef
 from .point_of_interest_ref import PointOfInterestRef
+from .public_code_structure import PublicCodeStructure
+from .recharging_station_ref import RechargingStationRef
 from .service_site_ref import ServiceSiteRef
 from .site_ref import SiteRef
 from .stop_place_ref import StopPlaceRef
@@ -46,7 +48,7 @@ class LevelVersionStructure(DataManagedObjectStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    public_code: str | None = field(
+    public_code: PublicCodeStructure | None = field(
         default=None,
         metadata={
             "name": "PublicCode",
@@ -89,11 +91,12 @@ class LevelVersionStructure(DataManagedObjectStructure):
             "empty_value": "true",
         },
     )
-    stop_place_ref_or_site_ref: (
-        TaxiRankRef
-        | StopPlaceRef
+    parking_ref_or_site_ref_or_stop_place_ref: (
+        RechargingStationRef
         | ParkingRef
         | PointOfInterestRef
+        | TaxiRankRef
+        | StopPlaceRef
         | ServiceSiteRef
         | SiteRef
         | None
@@ -103,13 +106,8 @@ class LevelVersionStructure(DataManagedObjectStructure):
             "type": "Elements",
             "choices": (
                 {
-                    "name": "TaxiRankRef",
-                    "type": TaxiRankRef,
-                    "namespace": "http://www.netex.org.uk/netex",
-                },
-                {
-                    "name": "StopPlaceRef",
-                    "type": StopPlaceRef,
+                    "name": "RechargingStationRef",
+                    "type": RechargingStationRef,
                     "namespace": "http://www.netex.org.uk/netex",
                 },
                 {
@@ -120,6 +118,16 @@ class LevelVersionStructure(DataManagedObjectStructure):
                 {
                     "name": "PointOfInterestRef",
                     "type": PointOfInterestRef,
+                    "namespace": "http://www.netex.org.uk/netex",
+                },
+                {
+                    "name": "TaxiRankRef",
+                    "type": TaxiRankRef,
+                    "namespace": "http://www.netex.org.uk/netex",
+                },
+                {
+                    "name": "StopPlaceRef",
+                    "type": StopPlaceRef,
                     "namespace": "http://www.netex.org.uk/netex",
                 },
                 {

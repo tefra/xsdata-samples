@@ -50,7 +50,7 @@ class UsageParametersInFrameRelStructure(FrameContainmentStructure):
     class Meta:
         name = "usageParametersInFrame_RelStructure"
 
-    usage_parameter: Sequence[
+    usage_parameter_dummy: Sequence[
         AdditionalDriverOption
         | RentalOption
         | RentalPenaltyPolicy

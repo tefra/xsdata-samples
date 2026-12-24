@@ -1,12 +1,21 @@
 from __future__ import annotations
 
-from dataclasses import dataclass
+from dataclasses import dataclass, field
 
 from .administrative_zone_ref_structure import AdministrativeZoneRefStructure
+from .name_of_class_transport_administrative_zone_ref_structure_type import (
+    NameOfClassTransportAdministrativeZoneRefStructureType,
+)
 
 __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 
 @dataclass(kw_only=True)
 class TransportAdministrativeZoneRefStructure(AdministrativeZoneRefStructure):
-    pass
+    name_of_ref_class: NameOfClassTransportAdministrativeZoneRefStructureType = field(
+        default=NameOfClassTransportAdministrativeZoneRefStructureType.TRANSPORT_ADMINISTRATIVE_ZONE,
+        metadata={
+            "name": "nameOfRefClass",
+            "type": "Attribute",
+        },
+    )

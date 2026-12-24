@@ -4,7 +4,7 @@ from collections.abc import Sequence
 from dataclasses import dataclass, field
 
 from .containment_aggregation_structure import ContainmentAggregationStructure
-from .vehicle_meeting_point_assignment_1 import VehicleMeetingPointAssignment1
+from .vehicle_meeting_point_assignment import VehicleMeetingPointAssignment
 
 __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
@@ -17,7 +17,7 @@ class VehicleMeetingPointAssignmentsInFrameRelStructure(
         name = "vehicleMeetingPointAssignmentsInFrame_RelStructure"
 
     vehicle_meeting_point_assignment: Sequence[
-        VehicleMeetingPointAssignment1
+        VehicleMeetingPointAssignment
     ] = field(
         default_factory=list,
         metadata={

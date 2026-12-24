@@ -2,6 +2,7 @@ from __future__ import annotations
 
 from collections.abc import Sequence
 from dataclasses import dataclass, field
+from typing import ForwardRef
 
 from .alternative_names_rel_structure import AlternativeNamesRelStructure
 from .authority_ref import AuthorityRef
@@ -15,6 +16,9 @@ from .general_group_of_entities_ref_structure import (
 )
 from .general_organisation_ref import GeneralOrganisationRef
 from .management_agent_ref import ManagementAgentRef
+from .name_of_class_general_group_of_entities_ref_structure_type import (
+    NameOfClassGeneralGroupOfEntitiesRefStructureType,
+)
 from .online_service_operator_ref import OnlineServiceOperatorRef
 from .operator_ref import OperatorRef
 from .organisation_ref import OrganisationRef
@@ -79,7 +83,7 @@ class DistributionChannelVersionStructure(TypeOfValueVersionStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    organisation_ref_or_other_organisation_ref_or_transport_organisation_ref: (
+    organisation_ref_dummy_or_other_organisation_ref_or_transport_organisation_ref: (
         RetailConsortiumRef
         | OnlineServiceOperatorRef
         | GeneralOrganisationRef
@@ -178,7 +182,9 @@ class DistributionChannelVersionStructure(TypeOfValueVersionStructure):
         },
     )
     distribution_points_or_distribution_group_ref: (
-        PointRefsRelStructure | GeneralGroupOfEntitiesRefStructure | None
+        PointRefsRelStructure
+        | DistributionChannelVersionStructure.DistributionGroupRef
+        | None
     ) = field(
         default=None,
         metadata={
@@ -191,9 +197,23 @@ class DistributionChannelVersionStructure(TypeOfValueVersionStructure):
                 },
                 {
                     "name": "DistributionGroupRef",
-                    "type": GeneralGroupOfEntitiesRefStructure,
+                    "type": ForwardRef(
+                        "DistributionChannelVersionStructure.DistributionGroupRef"
+                    ),
                     "namespace": "http://www.netex.org.uk/netex",
                 },
             ),
         },
     )
+
+    @dataclass(kw_only=True)
+    class DistributionGroupRef(GeneralGroupOfEntitiesRefStructure):
+        name_of_ref_class: (
+            NameOfClassGeneralGroupOfEntitiesRefStructureType | None
+        ) = field(
+            default=None,
+            metadata={
+                "name": "nameOfRefClass",
+                "type": "Attribute",
+            },
+        )

@@ -29,11 +29,8 @@ class TypeOfLinkSequence(TypeOfLinkSequenceValueStructure):
             "type": "Ignore",
         },
     )
-    name_of_classified_entity_class: str = field(
-        init=False,
-        default="LinkSequence",
+    id: str = field(
         metadata={
-            "name": "nameOfClassifiedEntityClass",
             "type": "Attribute",
-        },
+        }
     )

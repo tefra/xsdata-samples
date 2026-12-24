@@ -7,7 +7,7 @@ from .containment_aggregation_structure import ContainmentAggregationStructure
 from .dynamic_vehicle_meeting_point_assignment_ref import (
     DynamicVehicleMeetingPointAssignmentRef,
 )
-from .vehicle_meeting_point_assignment_1 import VehicleMeetingPointAssignment1
+from .vehicle_meeting_point_assignment import VehicleMeetingPointAssignment
 from .vehicle_meeting_point_assignment_ref import (
     VehicleMeetingPointAssignmentRef,
 )
@@ -25,7 +25,7 @@ class VehicleMeetingPointAssignmentsRelStructure(
     dynamic_vehicle_meeting_point_assignment_ref_or_vehicle_meeting_point_assignment_ref_or_vehicle_meeting_point_assignment: Sequence[
         DynamicVehicleMeetingPointAssignmentRef
         | VehicleMeetingPointAssignmentRef
-        | VehicleMeetingPointAssignment1
+        | VehicleMeetingPointAssignment
     ] = field(
         default_factory=list,
         metadata={
@@ -43,7 +43,7 @@ class VehicleMeetingPointAssignmentsRelStructure(
                 },
                 {
                     "name": "VehicleMeetingPointAssignment",
-                    "type": VehicleMeetingPointAssignment1,
+                    "type": VehicleMeetingPointAssignment,
                     "namespace": "http://www.netex.org.uk/netex",
                 },
             ),

@@ -5,6 +5,9 @@ from decimal import Decimal
 
 from .group_of_lines_ref import GroupOfLinesRef
 from .line_refs_rel_structure import LineRefsRelStructure
+from .lines_in_direction_refs_rel_structure import (
+    LinesInDirectionRefsRelStructure,
+)
 from .network_ref import NetworkRef
 from .points_in_journey_pattern_rel_structure import (
     PointsInJourneyPatternRelStructure,
@@ -40,6 +43,14 @@ class RoutingConstraintZoneVersionStructure(ZoneVersionStructure):
         default=None,
         metadata={
             "name": "pointsInPattern",
+            "type": "Element",
+            "namespace": "http://www.netex.org.uk/netex",
+        },
+    )
+    line_directions: LinesInDirectionRefsRelStructure | None = field(
+        default=None,
+        metadata={
+            "name": "lineDirections",
             "type": "Element",
             "namespace": "http://www.netex.org.uk/netex",
         },

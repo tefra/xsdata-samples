@@ -15,7 +15,7 @@ class TariffZoneRefsRelStructure(OneToManyRelationshipStructure):
     class Meta:
         name = "tariffZoneRefs_RelStructure"
 
-    tariff_zone_ref: Sequence[FareZoneRef | TariffZoneRef] = field(
+    tariff_zone_ref_dummy: Sequence[FareZoneRef | TariffZoneRef] = field(
         default_factory=list,
         metadata={
             "type": "Elements",

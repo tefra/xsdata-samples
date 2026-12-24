@@ -9,17 +9,23 @@ from .all_authorities_ref import AllAuthoritiesRef
 from .all_modes_enumeration import AllModesEnumeration
 from .all_operators_ref import AllOperatorsRef
 from .all_organisations_ref import AllOrganisationsRef
+from .all_public_transport_modes_enumeration import (
+    AllPublicTransportModesEnumeration,
+)
 from .all_public_transport_organisations_ref import (
     AllPublicTransportOrganisationsRef,
 )
 from .all_transport_organisations_ref import AllTransportOrganisationsRef
+from .amount_of_price_unit_enumeration import AmountOfPriceUnitEnumeration
 from .assistance_booking_service_ref import AssistanceBookingServiceRef
 from .assistance_service_ref import AssistanceServiceRef
 from .authority_ref import AuthorityRef
 from .boarding_position_ref import BoardingPositionRef
+from .border_point_ref import BorderPointRef
 from .car_model_profile_ref import CarModelProfileRef
 from .car_pooling_service_ref import CarPoolingServiceRef
 from .catering_service_ref import CateringServiceRef
+from .charging_moment_enumeration import ChargingMomentEnumeration
 from .charging_moment_ref import ChargingMomentRef
 from .chauffeured_vehicle_service_ref import ChauffeuredVehicleServiceRef
 from .class_of_use_ref import ClassOfUseRef
@@ -28,8 +34,15 @@ from .complaints_service_ref import ComplaintsServiceRef
 from .compound_train_ref import CompoundTrainRef
 from .customer_service_ref import CustomerServiceRef
 from .cycle_model_profile_ref import CycleModelProfileRef
+from .dated_special_service_ref import DatedSpecialServiceRef
+from .dated_vehicle_journey_ref import DatedVehicleJourneyRef
+from .deck_plan_ref import DeckPlanRef
+from .deck_ref import DeckRef
 from .discounting_rule_ref import DiscountingRuleRef
 from .distribution_channel_ref import DistributionChannelRef
+from .distribution_channel_type_enumeration import (
+    DistributionChannelTypeEnumeration,
+)
 from .entrance_ref import EntranceRef
 from .facility_set_ref import FacilitySetRef
 from .fare_class import FareClass
@@ -39,19 +52,23 @@ from .fare_zone_ref import FareZoneRef
 from .flexible_line_ref import FlexibleLineRef
 from .flexible_mode_of_operation_ref import FlexibleModeOfOperationRef
 from .fulfilment_method_ref import FulfilmentMethodRef
+from .fulfilment_method_type_enumeration import FulfilmentMethodTypeEnumeration
 from .general_organisation_ref import GeneralOrganisationRef
 from .group_of_distribution_channels_ref import GroupOfDistributionChannelsRef
 from .group_of_lines_ref import GroupOfLinesRef
 from .group_of_operators_ref import GroupOfOperatorsRef
 from .group_of_services_ref import GroupOfServicesRef
 from .group_of_single_journeys_ref import GroupOfSingleJourneysRef
+from .group_of_sites_ref import GroupOfSitesRef
+from .group_of_tariff_zones_ref import GroupOfTariffZonesRef
 from .hire_service_ref import HireServiceRef
 from .left_luggage_service_ref import LeftLuggageServiceRef
+from .level_ref import LevelRef
 from .limiting_rule_ref import LimitingRuleRef
 from .line_ref import LineRef
-from .local_service_ref import LocalServiceRef
 from .lost_property_service_ref import LostPropertyServiceRef
 from .luggage_service_ref import LuggageServiceRef
+from .luggage_spot_ref import LuggageSpotRef
 from .management_agent_ref import ManagementAgentRef
 from .meeting_point_service_ref import MeetingPointServiceRef
 from .mobility_service_constraint_zone_ref import (
@@ -62,11 +79,13 @@ from .monitored_vehicle_sharing_parking_bay_ref import (
     MonitoredVehicleSharingParkingBayRef,
 )
 from .network_ref import NetworkRef
+from .normal_dated_vehicle_journey_ref import NormalDatedVehicleJourneyRef
 from .one_to_many_relationship_structure import OneToManyRelationshipStructure
 from .online_service_operator_ref import OnlineServiceOperatorRef
 from .online_service_ref import OnlineServiceRef
 from .operator_ref import OperatorRef
 from .organisation_ref import OrganisationRef
+from .other_deck_space_ref import OtherDeckSpaceRef
 from .other_organisation_ref import OtherOrganisationRef
 from .parking_area_ref import ParkingAreaRef
 from .parking_bay_ref import ParkingBayRef
@@ -74,7 +93,12 @@ from .parking_entrance_for_vehicles_ref import ParkingEntranceForVehiclesRef
 from .parking_entrance_ref import ParkingEntranceRef
 from .parking_passenger_entrance_ref import ParkingPassengerEntranceRef
 from .parking_ref import ParkingRef
+from .parking_tariff_ref import ParkingTariffRef
 from .passenger_seat_ref import PassengerSeatRef
+from .passenger_space_ref import PassengerSpaceRef
+from .passenger_spot_ref import PassengerSpotRef
+from .passenger_vehicle_spot_ref import PassengerVehicleSpotRef
+from .payment_method_enumeration import PaymentMethodEnumeration
 from .personal_mode_of_operation_ref import PersonalModeOfOperationRef
 from .place_use_enumeration import PlaceUseEnumeration
 from .point_of_interest_classification_ref import (
@@ -87,16 +111,28 @@ from .point_of_interest_vehicle_entrance_ref import (
     PointOfInterestVehicleEntranceRef,
 )
 from .postal_address_ref import PostalAddressRef
+from .powered_train_ref import PoweredTrainRef
+from .preassigned_fare_product_enumeration import (
+    PreassignedFareProductEnumeration,
+)
 from .pricing_rule_ref import PricingRuleRef
 from .quay_ref import QuayRef
+from .recharging_bay_ref import RechargingBayRef
+from .recharging_station_ref import RechargingStationRef
 from .relative_direction_enumeration import RelativeDirectionEnumeration
+from .restricted_service_facility_set_ref import (
+    RestrictedServiceFacilitySetRef,
+)
 from .retail_consortium_ref import RetailConsortiumRef
 from .retail_service_ref import RetailServiceRef
 from .road_address_ref import RoadAddressRef
+from .routing_constraint_zone_ref import RoutingConstraintZoneRef
 from .routing_type_enumeration import RoutingTypeEnumeration
+from .sale_discount_right_enumeration import SaleDiscountRightEnumeration
 from .scheduled_mode_of_operation_ref import ScheduledModeOfOperationRef
 from .scheduled_stop_point_ref import ScheduledStopPointRef
 from .series_constraint_ref import SeriesConstraintRef
+from .service_exclusion_ref import ServiceExclusionRef
 from .service_facility_set_ref import ServiceFacilitySetRef
 from .service_journey_pattern_ref import ServiceJourneyPatternRef
 from .service_journey_ref import ServiceJourneyRef
@@ -109,10 +145,15 @@ from .site_component_ref import SiteComponentRef
 from .site_element_ref import SiteElementRef
 from .site_facility_set_ref import SiteFacilitySetRef
 from .site_ref import SiteRef
+from .special_service_ref import SpecialServiceRef
+from .spot_column_ref import SpotColumnRef
+from .spot_row_ref import SpotRowRef
 from .stop_place_entrance_ref import StopPlaceEntranceRef
 from .stop_place_ref import StopPlaceRef
 from .stop_place_space_ref import StopPlaceSpaceRef
 from .stop_place_vehicle_entrance_ref import StopPlaceVehicleEntranceRef
+from .supplement_product_enumeration import SupplementProductEnumeration
+from .tariff_ref import TariffRef
 from .tariff_zone_ref import TariffZoneRef
 from .taxi_parking_area_ref import TaxiParkingAreaRef
 from .taxi_rank_ref import TaxiRankRef
@@ -121,12 +162,18 @@ from .taxi_stand_ref import TaxiStandRef
 from .template_service_journey_ref import TemplateServiceJourneyRef
 from .ticketing_service_ref import TicketingServiceRef
 from .topographic_place_ref import TopographicPlaceRef
+from .tractive_element_type_ref import TractiveElementTypeRef
+from .tractive_rolling_stock_item_ref import TractiveRollingStockItemRef
+from .trailing_element_type_ref import TrailingElementTypeRef
+from .trailing_rolling_stock_item_ref import TrailingRollingStockItemRef
 from .train_component_label_assignment_ref import (
     TrainComponentLabelAssignmentRef,
 )
+from .train_component_ref import TrainComponentRef
 from .train_element_ref import TrainElementRef
 from .train_number_ref import TrainNumberRef
 from .train_ref import TrainRef
+from .transfer_restriction_ref import TransferRestrictionRef
 from .transport_submode import TransportSubmode
 from .transport_type_ref import TransportTypeRef
 from .travel_agent_ref import TravelAgentRef
@@ -135,20 +182,25 @@ from .type_of_fare_product_ref import TypeOfFareProductRef
 from .type_of_fare_structure_element_ref import TypeOfFareStructureElementRef
 from .type_of_fare_structure_factor_ref import TypeOfFareStructureFactorRef
 from .type_of_line_ref import TypeOfLineRef
+from .type_of_locatable_spot_ref import TypeOfLocatableSpotRef
 from .type_of_machine_readability_ref import TypeOfMachineReadabilityRef
+from .type_of_medium_access_device_ref import TypeOfMediumAccessDeviceRef
 from .type_of_payment_method_ref import TypeOfPaymentMethodRef
 from .type_of_pricing_rule_ref import TypeOfPricingRuleRef
 from .type_of_product_category_ref import TypeOfProductCategoryRef
+from .type_of_proof_ref import TypeOfProofRef
 from .type_of_sales_offer_package_ref import TypeOfSalesOfferPackageRef
 from .type_of_service_ref import TypeOfServiceRef
 from .type_of_tariff_ref import TypeOfTariffRef
 from .type_of_travel_document_ref import TypeOfTravelDocumentRef
 from .type_of_usage_parameter_ref import TypeOfUsageParameterRef
+from .types_of_proof_refs_rel_structure import TypesOfProofRefsRelStructure
+from .unpowered_train_ref import UnpoweredTrainRef
+from .usage_discount_right_enumeration import UsageDiscountRightEnumeration
 from .vehicle_entrance_ref import VehicleEntranceRef
 from .vehicle_meeting_link_ref import VehicleMeetingLinkRef
 from .vehicle_meeting_place_ref import VehicleMeetingPlaceRef
 from .vehicle_meeting_point_ref import VehicleMeetingPointRef
-from .vehicle_mode_enumeration import VehicleModeEnumeration
 from .vehicle_model_ref import VehicleModelRef
 from .vehicle_pooling_meeting_place_ref import VehiclePoolingMeetingPlaceRef
 from .vehicle_pooling_parking_area_ref import VehiclePoolingParkingAreaRef
@@ -174,7 +226,8 @@ class ValidityParametersRelStructure(OneToManyRelationshipStructure):
         name = "validityParameters_RelStructure"
 
     vehicle_modes_or_transport_modes: Sequence[
-        Sequence[VehicleModeEnumeration] | Sequence[AllModesEnumeration]
+        Sequence[AllPublicTransportModesEnumeration]
+        | Sequence[AllModesEnumeration]
     ] = field(
         default_factory=list,
         metadata={
@@ -182,7 +235,7 @@ class ValidityParametersRelStructure(OneToManyRelationshipStructure):
             "choices": (
                 {
                     "name": "VehicleModes",
-                    "type": Sequence[VehicleModeEnumeration],
+                    "type": Sequence[AllPublicTransportModesEnumeration],
                     "namespace": "http://www.netex.org.uk/netex",
                     "default_factory": list,
                     "tokens": True,
@@ -404,6 +457,15 @@ class ValidityParametersRelStructure(OneToManyRelationshipStructure):
             "sequence": 1,
         },
     )
+    group_of_tariff_zones_ref: Sequence[GroupOfTariffZonesRef] = field(
+        default_factory=list,
+        metadata={
+            "name": "GroupOfTariffZonesRef",
+            "type": "Element",
+            "namespace": "http://www.netex.org.uk/netex",
+            "sequence": 1,
+        },
+    )
     tariff_zone_ref: Sequence[TariffZoneRef] = field(
         default_factory=list,
         metadata={
@@ -532,37 +594,48 @@ class ValidityParametersRelStructure(OneToManyRelationshipStructure):
             },
         )
     )
+    group_of_sites_ref: Sequence[GroupOfSitesRef] = field(
+        default_factory=list,
+        metadata={
+            "name": "GroupOfSitesRef",
+            "type": "Element",
+            "namespace": "http://www.netex.org.uk/netex",
+            "sequence": 1,
+        },
+    )
     choice_1: Sequence[
         VehicleStoppingPositionRef
         | VehicleStoppingPlaceRef
-        | BoardingPositionRef
-        | AccessSpaceRef
-        | TaxiStandRef
-        | QuayRef
-        | StopPlaceSpaceRef
         | VehiclePoolingParkingBayRef
         | MonitoredVehicleSharingParkingBayRef
         | VehicleSharingParkingBayRef
+        | RechargingBayRef
         | ParkingBayRef
         | VehiclePoolingParkingAreaRef
         | VehicleSharingParkingAreaRef
         | TaxiParkingAreaRef
         | ParkingAreaRef
         | PointOfInterestSpaceRef
-        | StopPlaceVehicleEntranceRef
-        | StopPlaceEntranceRef
+        | BoardingPositionRef
+        | AccessSpaceRef
+        | TaxiStandRef
+        | QuayRef
+        | StopPlaceSpaceRef
         | ParkingEntranceForVehiclesRef
         | ParkingPassengerEntranceRef
         | ParkingEntranceRef
         | PointOfInterestVehicleEntranceRef
         | PointOfInterestEntranceRef
+        | StopPlaceVehicleEntranceRef
+        | StopPlaceEntranceRef
         | VehicleEntranceRef
         | EntranceRef
         | SiteComponentRef
-        | TaxiRankRef
-        | StopPlaceRef
+        | RechargingStationRef
         | ParkingRef
         | PointOfInterestRef
+        | TaxiRankRef
+        | StopPlaceRef
         | ServiceSiteRef
         | SiteRef
         | SiteElementRef
@@ -582,31 +655,6 @@ class ValidityParametersRelStructure(OneToManyRelationshipStructure):
                     "namespace": "http://www.netex.org.uk/netex",
                 },
                 {
-                    "name": "BoardingPositionRef",
-                    "type": BoardingPositionRef,
-                    "namespace": "http://www.netex.org.uk/netex",
-                },
-                {
-                    "name": "AccessSpaceRef",
-                    "type": AccessSpaceRef,
-                    "namespace": "http://www.netex.org.uk/netex",
-                },
-                {
-                    "name": "TaxiStandRef",
-                    "type": TaxiStandRef,
-                    "namespace": "http://www.netex.org.uk/netex",
-                },
-                {
-                    "name": "QuayRef",
-                    "type": QuayRef,
-                    "namespace": "http://www.netex.org.uk/netex",
-                },
-                {
-                    "name": "StopPlaceSpaceRef",
-                    "type": StopPlaceSpaceRef,
-                    "namespace": "http://www.netex.org.uk/netex",
-                },
-                {
                     "name": "VehiclePoolingParkingBayRef",
                     "type": VehiclePoolingParkingBayRef,
                     "namespace": "http://www.netex.org.uk/netex",
@@ -619,6 +667,11 @@ class ValidityParametersRelStructure(OneToManyRelationshipStructure):
                 {
                     "name": "VehicleSharingParkingBayRef",
                     "type": VehicleSharingParkingBayRef,
+                    "namespace": "http://www.netex.org.uk/netex",
+                },
+                {
+                    "name": "RechargingBayRef",
+                    "type": RechargingBayRef,
                     "namespace": "http://www.netex.org.uk/netex",
                 },
                 {
@@ -652,13 +705,28 @@ class ValidityParametersRelStructure(OneToManyRelationshipStructure):
                     "namespace": "http://www.netex.org.uk/netex",
                 },
                 {
-                    "name": "StopPlaceVehicleEntranceRef",
-                    "type": StopPlaceVehicleEntranceRef,
+                    "name": "BoardingPositionRef",
+                    "type": BoardingPositionRef,
                     "namespace": "http://www.netex.org.uk/netex",
                 },
                 {
-                    "name": "StopPlaceEntranceRef",
-                    "type": StopPlaceEntranceRef,
+                    "name": "AccessSpaceRef",
+                    "type": AccessSpaceRef,
+                    "namespace": "http://www.netex.org.uk/netex",
+                },
+                {
+                    "name": "TaxiStandRef",
+                    "type": TaxiStandRef,
+                    "namespace": "http://www.netex.org.uk/netex",
+                },
+                {
+                    "name": "QuayRef",
+                    "type": QuayRef,
+                    "namespace": "http://www.netex.org.uk/netex",
+                },
+                {
+                    "name": "StopPlaceSpaceRef",
+                    "type": StopPlaceSpaceRef,
                     "namespace": "http://www.netex.org.uk/netex",
                 },
                 {
@@ -687,6 +755,16 @@ class ValidityParametersRelStructure(OneToManyRelationshipStructure):
                     "namespace": "http://www.netex.org.uk/netex",
                 },
                 {
+                    "name": "StopPlaceVehicleEntranceRef",
+                    "type": StopPlaceVehicleEntranceRef,
+                    "namespace": "http://www.netex.org.uk/netex",
+                },
+                {
+                    "name": "StopPlaceEntranceRef",
+                    "type": StopPlaceEntranceRef,
+                    "namespace": "http://www.netex.org.uk/netex",
+                },
+                {
                     "name": "VehicleEntranceRef",
                     "type": VehicleEntranceRef,
                     "namespace": "http://www.netex.org.uk/netex",
@@ -702,13 +780,8 @@ class ValidityParametersRelStructure(OneToManyRelationshipStructure):
                     "namespace": "http://www.netex.org.uk/netex",
                 },
                 {
-                    "name": "TaxiRankRef",
-                    "type": TaxiRankRef,
-                    "namespace": "http://www.netex.org.uk/netex",
-                },
-                {
-                    "name": "StopPlaceRef",
-                    "type": StopPlaceRef,
+                    "name": "RechargingStationRef",
+                    "type": RechargingStationRef,
                     "namespace": "http://www.netex.org.uk/netex",
                 },
                 {
@@ -719,6 +792,16 @@ class ValidityParametersRelStructure(OneToManyRelationshipStructure):
                 {
                     "name": "PointOfInterestRef",
                     "type": PointOfInterestRef,
+                    "namespace": "http://www.netex.org.uk/netex",
+                },
+                {
+                    "name": "TaxiRankRef",
+                    "type": TaxiRankRef,
+                    "namespace": "http://www.netex.org.uk/netex",
+                },
+                {
+                    "name": "StopPlaceRef",
+                    "type": StopPlaceRef,
                     "namespace": "http://www.netex.org.uk/netex",
                 },
                 {
@@ -737,6 +820,15 @@ class ValidityParametersRelStructure(OneToManyRelationshipStructure):
                     "namespace": "http://www.netex.org.uk/netex",
                 },
             ),
+        },
+    )
+    level_ref: Sequence[LevelRef] = field(
+        default_factory=list,
+        metadata={
+            "name": "LevelRef",
+            "type": "Element",
+            "namespace": "http://www.netex.org.uk/netex",
+            "sequence": 1,
         },
     )
     point_of_interest_classification_ref: Sequence[
@@ -780,6 +872,15 @@ class ValidityParametersRelStructure(OneToManyRelationshipStructure):
             "sequence": 1,
         },
     )
+    border_point_ref: Sequence[BorderPointRef] = field(
+        default_factory=list,
+        metadata={
+            "name": "BorderPointRef",
+            "type": "Element",
+            "namespace": "http://www.netex.org.uk/netex",
+            "sequence": 1,
+        },
+    )
     series_constraint_ref: Sequence[SeriesConstraintRef] = field(
         default_factory=list,
         metadata={
@@ -807,6 +908,33 @@ class ValidityParametersRelStructure(OneToManyRelationshipStructure):
             "sequence": 1,
         },
     )
+    transfer_restriction_ref: Sequence[TransferRestrictionRef] = field(
+        default_factory=list,
+        metadata={
+            "name": "TransferRestrictionRef",
+            "type": "Element",
+            "namespace": "http://www.netex.org.uk/netex",
+            "sequence": 1,
+        },
+    )
+    routing_constraint_zone_ref: Sequence[RoutingConstraintZoneRef] = field(
+        default_factory=list,
+        metadata={
+            "name": "RoutingConstraintZoneRef",
+            "type": "Element",
+            "namespace": "http://www.netex.org.uk/netex",
+            "sequence": 1,
+        },
+    )
+    service_exclusion_ref: Sequence[ServiceExclusionRef] = field(
+        default_factory=list,
+        metadata={
+            "name": "ServiceExclusionRef",
+            "type": "Element",
+            "namespace": "http://www.netex.org.uk/netex",
+            "sequence": 1,
+        },
+    )
     class_of_use_ref: Sequence[ClassOfUseRef] = field(
         default_factory=list,
         metadata={
@@ -825,13 +953,21 @@ class ValidityParametersRelStructure(OneToManyRelationshipStructure):
             "sequence": 1,
         },
     )
-    facility_set_ref: Sequence[
-        ServiceFacilitySetRef | SiteFacilitySetRef | FacilitySetRef
+    service_facility_set_ref_or_facility_set_ref: Sequence[
+        RestrictedServiceFacilitySetRef
+        | ServiceFacilitySetRef
+        | SiteFacilitySetRef
+        | FacilitySetRef
     ] = field(
         default_factory=list,
         metadata={
             "type": "Elements",
             "choices": (
+                {
+                    "name": "RestrictedServiceFacilitySetRef",
+                    "type": RestrictedServiceFacilitySetRef,
+                    "namespace": "http://www.netex.org.uk/netex",
+                },
                 {
                     "name": "ServiceFacilitySetRef",
                     "type": ServiceFacilitySetRef,
@@ -879,6 +1015,46 @@ class ValidityParametersRelStructure(OneToManyRelationshipStructure):
             ),
         },
     )
+    special_service_ref: Sequence[
+        DatedSpecialServiceRef | SpecialServiceRef
+    ] = field(
+        default_factory=list,
+        metadata={
+            "type": "Elements",
+            "choices": (
+                {
+                    "name": "DatedSpecialServiceRef",
+                    "type": DatedSpecialServiceRef,
+                    "namespace": "http://www.netex.org.uk/netex",
+                },
+                {
+                    "name": "SpecialServiceRef",
+                    "type": SpecialServiceRef,
+                    "namespace": "http://www.netex.org.uk/netex",
+                },
+            ),
+        },
+    )
+    dated_vehicle_journey_ref: Sequence[DatedVehicleJourneyRef] = field(
+        default_factory=list,
+        metadata={
+            "name": "DatedVehicleJourneyRef",
+            "type": "Element",
+            "namespace": "http://www.netex.org.uk/netex",
+            "sequence": 1,
+        },
+    )
+    normal_dated_vehicle_journey_ref: Sequence[
+        NormalDatedVehicleJourneyRef
+    ] = field(
+        default_factory=list,
+        metadata={
+            "name": "NormalDatedVehicleJourneyRef",
+            "type": "Element",
+            "namespace": "http://www.netex.org.uk/netex",
+            "sequence": 1,
+        },
+    )
     train_number_ref: Sequence[TrainNumberRef] = field(
         default_factory=list,
         metadata={
@@ -915,9 +1091,11 @@ class ValidityParametersRelStructure(OneToManyRelationshipStructure):
             "sequence": 1,
         },
     )
-    transport_type_ref_or_vehicle_type_ref: Sequence[
+    transport_type_ref_or_vehicle_type_ref_or_train_ref: Sequence[
         SimpleVehicleTypeRef
         | CompoundTrainRef
+        | UnpoweredTrainRef
+        | PoweredTrainRef
         | TrainRef
         | VehicleTypeRef
         | TransportTypeRef
@@ -934,6 +1112,16 @@ class ValidityParametersRelStructure(OneToManyRelationshipStructure):
                 {
                     "name": "CompoundTrainRef",
                     "type": CompoundTrainRef,
+                    "namespace": "http://www.netex.org.uk/netex",
+                },
+                {
+                    "name": "UnpoweredTrainRef",
+                    "type": UnpoweredTrainRef,
+                    "namespace": "http://www.netex.org.uk/netex",
+                },
+                {
+                    "name": "PoweredTrainRef",
+                    "type": PoweredTrainRef,
                     "namespace": "http://www.netex.org.uk/netex",
                 },
                 {
@@ -1013,7 +1201,6 @@ class ValidityParametersRelStructure(OneToManyRelationshipStructure):
         | CustomerServiceRef
         | AssistanceServiceRef
         | TicketingServiceRef
-        | LocalServiceRef
     ] = field(
         default_factory=list,
         metadata={
@@ -1119,18 +1306,38 @@ class ValidityParametersRelStructure(OneToManyRelationshipStructure):
                     "type": TicketingServiceRef,
                     "namespace": "http://www.netex.org.uk/netex",
                 },
+            ),
+        },
+    )
+    train_element_ref_or_trailing_element_type_ref_or_tractive_element_type_ref: Sequence[
+        TrainElementRef | TrailingElementTypeRef | TractiveElementTypeRef
+    ] = field(
+        default_factory=list,
+        metadata={
+            "type": "Elements",
+            "choices": (
                 {
-                    "name": "LocalServiceRef",
-                    "type": LocalServiceRef,
+                    "name": "TrainElementRef",
+                    "type": TrainElementRef,
+                    "namespace": "http://www.netex.org.uk/netex",
+                },
+                {
+                    "name": "TrailingElementTypeRef",
+                    "type": TrailingElementTypeRef,
+                    "namespace": "http://www.netex.org.uk/netex",
+                },
+                {
+                    "name": "TractiveElementTypeRef",
+                    "type": TractiveElementTypeRef,
                     "namespace": "http://www.netex.org.uk/netex",
                 },
             ),
         },
     )
-    train_element_ref: Sequence[TrainElementRef] = field(
+    train_component_ref: Sequence[TrainComponentRef] = field(
         default_factory=list,
         metadata={
-            "name": "TrainElementRef",
+            "name": "TrainComponentRef",
             "type": "Element",
             "namespace": "http://www.netex.org.uk/netex",
             "sequence": 1,
@@ -1147,6 +1354,94 @@ class ValidityParametersRelStructure(OneToManyRelationshipStructure):
             "sequence": 1,
         },
     )
+    deck_plan_ref: Sequence[DeckPlanRef] = field(
+        default_factory=list,
+        metadata={
+            "name": "DeckPlanRef",
+            "type": "Element",
+            "namespace": "http://www.netex.org.uk/netex",
+            "sequence": 1,
+        },
+    )
+    deck_ref: Sequence[DeckRef] = field(
+        default_factory=list,
+        metadata={
+            "name": "DeckRef",
+            "type": "Element",
+            "namespace": "http://www.netex.org.uk/netex",
+            "sequence": 1,
+        },
+    )
+    deck_space_ref: Sequence[OtherDeckSpaceRef | PassengerSpaceRef] = field(
+        default_factory=list,
+        metadata={
+            "type": "Elements",
+            "choices": (
+                {
+                    "name": "OtherDeckSpaceRef",
+                    "type": OtherDeckSpaceRef,
+                    "namespace": "http://www.netex.org.uk/netex",
+                },
+                {
+                    "name": "PassengerSpaceRef",
+                    "type": PassengerSpaceRef,
+                    "namespace": "http://www.netex.org.uk/netex",
+                },
+            ),
+        },
+    )
+    spot_column_ref: Sequence[SpotColumnRef] = field(
+        default_factory=list,
+        metadata={
+            "name": "SpotColumnRef",
+            "type": "Element",
+            "namespace": "http://www.netex.org.uk/netex",
+            "sequence": 1,
+        },
+    )
+    spot_row_ref: Sequence[SpotRowRef] = field(
+        default_factory=list,
+        metadata={
+            "name": "SpotRowRef",
+            "type": "Element",
+            "namespace": "http://www.netex.org.uk/netex",
+            "sequence": 1,
+        },
+    )
+    locatable_spot_ref: Sequence[
+        LuggageSpotRef | PassengerVehicleSpotRef | PassengerSpotRef
+    ] = field(
+        default_factory=list,
+        metadata={
+            "type": "Elements",
+            "choices": (
+                {
+                    "name": "LuggageSpotRef",
+                    "type": LuggageSpotRef,
+                    "namespace": "http://www.netex.org.uk/netex",
+                },
+                {
+                    "name": "PassengerVehicleSpotRef",
+                    "type": PassengerVehicleSpotRef,
+                    "namespace": "http://www.netex.org.uk/netex",
+                },
+                {
+                    "name": "PassengerSpotRef",
+                    "type": PassengerSpotRef,
+                    "namespace": "http://www.netex.org.uk/netex",
+                },
+            ),
+        },
+    )
+    type_of_locatable_spot_ref: Sequence[TypeOfLocatableSpotRef] = field(
+        default_factory=list,
+        metadata={
+            "name": "TypeOfLocatableSpotRef",
+            "type": "Element",
+            "namespace": "http://www.netex.org.uk/netex",
+            "sequence": 1,
+        },
+    )
     passenger_seat_ref: Sequence[PassengerSeatRef] = field(
         default_factory=list,
         metadata={
@@ -1156,13 +1451,29 @@ class ValidityParametersRelStructure(OneToManyRelationshipStructure):
             "sequence": 1,
         },
     )
-    vehicle_ref: Sequence[VehicleRef] = field(
+    rolling_stock_item_ref_or_vehicle_ref: Sequence[
+        TrailingRollingStockItemRef | TractiveRollingStockItemRef | VehicleRef
+    ] = field(
         default_factory=list,
         metadata={
-            "name": "VehicleRef",
-            "type": "Element",
-            "namespace": "http://www.netex.org.uk/netex",
-            "sequence": 1,
+            "type": "Elements",
+            "choices": (
+                {
+                    "name": "TrailingRollingStockItemRef",
+                    "type": TrailingRollingStockItemRef,
+                    "namespace": "http://www.netex.org.uk/netex",
+                },
+                {
+                    "name": "TractiveRollingStockItemRef",
+                    "type": TractiveRollingStockItemRef,
+                    "namespace": "http://www.netex.org.uk/netex",
+                },
+                {
+                    "name": "VehicleRef",
+                    "type": VehicleRef,
+                    "namespace": "http://www.netex.org.uk/netex",
+                },
+            ),
         },
     )
     type_of_fare_structure_factor_ref: Sequence[
@@ -1196,6 +1507,24 @@ class ValidityParametersRelStructure(OneToManyRelationshipStructure):
             "sequence": 1,
         },
     )
+    tariff_ref: Sequence[ParkingTariffRef | TariffRef] = field(
+        default_factory=list,
+        metadata={
+            "type": "Elements",
+            "choices": (
+                {
+                    "name": "ParkingTariffRef",
+                    "type": ParkingTariffRef,
+                    "namespace": "http://www.netex.org.uk/netex",
+                },
+                {
+                    "name": "TariffRef",
+                    "type": TariffRef,
+                    "namespace": "http://www.netex.org.uk/netex",
+                },
+            ),
+        },
+    )
     discounting_rule_ref_or_pricing_rule_ref: Sequence[
         LimitingRuleRef | DiscountingRuleRef | PricingRuleRef
     ] = field(
@@ -1225,6 +1554,15 @@ class ValidityParametersRelStructure(OneToManyRelationshipStructure):
         default_factory=list,
         metadata={
             "name": "TypeOfPricingRuleRef",
+            "type": "Element",
+            "namespace": "http://www.netex.org.uk/netex",
+            "sequence": 1,
+        },
+    )
+    charging_moment_type: Sequence[ChargingMomentEnumeration] = field(
+        default_factory=list,
+        metadata={
+            "name": "ChargingMomentType",
             "type": "Element",
             "namespace": "http://www.netex.org.uk/netex",
             "sequence": 1,
@@ -1266,6 +1604,73 @@ class ValidityParametersRelStructure(OneToManyRelationshipStructure):
             "sequence": 1,
         },
     )
+    type_of_proof_ref: Sequence[TypeOfProofRef] = field(
+        default_factory=list,
+        metadata={
+            "name": "TypeOfProofRef",
+            "type": "Element",
+            "namespace": "http://www.netex.org.uk/netex",
+            "sequence": 1,
+        },
+    )
+    types_of_proof_accepted_ref: Sequence[TypesOfProofRefsRelStructure] = (
+        field(
+            default_factory=list,
+            metadata={
+                "name": "typesOfProofAcceptedRef",
+                "type": "Element",
+                "namespace": "http://www.netex.org.uk/netex",
+                "sequence": 1,
+            },
+        )
+    )
+    preassigned_fare_product_type: Sequence[
+        PreassignedFareProductEnumeration
+    ] = field(
+        default_factory=list,
+        metadata={
+            "name": "PreassignedFareProductType",
+            "type": "Element",
+            "namespace": "http://www.netex.org.uk/netex",
+            "sequence": 1,
+        },
+    )
+    supplement_product_type: Sequence[SupplementProductEnumeration] = field(
+        default_factory=list,
+        metadata={
+            "name": "SupplementProductType",
+            "type": "Element",
+            "namespace": "http://www.netex.org.uk/netex",
+            "sequence": 1,
+        },
+    )
+    amount_of_price_unit_type: Sequence[AmountOfPriceUnitEnumeration] = field(
+        default_factory=list,
+        metadata={
+            "name": "AmountOfPriceUnitType",
+            "type": "Element",
+            "namespace": "http://www.netex.org.uk/netex",
+            "sequence": 1,
+        },
+    )
+    sale_discount_right_type: Sequence[SaleDiscountRightEnumeration] = field(
+        default_factory=list,
+        metadata={
+            "name": "SaleDiscountRightType",
+            "type": "Element",
+            "namespace": "http://www.netex.org.uk/netex",
+            "sequence": 1,
+        },
+    )
+    usage_discount_right_type: Sequence[UsageDiscountRightEnumeration] = field(
+        default_factory=list,
+        metadata={
+            "name": "UsageDiscountRightType",
+            "type": "Element",
+            "namespace": "http://www.netex.org.uk/netex",
+            "sequence": 1,
+        },
+    )
     type_of_sales_offer_package_ref: Sequence[TypeOfSalesOfferPackageRef] = (
         field(
             default_factory=list,
@@ -1297,6 +1702,28 @@ class ValidityParametersRelStructure(OneToManyRelationshipStructure):
             },
         )
     )
+    type_of_medium_access_device_ref: Sequence[TypeOfMediumAccessDeviceRef] = (
+        field(
+            default_factory=list,
+            metadata={
+                "name": "TypeOfMediumAccessDeviceRef",
+                "type": "Element",
+                "namespace": "http://www.netex.org.uk/netex",
+                "sequence": 1,
+            },
+        )
+    )
+    distribution_channel_type: Sequence[DistributionChannelTypeEnumeration] = (
+        field(
+            default_factory=list,
+            metadata={
+                "name": "DistributionChannelType",
+                "type": "Element",
+                "namespace": "http://www.netex.org.uk/netex",
+                "sequence": 1,
+            },
+        )
+    )
     distribution_channel_ref_or_group_of_distribution_channels_ref: Sequence[
         DistributionChannelRef | GroupOfDistributionChannelsRef
     ] = field(
@@ -1317,10 +1744,31 @@ class ValidityParametersRelStructure(OneToManyRelationshipStructure):
             ),
         },
     )
+    fulfilment_method_type: Sequence[
+        Sequence[FulfilmentMethodTypeEnumeration]
+    ] = field(
+        default_factory=list,
+        metadata={
+            "name": "FulfilmentMethodType",
+            "type": "Element",
+            "namespace": "http://www.netex.org.uk/netex",
+            "sequence": 1,
+            "tokens": True,
+        },
+    )
     fulfilment_method_ref: Sequence[FulfilmentMethodRef] = field(
         default_factory=list,
         metadata={
             "name": "FulfilmentMethodRef",
+            "type": "Element",
+            "namespace": "http://www.netex.org.uk/netex",
+            "sequence": 1,
+        },
+    )
+    payment_method: Sequence[PaymentMethodEnumeration] = field(
+        default_factory=list,
+        metadata={
+            "name": "PaymentMethod",
             "type": "Element",
             "namespace": "http://www.netex.org.uk/netex",
             "sequence": 1,

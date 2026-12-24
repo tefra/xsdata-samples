@@ -9,6 +9,7 @@ from .flexible_mode_of_operation_ref import FlexibleModeOfOperationRef
 from .one_to_many_relationship_structure import OneToManyRelationshipStructure
 from .personal_mode_of_operation_ref import PersonalModeOfOperationRef
 from .scheduled_mode_of_operation_ref import ScheduledModeOfOperationRef
+from .spot_allocation_method_ref import SpotAllocationMethodRef
 from .type_of_access_right_assignment_ref import TypeOfAccessRightAssignmentRef
 from .type_of_battery_chemistry_ref import TypeOfBatteryChemistryRef
 from .type_of_congestion_ref import TypeOfCongestionRef
@@ -43,6 +44,7 @@ from .type_of_point_ref import TypeOfPointRef
 from .type_of_pricing_rule_ref import TypeOfPricingRuleRef
 from .type_of_projection_ref import TypeOfProjectionRef
 from .type_of_retail_device_ref import TypeOfRetailDeviceRef
+from .type_of_rolling_stock_ref import TypeOfRollingStockRef
 from .type_of_sales_offer_package_ref import TypeOfSalesOfferPackageRef
 from .type_of_security_list_ref import TypeOfSecurityListRef
 from .type_of_service_feature_ref import TypeOfServiceFeatureRef
@@ -52,6 +54,7 @@ from .type_of_time_demand_type_ref import TypeOfTimeDemandTypeRef
 from .type_of_transfer_ref import TypeOfTransferRef
 from .type_of_travel_document_ref import TypeOfTravelDocumentRef
 from .type_of_validity_ref import TypeOfValidityRef
+from .type_of_wheelchair_ref import TypeOfWheelchairRef
 from .type_of_zone_ref import TypeOfZoneRef
 from .vehicle_pooling_ref import VehiclePoolingRef
 from .vehicle_rental_ref import VehicleRentalRef
@@ -66,7 +69,8 @@ class TypeOfEntityRefsRelStructure(OneToManyRelationshipStructure):
         name = "typeOfEntityRefs_RelStructure"
 
     choice: Sequence[
-        TypeOfRetailDeviceRef
+        SpotAllocationMethodRef
+        | TypeOfRetailDeviceRef
         | CustomerAccountStatusRef
         | TypeOfCustomerAccountRef
         | TypeOfFareContractEntryRef
@@ -86,12 +90,14 @@ class TypeOfEntityRefsRelStructure(OneToManyRelationshipStructure):
         | TypeOfPassengerInformationEquipmentRef
         | TypeOfTimeDemandTypeRef
         | TypeOfJourneyPatternRef
+        | TypeOfRollingStockRef
         | TypeOfSecurityListRef
         | TypeOfPlugRef
         | TypeOfBatteryChemistryRef
         | TypeOfServiceFeatureRef
         | TypeOfDeliveryVariantRef
         | TypeOfNoticeRef
+        | TypeOfWheelchairRef
         | TypeOfCongestionRef
         | TypeOfServiceRef
         | TypeOfFacilityRef
@@ -103,14 +109,14 @@ class TypeOfEntityRefsRelStructure(OneToManyRelationshipStructure):
         | FlexibleModeOfOperationRef
         | ScheduledModeOfOperationRef
         | TypeOfEquipmentRef
+        | TypeOfPlaceRef
+        | TypeOfTransferRef
+        | TypeOfOrganisationPartRef
+        | TypeOfOrganisationRef
+        | TypeOfZoneRef
         | TypeOfProjectionRef
         | TypeOfFeatureRef
         | TypeOfLinkSequenceRef
-        | TypeOfOrganisationPartRef
-        | TypeOfOrganisationRef
-        | TypeOfPlaceRef
-        | TypeOfTransferRef
-        | TypeOfZoneRef
         | TypeOfLinkRef
         | TypeOfPointRef
         | TypeOfLineRef
@@ -121,6 +127,11 @@ class TypeOfEntityRefsRelStructure(OneToManyRelationshipStructure):
         metadata={
             "type": "Elements",
             "choices": (
+                {
+                    "name": "SpotAllocationMethodRef",
+                    "type": SpotAllocationMethodRef,
+                    "namespace": "http://www.netex.org.uk/netex",
+                },
                 {
                     "name": "TypeOfRetailDeviceRef",
                     "type": TypeOfRetailDeviceRef,
@@ -222,6 +233,11 @@ class TypeOfEntityRefsRelStructure(OneToManyRelationshipStructure):
                     "namespace": "http://www.netex.org.uk/netex",
                 },
                 {
+                    "name": "TypeOfRollingStockRef",
+                    "type": TypeOfRollingStockRef,
+                    "namespace": "http://www.netex.org.uk/netex",
+                },
+                {
                     "name": "TypeOfSecurityListRef",
                     "type": TypeOfSecurityListRef,
                     "namespace": "http://www.netex.org.uk/netex",
@@ -249,6 +265,11 @@ class TypeOfEntityRefsRelStructure(OneToManyRelationshipStructure):
                 {
                     "name": "TypeOfNoticeRef",
                     "type": TypeOfNoticeRef,
+                    "namespace": "http://www.netex.org.uk/netex",
+                },
+                {
+                    "name": "TypeOfWheelchairRef",
+                    "type": TypeOfWheelchairRef,
                     "namespace": "http://www.netex.org.uk/netex",
                 },
                 {
@@ -307,18 +328,13 @@ class TypeOfEntityRefsRelStructure(OneToManyRelationshipStructure):
                     "namespace": "http://www.netex.org.uk/netex",
                 },
                 {
-                    "name": "TypeOfProjectionRef",
-                    "type": TypeOfProjectionRef,
+                    "name": "TypeOfPlaceRef",
+                    "type": TypeOfPlaceRef,
                     "namespace": "http://www.netex.org.uk/netex",
                 },
                 {
-                    "name": "TypeOfFeatureRef",
-                    "type": TypeOfFeatureRef,
-                    "namespace": "http://www.netex.org.uk/netex",
-                },
-                {
-                    "name": "TypeOfLinkSequenceRef",
-                    "type": TypeOfLinkSequenceRef,
+                    "name": "TypeOfTransferRef",
+                    "type": TypeOfTransferRef,
                     "namespace": "http://www.netex.org.uk/netex",
                 },
                 {
@@ -332,18 +348,23 @@ class TypeOfEntityRefsRelStructure(OneToManyRelationshipStructure):
                     "namespace": "http://www.netex.org.uk/netex",
                 },
                 {
-                    "name": "TypeOfPlaceRef",
-                    "type": TypeOfPlaceRef,
-                    "namespace": "http://www.netex.org.uk/netex",
-                },
-                {
-                    "name": "TypeOfTransferRef",
-                    "type": TypeOfTransferRef,
-                    "namespace": "http://www.netex.org.uk/netex",
-                },
-                {
                     "name": "TypeOfZoneRef",
                     "type": TypeOfZoneRef,
+                    "namespace": "http://www.netex.org.uk/netex",
+                },
+                {
+                    "name": "TypeOfProjectionRef",
+                    "type": TypeOfProjectionRef,
+                    "namespace": "http://www.netex.org.uk/netex",
+                },
+                {
+                    "name": "TypeOfFeatureRef",
+                    "type": TypeOfFeatureRef,
+                    "namespace": "http://www.netex.org.uk/netex",
+                },
+                {
+                    "name": "TypeOfLinkSequenceRef",
+                    "type": TypeOfLinkSequenceRef,
                     "namespace": "http://www.netex.org.uk/netex",
                 },
                 {

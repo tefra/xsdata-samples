@@ -22,7 +22,7 @@ class ZoneRefsRelStructure(OneToManyRelationshipStructure):
     class Meta:
         name = "zoneRefs_RelStructure"
 
-    zone_ref_or_tariff_zone_ref: (
+    zone_ref_or_tariff_zone_ref_dummy: (
         MobilityServiceConstraintZoneRef
         | StopAreaRef
         | TransportAdministrativeZoneRef

@@ -11,3 +11,5 @@ class CoveredEnumeration(StrEnum):
     COVERED = "covered"
     MIXED = "mixed"
     UNKNOWN = "unknown"
+    TRUE = "true"
+    FALSE = "false"

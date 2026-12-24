@@ -39,6 +39,7 @@ from .type_of_point import TypeOfPoint
 from .type_of_projection import TypeOfProjection
 from .type_of_responsibility_role import TypeOfResponsibilityRole
 from .type_of_retail_device import TypeOfRetailDevice
+from .type_of_rolling_stock import TypeOfRollingStock
 from .type_of_sales_offer_package import TypeOfSalesOfferPackage
 from .type_of_service import TypeOfService
 from .type_of_tariff import TypeOfTariff
@@ -83,6 +84,7 @@ class PurposeOfGroupingValueStructure(TypeOfValueVersionStructure):
         | TypeOfPassengerInformationEquipment
         | TypeOfJourneyPattern
         | TypeOfActivation
+        | TypeOfRollingStock
         | TypeOfModeOfOperation
         | TypeOfPlug
         | TypeOfBatteryChemistry
@@ -97,6 +99,8 @@ class PurposeOfGroupingValueStructure(TypeOfValueVersionStructure):
         | TypeOfLinkSequence
         | TypeOfPlace
         | TypeOfTransfer
+        | TypeOfFrame
+        | TypeOfResponsibilityRole
         | TypeOfOperation
         | TypeOfOrganisationPart
         | TypeOfOrganisation
@@ -104,8 +108,6 @@ class PurposeOfGroupingValueStructure(TypeOfValueVersionStructure):
         | TypeOfLink
         | TypeOfPoint
         | TypeOfProjection
-        | TypeOfFrame
-        | TypeOfResponsibilityRole
         | TypeOfEntity
         | None
     ) = field(
@@ -204,6 +206,11 @@ class PurposeOfGroupingValueStructure(TypeOfValueVersionStructure):
                     "namespace": "http://www.netex.org.uk/netex",
                 },
                 {
+                    "name": "TypeOfRollingStock",
+                    "type": TypeOfRollingStock,
+                    "namespace": "http://www.netex.org.uk/netex",
+                },
+                {
                     "name": "TypeOfModeOfOperation",
                     "type": TypeOfModeOfOperation,
                     "namespace": "http://www.netex.org.uk/netex",
@@ -274,6 +281,16 @@ class PurposeOfGroupingValueStructure(TypeOfValueVersionStructure):
                     "namespace": "http://www.netex.org.uk/netex",
                 },
                 {
+                    "name": "TypeOfFrame",
+                    "type": TypeOfFrame,
+                    "namespace": "http://www.netex.org.uk/netex",
+                },
+                {
+                    "name": "TypeOfResponsibilityRole",
+                    "type": TypeOfResponsibilityRole,
+                    "namespace": "http://www.netex.org.uk/netex",
+                },
+                {
                     "name": "TypeOfOperation",
                     "type": TypeOfOperation,
                     "namespace": "http://www.netex.org.uk/netex",
@@ -306,16 +323,6 @@ class PurposeOfGroupingValueStructure(TypeOfValueVersionStructure):
                 {
                     "name": "TypeOfProjection",
                     "type": TypeOfProjection,
-                    "namespace": "http://www.netex.org.uk/netex",
-                },
-                {
-                    "name": "TypeOfFrame",
-                    "type": TypeOfFrame,
-                    "namespace": "http://www.netex.org.uk/netex",
-                },
-                {
-                    "name": "TypeOfResponsibilityRole",
-                    "type": TypeOfResponsibilityRole,
                     "namespace": "http://www.netex.org.uk/netex",
                 },
                 {

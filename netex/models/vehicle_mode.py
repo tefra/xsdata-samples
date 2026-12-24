@@ -2,7 +2,9 @@ from __future__ import annotations
 
 from dataclasses import dataclass, field
 
-from .all_modes_enumeration import AllModesEnumeration
+from .all_public_transport_modes_enumeration import (
+    AllPublicTransportModesEnumeration,
+)
 
 __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
@@ -12,4 +14,4 @@ class VehicleMode:
     class Meta:
         namespace = "http://www.netex.org.uk/netex"
 
-    value: AllModesEnumeration = field()
+    value: AllPublicTransportModesEnumeration = field()

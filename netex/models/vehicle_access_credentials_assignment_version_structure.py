@@ -2,7 +2,7 @@ from __future__ import annotations
 
 from dataclasses import dataclass, field
 
-from .assignment_version_structure_1 import AssignmentVersionStructure1
+from .assignment_version_structure import AssignmentVersionStructure
 from .car_pooling_service_ref import CarPoolingServiceRef
 from .chauffeured_vehicle_service_ref import ChauffeuredVehicleServiceRef
 from .emv_card_ref import EmvCardRef
@@ -10,6 +10,8 @@ from .mobile_device_ref import MobileDeviceRef
 from .service_access_code_ref import ServiceAccessCodeRef
 from .smartcard_ref import SmartcardRef
 from .taxi_service_ref import TaxiServiceRef
+from .tractive_rolling_stock_item_ref import TractiveRollingStockItemRef
+from .trailing_rolling_stock_item_ref import TrailingRollingStockItemRef
 from .vehicle_ref import VehicleRef
 from .vehicle_rental_service_ref import VehicleRentalServiceRef
 from .vehicle_sharing_service_ref import VehicleSharingServiceRef
@@ -19,7 +21,7 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class VehicleAccessCredentialsAssignmentVersionStructure(
-    AssignmentVersionStructure1
+    AssignmentVersionStructure
 ):
     class Meta:
         name = "VehicleAccessCredentialsAssignment_VersionStructure"
@@ -64,12 +66,32 @@ class VehicleAccessCredentialsAssignmentVersionStructure(
             ),
         },
     )
-    vehicle_ref: VehicleRef | None = field(
+    rolling_stock_item_ref_or_vehicle_ref: (
+        TrailingRollingStockItemRef
+        | TractiveRollingStockItemRef
+        | VehicleRef
+        | None
+    ) = field(
         default=None,
         metadata={
-            "name": "VehicleRef",
-            "type": "Element",
-            "namespace": "http://www.netex.org.uk/netex",
+            "type": "Elements",
+            "choices": (
+                {
+                    "name": "TrailingRollingStockItemRef",
+                    "type": TrailingRollingStockItemRef,
+                    "namespace": "http://www.netex.org.uk/netex",
+                },
+                {
+                    "name": "TractiveRollingStockItemRef",
+                    "type": TractiveRollingStockItemRef,
+                    "namespace": "http://www.netex.org.uk/netex",
+                },
+                {
+                    "name": "VehicleRef",
+                    "type": VehicleRef,
+                    "namespace": "http://www.netex.org.uk/netex",
+                },
+            ),
         },
     )
     medium_access_device_ref: (

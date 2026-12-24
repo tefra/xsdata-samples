@@ -27,3 +27,8 @@ class TimeUnit(TimeUnitVersionStructure):
             "type": "Ignore",
         },
     )
+    id: str = field(
+        metadata={
+            "type": "Attribute",
+        }
+    )

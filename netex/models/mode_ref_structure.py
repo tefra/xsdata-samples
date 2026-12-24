@@ -2,8 +2,8 @@ from __future__ import annotations
 
 from dataclasses import dataclass, field
 
-from .all_vehicle_modes_of_transport_enumeration import (
-    AllVehicleModesOfTransportEnumeration,
+from .all_public_transport_modes_enumeration import (
+    AllPublicTransportModesEnumeration,
 )
 from .submode_ref_structure import SubmodeRefStructure
 
@@ -12,7 +12,7 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class ModeRefStructure(SubmodeRefStructure):
-    mode: AllVehicleModesOfTransportEnumeration = field(
+    mode: AllPublicTransportModesEnumeration = field(
         metadata={
             "type": "Attribute",
         }

@@ -37,6 +37,14 @@ class WaitingEquipmentVersionStructure(SiteEquipmentVersionStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
+    height: Decimal | None = field(
+        default=None,
+        metadata={
+            "name": "Height",
+            "type": "Element",
+            "namespace": "http://www.netex.org.uk/netex",
+        },
+    )
     step_free: bool | None = field(
         default=None,
         metadata={

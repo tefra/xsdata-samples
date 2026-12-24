@@ -121,3 +121,8 @@ class FareTableRow(FareTableRowVersionedChildStructure):
             "type": "Ignore",
         },
     )
+    id: str = field(
+        metadata={
+            "type": "Attribute",
+        }
+    )

@@ -15,6 +15,9 @@ from .customer_purchase_package_refs_rel_structure import (
 )
 from .customer_ref import CustomerRef
 from .entity_in_version_structure import DataManagedObjectStructure
+from .fare_contract_entries_rel_structure import (
+    FareContractEntriesRelStructure,
+)
 from .fare_contracts_rel_structure import FareContractsRelStructure
 from .medium_access_device_refs_rel_structure import (
     MediumAccessDeviceRefsRelStructure,
@@ -98,6 +101,14 @@ class CustomerAccountVersionStructure(DataManagedObjectStructure):
         default=None,
         metadata={
             "name": "fareContracts",
+            "type": "Element",
+            "namespace": "http://www.netex.org.uk/netex",
+        },
+    )
+    customer_account_entries: FareContractEntriesRelStructure | None = field(
+        default=None,
+        metadata={
+            "name": "customerAccountEntries",
             "type": "Element",
             "namespace": "http://www.netex.org.uk/netex",
         },

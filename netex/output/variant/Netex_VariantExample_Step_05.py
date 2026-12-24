@@ -32,7 +32,6 @@ from netex.models.stop_point_in_journey_pattern import StopPointInJourneyPattern
 from netex.models.stop_points_in_journey_pattern_rel_structure import StopPointsInJourneyPatternRelStructure
 from netex.models.version_frame_defaults_structure import VersionFrameDefaultsStructure
 from netex.models.version_of_object_ref_structure import VersionOfObjectRefStructure
-from netex.models.version_ref_structure import VersionRefStructure
 from xsdata.formats.dataclass.models.generics import AnyElement
 from xsdata.models.datatype import XmlDateTime
 from xsdata.models.datatype import XmlDuration
@@ -61,7 +60,11 @@ obj = PublicationDelivery(
                             id='mybus',
                             xmlns='mybus',
                             xmlns_url='http://www.mybuses.eu/stuff',
-                            description='My buses'
+                            description=MultilingualString(
+                                content=[
+                                    'My buses',
+                                ]
+                            )
                         ),
                     ]
                 ),
@@ -83,7 +86,9 @@ obj = PublicationDelivery(
                                         created=XmlDateTime(2010, 5, 19, 10, 30, 47, 0, 0),
                                         version='001',
                                         name=MultilingualString(
-                                            value='Version one of Link from A to B'
+                                            content=[
+                                                'Version one of Link from A to B',
+                                            ]
                                         ),
                                         from_point_ref=ScheduledStopPointRefStructure(
                                             value='EXTERNAL',
@@ -99,7 +104,9 @@ obj = PublicationDelivery(
                                         created=XmlDateTime(2010, 5, 21, 10, 30, 51, 0, 0),
                                         version='001',
                                         name=MultilingualString(
-                                            value='Version one of Link from B to C'
+                                            content=[
+                                                'Version one of Link from B to C',
+                                            ]
                                         ),
                                         from_point_ref=ScheduledStopPointRefStructure(
                                             value='EXTERNAL',
@@ -115,7 +122,9 @@ obj = PublicationDelivery(
                                         created=XmlDateTime(2010, 5, 19, 10, 30, 47, 0, 0),
                                         version='001',
                                         name=MultilingualString(
-                                            value='Version one of Link from A to C'
+                                            content=[
+                                                'Version one of Link from A to C',
+                                            ]
                                         ),
                                         from_point_ref=ScheduledStopPointRefStructure(
                                             value='EXTERNAL',
@@ -129,13 +138,15 @@ obj = PublicationDelivery(
                                 ]
                             ),
                             service_patterns=ServicePatternsInFrameRelStructure(
-                                service_pattern=[
+                                service_pattern_or_journey_pattern_view=[
                                     ServicePattern(
                                         id='mybus:ServicePattern:SP001',
                                         created=XmlDateTime(2010, 5, 21, 10, 30, 51, 0, 0),
                                         version='001',
                                         name=MultilingualString(
-                                            value='From A to B to  C, Normal condiation '
+                                            content=[
+                                                'From A to B to  C, Normal condiation ',
+                                            ]
                                         ),
                                         points_in_sequence=StopPointsInJourneyPatternRelStructure(
                                             stop_point_in_journey_pattern=[
@@ -174,7 +185,9 @@ obj = PublicationDelivery(
                                         created=XmlDateTime(2010, 5, 21, 10, 30, 51, 0, 0),
                                         version='001',
                                         name=MultilingualString(
-                                            value='From A to C, direct - Icy conditions, omit B '
+                                            content=[
+                                                'From A to C, direct - Icy conditions, omit B ',
+                                            ]
                                         ),
                                         points_in_sequence=StopPointsInJourneyPatternRelStructure(
                                             stop_point_in_journey_pattern=[
@@ -212,12 +225,14 @@ obj = PublicationDelivery(
                                             created=XmlDateTime(2010, 5, 18, 10, 30, 47, 0, 0),
                                             version='any',
                                             description=MultilingualString(
-                                                value='Use when no ice'
+                                                content=[
+                                                    'Use when no ice',
+                                                ]
                                             ),
                                             from_date=XmlDateTime(2010, 5, 17, 0, 0, 0, 0, 0),
                                             to_date=XmlDateTime(2011, 5, 17, 0, 0, 0, 0, 0),
                                             day_types=DayTypesRelStructure(
-                                                day_type_ref_or_day_type=[
+                                                day_type_ref_or_day_type_dummy=[
                                                     DayTypeRef(
                                                         value='EXTERNAL',
                                                         ref='mybus:DayType:DT001_MF'
@@ -234,18 +249,16 @@ obj = PublicationDelivery(
                             version='002',
                             responsibility_set_ref_attribute='mybus:ResponsibilitySet:RS_10',
                             name=MultilingualString(
-                                value='ntwkf002  - Frame with SERVICE PATTERN for Normal conditions'
-                            ),
-                            baseline_version_frame_ref=VersionRefStructure(
-                                value='',
-                                version='001',
-                                ref='mybus:GeneralFrame'
+                                content=[
+                                    'ntwkf002  - Frame with SERVICE PATTERN for Normal conditions',
+                                ]
                             ),
                             members=GeneralFrameMembersRelStructure(
                                 choice=[
                                     GeneralFrameMember(
                                         id='mybus:GeneralFrameMember:ntwkf002_01',
                                         modification=ModificationEnumeration.REVISE,
+                                        version='002',
                                         choice=ScheduledStopPointRef(
                                             value='EXTERNAL',
                                             ref='mybus:ScheduledStopPoint:SSP0001A'
@@ -254,6 +267,7 @@ obj = PublicationDelivery(
                                     GeneralFrameMember(
                                         id='mybus:GeneralFrameMember:ntwkf002_02',
                                         modification=ModificationEnumeration.REVISE,
+                                        version='002',
                                         choice=ScheduledStopPointRef(
                                             value='EXTERNAL',
                                             ref='mybus:ScheduledStopPoint:SSP0001B'
@@ -262,6 +276,7 @@ obj = PublicationDelivery(
                                     GeneralFrameMember(
                                         id='mybus:GeneralFrameMember:ntwkf002_05',
                                         modification=ModificationEnumeration.REVISE,
+                                        version='002',
                                         choice=ScheduledStopPointRef(
                                             value='EXTERNAL',
                                             ref='mybus:ScheduledStopPoint:SSP0001C'
@@ -270,6 +285,7 @@ obj = PublicationDelivery(
                                     GeneralFrameMember(
                                         id='mybus:ntwkf002_03',
                                         modification=ModificationEnumeration.REVISE,
+                                        version='002',
                                         choice=DayTypeRef(
                                             value='EXTERNAL',
                                             ref='mybus:DayType:DT001_MF'
@@ -278,6 +294,7 @@ obj = PublicationDelivery(
                                     GeneralFrameMember(
                                         id='mybus:GeneralFrameMember:ntwkf002_04',
                                         modification=ModificationEnumeration.REVISE,
+                                        version='002',
                                         choice=ServiceLinkRef(
                                             value='',
                                             version='001',
@@ -286,6 +303,7 @@ obj = PublicationDelivery(
                                     ),
                                     GeneralFrameMember(
                                         id='mybus:GeneralFrameMember:ntwkf002_06',
+                                        version='002',
                                         choice=ServiceLinkRef(
                                             value='',
                                             version='001',
@@ -294,6 +312,7 @@ obj = PublicationDelivery(
                                     ),
                                     GeneralFrameMember(
                                         id='mybus:GeneralFrameMember:ntwkf002_07',
+                                        version='002',
                                         choice=ServicePatternRef(
                                             value='',
                                             version='001',
@@ -314,11 +333,12 @@ obj = PublicationDelivery(
                                             version='any',
                                             responsibility_set_ref_attribute='mybus:ResponsibilitySet:RS_10',
                                             description=MultilingualString(
-                                                value='Use when Icy'
+                                                content=[
+                                                    'Use when Icy',
+                                                ]
                                             ),
                                             rule_object_ref=VersionOfObjectRefStructure(
                                                 value='EXTERNAL',
-                                                name_of_ref_class='Weather',
                                                 ref='Myobj:Cur001'
                                             ),
                                             choice=[
@@ -337,12 +357,14 @@ obj = PublicationDelivery(
                                             version='any',
                                             responsibility_set_ref_attribute='mybus:ResponsibilitySet:RS_10',
                                             description=MultilingualString(
-                                                value='Use when winter MF'
+                                                content=[
+                                                    'Use when winter MF',
+                                                ]
                                             ),
                                             from_date=XmlDateTime(2010, 5, 17, 0, 0, 0, 0, 0),
                                             to_date=XmlDateTime(2011, 5, 17, 0, 0, 0, 0, 0),
                                             day_types=DayTypesRelStructure(
-                                                day_type_ref_or_day_type=[
+                                                day_type_ref_or_day_type_dummy=[
                                                     DayTypeRef(
                                                         value='',
                                                         ref='mybus:DayType:DT001_MF'
@@ -359,18 +381,16 @@ obj = PublicationDelivery(
                             version='002',
                             responsibility_set_ref_attribute='mybus:ResponsibilitySet:RS_10',
                             name=MultilingualString(
-                                value='ntwkf003 Different Frame  with a different condition - a different frame'
-                            ),
-                            baseline_version_frame_ref=VersionRefStructure(
-                                value='',
-                                version='001',
-                                ref='mybus:GeneralFrame:ntwkf001'
+                                content=[
+                                    'ntwkf003 Different Frame  with a different condition - a different frame',
+                                ]
                             ),
                             members=GeneralFrameMembersRelStructure(
                                 choice=[
                                     GeneralFrameMember(
                                         id='mybus:GeneralFrameMember:ntwkf003_01',
                                         modification=ModificationEnumeration.REVISE,
+                                        version='002',
                                         choice=ScheduledStopPointRef(
                                             value='',
                                             ref='mybus:ScheduledStopPoint:SSP0001A'
@@ -379,6 +399,7 @@ obj = PublicationDelivery(
                                     GeneralFrameMember(
                                         id='mybus:GeneralFrameMember:ntwkf003_05',
                                         modification=ModificationEnumeration.REVISE,
+                                        version='002',
                                         choice=ScheduledStopPointRef(
                                             value='',
                                             ref='mybus:ScheduledStopPoint:SSP0001C'
@@ -387,6 +408,7 @@ obj = PublicationDelivery(
                                     GeneralFrameMember(
                                         id='mybus:GeneralFrameMember:ntwkf003_03',
                                         modification=ModificationEnumeration.REVISE,
+                                        version='002',
                                         choice=DayTypeRef(
                                             value='',
                                             ref='mybus:DayType:DT001_MF'
@@ -395,6 +417,7 @@ obj = PublicationDelivery(
                                     GeneralFrameMember(
                                         id='mybus:GeneralFrameMember:ntwkf003_04',
                                         modification=ModificationEnumeration.REVISE,
+                                        version='002',
                                         choice=ServiceLinkRef(
                                             value='',
                                             version='001',
@@ -403,6 +426,7 @@ obj = PublicationDelivery(
                                     ),
                                     GeneralFrameMember(
                                         id='mybus:GeneralFrameMember:ntwkf003_07',
+                                        version='002',
                                         choice=ServicePatternRef(
                                             value='',
                                             ref='mybus:ServicePattern:SP002'

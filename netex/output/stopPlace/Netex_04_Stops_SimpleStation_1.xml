@@ -182,7 +182,7 @@
               <AccessibilityAssessment id="ztb:bh0023" version="any">
                 <MobilityImpairedAccess>true</MobilityImpairedAccess>
                 <limitations>
-                  <AccessibilityLimitation>
+                  <AccessibilityLimitation id="ztb:bh0023" version="any">
                     <WheelchairAccess>true</WheelchairAccess>
                     <StepFreeAccess>true</StepFreeAccess>
                     <EscalatorFreeAccess>true</EscalatorFreeAccess>
@@ -217,6 +217,7 @@
                 <Level id="ztb:bh0023@Lvl_0" created="2010-04-17T09:30:47Z" version="01">
                   <Name>Erde </Name>
                   <PublicCode>E</PublicCode>
+                  <RelativeLevelOrder>0</RelativeLevelOrder>
                 </Level>
               </levels>
               <entrances>
@@ -344,7 +345,7 @@
                         <EquipmentPosition id="ztb:bh0023@Rail@Q1@Sign_02" version="any">
                           <EquipmentRef version="any" ref="ztb:bh0023@Rail@Q1@Sign_02"/>
                           <Description>ExitSigtn  on Platform 1,  5 metres from platform entrance</Description>
-                          <ReferencePointRef version="any" ref="tbd:bh0023@A1-E2@Sign_011"/>
+                          <ReferencePointRef version="any" ref="tbd:bh0023@A1-E2@Sign_01"/>
                           <XOffset>5</XOffset>
                           <YOffset>0</YOffset>
                         </EquipmentPosition>
@@ -410,7 +411,7 @@
                   <AccessibilityAssessment id="ztb:bh0023@A1" created="2010-05-17T09:30:47Z" version="01">
                     <MobilityImpairedAccess>true</MobilityImpairedAccess>
                     <limitations>
-                      <AccessibilityLimitation created="2010-05-17T09:30:47Z" version="01">
+                      <AccessibilityLimitation id="ztb:bh0023@A1" created="2010-05-17T09:30:47Z" version="01">
                         <WheelchairAccess>true</WheelchairAccess>
                         <StepFreeAccess>true</StepFreeAccess>
                         <EscalatorFreeAccess>true</EscalatorFreeAccess>
@@ -446,7 +447,7 @@
                   <AccessibilityAssessment id="ztb:bh0023@A2" created="2010-05-17T09:30:47Z" version="01">
                     <MobilityImpairedAccess>true</MobilityImpairedAccess>
                     <limitations>
-                      <AccessibilityLimitation created="2010-05-17T09:30:47Z" version="01">
+                      <AccessibilityLimitation id="ztb:bh0023@A2" created="2010-05-17T09:30:47Z" version="01">
                         <WheelchairAccess>true</WheelchairAccess>
                         <StepFreeAccess>true</StepFreeAccess>
                         <EscalatorFreeAccess>true</EscalatorFreeAccess>
@@ -466,7 +467,7 @@
                   <AccessibilityAssessment id="ztb:bh0023@AX3" created="2010-05-17T09:30:47Z" version="01">
                     <MobilityImpairedAccess>true</MobilityImpairedAccess>
                     <limitations>
-                      <AccessibilityLimitation created="2010-05-17T09:30:47Z" version="01">
+                      <AccessibilityLimitation id="ztb:bh0023@AX3" created="2010-05-17T09:30:47Z" version="01">
                         <WheelchairAccess>true</WheelchairAccess>
                         <StepFreeAccess>true</StepFreeAccess>
                         <EscalatorFreeAccess>true</EscalatorFreeAccess>
@@ -520,6 +521,18 @@
                   <NumberOfSteps>0</NumberOfSteps>
                   <AllowedUse>twoWay</AllowedUse>
                   <Transition>level</Transition>
+                  <TiltAngle>5</TiltAngle>
+                  <TiltType>mediumLeftTilt</TiltType>
+                  <AccessFeatureType>barrier</AccessFeatureType>
+                  <PassageType>corridor</PassageType>
+                  <FlooringType>concrete</FlooringType>
+                  <FlooringStatus>good</FlooringStatus>
+                  <RightSideBorder>barrier</RightSideBorder>
+                  <LeftSideBorder>earth</LeftSideBorder>
+                  <TactileWarningStrip>tactileStripAtEnd</TactileWarningStrip>
+                  <TactileWarningStripContrast>true</TactileWarningStripContrast>
+                  <TactileGuidingStrip>true</TactileGuidingStrip>
+                  <TactileGuidingStripStatus>goodAndContrasted</TactileGuidingStripStatus>
                   <MaximumFlowPerMinute>200</MaximumFlowPerMinute>
                   <TransferDuration>
                     <DefaultDuration>PT1M</DefaultDuration>

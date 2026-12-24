@@ -9,6 +9,7 @@ from netex.models.group_of_entities_in_frame_rel_structure import GroupOfEntitie
 from netex.models.group_of_tariff_zones import GroupOfTariffZones
 from netex.models.groups_of_tariff_zones_in_frame_rel_structure import GroupsOfTariffZonesInFrameRelStructure
 from netex.models.multilingual_string import MultilingualString
+from netex.models.name_of_class import NameOfClass
 from netex.models.object_refs_rel_structure import ObjectRefsRelStructure
 from netex.models.participant_ref import ParticipantRef
 from netex.models.publication_delivery import PublicationDelivery
@@ -22,7 +23,7 @@ from netex.models.site_frame import SiteFrame
 from netex.models.tariff_zone_ref import TariffZoneRef
 from netex.models.tariff_zone_refs_rel_structure import TariffZoneRefsRelStructure
 from netex.models.types_of_value_in_frame_rel_structure import TypesOfValueInFrameRelStructure
-from netex.models.types_of_value_structure import TypesOfValueStructure
+from netex.models.types_of_value_rel_structure import TypesOfValueRelStructure
 from netex.models.value_set import ValueSet
 from netex.models.version_frame_defaults_structure import VersionFrameDefaultsStructure
 from xsdata.models.datatype import XmlDateTime
@@ -40,7 +41,9 @@ obj = PublicationDelivery(
         )
     ),
     description=MultilingualString(
-        value='Example of simpleGrouping  '
+        content=[
+            'Example of simpleGrouping  ',
+        ]
     ),
     data_objects=DataObjectsRelStructure(
         choice=[
@@ -53,7 +56,11 @@ obj = PublicationDelivery(
                             id='mybus',
                             xmlns='mybus',
                             xmlns_url='http://www.mybuses.eu/stuff',
-                            description='My buses'
+                            description=MultilingualString(
+                                content=[
+                                    'My buses',
+                                ]
+                            )
                         ),
                     ]
                 ),
@@ -69,32 +76,34 @@ obj = PublicationDelivery(
                             id='mybus:Purposes_of_Grouping',
                             version='001',
                             name=MultilingualString(
-                                value=''
+
                             ),
-                            values=TypesOfValueStructure(
+                            values=TypesOfValueRelStructure(
                                 type_of_value_or_type_of_entity=[
                                     PurposeOfGrouping(
                                         id='mybus:My_Purpose',
                                         version='any',
                                         name=MultilingualString(
-                                            value='Group of Scheduled StopPoints and Links'
+                                            content=[
+                                                'Group of Scheduled StopPoints and Links',
+                                            ]
                                         ),
                                         classes=ClassRefsRelStructure(
                                             class_ref=[
                                                 ClassRef(
                                                     value='',
-                                                    name_of_class='ScheduledStopPoint'
+                                                    name_of_class=NameOfClass.SCHEDULED_STOP_POINT
                                                 ),
                                                 ClassRef(
                                                     value='',
-                                                    name_of_class='ServiceLink'
+                                                    name_of_class=NameOfClass.SERVICE_LINK
                                                 ),
                                             ]
                                         )
                                     ),
                                 ]
                             ),
-                            class_of_values='PurposeOfGrouping'
+                            class_of_values=NameOfClass.PURPOSE_OF_GROUPING
                         ),
                     ]
                 ),
@@ -105,7 +114,9 @@ obj = PublicationDelivery(
                             created=XmlDateTime(2010, 5, 17, 9, 30, 47, 0, 0),
                             version='001',
                             name=MultilingualString(
-                                value='My Group'
+                                content=[
+                                    'My Group',
+                                ]
                             ),
                             purpose_of_grouping_ref=PurposeOfGroupingRef(
                                 value='',
@@ -148,7 +159,7 @@ obj = PublicationDelivery(
                             id='mybus:InnerOslo',
                             version='any',
                             members=TariffZoneRefsRelStructure(
-                                tariff_zone_ref=[
+                                tariff_zone_ref_dummy=[
                                     TariffZoneRef(
                                         value='',
                                         ref='mybus:ZoneA',
@@ -166,7 +177,7 @@ obj = PublicationDelivery(
                             id='mybus:GreaterOslo',
                             version='any',
                             members=TariffZoneRefsRelStructure(
-                                tariff_zone_ref=[
+                                tariff_zone_ref_dummy=[
                                     TariffZoneRef(
                                         value='',
                                         ref='mybus:ZoneC',

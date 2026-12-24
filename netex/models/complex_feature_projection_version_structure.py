@@ -31,10 +31,10 @@ class ComplexFeatureProjectionVersionStructure(ProjectionVersionStructure):
     class Meta:
         name = "ComplexFeatureProjection_VersionStructure"
 
-    projected_fearture_ref: ComplexFeatureRefStructure | None = field(
+    projected_feature_ref: ComplexFeatureRefStructure | None = field(
         default=None,
         metadata={
-            "name": "ProjectedFeartureRef",
+            "name": "ProjectedFeatureRef",
             "type": "Element",
             "namespace": "http://www.netex.org.uk/netex",
         },

@@ -6,6 +6,7 @@ from .group_of_entities_version_structure import (
     GroupOfEntitiesVersionStructure,
 )
 from .log_entries_rel_structure import LogEntriesRelStructure
+from .name_of_class import NameOfClass
 
 __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
@@ -23,7 +24,7 @@ class LogVersionStructure(GroupOfEntitiesVersionStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    name_of_log_entry_class: str | None = field(
+    name_of_log_entry_class: NameOfClass | None = field(
         default=None,
         metadata={
             "name": "nameOfLogEntryClass",

@@ -7,8 +7,10 @@ from .default_connection_ref import DefaultConnectionRef
 from .navigation_path_ref import NavigationPathRef
 from .parking_ref import ParkingRef
 from .point_of_interest_ref import PointOfInterestRef
+from .recharging_station_ref import RechargingStationRef
 from .service_site_ref import ServiceSiteRef
 from .site_connection_ref import SiteConnectionRef
+from .site_navigation_path_ref import SiteNavigationPathRef
 from .site_ref import SiteRef
 from .stop_assignment_version_structure import StopAssignmentVersionStructure
 from .stop_place_ref import StopPlaceRef
@@ -47,11 +49,12 @@ class NavigationPathAssignmentVersionStructure(StopAssignmentVersionStructure):
             ),
         },
     )
-    stop_place_ref_or_site_ref: (
-        TaxiRankRef
-        | StopPlaceRef
+    parking_ref_or_site_ref_or_stop_place_ref: (
+        RechargingStationRef
         | ParkingRef
         | PointOfInterestRef
+        | TaxiRankRef
+        | StopPlaceRef
         | ServiceSiteRef
         | SiteRef
         | None
@@ -61,13 +64,8 @@ class NavigationPathAssignmentVersionStructure(StopAssignmentVersionStructure):
             "type": "Elements",
             "choices": (
                 {
-                    "name": "TaxiRankRef",
-                    "type": TaxiRankRef,
-                    "namespace": "http://www.netex.org.uk/netex",
-                },
-                {
-                    "name": "StopPlaceRef",
-                    "type": StopPlaceRef,
+                    "name": "RechargingStationRef",
+                    "type": RechargingStationRef,
                     "namespace": "http://www.netex.org.uk/netex",
                 },
                 {
@@ -78,6 +76,16 @@ class NavigationPathAssignmentVersionStructure(StopAssignmentVersionStructure):
                 {
                     "name": "PointOfInterestRef",
                     "type": PointOfInterestRef,
+                    "namespace": "http://www.netex.org.uk/netex",
+                },
+                {
+                    "name": "TaxiRankRef",
+                    "type": TaxiRankRef,
+                    "namespace": "http://www.netex.org.uk/netex",
+                },
+                {
+                    "name": "StopPlaceRef",
+                    "type": StopPlaceRef,
                     "namespace": "http://www.netex.org.uk/netex",
                 },
                 {
@@ -93,11 +101,23 @@ class NavigationPathAssignmentVersionStructure(StopAssignmentVersionStructure):
             ),
         },
     )
-    navigation_path_ref: NavigationPathRef | None = field(
+    site_navigation_path_ref_or_navigation_path_ref: (
+        SiteNavigationPathRef | NavigationPathRef | None
+    ) = field(
         default=None,
         metadata={
-            "name": "NavigationPathRef",
-            "type": "Element",
-            "namespace": "http://www.netex.org.uk/netex",
+            "type": "Elements",
+            "choices": (
+                {
+                    "name": "SiteNavigationPathRef",
+                    "type": SiteNavigationPathRef,
+                    "namespace": "http://www.netex.org.uk/netex",
+                },
+                {
+                    "name": "NavigationPathRef",
+                    "type": NavigationPathRef,
+                    "namespace": "http://www.netex.org.uk/netex",
+                },
+            ),
         },
     )

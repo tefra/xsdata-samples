@@ -1,7 +1,10 @@
 from __future__ import annotations
 
-from dataclasses import dataclass
+from dataclasses import dataclass, field
 
+from .name_of_class_vehicle_sharing_parking_bay_ref_structure_type import (
+    NameOfClassVehicleSharingParkingBayRefStructureType,
+)
 from .parking_bay_ref_structure import ParkingBayRefStructure
 
 __NAMESPACE__ = "http://www.netex.org.uk/netex"
@@ -9,4 +12,10 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class VehicleSharingParkingBayRefStructure(ParkingBayRefStructure):
-    pass
+    name_of_ref_class: NameOfClassVehicleSharingParkingBayRefStructureType = field(
+        default=NameOfClassVehicleSharingParkingBayRefStructureType.VEHICLE_SHARING_PARKING_BAY,
+        metadata={
+            "name": "nameOfRefClass",
+            "type": "Attribute",
+        },
+    )

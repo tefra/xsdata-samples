@@ -4,9 +4,14 @@ from dataclasses import dataclass, field
 
 from .entity_in_version_structure import DataManagedObjectStructure
 from .multilingual_string import MultilingualString
+from .powered_train_ref import PoweredTrainRef
+from .tractive_element_type_ref import TractiveElementTypeRef
+from .trailing_element_type_ref import TrailingElementTypeRef
+from .train_component_coupling_structure import TrainComponentCouplingStructure
 from .train_element import TrainElement
 from .train_element_ref import TrainElementRef
 from .train_ref import TrainRef
+from .unpowered_train_ref import UnpoweredTrainRef
 from .vehicle_orientation_enumeration import VehicleOrientationEnumeration
 
 __NAMESPACE__ = "http://www.netex.org.uk/netex"
@@ -33,21 +38,50 @@ class TrainComponentVersionStructure(DataManagedObjectStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    train_ref: TrainRef | None = field(
+    train_ref: UnpoweredTrainRef | PoweredTrainRef | TrainRef | None = field(
         default=None,
         metadata={
-            "name": "TrainRef",
-            "type": "Element",
-            "namespace": "http://www.netex.org.uk/netex",
+            "type": "Elements",
+            "choices": (
+                {
+                    "name": "UnpoweredTrainRef",
+                    "type": UnpoweredTrainRef,
+                    "namespace": "http://www.netex.org.uk/netex",
+                },
+                {
+                    "name": "PoweredTrainRef",
+                    "type": PoweredTrainRef,
+                    "namespace": "http://www.netex.org.uk/netex",
+                },
+                {
+                    "name": "TrainRef",
+                    "type": TrainRef,
+                    "namespace": "http://www.netex.org.uk/netex",
+                },
+            ),
         },
     )
-    train_element_ref_or_train_element: (
-        TrainElementRef | TrainElement | None
+    choice: (
+        TrailingElementTypeRef
+        | TractiveElementTypeRef
+        | TrainElementRef
+        | TrainElement
+        | None
     ) = field(
         default=None,
         metadata={
             "type": "Elements",
             "choices": (
+                {
+                    "name": "TrailingElementTypeRef",
+                    "type": TrailingElementTypeRef,
+                    "namespace": "http://www.netex.org.uk/netex",
+                },
+                {
+                    "name": "TractiveElementTypeRef",
+                    "type": TractiveElementTypeRef,
+                    "namespace": "http://www.netex.org.uk/netex",
+                },
                 {
                     "name": "TrainElementRef",
                     "type": TrainElementRef,
@@ -68,6 +102,14 @@ class TrainComponentVersionStructure(DataManagedObjectStructure):
             "type": "Element",
             "namespace": "http://www.netex.org.uk/netex",
             "empty_value": "forwards",
+        },
+    )
+    forward_coupling: TrainComponentCouplingStructure | None = field(
+        default=None,
+        metadata={
+            "name": "ForwardCoupling",
+            "type": "Element",
+            "namespace": "http://www.netex.org.uk/netex",
         },
     )
     order: int | None = field(

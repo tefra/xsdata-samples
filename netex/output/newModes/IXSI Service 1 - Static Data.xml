@@ -38,7 +38,7 @@
             <ResponsibilitySet id="FR:ResponsibilitySet:0123" version="any">
               <roles>
                 <ResponsibilityRoleAssignment id="GE:ResponsibilityRoleAssignment:01" version="any">
-                  <StakeholderRoleType>EntityLegalOwnership</StakeholderRoleType>
+                  <StakeholderRoleType>entityLegalOwnership</StakeholderRoleType>
                   <ResponsibleOrganisationRef ref="GE:Organsation:25"/>
                 </ResponsibilityRoleAssignment>
               </roles>
@@ -51,8 +51,8 @@
             </Vehicle>
             <SimpleVehicleType id="GE:SimpleVehicleType:1" version="any">
               <EuroClass>3</EuroClass>
-              <PropulsionType>combustion</PropulsionType>
-              <FuelType>diesel</FuelType>
+              <PropulsionTypes>combustion</PropulsionTypes>
+              <FuelTypes>diesel</FuelTypes>
               <MaximumRange>845</MaximumRange>
               <TransportMode>selfDrive</TransportMode>
               <Length>4</Length>

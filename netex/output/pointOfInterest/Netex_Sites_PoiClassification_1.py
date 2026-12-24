@@ -38,7 +38,9 @@ obj = PublicationDelivery(
                 id='poix:POI_Classifications',
                 version='any',
                 name=MultilingualString(
-                    value='Poi Classifications'
+                    content=[
+                        'Poi Classifications',
+                    ]
                 ),
                 codespaces=CodespacesRelStructure(
                     codespace_ref_or_codespace=[
@@ -46,7 +48,11 @@ obj = PublicationDelivery(
                             id='poix',
                             xmlns='poix',
                             xmlns_url='http://www.poininfo.eu/stuff',
-                            description='Point of Inteset data'
+                            description=MultilingualString(
+                                content=[
+                                    'Point of Inteset data',
+                                ]
+                            )
                         ),
                     ]
                 ),
@@ -66,97 +72,135 @@ obj = PublicationDelivery(
                             id='poix:Cl000',
                             version='any',
                             name=MultilingualString(
-                                value='All'
+                                content=[
+                                    'All',
+                                ]
                             )
                         ),
                         PointOfInterestClassification(
                             id='poix:Cl001',
                             version='any',
                             name=MultilingualString(
-                                value='Tourist Attraction'
+                                content=[
+                                    'Tourist Attraction',
+                                ]
                             ),
                             short_name=MultilingualString(
-                                value='Attraction'
+                                content=[
+                                    'Attraction',
+                                ]
                             )
                         ),
                         PointOfInterestClassification(
                             id='poix:Cl002',
                             version='any',
                             name=MultilingualString(
-                                value='Museum'
+                                content=[
+                                    'Museum',
+                                ]
                             ),
                             short_name=MultilingualString(
-                                value='Museum'
+                                content=[
+                                    'Museum',
+                                ]
                             )
                         ),
                         PointOfInterestClassification(
                             id='poix:Cl003',
                             version='any',
                             name=MultilingualString(
-                                value='Art Galleriy'
+                                content=[
+                                    'Art Galleriy',
+                                ]
                             ),
                             short_name=MultilingualString(
-                                value='Gallery'
+                                content=[
+                                    'Gallery',
+                                ]
                             )
                         ),
                         PointOfInterestClassification(
                             id='poix:Cl004',
                             version='any',
                             name=MultilingualString(
-                                value='Sports Facility'
+                                content=[
+                                    'Sports Facility',
+                                ]
                             ),
                             short_name=MultilingualString(
-                                value='Sports Facility'
+                                content=[
+                                    'Sports Facility',
+                                ]
                             )
                         ),
                         PointOfInterestClassification(
                             id='poix:Cl005',
                             version='any',
                             name=MultilingualString(
-                                value='Football Stadium'
+                                content=[
+                                    'Football Stadium',
+                                ]
                             ),
                             short_name=MultilingualString(
-                                value='Football'
+                                content=[
+                                    'Football',
+                                ]
                             )
                         ),
                         PointOfInterestClassification(
                             id='poix:Cl006',
                             version='any',
                             name=MultilingualString(
-                                value='Rugby Stadium'
+                                content=[
+                                    'Rugby Stadium',
+                                ]
                             ),
                             short_name=MultilingualString(
-                                value='Rugby'
+                                content=[
+                                    'Rugby',
+                                ]
                             )
                         ),
                         PointOfInterestClassification(
                             id='poix:Cl007',
                             version='any',
                             name=MultilingualString(
-                                value='Ice Rink'
+                                content=[
+                                    'Ice Rink',
+                                ]
                             ),
                             short_name=MultilingualString(
-                                value='Ice Rink'
+                                content=[
+                                    'Ice Rink',
+                                ]
                             )
                         ),
                         PointOfInterestClassification(
                             id='poix:Cl008',
                             version='any',
                             name=MultilingualString(
-                                value='Stadium'
+                                content=[
+                                    'Stadium',
+                                ]
                             ),
                             short_name=MultilingualString(
-                                value='Stadium'
+                                content=[
+                                    'Stadium',
+                                ]
                             )
                         ),
                         PointOfInterestClassification(
                             id='poix:Cl009',
                             version='any',
                             name=MultilingualString(
-                                value='Icerink'
+                                content=[
+                                    'Icerink',
+                                ]
                             ),
                             short_name=MultilingualString(
-                                value='Icerink'
+                                content=[
+                                    'Icerink',
+                                ]
                             )
                         ),
                     ]
@@ -167,7 +211,9 @@ obj = PublicationDelivery(
                             id='poix:hm_1',
                             version='any',
                             name=MultilingualString(
-                                value='Main Hierarchy'
+                                content=[
+                                    'Main Hierarchy',
+                                ]
                             ),
                             members=PointOfInterestClassificationHierarchyMembersRelStructure(
                                 classification_hierarchy_member=[
@@ -282,7 +328,9 @@ obj = PublicationDelivery(
                             id='poix:hm_2',
                             version='any',
                             name=MultilingualString(
-                                value='Sports Hierarchy'
+                                content=[
+                                    'Sports Hierarchy',
+                                ]
                             ),
                             members=PointOfInterestClassificationHierarchyMembersRelStructure(
                                 classification_hierarchy_member=[

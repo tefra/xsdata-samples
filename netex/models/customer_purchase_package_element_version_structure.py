@@ -13,6 +13,9 @@ from .customer_purchase_parameter_assignments_rel_structure import (
     CustomerPurchaseParameterAssignmentsRelStructure,
 )
 from .marked_as_enumeration import MarkedAsEnumeration
+from .passenger_spot_allocation_refs_rel_structure import (
+    PassengerSpotAllocationRefsRelStructure,
+)
 from .priceable_object_version_structure import PriceableObjectVersionStructure
 from .sales_offer_package_element_ref import SalesOfferPackageElementRef
 
@@ -83,6 +86,14 @@ class CustomerPurchasePackageElementVersionStructure(
     prices: CustomerPurchasePackagePricesRelStructure | None = field(
         default=None,
         metadata={
+            "type": "Element",
+            "namespace": "http://www.netex.org.uk/netex",
+        },
+    )
+    spot_allocations: PassengerSpotAllocationRefsRelStructure | None = field(
+        default=None,
+        metadata={
+            "name": "spotAllocations",
             "type": "Element",
             "namespace": "http://www.netex.org.uk/netex",
         },

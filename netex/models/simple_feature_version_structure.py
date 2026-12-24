@@ -22,7 +22,7 @@ class SimpleFeatureVersionStructure(GroupOfPointsVersionStructure):
     class Meta:
         name = "SimpleFeature_VersionStructure"
 
-    zone_ref_or_tariff_zone_ref: (
+    zone_ref_or_tariff_zone_ref_dummy: (
         MobilityServiceConstraintZoneRef
         | StopAreaRef
         | TransportAdministrativeZoneRef

@@ -48,7 +48,9 @@ obj = PublicationDelivery(
     ),
     publication_refresh_interval=XmlDuration("P7D"),
     description=MultilingualString(
-        value='Noptis simple Simple service calendar  example'
+        content=[
+            'Noptis simple Simple service calendar  example',
+        ]
     ),
     data_objects=DataObjectsRelStructure(
         choice=[
@@ -62,7 +64,11 @@ obj = PublicationDelivery(
                             id='noptis',
                             xmlns='noptis',
                             xmlns_url='http://www.noptis.org./noptis',
-                            description='A Noptis Customer '
+                            description=MultilingualString(
+                                content=[
+                                    'A Noptis Customer ',
+                                ]
+                            )
                         ),
                     ]
                 ),
@@ -77,12 +83,14 @@ obj = PublicationDelivery(
                     version='any',
                     responsibility_set_ref_attribute='noptis:9010001000000000',
                     name=MultilingualString(
-                        value='Base'
+                        content=[
+                            'Base',
+                        ]
                     ),
                     from_date=XmlDate(2007, 6, 17),
                     to_date=XmlDate(2008, 6, 14),
                     day_types=DayTypesRelStructure(
-                        day_type_ref_or_day_type=[
+                        day_type_ref_or_day_type_dummy=[
                             DayType(
                                 id='noptis:9086002000100001',
                                 version='any'

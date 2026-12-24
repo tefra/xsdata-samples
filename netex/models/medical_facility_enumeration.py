@@ -9,3 +9,5 @@ class MedicalFacilityEnumeration(StrEnum):
     UNKNOWN = "unknown"
     DEFIBRILLATOR = "defibrillator"
     ALCOHOL_TEST = "alcoholTest"
+    HAND_SANITISER = "handSanitiser"
+    OTHER = "other"

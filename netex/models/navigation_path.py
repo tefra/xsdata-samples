@@ -1,13 +1,21 @@
 from __future__ import annotations
 
-from dataclasses import dataclass
+from dataclasses import dataclass, field
 
-from .navigation_path_version_structure import NavigationPathVersionStructure
+from .site_navigation_path_version_structure import (
+    SiteNavigationPathVersionStructure,
+)
 
 __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 
 @dataclass(kw_only=True)
-class NavigationPath(NavigationPathVersionStructure):
+class NavigationPath(SiteNavigationPathVersionStructure):
     class Meta:
         namespace = "http://www.netex.org.uk/netex"
+
+    id: str = field(
+        metadata={
+            "type": "Attribute",
+        }
+    )

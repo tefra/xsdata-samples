@@ -2,20 +2,25 @@ from __future__ import annotations
 
 from dataclasses import dataclass, field
 
-from .dated_calls_rel_structure import DatedCallsRelStructure
+from .calls_rel_structure import CallsRelStructure
 from .dated_special_service_ref import DatedSpecialServiceRef
 from .dated_vehicle_journey_ref import DatedVehicleJourneyRef
 from .dead_run_ref import DeadRunRef
 from .driver_ref import DriverRef
 from .external_object_ref_structure import ExternalObjectRefStructure
 from .journey_pattern_ref_structure import JourneyPatternRefStructure
+from .normal_dated_vehicle_journey_ref import NormalDatedVehicleJourneyRef
 from .operating_day_ref import OperatingDayRef
+from .operating_day_view import OperatingDayView
+from .replaced_journeys_rel_structure import ReplacedJourneysRelStructure
+from .service_alteration_enumeration import ServiceAlterationEnumeration
 from .service_journey_ref import ServiceJourneyRef
 from .single_journey_ref import SingleJourneyRef
 from .special_service_ref import SpecialServiceRef
 from .special_service_version_structure import SpecialServiceVersionStructure
 from .target_passing_times_rel_structure import TargetPassingTimesRelStructure
 from .template_service_journey_ref import TemplateServiceJourneyRef
+from .uic_operating_period import UicOperatingPeriod
 from .vehicle_journey_ref import VehicleJourneyRef
 
 __NAMESPACE__ = "http://www.netex.org.uk/netex"
@@ -26,8 +31,9 @@ class DatedSpecialServiceVersionStructure(SpecialServiceVersionStructure):
     class Meta:
         name = "DatedSpecialService_VersionStructure"
 
-    choice: (
+    choice_1: (
         SingleJourneyRef
+        | NormalDatedVehicleJourneyRef
         | DatedVehicleJourneyRef
         | DatedSpecialServiceRef
         | SpecialServiceRef
@@ -44,6 +50,11 @@ class DatedSpecialServiceVersionStructure(SpecialServiceVersionStructure):
                 {
                     "name": "SingleJourneyRef",
                     "type": SingleJourneyRef,
+                    "namespace": "http://www.netex.org.uk/netex",
+                },
+                {
+                    "name": "NormalDatedVehicleJourneyRef",
+                    "type": NormalDatedVehicleJourneyRef,
                     "namespace": "http://www.netex.org.uk/netex",
                 },
                 {
@@ -84,12 +95,41 @@ class DatedSpecialServiceVersionStructure(SpecialServiceVersionStructure):
             ),
         },
     )
-    operating_day_ref: OperatingDayRef = field(
+    replaced_journeys: ReplacedJourneysRelStructure | None = field(
+        default=None,
         metadata={
-            "name": "OperatingDayRef",
+            "name": "replacedJourneys",
             "type": "Element",
             "namespace": "http://www.netex.org.uk/netex",
-        }
+        },
+    )
+    operating_day_ref_or_operating_day_view: (
+        OperatingDayRef | OperatingDayView | None
+    ) = field(
+        default=None,
+        metadata={
+            "type": "Elements",
+            "choices": (
+                {
+                    "name": "OperatingDayRef",
+                    "type": OperatingDayRef,
+                    "namespace": "http://www.netex.org.uk/netex",
+                },
+                {
+                    "name": "OperatingDayView",
+                    "type": OperatingDayView,
+                    "namespace": "http://www.netex.org.uk/netex",
+                },
+            ),
+        },
+    )
+    uic_operating_period: UicOperatingPeriod | None = field(
+        default=None,
+        metadata={
+            "name": "UicOperatingPeriod",
+            "type": "Element",
+            "namespace": "http://www.netex.org.uk/netex",
+        },
     )
     external_dated_vehicle_journey_ref: ExternalObjectRefStructure | None = (
         field(
@@ -125,11 +165,20 @@ class DatedSpecialServiceVersionStructure(SpecialServiceVersionStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    dated_calls: DatedCallsRelStructure | None = field(
+    dated_calls: CallsRelStructure | None = field(
         default=None,
         metadata={
             "name": "datedCalls",
             "type": "Element",
             "namespace": "http://www.netex.org.uk/netex",
+        },
+    )
+    service_alteration_type: ServiceAlterationEnumeration | None = field(
+        default=None,
+        metadata={
+            "name": "ServiceAlterationType",
+            "type": "Element",
+            "namespace": "http://www.netex.org.uk/netex",
+            "empty_value": "planned",
         },
     )

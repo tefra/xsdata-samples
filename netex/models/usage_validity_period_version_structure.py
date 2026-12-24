@@ -1,5 +1,6 @@
 from __future__ import annotations
 
+from collections.abc import Sequence
 from dataclasses import dataclass, field
 
 from xsdata.models.datatype import XmlDate, XmlDuration, XmlTime
@@ -56,12 +57,13 @@ class UsageValidityPeriodVersionStructure(UsageParameterVersionStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    activation_means: ActivationMeansEnumeration | None = field(
-        default=None,
+    activation_means: Sequence[ActivationMeansEnumeration] = field(
+        default_factory=list,
         metadata={
             "name": "ActivationMeans",
             "type": "Element",
             "namespace": "http://www.netex.org.uk/netex",
+            "tokens": True,
         },
     )
     start_date: XmlDate | None = field(

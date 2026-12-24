@@ -110,23 +110,23 @@
               <sections>
                 <LineSection id="mybus:LS_Yankee_Alpha" version="any">
                   <pointsOnSection>
-                    <PointOnLineSection id="mybus:LSM_Yankee_Alpha" version="any" order="1">
+                    <PointOnLineSection id="mybus:LSM_Yankee_Alpha-1" version="any">
                       <Description>Yankee to Alpha:  West-East</Description>
                       <ScheduledStopPointRef version="any" ref="mybus:Yankee"/>
                       <ServiceLinkRef version="any" ref="mybus:SL@Yankee+Alpha"/>
                     </PointOnLineSection>
-                    <PointOnLineSection id="mybus:LSM_Yankee_Alpha" version="any" order="2">
+                    <PointOnLineSection id="mybus:LSM_Yankee_Alpha-2" version="any">
                       <Description>Yankee to Alpha End:  West-East</Description>
                       <ScheduledStopPointRef version="any" ref="mybus:Alpha"/>
                     </PointOnLineSection>
                   </pointsOnSection>
                   <reversePointsOnSection>
-                    <PointOnLineSection id="mybus:LSM_Yankee_Alpha_r" version="any" order="1">
+                    <PointOnLineSection id="mybus:LSM_Yankee_Alpha_r-1" version="any">
                       <Description>Alpha to Yankee: East-West</Description>
                       <ScheduledStopPointRef version="any" ref="mybus:Alpha"/>
                       <ServiceLinkRef version="any" ref="mybus:SL@Alpha+Yankee"/>
                     </PointOnLineSection>
-                    <PointOnLineSection id="mybus:LSM_Yankee_Alpha_r" version="any" order="2">
+                    <PointOnLineSection id="mybus:LSM_Yankee_Alpha_r-2" version="any">
                       <Description>Alpha to Yankee: East-West</Description>
                       <ScheduledStopPointRef version="any" ref="mybus:Yankee"/>
                     </PointOnLineSection>
@@ -135,23 +135,23 @@
                 </LineSection>
                 <LineSection id="mybus:LS_Zulu_Alpha" version="any">
                   <pointsOnSection>
-                    <PointOnLineSection id="mybus:LSM_Zulu_Alpha" version="any" order="1">
+                    <PointOnLineSection id="mybus:LSM_Zulu_Alpha-1" version="any">
                       <Description>Zulu to Alpha:  West-East</Description>
                       <ScheduledStopPointRef version="any" ref="mybus:Zulu"/>
                       <ServiceLinkRef version="any" ref="mybus:SL@Zulu+Alpha"/>
                     </PointOnLineSection>
-                    <PointOnLineSection id="mybus:LSM_Zulu_Alpha" version="any" order="2">
+                    <PointOnLineSection id="mybus:LSM_Zulu_Alpha-2" version="any">
                       <Description>Zulu to Alpha:  West-East</Description>
                       <ScheduledStopPointRef version="any" ref="mybus:Alpha"/>
                     </PointOnLineSection>
                   </pointsOnSection>
                   <reversePointsOnSection>
-                    <PointOnLineSection id="mybus:LSM_Zulu_Alpha_r" version="any" order="1">
+                    <PointOnLineSection id="mybus:LSM_Zulu_Alpha_r-1" version="any">
                       <Description>Zulu to Alpha:  West-East</Description>
                       <ScheduledStopPointRef version="any" ref="mybus:Alpha"/>
                       <ServiceLinkRef version="any" ref="mybus:SL@Alpha+Zulu"/>
                     </PointOnLineSection>
-                    <PointOnLineSection id="mybus:LSM_Zulu_Alpha_r" version="any" order="2">
+                    <PointOnLineSection id="mybus:LSM_Zulu_Alpha_r-2" version="any">
                       <Description>Zulu to Alpha:  West-East</Description>
                       <ScheduledStopPointRef version="any" ref="mybus:Zulu"/>
                     </PointOnLineSection>
@@ -160,28 +160,28 @@
                 </LineSection>
                 <LineSection id="mybus:LS_Alpha_Charley" version="any">
                   <pointsOnSection>
-                    <PointOnLineSection id="mybus:LSM_Alpha_Charley" version="any" order="1">
+                    <PointOnLineSection id="mybus:LSM_Alpha_Charley-1" version="any">
                       <ScheduledStopPointRef version="any" ref="mybus:Alpha"/>
                       <ServiceLinkRef version="any" ref="mybus:SL@Alpha+Bravo"/>
                     </PointOnLineSection>
-                    <PointOnLineSection id="mybus:LSM_Alpha_Charley" version="any" order="2">
+                    <PointOnLineSection id="mybus:LSM_Alpha_Charley-2" version="any">
                       <ScheduledStopPointRef version="any" ref="mybus:Bravo"/>
                       <ServiceLinkRef version="any" ref="mybus:SL@Bravo+Charley"/>
                     </PointOnLineSection>
-                    <PointOnLineSection id="mybus:LSM_Alpha_Charley" version="any" order="3">
+                    <PointOnLineSection id="mybus:LSM_Alpha_Charley-3" version="any">
                       <ScheduledStopPointRef version="any" ref="mybus:Charley"/>
                     </PointOnLineSection>
                   </pointsOnSection>
                   <reversePointsOnSection>
-                    <PointOnLineSection id="mybus:LSM_Alpha_Charley_r" version="any" order="1">
+                    <PointOnLineSection id="mybus:LSM_Alpha_Charley_r-1" version="any">
                       <ScheduledStopPointRef version="any" ref="mybus:Charley"/>
                       <ServiceLinkRef version="any" ref="mybus:SL@Charley+Bravo"/>
                     </PointOnLineSection>
-                    <PointOnLineSection id="mybus:LSM_Alpha_Charley_r" version="any" order="2">
+                    <PointOnLineSection id="mybus:LSM_Alpha_Charley_r-2" version="any">
                       <ScheduledStopPointRef version="any" ref="mybus:Bravo"/>
                       <ServiceLinkRef version="any" ref="mybus:SL@Bravo+Alpha"/>
                     </PointOnLineSection>
-                    <PointOnLineSection id="mybus:LSM_Alpha_Charley_r" version="any" order="3">
+                    <PointOnLineSection id="mybus:LSM_Alpha_Charley_r-3" version="any">
                       <ScheduledStopPointRef version="any" ref="mybus:Alpha"/>
                     </PointOnLineSection>
                   </reversePointsOnSection>
@@ -189,20 +189,20 @@
                 </LineSection>
                 <LineSection id="mybus:LS_Charley_Papa" version="any">
                   <pointsOnSection>
-                    <PointOnLineSection id="mybus:LSM_Charley_Papa" version="any" order="1">
+                    <PointOnLineSection id="mybus:LSM_Charley_Papa-1" version="any">
                       <ScheduledStopPointRef version="any" ref="mybus:Charley"/>
                       <ServiceLinkRef version="any" ref="mybus:SL@Charley+Papa"/>
                     </PointOnLineSection>
-                    <PointOnLineSection id="mybus:LSM_Charley_Papa" version="any" order="2">
+                    <PointOnLineSection id="mybus:LSM_Charley_Papa-2" version="any">
                       <ScheduledStopPointRef version="any" ref="mybus:Papa"/>
                     </PointOnLineSection>
                   </pointsOnSection>
                   <reversePointsOnSection>
-                    <PointOnLineSection id="mybus:LSM_Charley_Papa_r" version="any" order="1">
+                    <PointOnLineSection id="mybus:LSM_Charley_Papa_r-1" version="any">
                       <ScheduledStopPointRef version="any" ref="mybus:Papa"/>
                       <ServiceLinkRef version="any" ref="mybus:SL@Papa+Charley"/>
                     </PointOnLineSection>
-                    <PointOnLineSection id="mybus:LSM_Charley_Papa_r" version="any" order="2">
+                    <PointOnLineSection id="mybus:LSM_Charley_Papa_r-2" version="any">
                       <ScheduledStopPointRef version="any" ref="mybus:Charley"/>
                     </PointOnLineSection>
                   </reversePointsOnSection>
@@ -210,20 +210,20 @@
                 </LineSection>
                 <LineSection id="mybus:LS_Charley_Quebec" version="any">
                   <pointsOnSection>
-                    <PointOnLineSection id="mybus:LSM_Charley_Quebec" version="any" order="1">
+                    <PointOnLineSection id="mybus:LSM_Charley_Quebec-1" version="any">
                       <ScheduledStopPointRef version="any" ref="mybus:Charley"/>
                       <ServiceLinkRef version="any" ref="mybus:SL@Charley+Quebec"/>
                     </PointOnLineSection>
-                    <PointOnLineSection id="mybus:LSM_Charley_Quebec" version="any" order="2">
+                    <PointOnLineSection id="mybus:LSM_Charley_Quebec-2" version="any">
                       <ScheduledStopPointRef version="any" ref="mybus:Quebec"/>
                     </PointOnLineSection>
                   </pointsOnSection>
                   <reversePointsOnSection>
-                    <PointOnLineSection id="mybus:LSM_Charley_Quebec_r" version="any" order="1">
+                    <PointOnLineSection id="mybus:LSM_Charley_Quebec_r-1" version="any">
                       <ScheduledStopPointRef version="any" ref="mybus:Quebec"/>
                       <ServiceLinkRef version="any" ref="mybus:SL@Quebec+Charley"/>
                     </PointOnLineSection>
-                    <PointOnLineSection id="mybus:LSM_Charley_Quebec_r" version="any" order="2">
+                    <PointOnLineSection id="mybus:LSM_Charley_Quebec_r-2" version="any">
                       <ScheduledStopPointRef version="any" ref="mybus:Charley"/>
                     </PointOnLineSection>
                   </reversePointsOnSection>
@@ -370,7 +370,7 @@
                 <ServiceJourneyPatternRef version="any" ref="hde:sjp_YPo"/>
               </journeyPatterns>
               <pointsInSequence>
-                <StopPointInJourneyPattern id="hde:spip_YPo@01" version="any" order="1">
+                <StopPointInJourneyPattern id="hde:spip_YPo@01-1" version="any">
                   <ScheduledStopPointRef version="any" ref="mybus:Yankee"/>
                   <ForAlighting>false</ForAlighting>
                   <DestinationDisplayRef version="any" ref="mybus:DST_Papa"/>
@@ -384,7 +384,7 @@
                   </vias>
                   <ChangeOfDestinationDisplay>true</ChangeOfDestinationDisplay>
                 </StopPointInJourneyPattern>
-                <StopPointInJourneyPattern id="hde:spip_YPo@02" version="any" order="2">
+                <StopPointInJourneyPattern id="hde:spip_YPo@02-2" version="any">
                   <ScheduledStopPointRef version="any" ref="mybus:Alpha"/>
                   <DestinationDisplayRef version="any" ref="mybus:DST_Papa"/>
                   <vias>
@@ -394,7 +394,7 @@
                   </vias>
                   <ChangeOfDestinationDisplay>true</ChangeOfDestinationDisplay>
                 </StopPointInJourneyPattern>
-                <StopPointInJourneyPattern id="hde:spip_YPo@03" version="any" order="3">
+                <StopPointInJourneyPattern id="hde:spip_YPo@03-3" version="any">
                   <ScheduledStopPointRef version="any" ref="mybus:Bravo"/>
                   <DestinationDisplayRef version="any" ref="mybus:DST_Papa"/>
                   <vias>
@@ -404,7 +404,7 @@
                   </vias>
                   <ChangeOfDestinationDisplay>true</ChangeOfDestinationDisplay>
                 </StopPointInJourneyPattern>
-                <StopPointInJourneyPattern id="hde:spip_YPo@04" version="any" order="4">
+                <StopPointInJourneyPattern id="hde:spip_YPo@04-4" version="any">
                   <ScheduledStopPointRef version="any" ref="mybus:Charley"/>
                   <DestinationDisplayRef version="any" ref="mybus:DST_Papa"/>
                   <vias>
@@ -412,22 +412,22 @@
                   </vias>
                   <ChangeOfDestinationDisplay>true</ChangeOfDestinationDisplay>
                 </StopPointInJourneyPattern>
-                <StopPointInJourneyPattern id="hde:spip_YPo@05" version="any" order="5">
+                <StopPointInJourneyPattern id="hde:spip_YPo@05-5" version="any">
                   <ScheduledStopPointRef version="any" ref="mybus:Papa"/>
                   <ForBoarding>false</ForBoarding>
                 </StopPointInJourneyPattern>
               </pointsInSequence>
               <linksInSequence>
-                <ServiceLinkInJourneyPattern id="hde:jp_YPo@01" version="any" order="1">
+                <ServiceLinkInJourneyPattern id="hde:jp_YPo@01-1" version="any">
                   <ServiceLinkRef version="any" ref="mybus:SL@Yankee+Alpha"/>
                 </ServiceLinkInJourneyPattern>
-                <ServiceLinkInJourneyPattern id="hde:jp_YPo@02" version="any" order="2">
+                <ServiceLinkInJourneyPattern id="hde:jp_YPo@02-2" version="any">
                   <ServiceLinkRef version="any" ref="mybus:SL@Alpha+Bravo"/>
                 </ServiceLinkInJourneyPattern>
-                <ServiceLinkInJourneyPattern id="hde:jp_YPo@03" version="any" order="3">
+                <ServiceLinkInJourneyPattern id="hde:jp_YPo@03-3" version="any">
                   <ServiceLinkRef version="any" ref="mybus:SL@Bravo+Charley"/>
                 </ServiceLinkInJourneyPattern>
-                <ServiceLinkInJourneyPattern id="hde:jp_YPo@04" version="any" order="4">
+                <ServiceLinkInJourneyPattern id="hde:jp_YPo@04-4" version="any">
                   <ServiceLinkRef version="any" ref="mybus:SL@Charley+Papa"/>
                 </ServiceLinkInJourneyPattern>
               </linksInSequence>
@@ -440,7 +440,7 @@
                 <ServiceJourneyPatternRef version="any" ref="hde:sjp_YQo"/>
               </journeyPatterns>
               <pointsInSequence>
-                <StopPointInJourneyPattern id="hde:spip_YQo@01" version="any" order="1">
+                <StopPointInJourneyPattern id="hde:spip_YQo@01-1" version="any">
                   <ScheduledStopPointRef version="any" ref="mybus:Yankee"/>
                   <ForAlighting>false</ForAlighting>
                   <DestinationDisplayRef version="any" ref="mybus:DST_Quebec"/>
@@ -454,7 +454,7 @@
                   </vias>
                   <ChangeOfDestinationDisplay>true</ChangeOfDestinationDisplay>
                 </StopPointInJourneyPattern>
-                <StopPointInJourneyPattern id="hde:spip_YQo@02" version="any" order="2">
+                <StopPointInJourneyPattern id="hde:spip_YQo@02-2" version="any">
                   <ScheduledStopPointRef version="any" ref="mybus:Alpha"/>
                   <DestinationDisplayRef version="any" ref="mybus:DST_Quebec"/>
                   <vias>
@@ -464,7 +464,7 @@
                   </vias>
                   <ChangeOfDestinationDisplay>true</ChangeOfDestinationDisplay>
                 </StopPointInJourneyPattern>
-                <StopPointInJourneyPattern id="hde:spip_YQo@03" version="any" order="3">
+                <StopPointInJourneyPattern id="hde:spip_YQo@03-3" version="any">
                   <ScheduledStopPointRef version="any" ref="mybus:Bravo"/>
                   <DestinationDisplayRef version="any" ref="mybus:DST_Quebec"/>
                   <vias>
@@ -474,7 +474,7 @@
                   </vias>
                   <ChangeOfDestinationDisplay>true</ChangeOfDestinationDisplay>
                 </StopPointInJourneyPattern>
-                <StopPointInJourneyPattern id="hde:spip_YQo@04" version="any" order="4">
+                <StopPointInJourneyPattern id="hde:spip_YQo@04-4" version="any">
                   <ScheduledStopPointRef version="any" ref="mybus:Charley"/>
                   <ForBoarding>false</ForBoarding>
                   <DestinationDisplayRef version="any" ref="mybus:DST_Quebec"/>
@@ -483,21 +483,21 @@
                   </vias>
                   <ChangeOfDestinationDisplay>true</ChangeOfDestinationDisplay>
                 </StopPointInJourneyPattern>
-                <StopPointInJourneyPattern id="hde:spip_YQo@05" version="any" order="5">
+                <StopPointInJourneyPattern id="hde:spip_YQo@05-5" version="any">
                   <ScheduledStopPointRef version="any" ref="mybus:Quebec"/>
                 </StopPointInJourneyPattern>
               </pointsInSequence>
               <linksInSequence>
-                <ServiceLinkInJourneyPattern id="hde:jp_YQo@01" version="any" order="1">
+                <ServiceLinkInJourneyPattern id="hde:jp_YQo@01-1" version="any">
                   <ServiceLinkRef version="any" ref="mybus:SL@Yankee+Alpha"/>
                 </ServiceLinkInJourneyPattern>
-                <ServiceLinkInJourneyPattern id="hde:jp_YQo@02" version="any" order="2">
+                <ServiceLinkInJourneyPattern id="hde:jp_YQo@02-2" version="any">
                   <ServiceLinkRef version="any" ref="mybus:SL@Alpha+Bravo"/>
                 </ServiceLinkInJourneyPattern>
-                <ServiceLinkInJourneyPattern id="hde:jp_YQo@03" version="any" order="3">
+                <ServiceLinkInJourneyPattern id="hde:jp_YQo@03-3" version="any">
                   <ServiceLinkRef version="any" ref="mybus:SL@Bravo+Charley"/>
                 </ServiceLinkInJourneyPattern>
-                <ServiceLinkInJourneyPattern id="hde:jp_YQo@04" version="any" order="4">
+                <ServiceLinkInJourneyPattern id="hde:jp_YQo@04-4" version="any">
                   <ServiceLinkRef version="any" ref="mybus:SL@Charley+Quebec"/>
                 </ServiceLinkInJourneyPattern>
               </linksInSequence>
@@ -510,7 +510,7 @@
                 <ServiceJourneyPatternRef version="any" ref="hde:sjp_ZPo"/>
               </journeyPatterns>
               <pointsInSequence>
-                <StopPointInJourneyPattern id="hde:spip_ZPo@01" version="any" order="1">
+                <StopPointInJourneyPattern id="hde:spip_ZPo@01-1" version="any">
                   <ScheduledStopPointRef version="any" ref="mybus:Zulu"/>
                   <ForAlighting>false</ForAlighting>
                   <DestinationDisplayRef version="any" ref="mybus:DST_Papa"/>
@@ -524,7 +524,7 @@
                   </vias>
                   <ChangeOfDestinationDisplay>true</ChangeOfDestinationDisplay>
                 </StopPointInJourneyPattern>
-                <StopPointInJourneyPattern id="hde:spip_ZPo@02" version="any" order="2">
+                <StopPointInJourneyPattern id="hde:spip_ZPo@02-2" version="any">
                   <ScheduledStopPointRef version="any" ref="mybus:Alpha"/>
                   <DestinationDisplayRef version="any" ref="mybus:DST_Papa"/>
                   <vias>
@@ -534,7 +534,7 @@
                   </vias>
                   <ChangeOfDestinationDisplay>true</ChangeOfDestinationDisplay>
                 </StopPointInJourneyPattern>
-                <StopPointInJourneyPattern id="hde:spip_ZPo@03" version="any" order="3">
+                <StopPointInJourneyPattern id="hde:spip_ZPo@03-3" version="any">
                   <ScheduledStopPointRef version="any" ref="mybus:Bravo"/>
                   <ForBoarding>false</ForBoarding>
                   <DestinationDisplayRef version="any" ref="mybus:DST_Papa"/>
@@ -545,7 +545,7 @@
                   </vias>
                   <ChangeOfDestinationDisplay>true</ChangeOfDestinationDisplay>
                 </StopPointInJourneyPattern>
-                <StopPointInJourneyPattern id="hde:spip_ZPo@04" version="any" order="4">
+                <StopPointInJourneyPattern id="hde:spip_ZPo@04-4" version="any">
                   <ScheduledStopPointRef version="any" ref="mybus:Charley"/>
                   <ForBoarding>false</ForBoarding>
                   <DestinationDisplayRef version="any" ref="mybus:DST_Papa"/>
@@ -554,21 +554,21 @@
                   </vias>
                   <ChangeOfDestinationDisplay>true</ChangeOfDestinationDisplay>
                 </StopPointInJourneyPattern>
-                <StopPointInJourneyPattern id="hde:spip_ZPo@05" version="any" order="5">
+                <StopPointInJourneyPattern id="hde:spip_ZPo@05-5" version="any">
                   <ScheduledStopPointRef version="any" ref="mybus:Papa"/>
                 </StopPointInJourneyPattern>
               </pointsInSequence>
               <linksInSequence>
-                <ServiceLinkInJourneyPattern id="hde:jp_ZPo@01" version="any" order="1">
+                <ServiceLinkInJourneyPattern id="hde:jp_ZPo@01-1" version="any">
                   <ServiceLinkRef version="any" ref="mybus:SL@Zulu+Alpha"/>
                 </ServiceLinkInJourneyPattern>
-                <ServiceLinkInJourneyPattern id="hde:jp_ZPo@02" version="any" order="2">
+                <ServiceLinkInJourneyPattern id="hde:jp_ZPo@02-2" version="any">
                   <ServiceLinkRef version="any" ref="mybus:SL@Alpha+Bravo"/>
                 </ServiceLinkInJourneyPattern>
-                <ServiceLinkInJourneyPattern id="hde:jp_ZPo@03" version="any" order="3">
+                <ServiceLinkInJourneyPattern id="hde:jp_ZPo@03-3" version="any">
                   <ServiceLinkRef version="any" ref="mybus:SL@Bravo+Charley"/>
                 </ServiceLinkInJourneyPattern>
-                <ServiceLinkInJourneyPattern id="hde:jp_ZPo@04" version="any" order="4">
+                <ServiceLinkInJourneyPattern id="hde:jp_ZPo@04-4" version="any">
                   <ServiceLinkRef version="any" ref="mybus:SL@Charley+Papa"/>
                 </ServiceLinkInJourneyPattern>
               </linksInSequence>
@@ -581,7 +581,7 @@
                 <ServiceJourneyPatternRef version="any" ref="hde:sjp_ZQo"/>
               </journeyPatterns>
               <pointsInSequence>
-                <StopPointInJourneyPattern id="hde:spip_ZQo@01" version="any" order="1">
+                <StopPointInJourneyPattern id="hde:spip_ZQo@01-1" version="any">
                   <ScheduledStopPointRef version="any" ref="mybus:Zulu"/>
                   <ForAlighting>false</ForAlighting>
                   <DestinationDisplayRef version="any" ref="mybus:DST_Quebec"/>
@@ -595,7 +595,7 @@
                   </vias>
                   <ChangeOfDestinationDisplay>true</ChangeOfDestinationDisplay>
                 </StopPointInJourneyPattern>
-                <StopPointInJourneyPattern id="hde:spip_ZQo@02" version="any" order="2">
+                <StopPointInJourneyPattern id="hde:spip_ZQo@02-2" version="any">
                   <ScheduledStopPointRef version="any" ref="mybus:Alpha"/>
                   <DestinationDisplayRef version="any" ref="mybus:DST_Quebec"/>
                   <vias>
@@ -605,7 +605,7 @@
                   </vias>
                   <ChangeOfDestinationDisplay>true</ChangeOfDestinationDisplay>
                 </StopPointInJourneyPattern>
-                <StopPointInJourneyPattern id="hde:spip_ZQo@03" version="any" order="3">
+                <StopPointInJourneyPattern id="hde:spip_ZQo@03-3" version="any">
                   <ScheduledStopPointRef version="any" ref="mybus:Bravo"/>
                   <DestinationDisplayRef version="any" ref="mybus:DST_Quebec"/>
                   <vias>
@@ -615,7 +615,7 @@
                   </vias>
                   <ChangeOfDestinationDisplay>true</ChangeOfDestinationDisplay>
                 </StopPointInJourneyPattern>
-                <StopPointInJourneyPattern id="hde:spip_ZQo@04" version="any" order="4">
+                <StopPointInJourneyPattern id="hde:spip_ZQo@04-4" version="any">
                   <ScheduledStopPointRef version="any" ref="mybus:Charley"/>
                   <ForBoarding>false</ForBoarding>
                   <DestinationDisplayRef version="any" ref="mybus:DST_Quebec"/>
@@ -624,22 +624,22 @@
                   </vias>
                   <ChangeOfDestinationDisplay>true</ChangeOfDestinationDisplay>
                 </StopPointInJourneyPattern>
-                <StopPointInJourneyPattern id="hde:spip_ZQo@05" version="any" order="5">
+                <StopPointInJourneyPattern id="hde:spip_ZQo@05-5" version="any">
                   <ScheduledStopPointRef version="any" ref="mybus:Quebec"/>
                   <ForBoarding>false</ForBoarding>
                 </StopPointInJourneyPattern>
               </pointsInSequence>
               <linksInSequence>
-                <ServiceLinkInJourneyPattern id="hde:jp_ZQo@01" version="any" order="1">
+                <ServiceLinkInJourneyPattern id="hde:jp_ZQo@01-1" version="any">
                   <ServiceLinkRef version="any" ref="mybus:SL@Zulu+Alpha"/>
                 </ServiceLinkInJourneyPattern>
-                <ServiceLinkInJourneyPattern id="hde:jp_ZQo@02" version="any" order="2">
+                <ServiceLinkInJourneyPattern id="hde:jp_ZQo@02-2" version="any">
                   <ServiceLinkRef version="any" ref="mybus:SL@Alpha+Bravo"/>
                 </ServiceLinkInJourneyPattern>
-                <ServiceLinkInJourneyPattern id="hde:jp_ZQo@03" version="any" order="3">
+                <ServiceLinkInJourneyPattern id="hde:jp_ZQo@03-3" version="any">
                   <ServiceLinkRef version="any" ref="mybus:SL@Bravo+Charley"/>
                 </ServiceLinkInJourneyPattern>
-                <ServiceLinkInJourneyPattern id="hde:jp_ZQo@04" version="any" order="4">
+                <ServiceLinkInJourneyPattern id="hde:jp_ZQo@04-4" version="any">
                   <ServiceLinkRef version="any" ref="mybus:SL@Charley+Quebec"/>
                 </ServiceLinkInJourneyPattern>
               </linksInSequence>
@@ -731,19 +731,19 @@
               <RouteRef ref="mybus:rt_YPo">EXTERNAL</RouteRef>
               <DirectionType>outbound</DirectionType>
               <pointsInSequence>
-                <TimingPointInJourneyPattern id="hde:tpip_YPo@01" version="any" order="1">
+                <TimingPointInJourneyPattern id="hde:tpip_YPo@01-1" version="any">
                   <TimingPointRef version="any" ref="mybus:Yankee" xsi:type="ScheduledStopPointRefStructure"/>
                 </TimingPointInJourneyPattern>
-                <TimingPointInJourneyPattern id="hde:tpip_YPo@02" version="any" order="2">
+                <TimingPointInJourneyPattern id="hde:tpip_YPo@02-2" version="any">
                   <TimingPointRef version="any" ref="mybus:Alpha" xsi:type="ScheduledStopPointRefStructure"/>
                 </TimingPointInJourneyPattern>
-                <TimingPointInJourneyPattern id="hde:tpip_YPo@03" version="any" order="3">
+                <TimingPointInJourneyPattern id="hde:tpip_YPo@03-3" version="any">
                   <TimingPointRef version="any" ref="mybus:Bravo"/>
                 </TimingPointInJourneyPattern>
-                <TimingPointInJourneyPattern id="hde:tpip_YPo@04" version="any" order="4">
+                <TimingPointInJourneyPattern id="hde:tpip_YPo@04-4" version="any">
                   <TimingPointRef version="any" ref="mybus:Charley"/>
                 </TimingPointInJourneyPattern>
-                <TimingPointInJourneyPattern id="hde:tpip_YPo@05" version="any" order="5">
+                <TimingPointInJourneyPattern id="hde:tpip_YPo@05-5" version="any">
                   <TimingPointRef version="any" ref="mybus:Papa"/>
                 </TimingPointInJourneyPattern>
               </pointsInSequence>
@@ -753,19 +753,19 @@
               <RouteRef ref="mybus:rt_YQ">EXTERNAL</RouteRef>
               <DirectionType>outbound</DirectionType>
               <pointsInSequence>
-                <TimingPointInJourneyPattern id="hde:tpip_YQo@01" version="any" order="1">
+                <TimingPointInJourneyPattern id="hde:tpip_YQo@01-1" version="any">
                   <TimingPointRef version="any" ref="mybus:Yankee" xsi:type="ScheduledStopPointRefStructure"/>
                 </TimingPointInJourneyPattern>
-                <TimingPointInJourneyPattern id="hde:tpip_YQo@02" version="any" order="2">
+                <TimingPointInJourneyPattern id="hde:tpip_YQo@02-2" version="any">
                   <TimingPointRef version="any" ref="mybus:Alpha" xsi:type="ScheduledStopPointRefStructure"/>
                 </TimingPointInJourneyPattern>
-                <TimingPointInJourneyPattern id="hde:tpip_YQo@03" version="any" order="3">
+                <TimingPointInJourneyPattern id="hde:tpip_YQo@03-3" version="any">
                   <TimingPointRef version="any" ref="mybus:Bravo"/>
                 </TimingPointInJourneyPattern>
-                <TimingPointInJourneyPattern id="hde:tpip_YQo@04" version="any" order="4">
+                <TimingPointInJourneyPattern id="hde:tpip_YQo@04-4" version="any">
                   <TimingPointRef version="any" ref="mybus:Quebec"/>
                 </TimingPointInJourneyPattern>
-                <TimingPointInJourneyPattern id="hde:tpip_YQo@05" version="any" order="5">
+                <TimingPointInJourneyPattern id="hde:tpip_YQo@05-5" version="any">
                   <TimingPointRef version="any" ref="mybus:Quebec"/>
                 </TimingPointInJourneyPattern>
               </pointsInSequence>
@@ -775,19 +775,19 @@
               <RouteRef ref="mybus:rt_ZPo">EXTERNAL</RouteRef>
               <DirectionType>outbound</DirectionType>
               <pointsInSequence>
-                <TimingPointInJourneyPattern id="hde:tpip_ZPo@01" version="any" order="1">
+                <TimingPointInJourneyPattern id="hde:tpip_ZPo@01-1" version="any">
                   <TimingPointRef version="any" ref="mybus:Zulu" xsi:type="ScheduledStopPointRefStructure"/>
                 </TimingPointInJourneyPattern>
-                <TimingPointInJourneyPattern id="hde:tpip_ZPo@02" version="any" order="2">
+                <TimingPointInJourneyPattern id="hde:tpip_ZPo@02-2" version="any">
                   <TimingPointRef version="any" ref="mybus:Alpha" xsi:type="ScheduledStopPointRefStructure"/>
                 </TimingPointInJourneyPattern>
-                <TimingPointInJourneyPattern id="hde:tpip_ZPo@03" version="any" order="3">
+                <TimingPointInJourneyPattern id="hde:tpip_ZPo@03-3" version="any">
                   <TimingPointRef version="any" ref="mybus:Bravo"/>
                 </TimingPointInJourneyPattern>
-                <TimingPointInJourneyPattern id="hde:tpip_ZPo@04" version="any" order="4">
+                <TimingPointInJourneyPattern id="hde:tpip_ZPo@04-4" version="any">
                   <TimingPointRef version="any" ref="mybus:Charley"/>
                 </TimingPointInJourneyPattern>
-                <TimingPointInJourneyPattern id="hde:tpip_ZPo@05" version="any" order="5">
+                <TimingPointInJourneyPattern id="hde:tpip_ZPo@05-5" version="any">
                   <TimingPointRef version="any" ref="mybus:Papa"/>
                 </TimingPointInJourneyPattern>
               </pointsInSequence>
@@ -797,21 +797,21 @@
               <RouteRef ref="mybus:rt_ZQ">EXTERNAL</RouteRef>
               <DirectionType>outbound</DirectionType>
               <pointsInSequence>
-                <TimingPointInJourneyPattern id="hde:tpip_ZQo@01" version="any" order="1">
+                <TimingPointInJourneyPattern id="hde:tpip_ZQo@01-1" version="any">
                   <TimingPointRef version="any" ref="mybus:Zulu" xsi:type="ScheduledStopPointRefStructure"/>
                 </TimingPointInJourneyPattern>
-                <TimingPointInJourneyPattern id="hde:tpip_ZQo@02" version="any" order="2">
+                <TimingPointInJourneyPattern id="hde:tpip_ZQo@02-2" version="any">
                   <TimingPointRef version="any" ref="mybus:Alpha" xsi:type="ScheduledStopPointRefStructure"/>
                 </TimingPointInJourneyPattern>
-                <TimingPointInJourneyPattern id="hde:tpip_ZQo@03" version="any" order="3">
+                <TimingPointInJourneyPattern id="hde:tpip_ZQo@03-3" version="any">
                   <TimingPointRef version="any" ref="mybus:Bravo"/>
                   <OnwardTimingLinkRef version="any" ref="mybus:TL@Bravo+Charley"/>
                 </TimingPointInJourneyPattern>
-                <TimingPointInJourneyPattern id="hde:tpip_ZQo@04" version="any" order="4">
+                <TimingPointInJourneyPattern id="hde:tpip_ZQo@04-4" version="any">
                   <TimingPointRef version="any" ref="mybus:Quebec"/>
                   <OnwardTimingLinkRef version="any" ref="mybus:TL@Charley+Quebec"/>
                 </TimingPointInJourneyPattern>
-                <TimingPointInJourneyPattern id="hde:tpip_ZQo@05" version="any" order="5">
+                <TimingPointInJourneyPattern id="hde:tpip_ZQo@05-5" version="any">
                   <TimingPointRef version="any" ref="mybus:Quebec"/>
                 </TimingPointInJourneyPattern>
               </pointsInSequence>
@@ -823,33 +823,33 @@
               <DirectionType>outbound</DirectionType>
               <TimingPatternRef version="any" ref="hde:tp_YPo"/>
               <pointsInSequence>
-                <StopPointInJourneyPattern id="hde:pijp_YPo@01" version="any" order="1">
+                <StopPointInJourneyPattern id="hde:pijp_YPo@01-1" version="any">
                   <ScheduledStopPointRef version="any" ref="mybus:Yankee"/>
                 </StopPointInJourneyPattern>
-                <StopPointInJourneyPattern id="hde:StopPointInJourneyPatternpijp_YPo@02" version="any" order="2">
+                <StopPointInJourneyPattern id="hde:StopPointInJourneyPatternpijp_YPo@02-2" version="any">
                   <ScheduledStopPointRef version="any" ref="mybus:Alpha"/>
                 </StopPointInJourneyPattern>
-                <StopPointInJourneyPattern id="hde:pijp_YPo@03" version="any" order="3">
+                <StopPointInJourneyPattern id="hde:pijp_YPo@03-3" version="any">
                   <ScheduledStopPointRef version="any" ref="mybus:Bravo"/>
                 </StopPointInJourneyPattern>
-                <StopPointInJourneyPattern id="hde:pijp_YPo@04" version="any" order="4">
+                <StopPointInJourneyPattern id="hde:pijp_YPo@04-4" version="any">
                   <ScheduledStopPointRef version="any" ref="mybus:Charley"/>
                 </StopPointInJourneyPattern>
-                <StopPointInJourneyPattern id="hde:pijp_YPo@05" version="any" order="5">
+                <StopPointInJourneyPattern id="hde:pijp_YPo@05-5" version="any">
                   <ScheduledStopPointRef version="any" ref="mybus:Papa"/>
                 </StopPointInJourneyPattern>
               </pointsInSequence>
               <linksInSequence>
-                <ServiceLinkInJourneyPattern id="hde:lijp_YPo@01" version="any" order="1">
+                <ServiceLinkInJourneyPattern id="hde:lijp_YPo@01-1" version="any">
                   <ServiceLinkRef version="any" ref="mybus:SL@Yankee+Alpha"/>
                 </ServiceLinkInJourneyPattern>
-                <ServiceLinkInJourneyPattern id="hde:lijp_YPo@02" version="any" order="2">
+                <ServiceLinkInJourneyPattern id="hde:lijp_YPo@02-2" version="any">
                   <ServiceLinkRef version="any" ref="mybus:SL@Alpha+Bravo"/>
                 </ServiceLinkInJourneyPattern>
-                <ServiceLinkInJourneyPattern id="hde:lijp_YPo@03" version="any" order="3">
+                <ServiceLinkInJourneyPattern id="hde:lijp_YPo@03-3" version="any">
                   <ServiceLinkRef version="any" ref="mybus:SL@Bravo+Charley"/>
                 </ServiceLinkInJourneyPattern>
-                <ServiceLinkInJourneyPattern id="hde:lijp_YPo@04" version="any" order="4">
+                <ServiceLinkInJourneyPattern id="hde:lijp_YPo@04-4" version="any">
                   <ServiceLinkRef version="any" ref="mybus:SL@Charley+Papa"/>
                 </ServiceLinkInJourneyPattern>
               </linksInSequence>
@@ -859,33 +859,33 @@
               <DirectionType>outbound</DirectionType>
               <TimingPatternRef version="any" ref="hde:tp_YQo"/>
               <pointsInSequence>
-                <StopPointInJourneyPattern id="hde:sjp_YQo" version="any" order="1">
+                <StopPointInJourneyPattern id="hde:sjp_YQo-1" version="any">
                   <ScheduledStopPointRef version="any" ref="mybus:Yankee"/>
                 </StopPointInJourneyPattern>
-                <StopPointInJourneyPattern id="hde:sjp_YQo" version="any" order="2">
+                <StopPointInJourneyPattern id="hde:sjp_YQo-2" version="any">
                   <ScheduledStopPointRef version="any" ref="mybus:Alpha"/>
                 </StopPointInJourneyPattern>
-                <StopPointInJourneyPattern id="hde:sjp_YQo" version="any" order="3">
+                <StopPointInJourneyPattern id="hde:sjp_YQo-3" version="any">
                   <ScheduledStopPointRef version="any" ref="mybus:Bravo"/>
                 </StopPointInJourneyPattern>
-                <StopPointInJourneyPattern id="hde:sjp_YQo" version="any" order="4">
+                <StopPointInJourneyPattern id="hde:sjp_YQo-4" version="any">
                   <ScheduledStopPointRef version="any" ref="mybus:Charley"/>
                 </StopPointInJourneyPattern>
-                <StopPointInJourneyPattern id="hde:sjp_YQo" version="any" order="5">
+                <StopPointInJourneyPattern id="hde:sjp_YQo-5" version="any">
                   <ScheduledStopPointRef version="any" ref="mybus:Quebec"/>
                 </StopPointInJourneyPattern>
               </pointsInSequence>
               <linksInSequence>
-                <ServiceLinkInJourneyPattern id="hde:sjp_YQo" version="any" order="1">
+                <ServiceLinkInJourneyPattern id="hde:sjp_YQo-1" version="any">
                   <ServiceLinkRef version="any" ref="mybus:SL@Yankee+Alpha"/>
                 </ServiceLinkInJourneyPattern>
-                <ServiceLinkInJourneyPattern id="hde:sjp_YQo" version="any" order="2">
+                <ServiceLinkInJourneyPattern id="hde:sjp_YQo-2" version="any">
                   <ServiceLinkRef version="any" ref="mybus:SL@Alpha+Bravo"/>
                 </ServiceLinkInJourneyPattern>
-                <ServiceLinkInJourneyPattern id="hde:sjp_YQo" version="any" order="3">
+                <ServiceLinkInJourneyPattern id="hde:sjp_YQo-3" version="any">
                   <ServiceLinkRef version="any" ref="mybus:SL@Bravo+Charley"/>
                 </ServiceLinkInJourneyPattern>
-                <ServiceLinkInJourneyPattern id="hde:sjp_YQo" version="any" order="4">
+                <ServiceLinkInJourneyPattern id="hde:sjp_YQo-4" version="any">
                   <ServiceLinkRef version="any" ref="mybus:SL@Charley+Quebec"/>
                 </ServiceLinkInJourneyPattern>
               </linksInSequence>
@@ -895,33 +895,33 @@
               <DirectionType>outbound</DirectionType>
               <TimingPatternRef version="any" ref="hde:tp_ZPo"/>
               <pointsInSequence>
-                <StopPointInJourneyPattern id="hde:sjp_ZPo" version="any" order="1">
+                <StopPointInJourneyPattern id="hde:sjp_ZPo-1" version="any">
                   <ScheduledStopPointRef version="any" ref="mybus:Zulu"/>
                 </StopPointInJourneyPattern>
-                <StopPointInJourneyPattern id="hde:sjp_ZPo" version="any" order="2">
+                <StopPointInJourneyPattern id="hde:sjp_ZPo-2" version="any">
                   <ScheduledStopPointRef version="any" ref="mybus:Alpha"/>
                 </StopPointInJourneyPattern>
-                <StopPointInJourneyPattern id="hde:sjp_ZPo" version="any" order="3">
+                <StopPointInJourneyPattern id="hde:sjp_ZPo-3" version="any">
                   <ScheduledStopPointRef version="any" ref="mybus:Bravo"/>
                 </StopPointInJourneyPattern>
-                <StopPointInJourneyPattern id="hde:sjp_ZPo" version="any" order="4">
+                <StopPointInJourneyPattern id="hde:sjp_ZPo-4" version="any">
                   <ScheduledStopPointRef version="any" ref="mybus:Charley"/>
                 </StopPointInJourneyPattern>
-                <StopPointInJourneyPattern id="hde:sjp_ZPo" version="any" order="5">
+                <StopPointInJourneyPattern id="hde:sjp_ZPo-5" version="any">
                   <ScheduledStopPointRef version="any" ref="mybus:Papa"/>
                 </StopPointInJourneyPattern>
               </pointsInSequence>
               <linksInSequence>
-                <ServiceLinkInJourneyPattern id="hde:sjp_ZPo" version="any" order="1">
+                <ServiceLinkInJourneyPattern id="hde:sjp_ZPo-1" version="any">
                   <ServiceLinkRef version="any" ref="mybus:SL@Zulu+Alpha"/>
                 </ServiceLinkInJourneyPattern>
-                <ServiceLinkInJourneyPattern id="hde:sjp_ZPo" version="any" order="2">
+                <ServiceLinkInJourneyPattern id="hde:sjp_ZPo-2" version="any">
                   <ServiceLinkRef version="any" ref="mybus:SL@Alpha+Bravo"/>
                 </ServiceLinkInJourneyPattern>
-                <ServiceLinkInJourneyPattern id="hde:sjp_ZPo" version="any" order="3">
+                <ServiceLinkInJourneyPattern id="hde:sjp_ZPo-3" version="any">
                   <ServiceLinkRef version="any" ref="mybus:SL@Bravo+Charley"/>
                 </ServiceLinkInJourneyPattern>
-                <ServiceLinkInJourneyPattern id="hde:sjp_ZPo" version="any" order="4">
+                <ServiceLinkInJourneyPattern id="hde:sjp_ZPo-4" version="any">
                   <ServiceLinkRef version="any" ref="mybus:SL@Charley+Papa"/>
                 </ServiceLinkInJourneyPattern>
               </linksInSequence>
@@ -931,33 +931,33 @@
               <DirectionType>outbound</DirectionType>
               <TimingPatternRef version="any" ref="hde:tp_ZQo"/>
               <pointsInSequence>
-                <StopPointInJourneyPattern id="hde:sjp_ZQo" version="any" order="1">
+                <StopPointInJourneyPattern id="hde:sjp_ZQo-1" version="any">
                   <ScheduledStopPointRef version="any" ref="mybus:Zulu"/>
                 </StopPointInJourneyPattern>
-                <StopPointInJourneyPattern id="hde:sjp_ZQo" version="any" order="2">
+                <StopPointInJourneyPattern id="hde:sjp_ZQo-2" version="any">
                   <ScheduledStopPointRef version="any" ref="mybus:Alpha"/>
                 </StopPointInJourneyPattern>
-                <StopPointInJourneyPattern id="hde:sjp_ZQo" version="any" order="3">
+                <StopPointInJourneyPattern id="hde:sjp_ZQo-3" version="any">
                   <ScheduledStopPointRef version="any" ref="mybus:Bravo"/>
                 </StopPointInJourneyPattern>
-                <StopPointInJourneyPattern id="hde:sjp_ZQo" version="any" order="4">
+                <StopPointInJourneyPattern id="hde:sjp_ZQo-4" version="any">
                   <ScheduledStopPointRef version="any" ref="mybus:Charley"/>
                 </StopPointInJourneyPattern>
-                <StopPointInJourneyPattern id="hde:sjp_ZQo" version="any" order="5">
+                <StopPointInJourneyPattern id="hde:sjp_ZQo-5" version="any">
                   <ScheduledStopPointRef version="any" ref="mybus:Quebec"/>
                 </StopPointInJourneyPattern>
               </pointsInSequence>
               <linksInSequence>
-                <ServiceLinkInJourneyPattern id="hde:sjp_ZQo" version="any" order="1">
+                <ServiceLinkInJourneyPattern id="hde:sjp_ZQo-1" version="any">
                   <ServiceLinkRef version="any" ref="mybus:SL@Zulu+Alpha"/>
                 </ServiceLinkInJourneyPattern>
-                <ServiceLinkInJourneyPattern id="hde:sjp_ZQo" version="any" order="2">
+                <ServiceLinkInJourneyPattern id="hde:sjp_ZQo-2" version="any">
                   <ServiceLinkRef version="any" ref="mybus:SL@Alpha+Bravo"/>
                 </ServiceLinkInJourneyPattern>
-                <ServiceLinkInJourneyPattern id="hde:sjp_ZQo" version="any" order="3">
+                <ServiceLinkInJourneyPattern id="hde:sjp_ZQo-3" version="any">
                   <ServiceLinkRef version="any" ref="mybus:SL@Bravo+Charley"/>
                 </ServiceLinkInJourneyPattern>
-                <ServiceLinkInJourneyPattern id="hde:sjp_ZQo" version="any" order="4">
+                <ServiceLinkInJourneyPattern id="hde:sjp_ZQo-4" version="any">
                   <ServiceLinkRef version="any" ref="mybus:SL@Charley+Quebec"/>
                 </ServiceLinkInJourneyPattern>
               </linksInSequence>
@@ -1107,16 +1107,16 @@
                 <Name>Eastbound</Name>
               </DirectionView>
               <members>
-                <GroupOfServicesMember id="hde:GSM_24o_out_YPo@01" version="any" order="1">
+                <GroupOfServicesMember id="hde:GSM_24o_out_YPo@01-1" version="any">
                   <ServiceJourneyRef version="any" ref="hde:sj_YPo@01"/>
                 </GroupOfServicesMember>
-                <GroupOfServicesMember id="hde:GSM_24o_out_ZQo@02" version="any" order="2">
+                <GroupOfServicesMember id="hde:GSM_24o_out_ZQo@02-2" version="any">
                   <ServiceJourneyRef version="any" ref="hde:sj_YQo@02"/>
                 </GroupOfServicesMember>
-                <GroupOfServicesMember id="hde:GSM_24o_out_ZPo@03" version="any" order="3">
+                <GroupOfServicesMember id="hde:GSM_24o_out_ZPo@03-3" version="any">
                   <ServiceJourneyRef version="any" ref="hde:sj_ZPo@03"/>
                 </GroupOfServicesMember>
-                <GroupOfServicesMember id="hde:GSM_24o_out_ZQo@04" version="any" order="4">
+                <GroupOfServicesMember id="hde:GSM_24o_out_ZQo@04-4" version="any">
                   <ServiceJourneyRef version="any" ref="hde:sj_ZQo@04"/>
                 </GroupOfServicesMember>
               </members>
@@ -1172,7 +1172,7 @@
               <StandardTransferTime>PT1M</StandardTransferTime>
               <MinimumTransferTime>PT1M</MinimumTransferTime>
               <noticeAssignments>
-                <NoticeAssignment id="hde:sji_YPo@01_YQo@02" version="any" order="1">
+                <NoticeAssignment id="hde:sji_YPo@01_YQo@02-1" version="any">
                   <NoticeRef version="any" ref="hde:fn_01"/>
                   <Mark>(1)</Mark>
                 </NoticeAssignment>
@@ -1196,7 +1196,7 @@
               <StandardTransferTime>PT1M</StandardTransferTime>
               <MinimumTransferTime>PT1M</MinimumTransferTime>
               <noticeAssignments>
-                <NoticeAssignment id="hde:sji_ZPo@02_YPo@03" version="any" order="1">
+                <NoticeAssignment id="hde:sji_ZPo@02_YPo@03-1" version="any">
                   <NoticeRef version="any" ref="hde:fn_02"/>
                   <Mark>(2)</Mark>
                   <Advertised>true</Advertised>
@@ -1221,7 +1221,7 @@
               <StandardTransferTime>PT1M</StandardTransferTime>
               <MinimumTransferTime>PT1M</MinimumTransferTime>
               <noticeAssignments>
-                <NoticeAssignment id="hde:sji_ZPo@03_ZQo@04" version="any" order="1">
+                <NoticeAssignment id="hde:sji_ZPo@03_ZQo@04-1" version="any">
                   <NoticeRef version="any" ref="hde:fn_01"/>
                   <Mark>(1)</Mark>
                 </NoticeAssignment>
@@ -1252,37 +1252,37 @@
             </DayType>
           </dayTypes>
           <dayTypeAssignments>
-            <DayTypeAssignment id="hde:DayAsgn_2010-11-01" version="any" order="1">
+            <DayTypeAssignment id="hde:DayAsgn_2010-11-01-1" version="any">
               <Description>Monday 2010-11-01</Description>
               <Date>2010-11-01</Date>
               <DayTypeRef version="any" ref="hde:DT_01-MF-NH"/>
             </DayTypeAssignment>
-            <DayTypeAssignment id="hde:DayAsgn_2010-11-02" version="any" order="1">
+            <DayTypeAssignment id="hde:DayAsgn_2010-11-02-1" version="any">
               <Description>Tuesday 2010-11-02</Description>
               <Date>2010-11-02</Date>
               <DayTypeRef version="any" ref="hde:DT_01-MF-NH"/>
             </DayTypeAssignment>
-            <DayTypeAssignment id="hde:DayAsgn_2010-11-03" version="any" order="1">
+            <DayTypeAssignment id="hde:DayAsgn_2010-11-03-1" version="any">
               <Description>Wednesday 2010-11-03</Description>
               <Date>2010-11-03</Date>
               <DayTypeRef version="any" ref="hde:DT_01-MF-NH"/>
             </DayTypeAssignment>
-            <DayTypeAssignment id="hde:DayAsgn_2010-11-04" version="any" order="1">
+            <DayTypeAssignment id="hde:DayAsgn_2010-11-04-1" version="any">
               <Description>Thusday 2010-11-04</Description>
               <Date>2010-11-04</Date>
               <DayTypeRef version="any" ref="hde:DT_01-MF-NH"/>
             </DayTypeAssignment>
-            <DayTypeAssignment id="hde:DayAsgn_2010-11-05" version="any" order="1">
+            <DayTypeAssignment id="hde:DayAsgn_2010-11-05-1" version="any">
               <Description>MFriday 2010-11-05</Description>
               <Date>2010-11-05</Date>
               <DayTypeRef version="any" ref="hde:DT_01-MF-NH"/>
             </DayTypeAssignment>
-            <DayTypeAssignment id="hde:DayAsgn_2010-11-06" version="any" order="1">
+            <DayTypeAssignment id="hde:DayAsgn_2010-11-06-1" version="any">
               <Description>Saturday 2010-11-06</Description>
               <Date>2010-11-06</Date>
               <DayTypeRef version="any" ref="hde:DT_01-MF-NH"/>
             </DayTypeAssignment>
-            <DayTypeAssignment id="hde:DayAsgn_2010-11-07" version="any" order="1">
+            <DayTypeAssignment id="hde:DayAsgn_2010-11-07-1" version="any">
               <Description>Sunday 2010-11-07</Description>
               <Date>2010-11-07</Date>
               <DayTypeRef version="any" ref="hde:DT_01-MF-NH"/>

@@ -2,7 +2,7 @@ from __future__ import annotations
 
 from dataclasses import dataclass, field
 
-from .assignment_version_structure_1 import AssignmentVersionStructure1
+from .assignment_version_structure import AssignmentVersionStructure
 from .dead_run_journey_pattern_ref import DeadRunJourneyPatternRef
 from .direction_ref import DirectionRef
 from .display_assignment_type_enumeration import (
@@ -22,7 +22,7 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 
 @dataclass(kw_only=True)
-class DisplayAssignmentVersionStructure(AssignmentVersionStructure1):
+class DisplayAssignmentVersionStructure(AssignmentVersionStructure):
     class Meta:
         name = "DisplayAssignment_VersionStructure"
 

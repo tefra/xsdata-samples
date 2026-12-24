@@ -26,7 +26,6 @@ from netex.models.name_type_enumeration import NameTypeEnumeration
 from netex.models.navigation_path import NavigationPath
 from netex.models.navigation_paths_in_frame_rel_structure import NavigationPathsInFrameRelStructure
 from netex.models.participant_ref import ParticipantRef
-from netex.models.path_link_end_structure import PathLinkEndStructure
 from netex.models.place_ref_structure import PlaceRefStructure
 from netex.models.point_of_interest import PointOfInterest
 from netex.models.point_of_interest_entrance import PointOfInterestEntrance
@@ -38,6 +37,7 @@ from netex.models.purpose_of_grouping_ref import PurposeOfGroupingRef
 from netex.models.simple_point_version_structure import SimplePointVersionStructure
 from netex.models.site_entrances_rel_structure import SiteEntrancesRelStructure
 from netex.models.site_frame import SiteFrame
+from netex.models.site_path_link_end_structure import SitePathLinkEndStructure
 from netex.models.site_ref_structure import SiteRefStructure
 from netex.models.transfer_duration_structure import TransferDurationStructure
 from netex.models.type_of_place_ref import TypeOfPlaceRef
@@ -55,7 +55,9 @@ obj = PublicationDelivery(
         value='ODAtransport_TDM'
     ),
     description=MultilingualString(
-        value='Olympic Venue Definitions'
+        content=[
+            'Olympic Venue Definitions',
+        ]
     ),
     data_objects=DataObjectsRelStructure(
         choice=[
@@ -68,25 +70,41 @@ obj = PublicationDelivery(
                             id='napt_metadata',
                             xmlns='napt',
                             xmlns_url='http://www.naptan.org.uk/naptan',
-                            description='UK NaPTAN Stop Place codes'
+                            description=MultilingualString(
+                                content=[
+                                    'UK NaPTAN Stop Place codes',
+                                ]
+                            )
                         ),
                         Codespace(
                             id='naptPoi_data',
                             xmlns='naptPoi',
                             xmlns_url='http://www.naptan.org.uk/pois',
-                            description='UK NaPTAN POI codes'
+                            description=MultilingualString(
+                                content=[
+                                    'UK NaPTAN POI codes',
+                                ]
+                            )
                         ),
                         Codespace(
                             id='naptStop_data',
                             xmlns='naptStopi',
                             xmlns_url='http://www.naptan.org.uk/stops',
-                            description='UK NaPTAN stop  codes'
+                            description=MultilingualString(
+                                content=[
+                                    'UK NaPTAN stop  codes',
+                                ]
+                            )
                         ),
                         Codespace(
                             id='oda',
                             xmlns='iso3166-2',
                             xmlns_url='http://www.oda.org.uk/data/',
-                            description='data from Olympica Developmnet Authority'
+                            description=MultilingualString(
+                                content=[
+                                    'data from Olympica Developmnet Authority',
+                                ]
+                            )
                         ),
                     ]
                 ),
@@ -105,7 +123,9 @@ obj = PublicationDelivery(
                             modification=ModificationEnumeration.REVISE,
                             version='any',
                             name=MultilingualString(
-                                value='Olympic Park'
+                                content=[
+                                    'Olympic Park',
+                                ]
                             ),
                             points_of_interest=PointsOfInterestInFrameRelStructure(
                                 point_of_interest=[
@@ -116,10 +136,14 @@ obj = PublicationDelivery(
                                         modification=ModificationEnumeration.REVISE,
                                         version='any',
                                         name=MultilingualString(
-                                            value='Olympic Park'
+                                            content=[
+                                                'Olympic Park',
+                                            ]
                                         ),
                                         description=MultilingualString(
-                                            value='Olympic Park'
+                                            content=[
+                                                'Olympic Park',
+                                            ]
                                         ),
                                         purpose_of_grouping_ref=PurposeOfGroupingRef(
                                             value='',
@@ -159,14 +183,16 @@ obj = PublicationDelivery(
                                                     lang='fr',
                                                     name_type=NameTypeEnumeration.TRANSLATION,
                                                     name=MultilingualString(
-                                                        value='Parc Olympique',
-                                                        lang='fr'
+                                                        lang='fr',
+                                                        content=[
+                                                            'Parc Olympique',
+                                                        ]
                                                     )
                                                 ),
                                             ]
                                         ),
                                         entrances=SiteEntrancesRelStructure(
-                                            entrance_ref_or_parking_entrance_ref_or_entrance=[
+                                            parking_entrance_ref_or_entrance_ref_or_entrance=[
                                                 PointOfInterestEntrance(
                                                     id='naptPoi:8100OPKgN',
                                                     created=XmlDateTime(2011, 2, 10, 22, 0, 0, 0, 0),
@@ -174,7 +200,9 @@ obj = PublicationDelivery(
                                                     modification=ModificationEnumeration.REVISE,
                                                     version='any',
                                                     name=MultilingualString(
-                                                        value='Northern Spectator Gate'
+                                                        content=[
+                                                            'Northern Spectator Gate',
+                                                        ]
                                                     ),
                                                     centroid=SimplePointVersionStructure(
                                                         location=LocationStructure2(
@@ -205,7 +233,9 @@ obj = PublicationDelivery(
                                                                 modification=ModificationEnumeration.REVISE,
                                                                 version='any',
                                                                 name=MultilingualString(
-                                                                    value='Olympic Park Northern Gate Security Queue'
+                                                                    content=[
+                                                                        'Olympic Park Northern Gate Security Queue',
+                                                                    ]
                                                                 ),
                                                                 check_direction=CheckDirectionEnumeration.FORWARDS,
                                                                 check_process=CheckProcessTypeEnumeration.SECURITY_CHECK,
@@ -229,7 +259,9 @@ obj = PublicationDelivery(
                                                                 created=XmlDateTime(2011, 3, 1, 17, 0, 0, 0, 0),
                                                                 version='any',
                                                                 name=MultilingualString(
-                                                                    value='Olympic Park Northern Gate Congestion'
+                                                                    content=[
+                                                                        'Olympic Park Northern Gate Congestion',
+                                                                    ]
                                                                 ),
                                                                 check_direction=CheckDirectionEnumeration.BACKWARDS,
                                                                 check_process=CheckProcessTypeEnumeration.EGRESS,
@@ -256,7 +288,9 @@ obj = PublicationDelivery(
                                                     modification=ModificationEnumeration.REVISE,
                                                     version='any',
                                                     name=MultilingualString(
-                                                        value='Eastern (Stratford) Spectator Gate'
+                                                        content=[
+                                                            'Eastern (Stratford) Spectator Gate',
+                                                        ]
                                                     ),
                                                     centroid=SimplePointVersionStructure(
                                                         location=LocationStructure2(
@@ -286,7 +320,9 @@ obj = PublicationDelivery(
                                                                 modification=ModificationEnumeration.REVISE,
                                                                 version='any',
                                                                 name=MultilingualString(
-                                                                    value='Olympic Park Eastern Gate Security Queue'
+                                                                    content=[
+                                                                        'Olympic Park Eastern Gate Security Queue',
+                                                                    ]
                                                                 ),
                                                                 check_direction=CheckDirectionEnumeration.FORWARDS,
                                                                 check_process=CheckProcessTypeEnumeration.SECURITY_CHECK,
@@ -306,7 +342,9 @@ obj = PublicationDelivery(
                                                                 created=XmlDateTime(2011, 3, 1, 17, 0, 0, 0, 0),
                                                                 version='any',
                                                                 name=MultilingualString(
-                                                                    value='Olympic Park Eastern Gate Congestion'
+                                                                    content=[
+                                                                        'Olympic Park Eastern Gate Congestion',
+                                                                    ]
                                                                 ),
                                                                 check_direction=CheckDirectionEnumeration.BACKWARDS,
                                                                 check_process=CheckProcessTypeEnumeration.EGRESS,
@@ -332,7 +370,9 @@ obj = PublicationDelivery(
                                                     modification=ModificationEnumeration.REVISE,
                                                     version='any',
                                                     name=MultilingualString(
-                                                        value='Southern Spectator Gate'
+                                                        content=[
+                                                            'Southern Spectator Gate',
+                                                        ]
                                                     ),
                                                     centroid=SimplePointVersionStructure(
                                                         location=LocationStructure2(
@@ -362,7 +402,9 @@ obj = PublicationDelivery(
                                                                 modification=ModificationEnumeration.REVISE,
                                                                 version='any',
                                                                 name=MultilingualString(
-                                                                    value='Olympic Park Southern Gate Security Queue'
+                                                                    content=[
+                                                                        'Olympic Park Southern Gate Security Queue',
+                                                                    ]
                                                                 ),
                                                                 check_direction=CheckDirectionEnumeration.FORWARDS,
                                                                 check_process=CheckProcessTypeEnumeration.SECURITY_CHECK,
@@ -382,7 +424,9 @@ obj = PublicationDelivery(
                                                                 created=XmlDateTime(2011, 3, 1, 17, 0, 0, 0, 0),
                                                                 version='any',
                                                                 name=MultilingualString(
-                                                                    value='Olympic Park Southern Gate Congestion'
+                                                                    content=[
+                                                                        'Olympic Park Southern Gate Congestion',
+                                                                    ]
                                                                 ),
                                                                 check_direction=CheckDirectionEnumeration.BACKWARDS,
                                                                 check_process=CheckProcessTypeEnumeration.EGRESS,
@@ -408,7 +452,9 @@ obj = PublicationDelivery(
                                                     modification=ModificationEnumeration.REVISE,
                                                     version='any',
                                                     name=MultilingualString(
-                                                        value='Western Spectator Gate'
+                                                        content=[
+                                                            'Western Spectator Gate',
+                                                        ]
                                                     ),
                                                     centroid=SimplePointVersionStructure(
                                                         location=LocationStructure2(
@@ -438,7 +484,9 @@ obj = PublicationDelivery(
                                                                 modification=ModificationEnumeration.REVISE,
                                                                 version='any',
                                                                 name=MultilingualString(
-                                                                    value='Olympic Park Western Gate Security Queue'
+                                                                    content=[
+                                                                        'Olympic Park Western Gate Security Queue',
+                                                                    ]
                                                                 ),
                                                                 check_direction=CheckDirectionEnumeration.FORWARDS,
                                                                 check_process=CheckProcessTypeEnumeration.SECURITY_CHECK,
@@ -458,7 +506,9 @@ obj = PublicationDelivery(
                                                                 created=XmlDateTime(2011, 3, 1, 17, 0, 0, 0, 0),
                                                                 version='any',
                                                                 name=MultilingualString(
-                                                                    value='Olympic Park Western Gate Congestion'
+                                                                    content=[
+                                                                        'Olympic Park Western Gate Congestion',
+                                                                    ]
                                                                 ),
                                                                 check_direction=CheckDirectionEnumeration.BACKWARDS,
                                                                 check_process=CheckProcessTypeEnumeration.EGRESS,
@@ -487,10 +537,14 @@ obj = PublicationDelivery(
                                         modification=ModificationEnumeration.REVISE,
                                         version='any',
                                         name=MultilingualString(
-                                            value='Aquatics Centre'
+                                            content=[
+                                                'Aquatics Centre',
+                                            ]
                                         ),
                                         description=MultilingualString(
-                                            value='Aquatics Centre'
+                                            content=[
+                                                'Aquatics Centre',
+                                            ]
                                         ),
                                         purpose_of_grouping_ref=PurposeOfGroupingRef(
                                             value='',
@@ -530,7 +584,9 @@ obj = PublicationDelivery(
                                                     lang='fr',
                                                     name_type=NameTypeEnumeration.TRANSLATION,
                                                     name=MultilingualString(
-                                                        value='Centre aquatique'
+                                                        content=[
+                                                            'Centre aquatique',
+                                                        ]
                                                     )
                                                 ),
                                             ]
@@ -548,10 +604,14 @@ obj = PublicationDelivery(
                                         modification=ModificationEnumeration.REVISE,
                                         version='any',
                                         name=MultilingualString(
-                                            value='Olympic Stadium'
+                                            content=[
+                                                'Olympic Stadium',
+                                            ]
                                         ),
                                         description=MultilingualString(
-                                            value='Olympic Stadium'
+                                            content=[
+                                                'Olympic Stadium',
+                                            ]
                                         ),
                                         purpose_of_grouping_ref=PurposeOfGroupingRef(
                                             value='',
@@ -591,7 +651,9 @@ obj = PublicationDelivery(
                                                     lang='fr',
                                                     name_type=NameTypeEnumeration.TRANSLATION,
                                                     name=MultilingualString(
-                                                        value='Stade olympique'
+                                                        content=[
+                                                            'Stade olympique',
+                                                        ]
                                                     )
                                                 ),
                                             ]
@@ -609,10 +671,14 @@ obj = PublicationDelivery(
                                         modification=ModificationEnumeration.REVISE,
                                         version='any',
                                         name=MultilingualString(
-                                            value='Velodrome'
+                                            content=[
+                                                'Velodrome',
+                                            ]
                                         ),
                                         description=MultilingualString(
-                                            value='Velodrome'
+                                            content=[
+                                                'Velodrome',
+                                            ]
                                         ),
                                         purpose_of_grouping_ref=PurposeOfGroupingRef(
                                             value='',
@@ -652,7 +718,9 @@ obj = PublicationDelivery(
                                                     lang='fr',
                                                     name_type=NameTypeEnumeration.TRANSLATION,
                                                     name=MultilingualString(
-                                                        value='Vélodrome'
+                                                        content=[
+                                                            'Vélodrome',
+                                                        ]
                                                     )
                                                 ),
                                             ]
@@ -670,10 +738,14 @@ obj = PublicationDelivery(
                                         modification=ModificationEnumeration.REVISE,
                                         version='any',
                                         name=MultilingualString(
-                                            value='Basketball Arena'
+                                            content=[
+                                                'Basketball Arena',
+                                            ]
                                         ),
                                         description=MultilingualString(
-                                            value='Basketball Arena'
+                                            content=[
+                                                'Basketball Arena',
+                                            ]
                                         ),
                                         purpose_of_grouping_ref=PurposeOfGroupingRef(
                                             value='',
@@ -713,7 +785,9 @@ obj = PublicationDelivery(
                                                     lang='fr',
                                                     name_type=NameTypeEnumeration.TRANSLATION,
                                                     name=MultilingualString(
-                                                        value='Pavillon de basketball'
+                                                        content=[
+                                                            'Pavillon de basketball',
+                                                        ]
                                                     )
                                                 ),
                                             ]
@@ -731,10 +805,14 @@ obj = PublicationDelivery(
                                         modification=ModificationEnumeration.REVISE,
                                         version='any',
                                         name=MultilingualString(
-                                            value='Hockey Centre'
+                                            content=[
+                                                'Hockey Centre',
+                                            ]
                                         ),
                                         description=MultilingualString(
-                                            value='Hockey Centre'
+                                            content=[
+                                                'Hockey Centre',
+                                            ]
                                         ),
                                         purpose_of_grouping_ref=PurposeOfGroupingRef(
                                             value='',
@@ -774,7 +852,9 @@ obj = PublicationDelivery(
                                                     lang='fr',
                                                     name_type=NameTypeEnumeration.TRANSLATION,
                                                     name=MultilingualString(
-                                                        value='Centre de Hockey'
+                                                        content=[
+                                                            'Centre de Hockey',
+                                                        ]
                                                     )
                                                 ),
                                             ]
@@ -792,10 +872,14 @@ obj = PublicationDelivery(
                                         modification=ModificationEnumeration.REVISE,
                                         version='any',
                                         name=MultilingualString(
-                                            value='Water Polo Arena'
+                                            content=[
+                                                'Water Polo Arena',
+                                            ]
                                         ),
                                         description=MultilingualString(
-                                            value='Water Polo Arena'
+                                            content=[
+                                                'Water Polo Arena',
+                                            ]
                                         ),
                                         purpose_of_grouping_ref=PurposeOfGroupingRef(
                                             value='',
@@ -835,7 +919,9 @@ obj = PublicationDelivery(
                                                     lang='fr',
                                                     name_type=NameTypeEnumeration.TRANSLATION,
                                                     name=MultilingualString(
-                                                        value='Pavillon de water-polo'
+                                                        content=[
+                                                            'Pavillon de water-polo',
+                                                        ]
                                                     )
                                                 ),
                                             ]
@@ -853,10 +939,14 @@ obj = PublicationDelivery(
                                         modification=ModificationEnumeration.REVISE,
                                         version='any',
                                         name=MultilingualString(
-                                            value='Handball Arena'
+                                            content=[
+                                                'Handball Arena',
+                                            ]
                                         ),
                                         description=MultilingualString(
-                                            value='Handball Arena'
+                                            content=[
+                                                'Handball Arena',
+                                            ]
                                         ),
                                         purpose_of_grouping_ref=PurposeOfGroupingRef(
                                             value='',
@@ -896,7 +986,9 @@ obj = PublicationDelivery(
                                                     lang='fr',
                                                     name_type=NameTypeEnumeration.TRANSLATION,
                                                     name=MultilingualString(
-                                                        value='Pavillon de handball'
+                                                        content=[
+                                                            'Pavillon de handball',
+                                                        ]
                                                     )
                                                 ),
                                             ]
@@ -914,10 +1006,14 @@ obj = PublicationDelivery(
                                         modification=ModificationEnumeration.REVISE,
                                         version='any',
                                         name=MultilingualString(
-                                            value='BMX Track'
+                                            content=[
+                                                'BMX Track',
+                                            ]
                                         ),
                                         description=MultilingualString(
-                                            value='BMX Track'
+                                            content=[
+                                                'BMX Track',
+                                            ]
                                         ),
                                         purpose_of_grouping_ref=PurposeOfGroupingRef(
                                             value='',
@@ -957,7 +1053,9 @@ obj = PublicationDelivery(
                                                     lang='fr',
                                                     name_type=NameTypeEnumeration.TRANSLATION,
                                                     name=MultilingualString(
-                                                        value='Piste de BMX'
+                                                        content=[
+                                                            'Piste de BMX',
+                                                        ]
                                                     )
                                                 ),
                                             ]
@@ -973,10 +1071,14 @@ obj = PublicationDelivery(
                                         created=XmlDateTime(2011, 2, 10, 22, 0, 0, 0, 0),
                                         version='any',
                                         name=MultilingualString(
-                                            value='Eton Manor'
+                                            content=[
+                                                'Eton Manor',
+                                            ]
                                         ),
                                         description=MultilingualString(
-                                            value='Eton Manor (Paralympics only)'
+                                            content=[
+                                                'Eton Manor (Paralympics only)',
+                                            ]
                                         ),
                                         purpose_of_grouping_ref=PurposeOfGroupingRef(
                                             value='',
@@ -1019,7 +1121,7 @@ obj = PublicationDelivery(
                                 ]
                             ),
                             navigation_paths=NavigationPathsInFrameRelStructure(
-                                navigation_path=[
+                                site_navigation_path_or_navigation_path=[
                                     NavigationPath(
                                         id='oda:8100OPKgE_HOC',
                                         created=XmlDateTime(2011, 2, 10, 22, 0, 0, 0, 0),
@@ -1027,23 +1129,27 @@ obj = PublicationDelivery(
                                         modification=ModificationEnumeration.REVISE,
                                         version='any',
                                         name=MultilingualString(
-                                            value='OPK East Entrance to Hockey Centre'
+                                            content=[
+                                                'OPK East Entrance to Hockey Centre',
+                                            ]
                                         ),
                                         distance=Decimal(1562),
-                                        from_value=PathLinkEndStructure(
-                                            place_ref=PlaceRefStructure(
+                                        from_value=SitePathLinkEndStructure(
+                                            choice=PlaceRefStructure(
                                                 value='',
                                                 version='any',
                                                 ref='naptPoi:8100OPK'
                                             ),
-                                            entrance_ref=EntranceRefStructure(
-                                                value='',
-                                                version='any',
-                                                ref='naptPoi:8100OPKgE'
-                                            )
+                                            entrance_ref=[
+                                                EntranceRefStructure(
+                                                    value='',
+                                                    version='any',
+                                                    ref='naptPoi:8100OPKgE'
+                                                ),
+                                            ]
                                         ),
-                                        to=PathLinkEndStructure(
-                                            place_ref=PlaceRefStructure(
+                                        to=SitePathLinkEndStructure(
+                                            choice=PlaceRefStructure(
                                                 value='',
                                                 version='any',
                                                 ref='naptPoi:8100HOC'
@@ -1060,27 +1166,31 @@ obj = PublicationDelivery(
                                         modification=ModificationEnumeration.REVISE,
                                         version='any',
                                         name=MultilingualString(
-                                            value='Hockey Centre to OPK East Entrance'
+                                            content=[
+                                                'Hockey Centre to OPK East Entrance',
+                                            ]
                                         ),
                                         distance=Decimal(1562),
-                                        from_value=PathLinkEndStructure(
-                                            place_ref=PlaceRefStructure(
+                                        from_value=SitePathLinkEndStructure(
+                                            choice=PlaceRefStructure(
                                                 value='',
                                                 version='any',
                                                 ref='naptPoi:8100HOC'
                                             )
                                         ),
-                                        to=PathLinkEndStructure(
-                                            place_ref=PlaceRefStructure(
+                                        to=SitePathLinkEndStructure(
+                                            choice=PlaceRefStructure(
                                                 value='',
                                                 version='any',
                                                 ref='naptPoi:8100OPK'
                                             ),
-                                            entrance_ref=EntranceRefStructure(
-                                                value='',
-                                                version='any',
-                                                ref='naptPoi:8100OPKgE'
-                                            )
+                                            entrance_ref=[
+                                                EntranceRefStructure(
+                                                    value='',
+                                                    version='any',
+                                                    ref='naptPoi:8100OPKgE'
+                                                ),
+                                            ]
                                         ),
                                         transfer_duration=TransferDurationStructure(
                                             default_duration=XmlDuration("PT15M00S")
@@ -1091,23 +1201,27 @@ obj = PublicationDelivery(
                                         created=XmlDateTime(2011, 2, 10, 22, 0, 0, 0, 0),
                                         version='any',
                                         name=MultilingualString(
-                                            value='OPK East Entrance to Handball Arena'
+                                            content=[
+                                                'OPK East Entrance to Handball Arena',
+                                            ]
                                         ),
                                         distance=Decimal(1033),
-                                        from_value=PathLinkEndStructure(
-                                            place_ref=PlaceRefStructure(
+                                        from_value=SitePathLinkEndStructure(
+                                            choice=PlaceRefStructure(
                                                 value='',
                                                 version='any',
                                                 ref='naptPoi:8100OPK'
                                             ),
-                                            entrance_ref=EntranceRefStructure(
-                                                value='',
-                                                version='any',
-                                                ref='naptPoi:8100OPKgE'
-                                            )
+                                            entrance_ref=[
+                                                EntranceRefStructure(
+                                                    value='',
+                                                    version='any',
+                                                    ref='naptPoi:8100OPKgE'
+                                                ),
+                                            ]
                                         ),
-                                        to=PathLinkEndStructure(
-                                            place_ref=PlaceRefStructure(
+                                        to=SitePathLinkEndStructure(
+                                            choice=PlaceRefStructure(
                                                 value='',
                                                 version='any',
                                                 ref='naptPoi:8100HBA'
@@ -1124,27 +1238,31 @@ obj = PublicationDelivery(
                                         modification=ModificationEnumeration.REVISE,
                                         version='any',
                                         name=MultilingualString(
-                                            value='Handball Arena to OPK East Entrance'
+                                            content=[
+                                                'Handball Arena to OPK East Entrance',
+                                            ]
                                         ),
                                         distance=Decimal(1033),
-                                        from_value=PathLinkEndStructure(
-                                            place_ref=PlaceRefStructure(
+                                        from_value=SitePathLinkEndStructure(
+                                            choice=PlaceRefStructure(
                                                 value='',
                                                 version='any',
                                                 ref='naptPoi:8100HBA'
                                             )
                                         ),
-                                        to=PathLinkEndStructure(
-                                            place_ref=PlaceRefStructure(
+                                        to=SitePathLinkEndStructure(
+                                            choice=PlaceRefStructure(
                                                 value='',
                                                 version='any',
                                                 ref='naptPoi:8100OPK'
                                             ),
-                                            entrance_ref=EntranceRefStructure(
-                                                value='',
-                                                version='any',
-                                                ref='naptPoi:8100OPKgE'
-                                            )
+                                            entrance_ref=[
+                                                EntranceRefStructure(
+                                                    value='',
+                                                    version='any',
+                                                    ref='naptPoi:8100OPKgE'
+                                                ),
+                                            ]
                                         ),
                                         transfer_duration=TransferDurationStructure(
                                             default_duration=XmlDuration("PT14M21S")
@@ -1155,23 +1273,27 @@ obj = PublicationDelivery(
                                         created=XmlDateTime(2011, 2, 10, 22, 0, 0, 0, 0),
                                         version='any',
                                         name=MultilingualString(
-                                            value='OPK East Entrance to Olympic Stadium'
+                                            content=[
+                                                'OPK East Entrance to Olympic Stadium',
+                                            ]
                                         ),
                                         distance=Decimal(442),
-                                        from_value=PathLinkEndStructure(
-                                            place_ref=PlaceRefStructure(
+                                        from_value=SitePathLinkEndStructure(
+                                            choice=PlaceRefStructure(
                                                 value='',
                                                 version='any',
                                                 ref='naptPoi:8100OPK'
                                             ),
-                                            entrance_ref=EntranceRefStructure(
-                                                value='',
-                                                version='any',
-                                                ref='naptPoi:8100OPKgE'
-                                            )
+                                            entrance_ref=[
+                                                EntranceRefStructure(
+                                                    value='',
+                                                    version='any',
+                                                    ref='naptPoi:8100OPKgE'
+                                                ),
+                                            ]
                                         ),
-                                        to=PathLinkEndStructure(
-                                            place_ref=PlaceRefStructure(
+                                        to=SitePathLinkEndStructure(
+                                            choice=PlaceRefStructure(
                                                 value='',
                                                 version='any',
                                                 ref='naptPoi:8100STA'
@@ -1188,27 +1310,31 @@ obj = PublicationDelivery(
                                         modification=ModificationEnumeration.REVISE,
                                         version='any',
                                         name=MultilingualString(
-                                            value='Olympic Stadium to OPK East Entrance'
+                                            content=[
+                                                'Olympic Stadium to OPK East Entrance',
+                                            ]
                                         ),
                                         distance=Decimal(442),
-                                        from_value=PathLinkEndStructure(
-                                            place_ref=PlaceRefStructure(
+                                        from_value=SitePathLinkEndStructure(
+                                            choice=PlaceRefStructure(
                                                 value='',
                                                 version='any',
                                                 ref='naptPoi:8100STA'
                                             )
                                         ),
-                                        to=PathLinkEndStructure(
-                                            place_ref=PlaceRefStructure(
+                                        to=SitePathLinkEndStructure(
+                                            choice=PlaceRefStructure(
                                                 value='',
                                                 version='any',
                                                 ref='naptPoi:8100OPK'
                                             ),
-                                            entrance_ref=EntranceRefStructure(
-                                                value='',
-                                                version='any',
-                                                ref='naptPoi:8100OPKgE'
-                                            )
+                                            entrance_ref=[
+                                                EntranceRefStructure(
+                                                    value='',
+                                                    version='any',
+                                                    ref='naptPoi:8100OPKgE'
+                                                ),
+                                            ]
                                         ),
                                         transfer_duration=TransferDurationStructure(
                                             default_duration=XmlDuration("PT6M8S")
@@ -1221,23 +1347,27 @@ obj = PublicationDelivery(
                                         modification=ModificationEnumeration.REVISE,
                                         version='any',
                                         name=MultilingualString(
-                                            value='OPK East Entrance to Basketball Arena'
+                                            content=[
+                                                'OPK East Entrance to Basketball Arena',
+                                            ]
                                         ),
                                         distance=Decimal(1707),
-                                        from_value=PathLinkEndStructure(
-                                            place_ref=PlaceRefStructure(
+                                        from_value=SitePathLinkEndStructure(
+                                            choice=PlaceRefStructure(
                                                 value='',
                                                 version='any',
                                                 ref='naptPoi:8100OPK'
                                             ),
-                                            entrance_ref=EntranceRefStructure(
-                                                value='',
-                                                version='any',
-                                                ref='naptPoi:8100OPKgE'
-                                            )
+                                            entrance_ref=[
+                                                EntranceRefStructure(
+                                                    value='',
+                                                    version='any',
+                                                    ref='naptPoi:8100OPKgE'
+                                                ),
+                                            ]
                                         ),
-                                        to=PathLinkEndStructure(
-                                            place_ref=PlaceRefStructure(
+                                        to=SitePathLinkEndStructure(
+                                            choice=PlaceRefStructure(
                                                 value='',
                                                 version='any',
                                                 ref='naptPoi:8100BBA'
@@ -1254,27 +1384,31 @@ obj = PublicationDelivery(
                                         modification=ModificationEnumeration.REVISE,
                                         version='any',
                                         name=MultilingualString(
-                                            value='Basketball Arena to OPK East Entrance'
+                                            content=[
+                                                'Basketball Arena to OPK East Entrance',
+                                            ]
                                         ),
                                         distance=Decimal(1707),
-                                        from_value=PathLinkEndStructure(
-                                            place_ref=PlaceRefStructure(
+                                        from_value=SitePathLinkEndStructure(
+                                            choice=PlaceRefStructure(
                                                 value='',
                                                 version='any',
                                                 ref='naptPoi:8100BBA'
                                             )
                                         ),
-                                        to=PathLinkEndStructure(
-                                            place_ref=PlaceRefStructure(
+                                        to=SitePathLinkEndStructure(
+                                            choice=PlaceRefStructure(
                                                 value='',
                                                 version='any',
                                                 ref='naptPoi:8100OPK'
                                             ),
-                                            entrance_ref=EntranceRefStructure(
-                                                value='',
-                                                version='any',
-                                                ref='naptPoi:8100OPKgE'
-                                            )
+                                            entrance_ref=[
+                                                EntranceRefStructure(
+                                                    value='',
+                                                    version='any',
+                                                    ref='naptPoi:8100OPKgE'
+                                                ),
+                                            ]
                                         ),
                                         transfer_duration=TransferDurationStructure(
                                             default_duration=XmlDuration("PT15M0S")
@@ -1285,23 +1419,27 @@ obj = PublicationDelivery(
                                         created=XmlDateTime(2011, 2, 10, 22, 0, 0, 0, 0),
                                         version='any',
                                         name=MultilingualString(
-                                            value='OPK East Entrance to Water Polo Arena'
+                                            content=[
+                                                'OPK East Entrance to Water Polo Arena',
+                                            ]
                                         ),
                                         distance=Decimal(566),
-                                        from_value=PathLinkEndStructure(
-                                            place_ref=PlaceRefStructure(
+                                        from_value=SitePathLinkEndStructure(
+                                            choice=PlaceRefStructure(
                                                 value='',
                                                 version='any',
                                                 ref='naptPoi:8100OPK'
                                             ),
-                                            entrance_ref=EntranceRefStructure(
-                                                value='',
-                                                version='any',
-                                                ref='naptPoi:8100OPKgE'
-                                            )
+                                            entrance_ref=[
+                                                EntranceRefStructure(
+                                                    value='',
+                                                    version='any',
+                                                    ref='naptPoi:8100OPKgE'
+                                                ),
+                                            ]
                                         ),
-                                        to=PathLinkEndStructure(
-                                            place_ref=PlaceRefStructure(
+                                        to=SitePathLinkEndStructure(
+                                            choice=PlaceRefStructure(
                                                 value='',
                                                 version='any',
                                                 ref='naptPoi:8100AWP'
@@ -1318,27 +1456,31 @@ obj = PublicationDelivery(
                                         modification=ModificationEnumeration.REVISE,
                                         version='any',
                                         name=MultilingualString(
-                                            value='Water Polo Arena to OPK East Entrance'
+                                            content=[
+                                                'Water Polo Arena to OPK East Entrance',
+                                            ]
                                         ),
                                         distance=Decimal(566),
-                                        from_value=PathLinkEndStructure(
-                                            place_ref=PlaceRefStructure(
+                                        from_value=SitePathLinkEndStructure(
+                                            choice=PlaceRefStructure(
                                                 value='',
                                                 version='any',
                                                 ref='naptPoi:8100AWP'
                                             )
                                         ),
-                                        to=PathLinkEndStructure(
-                                            place_ref=PlaceRefStructure(
+                                        to=SitePathLinkEndStructure(
+                                            choice=PlaceRefStructure(
                                                 value='',
                                                 version='any',
                                                 ref='naptPoi:8100OPK'
                                             ),
-                                            entrance_ref=EntranceRefStructure(
-                                                value='',
-                                                version='any',
-                                                ref='naptPoi:8100OPKgE'
-                                            )
+                                            entrance_ref=[
+                                                EntranceRefStructure(
+                                                    value='',
+                                                    version='any',
+                                                    ref='naptPoi:8100OPKgE'
+                                                ),
+                                            ]
                                         ),
                                         transfer_duration=TransferDurationStructure(
                                             default_duration=XmlDuration("PT7M52S")
@@ -1349,23 +1491,27 @@ obj = PublicationDelivery(
                                         created=XmlDateTime(2011, 2, 10, 22, 0, 0, 0, 0),
                                         version='any',
                                         name=MultilingualString(
-                                            value='OPK East Entrance to Aquatics Centre'
+                                            content=[
+                                                'OPK East Entrance to Aquatics Centre',
+                                            ]
                                         ),
                                         distance=Decimal(631),
-                                        from_value=PathLinkEndStructure(
-                                            place_ref=PlaceRefStructure(
+                                        from_value=SitePathLinkEndStructure(
+                                            choice=PlaceRefStructure(
                                                 value='',
                                                 version='any',
                                                 ref='naptPoi:8100OPK'
                                             ),
-                                            entrance_ref=EntranceRefStructure(
-                                                value='',
-                                                version='any',
-                                                ref='naptPoi:8100OPKgE'
-                                            )
+                                            entrance_ref=[
+                                                EntranceRefStructure(
+                                                    value='',
+                                                    version='any',
+                                                    ref='naptPoi:8100OPKgE'
+                                                ),
+                                            ]
                                         ),
-                                        to=PathLinkEndStructure(
-                                            place_ref=PlaceRefStructure(
+                                        to=SitePathLinkEndStructure(
+                                            choice=PlaceRefStructure(
                                                 value='',
                                                 version='any',
                                                 ref='naptPoi:8100AQC'
@@ -1382,27 +1528,31 @@ obj = PublicationDelivery(
                                         modification=ModificationEnumeration.REVISE,
                                         version='any',
                                         name=MultilingualString(
-                                            value='Aquatics Centre to OPK East Entrance'
+                                            content=[
+                                                'Aquatics Centre to OPK East Entrance',
+                                            ]
                                         ),
                                         distance=Decimal(631),
-                                        from_value=PathLinkEndStructure(
-                                            place_ref=PlaceRefStructure(
+                                        from_value=SitePathLinkEndStructure(
+                                            choice=PlaceRefStructure(
                                                 value='',
                                                 version='any',
                                                 ref='naptPoi:8100AQC'
                                             )
                                         ),
-                                        to=PathLinkEndStructure(
-                                            place_ref=PlaceRefStructure(
+                                        to=SitePathLinkEndStructure(
+                                            choice=PlaceRefStructure(
                                                 value='',
                                                 version='any',
                                                 ref='naptPoi:8100OPK'
                                             ),
-                                            entrance_ref=EntranceRefStructure(
-                                                value='',
-                                                version='any',
-                                                ref='naptPoi:8100OPKgE'
-                                            )
+                                            entrance_ref=[
+                                                EntranceRefStructure(
+                                                    value='',
+                                                    version='any',
+                                                    ref='naptPoi:8100OPKgE'
+                                                ),
+                                            ]
                                         ),
                                         transfer_duration=TransferDurationStructure(
                                             default_duration=XmlDuration("PT8M46S")
@@ -1415,23 +1565,27 @@ obj = PublicationDelivery(
                                         modification=ModificationEnumeration.REVISE,
                                         version='any',
                                         name=MultilingualString(
-                                            value='OPK East Entrance to Velodrome'
+                                            content=[
+                                                'OPK East Entrance to Velodrome',
+                                            ]
                                         ),
                                         distance=Decimal(1826),
-                                        from_value=PathLinkEndStructure(
-                                            place_ref=PlaceRefStructure(
+                                        from_value=SitePathLinkEndStructure(
+                                            choice=PlaceRefStructure(
                                                 value='',
                                                 version='any',
                                                 ref='naptPoi:8100OPK'
                                             ),
-                                            entrance_ref=EntranceRefStructure(
-                                                value='',
-                                                version='any',
-                                                ref='naptPoi:8100OPKgE'
-                                            )
+                                            entrance_ref=[
+                                                EntranceRefStructure(
+                                                    value='',
+                                                    version='any',
+                                                    ref='naptPoi:8100OPKgE'
+                                                ),
+                                            ]
                                         ),
-                                        to=PathLinkEndStructure(
-                                            place_ref=PlaceRefStructure(
+                                        to=SitePathLinkEndStructure(
+                                            choice=PlaceRefStructure(
                                                 value='',
                                                 version='any',
                                                 ref='naptPoi:8100VEL'
@@ -1448,27 +1602,31 @@ obj = PublicationDelivery(
                                         modification=ModificationEnumeration.REVISE,
                                         version='any',
                                         name=MultilingualString(
-                                            value='Velodrome to OPK East Entrance'
+                                            content=[
+                                                'Velodrome to OPK East Entrance',
+                                            ]
                                         ),
                                         distance=Decimal(1826),
-                                        from_value=PathLinkEndStructure(
-                                            place_ref=PlaceRefStructure(
+                                        from_value=SitePathLinkEndStructure(
+                                            choice=PlaceRefStructure(
                                                 value='',
                                                 version='any',
                                                 ref='naptPoi:8100VEL'
                                             )
                                         ),
-                                        to=PathLinkEndStructure(
-                                            place_ref=PlaceRefStructure(
+                                        to=SitePathLinkEndStructure(
+                                            choice=PlaceRefStructure(
                                                 value='',
                                                 version='any',
                                                 ref='naptPoi:8100OPK'
                                             ),
-                                            entrance_ref=EntranceRefStructure(
-                                                value='',
-                                                version='any',
-                                                ref='naptPoi:8100OPKgE'
-                                            )
+                                            entrance_ref=[
+                                                EntranceRefStructure(
+                                                    value='',
+                                                    version='any',
+                                                    ref='naptPoi:8100OPKgE'
+                                                ),
+                                            ]
                                         ),
                                         transfer_duration=TransferDurationStructure(
                                             default_duration=XmlDuration("PT15M0S")
@@ -1481,23 +1639,27 @@ obj = PublicationDelivery(
                                         modification=ModificationEnumeration.REVISE,
                                         version='any',
                                         name=MultilingualString(
-                                            value='OPK East Entrance to Eton Manor'
+                                            content=[
+                                                'OPK East Entrance to Eton Manor',
+                                            ]
                                         ),
                                         distance=Decimal(2086),
-                                        from_value=PathLinkEndStructure(
-                                            place_ref=PlaceRefStructure(
+                                        from_value=SitePathLinkEndStructure(
+                                            choice=PlaceRefStructure(
                                                 value='',
                                                 version='any',
                                                 ref='naptPoi:8100OPK'
                                             ),
-                                            entrance_ref=EntranceRefStructure(
-                                                value='',
-                                                version='any',
-                                                ref='naptPoi:8100OPKgE'
-                                            )
+                                            entrance_ref=[
+                                                EntranceRefStructure(
+                                                    value='',
+                                                    version='any',
+                                                    ref='naptPoi:8100OPKgE'
+                                                ),
+                                            ]
                                         ),
-                                        to=PathLinkEndStructure(
-                                            place_ref=PlaceRefStructure(
+                                        to=SitePathLinkEndStructure(
+                                            choice=PlaceRefStructure(
                                                 value='',
                                                 version='any',
                                                 ref='naptPoi:8100ETM'
@@ -1514,27 +1676,31 @@ obj = PublicationDelivery(
                                         modification=ModificationEnumeration.REVISE,
                                         version='any',
                                         name=MultilingualString(
-                                            value='Eton Manor to OPK East Entrance'
+                                            content=[
+                                                'Eton Manor to OPK East Entrance',
+                                            ]
                                         ),
                                         distance=Decimal(2086),
-                                        from_value=PathLinkEndStructure(
-                                            place_ref=PlaceRefStructure(
+                                        from_value=SitePathLinkEndStructure(
+                                            choice=PlaceRefStructure(
                                                 value='',
                                                 version='any',
                                                 ref='naptPoi:8100ETM'
                                             )
                                         ),
-                                        to=PathLinkEndStructure(
-                                            place_ref=PlaceRefStructure(
+                                        to=SitePathLinkEndStructure(
+                                            choice=PlaceRefStructure(
                                                 value='',
                                                 version='any',
                                                 ref='naptPoi:8100OPK'
                                             ),
-                                            entrance_ref=EntranceRefStructure(
-                                                value='',
-                                                version='any',
-                                                ref='naptPoi:8100OPKgE'
-                                            )
+                                            entrance_ref=[
+                                                EntranceRefStructure(
+                                                    value='',
+                                                    version='any',
+                                                    ref='naptPoi:8100OPKgE'
+                                                ),
+                                            ]
                                         ),
                                         transfer_duration=TransferDurationStructure(
                                             default_duration=XmlDuration("PT15M0S")
@@ -1547,23 +1713,27 @@ obj = PublicationDelivery(
                                         modification=ModificationEnumeration.REVISE,
                                         version='any',
                                         name=MultilingualString(
-                                            value='OPK East Entrance to BMX Circuit'
+                                            content=[
+                                                'OPK East Entrance to BMX Circuit',
+                                            ]
                                         ),
                                         distance=Decimal(2076),
-                                        from_value=PathLinkEndStructure(
-                                            place_ref=PlaceRefStructure(
+                                        from_value=SitePathLinkEndStructure(
+                                            choice=PlaceRefStructure(
                                                 value='',
                                                 version='any',
                                                 ref='naptPoi:8100OPK'
                                             ),
-                                            entrance_ref=EntranceRefStructure(
-                                                value='',
-                                                version='any',
-                                                ref='naptPoi:8100OPKgE'
-                                            )
+                                            entrance_ref=[
+                                                EntranceRefStructure(
+                                                    value='',
+                                                    version='any',
+                                                    ref='naptPoi:8100OPKgE'
+                                                ),
+                                            ]
                                         ),
-                                        to=PathLinkEndStructure(
-                                            place_ref=PlaceRefStructure(
+                                        to=SitePathLinkEndStructure(
+                                            choice=PlaceRefStructure(
                                                 value='',
                                                 version='any',
                                                 ref='naptPoi:8100BMX'
@@ -1580,27 +1750,31 @@ obj = PublicationDelivery(
                                         modification=ModificationEnumeration.REVISE,
                                         version='any',
                                         name=MultilingualString(
-                                            value='BMX Circuit to OPK East Entrance'
+                                            content=[
+                                                'BMX Circuit to OPK East Entrance',
+                                            ]
                                         ),
                                         distance=Decimal(2076),
-                                        from_value=PathLinkEndStructure(
-                                            place_ref=PlaceRefStructure(
+                                        from_value=SitePathLinkEndStructure(
+                                            choice=PlaceRefStructure(
                                                 value='',
                                                 version='any',
                                                 ref='naptPoi:8100BMX'
                                             )
                                         ),
-                                        to=PathLinkEndStructure(
-                                            place_ref=PlaceRefStructure(
+                                        to=SitePathLinkEndStructure(
+                                            choice=PlaceRefStructure(
                                                 value='',
                                                 version='any',
                                                 ref='naptPoi:8100OPK'
                                             ),
-                                            entrance_ref=EntranceRefStructure(
-                                                value='',
-                                                version='any',
-                                                ref='naptPoi:8100OPKgE'
-                                            )
+                                            entrance_ref=[
+                                                EntranceRefStructure(
+                                                    value='',
+                                                    version='any',
+                                                    ref='naptPoi:8100OPKgE'
+                                                ),
+                                            ]
                                         ),
                                         transfer_duration=TransferDurationStructure(
                                             default_duration=XmlDuration("PT15M0S")
@@ -1613,23 +1787,27 @@ obj = PublicationDelivery(
                                         modification=ModificationEnumeration.REVISE,
                                         version='any',
                                         name=MultilingualString(
-                                            value='OPK East Entrance to centre of Olympic Park'
+                                            content=[
+                                                'OPK East Entrance to centre of Olympic Park',
+                                            ]
                                         ),
                                         distance=Decimal(100),
-                                        from_value=PathLinkEndStructure(
-                                            place_ref=PlaceRefStructure(
+                                        from_value=SitePathLinkEndStructure(
+                                            choice=PlaceRefStructure(
                                                 value='',
                                                 version='any',
                                                 ref='naptPoi:8100OPK'
                                             ),
-                                            entrance_ref=EntranceRefStructure(
-                                                value='',
-                                                version='any',
-                                                ref='naptPoi:8100OPKgE'
-                                            )
+                                            entrance_ref=[
+                                                EntranceRefStructure(
+                                                    value='',
+                                                    version='any',
+                                                    ref='naptPoi:8100OPKgE'
+                                                ),
+                                            ]
                                         ),
-                                        to=PathLinkEndStructure(
-                                            place_ref=PlaceRefStructure(
+                                        to=SitePathLinkEndStructure(
+                                            choice=PlaceRefStructure(
                                                 value='',
                                                 version='any',
                                                 ref='naptPoi:8100OPK'
@@ -1646,27 +1824,31 @@ obj = PublicationDelivery(
                                         modification=ModificationEnumeration.REVISE,
                                         version='any',
                                         name=MultilingualString(
-                                            value='centre of Olympic Park to OPK East Entrance'
+                                            content=[
+                                                'centre of Olympic Park to OPK East Entrance',
+                                            ]
                                         ),
                                         distance=Decimal(100),
-                                        from_value=PathLinkEndStructure(
-                                            place_ref=PlaceRefStructure(
+                                        from_value=SitePathLinkEndStructure(
+                                            choice=PlaceRefStructure(
                                                 value='',
                                                 version='any',
                                                 ref='naptPoi:8100OPK'
                                             )
                                         ),
-                                        to=PathLinkEndStructure(
-                                            place_ref=PlaceRefStructure(
+                                        to=SitePathLinkEndStructure(
+                                            choice=PlaceRefStructure(
                                                 value='',
                                                 version='any',
                                                 ref='naptPoi:8100OPK'
                                             ),
-                                            entrance_ref=EntranceRefStructure(
-                                                value='',
-                                                version='any',
-                                                ref='naptPoi:8100OPKgE'
-                                            )
+                                            entrance_ref=[
+                                                EntranceRefStructure(
+                                                    value='',
+                                                    version='any',
+                                                    ref='naptPoi:8100OPKgE'
+                                                ),
+                                            ]
                                         ),
                                         transfer_duration=TransferDurationStructure(
                                             default_duration=XmlDuration("PT5M0S")
@@ -1679,23 +1861,27 @@ obj = PublicationDelivery(
                                         modification=ModificationEnumeration.REVISE,
                                         version='any',
                                         name=MultilingualString(
-                                            value='OPK South Entrance to Hockey Centre'
+                                            content=[
+                                                'OPK South Entrance to Hockey Centre',
+                                            ]
                                         ),
                                         distance=Decimal(1627),
-                                        from_value=PathLinkEndStructure(
-                                            place_ref=PlaceRefStructure(
+                                        from_value=SitePathLinkEndStructure(
+                                            choice=PlaceRefStructure(
                                                 value='',
                                                 version='any',
                                                 ref='naptPoi:8100OPK'
                                             ),
-                                            entrance_ref=EntranceRefStructure(
-                                                value='',
-                                                version='any',
-                                                ref='naptPoi:8100OPKgS'
-                                            )
+                                            entrance_ref=[
+                                                EntranceRefStructure(
+                                                    value='',
+                                                    version='any',
+                                                    ref='naptPoi:8100OPKgS'
+                                                ),
+                                            ]
                                         ),
-                                        to=PathLinkEndStructure(
-                                            place_ref=PlaceRefStructure(
+                                        to=SitePathLinkEndStructure(
+                                            choice=PlaceRefStructure(
                                                 value='',
                                                 version='any',
                                                 ref='naptPoi:8100HOC'
@@ -1712,27 +1898,31 @@ obj = PublicationDelivery(
                                         modification=ModificationEnumeration.REVISE,
                                         version='any',
                                         name=MultilingualString(
-                                            value='Hockey Centre to OPK South Entrance'
+                                            content=[
+                                                'Hockey Centre to OPK South Entrance',
+                                            ]
                                         ),
                                         distance=Decimal(1627),
-                                        from_value=PathLinkEndStructure(
-                                            place_ref=PlaceRefStructure(
+                                        from_value=SitePathLinkEndStructure(
+                                            choice=PlaceRefStructure(
                                                 value='',
                                                 version='any',
                                                 ref='naptPoi:8100HOC'
                                             )
                                         ),
-                                        to=PathLinkEndStructure(
-                                            place_ref=PlaceRefStructure(
+                                        to=SitePathLinkEndStructure(
+                                            choice=PlaceRefStructure(
                                                 value='',
                                                 version='any',
                                                 ref='naptPoi:8100OPK'
                                             ),
-                                            entrance_ref=EntranceRefStructure(
-                                                value='',
-                                                version='any',
-                                                ref='naptPoi:8100OPKgS'
-                                            )
+                                            entrance_ref=[
+                                                EntranceRefStructure(
+                                                    value='',
+                                                    version='any',
+                                                    ref='naptPoi:8100OPKgS'
+                                                ),
+                                            ]
                                         ),
                                         transfer_duration=TransferDurationStructure(
                                             default_duration=XmlDuration("PT15M0S")
@@ -1745,23 +1935,27 @@ obj = PublicationDelivery(
                                         modification=ModificationEnumeration.REVISE,
                                         version='any',
                                         name=MultilingualString(
-                                            value='OPK South Entrance to Handball Arena'
+                                            content=[
+                                                'OPK South Entrance to Handball Arena',
+                                            ]
                                         ),
                                         distance=Decimal(1243),
-                                        from_value=PathLinkEndStructure(
-                                            place_ref=PlaceRefStructure(
+                                        from_value=SitePathLinkEndStructure(
+                                            choice=PlaceRefStructure(
                                                 value='',
                                                 version='any',
                                                 ref='naptPoi:8100OPK'
                                             ),
-                                            entrance_ref=EntranceRefStructure(
-                                                value='',
-                                                version='any',
-                                                ref='naptPoi:8100OPKgS'
-                                            )
+                                            entrance_ref=[
+                                                EntranceRefStructure(
+                                                    value='',
+                                                    version='any',
+                                                    ref='naptPoi:8100OPKgS'
+                                                ),
+                                            ]
                                         ),
-                                        to=PathLinkEndStructure(
-                                            place_ref=PlaceRefStructure(
+                                        to=SitePathLinkEndStructure(
+                                            choice=PlaceRefStructure(
                                                 value='',
                                                 version='any',
                                                 ref='naptPoi:8100HBA'
@@ -1778,27 +1972,31 @@ obj = PublicationDelivery(
                                         modification=ModificationEnumeration.REVISE,
                                         version='any',
                                         name=MultilingualString(
-                                            value='Handball Arena to OPK South Entrance'
+                                            content=[
+                                                'Handball Arena to OPK South Entrance',
+                                            ]
                                         ),
                                         distance=Decimal(1243),
-                                        from_value=PathLinkEndStructure(
-                                            place_ref=PlaceRefStructure(
+                                        from_value=SitePathLinkEndStructure(
+                                            choice=PlaceRefStructure(
                                                 value='',
                                                 version='any',
                                                 ref='naptPoi:8100HBA'
                                             )
                                         ),
-                                        to=PathLinkEndStructure(
-                                            place_ref=PlaceRefStructure(
+                                        to=SitePathLinkEndStructure(
+                                            choice=PlaceRefStructure(
                                                 value='',
                                                 version='any',
                                                 ref='naptPoi:8100OPK'
                                             ),
-                                            entrance_ref=EntranceRefStructure(
-                                                value='',
-                                                version='any',
-                                                ref='naptPoi:8100OPKgS'
-                                            )
+                                            entrance_ref=[
+                                                EntranceRefStructure(
+                                                    value='',
+                                                    version='any',
+                                                    ref='naptPoi:8100OPKgS'
+                                                ),
+                                            ]
                                         ),
                                         transfer_duration=TransferDurationStructure(
                                             default_duration=XmlDuration("PT15M0S")
@@ -1809,23 +2007,27 @@ obj = PublicationDelivery(
                                         created=XmlDateTime(2011, 2, 10, 22, 0, 0, 0, 0),
                                         version='any',
                                         name=MultilingualString(
-                                            value='OPK South Entrance to Olympic Stadium'
+                                            content=[
+                                                'OPK South Entrance to Olympic Stadium',
+                                            ]
                                         ),
                                         distance=Decimal(387),
-                                        from_value=PathLinkEndStructure(
-                                            place_ref=PlaceRefStructure(
+                                        from_value=SitePathLinkEndStructure(
+                                            choice=PlaceRefStructure(
                                                 value='',
                                                 version='any',
                                                 ref='naptPoi:8100OPK'
                                             ),
-                                            entrance_ref=EntranceRefStructure(
-                                                value='',
-                                                version='any',
-                                                ref='naptPoi:8100OPKgS'
-                                            )
+                                            entrance_ref=[
+                                                EntranceRefStructure(
+                                                    value='',
+                                                    version='any',
+                                                    ref='naptPoi:8100OPKgS'
+                                                ),
+                                            ]
                                         ),
-                                        to=PathLinkEndStructure(
-                                            place_ref=PlaceRefStructure(
+                                        to=SitePathLinkEndStructure(
+                                            choice=PlaceRefStructure(
                                                 value='',
                                                 version='any',
                                                 ref='naptPoi:8100STA'
@@ -1842,27 +2044,31 @@ obj = PublicationDelivery(
                                         modification=ModificationEnumeration.REVISE,
                                         version='any',
                                         name=MultilingualString(
-                                            value='Olympic Stadium to OPK South Entrance'
+                                            content=[
+                                                'Olympic Stadium to OPK South Entrance',
+                                            ]
                                         ),
                                         distance=Decimal(387),
-                                        from_value=PathLinkEndStructure(
-                                            place_ref=PlaceRefStructure(
+                                        from_value=SitePathLinkEndStructure(
+                                            choice=PlaceRefStructure(
                                                 value='',
                                                 version='any',
                                                 ref='naptPoi:8100STA'
                                             )
                                         ),
-                                        to=PathLinkEndStructure(
-                                            place_ref=PlaceRefStructure(
+                                        to=SitePathLinkEndStructure(
+                                            choice=PlaceRefStructure(
                                                 value='',
                                                 version='any',
                                                 ref='naptPoi:8100OPK'
                                             ),
-                                            entrance_ref=EntranceRefStructure(
-                                                value='',
-                                                version='any',
-                                                ref='naptPoi:8100OPKgS'
-                                            )
+                                            entrance_ref=[
+                                                EntranceRefStructure(
+                                                    value='',
+                                                    version='any',
+                                                    ref='naptPoi:8100OPKgS'
+                                                ),
+                                            ]
                                         ),
                                         transfer_duration=TransferDurationStructure(
                                             default_duration=XmlDuration("PT5M23S")
@@ -1875,23 +2081,27 @@ obj = PublicationDelivery(
                                         modification=ModificationEnumeration.REVISE,
                                         version='any',
                                         name=MultilingualString(
-                                            value='OPK South Entrance to Basketball Arena'
+                                            content=[
+                                                'OPK South Entrance to Basketball Arena',
+                                            ]
                                         ),
                                         distance=Decimal(1852),
-                                        from_value=PathLinkEndStructure(
-                                            place_ref=PlaceRefStructure(
+                                        from_value=SitePathLinkEndStructure(
+                                            choice=PlaceRefStructure(
                                                 value='',
                                                 version='any',
                                                 ref='naptPoi:8100OPK'
                                             ),
-                                            entrance_ref=EntranceRefStructure(
-                                                value='',
-                                                version='any',
-                                                ref='naptPoi:8100OPKgS'
-                                            )
+                                            entrance_ref=[
+                                                EntranceRefStructure(
+                                                    value='',
+                                                    version='any',
+                                                    ref='naptPoi:8100OPKgS'
+                                                ),
+                                            ]
                                         ),
-                                        to=PathLinkEndStructure(
-                                            place_ref=PlaceRefStructure(
+                                        to=SitePathLinkEndStructure(
+                                            choice=PlaceRefStructure(
                                                 value='',
                                                 version='any',
                                                 ref='naptPoi:8100BBA'
@@ -1908,27 +2118,31 @@ obj = PublicationDelivery(
                                         modification=ModificationEnumeration.REVISE,
                                         version='any',
                                         name=MultilingualString(
-                                            value='Basketball Arena to OPK South Entrance'
+                                            content=[
+                                                'Basketball Arena to OPK South Entrance',
+                                            ]
                                         ),
                                         distance=Decimal(1852),
-                                        from_value=PathLinkEndStructure(
-                                            place_ref=PlaceRefStructure(
+                                        from_value=SitePathLinkEndStructure(
+                                            choice=PlaceRefStructure(
                                                 value='',
                                                 version='any',
                                                 ref='naptPoi:8100BBA'
                                             )
                                         ),
-                                        to=PathLinkEndStructure(
-                                            place_ref=PlaceRefStructure(
+                                        to=SitePathLinkEndStructure(
+                                            choice=PlaceRefStructure(
                                                 value='',
                                                 version='any',
                                                 ref='naptPoi:8100OPK'
                                             ),
-                                            entrance_ref=EntranceRefStructure(
-                                                value='',
-                                                version='any',
-                                                ref='naptPoi:8100OPKgS'
-                                            )
+                                            entrance_ref=[
+                                                EntranceRefStructure(
+                                                    value='',
+                                                    version='any',
+                                                    ref='naptPoi:8100OPKgS'
+                                                ),
+                                            ]
                                         ),
                                         transfer_duration=TransferDurationStructure(
                                             default_duration=XmlDuration("PT15M0S")
@@ -1939,23 +2153,27 @@ obj = PublicationDelivery(
                                         created=XmlDateTime(2011, 2, 10, 22, 0, 0, 0, 0),
                                         version='any',
                                         name=MultilingualString(
-                                            value='OPK South Entrance to Water Polo Arena'
+                                            content=[
+                                                'OPK South Entrance to Water Polo Arena',
+                                            ]
                                         ),
                                         distance=Decimal(774),
-                                        from_value=PathLinkEndStructure(
-                                            place_ref=PlaceRefStructure(
+                                        from_value=SitePathLinkEndStructure(
+                                            choice=PlaceRefStructure(
                                                 value='',
                                                 version='any',
                                                 ref='naptPoi:8100OPK'
                                             ),
-                                            entrance_ref=EntranceRefStructure(
-                                                value='',
-                                                version='any',
-                                                ref='naptPoi:8100OPKgS'
-                                            )
+                                            entrance_ref=[
+                                                EntranceRefStructure(
+                                                    value='',
+                                                    version='any',
+                                                    ref='naptPoi:8100OPKgS'
+                                                ),
+                                            ]
                                         ),
-                                        to=PathLinkEndStructure(
-                                            place_ref=PlaceRefStructure(
+                                        to=SitePathLinkEndStructure(
+                                            choice=PlaceRefStructure(
                                                 value='',
                                                 version='any',
                                                 ref='naptPoi:8100AWP'
@@ -1972,27 +2190,31 @@ obj = PublicationDelivery(
                                         modification=ModificationEnumeration.REVISE,
                                         version='any',
                                         name=MultilingualString(
-                                            value='Water Polo Arena to OPK South Entrance'
+                                            content=[
+                                                'Water Polo Arena to OPK South Entrance',
+                                            ]
                                         ),
                                         distance=Decimal(774),
-                                        from_value=PathLinkEndStructure(
-                                            place_ref=PlaceRefStructure(
+                                        from_value=SitePathLinkEndStructure(
+                                            choice=PlaceRefStructure(
                                                 value='',
                                                 version='any',
                                                 ref='naptPoi:8100AWP'
                                             )
                                         ),
-                                        to=PathLinkEndStructure(
-                                            place_ref=PlaceRefStructure(
+                                        to=SitePathLinkEndStructure(
+                                            choice=PlaceRefStructure(
                                                 value='',
                                                 version='any',
                                                 ref='naptPoi:8100OPK'
                                             ),
-                                            entrance_ref=EntranceRefStructure(
-                                                value='',
-                                                version='any',
-                                                ref='naptPoi:8100OPKgS'
-                                            )
+                                            entrance_ref=[
+                                                EntranceRefStructure(
+                                                    value='',
+                                                    version='any',
+                                                    ref='naptPoi:8100OPKgS'
+                                                ),
+                                            ]
                                         ),
                                         transfer_duration=TransferDurationStructure(
                                             default_duration=XmlDuration("PT10M45S")
@@ -2003,23 +2225,27 @@ obj = PublicationDelivery(
                                         created=XmlDateTime(2011, 2, 10, 22, 0, 0, 0, 0),
                                         version='any',
                                         name=MultilingualString(
-                                            value='OPK South Entrance to Aquatics Centre'
+                                            content=[
+                                                'OPK South Entrance to Aquatics Centre',
+                                            ]
                                         ),
                                         distance=Decimal(470),
-                                        from_value=PathLinkEndStructure(
-                                            place_ref=PlaceRefStructure(
+                                        from_value=SitePathLinkEndStructure(
+                                            choice=PlaceRefStructure(
                                                 value='',
                                                 version='any',
                                                 ref='naptPoi:8100OPK'
                                             ),
-                                            entrance_ref=EntranceRefStructure(
-                                                value='',
-                                                version='any',
-                                                ref='naptPoi:8100OPKgS'
-                                            )
+                                            entrance_ref=[
+                                                EntranceRefStructure(
+                                                    value='',
+                                                    version='any',
+                                                    ref='naptPoi:8100OPKgS'
+                                                ),
+                                            ]
                                         ),
-                                        to=PathLinkEndStructure(
-                                            place_ref=PlaceRefStructure(
+                                        to=SitePathLinkEndStructure(
+                                            choice=PlaceRefStructure(
                                                 value='',
                                                 version='any',
                                                 ref='naptPoi:8100AQC'
@@ -2036,27 +2262,31 @@ obj = PublicationDelivery(
                                         modification=ModificationEnumeration.REVISE,
                                         version='any',
                                         name=MultilingualString(
-                                            value='Aquatics Centre to OPK South Entrance'
+                                            content=[
+                                                'Aquatics Centre to OPK South Entrance',
+                                            ]
                                         ),
                                         distance=Decimal(470),
-                                        from_value=PathLinkEndStructure(
-                                            place_ref=PlaceRefStructure(
+                                        from_value=SitePathLinkEndStructure(
+                                            choice=PlaceRefStructure(
                                                 value='',
                                                 version='any',
                                                 ref='naptPoi:8100AQC'
                                             )
                                         ),
-                                        to=PathLinkEndStructure(
-                                            place_ref=PlaceRefStructure(
+                                        to=SitePathLinkEndStructure(
+                                            choice=PlaceRefStructure(
                                                 value='',
                                                 version='any',
                                                 ref='naptPoi:8100OPK'
                                             ),
-                                            entrance_ref=EntranceRefStructure(
-                                                value='',
-                                                version='any',
-                                                ref='naptPoi:8100OPKgS'
-                                            )
+                                            entrance_ref=[
+                                                EntranceRefStructure(
+                                                    value='',
+                                                    version='any',
+                                                    ref='naptPoi:8100OPKgS'
+                                                ),
+                                            ]
                                         ),
                                         transfer_duration=TransferDurationStructure(
                                             default_duration=XmlDuration("PT6M32S")
@@ -2069,23 +2299,27 @@ obj = PublicationDelivery(
                                         modification=ModificationEnumeration.REVISE,
                                         version='any',
                                         name=MultilingualString(
-                                            value='OPK South Entrance to Velodrome'
+                                            content=[
+                                                'OPK South Entrance to Velodrome',
+                                            ]
                                         ),
                                         distance=Decimal(2036),
-                                        from_value=PathLinkEndStructure(
-                                            place_ref=PlaceRefStructure(
+                                        from_value=SitePathLinkEndStructure(
+                                            choice=PlaceRefStructure(
                                                 value='',
                                                 version='any',
                                                 ref='naptPoi:8100OPK'
                                             ),
-                                            entrance_ref=EntranceRefStructure(
-                                                value='',
-                                                version='any',
-                                                ref='naptPoi:8100OPKgS'
-                                            )
+                                            entrance_ref=[
+                                                EntranceRefStructure(
+                                                    value='',
+                                                    version='any',
+                                                    ref='naptPoi:8100OPKgS'
+                                                ),
+                                            ]
                                         ),
-                                        to=PathLinkEndStructure(
-                                            place_ref=PlaceRefStructure(
+                                        to=SitePathLinkEndStructure(
+                                            choice=PlaceRefStructure(
                                                 value='',
                                                 version='any',
                                                 ref='naptPoi:8100VEL'
@@ -2102,27 +2336,31 @@ obj = PublicationDelivery(
                                         modification=ModificationEnumeration.REVISE,
                                         version='any',
                                         name=MultilingualString(
-                                            value='Velodrome to OPK South Entrance'
+                                            content=[
+                                                'Velodrome to OPK South Entrance',
+                                            ]
                                         ),
                                         distance=Decimal(2036),
-                                        from_value=PathLinkEndStructure(
-                                            place_ref=PlaceRefStructure(
+                                        from_value=SitePathLinkEndStructure(
+                                            choice=PlaceRefStructure(
                                                 value='',
                                                 version='any',
                                                 ref='naptPoi:8100VEL'
                                             )
                                         ),
-                                        to=PathLinkEndStructure(
-                                            place_ref=PlaceRefStructure(
+                                        to=SitePathLinkEndStructure(
+                                            choice=PlaceRefStructure(
                                                 value='',
                                                 version='any',
                                                 ref='naptPoi:8100OPK'
                                             ),
-                                            entrance_ref=EntranceRefStructure(
-                                                value='',
-                                                version='any',
-                                                ref='naptPoi:8100OPKgS'
-                                            )
+                                            entrance_ref=[
+                                                EntranceRefStructure(
+                                                    value='',
+                                                    version='any',
+                                                    ref='naptPoi:8100OPKgS'
+                                                ),
+                                            ]
                                         ),
                                         transfer_duration=TransferDurationStructure(
                                             default_duration=XmlDuration("PT15M0S")
@@ -2135,23 +2373,27 @@ obj = PublicationDelivery(
                                         modification=ModificationEnumeration.REVISE,
                                         version='any',
                                         name=MultilingualString(
-                                            value='OPK South Entrance to Eton Manor'
+                                            content=[
+                                                'OPK South Entrance to Eton Manor',
+                                            ]
                                         ),
                                         distance=Decimal(2296),
-                                        from_value=PathLinkEndStructure(
-                                            place_ref=PlaceRefStructure(
+                                        from_value=SitePathLinkEndStructure(
+                                            choice=PlaceRefStructure(
                                                 value='',
                                                 version='any',
                                                 ref='naptPoi:8100OPK'
                                             ),
-                                            entrance_ref=EntranceRefStructure(
-                                                value='',
-                                                version='any',
-                                                ref='naptPoi:8100OPKgS'
-                                            )
+                                            entrance_ref=[
+                                                EntranceRefStructure(
+                                                    value='',
+                                                    version='any',
+                                                    ref='naptPoi:8100OPKgS'
+                                                ),
+                                            ]
                                         ),
-                                        to=PathLinkEndStructure(
-                                            place_ref=PlaceRefStructure(
+                                        to=SitePathLinkEndStructure(
+                                            choice=PlaceRefStructure(
                                                 value='',
                                                 version='any',
                                                 ref='naptPoi:8100ETM'
@@ -2168,27 +2410,31 @@ obj = PublicationDelivery(
                                         modification=ModificationEnumeration.REVISE,
                                         version='any',
                                         name=MultilingualString(
-                                            value='Eton Manor to OPK South Entrance'
+                                            content=[
+                                                'Eton Manor to OPK South Entrance',
+                                            ]
                                         ),
                                         distance=Decimal(2296),
-                                        from_value=PathLinkEndStructure(
-                                            place_ref=PlaceRefStructure(
+                                        from_value=SitePathLinkEndStructure(
+                                            choice=PlaceRefStructure(
                                                 value='',
                                                 version='any',
                                                 ref='naptPoi:8100ETM'
                                             )
                                         ),
-                                        to=PathLinkEndStructure(
-                                            place_ref=PlaceRefStructure(
+                                        to=SitePathLinkEndStructure(
+                                            choice=PlaceRefStructure(
                                                 value='',
                                                 version='any',
                                                 ref='naptPoi:8100OPK'
                                             ),
-                                            entrance_ref=EntranceRefStructure(
-                                                value='',
-                                                version='any',
-                                                ref='naptPoi:8100OPKgS'
-                                            )
+                                            entrance_ref=[
+                                                EntranceRefStructure(
+                                                    value='',
+                                                    version='any',
+                                                    ref='naptPoi:8100OPKgS'
+                                                ),
+                                            ]
                                         ),
                                         transfer_duration=TransferDurationStructure(
                                             default_duration=XmlDuration("PT15M0S")
@@ -2201,23 +2447,27 @@ obj = PublicationDelivery(
                                         modification=ModificationEnumeration.REVISE,
                                         version='any',
                                         name=MultilingualString(
-                                            value='OPK South Entrance to BMX Circuit'
+                                            content=[
+                                                'OPK South Entrance to BMX Circuit',
+                                            ]
                                         ),
                                         distance=Decimal(2286),
-                                        from_value=PathLinkEndStructure(
-                                            place_ref=PlaceRefStructure(
+                                        from_value=SitePathLinkEndStructure(
+                                            choice=PlaceRefStructure(
                                                 value='',
                                                 version='any',
                                                 ref='naptPoi:8100OPK'
                                             ),
-                                            entrance_ref=EntranceRefStructure(
-                                                value='',
-                                                version='any',
-                                                ref='naptPoi:8100OPKgS'
-                                            )
+                                            entrance_ref=[
+                                                EntranceRefStructure(
+                                                    value='',
+                                                    version='any',
+                                                    ref='naptPoi:8100OPKgS'
+                                                ),
+                                            ]
                                         ),
-                                        to=PathLinkEndStructure(
-                                            place_ref=PlaceRefStructure(
+                                        to=SitePathLinkEndStructure(
+                                            choice=PlaceRefStructure(
                                                 value='',
                                                 version='any',
                                                 ref='naptPoi:8100BMX'
@@ -2234,27 +2484,31 @@ obj = PublicationDelivery(
                                         modification=ModificationEnumeration.REVISE,
                                         version='any',
                                         name=MultilingualString(
-                                            value='BMX Circuit to OPK South Entrance'
+                                            content=[
+                                                'BMX Circuit to OPK South Entrance',
+                                            ]
                                         ),
                                         distance=Decimal(2286),
-                                        from_value=PathLinkEndStructure(
-                                            place_ref=PlaceRefStructure(
+                                        from_value=SitePathLinkEndStructure(
+                                            choice=PlaceRefStructure(
                                                 value='',
                                                 version='any',
                                                 ref='naptPoi:8100BMX'
                                             )
                                         ),
-                                        to=PathLinkEndStructure(
-                                            place_ref=PlaceRefStructure(
+                                        to=SitePathLinkEndStructure(
+                                            choice=PlaceRefStructure(
                                                 value='',
                                                 version='any',
                                                 ref='naptPoi:8100OPK'
                                             ),
-                                            entrance_ref=EntranceRefStructure(
-                                                value='',
-                                                version='any',
-                                                ref='naptPoi:8100OPKgS'
-                                            )
+                                            entrance_ref=[
+                                                EntranceRefStructure(
+                                                    value='',
+                                                    version='any',
+                                                    ref='naptPoi:8100OPKgS'
+                                                ),
+                                            ]
                                         ),
                                         transfer_duration=TransferDurationStructure(
                                             default_duration=XmlDuration("PT15M0S")
@@ -2267,23 +2521,27 @@ obj = PublicationDelivery(
                                         modification=ModificationEnumeration.REVISE,
                                         version='any',
                                         name=MultilingualString(
-                                            value='OPK South Entrance to centre of Olympic Park'
+                                            content=[
+                                                'OPK South Entrance to centre of Olympic Park',
+                                            ]
                                         ),
                                         distance=Decimal(100),
-                                        from_value=PathLinkEndStructure(
-                                            place_ref=PlaceRefStructure(
+                                        from_value=SitePathLinkEndStructure(
+                                            choice=PlaceRefStructure(
                                                 value='',
                                                 version='any',
                                                 ref='naptPoi:8100OPK'
                                             ),
-                                            entrance_ref=EntranceRefStructure(
-                                                value='',
-                                                version='any',
-                                                ref='naptPoi:8100OPKgS'
-                                            )
+                                            entrance_ref=[
+                                                EntranceRefStructure(
+                                                    value='',
+                                                    version='any',
+                                                    ref='naptPoi:8100OPKgS'
+                                                ),
+                                            ]
                                         ),
-                                        to=PathLinkEndStructure(
-                                            place_ref=PlaceRefStructure(
+                                        to=SitePathLinkEndStructure(
+                                            choice=PlaceRefStructure(
                                                 value='',
                                                 version='any',
                                                 ref='naptPoi:8100OPK'
@@ -2300,27 +2558,31 @@ obj = PublicationDelivery(
                                         modification=ModificationEnumeration.REVISE,
                                         version='any',
                                         name=MultilingualString(
-                                            value='centre of Olympic Park to OPK South Entrance'
+                                            content=[
+                                                'centre of Olympic Park to OPK South Entrance',
+                                            ]
                                         ),
                                         distance=Decimal(100),
-                                        from_value=PathLinkEndStructure(
-                                            place_ref=PlaceRefStructure(
+                                        from_value=SitePathLinkEndStructure(
+                                            choice=PlaceRefStructure(
                                                 value='',
                                                 version='any',
                                                 ref='naptPoi:8100OPK'
                                             )
                                         ),
-                                        to=PathLinkEndStructure(
-                                            place_ref=PlaceRefStructure(
+                                        to=SitePathLinkEndStructure(
+                                            choice=PlaceRefStructure(
                                                 value='',
                                                 version='any',
                                                 ref='naptPoi:8100OPK'
                                             ),
-                                            entrance_ref=EntranceRefStructure(
-                                                value='',
-                                                version='any',
-                                                ref='naptPoi:8100OPKgS'
-                                            )
+                                            entrance_ref=[
+                                                EntranceRefStructure(
+                                                    value='',
+                                                    version='any',
+                                                    ref='naptPoi:8100OPKgS'
+                                                ),
+                                            ]
                                         ),
                                         transfer_duration=TransferDurationStructure(
                                             default_duration=XmlDuration("PT5M0S")
@@ -2333,23 +2595,27 @@ obj = PublicationDelivery(
                                         modification=ModificationEnumeration.REVISE,
                                         version='any',
                                         name=MultilingualString(
-                                            value='OPK North Entrance to Eton Manor'
+                                            content=[
+                                                'OPK North Entrance to Eton Manor',
+                                            ]
                                         ),
                                         distance=Decimal(148),
-                                        from_value=PathLinkEndStructure(
-                                            place_ref=PlaceRefStructure(
+                                        from_value=SitePathLinkEndStructure(
+                                            choice=PlaceRefStructure(
                                                 value='',
                                                 version='any',
                                                 ref='naptPoi:8100OPK'
                                             ),
-                                            entrance_ref=EntranceRefStructure(
-                                                value='',
-                                                version='any',
-                                                ref='naptPoi:8100OPKgN'
-                                            )
+                                            entrance_ref=[
+                                                EntranceRefStructure(
+                                                    value='',
+                                                    version='any',
+                                                    ref='naptPoi:8100OPKgN'
+                                                ),
+                                            ]
                                         ),
-                                        to=PathLinkEndStructure(
-                                            place_ref=PlaceRefStructure(
+                                        to=SitePathLinkEndStructure(
+                                            choice=PlaceRefStructure(
                                                 value='',
                                                 version='any',
                                                 ref='naptPoi:8100ETM'
@@ -2366,27 +2632,31 @@ obj = PublicationDelivery(
                                         modification=ModificationEnumeration.REVISE,
                                         version='any',
                                         name=MultilingualString(
-                                            value='Eton Manor to OPK North Entrance'
+                                            content=[
+                                                'Eton Manor to OPK North Entrance',
+                                            ]
                                         ),
                                         distance=Decimal(148),
-                                        from_value=PathLinkEndStructure(
-                                            place_ref=PlaceRefStructure(
+                                        from_value=SitePathLinkEndStructure(
+                                            choice=PlaceRefStructure(
                                                 value='',
                                                 version='any',
                                                 ref='naptPoi:8100ETM'
                                             )
                                         ),
-                                        to=PathLinkEndStructure(
-                                            place_ref=PlaceRefStructure(
+                                        to=SitePathLinkEndStructure(
+                                            choice=PlaceRefStructure(
                                                 value='',
                                                 version='any',
                                                 ref='naptPoi:8100OPK'
                                             ),
-                                            entrance_ref=EntranceRefStructure(
-                                                value='',
-                                                version='any',
-                                                ref='naptPoi:8100OPKgN'
-                                            )
+                                            entrance_ref=[
+                                                EntranceRefStructure(
+                                                    value='',
+                                                    version='any',
+                                                    ref='naptPoi:8100OPKgN'
+                                                ),
+                                            ]
                                         ),
                                         transfer_duration=TransferDurationStructure(
                                             default_duration=XmlDuration("PT5M0S")
@@ -2397,23 +2667,27 @@ obj = PublicationDelivery(
                                         created=XmlDateTime(2011, 2, 10, 22, 0, 0, 0, 0),
                                         version='any',
                                         name=MultilingualString(
-                                            value='OPK North Entrance to Velodrome'
+                                            content=[
+                                                'OPK North Entrance to Velodrome',
+                                            ]
                                         ),
                                         distance=Decimal(407),
-                                        from_value=PathLinkEndStructure(
-                                            place_ref=PlaceRefStructure(
+                                        from_value=SitePathLinkEndStructure(
+                                            choice=PlaceRefStructure(
                                                 value='',
                                                 version='any',
                                                 ref='naptPoi:8100OPK'
                                             ),
-                                            entrance_ref=EntranceRefStructure(
-                                                value='',
-                                                version='any',
-                                                ref='naptPoi:8100OPKgN'
-                                            )
+                                            entrance_ref=[
+                                                EntranceRefStructure(
+                                                    value='',
+                                                    version='any',
+                                                    ref='naptPoi:8100OPKgN'
+                                                ),
+                                            ]
                                         ),
-                                        to=PathLinkEndStructure(
-                                            place_ref=PlaceRefStructure(
+                                        to=SitePathLinkEndStructure(
+                                            choice=PlaceRefStructure(
                                                 value='',
                                                 version='any',
                                                 ref='naptPoi:8100VEL'
@@ -2430,27 +2704,31 @@ obj = PublicationDelivery(
                                         modification=ModificationEnumeration.REVISE,
                                         version='any',
                                         name=MultilingualString(
-                                            value='Velodrome to OPK North Entrance'
+                                            content=[
+                                                'Velodrome to OPK North Entrance',
+                                            ]
                                         ),
                                         distance=Decimal(407),
-                                        from_value=PathLinkEndStructure(
-                                            place_ref=PlaceRefStructure(
+                                        from_value=SitePathLinkEndStructure(
+                                            choice=PlaceRefStructure(
                                                 value='',
                                                 version='any',
                                                 ref='naptPoi:8100VEL'
                                             )
                                         ),
-                                        to=PathLinkEndStructure(
-                                            place_ref=PlaceRefStructure(
+                                        to=SitePathLinkEndStructure(
+                                            choice=PlaceRefStructure(
                                                 value='',
                                                 version='any',
                                                 ref='naptPoi:8100OPK'
                                             ),
-                                            entrance_ref=EntranceRefStructure(
-                                                value='',
-                                                version='any',
-                                                ref='naptPoi:8100OPKgN'
-                                            )
+                                            entrance_ref=[
+                                                EntranceRefStructure(
+                                                    value='',
+                                                    version='any',
+                                                    ref='naptPoi:8100OPKgN'
+                                                ),
+                                            ]
                                         ),
                                         transfer_duration=TransferDurationStructure(
                                             default_duration=XmlDuration("PT7M0S")
@@ -2461,23 +2739,27 @@ obj = PublicationDelivery(
                                         created=XmlDateTime(2011, 2, 10, 22, 0, 0, 0, 0),
                                         version='any',
                                         name=MultilingualString(
-                                            value='OPK North Entrance to Basketball Arena'
+                                            content=[
+                                                'OPK North Entrance to Basketball Arena',
+                                            ]
                                         ),
                                         distance=Decimal(620),
-                                        from_value=PathLinkEndStructure(
-                                            place_ref=PlaceRefStructure(
+                                        from_value=SitePathLinkEndStructure(
+                                            choice=PlaceRefStructure(
                                                 value='',
                                                 version='any',
                                                 ref='naptPoi:8100OPK'
                                             ),
-                                            entrance_ref=EntranceRefStructure(
-                                                value='',
-                                                version='any',
-                                                ref='naptPoi:8100OPKgN'
-                                            )
+                                            entrance_ref=[
+                                                EntranceRefStructure(
+                                                    value='',
+                                                    version='any',
+                                                    ref='naptPoi:8100OPKgN'
+                                                ),
+                                            ]
                                         ),
-                                        to=PathLinkEndStructure(
-                                            place_ref=PlaceRefStructure(
+                                        to=SitePathLinkEndStructure(
+                                            choice=PlaceRefStructure(
                                                 value='',
                                                 version='any',
                                                 ref='naptPoi:8100BBA'
@@ -2494,27 +2776,31 @@ obj = PublicationDelivery(
                                         modification=ModificationEnumeration.REVISE,
                                         version='any',
                                         name=MultilingualString(
-                                            value='Basketball Arena to OPK North Entrance'
+                                            content=[
+                                                'Basketball Arena to OPK North Entrance',
+                                            ]
                                         ),
                                         distance=Decimal(620),
-                                        from_value=PathLinkEndStructure(
-                                            place_ref=PlaceRefStructure(
+                                        from_value=SitePathLinkEndStructure(
+                                            choice=PlaceRefStructure(
                                                 value='',
                                                 version='any',
                                                 ref='naptPoi:8100BBA'
                                             )
                                         ),
-                                        to=PathLinkEndStructure(
-                                            place_ref=PlaceRefStructure(
+                                        to=SitePathLinkEndStructure(
+                                            choice=PlaceRefStructure(
                                                 value='',
                                                 version='any',
                                                 ref='naptPoi:8100OPK'
                                             ),
-                                            entrance_ref=EntranceRefStructure(
-                                                value='',
-                                                version='any',
-                                                ref='naptPoi:8100OPKgN'
-                                            )
+                                            entrance_ref=[
+                                                EntranceRefStructure(
+                                                    value='',
+                                                    version='any',
+                                                    ref='naptPoi:8100OPKgN'
+                                                ),
+                                            ]
                                         ),
                                         transfer_duration=TransferDurationStructure(
                                             default_duration=XmlDuration("PT8M37S")
@@ -2525,23 +2811,27 @@ obj = PublicationDelivery(
                                         created=XmlDateTime(2011, 2, 10, 22, 0, 0, 0, 0),
                                         version='any',
                                         name=MultilingualString(
-                                            value='OPK North Entrance to Hockey Centre'
+                                            content=[
+                                                'OPK North Entrance to Hockey Centre',
+                                            ]
                                         ),
                                         distance=Decimal(808),
-                                        from_value=PathLinkEndStructure(
-                                            place_ref=PlaceRefStructure(
+                                        from_value=SitePathLinkEndStructure(
+                                            choice=PlaceRefStructure(
                                                 value='',
                                                 version='any',
                                                 ref='naptPoi:8100OPK'
                                             ),
-                                            entrance_ref=EntranceRefStructure(
-                                                value='',
-                                                version='any',
-                                                ref='naptPoi:8100OPKgN'
-                                            )
+                                            entrance_ref=[
+                                                EntranceRefStructure(
+                                                    value='',
+                                                    version='any',
+                                                    ref='naptPoi:8100OPKgN'
+                                                ),
+                                            ]
                                         ),
-                                        to=PathLinkEndStructure(
-                                            place_ref=PlaceRefStructure(
+                                        to=SitePathLinkEndStructure(
+                                            choice=PlaceRefStructure(
                                                 value='',
                                                 version='any',
                                                 ref='naptPoi:8100HOC'
@@ -2558,27 +2848,31 @@ obj = PublicationDelivery(
                                         modification=ModificationEnumeration.REVISE,
                                         version='any',
                                         name=MultilingualString(
-                                            value='Hockey Centre to OPK North Entrance'
+                                            content=[
+                                                'Hockey Centre to OPK North Entrance',
+                                            ]
                                         ),
                                         distance=Decimal(808),
-                                        from_value=PathLinkEndStructure(
-                                            place_ref=PlaceRefStructure(
+                                        from_value=SitePathLinkEndStructure(
+                                            choice=PlaceRefStructure(
                                                 value='',
                                                 version='any',
                                                 ref='naptPoi:8100HOC'
                                             )
                                         ),
-                                        to=PathLinkEndStructure(
-                                            place_ref=PlaceRefStructure(
+                                        to=SitePathLinkEndStructure(
+                                            choice=PlaceRefStructure(
                                                 value='',
                                                 version='any',
                                                 ref='naptPoi:8100OPK'
                                             ),
-                                            entrance_ref=EntranceRefStructure(
-                                                value='',
-                                                version='any',
-                                                ref='naptPoi:8100OPKgN'
-                                            )
+                                            entrance_ref=[
+                                                EntranceRefStructure(
+                                                    value='',
+                                                    version='any',
+                                                    ref='naptPoi:8100OPKgN'
+                                                ),
+                                            ]
                                         ),
                                         transfer_duration=TransferDurationStructure(
                                             default_duration=XmlDuration("PT11M13S")
@@ -2591,23 +2885,27 @@ obj = PublicationDelivery(
                                         modification=ModificationEnumeration.REVISE,
                                         version='any',
                                         name=MultilingualString(
-                                            value='OPK North Entrance to Handball Arena'
+                                            content=[
+                                                'OPK North Entrance to Handball Arena',
+                                            ]
                                         ),
                                         distance=Decimal(1211),
-                                        from_value=PathLinkEndStructure(
-                                            place_ref=PlaceRefStructure(
+                                        from_value=SitePathLinkEndStructure(
+                                            choice=PlaceRefStructure(
                                                 value='',
                                                 version='any',
                                                 ref='naptPoi:8100OPK'
                                             ),
-                                            entrance_ref=EntranceRefStructure(
-                                                value='',
-                                                version='any',
-                                                ref='naptPoi:8100OPKgN'
-                                            )
+                                            entrance_ref=[
+                                                EntranceRefStructure(
+                                                    value='',
+                                                    version='any',
+                                                    ref='naptPoi:8100OPKgN'
+                                                ),
+                                            ]
                                         ),
-                                        to=PathLinkEndStructure(
-                                            place_ref=PlaceRefStructure(
+                                        to=SitePathLinkEndStructure(
+                                            choice=PlaceRefStructure(
                                                 value='',
                                                 version='any',
                                                 ref='naptPoi:8100HBA'
@@ -2624,27 +2922,31 @@ obj = PublicationDelivery(
                                         modification=ModificationEnumeration.REVISE,
                                         version='any',
                                         name=MultilingualString(
-                                            value='Handball Arena to OPK North Entrance'
+                                            content=[
+                                                'Handball Arena to OPK North Entrance',
+                                            ]
                                         ),
                                         distance=Decimal(1211),
-                                        from_value=PathLinkEndStructure(
-                                            place_ref=PlaceRefStructure(
+                                        from_value=SitePathLinkEndStructure(
+                                            choice=PlaceRefStructure(
                                                 value='',
                                                 version='any',
                                                 ref='naptPoi:8100HBA'
                                             )
                                         ),
-                                        to=PathLinkEndStructure(
-                                            place_ref=PlaceRefStructure(
+                                        to=SitePathLinkEndStructure(
+                                            choice=PlaceRefStructure(
                                                 value='',
                                                 version='any',
                                                 ref='naptPoi:8100OPK'
                                             ),
-                                            entrance_ref=EntranceRefStructure(
-                                                value='',
-                                                version='any',
-                                                ref='naptPoi:8100OPKgN'
-                                            )
+                                            entrance_ref=[
+                                                EntranceRefStructure(
+                                                    value='',
+                                                    version='any',
+                                                    ref='naptPoi:8100OPKgN'
+                                                ),
+                                            ]
                                         ),
                                         transfer_duration=TransferDurationStructure(
                                             default_duration=XmlDuration("PT15M0S")
@@ -2657,23 +2959,27 @@ obj = PublicationDelivery(
                                         modification=ModificationEnumeration.REVISE,
                                         version='any',
                                         name=MultilingualString(
-                                            value='OPK North Entrance to Olympic Stadium'
+                                            content=[
+                                                'OPK North Entrance to Olympic Stadium',
+                                            ]
                                         ),
                                         distance=Decimal(1528),
-                                        from_value=PathLinkEndStructure(
-                                            place_ref=PlaceRefStructure(
+                                        from_value=SitePathLinkEndStructure(
+                                            choice=PlaceRefStructure(
                                                 value='',
                                                 version='any',
                                                 ref='naptPoi:8100OPK'
                                             ),
-                                            entrance_ref=EntranceRefStructure(
-                                                value='',
-                                                version='any',
-                                                ref='naptPoi:8100OPKgN'
-                                            )
+                                            entrance_ref=[
+                                                EntranceRefStructure(
+                                                    value='',
+                                                    version='any',
+                                                    ref='naptPoi:8100OPKgN'
+                                                ),
+                                            ]
                                         ),
-                                        to=PathLinkEndStructure(
-                                            place_ref=PlaceRefStructure(
+                                        to=SitePathLinkEndStructure(
+                                            choice=PlaceRefStructure(
                                                 value='',
                                                 version='any',
                                                 ref='naptPoi:8100STA'
@@ -2690,27 +2996,31 @@ obj = PublicationDelivery(
                                         modification=ModificationEnumeration.REVISE,
                                         version='any',
                                         name=MultilingualString(
-                                            value='Olympic Stadium to OPK North Entrance'
+                                            content=[
+                                                'Olympic Stadium to OPK North Entrance',
+                                            ]
                                         ),
                                         distance=Decimal(1528),
-                                        from_value=PathLinkEndStructure(
-                                            place_ref=PlaceRefStructure(
+                                        from_value=SitePathLinkEndStructure(
+                                            choice=PlaceRefStructure(
                                                 value='',
                                                 version='any',
                                                 ref='naptPoi:8100STA'
                                             )
                                         ),
-                                        to=PathLinkEndStructure(
-                                            place_ref=PlaceRefStructure(
+                                        to=SitePathLinkEndStructure(
+                                            choice=PlaceRefStructure(
                                                 value='',
                                                 version='any',
                                                 ref='naptPoi:8100OPK'
                                             ),
-                                            entrance_ref=EntranceRefStructure(
-                                                value='',
-                                                version='any',
-                                                ref='naptPoi:8100OPKgN'
-                                            )
+                                            entrance_ref=[
+                                                EntranceRefStructure(
+                                                    value='',
+                                                    version='any',
+                                                    ref='naptPoi:8100OPKgN'
+                                                ),
+                                            ]
                                         ),
                                         transfer_duration=TransferDurationStructure(
                                             default_duration=XmlDuration("PT15M0S")
@@ -2723,23 +3033,27 @@ obj = PublicationDelivery(
                                         modification=ModificationEnumeration.REVISE,
                                         version='any',
                                         name=MultilingualString(
-                                            value='OPK North Entrance to Water Polo Arena'
+                                            content=[
+                                                'OPK North Entrance to Water Polo Arena',
+                                            ]
                                         ),
                                         distance=Decimal(1664),
-                                        from_value=PathLinkEndStructure(
-                                            place_ref=PlaceRefStructure(
+                                        from_value=SitePathLinkEndStructure(
+                                            choice=PlaceRefStructure(
                                                 value='',
                                                 version='any',
                                                 ref='naptPoi:8100OPK'
                                             ),
-                                            entrance_ref=EntranceRefStructure(
-                                                value='',
-                                                version='any',
-                                                ref='naptPoi:8100OPKgN'
-                                            )
+                                            entrance_ref=[
+                                                EntranceRefStructure(
+                                                    value='',
+                                                    version='any',
+                                                    ref='naptPoi:8100OPKgN'
+                                                ),
+                                            ]
                                         ),
-                                        to=PathLinkEndStructure(
-                                            place_ref=PlaceRefStructure(
+                                        to=SitePathLinkEndStructure(
+                                            choice=PlaceRefStructure(
                                                 value='',
                                                 version='any',
                                                 ref='naptPoi:8100AWP'
@@ -2756,27 +3070,31 @@ obj = PublicationDelivery(
                                         modification=ModificationEnumeration.REVISE,
                                         version='any',
                                         name=MultilingualString(
-                                            value='Water Polo Arena to OPK North Entrance'
+                                            content=[
+                                                'Water Polo Arena to OPK North Entrance',
+                                            ]
                                         ),
                                         distance=Decimal(1664),
-                                        from_value=PathLinkEndStructure(
-                                            place_ref=PlaceRefStructure(
+                                        from_value=SitePathLinkEndStructure(
+                                            choice=PlaceRefStructure(
                                                 value='',
                                                 version='any',
                                                 ref='naptPoi:8100AWP'
                                             )
                                         ),
-                                        to=PathLinkEndStructure(
-                                            place_ref=PlaceRefStructure(
+                                        to=SitePathLinkEndStructure(
+                                            choice=PlaceRefStructure(
                                                 value='',
                                                 version='any',
                                                 ref='naptPoi:8100OPK'
                                             ),
-                                            entrance_ref=EntranceRefStructure(
-                                                value='',
-                                                version='any',
-                                                ref='naptPoi:8100OPKgN'
-                                            )
+                                            entrance_ref=[
+                                                EntranceRefStructure(
+                                                    value='',
+                                                    version='any',
+                                                    ref='naptPoi:8100OPKgN'
+                                                ),
+                                            ]
                                         ),
                                         transfer_duration=TransferDurationStructure(
                                             default_duration=XmlDuration("PT15M0S")
@@ -2789,23 +3107,27 @@ obj = PublicationDelivery(
                                         modification=ModificationEnumeration.REVISE,
                                         version='any',
                                         name=MultilingualString(
-                                            value='OPK North Entrance to Aquatics Centre'
+                                            content=[
+                                                'OPK North Entrance to Aquatics Centre',
+                                            ]
                                         ),
                                         distance=Decimal(2054),
-                                        from_value=PathLinkEndStructure(
-                                            place_ref=PlaceRefStructure(
+                                        from_value=SitePathLinkEndStructure(
+                                            choice=PlaceRefStructure(
                                                 value='',
                                                 version='any',
                                                 ref='naptPoi:8100OPK'
                                             ),
-                                            entrance_ref=EntranceRefStructure(
-                                                value='',
-                                                version='any',
-                                                ref='naptPoi:8100OPKgN'
-                                            )
+                                            entrance_ref=[
+                                                EntranceRefStructure(
+                                                    value='',
+                                                    version='any',
+                                                    ref='naptPoi:8100OPKgN'
+                                                ),
+                                            ]
                                         ),
-                                        to=PathLinkEndStructure(
-                                            place_ref=PlaceRefStructure(
+                                        to=SitePathLinkEndStructure(
+                                            choice=PlaceRefStructure(
                                                 value='',
                                                 version='any',
                                                 ref='naptPoi:8100AQC'
@@ -2822,27 +3144,31 @@ obj = PublicationDelivery(
                                         modification=ModificationEnumeration.REVISE,
                                         version='any',
                                         name=MultilingualString(
-                                            value='Aquatics Centre to OPK North Entrance'
+                                            content=[
+                                                'Aquatics Centre to OPK North Entrance',
+                                            ]
                                         ),
                                         distance=Decimal(2054),
-                                        from_value=PathLinkEndStructure(
-                                            place_ref=PlaceRefStructure(
+                                        from_value=SitePathLinkEndStructure(
+                                            choice=PlaceRefStructure(
                                                 value='',
                                                 version='any',
                                                 ref='naptPoi:8100AQC'
                                             )
                                         ),
-                                        to=PathLinkEndStructure(
-                                            place_ref=PlaceRefStructure(
+                                        to=SitePathLinkEndStructure(
+                                            choice=PlaceRefStructure(
                                                 value='',
                                                 version='any',
                                                 ref='naptPoi:8100OPK'
                                             ),
-                                            entrance_ref=EntranceRefStructure(
-                                                value='',
-                                                version='any',
-                                                ref='naptPoi:8100OPKgN'
-                                            )
+                                            entrance_ref=[
+                                                EntranceRefStructure(
+                                                    value='',
+                                                    version='any',
+                                                    ref='naptPoi:8100OPKgN'
+                                                ),
+                                            ]
                                         ),
                                         transfer_duration=TransferDurationStructure(
                                             default_duration=XmlDuration("PT15M0S")
@@ -2855,23 +3181,27 @@ obj = PublicationDelivery(
                                         modification=ModificationEnumeration.REVISE,
                                         version='any',
                                         name=MultilingualString(
-                                            value='OPK North Entrance to BMX Circuit'
+                                            content=[
+                                                'OPK North Entrance to BMX Circuit',
+                                            ]
                                         ),
                                         distance=Decimal(657),
-                                        from_value=PathLinkEndStructure(
-                                            place_ref=PlaceRefStructure(
+                                        from_value=SitePathLinkEndStructure(
+                                            choice=PlaceRefStructure(
                                                 value='',
                                                 version='any',
                                                 ref='naptPoi:8100OPK'
                                             ),
-                                            entrance_ref=EntranceRefStructure(
-                                                value='',
-                                                version='any',
-                                                ref='naptPoi:8100OPKgN'
-                                            )
+                                            entrance_ref=[
+                                                EntranceRefStructure(
+                                                    value='',
+                                                    version='any',
+                                                    ref='naptPoi:8100OPKgN'
+                                                ),
+                                            ]
                                         ),
-                                        to=PathLinkEndStructure(
-                                            place_ref=PlaceRefStructure(
+                                        to=SitePathLinkEndStructure(
+                                            choice=PlaceRefStructure(
                                                 value='',
                                                 version='any',
                                                 ref='naptPoi:8100BMX'
@@ -2888,27 +3218,31 @@ obj = PublicationDelivery(
                                         modification=ModificationEnumeration.REVISE,
                                         version='any',
                                         name=MultilingualString(
-                                            value='BMX Circuit to OPK North Entrance'
+                                            content=[
+                                                'BMX Circuit to OPK North Entrance',
+                                            ]
                                         ),
                                         distance=Decimal(657),
-                                        from_value=PathLinkEndStructure(
-                                            place_ref=PlaceRefStructure(
+                                        from_value=SitePathLinkEndStructure(
+                                            choice=PlaceRefStructure(
                                                 value='',
                                                 version='any',
                                                 ref='naptPoi:8100BMX'
                                             )
                                         ),
-                                        to=PathLinkEndStructure(
-                                            place_ref=PlaceRefStructure(
+                                        to=SitePathLinkEndStructure(
+                                            choice=PlaceRefStructure(
                                                 value='',
                                                 version='any',
                                                 ref='naptPoi:8100OPK'
                                             ),
-                                            entrance_ref=EntranceRefStructure(
-                                                value='',
-                                                version='any',
-                                                ref='naptPoi:8100OPKgN'
-                                            )
+                                            entrance_ref=[
+                                                EntranceRefStructure(
+                                                    value='',
+                                                    version='any',
+                                                    ref='naptPoi:8100OPKgN'
+                                                ),
+                                            ]
                                         ),
                                         transfer_duration=TransferDurationStructure(
                                             default_duration=XmlDuration("PT9M8S")
@@ -2921,23 +3255,27 @@ obj = PublicationDelivery(
                                         modification=ModificationEnumeration.REVISE,
                                         version='any',
                                         name=MultilingualString(
-                                            value='OPK North Entrance to centre of Olympic Park'
+                                            content=[
+                                                'OPK North Entrance to centre of Olympic Park',
+                                            ]
                                         ),
                                         distance=Decimal(100),
-                                        from_value=PathLinkEndStructure(
-                                            place_ref=PlaceRefStructure(
+                                        from_value=SitePathLinkEndStructure(
+                                            choice=PlaceRefStructure(
                                                 value='',
                                                 version='any',
                                                 ref='naptPoi:8100OPK'
                                             ),
-                                            entrance_ref=EntranceRefStructure(
-                                                value='',
-                                                version='any',
-                                                ref='naptPoi:8100OPKgN'
-                                            )
+                                            entrance_ref=[
+                                                EntranceRefStructure(
+                                                    value='',
+                                                    version='any',
+                                                    ref='naptPoi:8100OPKgN'
+                                                ),
+                                            ]
                                         ),
-                                        to=PathLinkEndStructure(
-                                            place_ref=PlaceRefStructure(
+                                        to=SitePathLinkEndStructure(
+                                            choice=PlaceRefStructure(
                                                 value='',
                                                 version='any',
                                                 ref='naptPoi:8100OPK'
@@ -2954,27 +3292,31 @@ obj = PublicationDelivery(
                                         modification=ModificationEnumeration.REVISE,
                                         version='any',
                                         name=MultilingualString(
-                                            value='centre of Olympic Park to OPK North Entrance'
+                                            content=[
+                                                'centre of Olympic Park to OPK North Entrance',
+                                            ]
                                         ),
                                         distance=Decimal(100),
-                                        from_value=PathLinkEndStructure(
-                                            place_ref=PlaceRefStructure(
+                                        from_value=SitePathLinkEndStructure(
+                                            choice=PlaceRefStructure(
                                                 value='',
                                                 version='any',
                                                 ref='naptPoi:8100OPK'
                                             )
                                         ),
-                                        to=PathLinkEndStructure(
-                                            place_ref=PlaceRefStructure(
+                                        to=SitePathLinkEndStructure(
+                                            choice=PlaceRefStructure(
                                                 value='',
                                                 version='any',
                                                 ref='naptPoi:8100OPK'
                                             ),
-                                            entrance_ref=EntranceRefStructure(
-                                                value='',
-                                                version='any',
-                                                ref='naptPoi:8100OPKgN'
-                                            )
+                                            entrance_ref=[
+                                                EntranceRefStructure(
+                                                    value='',
+                                                    version='any',
+                                                    ref='naptPoi:8100OPKgN'
+                                                ),
+                                            ]
                                         ),
                                         transfer_duration=TransferDurationStructure(
                                             default_duration=XmlDuration("PT5M0S")
@@ -2987,23 +3329,27 @@ obj = PublicationDelivery(
                                         modification=ModificationEnumeration.REVISE,
                                         version='any',
                                         name=MultilingualString(
-                                            value='OPK West Entrance to Hockey Centre'
+                                            content=[
+                                                'OPK West Entrance to Hockey Centre',
+                                            ]
                                         ),
                                         distance=Decimal(1313),
-                                        from_value=PathLinkEndStructure(
-                                            place_ref=PlaceRefStructure(
+                                        from_value=SitePathLinkEndStructure(
+                                            choice=PlaceRefStructure(
                                                 value='',
                                                 version='any',
                                                 ref='naptPoi:8100OPK'
                                             ),
-                                            entrance_ref=EntranceRefStructure(
-                                                value='',
-                                                version='any',
-                                                ref='naptPoi:8100OPKgW'
-                                            )
+                                            entrance_ref=[
+                                                EntranceRefStructure(
+                                                    value='',
+                                                    version='any',
+                                                    ref='naptPoi:8100OPKgW'
+                                                ),
+                                            ]
                                         ),
-                                        to=PathLinkEndStructure(
-                                            place_ref=PlaceRefStructure(
+                                        to=SitePathLinkEndStructure(
+                                            choice=PlaceRefStructure(
                                                 value='',
                                                 version='any',
                                                 ref='naptPoi:8100HOC'
@@ -3020,27 +3366,31 @@ obj = PublicationDelivery(
                                         modification=ModificationEnumeration.REVISE,
                                         version='any',
                                         name=MultilingualString(
-                                            value='Hockey Centre to OPK West Entrance'
+                                            content=[
+                                                'Hockey Centre to OPK West Entrance',
+                                            ]
                                         ),
                                         distance=Decimal(1313),
-                                        from_value=PathLinkEndStructure(
-                                            place_ref=PlaceRefStructure(
+                                        from_value=SitePathLinkEndStructure(
+                                            choice=PlaceRefStructure(
                                                 value='',
                                                 version='any',
                                                 ref='naptPoi:8100HOC'
                                             )
                                         ),
-                                        to=PathLinkEndStructure(
-                                            place_ref=PlaceRefStructure(
+                                        to=SitePathLinkEndStructure(
+                                            choice=PlaceRefStructure(
                                                 value='',
                                                 version='any',
                                                 ref='naptPoi:8100OPK'
                                             ),
-                                            entrance_ref=EntranceRefStructure(
-                                                value='',
-                                                version='any',
-                                                ref='naptPoi:8100OPKgW'
-                                            )
+                                            entrance_ref=[
+                                                EntranceRefStructure(
+                                                    value='',
+                                                    version='any',
+                                                    ref='naptPoi:8100OPKgW'
+                                                ),
+                                            ]
                                         ),
                                         transfer_duration=TransferDurationStructure(
                                             default_duration=XmlDuration("PT15M0S")
@@ -3053,23 +3403,27 @@ obj = PublicationDelivery(
                                         modification=ModificationEnumeration.REVISE,
                                         version='any',
                                         name=MultilingualString(
-                                            value='OPK West Entrance to Basketball Arena'
+                                            content=[
+                                                'OPK West Entrance to Basketball Arena',
+                                            ]
                                         ),
                                         distance=Decimal(1380),
-                                        from_value=PathLinkEndStructure(
-                                            place_ref=PlaceRefStructure(
+                                        from_value=SitePathLinkEndStructure(
+                                            choice=PlaceRefStructure(
                                                 value='',
                                                 version='any',
                                                 ref='naptPoi:8100OPK'
                                             ),
-                                            entrance_ref=EntranceRefStructure(
-                                                value='',
-                                                version='any',
-                                                ref='naptPoi:8100OPKgW'
-                                            )
+                                            entrance_ref=[
+                                                EntranceRefStructure(
+                                                    value='',
+                                                    version='any',
+                                                    ref='naptPoi:8100OPKgW'
+                                                ),
+                                            ]
                                         ),
-                                        to=PathLinkEndStructure(
-                                            place_ref=PlaceRefStructure(
+                                        to=SitePathLinkEndStructure(
+                                            choice=PlaceRefStructure(
                                                 value='',
                                                 version='any',
                                                 ref='naptPoi:8100BBA'
@@ -3086,27 +3440,31 @@ obj = PublicationDelivery(
                                         modification=ModificationEnumeration.REVISE,
                                         version='any',
                                         name=MultilingualString(
-                                            value='Basketball Arena to OPK West Entrance'
+                                            content=[
+                                                'Basketball Arena to OPK West Entrance',
+                                            ]
                                         ),
                                         distance=Decimal(1380),
-                                        from_value=PathLinkEndStructure(
-                                            place_ref=PlaceRefStructure(
+                                        from_value=SitePathLinkEndStructure(
+                                            choice=PlaceRefStructure(
                                                 value='',
                                                 version='any',
                                                 ref='naptPoi:8100BBA'
                                             )
                                         ),
-                                        to=PathLinkEndStructure(
-                                            place_ref=PlaceRefStructure(
+                                        to=SitePathLinkEndStructure(
+                                            choice=PlaceRefStructure(
                                                 value='',
                                                 version='any',
                                                 ref='naptPoi:8100OPK'
                                             ),
-                                            entrance_ref=EntranceRefStructure(
-                                                value='',
-                                                version='any',
-                                                ref='naptPoi:8100OPKgW'
-                                            )
+                                            entrance_ref=[
+                                                EntranceRefStructure(
+                                                    value='',
+                                                    version='any',
+                                                    ref='naptPoi:8100OPKgW'
+                                                ),
+                                            ]
                                         ),
                                         transfer_duration=TransferDurationStructure(
                                             default_duration=XmlDuration("PT15M0S")
@@ -3117,23 +3475,27 @@ obj = PublicationDelivery(
                                         created=XmlDateTime(2011, 2, 10, 22, 0, 0, 0, 0),
                                         version='any',
                                         name=MultilingualString(
-                                            value='OPK West Entrance to Handball Arena'
+                                            content=[
+                                                'OPK West Entrance to Handball Arena',
+                                            ]
                                         ),
                                         distance=Decimal(792),
-                                        from_value=PathLinkEndStructure(
-                                            place_ref=PlaceRefStructure(
+                                        from_value=SitePathLinkEndStructure(
+                                            choice=PlaceRefStructure(
                                                 value='',
                                                 version='any',
                                                 ref='naptPoi:8100OPK'
                                             ),
-                                            entrance_ref=EntranceRefStructure(
-                                                value='',
-                                                version='any',
-                                                ref='naptPoi:8100OPKgW'
-                                            )
+                                            entrance_ref=[
+                                                EntranceRefStructure(
+                                                    value='',
+                                                    version='any',
+                                                    ref='naptPoi:8100OPKgW'
+                                                ),
+                                            ]
                                         ),
-                                        to=PathLinkEndStructure(
-                                            place_ref=PlaceRefStructure(
+                                        to=SitePathLinkEndStructure(
+                                            choice=PlaceRefStructure(
                                                 value='',
                                                 version='any',
                                                 ref='naptPoi:8100HBA'
@@ -3150,27 +3512,31 @@ obj = PublicationDelivery(
                                         modification=ModificationEnumeration.REVISE,
                                         version='any',
                                         name=MultilingualString(
-                                            value='Handball Arena to OPK West Entrance'
+                                            content=[
+                                                'Handball Arena to OPK West Entrance',
+                                            ]
                                         ),
                                         distance=Decimal(792),
-                                        from_value=PathLinkEndStructure(
-                                            place_ref=PlaceRefStructure(
+                                        from_value=SitePathLinkEndStructure(
+                                            choice=PlaceRefStructure(
                                                 value='',
                                                 version='any',
                                                 ref='naptPoi:8100HBA'
                                             )
                                         ),
-                                        to=PathLinkEndStructure(
-                                            place_ref=PlaceRefStructure(
+                                        to=SitePathLinkEndStructure(
+                                            choice=PlaceRefStructure(
                                                 value='',
                                                 version='any',
                                                 ref='naptPoi:8100OPK'
                                             ),
-                                            entrance_ref=EntranceRefStructure(
-                                                value='',
-                                                version='any',
-                                                ref='naptPoi:8100OPKgW'
-                                            )
+                                            entrance_ref=[
+                                                EntranceRefStructure(
+                                                    value='',
+                                                    version='any',
+                                                    ref='naptPoi:8100OPKgW'
+                                                ),
+                                            ]
                                         ),
                                         transfer_duration=TransferDurationStructure(
                                             default_duration=XmlDuration("PT11M0S")
@@ -3181,23 +3547,27 @@ obj = PublicationDelivery(
                                         created=XmlDateTime(2011, 2, 10, 22, 0, 0, 0, 0),
                                         version='any',
                                         name=MultilingualString(
-                                            value='OPK West Entrance to Water Polo Arena'
+                                            content=[
+                                                'OPK West Entrance to Water Polo Arena',
+                                            ]
                                         ),
                                         distance=Decimal(733),
-                                        from_value=PathLinkEndStructure(
-                                            place_ref=PlaceRefStructure(
+                                        from_value=SitePathLinkEndStructure(
+                                            choice=PlaceRefStructure(
                                                 value='',
                                                 version='any',
                                                 ref='naptPoi:8100OPK'
                                             ),
-                                            entrance_ref=EntranceRefStructure(
-                                                value='',
-                                                version='any',
-                                                ref='naptPoi:8100OPKgW'
-                                            )
+                                            entrance_ref=[
+                                                EntranceRefStructure(
+                                                    value='',
+                                                    version='any',
+                                                    ref='naptPoi:8100OPKgW'
+                                                ),
+                                            ]
                                         ),
-                                        to=PathLinkEndStructure(
-                                            place_ref=PlaceRefStructure(
+                                        to=SitePathLinkEndStructure(
+                                            choice=PlaceRefStructure(
                                                 value='',
                                                 version='any',
                                                 ref='naptPoi:8100AWP'
@@ -3214,27 +3584,31 @@ obj = PublicationDelivery(
                                         modification=ModificationEnumeration.REVISE,
                                         version='any',
                                         name=MultilingualString(
-                                            value='Water Polo Arena to OPK West Entrance'
+                                            content=[
+                                                'Water Polo Arena to OPK West Entrance',
+                                            ]
                                         ),
                                         distance=Decimal(733),
-                                        from_value=PathLinkEndStructure(
-                                            place_ref=PlaceRefStructure(
+                                        from_value=SitePathLinkEndStructure(
+                                            choice=PlaceRefStructure(
                                                 value='',
                                                 version='any',
                                                 ref='naptPoi:8100AWP'
                                             )
                                         ),
-                                        to=PathLinkEndStructure(
-                                            place_ref=PlaceRefStructure(
+                                        to=SitePathLinkEndStructure(
+                                            choice=PlaceRefStructure(
                                                 value='',
                                                 version='any',
                                                 ref='naptPoi:8100OPK'
                                             ),
-                                            entrance_ref=EntranceRefStructure(
-                                                value='',
-                                                version='any',
-                                                ref='naptPoi:8100OPKgW'
-                                            )
+                                            entrance_ref=[
+                                                EntranceRefStructure(
+                                                    value='',
+                                                    version='any',
+                                                    ref='naptPoi:8100OPKgW'
+                                                ),
+                                            ]
                                         ),
                                         transfer_duration=TransferDurationStructure(
                                             default_duration=XmlDuration("PT10M11S")
@@ -3247,23 +3621,27 @@ obj = PublicationDelivery(
                                         modification=ModificationEnumeration.REVISE,
                                         version='any',
                                         name=MultilingualString(
-                                            value='OPK West Entrance to Aquatics Centre'
+                                            content=[
+                                                'OPK West Entrance to Aquatics Centre',
+                                            ]
                                         ),
                                         distance=Decimal(1123),
-                                        from_value=PathLinkEndStructure(
-                                            place_ref=PlaceRefStructure(
+                                        from_value=SitePathLinkEndStructure(
+                                            choice=PlaceRefStructure(
                                                 value='',
                                                 version='any',
                                                 ref='naptPoi:8100OPK'
                                             ),
-                                            entrance_ref=EntranceRefStructure(
-                                                value='',
-                                                version='any',
-                                                ref='naptPoi:8100OPKgW'
-                                            )
+                                            entrance_ref=[
+                                                EntranceRefStructure(
+                                                    value='',
+                                                    version='any',
+                                                    ref='naptPoi:8100OPKgW'
+                                                ),
+                                            ]
                                         ),
-                                        to=PathLinkEndStructure(
-                                            place_ref=PlaceRefStructure(
+                                        to=SitePathLinkEndStructure(
+                                            choice=PlaceRefStructure(
                                                 value='',
                                                 version='any',
                                                 ref='naptPoi:8100AQC'
@@ -3280,27 +3658,31 @@ obj = PublicationDelivery(
                                         modification=ModificationEnumeration.REVISE,
                                         version='any',
                                         name=MultilingualString(
-                                            value='Aquatics Centre to OPK West Entrance'
+                                            content=[
+                                                'Aquatics Centre to OPK West Entrance',
+                                            ]
                                         ),
                                         distance=Decimal(1123),
-                                        from_value=PathLinkEndStructure(
-                                            place_ref=PlaceRefStructure(
+                                        from_value=SitePathLinkEndStructure(
+                                            choice=PlaceRefStructure(
                                                 value='',
                                                 version='any',
                                                 ref='naptPoi:8100AQC'
                                             )
                                         ),
-                                        to=PathLinkEndStructure(
-                                            place_ref=PlaceRefStructure(
+                                        to=SitePathLinkEndStructure(
+                                            choice=PlaceRefStructure(
                                                 value='',
                                                 version='any',
                                                 ref='naptPoi:8100OPK'
                                             ),
-                                            entrance_ref=EntranceRefStructure(
-                                                value='',
-                                                version='any',
-                                                ref='naptPoi:8100OPKgW'
-                                            )
+                                            entrance_ref=[
+                                                EntranceRefStructure(
+                                                    value='',
+                                                    version='any',
+                                                    ref='naptPoi:8100OPKgW'
+                                                ),
+                                            ]
                                         ),
                                         transfer_duration=TransferDurationStructure(
                                             default_duration=XmlDuration("PT15M0S")
@@ -3313,23 +3695,27 @@ obj = PublicationDelivery(
                                         modification=ModificationEnumeration.REVISE,
                                         version='any',
                                         name=MultilingualString(
-                                            value='OPK West Entrance to Olympic Stadium'
+                                            content=[
+                                                'OPK West Entrance to Olympic Stadium',
+                                            ]
                                         ),
                                         distance=Decimal(180),
-                                        from_value=PathLinkEndStructure(
-                                            place_ref=PlaceRefStructure(
+                                        from_value=SitePathLinkEndStructure(
+                                            choice=PlaceRefStructure(
                                                 value='',
                                                 version='any',
                                                 ref='naptPoi:8100OPK'
                                             ),
-                                            entrance_ref=EntranceRefStructure(
-                                                value='',
-                                                version='any',
-                                                ref='naptPoi:8100OPKgW'
-                                            )
+                                            entrance_ref=[
+                                                EntranceRefStructure(
+                                                    value='',
+                                                    version='any',
+                                                    ref='naptPoi:8100OPKgW'
+                                                ),
+                                            ]
                                         ),
-                                        to=PathLinkEndStructure(
-                                            place_ref=PlaceRefStructure(
+                                        to=SitePathLinkEndStructure(
+                                            choice=PlaceRefStructure(
                                                 value='',
                                                 version='any',
                                                 ref='naptPoi:8100STA'
@@ -3346,27 +3732,31 @@ obj = PublicationDelivery(
                                         modification=ModificationEnumeration.REVISE,
                                         version='any',
                                         name=MultilingualString(
-                                            value='Olympic Stadium to OPK West Entrance'
+                                            content=[
+                                                'Olympic Stadium to OPK West Entrance',
+                                            ]
                                         ),
                                         distance=Decimal(180),
-                                        from_value=PathLinkEndStructure(
-                                            place_ref=PlaceRefStructure(
+                                        from_value=SitePathLinkEndStructure(
+                                            choice=PlaceRefStructure(
                                                 value='',
                                                 version='any',
                                                 ref='naptPoi:8100STA'
                                             )
                                         ),
-                                        to=PathLinkEndStructure(
-                                            place_ref=PlaceRefStructure(
+                                        to=SitePathLinkEndStructure(
+                                            choice=PlaceRefStructure(
                                                 value='',
                                                 version='any',
                                                 ref='naptPoi:8100OPK'
                                             ),
-                                            entrance_ref=EntranceRefStructure(
-                                                value='',
-                                                version='any',
-                                                ref='naptPoi:8100OPKgW'
-                                            )
+                                            entrance_ref=[
+                                                EntranceRefStructure(
+                                                    value='',
+                                                    version='any',
+                                                    ref='naptPoi:8100OPKgW'
+                                                ),
+                                            ]
                                         ),
                                         transfer_duration=TransferDurationStructure(
                                             default_duration=XmlDuration("PT15M0S")
@@ -3379,23 +3769,27 @@ obj = PublicationDelivery(
                                         modification=ModificationEnumeration.REVISE,
                                         version='any',
                                         name=MultilingualString(
-                                            value='OPK West Entrance to Velodrome'
+                                            content=[
+                                                'OPK West Entrance to Velodrome',
+                                            ]
                                         ),
                                         distance=Decimal(1560),
-                                        from_value=PathLinkEndStructure(
-                                            place_ref=PlaceRefStructure(
+                                        from_value=SitePathLinkEndStructure(
+                                            choice=PlaceRefStructure(
                                                 value='',
                                                 version='any',
                                                 ref='naptPoi:8100OPK'
                                             ),
-                                            entrance_ref=EntranceRefStructure(
-                                                value='',
-                                                version='any',
-                                                ref='naptPoi:8100OPKgW'
-                                            )
+                                            entrance_ref=[
+                                                EntranceRefStructure(
+                                                    value='',
+                                                    version='any',
+                                                    ref='naptPoi:8100OPKgW'
+                                                ),
+                                            ]
                                         ),
-                                        to=PathLinkEndStructure(
-                                            place_ref=PlaceRefStructure(
+                                        to=SitePathLinkEndStructure(
+                                            choice=PlaceRefStructure(
                                                 value='',
                                                 version='any',
                                                 ref='naptPoi:8100VEL'
@@ -3412,27 +3806,31 @@ obj = PublicationDelivery(
                                         modification=ModificationEnumeration.REVISE,
                                         version='any',
                                         name=MultilingualString(
-                                            value='Velodrome to OPK West Entrance'
+                                            content=[
+                                                'Velodrome to OPK West Entrance',
+                                            ]
                                         ),
                                         distance=Decimal(1560),
-                                        from_value=PathLinkEndStructure(
-                                            place_ref=PlaceRefStructure(
+                                        from_value=SitePathLinkEndStructure(
+                                            choice=PlaceRefStructure(
                                                 value='',
                                                 version='any',
                                                 ref='naptPoi:8100VEL'
                                             )
                                         ),
-                                        to=PathLinkEndStructure(
-                                            place_ref=PlaceRefStructure(
+                                        to=SitePathLinkEndStructure(
+                                            choice=PlaceRefStructure(
                                                 value='',
                                                 version='any',
                                                 ref='naptPoi:8100OPK'
                                             ),
-                                            entrance_ref=EntranceRefStructure(
-                                                value='',
-                                                version='any',
-                                                ref='naptPoi:8100OPKgW'
-                                            )
+                                            entrance_ref=[
+                                                EntranceRefStructure(
+                                                    value='',
+                                                    version='any',
+                                                    ref='naptPoi:8100OPKgW'
+                                                ),
+                                            ]
                                         ),
                                         transfer_duration=TransferDurationStructure(
                                             default_duration=XmlDuration("PT15M0S")
@@ -3445,23 +3843,27 @@ obj = PublicationDelivery(
                                         modification=ModificationEnumeration.REVISE,
                                         version='any',
                                         name=MultilingualString(
-                                            value='OPK West Entrance to Eton Manor'
+                                            content=[
+                                                'OPK West Entrance to Eton Manor',
+                                            ]
                                         ),
                                         distance=Decimal(1830),
-                                        from_value=PathLinkEndStructure(
-                                            place_ref=PlaceRefStructure(
+                                        from_value=SitePathLinkEndStructure(
+                                            choice=PlaceRefStructure(
                                                 value='',
                                                 version='any',
                                                 ref='naptPoi:8100OPK'
                                             ),
-                                            entrance_ref=EntranceRefStructure(
-                                                value='',
-                                                version='any',
-                                                ref='naptPoi:8100OPKgW'
-                                            )
+                                            entrance_ref=[
+                                                EntranceRefStructure(
+                                                    value='',
+                                                    version='any',
+                                                    ref='naptPoi:8100OPKgW'
+                                                ),
+                                            ]
                                         ),
-                                        to=PathLinkEndStructure(
-                                            place_ref=PlaceRefStructure(
+                                        to=SitePathLinkEndStructure(
+                                            choice=PlaceRefStructure(
                                                 value='',
                                                 version='any',
                                                 ref='naptPoi:8100ETM'
@@ -3478,27 +3880,31 @@ obj = PublicationDelivery(
                                         modification=ModificationEnumeration.REVISE,
                                         version='any',
                                         name=MultilingualString(
-                                            value='Eton Manor to OPK West Entrance'
+                                            content=[
+                                                'Eton Manor to OPK West Entrance',
+                                            ]
                                         ),
                                         distance=Decimal(1830),
-                                        from_value=PathLinkEndStructure(
-                                            place_ref=PlaceRefStructure(
+                                        from_value=SitePathLinkEndStructure(
+                                            choice=PlaceRefStructure(
                                                 value='',
                                                 version='any',
                                                 ref='naptPoi:8100ETM'
                                             )
                                         ),
-                                        to=PathLinkEndStructure(
-                                            place_ref=PlaceRefStructure(
+                                        to=SitePathLinkEndStructure(
+                                            choice=PlaceRefStructure(
                                                 value='',
                                                 version='any',
                                                 ref='naptPoi:8100OPK'
                                             ),
-                                            entrance_ref=EntranceRefStructure(
-                                                value='',
-                                                version='any',
-                                                ref='naptPoi:8100OPKgW'
-                                            )
+                                            entrance_ref=[
+                                                EntranceRefStructure(
+                                                    value='',
+                                                    version='any',
+                                                    ref='naptPoi:8100OPKgW'
+                                                ),
+                                            ]
                                         ),
                                         transfer_duration=TransferDurationStructure(
                                             default_duration=XmlDuration("PT15M0S")
@@ -3511,23 +3917,27 @@ obj = PublicationDelivery(
                                         modification=ModificationEnumeration.REVISE,
                                         version='any',
                                         name=MultilingualString(
-                                            value='OPK West Entrance to BMX Circuit'
+                                            content=[
+                                                'OPK West Entrance to BMX Circuit',
+                                            ]
                                         ),
                                         distance=Decimal(1810),
-                                        from_value=PathLinkEndStructure(
-                                            place_ref=PlaceRefStructure(
+                                        from_value=SitePathLinkEndStructure(
+                                            choice=PlaceRefStructure(
                                                 value='',
                                                 version='any',
                                                 ref='naptPoi:8100OPK'
                                             ),
-                                            entrance_ref=EntranceRefStructure(
-                                                value='',
-                                                version='any',
-                                                ref='naptPoi:8100OPKgW'
-                                            )
+                                            entrance_ref=[
+                                                EntranceRefStructure(
+                                                    value='',
+                                                    version='any',
+                                                    ref='naptPoi:8100OPKgW'
+                                                ),
+                                            ]
                                         ),
-                                        to=PathLinkEndStructure(
-                                            place_ref=PlaceRefStructure(
+                                        to=SitePathLinkEndStructure(
+                                            choice=PlaceRefStructure(
                                                 value='',
                                                 version='any',
                                                 ref='naptPoi:8100BMX'
@@ -3544,27 +3954,31 @@ obj = PublicationDelivery(
                                         modification=ModificationEnumeration.REVISE,
                                         version='any',
                                         name=MultilingualString(
-                                            value='BMX Circuit to OPK West Entrance'
+                                            content=[
+                                                'BMX Circuit to OPK West Entrance',
+                                            ]
                                         ),
                                         distance=Decimal(1810),
-                                        from_value=PathLinkEndStructure(
-                                            place_ref=PlaceRefStructure(
+                                        from_value=SitePathLinkEndStructure(
+                                            choice=PlaceRefStructure(
                                                 value='',
                                                 version='any',
                                                 ref='naptPoi:8100BMX'
                                             )
                                         ),
-                                        to=PathLinkEndStructure(
-                                            place_ref=PlaceRefStructure(
+                                        to=SitePathLinkEndStructure(
+                                            choice=PlaceRefStructure(
                                                 value='',
                                                 version='any',
                                                 ref='naptPoi:8100OPK'
                                             ),
-                                            entrance_ref=EntranceRefStructure(
-                                                value='',
-                                                version='any',
-                                                ref='naptPoi:8100OPKgW'
-                                            )
+                                            entrance_ref=[
+                                                EntranceRefStructure(
+                                                    value='',
+                                                    version='any',
+                                                    ref='naptPoi:8100OPKgW'
+                                                ),
+                                            ]
                                         ),
                                         transfer_duration=TransferDurationStructure(
                                             default_duration=XmlDuration("PT15M0S")
@@ -3577,23 +3991,27 @@ obj = PublicationDelivery(
                                         modification=ModificationEnumeration.REVISE,
                                         version='any',
                                         name=MultilingualString(
-                                            value='OPK West Entrance to centre of Olympic Park'
+                                            content=[
+                                                'OPK West Entrance to centre of Olympic Park',
+                                            ]
                                         ),
                                         distance=Decimal(100),
-                                        from_value=PathLinkEndStructure(
-                                            place_ref=PlaceRefStructure(
+                                        from_value=SitePathLinkEndStructure(
+                                            choice=PlaceRefStructure(
                                                 value='',
                                                 version='any',
                                                 ref='naptPoi:8100OPK'
                                             ),
-                                            entrance_ref=EntranceRefStructure(
-                                                value='',
-                                                version='any',
-                                                ref='naptPoi:8100OPKgW'
-                                            )
+                                            entrance_ref=[
+                                                EntranceRefStructure(
+                                                    value='',
+                                                    version='any',
+                                                    ref='naptPoi:8100OPKgW'
+                                                ),
+                                            ]
                                         ),
-                                        to=PathLinkEndStructure(
-                                            place_ref=PlaceRefStructure(
+                                        to=SitePathLinkEndStructure(
+                                            choice=PlaceRefStructure(
                                                 value='',
                                                 version='any',
                                                 ref='naptPoi:8100OPK'
@@ -3610,27 +4028,31 @@ obj = PublicationDelivery(
                                         modification=ModificationEnumeration.REVISE,
                                         version='any',
                                         name=MultilingualString(
-                                            value='centre of Olympic Park to OPK West Entrance'
+                                            content=[
+                                                'centre of Olympic Park to OPK West Entrance',
+                                            ]
                                         ),
                                         distance=Decimal(100),
-                                        from_value=PathLinkEndStructure(
-                                            place_ref=PlaceRefStructure(
+                                        from_value=SitePathLinkEndStructure(
+                                            choice=PlaceRefStructure(
                                                 value='',
                                                 version='any',
                                                 ref='naptPoi:8100OPK'
                                             )
                                         ),
-                                        to=PathLinkEndStructure(
-                                            place_ref=PlaceRefStructure(
+                                        to=SitePathLinkEndStructure(
+                                            choice=PlaceRefStructure(
                                                 value='',
                                                 version='any',
                                                 ref='naptPoi:8100OPK'
                                             ),
-                                            entrance_ref=EntranceRefStructure(
-                                                value='',
-                                                version='any',
-                                                ref='naptPoi:8100OPKgW'
-                                            )
+                                            entrance_ref=[
+                                                EntranceRefStructure(
+                                                    value='',
+                                                    version='any',
+                                                    ref='naptPoi:8100OPKgW'
+                                                ),
+                                            ]
                                         ),
                                         transfer_duration=TransferDurationStructure(
                                             default_duration=XmlDuration("PT5M0S")
@@ -3646,7 +4068,9 @@ obj = PublicationDelivery(
                             modification=ModificationEnumeration.REVISE,
                             version='any',
                             name=MultilingualString(
-                                value='ExCeL'
+                                content=[
+                                    'ExCeL',
+                                ]
                             ),
                             points_of_interest=PointsOfInterestInFrameRelStructure(
                                 point_of_interest=[
@@ -3657,10 +4081,14 @@ obj = PublicationDelivery(
                                         modification=ModificationEnumeration.REVISE,
                                         version='any',
                                         name=MultilingualString(
-                                            value='ExCeL'
+                                            content=[
+                                                'ExCeL',
+                                            ]
                                         ),
                                         description=MultilingualString(
-                                            value='ExCeL'
+                                            content=[
+                                                'ExCeL',
+                                            ]
                                         ),
                                         purpose_of_grouping_ref=PurposeOfGroupingRef(
                                             value='',
@@ -3695,7 +4123,7 @@ obj = PublicationDelivery(
                                             ]
                                         ),
                                         entrances=SiteEntrancesRelStructure(
-                                            entrance_ref_or_parking_entrance_ref_or_entrance=[
+                                            parking_entrance_ref_or_entrance_ref_or_entrance=[
                                                 PointOfInterestEntrance(
                                                     id='naptPoi:8100EXL@gEntr',
                                                     created=XmlDateTime(2011, 3, 1, 17, 0, 0, 0, 0),
@@ -3703,7 +4131,9 @@ obj = PublicationDelivery(
                                                     modification=ModificationEnumeration.REVISE,
                                                     version='any',
                                                     name=MultilingualString(
-                                                        value='ExCeL Spectator Entrance'
+                                                        content=[
+                                                            'ExCeL Spectator Entrance',
+                                                        ]
                                                     ),
                                                     centroid=SimplePointVersionStructure(
                                                         location=LocationStructure2(
@@ -3733,7 +4163,9 @@ obj = PublicationDelivery(
                                                                 modification=ModificationEnumeration.REVISE,
                                                                 version='any',
                                                                 name=MultilingualString(
-                                                                    value='ExCeL Entrance Security Queue'
+                                                                    content=[
+                                                                        'ExCeL Entrance Security Queue',
+                                                                    ]
                                                                 ),
                                                                 check_direction=CheckDirectionEnumeration.FORWARDS,
                                                                 check_process=CheckProcessTypeEnumeration.SECURITY_CHECK,
@@ -3757,7 +4189,9 @@ obj = PublicationDelivery(
                                                     created=XmlDateTime(2011, 3, 1, 17, 0, 0, 0, 0),
                                                     version='any',
                                                     name=MultilingualString(
-                                                        value='ExCeL Spectator Exit'
+                                                        content=[
+                                                            'ExCeL Spectator Exit',
+                                                        ]
                                                     ),
                                                     centroid=SimplePointVersionStructure(
                                                         location=LocationStructure2(
@@ -3785,7 +4219,9 @@ obj = PublicationDelivery(
                                                                 created=XmlDateTime(2011, 3, 1, 17, 0, 0, 0, 0),
                                                                 version='any',
                                                                 name=MultilingualString(
-                                                                    value='ExCeL Exit Congestion'
+                                                                    content=[
+                                                                        'ExCeL Exit Congestion',
+                                                                    ]
                                                                 ),
                                                                 check_direction=CheckDirectionEnumeration.BACKWARDS,
                                                                 check_process=CheckProcessTypeEnumeration.EGRESS,
@@ -3812,10 +4248,14 @@ obj = PublicationDelivery(
                                         created=XmlDateTime(2011, 3, 1, 17, 0, 0, 0, 0),
                                         version='any',
                                         name=MultilingualString(
-                                            value='Excel North Sports Hall 1'
+                                            content=[
+                                                'Excel North Sports Hall 1',
+                                            ]
                                         ),
                                         description=MultilingualString(
-                                            value='Excel North Sports Hall 1'
+                                            content=[
+                                                'Excel North Sports Hall 1',
+                                            ]
                                         ),
                                         purpose_of_grouping_ref=PurposeOfGroupingRef(
                                             value='',
@@ -3860,10 +4300,14 @@ obj = PublicationDelivery(
                                         created=XmlDateTime(2011, 3, 1, 17, 0, 0, 0, 0),
                                         version='any',
                                         name=MultilingualString(
-                                            value='Excel North Sports Hall 2'
+                                            content=[
+                                                'Excel North Sports Hall 2',
+                                            ]
                                         ),
                                         description=MultilingualString(
-                                            value='Excel North Sports Hall 2'
+                                            content=[
+                                                'Excel North Sports Hall 2',
+                                            ]
                                         ),
                                         purpose_of_grouping_ref=PurposeOfGroupingRef(
                                             value='',
@@ -3908,10 +4352,14 @@ obj = PublicationDelivery(
                                         created=XmlDateTime(2011, 3, 1, 17, 0, 0, 0, 0),
                                         version='any',
                                         name=MultilingualString(
-                                            value='Excel South Sports Hall 1'
+                                            content=[
+                                                'Excel South Sports Hall 1',
+                                            ]
                                         ),
                                         description=MultilingualString(
-                                            value='Excel South Sports Hall 1'
+                                            content=[
+                                                'Excel South Sports Hall 1',
+                                            ]
                                         ),
                                         purpose_of_grouping_ref=PurposeOfGroupingRef(
                                             value='',
@@ -3956,10 +4404,14 @@ obj = PublicationDelivery(
                                         created=XmlDateTime(2011, 3, 1, 17, 0, 0, 0, 0),
                                         version='any',
                                         name=MultilingualString(
-                                            value='Excel South Sports Hall 2'
+                                            content=[
+                                                'Excel South Sports Hall 2',
+                                            ]
                                         ),
                                         description=MultilingualString(
-                                            value='Excel South Sports Hall 2'
+                                            content=[
+                                                'Excel South Sports Hall 2',
+                                            ]
                                         ),
                                         purpose_of_grouping_ref=PurposeOfGroupingRef(
                                             value='',
@@ -4004,10 +4456,14 @@ obj = PublicationDelivery(
                                         created=XmlDateTime(2011, 3, 1, 17, 0, 0, 0, 0),
                                         version='any',
                                         name=MultilingualString(
-                                            value='Excel South Sports Hall 3'
+                                            content=[
+                                                'Excel South Sports Hall 3',
+                                            ]
                                         ),
                                         description=MultilingualString(
-                                            value='Excel South Sports Hall 3'
+                                            content=[
+                                                'Excel South Sports Hall 3',
+                                            ]
                                         ),
                                         purpose_of_grouping_ref=PurposeOfGroupingRef(
                                             value='',
@@ -4050,29 +4506,33 @@ obj = PublicationDelivery(
                                 ]
                             ),
                             navigation_paths=NavigationPathsInFrameRelStructure(
-                                navigation_path=[
+                                site_navigation_path_or_navigation_path=[
                                     NavigationPath(
                                         id='oda:8100EXL_8100EXL@gEntr+8100EXLN1',
                                         created=XmlDateTime(2011, 3, 1, 17, 0, 0, 0, 0),
                                         version='any',
                                         name=MultilingualString(
-                                            value='ExCeL Entrance to North Sports Hall 1'
+                                            content=[
+                                                'ExCeL Entrance to North Sports Hall 1',
+                                            ]
                                         ),
                                         distance=Decimal(150),
-                                        from_value=PathLinkEndStructure(
-                                            place_ref=PlaceRefStructure(
+                                        from_value=SitePathLinkEndStructure(
+                                            choice=PlaceRefStructure(
                                                 value='',
                                                 version='any',
                                                 ref='naptPoi:8100EXL'
                                             ),
-                                            entrance_ref=EntranceRefStructure(
-                                                value='',
-                                                version='any',
-                                                ref='naptPoi:8100EXL@gEntr'
-                                            )
+                                            entrance_ref=[
+                                                EntranceRefStructure(
+                                                    value='',
+                                                    version='any',
+                                                    ref='naptPoi:8100EXL@gEntr'
+                                                ),
+                                            ]
                                         ),
-                                        to=PathLinkEndStructure(
-                                            place_ref=PlaceRefStructure(
+                                        to=SitePathLinkEndStructure(
+                                            choice=PlaceRefStructure(
                                                 value='',
                                                 version='any',
                                                 ref='naptPoi:8100EXLN1'
@@ -4087,23 +4547,27 @@ obj = PublicationDelivery(
                                         created=XmlDateTime(2011, 3, 1, 17, 0, 0, 0, 0),
                                         version='any',
                                         name=MultilingualString(
-                                            value='ExCeL Entrance to North Sports Hall 2'
+                                            content=[
+                                                'ExCeL Entrance to North Sports Hall 2',
+                                            ]
                                         ),
                                         distance=Decimal(400),
-                                        from_value=PathLinkEndStructure(
-                                            place_ref=PlaceRefStructure(
+                                        from_value=SitePathLinkEndStructure(
+                                            choice=PlaceRefStructure(
                                                 value='',
                                                 version='any',
                                                 ref='naptPoi:8100EXL'
                                             ),
-                                            entrance_ref=EntranceRefStructure(
-                                                value='',
-                                                version='any',
-                                                ref='naptPoi:8100EXL@gEntr'
-                                            )
+                                            entrance_ref=[
+                                                EntranceRefStructure(
+                                                    value='',
+                                                    version='any',
+                                                    ref='naptPoi:8100EXL@gEntr'
+                                                ),
+                                            ]
                                         ),
-                                        to=PathLinkEndStructure(
-                                            place_ref=PlaceRefStructure(
+                                        to=SitePathLinkEndStructure(
+                                            choice=PlaceRefStructure(
                                                 value='',
                                                 version='any',
                                                 ref='naptPoi:8100EXLN2'
@@ -4118,23 +4582,27 @@ obj = PublicationDelivery(
                                         created=XmlDateTime(2011, 3, 1, 17, 0, 0, 0, 0),
                                         version='any',
                                         name=MultilingualString(
-                                            value='ExCeL Entrance to South Sports Hall 1'
+                                            content=[
+                                                'ExCeL Entrance to South Sports Hall 1',
+                                            ]
                                         ),
                                         distance=Decimal(150),
-                                        from_value=PathLinkEndStructure(
-                                            place_ref=PlaceRefStructure(
+                                        from_value=SitePathLinkEndStructure(
+                                            choice=PlaceRefStructure(
                                                 value='',
                                                 version='any',
                                                 ref='naptPoi:8100EXL'
                                             ),
-                                            entrance_ref=EntranceRefStructure(
-                                                value='',
-                                                version='any',
-                                                ref='naptPoi:8100EXL@gEntr'
-                                            )
+                                            entrance_ref=[
+                                                EntranceRefStructure(
+                                                    value='',
+                                                    version='any',
+                                                    ref='naptPoi:8100EXL@gEntr'
+                                                ),
+                                            ]
                                         ),
-                                        to=PathLinkEndStructure(
-                                            place_ref=PlaceRefStructure(
+                                        to=SitePathLinkEndStructure(
+                                            choice=PlaceRefStructure(
                                                 value='',
                                                 version='any',
                                                 ref='naptPoi:8100EXLS1'
@@ -4149,23 +4617,27 @@ obj = PublicationDelivery(
                                         created=XmlDateTime(2011, 3, 1, 17, 0, 0, 0, 0),
                                         version='any',
                                         name=MultilingualString(
-                                            value='ExCeL Entrance to South Sports Hall 2'
+                                            content=[
+                                                'ExCeL Entrance to South Sports Hall 2',
+                                            ]
                                         ),
                                         distance=Decimal(400),
-                                        from_value=PathLinkEndStructure(
-                                            place_ref=PlaceRefStructure(
+                                        from_value=SitePathLinkEndStructure(
+                                            choice=PlaceRefStructure(
                                                 value='',
                                                 version='any',
                                                 ref='naptPoi:8100EXL'
                                             ),
-                                            entrance_ref=EntranceRefStructure(
-                                                value='',
-                                                version='any',
-                                                ref='naptPoi:8100EXL@gEntr'
-                                            )
+                                            entrance_ref=[
+                                                EntranceRefStructure(
+                                                    value='',
+                                                    version='any',
+                                                    ref='naptPoi:8100EXL@gEntr'
+                                                ),
+                                            ]
                                         ),
-                                        to=PathLinkEndStructure(
-                                            place_ref=PlaceRefStructure(
+                                        to=SitePathLinkEndStructure(
+                                            choice=PlaceRefStructure(
                                                 value='',
                                                 version='any',
                                                 ref='naptPoi:8100EXLS2'
@@ -4180,23 +4652,27 @@ obj = PublicationDelivery(
                                         created=XmlDateTime(2011, 3, 1, 17, 0, 0, 0, 0),
                                         version='any',
                                         name=MultilingualString(
-                                            value='ExCeL Entrance to South Sports Hall 3'
+                                            content=[
+                                                'ExCeL Entrance to South Sports Hall 3',
+                                            ]
                                         ),
                                         distance=Decimal(600),
-                                        from_value=PathLinkEndStructure(
-                                            place_ref=PlaceRefStructure(
+                                        from_value=SitePathLinkEndStructure(
+                                            choice=PlaceRefStructure(
                                                 value='',
                                                 version='any',
                                                 ref='naptPoi:8100EXL'
                                             ),
-                                            entrance_ref=EntranceRefStructure(
-                                                value='',
-                                                version='any',
-                                                ref='naptPoi:8100EXL@gEntr'
-                                            )
+                                            entrance_ref=[
+                                                EntranceRefStructure(
+                                                    value='',
+                                                    version='any',
+                                                    ref='naptPoi:8100EXL@gEntr'
+                                                ),
+                                            ]
                                         ),
-                                        to=PathLinkEndStructure(
-                                            place_ref=PlaceRefStructure(
+                                        to=SitePathLinkEndStructure(
+                                            choice=PlaceRefStructure(
                                                 value='',
                                                 version='any',
                                                 ref='naptPoi:8100EXLS3'
@@ -4211,23 +4687,27 @@ obj = PublicationDelivery(
                                         created=XmlDateTime(2011, 6, 6, 17, 0, 0, 0, 0),
                                         version='any',
                                         name=MultilingualString(
-                                            value='ExCeL Entrance to Excel (nominal venue point)'
+                                            content=[
+                                                'ExCeL Entrance to Excel (nominal venue point)',
+                                            ]
                                         ),
                                         distance=Decimal(400),
-                                        from_value=PathLinkEndStructure(
-                                            place_ref=PlaceRefStructure(
+                                        from_value=SitePathLinkEndStructure(
+                                            choice=PlaceRefStructure(
                                                 value='',
                                                 version='any',
                                                 ref='naptPoi:8100EXL'
                                             ),
-                                            entrance_ref=EntranceRefStructure(
-                                                value='',
-                                                version='any',
-                                                ref='naptPoi:8100EXL@gEntr'
-                                            )
+                                            entrance_ref=[
+                                                EntranceRefStructure(
+                                                    value='',
+                                                    version='any',
+                                                    ref='naptPoi:8100EXL@gEntr'
+                                                ),
+                                            ]
                                         ),
-                                        to=PathLinkEndStructure(
-                                            place_ref=PlaceRefStructure(
+                                        to=SitePathLinkEndStructure(
+                                            choice=PlaceRefStructure(
                                                 value='',
                                                 version='any',
                                                 ref='naptPoi:8100EXL'
@@ -4242,27 +4722,31 @@ obj = PublicationDelivery(
                                         created=XmlDateTime(2011, 3, 1, 17, 0, 0, 0, 0),
                                         version='any',
                                         name=MultilingualString(
-                                            value='ExCeL North Sports Hall 1 to Exit'
+                                            content=[
+                                                'ExCeL North Sports Hall 1 to Exit',
+                                            ]
                                         ),
                                         distance=Decimal(550),
-                                        from_value=PathLinkEndStructure(
-                                            place_ref=PlaceRefStructure(
+                                        from_value=SitePathLinkEndStructure(
+                                            choice=PlaceRefStructure(
                                                 value='',
                                                 version='any',
                                                 ref='naptPoi:8100EXLN1'
                                             )
                                         ),
-                                        to=PathLinkEndStructure(
-                                            place_ref=PlaceRefStructure(
+                                        to=SitePathLinkEndStructure(
+                                            choice=PlaceRefStructure(
                                                 value='',
                                                 version='any',
                                                 ref='naptPoi:8100EXL'
                                             ),
-                                            entrance_ref=EntranceRefStructure(
-                                                value='',
-                                                version='any',
-                                                ref='naptPoi:8100EXL@gExit'
-                                            )
+                                            entrance_ref=[
+                                                EntranceRefStructure(
+                                                    value='',
+                                                    version='any',
+                                                    ref='naptPoi:8100EXL@gExit'
+                                                ),
+                                            ]
                                         ),
                                         transfer_duration=TransferDurationStructure(
                                             default_duration=XmlDuration("PT15M45S")
@@ -4273,27 +4757,31 @@ obj = PublicationDelivery(
                                         created=XmlDateTime(2011, 3, 1, 17, 0, 0, 0, 0),
                                         version='any',
                                         name=MultilingualString(
-                                            value='ExCeL North Sports Hall 2 to Exit'
+                                            content=[
+                                                'ExCeL North Sports Hall 2 to Exit',
+                                            ]
                                         ),
                                         distance=Decimal(300),
-                                        from_value=PathLinkEndStructure(
-                                            place_ref=PlaceRefStructure(
+                                        from_value=SitePathLinkEndStructure(
+                                            choice=PlaceRefStructure(
                                                 value='',
                                                 version='any',
                                                 ref='naptPoi:8100EXLN2'
                                             )
                                         ),
-                                        to=PathLinkEndStructure(
-                                            place_ref=PlaceRefStructure(
+                                        to=SitePathLinkEndStructure(
+                                            choice=PlaceRefStructure(
                                                 value='',
                                                 version='any',
                                                 ref='naptPoi:8100EXL'
                                             ),
-                                            entrance_ref=EntranceRefStructure(
-                                                value='',
-                                                version='any',
-                                                ref='naptPoi:8100EXL@gExit'
-                                            )
+                                            entrance_ref=[
+                                                EntranceRefStructure(
+                                                    value='',
+                                                    version='any',
+                                                    ref='naptPoi:8100EXL@gExit'
+                                                ),
+                                            ]
                                         ),
                                         transfer_duration=TransferDurationStructure(
                                             default_duration=XmlDuration("PT9M00S")
@@ -4304,27 +4792,31 @@ obj = PublicationDelivery(
                                         created=XmlDateTime(2011, 3, 1, 17, 0, 0, 0, 0),
                                         version='any',
                                         name=MultilingualString(
-                                            value='ExCeL South Sports Hall 1 to Exit'
+                                            content=[
+                                                'ExCeL South Sports Hall 1 to Exit',
+                                            ]
                                         ),
                                         distance=Decimal(550),
-                                        from_value=PathLinkEndStructure(
-                                            place_ref=PlaceRefStructure(
+                                        from_value=SitePathLinkEndStructure(
+                                            choice=PlaceRefStructure(
                                                 value='',
                                                 version='any',
                                                 ref='naptPoi:8100EXLS1'
                                             )
                                         ),
-                                        to=PathLinkEndStructure(
-                                            place_ref=PlaceRefStructure(
+                                        to=SitePathLinkEndStructure(
+                                            choice=PlaceRefStructure(
                                                 value='',
                                                 version='any',
                                                 ref='naptPoi:8100EXL'
                                             ),
-                                            entrance_ref=EntranceRefStructure(
-                                                value='',
-                                                version='any',
-                                                ref='naptPoi:8100EXL@gExit'
-                                            )
+                                            entrance_ref=[
+                                                EntranceRefStructure(
+                                                    value='',
+                                                    version='any',
+                                                    ref='naptPoi:8100EXL@gExit'
+                                                ),
+                                            ]
                                         ),
                                         transfer_duration=TransferDurationStructure(
                                             default_duration=XmlDuration("PT15M45S")
@@ -4335,27 +4827,31 @@ obj = PublicationDelivery(
                                         created=XmlDateTime(2011, 3, 1, 17, 0, 0, 0, 0),
                                         version='any',
                                         name=MultilingualString(
-                                            value='ExCeL South Sports Hall 2 to Exit'
+                                            content=[
+                                                'ExCeL South Sports Hall 2 to Exit',
+                                            ]
                                         ),
                                         distance=Decimal(300),
-                                        from_value=PathLinkEndStructure(
-                                            place_ref=PlaceRefStructure(
+                                        from_value=SitePathLinkEndStructure(
+                                            choice=PlaceRefStructure(
                                                 value='',
                                                 version='any',
                                                 ref='naptPoi:8100EXLS2'
                                             )
                                         ),
-                                        to=PathLinkEndStructure(
-                                            place_ref=PlaceRefStructure(
+                                        to=SitePathLinkEndStructure(
+                                            choice=PlaceRefStructure(
                                                 value='',
                                                 version='any',
                                                 ref='naptPoi:8100EXL'
                                             ),
-                                            entrance_ref=EntranceRefStructure(
-                                                value='',
-                                                version='any',
-                                                ref='naptPoi:8100EXL@gExit'
-                                            )
+                                            entrance_ref=[
+                                                EntranceRefStructure(
+                                                    value='',
+                                                    version='any',
+                                                    ref='naptPoi:8100EXL@gExit'
+                                                ),
+                                            ]
                                         ),
                                         transfer_duration=TransferDurationStructure(
                                             default_duration=XmlDuration("PT9M00S")
@@ -4366,27 +4862,31 @@ obj = PublicationDelivery(
                                         created=XmlDateTime(2011, 3, 1, 17, 0, 0, 0, 0),
                                         version='any',
                                         name=MultilingualString(
-                                            value='ExCeL South Sports Hall 3 to Exit'
+                                            content=[
+                                                'ExCeL South Sports Hall 3 to Exit',
+                                            ]
                                         ),
                                         distance=Decimal(100),
-                                        from_value=PathLinkEndStructure(
-                                            place_ref=PlaceRefStructure(
+                                        from_value=SitePathLinkEndStructure(
+                                            choice=PlaceRefStructure(
                                                 value='',
                                                 version='any',
                                                 ref='naptPoi:8100EXLS3'
                                             )
                                         ),
-                                        to=PathLinkEndStructure(
-                                            place_ref=PlaceRefStructure(
+                                        to=SitePathLinkEndStructure(
+                                            choice=PlaceRefStructure(
                                                 value='',
                                                 version='any',
                                                 ref='naptPoi:8100EXL'
                                             ),
-                                            entrance_ref=EntranceRefStructure(
-                                                value='',
-                                                version='any',
-                                                ref='naptPoi:8100EXL@gExit'
-                                            )
+                                            entrance_ref=[
+                                                EntranceRefStructure(
+                                                    value='',
+                                                    version='any',
+                                                    ref='naptPoi:8100EXL@gExit'
+                                                ),
+                                            ]
                                         ),
                                         transfer_duration=TransferDurationStructure(
                                             default_duration=XmlDuration("PT2M45S")
@@ -4397,27 +4897,31 @@ obj = PublicationDelivery(
                                         created=XmlDateTime(2011, 6, 6, 17, 0, 0, 0, 0),
                                         version='any',
                                         name=MultilingualString(
-                                            value='ExCeL (nominal venue point) to Exit'
+                                            content=[
+                                                'ExCeL (nominal venue point) to Exit',
+                                            ]
                                         ),
                                         distance=Decimal(300),
-                                        from_value=PathLinkEndStructure(
-                                            place_ref=PlaceRefStructure(
+                                        from_value=SitePathLinkEndStructure(
+                                            choice=PlaceRefStructure(
                                                 value='',
                                                 version='any',
                                                 ref='naptPoi:8100EXL'
                                             )
                                         ),
-                                        to=PathLinkEndStructure(
-                                            place_ref=PlaceRefStructure(
+                                        to=SitePathLinkEndStructure(
+                                            choice=PlaceRefStructure(
                                                 value='',
                                                 version='any',
                                                 ref='naptPoi:8100EXL'
                                             ),
-                                            entrance_ref=EntranceRefStructure(
-                                                value='',
-                                                version='any',
-                                                ref='naptPoi:8100EXL@gExit'
-                                            )
+                                            entrance_ref=[
+                                                EntranceRefStructure(
+                                                    value='',
+                                                    version='any',
+                                                    ref='naptPoi:8100EXL@gExit'
+                                                ),
+                                            ]
                                         ),
                                         transfer_duration=TransferDurationStructure(
                                             default_duration=XmlDuration("PT9M00S")
@@ -4433,7 +4937,9 @@ obj = PublicationDelivery(
                             modification=ModificationEnumeration.REVISE,
                             version='any',
                             name=MultilingualString(
-                                value='Greenwich Park'
+                                content=[
+                                    'Greenwich Park',
+                                ]
                             ),
                             points_of_interest=PointsOfInterestInFrameRelStructure(
                                 point_of_interest=[
@@ -4444,10 +4950,14 @@ obj = PublicationDelivery(
                                         modification=ModificationEnumeration.REVISE,
                                         version='any',
                                         name=MultilingualString(
-                                            value='Greenwich Park'
+                                            content=[
+                                                'Greenwich Park',
+                                            ]
                                         ),
                                         description=MultilingualString(
-                                            value='Greenwich Park'
+                                            content=[
+                                                'Greenwich Park',
+                                            ]
                                         ),
                                         purpose_of_grouping_ref=PurposeOfGroupingRef(
                                             value='',
@@ -4482,7 +4992,7 @@ obj = PublicationDelivery(
                                             ]
                                         ),
                                         entrances=SiteEntrancesRelStructure(
-                                            entrance_ref_or_parking_entrance_ref_or_entrance=[
+                                            parking_entrance_ref_or_entrance_ref_or_entrance=[
                                                 PointOfInterestEntrance(
                                                     id='naptPoi:8100GRP@gGNW',
                                                     created=XmlDateTime(2011, 2, 22, 16, 0, 0, 0, 0),
@@ -4490,7 +5000,9 @@ obj = PublicationDelivery(
                                                     modification=ModificationEnumeration.REVISE,
                                                     version='any',
                                                     name=MultilingualString(
-                                                        value='Greenwich Spectator Gate'
+                                                        content=[
+                                                            'Greenwich Spectator Gate',
+                                                        ]
                                                     ),
                                                     centroid=SimplePointVersionStructure(
                                                         location=LocationStructure2(
@@ -4520,7 +5032,9 @@ obj = PublicationDelivery(
                                                                 modification=ModificationEnumeration.REVISE,
                                                                 version='any',
                                                                 name=MultilingualString(
-                                                                    value='Greenwich Park Greenwich Gate Security Queue'
+                                                                    content=[
+                                                                        'Greenwich Park Greenwich Gate Security Queue',
+                                                                    ]
                                                                 ),
                                                                 check_direction=CheckDirectionEnumeration.FORWARDS,
                                                                 check_process=CheckProcessTypeEnumeration.SECURITY_CHECK,
@@ -4542,7 +5056,9 @@ obj = PublicationDelivery(
                                                                 modification=ModificationEnumeration.REVISE,
                                                                 version='any',
                                                                 name=MultilingualString(
-                                                                    value='Greenwich Park Greenwich Gate Congestion'
+                                                                    content=[
+                                                                        'Greenwich Park Greenwich Gate Congestion',
+                                                                    ]
                                                                 ),
                                                                 check_direction=CheckDirectionEnumeration.BACKWARDS,
                                                                 check_process=CheckProcessTypeEnumeration.EGRESS,
@@ -4580,7 +5096,9 @@ obj = PublicationDelivery(
                                                     modification=ModificationEnumeration.REVISE,
                                                     version='any',
                                                     name=MultilingualString(
-                                                        value='Blackheath Spectator Gate (Days 1-4)'
+                                                        content=[
+                                                            'Blackheath Spectator Gate (Days 1-4)',
+                                                        ]
                                                     ),
                                                     centroid=SimplePointVersionStructure(
                                                         location=LocationStructure2(
@@ -4610,7 +5128,9 @@ obj = PublicationDelivery(
                                                                 modification=ModificationEnumeration.REVISE,
                                                                 version='any',
                                                                 name=MultilingualString(
-                                                                    value='Greemwich Park Blackheath Gate (Days 1-4) Security Queue'
+                                                                    content=[
+                                                                        'Greemwich Park Blackheath Gate (Days 1-4) Security Queue',
+                                                                    ]
                                                                 ),
                                                                 check_direction=CheckDirectionEnumeration.FORWARDS,
                                                                 check_process=CheckProcessTypeEnumeration.SECURITY_CHECK,
@@ -4632,7 +5152,9 @@ obj = PublicationDelivery(
                                                                 modification=ModificationEnumeration.REVISE,
                                                                 version='any',
                                                                 name=MultilingualString(
-                                                                    value='Greenwich Park Blackheath Gate (Days 1-4) Congestion'
+                                                                    content=[
+                                                                        'Greenwich Park Blackheath Gate (Days 1-4) Congestion',
+                                                                    ]
                                                                 ),
                                                                 check_direction=CheckDirectionEnumeration.BACKWARDS,
                                                                 check_process=CheckProcessTypeEnumeration.EGRESS,
@@ -4670,7 +5192,9 @@ obj = PublicationDelivery(
                                                     modification=ModificationEnumeration.REVISE,
                                                     version='any',
                                                     name=MultilingualString(
-                                                        value='Blackheath Spectator Gate (Days 6-16)'
+                                                        content=[
+                                                            'Blackheath Spectator Gate (Days 6-16)',
+                                                        ]
                                                     ),
                                                     centroid=SimplePointVersionStructure(
                                                         location=LocationStructure2(
@@ -4700,7 +5224,9 @@ obj = PublicationDelivery(
                                                                 modification=ModificationEnumeration.REVISE,
                                                                 version='any',
                                                                 name=MultilingualString(
-                                                                    value='Greenwich Park Blackheath Gate (Days 6-16) Security Queue'
+                                                                    content=[
+                                                                        'Greenwich Park Blackheath Gate (Days 6-16) Security Queue',
+                                                                    ]
                                                                 ),
                                                                 check_direction=CheckDirectionEnumeration.FORWARDS,
                                                                 check_process=CheckProcessTypeEnumeration.SECURITY_CHECK,
@@ -4722,7 +5248,9 @@ obj = PublicationDelivery(
                                                                 modification=ModificationEnumeration.REVISE,
                                                                 version='any',
                                                                 name=MultilingualString(
-                                                                    value='Greenwich Park Blackheath Gate (Days 6-16) Congestion'
+                                                                    content=[
+                                                                        'Greenwich Park Blackheath Gate (Days 6-16) Congestion',
+                                                                    ]
                                                                 ),
                                                                 check_direction=CheckDirectionEnumeration.BACKWARDS,
                                                                 check_process=CheckProcessTypeEnumeration.EGRESS,
@@ -4747,29 +5275,33 @@ obj = PublicationDelivery(
                                 ]
                             ),
                             navigation_paths=NavigationPathsInFrameRelStructure(
-                                navigation_path=[
+                                site_navigation_path_or_navigation_path=[
                                     NavigationPath(
                                         id='oda:8100GRP_8100GRP@gGNW+8100GRP',
                                         created=XmlDateTime(2011, 2, 23, 9, 30, 0, 0, 0),
                                         version='any',
                                         name=MultilingualString(
-                                            value='Greenwich Park Greenwich Entrance to Venue'
+                                            content=[
+                                                'Greenwich Park Greenwich Entrance to Venue',
+                                            ]
                                         ),
                                         distance=Decimal(180),
-                                        from_value=PathLinkEndStructure(
-                                            place_ref=PlaceRefStructure(
+                                        from_value=SitePathLinkEndStructure(
+                                            choice=PlaceRefStructure(
                                                 value='',
                                                 version='any',
                                                 ref='naptPoi:8100GRP'
                                             ),
-                                            entrance_ref=EntranceRefStructure(
-                                                value='',
-                                                version='any',
-                                                ref='naptPoi:8100GRP@gGNW'
-                                            )
+                                            entrance_ref=[
+                                                EntranceRefStructure(
+                                                    value='',
+                                                    version='any',
+                                                    ref='naptPoi:8100GRP@gGNW'
+                                                ),
+                                            ]
                                         ),
-                                        to=PathLinkEndStructure(
-                                            place_ref=PlaceRefStructure(
+                                        to=SitePathLinkEndStructure(
+                                            choice=PlaceRefStructure(
                                                 value='',
                                                 version='any',
                                                 ref='naptPoi:8100GRP'
@@ -4786,27 +5318,31 @@ obj = PublicationDelivery(
                                         modification=ModificationEnumeration.REVISE,
                                         version='any',
                                         name=MultilingualString(
-                                            value='Greenwich Park Venue to Greenwich Entrance'
+                                            content=[
+                                                'Greenwich Park Venue to Greenwich Entrance',
+                                            ]
                                         ),
                                         distance=Decimal(180),
-                                        from_value=PathLinkEndStructure(
-                                            place_ref=PlaceRefStructure(
+                                        from_value=SitePathLinkEndStructure(
+                                            choice=PlaceRefStructure(
                                                 value='',
                                                 version='any',
                                                 ref='naptPoi:8100GRP'
                                             )
                                         ),
-                                        to=PathLinkEndStructure(
-                                            place_ref=PlaceRefStructure(
+                                        to=SitePathLinkEndStructure(
+                                            choice=PlaceRefStructure(
                                                 value='',
                                                 version='any',
                                                 ref='naptPoi:8100GRP'
                                             ),
-                                            entrance_ref=EntranceRefStructure(
-                                                value='',
-                                                version='any',
-                                                ref='naptPoi:8100GRP@gGNW'
-                                            )
+                                            entrance_ref=[
+                                                EntranceRefStructure(
+                                                    value='',
+                                                    version='any',
+                                                    ref='naptPoi:8100GRP@gGNW'
+                                                ),
+                                            ]
                                         ),
                                         transfer_duration=TransferDurationStructure(
                                             default_duration=XmlDuration("PT2M30S")
@@ -4817,23 +5353,27 @@ obj = PublicationDelivery(
                                         created=XmlDateTime(2011, 2, 23, 9, 30, 0, 0, 0),
                                         version='any',
                                         name=MultilingualString(
-                                            value='Greenwich Park Blackheath Entrance (Days 1-4) to Venue'
+                                            content=[
+                                                'Greenwich Park Blackheath Entrance (Days 1-4) to Venue',
+                                            ]
                                         ),
                                         distance=Decimal(940),
-                                        from_value=PathLinkEndStructure(
-                                            place_ref=PlaceRefStructure(
+                                        from_value=SitePathLinkEndStructure(
+                                            choice=PlaceRefStructure(
                                                 value='',
                                                 version='any',
                                                 ref='naptPoi:8100GRP'
                                             ),
-                                            entrance_ref=EntranceRefStructure(
-                                                value='',
-                                                version='any',
-                                                ref='naptPoi:8100GRP@gBKH1'
-                                            )
+                                            entrance_ref=[
+                                                EntranceRefStructure(
+                                                    value='',
+                                                    version='any',
+                                                    ref='naptPoi:8100GRP@gBKH1'
+                                                ),
+                                            ]
                                         ),
-                                        to=PathLinkEndStructure(
-                                            place_ref=PlaceRefStructure(
+                                        to=SitePathLinkEndStructure(
+                                            choice=PlaceRefStructure(
                                                 value='',
                                                 version='any',
                                                 ref='naptPoi:8100GRP'
@@ -4850,27 +5390,31 @@ obj = PublicationDelivery(
                                         modification=ModificationEnumeration.REVISE,
                                         version='any',
                                         name=MultilingualString(
-                                            value='Greenwich Park Venue to Blackheath Entrance (Days 1-4)'
+                                            content=[
+                                                'Greenwich Park Venue to Blackheath Entrance (Days 1-4)',
+                                            ]
                                         ),
                                         distance=Decimal(940),
-                                        from_value=PathLinkEndStructure(
-                                            place_ref=PlaceRefStructure(
+                                        from_value=SitePathLinkEndStructure(
+                                            choice=PlaceRefStructure(
                                                 value='',
                                                 version='any',
                                                 ref='naptPoi:8100GRP'
                                             )
                                         ),
-                                        to=PathLinkEndStructure(
-                                            place_ref=PlaceRefStructure(
+                                        to=SitePathLinkEndStructure(
+                                            choice=PlaceRefStructure(
                                                 value='',
                                                 version='any',
                                                 ref='naptPoi:8100GRP'
                                             ),
-                                            entrance_ref=EntranceRefStructure(
-                                                value='',
-                                                version='any',
-                                                ref='naptPoi:8100GRP@gBKH1'
-                                            )
+                                            entrance_ref=[
+                                                EntranceRefStructure(
+                                                    value='',
+                                                    version='any',
+                                                    ref='naptPoi:8100GRP@gBKH1'
+                                                ),
+                                            ]
                                         ),
                                         transfer_duration=TransferDurationStructure(
                                             default_duration=XmlDuration("PT13M0S")
@@ -4881,23 +5425,27 @@ obj = PublicationDelivery(
                                         created=XmlDateTime(2011, 2, 23, 9, 30, 0, 0, 0),
                                         version='any',
                                         name=MultilingualString(
-                                            value='Greenwich Park Blackheath Entrance (Days 6-16) to Venue'
+                                            content=[
+                                                'Greenwich Park Blackheath Entrance (Days 6-16) to Venue',
+                                            ]
                                         ),
                                         distance=Decimal(490),
-                                        from_value=PathLinkEndStructure(
-                                            place_ref=PlaceRefStructure(
+                                        from_value=SitePathLinkEndStructure(
+                                            choice=PlaceRefStructure(
                                                 value='',
                                                 version='any',
                                                 ref='naptPoi:8100GRP'
                                             ),
-                                            entrance_ref=EntranceRefStructure(
-                                                value='',
-                                                version='any',
-                                                ref='naptPoi:8100GRP@gBKH6'
-                                            )
+                                            entrance_ref=[
+                                                EntranceRefStructure(
+                                                    value='',
+                                                    version='any',
+                                                    ref='naptPoi:8100GRP@gBKH6'
+                                                ),
+                                            ]
                                         ),
-                                        to=PathLinkEndStructure(
-                                            place_ref=PlaceRefStructure(
+                                        to=SitePathLinkEndStructure(
+                                            choice=PlaceRefStructure(
                                                 value='',
                                                 version='any',
                                                 ref='naptPoi:8100GRP'
@@ -4914,27 +5462,31 @@ obj = PublicationDelivery(
                                         modification=ModificationEnumeration.REVISE,
                                         version='any',
                                         name=MultilingualString(
-                                            value='Greenwich Park Venue to Blackheath Entrance (Days 6-16)'
+                                            content=[
+                                                'Greenwich Park Venue to Blackheath Entrance (Days 6-16)',
+                                            ]
                                         ),
                                         distance=Decimal(490),
-                                        from_value=PathLinkEndStructure(
-                                            place_ref=PlaceRefStructure(
+                                        from_value=SitePathLinkEndStructure(
+                                            choice=PlaceRefStructure(
                                                 value='',
                                                 version='any',
                                                 ref='naptPoi:8100GRP'
                                             )
                                         ),
-                                        to=PathLinkEndStructure(
-                                            place_ref=PlaceRefStructure(
+                                        to=SitePathLinkEndStructure(
+                                            choice=PlaceRefStructure(
                                                 value='',
                                                 version='any',
                                                 ref='naptPoi:8100GRP'
                                             ),
-                                            entrance_ref=EntranceRefStructure(
-                                                value='',
-                                                version='any',
-                                                ref='naptPoi:8100GRP@gBKH6'
-                                            )
+                                            entrance_ref=[
+                                                EntranceRefStructure(
+                                                    value='',
+                                                    version='any',
+                                                    ref='naptPoi:8100GRP@gBKH6'
+                                                ),
+                                            ]
                                         ),
                                         transfer_duration=TransferDurationStructure(
                                             default_duration=XmlDuration("PT6M50S")
@@ -4950,7 +5502,9 @@ obj = PublicationDelivery(
                             modification=ModificationEnumeration.REVISE,
                             version='any',
                             name=MultilingualString(
-                                value='North Greenwich Arena'
+                                content=[
+                                    'North Greenwich Arena',
+                                ]
                             ),
                             points_of_interest=PointsOfInterestInFrameRelStructure(
                                 point_of_interest=[
@@ -4961,10 +5515,14 @@ obj = PublicationDelivery(
                                         modification=ModificationEnumeration.REVISE,
                                         version='any',
                                         name=MultilingualString(
-                                            value='North Greenwich Arena'
+                                            content=[
+                                                'North Greenwich Arena',
+                                            ]
                                         ),
                                         description=MultilingualString(
-                                            value='North Greenwich Arena'
+                                            content=[
+                                                'North Greenwich Arena',
+                                            ]
                                         ),
                                         purpose_of_grouping_ref=PurposeOfGroupingRef(
                                             value='',
@@ -4999,7 +5557,7 @@ obj = PublicationDelivery(
                                             ]
                                         ),
                                         entrances=SiteEntrancesRelStructure(
-                                            entrance_ref_or_parking_entrance_ref_or_entrance=[
+                                            parking_entrance_ref_or_entrance_ref_or_entrance=[
                                                 PointOfInterestEntrance(
                                                     id='naptPoi:8100NGA@gEntr',
                                                     created=XmlDateTime(2011, 2, 23, 10, 0, 0, 0, 0),
@@ -5007,7 +5565,9 @@ obj = PublicationDelivery(
                                                     modification=ModificationEnumeration.REVISE,
                                                     version='any',
                                                     name=MultilingualString(
-                                                        value='North Greenwich Arena Spectator Entrance'
+                                                        content=[
+                                                            'North Greenwich Arena Spectator Entrance',
+                                                        ]
                                                     ),
                                                     centroid=SimplePointVersionStructure(
                                                         location=LocationStructure2(
@@ -5037,7 +5597,9 @@ obj = PublicationDelivery(
                                                                 modification=ModificationEnumeration.REVISE,
                                                                 version='any',
                                                                 name=MultilingualString(
-                                                                    value='North Greenwich Arena Entrance Security Queue'
+                                                                    content=[
+                                                                        'North Greenwich Arena Entrance Security Queue',
+                                                                    ]
                                                                 ),
                                                                 check_direction=CheckDirectionEnumeration.FORWARDS,
                                                                 check_process=CheckProcessTypeEnumeration.SECURITY_CHECK,
@@ -5061,7 +5623,9 @@ obj = PublicationDelivery(
                                                     created=XmlDateTime(2011, 2, 23, 10, 0, 0, 0, 0),
                                                     version='any',
                                                     name=MultilingualString(
-                                                        value='North Greenwich Arena Spectator Exit'
+                                                        content=[
+                                                            'North Greenwich Arena Spectator Exit',
+                                                        ]
                                                     ),
                                                     centroid=SimplePointVersionStructure(
                                                         location=LocationStructure2(
@@ -5089,7 +5653,9 @@ obj = PublicationDelivery(
                                                                 created=XmlDateTime(2011, 3, 1, 17, 0, 0, 0, 0),
                                                                 version='any',
                                                                 name=MultilingualString(
-                                                                    value='North Greenwich Arena Exit Congestion'
+                                                                    content=[
+                                                                        'North Greenwich Arena Exit Congestion',
+                                                                    ]
                                                                 ),
                                                                 check_direction=CheckDirectionEnumeration.BACKWARDS,
                                                                 check_process=CheckProcessTypeEnumeration.EGRESS,
@@ -5114,29 +5680,33 @@ obj = PublicationDelivery(
                                 ]
                             ),
                             navigation_paths=NavigationPathsInFrameRelStructure(
-                                navigation_path=[
+                                site_navigation_path_or_navigation_path=[
                                     NavigationPath(
                                         id='oda:8100NGA_8100NGA@gEntr@NGA+8100NGA',
                                         created=XmlDateTime(2011, 2, 23, 10, 0, 0, 0, 0),
                                         version='any',
                                         name=MultilingualString(
-                                            value='NGA Entrance to Venue'
+                                            content=[
+                                                'NGA Entrance to Venue',
+                                            ]
                                         ),
                                         distance=Decimal(500),
-                                        from_value=PathLinkEndStructure(
-                                            place_ref=PlaceRefStructure(
+                                        from_value=SitePathLinkEndStructure(
+                                            choice=PlaceRefStructure(
                                                 value='',
                                                 version='any',
                                                 ref='naptPoi:8100NGA'
                                             ),
-                                            entrance_ref=EntranceRefStructure(
-                                                value='',
-                                                version='any',
-                                                ref='naptPoi:8100NGA@gEntr'
-                                            )
+                                            entrance_ref=[
+                                                EntranceRefStructure(
+                                                    value='',
+                                                    version='any',
+                                                    ref='naptPoi:8100NGA@gEntr'
+                                                ),
+                                            ]
                                         ),
-                                        to=PathLinkEndStructure(
-                                            place_ref=PlaceRefStructure(
+                                        to=SitePathLinkEndStructure(
+                                            choice=PlaceRefStructure(
                                                 value='',
                                                 version='any',
                                                 ref='naptPoi:8100NGA'
@@ -5151,27 +5721,31 @@ obj = PublicationDelivery(
                                         created=XmlDateTime(2011, 2, 23, 10, 0, 0, 0, 0),
                                         version='any',
                                         name=MultilingualString(
-                                            value='NGA Venue to Exit'
+                                            content=[
+                                                'NGA Venue to Exit',
+                                            ]
                                         ),
                                         distance=Decimal(330),
-                                        from_value=PathLinkEndStructure(
-                                            place_ref=PlaceRefStructure(
+                                        from_value=SitePathLinkEndStructure(
+                                            choice=PlaceRefStructure(
                                                 value='',
                                                 version='any',
                                                 ref='naptPoi:8100NGA'
                                             )
                                         ),
-                                        to=PathLinkEndStructure(
-                                            place_ref=PlaceRefStructure(
+                                        to=SitePathLinkEndStructure(
+                                            choice=PlaceRefStructure(
                                                 value='',
                                                 version='any',
                                                 ref='naptPoi:8100NGA'
                                             ),
-                                            entrance_ref=EntranceRefStructure(
-                                                value='',
-                                                version='any',
-                                                ref='naptPoi:8100NGA@gExit'
-                                            )
+                                            entrance_ref=[
+                                                EntranceRefStructure(
+                                                    value='',
+                                                    version='any',
+                                                    ref='naptPoi:8100NGA@gExit'
+                                                ),
+                                            ]
                                         ),
                                         transfer_duration=TransferDurationStructure(
                                             default_duration=XmlDuration("PT4M30S")
@@ -5187,7 +5761,9 @@ obj = PublicationDelivery(
                             modification=ModificationEnumeration.REVISE,
                             version='any',
                             name=MultilingualString(
-                                value='The Royal Artillery Barracks'
+                                content=[
+                                    'The Royal Artillery Barracks',
+                                ]
                             ),
                             points_of_interest=PointsOfInterestInFrameRelStructure(
                                 point_of_interest=[
@@ -5198,10 +5774,14 @@ obj = PublicationDelivery(
                                         modification=ModificationEnumeration.REVISE,
                                         version='any',
                                         name=MultilingualString(
-                                            value='The Royal Artillery Barracks'
+                                            content=[
+                                                'The Royal Artillery Barracks',
+                                            ]
                                         ),
                                         description=MultilingualString(
-                                            value='The Royal Artillery Barracks'
+                                            content=[
+                                                'The Royal Artillery Barracks',
+                                            ]
                                         ),
                                         purpose_of_grouping_ref=PurposeOfGroupingRef(
                                             value='',
@@ -5236,7 +5816,7 @@ obj = PublicationDelivery(
                                             ]
                                         ),
                                         entrances=SiteEntrancesRelStructure(
-                                            entrance_ref_or_parking_entrance_ref_or_entrance=[
+                                            parking_entrance_ref_or_entrance_ref_or_entrance=[
                                                 PointOfInterestEntrance(
                                                     id='naptPoi:8100RAB@g0',
                                                     created=XmlDateTime(2011, 4, 21, 17, 0, 0, 0, 0),
@@ -5244,7 +5824,9 @@ obj = PublicationDelivery(
                                                     modification=ModificationEnumeration.REVISE,
                                                     version='any',
                                                     name=MultilingualString(
-                                                        value='The Royal Artillery Barracks Northern Spectator Gate'
+                                                        content=[
+                                                            'The Royal Artillery Barracks Northern Spectator Gate',
+                                                        ]
                                                     ),
                                                     centroid=SimplePointVersionStructure(
                                                         location=LocationStructure2(
@@ -5274,7 +5856,9 @@ obj = PublicationDelivery(
                                                                 modification=ModificationEnumeration.REVISE,
                                                                 version='any',
                                                                 name=MultilingualString(
-                                                                    value='The Royal Artillery Barracks Northern Spectator Gate Secturity Queue'
+                                                                    content=[
+                                                                        'The Royal Artillery Barracks Northern Spectator Gate Secturity Queue',
+                                                                    ]
                                                                 ),
                                                                 check_direction=CheckDirectionEnumeration.FORWARDS,
                                                                 check_process=CheckProcessTypeEnumeration.SECURITY_CHECK,
@@ -5296,7 +5880,9 @@ obj = PublicationDelivery(
                                                                 modification=ModificationEnumeration.REVISE,
                                                                 version='any',
                                                                 name=MultilingualString(
-                                                                    value='The Royal Artillery Barracks Northern Spectator Gate Exit Congestion'
+                                                                    content=[
+                                                                        'The Royal Artillery Barracks Northern Spectator Gate Exit Congestion',
+                                                                    ]
                                                                 ),
                                                                 check_direction=CheckDirectionEnumeration.BACKWARDS,
                                                                 check_process=CheckProcessTypeEnumeration.EGRESS,
@@ -5322,7 +5908,9 @@ obj = PublicationDelivery(
                                                     modification=ModificationEnumeration.REVISE,
                                                     version='any',
                                                     name=MultilingualString(
-                                                        value='The Royal Artillery Barracks Southern Spectator Gate'
+                                                        content=[
+                                                            'The Royal Artillery Barracks Southern Spectator Gate',
+                                                        ]
                                                     ),
                                                     centroid=SimplePointVersionStructure(
                                                         location=LocationStructure2(
@@ -5352,7 +5940,9 @@ obj = PublicationDelivery(
                                                                 modification=ModificationEnumeration.REVISE,
                                                                 version='any',
                                                                 name=MultilingualString(
-                                                                    value='The Royal Artillery Barracks Southern Spectator Gate Secturity Queue'
+                                                                    content=[
+                                                                        'The Royal Artillery Barracks Southern Spectator Gate Secturity Queue',
+                                                                    ]
                                                                 ),
                                                                 check_direction=CheckDirectionEnumeration.FORWARDS,
                                                                 check_process=CheckProcessTypeEnumeration.SECURITY_CHECK,
@@ -5374,7 +5964,9 @@ obj = PublicationDelivery(
                                                                 modification=ModificationEnumeration.REVISE,
                                                                 version='any',
                                                                 name=MultilingualString(
-                                                                    value='The Royal Artillery Barracks Southern Spectator Gate Exit Congestion'
+                                                                    content=[
+                                                                        'The Royal Artillery Barracks Southern Spectator Gate Exit Congestion',
+                                                                    ]
                                                                 ),
                                                                 check_direction=CheckDirectionEnumeration.BACKWARDS,
                                                                 check_process=CheckProcessTypeEnumeration.EGRESS,
@@ -5399,7 +5991,7 @@ obj = PublicationDelivery(
                                 ]
                             ),
                             navigation_paths=NavigationPathsInFrameRelStructure(
-                                navigation_path=[
+                                site_navigation_path_or_navigation_path=[
                                     NavigationPath(
                                         id='oda:8100RAB_8100RAB@g0+8100RAB',
                                         created=XmlDateTime(2011, 4, 21, 17, 0, 0, 0, 0),
@@ -5407,23 +5999,27 @@ obj = PublicationDelivery(
                                         modification=ModificationEnumeration.REVISE,
                                         version='any',
                                         name=MultilingualString(
-                                            value='The Royal Artillery Barracks Northern Spectator Gate (Entry) to Spectator Area'
+                                            content=[
+                                                'The Royal Artillery Barracks Northern Spectator Gate (Entry) to Spectator Area',
+                                            ]
                                         ),
                                         distance=Decimal(260),
-                                        from_value=PathLinkEndStructure(
-                                            place_ref=PlaceRefStructure(
+                                        from_value=SitePathLinkEndStructure(
+                                            choice=PlaceRefStructure(
                                                 value='',
                                                 version='any',
                                                 ref='naptPoi:8100RAB'
                                             ),
-                                            entrance_ref=EntranceRefStructure(
-                                                value='',
-                                                version='any',
-                                                ref='naptPoi:8100RAB@g0'
-                                            )
+                                            entrance_ref=[
+                                                EntranceRefStructure(
+                                                    value='',
+                                                    version='any',
+                                                    ref='naptPoi:8100RAB@g0'
+                                                ),
+                                            ]
                                         ),
-                                        to=PathLinkEndStructure(
-                                            place_ref=PlaceRefStructure(
+                                        to=SitePathLinkEndStructure(
+                                            choice=PlaceRefStructure(
                                                 value='',
                                                 version='any',
                                                 ref='naptPoi:8100RAB'
@@ -5440,27 +6036,31 @@ obj = PublicationDelivery(
                                         modification=ModificationEnumeration.REVISE,
                                         version='any',
                                         name=MultilingualString(
-                                            value='The Royal Artillery Barracks Spectator Area to Northern Spectator Gate (Exit)'
+                                            content=[
+                                                'The Royal Artillery Barracks Spectator Area to Northern Spectator Gate (Exit)',
+                                            ]
                                         ),
                                         distance=Decimal(260),
-                                        from_value=PathLinkEndStructure(
-                                            place_ref=PlaceRefStructure(
+                                        from_value=SitePathLinkEndStructure(
+                                            choice=PlaceRefStructure(
                                                 value='',
                                                 version='any',
                                                 ref='naptPoi:8100RAB'
                                             )
                                         ),
-                                        to=PathLinkEndStructure(
-                                            place_ref=PlaceRefStructure(
+                                        to=SitePathLinkEndStructure(
+                                            choice=PlaceRefStructure(
                                                 value='',
                                                 version='any',
                                                 ref='naptPoi:8100RAB'
                                             ),
-                                            entrance_ref=EntranceRefStructure(
-                                                value='',
-                                                version='any',
-                                                ref='naptPoi:8100RAB@g0'
-                                            )
+                                            entrance_ref=[
+                                                EntranceRefStructure(
+                                                    value='',
+                                                    version='any',
+                                                    ref='naptPoi:8100RAB@g0'
+                                                ),
+                                            ]
                                         ),
                                         transfer_duration=TransferDurationStructure(
                                             default_duration=XmlDuration("PT4M0S")
@@ -5473,23 +6073,27 @@ obj = PublicationDelivery(
                                         modification=ModificationEnumeration.REVISE,
                                         version='any',
                                         name=MultilingualString(
-                                            value='The Royal Artillery Barracks Southern Spectator Gate (Entry) to Spectator Area'
+                                            content=[
+                                                'The Royal Artillery Barracks Southern Spectator Gate (Entry) to Spectator Area',
+                                            ]
                                         ),
                                         distance=Decimal(260),
-                                        from_value=PathLinkEndStructure(
-                                            place_ref=PlaceRefStructure(
+                                        from_value=SitePathLinkEndStructure(
+                                            choice=PlaceRefStructure(
                                                 value='',
                                                 version='any',
                                                 ref='naptPoi:8100RAB'
                                             ),
-                                            entrance_ref=EntranceRefStructure(
-                                                value='',
-                                                version='any',
-                                                ref='naptPoi:8100RAB@g1'
-                                            )
+                                            entrance_ref=[
+                                                EntranceRefStructure(
+                                                    value='',
+                                                    version='any',
+                                                    ref='naptPoi:8100RAB@g1'
+                                                ),
+                                            ]
                                         ),
-                                        to=PathLinkEndStructure(
-                                            place_ref=PlaceRefStructure(
+                                        to=SitePathLinkEndStructure(
+                                            choice=PlaceRefStructure(
                                                 value='',
                                                 version='any',
                                                 ref='naptPoi:8100RAB'
@@ -5506,27 +6110,31 @@ obj = PublicationDelivery(
                                         modification=ModificationEnumeration.REVISE,
                                         version='any',
                                         name=MultilingualString(
-                                            value='The Royal Artillery Barracks Spectator Area to Southern Spectator Gate (Exit)'
+                                            content=[
+                                                'The Royal Artillery Barracks Spectator Area to Southern Spectator Gate (Exit)',
+                                            ]
                                         ),
                                         distance=Decimal(260),
-                                        from_value=PathLinkEndStructure(
-                                            place_ref=PlaceRefStructure(
+                                        from_value=SitePathLinkEndStructure(
+                                            choice=PlaceRefStructure(
                                                 value='',
                                                 version='any',
                                                 ref='naptPoi:8100RAB'
                                             )
                                         ),
-                                        to=PathLinkEndStructure(
-                                            place_ref=PlaceRefStructure(
+                                        to=SitePathLinkEndStructure(
+                                            choice=PlaceRefStructure(
                                                 value='',
                                                 version='any',
                                                 ref='naptPoi:8100RAB'
                                             ),
-                                            entrance_ref=EntranceRefStructure(
-                                                value='',
-                                                version='any',
-                                                ref='naptPoi:8100RAB@g1'
-                                            )
+                                            entrance_ref=[
+                                                EntranceRefStructure(
+                                                    value='',
+                                                    version='any',
+                                                    ref='naptPoi:8100RAB@g1'
+                                                ),
+                                            ]
                                         ),
                                         transfer_duration=TransferDurationStructure(
                                             default_duration=XmlDuration("PT4M0S")
@@ -5542,7 +6150,9 @@ obj = PublicationDelivery(
                             modification=ModificationEnumeration.REVISE,
                             version='any',
                             name=MultilingualString(
-                                value='Earls Court'
+                                content=[
+                                    'Earls Court',
+                                ]
                             ),
                             points_of_interest=PointsOfInterestInFrameRelStructure(
                                 point_of_interest=[
@@ -5553,10 +6163,14 @@ obj = PublicationDelivery(
                                         modification=ModificationEnumeration.REVISE,
                                         version='any',
                                         name=MultilingualString(
-                                            value='Earls Court'
+                                            content=[
+                                                'Earls Court',
+                                            ]
                                         ),
                                         description=MultilingualString(
-                                            value='Earls Court'
+                                            content=[
+                                                'Earls Court',
+                                            ]
                                         ),
                                         purpose_of_grouping_ref=PurposeOfGroupingRef(
                                             value='',
@@ -5591,7 +6205,7 @@ obj = PublicationDelivery(
                                             ]
                                         ),
                                         entrances=SiteEntrancesRelStructure(
-                                            entrance_ref_or_parking_entrance_ref_or_entrance=[
+                                            parking_entrance_ref_or_entrance_ref_or_entrance=[
                                                 PointOfInterestEntrance(
                                                     id='naptPoi:8100EAR@gEntr',
                                                     created=XmlDateTime(2011, 2, 10, 22, 0, 0, 0, 0),
@@ -5599,7 +6213,9 @@ obj = PublicationDelivery(
                                                     modification=ModificationEnumeration.REVISE,
                                                     version='any',
                                                     name=MultilingualString(
-                                                        value='Earls Court Spectator Entrance'
+                                                        content=[
+                                                            'Earls Court Spectator Entrance',
+                                                        ]
                                                     ),
                                                     centroid=SimplePointVersionStructure(
                                                         location=LocationStructure2(
@@ -5629,7 +6245,9 @@ obj = PublicationDelivery(
                                                                 modification=ModificationEnumeration.REVISE,
                                                                 version='any',
                                                                 name=MultilingualString(
-                                                                    value='Earls Court Entrance Security Queue'
+                                                                    content=[
+                                                                        'Earls Court Entrance Security Queue',
+                                                                    ]
                                                                 ),
                                                                 check_direction=CheckDirectionEnumeration.FORWARDS,
                                                                 check_process=CheckProcessTypeEnumeration.SECURITY_CHECK,
@@ -5653,7 +6271,9 @@ obj = PublicationDelivery(
                                                     created=XmlDateTime(2011, 2, 10, 22, 0, 0, 0, 0),
                                                     version='any',
                                                     name=MultilingualString(
-                                                        value='Earls Court Spectator Exit'
+                                                        content=[
+                                                            'Earls Court Spectator Exit',
+                                                        ]
                                                     ),
                                                     centroid=SimplePointVersionStructure(
                                                         location=LocationStructure2(
@@ -5681,7 +6301,9 @@ obj = PublicationDelivery(
                                                                 created=XmlDateTime(2011, 3, 1, 17, 0, 0, 0, 0),
                                                                 version='any',
                                                                 name=MultilingualString(
-                                                                    value='Earls Court Exit Congestion'
+                                                                    content=[
+                                                                        'Earls Court Exit Congestion',
+                                                                    ]
                                                                 ),
                                                                 check_direction=CheckDirectionEnumeration.BACKWARDS,
                                                                 check_process=CheckProcessTypeEnumeration.EGRESS,
@@ -5706,29 +6328,33 @@ obj = PublicationDelivery(
                                 ]
                             ),
                             navigation_paths=NavigationPathsInFrameRelStructure(
-                                navigation_path=[
+                                site_navigation_path_or_navigation_path=[
                                     NavigationPath(
                                         id='oda:8100EAR@gEntr@EAR',
                                         created=XmlDateTime(2011, 2, 10, 22, 0, 0, 0, 0),
                                         version='any',
                                         name=MultilingualString(
-                                            value='Earls Court Spectator Entrance to Venue'
+                                            content=[
+                                                'Earls Court Spectator Entrance to Venue',
+                                            ]
                                         ),
                                         distance=Decimal(1380),
-                                        from_value=PathLinkEndStructure(
-                                            place_ref=PlaceRefStructure(
+                                        from_value=SitePathLinkEndStructure(
+                                            choice=PlaceRefStructure(
                                                 value='',
                                                 version='any',
                                                 ref='naptPoi:8100EAR'
                                             ),
-                                            entrance_ref=EntranceRefStructure(
-                                                value='',
-                                                version='any',
-                                                ref='naptPoi:8100EAR@gEntr'
-                                            )
+                                            entrance_ref=[
+                                                EntranceRefStructure(
+                                                    value='',
+                                                    version='any',
+                                                    ref='naptPoi:8100EAR@gEntr'
+                                                ),
+                                            ]
                                         ),
-                                        to=PathLinkEndStructure(
-                                            place_ref=PlaceRefStructure(
+                                        to=SitePathLinkEndStructure(
+                                            choice=PlaceRefStructure(
                                                 value='',
                                                 version='any',
                                                 ref='naptPoi:8100EAR'
@@ -5745,27 +6371,31 @@ obj = PublicationDelivery(
                                         modification=ModificationEnumeration.REVISE,
                                         version='any',
                                         name=MultilingualString(
-                                            value='Earls Court Venue to Spectator Exit'
+                                            content=[
+                                                'Earls Court Venue to Spectator Exit',
+                                            ]
                                         ),
                                         distance=Decimal(1380),
-                                        from_value=PathLinkEndStructure(
-                                            place_ref=PlaceRefStructure(
+                                        from_value=SitePathLinkEndStructure(
+                                            choice=PlaceRefStructure(
                                                 value='',
                                                 version='any',
                                                 ref='naptPoi:8100EAR'
                                             )
                                         ),
-                                        to=PathLinkEndStructure(
-                                            place_ref=PlaceRefStructure(
+                                        to=SitePathLinkEndStructure(
+                                            choice=PlaceRefStructure(
                                                 value='',
                                                 version='any',
                                                 ref='naptPoi:8100EAR'
                                             ),
-                                            entrance_ref=EntranceRefStructure(
-                                                value='',
-                                                version='any',
-                                                ref='naptPoi:8100EAR@gExit'
-                                            )
+                                            entrance_ref=[
+                                                EntranceRefStructure(
+                                                    value='',
+                                                    version='any',
+                                                    ref='naptPoi:8100EAR@gExit'
+                                                ),
+                                            ]
                                         ),
                                         transfer_duration=TransferDurationStructure(
                                             default_duration=XmlDuration("PT19M10S")
@@ -5781,7 +6411,9 @@ obj = PublicationDelivery(
                             modification=ModificationEnumeration.REVISE,
                             version='any',
                             name=MultilingualString(
-                                value='Lords Cricket Ground'
+                                content=[
+                                    'Lords Cricket Ground',
+                                ]
                             ),
                             points_of_interest=PointsOfInterestInFrameRelStructure(
                                 point_of_interest=[
@@ -5792,10 +6424,14 @@ obj = PublicationDelivery(
                                         modification=ModificationEnumeration.REVISE,
                                         version='any',
                                         name=MultilingualString(
-                                            value='Lords Cricket Ground'
+                                            content=[
+                                                'Lords Cricket Ground',
+                                            ]
                                         ),
                                         description=MultilingualString(
-                                            value='Lords Cricket Ground'
+                                            content=[
+                                                'Lords Cricket Ground',
+                                            ]
                                         ),
                                         purpose_of_grouping_ref=PurposeOfGroupingRef(
                                             value='',
@@ -5830,7 +6466,7 @@ obj = PublicationDelivery(
                                             ]
                                         ),
                                         entrances=SiteEntrancesRelStructure(
-                                            entrance_ref_or_parking_entrance_ref_or_entrance=[
+                                            parking_entrance_ref_or_entrance_ref_or_entrance=[
                                                 PointOfInterestEntrance(
                                                     id='naptPoi:8100LCG@g0',
                                                     created=XmlDateTime(2011, 4, 14, 17, 0, 0, 0, 0),
@@ -5838,7 +6474,9 @@ obj = PublicationDelivery(
                                                     modification=ModificationEnumeration.REVISE,
                                                     version='any',
                                                     name=MultilingualString(
-                                                        value='Lords Cricket Ground Western Spectator Gate'
+                                                        content=[
+                                                            'Lords Cricket Ground Western Spectator Gate',
+                                                        ]
                                                     ),
                                                     centroid=SimplePointVersionStructure(
                                                         location=LocationStructure2(
@@ -5868,7 +6506,9 @@ obj = PublicationDelivery(
                                                                 modification=ModificationEnumeration.REVISE,
                                                                 version='any',
                                                                 name=MultilingualString(
-                                                                    value='Lords Cricket Ground Western Spectator Gate Secturity Queue'
+                                                                    content=[
+                                                                        'Lords Cricket Ground Western Spectator Gate Secturity Queue',
+                                                                    ]
                                                                 ),
                                                                 check_direction=CheckDirectionEnumeration.FORWARDS,
                                                                 check_process=CheckProcessTypeEnumeration.SECURITY_CHECK,
@@ -5890,7 +6530,9 @@ obj = PublicationDelivery(
                                                                 modification=ModificationEnumeration.REVISE,
                                                                 version='any',
                                                                 name=MultilingualString(
-                                                                    value='Lords Cricket Ground Western Spectator Gate Exit Congestion'
+                                                                    content=[
+                                                                        'Lords Cricket Ground Western Spectator Gate Exit Congestion',
+                                                                    ]
                                                                 ),
                                                                 check_direction=CheckDirectionEnumeration.BACKWARDS,
                                                                 check_process=CheckProcessTypeEnumeration.EGRESS,
@@ -5916,7 +6558,9 @@ obj = PublicationDelivery(
                                                     modification=ModificationEnumeration.REVISE,
                                                     version='any',
                                                     name=MultilingualString(
-                                                        value='Lords Cricket Ground Eastern Spectator Gate'
+                                                        content=[
+                                                            'Lords Cricket Ground Eastern Spectator Gate',
+                                                        ]
                                                     ),
                                                     centroid=SimplePointVersionStructure(
                                                         location=LocationStructure2(
@@ -5946,7 +6590,9 @@ obj = PublicationDelivery(
                                                                 modification=ModificationEnumeration.REVISE,
                                                                 version='any',
                                                                 name=MultilingualString(
-                                                                    value='Lords Cricket Ground Eastern Spectator Gate Secturity Queue'
+                                                                    content=[
+                                                                        'Lords Cricket Ground Eastern Spectator Gate Secturity Queue',
+                                                                    ]
                                                                 ),
                                                                 check_direction=CheckDirectionEnumeration.FORWARDS,
                                                                 check_process=CheckProcessTypeEnumeration.SECURITY_CHECK,
@@ -5968,7 +6614,9 @@ obj = PublicationDelivery(
                                                                 modification=ModificationEnumeration.REVISE,
                                                                 version='any',
                                                                 name=MultilingualString(
-                                                                    value='Lords Cricket Ground Eastern Spectator Gate Exit Congestion'
+                                                                    content=[
+                                                                        'Lords Cricket Ground Eastern Spectator Gate Exit Congestion',
+                                                                    ]
                                                                 ),
                                                                 check_direction=CheckDirectionEnumeration.BACKWARDS,
                                                                 check_process=CheckProcessTypeEnumeration.EGRESS,
@@ -5993,7 +6641,7 @@ obj = PublicationDelivery(
                                 ]
                             ),
                             navigation_paths=NavigationPathsInFrameRelStructure(
-                                navigation_path=[
+                                site_navigation_path_or_navigation_path=[
                                     NavigationPath(
                                         id='oda:8100LCG_8100LCG@g0+8100LCG',
                                         created=XmlDateTime(2011, 4, 14, 17, 0, 0, 0, 0),
@@ -6001,23 +6649,27 @@ obj = PublicationDelivery(
                                         modification=ModificationEnumeration.REVISE,
                                         version='any',
                                         name=MultilingualString(
-                                            value='Lords Cricket Ground Western Gate (Entry) to Spectator Area'
+                                            content=[
+                                                'Lords Cricket Ground Western Gate (Entry) to Spectator Area',
+                                            ]
                                         ),
                                         distance=Decimal(175),
-                                        from_value=PathLinkEndStructure(
-                                            place_ref=PlaceRefStructure(
+                                        from_value=SitePathLinkEndStructure(
+                                            choice=PlaceRefStructure(
                                                 value='',
                                                 version='any',
                                                 ref='naptPoi:8100LCG'
                                             ),
-                                            entrance_ref=EntranceRefStructure(
-                                                value='',
-                                                version='any',
-                                                ref='naptPoi:8100LCG@g0'
-                                            )
+                                            entrance_ref=[
+                                                EntranceRefStructure(
+                                                    value='',
+                                                    version='any',
+                                                    ref='naptPoi:8100LCG@g0'
+                                                ),
+                                            ]
                                         ),
-                                        to=PathLinkEndStructure(
-                                            place_ref=PlaceRefStructure(
+                                        to=SitePathLinkEndStructure(
+                                            choice=PlaceRefStructure(
                                                 value='',
                                                 version='any',
                                                 ref='naptPoi:8100LCG'
@@ -6034,27 +6686,31 @@ obj = PublicationDelivery(
                                         modification=ModificationEnumeration.REVISE,
                                         version='any',
                                         name=MultilingualString(
-                                            value='Lords Cricket Ground Spectator Area to Western Gate (Exit)'
+                                            content=[
+                                                'Lords Cricket Ground Spectator Area to Western Gate (Exit)',
+                                            ]
                                         ),
                                         distance=Decimal(175),
-                                        from_value=PathLinkEndStructure(
-                                            place_ref=PlaceRefStructure(
+                                        from_value=SitePathLinkEndStructure(
+                                            choice=PlaceRefStructure(
                                                 value='',
                                                 version='any',
                                                 ref='naptPoi:8100LCG'
                                             )
                                         ),
-                                        to=PathLinkEndStructure(
-                                            place_ref=PlaceRefStructure(
+                                        to=SitePathLinkEndStructure(
+                                            choice=PlaceRefStructure(
                                                 value='',
                                                 version='any',
                                                 ref='naptPoi:8100LCG'
                                             ),
-                                            entrance_ref=EntranceRefStructure(
-                                                value='',
-                                                version='any',
-                                                ref='naptPoi:8100LCG@g0'
-                                            )
+                                            entrance_ref=[
+                                                EntranceRefStructure(
+                                                    value='',
+                                                    version='any',
+                                                    ref='naptPoi:8100LCG@g0'
+                                                ),
+                                            ]
                                         ),
                                         transfer_duration=TransferDurationStructure(
                                             default_duration=XmlDuration("PT2M25S")
@@ -6067,23 +6723,27 @@ obj = PublicationDelivery(
                                         modification=ModificationEnumeration.REVISE,
                                         version='any',
                                         name=MultilingualString(
-                                            value='Lords Cricket Ground Eastern Gate (Entry) to Spectator Area'
+                                            content=[
+                                                'Lords Cricket Ground Eastern Gate (Entry) to Spectator Area',
+                                            ]
                                         ),
                                         distance=Decimal(250),
-                                        from_value=PathLinkEndStructure(
-                                            place_ref=PlaceRefStructure(
+                                        from_value=SitePathLinkEndStructure(
+                                            choice=PlaceRefStructure(
                                                 value='',
                                                 version='any',
                                                 ref='naptPoi:8100LCG'
                                             ),
-                                            entrance_ref=EntranceRefStructure(
-                                                value='',
-                                                version='any',
-                                                ref='naptPoi:8100LCG@g1'
-                                            )
+                                            entrance_ref=[
+                                                EntranceRefStructure(
+                                                    value='',
+                                                    version='any',
+                                                    ref='naptPoi:8100LCG@g1'
+                                                ),
+                                            ]
                                         ),
-                                        to=PathLinkEndStructure(
-                                            place_ref=PlaceRefStructure(
+                                        to=SitePathLinkEndStructure(
+                                            choice=PlaceRefStructure(
                                                 value='',
                                                 version='any',
                                                 ref='naptPoi:8100LCG'
@@ -6100,27 +6760,31 @@ obj = PublicationDelivery(
                                         modification=ModificationEnumeration.REVISE,
                                         version='any',
                                         name=MultilingualString(
-                                            value='Lords Cricket Ground Spectator Area to Eastern Gate (Exit)'
+                                            content=[
+                                                'Lords Cricket Ground Spectator Area to Eastern Gate (Exit)',
+                                            ]
                                         ),
                                         distance=Decimal(250),
-                                        from_value=PathLinkEndStructure(
-                                            place_ref=PlaceRefStructure(
+                                        from_value=SitePathLinkEndStructure(
+                                            choice=PlaceRefStructure(
                                                 value='',
                                                 version='any',
                                                 ref='naptPoi:8100LCG'
                                             )
                                         ),
-                                        to=PathLinkEndStructure(
-                                            place_ref=PlaceRefStructure(
+                                        to=SitePathLinkEndStructure(
+                                            choice=PlaceRefStructure(
                                                 value='',
                                                 version='any',
                                                 ref='naptPoi:8100LCG'
                                             ),
-                                            entrance_ref=EntranceRefStructure(
-                                                value='',
-                                                version='any',
-                                                ref='naptPoi:8100LCG@g1'
-                                            )
+                                            entrance_ref=[
+                                                EntranceRefStructure(
+                                                    value='',
+                                                    version='any',
+                                                    ref='naptPoi:8100LCG@g1'
+                                                ),
+                                            ]
                                         ),
                                         transfer_duration=TransferDurationStructure(
                                             default_duration=XmlDuration("PT3M00S")
@@ -6136,7 +6800,9 @@ obj = PublicationDelivery(
                             modification=ModificationEnumeration.REVISE,
                             version='any',
                             name=MultilingualString(
-                                value='Wimbledon'
+                                content=[
+                                    'Wimbledon',
+                                ]
                             ),
                             points_of_interest=PointsOfInterestInFrameRelStructure(
                                 point_of_interest=[
@@ -6147,10 +6813,14 @@ obj = PublicationDelivery(
                                         modification=ModificationEnumeration.REVISE,
                                         version='any',
                                         name=MultilingualString(
-                                            value='Wimbledon'
+                                            content=[
+                                                'Wimbledon',
+                                            ]
                                         ),
                                         description=MultilingualString(
-                                            value='Wimbledon'
+                                            content=[
+                                                'Wimbledon',
+                                            ]
                                         ),
                                         purpose_of_grouping_ref=PurposeOfGroupingRef(
                                             value='',
@@ -6185,7 +6855,7 @@ obj = PublicationDelivery(
                                             ]
                                         ),
                                         entrances=SiteEntrancesRelStructure(
-                                            entrance_ref_or_parking_entrance_ref_or_entrance=[
+                                            parking_entrance_ref_or_entrance_ref_or_entrance=[
                                                 PointOfInterestEntrance(
                                                     id='naptPoi:8100WIM@gN',
                                                     created=XmlDateTime(2011, 4, 14, 17, 0, 0, 0, 0),
@@ -6193,7 +6863,9 @@ obj = PublicationDelivery(
                                                     modification=ModificationEnumeration.REVISE,
                                                     version='any',
                                                     name=MultilingualString(
-                                                        value='Wimbledon Northern Spectator Gate'
+                                                        content=[
+                                                            'Wimbledon Northern Spectator Gate',
+                                                        ]
                                                     ),
                                                     centroid=SimplePointVersionStructure(
                                                         location=LocationStructure2(
@@ -6223,7 +6895,9 @@ obj = PublicationDelivery(
                                                                 modification=ModificationEnumeration.REVISE,
                                                                 version='any',
                                                                 name=MultilingualString(
-                                                                    value='Wimbledon Northern Spectator Gate Security Queue'
+                                                                    content=[
+                                                                        'Wimbledon Northern Spectator Gate Security Queue',
+                                                                    ]
                                                                 ),
                                                                 check_direction=CheckDirectionEnumeration.FORWARDS,
                                                                 check_process=CheckProcessTypeEnumeration.SECURITY_CHECK,
@@ -6243,7 +6917,9 @@ obj = PublicationDelivery(
                                                                 created=XmlDateTime(2011, 4, 14, 17, 0, 0, 0, 0),
                                                                 version='any',
                                                                 name=MultilingualString(
-                                                                    value='Wimbledon Northern Spectator Gate Congestion'
+                                                                    content=[
+                                                                        'Wimbledon Northern Spectator Gate Congestion',
+                                                                    ]
                                                                 ),
                                                                 check_direction=CheckDirectionEnumeration.BACKWARDS,
                                                                 check_process=CheckProcessTypeEnumeration.EGRESS,
@@ -6269,7 +6945,9 @@ obj = PublicationDelivery(
                                                     modification=ModificationEnumeration.REVISE,
                                                     version='any',
                                                     name=MultilingualString(
-                                                        value='Wimbledon Central Spectator Gate'
+                                                        content=[
+                                                            'Wimbledon Central Spectator Gate',
+                                                        ]
                                                     ),
                                                     centroid=SimplePointVersionStructure(
                                                         location=LocationStructure2(
@@ -6299,7 +6977,9 @@ obj = PublicationDelivery(
                                                                 modification=ModificationEnumeration.REVISE,
                                                                 version='any',
                                                                 name=MultilingualString(
-                                                                    value='Wimbledon Central Spectator Gate Security Queue'
+                                                                    content=[
+                                                                        'Wimbledon Central Spectator Gate Security Queue',
+                                                                    ]
                                                                 ),
                                                                 check_direction=CheckDirectionEnumeration.FORWARDS,
                                                                 check_process=CheckProcessTypeEnumeration.SECURITY_CHECK,
@@ -6319,7 +6999,9 @@ obj = PublicationDelivery(
                                                                 created=XmlDateTime(2011, 4, 14, 17, 0, 0, 0, 0),
                                                                 version='any',
                                                                 name=MultilingualString(
-                                                                    value='Wimbledon Central Spectator Gate Congestion'
+                                                                    content=[
+                                                                        'Wimbledon Central Spectator Gate Congestion',
+                                                                    ]
                                                                 ),
                                                                 check_direction=CheckDirectionEnumeration.BACKWARDS,
                                                                 check_process=CheckProcessTypeEnumeration.EGRESS,
@@ -6345,7 +7027,9 @@ obj = PublicationDelivery(
                                                     modification=ModificationEnumeration.REVISE,
                                                     version='any',
                                                     name=MultilingualString(
-                                                        value='Wimbledon Southern Spectator Gate'
+                                                        content=[
+                                                            'Wimbledon Southern Spectator Gate',
+                                                        ]
                                                     ),
                                                     centroid=SimplePointVersionStructure(
                                                         location=LocationStructure2(
@@ -6375,7 +7059,9 @@ obj = PublicationDelivery(
                                                                 modification=ModificationEnumeration.REVISE,
                                                                 version='any',
                                                                 name=MultilingualString(
-                                                                    value='Wimbledon Southern Spectator Gate Security Queue'
+                                                                    content=[
+                                                                        'Wimbledon Southern Spectator Gate Security Queue',
+                                                                    ]
                                                                 ),
                                                                 check_direction=CheckDirectionEnumeration.FORWARDS,
                                                                 check_process=CheckProcessTypeEnumeration.SECURITY_CHECK,
@@ -6395,7 +7081,9 @@ obj = PublicationDelivery(
                                                                 created=XmlDateTime(2011, 4, 14, 17, 0, 0, 0, 0),
                                                                 version='any',
                                                                 name=MultilingualString(
-                                                                    value='Wimbledon Southern Spectator Gate Congestion'
+                                                                    content=[
+                                                                        'Wimbledon Southern Spectator Gate Congestion',
+                                                                    ]
                                                                 ),
                                                                 check_direction=CheckDirectionEnumeration.BACKWARDS,
                                                                 check_process=CheckProcessTypeEnumeration.EGRESS,
@@ -6420,29 +7108,33 @@ obj = PublicationDelivery(
                                 ]
                             ),
                             navigation_paths=NavigationPathsInFrameRelStructure(
-                                navigation_path=[
+                                site_navigation_path_or_navigation_path=[
                                     NavigationPath(
                                         id='oda:8100WIM_8100WIM@gN+8100WIM',
                                         created=XmlDateTime(2011, 4, 14, 17, 0, 0, 0, 0),
                                         version='any',
                                         name=MultilingualString(
-                                            value='Wimbledon Northern Spectator Gate (Entry) to Spectator Area'
+                                            content=[
+                                                'Wimbledon Northern Spectator Gate (Entry) to Spectator Area',
+                                            ]
                                         ),
                                         distance=Decimal(236),
-                                        from_value=PathLinkEndStructure(
-                                            place_ref=PlaceRefStructure(
+                                        from_value=SitePathLinkEndStructure(
+                                            choice=PlaceRefStructure(
                                                 value='',
                                                 version='any',
                                                 ref='naptPoi:8100WIM'
                                             ),
-                                            entrance_ref=EntranceRefStructure(
-                                                value='',
-                                                version='any',
-                                                ref='naptPoi:8100WIM@gN'
-                                            )
+                                            entrance_ref=[
+                                                EntranceRefStructure(
+                                                    value='',
+                                                    version='any',
+                                                    ref='naptPoi:8100WIM@gN'
+                                                ),
+                                            ]
                                         ),
-                                        to=PathLinkEndStructure(
-                                            place_ref=PlaceRefStructure(
+                                        to=SitePathLinkEndStructure(
+                                            choice=PlaceRefStructure(
                                                 value='',
                                                 version='any',
                                                 ref='naptPoi:8100WIM'
@@ -6457,27 +7149,31 @@ obj = PublicationDelivery(
                                         created=XmlDateTime(2011, 4, 14, 17, 0, 0, 0, 0),
                                         version='any',
                                         name=MultilingualString(
-                                            value='Wimbledon Spectator Area to Northern Gate (Exit)'
+                                            content=[
+                                                'Wimbledon Spectator Area to Northern Gate (Exit)',
+                                            ]
                                         ),
                                         distance=Decimal(236),
-                                        from_value=PathLinkEndStructure(
-                                            place_ref=PlaceRefStructure(
+                                        from_value=SitePathLinkEndStructure(
+                                            choice=PlaceRefStructure(
                                                 value='',
                                                 version='any',
                                                 ref='naptPoi:8100WIM'
                                             )
                                         ),
-                                        to=PathLinkEndStructure(
-                                            place_ref=PlaceRefStructure(
+                                        to=SitePathLinkEndStructure(
+                                            choice=PlaceRefStructure(
                                                 value='',
                                                 version='any',
                                                 ref='naptPoi:8100WIM'
                                             ),
-                                            entrance_ref=EntranceRefStructure(
-                                                value='',
-                                                version='any',
-                                                ref='naptPoi:8100WIM@gN'
-                                            )
+                                            entrance_ref=[
+                                                EntranceRefStructure(
+                                                    value='',
+                                                    version='any',
+                                                    ref='naptPoi:8100WIM@gN'
+                                                ),
+                                            ]
                                         ),
                                         transfer_duration=TransferDurationStructure(
                                             default_duration=XmlDuration("PT3M16S")
@@ -6488,23 +7184,27 @@ obj = PublicationDelivery(
                                         created=XmlDateTime(2011, 4, 14, 17, 0, 0, 0, 0),
                                         version='any',
                                         name=MultilingualString(
-                                            value='Wimbledon Central Spectator Gate (Entry) to Spectator Area'
+                                            content=[
+                                                'Wimbledon Central Spectator Gate (Entry) to Spectator Area',
+                                            ]
                                         ),
                                         distance=Decimal(156),
-                                        from_value=PathLinkEndStructure(
-                                            place_ref=PlaceRefStructure(
+                                        from_value=SitePathLinkEndStructure(
+                                            choice=PlaceRefStructure(
                                                 value='',
                                                 version='any',
                                                 ref='naptPoi:8100WIM'
                                             ),
-                                            entrance_ref=EntranceRefStructure(
-                                                value='',
-                                                version='any',
-                                                ref='naptPoi:8100WIM@gC'
-                                            )
+                                            entrance_ref=[
+                                                EntranceRefStructure(
+                                                    value='',
+                                                    version='any',
+                                                    ref='naptPoi:8100WIM@gC'
+                                                ),
+                                            ]
                                         ),
-                                        to=PathLinkEndStructure(
-                                            place_ref=PlaceRefStructure(
+                                        to=SitePathLinkEndStructure(
+                                            choice=PlaceRefStructure(
                                                 value='',
                                                 version='any',
                                                 ref='naptPoi:8100WIM'
@@ -6519,27 +7219,31 @@ obj = PublicationDelivery(
                                         created=XmlDateTime(2011, 4, 14, 17, 0, 0, 0, 0),
                                         version='any',
                                         name=MultilingualString(
-                                            value='Wimbledon Spectator Area to Central Gate (Exit)'
+                                            content=[
+                                                'Wimbledon Spectator Area to Central Gate (Exit)',
+                                            ]
                                         ),
                                         distance=Decimal(156),
-                                        from_value=PathLinkEndStructure(
-                                            place_ref=PlaceRefStructure(
+                                        from_value=SitePathLinkEndStructure(
+                                            choice=PlaceRefStructure(
                                                 value='',
                                                 version='any',
                                                 ref='naptPoi:8100WIM'
                                             )
                                         ),
-                                        to=PathLinkEndStructure(
-                                            place_ref=PlaceRefStructure(
+                                        to=SitePathLinkEndStructure(
+                                            choice=PlaceRefStructure(
                                                 value='',
                                                 version='any',
                                                 ref='naptPoi:8100WIM'
                                             ),
-                                            entrance_ref=EntranceRefStructure(
-                                                value='',
-                                                version='any',
-                                                ref='naptPoi:8100WIM@gC'
-                                            )
+                                            entrance_ref=[
+                                                EntranceRefStructure(
+                                                    value='',
+                                                    version='any',
+                                                    ref='naptPoi:8100WIM@gC'
+                                                ),
+                                            ]
                                         ),
                                         transfer_duration=TransferDurationStructure(
                                             default_duration=XmlDuration("PT2M10S")
@@ -6550,23 +7254,27 @@ obj = PublicationDelivery(
                                         created=XmlDateTime(2011, 4, 14, 17, 0, 0, 0, 0),
                                         version='any',
                                         name=MultilingualString(
-                                            value='Wimbledon Southern Spectator Gate (Entry) to Spectator Area'
+                                            content=[
+                                                'Wimbledon Southern Spectator Gate (Entry) to Spectator Area',
+                                            ]
                                         ),
                                         distance=Decimal(333),
-                                        from_value=PathLinkEndStructure(
-                                            place_ref=PlaceRefStructure(
+                                        from_value=SitePathLinkEndStructure(
+                                            choice=PlaceRefStructure(
                                                 value='',
                                                 version='any',
                                                 ref='naptPoi:8100WIM'
                                             ),
-                                            entrance_ref=EntranceRefStructure(
-                                                value='',
-                                                version='any',
-                                                ref='naptPoi:8100WIM@gS'
-                                            )
+                                            entrance_ref=[
+                                                EntranceRefStructure(
+                                                    value='',
+                                                    version='any',
+                                                    ref='naptPoi:8100WIM@gS'
+                                                ),
+                                            ]
                                         ),
-                                        to=PathLinkEndStructure(
-                                            place_ref=PlaceRefStructure(
+                                        to=SitePathLinkEndStructure(
+                                            choice=PlaceRefStructure(
                                                 value='',
                                                 version='any',
                                                 ref='naptPoi:8100WIM'
@@ -6581,27 +7289,31 @@ obj = PublicationDelivery(
                                         created=XmlDateTime(2011, 4, 14, 17, 0, 0, 0, 0),
                                         version='any',
                                         name=MultilingualString(
-                                            value='Wimbledon Spectator Area to Southern Gate (Exit)'
+                                            content=[
+                                                'Wimbledon Spectator Area to Southern Gate (Exit)',
+                                            ]
                                         ),
                                         distance=Decimal(333),
-                                        from_value=PathLinkEndStructure(
-                                            place_ref=PlaceRefStructure(
+                                        from_value=SitePathLinkEndStructure(
+                                            choice=PlaceRefStructure(
                                                 value='',
                                                 version='any',
                                                 ref='naptPoi:8100WIM'
                                             )
                                         ),
-                                        to=PathLinkEndStructure(
-                                            place_ref=PlaceRefStructure(
+                                        to=SitePathLinkEndStructure(
+                                            choice=PlaceRefStructure(
                                                 value='',
                                                 version='any',
                                                 ref='naptPoi:8100WIM'
                                             ),
-                                            entrance_ref=EntranceRefStructure(
-                                                value='',
-                                                version='any',
-                                                ref='naptPoi:8100WIM@gS'
-                                            )
+                                            entrance_ref=[
+                                                EntranceRefStructure(
+                                                    value='',
+                                                    version='any',
+                                                    ref='naptPoi:8100WIM@gS'
+                                                ),
+                                            ]
                                         ),
                                         transfer_duration=TransferDurationStructure(
                                             default_duration=XmlDuration("PT4M37S")
@@ -6617,7 +7329,9 @@ obj = PublicationDelivery(
                             modification=ModificationEnumeration.REVISE,
                             version='any',
                             name=MultilingualString(
-                                value='Horse Guards Parade'
+                                content=[
+                                    'Horse Guards Parade',
+                                ]
                             ),
                             points_of_interest=PointsOfInterestInFrameRelStructure(
                                 point_of_interest=[
@@ -6628,10 +7342,14 @@ obj = PublicationDelivery(
                                         modification=ModificationEnumeration.REVISE,
                                         version='any',
                                         name=MultilingualString(
-                                            value='Horse Guards Parade'
+                                            content=[
+                                                'Horse Guards Parade',
+                                            ]
                                         ),
                                         description=MultilingualString(
-                                            value='Horse Guards Parade'
+                                            content=[
+                                                'Horse Guards Parade',
+                                            ]
                                         ),
                                         purpose_of_grouping_ref=PurposeOfGroupingRef(
                                             value='',
@@ -6666,7 +7384,7 @@ obj = PublicationDelivery(
                                             ]
                                         ),
                                         entrances=SiteEntrancesRelStructure(
-                                            entrance_ref_or_parking_entrance_ref_or_entrance=[
+                                            parking_entrance_ref_or_entrance_ref_or_entrance=[
                                                 PointOfInterestEntrance(
                                                     id='naptPoi:8100HGP@gInN',
                                                     created=XmlDateTime(2011, 4, 21, 17, 0, 0, 0, 0),
@@ -6674,7 +7392,9 @@ obj = PublicationDelivery(
                                                     modification=ModificationEnumeration.REVISE,
                                                     version='any',
                                                     name=MultilingualString(
-                                                        value='Horse Guards Parade Northern Spectator Entrance'
+                                                        content=[
+                                                            'Horse Guards Parade Northern Spectator Entrance',
+                                                        ]
                                                     ),
                                                     centroid=SimplePointVersionStructure(
                                                         location=LocationStructure2(
@@ -6704,7 +7424,9 @@ obj = PublicationDelivery(
                                                                 modification=ModificationEnumeration.REVISE,
                                                                 version='any',
                                                                 name=MultilingualString(
-                                                                    value='Horse Guards Parade Northern Entrance Security Queue'
+                                                                    content=[
+                                                                        'Horse Guards Parade Northern Entrance Security Queue',
+                                                                    ]
                                                                 ),
                                                                 check_direction=CheckDirectionEnumeration.FORWARDS,
                                                                 check_process=CheckProcessTypeEnumeration.SECURITY_CHECK,
@@ -6728,7 +7450,9 @@ obj = PublicationDelivery(
                                                     created=XmlDateTime(2011, 4, 21, 17, 0, 0, 0, 0),
                                                     version='any',
                                                     name=MultilingualString(
-                                                        value='Horse Guards Parade Northern Spectator Exit'
+                                                        content=[
+                                                            'Horse Guards Parade Northern Spectator Exit',
+                                                        ]
                                                     ),
                                                     centroid=SimplePointVersionStructure(
                                                         location=LocationStructure2(
@@ -6756,7 +7480,9 @@ obj = PublicationDelivery(
                                                                 created=XmlDateTime(2011, 4, 21, 17, 0, 0, 0, 0),
                                                                 version='any',
                                                                 name=MultilingualString(
-                                                                    value='Horse Guards Parade Northern Exit Congestion'
+                                                                    content=[
+                                                                        'Horse Guards Parade Northern Exit Congestion',
+                                                                    ]
                                                                 ),
                                                                 check_direction=CheckDirectionEnumeration.BACKWARDS,
                                                                 check_process=CheckProcessTypeEnumeration.EGRESS,
@@ -6782,7 +7508,9 @@ obj = PublicationDelivery(
                                                     modification=ModificationEnumeration.REVISE,
                                                     version='any',
                                                     name=MultilingualString(
-                                                        value='Horse Guards Parade Southern Spectator Entrance'
+                                                        content=[
+                                                            'Horse Guards Parade Southern Spectator Entrance',
+                                                        ]
                                                     ),
                                                     centroid=SimplePointVersionStructure(
                                                         location=LocationStructure2(
@@ -6812,7 +7540,9 @@ obj = PublicationDelivery(
                                                                 modification=ModificationEnumeration.REVISE,
                                                                 version='any',
                                                                 name=MultilingualString(
-                                                                    value='Horse Guards Parade Southern Entrance Security Queue'
+                                                                    content=[
+                                                                        'Horse Guards Parade Southern Entrance Security Queue',
+                                                                    ]
                                                                 ),
                                                                 check_direction=CheckDirectionEnumeration.FORWARDS,
                                                                 check_process=CheckProcessTypeEnumeration.SECURITY_CHECK,
@@ -6836,7 +7566,9 @@ obj = PublicationDelivery(
                                                     created=XmlDateTime(2011, 4, 21, 17, 0, 0, 0, 0),
                                                     version='any',
                                                     name=MultilingualString(
-                                                        value='Horse Guards Parade Southern Spectator Exit'
+                                                        content=[
+                                                            'Horse Guards Parade Southern Spectator Exit',
+                                                        ]
                                                     ),
                                                     centroid=SimplePointVersionStructure(
                                                         location=LocationStructure2(
@@ -6864,7 +7596,9 @@ obj = PublicationDelivery(
                                                                 created=XmlDateTime(2011, 4, 21, 17, 0, 0, 0, 0),
                                                                 version='any',
                                                                 name=MultilingualString(
-                                                                    value='Horse Guards Parade Southern Exit Congestion'
+                                                                    content=[
+                                                                        'Horse Guards Parade Southern Exit Congestion',
+                                                                    ]
                                                                 ),
                                                                 check_direction=CheckDirectionEnumeration.BACKWARDS,
                                                                 check_process=CheckProcessTypeEnumeration.EGRESS,
@@ -6889,29 +7623,33 @@ obj = PublicationDelivery(
                                 ]
                             ),
                             navigation_paths=NavigationPathsInFrameRelStructure(
-                                navigation_path=[
+                                site_navigation_path_or_navigation_path=[
                                     NavigationPath(
                                         id='oda:8100HGP_8100HGP@gInN+800HGP',
                                         created=XmlDateTime(2011, 4, 21, 17, 0, 0, 0, 0),
                                         version='any',
                                         name=MultilingualString(
-                                            value='Horse Guards Parade Northern Spectator Entrance to Venue'
+                                            content=[
+                                                'Horse Guards Parade Northern Spectator Entrance to Venue',
+                                            ]
                                         ),
                                         distance=Decimal(100),
-                                        from_value=PathLinkEndStructure(
-                                            place_ref=PlaceRefStructure(
+                                        from_value=SitePathLinkEndStructure(
+                                            choice=PlaceRefStructure(
                                                 value='',
                                                 version='any',
                                                 ref='naptPoi:8100HGP'
                                             ),
-                                            entrance_ref=EntranceRefStructure(
-                                                value='',
-                                                version='any',
-                                                ref='naptPoi:8100HGP@gInN'
-                                            )
+                                            entrance_ref=[
+                                                EntranceRefStructure(
+                                                    value='',
+                                                    version='any',
+                                                    ref='naptPoi:8100HGP@gInN'
+                                                ),
+                                            ]
                                         ),
-                                        to=PathLinkEndStructure(
-                                            place_ref=PlaceRefStructure(
+                                        to=SitePathLinkEndStructure(
+                                            choice=PlaceRefStructure(
                                                 value='',
                                                 version='any',
                                                 ref='naptPoi:8100HGP'
@@ -6926,27 +7664,31 @@ obj = PublicationDelivery(
                                         created=XmlDateTime(2011, 4, 21, 17, 0, 0, 0, 0),
                                         version='any',
                                         name=MultilingualString(
-                                            value='Horse Guards Parade Venue to Northern Spectator Exit'
+                                            content=[
+                                                'Horse Guards Parade Venue to Northern Spectator Exit',
+                                            ]
                                         ),
                                         distance=Decimal(100),
-                                        from_value=PathLinkEndStructure(
-                                            place_ref=PlaceRefStructure(
+                                        from_value=SitePathLinkEndStructure(
+                                            choice=PlaceRefStructure(
                                                 value='',
                                                 version='any',
                                                 ref='naptPoi:8100HGP'
                                             )
                                         ),
-                                        to=PathLinkEndStructure(
-                                            place_ref=PlaceRefStructure(
+                                        to=SitePathLinkEndStructure(
+                                            choice=PlaceRefStructure(
                                                 value='',
                                                 version='any',
                                                 ref='naptPoi:8100HGP'
                                             ),
-                                            entrance_ref=EntranceRefStructure(
-                                                value='',
-                                                version='any',
-                                                ref='naptPoi:8100HGP@gOutN'
-                                            )
+                                            entrance_ref=[
+                                                EntranceRefStructure(
+                                                    value='',
+                                                    version='any',
+                                                    ref='naptPoi:8100HGP@gOutN'
+                                                ),
+                                            ]
                                         ),
                                         transfer_duration=TransferDurationStructure(
                                             default_duration=XmlDuration("PT5M00S")
@@ -6957,23 +7699,27 @@ obj = PublicationDelivery(
                                         created=XmlDateTime(2011, 4, 21, 17, 0, 0, 0, 0),
                                         version='any',
                                         name=MultilingualString(
-                                            value='Horse Guards Parade Southern Spectator Entrance to Venue'
+                                            content=[
+                                                'Horse Guards Parade Southern Spectator Entrance to Venue',
+                                            ]
                                         ),
                                         distance=Decimal(320),
-                                        from_value=PathLinkEndStructure(
-                                            place_ref=PlaceRefStructure(
+                                        from_value=SitePathLinkEndStructure(
+                                            choice=PlaceRefStructure(
                                                 value='',
                                                 version='any',
                                                 ref='naptPoi:8100HGP'
                                             ),
-                                            entrance_ref=EntranceRefStructure(
-                                                value='',
-                                                version='any',
-                                                ref='naptPoi:8100HGP@gInS'
-                                            )
+                                            entrance_ref=[
+                                                EntranceRefStructure(
+                                                    value='',
+                                                    version='any',
+                                                    ref='naptPoi:8100HGP@gInS'
+                                                ),
+                                            ]
                                         ),
-                                        to=PathLinkEndStructure(
-                                            place_ref=PlaceRefStructure(
+                                        to=SitePathLinkEndStructure(
+                                            choice=PlaceRefStructure(
                                                 value='',
                                                 version='any',
                                                 ref='naptPoi:8100HGP'
@@ -6988,27 +7734,31 @@ obj = PublicationDelivery(
                                         created=XmlDateTime(2011, 4, 21, 17, 0, 0, 0, 0),
                                         version='any',
                                         name=MultilingualString(
-                                            value='Horse Guards Parade Venue to Southern Spectator Exit'
+                                            content=[
+                                                'Horse Guards Parade Venue to Southern Spectator Exit',
+                                            ]
                                         ),
                                         distance=Decimal(360),
-                                        from_value=PathLinkEndStructure(
-                                            place_ref=PlaceRefStructure(
+                                        from_value=SitePathLinkEndStructure(
+                                            choice=PlaceRefStructure(
                                                 value='',
                                                 version='any',
                                                 ref='naptPoi:8100HGP'
                                             )
                                         ),
-                                        to=PathLinkEndStructure(
-                                            place_ref=PlaceRefStructure(
+                                        to=SitePathLinkEndStructure(
+                                            choice=PlaceRefStructure(
                                                 value='',
                                                 version='any',
                                                 ref='naptPoi:8100HGP'
                                             ),
-                                            entrance_ref=EntranceRefStructure(
-                                                value='',
-                                                version='any',
-                                                ref='naptPoi:8100HGP@gOutS'
-                                            )
+                                            entrance_ref=[
+                                                EntranceRefStructure(
+                                                    value='',
+                                                    version='any',
+                                                    ref='naptPoi:8100HGP@gOutS'
+                                                ),
+                                            ]
                                         ),
                                         transfer_duration=TransferDurationStructure(
                                             default_duration=XmlDuration("PT8M00S")
@@ -7024,7 +7774,9 @@ obj = PublicationDelivery(
                             modification=ModificationEnumeration.REVISE,
                             version='any',
                             name=MultilingualString(
-                                value='The Mall'
+                                content=[
+                                    'The Mall',
+                                ]
                             ),
                             points_of_interest=PointsOfInterestInFrameRelStructure(
                                 point_of_interest=[
@@ -7035,10 +7787,14 @@ obj = PublicationDelivery(
                                         modification=ModificationEnumeration.REVISE,
                                         version='any',
                                         name=MultilingualString(
-                                            value='The Mall'
+                                            content=[
+                                                'The Mall',
+                                            ]
                                         ),
                                         description=MultilingualString(
-                                            value='The Mall'
+                                            content=[
+                                                'The Mall',
+                                            ]
                                         ),
                                         purpose_of_grouping_ref=PurposeOfGroupingRef(
                                             value='',
@@ -7073,7 +7829,7 @@ obj = PublicationDelivery(
                                             ]
                                         ),
                                         entrances=SiteEntrancesRelStructure(
-                                            entrance_ref_or_parking_entrance_ref_or_entrance=[
+                                            parking_entrance_ref_or_entrance_ref_or_entrance=[
                                                 PointOfInterestEntrance(
                                                     id='naptPoi:8100MAL@gN',
                                                     created=XmlDateTime(2011, 4, 21, 17, 0, 0, 0, 0),
@@ -7081,7 +7837,9 @@ obj = PublicationDelivery(
                                                     modification=ModificationEnumeration.REVISE,
                                                     version='any',
                                                     name=MultilingualString(
-                                                        value='The Mall Northern Spectator Gate'
+                                                        content=[
+                                                            'The Mall Northern Spectator Gate',
+                                                        ]
                                                     ),
                                                     centroid=SimplePointVersionStructure(
                                                         location=LocationStructure2(
@@ -7111,7 +7869,9 @@ obj = PublicationDelivery(
                                                                 modification=ModificationEnumeration.REVISE,
                                                                 version='any',
                                                                 name=MultilingualString(
-                                                                    value='The Mall Northern Gate (Entry) Security Queue'
+                                                                    content=[
+                                                                        'The Mall Northern Gate (Entry) Security Queue',
+                                                                    ]
                                                                 ),
                                                                 check_direction=CheckDirectionEnumeration.FORWARDS,
                                                                 check_process=CheckProcessTypeEnumeration.SECURITY_CHECK,
@@ -7131,7 +7891,9 @@ obj = PublicationDelivery(
                                                                 created=XmlDateTime(2011, 4, 21, 17, 0, 0, 0, 0),
                                                                 version='any',
                                                                 name=MultilingualString(
-                                                                    value='The Mall Northern Gate (Exit) Congestion'
+                                                                    content=[
+                                                                        'The Mall Northern Gate (Exit) Congestion',
+                                                                    ]
                                                                 ),
                                                                 check_direction=CheckDirectionEnumeration.BACKWARDS,
                                                                 check_process=CheckProcessTypeEnumeration.EGRESS,
@@ -7157,7 +7919,9 @@ obj = PublicationDelivery(
                                                     modification=ModificationEnumeration.REVISE,
                                                     version='any',
                                                     name=MultilingualString(
-                                                        value='The Mall Southern Spectator Gate'
+                                                        content=[
+                                                            'The Mall Southern Spectator Gate',
+                                                        ]
                                                     ),
                                                     centroid=SimplePointVersionStructure(
                                                         location=LocationStructure2(
@@ -7187,7 +7951,9 @@ obj = PublicationDelivery(
                                                                 modification=ModificationEnumeration.REVISE,
                                                                 version='any',
                                                                 name=MultilingualString(
-                                                                    value='The Mall Southern Gate (Entry) Security Queue'
+                                                                    content=[
+                                                                        'The Mall Southern Gate (Entry) Security Queue',
+                                                                    ]
                                                                 ),
                                                                 check_direction=CheckDirectionEnumeration.FORWARDS,
                                                                 check_process=CheckProcessTypeEnumeration.SECURITY_CHECK,
@@ -7207,7 +7973,9 @@ obj = PublicationDelivery(
                                                                 created=XmlDateTime(2011, 4, 21, 17, 0, 0, 0, 0),
                                                                 version='any',
                                                                 name=MultilingualString(
-                                                                    value='The Mall Southern Gate (Exit) Congestion'
+                                                                    content=[
+                                                                        'The Mall Southern Gate (Exit) Congestion',
+                                                                    ]
                                                                 ),
                                                                 check_direction=CheckDirectionEnumeration.BACKWARDS,
                                                                 check_process=CheckProcessTypeEnumeration.EGRESS,
@@ -7232,29 +8000,33 @@ obj = PublicationDelivery(
                                 ]
                             ),
                             navigation_paths=NavigationPathsInFrameRelStructure(
-                                navigation_path=[
+                                site_navigation_path_or_navigation_path=[
                                     NavigationPath(
                                         id='oda:8100MAL_8100MAL@gN+8100MAL',
                                         created=XmlDateTime(2011, 4, 21, 17, 0, 0, 0, 0),
                                         version='any',
                                         name=MultilingualString(
-                                            value='The Mall Northern Spectator Gate to Venue'
+                                            content=[
+                                                'The Mall Northern Spectator Gate to Venue',
+                                            ]
                                         ),
                                         distance=Decimal(100),
-                                        from_value=PathLinkEndStructure(
-                                            place_ref=PlaceRefStructure(
+                                        from_value=SitePathLinkEndStructure(
+                                            choice=PlaceRefStructure(
                                                 value='',
                                                 version='any',
                                                 ref='naptPoi:8100MAL'
                                             ),
-                                            entrance_ref=EntranceRefStructure(
-                                                value='',
-                                                version='any',
-                                                ref='naptPoi:8100MAL@gN'
-                                            )
+                                            entrance_ref=[
+                                                EntranceRefStructure(
+                                                    value='',
+                                                    version='any',
+                                                    ref='naptPoi:8100MAL@gN'
+                                                ),
+                                            ]
                                         ),
-                                        to=PathLinkEndStructure(
-                                            place_ref=PlaceRefStructure(
+                                        to=SitePathLinkEndStructure(
+                                            choice=PlaceRefStructure(
                                                 value='',
                                                 version='any',
                                                 ref='naptPoi:8100MAL'
@@ -7269,27 +8041,31 @@ obj = PublicationDelivery(
                                         created=XmlDateTime(2011, 4, 21, 17, 0, 0, 0, 0),
                                         version='any',
                                         name=MultilingualString(
-                                            value='The Mall Venue to Northern Spectator Gate'
+                                            content=[
+                                                'The Mall Venue to Northern Spectator Gate',
+                                            ]
                                         ),
                                         distance=Decimal(100),
-                                        from_value=PathLinkEndStructure(
-                                            place_ref=PlaceRefStructure(
+                                        from_value=SitePathLinkEndStructure(
+                                            choice=PlaceRefStructure(
                                                 value='',
                                                 version='any',
                                                 ref='naptPoi:8100MAL'
                                             )
                                         ),
-                                        to=PathLinkEndStructure(
-                                            place_ref=PlaceRefStructure(
+                                        to=SitePathLinkEndStructure(
+                                            choice=PlaceRefStructure(
                                                 value='',
                                                 version='any',
                                                 ref='naptPoi:8100MAL'
                                             ),
-                                            entrance_ref=EntranceRefStructure(
-                                                value='',
-                                                version='any',
-                                                ref='naptPoi:8100MAL@gN'
-                                            )
+                                            entrance_ref=[
+                                                EntranceRefStructure(
+                                                    value='',
+                                                    version='any',
+                                                    ref='naptPoi:8100MAL@gN'
+                                                ),
+                                            ]
                                         ),
                                         transfer_duration=TransferDurationStructure(
                                             default_duration=XmlDuration("PT2M0S")
@@ -7300,23 +8076,27 @@ obj = PublicationDelivery(
                                         created=XmlDateTime(2011, 4, 21, 17, 0, 0, 0, 0),
                                         version='any',
                                         name=MultilingualString(
-                                            value='The Mall Southern Spectator Gate to Venue'
+                                            content=[
+                                                'The Mall Southern Spectator Gate to Venue',
+                                            ]
                                         ),
                                         distance=Decimal(100),
-                                        from_value=PathLinkEndStructure(
-                                            place_ref=PlaceRefStructure(
+                                        from_value=SitePathLinkEndStructure(
+                                            choice=PlaceRefStructure(
                                                 value='',
                                                 version='any',
                                                 ref='naptPoi:8100MAL'
                                             ),
-                                            entrance_ref=EntranceRefStructure(
-                                                value='',
-                                                version='any',
-                                                ref='naptPoi:8100MAL@gS'
-                                            )
+                                            entrance_ref=[
+                                                EntranceRefStructure(
+                                                    value='',
+                                                    version='any',
+                                                    ref='naptPoi:8100MAL@gS'
+                                                ),
+                                            ]
                                         ),
-                                        to=PathLinkEndStructure(
-                                            place_ref=PlaceRefStructure(
+                                        to=SitePathLinkEndStructure(
+                                            choice=PlaceRefStructure(
                                                 value='',
                                                 version='any',
                                                 ref='naptPoi:8100MAL'
@@ -7331,27 +8111,31 @@ obj = PublicationDelivery(
                                         created=XmlDateTime(2011, 4, 21, 17, 0, 0, 0, 0),
                                         version='any',
                                         name=MultilingualString(
-                                            value='The Mall Venue to Southern Spectator Gate'
+                                            content=[
+                                                'The Mall Venue to Southern Spectator Gate',
+                                            ]
                                         ),
                                         distance=Decimal(100),
-                                        from_value=PathLinkEndStructure(
-                                            place_ref=PlaceRefStructure(
+                                        from_value=SitePathLinkEndStructure(
+                                            choice=PlaceRefStructure(
                                                 value='',
                                                 version='any',
                                                 ref='naptPoi:8100MAL'
                                             )
                                         ),
-                                        to=PathLinkEndStructure(
-                                            place_ref=PlaceRefStructure(
+                                        to=SitePathLinkEndStructure(
+                                            choice=PlaceRefStructure(
                                                 value='',
                                                 version='any',
                                                 ref='naptPoi:8100MAL'
                                             ),
-                                            entrance_ref=EntranceRefStructure(
-                                                value='',
-                                                version='any',
-                                                ref='naptPoi:8100MAL@gS'
-                                            )
+                                            entrance_ref=[
+                                                EntranceRefStructure(
+                                                    value='',
+                                                    version='any',
+                                                    ref='naptPoi:8100MAL@gS'
+                                                ),
+                                            ]
                                         ),
                                         transfer_duration=TransferDurationStructure(
                                             default_duration=XmlDuration("PT2M0S")
@@ -7367,7 +8151,9 @@ obj = PublicationDelivery(
                             modification=ModificationEnumeration.REVISE,
                             version='any',
                             name=MultilingualString(
-                                value='Hyde Park'
+                                content=[
+                                    'Hyde Park',
+                                ]
                             ),
                             points_of_interest=PointsOfInterestInFrameRelStructure(
                                 point_of_interest=[
@@ -7378,10 +8164,14 @@ obj = PublicationDelivery(
                                         modification=ModificationEnumeration.REVISE,
                                         version='any',
                                         name=MultilingualString(
-                                            value='Hyde Park'
+                                            content=[
+                                                'Hyde Park',
+                                            ]
                                         ),
                                         description=MultilingualString(
-                                            value='Hyde Park'
+                                            content=[
+                                                'Hyde Park',
+                                            ]
                                         ),
                                         purpose_of_grouping_ref=PurposeOfGroupingRef(
                                             value='',
@@ -7416,7 +8206,7 @@ obj = PublicationDelivery(
                                             ]
                                         ),
                                         entrances=SiteEntrancesRelStructure(
-                                            entrance_ref_or_parking_entrance_ref_or_entrance=[
+                                            parking_entrance_ref_or_entrance_ref_or_entrance=[
                                                 PointOfInterestEntrance(
                                                     id='naptPoi:8100HYD@g0',
                                                     created=XmlDateTime(2011, 4, 21, 17, 0, 0, 0, 0),
@@ -7424,7 +8214,9 @@ obj = PublicationDelivery(
                                                     modification=ModificationEnumeration.REVISE,
                                                     version='any',
                                                     name=MultilingualString(
-                                                        value='Hyde Park Spectator Gate'
+                                                        content=[
+                                                            'Hyde Park Spectator Gate',
+                                                        ]
                                                     ),
                                                     centroid=SimplePointVersionStructure(
                                                         location=LocationStructure2(
@@ -7454,7 +8246,9 @@ obj = PublicationDelivery(
                                                                 modification=ModificationEnumeration.REVISE,
                                                                 version='any',
                                                                 name=MultilingualString(
-                                                                    value='Hyde Park Entrance Secturity Queue'
+                                                                    content=[
+                                                                        'Hyde Park Entrance Secturity Queue',
+                                                                    ]
                                                                 ),
                                                                 check_direction=CheckDirectionEnumeration.FORWARDS,
                                                                 check_process=CheckProcessTypeEnumeration.SECURITY_CHECK,
@@ -7474,7 +8268,9 @@ obj = PublicationDelivery(
                                                                 created=XmlDateTime(2011, 4, 21, 17, 0, 0, 0, 0),
                                                                 version='any',
                                                                 name=MultilingualString(
-                                                                    value='Hyde Park Exit Congestion'
+                                                                    content=[
+                                                                        'Hyde Park Exit Congestion',
+                                                                    ]
                                                                 ),
                                                                 check_direction=CheckDirectionEnumeration.BACKWARDS,
                                                                 check_process=CheckProcessTypeEnumeration.EGRESS,
@@ -7499,29 +8295,33 @@ obj = PublicationDelivery(
                                 ]
                             ),
                             navigation_paths=NavigationPathsInFrameRelStructure(
-                                navigation_path=[
+                                site_navigation_path_or_navigation_path=[
                                     NavigationPath(
                                         id='oda:8100HYD_8100HYD@g0+8100HYD',
                                         created=XmlDateTime(2011, 4, 21, 17, 0, 0, 0, 0),
                                         version='any',
                                         name=MultilingualString(
-                                            value='Hyde Park Gate (Entry) to Spectator Area'
+                                            content=[
+                                                'Hyde Park Gate (Entry) to Spectator Area',
+                                            ]
                                         ),
                                         distance=Decimal(200),
-                                        from_value=PathLinkEndStructure(
-                                            place_ref=PlaceRefStructure(
+                                        from_value=SitePathLinkEndStructure(
+                                            choice=PlaceRefStructure(
                                                 value='',
                                                 version='any',
                                                 ref='naptPoi:8100HYD'
                                             ),
-                                            entrance_ref=EntranceRefStructure(
-                                                value='',
-                                                version='any',
-                                                ref='naptPoi:8100HYD@g0'
-                                            )
+                                            entrance_ref=[
+                                                EntranceRefStructure(
+                                                    value='',
+                                                    version='any',
+                                                    ref='naptPoi:8100HYD@g0'
+                                                ),
+                                            ]
                                         ),
-                                        to=PathLinkEndStructure(
-                                            place_ref=PlaceRefStructure(
+                                        to=SitePathLinkEndStructure(
+                                            choice=PlaceRefStructure(
                                                 value='',
                                                 version='any',
                                                 ref='naptPoi:8100HYD'
@@ -7536,27 +8336,31 @@ obj = PublicationDelivery(
                                         created=XmlDateTime(2011, 4, 21, 17, 0, 0, 0, 0),
                                         version='any',
                                         name=MultilingualString(
-                                            value='Hyde Park Spectator Area to Gate (Exit)'
+                                            content=[
+                                                'Hyde Park Spectator Area to Gate (Exit)',
+                                            ]
                                         ),
                                         distance=Decimal(200),
-                                        from_value=PathLinkEndStructure(
-                                            place_ref=PlaceRefStructure(
+                                        from_value=SitePathLinkEndStructure(
+                                            choice=PlaceRefStructure(
                                                 value='',
                                                 version='any',
                                                 ref='naptPoi:8100HYD'
                                             )
                                         ),
-                                        to=PathLinkEndStructure(
-                                            place_ref=PlaceRefStructure(
+                                        to=SitePathLinkEndStructure(
+                                            choice=PlaceRefStructure(
                                                 value='',
                                                 version='any',
                                                 ref='naptPoi:8100HYD'
                                             ),
-                                            entrance_ref=EntranceRefStructure(
-                                                value='',
-                                                version='any',
-                                                ref='naptPoi:8100HYD@g0'
-                                            )
+                                            entrance_ref=[
+                                                EntranceRefStructure(
+                                                    value='',
+                                                    version='any',
+                                                    ref='naptPoi:8100HYD@g0'
+                                                ),
+                                            ]
                                         ),
                                         transfer_duration=TransferDurationStructure(
                                             default_duration=XmlDuration("PT3M0S")
@@ -7572,7 +8376,9 @@ obj = PublicationDelivery(
                             modification=ModificationEnumeration.REVISE,
                             version='any',
                             name=MultilingualString(
-                                value='Wembley Arena'
+                                content=[
+                                    'Wembley Arena',
+                                ]
                             ),
                             points_of_interest=PointsOfInterestInFrameRelStructure(
                                 point_of_interest=[
@@ -7583,10 +8389,14 @@ obj = PublicationDelivery(
                                         modification=ModificationEnumeration.REVISE,
                                         version='any',
                                         name=MultilingualString(
-                                            value='Wembley Arena'
+                                            content=[
+                                                'Wembley Arena',
+                                            ]
                                         ),
                                         description=MultilingualString(
-                                            value='Wembley Arena'
+                                            content=[
+                                                'Wembley Arena',
+                                            ]
                                         ),
                                         purpose_of_grouping_ref=PurposeOfGroupingRef(
                                             value='',
@@ -7621,7 +8431,7 @@ obj = PublicationDelivery(
                                             ]
                                         ),
                                         entrances=SiteEntrancesRelStructure(
-                                            entrance_ref_or_parking_entrance_ref_or_entrance=[
+                                            parking_entrance_ref_or_entrance_ref_or_entrance=[
                                                 PointOfInterestEntrance(
                                                     id='naptPoi:8100WEA@gEntr',
                                                     created=XmlDateTime(2011, 4, 14, 17, 0, 0, 0, 0),
@@ -7629,7 +8439,9 @@ obj = PublicationDelivery(
                                                     modification=ModificationEnumeration.REVISE,
                                                     version='any',
                                                     name=MultilingualString(
-                                                        value='Wembley Arena Spectator Entrance'
+                                                        content=[
+                                                            'Wembley Arena Spectator Entrance',
+                                                        ]
                                                     ),
                                                     centroid=SimplePointVersionStructure(
                                                         location=LocationStructure2(
@@ -7659,7 +8471,9 @@ obj = PublicationDelivery(
                                                                 modification=ModificationEnumeration.REVISE,
                                                                 version='any',
                                                                 name=MultilingualString(
-                                                                    value='Wembley Arena Entrance Security Queue'
+                                                                    content=[
+                                                                        'Wembley Arena Entrance Security Queue',
+                                                                    ]
                                                                 ),
                                                                 check_direction=CheckDirectionEnumeration.FORWARDS,
                                                                 check_process=CheckProcessTypeEnumeration.SECURITY_CHECK,
@@ -7683,7 +8497,9 @@ obj = PublicationDelivery(
                                                     created=XmlDateTime(2011, 4, 14, 17, 0, 0, 0, 0),
                                                     version='any',
                                                     name=MultilingualString(
-                                                        value='Wembley Arena Spectator Exit'
+                                                        content=[
+                                                            'Wembley Arena Spectator Exit',
+                                                        ]
                                                     ),
                                                     centroid=SimplePointVersionStructure(
                                                         location=LocationStructure2(
@@ -7711,7 +8527,9 @@ obj = PublicationDelivery(
                                                                 created=XmlDateTime(2011, 4, 14, 17, 0, 0, 0, 0),
                                                                 version='any',
                                                                 name=MultilingualString(
-                                                                    value='Wembley Arena Exit Congestion'
+                                                                    content=[
+                                                                        'Wembley Arena Exit Congestion',
+                                                                    ]
                                                                 ),
                                                                 check_direction=CheckDirectionEnumeration.BACKWARDS,
                                                                 check_process=CheckProcessTypeEnumeration.EGRESS,
@@ -7736,29 +8554,33 @@ obj = PublicationDelivery(
                                 ]
                             ),
                             navigation_paths=NavigationPathsInFrameRelStructure(
-                                navigation_path=[
+                                site_navigation_path_or_navigation_path=[
                                     NavigationPath(
                                         id='oda:8100WEA_8100WEA@gEntr+8100WEA',
                                         created=XmlDateTime(2011, 4, 14, 17, 0, 0, 0, 0),
                                         version='any',
                                         name=MultilingualString(
-                                            value='Wembley Arena Spectator Entrance to Venue'
+                                            content=[
+                                                'Wembley Arena Spectator Entrance to Venue',
+                                            ]
                                         ),
                                         distance=Decimal(172),
-                                        from_value=PathLinkEndStructure(
-                                            place_ref=PlaceRefStructure(
+                                        from_value=SitePathLinkEndStructure(
+                                            choice=PlaceRefStructure(
                                                 value='',
                                                 version='any',
                                                 ref='naptPoi:8100WEA'
                                             ),
-                                            entrance_ref=EntranceRefStructure(
-                                                value='',
-                                                version='any',
-                                                ref='naptPoi:8100WEA@gEntr'
-                                            )
+                                            entrance_ref=[
+                                                EntranceRefStructure(
+                                                    value='',
+                                                    version='any',
+                                                    ref='naptPoi:8100WEA@gEntr'
+                                                ),
+                                            ]
                                         ),
-                                        to=PathLinkEndStructure(
-                                            place_ref=PlaceRefStructure(
+                                        to=SitePathLinkEndStructure(
+                                            choice=PlaceRefStructure(
                                                 value='',
                                                 version='any',
                                                 ref='naptPoi:8100WEA'
@@ -7773,27 +8595,31 @@ obj = PublicationDelivery(
                                         created=XmlDateTime(2011, 4, 14, 17, 0, 0, 0, 0),
                                         version='any',
                                         name=MultilingualString(
-                                            value='Wembley Arena Venue to Spectator Exit'
+                                            content=[
+                                                'Wembley Arena Venue to Spectator Exit',
+                                            ]
                                         ),
                                         distance=Decimal(100),
-                                        from_value=PathLinkEndStructure(
-                                            place_ref=PlaceRefStructure(
+                                        from_value=SitePathLinkEndStructure(
+                                            choice=PlaceRefStructure(
                                                 value='',
                                                 version='any',
                                                 ref='naptPoi:8100WEA'
                                             )
                                         ),
-                                        to=PathLinkEndStructure(
-                                            place_ref=PlaceRefStructure(
+                                        to=SitePathLinkEndStructure(
+                                            choice=PlaceRefStructure(
                                                 value='',
                                                 version='any',
                                                 ref='naptPoi:8100WEA'
                                             ),
-                                            entrance_ref=EntranceRefStructure(
-                                                value='',
-                                                version='any',
-                                                ref='naptPoi:8100WEA@gExit'
-                                            )
+                                            entrance_ref=[
+                                                EntranceRefStructure(
+                                                    value='',
+                                                    version='any',
+                                                    ref='naptPoi:8100WEA@gExit'
+                                                ),
+                                            ]
                                         ),
                                         transfer_duration=TransferDurationStructure(
                                             default_duration=XmlDuration("PT1M24S")
@@ -7809,7 +8635,9 @@ obj = PublicationDelivery(
                             modification=ModificationEnumeration.REVISE,
                             version='any',
                             name=MultilingualString(
-                                value='Lee Valley Centre'
+                                content=[
+                                    'Lee Valley Centre',
+                                ]
                             ),
                             points_of_interest=PointsOfInterestInFrameRelStructure(
                                 point_of_interest=[
@@ -7820,10 +8648,14 @@ obj = PublicationDelivery(
                                         modification=ModificationEnumeration.REVISE,
                                         version='any',
                                         name=MultilingualString(
-                                            value='Lee Valley Centre'
+                                            content=[
+                                                'Lee Valley Centre',
+                                            ]
                                         ),
                                         description=MultilingualString(
-                                            value='Lee Valley White Water Centre'
+                                            content=[
+                                                'Lee Valley White Water Centre',
+                                            ]
                                         ),
                                         purpose_of_grouping_ref=PurposeOfGroupingRef(
                                             value='',
@@ -7858,7 +8690,7 @@ obj = PublicationDelivery(
                                             ]
                                         ),
                                         entrances=SiteEntrancesRelStructure(
-                                            entrance_ref_or_parking_entrance_ref_or_entrance=[
+                                            parking_entrance_ref_or_entrance_ref_or_entrance=[
                                                 PointOfInterestEntrance(
                                                     id='naptPoi:8100LVC@g0',
                                                     created=XmlDateTime(2011, 4, 14, 17, 0, 0, 0, 0),
@@ -7866,7 +8698,9 @@ obj = PublicationDelivery(
                                                     modification=ModificationEnumeration.REVISE,
                                                     version='any',
                                                     name=MultilingualString(
-                                                        value='Lee Valley Centre Spectator Gate'
+                                                        content=[
+                                                            'Lee Valley Centre Spectator Gate',
+                                                        ]
                                                     ),
                                                     centroid=SimplePointVersionStructure(
                                                         location=LocationStructure2(
@@ -7896,7 +8730,9 @@ obj = PublicationDelivery(
                                                                 modification=ModificationEnumeration.REVISE,
                                                                 version='any',
                                                                 name=MultilingualString(
-                                                                    value='Lee Valley Centre Entrance Secturity Queue'
+                                                                    content=[
+                                                                        'Lee Valley Centre Entrance Secturity Queue',
+                                                                    ]
                                                                 ),
                                                                 check_direction=CheckDirectionEnumeration.FORWARDS,
                                                                 check_process=CheckProcessTypeEnumeration.SECURITY_CHECK,
@@ -7916,7 +8752,9 @@ obj = PublicationDelivery(
                                                                 created=XmlDateTime(2011, 4, 14, 17, 0, 0, 0, 0),
                                                                 version='any',
                                                                 name=MultilingualString(
-                                                                    value='Lee Valley Centre Exit Congestion'
+                                                                    content=[
+                                                                        'Lee Valley Centre Exit Congestion',
+                                                                    ]
                                                                 ),
                                                                 check_direction=CheckDirectionEnumeration.BACKWARDS,
                                                                 check_process=CheckProcessTypeEnumeration.EGRESS,
@@ -7941,29 +8779,33 @@ obj = PublicationDelivery(
                                 ]
                             ),
                             navigation_paths=NavigationPathsInFrameRelStructure(
-                                navigation_path=[
+                                site_navigation_path_or_navigation_path=[
                                     NavigationPath(
                                         id='oda:8100LVC_8100LVC_LVC@g0+8100LVC',
                                         created=XmlDateTime(2011, 4, 14, 17, 0, 0, 0, 0),
                                         version='any',
                                         name=MultilingualString(
-                                            value='Lee Valley Gate (Entry) to Spectator Area'
+                                            content=[
+                                                'Lee Valley Gate (Entry) to Spectator Area',
+                                            ]
                                         ),
                                         distance=Decimal(303),
-                                        from_value=PathLinkEndStructure(
-                                            place_ref=PlaceRefStructure(
+                                        from_value=SitePathLinkEndStructure(
+                                            choice=PlaceRefStructure(
                                                 value='',
                                                 version='any',
                                                 ref='naptPoi:8100LVC'
                                             ),
-                                            entrance_ref=EntranceRefStructure(
-                                                value='',
-                                                version='any',
-                                                ref='naptPoi:8100LVC@g0'
-                                            )
+                                            entrance_ref=[
+                                                EntranceRefStructure(
+                                                    value='',
+                                                    version='any',
+                                                    ref='naptPoi:8100LVC@g0'
+                                                ),
+                                            ]
                                         ),
-                                        to=PathLinkEndStructure(
-                                            place_ref=PlaceRefStructure(
+                                        to=SitePathLinkEndStructure(
+                                            choice=PlaceRefStructure(
                                                 value='',
                                                 version='any',
                                                 ref='naptPoi:8100LVC'
@@ -7978,27 +8820,31 @@ obj = PublicationDelivery(
                                         created=XmlDateTime(2011, 4, 14, 17, 0, 0, 0, 0),
                                         version='any',
                                         name=MultilingualString(
-                                            value='Lee Valley Spectator Area to Gate (Exit)'
+                                            content=[
+                                                'Lee Valley Spectator Area to Gate (Exit)',
+                                            ]
                                         ),
                                         distance=Decimal(303),
-                                        from_value=PathLinkEndStructure(
-                                            place_ref=PlaceRefStructure(
+                                        from_value=SitePathLinkEndStructure(
+                                            choice=PlaceRefStructure(
                                                 value='',
                                                 version='any',
                                                 ref='naptPoi:8100LVC'
                                             )
                                         ),
-                                        to=PathLinkEndStructure(
-                                            place_ref=PlaceRefStructure(
+                                        to=SitePathLinkEndStructure(
+                                            choice=PlaceRefStructure(
                                                 value='',
                                                 version='any',
                                                 ref='naptPoi:8100LVC'
                                             ),
-                                            entrance_ref=EntranceRefStructure(
-                                                value='',
-                                                version='any',
-                                                ref='naptPoi:8100LVC@g0'
-                                            )
+                                            entrance_ref=[
+                                                EntranceRefStructure(
+                                                    value='',
+                                                    version='any',
+                                                    ref='naptPoi:8100LVC@g0'
+                                                ),
+                                            ]
                                         ),
                                         transfer_duration=TransferDurationStructure(
                                             default_duration=XmlDuration("PT4M12S")
@@ -8014,7 +8860,9 @@ obj = PublicationDelivery(
                             modification=ModificationEnumeration.REVISE,
                             version='any',
                             name=MultilingualString(
-                                value='Hadleigh Farm'
+                                content=[
+                                    'Hadleigh Farm',
+                                ]
                             ),
                             points_of_interest=PointsOfInterestInFrameRelStructure(
                                 point_of_interest=[
@@ -8025,10 +8873,14 @@ obj = PublicationDelivery(
                                         modification=ModificationEnumeration.REVISE,
                                         version='any',
                                         name=MultilingualString(
-                                            value='Hadleigh Farm'
+                                            content=[
+                                                'Hadleigh Farm',
+                                            ]
                                         ),
                                         description=MultilingualString(
-                                            value='Hadleigh Farm'
+                                            content=[
+                                                'Hadleigh Farm',
+                                            ]
                                         ),
                                         purpose_of_grouping_ref=PurposeOfGroupingRef(
                                             value='',
@@ -8063,7 +8915,7 @@ obj = PublicationDelivery(
                                             ]
                                         ),
                                         entrances=SiteEntrancesRelStructure(
-                                            entrance_ref_or_parking_entrance_ref_or_entrance=[
+                                            parking_entrance_ref_or_entrance_ref_or_entrance=[
                                                 PointOfInterestEntrance(
                                                     id='naptPoi:8100HAD@g0',
                                                     created=XmlDateTime(2011, 4, 14, 17, 0, 0, 0, 0),
@@ -8071,7 +8923,9 @@ obj = PublicationDelivery(
                                                     modification=ModificationEnumeration.REVISE,
                                                     version='any',
                                                     name=MultilingualString(
-                                                        value='Hadleigh Farm Spectator Gate'
+                                                        content=[
+                                                            'Hadleigh Farm Spectator Gate',
+                                                        ]
                                                     ),
                                                     centroid=SimplePointVersionStructure(
                                                         location=LocationStructure2(
@@ -8101,7 +8955,9 @@ obj = PublicationDelivery(
                                                                 modification=ModificationEnumeration.REVISE,
                                                                 version='any',
                                                                 name=MultilingualString(
-                                                                    value='Hadleigh Farm Entrance Secturity Queue'
+                                                                    content=[
+                                                                        'Hadleigh Farm Entrance Secturity Queue',
+                                                                    ]
                                                                 ),
                                                                 check_direction=CheckDirectionEnumeration.FORWARDS,
                                                                 check_process=CheckProcessTypeEnumeration.SECURITY_CHECK,
@@ -8121,7 +8977,9 @@ obj = PublicationDelivery(
                                                                 created=XmlDateTime(2011, 4, 14, 17, 0, 0, 0, 0),
                                                                 version='any',
                                                                 name=MultilingualString(
-                                                                    value='Hadleigh Farm Exit Congestion'
+                                                                    content=[
+                                                                        'Hadleigh Farm Exit Congestion',
+                                                                    ]
                                                                 ),
                                                                 check_direction=CheckDirectionEnumeration.BACKWARDS,
                                                                 check_process=CheckProcessTypeEnumeration.EGRESS,
@@ -8146,29 +9004,33 @@ obj = PublicationDelivery(
                                 ]
                             ),
                             navigation_paths=NavigationPathsInFrameRelStructure(
-                                navigation_path=[
+                                site_navigation_path_or_navigation_path=[
                                     NavigationPath(
                                         id='oda:8100HAD_8100HAD@g0+8100HAD',
                                         created=XmlDateTime(2011, 4, 14, 17, 0, 0, 0, 0),
                                         version='any',
                                         name=MultilingualString(
-                                            value='Hadleigh Farm Gate (Entry) to Spectator Area'
+                                            content=[
+                                                'Hadleigh Farm Gate (Entry) to Spectator Area',
+                                            ]
                                         ),
                                         distance=Decimal(500),
-                                        from_value=PathLinkEndStructure(
-                                            place_ref=PlaceRefStructure(
+                                        from_value=SitePathLinkEndStructure(
+                                            choice=PlaceRefStructure(
                                                 value='',
                                                 version='any',
                                                 ref='naptPoi:8100HAD'
                                             ),
-                                            entrance_ref=EntranceRefStructure(
-                                                value='',
-                                                version='any',
-                                                ref='naptPoi:8100HAD@g0'
-                                            )
+                                            entrance_ref=[
+                                                EntranceRefStructure(
+                                                    value='',
+                                                    version='any',
+                                                    ref='naptPoi:8100HAD@g0'
+                                                ),
+                                            ]
                                         ),
-                                        to=PathLinkEndStructure(
-                                            place_ref=PlaceRefStructure(
+                                        to=SitePathLinkEndStructure(
+                                            choice=PlaceRefStructure(
                                                 value='',
                                                 version='any',
                                                 ref='naptPoi:8100HAD'
@@ -8183,27 +9045,31 @@ obj = PublicationDelivery(
                                         created=XmlDateTime(2011, 4, 14, 17, 0, 0, 0, 0),
                                         version='any',
                                         name=MultilingualString(
-                                            value='Hadleigh Farm Spectator Area to Gate (Exit)'
+                                            content=[
+                                                'Hadleigh Farm Spectator Area to Gate (Exit)',
+                                            ]
                                         ),
                                         distance=Decimal(500),
-                                        from_value=PathLinkEndStructure(
-                                            place_ref=PlaceRefStructure(
+                                        from_value=SitePathLinkEndStructure(
+                                            choice=PlaceRefStructure(
                                                 value='',
                                                 version='any',
                                                 ref='naptPoi:8100HAD'
                                             )
                                         ),
-                                        to=PathLinkEndStructure(
-                                            place_ref=PlaceRefStructure(
+                                        to=SitePathLinkEndStructure(
+                                            choice=PlaceRefStructure(
                                                 value='',
                                                 version='any',
                                                 ref='naptPoi:8100HAD'
                                             ),
-                                            entrance_ref=EntranceRefStructure(
-                                                value='',
-                                                version='any',
-                                                ref='naptPoi:8100HAD@g0'
-                                            )
+                                            entrance_ref=[
+                                                EntranceRefStructure(
+                                                    value='',
+                                                    version='any',
+                                                    ref='naptPoi:8100HAD@g0'
+                                                ),
+                                            ]
                                         ),
                                         transfer_duration=TransferDurationStructure(
                                             default_duration=XmlDuration("PT10M0S")
@@ -8219,7 +9085,9 @@ obj = PublicationDelivery(
                             modification=ModificationEnumeration.REVISE,
                             version='any',
                             name=MultilingualString(
-                                value='Eton Dorney'
+                                content=[
+                                    'Eton Dorney',
+                                ]
                             ),
                             points_of_interest=PointsOfInterestInFrameRelStructure(
                                 point_of_interest=[
@@ -8230,10 +9098,14 @@ obj = PublicationDelivery(
                                         modification=ModificationEnumeration.REVISE,
                                         version='any',
                                         name=MultilingualString(
-                                            value='Eton Dorney'
+                                            content=[
+                                                'Eton Dorney',
+                                            ]
                                         ),
                                         description=MultilingualString(
-                                            value='Eton Dorney'
+                                            content=[
+                                                'Eton Dorney',
+                                            ]
                                         ),
                                         purpose_of_grouping_ref=PurposeOfGroupingRef(
                                             value='',
@@ -8268,7 +9140,7 @@ obj = PublicationDelivery(
                                             ]
                                         ),
                                         entrances=SiteEntrancesRelStructure(
-                                            entrance_ref_or_parking_entrance_ref_or_entrance=[
+                                            parking_entrance_ref_or_entrance_ref_or_entrance=[
                                                 PointOfInterestEntrance(
                                                     id='naptPoi:8100ETD@gTHub',
                                                     created=XmlDateTime(2011, 4, 21, 17, 0, 0, 0, 0),
@@ -8276,7 +9148,9 @@ obj = PublicationDelivery(
                                                     modification=ModificationEnumeration.REVISE,
                                                     version='any',
                                                     name=MultilingualString(
-                                                        value='Eton Dorney Transport Hub Gate'
+                                                        content=[
+                                                            'Eton Dorney Transport Hub Gate',
+                                                        ]
                                                     ),
                                                     centroid=SimplePointVersionStructure(
                                                         location=LocationStructure2(
@@ -8306,7 +9180,9 @@ obj = PublicationDelivery(
                                                                 modification=ModificationEnumeration.REVISE,
                                                                 version='any',
                                                                 name=MultilingualString(
-                                                                    value='Eton Dorney Transport Hub Gate (Entry) Security Queue'
+                                                                    content=[
+                                                                        'Eton Dorney Transport Hub Gate (Entry) Security Queue',
+                                                                    ]
                                                                 ),
                                                                 check_direction=CheckDirectionEnumeration.FORWARDS,
                                                                 check_process=CheckProcessTypeEnumeration.SECURITY_CHECK,
@@ -8326,7 +9202,9 @@ obj = PublicationDelivery(
                                                                 created=XmlDateTime(2011, 4, 21, 17, 0, 0, 0, 0),
                                                                 version='any',
                                                                 name=MultilingualString(
-                                                                    value='Eton Dorney Transport Hub Gate (Exit) Congestion'
+                                                                    content=[
+                                                                        'Eton Dorney Transport Hub Gate (Exit) Congestion',
+                                                                    ]
                                                                 ),
                                                                 check_direction=CheckDirectionEnumeration.BACKWARDS,
                                                                 check_process=CheckProcessTypeEnumeration.EGRESS,
@@ -8352,7 +9230,9 @@ obj = PublicationDelivery(
                                                     modification=ModificationEnumeration.REVISE,
                                                     version='any',
                                                     name=MultilingualString(
-                                                        value='Eton Dorney Northern Spectator Gate'
+                                                        content=[
+                                                            'Eton Dorney Northern Spectator Gate',
+                                                        ]
                                                     ),
                                                     centroid=SimplePointVersionStructure(
                                                         location=LocationStructure2(
@@ -8382,7 +9262,9 @@ obj = PublicationDelivery(
                                                                 modification=ModificationEnumeration.REVISE,
                                                                 version='any',
                                                                 name=MultilingualString(
-                                                                    value='Eton Dorney Northern Gate (Entry) Security Queue'
+                                                                    content=[
+                                                                        'Eton Dorney Northern Gate (Entry) Security Queue',
+                                                                    ]
                                                                 ),
                                                                 check_direction=CheckDirectionEnumeration.FORWARDS,
                                                                 check_process=CheckProcessTypeEnumeration.SECURITY_CHECK,
@@ -8402,7 +9284,9 @@ obj = PublicationDelivery(
                                                                 created=XmlDateTime(2011, 4, 21, 17, 0, 0, 0, 0),
                                                                 version='any',
                                                                 name=MultilingualString(
-                                                                    value='Eton Dorney Northern Gate (Exit) Congestion'
+                                                                    content=[
+                                                                        'Eton Dorney Northern Gate (Exit) Congestion',
+                                                                    ]
                                                                 ),
                                                                 check_direction=CheckDirectionEnumeration.BACKWARDS,
                                                                 check_process=CheckProcessTypeEnumeration.EGRESS,
@@ -8427,29 +9311,33 @@ obj = PublicationDelivery(
                                 ]
                             ),
                             navigation_paths=NavigationPathsInFrameRelStructure(
-                                navigation_path=[
+                                site_navigation_path_or_navigation_path=[
                                     NavigationPath(
                                         id='oda:8100ETD_8100ETD@gN+8100ETD',
                                         created=XmlDateTime(2011, 4, 21, 17, 0, 0, 0, 0),
                                         version='any',
                                         name=MultilingualString(
-                                            value='Eton Dorney Northern Spectator Gate to Venue'
+                                            content=[
+                                                'Eton Dorney Northern Spectator Gate to Venue',
+                                            ]
                                         ),
                                         distance=Decimal(750),
-                                        from_value=PathLinkEndStructure(
-                                            place_ref=PlaceRefStructure(
+                                        from_value=SitePathLinkEndStructure(
+                                            choice=PlaceRefStructure(
                                                 value='',
                                                 version='any',
                                                 ref='naptPoi:8100ETD'
                                             ),
-                                            entrance_ref=EntranceRefStructure(
-                                                value='',
-                                                version='any',
-                                                ref='naptPoi:8100ETD@gN'
-                                            )
+                                            entrance_ref=[
+                                                EntranceRefStructure(
+                                                    value='',
+                                                    version='any',
+                                                    ref='naptPoi:8100ETD@gN'
+                                                ),
+                                            ]
                                         ),
-                                        to=PathLinkEndStructure(
-                                            place_ref=PlaceRefStructure(
+                                        to=SitePathLinkEndStructure(
+                                            choice=PlaceRefStructure(
                                                 value='',
                                                 version='any',
                                                 ref='naptPoi:8100ETD'
@@ -8464,27 +9352,31 @@ obj = PublicationDelivery(
                                         created=XmlDateTime(2011, 4, 21, 17, 0, 0, 0, 0),
                                         version='any',
                                         name=MultilingualString(
-                                            value='Eton Dorney Venue to Northern Spectator Gate'
+                                            content=[
+                                                'Eton Dorney Venue to Northern Spectator Gate',
+                                            ]
                                         ),
                                         distance=Decimal(750),
-                                        from_value=PathLinkEndStructure(
-                                            place_ref=PlaceRefStructure(
+                                        from_value=SitePathLinkEndStructure(
+                                            choice=PlaceRefStructure(
                                                 value='',
                                                 version='any',
                                                 ref='naptPoi:8100ETD'
                                             )
                                         ),
-                                        to=PathLinkEndStructure(
-                                            place_ref=PlaceRefStructure(
+                                        to=SitePathLinkEndStructure(
+                                            choice=PlaceRefStructure(
                                                 value='',
                                                 version='any',
                                                 ref='naptPoi:8100ETD'
                                             ),
-                                            entrance_ref=EntranceRefStructure(
-                                                value='',
-                                                version='any',
-                                                ref='naptPoi:8100ETD@gN'
-                                            )
+                                            entrance_ref=[
+                                                EntranceRefStructure(
+                                                    value='',
+                                                    version='any',
+                                                    ref='naptPoi:8100ETD@gN'
+                                                ),
+                                            ]
                                         ),
                                         transfer_duration=TransferDurationStructure(
                                             default_duration=XmlDuration("PT10M30S")
@@ -8495,23 +9387,27 @@ obj = PublicationDelivery(
                                         created=XmlDateTime(2011, 4, 21, 17, 0, 0, 0, 0),
                                         version='any',
                                         name=MultilingualString(
-                                            value='Eton Dorney Transport Hub Spectator Gate to Venue'
+                                            content=[
+                                                'Eton Dorney Transport Hub Spectator Gate to Venue',
+                                            ]
                                         ),
                                         distance=Decimal(1400),
-                                        from_value=PathLinkEndStructure(
-                                            place_ref=PlaceRefStructure(
+                                        from_value=SitePathLinkEndStructure(
+                                            choice=PlaceRefStructure(
                                                 value='',
                                                 version='any',
                                                 ref='naptPoi:8100ETD'
                                             ),
-                                            entrance_ref=EntranceRefStructure(
-                                                value='',
-                                                version='any',
-                                                ref='naptPoi:8100ETD@gTHub'
-                                            )
+                                            entrance_ref=[
+                                                EntranceRefStructure(
+                                                    value='',
+                                                    version='any',
+                                                    ref='naptPoi:8100ETD@gTHub'
+                                                ),
+                                            ]
                                         ),
-                                        to=PathLinkEndStructure(
-                                            place_ref=PlaceRefStructure(
+                                        to=SitePathLinkEndStructure(
+                                            choice=PlaceRefStructure(
                                                 value='',
                                                 version='any',
                                                 ref='naptPoi:8100ETD'
@@ -8526,27 +9422,31 @@ obj = PublicationDelivery(
                                         created=XmlDateTime(2011, 4, 21, 17, 0, 0, 0, 0),
                                         version='any',
                                         name=MultilingualString(
-                                            value='Eton Dorney Venue to Transport Hub Spectator Gate'
+                                            content=[
+                                                'Eton Dorney Venue to Transport Hub Spectator Gate',
+                                            ]
                                         ),
                                         distance=Decimal(1400),
-                                        from_value=PathLinkEndStructure(
-                                            place_ref=PlaceRefStructure(
+                                        from_value=SitePathLinkEndStructure(
+                                            choice=PlaceRefStructure(
                                                 value='',
                                                 version='any',
                                                 ref='naptPoi:8100ETD'
                                             )
                                         ),
-                                        to=PathLinkEndStructure(
-                                            place_ref=PlaceRefStructure(
+                                        to=SitePathLinkEndStructure(
+                                            choice=PlaceRefStructure(
                                                 value='',
                                                 version='any',
                                                 ref='naptPoi:8100ETD'
                                             ),
-                                            entrance_ref=EntranceRefStructure(
-                                                value='',
-                                                version='any',
-                                                ref='naptPoi:8100ETD@gTHub'
-                                            )
+                                            entrance_ref=[
+                                                EntranceRefStructure(
+                                                    value='',
+                                                    version='any',
+                                                    ref='naptPoi:8100ETD@gTHub'
+                                                ),
+                                            ]
                                         ),
                                         transfer_duration=TransferDurationStructure(
                                             default_duration=XmlDuration("PT19M30S")
@@ -8562,7 +9462,9 @@ obj = PublicationDelivery(
                             modification=ModificationEnumeration.REVISE,
                             version='any',
                             name=MultilingualString(
-                                value='Weymouth and Portland'
+                                content=[
+                                    'Weymouth and Portland',
+                                ]
                             ),
                             points_of_interest=PointsOfInterestInFrameRelStructure(
                                 point_of_interest=[
@@ -8573,10 +9475,14 @@ obj = PublicationDelivery(
                                         modification=ModificationEnumeration.REVISE,
                                         version='any',
                                         name=MultilingualString(
-                                            value='Weymouth and Portland'
+                                            content=[
+                                                'Weymouth and Portland',
+                                            ]
                                         ),
                                         description=MultilingualString(
-                                            value='Weymouth and Portland - The Nothe'
+                                            content=[
+                                                'Weymouth and Portland - The Nothe',
+                                            ]
                                         ),
                                         purpose_of_grouping_ref=PurposeOfGroupingRef(
                                             value='',
@@ -8611,7 +9517,7 @@ obj = PublicationDelivery(
                                             ]
                                         ),
                                         entrances=SiteEntrancesRelStructure(
-                                            entrance_ref_or_parking_entrance_ref_or_entrance=[
+                                            parking_entrance_ref_or_entrance_ref_or_entrance=[
                                                 PointOfInterestEntrance(
                                                     id='naptPoi:8100WAP@g0',
                                                     created=XmlDateTime(2011, 4, 21, 17, 0, 0, 0, 0),
@@ -8619,7 +9525,9 @@ obj = PublicationDelivery(
                                                     modification=ModificationEnumeration.REVISE,
                                                     version='any',
                                                     name=MultilingualString(
-                                                        value='Weymouth and Portland Spectator Gate'
+                                                        content=[
+                                                            'Weymouth and Portland Spectator Gate',
+                                                        ]
                                                     ),
                                                     centroid=SimplePointVersionStructure(
                                                         location=LocationStructure2(
@@ -8649,7 +9557,9 @@ obj = PublicationDelivery(
                                                                 modification=ModificationEnumeration.REVISE,
                                                                 version='any',
                                                                 name=MultilingualString(
-                                                                    value='Weymouth and Portland Entrance Secturity Queue'
+                                                                    content=[
+                                                                        'Weymouth and Portland Entrance Secturity Queue',
+                                                                    ]
                                                                 ),
                                                                 check_direction=CheckDirectionEnumeration.FORWARDS,
                                                                 check_process=CheckProcessTypeEnumeration.SECURITY_CHECK,
@@ -8669,7 +9579,9 @@ obj = PublicationDelivery(
                                                                 created=XmlDateTime(2011, 4, 21, 17, 0, 0, 0, 0),
                                                                 version='any',
                                                                 name=MultilingualString(
-                                                                    value='Weymouth and Portland Exit Congestion'
+                                                                    content=[
+                                                                        'Weymouth and Portland Exit Congestion',
+                                                                    ]
                                                                 ),
                                                                 check_direction=CheckDirectionEnumeration.BACKWARDS,
                                                                 check_process=CheckProcessTypeEnumeration.EGRESS,
@@ -8694,29 +9606,33 @@ obj = PublicationDelivery(
                                 ]
                             ),
                             navigation_paths=NavigationPathsInFrameRelStructure(
-                                navigation_path=[
+                                site_navigation_path_or_navigation_path=[
                                     NavigationPath(
                                         id='oda:8100WAP_8100WAP@g0+8100WAP',
                                         created=XmlDateTime(2011, 4, 21, 17, 0, 0, 0, 0),
                                         version='any',
                                         name=MultilingualString(
-                                            value='Weymouth and Portland Gate (Entry) to Spectator Area'
+                                            content=[
+                                                'Weymouth and Portland Gate (Entry) to Spectator Area',
+                                            ]
                                         ),
                                         distance=Decimal(150),
-                                        from_value=PathLinkEndStructure(
-                                            place_ref=PlaceRefStructure(
+                                        from_value=SitePathLinkEndStructure(
+                                            choice=PlaceRefStructure(
                                                 value='',
                                                 version='any',
                                                 ref='naptPoi:8100WAP'
                                             ),
-                                            entrance_ref=EntranceRefStructure(
-                                                value='',
-                                                version='any',
-                                                ref='naptPoi:8100WAP@g0'
-                                            )
+                                            entrance_ref=[
+                                                EntranceRefStructure(
+                                                    value='',
+                                                    version='any',
+                                                    ref='naptPoi:8100WAP@g0'
+                                                ),
+                                            ]
                                         ),
-                                        to=PathLinkEndStructure(
-                                            place_ref=PlaceRefStructure(
+                                        to=SitePathLinkEndStructure(
+                                            choice=PlaceRefStructure(
                                                 value='',
                                                 version='any',
                                                 ref='naptPoi:8100WAP'
@@ -8731,27 +9647,31 @@ obj = PublicationDelivery(
                                         created=XmlDateTime(2011, 4, 21, 17, 0, 0, 0, 0),
                                         version='any',
                                         name=MultilingualString(
-                                            value='Weymouth and Portland Spectator Area to Gate (Exit)'
+                                            content=[
+                                                'Weymouth and Portland Spectator Area to Gate (Exit)',
+                                            ]
                                         ),
                                         distance=Decimal(150),
-                                        from_value=PathLinkEndStructure(
-                                            place_ref=PlaceRefStructure(
+                                        from_value=SitePathLinkEndStructure(
+                                            choice=PlaceRefStructure(
                                                 value='',
                                                 version='any',
                                                 ref='naptPoi:8100WAP'
                                             )
                                         ),
-                                        to=PathLinkEndStructure(
-                                            place_ref=PlaceRefStructure(
+                                        to=SitePathLinkEndStructure(
+                                            choice=PlaceRefStructure(
                                                 value='',
                                                 version='any',
                                                 ref='naptPoi:8100WAP'
                                             ),
-                                            entrance_ref=EntranceRefStructure(
-                                                value='',
-                                                version='any',
-                                                ref='naptPoi:8100WAP@g0'
-                                            )
+                                            entrance_ref=[
+                                                EntranceRefStructure(
+                                                    value='',
+                                                    version='any',
+                                                    ref='naptPoi:8100WAP@g0'
+                                                ),
+                                            ]
                                         ),
                                         transfer_duration=TransferDurationStructure(
                                             default_duration=XmlDuration("PT2M0S")
@@ -8767,7 +9687,9 @@ obj = PublicationDelivery(
                             modification=ModificationEnumeration.REVISE,
                             version='any',
                             name=MultilingualString(
-                                value='Wembley Stadium'
+                                content=[
+                                    'Wembley Stadium',
+                                ]
                             ),
                             points_of_interest=PointsOfInterestInFrameRelStructure(
                                 point_of_interest=[
@@ -8778,10 +9700,14 @@ obj = PublicationDelivery(
                                         modification=ModificationEnumeration.REVISE,
                                         version='any',
                                         name=MultilingualString(
-                                            value='Wembley Stadium'
+                                            content=[
+                                                'Wembley Stadium',
+                                            ]
                                         ),
                                         description=MultilingualString(
-                                            value='Wembley Stadium'
+                                            content=[
+                                                'Wembley Stadium',
+                                            ]
                                         ),
                                         purpose_of_grouping_ref=PurposeOfGroupingRef(
                                             value='',
@@ -8816,13 +9742,15 @@ obj = PublicationDelivery(
                                             ]
                                         ),
                                         entrances=SiteEntrancesRelStructure(
-                                            entrance_ref_or_parking_entrance_ref_or_entrance=[
+                                            parking_entrance_ref_or_entrance_ref_or_entrance=[
                                                 PointOfInterestEntrance(
                                                     id='naptPoi:8100WEM@g0',
                                                     created=XmlDateTime(2011, 6, 22, 10, 0, 0, 0, 0),
                                                     version='any',
                                                     name=MultilingualString(
-                                                        value='Wembley Stadium Turnstiles'
+                                                        content=[
+                                                            'Wembley Stadium Turnstiles',
+                                                        ]
                                                     ),
                                                     centroid=SimplePointVersionStructure(
                                                         location=LocationStructure2(
@@ -8850,7 +9778,9 @@ obj = PublicationDelivery(
                                                                 created=XmlDateTime(2011, 6, 22, 10, 0, 0, 0, 0),
                                                                 version='any',
                                                                 name=MultilingualString(
-                                                                    value='Wembley Stadium Turnstiles Ticket Check Queue'
+                                                                    content=[
+                                                                        'Wembley Stadium Turnstiles Ticket Check Queue',
+                                                                    ]
                                                                 ),
                                                                 check_direction=CheckDirectionEnumeration.FORWARDS,
                                                                 check_process=CheckProcessTypeEnumeration.SECURITY_CHECK,
@@ -8870,7 +9800,9 @@ obj = PublicationDelivery(
                                                                 created=XmlDateTime(2011, 6, 22, 10, 0, 0, 0, 0),
                                                                 version='any',
                                                                 name=MultilingualString(
-                                                                    value='Wembley Stadium Turnstiles Exit Congestion'
+                                                                    content=[
+                                                                        'Wembley Stadium Turnstiles Exit Congestion',
+                                                                    ]
                                                                 ),
                                                                 check_direction=CheckDirectionEnumeration.BACKWARDS,
                                                                 check_process=CheckProcessTypeEnumeration.EGRESS,
@@ -8895,29 +9827,33 @@ obj = PublicationDelivery(
                                 ]
                             ),
                             navigation_paths=NavigationPathsInFrameRelStructure(
-                                navigation_path=[
+                                site_navigation_path_or_navigation_path=[
                                     NavigationPath(
                                         id='oda:8100WEM_8100WEM@g0+8100WEM',
                                         created=XmlDateTime(2011, 6, 22, 10, 0, 0, 0, 0),
                                         version='any',
                                         name=MultilingualString(
-                                            value='Wembley Stadium Turnstiles (Entry) to Spectator Area'
+                                            content=[
+                                                'Wembley Stadium Turnstiles (Entry) to Spectator Area',
+                                            ]
                                         ),
                                         distance=Decimal(175),
-                                        from_value=PathLinkEndStructure(
-                                            place_ref=PlaceRefStructure(
+                                        from_value=SitePathLinkEndStructure(
+                                            choice=PlaceRefStructure(
                                                 value='',
                                                 version='any',
                                                 ref='naptPoi:8100WEM'
                                             ),
-                                            entrance_ref=EntranceRefStructure(
-                                                value='',
-                                                version='any',
-                                                ref='naptPoi:8100WEM@g0'
-                                            )
+                                            entrance_ref=[
+                                                EntranceRefStructure(
+                                                    value='',
+                                                    version='any',
+                                                    ref='naptPoi:8100WEM@g0'
+                                                ),
+                                            ]
                                         ),
-                                        to=PathLinkEndStructure(
-                                            place_ref=PlaceRefStructure(
+                                        to=SitePathLinkEndStructure(
+                                            choice=PlaceRefStructure(
                                                 value='',
                                                 version='any',
                                                 ref='naptPoi:8100WEM'
@@ -8932,27 +9868,31 @@ obj = PublicationDelivery(
                                         created=XmlDateTime(2011, 4, 21, 17, 0, 0, 0, 0),
                                         version='any',
                                         name=MultilingualString(
-                                            value='Wembley Stadium Spectator Area to Turnstiles (Exit)'
+                                            content=[
+                                                'Wembley Stadium Spectator Area to Turnstiles (Exit)',
+                                            ]
                                         ),
                                         distance=Decimal(175),
-                                        from_value=PathLinkEndStructure(
-                                            place_ref=PlaceRefStructure(
+                                        from_value=SitePathLinkEndStructure(
+                                            choice=PlaceRefStructure(
                                                 value='',
                                                 version='any',
                                                 ref='naptPoi:8100WEM'
                                             )
                                         ),
-                                        to=PathLinkEndStructure(
-                                            place_ref=PlaceRefStructure(
+                                        to=SitePathLinkEndStructure(
+                                            choice=PlaceRefStructure(
                                                 value='',
                                                 version='any',
                                                 ref='naptPoi:8100WEM'
                                             ),
-                                            entrance_ref=EntranceRefStructure(
-                                                value='',
-                                                version='any',
-                                                ref='naptPoi:8100WEM@g0'
-                                            )
+                                            entrance_ref=[
+                                                EntranceRefStructure(
+                                                    value='',
+                                                    version='any',
+                                                    ref='naptPoi:8100WEM@g0'
+                                                ),
+                                            ]
                                         ),
                                         transfer_duration=TransferDurationStructure(
                                             default_duration=XmlDuration("PT5M0S")
@@ -8966,7 +9906,9 @@ obj = PublicationDelivery(
                             created=XmlDateTime(2011, 4, 14, 17, 0, 0, 0, 0),
                             version='any',
                             name=MultilingualString(
-                                value='Millennium Stadium'
+                                content=[
+                                    'Millennium Stadium',
+                                ]
                             ),
                             points_of_interest=PointsOfInterestInFrameRelStructure(
                                 point_of_interest=[
@@ -8975,10 +9917,14 @@ obj = PublicationDelivery(
                                         created=XmlDateTime(2011, 4, 14, 17, 0, 0, 0, 0),
                                         version='any',
                                         name=MultilingualString(
-                                            value='Millennium Stadium'
+                                            content=[
+                                                'Millennium Stadium',
+                                            ]
                                         ),
                                         description=MultilingualString(
-                                            value='Millennium Stadium'
+                                            content=[
+                                                'Millennium Stadium',
+                                            ]
                                         ),
                                         purpose_of_grouping_ref=PurposeOfGroupingRef(
                                             value='',
@@ -9021,7 +9967,9 @@ obj = PublicationDelivery(
                             created=XmlDateTime(2011, 4, 14, 17, 0, 0, 0, 0),
                             version='any',
                             name=MultilingualString(
-                                value='Hampden Park'
+                                content=[
+                                    'Hampden Park',
+                                ]
                             ),
                             points_of_interest=PointsOfInterestInFrameRelStructure(
                                 point_of_interest=[
@@ -9030,10 +9978,14 @@ obj = PublicationDelivery(
                                         created=XmlDateTime(2011, 4, 14, 17, 0, 0, 0, 0),
                                         version='any',
                                         name=MultilingualString(
-                                            value='Hampden Park'
+                                            content=[
+                                                'Hampden Park',
+                                            ]
                                         ),
                                         description=MultilingualString(
-                                            value='Hampden Park'
+                                            content=[
+                                                'Hampden Park',
+                                            ]
                                         ),
                                         purpose_of_grouping_ref=PurposeOfGroupingRef(
                                             value='',
@@ -9076,7 +10028,9 @@ obj = PublicationDelivery(
                             created=XmlDateTime(2011, 4, 14, 17, 0, 0, 0, 0),
                             version='any',
                             name=MultilingualString(
-                                value='Old Trafford'
+                                content=[
+                                    'Old Trafford',
+                                ]
                             ),
                             points_of_interest=PointsOfInterestInFrameRelStructure(
                                 point_of_interest=[
@@ -9085,10 +10039,14 @@ obj = PublicationDelivery(
                                         created=XmlDateTime(2011, 4, 14, 17, 0, 0, 0, 0),
                                         version='any',
                                         name=MultilingualString(
-                                            value='Old Trafford'
+                                            content=[
+                                                'Old Trafford',
+                                            ]
                                         ),
                                         description=MultilingualString(
-                                            value='Old Trafford'
+                                            content=[
+                                                'Old Trafford',
+                                            ]
                                         ),
                                         purpose_of_grouping_ref=PurposeOfGroupingRef(
                                             value='',
@@ -9131,7 +10089,9 @@ obj = PublicationDelivery(
                             created=XmlDateTime(2011, 4, 14, 17, 0, 0, 0, 0),
                             version='any',
                             name=MultilingualString(
-                                value='City of Coventry Stadium'
+                                content=[
+                                    'City of Coventry Stadium',
+                                ]
                             ),
                             points_of_interest=PointsOfInterestInFrameRelStructure(
                                 point_of_interest=[
@@ -9140,10 +10100,14 @@ obj = PublicationDelivery(
                                         created=XmlDateTime(2011, 4, 14, 17, 0, 0, 0, 0),
                                         version='any',
                                         name=MultilingualString(
-                                            value='City of Coventry Stadium'
+                                            content=[
+                                                'City of Coventry Stadium',
+                                            ]
                                         ),
                                         description=MultilingualString(
-                                            value='City of Coventry Stadium'
+                                            content=[
+                                                'City of Coventry Stadium',
+                                            ]
                                         ),
                                         purpose_of_grouping_ref=PurposeOfGroupingRef(
                                             value='',
@@ -9188,7 +10152,9 @@ obj = PublicationDelivery(
                             modification=ModificationEnumeration.REVISE,
                             version='any',
                             name=MultilingualString(
-                                value="St James' Park (Newcastle)"
+                                content=[
+                                    "St James' Park (Newcastle)",
+                                ]
                             ),
                             points_of_interest=PointsOfInterestInFrameRelStructure(
                                 point_of_interest=[
@@ -9199,10 +10165,14 @@ obj = PublicationDelivery(
                                         modification=ModificationEnumeration.REVISE,
                                         version='any',
                                         name=MultilingualString(
-                                            value="St James' Park (Newcastle)"
+                                            content=[
+                                                "St James' Park (Newcastle)",
+                                            ]
                                         ),
                                         description=MultilingualString(
-                                            value="St James' Park (Newcastle)"
+                                            content=[
+                                                "St James' Park (Newcastle)",
+                                            ]
                                         ),
                                         purpose_of_grouping_ref=PurposeOfGroupingRef(
                                             value='',

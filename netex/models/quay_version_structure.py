@@ -8,6 +8,7 @@ from .compass_bearing8_enumeration import CompassBearing8Enumeration
 from .destination_display_views_rel_structure import (
     DestinationDisplayViewsRelStructure,
 )
+from .public_code_structure import PublicCodeStructure
 from .quay_ref_structure import QuayRefStructure
 from .quay_type_enumeration import QuayTypeEnumeration
 from .stop_place_space_version_structure import StopPlaceSpaceVersionStructure
@@ -20,7 +21,7 @@ class QuayVersionStructure(StopPlaceSpaceVersionStructure):
     class Meta:
         name = "Quay_VersionStructure"
 
-    public_code: str | None = field(
+    public_code: PublicCodeStructure | None = field(
         default=None,
         metadata={
             "name": "PublicCode",

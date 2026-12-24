@@ -117,7 +117,7 @@ class TravelSpecificationVersionStructure(FareContractEntryVersionStructure):
             ),
         },
     )
-    fare_price_ref_or_cell_ref: (
+    fare_price_ref_or_cell_ref_dummy: (
         CustomerPurchasePackagePriceRef
         | ParkingPriceRef
         | TimeIntervalPriceRef

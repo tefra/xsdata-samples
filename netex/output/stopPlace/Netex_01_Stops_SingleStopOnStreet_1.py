@@ -6,7 +6,7 @@ from netex.models.accessibility_limitation import AccessibilityLimitation
 from netex.models.accessibility_limitations_rel_structure import AccessibilityLimitationsRelStructure
 from netex.models.accessibility_tool_enumeration import AccessibilityToolEnumeration
 from netex.models.accessibility_tool_list import AccessibilityToolList
-from netex.models.all_vehicle_modes_of_transport_enumeration import AllVehicleModesOfTransportEnumeration
+from netex.models.all_public_transport_modes_enumeration import AllPublicTransportModesEnumeration
 from netex.models.authority import Authority
 from netex.models.bounding_box_structure_2 import BoundingBoxStructure2
 from netex.models.codespace import Codespace
@@ -46,6 +46,8 @@ from netex.models.passenger_stop_assignment import PassengerStopAssignment
 from netex.models.place_equipments_rel_structure import PlaceEquipmentsRelStructure
 from netex.models.point_refs_rel_structure import PointRefsRelStructure
 from netex.models.private_code import PrivateCode
+from netex.models.private_codes import PrivateCodes
+from netex.models.public_code_structure import PublicCodeStructure
 from netex.models.publication_delivery import PublicationDelivery
 from netex.models.publication_request_structure import PublicationRequestStructure
 from netex.models.quay import Quay
@@ -79,7 +81,6 @@ from netex.models.topographic_place import TopographicPlace
 from netex.models.topographic_place_descriptor_versioned_child_structure import TopographicPlaceDescriptorVersionedChildStructure
 from netex.models.topographic_place_ref import TopographicPlaceRef
 from netex.models.topographic_places_in_frame_rel_structure import TopographicPlacesInFrameRelStructure
-from netex.models.vehicle_mode_enumeration import VehicleModeEnumeration
 from netex.models.version_frame_defaults_structure import VersionFrameDefaultsStructure
 from netex.models.wheelchair_access import WheelchairAccess
 from xsdata.models.datatype import XmlDateTime
@@ -97,7 +98,9 @@ obj = PublicationDelivery(
             value='SYS002'
         ),
         description=MultilingualString(
-            value='Filter used to get  these contents: Get all STOP PLACEs, STOP ASSIGNMENTs and TOPOGRAPHIC PLACEfor Network TNET1 in specified  area    :TP_0032A.  Also return any  RESPONSIBILITY SETs  used.\n\t\t\t\tAlso get details for \n\t\t\t\t'
+            content=[
+                'Filter used to get  these contents: Get all STOP PLACEs, STOP ASSIGNMENTs and TOPOGRAPHIC PLACEfor Network TNET1 in specified  area    :TP_0032A.  Also return any  RESPONSIBILITY SETs  used.\n\t\t\t\tAlso get details for \n\t\t\t\t',
+            ]
         ),
         topics=PublicationRequestStructure.Topics(
             network_frame_topic=[
@@ -143,7 +146,9 @@ obj = PublicationDelivery(
     ),
     publication_refresh_interval=XmlDuration("P3M"),
     description=MultilingualString(
-        value='Single Stop On street example'
+        content=[
+            'Single Stop On street example',
+        ]
     ),
     data_objects=DataObjectsRelStructure(
         choice=[
@@ -168,13 +173,21 @@ obj = PublicationDelivery(
                             id='mybus',
                             xmlns='mybus',
                             xmlns_url='http://www.mybuses.eu/stuff',
-                            description='My buses'
+                            description=MultilingualString(
+                                content=[
+                                    'My buses',
+                                ]
+                            )
                         ),
                         Codespace(
                             id='frtop',
                             xmlns='frtop',
                             xmlns_url='http://www.ptgazetteer.fr',
-                            description='French Stop data  data'
+                            description=MultilingualString(
+                                content=[
+                                    'French Stop data  data',
+                                ]
+                            )
                         ),
                     ]
                 ),
@@ -214,22 +227,30 @@ obj = PublicationDelivery(
                                         id='frtop:TP_0032A',
                                         version='any',
                                         name=MultilingualString(
-                                            value='St Jean des Fous',
-                                            lang='fr'
+                                            lang='fr',
+                                            content=[
+                                                'St Jean des Fous',
+                                            ]
                                         ),
                                         descriptor=TopographicPlaceDescriptorVersionedChildStructure(
                                             name=MultilingualString(
-                                                value='St Jean des Fous',
-                                                lang='fr'
+                                                lang='fr',
+                                                content=[
+                                                    'St Jean des Fous',
+                                                ]
                                             ),
                                             short_name=MultilingualString(
-                                                value='St Jean',
-                                                lang='fr'
+                                                lang='fr',
+                                                content=[
+                                                    'St Jean',
+                                                ]
                                             ),
                                             qualify=TopographicPlaceDescriptorVersionedChildStructure.Qualify(
                                                 qualifier_name=MultilingualString(
-                                                    value='Normandie',
-                                                    lang='fr'
+                                                    lang='fr',
+                                                    content=[
+                                                        'Normandie',
+                                                    ]
                                                 ),
                                                 topographic_place_ref=TopographicPlaceRef(
                                                     value='',
@@ -243,13 +264,17 @@ obj = PublicationDelivery(
                                         id='frtop:TP_0082A',
                                         version='any',
                                         name=MultilingualString(
-                                            value='Normandie',
-                                            lang='fr'
+                                            lang='fr',
+                                            content=[
+                                                'Normandie',
+                                            ]
                                         ),
                                         descriptor=TopographicPlaceDescriptorVersionedChildStructure(
                                             name=MultilingualString(
-                                                value='Normandie',
-                                                lang='fr'
+                                                lang='fr',
+                                                content=[
+                                                    'Normandie',
+                                                ]
                                             )
                                         )
                                     ),
@@ -275,12 +300,16 @@ obj = PublicationDelivery(
                                         ),
                                         responsibility_set_ref_attribute='mybus:RS_10',
                                         name=MultilingualString(
-                                            value='Poste, St Jean',
-                                            lang='fr'
+                                            lang='fr',
+                                            content=[
+                                                'Poste, St Jean',
+                                            ]
                                         ),
                                         short_name=MultilingualString(
-                                            value='Poste ',
-                                            lang='fr'
+                                            lang='fr',
+                                            content=[
+                                                'Poste ',
+                                            ]
                                         ),
                                         centroid=SimplePointVersionStructure(
                                             location=LocationStructure2(
@@ -294,6 +323,8 @@ obj = PublicationDelivery(
                                             mobility_impaired_access=LimitationStatusEnumeration.TRUE,
                                             limitations=AccessibilityLimitationsRelStructure(
                                                 accessibility_limitation=AccessibilityLimitation(
+                                                    id='mybus:SSP_02456A',
+                                                    version='any',
                                                     wheelchair_access=WheelchairAccess(
                                                         value=LimitationStatusEnumeration.TRUE
                                                     ),
@@ -335,13 +366,18 @@ obj = PublicationDelivery(
                                                     created=XmlDateTime(2010, 4, 17, 9, 30, 47, 0, 0),
                                                     version='01',
                                                     name=MultilingualString(
-                                                        value='Erde '
+                                                        content=[
+                                                            'Erde ',
+                                                        ]
                                                     ),
-                                                    public_code='E'
+                                                    public_code=PublicCodeStructure(
+                                                        value='E'
+                                                    ),
+                                                    relative_level_order=0
                                                 ),
                                             ]
                                         ),
-                                        transport_mode=AllVehicleModesOfTransportEnumeration.BUS,
+                                        transport_mode=AllPublicTransportModesEnumeration.BUS,
                                         stop_place_type=StopTypeEnumeration.ONSTREET_BUS,
                                         quays=QuaysRelStructure(
                                             taxi_stand_ref_or_quay_ref_or_quay=[
@@ -350,12 +386,16 @@ obj = PublicationDelivery(
                                                     created=XmlDateTime(2010, 4, 17, 9, 30, 47, 0, 0),
                                                     version='any',
                                                     name=MultilingualString(
-                                                        value='Poste',
-                                                        lang='fr'
+                                                        lang='fr',
+                                                        content=[
+                                                            'Poste',
+                                                        ]
                                                     ),
                                                     description=MultilingualString(
-                                                        value='Pres de la Gare 20m a droit .',
-                                                        lang='fr'
+                                                        lang='fr',
+                                                        content=[
+                                                            'Pres de la Gare 20m a droit .',
+                                                        ]
                                                     ),
                                                     centroid=SimplePointVersionStructure(
                                                         location=LocationStructure2(
@@ -367,16 +407,22 @@ obj = PublicationDelivery(
                                                         id='mybus:Rad_SP001A_01',
                                                         version='any',
                                                         road_name=MultilingualString(
-                                                            value='Rue  de la Gare'
+                                                            content=[
+                                                                'Rue  de la Gare',
+                                                            ]
                                                         )
                                                     ),
                                                     cross_road=MultilingualString(
-                                                        value='Rue du Chene',
-                                                        lang='fr'
+                                                        lang='fr',
+                                                        content=[
+                                                            'Rue du Chene',
+                                                        ]
                                                     ),
                                                     landmark=MultilingualString(
-                                                        value='Place Victoire',
-                                                        lang='fr'
+                                                        lang='fr',
+                                                        content=[
+                                                            'Place Victoire',
+                                                        ]
                                                     ),
                                                     covered=CoveredEnumeration.OUTDOORS,
                                                     lighting=LightingEnumeration.UNLIT,
@@ -396,10 +442,14 @@ obj = PublicationDelivery(
                                                     boarding_use=True,
                                                     alighting_use=True,
                                                     label=MultilingualString(
-                                                        value='A',
-                                                        lang='fr'
+                                                        lang='fr',
+                                                        content=[
+                                                            'A',
+                                                        ]
                                                     ),
-                                                    public_code='1-3454 ',
+                                                    public_code=PublicCodeStructure(
+                                                        value='1-3454 '
+                                                    ),
                                                     compass_octant=CompassBearing8Enumeration.NW,
                                                     quay_type=QuayTypeEnumeration.BUS_STOP
                                                 ),
@@ -426,14 +476,20 @@ obj = PublicationDelivery(
                                         created=XmlDateTime(2000, 12, 17, 9, 30, 47, 0, 0),
                                         changed=XmlDateTime(2002, 12, 17, 9, 30, 47, 0, 0),
                                         version='032',
-                                        name=MultilingualString(
-                                            value='Poste, St Jean'
+                                        private_codes=PrivateCodes(
+                                            private_code=[
+                                                PrivateCode(
+                                                    value='legacy3452'
+                                                ),
+                                            ]
                                         ),
-                                        private_code=PrivateCode(
-                                            value='legacy3452'
+                                        name=MultilingualString(
+                                            content=[
+                                                'Poste, St Jean',
+                                            ]
                                         ),
                                         vehicle_modes=[
-                                            VehicleModeEnumeration.BUS,
+                                            AllPublicTransportModesEnumeration.BUS,
                                         ],
                                         for_alighting=True,
                                         for_boarding=True
@@ -441,13 +497,15 @@ obj = PublicationDelivery(
                                 ]
                             ),
                             tariff_zones=TariffZonesInFrameRelStructure(
-                                tariff_zone=[
+                                tariff_zone_dummy=[
                                     TariffZone(
                                         id='frtop:TZ_0010',
                                         version='001',
                                         name=MultilingualString(
-                                            value='Zone A',
-                                            lang='fr'
+                                            lang='fr',
+                                            content=[
+                                                'Zone A',
+                                            ]
                                         ),
                                         members=PointRefsRelStructure(
                                             choice=[
@@ -462,13 +520,15 @@ obj = PublicationDelivery(
                                 ]
                             ),
                             stop_assignments=StopAssignmentsInFrameRelStructure(
-                                stop_assignment=[
+                                stop_assignment_or_passenger_boarding_position_assignment_dummy=[
                                     PassengerStopAssignment(
                                         id='frtop:PSA_40016_A1',
                                         version='any',
                                         description=MultilingualString(
-                                            value='Assigns Timetable timetable ref to physical stop',
-                                            lang='en'
+                                            lang='en',
+                                            content=[
+                                                'Assigns Timetable timetable ref to physical stop',
+                                            ]
                                         ),
                                         order=1,
                                         fare_scheduled_stop_point_ref_or_scheduled_stop_point_ref_or_scheduled_stop_point=ScheduledStopPointRef(
@@ -502,7 +562,9 @@ obj = PublicationDelivery(
                                         modification=ModificationEnumeration.REVISE,
                                         version='3.0',
                                         name=MultilingualString(
-                                            value='Stop data on street'
+                                            content=[
+                                                'Stop data on street',
+                                            ]
                                         ),
                                         roles=ResponsibilityRoleAssignmentsRelStructure(
                                             responsibility_role_assignment=[
@@ -529,7 +591,9 @@ obj = PublicationDelivery(
                                         modification=ModificationEnumeration.REVISE,
                                         version='3.0',
                                         name=MultilingualString(
-                                            value='Stop data on timetable'
+                                            content=[
+                                                'Stop data on timetable',
+                                            ]
                                         ),
                                         roles=ResponsibilityRoleAssignmentsRelStructure(
                                             responsibility_role_assignment=[
@@ -552,15 +616,19 @@ obj = PublicationDelivery(
                                 ]
                             ),
                             organisations=OrganisationsInFrameRelStructure(
-                                organisation_or_transport_organisation=[
+                                organisation_dummy_or_transport_organisation_dummy=[
                                     Authority(
                                         id='mybus:Org_Mb042',
                                         version='any',
                                         name=MultilingualString(
-                                            value='Pays De Fou Transport '
+                                            content=[
+                                                'Pays De Fou Transport ',
+                                            ]
                                         ),
                                         short_name=MultilingualString(
-                                            value='PDFT'
+                                            content=[
+                                                'PDFT',
+                                            ]
                                         ),
                                         organisation_type=[
                                             OrganisationTypeEnumeration.AUTHORITY,
@@ -570,7 +638,9 @@ obj = PublicationDelivery(
                                         id='frtop:Org_Hd001',
                                         version='any',
                                         name=MultilingualString(
-                                            value='Voyages Fou '
+                                            content=[
+                                                'Voyages Fou ',
+                                            ]
                                         ),
                                         organisation_type=[
                                             OrganisationTypeEnumeration.OPERATOR,

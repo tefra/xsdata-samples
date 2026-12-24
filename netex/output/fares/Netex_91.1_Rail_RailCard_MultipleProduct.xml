@@ -326,7 +326,7 @@
             </GroupOfSalesOfferPackages>
           </groupsOfSalesOfferPackages>
         </FareFrame>
-        <FareFrame id="myfares:DTA@RailCards@prices" version="1.0">
+        <FarePriceFrame id="myfares:DTA@RailCards@prices" version="1.0">
           <Name>Railcard prices</Name>
           <prerequisites>
             <FareFrameRef version="1.0" ref="myfares:DTA@RailCards@products"/>
@@ -468,7 +468,7 @@
               </includes>
             </FareTable>
           </fareTables>
-        </FareFrame>
+        </FarePriceFrame>
         <ResourceFrame id="myfares:DTA@Common_Resources" version="1.0">
           <codespaces>
             <Codespace id="ntx">

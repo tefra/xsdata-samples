@@ -9,6 +9,7 @@ from .entity_in_version_structure import DataManagedObjectStructure
 from .multilingual_string import MultilingualString
 from .presentation_structure import PresentationStructure
 from .private_code import PrivateCode
+from .public_code_structure import PublicCodeStructure
 from .vias_rel_structure import ViasRelStructure
 
 __NAMESPACE__ = "http://www.netex.org.uk/netex"
@@ -67,7 +68,7 @@ class DestinationDisplayVersionStructure(DataManagedObjectStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    public_code: str | None = field(
+    public_code: PublicCodeStructure | None = field(
         default=None,
         metadata={
             "name": "PublicCode",

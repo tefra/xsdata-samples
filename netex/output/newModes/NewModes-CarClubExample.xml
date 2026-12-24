@@ -62,7 +62,7 @@
               <roles>
                 <ResponsibilityRoleAssignment id="mc:tariff_data@creates" version="any">
                   <DataRoleType>creates</DataRoleType>
-                  <StakeholderRoleType>FareManagement</StakeholderRoleType>
+                  <StakeholderRoleType>fareManagement</StakeholderRoleType>
                   <ResponsibleOrganisationRef version="any" ref="coc:MCR">My Car</ResponsibleOrganisationRef>
                 </ResponsibilityRoleAssignment>
               </roles>
@@ -72,7 +72,7 @@
               <roles>
                 <ResponsibilityRoleAssignment id="mc:network_data@creates" version="any">
                   <DataRoleType>creates</DataRoleType>
-                  <StakeholderRoleType>Planning</StakeholderRoleType>
+                  <StakeholderRoleType>planning</StakeholderRoleType>
                   <ResponsibleOrganisationRef version="any" ref="coc:MCR">My Car</ResponsibleOrganisationRef>
                 </ResponsibilityRoleAssignment>
               </roles>
@@ -96,6 +96,11 @@
                 <Phone>+32 1293 449191</Phone>
               </ContactDetails>
               <ContactType>information</ContactType>
+            </Contact>
+            <Contact id="contact1" version="any">
+              <ContactDetails>
+                <Phone>+41 1 800 80 80</Phone>
+              </ContactDetails>
             </Contact>
           </contacts>
           <organisations>
@@ -156,8 +161,8 @@
               <Name>Small car</Name>
               <ReversingDirection>false</ReversingDirection>
               <SelfPropelled>true</SelfPropelled>
-              <PropulsionType>electric</PropulsionType>
-              <FuelType>battery</FuelType>
+              <PropulsionTypes>electric</PropulsionTypes>
+              <FuelTypes>battery</FuelTypes>
               <TransportMode>selfDrive</TransportMode>
               <PassengerCapacity id="car_club" version="any">
                 <SeatingCapacity>4</SeatingCapacity>
@@ -344,6 +349,7 @@
               <members>
                 <Vehicle id="car_01" version="any">
                   <OperatorRef version="any" ref="coc:MCR"/>
+                  <ContactRef version="any" ref="contact1"/>
                   <SimpleVehicleTypeRef version="any" ref="small_car"/>
                   <VehicleModelRef version="any" ref="mini_whiz"/>
                   <CarModelProfileRef version="any" ref="model_a"/>
@@ -408,11 +414,11 @@
             </OnlineService>
           </onlineServices>
           <vehicleMeetingPlaceAssignments>
-            <VehicleSharingPlaceAssignment id="metrobik@car_station_alpha_A1" version="any" order="1">
+            <VehicleSharingPlaceAssignment id="metrobik@car_station_alpha_A1-1" version="any">
               <VehicleSharingServiceRef version="any" ref="my_car_club"/>
               <VehicleSharingParkingAreaRef version="any" ref="car_station_alpha_A1"/>
             </VehicleSharingPlaceAssignment>
-            <VehicleSharingPlaceAssignment id="car_station_beta" version="any" order="1">
+            <VehicleSharingPlaceAssignment id="car_station_beta-1" version="any">
               <VehicleSharingServiceRef version="any" ref="my_car_club"/>
               <VehicleSharingParkingAreaRef version="any" ref="car_station_beta_B1"/>
             </VehicleSharingPlaceAssignment>
@@ -442,7 +448,7 @@
                 <FareStructureElement id="my_car@membership@access" version="any">
                   <Name>Access rights</Name>
                   <TypeOfFareStructureElementRef ref="fxc:can_access" versionRef="EXTERNAL"/>
-                  <GenericParameterAssignment id="my_car@membership@access" version="any" order="1">
+                  <GenericParameterAssignment id="my_car@membership@access-1" version="any">
                     <TypeOfAccessRightAssignmentRef ref="fxc:condition_of_use" versionRef="EXTERNAL"/>
                     <LimitationGroupingType>AND</LimitationGroupingType>
                     <limitations>
@@ -466,16 +472,16 @@
                 <FareStructureElement id="my_car@membership@eligibility" version="any">
                   <Name>Eligible user types</Name>
                   <TypeOfFareStructureElementRef ref="fxc:eligibility" versionRef="EXTERNAL"/>
-                  <GenericParameterAssignment id="my_car@membership@eligibility" version="any" order="1">
+                  <GenericParameterAssignment id="my_car@membership@eligibility-1" version="any">
                     <TypeOfAccessRightAssignmentRef ref="fxc:eligible" versionRef="EXTERNAL"/>
                     <limitations>
                       <UserProfile id="adult_driver" version="any">
                         <Name>Qualified driver</Name>
                         <UserType>adult</UserType>
                         <MinimumAge>18</MinimumAge>
-                        <typesOfProofRequiredRef>
+                        <typesOfProofAcceptedRef>
                           <TypeOfProofRef ref="driving_licence" versionRef="external"/>
-                        </typesOfProofRequiredRef>
+                        </typesOfProofAcceptedRef>
                       </UserProfile>
                     </limitations>
                   </GenericParameterAssignment>
@@ -483,7 +489,7 @@
                 <FareStructureElement id="my_car@membership@conditions_of_travel" version="any">
                   <Name>Conditions on travel</Name>
                   <TypeOfFareStructureElementRef ref="fxc:travel_conditions" versionRef="EXTERNAL"/>
-                  <GenericParameterAssignment id="my_car@membership@conditions_of_travel" version="any" order="1">
+                  <GenericParameterAssignment id="my_car@membership@conditions_of_travel-1" version="any">
                     <Name>Conditions of travel</Name>
                     <TypeOfAccessRightAssignmentRef ref="fxc:condition_of_use" versionRef="EXTERNAL"/>
                     <LimitationGroupingType>AND</LimitationGroupingType>
@@ -498,7 +504,7 @@
                 <FareStructureElement id="my_car@membership@conditions_of_sale" version="any">
                   <Name>Conditions of sale</Name>
                   <TypeOfFareStructureElementRef ref="fxc:sale_conditions" versionRef="EXTERNAL"/>
-                  <GenericParameterAssignment id="my_car@membership@conditions_of_sale" version="any" order="1">
+                  <GenericParameterAssignment id="my_car@membership@conditions_of_sale-1" version="any">
                     <Name>Conditions of sale</Name>
                     <TypeOfAccessRightAssignmentRef ref="fxc:condition_of_sale" versionRef="EXTERNAL"/>
                     <LimitationGroupingType>AND</LimitationGroupingType>
@@ -537,7 +543,7 @@
                 <FareStructureElement id="my_car@single_session@access" version="any">
                   <Name>Anywhere in Zone</Name>
                   <TypeOfFareStructureElementRef ref="fxc:access"/>
-                  <GenericParameterAssignment id="my_car@single_session@access" version="any" order="1">
+                  <GenericParameterAssignment id="my_car@single_session@access-01" version="any">
                     <TypeOfAccessRightAssignmentRef ref="fxc:can_access" versionRef="EXTERNAL"/>
                     <ValidityParameterGroupingType>AND</ValidityParameterGroupingType>
                     <validityParameters>
@@ -558,7 +564,7 @@
                 <FareStructureElement id="my_car@single_session@eligibility" version="any">
                   <Name>Eligible user types</Name>
                   <TypeOfFareStructureElementRef ref="fxc:eligibility" versionRef="EXTERNAL"/>
-                  <GenericParameterAssignment id="my_car@single_session@eligibility" version="any" order="1">
+                  <GenericParameterAssignment id="my_car@single_session@eligibility-1" version="any">
                     <TypeOfAccessRightAssignmentRef ref="fxc:eligible" versionRef="EXTERNAL"/>
                     <limitations>
                       <UserProfileRef version="any" ref="adult_driver"/>
@@ -568,7 +574,7 @@
                 <FareStructureElement id="my_car@single_session@conditions_of_travel" version="any">
                   <Name>Conditions on travel</Name>
                   <TypeOfFareStructureElementRef ref="fxc:travel_conditions" versionRef="EXTERNAL"/>
-                  <GenericParameterAssignment id="my_car@single_session@conditions_of_travel" version="any" order="1">
+                  <GenericParameterAssignment id="my_car@single_session@conditions_of_travel-1" version="any">
                     <Name>Conditions of travel</Name>
                     <TypeOfAccessRightAssignmentRef ref="fxc:condition_of_use" versionRef="EXTERNAL"/>
                     <LimitationGroupingType>AND</LimitationGroupingType>
@@ -595,7 +601,7 @@
                 <FareStructureElement id="my_car@single_session@conditions_of_sale" version="any">
                   <Name>Conditions of sale</Name>
                   <TypeOfFareStructureElementRef ref="fxc:sale_conditions" versionRef="EXTERNAL"/>
-                  <GenericParameterAssignment id="my_car@single_session@conditions_of_sale" version="any" order="1">
+                  <GenericParameterAssignment id="my_car@single_session@conditions_of_sale-1" version="any">
                     <Name>Conditions of sale</Name>
                     <TypeOfAccessRightAssignmentRef ref="fxc:condition_of_sale" versionRef="EXTERNAL"/>
                     <LimitationGroupingType>AND</LimitationGroupingType>
@@ -666,7 +672,7 @@
                 </ValidableElement>
               </validableElements>
               <accessRightsInProduct>
-                <AccessRightInProduct id="my_car@single_session" version="any" order="1">
+                <AccessRightInProduct id="my_car@single_session-1" version="any">
                   <ValidableElementRef version="any" ref="my_car@single_session@travel"/>
                 </AccessRightInProduct>
               </accessRightsInProduct>
@@ -710,7 +716,7 @@
               <BrandingRef version="any" ref="myBrand"/>
               <Name>My Car club membership</Name>
               <salesOfferPackageElements>
-                <SalesOfferPackageElement id="mycar_online@membership-SOP@mobile_app" version="any" order="1">
+                <SalesOfferPackageElement id="mycar_online@membership-SOP@mobile_app" version="any">
                   <TypeOfTravelDocumentRef version="any" ref="mobile_application_data"/>
                   <SaleDiscountRightRef version="any" ref="mycar_online@membership"/>
                 </SalesOfferPackageElement>
@@ -723,7 +729,7 @@
                 <RequiresAccount>true</RequiresAccount>
               </ConditionSummary>
               <validityParameterAssignments>
-                <GenericParameterAssignment id="my_car@single_session-SOP@mobileApp" version="any" order="1">
+                <GenericParameterAssignment id="my_car@single_session-SOP@mobileApp-1" version="any">
                   <Name>Must be Registered member of floggit</Name>
                   <limitations>
                     <EntitlementRequired id="my_car@single_session-SOP@mobileApp@registered" version="any">
@@ -739,7 +745,7 @@
                 </GenericParameterAssignment>
               </validityParameterAssignments>
               <distributionAssignments>
-                <DistributionAssignment id="my_car@single_session-SOP@mobileApp" version="any" order="1">
+                <DistributionAssignment id="my_car@single_session-SOP@mobileApp-1" version="any">
                   <Name>By Mobile app</Name>
                   <DistributionChannelRef version="any" ref="mobile_application"/>
                   <DistributionChannelType>mobileDevice</DistributionChannelType>
@@ -748,7 +754,7 @@
                 </DistributionAssignment>
               </distributionAssignments>
               <salesOfferPackageElements>
-                <SalesOfferPackageElement id="my_car@single_session-SOP@mobileApp" version="any" order="1">
+                <SalesOfferPackageElement id="my_car@single_session-SOP@mobileApp" version="any">
                   <TypeOfTravelDocumentRef version="any" ref="mobile_application_data"/>
                   <PreassignedFareProductRef version="any" ref="my_car@single_session"/>
                 </SalesOfferPackageElement>
@@ -853,7 +859,7 @@
       <frames>
         <MobilityJourneyFrame id="mct:sample_transactions" version="1.2">
           <vehicleAccessCredentials>
-            <VehicleAccessCredentialsAssignment id="mct:Cust444@trans005@purchase_single_session" version="any" order="1">
+            <VehicleAccessCredentialsAssignment id="mct:Cust444@trans005@purchase_single_session" version="any">
               <VehicleSharingServiceRef version="any" ref="my_car_club"/>
               <MobileDeviceRef ref="mct:317867122222" versionRef="External"/>
               <ServiceAccessCodeRef version="any" ref="mct:Good@Cust444@005@purchase_single_session"/>
@@ -979,7 +985,7 @@
                           <SalesOfferPackagePriceRef version="any" ref="mycar_online@membership-SOP@mobile_app"/>
                           <Amount>34.50</Amount>
                           <ruleStepResults>
-                            <RuleStepResult id="mct:Cust444@contract001@t001@join_as_member@tax" order="1">
+                            <RuleStepResult id="mct:Cust444@contract001@t001@join_as_member@tax-1">
                               <SalesOfferPackagePriceRef version="any" ref="mycar_online@membership-SOP@mobile_app"/>
                               <Amount>30.00</Amount>
                               <AdjustmentAmount>4.50</AdjustmentAmount>
@@ -992,12 +998,14 @@
                           <TravelSpecificationSummaryView>
                             <Start>2021-02-28T13:00:00</Start>
                             <OperatorRef version="any" ref="coc:MCR"/>
-                            <VehicleSharingServiceRef version="any" ref="my_car_club"/>
                           </TravelSpecificationSummaryView>
                           <specificParameterAssignments>
-                            <SpecificParameterAssignment id="mct:Cust444@contract001@t001@purchase_member" version="any" order="1">
+                            <SpecificParameterAssignment id="mct:Cust444@contract001@t001@purchase_member-1" version="any">
                               <Name>Join as member</Name>
                               <SalesOfferPackageRef version="any" ref="mycar_online@membership-SOP@mobile_app"/>
+                              <validityParameters>
+                                <VehicleSharingServiceRef version="any" ref="my_car_club"/>
+                              </validityParameters>
                               <TimeIntervalRef version="any" ref="my_car@1-day"/>
                             </SpecificParameterAssignment>
                           </specificParameterAssignments>
@@ -1023,7 +1031,7 @@
                       <TypeOfFareContractEntryRef ref="fxc:product_purchase" versionRef="EXTERNAL"/>
                       <Amount>103.50</Amount>
                       <ruleStepResults>
-                        <RuleStepResult id="mct:Cust444@trans005@purchase_single_session@tax" order="1">
+                        <RuleStepResult id="mct:Cust444@trans005@purchase_single_session@tax-1">
                           <TimeIntervalPriceRef version="any" ref="my_car@1-day"/>
                           <Amount>90.00</Amount>
                           <AdjustmentAmount>13.50</AdjustmentAmount>
@@ -1044,10 +1052,9 @@
                             <Start>2021-10-08T11:15:00</Start>
                             <End>2021-10-09T11:14:59</End>
                             <Duration>P1D</Duration>
-                            <VehicleSharingServiceRef version="any" ref="my_car_club"/>
                           </TravelSpecificationSummaryView>
                           <specificParameterAssignments>
-                            <SpecificParameterAssignment id="mct:Cust444@trans005@purchase_single_session" version="any" order="1">
+                            <SpecificParameterAssignment id="mct:Cust444@trans005@purchase_single_session-1" version="any">
                               <Name>Single session</Name>
                               <ValidableElementRef version="any" ref="my_car@single_session@travel"/>
                               <PreassignedFareProductRef version="any" ref="my_car@single_session"/>
@@ -1093,7 +1100,7 @@
               <CustomerRef version="any" ref="mct:Cust444"/>
               <CustomerAccountRef version="any" ref="mct:Cust444@AC7651"/>
               <customerPurchasePackageElements>
-                <CustomerPurchasePackageElement id="mct:Good@Cust444@001" created="2021-02-28T13:00:00" version="any" order="1">
+                <CustomerPurchasePackageElement id="mct:Good@Cust444@001-1" created="2021-02-28T13:00:00" version="any">
                   <SalesOfferPackageElementRef version="any" ref="mycar_online@membership-SOP@mobile_app"/>
                 </CustomerPurchasePackageElement>
               </customerPurchasePackageElements>
@@ -1102,7 +1109,7 @@
                 <CustomerPurchasePackagePrice id="mct:Good@Cust444@001" created="2021-02-28T13:00:00" version="any">
                   <Amount>34.50</Amount>
                   <ruleStepResults>
-                    <RuleStepResult id="mct:Good@Cust444@001@tax" order="1">
+                    <RuleStepResult id="mct:Good@Cust444@001@tax-1">
                       <SalesOfferPackagePriceRef version="any" ref="mycar_online@membership-SOP@mobile_app"/>
                       <Amount>30.00</Amount>
                       <AdjustmentAmount>4.50</AdjustmentAmount>
@@ -1125,7 +1132,7 @@
               <CustomerRef version="any" ref="mct:Cust444"/>
               <CustomerAccountRef version="any" ref="mct:Cust444@AC7651"/>
               <customerPurchasePackageElements>
-                <CustomerPurchasePackageElement id="mct:Good@Cust444@005" created="2021-10-01T10:10:00" version="any" order="1">
+                <CustomerPurchasePackageElement id="mct:Good@Cust444@005-1" created="2021-10-01T10:10:00" version="any">
                   <SalesOfferPackageElementRef version="any" ref="my_car@single_session-SOP@mobileApp"/>
                   <elementAccesses>
                     <CustomerPurchasePackageElementAccess id="mct:Good@Cust444@005@02" created="2021-10-01T10:10:00" version="any">
@@ -1142,7 +1149,7 @@
                     </CustomerPurchasePackageElementAccess>
                   </elementAccesses>
                   <validityParameterAssignments>
-                    <CustomerPurchaseParameterAssignment id="mct:Good@Cust444@005" version="any" order="1">
+                    <CustomerPurchaseParameterAssignment id="mct:Good@Cust444@005-1" version="any">
                       <validityParameters>
                         <VehicleSharingRef ref="car_club"/>
                         <OperatorRef version="any" ref="coc:MCR"/>
@@ -1161,7 +1168,7 @@
                 <CustomerPurchasePackagePrice id="mct:Good@Cust444@005" created="2021-10-01T10:10:00" version="any">
                   <Amount>103.50</Amount>
                   <ruleStepResults>
-                    <RuleStepResult id="mct:Good@Cust444@005@tax" order="1">
+                    <RuleStepResult id="mct:Good@Cust444@005@tax-1">
                       <TimeIntervalPriceRef version="any" ref="my_car@1-day"/>
                       <Amount>90.00</Amount>
                       <AdjustmentAmount>13.50</AdjustmentAmount>
@@ -1181,7 +1188,7 @@
                   <TypeOfTravelDocumentRef version="any" ref="mobile_application_data"/>
                   <CustomerPurchasePackageRef version="any" ref="mct:Good@Cust444@005"/>
                   <AccessCode>9876</AccessCode>
-                  <VehicleAccessCredentialsAssignmentRef version="any" ref="mct:Cust444@trans005@purchase_day_pase"/>
+                  <VehicleAccessCredentialsAssignmentRef version="any" ref="mct:Cust444@trans005@purchase_single_session"/>
                 </ServiceAccessCode>
               </travelDocuments>
               <MobileDeviceRef ref="mct:317867122222" versionRef="external"/>

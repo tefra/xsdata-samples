@@ -8,10 +8,12 @@ from .accessibility_tool_list import AccessibilityToolList
 from .assistance_facility_list import AssistanceFacilityList
 from .car_service_facility_list import CarServiceFacilityList
 from .catering_facility_list import CateringFacilityList
+from .climate_control_list import ClimateControlList
 from .entity_in_version_structure import DataManagedObjectStructure
 from .family_facility_list import FamilyFacilityList
 from .fare_classes import FareClasses
 from .gender_limitation import GenderLimitation
+from .lighting_control_facility_list import LightingControlFacilityList
 from .meal_facility_list import MealFacilityList
 from .medical_facility_list import MedicalFacilityList
 from .mobility_facility_list import MobilityFacilityList
@@ -115,6 +117,14 @@ class FacilitySetVersionStructure(DataManagedObjectStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
+    climate_control_list: ClimateControlList | None = field(
+        default=None,
+        metadata={
+            "name": "ClimateControlList",
+            "type": "Element",
+            "namespace": "http://www.netex.org.uk/netex",
+        },
+    )
     family_facility_list: FamilyFacilityList | None = field(
         default=None,
         metadata={
@@ -135,6 +145,14 @@ class FacilitySetVersionStructure(DataManagedObjectStructure):
         default=None,
         metadata={
             "name": "GenderLimitation",
+            "type": "Element",
+            "namespace": "http://www.netex.org.uk/netex",
+        },
+    )
+    lighting_control_facility_list: LightingControlFacilityList | None = field(
+        default=None,
+        metadata={
+            "name": "LightingControlFacilityList",
             "type": "Element",
             "namespace": "http://www.netex.org.uk/netex",
         },

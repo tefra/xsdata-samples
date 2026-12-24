@@ -1,12 +1,21 @@
 from __future__ import annotations
 
-from dataclasses import dataclass
+from dataclasses import dataclass, field
 
 from .address_ref_structure import AddressRefStructure
+from .name_of_class_address_ref_structure_type import (
+    NameOfClassAddressRefStructureType,
+)
 
 __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 
 @dataclass(kw_only=True)
 class RoadAddressRefStructure(AddressRefStructure):
-    pass
+    name_of_ref_class: NameOfClassAddressRefStructureType = field(
+        default=NameOfClassAddressRefStructureType.ROAD_ADDRESS,
+        metadata={
+            "name": "nameOfRefClass",
+            "type": "Attribute",
+        },
+    )

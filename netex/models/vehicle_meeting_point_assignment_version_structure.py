@@ -4,7 +4,7 @@ from dataclasses import dataclass, field
 
 from .access_space_ref import AccessSpaceRef
 from .addressable_place_ref import AddressablePlaceRef
-from .assignment_version_structure_1 import AssignmentVersionStructure1
+from .assignment_version_structure import AssignmentVersionStructure
 from .boarding_position_ref import BoardingPositionRef
 from .entrance_ref import EntranceRef
 from .garage_ref import GarageRef
@@ -25,6 +25,8 @@ from .point_of_interest_vehicle_entrance_ref import (
     PointOfInterestVehicleEntranceRef,
 )
 from .quay_ref import QuayRef
+from .recharging_bay_ref import RechargingBayRef
+from .recharging_station_ref import RechargingStationRef
 from .service_site_ref import ServiceSiteRef
 from .site_component_ref import SiteComponentRef
 from .site_element_ref import SiteElementRef
@@ -52,7 +54,7 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class VehicleMeetingPointAssignmentVersionStructure(
-    AssignmentVersionStructure1
+    AssignmentVersionStructure
 ):
     class Meta:
         name = "VehicleMeetingPointAssignment_VersionStructure"
@@ -70,34 +72,36 @@ class VehicleMeetingPointAssignmentVersionStructure(
         | GarageRef
         | VehicleStoppingPositionRef
         | VehicleStoppingPlaceRef
-        | BoardingPositionRef
-        | AccessSpaceRef
-        | TaxiStandRef
-        | QuayRef
-        | StopPlaceSpaceRef
         | VehiclePoolingParkingBayRef
         | MonitoredVehicleSharingParkingBayRef
         | VehicleSharingParkingBayRef
+        | RechargingBayRef
         | ParkingBayRef
         | VehiclePoolingParkingAreaRef
         | VehicleSharingParkingAreaRef
         | TaxiParkingAreaRef
         | ParkingAreaRef
         | PointOfInterestSpaceRef
-        | StopPlaceVehicleEntranceRef
-        | StopPlaceEntranceRef
+        | BoardingPositionRef
+        | AccessSpaceRef
+        | TaxiStandRef
+        | QuayRef
+        | StopPlaceSpaceRef
         | ParkingEntranceForVehiclesRef
         | ParkingPassengerEntranceRef
         | ParkingEntranceRef
         | PointOfInterestVehicleEntranceRef
         | PointOfInterestEntranceRef
+        | StopPlaceVehicleEntranceRef
+        | StopPlaceEntranceRef
         | VehicleEntranceRef
         | EntranceRef
         | SiteComponentRef
-        | TaxiRankRef
-        | StopPlaceRef
+        | RechargingStationRef
         | ParkingRef
         | PointOfInterestRef
+        | TaxiRankRef
+        | StopPlaceRef
         | ServiceSiteRef
         | SiteRef
         | SiteElementRef
@@ -134,31 +138,6 @@ class VehicleMeetingPointAssignmentVersionStructure(
                     "namespace": "http://www.netex.org.uk/netex",
                 },
                 {
-                    "name": "BoardingPositionRef",
-                    "type": BoardingPositionRef,
-                    "namespace": "http://www.netex.org.uk/netex",
-                },
-                {
-                    "name": "AccessSpaceRef",
-                    "type": AccessSpaceRef,
-                    "namespace": "http://www.netex.org.uk/netex",
-                },
-                {
-                    "name": "TaxiStandRef",
-                    "type": TaxiStandRef,
-                    "namespace": "http://www.netex.org.uk/netex",
-                },
-                {
-                    "name": "QuayRef",
-                    "type": QuayRef,
-                    "namespace": "http://www.netex.org.uk/netex",
-                },
-                {
-                    "name": "StopPlaceSpaceRef",
-                    "type": StopPlaceSpaceRef,
-                    "namespace": "http://www.netex.org.uk/netex",
-                },
-                {
                     "name": "VehiclePoolingParkingBayRef",
                     "type": VehiclePoolingParkingBayRef,
                     "namespace": "http://www.netex.org.uk/netex",
@@ -171,6 +150,11 @@ class VehicleMeetingPointAssignmentVersionStructure(
                 {
                     "name": "VehicleSharingParkingBayRef",
                     "type": VehicleSharingParkingBayRef,
+                    "namespace": "http://www.netex.org.uk/netex",
+                },
+                {
+                    "name": "RechargingBayRef",
+                    "type": RechargingBayRef,
                     "namespace": "http://www.netex.org.uk/netex",
                 },
                 {
@@ -204,13 +188,28 @@ class VehicleMeetingPointAssignmentVersionStructure(
                     "namespace": "http://www.netex.org.uk/netex",
                 },
                 {
-                    "name": "StopPlaceVehicleEntranceRef",
-                    "type": StopPlaceVehicleEntranceRef,
+                    "name": "BoardingPositionRef",
+                    "type": BoardingPositionRef,
                     "namespace": "http://www.netex.org.uk/netex",
                 },
                 {
-                    "name": "StopPlaceEntranceRef",
-                    "type": StopPlaceEntranceRef,
+                    "name": "AccessSpaceRef",
+                    "type": AccessSpaceRef,
+                    "namespace": "http://www.netex.org.uk/netex",
+                },
+                {
+                    "name": "TaxiStandRef",
+                    "type": TaxiStandRef,
+                    "namespace": "http://www.netex.org.uk/netex",
+                },
+                {
+                    "name": "QuayRef",
+                    "type": QuayRef,
+                    "namespace": "http://www.netex.org.uk/netex",
+                },
+                {
+                    "name": "StopPlaceSpaceRef",
+                    "type": StopPlaceSpaceRef,
                     "namespace": "http://www.netex.org.uk/netex",
                 },
                 {
@@ -239,6 +238,16 @@ class VehicleMeetingPointAssignmentVersionStructure(
                     "namespace": "http://www.netex.org.uk/netex",
                 },
                 {
+                    "name": "StopPlaceVehicleEntranceRef",
+                    "type": StopPlaceVehicleEntranceRef,
+                    "namespace": "http://www.netex.org.uk/netex",
+                },
+                {
+                    "name": "StopPlaceEntranceRef",
+                    "type": StopPlaceEntranceRef,
+                    "namespace": "http://www.netex.org.uk/netex",
+                },
+                {
                     "name": "VehicleEntranceRef",
                     "type": VehicleEntranceRef,
                     "namespace": "http://www.netex.org.uk/netex",
@@ -254,13 +263,8 @@ class VehicleMeetingPointAssignmentVersionStructure(
                     "namespace": "http://www.netex.org.uk/netex",
                 },
                 {
-                    "name": "TaxiRankRef",
-                    "type": TaxiRankRef,
-                    "namespace": "http://www.netex.org.uk/netex",
-                },
-                {
-                    "name": "StopPlaceRef",
-                    "type": StopPlaceRef,
+                    "name": "RechargingStationRef",
+                    "type": RechargingStationRef,
                     "namespace": "http://www.netex.org.uk/netex",
                 },
                 {
@@ -271,6 +275,16 @@ class VehicleMeetingPointAssignmentVersionStructure(
                 {
                     "name": "PointOfInterestRef",
                     "type": PointOfInterestRef,
+                    "namespace": "http://www.netex.org.uk/netex",
+                },
+                {
+                    "name": "TaxiRankRef",
+                    "type": TaxiRankRef,
+                    "namespace": "http://www.netex.org.uk/netex",
+                },
+                {
+                    "name": "StopPlaceRef",
+                    "type": StopPlaceRef,
                     "namespace": "http://www.netex.org.uk/netex",
                 },
                 {

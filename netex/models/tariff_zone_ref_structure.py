@@ -1,7 +1,10 @@
 from __future__ import annotations
 
-from dataclasses import dataclass
+from dataclasses import dataclass, field
 
+from .name_of_class_tariff_zone_ref_structure_type import (
+    NameOfClassTariffZoneRefStructureType,
+)
 from .zone_ref_structure import ZoneRefStructure
 
 __NAMESPACE__ = "http://www.netex.org.uk/netex"
@@ -9,4 +12,10 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class TariffZoneRefStructure(ZoneRefStructure):
-    pass
+    name_of_ref_class: NameOfClassTariffZoneRefStructureType = field(
+        default=NameOfClassTariffZoneRefStructureType.TARIFF_ZONE,
+        metadata={
+            "name": "nameOfRefClass",
+            "type": "Attribute",
+        },
+    )

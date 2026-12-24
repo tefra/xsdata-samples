@@ -1,6 +1,6 @@
 from decimal import Decimal
 from netex.models.all_modes_enumeration import AllModesEnumeration
-from netex.models.all_vehicle_modes_of_transport_enumeration import AllVehicleModesOfTransportEnumeration
+from netex.models.all_public_transport_modes_enumeration import AllPublicTransportModesEnumeration
 from netex.models.car_model_profile import CarModelProfile
 from netex.models.car_model_profile_ref import CarModelProfileRef
 from netex.models.child_seat_enumeration import ChildSeatEnumeration
@@ -14,6 +14,7 @@ from netex.models.general_version_frame_structure import CompositeFrame
 from netex.models.general_version_frame_structure import FramesRelStructure
 from netex.models.general_version_frame_structure import GeneralFrame
 from netex.models.general_version_frame_structure import GeneralFrameMembersRelStructure
+from netex.models.info_link_structure import InfoLinkStructure
 from netex.models.location_structure_2 import LocationStructure2
 from netex.models.multilingual_string import MultilingualString
 from netex.models.online_service import OnlineService
@@ -39,13 +40,12 @@ from netex.models.publication_delivery import PublicationDelivery
 from netex.models.responsibility_role_assignment import ResponsibilityRoleAssignment
 from netex.models.responsibility_role_assignments_rel_structure import ResponsibilityRoleAssignmentsRelStructure
 from netex.models.responsibility_set import ResponsibilitySet
-from netex.models.service_booking_arrangements_structure import ServiceBookingArrangementsStructure
+from netex.models.service_booking_arrangement_version_structure import ServiceBookingArrangementVersionStructure
 from netex.models.simple_point_version_structure import SimplePointVersionStructure
 from netex.models.simple_vehicle_category_enumeration import SimpleVehicleCategoryEnumeration
 from netex.models.simple_vehicle_type import SimpleVehicleType
 from netex.models.stakeholder_role_type_enumeration import StakeholderRoleTypeEnumeration
 from netex.models.transport_type_refs_rel_structure import TransportTypeRefsRelStructure
-from netex.models.transport_type_version_structure import TransportTypeVersionStructure
 from netex.models.type_of_frame_ref import TypeOfFrameRef
 from netex.models.vehicle import Vehicle
 from netex.models.vehicle_model import VehicleModel
@@ -88,7 +88,9 @@ obj = PublicationDelivery(
                                         version='2',
                                         responsibility_set_ref_attribute='GE:ResponsibilitySet:0123',
                                         name=MultilingualString(
-                                            value='Rosdorfer Weg 18/ Hinterhof'
+                                            content=[
+                                                'Rosdorfer Weg 18/ Hinterhof',
+                                            ]
                                         ),
                                         centroid=SimplePointVersionStructure(
                                             location=LocationStructure2(
@@ -104,7 +106,7 @@ obj = PublicationDelivery(
                                         total_capacity=5,
                                         parking_reservation=ParkingReservationEnumeration.NO_RESERVATIONS,
                                         parking_areas=ParkingAreasRelStructure(
-                                            parking_area_ref_or_parking_area=[
+                                            parking_area_ref_or_parking_area_dummy=[
                                                 ParkingArea(
                                                     id='GE:ParkingArea:633-1:Stadtmobil',
                                                     version='any',
@@ -124,10 +126,14 @@ obj = PublicationDelivery(
                                         id='GE:Organsation:25',
                                         version='any',
                                         name=MultilingualString(
-                                            value='stadt-teil-auto Car Sharing Göttingen'
+                                            content=[
+                                                'stadt-teil-auto Car Sharing Göttingen',
+                                            ]
                                         ),
                                         description=MultilingualString(
-                                            value='Comment here if the organisation is a customer making a private place available for carSharing, and set the OrganisationType to "other"'
+                                            content=[
+                                                'Comment here if the organisation is a customer making a private place available for carSharing, and set the OrganisationType to "other"',
+                                            ]
                                         ),
                                         organisation_type=[
                                             OrganisationTypeEnumeration.FACILITY_OPERATOR,
@@ -156,10 +162,12 @@ obj = PublicationDelivery(
                                         id='GE:Vehicle:7292',
                                         version='any',
                                         name=MultilingualString(
-                                            value='Renault Trafic (GÖ-D 9849)'
+                                            content=[
+                                                'Renault Trafic (GÖ-D 9849)',
+                                            ]
                                         ),
                                         registration_number='GÖ-D 9849',
-                                        transport_type_ref_or_vehicle_type_ref=VehicleTypeRef(
+                                        transport_type_ref_or_vehicle_type_ref_or_train_ref=VehicleTypeRef(
                                             value='',
                                             ref='GE:SimpleVehicleType:1'
                                         ),
@@ -172,12 +180,14 @@ obj = PublicationDelivery(
                                         id='GE:SimpleVehicleType:1',
                                         version='any',
                                         euro_class='3',
-                                        propulsion_type=PropulsionTypeEnumeration.COMBUSTION,
-                                        fuel_type_or_type_of_fuel=TransportTypeVersionStructure.FuelType(
-                                            value=FuelTypeEnumeration.DIESEL
-                                        ),
+                                        propulsion_types=[
+                                            PropulsionTypeEnumeration.COMBUSTION,
+                                        ],
+                                        fuel_types=[
+                                            FuelTypeEnumeration.DIESEL,
+                                        ],
                                         maximum_range=Decimal(845),
-                                        transport_mode=AllVehicleModesOfTransportEnumeration.SELF_DRIVE,
+                                        transport_mode=AllPublicTransportModesEnumeration.SELF_DRIVE,
                                         length=Decimal(4),
                                         width=Decimal('1.9'),
                                         height=Decimal('1.4'),
@@ -187,7 +197,9 @@ obj = PublicationDelivery(
                                         id='GE:VehicleModel:1',
                                         version='any',
                                         name=MultilingualString(
-                                            value='Renault Trafic'
+                                            content=[
+                                                'Renault Trafic',
+                                            ]
                                         ),
                                         vehicle_model_profile_ref=CarModelProfileRef(
                                             value='',
@@ -204,10 +216,12 @@ obj = PublicationDelivery(
                                         id='GE:Fleet:1',
                                         version='any',
                                         name=MultilingualString(
-                                            value='Stadtmobil car fleet'
+                                            content=[
+                                                'Stadtmobil car fleet',
+                                            ]
                                         ),
                                         members=VehiclesRelStructure(
-                                            vehicle_ref_or_vehicle=[
+                                            choice=[
                                                 VehicleRef(
                                                     value='',
                                                     ref='GE:Vehicle:7292'
@@ -215,7 +229,7 @@ obj = PublicationDelivery(
                                             ]
                                         ),
                                         transport_types=TransportTypeRefsRelStructure(
-                                            transport_type_ref_or_vehicle_type_ref=[
+                                            transport_type_ref_or_vehicle_type_ref_or_train_ref=[
                                                 VehicleTypeRef(
                                                     value='',
                                                     ref='GE:VehicleType:1'
@@ -226,7 +240,7 @@ obj = PublicationDelivery(
                                     VehicleSharingService(
                                         id='GE:VehicleSharingService:1',
                                         version='any',
-                                        organisation_ref_or_other_organisation_ref_or_transport_organisation_ref=OperatorRef(
+                                        organisation_ref_dummy_or_other_organisation_ref_or_transport_organisation_ref=OperatorRef(
                                             value='',
                                             ref='GE:Operator:1'
                                         ),
@@ -262,10 +276,14 @@ obj = PublicationDelivery(
                                         id='GE:OnlineServiceRef:12',
                                         version='any',
                                         name=MultilingualString(
-                                            value='Stadtmobil'
+                                            content=[
+                                                'Stadtmobil',
+                                            ]
                                         ),
-                                        service_booking_arrangements=ServiceBookingArrangementsStructure(
-                                            booking_url='https://www.stadtmobil.de/'
+                                        service_booking_arrangements_or_service_booking_arrangements=ServiceBookingArrangementVersionStructure(
+                                            booking_url=InfoLinkStructure(
+                                                value='https://www.stadtmobil.de/'
+                                            )
                                         ),
                                         log_in_required=True
                                     ),
@@ -273,7 +291,9 @@ obj = PublicationDelivery(
                                         id='GE:VehicleSharing:12',
                                         version='any',
                                         name=MultilingualString(
-                                            value='German vehicle sharing service'
+                                            content=[
+                                                'German vehicle sharing service',
+                                            ]
                                         ),
                                         vehicle_sharing_type=VehicleSharingTypeEnumeration.VEHICLE_SHARING
                                     ),
@@ -281,7 +301,9 @@ obj = PublicationDelivery(
                                         id='GE:Operator:1',
                                         version='any',
                                         name=MultilingualString(
-                                            value='Stadtmobil'
+                                            content=[
+                                                'Stadtmobil',
+                                            ]
                                         ),
                                         primary_mode=AllModesEnumeration.CAR
                                     ),

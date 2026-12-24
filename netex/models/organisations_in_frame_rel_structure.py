@@ -22,7 +22,7 @@ class OrganisationsInFrameRelStructure(ContainmentAggregationStructure):
     class Meta:
         name = "organisationsInFrame_RelStructure"
 
-    organisation_or_transport_organisation: Sequence[
+    organisation_dummy_or_transport_organisation_dummy: Sequence[
         RetailConsortium
         | ServicedOrganisation
         | GeneralOrganisation

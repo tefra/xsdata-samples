@@ -9,6 +9,7 @@ class AccommodationFacilityEnumeration(StrEnum):
     UNKNOWN = "unknown"
     STANDING = "standing"
     SEATING = "seating"
+    FOLDING_SEAT = "foldingSeat"
     SLEEPER = "sleeper"
     SINGLE_SLEEPER = "singleSleeper"
     DOUBLE_SLEEPER = "doubleSleeper"

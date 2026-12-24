@@ -15,6 +15,7 @@ from .assistance_booking_service_ref import AssistanceBookingServiceRef
 from .assistance_service_ref import AssistanceServiceRef
 from .authority_ref import AuthorityRef
 from .battery_equipment_ref import BatteryEquipmentRef
+from .bed_equipment_ref import BedEquipmentRef
 from .booking_policy_ref import BookingPolicyRef
 from .cancelling_ref import CancellingRef
 from .capped_discount_right_ref import CappedDiscountRightRef
@@ -65,6 +66,7 @@ from .entity_in_version_structure import (
     VersionedChildStructure,
 )
 from .entrance_equipment_ref import EntranceEquipmentRef
+from .entrance_sensor_ref import EntranceSensorRef
 from .equipment_ref import EquipmentRef
 from .escalator_equipment_ref import EscalatorEquipmentRef
 from .exchanging_ref import ExchangingRef
@@ -123,11 +125,11 @@ from .lift_call_equipment_ref import LiftCallEquipmentRef
 from .lift_equipment_ref import LiftEquipmentRef
 from .limiting_rule_ref import LimitingRuleRef
 from .line_ref import LineRef
-from .local_service_ref import LocalServiceRef
 from .lost_property_service_ref import LostPropertyServiceRef
 from .luggage_allowance_ref import LuggageAllowanceRef
 from .luggage_locker_equipment_ref import LuggageLockerEquipmentRef
 from .luggage_service_ref import LuggageServiceRef
+from .luggage_spot_equipment_ref import LuggageSpotEquipmentRef
 from .management_agent_ref import ManagementAgentRef
 from .meeting_point_service_ref import MeetingPointServiceRef
 from .minimum_stay_ref import MinimumStayRef
@@ -157,6 +159,7 @@ from .penalty_policy_ref import PenaltyPolicyRef
 from .place_lighting_equipment_ref import PlaceLightingEquipmentRef
 from .place_sign_ref import PlaceSignRef
 from .point_of_interest_ref import PointOfInterestRef
+from .powered_train_ref import PoweredTrainRef
 from .preassigned_fare_product_ref import PreassignedFareProductRef
 from .price_group_ref import PriceGroupRef
 from .priceable_object_ref import PriceableObjectRef
@@ -173,6 +176,7 @@ from .quality_structure_factor_price_ref import QualityStructureFactorPriceRef
 from .quality_structure_factor_ref import QualityStructureFactorRef
 from .queueing_equipment_ref import QueueingEquipmentRef
 from .ramp_equipment_ref import RampEquipmentRef
+from .recharging_station_ref import RechargingStationRef
 from .refuelling_equipment_ref import RefuellingEquipmentRef
 from .refunding_ref import RefundingRef
 from .relative_direction_enumeration import RelativeDirectionEnumeration
@@ -181,6 +185,9 @@ from .rental_penalty_policy_ref import RentalPenaltyPolicyRef
 from .replacing_ref import ReplacingRef
 from .reselling_ref import ResellingRef
 from .reserving_ref import ReservingRef
+from .restricted_service_facility_set_ref import (
+    RestrictedServiceFacilitySetRef,
+)
 from .retail_consortium_ref import RetailConsortiumRef
 from .retail_device_ref import RetailDeviceRef
 from .retail_service_ref import RetailServiceRef
@@ -202,7 +209,9 @@ from .sales_offer_package_price import SalesOfferPackagePrice
 from .sales_offer_package_price_ref import SalesOfferPackagePriceRef
 from .sales_offer_package_ref import SalesOfferPackageRef
 from .sanitary_equipment_ref import SanitaryEquipmentRef
+from .seat_equipment_ref import SeatEquipmentRef
 from .seating_equipment_ref import SeatingEquipmentRef
+from .sensor_equipment_ref import SensorEquipmentRef
 from .series_constraint_price import SeriesConstraintPrice
 from .series_constraint_price_ref import SeriesConstraintPriceRef
 from .series_constraint_ref import SeriesConstraintRef
@@ -218,6 +227,8 @@ from .single_journey_ref import SingleJourneyRef
 from .site_equipment_ref import SiteEquipmentRef
 from .site_facility_set_ref import SiteFacilitySetRef
 from .site_ref import SiteRef
+from .spot_equipment_ref import SpotEquipmentRef
+from .spot_sensor_ref import SpotSensorRef
 from .staircase_equipment_ref import StaircaseEquipmentRef
 from .standard_fare_table import StandardFareTable
 from .standard_fare_table_ref import StandardFareTableRef
@@ -260,6 +271,7 @@ from .type_of_payment_method_ref import TypeOfPaymentMethodRef
 from .type_of_product_category_ref import TypeOfProductCategoryRef
 from .type_of_service_ref import TypeOfServiceRef
 from .type_of_travel_document_ref import TypeOfTravelDocumentRef
+from .unpowered_train_ref import UnpoweredTrainRef
 from .usage_discount_right_ref import UsageDiscountRightRef
 from .usage_parameter_price import UsageParameterPrice
 from .usage_parameter_price_ref import UsageParameterPriceRef
@@ -282,6 +294,7 @@ from .vehicle_sharing_service_ref import VehicleSharingServiceRef
 from .vehicle_type_ref import VehicleTypeRef
 from .waiting_equipment_ref import WaitingEquipmentRef
 from .waiting_room_equipment_ref import WaitingRoomEquipmentRef
+from .wheelchair_vehicle_equipment_ref import WheelchairVehicleEquipmentRef
 from .wheelchair_vehicle_ref import WheelchairVehicleRef
 
 __NAMESPACE__ = "http://www.netex.org.uk/netex"
@@ -396,7 +409,7 @@ class FarePricesRelStructure(StrictContainmentAggregationStructure):
     class Meta:
         name = "farePrices_RelStructure"
 
-    fare_price_ref_or_cell_ref_or_fare_price: Sequence[
+    fare_price_ref_or_cell_ref_dummy_or_fare_price_dummy: Sequence[
         CustomerPurchasePackagePriceRef
         | ParkingPriceRef
         | TimeIntervalPriceRef
@@ -628,7 +641,7 @@ class FareTablesRelStructure(StrictContainmentAggregationStructure):
     class Meta:
         name = "fareTables_RelStructure"
 
-    fare_table_ref_or_fare_table: Sequence[
+    fare_table_ref_or_fare_table_dummy: Sequence[
         StandardFareTableRef
         | FareTableRef
         | StandardFareTable
@@ -863,6 +876,12 @@ class PriceGroup(PriceGroupVersionStructure):
     class Meta:
         namespace = "http://www.netex.org.uk/netex"
 
+    id: str = field(
+        metadata={
+            "type": "Attribute",
+        }
+    )
+
 
 @dataclass(kw_only=True)
 class TimeStructureFactorVersionStructure(FareStructureFactorVersionStructure):
@@ -954,9 +973,11 @@ class ParkingChargeBandVersionStructure(TimeStructureFactorVersionStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    transport_type_ref_or_vehicle_type_ref: (
+    transport_type_ref_or_vehicle_type_ref_or_train_ref: (
         SimpleVehicleTypeRef
         | CompoundTrainRef
+        | UnpoweredTrainRef
+        | PoweredTrainRef
         | TrainRef
         | VehicleTypeRef
         | TransportTypeRef
@@ -974,6 +995,16 @@ class ParkingChargeBandVersionStructure(TimeStructureFactorVersionStructure):
                 {
                     "name": "CompoundTrainRef",
                     "type": CompoundTrainRef,
+                    "namespace": "http://www.netex.org.uk/netex",
+                },
+                {
+                    "name": "UnpoweredTrainRef",
+                    "type": UnpoweredTrainRef,
+                    "namespace": "http://www.netex.org.uk/netex",
+                },
+                {
+                    "name": "PoweredTrainRef",
+                    "type": PoweredTrainRef,
                     "namespace": "http://www.netex.org.uk/netex",
                 },
                 {
@@ -1043,6 +1074,12 @@ class ParkingChargeBand(ParkingChargeBandVersionStructure):
     class Meta:
         namespace = "http://www.netex.org.uk/netex"
 
+    id: str = field(
+        metadata={
+            "type": "Attribute",
+        }
+    )
+
 
 @dataclass(kw_only=True)
 class ParkingPriceVersionedChildStructure(FarePriceVersionedChildStructure):
@@ -1075,6 +1112,12 @@ class ParkingPriceVersionedChildStructure(FarePriceVersionedChildStructure):
 class ParkingPrice(ParkingPriceVersionedChildStructure):
     class Meta:
         namespace = "http://www.netex.org.uk/netex"
+
+    id: str = field(
+        metadata={
+            "type": "Attribute",
+        }
+    )
 
 
 @dataclass(kw_only=True)
@@ -1817,11 +1860,12 @@ class CellVersionedChildStructure(VersionedChildStructure):
             ),
         },
     )
-    stop_place_ref_or_site_ref: (
-        TaxiRankRef
-        | StopPlaceRef
+    parking_ref_or_site_ref_or_stop_place_ref: (
+        RechargingStationRef
         | ParkingRef
         | PointOfInterestRef
+        | TaxiRankRef
+        | StopPlaceRef
         | ServiceSiteRef
         | SiteRef
         | None
@@ -1831,13 +1875,8 @@ class CellVersionedChildStructure(VersionedChildStructure):
             "type": "Elements",
             "choices": (
                 {
-                    "name": "TaxiRankRef",
-                    "type": TaxiRankRef,
-                    "namespace": "http://www.netex.org.uk/netex",
-                },
-                {
-                    "name": "StopPlaceRef",
-                    "type": StopPlaceRef,
+                    "name": "RechargingStationRef",
+                    "type": RechargingStationRef,
                     "namespace": "http://www.netex.org.uk/netex",
                 },
                 {
@@ -1848,6 +1887,16 @@ class CellVersionedChildStructure(VersionedChildStructure):
                 {
                     "name": "PointOfInterestRef",
                     "type": PointOfInterestRef,
+                    "namespace": "http://www.netex.org.uk/netex",
+                },
+                {
+                    "name": "TaxiRankRef",
+                    "type": TaxiRankRef,
+                    "namespace": "http://www.netex.org.uk/netex",
+                },
+                {
+                    "name": "StopPlaceRef",
+                    "type": StopPlaceRef,
                     "namespace": "http://www.netex.org.uk/netex",
                 },
                 {
@@ -1923,13 +1972,22 @@ class CellVersionedChildStructure(VersionedChildStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    facility_set_ref: (
-        ServiceFacilitySetRef | SiteFacilitySetRef | FacilitySetRef | None
+    service_facility_set_ref_or_facility_set_ref: (
+        RestrictedServiceFacilitySetRef
+        | ServiceFacilitySetRef
+        | SiteFacilitySetRef
+        | FacilitySetRef
+        | None
     ) = field(
         default=None,
         metadata={
             "type": "Elements",
             "choices": (
+                {
+                    "name": "RestrictedServiceFacilitySetRef",
+                    "type": RestrictedServiceFacilitySetRef,
+                    "namespace": "http://www.netex.org.uk/netex",
+                },
                 {
                     "name": "ServiceFacilitySetRef",
                     "type": ServiceFacilitySetRef,
@@ -2010,9 +2068,11 @@ class CellVersionedChildStructure(VersionedChildStructure):
             ),
         },
     )
-    transport_type_ref_or_vehicle_type_ref: (
+    transport_type_ref_or_vehicle_type_ref_or_train_ref: (
         SimpleVehicleTypeRef
         | CompoundTrainRef
+        | UnpoweredTrainRef
+        | PoweredTrainRef
         | TrainRef
         | VehicleTypeRef
         | TransportTypeRef
@@ -2030,6 +2090,16 @@ class CellVersionedChildStructure(VersionedChildStructure):
                 {
                     "name": "CompoundTrainRef",
                     "type": CompoundTrainRef,
+                    "namespace": "http://www.netex.org.uk/netex",
+                },
+                {
+                    "name": "UnpoweredTrainRef",
+                    "type": UnpoweredTrainRef,
+                    "namespace": "http://www.netex.org.uk/netex",
+                },
+                {
+                    "name": "PoweredTrainRef",
+                    "type": PoweredTrainRef,
                     "namespace": "http://www.netex.org.uk/netex",
                 },
                 {
@@ -2090,6 +2160,13 @@ class CellVersionedChildStructure(VersionedChildStructure):
         | BatteryEquipmentRef
         | RefuellingEquipmentRef
         | VehicleChargingEquipmentRef
+        | EntranceSensorRef
+        | SpotSensorRef
+        | SensorEquipmentRef
+        | LuggageSpotEquipmentRef
+        | BedEquipmentRef
+        | SeatEquipmentRef
+        | SpotEquipmentRef
         | AssistanceBookingServiceRef
         | CateringServiceRef
         | RetailServiceRef
@@ -2104,7 +2181,6 @@ class CellVersionedChildStructure(VersionedChildStructure):
         | CustomerServiceRef
         | AssistanceServiceRef
         | TicketingServiceRef
-        | LocalServiceRef
         | VehicleReleaseEquipmentRef
         | TicketValidatorEquipmentRef
         | TicketingEquipmentRef
@@ -2137,6 +2213,7 @@ class CellVersionedChildStructure(VersionedChildStructure):
         | HelpPointEquipmentRef
         | PassengerSafetyEquipmentRef
         | SanitaryEquipmentRef
+        | WheelchairVehicleEquipmentRef
         | WheelchairVehicleRef
         | AccessVehicleEquipmentRef
         | VehicleEquipmentRef
@@ -2201,6 +2278,41 @@ class CellVersionedChildStructure(VersionedChildStructure):
                 {
                     "name": "VehicleChargingEquipmentRef",
                     "type": VehicleChargingEquipmentRef,
+                    "namespace": "http://www.netex.org.uk/netex",
+                },
+                {
+                    "name": "EntranceSensorRef",
+                    "type": EntranceSensorRef,
+                    "namespace": "http://www.netex.org.uk/netex",
+                },
+                {
+                    "name": "SpotSensorRef",
+                    "type": SpotSensorRef,
+                    "namespace": "http://www.netex.org.uk/netex",
+                },
+                {
+                    "name": "SensorEquipmentRef",
+                    "type": SensorEquipmentRef,
+                    "namespace": "http://www.netex.org.uk/netex",
+                },
+                {
+                    "name": "LuggageSpotEquipmentRef",
+                    "type": LuggageSpotEquipmentRef,
+                    "namespace": "http://www.netex.org.uk/netex",
+                },
+                {
+                    "name": "BedEquipmentRef",
+                    "type": BedEquipmentRef,
+                    "namespace": "http://www.netex.org.uk/netex",
+                },
+                {
+                    "name": "SeatEquipmentRef",
+                    "type": SeatEquipmentRef,
+                    "namespace": "http://www.netex.org.uk/netex",
+                },
+                {
+                    "name": "SpotEquipmentRef",
+                    "type": SpotEquipmentRef,
                     "namespace": "http://www.netex.org.uk/netex",
                 },
                 {
@@ -2271,11 +2383,6 @@ class CellVersionedChildStructure(VersionedChildStructure):
                 {
                     "name": "TicketingServiceRef",
                     "type": TicketingServiceRef,
-                    "namespace": "http://www.netex.org.uk/netex",
-                },
-                {
-                    "name": "LocalServiceRef",
-                    "type": LocalServiceRef,
                     "namespace": "http://www.netex.org.uk/netex",
                 },
                 {
@@ -2439,6 +2546,11 @@ class CellVersionedChildStructure(VersionedChildStructure):
                     "namespace": "http://www.netex.org.uk/netex",
                 },
                 {
+                    "name": "WheelchairVehicleEquipmentRef",
+                    "type": WheelchairVehicleEquipmentRef,
+                    "namespace": "http://www.netex.org.uk/netex",
+                },
+                {
                     "name": "WheelchairVehicleRef",
                     "type": WheelchairVehicleRef,
                     "namespace": "http://www.netex.org.uk/netex",
@@ -2586,6 +2698,11 @@ class Cell(CellVersionedChildStructure):
         metadata={
             "type": "Ignore",
         },
+    )
+    id: str = field(
+        metadata={
+            "type": "Attribute",
+        }
     )
 
 
@@ -2903,7 +3020,7 @@ class FareTableVersionStructure(GroupOfEntitiesVersionStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    organisation_ref_or_other_organisation_ref_or_transport_organisation_ref: (
+    organisation_ref_dummy_or_other_organisation_ref_or_transport_organisation_ref: (
         RetailConsortiumRef
         | OnlineServiceOperatorRef
         | GeneralOrganisationRef
@@ -3045,8 +3162,20 @@ class FareTable(FareTableVersionStructure):
     class Meta:
         namespace = "http://www.netex.org.uk/netex"
 
+    id: str = field(
+        metadata={
+            "type": "Attribute",
+        }
+    )
+
 
 @dataclass(kw_only=True)
 class FareTableInContext(FareTableVersionStructure):
     class Meta:
         namespace = "http://www.netex.org.uk/netex"
+
+    id: str = field(
+        metadata={
+            "type": "Attribute",
+        }
+    )

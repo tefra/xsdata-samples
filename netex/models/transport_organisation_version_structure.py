@@ -265,6 +265,13 @@ class TransportOrganisationVersionStructure(OrganisationVersionStructure):
                 "type": "Ignore",
             },
         )
+        private_codes: Any = field(
+            init=False,
+            default=None,
+            metadata={
+                "type": "Ignore",
+            },
+        )
         extensions: Any = field(
             init=False,
             default=None,

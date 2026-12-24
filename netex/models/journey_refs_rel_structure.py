@@ -7,6 +7,7 @@ from .dated_special_service_ref import DatedSpecialServiceRef
 from .dated_vehicle_journey_ref import DatedVehicleJourneyRef
 from .dead_run_ref import DeadRunRef
 from .journey_designator import JourneyDesignator
+from .normal_dated_vehicle_journey_ref import NormalDatedVehicleJourneyRef
 from .one_to_many_relationship_structure import OneToManyRelationshipStructure
 from .service_designator import ServiceDesignator
 from .service_journey_ref import ServiceJourneyRef
@@ -25,6 +26,7 @@ class JourneyRefsRelStructure(OneToManyRelationshipStructure):
 
     choice: Sequence[
         SingleJourneyRef
+        | NormalDatedVehicleJourneyRef
         | DatedVehicleJourneyRef
         | DatedSpecialServiceRef
         | SpecialServiceRef
@@ -42,6 +44,11 @@ class JourneyRefsRelStructure(OneToManyRelationshipStructure):
                 {
                     "name": "SingleJourneyRef",
                     "type": SingleJourneyRef,
+                    "namespace": "http://www.netex.org.uk/netex",
+                },
+                {
+                    "name": "NormalDatedVehicleJourneyRef",
+                    "type": NormalDatedVehicleJourneyRef,
                     "namespace": "http://www.netex.org.uk/netex",
                 },
                 {

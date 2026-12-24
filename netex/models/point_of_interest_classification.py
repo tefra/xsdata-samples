@@ -1,6 +1,6 @@
 from __future__ import annotations
 
-from dataclasses import dataclass
+from dataclasses import dataclass, field
 
 from .point_of_interest_classification_version_structure import (
     PointOfInterestClassificationVersionStructure,
@@ -15,3 +15,9 @@ class PointOfInterestClassification(
 ):
     class Meta:
         namespace = "http://www.netex.org.uk/netex"
+
+    id: str = field(
+        metadata={
+            "type": "Attribute",
+        }
+    )

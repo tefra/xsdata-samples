@@ -2,12 +2,16 @@ from __future__ import annotations
 
 from dataclasses import dataclass, field
 
+from .compound_train_ref import CompoundTrainRef
 from .day_type_ref import DayTypeRef
 from .fare_day_type_ref import FareDayTypeRef
 from .journey_timing_versioned_child_structure import (
     JourneyTimingVersionedChildStructure,
 )
-from .vehicle_type_preference_ref import VehicleTypePreferenceRef
+from .powered_train_ref import PoweredTrainRef
+from .train_ref import TrainRef
+from .unpowered_train_ref import UnpoweredTrainRef
+from .vehicle_type_ref import VehicleTypeRef
 
 __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
@@ -45,11 +49,43 @@ class VehicleTypePreferenceVersionedChildStructure(
             ),
         },
     )
-    vehicle_type_preference_ref: VehicleTypePreferenceRef | None = field(
+    vehicle_type_ref_or_train_ref: (
+        CompoundTrainRef
+        | UnpoweredTrainRef
+        | PoweredTrainRef
+        | TrainRef
+        | VehicleTypeRef
+        | None
+    ) = field(
         default=None,
         metadata={
-            "name": "VehicleTypePreferenceRef",
-            "type": "Element",
-            "namespace": "http://www.netex.org.uk/netex",
+            "type": "Elements",
+            "choices": (
+                {
+                    "name": "CompoundTrainRef",
+                    "type": CompoundTrainRef,
+                    "namespace": "http://www.netex.org.uk/netex",
+                },
+                {
+                    "name": "UnpoweredTrainRef",
+                    "type": UnpoweredTrainRef,
+                    "namespace": "http://www.netex.org.uk/netex",
+                },
+                {
+                    "name": "PoweredTrainRef",
+                    "type": PoweredTrainRef,
+                    "namespace": "http://www.netex.org.uk/netex",
+                },
+                {
+                    "name": "TrainRef",
+                    "type": TrainRef,
+                    "namespace": "http://www.netex.org.uk/netex",
+                },
+                {
+                    "name": "VehicleTypeRef",
+                    "type": VehicleTypeRef,
+                    "namespace": "http://www.netex.org.uk/netex",
+                },
+            ),
         },
     )

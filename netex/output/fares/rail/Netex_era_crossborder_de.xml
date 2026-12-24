@@ -58,16 +58,16 @@
                 <FareSection id="tlx:Trilex@Rybniste-to-Liberec" version="01">
                   <Name>Rybniste to Liberec</Name>
                   <pointsOnSection>
-                    <PointOnSection id="tlx:Rybniste-to-Liberec" version="01" order="1">
+                    <PointOnSection id="tlx:Rybniste-to-Liberec_01" version="01" order="1">
                       <FareScheduledStopPointRef version="01" ref="uic:56719">Rybniste</FareScheduledStopPointRef>
                     </PointOnSection>
-                    <PointOnSection id="tlx:Rybniste-to-Liberec" version="01" order="2">
+                    <PointOnSection id="tlx:Rybniste-to-Liberec_02" version="01" order="2">
                       <FareScheduledStopPointRef version="01" ref="uic:96045">Varnsdorf</FareScheduledStopPointRef>
                     </PointOnSection>
-                    <PointOnSection id="tlx:Rybniste-to-Liberec" version="01" order="5">
+                    <PointOnSection id="tlx:Rybniste-to-Liberec_05" version="01" order="5">
                       <FareScheduledStopPointRef version="01" ref="uic:6113">Zittau</FareScheduledStopPointRef>
                     </PointOnSection>
-                    <PointOnSection id="tlx:Rybniste-to-Liberec" version="01" order="6">
+                    <PointOnSection id="tlx:Rybniste-to-Liberec_06" version="01" order="6">
                       <FareScheduledStopPointRef version="01" ref="uic:54212">Liberec</FareScheduledStopPointRef>
                     </PointOnSection>
                   </pointsOnSection>
@@ -75,16 +75,16 @@
                 <FareSection id="tlx:Trilex@Seifhennersdorf-to-Liberec" version="01">
                   <Name>Seifhennersdorf to Liberec</Name>
                   <pointsOnSection>
-                    <PointOnSection id="tlx:Seifhennersdorf-to-Liberec" version="01" order="1">
+                    <PointOnSection id="tlx:Seifhennersdorf-to-Liberec_01" version="01" order="1">
                       <FareScheduledStopPointRef version="01" ref="uic:6121">Seifhennersdorf</FareScheduledStopPointRef>
                     </PointOnSection>
-                    <PointOnSection id="tlx:Seifhennersdorf-to-Liberec" version="01" order="2">
+                    <PointOnSection id="tlx:Seifhennersdorf-to-Liberec_02" version="01" order="2">
                       <FareScheduledStopPointRef version="01" ref="uic:96045">Varnsdorf</FareScheduledStopPointRef>
                     </PointOnSection>
-                    <PointOnSection id="tlx:Seifhennersdorf-to-Liberec" version="01" order="5">
+                    <PointOnSection id="tlx:Seifhennersdorf-to-Liberec_03" version="01" order="5">
                       <FareScheduledStopPointRef version="01" ref="uic:6113">Zittau</FareScheduledStopPointRef>
                     </PointOnSection>
-                    <PointOnSection id="tlx:Seifhennersdorf-to-Liberec" version="01" order="6">
+                    <PointOnSection id="tlx:Seifhennersdorf-to-Liberec_04" version="01" order="6">
                       <FareScheduledStopPointRef version="01" ref="uic:54212">Liberec</FareScheduledStopPointRef>
                     </PointOnSection>
                   </pointsOnSection>
@@ -1452,7 +1452,7 @@ issued to DB ticket vending machines.</Description>
               <Name>Trilex Rail Products</Name>
               <roles>
                 <ResponsibilityRoleAssignment id="tlx:products@TLX" version="any">
-                  <StakeholderRoleType>Other</StakeholderRoleType>
+                  <StakeholderRoleType>other</StakeholderRoleType>
                   <ResponsibleOrganisationRef version="any" ref="db:TLX"/>
                   <ResponsibleAreaRef ref="tlx:de" versionRef="TODO"/>
                 </ResponsibilityRoleAssignment>
@@ -1462,7 +1462,7 @@ issued to DB ticket vending machines.</Description>
               <Name>Trilex Rail Products</Name>
               <roles>
                 <ResponsibilityRoleAssignment id="tlx-t:sales@TLX" version="any">
-                  <StakeholderRoleType>Operation</StakeholderRoleType>
+                  <StakeholderRoleType>operation</StakeholderRoleType>
                   <ResponsibleOrganisationRef version="any" ref="db:TLX"/>
                 </ResponsibilityRoleAssignment>
               </roles>
@@ -1659,7 +1659,7 @@ The ZVON bicycle day pass and monthly pass is valid in conjunction with the ZVON
               <Name>Trilex Rail Products</Name>
               <roles>
                 <ResponsibilityRoleAssignment id="vvo:products@VVO" version="any">
-                  <StakeholderRoleType>Other</StakeholderRoleType>
+                  <StakeholderRoleType>other</StakeholderRoleType>
                   <ResponsibleOrganisationRef version="any" ref="db:VVO"/>
                   <ResponsibleAreaRef ref="vvo:de" versionRef="TODO"/>
                 </ResponsibilityRoleAssignment>
@@ -1800,7 +1800,7 @@ Example: If you are traveling with the trilex from Hainewalde to Zittau and tran
               <Name>Trilex Rail Products</Name>
               <roles>
                 <ResponsibilityRoleAssignment id="zvo:products@ZVON" version="any">
-                  <StakeholderRoleType>Other</StakeholderRoleType>
+                  <StakeholderRoleType>other</StakeholderRoleType>
                   <ResponsibleOrganisationRef version="any" ref="db:ZVON"/>
                   <ResponsibleAreaRef ref="zvo:de" versionRef="TODO"/>
                 </ResponsibilityRoleAssignment>
@@ -2860,7 +2860,7 @@ An overview of the validity of EURO-NEISSE tickets can be found here. Further in
               <Name>National Rail Products</Name>
               <roles>
                 <ResponsibilityRoleAssignment id="db:products@DB" version="any">
-                  <StakeholderRoleType>Operation</StakeholderRoleType>
+                  <StakeholderRoleType>operation</StakeholderRoleType>
                   <ResponsibleOrganisationRef version="any" ref="uic:0080"/>
                   <ResponsibleAreaRef ref="dbn:de" versionRef="TODO"/>
                 </ResponsibilityRoleAssignment>
@@ -2870,7 +2870,7 @@ An overview of the validity of EURO-NEISSE tickets can be found here. Further in
               <Name>National Rail Products</Name>
               <roles>
                 <ResponsibilityRoleAssignment id="dbn:network@DB" version="any">
-                  <StakeholderRoleType>Operation</StakeholderRoleType>
+                  <StakeholderRoleType>operation</StakeholderRoleType>
                   <ResponsibleOrganisationRef version="any" ref="uic:0080"/>
                   <ResponsibleAreaRef ref="dbn:de" versionRef="TODO"/>
                 </ResponsibilityRoleAssignment>
@@ -3021,7 +3021,7 @@ An overview of the validity of EURO-NEISSE tickets can be found here. Further in
               <Name>National Rail Stations</Name>
               <roles>
                 <ResponsibilityRoleAssignment id="uic:Station_Management@0080" version="any">
-                  <StakeholderRoleType>Operation</StakeholderRoleType>
+                  <StakeholderRoleType>operation</StakeholderRoleType>
                   <ResponsibleOrganisationRef version="any" ref="uic:Station_Management@0080"/>
                   <ResponsibleAreaRef ref="dbn:uk">TODO</ResponsibleAreaRef>
                 </ResponsibilityRoleAssignment>
@@ -3032,7 +3032,7 @@ An overview of the validity of EURO-NEISSE tickets can be found here. Further in
               <roles>
                 <ResponsibilityRoleAssignment id="eura:code_sets@EURA" version="any">
                   <DataRoleType>creates distributes</DataRoleType>
-                  <StakeholderRoleType>DataRegistrar</StakeholderRoleType>
+                  <StakeholderRoleType>dataRegistrar</StakeholderRoleType>
                   <ResponsibleOrganisationRef version="any" ref="eura:EURA"/>
                   <ResponsibleAreaRef ref="eura:Europe">TODO</ResponsibleAreaRef>
                 </ResponsibilityRoleAssignment>
@@ -3346,13 +3346,17 @@ An overview of the validity of EURO-NEISSE tickets can be found here. Further in
           <PricingParameterSet id="eura:Common_Resources" version="any">
             <priceUnits>
               <PriceUnit id="eura:EUR" version="any">
+                <privateCodes>
+                  <PrivateCode>€</PrivateCode>
+                </privateCodes>
                 <Name>Euro</Name>
-                <PrivateCode>€</PrivateCode>
                 <Precision>2</Precision>
               </PriceUnit>
               <PriceUnit id="eura:GBP" version="any">
+                <privateCodes>
+                  <PrivateCode>£</PrivateCode>
+                </privateCodes>
                 <Name>Pound Sterling</Name>
-                <PrivateCode>£</PrivateCode>
                 <Precision>2</Precision>
               </PriceUnit>
               <PriceUnit id="eura:SFR" version="any">

@@ -1,5 +1,5 @@
 from decimal import Decimal
-from netex.models.all_vehicle_modes_of_transport_enumeration import AllVehicleModesOfTransportEnumeration
+from netex.models.all_public_transport_modes_enumeration import AllPublicTransportModesEnumeration
 from netex.models.codespace import Codespace
 from netex.models.codespace_ref_structure import CodespaceRefStructure
 from netex.models.codespaces_rel_structure import CodespacesRelStructure
@@ -25,10 +25,13 @@ from netex.models.line import Line
 from netex.models.line_ref import LineRef
 from netex.models.lines_in_frame_rel_structure import LinesInFrameRelStructure
 from netex.models.link_projection import LinkProjection
+from netex.models.link_projection_ref import LinkProjectionRef
 from netex.models.link_ref_structure import LinkRefStructure
 from netex.models.location_structure_2 import LocationStructure2
 from netex.models.modification_enumeration import ModificationEnumeration
 from netex.models.multilingual_string import MultilingualString
+from netex.models.name_of_class import NameOfClass
+from netex.models.name_of_class_point_ref_structure_type import NameOfClassPointRefStructureType
 from netex.models.network_frame_topic_structure import NetworkFrameTopicStructure
 from netex.models.participant_ref import ParticipantRef
 from netex.models.passenger_stop_assignment import PassengerStopAssignment
@@ -137,7 +140,9 @@ obj = PublicationDelivery(
     ),
     publication_refresh_interval=XmlDuration("P7D"),
     description=MultilingualString(
-        value='Netex simple Paris Network Example'
+        content=[
+            'Netex simple Paris Network Example',
+        ]
     ),
     data_objects=DataObjectsRelStructure(
         choice=[
@@ -150,19 +155,31 @@ obj = PublicationDelivery(
                             id='spq',
                             xmlns='spq',
                             xmlns_url='http://www.spqes.eu/stuff',
-                            description='My buses'
+                            description=MultilingualString(
+                                content=[
+                                    'My buses',
+                                ]
+                            )
                         ),
                         Codespace(
                             id='hde',
                             xmlns='hde',
                             xmlns_url='http://www.halt.de/',
-                            description='Stop data  data'
+                            description=MultilingualString(
+                                content=[
+                                    'Stop data  data',
+                                ]
+                            )
                         ),
                         Codespace(
                             id='gis',
                             xmlns='gis',
                             xmlns_url='http://www.gisdata.com/data',
-                            description='Gis data '
+                            description=MultilingualString(
+                                content=[
+                                    'Gis data ',
+                                ]
+                            )
                         ),
                     ]
                 ),
@@ -186,7 +203,9 @@ obj = PublicationDelivery(
                                         modification=ModificationEnumeration.REVISE,
                                         version='2.0',
                                         name=MultilingualString(
-                                            value='Responsible for STOP PLACEs'
+                                            content=[
+                                                'Responsible for STOP PLACEs',
+                                            ]
                                         ),
                                         roles=ResponsibilityRoleAssignmentsRelStructure(
                                             responsibility_role_assignment=[
@@ -208,7 +227,9 @@ obj = PublicationDelivery(
                                         modification=ModificationEnumeration.REVISE,
                                         version='3.0',
                                         name=MultilingualString(
-                                            value='Responsible for SERVICE PATTERN.'
+                                            content=[
+                                                'Responsible for SERVICE PATTERN.',
+                                            ]
                                         ),
                                         roles=ResponsibilityRoleAssignmentsRelStructure(
                                             responsibility_role_assignment=[
@@ -230,7 +251,9 @@ obj = PublicationDelivery(
                                         modification=ModificationEnumeration.REVISE,
                                         version='1.1',
                                         name=MultilingualString(
-                                            value='Responsible for TIMING PATTERN.'
+                                            content=[
+                                                'Responsible for TIMING PATTERN.',
+                                            ]
                                         ),
                                         roles=ResponsibilityRoleAssignmentsRelStructure(
                                             responsibility_role_assignment=[
@@ -264,10 +287,14 @@ obj = PublicationDelivery(
                                         created=XmlDateTime(2006, 9, 11, 15, 42, 0),
                                         version='any',
                                         name=MultilingualString(
-                                            value='Stop 1'
+                                            content=[
+                                                'Stop 1',
+                                            ]
                                         ),
                                         short_name=MultilingualString(
-                                            value='Stop 1 Rue de Paris'
+                                            content=[
+                                                'Stop 1 Rue de Paris',
+                                            ]
                                         ),
                                         centroid=SimplePointVersionStructure(
                                             location=LocationStructure2(
@@ -284,10 +311,12 @@ obj = PublicationDelivery(
                                             id='spq:Addr_SP1_01',
                                             version='any',
                                             road_name=MultilingualString(
-                                                value='Rue de Paris'
+                                                content=[
+                                                    'Rue de Paris',
+                                                ]
                                             )
                                         ),
-                                        transport_mode=AllVehicleModesOfTransportEnumeration.BUS,
+                                        transport_mode=AllPublicTransportModesEnumeration.BUS,
                                         stop_place_type=StopTypeEnumeration.ONSTREET_BUS,
                                         quays=QuaysRelStructure(
                                             taxi_stand_ref_or_quay_ref_or_quay=[
@@ -296,7 +325,9 @@ obj = PublicationDelivery(
                                                     created=XmlDateTime(2010, 4, 17, 9, 30, 47, 0, 0),
                                                     version='any',
                                                     name=MultilingualString(
-                                                        value='Stop 1'
+                                                        content=[
+                                                            'Stop 1',
+                                                        ]
                                                     ),
                                                     centroid=SimplePointVersionStructure(
                                                         location=LocationStructure2(
@@ -306,7 +337,9 @@ obj = PublicationDelivery(
                                                     ),
                                                     covered=CoveredEnumeration.OUTDOORS,
                                                     label=MultilingualString(
-                                                        value='Stop 1'
+                                                        content=[
+                                                            'Stop 1',
+                                                        ]
                                                     ),
                                                     compass_octant=CompassBearing8Enumeration.S,
                                                     quay_type=QuayTypeEnumeration.BUS_STOP
@@ -319,10 +352,14 @@ obj = PublicationDelivery(
                                         created=XmlDateTime(2006, 9, 11, 15, 42, 0),
                                         version='any',
                                         name=MultilingualString(
-                                            value='Stop 2'
+                                            content=[
+                                                'Stop 2',
+                                            ]
                                         ),
                                         short_name=MultilingualString(
-                                            value="Stop 2 Eue de l'est"
+                                            content=[
+                                                "Stop 2 Eue de l'est",
+                                            ]
                                         ),
                                         centroid=SimplePointVersionStructure(
                                             location=LocationStructure2(
@@ -339,10 +376,12 @@ obj = PublicationDelivery(
                                             id='spq:Addr_SP2_01',
                                             version='any',
                                             road_name=MultilingualString(
-                                                value='Rue de Paris'
+                                                content=[
+                                                    'Rue de Paris',
+                                                ]
                                             )
                                         ),
-                                        transport_mode=AllVehicleModesOfTransportEnumeration.BUS,
+                                        transport_mode=AllPublicTransportModesEnumeration.BUS,
                                         stop_place_type=StopTypeEnumeration.ONSTREET_BUS,
                                         quays=QuaysRelStructure(
                                             taxi_stand_ref_or_quay_ref_or_quay=[
@@ -351,7 +390,9 @@ obj = PublicationDelivery(
                                                     created=XmlDateTime(2010, 4, 17, 9, 30, 47, 0, 0),
                                                     version='any',
                                                     name=MultilingualString(
-                                                        value='Stop 2'
+                                                        content=[
+                                                            'Stop 2',
+                                                        ]
                                                     ),
                                                     centroid=SimplePointVersionStructure(
                                                         location=LocationStructure2(
@@ -361,7 +402,9 @@ obj = PublicationDelivery(
                                                     ),
                                                     covered=CoveredEnumeration.OUTDOORS,
                                                     label=MultilingualString(
-                                                        value='Stop 2'
+                                                        content=[
+                                                            'Stop 2',
+                                                        ]
                                                     ),
                                                     compass_octant=CompassBearing8Enumeration.S,
                                                     quay_type=QuayTypeEnumeration.BUS_STOP
@@ -374,10 +417,14 @@ obj = PublicationDelivery(
                                         created=XmlDateTime(2006, 9, 11, 15, 42, 0),
                                         version='any',
                                         name=MultilingualString(
-                                            value='Stop 3'
+                                            content=[
+                                                'Stop 3',
+                                            ]
                                         ),
                                         short_name=MultilingualString(
-                                            value='Stop 3 Rue Galieni'
+                                            content=[
+                                                'Stop 3 Rue Galieni',
+                                            ]
                                         ),
                                         centroid=SimplePointVersionStructure(
                                             location=LocationStructure2(
@@ -394,10 +441,12 @@ obj = PublicationDelivery(
                                             id='spq:Addr_SP3_01',
                                             version='any',
                                             road_name=MultilingualString(
-                                                value='Rue Thiere'
+                                                content=[
+                                                    'Rue Thiere',
+                                                ]
                                             )
                                         ),
-                                        transport_mode=AllVehicleModesOfTransportEnumeration.BUS,
+                                        transport_mode=AllPublicTransportModesEnumeration.BUS,
                                         stop_place_type=StopTypeEnumeration.ONSTREET_BUS,
                                         quays=QuaysRelStructure(
                                             taxi_stand_ref_or_quay_ref_or_quay=[
@@ -406,7 +455,9 @@ obj = PublicationDelivery(
                                                     created=XmlDateTime(2010, 4, 17, 9, 30, 47, 0, 0),
                                                     version='any',
                                                     name=MultilingualString(
-                                                        value='Stop 3'
+                                                        content=[
+                                                            'Stop 3',
+                                                        ]
                                                     ),
                                                     centroid=SimplePointVersionStructure(
                                                         location=LocationStructure2(
@@ -416,7 +467,9 @@ obj = PublicationDelivery(
                                                     ),
                                                     covered=CoveredEnumeration.OUTDOORS,
                                                     label=MultilingualString(
-                                                        value='Stop 3'
+                                                        content=[
+                                                            'Stop 3',
+                                                        ]
                                                     ),
                                                     compass_octant=CompassBearing8Enumeration.S,
                                                     quay_type=QuayTypeEnumeration.BUS_STOP
@@ -429,10 +482,14 @@ obj = PublicationDelivery(
                                         created=XmlDateTime(2006, 9, 11, 15, 42, 0),
                                         version='any',
                                         name=MultilingualString(
-                                            value='Stop 4'
+                                            content=[
+                                                'Stop 4',
+                                            ]
                                         ),
                                         short_name=MultilingualString(
-                                            value='Stop 4 Rue du Dome'
+                                            content=[
+                                                'Stop 4 Rue du Dome',
+                                            ]
                                         ),
                                         centroid=SimplePointVersionStructure(
                                             location=LocationStructure2(
@@ -449,10 +506,12 @@ obj = PublicationDelivery(
                                             id='spq:Addr_SP4_04',
                                             version='any',
                                             road_name=MultilingualString(
-                                                value='Rue Thiere'
+                                                content=[
+                                                    'Rue Thiere',
+                                                ]
                                             )
                                         ),
-                                        transport_mode=AllVehicleModesOfTransportEnumeration.BUS,
+                                        transport_mode=AllPublicTransportModesEnumeration.BUS,
                                         stop_place_type=StopTypeEnumeration.ONSTREET_BUS,
                                         quays=QuaysRelStructure(
                                             taxi_stand_ref_or_quay_ref_or_quay=[
@@ -461,7 +520,9 @@ obj = PublicationDelivery(
                                                     created=XmlDateTime(2010, 4, 17, 9, 30, 47, 0, 0),
                                                     version='any',
                                                     name=MultilingualString(
-                                                        value='Stop 4'
+                                                        content=[
+                                                            'Stop 4',
+                                                        ]
                                                     ),
                                                     centroid=SimplePointVersionStructure(
                                                         location=LocationStructure2(
@@ -471,7 +532,9 @@ obj = PublicationDelivery(
                                                     ),
                                                     covered=CoveredEnumeration.OUTDOORS,
                                                     label=MultilingualString(
-                                                        value='Stop 4'
+                                                        content=[
+                                                            'Stop 4',
+                                                        ]
                                                     ),
                                                     compass_octant=CompassBearing8Enumeration.S,
                                                     quay_type=QuayTypeEnumeration.BUS_STOP
@@ -484,10 +547,14 @@ obj = PublicationDelivery(
                                         created=XmlDateTime(2006, 9, 11, 15, 42, 0),
                                         version='any',
                                         name=MultilingualString(
-                                            value='Stop 5'
+                                            content=[
+                                                'Stop 5',
+                                            ]
                                         ),
                                         short_name=MultilingualString(
-                                            value="Stop 5 Rue d'Issy"
+                                            content=[
+                                                "Stop 5 Rue d'Issy",
+                                            ]
                                         ),
                                         centroid=SimplePointVersionStructure(
                                             location=LocationStructure2(
@@ -504,10 +571,12 @@ obj = PublicationDelivery(
                                             id='spq:Addr_SP5_01',
                                             version='any',
                                             road_name=MultilingualString(
-                                                value="Rue d'Issy"
+                                                content=[
+                                                    "Rue d'Issy",
+                                                ]
                                             )
                                         ),
-                                        transport_mode=AllVehicleModesOfTransportEnumeration.BUS,
+                                        transport_mode=AllPublicTransportModesEnumeration.BUS,
                                         stop_place_type=StopTypeEnumeration.ONSTREET_BUS,
                                         quays=QuaysRelStructure(
                                             taxi_stand_ref_or_quay_ref_or_quay=[
@@ -516,7 +585,9 @@ obj = PublicationDelivery(
                                                     created=XmlDateTime(2010, 4, 17, 9, 30, 47, 0, 0),
                                                     version='any',
                                                     name=MultilingualString(
-                                                        value='Stop 5'
+                                                        content=[
+                                                            'Stop 5',
+                                                        ]
                                                     ),
                                                     centroid=SimplePointVersionStructure(
                                                         location=LocationStructure2(
@@ -526,7 +597,9 @@ obj = PublicationDelivery(
                                                     ),
                                                     covered=CoveredEnumeration.OUTDOORS,
                                                     label=MultilingualString(
-                                                        value='Stop 5'
+                                                        content=[
+                                                            'Stop 5',
+                                                        ]
                                                     ),
                                                     compass_octant=CompassBearing8Enumeration.S,
                                                     quay_type=QuayTypeEnumeration.BUS_STOP
@@ -539,10 +612,14 @@ obj = PublicationDelivery(
                                         created=XmlDateTime(2006, 9, 11, 15, 42, 0),
                                         version='any',
                                         name=MultilingualString(
-                                            value='Stop 6'
+                                            content=[
+                                                'Stop 6',
+                                            ]
                                         ),
                                         short_name=MultilingualString(
-                                            value='Stop 6 Boulevard Jean Juares'
+                                            content=[
+                                                'Stop 6 Boulevard Jean Juares',
+                                            ]
                                         ),
                                         centroid=SimplePointVersionStructure(
                                             location=LocationStructure2(
@@ -559,10 +636,12 @@ obj = PublicationDelivery(
                                             id='spq:Addr_SP6_01',
                                             version='any',
                                             road_name=MultilingualString(
-                                                value='Boulevard Jean Juares'
+                                                content=[
+                                                    'Boulevard Jean Juares',
+                                                ]
                                             )
                                         ),
-                                        transport_mode=AllVehicleModesOfTransportEnumeration.BUS,
+                                        transport_mode=AllPublicTransportModesEnumeration.BUS,
                                         stop_place_type=StopTypeEnumeration.ONSTREET_BUS,
                                         quays=QuaysRelStructure(
                                             taxi_stand_ref_or_quay_ref_or_quay=[
@@ -571,7 +650,9 @@ obj = PublicationDelivery(
                                                     created=XmlDateTime(2010, 4, 17, 9, 30, 47, 0, 0),
                                                     version='any',
                                                     name=MultilingualString(
-                                                        value='Stop 6'
+                                                        content=[
+                                                            'Stop 6',
+                                                        ]
                                                     ),
                                                     centroid=SimplePointVersionStructure(
                                                         location=LocationStructure2(
@@ -581,7 +662,9 @@ obj = PublicationDelivery(
                                                     ),
                                                     covered=CoveredEnumeration.OUTDOORS,
                                                     label=MultilingualString(
-                                                        value='Stop6'
+                                                        content=[
+                                                            'Stop6',
+                                                        ]
                                                     ),
                                                     compass_octant=CompassBearing8Enumeration.S,
                                                     quay_type=QuayTypeEnumeration.BUS_STOP
@@ -594,10 +677,14 @@ obj = PublicationDelivery(
                                         created=XmlDateTime(2006, 9, 11, 15, 42, 0),
                                         version='any',
                                         name=MultilingualString(
-                                            value='Stop 7'
+                                            content=[
+                                                'Stop 7',
+                                            ]
                                         ),
                                         short_name=MultilingualString(
-                                            value='Stop 7 Boulogne Billancourt'
+                                            content=[
+                                                'Stop 7 Boulogne Billancourt',
+                                            ]
                                         ),
                                         centroid=SimplePointVersionStructure(
                                             location=LocationStructure2(
@@ -614,10 +701,12 @@ obj = PublicationDelivery(
                                             id='spq:Addr_SP7_01',
                                             version='any',
                                             road_name=MultilingualString(
-                                                value='Avenue de General Leclerc'
+                                                content=[
+                                                    'Avenue de General Leclerc',
+                                                ]
                                             )
                                         ),
-                                        transport_mode=AllVehicleModesOfTransportEnumeration.BUS,
+                                        transport_mode=AllPublicTransportModesEnumeration.BUS,
                                         stop_place_type=StopTypeEnumeration.ONSTREET_BUS,
                                         quays=QuaysRelStructure(
                                             taxi_stand_ref_or_quay_ref_or_quay=[
@@ -626,7 +715,9 @@ obj = PublicationDelivery(
                                                     created=XmlDateTime(2010, 4, 17, 9, 30, 47, 0, 0),
                                                     version='any',
                                                     name=MultilingualString(
-                                                        value='Stop 7'
+                                                        content=[
+                                                            'Stop 7',
+                                                        ]
                                                     ),
                                                     centroid=SimplePointVersionStructure(
                                                         location=LocationStructure2(
@@ -636,7 +727,9 @@ obj = PublicationDelivery(
                                                     ),
                                                     covered=CoveredEnumeration.OUTDOORS,
                                                     label=MultilingualString(
-                                                        value='Stop 7'
+                                                        content=[
+                                                            'Stop 7',
+                                                        ]
                                                     ),
                                                     compass_octant=CompassBearing8Enumeration.S,
                                                     quay_type=QuayTypeEnumeration.BUS_STOP
@@ -649,10 +742,14 @@ obj = PublicationDelivery(
                                         created=XmlDateTime(2006, 9, 11, 15, 42, 0),
                                         version='any',
                                         name=MultilingualString(
-                                            value='Stop 8'
+                                            content=[
+                                                'Stop 8',
+                                            ]
                                         ),
                                         short_name=MultilingualString(
-                                            value='Stop 8'
+                                            content=[
+                                                'Stop 8',
+                                            ]
                                         ),
                                         centroid=SimplePointVersionStructure(
                                             location=LocationStructure2(
@@ -669,10 +766,12 @@ obj = PublicationDelivery(
                                             id='spq:Addr_SP8_01',
                                             version='any',
                                             road_name=MultilingualString(
-                                                value='Avenue de General Leclerc'
+                                                content=[
+                                                    'Avenue de General Leclerc',
+                                                ]
                                             )
                                         ),
-                                        transport_mode=AllVehicleModesOfTransportEnumeration.BUS,
+                                        transport_mode=AllPublicTransportModesEnumeration.BUS,
                                         stop_place_type=StopTypeEnumeration.ONSTREET_BUS,
                                         quays=QuaysRelStructure(
                                             taxi_stand_ref_or_quay_ref_or_quay=[
@@ -681,7 +780,9 @@ obj = PublicationDelivery(
                                                     created=XmlDateTime(2010, 4, 17, 9, 30, 47, 0, 0),
                                                     version='any',
                                                     name=MultilingualString(
-                                                        value='Stop 8'
+                                                        content=[
+                                                            'Stop 8',
+                                                        ]
                                                     ),
                                                     centroid=SimplePointVersionStructure(
                                                         location=LocationStructure2(
@@ -691,7 +792,9 @@ obj = PublicationDelivery(
                                                     ),
                                                     covered=CoveredEnumeration.OUTDOORS,
                                                     label=MultilingualString(
-                                                        value='Stop 8'
+                                                        content=[
+                                                            'Stop 8',
+                                                        ]
                                                     ),
                                                     compass_octant=CompassBearing8Enumeration.S,
                                                     quay_type=QuayTypeEnumeration.BUS_STOP
@@ -704,10 +807,14 @@ obj = PublicationDelivery(
                                         created=XmlDateTime(2006, 9, 11, 15, 42, 0),
                                         version='any',
                                         name=MultilingualString(
-                                            value='Stop 9'
+                                            content=[
+                                                'Stop 9',
+                                            ]
                                         ),
                                         short_name=MultilingualString(
-                                            value='Stop 9 Pont de Sevres'
+                                            content=[
+                                                'Stop 9 Pont de Sevres',
+                                            ]
                                         ),
                                         centroid=SimplePointVersionStructure(
                                             location=LocationStructure2(
@@ -724,10 +831,12 @@ obj = PublicationDelivery(
                                             id='spq:Addr_SP9_01',
                                             version='any',
                                             road_name=MultilingualString(
-                                                value='Avenue de General Leclerc'
+                                                content=[
+                                                    'Avenue de General Leclerc',
+                                                ]
                                             )
                                         ),
-                                        transport_mode=AllVehicleModesOfTransportEnumeration.BUS,
+                                        transport_mode=AllPublicTransportModesEnumeration.BUS,
                                         stop_place_type=StopTypeEnumeration.ONSTREET_BUS,
                                         quays=QuaysRelStructure(
                                             taxi_stand_ref_or_quay_ref_or_quay=[
@@ -736,7 +845,9 @@ obj = PublicationDelivery(
                                                     created=XmlDateTime(2010, 4, 17, 9, 30, 47, 0, 0),
                                                     version='any',
                                                     name=MultilingualString(
-                                                        value='Stop 9'
+                                                        content=[
+                                                            'Stop 9',
+                                                        ]
                                                     ),
                                                     centroid=SimplePointVersionStructure(
                                                         location=LocationStructure2(
@@ -746,7 +857,9 @@ obj = PublicationDelivery(
                                                     ),
                                                     covered=CoveredEnumeration.OUTDOORS,
                                                     label=MultilingualString(
-                                                        value='Stop 9'
+                                                        content=[
+                                                            'Stop 9',
+                                                        ]
                                                     ),
                                                     compass_octant=CompassBearing8Enumeration.S,
                                                     quay_type=QuayTypeEnumeration.BUS_STOP
@@ -759,10 +872,14 @@ obj = PublicationDelivery(
                                         created=XmlDateTime(2006, 9, 11, 15, 42, 0),
                                         version='any',
                                         name=MultilingualString(
-                                            value='Stop 10'
+                                            content=[
+                                                'Stop 10',
+                                            ]
                                         ),
                                         short_name=MultilingualString(
-                                            value='Stop 10'
+                                            content=[
+                                                'Stop 10',
+                                            ]
                                         )
                                     ),
                                 ]
@@ -963,7 +1080,7 @@ obj = PublicationDelivery(
                                 ]
                             ),
                             routes=RoutesInFrameRelStructure(
-                                route=[
+                                route_dummy=[
                                     Route(
                                         id='spq:Rt001o',
                                         created=XmlDateTime(2010, 12, 17, 9, 30, 47, 0, 0),
@@ -971,7 +1088,9 @@ obj = PublicationDelivery(
                                         version='004',
                                         responsibility_set_ref_attribute='spq:RS_01',
                                         name=MultilingualString(
-                                            value='Route 66b outbound'
+                                            content=[
+                                                'Route 66b outbound',
+                                            ]
                                         ),
                                         line_ref=LineRef(
                                             value='',
@@ -1133,17 +1252,44 @@ obj = PublicationDelivery(
                                     ),
                                 ]
                             ),
+                            projections=ProjectionsRelStructure(
+                                projection_ref_or_projection=[
+                                    LinkProjection(
+                                        id='tim:LP_TL_TP001o_TP4toTP5_PJ01',
+                                        version='any',
+                                        name=MultilingualString(
+                                            content=[
+                                                'Projection  mid way along link TL 4-5::>RL 8-9 x',
+                                            ]
+                                        ),
+                                        order=1,
+                                        project_to_link_ref=LinkRefStructure(
+                                            value='',
+                                            version='any',
+                                            ref='spq:RL_Rt001o_08to09'
+                                        ),
+                                        start_point_on_link_ref_or_start_point_on_link_by_value=PointOnLinkByValueStructure(
+                                            distance_from_start=Decimal(5)
+                                        ),
+                                        end_point_on_link_ref_or_end_point_on_link_by_value=PointOnLinkByValueStructure(
+                                            distance_from_start=Decimal(40)
+                                        )
+                                    ),
+                                ]
+                            ),
                             lines=LinesInFrameRelStructure(
-                                line=[
+                                line_dummy=[
                                     Line(
                                         id='spq:LN0066',
                                         created=XmlDateTime(2010, 12, 17, 9, 30, 47, 0, 0),
                                         changed=XmlDateTime(2002, 12, 17, 9, 30, 47, 0, 0),
                                         version='002',
                                         name=MultilingualString(
-                                            value='Line 66'
+                                            content=[
+                                                'Line 66',
+                                            ]
                                         ),
-                                        transport_mode=AllVehicleModesOfTransportEnumeration.BUS
+                                        transport_mode=AllPublicTransportModesEnumeration.BUS
                                     ),
                                 ]
                             ),
@@ -1154,7 +1300,9 @@ obj = PublicationDelivery(
                                         created=XmlDateTime(2000, 12, 17, 9, 30, 47, 0, 0),
                                         version='001',
                                         name=MultilingualString(
-                                            value='Stop 1'
+                                            content=[
+                                                'Stop 1',
+                                            ]
                                         ),
                                         location=LocationStructure2(
                                             longitude=Decimal(-180),
@@ -1174,7 +1322,9 @@ obj = PublicationDelivery(
                                             ]
                                         ),
                                         label=MultilingualString(
-                                            value='Towards SSSP9'
+                                            content=[
+                                                'Towards SSSP9',
+                                            ]
                                         )
                                     ),
                                     ScheduledStopPoint(
@@ -1182,7 +1332,9 @@ obj = PublicationDelivery(
                                         created=XmlDateTime(2010, 12, 17, 9, 30, 47, 0, 0),
                                         version='001',
                                         name=MultilingualString(
-                                            value='Stop 2'
+                                            content=[
+                                                'Stop 2',
+                                            ]
                                         ),
                                         location=LocationStructure2(
                                             longitude=Decimal(-180),
@@ -1203,7 +1355,9 @@ obj = PublicationDelivery(
                                             ]
                                         ),
                                         label=MultilingualString(
-                                            value='Towards SSSP9'
+                                            content=[
+                                                'Towards SSSP9',
+                                            ]
                                         )
                                     ),
                                     ScheduledStopPoint(
@@ -1211,7 +1365,9 @@ obj = PublicationDelivery(
                                         created=XmlDateTime(2001, 6, 17, 9, 30, 47, 0, 0),
                                         version='001',
                                         name=MultilingualString(
-                                            value='Stop 3'
+                                            content=[
+                                                'Stop 3',
+                                            ]
                                         ),
                                         location=LocationStructure2(
                                             longitude=Decimal(-180),
@@ -1232,7 +1388,9 @@ obj = PublicationDelivery(
                                             ]
                                         ),
                                         label=MultilingualString(
-                                            value='Towards SSSP9'
+                                            content=[
+                                                'Towards SSSP9',
+                                            ]
                                         )
                                     ),
                                     ScheduledStopPoint(
@@ -1240,7 +1398,9 @@ obj = PublicationDelivery(
                                         created=XmlDateTime(2001, 6, 17, 9, 30, 47, 0, 0),
                                         version='001',
                                         name=MultilingualString(
-                                            value='Stop 4'
+                                            content=[
+                                                'Stop 4',
+                                            ]
                                         ),
                                         location=LocationStructure2(
                                             longitude=Decimal(-180),
@@ -1261,7 +1421,9 @@ obj = PublicationDelivery(
                                             ]
                                         ),
                                         label=MultilingualString(
-                                            value='Towards SSSP9'
+                                            content=[
+                                                'Towards SSSP9',
+                                            ]
                                         )
                                     ),
                                     ScheduledStopPoint(
@@ -1269,7 +1431,9 @@ obj = PublicationDelivery(
                                         created=XmlDateTime(2001, 6, 17, 9, 30, 47, 0, 0),
                                         version='001',
                                         name=MultilingualString(
-                                            value='Stop 5'
+                                            content=[
+                                                'Stop 5',
+                                            ]
                                         ),
                                         location=LocationStructure2(
                                             longitude=Decimal(-180),
@@ -1290,7 +1454,9 @@ obj = PublicationDelivery(
                                             ]
                                         ),
                                         label=MultilingualString(
-                                            value='Towards SSSP9'
+                                            content=[
+                                                'Towards SSSP9',
+                                            ]
                                         )
                                     ),
                                     ScheduledStopPoint(
@@ -1298,7 +1464,9 @@ obj = PublicationDelivery(
                                         created=XmlDateTime(2001, 6, 17, 9, 30, 47, 0, 0),
                                         version='001',
                                         name=MultilingualString(
-                                            value='Stop 6'
+                                            content=[
+                                                'Stop 6',
+                                            ]
                                         ),
                                         location=LocationStructure2(
                                             longitude=Decimal(-180),
@@ -1319,7 +1487,9 @@ obj = PublicationDelivery(
                                             ]
                                         ),
                                         label=MultilingualString(
-                                            value='Towards SSSP9'
+                                            content=[
+                                                'Towards SSSP9',
+                                            ]
                                         )
                                     ),
                                     ScheduledStopPoint(
@@ -1327,7 +1497,9 @@ obj = PublicationDelivery(
                                         created=XmlDateTime(2001, 6, 17, 9, 30, 47, 0, 0),
                                         version='001',
                                         name=MultilingualString(
-                                            value='Stop 7'
+                                            content=[
+                                                'Stop 7',
+                                            ]
                                         ),
                                         location=LocationStructure2(
                                             longitude=Decimal(-180),
@@ -1348,7 +1520,9 @@ obj = PublicationDelivery(
                                             ]
                                         ),
                                         label=MultilingualString(
-                                            value='Towards SSSP9'
+                                            content=[
+                                                'Towards SSSP9',
+                                            ]
                                         )
                                     ),
                                     ScheduledStopPoint(
@@ -1356,7 +1530,9 @@ obj = PublicationDelivery(
                                         created=XmlDateTime(2001, 6, 17, 9, 30, 47, 0, 0),
                                         version='001',
                                         name=MultilingualString(
-                                            value='Stop 8'
+                                            content=[
+                                                'Stop 8',
+                                            ]
                                         ),
                                         location=LocationStructure2(
                                             longitude=Decimal(-180),
@@ -1377,7 +1553,9 @@ obj = PublicationDelivery(
                                             ]
                                         ),
                                         label=MultilingualString(
-                                            value='Towards SSSP9'
+                                            content=[
+                                                'Towards SSSP9',
+                                            ]
                                         )
                                     ),
                                     ScheduledStopPoint(
@@ -1385,7 +1563,9 @@ obj = PublicationDelivery(
                                         created=XmlDateTime(2001, 6, 17, 9, 30, 47, 0, 0),
                                         version='001',
                                         name=MultilingualString(
-                                            value='Stop 9'
+                                            content=[
+                                                'Stop 9',
+                                            ]
                                         ),
                                         location=LocationStructure2(
                                             longitude=Decimal(-180),
@@ -1405,7 +1585,7 @@ obj = PublicationDelivery(
                                             ]
                                         ),
                                         label=MultilingualString(
-                                            value=''
+
                                         )
                                     ),
                                     ScheduledStopPoint(
@@ -1413,7 +1593,9 @@ obj = PublicationDelivery(
                                         created=XmlDateTime(2001, 6, 17, 9, 30, 47, 0, 0),
                                         version='001',
                                         name=MultilingualString(
-                                            value='Stop 10'
+                                            content=[
+                                                'Stop 10',
+                                            ]
                                         ),
                                         location=LocationStructure2(
                                             longitude=Decimal(-180),
@@ -1433,7 +1615,7 @@ obj = PublicationDelivery(
                                             ]
                                         ),
                                         label=MultilingualString(
-                                            value=''
+
                                         )
                                     ),
                                 ]
@@ -1445,7 +1627,9 @@ obj = PublicationDelivery(
                                         created=XmlDateTime(2010, 12, 17, 9, 30, 47, 0, 0),
                                         version='001',
                                         name=MultilingualString(
-                                            value='1 to 2'
+                                            content=[
+                                                '1 to 2',
+                                            ]
                                         ),
                                         projections=ProjectionsRelStructure(
                                             projection_ref_or_projection=[
@@ -1453,7 +1637,9 @@ obj = PublicationDelivery(
                                                     id='ssp:LP_SL_SvP001o_1to2_PJ01',
                                                     version='any',
                                                     name=MultilingualString(
-                                                        value='Projection  mid way along link SL 1-2::>RL 2-3 x '
+                                                        content=[
+                                                            'Projection  mid way along link SL 1-2::>RL 2-3 x ',
+                                                        ]
                                                     ),
                                                     order=1,
                                                     project_to_link_ref=LinkRefStructure(
@@ -1483,7 +1669,9 @@ obj = PublicationDelivery(
                                         created=XmlDateTime(2010, 12, 17, 9, 30, 47, 0, 0),
                                         version='001',
                                         name=MultilingualString(
-                                            value='2 to 3 '
+                                            content=[
+                                                '2 to 3 ',
+                                            ]
                                         ),
                                         projections=ProjectionsRelStructure(
                                             projection_ref_or_projection=[
@@ -1491,7 +1679,9 @@ obj = PublicationDelivery(
                                                     id='ssp:LP_SL_SvP001o_2to3_PJ01',
                                                     version='any',
                                                     name=MultilingualString(
-                                                        value='Projection  mid way along link SL 2-3::>RL2-3 x '
+                                                        content=[
+                                                            'Projection  mid way along link SL 2-3::>RL2-3 x ',
+                                                        ]
                                                     ),
                                                     order=1,
                                                     project_to_link_ref=LinkRefStructure(
@@ -1507,7 +1697,9 @@ obj = PublicationDelivery(
                                                     id='ssp:LP_SL_SvP001o_2to3_PJ02',
                                                     version='any',
                                                     name=MultilingualString(
-                                                        value='Projection  whole  link SL 2-3::>RL 3-4 x '
+                                                        content=[
+                                                            'Projection  whole  link SL 2-3::>RL 3-4 x ',
+                                                        ]
                                                     ),
                                                     order=2,
                                                     project_to_link_ref=LinkRefStructure(
@@ -1520,7 +1712,9 @@ obj = PublicationDelivery(
                                                     id='ssp:LP_SL_SvP001o_2to3_PJ03',
                                                     version='any',
                                                     name=MultilingualString(
-                                                        value='Projection  part  link SL 2-3::>RL 4-5 x '
+                                                        content=[
+                                                            'Projection  part  link SL 2-3::>RL 4-5 x ',
+                                                        ]
                                                     ),
                                                     order=3,
                                                     project_to_link_ref=LinkRefStructure(
@@ -1550,7 +1744,9 @@ obj = PublicationDelivery(
                                         created=XmlDateTime(2010, 12, 17, 9, 30, 47, 0, 0),
                                         version='001',
                                         name=MultilingualString(
-                                            value='3  to 4'
+                                            content=[
+                                                '3  to 4',
+                                            ]
                                         ),
                                         projections=ProjectionsRelStructure(
                                             projection_ref_or_projection=[
@@ -1558,7 +1754,9 @@ obj = PublicationDelivery(
                                                     id='ssp:LP_SL_SvP001o_3to4_PJ01',
                                                     version='any',
                                                     name=MultilingualString(
-                                                        value='Projection  mid way along link SL 3-4::>RL4-5 x '
+                                                        content=[
+                                                            'Projection  mid way along link SL 3-4::>RL4-5 x ',
+                                                        ]
                                                     ),
                                                     order=1,
                                                     project_to_link_ref=LinkRefStructure(
@@ -1574,7 +1772,9 @@ obj = PublicationDelivery(
                                                     id='ssp:LP_SL_SvP001o_3to4_PJ02',
                                                     version='any',
                                                     name=MultilingualString(
-                                                        value='Projection  part  link SL 3-4::>RL 5-6 x '
+                                                        content=[
+                                                            'Projection  part  link SL 3-4::>RL 5-6 x ',
+                                                        ]
                                                     ),
                                                     order=2,
                                                     project_to_link_ref=LinkRefStructure(
@@ -1604,7 +1804,9 @@ obj = PublicationDelivery(
                                         created=XmlDateTime(2010, 12, 17, 9, 30, 47, 0, 0),
                                         version='001',
                                         name=MultilingualString(
-                                            value='4  to 5'
+                                            content=[
+                                                '4  to 5',
+                                            ]
                                         ),
                                         projections=ProjectionsRelStructure(
                                             projection_ref_or_projection=[
@@ -1612,7 +1814,9 @@ obj = PublicationDelivery(
                                                     id='ssp:LP_SL_SvP001o_4to5_PJ01',
                                                     version='any',
                                                     name=MultilingualString(
-                                                        value='Projection  mid way along link SL 4-5::>RL5-6 x '
+                                                        content=[
+                                                            'Projection  mid way along link SL 4-5::>RL5-6 x ',
+                                                        ]
                                                     ),
                                                     order=1,
                                                     project_to_link_ref=LinkRefStructure(
@@ -1628,7 +1832,9 @@ obj = PublicationDelivery(
                                                     id='ssp:LP_SL_SvP001o_4to5_PJ02',
                                                     version='any',
                                                     name=MultilingualString(
-                                                        value='Projection  whole  link SL 4-5::>RL 6-7 x '
+                                                        content=[
+                                                            'Projection  whole  link SL 4-5::>RL 6-7 x ',
+                                                        ]
                                                     ),
                                                     order=2,
                                                     project_to_link_ref=LinkRefStructure(
@@ -1641,7 +1847,9 @@ obj = PublicationDelivery(
                                                     id='ssp:LP_SL_SvP001o_4to5_PJ03',
                                                     version='any',
                                                     name=MultilingualString(
-                                                        value='Projection  part  link SL 4-5::>RL 7-8 x '
+                                                        content=[
+                                                            'Projection  part  link SL 4-5::>RL 7-8 x ',
+                                                        ]
                                                     ),
                                                     order=3,
                                                     project_to_link_ref=LinkRefStructure(
@@ -1671,7 +1879,9 @@ obj = PublicationDelivery(
                                         created=XmlDateTime(2010, 12, 17, 9, 30, 47, 0, 0),
                                         version='001',
                                         name=MultilingualString(
-                                            value='5  to6'
+                                            content=[
+                                                '5  to6',
+                                            ]
                                         ),
                                         projections=ProjectionsRelStructure(
                                             projection_ref_or_projection=[
@@ -1679,7 +1889,9 @@ obj = PublicationDelivery(
                                                     id='ssp:LP_SL_SvP001o_5to6_PJ01',
                                                     version='any',
                                                     name=MultilingualString(
-                                                        value='Projection  mid way along link SL 5-6::>RL7-8 x '
+                                                        content=[
+                                                            'Projection  mid way along link SL 5-6::>RL7-8 x ',
+                                                        ]
                                                     ),
                                                     order=1,
                                                     project_to_link_ref=LinkRefStructure(
@@ -1695,7 +1907,9 @@ obj = PublicationDelivery(
                                                     id='ssp:LP_SL_SvP001o_5to6_PJ02',
                                                     version='any',
                                                     name=MultilingualString(
-                                                        value='Projection  part  link SL 5-6::>RL 8-9 x '
+                                                        content=[
+                                                            'Projection  part  link SL 5-6::>RL 8-9 x ',
+                                                        ]
                                                     ),
                                                     order=2,
                                                     project_to_link_ref=LinkRefStructure(
@@ -1725,7 +1939,9 @@ obj = PublicationDelivery(
                                         created=XmlDateTime(2010, 12, 17, 9, 30, 47, 0, 0),
                                         version='001',
                                         name=MultilingualString(
-                                            value='6  to 7'
+                                            content=[
+                                                '6  to 7',
+                                            ]
                                         ),
                                         projections=ProjectionsRelStructure(
                                             projection_ref_or_projection=[
@@ -1733,7 +1949,9 @@ obj = PublicationDelivery(
                                                     id='ssp:LP_SL_SvP001o_6to7_PJ01',
                                                     version='any',
                                                     name=MultilingualString(
-                                                        value='Projection  part along link SL 6-7::>RL8-9 x '
+                                                        content=[
+                                                            'Projection  part along link SL 6-7::>RL8-9 x ',
+                                                        ]
                                                     ),
                                                     order=1,
                                                     project_to_link_ref=LinkRefStructure(
@@ -1749,7 +1967,9 @@ obj = PublicationDelivery(
                                                     id='ssp:LP_SL_SvP001o_6to7_PJ02',
                                                     version='any',
                                                     name=MultilingualString(
-                                                        value='Projection  part  link SL 6-7::>RL 9-10 x '
+                                                        content=[
+                                                            'Projection  part  link SL 6-7::>RL 9-10 x ',
+                                                        ]
                                                     ),
                                                     order=2,
                                                     project_to_link_ref=LinkRefStructure(
@@ -1779,7 +1999,9 @@ obj = PublicationDelivery(
                                         created=XmlDateTime(2010, 12, 17, 9, 30, 47, 0, 0),
                                         version='001',
                                         name=MultilingualString(
-                                            value='7  to 8'
+                                            content=[
+                                                '7  to 8',
+                                            ]
                                         ),
                                         projections=ProjectionsRelStructure(
                                             projection_ref_or_projection=[
@@ -1787,7 +2009,9 @@ obj = PublicationDelivery(
                                                     id='ssp:LP_SL_SvP001o_7to8_PJ01',
                                                     version='any',
                                                     name=MultilingualString(
-                                                        value='Projection  mid way   along link SL 7-8::>RL9-10 x '
+                                                        content=[
+                                                            'Projection  mid way   along link SL 7-8::>RL9-10 x ',
+                                                        ]
                                                     ),
                                                     order=1,
                                                     project_to_link_ref=LinkRefStructure(
@@ -1820,7 +2044,9 @@ obj = PublicationDelivery(
                                         created=XmlDateTime(2010, 12, 17, 9, 30, 47, 0, 0),
                                         version='001',
                                         name=MultilingualString(
-                                            value='8 to 9'
+                                            content=[
+                                                '8 to 9',
+                                            ]
                                         ),
                                         projections=ProjectionsRelStructure(
                                             projection_ref_or_projection=[
@@ -1828,7 +2054,9 @@ obj = PublicationDelivery(
                                                     id='ssp:LP_SL_SvP001o_8to9_PJ01',
                                                     version='any',
                                                     name=MultilingualString(
-                                                        value='Projection  mid way   along link SL 8-9::>RL9-10 x '
+                                                        content=[
+                                                            'Projection  mid way   along link SL 8-9::>RL9-10 x ',
+                                                        ]
                                                     ),
                                                     order=1,
                                                     project_to_link_ref=LinkRefStructure(
@@ -1856,13 +2084,15 @@ obj = PublicationDelivery(
                                 ]
                             ),
                             service_patterns=ServicePatternsInFrameRelStructure(
-                                service_pattern=[
+                                service_pattern_or_journey_pattern_view=[
                                     ServicePattern(
                                         id='ssp:SvP001o',
                                         created=XmlDateTime(2010, 12, 17, 9, 30, 47, 0, 0),
                                         version='001',
                                         name=MultilingualString(
-                                            value='SSP1 - SSP9'
+                                            content=[
+                                                'SSP1 - SSP9',
+                                            ]
                                         ),
                                         route_ref_or_route_view=RouteRef(
                                             value='',
@@ -2025,12 +2255,14 @@ obj = PublicationDelivery(
                                 ]
                             ),
                             stop_assignments=StopAssignmentsInFrameRelStructure(
-                                stop_assignment=[
+                                stop_assignment_or_passenger_boarding_position_assignment_dummy=[
                                     PassengerStopAssignment(
                                         id='ssp:PSA_01',
                                         version='any',
                                         description=MultilingualString(
-                                            value='Bus Assignment 1'
+                                            content=[
+                                                'Bus Assignment 1',
+                                            ]
                                         ),
                                         order=1,
                                         fare_scheduled_stop_point_ref_or_scheduled_stop_point_ref_or_scheduled_stop_point=ScheduledStopPointRef(
@@ -2053,7 +2285,9 @@ obj = PublicationDelivery(
                                         id='ssp:PSA_02',
                                         version='any',
                                         description=MultilingualString(
-                                            value='Bus Assignment 2'
+                                            content=[
+                                                'Bus Assignment 2',
+                                            ]
                                         ),
                                         order=1,
                                         fare_scheduled_stop_point_ref_or_scheduled_stop_point_ref_or_scheduled_stop_point=ScheduledStopPointRef(
@@ -2076,7 +2310,9 @@ obj = PublicationDelivery(
                                         id='ssp:PSA_03',
                                         version='any',
                                         description=MultilingualString(
-                                            value='Bus Assignment 3'
+                                            content=[
+                                                'Bus Assignment 3',
+                                            ]
                                         ),
                                         order=1,
                                         fare_scheduled_stop_point_ref_or_scheduled_stop_point_ref_or_scheduled_stop_point=ScheduledStopPointRef(
@@ -2099,7 +2335,9 @@ obj = PublicationDelivery(
                                         id='ssp:PSA_04',
                                         version='any',
                                         description=MultilingualString(
-                                            value='Bus Assignment 4'
+                                            content=[
+                                                'Bus Assignment 4',
+                                            ]
                                         ),
                                         order=1,
                                         fare_scheduled_stop_point_ref_or_scheduled_stop_point_ref_or_scheduled_stop_point=ScheduledStopPointRef(
@@ -2122,7 +2360,9 @@ obj = PublicationDelivery(
                                         id='ssp:PSA_05',
                                         version='any',
                                         description=MultilingualString(
-                                            value='Bus Assignment 5'
+                                            content=[
+                                                'Bus Assignment 5',
+                                            ]
                                         ),
                                         order=1,
                                         fare_scheduled_stop_point_ref_or_scheduled_stop_point_ref_or_scheduled_stop_point=ScheduledStopPointRef(
@@ -2145,7 +2385,9 @@ obj = PublicationDelivery(
                                         id='ssp:PSA_06',
                                         version='any',
                                         description=MultilingualString(
-                                            value='Bus Assignment 6'
+                                            content=[
+                                                'Bus Assignment 6',
+                                            ]
                                         ),
                                         order=1,
                                         fare_scheduled_stop_point_ref_or_scheduled_stop_point_ref_or_scheduled_stop_point=ScheduledStopPointRef(
@@ -2168,7 +2410,9 @@ obj = PublicationDelivery(
                                         id='ssp:PSA_07',
                                         version='any',
                                         description=MultilingualString(
-                                            value='Bus Assignment 7'
+                                            content=[
+                                                'Bus Assignment 7',
+                                            ]
                                         ),
                                         order=1,
                                         fare_scheduled_stop_point_ref_or_scheduled_stop_point_ref_or_scheduled_stop_point=ScheduledStopPointRef(
@@ -2191,7 +2435,9 @@ obj = PublicationDelivery(
                                         id='ssp:PSA_08',
                                         version='any',
                                         description=MultilingualString(
-                                            value='Bus Assignment 8'
+                                            content=[
+                                                'Bus Assignment 8',
+                                            ]
                                         ),
                                         order=1,
                                         fare_scheduled_stop_point_ref_or_scheduled_stop_point_ref_or_scheduled_stop_point=ScheduledStopPointRef(
@@ -2214,7 +2460,9 @@ obj = PublicationDelivery(
                                         id='ssp:PSA_09',
                                         version='any',
                                         description=MultilingualString(
-                                            value='Bus Assignment 9'
+                                            content=[
+                                                'Bus Assignment 9',
+                                            ]
                                         ),
                                         order=1,
                                         fare_scheduled_stop_point_ref_or_scheduled_stop_point_ref_or_scheduled_stop_point=ScheduledStopPointRef(
@@ -2237,7 +2485,9 @@ obj = PublicationDelivery(
                                         id='ssp:PSA_10',
                                         version='any',
                                         description=MultilingualString(
-                                            value='Bus Assignment10'
+                                            content=[
+                                                'Bus Assignment10',
+                                            ]
                                         ),
                                         order=1,
                                         fare_scheduled_stop_point_ref_or_scheduled_stop_point_ref_or_scheduled_stop_point=ScheduledStopPointRef(
@@ -2259,7 +2509,9 @@ obj = PublicationDelivery(
                                         id='tim:TP1',
                                         version='any',
                                         name=MultilingualString(
-                                            value='TIMING POINT 1'
+                                            content=[
+                                                'TIMING POINT 1',
+                                            ]
                                         ),
                                         projections=ProjectionsRelStructure(
                                             projection_ref_or_projection=[
@@ -2279,7 +2531,9 @@ obj = PublicationDelivery(
                                         id='tim:TP2',
                                         version='any',
                                         name=MultilingualString(
-                                            value='TIMING POINT 2'
+                                            content=[
+                                                'TIMING POINT 2',
+                                            ]
                                         ),
                                         projections=ProjectionsRelStructure(
                                             projection_ref_or_projection=[
@@ -2299,7 +2553,9 @@ obj = PublicationDelivery(
                                         id='tim:TP3',
                                         version='any',
                                         name=MultilingualString(
-                                            value='TIMING POINT3'
+                                            content=[
+                                                'TIMING POINT3',
+                                            ]
                                         ),
                                         projections=ProjectionsRelStructure(
                                             projection_ref_or_projection=[
@@ -2319,7 +2575,9 @@ obj = PublicationDelivery(
                                         id='tim:TP4',
                                         version='any',
                                         name=MultilingualString(
-                                            value='TIMING POINT 4'
+                                            content=[
+                                                'TIMING POINT 4',
+                                            ]
                                         ),
                                         projections=ProjectionsRelStructure(
                                             projection_ref_or_projection=[
@@ -2339,7 +2597,9 @@ obj = PublicationDelivery(
                                         id='tim:TP5',
                                         version='any',
                                         name=MultilingualString(
-                                            value='TIMING POINT 5'
+                                            content=[
+                                                'TIMING POINT 5',
+                                            ]
                                         ),
                                         projections=ProjectionsRelStructure(
                                             projection_ref_or_projection=[
@@ -2360,7 +2620,9 @@ obj = PublicationDelivery(
                                         id='tim:TP6',
                                         version='any',
                                         name=MultilingualString(
-                                            value='TIMING POINT 6'
+                                            content=[
+                                                'TIMING POINT 6',
+                                            ]
                                         ),
                                         projections=ProjectionsRelStructure(
                                             projection_ref_or_projection=[
@@ -2384,7 +2646,9 @@ obj = PublicationDelivery(
                                         id='tim:TL_TP001o_TP1toTP2',
                                         version='any',
                                         name=MultilingualString(
-                                            value='TP1 to TP2'
+                                            content=[
+                                                'TP1 to TP2',
+                                            ]
                                         ),
                                         projections=ProjectionsRelStructure(
                                             projection_ref_or_projection=[
@@ -2392,7 +2656,9 @@ obj = PublicationDelivery(
                                                     id='tim:LP_TL_TP001o_TP1toTP2_PJ01',
                                                     version='any',
                                                     name=MultilingualString(
-                                                        value='Exact projection  of links TL  1-2 ::>RL  1-2 '
+                                                        content=[
+                                                            'Exact projection  of links TL  1-2 ::>RL  1-2 ',
+                                                        ]
                                                     ),
                                                     project_to_link_ref=LinkRefStructure(
                                                         value='',
@@ -2417,7 +2683,9 @@ obj = PublicationDelivery(
                                         id='tim:TL_TP001o_TP2toTP3',
                                         version='any',
                                         name=MultilingualString(
-                                            value='TP2 to TP3'
+                                            content=[
+                                                'TP2 to TP3',
+                                            ]
                                         ),
                                         projections=ProjectionsRelStructure(
                                             projection_ref_or_projection=[
@@ -2425,7 +2693,9 @@ obj = PublicationDelivery(
                                                     id='tim:LP_TL_TP001o_TP2toTP3_PJ01',
                                                     version='any',
                                                     name=MultilingualString(
-                                                        value='Projection  whole link TL 2-3 ::>RL  2-3  '
+                                                        content=[
+                                                            'Projection  whole link TL 2-3 ::>RL  2-3  ',
+                                                        ]
                                                     ),
                                                     order=1,
                                                     project_to_link_ref=LinkRefStructure(
@@ -2438,7 +2708,9 @@ obj = PublicationDelivery(
                                                     id='tim:LP_TL_TP001o_TP2toTP3_PJ02',
                                                     version='any',
                                                     name=MultilingualString(
-                                                        value='Projection whole link TL 2-3 ::>RL  3-4  '
+                                                        content=[
+                                                            'Projection whole link TL 2-3 ::>RL  3-4  ',
+                                                        ]
                                                     ),
                                                     order=2,
                                                     project_to_link_ref=LinkRefStructure(
@@ -2451,7 +2723,9 @@ obj = PublicationDelivery(
                                                     id='tim:LP_TL_TP001o_TP2toTP3_PJ03',
                                                     version='any',
                                                     name=MultilingualString(
-                                                        value='Projection  part way along link TL2-3 ::>RL 4-5 '
+                                                        content=[
+                                                            'Projection  part way along link TL2-3 ::>RL 4-5 ',
+                                                        ]
                                                     ),
                                                     order=3,
                                                     project_to_link_ref=LinkRefStructure(
@@ -2480,7 +2754,9 @@ obj = PublicationDelivery(
                                         id='tim:TL_TP001o_TP3toTP4',
                                         version='any',
                                         name=MultilingualString(
-                                            value='TP3 to TP4'
+                                            content=[
+                                                'TP3 to TP4',
+                                            ]
                                         ),
                                         projections=ProjectionsRelStructure(
                                             projection_ref_or_projection=[
@@ -2488,7 +2764,9 @@ obj = PublicationDelivery(
                                                     id='tim:LP_TL_TP001o_TP3toTP4_PJ01',
                                                     version='any',
                                                     name=MultilingualString(
-                                                        value='Projection part way along  along linkTL 3-4  ::> RL : 4-5:'
+                                                        content=[
+                                                            'Projection part way along  along linkTL 3-4  ::> RL : 4-5:',
+                                                        ]
                                                     ),
                                                     order=1,
                                                     project_to_link_ref=LinkRefStructure(
@@ -2504,7 +2782,9 @@ obj = PublicationDelivery(
                                                     id='tim:LP_TL_TP001o_TP3toTP4_PJ02',
                                                     version='any',
                                                     name=MultilingualString(
-                                                        value='Projection  whole link  TL 3-4::>RL 5-6'
+                                                        content=[
+                                                            'Projection  whole link  TL 3-4::>RL 5-6',
+                                                        ]
                                                     ),
                                                     order=2,
                                                     project_to_link_ref=LinkRefStructure(
@@ -2517,7 +2797,9 @@ obj = PublicationDelivery(
                                                     id='tim:LP_TL_TP001o_TP3toTP4_PJ03',
                                                     version='any',
                                                     name=MultilingualString(
-                                                        value='Projection  whole link TL 3-4::>RL 6-7 '
+                                                        content=[
+                                                            'Projection  whole link TL 3-4::>RL 6-7 ',
+                                                        ]
                                                     ),
                                                     order=3,
                                                     project_to_link_ref=LinkRefStructure(
@@ -2530,7 +2812,9 @@ obj = PublicationDelivery(
                                                     id='tim:LP_TL_TP001o_TP3toTP4_PJ04',
                                                     version='any',
                                                     name=MultilingualString(
-                                                        value='Projection  whole link TL 3-4::>RL 7-8 '
+                                                        content=[
+                                                            'Projection  whole link TL 3-4::>RL 7-8 ',
+                                                        ]
                                                     ),
                                                     order=4,
                                                     project_to_link_ref=LinkRefStructure(
@@ -2543,7 +2827,9 @@ obj = PublicationDelivery(
                                                     id='tim:LP_TL_TP001o_TP3toTP4_PJ05',
                                                     version='any',
                                                     name=MultilingualString(
-                                                        value='Projection  part way along link TL 3-4::>RL 8-9 x '
+                                                        content=[
+                                                            'Projection  part way along link TL 3-4::>RL 8-9 x ',
+                                                        ]
                                                     ),
                                                     order=5,
                                                     project_to_link_ref=LinkRefStructure(
@@ -2572,28 +2858,16 @@ obj = PublicationDelivery(
                                         id='tim:TL_TP001o_TP4toTP5',
                                         version='any',
                                         name=MultilingualString(
-                                            value='TP4 to TP5'
+                                            content=[
+                                                'TP4 to TP5',
+                                            ]
                                         ),
                                         projections=ProjectionsRelStructure(
                                             projection_ref_or_projection=[
-                                                LinkProjection(
-                                                    id='tim:LP_TL_TP001o_TP4toTP5_PJ01',
+                                                LinkProjectionRef(
+                                                    value='',
                                                     version='any',
-                                                    name=MultilingualString(
-                                                        value='Projection  mid way along link TL 4-5::>RL 8-9 x '
-                                                    ),
-                                                    order=1,
-                                                    project_to_link_ref=LinkRefStructure(
-                                                        value='',
-                                                        version='any',
-                                                        ref='spq:RL_Rt001o_08to09'
-                                                    ),
-                                                    start_point_on_link_ref_or_start_point_on_link_by_value=PointOnLinkByValueStructure(
-                                                        distance_from_start=Decimal(5)
-                                                    ),
-                                                    end_point_on_link_ref_or_end_point_on_link_by_value=PointOnLinkByValueStructure(
-                                                        distance_from_start=Decimal(40)
-                                                    )
+                                                    ref='tim:LP_TL_TP001o_TP4toTP5_PJ01'
                                                 ),
                                             ]
                                         ),
@@ -2612,7 +2886,9 @@ obj = PublicationDelivery(
                                         id='tim:TL_TP001o_TP5toTP6',
                                         version='any',
                                         name=MultilingualString(
-                                            value='TP5 to TP6'
+                                            content=[
+                                                'TP5 to TP6',
+                                            ]
                                         ),
                                         projections=ProjectionsRelStructure(
                                             projection_ref_or_projection=[
@@ -2620,7 +2896,9 @@ obj = PublicationDelivery(
                                                     id='tim:LP_TL_TP001o_TP5toTP6_PJ01',
                                                     version='any',
                                                     name=MultilingualString(
-                                                        value='Projection  mid way along link TL 5-6::>RL 8-9 x '
+                                                        content=[
+                                                            'Projection  mid way along link TL 5-6::>RL 8-9 x ',
+                                                        ]
                                                     ),
                                                     order=1,
                                                     project_to_link_ref=LinkRefStructure(
@@ -2636,7 +2914,9 @@ obj = PublicationDelivery(
                                                     id='tim:LP_TL_TP001o_TP5toTP6_PJ02',
                                                     version='any',
                                                     name=MultilingualString(
-                                                        value='Projection  whole link TL 5-6::>RL 9-10 x '
+                                                        content=[
+                                                            'Projection  whole link TL 5-6::>RL 9-10 x ',
+                                                        ]
                                                     ),
                                                     order=2,
                                                     project_to_link_ref=LinkRefStructure(
@@ -2779,7 +3059,7 @@ obj = PublicationDelivery(
                                 ]
                             ),
                             journey_patterns=JourneyPatternsInFrameRelStructure(
-                                journey_pattern=[
+                                journey_pattern_dummy=[
                                     ServiceJourneyPattern(
                                         id='ssp:JP001o',
                                         version='any',
@@ -2849,11 +3129,13 @@ obj = PublicationDelivery(
                                                                 id='tim:PIP_JP001o_0002',
                                                                 version='any',
                                                                 name=MultilingualString(
-                                                                    value='Additional projection because there is a separate TimingPointIdID as well as a SSP'
+                                                                    content=[
+                                                                        'Additional projection because there is a separate TimingPointIdID as well as a SSP',
+                                                                    ]
                                                                 ),
                                                                 project_to_point_ref=PointRefStructure(
                                                                     value='',
-                                                                    name_of_ref_class='TimingPoint',
+                                                                    name_of_ref_class=NameOfClassPointRefStructureType.TIMING_POINT,
                                                                     version='001',
                                                                     ref='tim:TP2'
                                                                 )
@@ -3001,11 +3283,13 @@ obj = PublicationDelivery(
                                                                 id='tim:PIP_JP001o_0013',
                                                                 version='any',
                                                                 name=MultilingualString(
-                                                                    value='Additional projection because there is a separate TimingPointIdID as well as a SSP'
+                                                                    content=[
+                                                                        'Additional projection because there is a separate TimingPointIdID as well as a SSP',
+                                                                    ]
                                                                 ),
                                                                 project_to_point_ref=PointRefStructure(
                                                                     value='',
-                                                                    name_of_ref_class='TimingPoint',
+                                                                    name_of_ref_class=NameOfClassPointRefStructureType.TIMING_POINT,
                                                                     version='001',
                                                                     ref='tim:TP6'
                                                                 )
@@ -3031,14 +3315,18 @@ obj = PublicationDelivery(
                                         id='tim:TDT001',
                                         version='any',
                                         name=MultilingualString(
-                                            value='Time demand Peak'
+                                            content=[
+                                                'Time demand Peak',
+                                            ]
                                         )
                                     ),
                                     TimeDemandType(
                                         id='tim:TDT002',
                                         version='any',
                                         name=MultilingualString(
-                                            value='Time demand  off Peak'
+                                            content=[
+                                                'Time demand  off Peak',
+                                            ]
                                         )
                                     ),
                                 ]
@@ -3053,7 +3341,9 @@ obj = PublicationDelivery(
                                         id='gis:Road_RueDeParis1',
                                         version='any',
                                         name=MultilingualString(
-                                            value='Rue de Paris'
+                                            content=[
+                                                'Rue de Paris',
+                                            ]
                                         ),
                                         feature_members=ComplexFeatureMembersRelStructure(
                                             complex_feature_member=[
@@ -3062,15 +3352,16 @@ obj = PublicationDelivery(
                                                     version='any',
                                                     choice=VersionOfObjectRef(
                                                         value='',
-                                                        name_of_ref_class='RoadJunction',
+                                                        name_of_ref_class=NameOfClass.ROAD_JUNCTION,
                                                         ref='gis:RdP_RueDeParis1_001'
                                                     )
                                                 ),
                                                 ComplexFeatureMemberVersionedChildStructure(
                                                     id='gis:Road_RueDeParis1_P002',
+                                                    version='any',
                                                     choice=VersionOfObjectRef(
                                                         value='',
-                                                        name_of_ref_class='RoadJunction',
+                                                        name_of_ref_class=NameOfClass.ROAD_JUNCTION,
                                                         ref='gis:RdP_RueDeParis1_002'
                                                     )
                                                 ),
@@ -3079,7 +3370,7 @@ obj = PublicationDelivery(
                                                     version='any',
                                                     choice=VersionOfObjectRef(
                                                         value='',
-                                                        name_of_ref_class='RoadJunction',
+                                                        name_of_ref_class=NameOfClass.ROAD_JUNCTION,
                                                         ref='gis:RdP_RueDeParis1_003'
                                                     )
                                                 ),
@@ -3088,7 +3379,7 @@ obj = PublicationDelivery(
                                                     version='any',
                                                     choice=VersionOfObjectRef(
                                                         value='',
-                                                        name_of_ref_class='RoadJunction',
+                                                        name_of_ref_class=NameOfClass.ROAD_JUNCTION,
                                                         ref='gis:RdP_RueDeParis1_004'
                                                     )
                                                 ),
@@ -3096,7 +3387,7 @@ obj = PublicationDelivery(
                                                     id='gis:Road_RueDeParis1_L001',
                                                     choice=VersionOfObjectRef(
                                                         value='',
-                                                        name_of_ref_class='RoadElement',
+                                                        name_of_ref_class=NameOfClass.ROAD_ELEMENT,
                                                         ref='gis:RdE_RueDeParis1_002to003'
                                                     )
                                                 ),
@@ -3104,7 +3395,7 @@ obj = PublicationDelivery(
                                                     id='gis:Road_RueDeParis1_L002',
                                                     choice=VersionOfObjectRef(
                                                         value='',
-                                                        name_of_ref_class='RoadElement',
+                                                        name_of_ref_class=NameOfClass.ROAD_ELEMENT,
                                                         ref='gis:RdE_RueDeParis1_003to004'
                                                     )
                                                 ),
@@ -3115,7 +3406,9 @@ obj = PublicationDelivery(
                                         id='gis:RdP_RouteDeLaReine1',
                                         version='any',
                                         name=MultilingualString(
-                                            value='Route De la Reine'
+                                            content=[
+                                                'Route De la Reine',
+                                            ]
                                         ),
                                         feature_members=ComplexFeatureMembersRelStructure(
                                             complex_feature_member=[
@@ -3123,7 +3416,7 @@ obj = PublicationDelivery(
                                                     id='gis:RdP_RouteDeLaReine1_P001',
                                                     choice=VersionOfObjectRef(
                                                         value='',
-                                                        name_of_ref_class='RoadJunction',
+                                                        name_of_ref_class=NameOfClass.ROAD_JUNCTION,
                                                         ref='gis:RdP_RouteDeLaReine_021'
                                                     )
                                                 ),
@@ -3131,7 +3424,7 @@ obj = PublicationDelivery(
                                                     id='gis:RdP_RouteDeLaReine1_P002',
                                                     choice=VersionOfObjectRef(
                                                         value='',
-                                                        name_of_ref_class='RoadJunction',
+                                                        name_of_ref_class=NameOfClass.ROAD_JUNCTION,
                                                         ref='gis:RdP_RouteDeLaReine_022'
                                                     )
                                                 ),
@@ -3139,7 +3432,7 @@ obj = PublicationDelivery(
                                                     id='gis:RdP_RouteDeLaReine1_L001',
                                                     choice=VersionOfObjectRef(
                                                         value='',
-                                                        name_of_ref_class='RoadElement',
+                                                        name_of_ref_class=NameOfClass.ROAD_ELEMENT,
                                                         ref='gis:RdE_RouteDeLaReine_004to005'
                                                     )
                                                 ),
@@ -3150,7 +3443,9 @@ obj = PublicationDelivery(
                                         id='gis:RdP_RueThiere1',
                                         version='any',
                                         name=MultilingualString(
-                                            value='Rue Thiere'
+                                            content=[
+                                                'Rue Thiere',
+                                            ]
                                         ),
                                         feature_members=ComplexFeatureMembersRelStructure(
                                             complex_feature_member=[
@@ -3158,7 +3453,7 @@ obj = PublicationDelivery(
                                                     id='gis:RdP_RueThiere1_P002',
                                                     choice=VersionOfObjectRef(
                                                         value='',
-                                                        name_of_ref_class='RoadJunction',
+                                                        name_of_ref_class=NameOfClass.ROAD_JUNCTION,
                                                         ref='gis:RdP_RueThiere_002'
                                                     )
                                                 ),
@@ -3166,7 +3461,7 @@ obj = PublicationDelivery(
                                                     id='gis:RdP_RueThiere1_P003',
                                                     choice=VersionOfObjectRef(
                                                         value='',
-                                                        name_of_ref_class='RoadJunction',
+                                                        name_of_ref_class=NameOfClass.ROAD_JUNCTION,
                                                         ref='gis:RdP_RueThiere_003'
                                                     )
                                                 ),
@@ -3174,7 +3469,7 @@ obj = PublicationDelivery(
                                                     id='gis:RdP_RueThiere1_P004',
                                                     choice=VersionOfObjectRef(
                                                         value='',
-                                                        name_of_ref_class='RoadJunction',
+                                                        name_of_ref_class=NameOfClass.ROAD_JUNCTION,
                                                         ref='gis:RdP_RueThiere_004'
                                                     )
                                                 ),
@@ -3182,7 +3477,7 @@ obj = PublicationDelivery(
                                                     id='gis:RdP_RueThiere1_P005',
                                                     choice=VersionOfObjectRef(
                                                         value='',
-                                                        name_of_ref_class='RoadJunction',
+                                                        name_of_ref_class=NameOfClass.ROAD_JUNCTION,
                                                         ref='gis:RdP_RueThiere_005'
                                                     )
                                                 ),
@@ -3190,7 +3485,7 @@ obj = PublicationDelivery(
                                                     id='gis:RdP_RueThiere1_L001',
                                                     choice=VersionOfObjectRef(
                                                         value='',
-                                                        name_of_ref_class='RoadElement',
+                                                        name_of_ref_class=NameOfClass.ROAD_ELEMENT,
                                                         ref='gis:RdE_RueThiere_X022to002'
                                                     )
                                                 ),
@@ -3198,7 +3493,7 @@ obj = PublicationDelivery(
                                                     id='gis:RdP_RueThiere1_L002',
                                                     choice=VersionOfObjectRef(
                                                         value='',
-                                                        name_of_ref_class='RoadElement',
+                                                        name_of_ref_class=NameOfClass.ROAD_ELEMENT,
                                                         ref='gis:RdE_RueThiere_002to003'
                                                     )
                                                 ),
@@ -3206,7 +3501,7 @@ obj = PublicationDelivery(
                                                     id='gis:RdP_RueThiere1_L003',
                                                     choice=VersionOfObjectRef(
                                                         value='',
-                                                        name_of_ref_class='RoadElement',
+                                                        name_of_ref_class=NameOfClass.ROAD_ELEMENT,
                                                         ref='gis:RdE_RueThiere_003to004'
                                                     )
                                                 ),
@@ -3214,7 +3509,7 @@ obj = PublicationDelivery(
                                                     id='gis:RdP_RueThiere1_L004',
                                                     choice=VersionOfObjectRef(
                                                         value='',
-                                                        name_of_ref_class='RoadElement',
+                                                        name_of_ref_class=NameOfClass.ROAD_ELEMENT,
                                                         ref='gis:RdE_RueThiere_004to005'
                                                     )
                                                 ),
@@ -3225,21 +3520,27 @@ obj = PublicationDelivery(
                                         id='gis:RdP_RueDuPointDuJour1',
                                         version='any',
                                         name=MultilingualString(
-                                            value='Rue du Point du Jour'
+                                            content=[
+                                                'Rue du Point du Jour',
+                                            ]
                                         )
                                     ),
                                     ComplexFeature(
                                         id='gis:RdE_BvdJeanJaures',
                                         version='any',
                                         name=MultilingualString(
-                                            value='Boulevard  Jean Jaures'
+                                            content=[
+                                                'Boulevard  Jean Jaures',
+                                            ]
                                         )
                                     ),
                                     ComplexFeature(
                                         id='gis:RdE_AvGenLeclerc',
                                         version='any',
                                         name=MultilingualString(
-                                            value='Avenue General Leclerc'
+                                            content=[
+                                                'Avenue General Leclerc',
+                                            ]
                                         )
                                     ),
                                 ]
@@ -3250,112 +3551,144 @@ obj = PublicationDelivery(
                                         id='gis:RdP_RueDeParis1_001',
                                         version='any',
                                         name=MultilingualString(
-                                            value='start at PontCLoud end>'
+                                            content=[
+                                                'start at PontCLoud end>',
+                                            ]
                                         )
                                     ),
                                     RoadJunction(
                                         id='gis:RdP_RueDeParis1_002',
                                         version='any',
                                         name=MultilingualString(
-                                            value='Rue de Paris x  Rue de Silly'
+                                            content=[
+                                                'Rue de Paris x  Rue de Silly',
+                                            ]
                                         )
                                     ),
                                     RoadJunction(
                                         id='gis:RdP_RueDeParis1_003',
                                         version='any',
                                         name=MultilingualString(
-                                            value="Rue de Paris x  Rue d'Agguesseau"
+                                            content=[
+                                                "Rue de Paris x  Rue d'Agguesseau",
+                                            ]
                                         )
                                     ),
                                     RoadJunction(
                                         id='gis:RdP_RueDeParis1_004',
                                         version='any',
                                         name=MultilingualString(
-                                            value="Rue de Paris x  Rue de L'Est"
+                                            content=[
+                                                "Rue de Paris x  Rue de L'Est",
+                                            ]
                                         )
                                     ),
                                     RoadJunction(
                                         id='gis:RdP_RouteDeLaReine_021',
                                         version='any',
                                         name=MultilingualString(
-                                            value="Route De la Reine x  Rue de L'Est"
+                                            content=[
+                                                "Route De la Reine x  Rue de L'Est",
+                                            ]
                                         )
                                     ),
                                     RoadJunction(
                                         id='gis:RdP_RouteDeLaReine_022',
                                         version='any',
                                         name=MultilingualString(
-                                            value='Route De la Reine x Av Victor Hugo '
+                                            content=[
+                                                'Route De la Reine x Av Victor Hugo ',
+                                            ]
                                         )
                                     ),
                                     RoadJunction(
                                         id='gis:RdP_RueThiere_002',
                                         version='any',
                                         name=MultilingualString(
-                                            value='Rue Thiere x Rue Galieni  '
+                                            content=[
+                                                'Rue Thiere x Rue Galieni  ',
+                                            ]
                                         )
                                     ),
                                     RoadJunction(
                                         id='gis:RdP_RueThiere_003',
                                         version='any',
                                         name=MultilingualString(
-                                            value='Rue Thiere x Av Edouard Vaillant  '
+                                            content=[
+                                                'Rue Thiere x Av Edouard Vaillant  ',
+                                            ]
                                         )
                                     ),
                                     RoadJunction(
                                         id='gis:RdP_RueThiere_004',
                                         version='any',
                                         name=MultilingualString(
-                                            value='Rue Thiere x Rue Marcel Dassault'
+                                            content=[
+                                                'Rue Thiere x Rue Marcel Dassault',
+                                            ]
                                         )
                                     ),
                                     RoadJunction(
                                         id='gis:RdP_RueThiere_005',
                                         version='any',
                                         name=MultilingualString(
-                                            value='Rue Thiere x Rue du Pon du Jour '
+                                            content=[
+                                                'Rue Thiere x Rue du Pon du Jour ',
+                                            ]
                                         )
                                     ),
                                     RoadJunction(
                                         id='gis:RdP_DuPointDuJour_041',
                                         version='any',
                                         name=MultilingualString(
-                                            value='Rue Du Point du Jour x  Rue de Seine'
+                                            content=[
+                                                'Rue Du Point du Jour x  Rue de Seine',
+                                            ]
                                         )
                                     ),
                                     RoadJunction(
                                         id='gis:RdP_BvdJeanJaures_021',
                                         version='any',
                                         name=MultilingualString(
-                                            value='Rue Du Point du Jour x Bvd  Jean Jaures'
+                                            content=[
+                                                'Rue Du Point du Jour x Bvd  Jean Jaures',
+                                            ]
                                         )
                                     ),
                                     RoadJunction(
                                         id='gis:RdP_BvdJeanJaures_022',
                                         version='any',
                                         name=MultilingualString(
-                                            value='Bvd  Jean Jaures x Rue Du Dome'
+                                            content=[
+                                                'Bvd  Jean Jaures x Rue Du Dome',
+                                            ]
                                         )
                                     ),
                                     RoadJunction(
                                         id='gis:RdP_AvGenLeclerc_050',
                                         version='any',
                                         name=MultilingualString(
-                                            value='Av Gen Leclerc  x Bvd  Jean Jaures'
+                                            content=[
+                                                'Av Gen Leclerc  x Bvd  Jean Jaures',
+                                            ]
                                         )
                                     ),
                                     RoadJunction(
                                         id='gis:RdP_AvGenLeclerc_051',
                                         version='any',
                                         name=MultilingualString(
-                                            value='Av Gen Leclerc  x Rue de la ferme'
+                                            content=[
+                                                'Av Gen Leclerc  x Rue de la ferme',
+                                            ]
                                         )
                                     ),
                                     RoadJunction(
                                         id='gis:RdP_AvGenLeclerc_052',
                                         version='any',
                                         name=MultilingualString(
-                                            value='Av Gen Leclerc   x Pont de Sevres'
+                                            content=[
+                                                'Av Gen Leclerc   x Pont de Sevres',
+                                            ]
                                         )
                                     ),
                                 ]
@@ -3366,7 +3699,9 @@ obj = PublicationDelivery(
                                         id='gis:RdE_RueDeParis1_002to003',
                                         version='any',
                                         name=MultilingualString(
-                                            value="Rue de Paris:  x Rue de Silly to Rue de Paris x Rue d'Agguesseau"
+                                            content=[
+                                                "Rue de Paris:  x Rue de Silly to Rue de Paris x Rue d'Agguesseau",
+                                            ]
                                         ),
                                         from_point_ref=RoadPointRefStructure(
                                             value='',
@@ -3383,7 +3718,9 @@ obj = PublicationDelivery(
                                         id='gis:RdE_RueDeParis_003to004',
                                         version='any',
                                         name=MultilingualString(
-                                            value="Rue de Paris:  x  Rue d'Agguesseau to Rue de Paris x Rue de l'est"
+                                            content=[
+                                                "Rue de Paris:  x  Rue d'Agguesseau to Rue de Paris x Rue de l'est",
+                                            ]
                                         ),
                                         from_point_ref=RoadPointRefStructure(
                                             value='',
@@ -3400,7 +3737,9 @@ obj = PublicationDelivery(
                                         id='gis:RdE_RouteDeLaReine_004to005',
                                         version='any',
                                         name=MultilingualString(
-                                            value="Rue de l'est : x Rue de Silly to Route De la Reine x Rue de l'est "
+                                            content=[
+                                                "Rue de l'est : x Rue de Silly to Route De la Reine x Rue de l'est ",
+                                            ]
                                         ),
                                         from_point_ref=RoadPointRefStructure(
                                             value='',
@@ -3417,7 +3756,9 @@ obj = PublicationDelivery(
                                         id='gis:RdE_RouteDeLaReine_021to022',
                                         version='any',
                                         name=MultilingualString(
-                                            value="Route De la Reine:  x Rue de l'est to Route De la Reine  x Av Victor Hugo   "
+                                            content=[
+                                                "Route De la Reine:  x Rue de l'est to Route De la Reine  x Av Victor Hugo   ",
+                                            ]
                                         ),
                                         from_point_ref=RoadPointRefStructure(
                                             value='',
@@ -3434,7 +3775,9 @@ obj = PublicationDelivery(
                                         id='gis:RdE_RueThiere_X022to002',
                                         version='any',
                                         name=MultilingualString(
-                                            value='Rue Thiere: Route De la Reine  x AV Victor Hugo   to Rue Thiere x Rue Galieni '
+                                            content=[
+                                                'Rue Thiere: Route De la Reine  x AV Victor Hugo   to Rue Thiere x Rue Galieni ',
+                                            ]
                                         ),
                                         from_point_ref=RoadPointRefStructure(
                                             value='',
@@ -3451,7 +3794,9 @@ obj = PublicationDelivery(
                                         id='gis:RdE_RueThiere_002to003',
                                         version='any',
                                         name=MultilingualString(
-                                            value='Rue Thiere : x Rue Galieni    to Rue Thiere x Av Edouard Vaillant  '
+                                            content=[
+                                                'Rue Thiere : x Rue Galieni    to Rue Thiere x Av Edouard Vaillant  ',
+                                            ]
                                         ),
                                         from_point_ref=RoadPointRefStructure(
                                             value='',
@@ -3468,7 +3813,9 @@ obj = PublicationDelivery(
                                         id='gis:RdE_RueThiere_003to004',
                                         version='any',
                                         name=MultilingualString(
-                                            value='Rue Thiere : x Av Eiouard Vaillant  to  Rue Thiere x Rue Marcel Dassault'
+                                            content=[
+                                                'Rue Thiere : x Av Eiouard Vaillant  to  Rue Thiere x Rue Marcel Dassault',
+                                            ]
                                         ),
                                         from_point_ref=RoadPointRefStructure(
                                             value='',
@@ -3485,7 +3832,9 @@ obj = PublicationDelivery(
                                         id='gis:RdE_RueThiere_004to005',
                                         version='any',
                                         name=MultilingualString(
-                                            value='Rue Thiere:  x  Rue Marcel Dassault to   Rue Thiere x DuPontDuJour '
+                                            content=[
+                                                'Rue Thiere:  x  Rue Marcel Dassault to   Rue Thiere x DuPontDuJour ',
+                                            ]
                                         ),
                                         from_point_ref=RoadPointRefStructure(
                                             value='',
@@ -3502,7 +3851,9 @@ obj = PublicationDelivery(
                                         id='gis:RdE_RueDuPontDuJour_005toX041',
                                         version='any',
                                         name=MultilingualString(
-                                            value='Rue  Du Point du Jour: Rue Thiere x  Rue du Pont du Jourto  Rue Du Point du Jour x  Rue de Seine'
+                                            content=[
+                                                'Rue  Du Point du Jour: Rue Thiere x  Rue du Pont du Jourto  Rue Du Point du Jour x  Rue de Seine',
+                                            ]
                                         ),
                                         from_point_ref=RoadPointRefStructure(
                                             value='',
@@ -3519,7 +3870,9 @@ obj = PublicationDelivery(
                                         id='gis:RdE_RueDuPointDuJour_041to042',
                                         version='any',
                                         name=MultilingualString(
-                                            value='Rue Du Point du Jour : x  Rue de Seine to   Rue du Pont du Jour  x Bvd  Jean Jaures'
+                                            content=[
+                                                'Rue Du Point du Jour : x  Rue de Seine to   Rue du Pont du Jour  x Bvd  Jean Jaures',
+                                            ]
                                         ),
                                         from_point_ref=RoadPointRefStructure(
                                             value='',
@@ -3536,7 +3889,9 @@ obj = PublicationDelivery(
                                         id='gis:RdE_BvdJeanJaures_021to022',
                                         version='any',
                                         name=MultilingualString(
-                                            value='Bvd Jean Jaures:  Rue du Pont du Jour  x Bvd  Jean Jaures to  Bvd  Jean Jaures x Rue Du Dome'
+                                            content=[
+                                                'Bvd Jean Jaures:  Rue du Pont du Jour  x Bvd  Jean Jaures to  Bvd  Jean Jaures x Rue Du Dome',
+                                            ]
                                         ),
                                         from_point_ref=RoadPointRefStructure(
                                             value='',
@@ -3553,7 +3908,9 @@ obj = PublicationDelivery(
                                         id='gis:RdE_BvdJeanJaures_022to023',
                                         version='any',
                                         name=MultilingualString(
-                                            value='Bvd Jean Jaures:   Bvd  Jean Jaures x Rue Du Dome to    Av Gen Leclerc :   x Bvd  Jean Jaures'
+                                            content=[
+                                                'Bvd Jean Jaures:   Bvd  Jean Jaures x Rue Du Dome to    Av Gen Leclerc :   x Bvd  Jean Jaures',
+                                            ]
                                         ),
                                         from_point_ref=RoadPointRefStructure(
                                             value='',
@@ -3570,7 +3927,9 @@ obj = PublicationDelivery(
                                         id='gis:RdE_AvGenLeclerc_050to051',
                                         version='any',
                                         name=MultilingualString(
-                                            value='Av Gen Leclerc :   x Bvd  Jean Jaures  to  Av Gen Leclerc x Rue de la ferme'
+                                            content=[
+                                                'Av Gen Leclerc :   x Bvd  Jean Jaures  to  Av Gen Leclerc x Rue de la ferme',
+                                            ]
                                         ),
                                         from_point_ref=RoadPointRefStructure(
                                             value='',
@@ -3587,7 +3946,9 @@ obj = PublicationDelivery(
                                         id='gis:RdE_AvGenLeclerc_051to052',
                                         version='any',
                                         name=MultilingualString(
-                                            value='Av Gen Leclerc : Av Gen Leclerc x Rue de la ferme to    Av Gen Leclerc   x Pont de Sevres'
+                                            content=[
+                                                'Av Gen Leclerc : Av Gen Leclerc x Rue de la ferme to    Av Gen Leclerc   x Pont de Sevres',
+                                            ]
                                         ),
                                         from_point_ref=RoadPointRefStructure(
                                             value='',
