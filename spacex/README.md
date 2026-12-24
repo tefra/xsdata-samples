@@ -2,6 +2,8 @@
 
 ## Launches
 
+The API repository is archived, the suite uses a stored response.
+
 - Generate models from the launches endpoint response
 - Verify bindings
 
