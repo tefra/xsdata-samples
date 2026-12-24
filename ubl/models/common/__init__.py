@@ -1,86 +1,86 @@
-from ubl.models.common.bdndr_ccts_cct_schema_module_1_1 import (
+from .bdndr_ccts_cct_schema_module_1_1 import (
     AmountType as CctsCctSchemaModuleAmountType,
 )
-from ubl.models.common.bdndr_ccts_cct_schema_module_1_1 import (
+from .bdndr_ccts_cct_schema_module_1_1 import (
     BinaryObjectType as CctsCctSchemaModuleBinaryObjectType,
 )
-from ubl.models.common.bdndr_ccts_cct_schema_module_1_1 import (
+from .bdndr_ccts_cct_schema_module_1_1 import (
     CodeType as CctsCctSchemaModuleCodeType,
 )
-from ubl.models.common.bdndr_ccts_cct_schema_module_1_1 import (
+from .bdndr_ccts_cct_schema_module_1_1 import (
     DateTimeType as CctsCctSchemaModuleDateTimeType,
 )
-from ubl.models.common.bdndr_ccts_cct_schema_module_1_1 import (
+from .bdndr_ccts_cct_schema_module_1_1 import (
     IdentifierType as CctsCctSchemaModuleIdentifierType,
 )
-from ubl.models.common.bdndr_ccts_cct_schema_module_1_1 import (
+from .bdndr_ccts_cct_schema_module_1_1 import (
     IndicatorType as CctsCctSchemaModuleIndicatorType,
 )
-from ubl.models.common.bdndr_ccts_cct_schema_module_1_1 import (
+from .bdndr_ccts_cct_schema_module_1_1 import (
     MeasureType as CctsCctSchemaModuleMeasureType,
 )
-from ubl.models.common.bdndr_ccts_cct_schema_module_1_1 import (
+from .bdndr_ccts_cct_schema_module_1_1 import (
     NumericType as CctsCctSchemaModuleNumericType,
 )
-from ubl.models.common.bdndr_ccts_cct_schema_module_1_1 import (
+from .bdndr_ccts_cct_schema_module_1_1 import (
     QuantityType as CctsCctSchemaModuleQuantityType,
 )
-from ubl.models.common.bdndr_ccts_cct_schema_module_1_1 import (
+from .bdndr_ccts_cct_schema_module_1_1 import (
     TextType as CctsCctSchemaModuleTextType,
 )
-from ubl.models.common.bdndr_unqualified_data_types_1_1 import (
+from .bdndr_unqualified_data_types_1_1 import (
     AmountType as UnqualifiedDataTypesAmountType,
 )
-from ubl.models.common.bdndr_unqualified_data_types_1_1 import (
+from .bdndr_unqualified_data_types_1_1 import (
     BinaryObjectType as UnqualifiedDataTypesBinaryObjectType,
 )
-from ubl.models.common.bdndr_unqualified_data_types_1_1 import (
+from .bdndr_unqualified_data_types_1_1 import (
     CodeType as UnqualifiedDataTypesCodeType,
 )
-from ubl.models.common.bdndr_unqualified_data_types_1_1 import (
+from .bdndr_unqualified_data_types_1_1 import (
     DateTimeType as UnqualifiedDataTypesDateTimeType,
 )
-from ubl.models.common.bdndr_unqualified_data_types_1_1 import (
+from .bdndr_unqualified_data_types_1_1 import (
     DateType as BdndrUnqualifiedDataTypes11DateType,
 )
-from ubl.models.common.bdndr_unqualified_data_types_1_1 import (
+from .bdndr_unqualified_data_types_1_1 import (
     GraphicType,
     PictureType,
     SoundType,
     TimeType,
     VideoType,
 )
-from ubl.models.common.bdndr_unqualified_data_types_1_1 import (
+from .bdndr_unqualified_data_types_1_1 import (
     IdentifierType as UnqualifiedDataTypesIdentifierType,
 )
-from ubl.models.common.bdndr_unqualified_data_types_1_1 import (
+from .bdndr_unqualified_data_types_1_1 import (
     IndicatorType as UnqualifiedDataTypesIndicatorType,
 )
-from ubl.models.common.bdndr_unqualified_data_types_1_1 import (
+from .bdndr_unqualified_data_types_1_1 import (
     MeasureType as UnqualifiedDataTypesMeasureType,
 )
-from ubl.models.common.bdndr_unqualified_data_types_1_1 import (
+from .bdndr_unqualified_data_types_1_1 import (
     NameType as BdndrUnqualifiedDataTypes11NameType,
 )
-from ubl.models.common.bdndr_unqualified_data_types_1_1 import (
+from .bdndr_unqualified_data_types_1_1 import (
     NumericType as UnqualifiedDataTypesNumericType,
 )
-from ubl.models.common.bdndr_unqualified_data_types_1_1 import (
+from .bdndr_unqualified_data_types_1_1 import (
     PercentType as BdndrUnqualifiedDataTypes11PercentType,
 )
-from ubl.models.common.bdndr_unqualified_data_types_1_1 import (
+from .bdndr_unqualified_data_types_1_1 import (
     QuantityType as UnqualifiedDataTypesQuantityType,
 )
-from ubl.models.common.bdndr_unqualified_data_types_1_1 import (
+from .bdndr_unqualified_data_types_1_1 import (
     RateType as BdndrUnqualifiedDataTypes11RateType,
 )
-from ubl.models.common.bdndr_unqualified_data_types_1_1 import (
+from .bdndr_unqualified_data_types_1_1 import (
     TextType as UnqualifiedDataTypesTextType,
 )
-from ubl.models.common.bdndr_unqualified_data_types_1_1 import (
+from .bdndr_unqualified_data_types_1_1 import (
     ValueType as BdndrUnqualifiedDataTypes11ValueType,
 )
-from ubl.models.common.ubl_common_aggregate_components_2_5 import (
+from .ubl_common_aggregate_components_2_5 import (
     AcceptanceTransportEvent,
     AccessoryRelatedItem,
     AccountingContact,
@@ -1295,67 +1295,57 @@ from ubl.models.common.ubl_common_aggregate_components_2_5 import (
     WorkReportLineReference,
     WorkReportLineType,
 )
-from ubl.models.common.ubl_common_aggregate_components_2_5 import (
+from .ubl_common_aggregate_components_2_5 import (
     CertificateType as AggregateCertificateType,
 )
-from ubl.models.common.ubl_common_aggregate_components_2_5 import (
+from .ubl_common_aggregate_components_2_5 import (
     Condition as AggregateCondition,
 )
-from ubl.models.common.ubl_common_aggregate_components_2_5 import (
+from .ubl_common_aggregate_components_2_5 import (
     ConditionType as AggregateConditionType,
 )
-from ubl.models.common.ubl_common_aggregate_components_2_5 import (
+from .ubl_common_aggregate_components_2_5 import (
     ConsumptionType as AggregateConsumptionType,
 )
-from ubl.models.common.ubl_common_aggregate_components_2_5 import (
+from .ubl_common_aggregate_components_2_5 import (
     ContractType as AggregateContractType,
 )
-from ubl.models.common.ubl_common_aggregate_components_2_5 import (
-    Duty as AggregateDuty,
-)
-from ubl.models.common.ubl_common_aggregate_components_2_5 import (
-    DutyType as AggregateDutyType,
-)
-from ubl.models.common.ubl_common_aggregate_components_2_5 import (
-    Location as AggregateLocation,
-)
-from ubl.models.common.ubl_common_aggregate_components_2_5 import (
+from .ubl_common_aggregate_components_2_5 import Duty as AggregateDuty
+from .ubl_common_aggregate_components_2_5 import DutyType as AggregateDutyType
+from .ubl_common_aggregate_components_2_5 import Location as AggregateLocation
+from .ubl_common_aggregate_components_2_5 import (
     LocationType as AggregateLocationType,
 )
-from ubl.models.common.ubl_common_aggregate_components_2_5 import (
+from .ubl_common_aggregate_components_2_5 import (
     MeterReadingType as AggregateMeterReadingType,
 )
-from ubl.models.common.ubl_common_aggregate_components_2_5 import (
+from .ubl_common_aggregate_components_2_5 import (
     PartyType as AggregatePartyType,
 )
-from ubl.models.common.ubl_common_aggregate_components_2_5 import (
+from .ubl_common_aggregate_components_2_5 import (
     PriceType as AggregatePriceType,
 )
-from ubl.models.common.ubl_common_aggregate_components_2_5 import (
-    Response as AggregateResponse,
-)
-from ubl.models.common.ubl_common_aggregate_components_2_5 import (
+from .ubl_common_aggregate_components_2_5 import Response as AggregateResponse
+from .ubl_common_aggregate_components_2_5 import (
     ResponseType as AggregateResponseType,
 )
-from ubl.models.common.ubl_common_aggregate_components_2_5 import (
+from .ubl_common_aggregate_components_2_5 import (
     ShipmentStageType as AggregateShipmentStageType,
 )
-from ubl.models.common.ubl_common_aggregate_components_2_5 import (
+from .ubl_common_aggregate_components_2_5 import (
     Signature as AggregateComponentsSignature,
 )
-from ubl.models.common.ubl_common_aggregate_components_2_5 import (
+from .ubl_common_aggregate_components_2_5 import (
     SignatureType as AggregateComponentsSignatureType,
 )
-from ubl.models.common.ubl_common_aggregate_components_2_5 import (
-    Status as AggregateStatus,
-)
-from ubl.models.common.ubl_common_aggregate_components_2_5 import (
+from .ubl_common_aggregate_components_2_5 import Status as AggregateStatus
+from .ubl_common_aggregate_components_2_5 import (
     StatusType as AggregateStatusType,
 )
-from ubl.models.common.ubl_common_aggregate_components_2_5 import (
+from .ubl_common_aggregate_components_2_5 import (
     TelecommunicationsSupplyType as AggregateTelecommunicationsSupplyType,
 )
-from ubl.models.common.ubl_common_basic_components_2_5 import (
+from .ubl_common_basic_components_2_5 import (
     AcceptanceIndicator,
     AcceptanceIndicatorType,
     AcceptedIndicator,
@@ -3711,155 +3701,133 @@ from ubl.models.common.ubl_common_basic_components_2_5 import (
     Xpath,
     XpathType,
 )
-from ubl.models.common.ubl_common_basic_components_2_5 import (
+from .ubl_common_basic_components_2_5 import (
     AllowanceChargeReasonCodeType as BasicComponentsAllowanceChargeReasonCodeType,
 )
-from ubl.models.common.ubl_common_basic_components_2_5 import (
+from .ubl_common_basic_components_2_5 import (
     AmountType as BasicComponents25AmountType,
 )
-from ubl.models.common.ubl_common_basic_components_2_5 import (
+from .ubl_common_basic_components_2_5 import (
     CanonicalizationMethod as BasicComponentsCanonicalizationMethod,
 )
-from ubl.models.common.ubl_common_basic_components_2_5 import (
+from .ubl_common_basic_components_2_5 import (
     CanonicalizationMethodType as BasicComponentsCanonicalizationMethodType,
 )
-from ubl.models.common.ubl_common_basic_components_2_5 import (
+from .ubl_common_basic_components_2_5 import (
     CertificateType as BasicCertificateType,
 )
-from ubl.models.common.ubl_common_basic_components_2_5 import (
+from .ubl_common_basic_components_2_5 import (
     ChannelCodeType as BasicComponentsChannelCodeType,
 )
-from ubl.models.common.ubl_common_basic_components_2_5 import (
+from .ubl_common_basic_components_2_5 import (
     CodeType as BasicComponents25CodeType,
 )
-from ubl.models.common.ubl_common_basic_components_2_5 import (
-    Condition as BasicCondition,
-)
-from ubl.models.common.ubl_common_basic_components_2_5 import (
+from .ubl_common_basic_components_2_5 import Condition as BasicCondition
+from .ubl_common_basic_components_2_5 import (
     ConditionType as BasicConditionType,
 )
-from ubl.models.common.ubl_common_basic_components_2_5 import (
+from .ubl_common_basic_components_2_5 import (
     ConsumptionType as BasicConsumptionType,
 )
-from ubl.models.common.ubl_common_basic_components_2_5 import (
-    ContractType as BasicContractType,
-)
-from ubl.models.common.ubl_common_basic_components_2_5 import (
+from .ubl_common_basic_components_2_5 import ContractType as BasicContractType
+from .ubl_common_basic_components_2_5 import (
     CurrencyCodeType as BasicComponentsCurrencyCodeType,
 )
-from ubl.models.common.ubl_common_basic_components_2_5 import (
+from .ubl_common_basic_components_2_5 import (
     DateType as BasicComponents25DateType,
 )
-from ubl.models.common.ubl_common_basic_components_2_5 import (
+from .ubl_common_basic_components_2_5 import (
     DocumentStatusCodeType as BasicComponentsDocumentStatusCodeType,
 )
-from ubl.models.common.ubl_common_basic_components_2_5 import Duty as BasicDuty
-from ubl.models.common.ubl_common_basic_components_2_5 import (
-    DutyType as BasicDutyType,
-)
-from ubl.models.common.ubl_common_basic_components_2_5 import (
+from .ubl_common_basic_components_2_5 import Duty as BasicDuty
+from .ubl_common_basic_components_2_5 import DutyType as BasicDutyType
+from .ubl_common_basic_components_2_5 import (
     LatitudeDirectionCodeType as BasicComponentsLatitudeDirectionCodeType,
 )
-from ubl.models.common.ubl_common_basic_components_2_5 import (
+from .ubl_common_basic_components_2_5 import (
     LineStatusCodeType as BasicComponentsLineStatusCodeType,
 )
-from ubl.models.common.ubl_common_basic_components_2_5 import (
-    Location as BasicLocation,
-)
-from ubl.models.common.ubl_common_basic_components_2_5 import (
-    LocationType as BasicLocationType,
-)
-from ubl.models.common.ubl_common_basic_components_2_5 import (
+from .ubl_common_basic_components_2_5 import Location as BasicLocation
+from .ubl_common_basic_components_2_5 import LocationType as BasicLocationType
+from .ubl_common_basic_components_2_5 import (
     LongitudeDirectionCodeType as BasicComponentsLongitudeDirectionCodeType,
 )
-from ubl.models.common.ubl_common_basic_components_2_5 import (
+from .ubl_common_basic_components_2_5 import (
     ManifestType as BasicComponentsManifestType,
 )
-from ubl.models.common.ubl_common_basic_components_2_5 import (
+from .ubl_common_basic_components_2_5 import (
     MeasureType as BasicComponents25MeasureType,
 )
-from ubl.models.common.ubl_common_basic_components_2_5 import (
+from .ubl_common_basic_components_2_5 import (
     MeterReadingType as BasicMeterReadingType,
 )
-from ubl.models.common.ubl_common_basic_components_2_5 import (
+from .ubl_common_basic_components_2_5 import (
     NameType as BasicComponents25NameType,
 )
-from ubl.models.common.ubl_common_basic_components_2_5 import (
+from .ubl_common_basic_components_2_5 import (
     PackagingTypeCodeType as BasicComponentsPackagingTypeCodeType,
 )
-from ubl.models.common.ubl_common_basic_components_2_5 import (
-    PartyType as BasicPartyType,
-)
-from ubl.models.common.ubl_common_basic_components_2_5 import (
+from .ubl_common_basic_components_2_5 import PartyType as BasicPartyType
+from .ubl_common_basic_components_2_5 import (
     PaymentMeansCodeType as BasicComponentsPaymentMeansCodeType,
 )
-from ubl.models.common.ubl_common_basic_components_2_5 import (
+from .ubl_common_basic_components_2_5 import (
     PercentType as BasicComponents25PercentType,
 )
-from ubl.models.common.ubl_common_basic_components_2_5 import (
-    PriceType as BasicPriceType,
-)
-from ubl.models.common.ubl_common_basic_components_2_5 import (
+from .ubl_common_basic_components_2_5 import PriceType as BasicPriceType
+from .ubl_common_basic_components_2_5 import (
     QuantityType as BasicComponents25QuantityType,
 )
-from ubl.models.common.ubl_common_basic_components_2_5 import (
+from .ubl_common_basic_components_2_5 import (
     RateType as BasicComponents25RateType,
 )
-from ubl.models.common.ubl_common_basic_components_2_5 import (
+from .ubl_common_basic_components_2_5 import (
     ReceiptAdviceTypeCodeType as BasicComponentsReceiptAdviceTypeCodeType,
 )
-from ubl.models.common.ubl_common_basic_components_2_5 import (
+from .ubl_common_basic_components_2_5 import (
     Reference as BasicComponentsReference,
 )
-from ubl.models.common.ubl_common_basic_components_2_5 import (
+from .ubl_common_basic_components_2_5 import (
     ReferenceType as BasicComponentsReferenceType,
 )
-from ubl.models.common.ubl_common_basic_components_2_5 import (
-    Response as BasicResponse,
-)
-from ubl.models.common.ubl_common_basic_components_2_5 import (
-    ResponseType as BasicResponseType,
-)
-from ubl.models.common.ubl_common_basic_components_2_5 import (
+from .ubl_common_basic_components_2_5 import Response as BasicResponse
+from .ubl_common_basic_components_2_5 import ResponseType as BasicResponseType
+from .ubl_common_basic_components_2_5 import (
     ShipmentStageType as BasicShipmentStageType,
 )
-from ubl.models.common.ubl_common_basic_components_2_5 import (
+from .ubl_common_basic_components_2_5 import (
     SignatureMethod as BasicComponentsSignatureMethod,
 )
-from ubl.models.common.ubl_common_basic_components_2_5 import (
+from .ubl_common_basic_components_2_5 import (
     SignatureMethodType as BasicComponentsSignatureMethodType,
 )
-from ubl.models.common.ubl_common_basic_components_2_5 import (
-    Status as BasicStatus,
-)
-from ubl.models.common.ubl_common_basic_components_2_5 import (
-    StatusType as BasicStatusType,
-)
-from ubl.models.common.ubl_common_basic_components_2_5 import (
+from .ubl_common_basic_components_2_5 import Status as BasicStatus
+from .ubl_common_basic_components_2_5 import StatusType as BasicStatusType
+from .ubl_common_basic_components_2_5 import (
     SubstitutionStatusCodeType as BasicComponentsSubstitutionStatusCodeType,
 )
-from ubl.models.common.ubl_common_basic_components_2_5 import (
+from .ubl_common_basic_components_2_5 import (
     TelecommunicationsSupplyType as BasicTelecommunicationsSupplyType,
 )
-from ubl.models.common.ubl_common_basic_components_2_5 import (
+from .ubl_common_basic_components_2_5 import (
     TextType as BasicComponents25TextType,
 )
-from ubl.models.common.ubl_common_basic_components_2_5 import (
+from .ubl_common_basic_components_2_5 import (
     TransportEquipmentTypeCodeType as BasicComponentsTransportEquipmentTypeCodeType,
 )
-from ubl.models.common.ubl_common_basic_components_2_5 import (
+from .ubl_common_basic_components_2_5 import (
     TransportModeCodeType as BasicComponentsTransportModeCodeType,
 )
-from ubl.models.common.ubl_common_basic_components_2_5 import (
+from .ubl_common_basic_components_2_5 import (
     ValueType as BasicComponents25ValueType,
 )
-from ubl.models.common.ubl_common_basic_components_2_5 import (
+from .ubl_common_basic_components_2_5 import (
     WeekDayCodeType as BasicComponentsWeekDayCodeType,
 )
-from ubl.models.common.ubl_common_basic_components_2_5 import (
+from .ubl_common_basic_components_2_5 import (
     WeighingMethodCodeType as BasicComponentsWeighingMethodCodeType,
 )
-from ubl.models.common.ubl_common_extension_components_2_5 import (
+from .ubl_common_extension_components_2_5 import (
     ExtensionAgencyId,
     ExtensionAgencyIdtype,
     ExtensionAgencyName,
@@ -3880,74 +3848,72 @@ from ubl.models.common.ubl_common_extension_components_2_5 import (
     UblextensionsType,
     UblextensionType,
 )
-from ubl.models.common.ubl_common_signature_components_2_5 import (
+from .ubl_common_signature_components_2_5 import (
     UbldocumentSignatures,
     UbldocumentSignaturesType,
 )
-from ubl.models.common.ubl_extension_content_data_type_2_5 import (
-    ExtensionContentType,
-)
-from ubl.models.common.ubl_qualified_data_types_2_5 import (
+from .ubl_extension_content_data_type_2_5 import ExtensionContentType
+from .ubl_qualified_data_types_2_5 import (
     AllowanceChargeReasonCodeType as QualifiedDataTypesAllowanceChargeReasonCodeType,
 )
-from ubl.models.common.ubl_qualified_data_types_2_5 import (
+from .ubl_qualified_data_types_2_5 import (
     ChannelCodeType as QualifiedDataTypesChannelCodeType,
 )
-from ubl.models.common.ubl_qualified_data_types_2_5 import (
+from .ubl_qualified_data_types_2_5 import (
     ChipCodeType,
     CountryIdentificationCodeType,
     LanguageCodeType,
     OperatorCodeType,
     UnitOfMeasureCodeType,
 )
-from ubl.models.common.ubl_qualified_data_types_2_5 import (
+from .ubl_qualified_data_types_2_5 import (
     CurrencyCodeType as QualifiedDataTypesCurrencyCodeType,
 )
-from ubl.models.common.ubl_qualified_data_types_2_5 import (
+from .ubl_qualified_data_types_2_5 import (
     DocumentStatusCodeType as QualifiedDataTypesDocumentStatusCodeType,
 )
-from ubl.models.common.ubl_qualified_data_types_2_5 import (
+from .ubl_qualified_data_types_2_5 import (
     LatitudeDirectionCodeType as QualifiedDataTypesLatitudeDirectionCodeType,
 )
-from ubl.models.common.ubl_qualified_data_types_2_5 import (
+from .ubl_qualified_data_types_2_5 import (
     LineStatusCodeType as QualifiedDataTypesLineStatusCodeType,
 )
-from ubl.models.common.ubl_qualified_data_types_2_5 import (
+from .ubl_qualified_data_types_2_5 import (
     LongitudeDirectionCodeType as QualifiedDataTypesLongitudeDirectionCodeType,
 )
-from ubl.models.common.ubl_qualified_data_types_2_5 import (
+from .ubl_qualified_data_types_2_5 import (
     PackagingTypeCodeType as QualifiedDataTypesPackagingTypeCodeType,
 )
-from ubl.models.common.ubl_qualified_data_types_2_5 import (
+from .ubl_qualified_data_types_2_5 import (
     PaymentMeansCodeType as QualifiedDataTypesPaymentMeansCodeType,
 )
-from ubl.models.common.ubl_qualified_data_types_2_5 import (
+from .ubl_qualified_data_types_2_5 import (
     ReceiptAdviceTypeCodeType as QualifiedDataTypesReceiptAdviceTypeCodeType,
 )
-from ubl.models.common.ubl_qualified_data_types_2_5 import (
+from .ubl_qualified_data_types_2_5 import (
     SubstitutionStatusCodeType as QualifiedDataTypesSubstitutionStatusCodeType,
 )
-from ubl.models.common.ubl_qualified_data_types_2_5 import (
+from .ubl_qualified_data_types_2_5 import (
     TransportEquipmentTypeCodeType as QualifiedDataTypesTransportEquipmentTypeCodeType,
 )
-from ubl.models.common.ubl_qualified_data_types_2_5 import (
+from .ubl_qualified_data_types_2_5 import (
     TransportModeCodeType as QualifiedDataTypesTransportModeCodeType,
 )
-from ubl.models.common.ubl_qualified_data_types_2_5 import (
+from .ubl_qualified_data_types_2_5 import (
     WeekDayCodeType as QualifiedDataTypesWeekDayCodeType,
 )
-from ubl.models.common.ubl_qualified_data_types_2_5 import (
+from .ubl_qualified_data_types_2_5 import (
     WeighingMethodCodeType as QualifiedDataTypesWeighingMethodCodeType,
 )
-from ubl.models.common.ubl_signature_aggregate_components_2_5 import (
+from .ubl_signature_aggregate_components_2_5 import (
     SignatureInformation,
     SignatureInformationType,
 )
-from ubl.models.common.ubl_signature_basic_components_2_5 import (
+from .ubl_signature_basic_components_2_5 import (
     ReferencedSignatureId,
     ReferencedSignatureIdtype,
 )
-from ubl.models.common.ubl_xad_es01903v132_201601_2_5 import (
+from .ubl_xad_es01903v132_201601_2_5 import (
     AllDataObjectsTimeStamp,
     AnyModel,
     AnyType,
@@ -4053,16 +4019,16 @@ from ubl.models.common.ubl_xad_es01903v132_201601_2_5 import (
     XadEstimeStamp,
     XadEstimeStampType,
 )
-from ubl.models.common.ubl_xad_es01903v132_201601_2_5 import (
+from .ubl_xad_es01903v132_201601_2_5 import (
     ArchiveTimeStamp as Es01903V132ArchiveTimeStamp,
 )
-from ubl.models.common.ubl_xad_es01903v132_201601_2_5 import (
+from .ubl_xad_es01903v132_201601_2_5 import (
     IdentifierType as XadEs01903V13220160125IdentifierType,
 )
-from ubl.models.common.ubl_xad_es01903v141_201601_2_5 import (
+from .ubl_xad_es01903v141_201601_2_5 import (
     ArchiveTimeStamp as Es01903V141ArchiveTimeStamp,
 )
-from ubl.models.common.ubl_xad_es01903v141_201601_2_5 import (
+from .ubl_xad_es01903v141_201601_2_5 import (
     AttributeCertificateRefsV2,
     CompleteCertificateRefsTypeV2,
     CompleteCertificateRefsV2,
@@ -4078,7 +4044,7 @@ from ubl.models.common.ubl_xad_es01903v141_201601_2_5 import (
     TimeStampValidationData,
     ValidationDataType,
 )
-from ubl.models.common.ubl_xmldsig11_schema_2_5 import (
+from .ubl_xmldsig11_schema_2_5 import (
     CharTwoFieldParamsType,
     CurveType,
     DerencodedKeyValue,
@@ -4101,13 +4067,13 @@ from ubl.models.common.ubl_xmldsig11_schema_2_5 import (
     X509Digest,
     X509DigestType,
 )
-from ubl.models.common.ubl_xmldsig_core_schema_2_5 import (
+from .ubl_xmldsig_core_schema_2_5 import (
     CanonicalizationMethod as XmldsigCoreSchemaCanonicalizationMethod,
 )
-from ubl.models.common.ubl_xmldsig_core_schema_2_5 import (
+from .ubl_xmldsig_core_schema_2_5 import (
     CanonicalizationMethodType as XmldsigCoreSchemaCanonicalizationMethodType,
 )
-from ubl.models.common.ubl_xmldsig_core_schema_2_5 import (
+from .ubl_xmldsig_core_schema_2_5 import (
     DigestMethod,
     DigestMethodType,
     DigestValue,
@@ -4146,25 +4112,25 @@ from ubl.models.common.ubl_xmldsig_core_schema_2_5 import (
     X509DataType,
     X509IssuerSerialType,
 )
-from ubl.models.common.ubl_xmldsig_core_schema_2_5 import (
+from .ubl_xmldsig_core_schema_2_5 import (
     ManifestType as XmldsigCoreSchemaManifestType,
 )
-from ubl.models.common.ubl_xmldsig_core_schema_2_5 import (
+from .ubl_xmldsig_core_schema_2_5 import (
     Reference as XmldsigCoreSchemaReference,
 )
-from ubl.models.common.ubl_xmldsig_core_schema_2_5 import (
+from .ubl_xmldsig_core_schema_2_5 import (
     ReferenceType as XmldsigCoreSchemaReferenceType,
 )
-from ubl.models.common.ubl_xmldsig_core_schema_2_5 import (
+from .ubl_xmldsig_core_schema_2_5 import (
     Signature as XmldsigCoreSchemaSignature,
 )
-from ubl.models.common.ubl_xmldsig_core_schema_2_5 import (
+from .ubl_xmldsig_core_schema_2_5 import (
     SignatureMethod as XmldsigCoreSchemaSignatureMethod,
 )
-from ubl.models.common.ubl_xmldsig_core_schema_2_5 import (
+from .ubl_xmldsig_core_schema_2_5 import (
     SignatureMethodType as XmldsigCoreSchemaSignatureMethodType,
 )
-from ubl.models.common.ubl_xmldsig_core_schema_2_5 import (
+from .ubl_xmldsig_core_schema_2_5 import (
     SignatureType as XmldsigCoreSchemaSignatureType,
 )
 

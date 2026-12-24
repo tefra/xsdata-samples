@@ -2,14 +2,14 @@ from __future__ import annotations
 
 from dataclasses import dataclass, field
 
-from ubl.models.common.ubl_xad_es01903v132_201601_2_5 import (
+from .ubl_xad_es01903v132_201601_2_5 import (
     CertIdlistV2Type,
     CertificateValues,
     ObjectIdentifierType,
     RevocationValues,
     XadEstimeStampType,
 )
-from ubl.models.common.ubl_xmldsig_core_schema_2_5 import DigestMethod
+from .ubl_xmldsig_core_schema_2_5 import DigestMethod
 
 __NAMESPACE__ = "http://uri.etsi.org/01903/v1.4.1#"
 

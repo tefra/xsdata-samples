@@ -2,19 +2,17 @@ from __future__ import annotations
 
 from dataclasses import dataclass, field
 
-from ubl.models.common.bdndr_unqualified_data_types_1_1 import (
+from .bdndr_unqualified_data_types_1_1 import (
     CodeType,
     IdentifierType,
     NameType,
     TextType,
 )
-from ubl.models.common.ubl_common_basic_components_2_5 import (
+from .ubl_common_basic_components_2_5 import (
     Id,
     Name,
 )
-from ubl.models.common.ubl_extension_content_data_type_2_5 import (
-    ExtensionContentType,
-)
+from .ubl_extension_content_data_type_2_5 import ExtensionContentType
 
 __NAMESPACE__ = (
     "urn:oasis:names:specification:ubl:schema:xsd:CommonExtensionComponents-2"

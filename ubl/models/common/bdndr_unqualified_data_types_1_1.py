@@ -4,28 +4,28 @@ from dataclasses import dataclass, field
 
 from xsdata.models.datatype import XmlDate, XmlDateTime, XmlTime
 
-from ubl.models.common.bdndr_ccts_cct_schema_module_1_1 import (
+from .bdndr_ccts_cct_schema_module_1_1 import (
     AmountType as BdndrCctsCctSchemaModule11AmountType,
 )
-from ubl.models.common.bdndr_ccts_cct_schema_module_1_1 import (
+from .bdndr_ccts_cct_schema_module_1_1 import (
     BinaryObjectType as BdndrCctsCctSchemaModule11BinaryObjectType,
 )
-from ubl.models.common.bdndr_ccts_cct_schema_module_1_1 import (
+from .bdndr_ccts_cct_schema_module_1_1 import (
     CodeType as BdndrCctsCctSchemaModule11CodeType,
 )
-from ubl.models.common.bdndr_ccts_cct_schema_module_1_1 import (
+from .bdndr_ccts_cct_schema_module_1_1 import (
     IdentifierType as BdndrCctsCctSchemaModule11IdentifierType,
 )
-from ubl.models.common.bdndr_ccts_cct_schema_module_1_1 import (
+from .bdndr_ccts_cct_schema_module_1_1 import (
     MeasureType as BdndrCctsCctSchemaModule11MeasureType,
 )
-from ubl.models.common.bdndr_ccts_cct_schema_module_1_1 import (
+from .bdndr_ccts_cct_schema_module_1_1 import (
     NumericType as BdndrCctsCctSchemaModule11NumericType,
 )
-from ubl.models.common.bdndr_ccts_cct_schema_module_1_1 import (
+from .bdndr_ccts_cct_schema_module_1_1 import (
     QuantityType as BdndrCctsCctSchemaModule11QuantityType,
 )
-from ubl.models.common.bdndr_ccts_cct_schema_module_1_1 import (
+from .bdndr_ccts_cct_schema_module_1_1 import (
     TextType as BdndrCctsCctSchemaModule11TextType,
 )
 

@@ -2,7 +2,7 @@ from __future__ import annotations
 
 from dataclasses import dataclass, field
 
-from ubl.models.common.ubl_common_aggregate_components_2_5 import (
+from ..common.ubl_common_aggregate_components_2_5 import (
     AgreementCountry,
     DigitalAgreementTerms,
     DigitalProcess,
@@ -11,7 +11,7 @@ from ubl.models.common.ubl_common_aggregate_components_2_5 import (
     RequiredCertificationDocumentReference,
     Signature,
 )
-from ubl.models.common.ubl_common_basic_components_2_5 import (
+from ..common.ubl_common_basic_components_2_5 import (
     AgreementTypeCode,
     CustomizationId,
     Id,
@@ -25,7 +25,7 @@ from ubl.models.common.ubl_common_basic_components_2_5 import (
     Uuid,
     VersionId,
 )
-from ubl.models.common.ubl_common_extension_components_2_5 import Ublextensions
+from ..common.ubl_common_extension_components_2_5 import Ublextensions
 
 __NAMESPACE__ = (
     "urn:oasis:names:specification:ubl:schema:xsd:DigitalAgreement-2"

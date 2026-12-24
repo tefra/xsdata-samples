@@ -5,7 +5,7 @@
     <Format repr="true" eq="true" order="false" unsafeHash="false" frozen="true" slots="false">dataclasses</Format>
     <Structure>filenames</Structure>
     <DocstringStyle>Blank</DocstringStyle>
-    <RelativeImports>false</RelativeImports>
+    <RelativeImports>true</RelativeImports>
     <CompoundFields defaultName="choice" useSubstitutionGroups="false" forceDefaultName="false" maxNameParts="3">false</CompoundFields>
     <WrapperFields>false</WrapperFields>
     <UnnestClasses>false</UnnestClasses>
