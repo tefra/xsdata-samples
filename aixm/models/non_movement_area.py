@@ -1,0 +1,13 @@
+from __future__ import annotations
+
+from dataclasses import dataclass
+
+from aixm.models.non_movement_area_type import NonMovementAreaType
+
+__NAMESPACE__ = "http://www.aixm.aero/schema/5.1.1"
+
+
+@dataclass(kw_only=True)
+class NonMovementArea(NonMovementAreaType):
+    class Meta:
+        namespace = "http://www.aixm.aero/schema/5.1.1"

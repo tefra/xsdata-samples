@@ -1,0 +1,221 @@
+from __future__ import annotations
+
+from dataclasses import dataclass, field
+
+from aixm.models.abstract_aixmtime_slice_type import AbstractAixmtimeSliceType
+from aixm.models.aircraft_characteristic_property_type import (
+    AircraftCharacteristicPropertyType,
+)
+from aixm.models.airport_heliport_property_type import (
+    AirportHeliportPropertyType,
+)
+from aixm.models.code_design_standard_type import CodeDesignStandardType
+from aixm.models.code_procedure_coding_standard_type import (
+    CodeProcedureCodingStandardType,
+)
+from aixm.models.code_yes_no_type import CodeYesNoType
+from aixm.models.landing_takeoff_area_collection_property_type import (
+    LandingTakeoffAreaCollectionPropertyType,
+)
+from aixm.models.navaid_property_type import NavaidPropertyType
+from aixm.models.note_property_type import NotePropertyType
+from aixm.models.procedure_availability_property_type import (
+    ProcedureAvailabilityPropertyType,
+)
+from aixm.models.procedure_transition_property_type import (
+    ProcedureTransitionPropertyType,
+)
+from aixm.models.radar_system_property_type import RadarSystemPropertyType
+from aixm.models.safe_altitude_area_property_type import (
+    SafeAltitudeAreaPropertyType,
+)
+from aixm.models.special_navigation_system_property_type import (
+    SpecialNavigationSystemPropertyType,
+)
+from aixm.models.text_instruction_type import TextInstructionType
+from aixm.models.text_name_type import TextNameType
+from aixm.models.text_sidstardesignator_type import TextSidstardesignatorType
+
+__NAMESPACE__ = "http://www.aixm.aero/schema/5.1.1"
+
+
+@dataclass(kw_only=True)
+class StandardInstrumentArrivalTimeSliceType(AbstractAixmtimeSliceType):
+    communication_failure_instruction: TextInstructionType | None = field(
+        default=None,
+        metadata={
+            "name": "communicationFailureInstruction",
+            "type": "Element",
+            "namespace": "http://www.aixm.aero/schema/5.1.1",
+            "nillable": True,
+        },
+    )
+    instruction: TextInstructionType | None = field(
+        default=None,
+        metadata={
+            "type": "Element",
+            "namespace": "http://www.aixm.aero/schema/5.1.1",
+            "nillable": True,
+        },
+    )
+    design_criteria: CodeDesignStandardType | None = field(
+        default=None,
+        metadata={
+            "name": "designCriteria",
+            "type": "Element",
+            "namespace": "http://www.aixm.aero/schema/5.1.1",
+            "nillable": True,
+        },
+    )
+    coding_standard: CodeProcedureCodingStandardType | None = field(
+        default=None,
+        metadata={
+            "name": "codingStandard",
+            "type": "Element",
+            "namespace": "http://www.aixm.aero/schema/5.1.1",
+            "nillable": True,
+        },
+    )
+    flight_checked: CodeYesNoType | None = field(
+        default=None,
+        metadata={
+            "name": "flightChecked",
+            "type": "Element",
+            "namespace": "http://www.aixm.aero/schema/5.1.1",
+            "nillable": True,
+        },
+    )
+    name: TextNameType | None = field(
+        default=None,
+        metadata={
+            "type": "Element",
+            "namespace": "http://www.aixm.aero/schema/5.1.1",
+            "nillable": True,
+        },
+    )
+    rnav: CodeYesNoType | None = field(
+        default=None,
+        metadata={
+            "name": "RNAV",
+            "type": "Element",
+            "namespace": "http://www.aixm.aero/schema/5.1.1",
+            "nillable": True,
+        },
+    )
+    availability: list[ProcedureAvailabilityPropertyType | None] = field(
+        default_factory=list,
+        metadata={
+            "type": "Element",
+            "namespace": "http://www.aixm.aero/schema/5.1.1",
+            "nillable": True,
+        },
+    )
+    airport_heliport: list[AirportHeliportPropertyType | None] = field(
+        default_factory=list,
+        metadata={
+            "name": "airportHeliport",
+            "type": "Element",
+            "namespace": "http://www.aixm.aero/schema/5.1.1",
+            "nillable": True,
+        },
+    )
+    aircraft_characteristic: list[
+        AircraftCharacteristicPropertyType | None
+    ] = field(
+        default_factory=list,
+        metadata={
+            "name": "aircraftCharacteristic",
+            "type": "Element",
+            "namespace": "http://www.aixm.aero/schema/5.1.1",
+            "nillable": True,
+        },
+    )
+    flight_transition: list[ProcedureTransitionPropertyType | None] = field(
+        default_factory=list,
+        metadata={
+            "name": "flightTransition",
+            "type": "Element",
+            "namespace": "http://www.aixm.aero/schema/5.1.1",
+            "nillable": True,
+        },
+    )
+    guidance_facility_special_navigation_system_or_guidance_facility_radar_or_guidance_facility_navaid: (
+        SpecialNavigationSystemPropertyType
+        | RadarSystemPropertyType
+        | NavaidPropertyType
+        | None
+    ) = field(
+        default=None,
+        metadata={
+            "type": "Elements",
+            "choices": (
+                {
+                    "name": "guidanceFacility_specialNavigationSystem",
+                    "type": SpecialNavigationSystemPropertyType,
+                    "namespace": "http://www.aixm.aero/schema/5.1.1",
+                    "nillable": True,
+                },
+                {
+                    "name": "guidanceFacility_radar",
+                    "type": RadarSystemPropertyType,
+                    "namespace": "http://www.aixm.aero/schema/5.1.1",
+                    "nillable": True,
+                },
+                {
+                    "name": "guidanceFacility_navaid",
+                    "type": NavaidPropertyType,
+                    "namespace": "http://www.aixm.aero/schema/5.1.1",
+                    "nillable": True,
+                },
+            ),
+        },
+    )
+    annotation: list[NotePropertyType | None] = field(
+        default_factory=list,
+        metadata={
+            "type": "Element",
+            "namespace": "http://www.aixm.aero/schema/5.1.1",
+            "nillable": True,
+        },
+    )
+    safe_altitude: SafeAltitudeAreaPropertyType | None = field(
+        default=None,
+        metadata={
+            "name": "safeAltitude",
+            "type": "Element",
+            "namespace": "http://www.aixm.aero/schema/5.1.1",
+            "nillable": True,
+        },
+    )
+    designator: TextSidstardesignatorType | None = field(
+        default=None,
+        metadata={
+            "type": "Element",
+            "namespace": "http://www.aixm.aero/schema/5.1.1",
+            "nillable": True,
+        },
+    )
+    arrival: LandingTakeoffAreaCollectionPropertyType | None = field(
+        default=None,
+        metadata={
+            "type": "Element",
+            "namespace": "http://www.aixm.aero/schema/5.1.1",
+            "nillable": True,
+        },
+    )
+    extension: list[StandardInstrumentArrivalTimeSliceType.Extension] = field(
+        default_factory=list,
+        metadata={
+            "type": "Element",
+            "namespace": "http://www.aixm.aero/schema/5.1.1",
+        },
+    )
+
+    @dataclass(kw_only=True)
+    class Extension:
+        owns: bool = field(
+            default=False,
+            metadata={
+                "type": "Attribute",
+            },
+        )
