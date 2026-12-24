@@ -562,12 +562,10 @@ class ComponentType:
 
                 @dataclass(kw_only=True)
                 class PortRef:
-                    port_ref: str = field(
+                    port_ref: object = field(
                         metadata={
                             "name": "portRef",
                             "type": "Attribute",
-                            "white_space": "collapse",
-                            "pattern": r"\i[\p{L}\p{N}\.\-:_]*",
                         }
                     )
 

@@ -1,5 +1,4 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<!-- edited with XMLSpy v2018 sp1 (x64) (http://www.altova.com) by ARM Limited (ARM Limited) -->
 <!--
   Licensed to Accellera Systems Initiative Inc. (Accellera) under one or
   more contributor license agreements.  See the NOTICE file distributed
@@ -78,7 +77,7 @@
 												<xs:group ref="ipxact:nameGroup"/>
 												<xs:element name="portRef">
 													<xs:complexType>
-														<xs:attribute name="portRef" type="ipxact:portName" use="required"/>
+														<xs:attribute name="portRef" use="required"/>
 													</xs:complexType>
 												</xs:element>
 												<xs:element ref="ipxact:subPortReference" minOccurs="0" maxOccurs="unbounded"/>
@@ -257,10 +256,6 @@
 			<xs:selector xpath="ipxact:busInterfaces/ipxact:busInterface/ipxact:target/ipxact:transparentBridge"/>
 			<xs:field xpath="@initiatorRef"/>
 		</xs:keyref>
-		<xs:keyref name="indirectInterfaceInitiatorRef" refer="ipxact:interfaceKey">
-			<xs:selector xpath="ipxact:indirectInterfaces/ipxact:indirectInterface/ipxact:transparentBridge"/>
-			<xs:field xpath="@initiatorRef"/>
-		</xs:keyref>
 		<xs:keyref name="channelInterfaceRef" refer="ipxact:interfaceKey">
 			<xs:selector xpath="ipxact:channels/ipxact:channel/ipxact:busInterfaceRef/ipxact:localName"/>
 			<xs:field xpath="."/>
@@ -405,10 +400,6 @@
 		<xs:keyref name="powerDomainRef" refer="ipxact:powerDomainKey">
 			<xs:selector xpath=".//ipxact:powerDomainRef | .//ipxact:subDomainOf"/>
 			<xs:field xpath="."/>
-		</xs:keyref>
-		<xs:keyref name="powerEnQualifierPowerDomainRef" refer="ipxact:powerDomainKey">
-			<xs:selector xpath=".//ipxact:isPowerEn"/>
-			<xs:field xpath="@powerDomainRef"/>
 		</xs:keyref>
 		<xs:key name="externalTypeDefinitionsKey">
 			<xs:selector xpath="ipxact:typeDefinitions/ipxact:externalTypeDefinitions"/>
