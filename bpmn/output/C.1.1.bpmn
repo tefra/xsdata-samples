@@ -1,0 +1,615 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<bpmn:definitions xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:bpmn="http://www.omg.org/spec/BPMN/20100524/MODEL" xmlns:bpmndi="http://www.omg.org/spec/BPMN/20100524/DI" xmlns:camunda="http://activiti.org/bpmn" xmlns:omgdc="http://www.omg.org/spec/DD/20100524/DC" xmlns:omgdi="http://www.omg.org/spec/DD/20100524/DI" xmlns:signavio="http://www.signavio.com" xmlns:style="http://www.w4.eu/spec/DataComposer/20120927/Diagram/Style" xmlns:w4="http://www.w4.eu/spec/BPMN/20110701/MODEL" xmlns:w4graph="http://www.w4.eu/spec/BPMN/20110930/GRAPH" xmlns:xs="http://xsdTypes.org/" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:color="http://www.omg.org/spec/BPMN/non-normative/color/1.0" id="sid-bdb880ac-c464-4e5c-aa56-569d709436e0" name="C.1.1" targetNamespace="http://www.omg.org/spec/BPMN/20100524/MODEL" exporter="Signavio Process Editor, http://www.signavio.com" exporterVersion="7.0.0" xsi:schemaLocation="http://www.omg.org/spec/BPMN/20100524/MODEL BPMN20.xsd" w4:version="1.0">
+  <bpmn:import namespace="http://xsdTypes.org/" location="xsdTypes.xsd" importType="http://www.w3.org/2001/XMLSchema"/>
+  <bpmn:resource id="Bpmn_Resource_6vVHsLHzEeS1nbPdxxCzlg" w4:type="User" name="Team Assistant"/>
+  <bpmn:resource id="Bpmn_Resource_8nPrkLHzEeS1nbPdxxCzlg" w4:type="User" name="Approver"/>
+  <bpmn:resource id="Bpmn_Resource_-IajYLHzEeS1nbPdxxCzlg" w4:type="User" name="Accountant"/>
+  <bpmn:process id="handle-invoice" name="Invoice Handling (OMG BPMN MIWG Demo)" isClosed="true" isExecutable="true">
+    <bpmn:extensionElements>
+      <w4graph:graphStyle>
+        <w4graph:basic background="255,255,255" foreground="0,0,0" autoResize="false" borderColor="100,100,100" collapsed="false"/>
+        <w4graph:root gridVisible="true" snapToGrid="true" rulerVisible="true" snapToGuide="true" rulerUnit="Pixels">
+          <bpmn:Grid spacing="15" color="230,230,230"/>
+          <bpmn:VerticalRuler/>
+          <bpmn:HorizontalRuler/>
+        </w4graph:root>
+      </w4graph:graphStyle>
+    </bpmn:extensionElements>
+    <bpmn:userTask id="approveInvoice" camunda:assignee="${approver}" camunda:formKey="app:approveInvoice.jsf" name="Approve Invoice">
+      <bpmn:extensionElements>
+        <signavio:signavioMetaData metaKey="bgcolor" metaValue="#ffffcc"/>
+        <signavio:signavioMetaData metaKey="adaptereventtype" metaValue=""/>
+        <signavio:signavioMetaData metaKey="documentationlink" metaValue="[]"/>
+        <signavio:signavioMetaData metaKey="test" metaValue=""/>
+        <signavio:signavioMetaData metaKey="adaptertype" metaValue=""/>
+        <signavio:signavioMetaData metaKey="userstory" metaValue="[]"/>
+        <signavio:signavioMetaData metaKey="adapterconfiguration" metaValue=""/>
+        <signavio:signavioMetaData metaKey="adapterclassname" metaValue=""/>
+        <signavio:signavioMetaData metaKey="servicereferenz" metaValue=""/>
+        <signavio:signavioMetaData metaKey="risiko" metaValue=""/>
+        <signavio:signavioMetaData metaKey="erteiltfreigabe" metaValue=""/>
+        <signavio:signavioMetaData metaKey="riskandcontrols" metaValue=""/>
+        <w4graph:graphStyle>
+          <w4graph:basic background="194,215,235" foreground="0,0,0" autoResize="false" borderColor="100,100,100" collapsed="false"/>
+        </w4graph:graphStyle>
+      </bpmn:extensionElements>
+      <bpmn:incoming>bpmn:reviewSuccessful</bpmn:incoming>
+      <bpmn:incoming>bpmn:sequenceFlow_178</bpmn:incoming>
+      <bpmn:outgoing>bpmn:sequenceFlow_180</bpmn:outgoing>
+      <bpmn:ioSpecification id="Bpmn_InputOutputSpecification_Y6GAsLH1EeSuDf0W70XLGw">
+        <bpmn:dataOutput id="Bpmn_DataOutput_Y6S1ALH1EeSuDf0W70XLGw" name="approved" itemSubjectRef="bpmn:xsdBool">
+          <bpmn:extensionElements>
+            <w4graph:graphStyle>
+              <w4graph:basic background="153,153,153" foreground="0,0,0" autoResize="false" borderColor="100,100,100" collapsed="false"/>
+            </w4graph:graphStyle>
+          </bpmn:extensionElements>
+        </bpmn:dataOutput>
+        <bpmn:inputSet id="Bpmn_InputSet_Y6GAsrH1EeSuDf0W70XLGw" name="default input set">
+          <bpmn:outputSetRefs>Bpmn_OutputSet_Y6GAsbH1EeSuDf0W70XLGw</bpmn:outputSetRefs>
+        </bpmn:inputSet>
+        <bpmn:outputSet id="Bpmn_OutputSet_Y6GAsbH1EeSuDf0W70XLGw" name="default output set">
+          <bpmn:dataOutputRefs>Bpmn_DataOutput_Y6S1ALH1EeSuDf0W70XLGw</bpmn:dataOutputRefs>
+          <bpmn:inputSetRefs>Bpmn_InputSet_Y6GAsrH1EeSuDf0W70XLGw</bpmn:inputSetRefs>
+        </bpmn:outputSet>
+      </bpmn:ioSpecification>
+      <bpmn:dataOutputAssociation id="Bpmn_DataOutputAssociation_Y55MYrH1EeSuDf0W70XLGw">
+        <bpmn:extensionElements>
+          <w4graph:graphStyle>
+            <w4graph:basic background="255,255,255" foreground="0,0,0" autoResize="false" borderColor="100,100,100" collapsed="false"/>
+            <w4graph:line routerType="Rectilinear" automaticRoute="false" closestRoute="false" avoidObstacleRoute="false"/>
+          </w4graph:graphStyle>
+        </bpmn:extensionElements>
+        <bpmn:sourceRef>Bpmn_DataOutput_Y6S1ALH1EeSuDf0W70XLGw</bpmn:sourceRef>
+        <bpmn:targetRef>Bpmn_DataObjectReference_YGA4YLH1EeSuDf0W70XLGw</bpmn:targetRef>
+      </bpmn:dataOutputAssociation>
+      <bpmn:potentialOwner id="Bpmn_ResourceRole_MdyGcLH0EeS1nbPdxxCzlg" name="Approve Invoice Potential Owner">
+        <bpmn:resourceRef>bpmn:Bpmn_Resource_8nPrkLHzEeS1nbPdxxCzlg</bpmn:resourceRef>
+      </bpmn:potentialOwner>
+    </bpmn:userTask>
+    <bpmn:userTask id="assignApprover" camunda:assignee="demo" camunda:formKey="app:assignApprover.jsf" name="Assign&#13;&#10;Approver">
+      <bpmn:extensionElements>
+        <signavio:signavioMetaData metaKey="bgcolor" metaValue="#ffffcc"/>
+        <signavio:signavioMetaData metaKey="adaptereventtype" metaValue=""/>
+        <signavio:signavioMetaData metaKey="documentationlink" metaValue="[]"/>
+        <signavio:signavioMetaData metaKey="test" metaValue=""/>
+        <signavio:signavioMetaData metaKey="adaptertype" metaValue=""/>
+        <signavio:signavioMetaData metaKey="userstory" metaValue="[]"/>
+        <signavio:signavioMetaData metaKey="adapterconfiguration" metaValue=""/>
+        <signavio:signavioMetaData metaKey="adapterclassname" metaValue=""/>
+        <signavio:signavioMetaData metaKey="servicereferenz" metaValue=""/>
+        <signavio:signavioMetaData metaKey="risiko" metaValue=""/>
+        <signavio:signavioMetaData metaKey="erteiltfreigabe" metaValue=""/>
+        <signavio:signavioMetaData metaKey="riskandcontrols" metaValue=""/>
+        <w4graph:graphStyle>
+          <w4graph:basic background="194,215,235" foreground="0,0,0" autoResize="false" borderColor="100,100,100" collapsed="false"/>
+        </w4graph:graphStyle>
+      </bpmn:extensionElements>
+      <bpmn:incoming>bpmn:SequenceFlow_1</bpmn:incoming>
+      <bpmn:outgoing>bpmn:sequenceFlow_178</bpmn:outgoing>
+      <bpmn:ioSpecification id="Bpmn_InputOutputSpecification_assignApprover">
+        <bpmn:dataOutput id="Bpmn_DataOutput_assignApprover" name="approver" itemSubjectRef="bpmn:xsdString">
+          <bpmn:extensionElements>
+            <w4graph:graphStyle>
+              <w4graph:basic background="153,153,153" foreground="0,0,0" autoResize="false" borderColor="100,100,100" collapsed="false"/>
+            </w4graph:graphStyle>
+          </bpmn:extensionElements>
+        </bpmn:dataOutput>
+        <bpmn:inputSet id="Bpmn_InputSet_assignApprover" name="default input set">
+          <bpmn:outputSetRefs>Bpmn_OutputSet_assignApprover</bpmn:outputSetRefs>
+        </bpmn:inputSet>
+        <bpmn:outputSet id="Bpmn_OutputSet_assignApprover" name="default output set">
+          <bpmn:dataOutputRefs>Bpmn_DataOutput_assignApprover</bpmn:dataOutputRefs>
+          <bpmn:inputSetRefs>Bpmn_InputSet_assignApprover</bpmn:inputSetRefs>
+        </bpmn:outputSet>
+      </bpmn:ioSpecification>
+      <bpmn:dataOutputAssociation id="Bpmn_DataOutputAssociation_assignApprover">
+        <bpmn:extensionElements>
+          <w4graph:graphStyle>
+            <w4graph:basic background="255,255,255" foreground="0,0,0" autoResize="false" borderColor="100,100,100" collapsed="false"/>
+            <w4graph:line routerType="Rectilinear" automaticRoute="false" closestRoute="false" avoidObstacleRoute="false"/>
+          </w4graph:graphStyle>
+        </bpmn:extensionElements>
+        <bpmn:sourceRef>Bpmn_DataOutput_assignApprover</bpmn:sourceRef>
+        <bpmn:targetRef>Bpmn_DataObjectReference_assignApprover</bpmn:targetRef>
+      </bpmn:dataOutputAssociation>
+      <bpmn:potentialOwner id="Bpmn_ResourceRole_DSeNcLH0EeS1nbPdxxCzlg" name="Assign Approver Potential Owner">
+        <bpmn:resourceRef>bpmn:Bpmn_Resource_6vVHsLHzEeS1nbPdxxCzlg</bpmn:resourceRef>
+      </bpmn:potentialOwner>
+    </bpmn:userTask>
+    <bpmn:userTask id="reviewInvoice" camunda:assignee="demo" camunda:formKey="app:reviewInvoice.jsf" name="Rechnung klären">
+      <bpmn:extensionElements>
+        <signavio:signavioMetaData metaKey="bgcolor" metaValue="#ffffcc"/>
+        <signavio:signavioMetaData metaKey="adaptereventtype" metaValue=""/>
+        <signavio:signavioMetaData metaKey="documentationlink" metaValue="[]"/>
+        <signavio:signavioMetaData metaKey="test" metaValue=""/>
+        <signavio:signavioMetaData metaKey="adaptertype" metaValue=""/>
+        <signavio:signavioMetaData metaKey="userstory" metaValue="[]"/>
+        <signavio:signavioMetaData metaKey="adapterconfiguration" metaValue=""/>
+        <signavio:signavioMetaData metaKey="adapterclassname" metaValue=""/>
+        <signavio:signavioMetaData metaKey="servicereferenz" metaValue=""/>
+        <signavio:signavioMetaData metaKey="risiko" metaValue=""/>
+        <signavio:signavioMetaData metaKey="erteiltfreigabe" metaValue=""/>
+        <signavio:signavioMetaData metaKey="riskandcontrols" metaValue=""/>
+        <w4graph:graphStyle>
+          <w4graph:basic background="194,215,235" foreground="0,0,0" autoResize="false" borderColor="100,100,100" collapsed="false"/>
+        </w4graph:graphStyle>
+      </bpmn:extensionElements>
+      <bpmn:incoming>bpmn:invoiceNotApproved</bpmn:incoming>
+      <bpmn:outgoing>bpmn:sequenceFlow_183</bpmn:outgoing>
+      <bpmn:ioSpecification id="Bpmn_InputOutputSpecification_dB6xs7H1EeSuDf0W70XLGw">
+        <bpmn:dataOutput id="Bpmn_DataOutput_dCG-8LH1EeSuDf0W70XLGw" name="clarified" itemSubjectRef="bpmn:xsdString">
+          <bpmn:extensionElements>
+            <w4graph:graphStyle>
+              <w4graph:basic background="153,153,153" foreground="0,0,0" autoResize="false" borderColor="100,100,100" collapsed="false"/>
+            </w4graph:graphStyle>
+          </bpmn:extensionElements>
+        </bpmn:dataOutput>
+        <bpmn:inputSet id="Bpmn_InputSet_dB6xtbH1EeSuDf0W70XLGw" name="default input set">
+          <bpmn:outputSetRefs>Bpmn_OutputSet_dB6xtLH1EeSuDf0W70XLGw</bpmn:outputSetRefs>
+        </bpmn:inputSet>
+        <bpmn:outputSet id="Bpmn_OutputSet_dB6xtLH1EeSuDf0W70XLGw" name="default output set">
+          <bpmn:dataOutputRefs>Bpmn_DataOutput_dCG-8LH1EeSuDf0W70XLGw</bpmn:dataOutputRefs>
+          <bpmn:inputSetRefs>Bpmn_InputSet_dB6xtbH1EeSuDf0W70XLGw</bpmn:inputSetRefs>
+        </bpmn:outputSet>
+      </bpmn:ioSpecification>
+      <bpmn:dataOutputAssociation id="Bpmn_DataOutputAssociation_dB6xsrH1EeSuDf0W70XLGw">
+        <bpmn:extensionElements>
+          <w4graph:graphStyle>
+            <w4graph:basic background="255,255,255" foreground="0,0,0" autoResize="false" borderColor="100,100,100" collapsed="false"/>
+            <w4graph:line routerType="Rectilinear" automaticRoute="false" closestRoute="false" avoidObstacleRoute="false"/>
+          </w4graph:graphStyle>
+        </bpmn:extensionElements>
+        <bpmn:sourceRef>Bpmn_DataOutput_dCG-8LH1EeSuDf0W70XLGw</bpmn:sourceRef>
+        <bpmn:targetRef>Bpmn_DataObjectReference_cdsDQLH1EeSuDf0W70XLGw</bpmn:targetRef>
+      </bpmn:dataOutputAssociation>
+      <bpmn:potentialOwner id="Bpmn_ResourceRole_GrG9MLH0EeS1nbPdxxCzlg" name="Review Invoice Potential Owner">
+        <bpmn:resourceRef>bpmn:Bpmn_Resource_6vVHsLHzEeS1nbPdxxCzlg</bpmn:resourceRef>
+      </bpmn:potentialOwner>
+    </bpmn:userTask>
+    <bpmn:userTask id="prepareBankTransfer" camunda:candidateGroups="accounting" camunda:formKey="app:prepareBankTransfer.jsf" name="Prepare&#13;&#10;Bank&#13;&#10;Transfer">
+      <bpmn:extensionElements>
+        <signavio:signavioMetaData metaKey="bgcolor" metaValue="#ffffcc"/>
+        <signavio:signavioMetaData metaKey="adaptereventtype" metaValue=""/>
+        <signavio:signavioMetaData metaKey="documentationlink" metaValue="[]"/>
+        <signavio:signavioMetaData metaKey="test" metaValue=""/>
+        <signavio:signavioMetaData metaKey="adaptertype" metaValue=""/>
+        <signavio:signavioMetaData metaKey="userstory" metaValue="[]"/>
+        <signavio:signavioMetaData metaKey="adapterconfiguration" metaValue=""/>
+        <signavio:signavioMetaData metaKey="adapterclassname" metaValue=""/>
+        <signavio:signavioMetaData metaKey="servicereferenz" metaValue=""/>
+        <signavio:signavioMetaData metaKey="risiko" metaValue=""/>
+        <signavio:signavioMetaData metaKey="erteiltfreigabe" metaValue=""/>
+        <signavio:signavioMetaData metaKey="riskandcontrols" metaValue=""/>
+        <w4graph:graphStyle>
+          <w4graph:basic background="194,215,235" foreground="0,0,0" autoResize="false" borderColor="100,100,100" collapsed="false"/>
+        </w4graph:graphStyle>
+      </bpmn:extensionElements>
+      <bpmn:incoming>bpmn:invoiceApproved</bpmn:incoming>
+      <bpmn:outgoing>bpmn:SequenceFlow_2</bpmn:outgoing>
+      <bpmn:potentialOwner id="Bpmn_ResourceRole_PKHJ0LH0EeS1nbPdxxCzlg" name="Prepare Bank Transfer Potential Owner">
+        <bpmn:resourceRef>bpmn:Bpmn_Resource_-IajYLHzEeS1nbPdxxCzlg</bpmn:resourceRef>
+      </bpmn:potentialOwner>
+    </bpmn:userTask>
+    <bpmn:startEvent id="StartEvent_1" camunda:formKey="app:startProcess.jsf" name="Invoice&#13;&#10;received">
+      <bpmn:extensionElements>
+        <signavio:signavioMetaData metaKey="bgcolor" metaValue="#ffffff"/>
+        <signavio:signavioMetaData metaKey="userstory" metaValue="[]"/>
+        <w4graph:graphStyle>
+          <w4graph:basic background="109,183,0" foreground="0,0,0" autoResize="false" borderColor="100,100,100" collapsed="false"/>
+        </w4graph:graphStyle>
+      </bpmn:extensionElements>
+      <bpmn:outgoing>bpmn:SequenceFlow_1</bpmn:outgoing>
+    </bpmn:startEvent>
+    <bpmn:serviceTask id="archiveInvoice" camunda:delegateExpression="#{archiveService}" w4:serviceName="ArchiveInvoiceService" name="Archive&#10;Invoice" implementation="##unspecified">
+      <bpmn:extensionElements>
+        <camunda:field name="text0" stringValue="Hello World"/>
+        <camunda:field name="text1">
+          <camunda:expression>${genderBean.getGenderString(gender)}</camunda:expression>
+        </camunda:field>
+        <camunda:field name="text2">
+          <camunda:expression>Hello ${gender == 'male' ? 'Mr.' : 'Mrs.'} ${name}</camunda:expression>
+        </camunda:field>
+        <camunda:field name="text3">
+          <camunda:string>
+	          Hello World
+	      </camunda:string>
+        </camunda:field>
+        <camunda:field name="text4">
+          <camunda:string>
+	          &lt;p&gt;Hello World&lt;/p&gt;&lt;br&gt;
+	      </camunda:string>
+        </camunda:field>
+        <signavio:signavioMetaData metaKey="bgcolor" metaValue="#ffffcc"/>
+        <signavio:signavioMetaData metaKey="adaptereventtype" metaValue=""/>
+        <signavio:signavioMetaData metaKey="documentationlink" metaValue="[]"/>
+        <signavio:signavioMetaData metaKey="test" metaValue=""/>
+        <signavio:signavioMetaData metaKey="adaptertype" metaValue=""/>
+        <signavio:signavioMetaData metaKey="userstory" metaValue="[]"/>
+        <signavio:signavioMetaData metaKey="adapterconfiguration" metaValue=""/>
+        <signavio:signavioMetaData metaKey="adapterclassname" metaValue=""/>
+        <signavio:signavioMetaData metaKey="servicereferenz" metaValue=""/>
+        <signavio:signavioMetaData metaKey="risiko" metaValue=""/>
+        <signavio:signavioMetaData metaKey="erteiltfreigabe" metaValue=""/>
+        <signavio:signavioMetaData metaKey="riskandcontrols" metaValue=""/>
+        <w4graph:graphStyle>
+          <w4graph:basic background="194,215,235" foreground="0,0,0" autoResize="false" borderColor="100,100,100" collapsed="false"/>
+        </w4graph:graphStyle>
+      </bpmn:extensionElements>
+      <bpmn:incoming>bpmn:SequenceFlow_2</bpmn:incoming>
+      <bpmn:outgoing>bpmn:SequenceFlow_3</bpmn:outgoing>
+    </bpmn:serviceTask>
+    <bpmn:sequenceFlow id="invoiceApproved" name="yes" sourceRef="invoice_approved" targetRef="prepareBankTransfer" isImmediate="true">
+      <bpmn:extensionElements>
+        <signavio:signavioMetaData metaKey="userstory" metaValue="[]"/>
+        <w4graph:graphStyle>
+          <w4graph:basic background="255,255,255" foreground="0,0,0" autoResize="false" borderColor="100,100,100" collapsed="false"/>
+          <w4graph:line routerType="Rectilinear" automaticRoute="true" closestRoute="false" avoidObstacleRoute="false"/>
+        </w4graph:graphStyle>
+      </bpmn:extensionElements>
+      <bpmn:conditionExpression id="sid-0ed8a0cb-f28a-4689-bbd8-77dafd0ccfa0" xsi:type="bpmn:tFormalExpression">bpmn:getDataObject('approved')</bpmn:conditionExpression>
+    </bpmn:sequenceFlow>
+    <bpmn:sequenceFlow id="invoiceNotApproved" name="no" sourceRef="invoice_approved" targetRef="reviewInvoice" isImmediate="true">
+      <bpmn:extensionElements>
+        <signavio:signavioMetaData metaKey="userstory" metaValue="[]"/>
+        <w4graph:graphStyle>
+          <w4graph:basic background="255,255,255" foreground="0,0,0" autoResize="false" borderColor="100,100,100" collapsed="false"/>
+          <w4graph:line routerType="Rectilinear" automaticRoute="true" closestRoute="false" avoidObstacleRoute="false"/>
+        </w4graph:graphStyle>
+      </bpmn:extensionElements>
+      <bpmn:conditionExpression id="sid-d4f3f0f7-79c3-4b1c-817e-13d9bdd96666" xsi:type="bpmn:tFormalExpression">not(bpmn:getDataObject('approved'))</bpmn:conditionExpression>
+    </bpmn:sequenceFlow>
+    <bpmn:sequenceFlow id="reviewSuccessful" name="yes" sourceRef="reviewSuccessful_gw" targetRef="approveInvoice" isImmediate="true">
+      <bpmn:extensionElements>
+        <signavio:signavioMetaData metaKey="userstory" metaValue="[]"/>
+        <w4graph:graphStyle>
+          <w4graph:basic background="255,255,255" foreground="0,0,0" autoResize="false" borderColor="100,100,100" collapsed="false"/>
+          <w4graph:line routerType="Rectilinear" automaticRoute="true" closestRoute="false" avoidObstacleRoute="false"/>
+        </w4graph:graphStyle>
+      </bpmn:extensionElements>
+      <bpmn:conditionExpression id="sid-e669aead-8bad-4dbb-b282-e9f811e02f77" xsi:type="bpmn:tFormalExpression">bpmn:getDataObject('clarified') = 'yes'</bpmn:conditionExpression>
+    </bpmn:sequenceFlow>
+    <bpmn:sequenceFlow id="reviewNotSuccessful" name="no" sourceRef="reviewSuccessful_gw" targetRef="invoiceNotProcessed" isImmediate="true">
+      <bpmn:extensionElements>
+        <signavio:signavioMetaData metaKey="userstory" metaValue="[]"/>
+        <w4graph:graphStyle>
+          <w4graph:basic background="255,255,255" foreground="0,0,0" autoResize="false" borderColor="100,100,100" collapsed="false"/>
+          <w4graph:line routerType="Rectilinear" automaticRoute="true" closestRoute="false" avoidObstacleRoute="false"/>
+        </w4graph:graphStyle>
+      </bpmn:extensionElements>
+      <bpmn:conditionExpression id="sid-628a2fdc-7654-4273-930d-8e3127b9e8b2" xsi:type="bpmn:tFormalExpression">bpmn:getDataObject('clarified') = 'no'</bpmn:conditionExpression>
+    </bpmn:sequenceFlow>
+    <bpmn:sequenceFlow id="sequenceFlow_180" sourceRef="approveInvoice" targetRef="invoice_approved" isImmediate="true">
+      <bpmn:extensionElements>
+        <signavio:signavioMetaData metaKey="userstory" metaValue="[]"/>
+        <w4graph:graphStyle>
+          <w4graph:basic background="255,255,255" foreground="0,0,0" autoResize="false" borderColor="100,100,100" collapsed="false"/>
+          <w4graph:line routerType="Rectilinear" automaticRoute="true" closestRoute="false" avoidObstacleRoute="false"/>
+        </w4graph:graphStyle>
+      </bpmn:extensionElements>
+    </bpmn:sequenceFlow>
+    <bpmn:sequenceFlow id="sequenceFlow_183" sourceRef="reviewInvoice" targetRef="reviewSuccessful_gw" isImmediate="true">
+      <bpmn:extensionElements>
+        <signavio:signavioMetaData metaKey="userstory" metaValue="[]"/>
+        <w4graph:graphStyle>
+          <w4graph:basic background="255,255,255" foreground="0,0,0" autoResize="false" borderColor="100,100,100" collapsed="false"/>
+          <w4graph:line routerType="Rectilinear" automaticRoute="true" closestRoute="false" avoidObstacleRoute="false"/>
+        </w4graph:graphStyle>
+      </bpmn:extensionElements>
+    </bpmn:sequenceFlow>
+    <bpmn:sequenceFlow id="sequenceFlow_178" sourceRef="assignApprover" targetRef="approveInvoice" isImmediate="true">
+      <bpmn:extensionElements>
+        <signavio:signavioMetaData metaKey="userstory" metaValue="[]"/>
+        <w4graph:graphStyle>
+          <w4graph:basic background="255,255,255" foreground="0,0,0" autoResize="false" borderColor="100,100,100" collapsed="false"/>
+          <w4graph:line routerType="Rectilinear" automaticRoute="true" closestRoute="false" avoidObstacleRoute="false"/>
+        </w4graph:graphStyle>
+      </bpmn:extensionElements>
+    </bpmn:sequenceFlow>
+    <bpmn:sequenceFlow id="SequenceFlow_2" sourceRef="prepareBankTransfer" targetRef="archiveInvoice" isImmediate="true">
+      <bpmn:extensionElements>
+        <signavio:signavioMetaData metaKey="userstory" metaValue="[]"/>
+        <w4graph:graphStyle>
+          <w4graph:basic background="255,255,255" foreground="0,0,0" autoResize="false" borderColor="100,100,100" collapsed="false"/>
+          <w4graph:line routerType="Rectilinear" automaticRoute="true" closestRoute="false" avoidObstacleRoute="false"/>
+        </w4graph:graphStyle>
+      </bpmn:extensionElements>
+    </bpmn:sequenceFlow>
+    <bpmn:sequenceFlow id="SequenceFlow_3" sourceRef="archiveInvoice" targetRef="invoiceProcessed" isImmediate="true">
+      <bpmn:extensionElements>
+        <signavio:signavioMetaData metaKey="userstory" metaValue="[]"/>
+        <w4graph:graphStyle>
+          <w4graph:basic background="255,255,255" foreground="0,0,0" autoResize="false" borderColor="100,100,100" collapsed="false"/>
+          <w4graph:line routerType="Rectilinear" automaticRoute="true" closestRoute="false" avoidObstacleRoute="false"/>
+        </w4graph:graphStyle>
+      </bpmn:extensionElements>
+    </bpmn:sequenceFlow>
+    <bpmn:sequenceFlow id="SequenceFlow_1" sourceRef="StartEvent_1" targetRef="assignApprover" isImmediate="true">
+      <bpmn:extensionElements>
+        <signavio:signavioMetaData metaKey="userstory" metaValue="[]"/>
+        <w4graph:graphStyle>
+          <w4graph:basic background="255,255,255" foreground="0,0,0" autoResize="false" borderColor="100,100,100" collapsed="false"/>
+          <w4graph:line routerType="Rectilinear" automaticRoute="true" closestRoute="false" avoidObstacleRoute="false"/>
+        </w4graph:graphStyle>
+      </bpmn:extensionElements>
+    </bpmn:sequenceFlow>
+    <bpmn:exclusiveGateway id="invoice_approved" name="Invoice&#13;&#10;approved?" gatewayDirection="Diverging">
+      <bpmn:extensionElements>
+        <signavio:signavioMetaData metaKey="bgcolor" metaValue="#ffffff"/>
+        <signavio:signavioMetaData metaKey="adaptertype" metaValue=""/>
+        <signavio:signavioMetaData metaKey="userstory" metaValue="[]"/>
+        <signavio:signavioMetaData metaKey="adapterconfiguration" metaValue=""/>
+        <signavio:signavioMetaData metaKey="adapterclassname" metaValue=""/>
+        <w4graph:graphStyle>
+          <w4graph:basic background="185,139,0" foreground="0,0,0" autoResize="false" borderColor="100,100,100" collapsed="false"/>
+        </w4graph:graphStyle>
+      </bpmn:extensionElements>
+      <bpmn:incoming>bpmn:sequenceFlow_180</bpmn:incoming>
+      <bpmn:outgoing>bpmn:invoiceApproved</bpmn:outgoing>
+      <bpmn:outgoing>bpmn:invoiceNotApproved</bpmn:outgoing>
+    </bpmn:exclusiveGateway>
+    <bpmn:exclusiveGateway id="reviewSuccessful_gw" name="Review&#10;successful?" gatewayDirection="Diverging">
+      <bpmn:extensionElements>
+        <signavio:signavioMetaData metaKey="bgcolor" metaValue="#ffffff"/>
+        <signavio:signavioMetaData metaKey="adaptertype" metaValue=""/>
+        <signavio:signavioMetaData metaKey="userstory" metaValue="[]"/>
+        <signavio:signavioMetaData metaKey="adapterconfiguration" metaValue=""/>
+        <signavio:signavioMetaData metaKey="adapterclassname" metaValue=""/>
+        <w4graph:graphStyle>
+          <w4graph:basic background="185,139,0" foreground="0,0,0" autoResize="false" borderColor="100,100,100" collapsed="false"/>
+        </w4graph:graphStyle>
+      </bpmn:extensionElements>
+      <bpmn:incoming>bpmn:sequenceFlow_183</bpmn:incoming>
+      <bpmn:outgoing>bpmn:reviewSuccessful</bpmn:outgoing>
+      <bpmn:outgoing>bpmn:reviewNotSuccessful</bpmn:outgoing>
+    </bpmn:exclusiveGateway>
+    <bpmn:endEvent id="invoiceNotProcessed" name="Invoice not&#10;processed">
+      <bpmn:extensionElements>
+        <signavio:signavioMetaData metaKey="bgcolor" metaValue="#ffffff"/>
+        <signavio:signavioMetaData metaKey="userstory" metaValue="[]"/>
+        <w4graph:graphStyle>
+          <w4graph:basic background="190,0,0" foreground="0,0,0" autoResize="false" borderColor="100,100,100" collapsed="false"/>
+        </w4graph:graphStyle>
+      </bpmn:extensionElements>
+      <bpmn:incoming>bpmn:reviewNotSuccessful</bpmn:incoming>
+    </bpmn:endEvent>
+    <bpmn:endEvent id="invoiceProcessed" name="Invoice&#10;processed">
+      <bpmn:extensionElements>
+        <signavio:signavioMetaData metaKey="bgcolor" metaValue="#ffffff"/>
+        <signavio:signavioMetaData metaKey="userstory" metaValue="[]"/>
+        <w4graph:graphStyle>
+          <w4graph:basic background="190,0,0" foreground="0,0,0" autoResize="false" borderColor="100,100,100" collapsed="false"/>
+        </w4graph:graphStyle>
+      </bpmn:extensionElements>
+      <bpmn:incoming>bpmn:SequenceFlow_3</bpmn:incoming>
+    </bpmn:endEvent>
+    <bpmn:dataObjectReference id="Bpmn_DataObjectReference_assignApprover" name="approver" dataObjectRef="Bpmn_DataObject_approver">
+      <bpmn:extensionElements>
+        <w4graph:graphStyle>
+          <w4graph:basic background="153,153,153" foreground="0,0,0" autoResize="false" borderColor="100,100,100" collapsed="false"/>
+        </w4graph:graphStyle>
+      </bpmn:extensionElements>
+    </bpmn:dataObjectReference>
+    <bpmn:dataObjectReference id="Bpmn_DataObjectReference_YGA4YLH1EeSuDf0W70XLGw" name="approved" dataObjectRef="Bpmn_DataObject_WUfQYrH1EeSuDf0W70XLGw">
+      <bpmn:extensionElements>
+        <w4graph:graphStyle>
+          <w4graph:basic background="153,153,153" foreground="0,0,0" autoResize="false" borderColor="100,100,100" collapsed="false"/>
+        </w4graph:graphStyle>
+      </bpmn:extensionElements>
+    </bpmn:dataObjectReference>
+    <bpmn:dataObjectReference id="Bpmn_DataObjectReference_cdsDQLH1EeSuDf0W70XLGw" name="clarified" dataObjectRef="Bpmn_DataObject_aT_L0rH1EeSuDf0W70XLGw">
+      <bpmn:extensionElements>
+        <w4graph:graphStyle>
+          <w4graph:basic background="153,153,153" foreground="0,0,0" autoResize="false" borderColor="100,100,100" collapsed="false"/>
+        </w4graph:graphStyle>
+      </bpmn:extensionElements>
+    </bpmn:dataObjectReference>
+    <bpmn:dataObject id="Bpmn_DataObject_approver" name="approver" itemSubjectRef="bpmn:xsdString">
+      <bpmn:extensionElements>
+        <w4graph:graphStyle>
+          <w4graph:basic background="153,153,153" foreground="0,0,0" autoResize="false" borderColor="100,100,100" collapsed="false"/>
+        </w4graph:graphStyle>
+      </bpmn:extensionElements>
+    </bpmn:dataObject>
+    <bpmn:dataObject id="Bpmn_DataObject_WUfQYrH1EeSuDf0W70XLGw" name="approved" itemSubjectRef="bpmn:xsdBool">
+      <bpmn:extensionElements>
+        <w4graph:graphStyle>
+          <w4graph:basic background="153,153,153" foreground="0,0,0" autoResize="false" borderColor="100,100,100" collapsed="false"/>
+        </w4graph:graphStyle>
+      </bpmn:extensionElements>
+    </bpmn:dataObject>
+    <bpmn:dataObject id="Bpmn_DataObject_aT_L0rH1EeSuDf0W70XLGw" name="clarified" itemSubjectRef="bpmn:xsdString">
+      <bpmn:extensionElements>
+        <w4graph:graphStyle>
+          <w4graph:basic background="153,153,153" foreground="0,0,0" autoResize="false" borderColor="100,100,100" collapsed="false"/>
+        </w4graph:graphStyle>
+      </bpmn:extensionElements>
+    </bpmn:dataObject>
+  </bpmn:process>
+  <bpmn:message id="sid-328811a0-7f72-468f-92de-6ab19e353312" name="invoice-received-C.1.0"/>
+  <bpmn:itemDefinition id="xsdString" structureRef="xs:tString"/>
+  <bpmn:itemDefinition id="xsdBool" structureRef="xs:tBool"/>
+  <bpmn:dataStore id="sid-14ef3d18-7218-4f57-98f0-bb595114754b" name="Financial Accounting System" isUnlimited="false"/>
+  <bpmndi:BPMNDiagram name="sid-78cf0368-c97e-4dea-885f-0e535c20d6c7" id="sid-78cf0368-c97e-4dea-885f-0e535c20d6c7">
+    <bpmndi:BPMNPlane id="sid-39085760-f7ff-4491-a241-483b340d6533" bpmnElement="bpmn:handle-invoice">
+      <bpmndi:BPMNShape id="approveInvoice_gui" color:background-color="#c2d7eb" bpmnElement="bpmn:approveInvoice">
+        <omgdc:Bounds x="353.0" y="225.0" width="100.0" height="80.0"/>
+        <bpmndi:BPMNLabel id="Bpmndi_BPMNLabel_F6DF0AbSEealeL5I4Yl3Dw" labelStyle="bpmn:Bpmndi_BPMNLabelStyle_VNihULHzEeS1nbPdxxCzlg">
+          <omgdc:Bounds x="373.0" y="250.0" width="60.0" height="30.0"/>
+        </bpmndi:BPMNLabel>
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="invoice_approved_gui" color:background-color="#b98b00" bpmnElement="bpmn:invoice_approved" isMarkerVisible="true">
+        <omgdc:Bounds x="488.0" y="245.0" width="40.0" height="40.0"/>
+        <bpmndi:BPMNLabel id="Bpmndi_BPMNLabel_G0etwAbSEealeL5I4Yl3Dw" labelStyle="bpmn:Bpmndi_BPMNLabelStyle_VNihULHzEeS1nbPdxxCzlg">
+          <omgdc:Bounds x="476.0" y="285.0" width="64.0" height="30.0"/>
+        </bpmndi:BPMNLabel>
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="assignApprover_gui" color:background-color="#c2d7eb" bpmnElement="bpmn:assignApprover">
+        <omgdc:Bounds x="180.0" y="52.0" width="100.0" height="80.0"/>
+        <bpmndi:BPMNLabel id="Bpmndi_BPMNLabel_CoZH0AbSEealeL5I4Yl3Dw" labelStyle="bpmn:Bpmndi_BPMNLabelStyle_VNihULHzEeS1nbPdxxCzlg">
+          <omgdc:Bounds x="198.0" y="77.0" width="64.0" height="30.0"/>
+        </bpmndi:BPMNLabel>
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="reviewInvoice_gui" color:background-color="#c2d7eb" bpmnElement="bpmn:reviewInvoice">
+        <omgdc:Bounds x="548.0" y="52.0" width="100.0" height="80.0"/>
+        <bpmndi:BPMNLabel id="Bpmndi_BPMNLabel_JOy0EAbSEealeL5I4Yl3Dw" labelStyle="bpmn:Bpmndi_BPMNLabelStyle_VNihULHzEeS1nbPdxxCzlg">
+          <omgdc:Bounds x="564.0" y="77.0" width="69.0" height="30.0"/>
+        </bpmndi:BPMNLabel>
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="reviewSuccessful_gw_gui" color:background-color="#b98b00" bpmnElement="bpmn:reviewSuccessful_gw">
+        <omgdc:Bounds x="693.0" y="72.0" width="40.0" height="40.0"/>
+        <bpmndi:BPMNLabel id="Bpmndi_BPMNLabel_KymwMAbSEealeL5I4Yl3Dw" labelStyle="bpmn:Bpmndi_BPMNLabelStyle_VNihULHzEeS1nbPdxxCzlg">
+          <omgdc:Bounds x="676.0" y="112.0" width="75.0" height="30.0"/>
+        </bpmndi:BPMNLabel>
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="invoiceNotProcessed_gui" color:background-color="#be0000" bpmnElement="bpmn:invoiceNotProcessed">
+        <omgdc:Bounds x="926.0" y="78.0" width="28.0" height="28.0"/>
+        <bpmndi:BPMNLabel id="Bpmndi_BPMNLabel_NIsd0AbSEealeL5I4Yl3Dw" labelStyle="bpmn:Bpmndi_BPMNLabelStyle_VNihULHzEeS1nbPdxxCzlg">
+          <omgdc:Bounds x="903.0" y="106.0" width="75.0" height="30.0"/>
+        </bpmndi:BPMNLabel>
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="StartEvent_1_gui" color:background-color="#6db700" bpmnElement="bpmn:StartEvent_1">
+        <omgdc:Bounds x="95.0" y="77.0" width="30.0" height="30.0"/>
+        <bpmndi:BPMNLabel id="Bpmndi_BPMNLabel_CAhPgAbSEealeL5I4Yl3Dw" labelStyle="bpmn:Bpmndi_BPMNLabelStyle_VNihULHzEeS1nbPdxxCzlg">
+          <omgdc:Bounds x="82.0" y="107.0" width="57.0" height="30.0"/>
+        </bpmndi:BPMNLabel>
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="prepareBankTransfer_gui" color:background-color="#c2d7eb" bpmnElement="bpmn:prepareBankTransfer">
+        <omgdc:Bounds x="638.0" y="385.0" width="100.0" height="80.0"/>
+        <bpmndi:BPMNLabel id="Bpmndi_BPMNLabel_N15iEAbSEealeL5I4Yl3Dw" labelStyle="bpmn:Bpmndi_BPMNLabelStyle_VNihULHzEeS1nbPdxxCzlg">
+          <omgdc:Bounds x="657.0" y="403.0" width="63.0" height="45.0"/>
+        </bpmndi:BPMNLabel>
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="invoiceProcessed_gui" color:background-color="#be0000" bpmnElement="bpmn:invoiceProcessed">
+        <omgdc:Bounds x="926.0" y="411.0" width="28.0" height="28.0"/>
+        <bpmndi:BPMNLabel id="Bpmndi_BPMNLabel_PRFtsAbSEealeL5I4Yl3Dw" labelStyle="bpmn:Bpmndi_BPMNLabelStyle_VNihULHzEeS1nbPdxxCzlg">
+          <omgdc:Bounds x="909.0" y="439.0" width="63.0" height="30.0"/>
+        </bpmndi:BPMNLabel>
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="archiveInvoice_gui" color:background-color="#c2d7eb" bpmnElement="bpmn:archiveInvoice">
+        <omgdc:Bounds x="780.0" y="385.0" width="100.0" height="80.0"/>
+        <bpmndi:BPMNLabel id="Bpmndi_BPMNLabel_OiSG8AbSEealeL5I4Yl3Dw" labelStyle="bpmn:Bpmndi_BPMNLabelStyle_VNihULHzEeS1nbPdxxCzlg">
+          <omgdc:Bounds x="802.0" y="410.0" width="57.0" height="30.0"/>
+        </bpmndi:BPMNLabel>
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="Bpmndi_BPMNShape_assignApprover" color:background-color="#999999" bpmnElement="bpmn:Bpmn_DataObjectReference_assignApprover">
+        <omgdc:Bounds x="212.0" y="174.0" width="35.0" height="35.0"/>
+        <bpmndi:BPMNLabel id="Bpmndi_BPMNLabel_assignApprover" labelStyle="bpmn:Bpmndi_BPMNLabelStyle_YGO60LH1EeSuDf0W70XLGw">
+          <omgdc:Bounds x="201.0" y="209.0" width="57.0" height="15.0"/>
+        </bpmndi:BPMNLabel>
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="Bpmndi_BPMNShape_YGA4YbH1EeSuDf0W70XLGw" color:background-color="#999999" bpmnElement="bpmn:Bpmn_DataObjectReference_YGA4YLH1EeSuDf0W70XLGw">
+        <omgdc:Bounds x="385.0" y="350.0" width="35.0" height="35.0"/>
+        <bpmndi:BPMNLabel id="Bpmndi_BPMNLabel_YGA4YrH1EeSuDf0W70XLGw" labelStyle="bpmn:Bpmndi_BPMNLabelStyle_YGO60LH1EeSuDf0W70XLGw">
+          <omgdc:Bounds x="373.0" y="385.0" width="59.0" height="22.0"/>
+        </bpmndi:BPMNLabel>
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="Bpmndi_BPMNShape_cdsDQbH1EeSuDf0W70XLGw" color:background-color="#999999" bpmnElement="bpmn:Bpmn_DataObjectReference_cdsDQLH1EeSuDf0W70XLGw">
+        <omgdc:Bounds x="580.0" y="174.0" width="35.0" height="35.0"/>
+        <bpmndi:BPMNLabel id="Bpmndi_BPMNLabel_cdsDQrH1EeSuDf0W70XLGw" labelStyle="bpmn:Bpmndi_BPMNLabelStyle_cd6FsLH1EeSuDf0W70XLGw">
+          <omgdc:Bounds x="566.0" y="209.0" width="63.0" height="15.0"/>
+        </bpmndi:BPMNLabel>
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNEdge id="invoiceApproved_gui" bpmnElement="bpmn:invoiceApproved">
+        <omgdi:waypoint x="528.0" y="265.0"/>
+        <omgdi:waypoint x="587.0" y="265.0"/>
+        <omgdi:waypoint x="587.0" y="425.0"/>
+        <omgdi:waypoint x="638.0" y="425.0"/>
+        <bpmndi:BPMNLabel id="Bpmndi_BPMNLabel_TrJhgLHzEeS1nbPdxxCzlg" labelStyle="bpmn:Bpmndi_BPMNLabelStyle_VPK5ALHzEeS1nbPdxxCzlg">
+          <omgdc:Bounds x="533.0" y="270.0" width="32.0" height="26.0"/>
+        </bpmndi:BPMNLabel>
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="invoiceNotApproved_gui" bpmnElement="bpmn:invoiceNotApproved">
+        <omgdi:waypoint x="508.0" y="245.0"/>
+        <omgdi:waypoint x="508.0" y="92.0"/>
+        <omgdi:waypoint x="548.0" y="92.0"/>
+        <bpmndi:BPMNLabel id="Bpmndi_BPMNLabel_TrJhgbHzEeS1nbPdxxCzlg" labelStyle="bpmn:Bpmndi_BPMNLabelStyle_VPMuMLHzEeS1nbPdxxCzlg">
+          <omgdc:Bounds x="513.0" y="226.0" width="23.0" height="15.0"/>
+        </bpmndi:BPMNLabel>
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="reviewSuccessful_gui" bpmnElement="bpmn:reviewSuccessful">
+        <omgdi:waypoint x="713.0" y="72.0"/>
+        <omgdi:waypoint x="713.0" y="35.0"/>
+        <omgdi:waypoint x="403.0" y="35.0"/>
+        <omgdi:waypoint x="403.0" y="225.0"/>
+        <bpmndi:BPMNLabel id="Bpmndi_BPMNLabel_TrJhgrHzEeS1nbPdxxCzlg" labelStyle="bpmn:Bpmndi_BPMNLabelStyle_VNihUbHzEeS1nbPdxxCzlg">
+          <omgdc:Bounds x="718.0" y="45.0" width="27.0" height="22.0"/>
+        </bpmndi:BPMNLabel>
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="reviewNotSuccessful_gui" bpmnElement="bpmn:reviewNotSuccessful">
+        <omgdi:waypoint x="733.0" y="92.0"/>
+        <omgdi:waypoint x="926.0" y="92.0"/>
+        <bpmndi:BPMNLabel id="Bpmndi_BPMNLabel_TrJhg7HzEeS1nbPdxxCzlg" labelStyle="bpmn:Bpmndi_BPMNLabelStyle_VQnqgLHzEeS1nbPdxxCzlg">
+          <omgdc:Bounds x="738.0" y="97.0" width="24.0" height="26.0"/>
+        </bpmndi:BPMNLabel>
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="sequenceFlow_180_gui" bpmnElement="bpmn:sequenceFlow_180">
+        <omgdi:waypoint x="453.0" y="265.0"/>
+        <omgdi:waypoint x="488.0" y="265.0"/>
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="sequenceFlow_183_gui" bpmnElement="bpmn:sequenceFlow_183">
+        <omgdi:waypoint x="648.0" y="92.0"/>
+        <omgdi:waypoint x="693.0" y="92.0"/>
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="sequenceFlow_178_gui" bpmnElement="bpmn:sequenceFlow_178">
+        <omgdi:waypoint x="280.0" y="92.0"/>
+        <omgdi:waypoint x="310.0" y="92.0"/>
+        <omgdi:waypoint x="310.0" y="265.0"/>
+        <omgdi:waypoint x="353.0" y="265.0"/>
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="SequenceFlow_2_gui" bpmnElement="bpmn:SequenceFlow_2">
+        <omgdi:waypoint x="738.0" y="425.0"/>
+        <omgdi:waypoint x="780.0" y="425.0"/>
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="SequenceFlow_3_gui" bpmnElement="bpmn:SequenceFlow_3">
+        <omgdi:waypoint x="880.0" y="425.0"/>
+        <omgdi:waypoint x="926.0" y="425.0"/>
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="SequenceFlow_1_gui" bpmnElement="bpmn:SequenceFlow_1">
+        <omgdi:waypoint x="125.0" y="92.0"/>
+        <omgdi:waypoint x="180.0" y="92.0"/>
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="Bpmndi_BPMNEdge_assignApprover" bpmnElement="bpmn:Bpmn_DataOutputAssociation_assignApprover" sourceElement="bpmn:assignApprover_gui">
+        <omgdi:waypoint x="230.0" y="132.0"/>
+        <omgdi:waypoint x="230.0" y="174.0"/>
+        <bpmndi:BPMNLabel id="Bpmndi_BPMNLabel_assignApprover2"/>
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="Bpmndi_BPMNEdge_Y55MYLH1EeSuDf0W70XLGw" bpmnElement="bpmn:Bpmn_DataOutputAssociation_Y55MYrH1EeSuDf0W70XLGw" sourceElement="bpmn:approveInvoice_gui">
+        <omgdi:waypoint x="403.0" y="305.0"/>
+        <omgdi:waypoint x="403.0" y="350.0"/>
+        <bpmndi:BPMNLabel id="Bpmndi_BPMNLabel_Y55MYbH1EeSuDf0W70XLGw"/>
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="Bpmndi_BPMNEdge_dB6xsLH1EeSuDf0W70XLGw" bpmnElement="bpmn:Bpmn_DataOutputAssociation_dB6xsrH1EeSuDf0W70XLGw" sourceElement="bpmn:reviewInvoice_gui">
+        <omgdi:waypoint x="598.0" y="132.0"/>
+        <omgdi:waypoint x="598.0" y="174.0"/>
+        <bpmndi:BPMNLabel id="Bpmndi_BPMNLabel_dB6xsbH1EeSuDf0W70XLGw"/>
+      </bpmndi:BPMNEdge>
+    </bpmndi:BPMNPlane>
+    <bpmndi:BPMNLabelStyle id="Bpmndi_BPMNLabelStyle_VNihULHzEeS1nbPdxxCzlg">
+      <omgdc:Font name="Segoe UI" size="12.0"/>
+    </bpmndi:BPMNLabelStyle>
+    <bpmndi:BPMNLabelStyle id="Bpmndi_BPMNLabelStyle_VNihUbHzEeS1nbPdxxCzlg">
+      <omgdc:Font name="Segoe UI" size="12.0"/>
+    </bpmndi:BPMNLabelStyle>
+    <bpmndi:BPMNLabelStyle id="Bpmndi_BPMNLabelStyle_VPK5ALHzEeS1nbPdxxCzlg">
+      <omgdc:Font name="Segoe UI" size="12.0"/>
+    </bpmndi:BPMNLabelStyle>
+    <bpmndi:BPMNLabelStyle id="Bpmndi_BPMNLabelStyle_VPMuMLHzEeS1nbPdxxCzlg">
+      <omgdc:Font name="Segoe UI" size="12.0"/>
+    </bpmndi:BPMNLabelStyle>
+    <bpmndi:BPMNLabelStyle id="Bpmndi_BPMNLabelStyle_VQnqgLHzEeS1nbPdxxCzlg">
+      <omgdc:Font name="Segoe UI" size="12.0"/>
+    </bpmndi:BPMNLabelStyle>
+    <bpmndi:BPMNLabelStyle id="Bpmndi_BPMNLabelStyle_XtXu4LH1EeSuDf0W70XLGw">
+      <omgdc:Font name="Segoe UI" size="12.0"/>
+    </bpmndi:BPMNLabelStyle>
+    <bpmndi:BPMNLabelStyle id="Bpmndi_BPMNLabelStyle_YGO60LH1EeSuDf0W70XLGw">
+      <omgdc:Font name="Segoe UI" size="12.0"/>
+    </bpmndi:BPMNLabelStyle>
+    <bpmndi:BPMNLabelStyle id="Bpmndi_BPMNLabelStyle_b8Xe4LH1EeSuDf0W70XLGw">
+      <omgdc:Font name="Segoe UI" size="12.0"/>
+    </bpmndi:BPMNLabelStyle>
+    <bpmndi:BPMNLabelStyle id="Bpmndi_BPMNLabelStyle_cd6FsLH1EeSuDf0W70XLGw">
+      <omgdc:Font name="Segoe UI" size="12.0"/>
+    </bpmndi:BPMNLabelStyle>
+  </bpmndi:BPMNDiagram>
+</bpmn:definitions>
