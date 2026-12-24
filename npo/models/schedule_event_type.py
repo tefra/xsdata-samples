@@ -153,14 +153,15 @@ class ScheduleEventType:
             "type": "Attribute",
             "min_length": 4,
             "max_length": 255,
-            "pattern": r"[ \.a-zA-Z0-9_-]+",
+            "pattern": r"[ .a-zA-Z0-9_-]+",
         }
     )
-    urn_ref: str = field(
+    urn_ref: str | None = field(
+        default=None,
         metadata={
             "name": "urnRef",
             "type": "Attribute",
-        }
+        },
     )
     type_value: ScheduleEventTypeEnum | None = field(
         default=None,

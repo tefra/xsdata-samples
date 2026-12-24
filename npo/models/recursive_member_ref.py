@@ -43,6 +43,13 @@ class RecursiveMemberRef:
             "type": "Attribute",
         },
     )
+    crid_ref: str | None = field(
+        default=None,
+        metadata={
+            "name": "cridRef",
+            "type": "Attribute",
+        },
+    )
     type_value: MediaTypeEnum | None = field(
         default=None,
         metadata={

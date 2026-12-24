@@ -5,6 +5,7 @@ from dataclasses import dataclass, field
 from xsdata.models.datatype import XmlDuration
 
 from npo.models.base_media_type import BaseMediaType
+from npo.models.chapter_type import ChapterType
 from npo.models.recursive_member_ref import RecursiveMemberRef
 from npo.models.segment_type_enum import SegmentTypeEnum
 
@@ -30,20 +31,28 @@ class SegmentType(BaseMediaType):
             "namespace": "urn:vpro:media:2009",
         }
     )
+    chapter_type: ChapterType | None = field(
+        default=None,
+        metadata={
+            "name": "chapterType",
+            "type": "Attribute",
+        },
+    )
     mid_ref: str = field(
         metadata={
             "name": "midRef",
             "type": "Attribute",
             "min_length": 4,
             "max_length": 255,
-            "pattern": r"[ \.a-zA-Z0-9_-]+",
+            "pattern": r"[ .a-zA-Z0-9_-]+",
         }
     )
-    urn_ref: str = field(
+    urn_ref: str | None = field(
+        default=None,
         metadata={
             "name": "urnRef",
             "type": "Attribute",
-        }
+        },
     )
     type_value: SegmentTypeEnum = field(
         metadata={

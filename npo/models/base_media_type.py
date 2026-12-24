@@ -365,7 +365,7 @@ class BaseMediaType:
             "type": "Attribute",
             "min_length": 4,
             "max_length": 255,
-            "pattern": r"[ \.a-zA-Z0-9_-]+",
+            "pattern": r"[ .a-zA-Z0-9_-]+",
         },
     )
     av_type: AvTypeEnum = field(
@@ -448,6 +448,20 @@ class BaseMediaType:
             "type": "Attribute",
             "min_length": 4,
             "max_length": 255,
-            "pattern": r"[ \.a-zA-Z0-9_-]+",
+            "pattern": r"[ .a-zA-Z0-9_-]+",
+        },
+    )
+    adopt_quality_from_plus: bool | None = field(
+        default=None,
+        metadata={
+            "name": "adoptQualityFromPlus",
+            "type": "Attribute",
+            "doc": (
+                "This attribute is used to indicate whether a program/segment "
+                "is available in HD quality for internet VOD. For\ngroups this"
+                " indicates the default value for its members/episodes.\nThis "
+                "is an experimental feature which is/will be used in 2024 for "
+                "the player."
+            ),
         },
     )

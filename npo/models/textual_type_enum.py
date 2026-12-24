@@ -7,6 +7,8 @@ __NAMESPACE__ = "urn:vpro:media:2009"
 
 class TextualTypeEnum(StrEnum):
     MAIN = "MAIN"
+    LONG = "LONG"
+    MEDIUM = "MEDIUM"
     SHORT = "SHORT"
     SUB = "SUB"
     KICKER = "KICKER"
@@ -15,3 +17,4 @@ class TextualTypeEnum(StrEnum):
     WORK = "WORK"
     LEXICO = "LEXICO"
     ABBREVIATION = "ABBREVIATION"
+    STYLED = "STYLED"

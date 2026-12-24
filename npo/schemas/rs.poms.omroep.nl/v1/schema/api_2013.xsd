@@ -6,7 +6,13 @@
 
   <xs:import namespace="urn:vpro:pages:2013" schemaLocation="pages_2013.xsd"/>
 
+  <xs:element name="change" type="changeType"/>
+
+  <xs:element name="error" type="errorType"/>
+
   <xs:element name="mediaForm" type="mediaFormType"/>
+
+  <xs:element name="mediaResult" type="mediaResultType"/>
 
   <xs:element name="mediaSearchResult" type="mediaSearchResultType"/>
 
@@ -23,6 +29,8 @@
   <xs:element name="scheduleItem" type="scheduleEventApiType"/>
 
   <xs:element name="subtitlesForm" type="subtitlesFormType"/>
+
+  <xs:element name="suggestResult" type="suggestResultType"/>
 
   <xs:element name="suggestion" type="suggestionType"/>
 
@@ -54,15 +62,16 @@
       <xs:element name="links" type="pageAssociationSearchListType" minOccurs="0"/>
       <xs:element name="referrals" type="pageAssociationSearchListType" minOccurs="0"/>
     </xs:sequence>
-    <xs:attribute name="match" type="match"/>
+    <xs:attribute name="match" type="match"><xs:annotation><xs:documentation>The match type. If not specified, the default is MUST. But it can also be SHOULD or NOT.</xs:documentation></xs:annotation></xs:attribute>
   </xs:complexType>
 
   <xs:complexType name="simpleMatcherType">
     <xs:simpleContent>
       <xs:extension base="xs:string">
         <xs:attribute name="fuzziness" type="xs:string"/>
+        <xs:attribute name="semantic" type="xs:boolean"><xs:annotation><xs:documentation>Whether the search must happen via the semantic vectorization. This is beta feature, which may not be enabled.</xs:documentation></xs:annotation></xs:attribute>
         <xs:attribute name="matchType" type="simpleMatchType"/>
-        <xs:attribute name="match" type="match"/>
+        <xs:attribute name="match" type="match"><xs:annotation><xs:documentation>The match type. If not specified, the default is MUST. But it can also be SHOULD or NOT.</xs:documentation></xs:annotation></xs:attribute>
       </xs:extension>
     </xs:simpleContent>
   </xs:complexType>
@@ -107,7 +116,7 @@
         <xs:attribute name="fuzziness" type="xs:string"/>
         <xs:attribute name="matchType" type="standardMatchType"/>
         <xs:attribute name="caseSensitive" type="xs:boolean"/>
-        <xs:attribute name="match" type="match"/>
+        <xs:attribute name="match" type="match"><xs:annotation><xs:documentation>The match type. If not specified, the default is MUST. But it can also be SHOULD or NOT.</xs:documentation></xs:annotation></xs:attribute>
       </xs:extension>
     </xs:simpleContent>
   </xs:complexType>
@@ -152,7 +161,7 @@
       <xs:element name="values" type="extendedTextMatcherListType" minOccurs="0"/>
       <xs:element name="uriRefs" type="textMatcherListType" minOccurs="0"/>
     </xs:sequence>
-    <xs:attribute name="match" type="match"/>
+    <xs:attribute name="match" type="match"><xs:annotation><xs:documentation>The match type. If not specified, the default is MUST. But it can also be SHOULD or NOT.</xs:documentation></xs:annotation></xs:attribute>
   </xs:complexType>
 
   <xs:complexType name="mediaSearchType"><xs:annotation><xs:documentation>Limits the search result to media with certain properties</xs:documentation></xs:annotation>
@@ -160,7 +169,7 @@
       <xs:element name="text" type="simpleMatcherType" minOccurs="0"/>
       <xs:element name="mediaIds" type="textMatcherListType" minOccurs="0"><xs:annotation><xs:documentation>The MID must match one of the mediaIds</xs:documentation></xs:annotation></xs:element>
       <xs:element name="types" type="textMatcherListType" minOccurs="0"><xs:annotation><xs:documentation>The media type must match one of these.</xs:documentation></xs:annotation></xs:element>
-      <xs:element name="avTypes" type="textMatcherListType" minOccurs="0"/>
+      <xs:element name="avTypes" type="textMatcherListType" minOccurs="0"><xs:annotation><xs:documentation>To filter on av type (AUDIO/VIDEO)</xs:documentation></xs:annotation></xs:element>
       <xs:element name="sortDates" type="dateRangeMatcherListType" minOccurs="0"/>
       <xs:element name="publishDates" type="dateRangeMatcherListType" minOccurs="0"/>
       <xs:element name="creationDates" type="dateRangeMatcherListType" minOccurs="0"/>
@@ -180,7 +189,7 @@
       <xs:element name="titles" type="titleSearchType" nillable="true" minOccurs="0" maxOccurs="unbounded"/>
       <xs:element name="geoLocations" type="geoLocationSearchType" nillable="true" minOccurs="0" maxOccurs="unbounded"/>
     </xs:sequence>
-    <xs:attribute name="match" type="match"/>
+    <xs:attribute name="match" type="match"><xs:annotation><xs:documentation>The match type. If not specified, the default is MUST. But it can also be SHOULD or NOT.</xs:documentation></xs:annotation></xs:attribute>
   </xs:complexType>
 
   <xs:complexType name="durationRangeMatcherListType">
@@ -217,7 +226,7 @@
       <xs:element name="values" type="extendedTextMatcherListType" minOccurs="0"/>
       <xs:element name="uriRefs" type="textMatcherListType" minOccurs="0"/>
     </xs:sequence>
-    <xs:attribute name="match" type="match"/>
+    <xs:attribute name="match" type="match"><xs:annotation><xs:documentation>The match type. If not specified, the default is MUST. But it can also be SHOULD or NOT.</xs:documentation></xs:annotation></xs:attribute>
   </xs:complexType>
 
   <xs:complexType name="memberRefSearchType">
@@ -225,7 +234,7 @@
       <xs:element name="mediaIds" type="textMatcherListType" minOccurs="0"/>
       <xs:element name="types" type="textMatcherListType" minOccurs="0"/>
     </xs:sequence>
-    <xs:attribute name="match" type="match"/>
+    <xs:attribute name="match" type="match"><xs:annotation><xs:documentation>The match type. If not specified, the default is MUST. But it can also be SHOULD or NOT.</xs:documentation></xs:annotation></xs:attribute>
   </xs:complexType>
 
   <xs:complexType name="associationSearchType">
@@ -256,7 +265,7 @@
         <xs:attribute name="owner" type="shared:ownerTypeEnum"/>
         <xs:attribute name="type" type="media:textualTypeEnum"/>
         <xs:attribute name="matchType" type="standardMatchType"/>
-        <xs:attribute name="match" type="match"/>
+        <xs:attribute name="match" type="match"><xs:annotation><xs:documentation>The match type. If not specified, the default is MUST. But it can also be SHOULD or NOT.</xs:documentation></xs:annotation></xs:attribute>
       </xs:extension>
     </xs:simpleContent>
   </xs:complexType>
@@ -396,7 +405,7 @@
     <xs:sequence>
       <xs:element name="ids" type="textMatcherListType" minOccurs="0"/>
     </xs:sequence>
-    <xs:attribute name="match" type="match"/>
+    <xs:attribute name="match" type="match"><xs:annotation><xs:documentation>The match type. If not specified, the default is MUST. But it can also be SHOULD or NOT.</xs:documentation></xs:annotation></xs:attribute>
   </xs:complexType>
 
   <xs:complexType name="pageRelationFacetListType">
@@ -599,7 +608,7 @@
       <xs:element name="types" type="textMatcherListType" minOccurs="0"/>
       <xs:element name="languages" type="textMatcherListType" minOccurs="0"/>
     </xs:sequence>
-    <xs:attribute name="match" type="match"/>
+    <xs:attribute name="match" type="match"><xs:annotation><xs:documentation>The match type. If not specified, the default is MUST. But it can also be SHOULD or NOT.</xs:documentation></xs:annotation></xs:attribute>
   </xs:complexType>
 
   <xs:complexType name="redirectList">
@@ -796,12 +805,12 @@
   <xs:complexType name="searchResultItem">
     <xs:sequence>
       <xs:element name="result" type="xs:anyType" minOccurs="0"/>
-      <xs:element name="highlight" type="hightlightType" minOccurs="0" maxOccurs="unbounded"/>
+      <xs:element name="highlight" type="highlightType" minOccurs="0" maxOccurs="unbounded"/>
     </xs:sequence>
     <xs:attribute name="score" type="xs:float"/>
   </xs:complexType>
 
-  <xs:complexType name="hightlightType">
+  <xs:complexType name="highlightType">
     <xs:sequence>
       <xs:element name="body" type="xs:string" nillable="true" minOccurs="0" maxOccurs="unbounded"/>
     </xs:sequence>
@@ -841,6 +850,63 @@
         <xs:sequence>
           <xs:element name="term" type="pages:pageTermType" minOccurs="0" maxOccurs="unbounded"/>
         </xs:sequence>
+      </xs:extension>
+    </xs:complexContent>
+  </xs:complexType>
+
+  <xs:complexType name="changeType">
+    <xs:sequence>
+      <xs:element name="reasons" minOccurs="0">
+        <xs:complexType>
+          <xs:sequence>
+            <xs:element name="reason" type="publicationReasonType" minOccurs="0" maxOccurs="unbounded"/>
+          </xs:sequence>
+        </xs:complexType>
+      </xs:element>
+      <xs:element name="media" type="media:baseMediaType" minOccurs="0"/>
+    </xs:sequence>
+    <xs:attribute name="publishDate" type="xs:dateTime"/>
+    <xs:attribute name="id" type="xs:string"/>
+    <xs:attribute name="deleted" type="xs:boolean"/>
+    <xs:attribute name="tail" type="xs:boolean"/>
+    <xs:attribute name="sequence" type="xs:long"/>
+    <xs:attribute name="revision" type="xs:long"/>
+    <xs:attribute name="mergedTo" type="xs:string"/>
+    <xs:attribute name="realPublishDate" type="xs:dateTime"/>
+    <xs:attribute name="mid" type="xs:string"/>
+  </xs:complexType>
+
+  <xs:complexType name="publicationReasonType">
+    <xs:simpleContent>
+      <xs:extension base="xs:string">
+        <xs:attribute name="publishDate" type="xs:dateTime"/>
+      </xs:extension>
+    </xs:simpleContent>
+  </xs:complexType>
+
+  <xs:complexType name="suggestResultType">
+    <xs:complexContent>
+      <xs:extension base="resultType">
+        <xs:sequence/>
+      </xs:extension>
+    </xs:complexContent>
+  </xs:complexType>
+
+  <xs:complexType name="errorType">
+    <xs:sequence>
+      <xs:element name="message" type="xs:string" minOccurs="0"/>
+      <xs:element name="class" type="xs:string" minOccurs="0" maxOccurs="unbounded"/>
+      <xs:element name="cause" type="xs:string" minOccurs="0"/>
+      <xs:any processContents="lax" namespace="##other" minOccurs="0" maxOccurs="unbounded"/>
+      <xs:element name="testResult" type="xs:anyType" minOccurs="0"/>
+    </xs:sequence>
+    <xs:attribute name="status" type="xs:int"/>
+  </xs:complexType>
+
+  <xs:complexType name="mediaResultType">
+    <xs:complexContent>
+      <xs:extension base="resultType">
+        <xs:sequence/>
       </xs:extension>
     </xs:complexContent>
   </xs:complexType>

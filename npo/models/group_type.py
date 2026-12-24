@@ -33,10 +33,3 @@ class GroupType(BaseMediaType):
             "type": "Attribute",
         }
     )
-    default_element: int | None = field(
-        default=None,
-        metadata={
-            "name": "defaultElement",
-            "type": "Attribute",
-        },
-    )

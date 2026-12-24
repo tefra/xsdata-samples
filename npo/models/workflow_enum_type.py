@@ -22,6 +22,7 @@ class WorkflowEnumType(StrEnum):
     DELETED = "DELETED"
     MERGED = "MERGED"
     IGNORE = "IGNORE"
+    TEMPORARY = "TEMPORARY"
 
 
 WorkflowEnumType.IGNORE.__doc__ = (

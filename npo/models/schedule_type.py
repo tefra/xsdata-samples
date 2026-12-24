@@ -67,3 +67,9 @@ class ScheduleType:
             "type": "Attribute",
         },
     )
+    source: str | None = field(
+        default=None,
+        metadata={
+            "type": "Attribute",
+        },
+    )

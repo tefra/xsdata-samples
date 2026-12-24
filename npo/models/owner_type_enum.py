@@ -18,3 +18,12 @@ class OwnerTypeEnum(StrEnum):
     AUTHORITY = "AUTHORITY"
     RADIOBOX = "RADIOBOX"
     BEELDENGELUID = "BEELDENGELUID"
+    TEMPORARY = "TEMPORARY"
+    INHERITED = "INHERITED"
+
+
+OwnerTypeEnum.INHERITED.__doc__ = (
+    "The value is inherited from the parent object. E.g. the target group of a"
+    " broadcast is inherited\nfrom the series/season if it doesn't itself have"
+    " target group.\nSince 8.10."
+)

@@ -71,6 +71,7 @@ class ImageType1:
         metadata={
             "type": "Element",
             "namespace": "urn:vpro:shared:2009",
+            "doc": "Where this image was found. In words. E.g. 'ANP'",
         },
     )
     source_name: str | None = field(
@@ -79,10 +80,18 @@ class ImageType1:
             "name": "sourceName",
             "type": "Element",
             "namespace": "urn:vpro:shared:2009",
+            "doc": "Where this image was found. As an URL.",
         },
     )
     license: LicenseEnum | None = field(
         default=None,
+        metadata={
+            "type": "Element",
+            "namespace": "urn:vpro:shared:2009",
+        },
+    )
+    crid: list[str] = field(
+        default_factory=list,
         metadata={
             "type": "Element",
             "namespace": "urn:vpro:shared:2009",

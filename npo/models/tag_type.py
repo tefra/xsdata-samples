@@ -2,8 +2,6 @@ from __future__ import annotations
 
 from dataclasses import dataclass, field
 
-from npo.models.lang_value import LangValue
-
 __NAMESPACE__ = "urn:vpro:media:2009"
 
 
@@ -13,7 +11,7 @@ class TagType:
         name = "tagType"
 
     value: str = field()
-    lang: str | LangValue | None = field(
+    lang: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",

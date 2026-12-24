@@ -19,7 +19,7 @@ class DescendantRefType:
             "type": "Attribute",
             "min_length": 4,
             "max_length": 255,
-            "pattern": r"[ \.a-zA-Z0-9_-]+",
+            "pattern": r"[ .a-zA-Z0-9_-]+",
         },
     )
     urn_ref: str | None = field(

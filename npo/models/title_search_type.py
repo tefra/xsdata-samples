@@ -40,5 +40,9 @@ class TitleSearchType:
         default=None,
         metadata={
             "type": "Attribute",
+            "doc": (
+                "The match type. If not specified, the default is MUST. But it"
+                " can also be SHOULD or NOT."
+            ),
         },
     )

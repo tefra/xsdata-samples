@@ -61,6 +61,7 @@ class MediaSearchType:
             "name": "avTypes",
             "type": "Element",
             "namespace": "urn:vpro:api:2013",
+            "doc": "To filter on av type (AUDIO/VIDEO)",
         },
     )
     sort_dates: DateRangeMatcherListType | None = field(
@@ -207,5 +208,9 @@ class MediaSearchType:
         default=None,
         metadata={
             "type": "Attribute",
+            "doc": (
+                "The match type. If not specified, the default is MUST. But it"
+                " can also be SHOULD or NOT."
+            ),
         },
     )

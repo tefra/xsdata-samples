@@ -20,6 +20,17 @@ class SimpleMatcherType:
             "type": "Attribute",
         },
     )
+    semantic: bool | None = field(
+        default=None,
+        metadata={
+            "type": "Attribute",
+            "doc": (
+                "Whether the search must happen via the semantic "
+                "vectorization. This is beta feature, which may not be "
+                "enabled."
+            ),
+        },
+    )
     match_type: SimpleMatchType | None = field(
         default=None,
         metadata={
@@ -31,5 +42,9 @@ class SimpleMatcherType:
         default=None,
         metadata={
             "type": "Attribute",
+            "doc": (
+                "The match type. If not specified, the default is MUST. But it"
+                " can also be SHOULD or NOT."
+            ),
         },
     )
