@@ -216,7 +216,6 @@ class Refgrp:
         default=RefgrpTip.VID,
         metadata={
             "type": "Attribute",
-            "required": True,
         },
     )
     content: list[object] = field(

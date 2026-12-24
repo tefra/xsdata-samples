@@ -12,9 +12,8 @@ single schema pattern and is a wsdl operation with one or more SOAP 1.1 messages
 
 ## Known limitations
 
-- `NillableOptionalElement01` is an expected failure. An absent element and one with
-  `xsi:nil` are both parsed as `None`, so an absent nillable element is written as
-  `xsi:nil`
+- `NillableOptionalElement03` is an expected failure. An absent element and one with
+  `xsi:nil` are both parsed as `None`, so an optional nil element isn't written
 
 ## Sources
 

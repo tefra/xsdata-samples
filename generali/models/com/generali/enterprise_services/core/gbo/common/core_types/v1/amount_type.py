@@ -52,7 +52,11 @@ class AmountType:
         xmlns:ns1="urn:un:unece:uncefact:documentation:standard:CoreComponentsTechnicalSpecification:2">string</ns1:PrimitiveType>
     """
 
-    value: Decimal = field()
+    value: Decimal | None = field(
+        metadata={
+            "nillable": True,
+        }
+    )
     currency_id: str | None = field(
         default=None,
         metadata={

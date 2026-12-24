@@ -23,7 +23,7 @@
               </Identifier>
             </PartyID>
             <MDFBusiness>false</MDFBusiness>
-            <NameAddress AddressTypeCoded="NotApplicable">
+            <NameAddress>
               <Name1>string of characters</Name1>
               <Name2>string of characters</Name2>
               <Name3>string of characters</Name3>
@@ -72,7 +72,7 @@
                 <Ident>string of characters</Ident>
               </Identifier>
             </PartyID>
-            <NameAddress AddressTypeCoded="NotApplicable">
+            <NameAddress>
               <Name1>string of characters</Name1>
               <Name2>string of characters</Name2>
               <Name3>string of characters</Name3>

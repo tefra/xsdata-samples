@@ -32,7 +32,7 @@
                 <Ident>3000</Ident>
               </Identifier>
             </PartyID>
-            <NameAddress AddressTypeCoded="NotApplicable">
+            <NameAddress>
               <Name1>ABC Enterprises</Name1>
               <POBox>POBoxPostalCode = "249"</POBox>
               <PostalCode>20012</PostalCode>
@@ -71,7 +71,7 @@
                 <Ident>BCVND</Ident>
               </Identifier>
             </PartyID>
-            <NameAddress AddressTypeCoded="NotApplicable">
+            <NameAddress>
               <Name1>Dunn Manufacturing</Name1>
               <Department>Order Department</Department>
               <PostalCode>95006</PostalCode>
@@ -128,7 +128,7 @@
                 <Ident>BCVND</Ident>
               </Identifier>
             </PartyID>
-            <NameAddress AddressTypeCoded="NotApplicable">
+            <NameAddress>
               <Name1>Dunn Manufacturing</Name1>
               <Department>Shipping Department</Department>
               <PostalCode>95006</PostalCode>
@@ -164,7 +164,7 @@
                 <Ident>3000</Ident>
               </Identifier>
             </PartyID>
-            <NameAddress AddressTypeCoded="NotApplicable">
+            <NameAddress>
               <Name1>ABC Enterprises</Name1>
               <PostalCode>POBox PostalCOde="249"</PostalCode>
               <City>Alpine</City>
@@ -203,7 +203,7 @@
           <LineItemTypeCoded>Item</LineItemTypeCoded>
         </LineItemType>
         <ParentItemNumber>
-          <LineItemNumberReference LineItemNumTypeCoded="Buyer">1</LineItemNumberReference>
+          <LineItemNumberReference>1</LineItemNumberReference>
         </ParentItemNumber>
         <ItemIdentifiers>
           <PartNumbers>
@@ -266,7 +266,7 @@
           <LineItemTypeCoded>Item</LineItemTypeCoded>
         </LineItemType>
         <ParentItemNumber>
-          <LineItemNumberReference LineItemNumTypeCoded="Buyer">2</LineItemNumberReference>
+          <LineItemNumberReference>2</LineItemNumberReference>
         </ParentItemNumber>
         <ItemIdentifiers>
           <PartNumbers>

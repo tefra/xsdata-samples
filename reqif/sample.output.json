@@ -577,6 +577,7 @@
                   "THE-VALUE": {
                     "p": {
                       "content": [
+                        " ",
                         {
                           "content": [
                             "Titel"
@@ -847,6 +848,7 @@
                   "THE-VALUE": {
                     "p": {
                       "content": [
+                        " ",
                         {
                           "style": "",
                           "content": [
@@ -856,7 +858,8 @@
                               "content": []
                             }
                           ]
-                        }
+                        },
+                        "  "
                       ]
                     },
                     "div": null

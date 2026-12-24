@@ -2584,7 +2584,7 @@
                 <LineItemTypeCodedOther>ezakkysbhf</LineItemTypeCodedOther>
               </LineItemType>
               <ParentItemNumber>
-                <LineItemNumberReference LineItemNumTypeCoded="Buyer">1610408919</LineItemNumberReference>
+                <LineItemNumberReference>1610408919</LineItemNumberReference>
               </ParentItemNumber>
               <ItemIdentifiers>
                 <PartNumbers>
@@ -4003,7 +4003,7 @@
                 <TypeOfCargo>wbxdpeaewx</TypeOfCargo>
               </CargoClassification>
             </DeliveryDetail>
-            <RoundTripInformation RoundTripOrder="true">
+            <RoundTripInformation>
               <Immutable>true</Immutable>
               <ReLink>http://www.fmojg.com/xnsilx</ReLink>
               <SupplierShoppingCartID>dyuiqbpseovnbzpitf</SupplierShoppingCartID>

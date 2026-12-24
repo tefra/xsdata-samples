@@ -37,7 +37,7 @@
           </Identifier>
         </PartyID>
         <MDFBusiness>true</MDFBusiness>
-        <NameAddress AddressTypeCoded="NotApplicable">
+        <NameAddress>
           <Name1>ABB Cornerstone Company</Name1>
           <Identifier>
             <Agency>
@@ -69,7 +69,7 @@
               <Ident>BOU-990</Ident>
             </Identifier>
           </PartyID>
-          <NameAddress AddressTypeCoded="NotApplicable">
+          <NameAddress>
             <Name1>Barrell Corporation</Name1>
             <Street>Corner Blvd</Street>
             <InhouseMail>Mail Stop MH-34</InhouseMail>

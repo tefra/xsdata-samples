@@ -443,7 +443,7 @@
         </ASNBaseItemDetail>
         <ASNLineItemListOfAllowOrCharge>
           <ListOfAllowOrCharge>
-            <AllowOrCharge SeqNo="1">
+            <AllowOrCharge>
               <IndicatorCoded>Allowance</IndicatorCoded>
               <IndicatorCodedOther>string of characters</IndicatorCodedOther>
               <BasisCoded>Other</BasisCoded>

@@ -21,5 +21,6 @@ class CateringServiceVersionStructure(LocalServiceVersionStructure):
             "type": "Element",
             "namespace": "http://www.netex.org.uk/netex",
             "tokens": True,
+            "required": True,
         },
     )

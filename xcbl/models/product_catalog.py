@@ -71,7 +71,6 @@ class AttributeValue:
         metadata={
             "type": "Attribute",
             "namespace": "http://www.w3.org/XML/1998/namespace",
-            "required": True,
         },
     )
     value: str = field()
@@ -181,7 +180,6 @@ class CategoryName:
         metadata={
             "type": "Attribute",
             "namespace": "http://www.w3.org/XML/1998/namespace",
-            "required": True,
         },
     )
     value: str = field()
@@ -202,7 +200,6 @@ class DefaultLanguage:
         metadata={
             "type": "Attribute",
             "namespace": "http://www.w3.org/XML/1998/namespace",
-            "required": True,
         },
     )
 
@@ -270,7 +267,6 @@ class LongDescription:
         metadata={
             "type": "Attribute",
             "namespace": "http://www.w3.org/XML/1998/namespace",
-            "required": True,
         },
     )
     description_purpose: str | None = field(
@@ -395,7 +391,6 @@ class ProductName:
         metadata={
             "type": "Attribute",
             "namespace": "http://www.w3.org/XML/1998/namespace",
-            "required": True,
         },
     )
     value: str = field()
@@ -449,7 +444,6 @@ class ShortDescription:
         metadata={
             "type": "Attribute",
             "namespace": "http://www.w3.org/XML/1998/namespace",
-            "required": True,
         },
     )
     value: str = field()
@@ -508,7 +502,6 @@ class Action:
         metadata={
             "name": "Value",
             "type": "Attribute",
-            "required": True,
         },
     )
 
@@ -520,7 +513,6 @@ class AttributeType:
         metadata={
             "name": "ScalarType",
             "type": "Attribute",
-            "required": True,
         },
     )
     max_size: str | None = field(
@@ -556,7 +548,6 @@ class CatalogAudience:
         metadata={
             "name": "CatalogAudienceCoded",
             "type": "Attribute",
-            "required": True,
         },
     )
 
@@ -568,7 +559,6 @@ class CatalogContract:
         metadata={
             "name": "Type",
             "type": "Attribute",
-            "required": True,
         },
     )
     catalog_contract_id: CatalogContractId = field(
@@ -722,7 +712,6 @@ class ProductId:
         metadata={
             "name": "Type",
             "type": "Attribute",
-            "required": True,
         },
     )
     value: str = field()
@@ -738,7 +727,6 @@ class ProductIdstandard:
         metadata={
             "name": "Agency",
             "type": "Attribute",
-            "required": True,
         },
     )
     value: str = field()
@@ -751,7 +739,6 @@ class RelatedProduct:
         metadata={
             "name": "TargetType",
             "type": "Attribute",
-            "required": True,
         },
     )
     value: str = field()
@@ -877,7 +864,6 @@ class Partner:
         metadata={
             "name": "Relationship",
             "type": "Attribute",
-            "required": True,
         },
     )
     action: Action | None = field(
@@ -1374,7 +1360,6 @@ class Product:
         metadata={
             "name": "Type",
             "type": "Attribute",
-            "required": True,
         },
     )
     schema_category_ref: list[str] = field(
@@ -1676,7 +1661,6 @@ class CatalogSchema:
         metadata={
             "name": "Type",
             "type": "Attribute",
-            "required": True,
         },
     )
     schema_name: SchemaName = field(

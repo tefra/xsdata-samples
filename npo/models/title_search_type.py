@@ -15,7 +15,11 @@ class TitleSearchType:
     class Meta:
         name = "titleSearchType"
 
-    value: str = field()
+    value: str | None = field(
+        metadata={
+            "nillable": True,
+        }
+    )
     owner: OwnerTypeEnum | None = field(
         default=None,
         metadata={

@@ -35,7 +35,7 @@
         </Identifier>
       </ListOfIdentifier>
       <MDFBusiness>false</MDFBusiness>
-      <NameAddress AddressTypeCoded="NotApplicable">
+      <NameAddress>
         <ExternalAddressID>SMG</ExternalAddressID>
         <Name1>UnDo Manufacturing Company</Name1>
         <POBox POBoxPostalCode="555">5555</POBox>
@@ -203,7 +203,7 @@
               </Identifier>
             </PartyID>
             <MDFBusiness>true</MDFBusiness>
-            <NameAddress AddressTypeCoded="NotApplicable" AddressTypeCodedOther="string">
+            <NameAddress AddressTypeCodedOther="string">
               <Name1>Watch Dog Corporation</Name1>
               <Identifier>
                 <Agency>

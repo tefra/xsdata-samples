@@ -34,7 +34,7 @@
             </Identifier>
           </PartyID>
           <MDFBusiness>false</MDFBusiness>
-          <NameAddress AddressTypeCoded="NotApplicable">
+          <NameAddress>
             <ExternalAddressID>SMG</ExternalAddressID>
             <Name1>UnDo Manufacturing Company</Name1>
             <POBox POBoxPostalCode="555">5555</POBox>
@@ -69,7 +69,7 @@
               </Identifier>
             </PartyID>
             <MDFBusiness>false</MDFBusiness>
-            <NameAddress AddressTypeCoded="NotApplicable">
+            <NameAddress>
               <ExternalAddressID>ABC</ExternalAddressID>
               <Name1>ABC Bank of Money</Name1>
               <POBox POBoxPostalCode="555">456</POBox>

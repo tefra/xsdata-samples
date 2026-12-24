@@ -1753,7 +1753,6 @@ class LineItemNumberReference:
             metadata={
                 "name": "LineItemNumTypeCoded",
                 "type": "Attribute",
-                "required": True,
             },
         )
     )
@@ -2161,7 +2160,6 @@ class RoundTripInformation:
         metadata={
             "name": "RoundTripOrder",
             "type": "Attribute",
-            "required": True,
         },
     )
     immutable: Immutable | None = field(
@@ -4924,7 +4922,6 @@ class AllowOrCharge:
         metadata={
             "name": "SeqNo",
             "type": "Attribute",
-            "required": True,
         },
     )
     indicator_coded: IndicatorCoded = field(

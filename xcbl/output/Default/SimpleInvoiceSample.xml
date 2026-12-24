@@ -29,7 +29,7 @@
               <Ident>ABC1001</Ident>
             </Identifier>
           </PartyID>
-          <NameAddress AddressTypeCoded="NotApplicable">
+          <NameAddress>
             <Name1>ABC Office Supplies Company</Name1>
             <Street>34 Maple Street</Street>
             <PostalCode>94501</PostalCode>
@@ -53,7 +53,7 @@
               <Ident>Pegel 2202</Ident>
             </Identifier>
           </PartyID>
-          <NameAddress AddressTypeCoded="NotApplicable">
+          <NameAddress>
             <Name1>Pegell Pencil Manufacturers</Name1>
             <Street>55 Covent Cove</Street>
             <PostalCode>33067</PostalCode>
