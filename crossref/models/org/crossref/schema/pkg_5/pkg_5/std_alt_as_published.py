@@ -25,6 +25,7 @@ class StdAltAsPublished(StdDesignatorT):
         metadata={
             "type": "Attribute",
             "tokens": True,
+            "required": True,
         },
     )
     approved_month: int | None = field(

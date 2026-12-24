@@ -111,6 +111,7 @@ class StrucDocRenderMultiMedia:
             "name": "referencedObject",
             "type": "Attribute",
             "tokens": True,
+            "required": True,
         },
     )
     id: str | None = field(

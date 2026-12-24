@@ -5158,6 +5158,7 @@ class Answer:
             "name": "pointer-to-question",
             "type": "Attribute",
             "tokens": True,
+            "required": True,
         },
     )
     specific_use: str | None = field(
@@ -10115,6 +10116,7 @@ class Explanation:
             "name": "pointer-to-explained",
             "type": "Attribute",
             "tokens": True,
+            "required": True,
         },
     )
     specific_use: str | None = field(
