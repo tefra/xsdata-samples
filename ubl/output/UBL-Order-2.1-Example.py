@@ -1,96 +1,96 @@
 from decimal import Decimal
-from ubl.models.common.ubl_common_aggregate_components_2_1 import AdditionalDocumentReference
-from ubl.models.common.ubl_common_aggregate_components_2_1 import AdditionalItemProperty
-from ubl.models.common.ubl_common_aggregate_components_2_1 import Address
-from ubl.models.common.ubl_common_aggregate_components_2_1 import AllowanceCharge
-from ubl.models.common.ubl_common_aggregate_components_2_1 import AnticipatedMonetaryTotal
-from ubl.models.common.ubl_common_aggregate_components_2_1 import Attachment
-from ubl.models.common.ubl_common_aggregate_components_2_1 import BuyerCustomerParty
-from ubl.models.common.ubl_common_aggregate_components_2_1 import Contact
-from ubl.models.common.ubl_common_aggregate_components_2_1 import Contract
-from ubl.models.common.ubl_common_aggregate_components_2_1 import Country
-from ubl.models.common.ubl_common_aggregate_components_2_1 import Delivery
-from ubl.models.common.ubl_common_aggregate_components_2_1 import DeliveryContact
-from ubl.models.common.ubl_common_aggregate_components_2_1 import DeliveryLocation
-from ubl.models.common.ubl_common_aggregate_components_2_1 import DeliveryParty
-from ubl.models.common.ubl_common_aggregate_components_2_1 import DeliveryTerms
-from ubl.models.common.ubl_common_aggregate_components_2_1 import ExternalReference
-from ubl.models.common.ubl_common_aggregate_components_2_1 import Item
-from ubl.models.common.ubl_common_aggregate_components_2_1 import LineItem
-from ubl.models.common.ubl_common_aggregate_components_2_1 import OrderDocumentReference
-from ubl.models.common.ubl_common_aggregate_components_2_1 import OrderLine
-from ubl.models.common.ubl_common_aggregate_components_2_1 import OriginatorCustomerParty
-from ubl.models.common.ubl_common_aggregate_components_2_1 import OriginatorDocumentReference
-from ubl.models.common.ubl_common_aggregate_components_2_1 import OriginatorParty
-from ubl.models.common.ubl_common_aggregate_components_2_1 import Party
-from ubl.models.common.ubl_common_aggregate_components_2_1 import PartyIdentification
-from ubl.models.common.ubl_common_aggregate_components_2_1 import PartyLegalEntity
-from ubl.models.common.ubl_common_aggregate_components_2_1 import PartyName
-from ubl.models.common.ubl_common_aggregate_components_2_1 import PartyTaxScheme
-from ubl.models.common.ubl_common_aggregate_components_2_1 import Person
-from ubl.models.common.ubl_common_aggregate_components_2_1 import PostalAddress
-from ubl.models.common.ubl_common_aggregate_components_2_1 import Price
-from ubl.models.common.ubl_common_aggregate_components_2_1 import QuotationDocumentReference
-from ubl.models.common.ubl_common_aggregate_components_2_1 import RegistrationAddress
-from ubl.models.common.ubl_common_aggregate_components_2_1 import RequestedDeliveryPeriod
-from ubl.models.common.ubl_common_aggregate_components_2_1 import SellerSupplierParty
-from ubl.models.common.ubl_common_aggregate_components_2_1 import SellersItemIdentification
-from ubl.models.common.ubl_common_aggregate_components_2_1 import StandardItemIdentification
-from ubl.models.common.ubl_common_aggregate_components_2_1 import TaxScheme
-from ubl.models.common.ubl_common_aggregate_components_2_1 import TaxTotal
-from ubl.models.common.ubl_common_aggregate_components_2_1 import ValidityPeriod
-from ubl.models.common.ubl_common_basic_components_2_1 import AccountingCostCode
-from ubl.models.common.ubl_common_basic_components_2_1 import AdditionalStreetName
-from ubl.models.common.ubl_common_basic_components_2_1 import AllowanceChargeReason
-from ubl.models.common.ubl_common_basic_components_2_1 import AllowanceTotalAmount
-from ubl.models.common.ubl_common_basic_components_2_1 import Amount
-from ubl.models.common.ubl_common_basic_components_2_1 import BaseQuantity
-from ubl.models.common.ubl_common_basic_components_2_1 import BuildingNumber
-from ubl.models.common.ubl_common_basic_components_2_1 import ChargeIndicator
-from ubl.models.common.ubl_common_basic_components_2_1 import ChargeTotalAmount
-from ubl.models.common.ubl_common_basic_components_2_1 import CityName
-from ubl.models.common.ubl_common_basic_components_2_1 import CompanyId
-from ubl.models.common.ubl_common_basic_components_2_1 import ContractType
-from ubl.models.common.ubl_common_basic_components_2_1 import CountrySubentity
-from ubl.models.common.ubl_common_basic_components_2_1 import CustomizationId
-from ubl.models.common.ubl_common_basic_components_2_1 import Department
-from ubl.models.common.ubl_common_basic_components_2_1 import Description
-from ubl.models.common.ubl_common_basic_components_2_1 import DocumentCurrencyCode
-from ubl.models.common.ubl_common_basic_components_2_1 import DocumentType
-from ubl.models.common.ubl_common_basic_components_2_1 import ElectronicMail
-from ubl.models.common.ubl_common_basic_components_2_1 import EmbeddedDocumentBinaryObject
-from ubl.models.common.ubl_common_basic_components_2_1 import EndDate
-from ubl.models.common.ubl_common_basic_components_2_1 import EndpointId
-from ubl.models.common.ubl_common_basic_components_2_1 import FamilyName
-from ubl.models.common.ubl_common_basic_components_2_1 import FirstName
-from ubl.models.common.ubl_common_basic_components_2_1 import Id
-from ubl.models.common.ubl_common_basic_components_2_1 import IdentificationCode
-from ubl.models.common.ubl_common_basic_components_2_1 import IssueDate
-from ubl.models.common.ubl_common_basic_components_2_1 import IssueTime
-from ubl.models.common.ubl_common_basic_components_2_1 import JobTitle
-from ubl.models.common.ubl_common_basic_components_2_1 import LineExtensionAmount
-from ubl.models.common.ubl_common_basic_components_2_1 import MiddleName
-from ubl.models.common.ubl_common_basic_components_2_1 import Name
-from ubl.models.common.ubl_common_basic_components_2_1 import Note
-from ubl.models.common.ubl_common_basic_components_2_1 import PartialDeliveryIndicator
-from ubl.models.common.ubl_common_basic_components_2_1 import PayableAmount
-from ubl.models.common.ubl_common_basic_components_2_1 import PostalZone
-from ubl.models.common.ubl_common_basic_components_2_1 import Postbox
-from ubl.models.common.ubl_common_basic_components_2_1 import PriceAmount
-from ubl.models.common.ubl_common_basic_components_2_1 import ProfileId
-from ubl.models.common.ubl_common_basic_components_2_1 import Quantity
-from ubl.models.common.ubl_common_basic_components_2_1 import RegistrationName
-from ubl.models.common.ubl_common_basic_components_2_1 import SpecialTerms
-from ubl.models.common.ubl_common_basic_components_2_1 import StartDate
-from ubl.models.common.ubl_common_basic_components_2_1 import StreetName
-from ubl.models.common.ubl_common_basic_components_2_1 import TaxAmount
-from ubl.models.common.ubl_common_basic_components_2_1 import Telefax
-from ubl.models.common.ubl_common_basic_components_2_1 import Telephone
-from ubl.models.common.ubl_common_basic_components_2_1 import TotalTaxAmount
-from ubl.models.common.ubl_common_basic_components_2_1 import UblversionId
-from ubl.models.common.ubl_common_basic_components_2_1 import Uri
-from ubl.models.common.ubl_common_basic_components_2_1 import Value
-from ubl.models.maindoc.ubl_order_2_1 import Order
+from ubl.models.common.ubl_common_aggregate_components_2_5 import AdditionalDocumentReference
+from ubl.models.common.ubl_common_aggregate_components_2_5 import AdditionalItemProperty
+from ubl.models.common.ubl_common_aggregate_components_2_5 import Address
+from ubl.models.common.ubl_common_aggregate_components_2_5 import AllowanceCharge
+from ubl.models.common.ubl_common_aggregate_components_2_5 import AnticipatedMonetaryTotal
+from ubl.models.common.ubl_common_aggregate_components_2_5 import Attachment
+from ubl.models.common.ubl_common_aggregate_components_2_5 import BuyerCustomerParty
+from ubl.models.common.ubl_common_aggregate_components_2_5 import Contact
+from ubl.models.common.ubl_common_aggregate_components_2_5 import Contract
+from ubl.models.common.ubl_common_aggregate_components_2_5 import Country
+from ubl.models.common.ubl_common_aggregate_components_2_5 import Delivery
+from ubl.models.common.ubl_common_aggregate_components_2_5 import DeliveryContact
+from ubl.models.common.ubl_common_aggregate_components_2_5 import DeliveryLocation
+from ubl.models.common.ubl_common_aggregate_components_2_5 import DeliveryParty
+from ubl.models.common.ubl_common_aggregate_components_2_5 import DeliveryTerms
+from ubl.models.common.ubl_common_aggregate_components_2_5 import ExternalReference
+from ubl.models.common.ubl_common_aggregate_components_2_5 import Item
+from ubl.models.common.ubl_common_aggregate_components_2_5 import LineItem
+from ubl.models.common.ubl_common_aggregate_components_2_5 import OrderDocumentReference
+from ubl.models.common.ubl_common_aggregate_components_2_5 import OrderLine
+from ubl.models.common.ubl_common_aggregate_components_2_5 import OriginatorCustomerParty
+from ubl.models.common.ubl_common_aggregate_components_2_5 import OriginatorDocumentReference
+from ubl.models.common.ubl_common_aggregate_components_2_5 import OriginatorParty
+from ubl.models.common.ubl_common_aggregate_components_2_5 import Party
+from ubl.models.common.ubl_common_aggregate_components_2_5 import PartyIdentification
+from ubl.models.common.ubl_common_aggregate_components_2_5 import PartyLegalEntity
+from ubl.models.common.ubl_common_aggregate_components_2_5 import PartyName
+from ubl.models.common.ubl_common_aggregate_components_2_5 import PartyTaxScheme
+from ubl.models.common.ubl_common_aggregate_components_2_5 import Person
+from ubl.models.common.ubl_common_aggregate_components_2_5 import PostalAddress
+from ubl.models.common.ubl_common_aggregate_components_2_5 import Price
+from ubl.models.common.ubl_common_aggregate_components_2_5 import QuotationDocumentReference
+from ubl.models.common.ubl_common_aggregate_components_2_5 import RegistrationAddress
+from ubl.models.common.ubl_common_aggregate_components_2_5 import RequestedDeliveryPeriod
+from ubl.models.common.ubl_common_aggregate_components_2_5 import SellerSupplierParty
+from ubl.models.common.ubl_common_aggregate_components_2_5 import SellersItemIdentification
+from ubl.models.common.ubl_common_aggregate_components_2_5 import StandardItemIdentification
+from ubl.models.common.ubl_common_aggregate_components_2_5 import TaxScheme
+from ubl.models.common.ubl_common_aggregate_components_2_5 import TaxTotal
+from ubl.models.common.ubl_common_aggregate_components_2_5 import ValidityPeriod
+from ubl.models.common.ubl_common_basic_components_2_5 import AccountingCostCode
+from ubl.models.common.ubl_common_basic_components_2_5 import AdditionalStreetName
+from ubl.models.common.ubl_common_basic_components_2_5 import AllowanceChargeReason
+from ubl.models.common.ubl_common_basic_components_2_5 import AllowanceTotalAmount
+from ubl.models.common.ubl_common_basic_components_2_5 import Amount
+from ubl.models.common.ubl_common_basic_components_2_5 import BaseQuantity
+from ubl.models.common.ubl_common_basic_components_2_5 import BuildingNumber
+from ubl.models.common.ubl_common_basic_components_2_5 import ChargeIndicator
+from ubl.models.common.ubl_common_basic_components_2_5 import ChargeTotalAmount
+from ubl.models.common.ubl_common_basic_components_2_5 import CityName
+from ubl.models.common.ubl_common_basic_components_2_5 import CompanyId
+from ubl.models.common.ubl_common_basic_components_2_5 import ContractType
+from ubl.models.common.ubl_common_basic_components_2_5 import CountrySubentity
+from ubl.models.common.ubl_common_basic_components_2_5 import CustomizationId
+from ubl.models.common.ubl_common_basic_components_2_5 import Department
+from ubl.models.common.ubl_common_basic_components_2_5 import Description
+from ubl.models.common.ubl_common_basic_components_2_5 import DocumentCurrencyCode
+from ubl.models.common.ubl_common_basic_components_2_5 import DocumentType
+from ubl.models.common.ubl_common_basic_components_2_5 import ElectronicMail
+from ubl.models.common.ubl_common_basic_components_2_5 import EmbeddedDocumentBinaryObject
+from ubl.models.common.ubl_common_basic_components_2_5 import EndDate
+from ubl.models.common.ubl_common_basic_components_2_5 import EndpointId
+from ubl.models.common.ubl_common_basic_components_2_5 import FamilyName
+from ubl.models.common.ubl_common_basic_components_2_5 import FirstName
+from ubl.models.common.ubl_common_basic_components_2_5 import Id
+from ubl.models.common.ubl_common_basic_components_2_5 import IdentificationCode
+from ubl.models.common.ubl_common_basic_components_2_5 import IssueDate
+from ubl.models.common.ubl_common_basic_components_2_5 import IssueTime
+from ubl.models.common.ubl_common_basic_components_2_5 import JobTitle
+from ubl.models.common.ubl_common_basic_components_2_5 import LineExtensionAmount
+from ubl.models.common.ubl_common_basic_components_2_5 import MiddleName
+from ubl.models.common.ubl_common_basic_components_2_5 import Name
+from ubl.models.common.ubl_common_basic_components_2_5 import Note
+from ubl.models.common.ubl_common_basic_components_2_5 import PartialDeliveryIndicator
+from ubl.models.common.ubl_common_basic_components_2_5 import PayableAmount
+from ubl.models.common.ubl_common_basic_components_2_5 import PostalZone
+from ubl.models.common.ubl_common_basic_components_2_5 import Postbox
+from ubl.models.common.ubl_common_basic_components_2_5 import PriceAmount
+from ubl.models.common.ubl_common_basic_components_2_5 import ProfileId
+from ubl.models.common.ubl_common_basic_components_2_5 import Quantity
+from ubl.models.common.ubl_common_basic_components_2_5 import RegistrationName
+from ubl.models.common.ubl_common_basic_components_2_5 import SpecialTerms
+from ubl.models.common.ubl_common_basic_components_2_5 import StartDate
+from ubl.models.common.ubl_common_basic_components_2_5 import StreetName
+from ubl.models.common.ubl_common_basic_components_2_5 import TaxAmount
+from ubl.models.common.ubl_common_basic_components_2_5 import Telefax
+from ubl.models.common.ubl_common_basic_components_2_5 import Telephone
+from ubl.models.common.ubl_common_basic_components_2_5 import TotalTaxAmount
+from ubl.models.common.ubl_common_basic_components_2_5 import UblversionId
+from ubl.models.common.ubl_common_basic_components_2_5 import Uri
+from ubl.models.common.ubl_common_basic_components_2_5 import Value
+from ubl.models.maindoc.ubl_order_2_5 import Order
 from xsdata.models.datatype import XmlDate
 from xsdata.models.datatype import XmlTime
 
@@ -114,7 +114,7 @@ obj = Order(
         value=XmlDate(2010, 1, 20)
     ),
     issue_time=IssueTime(
-        value=XmlTime(12, 30, 0, 0)
+        value=XmlTime(12, 30, 0, 0, 0)
     ),
     note=(
         Note(
@@ -156,8 +156,10 @@ obj = Order(
             id=Id(
                 value='Doc1'
             ),
-            document_type=DocumentType(
-                value='Timesheet'
+            document_type=(
+                DocumentType(
+                    value='Timesheet'
+                ),
             ),
             attachment=Attachment(
                 external_reference=ExternalReference(
@@ -171,8 +173,10 @@ obj = Order(
             id=Id(
                 value='Doc2'
             ),
-            document_type=DocumentType(
-                value='Drawing'
+            document_type=(
+                DocumentType(
+                    value='Drawing'
+                ),
             ),
             attachment=Attachment(
                 embedded_document_binary_object=EmbeddedDocumentBinaryObject(
@@ -229,11 +233,15 @@ obj = Order(
                 postbox=Postbox(
                     value='PoBox123'
                 ),
-                street_name=StreetName(
-                    value='Rådhusgatan'
+                street_name=(
+                    StreetName(
+                        value='Rådhusgatan'
+                    ),
                 ),
-                additional_street_name=AdditionalStreetName(
-                    value='2nd floor'
+                additional_street_name=(
+                    AdditionalStreetName(
+                        value='2nd floor'
+                    ),
                 ),
                 building_number=BuildingNumber(
                     value='5'
@@ -241,14 +249,20 @@ obj = Order(
                 department=Department(
                     value='Purchasing department'
                 ),
-                city_name=CityName(
-                    value='Stockholm'
+                city_name=(
+                    CityName(
+                        value='Stockholm'
+                    ),
                 ),
-                postal_zone=PostalZone(
-                    value='11000'
+                postal_zone=(
+                    PostalZone(
+                        value='11000'
+                    ),
                 ),
-                country_subentity=CountrySubentity(
-                    value='RegionX'
+                country_subentity=(
+                    CountrySubentity(
+                        value='RegionX'
+                    ),
                 ),
                 country=Country(
                     identification_code=IdentificationCode(
@@ -265,8 +279,10 @@ obj = Order(
                         value='SE1234567801'
                     ),
                     registration_address=RegistrationAddress(
-                        city_name=CityName(
-                            value='Stockholm'
+                        city_name=(
+                            CityName(
+                                value='Stockholm'
+                            ),
                         ),
                         country=Country(
                             identification_code=IdentificationCode(
@@ -293,11 +309,15 @@ obj = Order(
                         scheme_id='SE:ORGNR'
                     ),
                     registration_address=RegistrationAddress(
-                        city_name=CityName(
-                            value='Stockholm'
+                        city_name=(
+                            CityName(
+                                value='Stockholm'
+                            ),
                         ),
-                        country_subentity=CountrySubentity(
-                            value='RegionX'
+                        country_subentity=(
+                            CountrySubentity(
+                                value='RegionX'
+                            ),
                         ),
                         country=Country(
                             identification_code=IdentificationCode(
@@ -380,11 +400,15 @@ obj = Order(
                 postbox=Postbox(
                     value='321'
                 ),
-                street_name=StreetName(
-                    value='Kungsgatan'
+                street_name=(
+                    StreetName(
+                        value='Kungsgatan'
+                    ),
                 ),
-                additional_street_name=AdditionalStreetName(
-                    value='suite12'
+                additional_street_name=(
+                    AdditionalStreetName(
+                        value='suite12'
+                    ),
                 ),
                 building_number=BuildingNumber(
                     value='22'
@@ -392,14 +416,20 @@ obj = Order(
                 department=Department(
                     value='Sales department'
                 ),
-                city_name=CityName(
-                    value='Stockholm'
+                city_name=(
+                    CityName(
+                        value='Stockholm'
+                    ),
                 ),
-                postal_zone=PostalZone(
-                    value='11000'
+                postal_zone=(
+                    PostalZone(
+                        value='11000'
+                    ),
                 ),
-                country_subentity=CountrySubentity(
-                    value='RegionX'
+                country_subentity=(
+                    CountrySubentity(
+                        value='RegionX'
+                    ),
                 ),
                 country=Country(
                     identification_code=IdentificationCode(
@@ -417,11 +447,15 @@ obj = Order(
                         scheme_id='SE:ORGNR'
                     ),
                     registration_address=RegistrationAddress(
-                        city_name=CityName(
-                            value='Stockholm'
+                        city_name=(
+                            CityName(
+                                value='Stockholm'
+                            ),
                         ),
-                        country_subentity=CountrySubentity(
-                            value='RegionX'
+                        country_subentity=(
+                            CountrySubentity(
+                                value='RegionX'
+                            ),
                         ),
                         country=Country(
                             identification_code=IdentificationCode(
@@ -519,11 +553,15 @@ obj = Order(
                     postbox=Postbox(
                         value='123'
                     ),
-                    street_name=StreetName(
-                        value='Rådhusgatan'
+                    street_name=(
+                        StreetName(
+                            value='Rådhusgatan'
+                        ),
                     ),
-                    additional_street_name=AdditionalStreetName(
-                        value='2nd floor'
+                    additional_street_name=(
+                        AdditionalStreetName(
+                            value='2nd floor'
+                        ),
                     ),
                     building_number=BuildingNumber(
                         value='5'
@@ -531,14 +569,20 @@ obj = Order(
                     department=Department(
                         value='Purchasing department'
                     ),
-                    city_name=CityName(
-                        value='Stockholm'
+                    city_name=(
+                        CityName(
+                            value='Stockholm'
+                        ),
                     ),
-                    postal_zone=PostalZone(
-                        value='11000'
+                    postal_zone=(
+                        PostalZone(
+                            value='11000'
+                        ),
                     ),
-                    country_subentity=CountrySubentity(
-                        value='RegionX'
+                    country_subentity=(
+                        CountrySubentity(
+                            value='RegionX'
+                        ),
                     ),
                     country=Country(
                         identification_code=IdentificationCode(
@@ -739,8 +783,10 @@ obj = Order(
                             value='Red paint'
                         ),
                     ),
-                    name=Name(
-                        value='Falu Rödfärg'
+                    name=(
+                        Name(
+                            value='Falu Rödfärg'
+                        ),
                     ),
                     sellers_item_identification=SellersItemIdentification(
                         id=Id(
@@ -849,8 +895,10 @@ obj = Order(
                             value='Very good pencils for red paint.'
                         ),
                     ),
-                    name=Name(
-                        value='Pensel 20 mm'
+                    name=(
+                        Name(
+                            value='Pensel 20 mm'
+                        ),
                     ),
                     sellers_item_identification=SellersItemIdentification(
                         id=Id(

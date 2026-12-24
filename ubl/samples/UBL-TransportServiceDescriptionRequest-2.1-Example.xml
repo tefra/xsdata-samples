@@ -50,7 +50,7 @@
 					<cbc:AttributeID>Width</cbc:AttributeID>
 					<cbc:Measure unitCode="MTR">2.44</cbc:Measure>
 				</cac:MeasurementDimension>
-			</cac:TransportEquipment>
+			</cac:TransportEquipment>		
 			<cac:TransportEquipment>
 				<cbc:ID>1</cbc:ID>
 				<cbc:TransportEquipmentTypeCode>CN</cbc:TransportEquipmentTypeCode>

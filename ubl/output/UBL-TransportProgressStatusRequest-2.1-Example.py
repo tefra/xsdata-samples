@@ -1,29 +1,29 @@
-from ubl.models.common.ubl_common_aggregate_components_2_1 import Address
-from ubl.models.common.ubl_common_aggregate_components_2_1 import Contact
-from ubl.models.common.ubl_common_aggregate_components_2_1 import Country
-from ubl.models.common.ubl_common_aggregate_components_2_1 import PartyIdentification
-from ubl.models.common.ubl_common_aggregate_components_2_1 import PartyName
-from ubl.models.common.ubl_common_aggregate_components_2_1 import RailTransport
-from ubl.models.common.ubl_common_aggregate_components_2_1 import ReceiverParty
-from ubl.models.common.ubl_common_aggregate_components_2_1 import SenderParty
-from ubl.models.common.ubl_common_aggregate_components_2_1 import StatusLocation
-from ubl.models.common.ubl_common_aggregate_components_2_1 import TransportMeans
-from ubl.models.common.ubl_common_basic_components_2_1 import CityName
-from ubl.models.common.ubl_common_basic_components_2_1 import ElectronicMail
-from ubl.models.common.ubl_common_basic_components_2_1 import Id
-from ubl.models.common.ubl_common_basic_components_2_1 import IdentificationCode
-from ubl.models.common.ubl_common_basic_components_2_1 import IssueDate
-from ubl.models.common.ubl_common_basic_components_2_1 import IssueTime
-from ubl.models.common.ubl_common_basic_components_2_1 import JourneyId
-from ubl.models.common.ubl_common_basic_components_2_1 import LocationTypeCode
-from ubl.models.common.ubl_common_basic_components_2_1 import Name
-from ubl.models.common.ubl_common_basic_components_2_1 import RegistrationNationalityId
-from ubl.models.common.ubl_common_basic_components_2_1 import StreetName
-from ubl.models.common.ubl_common_basic_components_2_1 import Telephone
-from ubl.models.common.ubl_common_basic_components_2_1 import TrainId
-from ubl.models.common.ubl_common_basic_components_2_1 import TransportMeansTypeCode
-from ubl.models.common.ubl_common_basic_components_2_1 import UblversionId
-from ubl.models.maindoc.ubl_transport_progress_status_request_2_1 import TransportProgressStatusRequest
+from ubl.models.common.ubl_common_aggregate_components_2_5 import Address
+from ubl.models.common.ubl_common_aggregate_components_2_5 import Contact
+from ubl.models.common.ubl_common_aggregate_components_2_5 import Country
+from ubl.models.common.ubl_common_aggregate_components_2_5 import PartyIdentification
+from ubl.models.common.ubl_common_aggregate_components_2_5 import PartyName
+from ubl.models.common.ubl_common_aggregate_components_2_5 import RailTransport
+from ubl.models.common.ubl_common_aggregate_components_2_5 import ReceiverParty
+from ubl.models.common.ubl_common_aggregate_components_2_5 import SenderParty
+from ubl.models.common.ubl_common_aggregate_components_2_5 import StatusLocation
+from ubl.models.common.ubl_common_aggregate_components_2_5 import TransportMeans
+from ubl.models.common.ubl_common_basic_components_2_5 import CityName
+from ubl.models.common.ubl_common_basic_components_2_5 import ElectronicMail
+from ubl.models.common.ubl_common_basic_components_2_5 import Id
+from ubl.models.common.ubl_common_basic_components_2_5 import IdentificationCode
+from ubl.models.common.ubl_common_basic_components_2_5 import IssueDate
+from ubl.models.common.ubl_common_basic_components_2_5 import IssueTime
+from ubl.models.common.ubl_common_basic_components_2_5 import JourneyId
+from ubl.models.common.ubl_common_basic_components_2_5 import LocationTypeCode
+from ubl.models.common.ubl_common_basic_components_2_5 import Name
+from ubl.models.common.ubl_common_basic_components_2_5 import RegistrationNationalityId
+from ubl.models.common.ubl_common_basic_components_2_5 import StreetName
+from ubl.models.common.ubl_common_basic_components_2_5 import Telephone
+from ubl.models.common.ubl_common_basic_components_2_5 import TrainId
+from ubl.models.common.ubl_common_basic_components_2_5 import TransportMeansTypeCode
+from ubl.models.common.ubl_common_basic_components_2_5 import UblversionId
+from ubl.models.maindoc.ubl_transport_progress_status_request_2_5 import TransportProgressStatusRequest
 from xsdata.models.datatype import XmlDate
 from xsdata.models.datatype import XmlTime
 
@@ -126,11 +126,15 @@ obj = TransportProgressStatusRequest(
                     scheme_name='GLN',
                     scheme_agency_name='GS1'
                 ),
-                street_name=StreetName(
-                    value='Ludwig-Erhard-Str. 15'
+                street_name=(
+                    StreetName(
+                        value='Ludwig-Erhard-Str. 15'
+                    ),
                 ),
-                city_name=CityName(
-                    value='Bremen'
+                city_name=(
+                    CityName(
+                        value='Bremen'
+                    ),
                 ),
                 country=Country(
                     identification_code=IdentificationCode(

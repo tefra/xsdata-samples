@@ -1,40 +1,40 @@
 from decimal import Decimal
-from ubl.models.common.ubl_common_aggregate_components_2_1 import BuyersItemIdentification
-from ubl.models.common.ubl_common_aggregate_components_2_1 import Contact
-from ubl.models.common.ubl_common_aggregate_components_2_1 import Country
-from ubl.models.common.ubl_common_aggregate_components_2_1 import InventoryPeriod
-from ubl.models.common.ubl_common_aggregate_components_2_1 import InventoryReportLine
-from ubl.models.common.ubl_common_aggregate_components_2_1 import InventoryReportingParty
-from ubl.models.common.ubl_common_aggregate_components_2_1 import Item
-from ubl.models.common.ubl_common_aggregate_components_2_1 import Party
-from ubl.models.common.ubl_common_aggregate_components_2_1 import PartyName
-from ubl.models.common.ubl_common_aggregate_components_2_1 import PostalAddress
-from ubl.models.common.ubl_common_aggregate_components_2_1 import RetailerCustomerParty
-from ubl.models.common.ubl_common_aggregate_components_2_1 import SellerSupplierParty
-from ubl.models.common.ubl_common_aggregate_components_2_1 import SellersItemIdentification
-from ubl.models.common.ubl_common_basic_components_2_1 import BuildingNumber
-from ubl.models.common.ubl_common_basic_components_2_1 import CityName
-from ubl.models.common.ubl_common_basic_components_2_1 import CopyIndicator
-from ubl.models.common.ubl_common_basic_components_2_1 import Department
-from ubl.models.common.ubl_common_basic_components_2_1 import Description
-from ubl.models.common.ubl_common_basic_components_2_1 import DocumentCurrencyCode
-from ubl.models.common.ubl_common_basic_components_2_1 import ElectronicMail
-from ubl.models.common.ubl_common_basic_components_2_1 import EndDate
-from ubl.models.common.ubl_common_basic_components_2_1 import Id
-from ubl.models.common.ubl_common_basic_components_2_1 import IdentificationCode
-from ubl.models.common.ubl_common_basic_components_2_1 import InventoryValueAmount
-from ubl.models.common.ubl_common_basic_components_2_1 import IssueDate
-from ubl.models.common.ubl_common_basic_components_2_1 import Name
-from ubl.models.common.ubl_common_basic_components_2_1 import Note
-from ubl.models.common.ubl_common_basic_components_2_1 import PostalZone
-from ubl.models.common.ubl_common_basic_components_2_1 import Quantity
-from ubl.models.common.ubl_common_basic_components_2_1 import StartDate
-from ubl.models.common.ubl_common_basic_components_2_1 import StartTime
-from ubl.models.common.ubl_common_basic_components_2_1 import StreetName
-from ubl.models.common.ubl_common_basic_components_2_1 import Telefax
-from ubl.models.common.ubl_common_basic_components_2_1 import Telephone
-from ubl.models.common.ubl_common_basic_components_2_1 import UblversionId
-from ubl.models.maindoc.ubl_inventory_report_2_1 import InventoryReport
+from ubl.models.common.ubl_common_aggregate_components_2_5 import BuyersItemIdentification
+from ubl.models.common.ubl_common_aggregate_components_2_5 import Contact
+from ubl.models.common.ubl_common_aggregate_components_2_5 import Country
+from ubl.models.common.ubl_common_aggregate_components_2_5 import InventoryPeriod
+from ubl.models.common.ubl_common_aggregate_components_2_5 import InventoryReportLine
+from ubl.models.common.ubl_common_aggregate_components_2_5 import InventoryReportingParty
+from ubl.models.common.ubl_common_aggregate_components_2_5 import Item
+from ubl.models.common.ubl_common_aggregate_components_2_5 import Party
+from ubl.models.common.ubl_common_aggregate_components_2_5 import PartyName
+from ubl.models.common.ubl_common_aggregate_components_2_5 import PostalAddress
+from ubl.models.common.ubl_common_aggregate_components_2_5 import RetailerCustomerParty
+from ubl.models.common.ubl_common_aggregate_components_2_5 import SellerSupplierParty
+from ubl.models.common.ubl_common_aggregate_components_2_5 import SellersItemIdentification
+from ubl.models.common.ubl_common_basic_components_2_5 import BuildingNumber
+from ubl.models.common.ubl_common_basic_components_2_5 import CityName
+from ubl.models.common.ubl_common_basic_components_2_5 import CopyIndicator
+from ubl.models.common.ubl_common_basic_components_2_5 import Department
+from ubl.models.common.ubl_common_basic_components_2_5 import Description
+from ubl.models.common.ubl_common_basic_components_2_5 import DocumentCurrencyCode
+from ubl.models.common.ubl_common_basic_components_2_5 import ElectronicMail
+from ubl.models.common.ubl_common_basic_components_2_5 import EndDate
+from ubl.models.common.ubl_common_basic_components_2_5 import Id
+from ubl.models.common.ubl_common_basic_components_2_5 import IdentificationCode
+from ubl.models.common.ubl_common_basic_components_2_5 import InventoryValueAmount
+from ubl.models.common.ubl_common_basic_components_2_5 import IssueDate
+from ubl.models.common.ubl_common_basic_components_2_5 import Name
+from ubl.models.common.ubl_common_basic_components_2_5 import Note
+from ubl.models.common.ubl_common_basic_components_2_5 import PostalZone
+from ubl.models.common.ubl_common_basic_components_2_5 import Quantity
+from ubl.models.common.ubl_common_basic_components_2_5 import StartDate
+from ubl.models.common.ubl_common_basic_components_2_5 import StartTime
+from ubl.models.common.ubl_common_basic_components_2_5 import StreetName
+from ubl.models.common.ubl_common_basic_components_2_5 import Telefax
+from ubl.models.common.ubl_common_basic_components_2_5 import Telephone
+from ubl.models.common.ubl_common_basic_components_2_5 import UblversionId
+from ubl.models.maindoc.ubl_inventory_report_2_5 import InventoryReport
 from xsdata.models.datatype import XmlDate
 from xsdata.models.datatype import XmlTime
 
@@ -66,7 +66,7 @@ obj = InventoryReport(
             value=XmlDate(2010, 4, 11)
         ),
         start_time=StartTime(
-            value=XmlTime(14, 0, 0, 0)
+            value=XmlTime(14, 0, 0, 0, 0)
         ),
         end_date=EndDate(
             value=XmlDate(2010, 4, 11)
@@ -82,17 +82,23 @@ obj = InventoryReport(
                 ),
             ),
             postal_address=PostalAddress(
-                street_name=StreetName(
-                    value='Via Emilia'
+                street_name=(
+                    StreetName(
+                        value='Via Emilia'
+                    ),
                 ),
                 building_number=BuildingNumber(
                     value='1'
                 ),
-                city_name=CityName(
-                    value='Modena'
+                city_name=(
+                    CityName(
+                        value='Modena'
+                    ),
                 ),
-                postal_zone=PostalZone(
-                    value='41121'
+                postal_zone=(
+                    PostalZone(
+                        value='41121'
+                    ),
                 ),
                 country=Country(
                     identification_code=IdentificationCode(
@@ -128,8 +134,10 @@ obj = InventoryReport(
             ),
         ),
         postal_address=PostalAddress(
-            street_name=StreetName(
-                value="Via Dell'Arcoveggio"
+            street_name=(
+                StreetName(
+                    value="Via Dell'Arcoveggio"
+                ),
             ),
             building_number=BuildingNumber(
                 value='405'
@@ -137,11 +145,15 @@ obj = InventoryReport(
             department=Department(
                 value='Sales and Planning Department'
             ),
-            city_name=CityName(
-                value='Bologna'
+            city_name=(
+                CityName(
+                    value='Bologna'
+                ),
             ),
-            postal_zone=PostalZone(
-                value='40129'
+            postal_zone=(
+                PostalZone(
+                    value='40129'
+                ),
             ),
             country=Country(
                 identification_code=IdentificationCode(
@@ -177,17 +189,23 @@ obj = InventoryReport(
                 ),
             ),
             postal_address=PostalAddress(
-                street_name=StreetName(
-                    value="Via Dell'Arcoveggio"
+                street_name=(
+                    StreetName(
+                        value="Via Dell'Arcoveggio"
+                    ),
                 ),
                 building_number=BuildingNumber(
                     value='403'
                 ),
-                city_name=CityName(
-                    value='Bologna'
+                city_name=(
+                    CityName(
+                        value='Bologna'
+                    ),
                 ),
-                postal_zone=PostalZone(
-                    value='40129'
+                postal_zone=(
+                    PostalZone(
+                        value='40129'
+                    ),
                 ),
                 country=Country(
                     identification_code=IdentificationCode(

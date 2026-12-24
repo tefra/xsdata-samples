@@ -1,61 +1,61 @@
 from decimal import Decimal
-from ubl.models.common.ubl_common_aggregate_components_2_1 import Address
-from ubl.models.common.ubl_common_aggregate_components_2_1 import CommodityClassification
-from ubl.models.common.ubl_common_aggregate_components_2_1 import Contact
-from ubl.models.common.ubl_common_aggregate_components_2_1 import ContainedInTransportEquipment
-from ubl.models.common.ubl_common_aggregate_components_2_1 import Country
-from ubl.models.common.ubl_common_aggregate_components_2_1 import GoodsItem
-from ubl.models.common.ubl_common_aggregate_components_2_1 import Item
-from ubl.models.common.ubl_common_aggregate_components_2_1 import Location
-from ubl.models.common.ubl_common_aggregate_components_2_1 import Package
-from ubl.models.common.ubl_common_aggregate_components_2_1 import PartyIdentification
-from ubl.models.common.ubl_common_aggregate_components_2_1 import PartyName
-from ubl.models.common.ubl_common_aggregate_components_2_1 import Period
-from ubl.models.common.ubl_common_aggregate_components_2_1 import PlannedArrivalTransportEvent
-from ubl.models.common.ubl_common_aggregate_components_2_1 import PlannedDepartureTransportEvent
-from ubl.models.common.ubl_common_aggregate_components_2_1 import ReceiverParty
-from ubl.models.common.ubl_common_aggregate_components_2_1 import ReferencedConsignment
-from ubl.models.common.ubl_common_aggregate_components_2_1 import ReferencedTransportEquipment
-from ubl.models.common.ubl_common_aggregate_components_2_1 import RoadTransport
-from ubl.models.common.ubl_common_aggregate_components_2_1 import SenderParty
-from ubl.models.common.ubl_common_aggregate_components_2_1 import ShipmentStage
-from ubl.models.common.ubl_common_aggregate_components_2_1 import TransportEquipment
-from ubl.models.common.ubl_common_aggregate_components_2_1 import TransportEquipmentSeal
-from ubl.models.common.ubl_common_aggregate_components_2_1 import TransportHandlingUnit
-from ubl.models.common.ubl_common_aggregate_components_2_1 import TransportMeans
-from ubl.models.common.ubl_common_aggregate_components_2_1 import TransportServiceProviderParty
-from ubl.models.common.ubl_common_aggregate_components_2_1 import TransportationSegment
-from ubl.models.common.ubl_common_aggregate_components_2_1 import TransportationService
-from ubl.models.common.ubl_common_basic_components_2_1 import CargoTypeCode
-from ubl.models.common.ubl_common_basic_components_2_1 import CityName
-from ubl.models.common.ubl_common_basic_components_2_1 import Condition
-from ubl.models.common.ubl_common_basic_components_2_1 import ElectronicMail
-from ubl.models.common.ubl_common_basic_components_2_1 import EndDate
-from ubl.models.common.ubl_common_basic_components_2_1 import EndTime
-from ubl.models.common.ubl_common_basic_components_2_1 import Id
-from ubl.models.common.ubl_common_basic_components_2_1 import IdentificationCode
-from ubl.models.common.ubl_common_basic_components_2_1 import IssueDate
-from ubl.models.common.ubl_common_basic_components_2_1 import IssueTime
-from ubl.models.common.ubl_common_basic_components_2_1 import LicensePlateId
-from ubl.models.common.ubl_common_basic_components_2_1 import LocationTypeCode
-from ubl.models.common.ubl_common_basic_components_2_1 import Name
-from ubl.models.common.ubl_common_basic_components_2_1 import PackagingTypeCode
-from ubl.models.common.ubl_common_basic_components_2_1 import Quantity
-from ubl.models.common.ubl_common_basic_components_2_1 import SequenceNumeric
-from ubl.models.common.ubl_common_basic_components_2_1 import StartDate
-from ubl.models.common.ubl_common_basic_components_2_1 import StartTime
-from ubl.models.common.ubl_common_basic_components_2_1 import StreetName
-from ubl.models.common.ubl_common_basic_components_2_1 import Telephone
-from ubl.models.common.ubl_common_basic_components_2_1 import TraceId
-from ubl.models.common.ubl_common_basic_components_2_1 import TransportEquipmentTypeCode
-from ubl.models.common.ubl_common_basic_components_2_1 import TransportExecutionPlanReferenceId
-from ubl.models.common.ubl_common_basic_components_2_1 import TransportMeansTypeCode
-from ubl.models.common.ubl_common_basic_components_2_1 import TransportModeCode
-from ubl.models.common.ubl_common_basic_components_2_1 import TransportServiceCode
-from ubl.models.common.ubl_common_basic_components_2_1 import TransportationServiceDescription
-from ubl.models.common.ubl_common_basic_components_2_1 import UblversionId
-from ubl.models.common.ubl_common_basic_components_2_1 import VersionId
-from ubl.models.maindoc.ubl_goods_item_itinerary_2_1 import GoodsItemItinerary
+from ubl.models.common.ubl_common_aggregate_components_2_5 import Address
+from ubl.models.common.ubl_common_aggregate_components_2_5 import CommodityClassification
+from ubl.models.common.ubl_common_aggregate_components_2_5 import Contact
+from ubl.models.common.ubl_common_aggregate_components_2_5 import ContainedInTransportEquipment
+from ubl.models.common.ubl_common_aggregate_components_2_5 import Country
+from ubl.models.common.ubl_common_aggregate_components_2_5 import GoodsItem
+from ubl.models.common.ubl_common_aggregate_components_2_5 import Item
+from ubl.models.common.ubl_common_aggregate_components_2_5 import Location
+from ubl.models.common.ubl_common_aggregate_components_2_5 import Package
+from ubl.models.common.ubl_common_aggregate_components_2_5 import PartyIdentification
+from ubl.models.common.ubl_common_aggregate_components_2_5 import PartyName
+from ubl.models.common.ubl_common_aggregate_components_2_5 import Period
+from ubl.models.common.ubl_common_aggregate_components_2_5 import PlannedArrivalTransportEvent
+from ubl.models.common.ubl_common_aggregate_components_2_5 import PlannedDepartureTransportEvent
+from ubl.models.common.ubl_common_aggregate_components_2_5 import ReceiverParty
+from ubl.models.common.ubl_common_aggregate_components_2_5 import ReferencedConsignment
+from ubl.models.common.ubl_common_aggregate_components_2_5 import ReferencedTransportEquipment
+from ubl.models.common.ubl_common_aggregate_components_2_5 import RoadTransport
+from ubl.models.common.ubl_common_aggregate_components_2_5 import SenderParty
+from ubl.models.common.ubl_common_aggregate_components_2_5 import ShipmentStage
+from ubl.models.common.ubl_common_aggregate_components_2_5 import TransportEquipment
+from ubl.models.common.ubl_common_aggregate_components_2_5 import TransportEquipmentSeal
+from ubl.models.common.ubl_common_aggregate_components_2_5 import TransportHandlingUnit
+from ubl.models.common.ubl_common_aggregate_components_2_5 import TransportMeans
+from ubl.models.common.ubl_common_aggregate_components_2_5 import TransportServiceProviderParty
+from ubl.models.common.ubl_common_aggregate_components_2_5 import TransportationSegment
+from ubl.models.common.ubl_common_aggregate_components_2_5 import TransportationService
+from ubl.models.common.ubl_common_basic_components_2_5 import CargoTypeCode
+from ubl.models.common.ubl_common_basic_components_2_5 import CityName
+from ubl.models.common.ubl_common_basic_components_2_5 import Condition
+from ubl.models.common.ubl_common_basic_components_2_5 import ElectronicMail
+from ubl.models.common.ubl_common_basic_components_2_5 import EndDate
+from ubl.models.common.ubl_common_basic_components_2_5 import EndTime
+from ubl.models.common.ubl_common_basic_components_2_5 import Id
+from ubl.models.common.ubl_common_basic_components_2_5 import IdentificationCode
+from ubl.models.common.ubl_common_basic_components_2_5 import IssueDate
+from ubl.models.common.ubl_common_basic_components_2_5 import IssueTime
+from ubl.models.common.ubl_common_basic_components_2_5 import LicensePlateId
+from ubl.models.common.ubl_common_basic_components_2_5 import LocationTypeCode
+from ubl.models.common.ubl_common_basic_components_2_5 import Name
+from ubl.models.common.ubl_common_basic_components_2_5 import PackagingTypeCode
+from ubl.models.common.ubl_common_basic_components_2_5 import Quantity
+from ubl.models.common.ubl_common_basic_components_2_5 import SequenceNumeric
+from ubl.models.common.ubl_common_basic_components_2_5 import StartDate
+from ubl.models.common.ubl_common_basic_components_2_5 import StartTime
+from ubl.models.common.ubl_common_basic_components_2_5 import StreetName
+from ubl.models.common.ubl_common_basic_components_2_5 import Telephone
+from ubl.models.common.ubl_common_basic_components_2_5 import TraceId
+from ubl.models.common.ubl_common_basic_components_2_5 import TransportEquipmentTypeCode
+from ubl.models.common.ubl_common_basic_components_2_5 import TransportExecutionPlanReferenceId
+from ubl.models.common.ubl_common_basic_components_2_5 import TransportMeansTypeCode
+from ubl.models.common.ubl_common_basic_components_2_5 import TransportModeCode
+from ubl.models.common.ubl_common_basic_components_2_5 import TransportServiceCode
+from ubl.models.common.ubl_common_basic_components_2_5 import TransportationServiceDescription
+from ubl.models.common.ubl_common_basic_components_2_5 import UblversionId
+from ubl.models.common.ubl_common_basic_components_2_5 import VersionId
+from ubl.models.maindoc.ubl_goods_item_itinerary_2_5 import GoodsItemItinerary
 from xsdata.models.datatype import XmlDate
 from xsdata.models.datatype import XmlTime
 
@@ -362,11 +362,15 @@ obj = GoodsItemItinerary(
                                     scheme_name='UN/LOCODE',
                                     scheme_agency_name='UN'
                                 ),
-                                street_name=StreetName(
-                                    value='Neuer Wandrahm 4'
+                                street_name=(
+                                    StreetName(
+                                        value='Neuer Wandrahm 4'
+                                    ),
                                 ),
-                                city_name=CityName(
-                                    value='Hamburg'
+                                city_name=(
+                                    CityName(
+                                        value='Hamburg'
+                                    ),
                                 ),
                                 country=Country(
                                     identification_code=IdentificationCode(
@@ -403,11 +407,15 @@ obj = GoodsItemItinerary(
                                     scheme_name='GLN',
                                     scheme_agency_name='GS1'
                                 ),
-                                street_name=StreetName(
-                                    value='Ludwig-Erhard-Str. 15'
+                                street_name=(
+                                    StreetName(
+                                        value='Ludwig-Erhard-Str. 15'
+                                    ),
                                 ),
-                                city_name=CityName(
-                                    value='Bremen'
+                                city_name=(
+                                    CityName(
+                                        value='Bremen'
+                                    ),
                                 ),
                                 country=Country(
                                     identification_code=IdentificationCode(
@@ -575,11 +583,15 @@ obj = GoodsItemItinerary(
                                     scheme_name='GLN',
                                     scheme_agency_name='GS1'
                                 ),
-                                street_name=StreetName(
-                                    value='Ludwig-Erhard-Str. 15'
+                                street_name=(
+                                    StreetName(
+                                        value='Ludwig-Erhard-Str. 15'
+                                    ),
                                 ),
-                                city_name=CityName(
-                                    value='Bremen'
+                                city_name=(
+                                    CityName(
+                                        value='Bremen'
+                                    ),
                                 ),
                                 country=Country(
                                     identification_code=IdentificationCode(
@@ -611,11 +623,15 @@ obj = GoodsItemItinerary(
                                 value='13'
                             ),
                             address=Address(
-                                street_name=StreetName(
-                                    value='Sandstr. 38-40'
+                                street_name=(
+                                    StreetName(
+                                        value='Sandstr. 38-40'
+                                    ),
                                 ),
-                                city_name=CityName(
-                                    value='Nurnberg'
+                                city_name=(
+                                    CityName(
+                                        value='Nurnberg'
+                                    ),
                                 ),
                                 country=Country(
                                     identification_code=IdentificationCode(
@@ -796,11 +812,15 @@ obj = GoodsItemItinerary(
                                 value='13'
                             ),
                             address=Address(
-                                street_name=StreetName(
-                                    value='Sandstr. 38-40'
+                                street_name=(
+                                    StreetName(
+                                        value='Sandstr. 38-40'
+                                    ),
                                 ),
-                                city_name=CityName(
-                                    value='Nurnberg'
+                                city_name=(
+                                    CityName(
+                                        value='Nurnberg'
+                                    ),
                                 ),
                                 country=Country(
                                     identification_code=IdentificationCode(
@@ -829,11 +849,15 @@ obj = GoodsItemItinerary(
                     planned_arrival_transport_event=PlannedArrivalTransportEvent(
                         location=Location(
                             address=Address(
-                                street_name=StreetName(
-                                    value='Grosse strasse 34'
+                                street_name=(
+                                    StreetName(
+                                        value='Grosse strasse 34'
+                                    ),
                                 ),
-                                city_name=CityName(
-                                    value='Nurnberg'
+                                city_name=(
+                                    CityName(
+                                        value='Nurnberg'
+                                    ),
                                 ),
                                 country=Country(
                                     identification_code=IdentificationCode(

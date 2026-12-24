@@ -1,52 +1,52 @@
 from decimal import Decimal
-from ubl.models.common.ubl_common_aggregate_components_2_1 import ActivityOriginLocation
-from ubl.models.common.ubl_common_aggregate_components_2_1 import ActivityPeriod
-from ubl.models.common.ubl_common_aggregate_components_2_1 import AddressLine
-from ubl.models.common.ubl_common_aggregate_components_2_1 import BuyerCustomerParty
-from ubl.models.common.ubl_common_aggregate_components_2_1 import Contact
-from ubl.models.common.ubl_common_aggregate_components_2_1 import Country
-from ubl.models.common.ubl_common_aggregate_components_2_1 import Item
-from ubl.models.common.ubl_common_aggregate_components_2_1 import Party
-from ubl.models.common.ubl_common_aggregate_components_2_1 import PartyIdentification
-from ubl.models.common.ubl_common_aggregate_components_2_1 import PartyName
-from ubl.models.common.ubl_common_aggregate_components_2_1 import PartyTaxScheme
-from ubl.models.common.ubl_common_aggregate_components_2_1 import PostalAddress
-from ubl.models.common.ubl_common_aggregate_components_2_1 import ReceiverParty
-from ubl.models.common.ubl_common_aggregate_components_2_1 import SalesItem
-from ubl.models.common.ubl_common_aggregate_components_2_1 import SellerSupplierParty
-from ubl.models.common.ubl_common_aggregate_components_2_1 import SenderParty
-from ubl.models.common.ubl_common_aggregate_components_2_1 import StandardItemIdentification
-from ubl.models.common.ubl_common_aggregate_components_2_1 import SupplyChainActivityDataLine
-from ubl.models.common.ubl_common_aggregate_components_2_1 import TaxScheme
-from ubl.models.common.ubl_common_basic_components_2_1 import BuildingName
-from ubl.models.common.ubl_common_basic_components_2_1 import BuildingNumber
-from ubl.models.common.ubl_common_basic_components_2_1 import CityName
-from ubl.models.common.ubl_common_basic_components_2_1 import CompanyId
-from ubl.models.common.ubl_common_basic_components_2_1 import CopyIndicator
-from ubl.models.common.ubl_common_basic_components_2_1 import CountrySubentity
-from ubl.models.common.ubl_common_basic_components_2_1 import ElectronicMail
-from ubl.models.common.ubl_common_basic_components_2_1 import EndDate
-from ubl.models.common.ubl_common_basic_components_2_1 import ExemptionReason
-from ubl.models.common.ubl_common_basic_components_2_1 import Id
-from ubl.models.common.ubl_common_basic_components_2_1 import IdentificationCode
-from ubl.models.common.ubl_common_basic_components_2_1 import IssueDate
-from ubl.models.common.ubl_common_basic_components_2_1 import IssueTime
-from ubl.models.common.ubl_common_basic_components_2_1 import Line
-from ubl.models.common.ubl_common_basic_components_2_1 import Name
-from ubl.models.common.ubl_common_basic_components_2_1 import Note
-from ubl.models.common.ubl_common_basic_components_2_1 import PostalZone
-from ubl.models.common.ubl_common_basic_components_2_1 import ProfileId
-from ubl.models.common.ubl_common_basic_components_2_1 import Quantity
-from ubl.models.common.ubl_common_basic_components_2_1 import RegistrationName
-from ubl.models.common.ubl_common_basic_components_2_1 import StartDate
-from ubl.models.common.ubl_common_basic_components_2_1 import StreetName
-from ubl.models.common.ubl_common_basic_components_2_1 import SupplyChainActivityTypeCode
-from ubl.models.common.ubl_common_basic_components_2_1 import TaxTypeCode
-from ubl.models.common.ubl_common_basic_components_2_1 import Telefax
-from ubl.models.common.ubl_common_basic_components_2_1 import Telephone
-from ubl.models.common.ubl_common_basic_components_2_1 import UblversionId
-from ubl.models.common.ubl_common_basic_components_2_1 import Uuid
-from ubl.models.maindoc.ubl_product_activity_2_1 import ProductActivity
+from ubl.models.common.ubl_common_aggregate_components_2_5 import ActivityOriginLocation
+from ubl.models.common.ubl_common_aggregate_components_2_5 import ActivityPeriod
+from ubl.models.common.ubl_common_aggregate_components_2_5 import AddressLine
+from ubl.models.common.ubl_common_aggregate_components_2_5 import BuyerCustomerParty
+from ubl.models.common.ubl_common_aggregate_components_2_5 import Contact
+from ubl.models.common.ubl_common_aggregate_components_2_5 import Country
+from ubl.models.common.ubl_common_aggregate_components_2_5 import Item
+from ubl.models.common.ubl_common_aggregate_components_2_5 import Party
+from ubl.models.common.ubl_common_aggregate_components_2_5 import PartyIdentification
+from ubl.models.common.ubl_common_aggregate_components_2_5 import PartyName
+from ubl.models.common.ubl_common_aggregate_components_2_5 import PartyTaxScheme
+from ubl.models.common.ubl_common_aggregate_components_2_5 import PostalAddress
+from ubl.models.common.ubl_common_aggregate_components_2_5 import ReceiverParty
+from ubl.models.common.ubl_common_aggregate_components_2_5 import SalesItem
+from ubl.models.common.ubl_common_aggregate_components_2_5 import SellerSupplierParty
+from ubl.models.common.ubl_common_aggregate_components_2_5 import SenderParty
+from ubl.models.common.ubl_common_aggregate_components_2_5 import StandardItemIdentification
+from ubl.models.common.ubl_common_aggregate_components_2_5 import SupplyChainActivityDataLine
+from ubl.models.common.ubl_common_aggregate_components_2_5 import TaxScheme
+from ubl.models.common.ubl_common_basic_components_2_5 import BuildingName
+from ubl.models.common.ubl_common_basic_components_2_5 import BuildingNumber
+from ubl.models.common.ubl_common_basic_components_2_5 import CityName
+from ubl.models.common.ubl_common_basic_components_2_5 import CompanyId
+from ubl.models.common.ubl_common_basic_components_2_5 import CopyIndicator
+from ubl.models.common.ubl_common_basic_components_2_5 import CountrySubentity
+from ubl.models.common.ubl_common_basic_components_2_5 import ElectronicMail
+from ubl.models.common.ubl_common_basic_components_2_5 import EndDate
+from ubl.models.common.ubl_common_basic_components_2_5 import ExemptionReason
+from ubl.models.common.ubl_common_basic_components_2_5 import Id
+from ubl.models.common.ubl_common_basic_components_2_5 import IdentificationCode
+from ubl.models.common.ubl_common_basic_components_2_5 import IssueDate
+from ubl.models.common.ubl_common_basic_components_2_5 import IssueTime
+from ubl.models.common.ubl_common_basic_components_2_5 import Line
+from ubl.models.common.ubl_common_basic_components_2_5 import Name
+from ubl.models.common.ubl_common_basic_components_2_5 import Note
+from ubl.models.common.ubl_common_basic_components_2_5 import PostalZone
+from ubl.models.common.ubl_common_basic_components_2_5 import ProfileId
+from ubl.models.common.ubl_common_basic_components_2_5 import Quantity
+from ubl.models.common.ubl_common_basic_components_2_5 import RegistrationName
+from ubl.models.common.ubl_common_basic_components_2_5 import StartDate
+from ubl.models.common.ubl_common_basic_components_2_5 import StreetName
+from ubl.models.common.ubl_common_basic_components_2_5 import SupplyChainActivityTypeCode
+from ubl.models.common.ubl_common_basic_components_2_5 import TaxTypeCode
+from ubl.models.common.ubl_common_basic_components_2_5 import Telefax
+from ubl.models.common.ubl_common_basic_components_2_5 import Telephone
+from ubl.models.common.ubl_common_basic_components_2_5 import UblversionId
+from ubl.models.common.ubl_common_basic_components_2_5 import Uuid
+from ubl.models.maindoc.ubl_product_activity_2_5 import ProductActivity
 from xsdata.models.datatype import XmlDate
 from xsdata.models.datatype import XmlTime
 
@@ -71,7 +71,7 @@ obj = ProductActivity(
         value=XmlDate(2005, 1, 10)
     ),
     issue_time=IssueTime(
-        value=XmlTime(12, 0, 1, 0)
+        value=XmlTime(12, 0, 1, 0, 0)
     ),
     note=(
         Note(
@@ -102,8 +102,10 @@ obj = ProductActivity(
             ),
         ),
         postal_address=PostalAddress(
-            street_name=StreetName(
-                value='Busy Street'
+            street_name=(
+                StreetName(
+                    value='Busy Street'
+                ),
             ),
             building_name=BuildingName(
                 value='Thereabouts'
@@ -111,19 +113,27 @@ obj = ProductActivity(
             building_number=BuildingNumber(
                 value='56A'
             ),
-            city_name=CityName(
-                value='Farthing'
+            city_name=(
+                CityName(
+                    value='Farthing'
+                ),
             ),
-            postal_zone=PostalZone(
-                value='AA99 1BB'
+            postal_zone=(
+                PostalZone(
+                    value='AA99 1BB'
+                ),
             ),
-            country_subentity=CountrySubentity(
-                value='Heremouthshire'
+            country_subentity=(
+                CountrySubentity(
+                    value='Heremouthshire'
+                ),
             ),
             address_line=(
                 AddressLine(
-                    line=Line(
-                        value='The Roundabout'
+                    line=(
+                        Line(
+                            value='The Roundabout'
+                        ),
                     )
                 ),
             ),
@@ -187,8 +197,10 @@ obj = ProductActivity(
             ),
         ),
         postal_address=PostalAddress(
-            street_name=StreetName(
-                value='Avon Way'
+            street_name=(
+                StreetName(
+                    value='Avon Way'
+                ),
             ),
             building_name=BuildingName(
                 value='Thereabouts'
@@ -196,19 +208,27 @@ obj = ProductActivity(
             building_number=BuildingNumber(
                 value='56A'
             ),
-            city_name=CityName(
-                value='Bridgtow'
+            city_name=(
+                CityName(
+                    value='Bridgtow'
+                ),
             ),
-            postal_zone=PostalZone(
-                value='ZZ99 1ZZ'
+            postal_zone=(
+                PostalZone(
+                    value='ZZ99 1ZZ'
+                ),
             ),
-            country_subentity=CountrySubentity(
-                value='Avon'
+            country_subentity=(
+                CountrySubentity(
+                    value='Avon'
+                ),
             ),
             address_line=(
                 AddressLine(
-                    line=Line(
-                        value='3rd Floor, Room 5'
+                    line=(
+                        Line(
+                            value='3rd Floor, Room 5'
+                        ),
                     )
                 ),
             ),
@@ -288,7 +308,7 @@ obj = ProductActivity(
             ),
             activity_origin_location=ActivityOriginLocation(
                 id=Id(
-                    value=''
+                    value='1234567890'
                 )
             ),
             sales_item=(

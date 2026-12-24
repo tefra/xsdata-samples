@@ -1,68 +1,68 @@
 from decimal import Decimal
-from ubl.models.common.ubl_common_aggregate_components_2_1 import AddressLine
-from ubl.models.common.ubl_common_aggregate_components_2_1 import AnticipatedMonetaryTotal
-from ubl.models.common.ubl_common_aggregate_components_2_1 import BuyerCustomerParty
-from ubl.models.common.ubl_common_aggregate_components_2_1 import BuyersItemIdentification
-from ubl.models.common.ubl_common_aggregate_components_2_1 import Contact
-from ubl.models.common.ubl_common_aggregate_components_2_1 import Country
-from ubl.models.common.ubl_common_aggregate_components_2_1 import Delivery
-from ubl.models.common.ubl_common_aggregate_components_2_1 import DeliveryAddress
-from ubl.models.common.ubl_common_aggregate_components_2_1 import DeliveryLocation
-from ubl.models.common.ubl_common_aggregate_components_2_1 import DeliveryTerms
-from ubl.models.common.ubl_common_aggregate_components_2_1 import Item
-from ubl.models.common.ubl_common_aggregate_components_2_1 import LineItem
-from ubl.models.common.ubl_common_aggregate_components_2_1 import OrderLine
-from ubl.models.common.ubl_common_aggregate_components_2_1 import OriginatorCustomerParty
-from ubl.models.common.ubl_common_aggregate_components_2_1 import Party
-from ubl.models.common.ubl_common_aggregate_components_2_1 import PartyName
-from ubl.models.common.ubl_common_aggregate_components_2_1 import PartyTaxScheme
-from ubl.models.common.ubl_common_aggregate_components_2_1 import PostalAddress
-from ubl.models.common.ubl_common_aggregate_components_2_1 import Price
-from ubl.models.common.ubl_common_aggregate_components_2_1 import RequestedDeliveryPeriod
-from ubl.models.common.ubl_common_aggregate_components_2_1 import SellerSupplierParty
-from ubl.models.common.ubl_common_aggregate_components_2_1 import SellersItemIdentification
-from ubl.models.common.ubl_common_aggregate_components_2_1 import TaxScheme
-from ubl.models.common.ubl_common_aggregate_components_2_1 import TransactionConditions
-from ubl.models.common.ubl_common_basic_components_2_1 import BaseQuantity
-from ubl.models.common.ubl_common_basic_components_2_1 import BuildingName
-from ubl.models.common.ubl_common_basic_components_2_1 import BuildingNumber
-from ubl.models.common.ubl_common_basic_components_2_1 import CityName
-from ubl.models.common.ubl_common_basic_components_2_1 import CompanyId
-from ubl.models.common.ubl_common_basic_components_2_1 import CopyIndicator
-from ubl.models.common.ubl_common_basic_components_2_1 import CountrySubentity
-from ubl.models.common.ubl_common_basic_components_2_1 import CountrySubentityCode
-from ubl.models.common.ubl_common_basic_components_2_1 import CustomerAssignedAccountId
-from ubl.models.common.ubl_common_basic_components_2_1 import CustomizationId
-from ubl.models.common.ubl_common_basic_components_2_1 import Description
-from ubl.models.common.ubl_common_basic_components_2_1 import ElectronicMail
-from ubl.models.common.ubl_common_basic_components_2_1 import EndDate
-from ubl.models.common.ubl_common_basic_components_2_1 import EndTime
-from ubl.models.common.ubl_common_basic_components_2_1 import ExemptionReason
-from ubl.models.common.ubl_common_basic_components_2_1 import Id
-from ubl.models.common.ubl_common_basic_components_2_1 import IdentificationCode
-from ubl.models.common.ubl_common_basic_components_2_1 import IssueDate
-from ubl.models.common.ubl_common_basic_components_2_1 import Line
-from ubl.models.common.ubl_common_basic_components_2_1 import LineExtensionAmount
-from ubl.models.common.ubl_common_basic_components_2_1 import LineStatusCode
-from ubl.models.common.ubl_common_basic_components_2_1 import Name
-from ubl.models.common.ubl_common_basic_components_2_1 import Note
-from ubl.models.common.ubl_common_basic_components_2_1 import PayableAmount
-from ubl.models.common.ubl_common_basic_components_2_1 import PostalZone
-from ubl.models.common.ubl_common_basic_components_2_1 import PriceAmount
-from ubl.models.common.ubl_common_basic_components_2_1 import ProfileId
-from ubl.models.common.ubl_common_basic_components_2_1 import Quantity
-from ubl.models.common.ubl_common_basic_components_2_1 import RegistrationName
-from ubl.models.common.ubl_common_basic_components_2_1 import SalesOrderId
-from ubl.models.common.ubl_common_basic_components_2_1 import StartDate
-from ubl.models.common.ubl_common_basic_components_2_1 import StartTime
-from ubl.models.common.ubl_common_basic_components_2_1 import StreetName
-from ubl.models.common.ubl_common_basic_components_2_1 import SupplierAssignedAccountId
-from ubl.models.common.ubl_common_basic_components_2_1 import TaxTypeCode
-from ubl.models.common.ubl_common_basic_components_2_1 import Telefax
-from ubl.models.common.ubl_common_basic_components_2_1 import Telephone
-from ubl.models.common.ubl_common_basic_components_2_1 import UblversionId
-from ubl.models.common.ubl_common_basic_components_2_1 import Uuid
-from ubl.models.maindoc.ubl_order_2_1 import Order
+from ubl.models.common.ubl_common_aggregate_components_2_5 import AddressLine
+from ubl.models.common.ubl_common_aggregate_components_2_5 import AnticipatedMonetaryTotal
+from ubl.models.common.ubl_common_aggregate_components_2_5 import BuyerCustomerParty
+from ubl.models.common.ubl_common_aggregate_components_2_5 import BuyersItemIdentification
+from ubl.models.common.ubl_common_aggregate_components_2_5 import Contact
+from ubl.models.common.ubl_common_aggregate_components_2_5 import Country
+from ubl.models.common.ubl_common_aggregate_components_2_5 import Delivery
+from ubl.models.common.ubl_common_aggregate_components_2_5 import DeliveryAddress
+from ubl.models.common.ubl_common_aggregate_components_2_5 import DeliveryLocation
+from ubl.models.common.ubl_common_aggregate_components_2_5 import DeliveryTerms
+from ubl.models.common.ubl_common_aggregate_components_2_5 import Item
+from ubl.models.common.ubl_common_aggregate_components_2_5 import LineItem
+from ubl.models.common.ubl_common_aggregate_components_2_5 import OrderLine
+from ubl.models.common.ubl_common_aggregate_components_2_5 import OriginatorCustomerParty
+from ubl.models.common.ubl_common_aggregate_components_2_5 import Party
+from ubl.models.common.ubl_common_aggregate_components_2_5 import PartyName
+from ubl.models.common.ubl_common_aggregate_components_2_5 import PartyTaxScheme
+from ubl.models.common.ubl_common_aggregate_components_2_5 import PostalAddress
+from ubl.models.common.ubl_common_aggregate_components_2_5 import Price
+from ubl.models.common.ubl_common_aggregate_components_2_5 import RequestedDeliveryPeriod
+from ubl.models.common.ubl_common_aggregate_components_2_5 import SellerSupplierParty
+from ubl.models.common.ubl_common_aggregate_components_2_5 import SellersItemIdentification
+from ubl.models.common.ubl_common_aggregate_components_2_5 import TaxScheme
+from ubl.models.common.ubl_common_aggregate_components_2_5 import TransactionConditions
+from ubl.models.common.ubl_common_basic_components_2_5 import BaseQuantity
+from ubl.models.common.ubl_common_basic_components_2_5 import BuildingName
+from ubl.models.common.ubl_common_basic_components_2_5 import BuildingNumber
+from ubl.models.common.ubl_common_basic_components_2_5 import CityName
+from ubl.models.common.ubl_common_basic_components_2_5 import CompanyId
+from ubl.models.common.ubl_common_basic_components_2_5 import CopyIndicator
+from ubl.models.common.ubl_common_basic_components_2_5 import CountrySubentity
+from ubl.models.common.ubl_common_basic_components_2_5 import CountrySubentityCode
+from ubl.models.common.ubl_common_basic_components_2_5 import CustomerAssignedAccountId
+from ubl.models.common.ubl_common_basic_components_2_5 import CustomizationId
+from ubl.models.common.ubl_common_basic_components_2_5 import Description
+from ubl.models.common.ubl_common_basic_components_2_5 import ElectronicMail
+from ubl.models.common.ubl_common_basic_components_2_5 import EndDate
+from ubl.models.common.ubl_common_basic_components_2_5 import EndTime
+from ubl.models.common.ubl_common_basic_components_2_5 import ExemptionReason
+from ubl.models.common.ubl_common_basic_components_2_5 import Id
+from ubl.models.common.ubl_common_basic_components_2_5 import IdentificationCode
+from ubl.models.common.ubl_common_basic_components_2_5 import IssueDate
+from ubl.models.common.ubl_common_basic_components_2_5 import Line
+from ubl.models.common.ubl_common_basic_components_2_5 import LineExtensionAmount
+from ubl.models.common.ubl_common_basic_components_2_5 import LineStatusCode
+from ubl.models.common.ubl_common_basic_components_2_5 import Name
+from ubl.models.common.ubl_common_basic_components_2_5 import Note
+from ubl.models.common.ubl_common_basic_components_2_5 import PayableAmount
+from ubl.models.common.ubl_common_basic_components_2_5 import PostalZone
+from ubl.models.common.ubl_common_basic_components_2_5 import PriceAmount
+from ubl.models.common.ubl_common_basic_components_2_5 import ProfileId
+from ubl.models.common.ubl_common_basic_components_2_5 import Quantity
+from ubl.models.common.ubl_common_basic_components_2_5 import RegistrationName
+from ubl.models.common.ubl_common_basic_components_2_5 import SalesOrderId
+from ubl.models.common.ubl_common_basic_components_2_5 import StartDate
+from ubl.models.common.ubl_common_basic_components_2_5 import StartTime
+from ubl.models.common.ubl_common_basic_components_2_5 import StreetName
+from ubl.models.common.ubl_common_basic_components_2_5 import SupplierAssignedAccountId
+from ubl.models.common.ubl_common_basic_components_2_5 import TaxTypeCode
+from ubl.models.common.ubl_common_basic_components_2_5 import Telefax
+from ubl.models.common.ubl_common_basic_components_2_5 import Telephone
+from ubl.models.common.ubl_common_basic_components_2_5 import UblversionId
+from ubl.models.common.ubl_common_basic_components_2_5 import Uuid
+from ubl.models.maindoc.ubl_order_2_5 import Order
 from xsdata.models.datatype import XmlDate
 from xsdata.models.datatype import XmlTime
 
@@ -110,8 +110,10 @@ obj = Order(
                 ),
             ),
             postal_address=PostalAddress(
-                street_name=StreetName(
-                    value='Avon Way'
+                street_name=(
+                    StreetName(
+                        value='Avon Way'
+                    ),
                 ),
                 building_name=BuildingName(
                     value='Thereabouts'
@@ -119,19 +121,27 @@ obj = Order(
                 building_number=BuildingNumber(
                     value='56A'
                 ),
-                city_name=CityName(
-                    value='Bridgtow'
+                city_name=(
+                    CityName(
+                        value='Bridgtow'
+                    ),
                 ),
-                postal_zone=PostalZone(
-                    value='ZZ99 1ZZ'
+                postal_zone=(
+                    PostalZone(
+                        value='ZZ99 1ZZ'
+                    ),
                 ),
-                country_subentity=CountrySubentity(
-                    value='Avon'
+                country_subentity=(
+                    CountrySubentity(
+                        value='Avon'
+                    ),
                 ),
                 address_line=(
                     AddressLine(
-                        line=Line(
-                            value='3rd Floor, Room 5'
+                        line=(
+                            Line(
+                                value='3rd Floor, Room 5'
+                            ),
                         )
                     ),
                 ),
@@ -170,8 +180,10 @@ obj = Order(
                 ),
             ),
             postal_address=PostalAddress(
-                street_name=StreetName(
-                    value='Boston Road'
+                street_name=(
+                    StreetName(
+                        value='Boston Road'
+                    ),
                 ),
                 building_name=BuildingName(
                     value='Suite M-102'
@@ -179,14 +191,20 @@ obj = Order(
                 building_number=BuildingNumber(
                     value='630'
                 ),
-                city_name=CityName(
-                    value='Billerica'
+                city_name=(
+                    CityName(
+                        value='Billerica'
+                    ),
                 ),
-                postal_zone=PostalZone(
-                    value='01821'
+                postal_zone=(
+                    PostalZone(
+                        value='01821'
+                    ),
                 ),
-                country_subentity=CountrySubentity(
-                    value='Massachusetts'
+                country_subentity=(
+                    CountrySubentity(
+                        value='Massachusetts'
+                    ),
                 ),
                 country_subentity_code=CountrySubentityCode(
                     value='MA'
@@ -223,8 +241,10 @@ obj = Order(
                 ),
             ),
             postal_address=PostalAddress(
-                street_name=StreetName(
-                    value='Avon Way'
+                street_name=(
+                    StreetName(
+                        value='Avon Way'
+                    ),
                 ),
                 building_name=BuildingName(
                     value='Thereabouts'
@@ -232,19 +252,27 @@ obj = Order(
                 building_number=BuildingNumber(
                     value='56A'
                 ),
-                city_name=CityName(
-                    value='Bridgtow'
+                city_name=(
+                    CityName(
+                        value='Bridgtow'
+                    ),
                 ),
-                postal_zone=PostalZone(
-                    value='ZZ99 1ZZ'
+                postal_zone=(
+                    PostalZone(
+                        value='ZZ99 1ZZ'
+                    ),
                 ),
-                country_subentity=CountrySubentity(
-                    value='Avon'
+                country_subentity=(
+                    CountrySubentity(
+                        value='Avon'
+                    ),
                 ),
                 address_line=(
                     AddressLine(
-                        line=Line(
-                            value='3rd Floor, Room 5'
+                        line=(
+                            Line(
+                                value='3rd Floor, Room 5'
+                            ),
                         )
                     ),
                 ),
@@ -296,8 +324,10 @@ obj = Order(
     delivery=(
         Delivery(
             delivery_address=DeliveryAddress(
-                street_name=StreetName(
-                    value='Avon Way'
+                street_name=(
+                    StreetName(
+                        value='Avon Way'
+                    ),
                 ),
                 building_name=BuildingName(
                     value='Thereabouts'
@@ -305,19 +335,27 @@ obj = Order(
                 building_number=BuildingNumber(
                     value='56A'
                 ),
-                city_name=CityName(
-                    value='Bridgtow'
+                city_name=(
+                    CityName(
+                        value='Bridgtow'
+                    ),
                 ),
-                postal_zone=PostalZone(
-                    value='ZZ99 1ZZ'
+                postal_zone=(
+                    PostalZone(
+                        value='ZZ99 1ZZ'
+                    ),
                 ),
-                country_subentity=CountrySubentity(
-                    value='Avon'
+                country_subentity=(
+                    CountrySubentity(
+                        value='Avon'
+                    ),
                 ),
                 address_line=(
                     AddressLine(
-                        line=Line(
-                            value='3rd Floor, Room 5'
+                        line=(
+                            Line(
+                                value='3rd Floor, Room 5'
+                            ),
                         )
                     ),
                 ),
@@ -418,8 +456,10 @@ obj = Order(
                             value='Beeswax'
                         ),
                     ),
-                    name=Name(
-                        value='Acme Beeswax'
+                    name=(
+                        Name(
+                            value='Acme Beeswax'
+                        ),
                     ),
                     buyers_item_identification=BuyersItemIdentification(
                         id=Id(

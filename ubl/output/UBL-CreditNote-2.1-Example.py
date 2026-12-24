@@ -1,94 +1,94 @@
 from decimal import Decimal
-from ubl.models.common.ubl_common_aggregate_components_2_1 import AccountingCustomerParty
-from ubl.models.common.ubl_common_aggregate_components_2_1 import AccountingSupplierParty
-from ubl.models.common.ubl_common_aggregate_components_2_1 import AdditionalDocumentReference
-from ubl.models.common.ubl_common_aggregate_components_2_1 import AdditionalItemProperty
-from ubl.models.common.ubl_common_aggregate_components_2_1 import AllowanceCharge
-from ubl.models.common.ubl_common_aggregate_components_2_1 import Attachment
-from ubl.models.common.ubl_common_aggregate_components_2_1 import ClassifiedTaxCategory
-from ubl.models.common.ubl_common_aggregate_components_2_1 import CommodityClassification
-from ubl.models.common.ubl_common_aggregate_components_2_1 import Contact
-from ubl.models.common.ubl_common_aggregate_components_2_1 import ContractDocumentReference
-from ubl.models.common.ubl_common_aggregate_components_2_1 import Country
-from ubl.models.common.ubl_common_aggregate_components_2_1 import CreditNoteLine
-from ubl.models.common.ubl_common_aggregate_components_2_1 import ExternalReference
-from ubl.models.common.ubl_common_aggregate_components_2_1 import InvoicePeriod
-from ubl.models.common.ubl_common_aggregate_components_2_1 import Item
-from ubl.models.common.ubl_common_aggregate_components_2_1 import LegalMonetaryTotal
-from ubl.models.common.ubl_common_aggregate_components_2_1 import OrderReference
-from ubl.models.common.ubl_common_aggregate_components_2_1 import Party
-from ubl.models.common.ubl_common_aggregate_components_2_1 import PartyIdentification
-from ubl.models.common.ubl_common_aggregate_components_2_1 import PartyLegalEntity
-from ubl.models.common.ubl_common_aggregate_components_2_1 import PartyName
-from ubl.models.common.ubl_common_aggregate_components_2_1 import PartyTaxScheme
-from ubl.models.common.ubl_common_aggregate_components_2_1 import PayeeParty
-from ubl.models.common.ubl_common_aggregate_components_2_1 import Person
-from ubl.models.common.ubl_common_aggregate_components_2_1 import PostalAddress
-from ubl.models.common.ubl_common_aggregate_components_2_1 import Price
-from ubl.models.common.ubl_common_aggregate_components_2_1 import RegistrationAddress
-from ubl.models.common.ubl_common_aggregate_components_2_1 import SellersItemIdentification
-from ubl.models.common.ubl_common_aggregate_components_2_1 import StandardItemIdentification
-from ubl.models.common.ubl_common_aggregate_components_2_1 import TaxCategory
-from ubl.models.common.ubl_common_aggregate_components_2_1 import TaxScheme
-from ubl.models.common.ubl_common_aggregate_components_2_1 import TaxSubtotal
-from ubl.models.common.ubl_common_aggregate_components_2_1 import TaxTotal
-from ubl.models.common.ubl_common_basic_components_2_1 import AccountingCost
-from ubl.models.common.ubl_common_basic_components_2_1 import AdditionalStreetName
-from ubl.models.common.ubl_common_basic_components_2_1 import AllowanceChargeReason
-from ubl.models.common.ubl_common_basic_components_2_1 import AllowanceTotalAmount
-from ubl.models.common.ubl_common_basic_components_2_1 import Amount
-from ubl.models.common.ubl_common_basic_components_2_1 import BaseAmount
-from ubl.models.common.ubl_common_basic_components_2_1 import BaseQuantity
-from ubl.models.common.ubl_common_basic_components_2_1 import BuildingNumber
-from ubl.models.common.ubl_common_basic_components_2_1 import ChargeIndicator
-from ubl.models.common.ubl_common_basic_components_2_1 import ChargeTotalAmount
-from ubl.models.common.ubl_common_basic_components_2_1 import CityName
-from ubl.models.common.ubl_common_basic_components_2_1 import CompanyId
-from ubl.models.common.ubl_common_basic_components_2_1 import CountrySubentity
-from ubl.models.common.ubl_common_basic_components_2_1 import CountrySubentityCode
-from ubl.models.common.ubl_common_basic_components_2_1 import CreditedQuantity
-from ubl.models.common.ubl_common_basic_components_2_1 import Department
-from ubl.models.common.ubl_common_basic_components_2_1 import Description
-from ubl.models.common.ubl_common_basic_components_2_1 import DocumentCurrencyCode
-from ubl.models.common.ubl_common_basic_components_2_1 import DocumentType
-from ubl.models.common.ubl_common_basic_components_2_1 import ElectronicMail
-from ubl.models.common.ubl_common_basic_components_2_1 import EmbeddedDocumentBinaryObject
-from ubl.models.common.ubl_common_basic_components_2_1 import EndDate
-from ubl.models.common.ubl_common_basic_components_2_1 import EndpointId
-from ubl.models.common.ubl_common_basic_components_2_1 import FamilyName
-from ubl.models.common.ubl_common_basic_components_2_1 import FirstName
-from ubl.models.common.ubl_common_basic_components_2_1 import Id
-from ubl.models.common.ubl_common_basic_components_2_1 import IdentificationCode
-from ubl.models.common.ubl_common_basic_components_2_1 import IssueDate
-from ubl.models.common.ubl_common_basic_components_2_1 import ItemClassificationCode
-from ubl.models.common.ubl_common_basic_components_2_1 import JobTitle
-from ubl.models.common.ubl_common_basic_components_2_1 import LineExtensionAmount
-from ubl.models.common.ubl_common_basic_components_2_1 import MiddleName
-from ubl.models.common.ubl_common_basic_components_2_1 import MultiplierFactorNumeric
-from ubl.models.common.ubl_common_basic_components_2_1 import Name
-from ubl.models.common.ubl_common_basic_components_2_1 import Note
-from ubl.models.common.ubl_common_basic_components_2_1 import PayableAmount
-from ubl.models.common.ubl_common_basic_components_2_1 import PayableRoundingAmount
-from ubl.models.common.ubl_common_basic_components_2_1 import Percent
-from ubl.models.common.ubl_common_basic_components_2_1 import PostalZone
-from ubl.models.common.ubl_common_basic_components_2_1 import Postbox
-from ubl.models.common.ubl_common_basic_components_2_1 import PrepaidAmount
-from ubl.models.common.ubl_common_basic_components_2_1 import PriceAmount
-from ubl.models.common.ubl_common_basic_components_2_1 import RegistrationName
-from ubl.models.common.ubl_common_basic_components_2_1 import StartDate
-from ubl.models.common.ubl_common_basic_components_2_1 import StreetName
-from ubl.models.common.ubl_common_basic_components_2_1 import TaxAmount
-from ubl.models.common.ubl_common_basic_components_2_1 import TaxExclusiveAmount
-from ubl.models.common.ubl_common_basic_components_2_1 import TaxExemptionReason
-from ubl.models.common.ubl_common_basic_components_2_1 import TaxExemptionReasonCode
-from ubl.models.common.ubl_common_basic_components_2_1 import TaxInclusiveAmount
-from ubl.models.common.ubl_common_basic_components_2_1 import TaxableAmount
-from ubl.models.common.ubl_common_basic_components_2_1 import Telefax
-from ubl.models.common.ubl_common_basic_components_2_1 import Telephone
-from ubl.models.common.ubl_common_basic_components_2_1 import UblversionId
-from ubl.models.common.ubl_common_basic_components_2_1 import Uri
-from ubl.models.common.ubl_common_basic_components_2_1 import Value
-from ubl.models.maindoc.ubl_credit_note_2_1 import CreditNote
+from ubl.models.common.ubl_common_aggregate_components_2_5 import AccountingCustomerParty
+from ubl.models.common.ubl_common_aggregate_components_2_5 import AccountingSupplierParty
+from ubl.models.common.ubl_common_aggregate_components_2_5 import AdditionalDocumentReference
+from ubl.models.common.ubl_common_aggregate_components_2_5 import AdditionalItemProperty
+from ubl.models.common.ubl_common_aggregate_components_2_5 import AllowanceCharge
+from ubl.models.common.ubl_common_aggregate_components_2_5 import Attachment
+from ubl.models.common.ubl_common_aggregate_components_2_5 import ClassifiedTaxCategory
+from ubl.models.common.ubl_common_aggregate_components_2_5 import CommodityClassification
+from ubl.models.common.ubl_common_aggregate_components_2_5 import Contact
+from ubl.models.common.ubl_common_aggregate_components_2_5 import ContractDocumentReference
+from ubl.models.common.ubl_common_aggregate_components_2_5 import Country
+from ubl.models.common.ubl_common_aggregate_components_2_5 import CreditNoteLine
+from ubl.models.common.ubl_common_aggregate_components_2_5 import ExternalReference
+from ubl.models.common.ubl_common_aggregate_components_2_5 import InvoicePeriod
+from ubl.models.common.ubl_common_aggregate_components_2_5 import Item
+from ubl.models.common.ubl_common_aggregate_components_2_5 import LegalMonetaryTotal
+from ubl.models.common.ubl_common_aggregate_components_2_5 import OrderReference
+from ubl.models.common.ubl_common_aggregate_components_2_5 import Party
+from ubl.models.common.ubl_common_aggregate_components_2_5 import PartyIdentification
+from ubl.models.common.ubl_common_aggregate_components_2_5 import PartyLegalEntity
+from ubl.models.common.ubl_common_aggregate_components_2_5 import PartyName
+from ubl.models.common.ubl_common_aggregate_components_2_5 import PartyTaxScheme
+from ubl.models.common.ubl_common_aggregate_components_2_5 import PayeeParty
+from ubl.models.common.ubl_common_aggregate_components_2_5 import Person
+from ubl.models.common.ubl_common_aggregate_components_2_5 import PostalAddress
+from ubl.models.common.ubl_common_aggregate_components_2_5 import Price
+from ubl.models.common.ubl_common_aggregate_components_2_5 import RegistrationAddress
+from ubl.models.common.ubl_common_aggregate_components_2_5 import SellersItemIdentification
+from ubl.models.common.ubl_common_aggregate_components_2_5 import StandardItemIdentification
+from ubl.models.common.ubl_common_aggregate_components_2_5 import TaxCategory
+from ubl.models.common.ubl_common_aggregate_components_2_5 import TaxScheme
+from ubl.models.common.ubl_common_aggregate_components_2_5 import TaxSubtotal
+from ubl.models.common.ubl_common_aggregate_components_2_5 import TaxTotal
+from ubl.models.common.ubl_common_basic_components_2_5 import AccountingCost
+from ubl.models.common.ubl_common_basic_components_2_5 import AdditionalStreetName
+from ubl.models.common.ubl_common_basic_components_2_5 import AllowanceChargeReason
+from ubl.models.common.ubl_common_basic_components_2_5 import AllowanceTotalAmount
+from ubl.models.common.ubl_common_basic_components_2_5 import Amount
+from ubl.models.common.ubl_common_basic_components_2_5 import BaseAmount
+from ubl.models.common.ubl_common_basic_components_2_5 import BaseQuantity
+from ubl.models.common.ubl_common_basic_components_2_5 import BuildingNumber
+from ubl.models.common.ubl_common_basic_components_2_5 import ChargeIndicator
+from ubl.models.common.ubl_common_basic_components_2_5 import ChargeTotalAmount
+from ubl.models.common.ubl_common_basic_components_2_5 import CityName
+from ubl.models.common.ubl_common_basic_components_2_5 import CompanyId
+from ubl.models.common.ubl_common_basic_components_2_5 import CountrySubentity
+from ubl.models.common.ubl_common_basic_components_2_5 import CountrySubentityCode
+from ubl.models.common.ubl_common_basic_components_2_5 import CreditedQuantity
+from ubl.models.common.ubl_common_basic_components_2_5 import Department
+from ubl.models.common.ubl_common_basic_components_2_5 import Description
+from ubl.models.common.ubl_common_basic_components_2_5 import DocumentCurrencyCode
+from ubl.models.common.ubl_common_basic_components_2_5 import DocumentType
+from ubl.models.common.ubl_common_basic_components_2_5 import ElectronicMail
+from ubl.models.common.ubl_common_basic_components_2_5 import EmbeddedDocumentBinaryObject
+from ubl.models.common.ubl_common_basic_components_2_5 import EndDate
+from ubl.models.common.ubl_common_basic_components_2_5 import EndpointId
+from ubl.models.common.ubl_common_basic_components_2_5 import FamilyName
+from ubl.models.common.ubl_common_basic_components_2_5 import FirstName
+from ubl.models.common.ubl_common_basic_components_2_5 import Id
+from ubl.models.common.ubl_common_basic_components_2_5 import IdentificationCode
+from ubl.models.common.ubl_common_basic_components_2_5 import IssueDate
+from ubl.models.common.ubl_common_basic_components_2_5 import ItemClassificationCode
+from ubl.models.common.ubl_common_basic_components_2_5 import JobTitle
+from ubl.models.common.ubl_common_basic_components_2_5 import LineExtensionAmount
+from ubl.models.common.ubl_common_basic_components_2_5 import MiddleName
+from ubl.models.common.ubl_common_basic_components_2_5 import MultiplierFactorNumeric
+from ubl.models.common.ubl_common_basic_components_2_5 import Name
+from ubl.models.common.ubl_common_basic_components_2_5 import Note
+from ubl.models.common.ubl_common_basic_components_2_5 import PayableAmount
+from ubl.models.common.ubl_common_basic_components_2_5 import PayableRoundingAmount
+from ubl.models.common.ubl_common_basic_components_2_5 import Percent
+from ubl.models.common.ubl_common_basic_components_2_5 import PostalZone
+from ubl.models.common.ubl_common_basic_components_2_5 import Postbox
+from ubl.models.common.ubl_common_basic_components_2_5 import PrepaidAmount
+from ubl.models.common.ubl_common_basic_components_2_5 import PriceAmount
+from ubl.models.common.ubl_common_basic_components_2_5 import RegistrationName
+from ubl.models.common.ubl_common_basic_components_2_5 import StartDate
+from ubl.models.common.ubl_common_basic_components_2_5 import StreetName
+from ubl.models.common.ubl_common_basic_components_2_5 import TaxAmount
+from ubl.models.common.ubl_common_basic_components_2_5 import TaxExclusiveAmount
+from ubl.models.common.ubl_common_basic_components_2_5 import TaxExemptionReason
+from ubl.models.common.ubl_common_basic_components_2_5 import TaxExemptionReasonCode
+from ubl.models.common.ubl_common_basic_components_2_5 import TaxInclusiveAmount
+from ubl.models.common.ubl_common_basic_components_2_5 import TaxableAmount
+from ubl.models.common.ubl_common_basic_components_2_5 import Telefax
+from ubl.models.common.ubl_common_basic_components_2_5 import Telephone
+from ubl.models.common.ubl_common_basic_components_2_5 import UblversionId
+from ubl.models.common.ubl_common_basic_components_2_5 import Uri
+from ubl.models.common.ubl_common_basic_components_2_5 import Value
+from ubl.models.maindoc.ubl_credit_note_2_5 import CreditNote
 from xsdata.models.datatype import XmlDate
 
 
@@ -136,8 +136,10 @@ obj = CreditNote(
             id=Id(
                 value='Contract321'
             ),
-            document_type=DocumentType(
-                value='Framework agreement'
+            document_type=(
+                DocumentType(
+                    value='Framework agreement'
+                ),
             )
         ),
     ),
@@ -146,8 +148,10 @@ obj = CreditNote(
             id=Id(
                 value='Doc1'
             ),
-            document_type=DocumentType(
-                value='Timesheet'
+            document_type=(
+                DocumentType(
+                    value='Timesheet'
+                ),
             ),
             attachment=Attachment(
                 external_reference=ExternalReference(
@@ -161,8 +165,10 @@ obj = CreditNote(
             id=Id(
                 value='Doc2'
             ),
-            document_type=DocumentType(
-                value='Drawing'
+            document_type=(
+                DocumentType(
+                    value='Drawing'
+                ),
             ),
             attachment=Attachment(
                 embedded_document_binary_object=EmbeddedDocumentBinaryObject(
@@ -203,11 +209,15 @@ obj = CreditNote(
                 postbox=Postbox(
                     value='5467'
                 ),
-                street_name=StreetName(
-                    value='Main street'
+                street_name=(
+                    StreetName(
+                        value='Main street'
+                    ),
                 ),
-                additional_street_name=AdditionalStreetName(
-                    value='Suite 123'
+                additional_street_name=(
+                    AdditionalStreetName(
+                        value='Suite 123'
+                    ),
                 ),
                 building_number=BuildingNumber(
                     value='1'
@@ -215,11 +225,15 @@ obj = CreditNote(
                 department=Department(
                     value='Revenue department'
                 ),
-                city_name=CityName(
-                    value='Big city'
+                city_name=(
+                    CityName(
+                        value='Big city'
+                    ),
                 ),
-                postal_zone=PostalZone(
-                    value='54321'
+                postal_zone=(
+                    PostalZone(
+                        value='54321'
+                    ),
                 ),
                 country_subentity_code=CountrySubentityCode(
                     value='RegionA'
@@ -259,11 +273,15 @@ obj = CreditNote(
                         scheme_agency_id='ZZZ'
                     ),
                     registration_address=RegistrationAddress(
-                        city_name=CityName(
-                            value='Big city'
+                        city_name=(
+                            CityName(
+                                value='Big city'
+                            ),
                         ),
-                        country_subentity=CountrySubentity(
-                            value='RegionA'
+                        country_subentity=(
+                            CountrySubentity(
+                                value='RegionA'
+                            ),
                         ),
                         country=Country(
                             identification_code=IdentificationCode(
@@ -333,11 +351,15 @@ obj = CreditNote(
                 postbox=Postbox(
                     value='123'
                 ),
-                street_name=StreetName(
-                    value='Anystreet'
+                street_name=(
+                    StreetName(
+                        value='Anystreet'
+                    ),
                 ),
-                additional_street_name=AdditionalStreetName(
-                    value='Back door'
+                additional_street_name=(
+                    AdditionalStreetName(
+                        value='Back door'
+                    ),
                 ),
                 building_number=BuildingNumber(
                     value='8'
@@ -345,14 +367,20 @@ obj = CreditNote(
                 department=Department(
                     value='Accounting department'
                 ),
-                city_name=CityName(
-                    value='Anytown'
+                city_name=(
+                    CityName(
+                        value='Anytown'
+                    ),
                 ),
-                postal_zone=PostalZone(
-                    value='101'
+                postal_zone=(
+                    PostalZone(
+                        value='101'
+                    ),
                 ),
-                country_subentity=CountrySubentity(
-                    value='RegionB'
+                country_subentity=(
+                    CountrySubentity(
+                        value='RegionB'
+                    ),
                 ),
                 country=Country(
                     identification_code=IdentificationCode(
@@ -389,11 +417,15 @@ obj = CreditNote(
                         scheme_agency_id='ZZZ'
                     ),
                     registration_address=RegistrationAddress(
-                        city_name=CityName(
-                            value='Mainplace'
+                        city_name=(
+                            CityName(
+                                value='Mainplace'
+                            ),
                         ),
-                        country_subentity=CountrySubentity(
-                            value='RegionB'
+                        country_subentity=(
+                            CountrySubentity(
+                                value='RegionB'
+                            ),
                         ),
                         country=Country(
                             identification_code=IdentificationCode(
@@ -660,8 +692,10 @@ obj = CreditNote(
                         language_id='EN'
                     ),
                 ),
-                name=Name(
-                    value='Labtop computer'
+                name=(
+                    Name(
+                        value='Labtop computer'
+                    ),
                 ),
                 sellers_item_identification=SellersItemIdentification(
                     id=Id(
@@ -781,8 +815,10 @@ obj = CreditNote(
                 ),
             ),
             item=Item(
-                name=Name(
-                    value='Returned "Advanced computing" book'
+                name=(
+                    Name(
+                        value='Returned "Advanced computing" book'
+                    ),
                 ),
                 sellers_item_identification=SellersItemIdentification(
                     id=Id(
@@ -864,8 +900,10 @@ obj = CreditNote(
                 ),
             ),
             item=Item(
-                name=Name(
-                    value='"Computing for dummies" book'
+                name=(
+                    Name(
+                        value='"Computing for dummies" book'
+                    ),
                 ),
                 sellers_item_identification=SellersItemIdentification(
                     id=Id(
@@ -970,8 +1008,10 @@ obj = CreditNote(
                 ),
             ),
             item=Item(
-                name=Name(
-                    value='Returned IBM 5150 desktop'
+                name=(
+                    Name(
+                        value='Returned IBM 5150 desktop'
+                    ),
                 ),
                 sellers_item_identification=SellersItemIdentification(
                     id=Id(
@@ -1056,8 +1096,10 @@ obj = CreditNote(
                 ),
             ),
             item=Item(
-                name=Name(
-                    value='Network cable'
+                name=(
+                    Name(
+                        value='Network cable'
+                    ),
                 ),
                 sellers_item_identification=SellersItemIdentification(
                     id=Id(

@@ -1,24 +1,25 @@
-from ubl.models.common.ubl_xad_esv132_2_1 import AnyType
-from ubl.models.common.ubl_xad_esv132_2_1 import QualifyingProperties
-from ubl.models.common.ubl_xad_esv132_2_1 import SignedPropertiesType
-from ubl.models.common.ubl_xad_esv132_2_1 import SignedSignaturePropertiesType
-from ubl.models.common.ubl_xad_esv132_2_1 import UnsignedPropertiesType
-from ubl.models.common.ubl_xad_esv132_2_1 import UnsignedSignaturePropertiesType
-from ubl.models.common.ubl_xad_esv132_2_1 import XadEstimeStampType
-from ubl.models.common.ubl_xmldsig_core_schema_2_1 import CanonicalizationMethod
-from ubl.models.common.ubl_xmldsig_core_schema_2_1 import DigestMethod
-from ubl.models.common.ubl_xmldsig_core_schema_2_1 import DigestValue
-from ubl.models.common.ubl_xmldsig_core_schema_2_1 import KeyInfo
-from ubl.models.common.ubl_xmldsig_core_schema_2_1 import KeyValue
-from ubl.models.common.ubl_xmldsig_core_schema_2_1 import Object
-from ubl.models.common.ubl_xmldsig_core_schema_2_1 import Reference
-from ubl.models.common.ubl_xmldsig_core_schema_2_1 import RsakeyValue
-from ubl.models.common.ubl_xmldsig_core_schema_2_1 import Signature
-from ubl.models.common.ubl_xmldsig_core_schema_2_1 import SignatureMethod
-from ubl.models.common.ubl_xmldsig_core_schema_2_1 import SignatureValue
-from ubl.models.common.ubl_xmldsig_core_schema_2_1 import SignedInfo
-from ubl.models.common.ubl_xmldsig_core_schema_2_1 import X509Data
-from ubl.models.common.ubl_xmldsig_core_schema_2_1 import X509IssuerSerialType
+from ubl.models.common.ubl_xad_es01903v132_201601_2_5 import AnyType
+from ubl.models.common.ubl_xad_es01903v132_201601_2_5 import QualifyingProperties
+from ubl.models.common.ubl_xad_es01903v132_201601_2_5 import SignatureTimeStamp
+from ubl.models.common.ubl_xad_es01903v132_201601_2_5 import SignedProperties
+from ubl.models.common.ubl_xad_es01903v132_201601_2_5 import SignedSignatureProperties
+from ubl.models.common.ubl_xad_es01903v132_201601_2_5 import SigningTime
+from ubl.models.common.ubl_xad_es01903v132_201601_2_5 import UnsignedProperties
+from ubl.models.common.ubl_xad_es01903v132_201601_2_5 import UnsignedSignatureProperties
+from ubl.models.common.ubl_xmldsig_core_schema_2_5 import CanonicalizationMethod
+from ubl.models.common.ubl_xmldsig_core_schema_2_5 import DigestMethod
+from ubl.models.common.ubl_xmldsig_core_schema_2_5 import DigestValue
+from ubl.models.common.ubl_xmldsig_core_schema_2_5 import KeyInfo
+from ubl.models.common.ubl_xmldsig_core_schema_2_5 import KeyValue
+from ubl.models.common.ubl_xmldsig_core_schema_2_5 import Object
+from ubl.models.common.ubl_xmldsig_core_schema_2_5 import Reference
+from ubl.models.common.ubl_xmldsig_core_schema_2_5 import RsakeyValue
+from ubl.models.common.ubl_xmldsig_core_schema_2_5 import Signature
+from ubl.models.common.ubl_xmldsig_core_schema_2_5 import SignatureMethod
+from ubl.models.common.ubl_xmldsig_core_schema_2_5 import SignatureValue
+from ubl.models.common.ubl_xmldsig_core_schema_2_5 import SignedInfo
+from ubl.models.common.ubl_xmldsig_core_schema_2_5 import X509Data
+from ubl.models.common.ubl_xmldsig_core_schema_2_5 import X509IssuerSerialType
 from xsdata.models.datatype import XmlDateTime
 
 
@@ -85,16 +86,18 @@ obj = Signature(
         Object(
             content=(
                 QualifyingProperties(
-                    signed_properties=SignedPropertiesType(
-                        signed_signature_properties=SignedSignaturePropertiesType(
-                            signing_time=XmlDateTime(2010, 11, 26, 18, 0, 0, 0, 0)
+                    signed_properties=SignedProperties(
+                        signed_signature_properties=SignedSignatureProperties(
+                            signing_time=SigningTime(
+                                value=XmlDateTime(2010, 11, 26, 18, 0, 0, 0, 0)
+                            )
                         ),
                         id='xades-test-s'
                     ),
-                    unsigned_properties=UnsignedPropertiesType(
-                        unsigned_signature_properties=UnsignedSignaturePropertiesType(
+                    unsigned_properties=UnsignedProperties(
+                        unsigned_signature_properties=UnsignedSignatureProperties(
                             signature_time_stamp=(
-                                XadEstimeStampType(
+                                SignatureTimeStamp(
                                     xmltime_stamp=(
                                         AnyType(
                                             content=(

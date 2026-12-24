@@ -82,8 +82,8 @@
       </cac:Contact>
       <cac:Person>
         <cbc:FirstName>Antonio</cbc:FirstName>
-        <cbc:FamilyName>M</cbc:FamilyName>
-        <cbc:MiddleName>Salemacher</cbc:MiddleName>
+        <cbc:FamilyName>Salemacher</cbc:FamilyName>
+        <cbc:MiddleName>M</cbc:MiddleName>
         <cbc:JobTitle>Sales manager</cbc:JobTitle>
       </cac:Person>
     </cac:Party>
@@ -135,8 +135,8 @@
       </cac:Contact>
       <cac:Person>
         <cbc:FirstName>John</cbc:FirstName>
-        <cbc:FamilyName>X</cbc:FamilyName>
-        <cbc:MiddleName>Doe</cbc:MiddleName>
+        <cbc:FamilyName>Doe</cbc:FamilyName>
+        <cbc:MiddleName>X</cbc:MiddleName>
         <cbc:JobTitle>Purchasing manager</cbc:JobTitle>
       </cac:Person>
     </cac:Party>
