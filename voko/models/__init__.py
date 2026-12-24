@@ -8,10 +8,12 @@ from voko.models.bib import Bib
 from voko.models.bld import Bld
 from voko.models.bld_tip import BldTip
 from voko.models.ctl import Ctl
+from voko.models.dif import Dif
 from voko.models.drv import Drv
 from voko.models.ekz import (
     Ekz,
     Ind,
+    Ke,
     Klr,
     Mll,
     Ref,
@@ -33,10 +35,12 @@ from voko.models.lstref import Lstref
 from voko.models.mis import Mis
 from voko.models.mlg import Mlg
 from voko.models.mll_tip import MllTip
+from voko.models.mrk import Mrk
 from voko.models.nac import Nac
 from voko.models.nom import Nom
 from voko.models.ofc import Ofc
 from voko.models.parto import Parto
+from voko.models.pr import Pr
 from voko.models.precipa_parto import PrecipaParto
 from voko.models.prologo import Prologo
 from voko.models.rad import Rad
@@ -44,15 +48,12 @@ from voko.models.ref_tip import RefTip
 from voko.models.refgrp_tip import RefgrpTip
 from voko.models.rim import Rim
 from voko.models.sekcio import Sekcio
-from voko.models.snc import (
-    Dif,
-    Snc,
-    Subsnc,
-)
+from voko.models.snc import Snc
 from voko.models.sncref import Sncref
 from voko.models.sub import Sub
 from voko.models.subart import Subart
 from voko.models.subdrv import Subdrv
+from voko.models.subsnc import Subsnc
 from voko.models.sup import Sup
 from voko.models.tezrad import Tezrad
 from voko.models.titolo import Titolo
@@ -93,6 +94,7 @@ __all__ = [
     "Ind",
     "K",
     "Kap",
+    "Ke",
     "Klr",
     "KlrTip",
     "Lok",
@@ -101,10 +103,12 @@ __all__ = [
     "Mlg",
     "Mll",
     "MllTip",
+    "Mrk",
     "Nac",
     "Nom",
     "Ofc",
     "Parto",
+    "Pr",
     "PrecipaParto",
     "Prologo",
     "Rad",

@@ -1,13 +1,19 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <vortaro>
-  <art mrk="$Id: abak.xml,v 1.48 2022/03/11 10:37:22 revo Exp $">
+  <art mrk="$Id: abak.xml,v 1.56 2026/09/13 16:14:09 revo Exp $">
     <kap>
       <rad>abak</rad>/o
-</kap>
+  <fnt>
+        <bib>PVEF</bib>
+      </fnt>
+    </kap>
     <drv mrk="abak.0o">
       <kap>
         <tld/>o</kap>
       <snc mrk="abak.0o.ARKI">
+        <fnt>
+          <bib>PVEF</bib>
+        </fnt>
         <uzo tip="fak">ARKI</uzo>
         <dif>
       Supera plata parto de kolona
@@ -40,6 +46,10 @@
       <trd>fejlemez<klr> (oszlopfőn)</klr>
           </trd>
         </trdgrp>
+        <trdgrp lng="ja">
+          <trd>冠板  <pr>かむりいた</pr>
+          </trd>
+        </trdgrp>
         <trdgrp lng="pl">
           <trd>abakus</trd>,
       <trd>abak</trd>,
@@ -53,7 +63,7 @@
         </fnt>
         <uzo tip="fak">MAT</uzo>
         <dif>
-          <ref tip="super" cel="kalkul.0ilo">kalkulilo</ref>
+          <ref tip="super" cel="kalkul.0ilo">Kalkulilo</ref>
       por plenumi aritmetikajn operaciojn,
       konsistanta ĉefe el buletoj ŝoveblaj sur
       stangetoj:
@@ -68,11 +78,17 @@
         en sia animo li restis ĉeflibrotenisto, kaj nun al li mankis <tld/>o
         <fnt>
               <vrk>
-                <url ref="https://esperanto.mv.ru/TRIZ/pretere.html">Ni iros pretere ― kaj plu</url>
+                <url ref="https://esperanto.mv.ru/TRIZ/pretere.html">Ni iros pretere ― kaj
+          plu</url>
               </vrk>
             </fnt>.
       </ekz>
         </dif>
+        <rim>
+      Laŭ <fnt>
+            <bib>BL</bib>
+          </fnt>: Prefere diru <ke>kalkulilo</ke>.
+    </rim>
         <ref tip="sub" cel="soroban.0o">sorobano</ref>
         <trd lng="be">лічыльнікі</trd>
         <trd lng="bg">абакус</trd>
@@ -105,16 +121,27 @@
           </trd>,
       <trd>boulier</trd>
         </trdgrp>
+        <trdgrp lng="hr">
+          <trd>abak</trd>
+        </trdgrp>
         <trdgrp lng="hu">
           <trd>abakusz</trd>,
       <trd>számológép</trd>
+        </trdgrp>
+        <trdgrp lng="id">
+          <trd>dekak-dekak</trd>,
+      <trd>sempoa</trd>,
+      <trd>sipoa</trd>,
+      <trd>swipoa</trd>
         </trdgrp>
         <trdgrp lng="it">
           <trd>abaco</trd>,
       <trd>pallottoliere</trd>
         </trdgrp>
-        <trdgrp lng="hr">
-          <trd>abak</trd>
+        <trdgrp lng="ja">
+          <trd>計算盤  <pr>けいさんばん</pr>
+          </trd>,
+      <trd>そろばん</trd>
         </trdgrp>
         <trdgrp lng="nl">
           <trd>abacus</trd>,
@@ -138,6 +165,7 @@
     </dif>
         <trd lng="da">nomogram</trd>
         <trd lng="de">Rechentafel</trd>
+        <trd lng="id">nomogram</trd>
         <trd lng="nl">abacus</trd>
         <trd lng="pl">nomogram</trd>
         <trd lng="pt">ábaco</trd>
@@ -188,6 +216,7 @@
         </trdgrp>
       </snc>
       <trd lng="es">ábaco</trd>
+      <trd lng="id">abakus</trd>
       <trd lng="th">ลูกคิด</trd>
       <trd lng="tr">abaküs</trd>
       <trd lng="uk">абак</trd>
@@ -198,6 +227,12 @@
       <trdgrp lng="sk">
         <trd>guľkové počítadlo</trd>,
     <trd>guľkové počítadlo, abakus</trd>
+      </trdgrp>
+      <trdgrp lng="zh">
+        <trd>算盘 <pr>suànpán</pr>
+        </trd>,
+    <trd>算盤 <pr>suànpán</pr>
+        </trd>
       </trdgrp>
     </drv>
   </art>

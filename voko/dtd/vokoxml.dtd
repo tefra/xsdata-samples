@@ -231,7 +231,7 @@ subsencon. Ĝi povas esti ankaŭ en alia(j) lingvo(j) ol la vorto
 mem. La lingvon indikas la atributo <dfn>lng</dfn>.
 -->
 
-<!ELEMENT dif (#PCDATA|trd|trdgrp|ref|refgrp|ekz|snc|%tekst-stiloj;)*>
+<!ELEMENT dif (#PCDATA|trd|trdgrp|ref|refgrp|ke|ekz|%tekst-stiloj;)*>
 <!ATTLIST dif
 	lng CDATA #IMPLIED
 >
@@ -248,7 +248,7 @@ klarigoj kaj fonto.
 <!-- [rim] Rimarko povas enhavi iujn indikojn pri la vorto aŭ
 senco, krome referencojn, ekzemplojn, emfazitajn partojn.
 -->
-<!ELEMENT rim (#PCDATA|ref|refgrp|ekz|aut|fnt|%tekst-stiloj;)*>
+<!ELEMENT rim (#PCDATA|ref|refgrp|ke|ekz|aut|fnt|%tekst-stiloj;)*>
 <!ATTLIST rim
         num CDATA #IMPLIED
 	mrk ID #IMPLIED
@@ -260,7 +260,7 @@ Tiukaze ne uzu la atributon <dfn>tip</dfn> en la subelementoj
 <dfn>ref</dfn>!
 -->
 
-<!ELEMENT refgrp (#PCDATA|ref)*>
+<!ELEMENT refgrp (#PCDATA|ke|ref)*>
 <!ATTLIST refgrp
 	tip (vid|hom|dif|sin|ant|super|sub|prt|malprt|lst|ekz) "vid"
 >
@@ -288,7 +288,7 @@ ekz. "3" che la monato marto.
 >
 
 <!-- [tez] NE PLU UZU! Tezaŭra nodo. Ĝi permesas referenci al tio, same kiel
- al kap kaj mem povas referenci al alia nodo.
+ al kap kaj mem povas referenci al alia nodo. 
 <!ELEMENT tez (#PCDATA|tld|klr|ref|refgrp)*>
 <!ATTLIST tez
         mrk CDATA #REQUIRED
@@ -322,11 +322,16 @@ sama lingvo.
 
 <!-- [trd] Traduko konsistas el traduka vorto aŭ frazo
 kaj klarigoj, poste povos sekvi aliaj elementoj.
+Per la atributo <em>fnt</em> oni povas indiki kie
+oni trovis la tradukon.
+La atributo <em>kod</em> estas uzebla por aldoni
+komputile interpreteblan kodon - ni uzas tion por gestolingvo.
 -->
-<!ELEMENT trd (#PCDATA|klr|ind|mll|ofc|baz)*>
+<!ELEMENT trd (#PCDATA|klr|ind|pr|mll|ofc|baz)*>
 <!ATTLIST trd
 	lng CDATA #IMPLIED
         fnt CDATA #IMPLIED
+        kod CDATA #IMPLIED
 >
 
 <!-- [ind] Parto de traduko, kiu liveras la kapvorton en la
@@ -336,7 +341,16 @@ kiu rilatas internaj tradukoj ktp.
 -->
 <!ELEMENT ind (#PCDATA|tld|klr|mll)*>
 
-<!-- [baz] Baza formo de traduko, sub kiu la vorto subordiĝos en la indekso.
+<!-- [pr] Prononco/transskribo, kiel oni uzas por japanaj lingvoj (pinjino, bopomofo, hiragano ks)
+aŭ fonetikaj indikoj de nomoj.
+Se traduko havas transskribon, ni uzos tiun por la indeksado/enordigo en literĉaptiron de la indekso.
+Pro la limigita nombro de literoj/literumaj signoj, tio ebligas ĉapitrigi la lingvoindeksojn de
+silabaj lingvoj. Ankaŭ ni ebligas serĉadon laŭ transskribo aldone al la ideografia skribmaniero.
+-->
+<!ELEMENT pr (#PCDATA)>
+
+<!-- [baz] Baza formo de traduko, sub kiu la vorto subordiĝos en la indekso. Tion ni uzas
+  ekzemple en la indonezia indekso, kie sub "ajar" aperas "belajar", "mengajar" ktp.  
 -->
 <!ELEMENT baz (#PCDATA)>
 
@@ -344,6 +358,14 @@ kiu rilatas internaj tradukoj ktp.
 <!ATTLIST mll
         tip (kom|mez|fin) #IMPLIED
 >
+
+<!-- [ke] Komunlingva esprimo, per kiu oni povas anstataŭigi la (fakan, tre specialan) kapvorton en
+pli simpla komuna lingvo.
+Tiu esprimo povas konsisti el teksto kaj eventuale enhavi <em>ref</em>erencon. Ĝi
+povas aperi ene de <dfn>dif</dfn>ino, <dfn>rim</dfn>marko kaj referencgrupo (<dfn>refgrp</dfn>). 
+-->
+<!ELEMENT ke (#PCDATA | ref)*>
+
 
 <!-- [bld] Bildo povas ilustri iun vorton aŭ sencon. Per la
 atributo <dfn>lok</dfn> ĝi
@@ -354,7 +376,7 @@ por JPEG, GIF, PNG-bildo, <dfn>svg</dfn> por SVG-vektorgrafiko.
 Per <dfn>aut</dfn> vi donas aŭtoron kaj <dfn>prm</dfn> la permesilon
 laŭ kiu la bildo rajtas esti uzata (vd ĉe Wikimedia Commons).
 -->
-<!ELEMENT bld (#PCDATA|tld|klr|fnt|ind|trd|trdgrp)*>
+<!ELEMENT bld (#PCDATA|tld|klr|fnt|mrk|ind|trd|trdgrp)*>
 <!ATTLIST bld
 	lok CDATA #REQUIRED
 	mrk ID #IMPLIED
@@ -363,6 +385,18 @@ laŭ kiu la bildo rajtas esti uzata (vd ĉe Wikimedia Commons).
 	lrg CDATA #IMPLIED
         prm CDATA #IMPLIED
 >
+
+<!-- [mrk] Per la elemento <dfn>mrk</dfn> oni povas marki lokon en bildo per ia
+kadro, kies pozicio kaj aspekto estas priskribita en la atributo <dfn>stl</dfn>
+per la rimedoj de CSS. Per la atributo <dfn>cel</dfn> oni povas aldoni 
+referencon al iu kapvorto de Revo.
+Cetere bildo-marko povas enhavi tekston kaj/aŭ referencojn.
+-->
+<!ELEMENT mrk (#PCDATA | ref)*>
+<!ATTLIST mrk
+  stl CDATA #REQUIRED
+  cel CDATA #IMPLIED
+>  
 
 <!-- [adm] Administraj informoj estu por redaktado. Ili povus
 enhavi informojn pri kreodato, ŝanĝdato, aŭtoro, eraroj kaj
