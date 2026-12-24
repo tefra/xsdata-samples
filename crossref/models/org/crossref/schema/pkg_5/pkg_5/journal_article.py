@@ -32,15 +32,15 @@ from crossref.models.org.crossref.schema.pkg_5.pkg_5.contributors import (
 )
 from crossref.models.org.crossref.schema.pkg_5.pkg_5.crossmark import Crossmark
 from crossref.models.org.crossref.schema.pkg_5.pkg_5.doi_data import DoiData
-from crossref.models.org.crossref.schema.pkg_5.pkg_5.journal_article_language import (
-    JournalArticleLanguage,
-)
-from crossref.models.org.crossref.schema.pkg_5.pkg_5.journal_article_publication_type import (
-    JournalArticlePublicationType,
+from crossref.models.org.crossref.schema.pkg_5.pkg_5.language_atts_language import (
+    LanguageAttsLanguage,
 )
 from crossref.models.org.crossref.schema.pkg_5.pkg_5.pages import Pages
 from crossref.models.org.crossref.schema.pkg_5.pkg_5.publication_date import (
     PublicationDate,
+)
+from crossref.models.org.crossref.schema.pkg_5.pkg_5.publication_type_atts_publication_type import (
+    PublicationTypeAttsPublicationType,
 )
 from crossref.models.org.crossref.schema.pkg_5.pkg_5.publisher_item import (
     PublisherItem,
@@ -185,13 +185,13 @@ class JournalArticle:
             "type": "Element",
         },
     )
-    publication_type: JournalArticlePublicationType = field(
-        default=JournalArticlePublicationType.FULL_TEXT,
+    publication_type: PublicationTypeAttsPublicationType = field(
+        default=PublicationTypeAttsPublicationType.FULL_TEXT,
         metadata={
             "type": "Attribute",
         },
     )
-    language: JournalArticleLanguage | None = field(
+    language: LanguageAttsLanguage | None = field(
         default=None,
         metadata={
             "type": "Attribute",

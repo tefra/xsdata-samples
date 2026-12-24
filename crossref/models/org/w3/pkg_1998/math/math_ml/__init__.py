@@ -110,6 +110,9 @@ from crossref.models.org.w3.pkg_1998.math.math_ml.codomain import Codomain
 from crossref.models.org.w3.pkg_1998.math.math_ml.columnalignstyle import (
     Columnalignstyle,
 )
+from crossref.models.org.w3.pkg_1998.math.math_ml.common_pres_att_mathbackground import (
+    CommonPresAttMathbackground,
+)
 from crossref.models.org.w3.pkg_1998.math.math_ml.complexes import Complexes
 from crossref.models.org.w3.pkg_1998.math.math_ml.compose import Compose
 from crossref.models.org.w3.pkg_1998.math.math_ml.conjugate import Conjugate
@@ -132,6 +135,15 @@ from crossref.models.org.w3.pkg_1998.math.math_ml.declare_occurrence import (
 )
 from crossref.models.org.w3.pkg_1998.math.math_ml.deprecated_cont_exp import (
     DeprecatedContExp,
+)
+from crossref.models.org.w3.pkg_1998.math.math_ml.deprecated_token_att_background import (
+    DeprecatedTokenAttBackground,
+)
+from crossref.models.org.w3.pkg_1998.math.math_ml.deprecated_token_att_fontstyle import (
+    DeprecatedTokenAttFontstyle,
+)
+from crossref.models.org.w3.pkg_1998.math.math_ml.deprecated_token_att_fontweight import (
+    DeprecatedTokenAttFontweight,
 )
 from crossref.models.org.w3.pkg_1998.math.math_ml.determinant import (
     Determinant,
@@ -186,464 +198,328 @@ from crossref.models.org.w3.pkg_1998.math.math_ml.list_order import ListOrder
 from crossref.models.org.w3.pkg_1998.math.math_ml.ln import Ln
 from crossref.models.org.w3.pkg_1998.math.math_ml.log import Log
 from crossref.models.org.w3.pkg_1998.math.math_ml.lt import Lt
-from crossref.models.org.w3.pkg_1998.math.math_ml.maction_value import (
-    MactionValue,
-)
 from crossref.models.org.w3.pkg_1998.math.math_ml.malign_expression import (
     MalignExpression,
 )
 from crossref.models.org.w3.pkg_1998.math.math_ml.maligngroup import (
     Maligngroup,
 )
-from crossref.models.org.w3.pkg_1998.math.math_ml.maligngroup_groupalign import (
-    MaligngroupGroupalign,
-)
-from crossref.models.org.w3.pkg_1998.math.math_ml.maligngroup_value import (
-    MaligngroupValue,
+from crossref.models.org.w3.pkg_1998.math.math_ml.maligngroup_attributes_groupalign import (
+    MaligngroupAttributesGroupalign,
 )
 from crossref.models.org.w3.pkg_1998.math.math_ml.malignmark import Malignmark
-from crossref.models.org.w3.pkg_1998.math.math_ml.malignmark_edge import (
-    MalignmarkEdge,
-)
-from crossref.models.org.w3.pkg_1998.math.math_ml.malignmark_value import (
-    MalignmarkValue,
+from crossref.models.org.w3.pkg_1998.math.math_ml.malignmark_attributes_edge import (
+    MalignmarkAttributesEdge,
 )
 from crossref.models.org.w3.pkg_1998.math.math_ml.math import Math
-from crossref.models.org.w3.pkg_1998.math.math_ml.math_accent import MathAccent
-from crossref.models.org.w3.pkg_1998.math.math_ml.math_accentunder import (
-    MathAccentunder,
+from crossref.models.org.w3.pkg_1998.math.math_ml.math_attributes_altimg_valign import (
+    MathAttributesAltimgValign,
 )
-from crossref.models.org.w3.pkg_1998.math.math_ml.math_align import MathAlign
-from crossref.models.org.w3.pkg_1998.math.math_ml.math_bevelled import (
-    MathBevelled,
+from crossref.models.org.w3.pkg_1998.math.math_ml.math_attributes_display import (
+    MathAttributesDisplay,
 )
-from crossref.models.org.w3.pkg_1998.math.math_ml.math_charalign import (
-    MathCharalign,
+from crossref.models.org.w3.pkg_1998.math.math_ml.math_attributes_overflow import (
+    MathAttributesOverflow,
 )
-from crossref.models.org.w3.pkg_1998.math.math_ml.math_denomalign import (
-    MathDenomalign,
-)
-from crossref.models.org.w3.pkg_1998.math.math_ml.math_dir import MathDir
-from crossref.models.org.w3.pkg_1998.math.math_ml.math_display import (
-    MathDisplay,
-)
-from crossref.models.org.w3.pkg_1998.math.math_ml.math_displaystyle import (
-    MathDisplaystyle,
-)
-from crossref.models.org.w3.pkg_1998.math.math_ml.math_edge import MathEdge
-from crossref.models.org.w3.pkg_1998.math.math_ml.math_equalcolumns import (
-    MathEqualcolumns,
-)
-from crossref.models.org.w3.pkg_1998.math.math_ml.math_equalrows import (
-    MathEqualrows,
-)
-from crossref.models.org.w3.pkg_1998.math.math_ml.math_fence import MathFence
-from crossref.models.org.w3.pkg_1998.math.math_ml.math_form import MathForm
-from crossref.models.org.w3.pkg_1998.math.math_ml.math_indentalign import (
-    MathIndentalign,
-)
-from crossref.models.org.w3.pkg_1998.math.math_ml.math_indentalignfirst import (
-    MathIndentalignfirst,
-)
-from crossref.models.org.w3.pkg_1998.math.math_ml.math_indentalignlast import (
-    MathIndentalignlast,
-)
-from crossref.models.org.w3.pkg_1998.math.math_ml.math_infixlinebreakstyle import (
-    MathInfixlinebreakstyle,
-)
-from crossref.models.org.w3.pkg_1998.math.math_ml.math_largeop import (
-    MathLargeop,
-)
-from crossref.models.org.w3.pkg_1998.math.math_ml.math_linebreak import (
-    MathLinebreak,
-)
-from crossref.models.org.w3.pkg_1998.math.math_ml.math_linebreakstyle import (
-    MathLinebreakstyle,
-)
-from crossref.models.org.w3.pkg_1998.math.math_ml.math_location import (
-    MathLocation,
-)
-from crossref.models.org.w3.pkg_1998.math.math_ml.math_longdivstyle import (
-    MathLongdivstyle,
-)
-from crossref.models.org.w3.pkg_1998.math.math_ml.math_mathvariant import (
-    MathMathvariant,
-)
-from crossref.models.org.w3.pkg_1998.math.math_ml.math_movablelimits import (
-    MathMovablelimits,
-)
-from crossref.models.org.w3.pkg_1998.math.math_ml.math_numalign import (
-    MathNumalign,
-)
-from crossref.models.org.w3.pkg_1998.math.math_ml.math_overflow import (
-    MathOverflow,
-)
-from crossref.models.org.w3.pkg_1998.math.math_ml.math_separator import (
-    MathSeparator,
-)
-from crossref.models.org.w3.pkg_1998.math.math_ml.math_side import MathSide
-from crossref.models.org.w3.pkg_1998.math.math_ml.math_stackalign import (
-    MathStackalign,
-)
-from crossref.models.org.w3.pkg_1998.math.math_ml.math_stretchy import (
-    MathStretchy,
-)
-from crossref.models.org.w3.pkg_1998.math.math_ml.math_symmetric import (
-    MathSymmetric,
-)
-from crossref.models.org.w3.pkg_1998.math.math_ml.math_value import MathValue
 from crossref.models.org.w3.pkg_1998.math.math_ml.max import Max
 from crossref.models.org.w3.pkg_1998.math.math_ml.mean import Mean
 from crossref.models.org.w3.pkg_1998.math.math_ml.median import Median
-from crossref.models.org.w3.pkg_1998.math.math_ml.menclose_value import (
-    MencloseValue,
+from crossref.models.org.w3.pkg_1998.math.math_ml.mfrac_attributes_bevelled import (
+    MfracAttributesBevelled,
 )
-from crossref.models.org.w3.pkg_1998.math.math_ml.merror_value import (
-    MerrorValue,
+from crossref.models.org.w3.pkg_1998.math.math_ml.mfrac_attributes_denomalign import (
+    MfracAttributesDenomalign,
 )
-from crossref.models.org.w3.pkg_1998.math.math_ml.mfenced_value import (
-    MfencedValue,
+from crossref.models.org.w3.pkg_1998.math.math_ml.mfrac_attributes_linethickness import (
+    MfracAttributesLinethickness,
 )
-from crossref.models.org.w3.pkg_1998.math.math_ml.mfrac_bevelled import (
-    MfracBevelled,
+from crossref.models.org.w3.pkg_1998.math.math_ml.mfrac_attributes_numalign import (
+    MfracAttributesNumalign,
 )
-from crossref.models.org.w3.pkg_1998.math.math_ml.mfrac_denomalign import (
-    MfracDenomalign,
-)
-from crossref.models.org.w3.pkg_1998.math.math_ml.mfrac_numalign import (
-    MfracNumalign,
-)
-from crossref.models.org.w3.pkg_1998.math.math_ml.mfrac_value import MfracValue
 from crossref.models.org.w3.pkg_1998.math.math_ml.mglyph import Mglyph
-from crossref.models.org.w3.pkg_1998.math.math_ml.mglyph_fontstyle import (
-    MglyphFontstyle,
+from crossref.models.org.w3.pkg_1998.math.math_ml.mglyph_deprecatedattributes_mathsize import (
+    MglyphDeprecatedattributesMathsize,
 )
-from crossref.models.org.w3.pkg_1998.math.math_ml.mglyph_fontweight import (
-    MglyphFontweight,
-)
-from crossref.models.org.w3.pkg_1998.math.math_ml.mglyph_mathvariant import (
-    MglyphMathvariant,
-)
-from crossref.models.org.w3.pkg_1998.math.math_ml.mglyph_value import (
-    MglyphValue,
+from crossref.models.org.w3.pkg_1998.math.math_ml.mglyph_deprecatedattributes_mathvariant import (
+    MglyphDeprecatedattributesMathvariant,
 )
 from crossref.models.org.w3.pkg_1998.math.math_ml.mi import Mi
-from crossref.models.org.w3.pkg_1998.math.math_ml.mi_dir import MiDir
-from crossref.models.org.w3.pkg_1998.math.math_ml.mi_fontstyle import (
-    MiFontstyle,
-)
-from crossref.models.org.w3.pkg_1998.math.math_ml.mi_fontweight import (
-    MiFontweight,
-)
-from crossref.models.org.w3.pkg_1998.math.math_ml.mi_mathvariant import (
-    MiMathvariant,
-)
-from crossref.models.org.w3.pkg_1998.math.math_ml.mi_value import MiValue
 from crossref.models.org.w3.pkg_1998.math.math_ml.min import Min
 from crossref.models.org.w3.pkg_1998.math.math_ml.minus import Minus
-from crossref.models.org.w3.pkg_1998.math.math_ml.mlabeledtr_rowalign import (
-    MlabeledtrRowalign,
-)
-from crossref.models.org.w3.pkg_1998.math.math_ml.mlabeledtr_value import (
-    MlabeledtrValue,
-)
-from crossref.models.org.w3.pkg_1998.math.math_ml.mlongdiv_longdivstyle import (
-    MlongdivLongdivstyle,
-)
-from crossref.models.org.w3.pkg_1998.math.math_ml.mlongdiv_value import (
-    MlongdivValue,
-)
-from crossref.models.org.w3.pkg_1998.math.math_ml.mmultiscripts_value import (
-    MmultiscriptsValue,
+from crossref.models.org.w3.pkg_1998.math.math_ml.mlongdiv_attributes_longdivstyle import (
+    MlongdivAttributesLongdivstyle,
 )
 from crossref.models.org.w3.pkg_1998.math.math_ml.mn import Mn
-from crossref.models.org.w3.pkg_1998.math.math_ml.mn_dir import MnDir
-from crossref.models.org.w3.pkg_1998.math.math_ml.mn_fontstyle import (
-    MnFontstyle,
-)
-from crossref.models.org.w3.pkg_1998.math.math_ml.mn_fontweight import (
-    MnFontweight,
-)
-from crossref.models.org.w3.pkg_1998.math.math_ml.mn_mathvariant import (
-    MnMathvariant,
-)
-from crossref.models.org.w3.pkg_1998.math.math_ml.mn_value import MnValue
 from crossref.models.org.w3.pkg_1998.math.math_ml.mo import Mo
-from crossref.models.org.w3.pkg_1998.math.math_ml.mo_accent import MoAccent
-from crossref.models.org.w3.pkg_1998.math.math_ml.mo_dir import MoDir
-from crossref.models.org.w3.pkg_1998.math.math_ml.mo_fence import MoFence
-from crossref.models.org.w3.pkg_1998.math.math_ml.mo_fontstyle import (
-    MoFontstyle,
+from crossref.models.org.w3.pkg_1998.math.math_ml.mo_attributes_accent import (
+    MoAttributesAccent,
 )
-from crossref.models.org.w3.pkg_1998.math.math_ml.mo_fontweight import (
-    MoFontweight,
+from crossref.models.org.w3.pkg_1998.math.math_ml.mo_attributes_fence import (
+    MoAttributesFence,
 )
-from crossref.models.org.w3.pkg_1998.math.math_ml.mo_form import MoForm
-from crossref.models.org.w3.pkg_1998.math.math_ml.mo_indentalign import (
-    MoIndentalign,
+from crossref.models.org.w3.pkg_1998.math.math_ml.mo_attributes_form import (
+    MoAttributesForm,
 )
-from crossref.models.org.w3.pkg_1998.math.math_ml.mo_indentalignfirst import (
-    MoIndentalignfirst,
+from crossref.models.org.w3.pkg_1998.math.math_ml.mo_attributes_indentalign import (
+    MoAttributesIndentalign,
 )
-from crossref.models.org.w3.pkg_1998.math.math_ml.mo_indentalignlast import (
-    MoIndentalignlast,
+from crossref.models.org.w3.pkg_1998.math.math_ml.mo_attributes_indentalignfirst import (
+    MoAttributesIndentalignfirst,
 )
-from crossref.models.org.w3.pkg_1998.math.math_ml.mo_largeop import MoLargeop
-from crossref.models.org.w3.pkg_1998.math.math_ml.mo_linebreak import (
-    MoLinebreak,
+from crossref.models.org.w3.pkg_1998.math.math_ml.mo_attributes_indentalignlast import (
+    MoAttributesIndentalignlast,
 )
-from crossref.models.org.w3.pkg_1998.math.math_ml.mo_linebreakstyle import (
-    MoLinebreakstyle,
+from crossref.models.org.w3.pkg_1998.math.math_ml.mo_attributes_indentshiftfirst import (
+    MoAttributesIndentshiftfirst,
 )
-from crossref.models.org.w3.pkg_1998.math.math_ml.mo_mathvariant import (
-    MoMathvariant,
+from crossref.models.org.w3.pkg_1998.math.math_ml.mo_attributes_indentshiftlast import (
+    MoAttributesIndentshiftlast,
 )
-from crossref.models.org.w3.pkg_1998.math.math_ml.mo_movablelimits import (
-    MoMovablelimits,
+from crossref.models.org.w3.pkg_1998.math.math_ml.mo_attributes_largeop import (
+    MoAttributesLargeop,
 )
-from crossref.models.org.w3.pkg_1998.math.math_ml.mo_separator import (
-    MoSeparator,
+from crossref.models.org.w3.pkg_1998.math.math_ml.mo_attributes_linebreak import (
+    MoAttributesLinebreak,
 )
-from crossref.models.org.w3.pkg_1998.math.math_ml.mo_stretchy import MoStretchy
-from crossref.models.org.w3.pkg_1998.math.math_ml.mo_symmetric import (
-    MoSymmetric,
+from crossref.models.org.w3.pkg_1998.math.math_ml.mo_attributes_linebreakstyle import (
+    MoAttributesLinebreakstyle,
 )
-from crossref.models.org.w3.pkg_1998.math.math_ml.mo_value import MoValue
+from crossref.models.org.w3.pkg_1998.math.math_ml.mo_attributes_maxsize import (
+    MoAttributesMaxsize,
+)
+from crossref.models.org.w3.pkg_1998.math.math_ml.mo_attributes_movablelimits import (
+    MoAttributesMovablelimits,
+)
+from crossref.models.org.w3.pkg_1998.math.math_ml.mo_attributes_separator import (
+    MoAttributesSeparator,
+)
+from crossref.models.org.w3.pkg_1998.math.math_ml.mo_attributes_stretchy import (
+    MoAttributesStretchy,
+)
+from crossref.models.org.w3.pkg_1998.math.math_ml.mo_attributes_symmetric import (
+    MoAttributesSymmetric,
+)
 from crossref.models.org.w3.pkg_1998.math.math_ml.mode import Mode
 from crossref.models.org.w3.pkg_1998.math.math_ml.moment import Moment
-from crossref.models.org.w3.pkg_1998.math.math_ml.mover_accent import (
-    MoverAccent,
+from crossref.models.org.w3.pkg_1998.math.math_ml.mover_attributes_accent import (
+    MoverAttributesAccent,
 )
-from crossref.models.org.w3.pkg_1998.math.math_ml.mover_align import MoverAlign
-from crossref.models.org.w3.pkg_1998.math.math_ml.mover_value import MoverValue
-from crossref.models.org.w3.pkg_1998.math.math_ml.mpadded_value import (
-    MpaddedValue,
-)
-from crossref.models.org.w3.pkg_1998.math.math_ml.mphantom_value import (
-    MphantomValue,
+from crossref.models.org.w3.pkg_1998.math.math_ml.mover_attributes_align import (
+    MoverAttributesAlign,
 )
 from crossref.models.org.w3.pkg_1998.math.math_ml.mprescripts import (
     Mprescripts,
 )
-from crossref.models.org.w3.pkg_1998.math.math_ml.mprescripts_value import (
-    MprescriptsValue,
+from crossref.models.org.w3.pkg_1998.math.math_ml.mrow_attributes_dir import (
+    MrowAttributesDir,
 )
-from crossref.models.org.w3.pkg_1998.math.math_ml.mroot_value import MrootValue
-from crossref.models.org.w3.pkg_1998.math.math_ml.mrow_dir import MrowDir
-from crossref.models.org.w3.pkg_1998.math.math_ml.mrow_value import MrowValue
 from crossref.models.org.w3.pkg_1998.math.math_ml.ms import Ms
-from crossref.models.org.w3.pkg_1998.math.math_ml.ms_dir import MsDir
-from crossref.models.org.w3.pkg_1998.math.math_ml.ms_fontstyle import (
-    MsFontstyle,
+from crossref.models.org.w3.pkg_1998.math.math_ml.mscarries_attributes_crossout import (
+    MscarriesAttributesCrossout,
 )
-from crossref.models.org.w3.pkg_1998.math.math_ml.ms_fontweight import (
-    MsFontweight,
+from crossref.models.org.w3.pkg_1998.math.math_ml.mscarries_attributes_location import (
+    MscarriesAttributesLocation,
 )
-from crossref.models.org.w3.pkg_1998.math.math_ml.ms_mathvariant import (
-    MsMathvariant,
+from crossref.models.org.w3.pkg_1998.math.math_ml.mscarry_attributes_crossout import (
+    MscarryAttributesCrossout,
 )
-from crossref.models.org.w3.pkg_1998.math.math_ml.ms_value import MsValue
-from crossref.models.org.w3.pkg_1998.math.math_ml.mscarries_location import (
-    MscarriesLocation,
-)
-from crossref.models.org.w3.pkg_1998.math.math_ml.mscarries_value import (
-    MscarriesValue,
-)
-from crossref.models.org.w3.pkg_1998.math.math_ml.mscarry_location import (
-    MscarryLocation,
-)
-from crossref.models.org.w3.pkg_1998.math.math_ml.mscarry_value import (
-    MscarryValue,
-)
-from crossref.models.org.w3.pkg_1998.math.math_ml.msgroup_value import (
-    MsgroupValue,
+from crossref.models.org.w3.pkg_1998.math.math_ml.mscarry_attributes_location import (
+    MscarryAttributesLocation,
 )
 from crossref.models.org.w3.pkg_1998.math.math_ml.msline import Msline
-from crossref.models.org.w3.pkg_1998.math.math_ml.msline_value import (
-    MslineValue,
+from crossref.models.org.w3.pkg_1998.math.math_ml.msline_attributes_mslinethickness import (
+    MslineAttributesMslinethickness,
 )
 from crossref.models.org.w3.pkg_1998.math.math_ml.mspace import Mspace
-from crossref.models.org.w3.pkg_1998.math.math_ml.mspace_dir import MspaceDir
-from crossref.models.org.w3.pkg_1998.math.math_ml.mspace_fontstyle import (
-    MspaceFontstyle,
+from crossref.models.org.w3.pkg_1998.math.math_ml.mspace_attributes_indentalign import (
+    MspaceAttributesIndentalign,
 )
-from crossref.models.org.w3.pkg_1998.math.math_ml.mspace_fontweight import (
-    MspaceFontweight,
+from crossref.models.org.w3.pkg_1998.math.math_ml.mspace_attributes_indentalignfirst import (
+    MspaceAttributesIndentalignfirst,
 )
-from crossref.models.org.w3.pkg_1998.math.math_ml.mspace_indentalign import (
-    MspaceIndentalign,
+from crossref.models.org.w3.pkg_1998.math.math_ml.mspace_attributes_indentalignlast import (
+    MspaceAttributesIndentalignlast,
 )
-from crossref.models.org.w3.pkg_1998.math.math_ml.mspace_indentalignfirst import (
-    MspaceIndentalignfirst,
+from crossref.models.org.w3.pkg_1998.math.math_ml.mspace_attributes_indentshiftfirst import (
+    MspaceAttributesIndentshiftfirst,
 )
-from crossref.models.org.w3.pkg_1998.math.math_ml.mspace_indentalignlast import (
-    MspaceIndentalignlast,
+from crossref.models.org.w3.pkg_1998.math.math_ml.mspace_attributes_indentshiftlast import (
+    MspaceAttributesIndentshiftlast,
 )
-from crossref.models.org.w3.pkg_1998.math.math_ml.mspace_linebreak import (
-    MspaceLinebreak,
+from crossref.models.org.w3.pkg_1998.math.math_ml.mspace_attributes_linebreak import (
+    MspaceAttributesLinebreak,
 )
-from crossref.models.org.w3.pkg_1998.math.math_ml.mspace_mathvariant import (
-    MspaceMathvariant,
+from crossref.models.org.w3.pkg_1998.math.math_ml.mstack_attributes_charalign import (
+    MstackAttributesCharalign,
 )
-from crossref.models.org.w3.pkg_1998.math.math_ml.mspace_value import (
-    MspaceValue,
+from crossref.models.org.w3.pkg_1998.math.math_ml.mstack_attributes_charspacing import (
+    MstackAttributesCharspacing,
 )
-from crossref.models.org.w3.pkg_1998.math.math_ml.msqrt_value import MsqrtValue
-from crossref.models.org.w3.pkg_1998.math.math_ml.msrow_value import MsrowValue
-from crossref.models.org.w3.pkg_1998.math.math_ml.mstack_charalign import (
-    MstackCharalign,
+from crossref.models.org.w3.pkg_1998.math.math_ml.mstack_attributes_stackalign import (
+    MstackAttributesStackalign,
 )
-from crossref.models.org.w3.pkg_1998.math.math_ml.mstack_stackalign import (
-    MstackStackalign,
+from crossref.models.org.w3.pkg_1998.math.math_ml.mstyle_generalattributes_accent import (
+    MstyleGeneralattributesAccent,
 )
-from crossref.models.org.w3.pkg_1998.math.math_ml.mstack_value import (
-    MstackValue,
+from crossref.models.org.w3.pkg_1998.math.math_ml.mstyle_generalattributes_accentunder import (
+    MstyleGeneralattributesAccentunder,
 )
-from crossref.models.org.w3.pkg_1998.math.math_ml.mstyle_accent import (
-    MstyleAccent,
+from crossref.models.org.w3.pkg_1998.math.math_ml.mstyle_generalattributes_align import (
+    MstyleGeneralattributesAlign,
 )
-from crossref.models.org.w3.pkg_1998.math.math_ml.mstyle_accentunder import (
-    MstyleAccentunder,
+from crossref.models.org.w3.pkg_1998.math.math_ml.mstyle_generalattributes_alignmentscope import (
+    MstyleGeneralattributesAlignmentscope,
 )
-from crossref.models.org.w3.pkg_1998.math.math_ml.mstyle_align import (
-    MstyleAlign,
+from crossref.models.org.w3.pkg_1998.math.math_ml.mstyle_generalattributes_bevelled import (
+    MstyleGeneralattributesBevelled,
 )
-from crossref.models.org.w3.pkg_1998.math.math_ml.mstyle_bevelled import (
-    MstyleBevelled,
+from crossref.models.org.w3.pkg_1998.math.math_ml.mstyle_generalattributes_charalign import (
+    MstyleGeneralattributesCharalign,
 )
-from crossref.models.org.w3.pkg_1998.math.math_ml.mstyle_charalign import (
-    MstyleCharalign,
+from crossref.models.org.w3.pkg_1998.math.math_ml.mstyle_generalattributes_charspacing import (
+    MstyleGeneralattributesCharspacing,
 )
-from crossref.models.org.w3.pkg_1998.math.math_ml.mstyle_denomalign import (
-    MstyleDenomalign,
+from crossref.models.org.w3.pkg_1998.math.math_ml.mstyle_generalattributes_columnwidth import (
+    MstyleGeneralattributesColumnwidth,
 )
-from crossref.models.org.w3.pkg_1998.math.math_ml.mstyle_dir import MstyleDir
-from crossref.models.org.w3.pkg_1998.math.math_ml.mstyle_displaystyle import (
-    MstyleDisplaystyle,
+from crossref.models.org.w3.pkg_1998.math.math_ml.mstyle_generalattributes_crossout import (
+    MstyleGeneralattributesCrossout,
 )
-from crossref.models.org.w3.pkg_1998.math.math_ml.mstyle_edge import MstyleEdge
-from crossref.models.org.w3.pkg_1998.math.math_ml.mstyle_equalcolumns import (
-    MstyleEqualcolumns,
+from crossref.models.org.w3.pkg_1998.math.math_ml.mstyle_generalattributes_denomalign import (
+    MstyleGeneralattributesDenomalign,
 )
-from crossref.models.org.w3.pkg_1998.math.math_ml.mstyle_equalrows import (
-    MstyleEqualrows,
+from crossref.models.org.w3.pkg_1998.math.math_ml.mstyle_generalattributes_dir import (
+    MstyleGeneralattributesDir,
 )
-from crossref.models.org.w3.pkg_1998.math.math_ml.mstyle_fence import (
-    MstyleFence,
+from crossref.models.org.w3.pkg_1998.math.math_ml.mstyle_generalattributes_edge import (
+    MstyleGeneralattributesEdge,
 )
-from crossref.models.org.w3.pkg_1998.math.math_ml.mstyle_fontstyle import (
-    MstyleFontstyle,
+from crossref.models.org.w3.pkg_1998.math.math_ml.mstyle_generalattributes_equalcolumns import (
+    MstyleGeneralattributesEqualcolumns,
 )
-from crossref.models.org.w3.pkg_1998.math.math_ml.mstyle_fontweight import (
-    MstyleFontweight,
+from crossref.models.org.w3.pkg_1998.math.math_ml.mstyle_generalattributes_equalrows import (
+    MstyleGeneralattributesEqualrows,
 )
-from crossref.models.org.w3.pkg_1998.math.math_ml.mstyle_form import MstyleForm
-from crossref.models.org.w3.pkg_1998.math.math_ml.mstyle_indentalign import (
-    MstyleIndentalign,
+from crossref.models.org.w3.pkg_1998.math.math_ml.mstyle_generalattributes_fence import (
+    MstyleGeneralattributesFence,
 )
-from crossref.models.org.w3.pkg_1998.math.math_ml.mstyle_indentalignfirst import (
-    MstyleIndentalignfirst,
+from crossref.models.org.w3.pkg_1998.math.math_ml.mstyle_generalattributes_form import (
+    MstyleGeneralattributesForm,
 )
-from crossref.models.org.w3.pkg_1998.math.math_ml.mstyle_indentalignlast import (
-    MstyleIndentalignlast,
+from crossref.models.org.w3.pkg_1998.math.math_ml.mstyle_generalattributes_indentalign import (
+    MstyleGeneralattributesIndentalign,
 )
-from crossref.models.org.w3.pkg_1998.math.math_ml.mstyle_infixlinebreakstyle import (
-    MstyleInfixlinebreakstyle,
+from crossref.models.org.w3.pkg_1998.math.math_ml.mstyle_generalattributes_indentalignfirst import (
+    MstyleGeneralattributesIndentalignfirst,
 )
-from crossref.models.org.w3.pkg_1998.math.math_ml.mstyle_largeop import (
-    MstyleLargeop,
+from crossref.models.org.w3.pkg_1998.math.math_ml.mstyle_generalattributes_indentalignlast import (
+    MstyleGeneralattributesIndentalignlast,
 )
-from crossref.models.org.w3.pkg_1998.math.math_ml.mstyle_linebreak import (
-    MstyleLinebreak,
+from crossref.models.org.w3.pkg_1998.math.math_ml.mstyle_generalattributes_indentshiftfirst import (
+    MstyleGeneralattributesIndentshiftfirst,
 )
-from crossref.models.org.w3.pkg_1998.math.math_ml.mstyle_linebreakstyle import (
-    MstyleLinebreakstyle,
+from crossref.models.org.w3.pkg_1998.math.math_ml.mstyle_generalattributes_indentshiftlast import (
+    MstyleGeneralattributesIndentshiftlast,
 )
-from crossref.models.org.w3.pkg_1998.math.math_ml.mstyle_location import (
-    MstyleLocation,
+from crossref.models.org.w3.pkg_1998.math.math_ml.mstyle_generalattributes_largeop import (
+    MstyleGeneralattributesLargeop,
 )
-from crossref.models.org.w3.pkg_1998.math.math_ml.mstyle_longdivstyle import (
-    MstyleLongdivstyle,
+from crossref.models.org.w3.pkg_1998.math.math_ml.mstyle_generalattributes_linebreak import (
+    MstyleGeneralattributesLinebreak,
 )
-from crossref.models.org.w3.pkg_1998.math.math_ml.mstyle_mathvariant import (
-    MstyleMathvariant,
+from crossref.models.org.w3.pkg_1998.math.math_ml.mstyle_generalattributes_linebreakstyle import (
+    MstyleGeneralattributesLinebreakstyle,
 )
-from crossref.models.org.w3.pkg_1998.math.math_ml.mstyle_movablelimits import (
-    MstyleMovablelimits,
+from crossref.models.org.w3.pkg_1998.math.math_ml.mstyle_generalattributes_linethickness import (
+    MstyleGeneralattributesLinethickness,
 )
-from crossref.models.org.w3.pkg_1998.math.math_ml.mstyle_numalign import (
-    MstyleNumalign,
+from crossref.models.org.w3.pkg_1998.math.math_ml.mstyle_generalattributes_location import (
+    MstyleGeneralattributesLocation,
 )
-from crossref.models.org.w3.pkg_1998.math.math_ml.mstyle_separator import (
-    MstyleSeparator,
+from crossref.models.org.w3.pkg_1998.math.math_ml.mstyle_generalattributes_longdivstyle import (
+    MstyleGeneralattributesLongdivstyle,
 )
-from crossref.models.org.w3.pkg_1998.math.math_ml.mstyle_side import MstyleSide
-from crossref.models.org.w3.pkg_1998.math.math_ml.mstyle_stackalign import (
-    MstyleStackalign,
+from crossref.models.org.w3.pkg_1998.math.math_ml.mstyle_generalattributes_mathsize import (
+    MstyleGeneralattributesMathsize,
 )
-from crossref.models.org.w3.pkg_1998.math.math_ml.mstyle_stretchy import (
-    MstyleStretchy,
+from crossref.models.org.w3.pkg_1998.math.math_ml.mstyle_generalattributes_mathvariant import (
+    MstyleGeneralattributesMathvariant,
 )
-from crossref.models.org.w3.pkg_1998.math.math_ml.mstyle_symmetric import (
-    MstyleSymmetric,
+from crossref.models.org.w3.pkg_1998.math.math_ml.mstyle_generalattributes_maxsize import (
+    MstyleGeneralattributesMaxsize,
 )
-from crossref.models.org.w3.pkg_1998.math.math_ml.mstyle_value import (
-    MstyleValue,
+from crossref.models.org.w3.pkg_1998.math.math_ml.mstyle_generalattributes_movablelimits import (
+    MstyleGeneralattributesMovablelimits,
 )
-from crossref.models.org.w3.pkg_1998.math.math_ml.msub_value import MsubValue
-from crossref.models.org.w3.pkg_1998.math.math_ml.msubsup_value import (
-    MsubsupValue,
+from crossref.models.org.w3.pkg_1998.math.math_ml.mstyle_generalattributes_mslinethickness import (
+    MstyleGeneralattributesMslinethickness,
 )
-from crossref.models.org.w3.pkg_1998.math.math_ml.msup_value import MsupValue
-from crossref.models.org.w3.pkg_1998.math.math_ml.mtable_displaystyle import (
-    MtableDisplaystyle,
+from crossref.models.org.w3.pkg_1998.math.math_ml.mstyle_generalattributes_numalign import (
+    MstyleGeneralattributesNumalign,
 )
-from crossref.models.org.w3.pkg_1998.math.math_ml.mtable_equalcolumns import (
-    MtableEqualcolumns,
+from crossref.models.org.w3.pkg_1998.math.math_ml.mstyle_generalattributes_separator import (
+    MstyleGeneralattributesSeparator,
 )
-from crossref.models.org.w3.pkg_1998.math.math_ml.mtable_equalrows import (
-    MtableEqualrows,
+from crossref.models.org.w3.pkg_1998.math.math_ml.mstyle_generalattributes_side import (
+    MstyleGeneralattributesSide,
 )
-from crossref.models.org.w3.pkg_1998.math.math_ml.mtable_side import MtableSide
-from crossref.models.org.w3.pkg_1998.math.math_ml.mtable_value import (
-    MtableValue,
+from crossref.models.org.w3.pkg_1998.math.math_ml.mstyle_generalattributes_stackalign import (
+    MstyleGeneralattributesStackalign,
+)
+from crossref.models.org.w3.pkg_1998.math.math_ml.mstyle_generalattributes_stretchy import (
+    MstyleGeneralattributesStretchy,
+)
+from crossref.models.org.w3.pkg_1998.math.math_ml.mstyle_generalattributes_symmetric import (
+    MstyleGeneralattributesSymmetric,
+)
+from crossref.models.org.w3.pkg_1998.math.math_ml.mstyle_specificattributes_displaystyle import (
+    MstyleSpecificattributesDisplaystyle,
+)
+from crossref.models.org.w3.pkg_1998.math.math_ml.mstyle_specificattributes_infixlinebreakstyle import (
+    MstyleSpecificattributesInfixlinebreakstyle,
+)
+from crossref.models.org.w3.pkg_1998.math.math_ml.mtable_attributes_alignmentscope import (
+    MtableAttributesAlignmentscope,
+)
+from crossref.models.org.w3.pkg_1998.math.math_ml.mtable_attributes_columnwidth import (
+    MtableAttributesColumnwidth,
+)
+from crossref.models.org.w3.pkg_1998.math.math_ml.mtable_attributes_displaystyle import (
+    MtableAttributesDisplaystyle,
+)
+from crossref.models.org.w3.pkg_1998.math.math_ml.mtable_attributes_equalcolumns import (
+    MtableAttributesEqualcolumns,
+)
+from crossref.models.org.w3.pkg_1998.math.math_ml.mtable_attributes_equalrows import (
+    MtableAttributesEqualrows,
+)
+from crossref.models.org.w3.pkg_1998.math.math_ml.mtable_attributes_side import (
+    MtableAttributesSide,
+)
+from crossref.models.org.w3.pkg_1998.math.math_ml.mtable_attributes_width import (
+    MtableAttributesWidth,
+)
+from crossref.models.org.w3.pkg_1998.math.math_ml.mtd_attributes_rowalign import (
+    MtdAttributesRowalign,
 )
 from crossref.models.org.w3.pkg_1998.math.math_ml.mtext import Mtext
-from crossref.models.org.w3.pkg_1998.math.math_ml.mtext_dir import MtextDir
-from crossref.models.org.w3.pkg_1998.math.math_ml.mtext_fontstyle import (
-    MtextFontstyle,
+from crossref.models.org.w3.pkg_1998.math.math_ml.mtr_attributes_rowalign import (
+    MtrAttributesRowalign,
 )
-from crossref.models.org.w3.pkg_1998.math.math_ml.mtext_fontweight import (
-    MtextFontweight,
+from crossref.models.org.w3.pkg_1998.math.math_ml.munder_attributes_accentunder import (
+    MunderAttributesAccentunder,
 )
-from crossref.models.org.w3.pkg_1998.math.math_ml.mtext_mathvariant import (
-    MtextMathvariant,
+from crossref.models.org.w3.pkg_1998.math.math_ml.munder_attributes_align import (
+    MunderAttributesAlign,
 )
-from crossref.models.org.w3.pkg_1998.math.math_ml.mtext_value import MtextValue
-from crossref.models.org.w3.pkg_1998.math.math_ml.mtr_rowalign import (
-    MtrRowalign,
+from crossref.models.org.w3.pkg_1998.math.math_ml.munderover_attributes_accent import (
+    MunderoverAttributesAccent,
 )
-from crossref.models.org.w3.pkg_1998.math.math_ml.mtr_value import MtrValue
-from crossref.models.org.w3.pkg_1998.math.math_ml.munder_accentunder import (
-    MunderAccentunder,
+from crossref.models.org.w3.pkg_1998.math.math_ml.munderover_attributes_accentunder import (
+    MunderoverAttributesAccentunder,
 )
-from crossref.models.org.w3.pkg_1998.math.math_ml.munder_align import (
-    MunderAlign,
-)
-from crossref.models.org.w3.pkg_1998.math.math_ml.munder_value import (
-    MunderValue,
-)
-from crossref.models.org.w3.pkg_1998.math.math_ml.munderover_accent import (
-    MunderoverAccent,
-)
-from crossref.models.org.w3.pkg_1998.math.math_ml.munderover_accentunder import (
-    MunderoverAccentunder,
-)
-from crossref.models.org.w3.pkg_1998.math.math_ml.munderover_align import (
-    MunderoverAlign,
-)
-from crossref.models.org.w3.pkg_1998.math.math_ml.munderover_value import (
-    MunderoverValue,
+from crossref.models.org.w3.pkg_1998.math.math_ml.munderover_attributes_align import (
+    MunderoverAttributesAlign,
 )
 from crossref.models.org.w3.pkg_1998.math.math_ml.nary_arith_class import (
     NaryArithType,
@@ -680,7 +556,6 @@ from crossref.models.org.w3.pkg_1998.math.math_ml.naturalnumbers import (
 )
 from crossref.models.org.w3.pkg_1998.math.math_ml.neq import Neq
 from crossref.models.org.w3.pkg_1998.math.math_ml.none import NoneType
-from crossref.models.org.w3.pkg_1998.math.math_ml.none_value import NoneValue
 from crossref.models.org.w3.pkg_1998.math.math_ml.not_mod import Not
 from crossref.models.org.w3.pkg_1998.math.math_ml.notanumber import Notanumber
 from crossref.models.org.w3.pkg_1998.math.math_ml.notin import Notin
@@ -734,12 +609,6 @@ from crossref.models.org.w3.pkg_1998.math.math_ml.sinh import Sinh
 from crossref.models.org.w3.pkg_1998.math.math_ml.subset import Subset
 from crossref.models.org.w3.pkg_1998.math.math_ml.sum import Sum
 from crossref.models.org.w3.pkg_1998.math.math_ml.sum_class import SumType
-from crossref.models.org.w3.pkg_1998.math.math_ml.table_cell_expression_rowalign import (
-    TableCellExpressionRowalign,
-)
-from crossref.models.org.w3.pkg_1998.math.math_ml.table_cell_expression_value import (
-    TableCellExpressionValue,
-)
 from crossref.models.org.w3.pkg_1998.math.math_ml.table_row_expression import (
     TableRowExpression,
 )
@@ -747,6 +616,15 @@ from crossref.models.org.w3.pkg_1998.math.math_ml.tan import Tan
 from crossref.models.org.w3.pkg_1998.math.math_ml.tanh import Tanh
 from crossref.models.org.w3.pkg_1998.math.math_ml.tendsto import Tendsto
 from crossref.models.org.w3.pkg_1998.math.math_ml.times import Times
+from crossref.models.org.w3.pkg_1998.math.math_ml.token_att_dir import (
+    TokenAttDir,
+)
+from crossref.models.org.w3.pkg_1998.math.math_ml.token_att_mathsize import (
+    TokenAttMathsize,
+)
+from crossref.models.org.w3.pkg_1998.math.math_ml.token_att_mathvariant import (
+    TokenAttMathvariant,
+)
 from crossref.models.org.w3.pkg_1998.math.math_ml.token_expression import (
     TokenExpression,
 )
@@ -820,6 +698,7 @@ __all__ = [
     "CnContent",
     "Codomain",
     "Columnalignstyle",
+    "CommonPresAttMathbackground",
     "Complexes",
     "Compose",
     "Condition",
@@ -840,6 +719,9 @@ __all__ = [
     "DeclareOccurrence",
     "Degree",
     "DeprecatedContExp",
+    "DeprecatedTokenAttBackground",
+    "DeprecatedTokenAttFontstyle",
+    "DeprecatedTokenAttFontweight",
     "Determinant",
     "Diff",
     "DifferentialOperatorType",
@@ -896,227 +778,155 @@ __all__ = [
     "Lowlimit",
     "Lt",
     "Maction",
-    "MactionValue",
     "MalignExpression",
     "Maligngroup",
-    "MaligngroupGroupalign",
-    "MaligngroupValue",
+    "MaligngroupAttributesGroupalign",
     "Malignmark",
-    "MalignmarkEdge",
-    "MalignmarkValue",
+    "MalignmarkAttributesEdge",
     "Math",
-    "MathAccent",
-    "MathAccentunder",
-    "MathAlign",
-    "MathBevelled",
-    "MathCharalign",
-    "MathDenomalign",
-    "MathDir",
-    "MathDisplay",
-    "MathDisplaystyle",
-    "MathEdge",
-    "MathEqualcolumns",
-    "MathEqualrows",
-    "MathFence",
-    "MathForm",
-    "MathIndentalign",
-    "MathIndentalignfirst",
-    "MathIndentalignlast",
-    "MathInfixlinebreakstyle",
-    "MathLargeop",
-    "MathLinebreak",
-    "MathLinebreakstyle",
-    "MathLocation",
-    "MathLongdivstyle",
-    "MathMathvariant",
-    "MathMovablelimits",
-    "MathNumalign",
-    "MathOverflow",
-    "MathSeparator",
-    "MathSide",
-    "MathStackalign",
-    "MathStretchy",
-    "MathSymmetric",
-    "MathValue",
+    "MathAttributesAltimgValign",
+    "MathAttributesDisplay",
+    "MathAttributesOverflow",
     "Matrix",
     "Matrixrow",
     "Max",
     "Mean",
     "Median",
     "Menclose",
-    "MencloseValue",
     "Merror",
-    "MerrorValue",
     "Mfenced",
-    "MfencedValue",
     "Mfrac",
-    "MfracBevelled",
-    "MfracDenomalign",
-    "MfracNumalign",
-    "MfracValue",
+    "MfracAttributesBevelled",
+    "MfracAttributesDenomalign",
+    "MfracAttributesLinethickness",
+    "MfracAttributesNumalign",
     "Mglyph",
-    "MglyphFontstyle",
-    "MglyphFontweight",
-    "MglyphMathvariant",
-    "MglyphValue",
+    "MglyphDeprecatedattributesMathsize",
+    "MglyphDeprecatedattributesMathvariant",
     "Mi",
-    "MiDir",
-    "MiFontstyle",
-    "MiFontweight",
-    "MiMathvariant",
-    "MiValue",
     "Min",
     "Minus",
     "Mlabeledtr",
-    "MlabeledtrRowalign",
-    "MlabeledtrValue",
     "Mlongdiv",
-    "MlongdivLongdivstyle",
-    "MlongdivValue",
+    "MlongdivAttributesLongdivstyle",
     "Mmultiscripts",
-    "MmultiscriptsValue",
     "Mn",
-    "MnDir",
-    "MnFontstyle",
-    "MnFontweight",
-    "MnMathvariant",
-    "MnValue",
     "Mo",
-    "MoAccent",
-    "MoDir",
-    "MoFence",
-    "MoFontstyle",
-    "MoFontweight",
-    "MoForm",
-    "MoIndentalign",
-    "MoIndentalignfirst",
-    "MoIndentalignlast",
-    "MoLargeop",
-    "MoLinebreak",
-    "MoLinebreakstyle",
-    "MoMathvariant",
-    "MoMovablelimits",
-    "MoSeparator",
-    "MoStretchy",
-    "MoSymmetric",
-    "MoValue",
+    "MoAttributesAccent",
+    "MoAttributesFence",
+    "MoAttributesForm",
+    "MoAttributesIndentalign",
+    "MoAttributesIndentalignfirst",
+    "MoAttributesIndentalignlast",
+    "MoAttributesIndentshiftfirst",
+    "MoAttributesIndentshiftlast",
+    "MoAttributesLargeop",
+    "MoAttributesLinebreak",
+    "MoAttributesLinebreakstyle",
+    "MoAttributesMaxsize",
+    "MoAttributesMovablelimits",
+    "MoAttributesSeparator",
+    "MoAttributesStretchy",
+    "MoAttributesSymmetric",
     "Mode",
     "Moment",
     "Momentabout",
     "Mover",
-    "MoverAccent",
-    "MoverAlign",
-    "MoverValue",
+    "MoverAttributesAccent",
+    "MoverAttributesAlign",
     "Mpadded",
-    "MpaddedValue",
     "Mphantom",
-    "MphantomValue",
     "Mprescripts",
-    "MprescriptsValue",
     "Mroot",
-    "MrootValue",
     "Mrow",
-    "MrowDir",
-    "MrowValue",
+    "MrowAttributesDir",
     "Ms",
-    "MsDir",
-    "MsFontstyle",
-    "MsFontweight",
-    "MsMathvariant",
-    "MsValue",
     "Mscarries",
-    "MscarriesLocation",
-    "MscarriesValue",
+    "MscarriesAttributesCrossout",
+    "MscarriesAttributesLocation",
     "Mscarry",
-    "MscarryLocation",
-    "MscarryValue",
+    "MscarryAttributesCrossout",
+    "MscarryAttributesLocation",
     "Msgroup",
-    "MsgroupValue",
     "Msline",
-    "MslineValue",
+    "MslineAttributesMslinethickness",
     "Mspace",
-    "MspaceDir",
-    "MspaceFontstyle",
-    "MspaceFontweight",
-    "MspaceIndentalign",
-    "MspaceIndentalignfirst",
-    "MspaceIndentalignlast",
-    "MspaceLinebreak",
-    "MspaceMathvariant",
-    "MspaceValue",
+    "MspaceAttributesIndentalign",
+    "MspaceAttributesIndentalignfirst",
+    "MspaceAttributesIndentalignlast",
+    "MspaceAttributesIndentshiftfirst",
+    "MspaceAttributesIndentshiftlast",
+    "MspaceAttributesLinebreak",
     "Msqrt",
-    "MsqrtValue",
     "Msrow",
-    "MsrowValue",
     "Mstack",
-    "MstackCharalign",
-    "MstackStackalign",
-    "MstackValue",
+    "MstackAttributesCharalign",
+    "MstackAttributesCharspacing",
+    "MstackAttributesStackalign",
     "Mstyle",
-    "MstyleAccent",
-    "MstyleAccentunder",
-    "MstyleAlign",
-    "MstyleBevelled",
-    "MstyleCharalign",
-    "MstyleDenomalign",
-    "MstyleDir",
-    "MstyleDisplaystyle",
-    "MstyleEdge",
-    "MstyleEqualcolumns",
-    "MstyleEqualrows",
-    "MstyleFence",
-    "MstyleFontstyle",
-    "MstyleFontweight",
-    "MstyleForm",
-    "MstyleIndentalign",
-    "MstyleIndentalignfirst",
-    "MstyleIndentalignlast",
-    "MstyleInfixlinebreakstyle",
-    "MstyleLargeop",
-    "MstyleLinebreak",
-    "MstyleLinebreakstyle",
-    "MstyleLocation",
-    "MstyleLongdivstyle",
-    "MstyleMathvariant",
-    "MstyleMovablelimits",
-    "MstyleNumalign",
-    "MstyleSeparator",
-    "MstyleSide",
-    "MstyleStackalign",
-    "MstyleStretchy",
-    "MstyleSymmetric",
-    "MstyleValue",
+    "MstyleGeneralattributesAccent",
+    "MstyleGeneralattributesAccentunder",
+    "MstyleGeneralattributesAlign",
+    "MstyleGeneralattributesAlignmentscope",
+    "MstyleGeneralattributesBevelled",
+    "MstyleGeneralattributesCharalign",
+    "MstyleGeneralattributesCharspacing",
+    "MstyleGeneralattributesColumnwidth",
+    "MstyleGeneralattributesCrossout",
+    "MstyleGeneralattributesDenomalign",
+    "MstyleGeneralattributesDir",
+    "MstyleGeneralattributesEdge",
+    "MstyleGeneralattributesEqualcolumns",
+    "MstyleGeneralattributesEqualrows",
+    "MstyleGeneralattributesFence",
+    "MstyleGeneralattributesForm",
+    "MstyleGeneralattributesIndentalign",
+    "MstyleGeneralattributesIndentalignfirst",
+    "MstyleGeneralattributesIndentalignlast",
+    "MstyleGeneralattributesIndentshiftfirst",
+    "MstyleGeneralattributesIndentshiftlast",
+    "MstyleGeneralattributesLargeop",
+    "MstyleGeneralattributesLinebreak",
+    "MstyleGeneralattributesLinebreakstyle",
+    "MstyleGeneralattributesLinethickness",
+    "MstyleGeneralattributesLocation",
+    "MstyleGeneralattributesLongdivstyle",
+    "MstyleGeneralattributesMathsize",
+    "MstyleGeneralattributesMathvariant",
+    "MstyleGeneralattributesMaxsize",
+    "MstyleGeneralattributesMovablelimits",
+    "MstyleGeneralattributesMslinethickness",
+    "MstyleGeneralattributesNumalign",
+    "MstyleGeneralattributesSeparator",
+    "MstyleGeneralattributesSide",
+    "MstyleGeneralattributesStackalign",
+    "MstyleGeneralattributesStretchy",
+    "MstyleGeneralattributesSymmetric",
+    "MstyleSpecificattributesDisplaystyle",
+    "MstyleSpecificattributesInfixlinebreakstyle",
     "Msub",
-    "MsubValue",
     "Msubsup",
-    "MsubsupValue",
     "Msup",
-    "MsupValue",
     "Mtable",
-    "MtableDisplaystyle",
-    "MtableEqualcolumns",
-    "MtableEqualrows",
-    "MtableSide",
-    "MtableValue",
+    "MtableAttributesAlignmentscope",
+    "MtableAttributesColumnwidth",
+    "MtableAttributesDisplaystyle",
+    "MtableAttributesEqualcolumns",
+    "MtableAttributesEqualrows",
+    "MtableAttributesSide",
+    "MtableAttributesWidth",
     "Mtd",
+    "MtdAttributesRowalign",
     "Mtext",
-    "MtextDir",
-    "MtextFontstyle",
-    "MtextFontweight",
-    "MtextMathvariant",
-    "MtextValue",
     "Mtr",
-    "MtrRowalign",
-    "MtrValue",
+    "MtrAttributesRowalign",
     "Munder",
-    "MunderAccentunder",
-    "MunderAlign",
-    "MunderValue",
+    "MunderAttributesAccentunder",
+    "MunderAttributesAlign",
     "Munderover",
-    "MunderoverAccent",
-    "MunderoverAccentunder",
-    "MunderoverAlign",
-    "MunderoverValue",
+    "MunderoverAttributesAccent",
+    "MunderoverAttributesAccentunder",
+    "MunderoverAttributesAlign",
     "NaryArithType",
     "NaryConstructorType",
     "NaryFunctionalType",
@@ -1131,7 +941,6 @@ __all__ = [
     "Naturalnumbers",
     "Neq",
     "NoneType",
-    "NoneValue",
     "Not",
     "Notanumber",
     "Notin",
@@ -1175,13 +984,14 @@ __all__ = [
     "Sum",
     "SumType",
     "TableCellExpression",
-    "TableCellExpressionRowalign",
-    "TableCellExpressionValue",
     "TableRowExpression",
     "Tan",
     "Tanh",
     "Tendsto",
     "Times",
+    "TokenAttDir",
+    "TokenAttMathsize",
+    "TokenAttMathvariant",
     "TokenExpression",
     "Transpose",
     "TrueType",

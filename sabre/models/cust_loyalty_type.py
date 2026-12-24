@@ -4,14 +4,14 @@ from dataclasses import dataclass, field
 
 from xsdata.models.datatype import XmlDate
 
-from sabre.models.cust_loyalty_type_share_market_ind import (
-    CustLoyaltyTypeShareMarketInd,
+from sabre.models.privacy_group_share_market_ind import (
+    PrivacyGroupShareMarketInd,
 )
-from sabre.models.cust_loyalty_type_share_synch_ind import (
-    CustLoyaltyTypeShareSynchInd,
+from sabre.models.privacy_group_share_synch_ind import (
+    PrivacyGroupShareSynchInd,
 )
-from sabre.models.cust_loyalty_type_single_vendor_ind import (
-    CustLoyaltyTypeSingleVendorInd,
+from sabre.models.single_vendor_ind_group_single_vendor_ind import (
+    SingleVendorIndGroupSingleVendorInd,
 )
 
 __NAMESPACE__ = "http://www.opentravel.org/OTA/2003/05"
@@ -44,14 +44,14 @@ class CustLoyaltyType:
             response.
     """
 
-    share_synch_ind: CustLoyaltyTypeShareSynchInd | None = field(
+    share_synch_ind: PrivacyGroupShareSynchInd | None = field(
         default=None,
         metadata={
             "name": "ShareSynchInd",
             "type": "Attribute",
         },
     )
-    share_market_ind: CustLoyaltyTypeShareMarketInd | None = field(
+    share_market_ind: PrivacyGroupShareMarketInd | None = field(
         default=None,
         metadata={
             "name": "ShareMarketInd",
@@ -92,7 +92,7 @@ class CustLoyaltyType:
             "max_length": 16,
         },
     )
-    single_vendor_ind: CustLoyaltyTypeSingleVendorInd | None = field(
+    single_vendor_ind: SingleVendorIndGroupSingleVendorInd | None = field(
         default=None,
         metadata={
             "name": "SingleVendorInd",

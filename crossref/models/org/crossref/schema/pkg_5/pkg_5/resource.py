@@ -2,11 +2,11 @@ from __future__ import annotations
 
 from dataclasses import dataclass, field
 
+from crossref.models.org.crossref.schema.pkg_5.pkg_5.mime_type_atts_mime_type import (
+    MimeTypeAttsMimeType,
+)
 from crossref.models.org.crossref.schema.pkg_5.pkg_5.resource_content_version import (
     ResourceContentVersion,
-)
-from crossref.models.org.crossref.schema.pkg_5.pkg_5.resource_mime_type import (
-    ResourceMimeType,
 )
 
 __NAMESPACE__ = "http://www.crossref.org/schema/5.5.0"
@@ -29,7 +29,7 @@ class Resource:
             "pattern": r"([hH][tT][tT][pP]|[hH][tT][tT][pP][sS]|[fF][tT][pP])://.*",
         }
     )
-    mime_type: ResourceMimeType | None = field(
+    mime_type: MimeTypeAttsMimeType | None = field(
         default=None,
         metadata={
             "type": "Attribute",

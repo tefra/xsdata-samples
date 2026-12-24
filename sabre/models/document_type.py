@@ -4,12 +4,12 @@ from dataclasses import dataclass, field
 
 from xsdata.models.datatype import XmlDate
 
-from sabre.models.document_type_gender import DocumentTypeGender
-from sabre.models.document_type_share_market_ind import (
-    DocumentTypeShareMarketInd,
+from sabre.models.gender_group_gender import GenderGroupGender
+from sabre.models.privacy_group_share_market_ind import (
+    PrivacyGroupShareMarketInd,
 )
-from sabre.models.document_type_share_synch_ind import (
-    DocumentTypeShareSynchInd,
+from sabre.models.privacy_group_share_synch_ind import (
+    PrivacyGroupShareSynchInd,
 )
 
 __NAMESPACE__ = "http://www.opentravel.org/OTA/2003/05"
@@ -63,14 +63,14 @@ class DocumentType:
             "max_length": 64,
         },
     )
-    share_synch_ind: DocumentTypeShareSynchInd | None = field(
+    share_synch_ind: PrivacyGroupShareSynchInd | None = field(
         default=None,
         metadata={
             "name": "ShareSynchInd",
             "type": "Attribute",
         },
     )
-    share_market_ind: DocumentTypeShareMarketInd | None = field(
+    share_market_ind: PrivacyGroupShareMarketInd | None = field(
         default=None,
         metadata={
             "name": "ShareMarketInd",
@@ -111,7 +111,7 @@ class DocumentType:
             "type": "Attribute",
         },
     )
-    gender: DocumentTypeGender | None = field(
+    gender: GenderGroupGender | None = field(
         default=None,
         metadata={
             "name": "Gender",

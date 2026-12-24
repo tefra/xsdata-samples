@@ -43,7 +43,7 @@ from ipxact.models.model import Model
 from ipxact.models.model_type import ModelType
 from ipxact.models.module_parameter_type import ModuleParameterType
 from ipxact.models.parameter import Parameter
-from ipxact.models.parameter_type_resolve import ParameterTypeResolve
+from ipxact.models.parameter_resolve_att_resolve import ParameterResolveAttResolve
 from ipxact.models.parameters import Parameters
 from ipxact.models.path_segment_type import PathSegmentType
 from ipxact.models.port import Port
@@ -613,7 +613,7 @@ obj = Component(
                                             'requiredConfig',
                                         ],
                                         type_value=FormatType.LONGINT,
-                                        resolve=ParameterTypeResolve.USER
+                                        resolve=ParameterResolveAttResolve.USER
                                     ),
                                     Parameter(
                                         name='range_local',
@@ -627,7 +627,7 @@ obj = Component(
                                             'requiredConfig',
                                         ],
                                         type_value=FormatType.LONGINT,
-                                        resolve=ParameterTypeResolve.USER
+                                        resolve=ParameterResolveAttResolve.USER
                                     ),
                                     Parameter(
                                         name='width',
@@ -1629,7 +1629,7 @@ obj = Component(
                 config_groups=[
                     'requiredConfig',
                 ],
-                resolve=ParameterTypeResolve.USER
+                resolve=ParameterResolveAttResolve.USER
             ),
         ]
     )

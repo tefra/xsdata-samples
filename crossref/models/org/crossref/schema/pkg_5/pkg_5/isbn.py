@@ -2,8 +2,8 @@ from __future__ import annotations
 
 from dataclasses import dataclass, field
 
-from crossref.models.org.crossref.schema.pkg_5.pkg_5.isbn_media_type import (
-    IsbnMediaType,
+from crossref.models.org.crossref.schema.pkg_5.pkg_5.media_type_atts_media_type import (
+    MediaTypeAttsMediaType,
 )
 
 __NAMESPACE__ = "http://www.crossref.org/schema/5.5.0"
@@ -26,8 +26,8 @@ class Isbn:
             "pattern": r"(97(8|9)-)?\d[\d \-]+[\dX]",
         }
     )
-    media_type: IsbnMediaType = field(
-        default=IsbnMediaType.PRINT,
+    media_type: MediaTypeAttsMediaType = field(
+        default=MediaTypeAttsMediaType.PRINT,
         metadata={
             "type": "Attribute",
         },

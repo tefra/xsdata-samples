@@ -2,11 +2,11 @@ from __future__ import annotations
 
 from dataclasses import dataclass, field
 
+from crossref.models.org.crossref.schema.pkg_5.pkg_5.citation_key_atts_type import (
+    CitationKeyAttsType,
+)
 from crossref.models.org.crossref.schema.pkg_5.pkg_5.citation_t import (
     CitationT,
-)
-from crossref.models.org.crossref.schema.pkg_5.pkg_5.citation_type import (
-    CitationType,
 )
 
 __NAMESPACE__ = "http://www.crossref.org/schema/5.5.0"
@@ -26,7 +26,7 @@ class Citation(CitationT):
         name = "citation"
         namespace = "http://www.crossref.org/schema/5.5.0"
 
-    type_value: CitationType | None = field(
+    type_value: CitationKeyAttsType | None = field(
         default=None,
         metadata={
             "name": "type",

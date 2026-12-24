@@ -24,11 +24,11 @@ from sabre.models.origin_destination_flight_type import (
 from sabre.models.origin_destination_information_type import (
     OriginDestinationInformationType,
 )
-from sabre.models.ota_air_low_fare_search_rq_target import (
-    OtaAirLowFareSearchRqTarget,
+from sabre.models.ota_payload_std_attributes_target import (
+    OtaPayloadStdAttributesTarget,
 )
-from sabre.models.ota_air_low_fare_search_rq_transaction_status_code import (
-    OtaAirLowFareSearchRqTransactionStatusCode,
+from sabre.models.ota_payload_std_attributes_transaction_status_code import (
+    OtaPayloadStdAttributesTransactionStatusCode,
 )
 from sabre.models.pos_type import PosType
 from sabre.models.prefer_level_type import PreferLevelType
@@ -173,8 +173,8 @@ class OtaAirLowFareSearchRq:
             "type": "Attribute",
         },
     )
-    target: OtaAirLowFareSearchRqTarget = field(
-        default=OtaAirLowFareSearchRqTarget.PRODUCTION,
+    target: OtaPayloadStdAttributesTarget = field(
+        default=OtaPayloadStdAttributesTarget.PRODUCTION,
         metadata={
             "name": "Target",
             "type": "Attribute",
@@ -203,7 +203,7 @@ class OtaAirLowFareSearchRq:
         },
     )
     transaction_status_code: (
-        OtaAirLowFareSearchRqTransactionStatusCode | None
+        OtaPayloadStdAttributesTransactionStatusCode | None
     ) = field(
         default=None,
         metadata={

@@ -2,48 +2,77 @@ from __future__ import annotations
 
 from dataclasses import dataclass, field
 
+from crossref.models.org.w3.pkg_1998.math.math_ml.common_pres_att_mathbackground import (
+    CommonPresAttMathbackground,
+)
+from crossref.models.org.w3.pkg_1998.math.math_ml.deprecated_token_att_background import (
+    DeprecatedTokenAttBackground,
+)
+from crossref.models.org.w3.pkg_1998.math.math_ml.deprecated_token_att_fontstyle import (
+    DeprecatedTokenAttFontstyle,
+)
+from crossref.models.org.w3.pkg_1998.math.math_ml.deprecated_token_att_fontweight import (
+    DeprecatedTokenAttFontweight,
+)
 from crossref.models.org.w3.pkg_1998.math.math_ml.malignmark import Malignmark
 from crossref.models.org.w3.pkg_1998.math.math_ml.mglyph import Mglyph
-from crossref.models.org.w3.pkg_1998.math.math_ml.mo_accent import MoAccent
-from crossref.models.org.w3.pkg_1998.math.math_ml.mo_dir import MoDir
-from crossref.models.org.w3.pkg_1998.math.math_ml.mo_fence import MoFence
-from crossref.models.org.w3.pkg_1998.math.math_ml.mo_fontstyle import (
-    MoFontstyle,
+from crossref.models.org.w3.pkg_1998.math.math_ml.mo_attributes_accent import (
+    MoAttributesAccent,
 )
-from crossref.models.org.w3.pkg_1998.math.math_ml.mo_fontweight import (
-    MoFontweight,
+from crossref.models.org.w3.pkg_1998.math.math_ml.mo_attributes_fence import (
+    MoAttributesFence,
 )
-from crossref.models.org.w3.pkg_1998.math.math_ml.mo_form import MoForm
-from crossref.models.org.w3.pkg_1998.math.math_ml.mo_indentalign import (
-    MoIndentalign,
+from crossref.models.org.w3.pkg_1998.math.math_ml.mo_attributes_form import (
+    MoAttributesForm,
 )
-from crossref.models.org.w3.pkg_1998.math.math_ml.mo_indentalignfirst import (
-    MoIndentalignfirst,
+from crossref.models.org.w3.pkg_1998.math.math_ml.mo_attributes_indentalign import (
+    MoAttributesIndentalign,
 )
-from crossref.models.org.w3.pkg_1998.math.math_ml.mo_indentalignlast import (
-    MoIndentalignlast,
+from crossref.models.org.w3.pkg_1998.math.math_ml.mo_attributes_indentalignfirst import (
+    MoAttributesIndentalignfirst,
 )
-from crossref.models.org.w3.pkg_1998.math.math_ml.mo_largeop import MoLargeop
-from crossref.models.org.w3.pkg_1998.math.math_ml.mo_linebreak import (
-    MoLinebreak,
+from crossref.models.org.w3.pkg_1998.math.math_ml.mo_attributes_indentalignlast import (
+    MoAttributesIndentalignlast,
 )
-from crossref.models.org.w3.pkg_1998.math.math_ml.mo_linebreakstyle import (
-    MoLinebreakstyle,
+from crossref.models.org.w3.pkg_1998.math.math_ml.mo_attributes_indentshiftfirst import (
+    MoAttributesIndentshiftfirst,
 )
-from crossref.models.org.w3.pkg_1998.math.math_ml.mo_mathvariant import (
-    MoMathvariant,
+from crossref.models.org.w3.pkg_1998.math.math_ml.mo_attributes_indentshiftlast import (
+    MoAttributesIndentshiftlast,
 )
-from crossref.models.org.w3.pkg_1998.math.math_ml.mo_movablelimits import (
-    MoMovablelimits,
+from crossref.models.org.w3.pkg_1998.math.math_ml.mo_attributes_largeop import (
+    MoAttributesLargeop,
 )
-from crossref.models.org.w3.pkg_1998.math.math_ml.mo_separator import (
-    MoSeparator,
+from crossref.models.org.w3.pkg_1998.math.math_ml.mo_attributes_linebreak import (
+    MoAttributesLinebreak,
 )
-from crossref.models.org.w3.pkg_1998.math.math_ml.mo_stretchy import MoStretchy
-from crossref.models.org.w3.pkg_1998.math.math_ml.mo_symmetric import (
-    MoSymmetric,
+from crossref.models.org.w3.pkg_1998.math.math_ml.mo_attributes_linebreakstyle import (
+    MoAttributesLinebreakstyle,
 )
-from crossref.models.org.w3.pkg_1998.math.math_ml.mo_value import MoValue
+from crossref.models.org.w3.pkg_1998.math.math_ml.mo_attributes_maxsize import (
+    MoAttributesMaxsize,
+)
+from crossref.models.org.w3.pkg_1998.math.math_ml.mo_attributes_movablelimits import (
+    MoAttributesMovablelimits,
+)
+from crossref.models.org.w3.pkg_1998.math.math_ml.mo_attributes_separator import (
+    MoAttributesSeparator,
+)
+from crossref.models.org.w3.pkg_1998.math.math_ml.mo_attributes_stretchy import (
+    MoAttributesStretchy,
+)
+from crossref.models.org.w3.pkg_1998.math.math_ml.mo_attributes_symmetric import (
+    MoAttributesSymmetric,
+)
+from crossref.models.org.w3.pkg_1998.math.math_ml.token_att_dir import (
+    TokenAttDir,
+)
+from crossref.models.org.w3.pkg_1998.math.math_ml.token_att_mathsize import (
+    TokenAttMathsize,
+)
+from crossref.models.org.w3.pkg_1998.math.math_ml.token_att_mathvariant import (
+    TokenAttMathvariant,
+)
 
 __NAMESPACE__ = "http://www.w3.org/1998/Math/MathML"
 
@@ -106,27 +135,27 @@ class Mo:
             "pattern": r"\s*((#[0-9a-fA-F]{3}([0-9a-fA-F]{3})?)|[aA][qQ][uU][aA]|[bB][lL][aA][cC][kK]|[bB][lL][uU][eE]|[fF][uU][cC][hH][sS][iI][aA]|[gG][rR][aA][yY]|[gG][rR][eE][eE][nN]|[lL][iI][mM][eE]|[mM][aA][rR][oO][oO][nN]|[nN][aA][vV][yY]|[oO][lL][iI][vV][eE]|[pP][uU][rR][pP][lL][eE]|[rR][eE][dD]|[sS][iI][lL][vV][eE][rR]|[tT][eE][aA][lL]|[wW][hH][iI][tT][eE]|[yY][eE][lL][lL][oO][wW])\s*",
         },
     )
-    mathbackground: str | MoValue | None = field(
+    mathbackground: str | CommonPresAttMathbackground | None = field(
         default=None,
         metadata={
             "type": "Attribute",
             "pattern": r"\s*((#[0-9a-fA-F]{3}([0-9a-fA-F]{3})?)|[aA][qQ][uU][aA]|[bB][lL][aA][cC][kK]|[bB][lL][uU][eE]|[fF][uU][cC][hH][sS][iI][aA]|[gG][rR][aA][yY]|[gG][rR][eE][eE][nN]|[lL][iI][mM][eE]|[mM][aA][rR][oO][oO][nN]|[nN][aA][vV][yY]|[oO][lL][iI][vV][eE]|[pP][uU][rR][pP][lL][eE]|[rR][eE][dD]|[sS][iI][lL][vV][eE][rR]|[tT][eE][aA][lL]|[wW][hH][iI][tT][eE]|[yY][eE][lL][lL][oO][wW])\s*",
         },
     )
-    mathvariant: MoMathvariant | None = field(
+    mathvariant: TokenAttMathvariant | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    mathsize: str | MoValue | None = field(
+    mathsize: str | TokenAttMathsize | None = field(
         default=None,
         metadata={
             "type": "Attribute",
             "pattern": r"\s*((-?[0-9]*([0-9]\.?|\.[0-9])[0-9]*(e[mx]|in|cm|mm|p[xtc]|%)?)|(negative)?((very){0,2}thi(n|ck)|medium)mathspace)\s*",
         },
     )
-    dir: MoDir | None = field(
+    dir: TokenAttDir | None = field(
         default=None,
         metadata={
             "type": "Attribute",
@@ -138,13 +167,13 @@ class Mo:
             "type": "Attribute",
         },
     )
-    fontweight: MoFontweight | None = field(
+    fontweight: DeprecatedTokenAttFontweight | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    fontstyle: MoFontstyle | None = field(
+    fontstyle: DeprecatedTokenAttFontstyle | None = field(
         default=None,
         metadata={
             "type": "Attribute",
@@ -164,26 +193,26 @@ class Mo:
             "pattern": r"\s*((#[0-9a-fA-F]{3}([0-9a-fA-F]{3})?)|[aA][qQ][uU][aA]|[bB][lL][aA][cC][kK]|[bB][lL][uU][eE]|[fF][uU][cC][hH][sS][iI][aA]|[gG][rR][aA][yY]|[gG][rR][eE][eE][nN]|[lL][iI][mM][eE]|[mM][aA][rR][oO][oO][nN]|[nN][aA][vV][yY]|[oO][lL][iI][vV][eE]|[pP][uU][rR][pP][lL][eE]|[rR][eE][dD]|[sS][iI][lL][vV][eE][rR]|[tT][eE][aA][lL]|[wW][hH][iI][tT][eE]|[yY][eE][lL][lL][oO][wW])\s*",
         },
     )
-    background: str | MoValue | None = field(
+    background: str | DeprecatedTokenAttBackground | None = field(
         default=None,
         metadata={
             "type": "Attribute",
             "pattern": r"\s*((#[0-9a-fA-F]{3}([0-9a-fA-F]{3})?)|[aA][qQ][uU][aA]|[bB][lL][aA][cC][kK]|[bB][lL][uU][eE]|[fF][uU][cC][hH][sS][iI][aA]|[gG][rR][aA][yY]|[gG][rR][eE][eE][nN]|[lL][iI][mM][eE]|[mM][aA][rR][oO][oO][nN]|[nN][aA][vV][yY]|[oO][lL][iI][vV][eE]|[pP][uU][rR][pP][lL][eE]|[rR][eE][dD]|[sS][iI][lL][vV][eE][rR]|[tT][eE][aA][lL]|[wW][hH][iI][tT][eE]|[yY][eE][lL][lL][oO][wW])\s*",
         },
     )
-    form: MoForm | None = field(
+    form: MoAttributesForm | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    fence: MoFence | None = field(
+    fence: MoAttributesFence | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    separator: MoSeparator | None = field(
+    separator: MoAttributesSeparator | None = field(
         default=None,
         metadata={
             "type": "Attribute",
@@ -203,19 +232,19 @@ class Mo:
             "pattern": r"\s*((-?[0-9]*([0-9]\.?|\.[0-9])[0-9]*(e[mx]|in|cm|mm|p[xtc]|%)?)|(negative)?((very){0,2}thi(n|ck)|medium)mathspace)\s*",
         },
     )
-    stretchy: MoStretchy | None = field(
+    stretchy: MoAttributesStretchy | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    symmetric: MoSymmetric | None = field(
+    symmetric: MoAttributesSymmetric | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    maxsize: str | MoValue | None = field(
+    maxsize: str | MoAttributesMaxsize | None = field(
         default=None,
         metadata={
             "type": "Attribute",
@@ -229,25 +258,25 @@ class Mo:
             "pattern": r"\s*((-?[0-9]*([0-9]\.?|\.[0-9])[0-9]*(e[mx]|in|cm|mm|p[xtc]|%)?)|(negative)?((very){0,2}thi(n|ck)|medium)mathspace)\s*",
         },
     )
-    largeop: MoLargeop | None = field(
+    largeop: MoAttributesLargeop | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    movablelimits: MoMovablelimits | None = field(
+    movablelimits: MoAttributesMovablelimits | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    accent: MoAccent | None = field(
+    accent: MoAttributesAccent | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    linebreak: MoLinebreak | None = field(
+    linebreak: MoAttributesLinebreak | None = field(
         default=None,
         metadata={
             "type": "Attribute",
@@ -260,7 +289,7 @@ class Mo:
             "pattern": r"\s*((-?[0-9]*([0-9]\.?|\.[0-9])[0-9]*(e[mx]|in|cm|mm|p[xtc]|%)?)|(negative)?((very){0,2}thi(n|ck)|medium)mathspace)\s*",
         },
     )
-    linebreakstyle: MoLinebreakstyle | None = field(
+    linebreakstyle: MoAttributesLinebreakstyle | None = field(
         default=None,
         metadata={
             "type": "Attribute",
@@ -272,7 +301,7 @@ class Mo:
             "type": "Attribute",
         },
     )
-    indentalign: MoIndentalign | None = field(
+    indentalign: MoAttributesIndentalign | None = field(
         default=None,
         metadata={
             "type": "Attribute",
@@ -291,26 +320,26 @@ class Mo:
             "type": "Attribute",
         },
     )
-    indentalignfirst: MoIndentalignfirst | None = field(
+    indentalignfirst: MoAttributesIndentalignfirst | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    indentshiftfirst: str | MoValue | None = field(
+    indentshiftfirst: str | MoAttributesIndentshiftfirst | None = field(
         default=None,
         metadata={
             "type": "Attribute",
             "pattern": r"\s*((-?[0-9]*([0-9]\.?|\.[0-9])[0-9]*(e[mx]|in|cm|mm|p[xtc]|%)?)|(negative)?((very){0,2}thi(n|ck)|medium)mathspace)\s*",
         },
     )
-    indentalignlast: MoIndentalignlast | None = field(
+    indentalignlast: MoAttributesIndentalignlast | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    indentshiftlast: str | MoValue | None = field(
+    indentshiftlast: str | MoAttributesIndentshiftlast | None = field(
         default=None,
         metadata={
             "type": "Attribute",

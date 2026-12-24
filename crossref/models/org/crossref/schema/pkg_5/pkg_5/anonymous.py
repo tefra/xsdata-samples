@@ -5,17 +5,17 @@ from dataclasses import dataclass, field
 from crossref.models.org.crossref.schema.pkg_5.pkg_5.affiliations import (
     Affiliations,
 )
-from crossref.models.org.crossref.schema.pkg_5.pkg_5.anonymous_contributor_role import (
-    AnonymousContributorRole,
+from crossref.models.org.crossref.schema.pkg_5.pkg_5.contributor_atts_contributor_role import (
+    ContributorAttsContributorRole,
 )
-from crossref.models.org.crossref.schema.pkg_5.pkg_5.anonymous_language import (
-    AnonymousLanguage,
+from crossref.models.org.crossref.schema.pkg_5.pkg_5.contributor_atts_name_style import (
+    ContributorAttsNameStyle,
 )
-from crossref.models.org.crossref.schema.pkg_5.pkg_5.anonymous_name_style import (
-    AnonymousNameStyle,
+from crossref.models.org.crossref.schema.pkg_5.pkg_5.contributor_atts_sequence import (
+    ContributorAttsSequence,
 )
-from crossref.models.org.crossref.schema.pkg_5.pkg_5.anonymous_sequence import (
-    AnonymousSequence,
+from crossref.models.org.crossref.schema.pkg_5.pkg_5.language_atts_language import (
+    LanguageAttsLanguage,
 )
 from crossref.models.org.crossref.schema.pkg_5.pkg_5.role import Role
 
@@ -44,26 +44,26 @@ class Anonymous:
             "type": "Element",
         },
     )
-    sequence: AnonymousSequence | None = field(
+    sequence: ContributorAttsSequence | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    contributor_role: AnonymousContributorRole | None = field(
+    contributor_role: ContributorAttsContributorRole | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    name_style: AnonymousNameStyle | None = field(
+    name_style: ContributorAttsNameStyle | None = field(
         default=None,
         metadata={
             "name": "name-style",
             "type": "Attribute",
         },
     )
-    language: AnonymousLanguage | None = field(
+    language: LanguageAttsLanguage | None = field(
         default=None,
         metadata={
             "type": "Attribute",

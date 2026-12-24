@@ -6,10 +6,10 @@ from crossref.models.org.crossref.schema.pkg_5.pkg_5.degrees import Degrees
 from crossref.models.org.crossref.schema.pkg_5.pkg_5.given_name import (
     GivenName,
 )
-from crossref.models.org.crossref.schema.pkg_5.pkg_5.prefix import Prefix
-from crossref.models.org.crossref.schema.pkg_5.pkg_5.string_name_language import (
-    StringNameLanguage,
+from crossref.models.org.crossref.schema.pkg_5.pkg_5.language_atts_language import (
+    LanguageAttsLanguage,
 )
+from crossref.models.org.crossref.schema.pkg_5.pkg_5.prefix import Prefix
 from crossref.models.org.crossref.schema.pkg_5.pkg_5.string_name_name_style import (
     StringNameNameStyle,
 )
@@ -46,7 +46,7 @@ class StringName:
             "type": "Attribute",
         },
     )
-    language: StringNameLanguage | None = field(
+    language: LanguageAttsLanguage | None = field(
         default=None,
         metadata={
             "type": "Attribute",

@@ -2,11 +2,11 @@ from __future__ import annotations
 
 from dataclasses import dataclass, field
 
-from sabre.models.person_name_type_share_market_ind import (
-    PersonNameTypeShareMarketInd,
+from sabre.models.privacy_group_share_market_ind import (
+    PrivacyGroupShareMarketInd,
 )
-from sabre.models.person_name_type_share_synch_ind import (
-    PersonNameTypeShareSynchInd,
+from sabre.models.privacy_group_share_synch_ind import (
+    PrivacyGroupShareSynchInd,
 )
 
 __NAMESPACE__ = "http://www.opentravel.org/OTA/2003/05"
@@ -108,14 +108,14 @@ class PersonNameType:
             "max_length": 16,
         },
     )
-    share_synch_ind: PersonNameTypeShareSynchInd | None = field(
+    share_synch_ind: PrivacyGroupShareSynchInd | None = field(
         default=None,
         metadata={
             "name": "ShareSynchInd",
             "type": "Attribute",
         },
     )
-    share_market_ind: PersonNameTypeShareMarketInd | None = field(
+    share_market_ind: PrivacyGroupShareMarketInd | None = field(
         default=None,
         metadata={
             "name": "ShareMarketInd",

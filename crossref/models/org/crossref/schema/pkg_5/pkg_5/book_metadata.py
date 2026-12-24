@@ -21,9 +21,6 @@ from crossref.models.org.crossref.schema.pkg_5.pkg_5.acceptance_date import (
 from crossref.models.org.crossref.schema.pkg_5.pkg_5.archive_locations import (
     ArchiveLocations,
 )
-from crossref.models.org.crossref.schema.pkg_5.pkg_5.book_metadata_language import (
-    BookMetadataLanguage,
-)
 from crossref.models.org.crossref.schema.pkg_5.pkg_5.citation_list import (
     CitationList,
 )
@@ -36,6 +33,9 @@ from crossref.models.org.crossref.schema.pkg_5.pkg_5.edition_number import (
     EditionNumber,
 )
 from crossref.models.org.crossref.schema.pkg_5.pkg_5.isbn import Isbn
+from crossref.models.org.crossref.schema.pkg_5.pkg_5.language_atts_language import (
+    LanguageAttsLanguage,
+)
 from crossref.models.org.crossref.schema.pkg_5.pkg_5.noisbn import Noisbn
 from crossref.models.org.crossref.schema.pkg_5.pkg_5.publication_date import (
     PublicationDate,
@@ -179,7 +179,7 @@ class BookMetadata:
             "type": "Element",
         },
     )
-    language: BookMetadataLanguage | None = field(
+    language: LanguageAttsLanguage | None = field(
         default=None,
         metadata={
             "type": "Attribute",

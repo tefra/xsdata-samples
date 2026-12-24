@@ -29,7 +29,7 @@ from ipxact.models.model import Model
 from ipxact.models.model_type import ModelType
 from ipxact.models.module_parameter_type import ModuleParameterType
 from ipxact.models.parameter import Parameter
-from ipxact.models.parameter_type_resolve import ParameterTypeResolve
+from ipxact.models.parameter_resolve_att_resolve import ParameterResolveAttResolve
 from ipxact.models.parameters import Parameters
 from ipxact.models.port import Port
 from ipxact.models.port_wire_type import PortWireType
@@ -325,7 +325,7 @@ obj = Component(
                                         'requiredConfig',
                                     ],
                                     type_value=FormatType.LONGINT,
-                                    resolve=ParameterTypeResolve.USER
+                                    resolve=ParameterResolveAttResolve.USER
                                 ),
                                 Parameter(
                                     name='Range0',
@@ -338,7 +338,7 @@ obj = Component(
                                         'requiredConfig',
                                     ],
                                     type_value=FormatType.LONGINT,
-                                    resolve=ParameterTypeResolve.USER
+                                    resolve=ParameterResolveAttResolve.USER
                                 ),
                                 Parameter(
                                     name='memoryWidth',
@@ -352,7 +352,7 @@ obj = Component(
                                         'requiredConfig',
                                     ],
                                     type_value=FormatType.LONGINT,
-                                    resolve=ParameterTypeResolve.USER
+                                    resolve=ParameterResolveAttResolve.USER
                                 ),
                             ]
                         )

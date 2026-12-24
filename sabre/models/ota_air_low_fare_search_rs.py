@@ -10,11 +10,11 @@ from sabre.models.errors_type import ErrorsType
 from sabre.models.one_way_processing_message_type import (
     OneWayProcessingMessageType,
 )
-from sabre.models.ota_air_low_fare_search_rs_target import (
-    OtaAirLowFareSearchRsTarget,
+from sabre.models.ota_payload_std_attributes_target import (
+    OtaPayloadStdAttributesTarget,
 )
-from sabre.models.ota_air_low_fare_search_rs_transaction_status_code import (
-    OtaAirLowFareSearchRsTransactionStatusCode,
+from sabre.models.ota_payload_std_attributes_transaction_status_code import (
+    OtaPayloadStdAttributesTransactionStatusCode,
 )
 from sabre.models.priced_itinerary_type import PricedItineraryType
 from sabre.models.success_type import SuccessType
@@ -183,8 +183,8 @@ class OtaAirLowFareSearchRs:
             "type": "Attribute",
         },
     )
-    target: OtaAirLowFareSearchRsTarget = field(
-        default=OtaAirLowFareSearchRsTarget.PRODUCTION,
+    target: OtaPayloadStdAttributesTarget = field(
+        default=OtaPayloadStdAttributesTarget.PRODUCTION,
         metadata={
             "name": "Target",
             "type": "Attribute",
@@ -213,7 +213,7 @@ class OtaAirLowFareSearchRs:
         },
     )
     transaction_status_code: (
-        OtaAirLowFareSearchRsTransactionStatusCode | None
+        OtaPayloadStdAttributesTransactionStatusCode | None
     ) = field(
         default=None,
         metadata={

@@ -2,7 +2,7 @@ from __future__ import annotations
 
 from dataclasses import dataclass, field
 
-from travelport.models.air_tier_5 import AirTier5
+from travelport.models.attr_flex_shopping_tier_5 import AttrFlexShoppingTier5
 from travelport.models.type_booking_transactions_allowed_5 import (
     TypeBookingTransactionsAllowed5,
 )
@@ -111,7 +111,7 @@ class TransactionType5:
             shop response.  Provider: 1G, 1V, 1P, 1J, ACH
         """
 
-        tier: AirTier5 | None = field(
+        tier: AttrFlexShoppingTier5 | None = field(
             default=None,
             metadata={
                 "name": "Tier",

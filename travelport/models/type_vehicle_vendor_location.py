@@ -2,10 +2,10 @@ from __future__ import annotations
 
 from dataclasses import dataclass, field
 
-from travelport.models.type_vehicle_location import TypeVehicleLocation
-from travelport.models.type_vehicle_vendor_location_type import (
-    TypeVehicleVendorLocationType,
+from travelport.models.attr_vehicle_vendor_location_type import (
+    AttrVehicleVendorLocationType,
 )
+from travelport.models.type_vehicle_location import TypeVehicleLocation
 from travelport.models.type_vendor_location_1 import TypeVendorLocation1
 
 __NAMESPACE__ = "http://www.travelport.com/schema/vehicle_v52_0"
@@ -43,7 +43,7 @@ class TypeVehicleVendorLocation(TypeVendorLocation1):
             "white_space": "collapse",
         },
     )
-    type_value: TypeVehicleVendorLocationType | None = field(
+    type_value: AttrVehicleVendorLocationType | None = field(
         default=None,
         metadata={
             "name": "Type",

@@ -33,20 +33,20 @@ from crossref.models.org.crossref.schema.pkg_5.pkg_5.component_number import (
 from crossref.models.org.crossref.schema.pkg_5.pkg_5.content_item_component_type import (
     ContentItemComponentType,
 )
-from crossref.models.org.crossref.schema.pkg_5.pkg_5.content_item_language import (
-    ContentItemLanguage,
-)
-from crossref.models.org.crossref.schema.pkg_5.pkg_5.content_item_publication_type import (
-    ContentItemPublicationType,
-)
 from crossref.models.org.crossref.schema.pkg_5.pkg_5.contributors import (
     Contributors,
 )
 from crossref.models.org.crossref.schema.pkg_5.pkg_5.crossmark import Crossmark
 from crossref.models.org.crossref.schema.pkg_5.pkg_5.doi_data import DoiData
+from crossref.models.org.crossref.schema.pkg_5.pkg_5.language_atts_language import (
+    LanguageAttsLanguage,
+)
 from crossref.models.org.crossref.schema.pkg_5.pkg_5.pages import Pages
 from crossref.models.org.crossref.schema.pkg_5.pkg_5.publication_date import (
     PublicationDate,
+)
+from crossref.models.org.crossref.schema.pkg_5.pkg_5.publication_type_atts_publication_type import (
+    PublicationTypeAttsPublicationType,
 )
 from crossref.models.org.crossref.schema.pkg_5.pkg_5.publisher_item import (
     PublisherItem,
@@ -211,13 +211,13 @@ class ContentItem:
             "total_digits": 1,
         },
     )
-    publication_type: ContentItemPublicationType = field(
-        default=ContentItemPublicationType.FULL_TEXT,
+    publication_type: PublicationTypeAttsPublicationType = field(
+        default=PublicationTypeAttsPublicationType.FULL_TEXT,
         metadata={
             "type": "Attribute",
         },
     )
-    language: ContentItemLanguage | None = field(
+    language: LanguageAttsLanguage | None = field(
         default=None,
         metadata={
             "type": "Attribute",

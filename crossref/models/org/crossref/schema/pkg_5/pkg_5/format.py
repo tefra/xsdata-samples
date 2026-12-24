@@ -2,8 +2,8 @@ from __future__ import annotations
 
 from dataclasses import dataclass, field
 
-from crossref.models.org.crossref.schema.pkg_5.pkg_5.format_mime_type import (
-    FormatMimeType,
+from crossref.models.org.crossref.schema.pkg_5.pkg_5.mime_type_atts_mime_type import (
+    MimeTypeAttsMimeType,
 )
 
 __NAMESPACE__ = "http://www.crossref.org/schema/5.5.0"
@@ -26,7 +26,7 @@ class Format:
             "max_length": 130,
         }
     )
-    mime_type: FormatMimeType | None = field(
+    mime_type: MimeTypeAttsMimeType | None = field(
         default=None,
         metadata={
             "type": "Attribute",

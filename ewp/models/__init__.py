@@ -15,7 +15,7 @@ from ewp.models.catalogue import (
     MultilineString,
     MultilineStringWithOptionalLang,
     OtherHeiId,
-    OtherHeiIdValue,
+    OtherHeiIdType,
     StringWithOptionalLang,
     SuccessUserMessage,
 )
@@ -37,7 +37,7 @@ __all__ = [
     "MultilineString",
     "MultilineStringWithOptionalLang",
     "OtherHeiId",
-    "OtherHeiIdValue",
+    "OtherHeiIdType",
     "StringWithOptionalLang",
     "SuccessUserMessage",
 ]

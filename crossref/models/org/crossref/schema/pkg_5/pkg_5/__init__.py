@@ -10,18 +10,6 @@ from crossref.models.org.crossref.schema.pkg_5.pkg_5.affiliations import (
 )
 from crossref.models.org.crossref.schema.pkg_5.pkg_5.alt_name import AltName
 from crossref.models.org.crossref.schema.pkg_5.pkg_5.anonymous import Anonymous
-from crossref.models.org.crossref.schema.pkg_5.pkg_5.anonymous_contributor_role import (
-    AnonymousContributorRole,
-)
-from crossref.models.org.crossref.schema.pkg_5.pkg_5.anonymous_language import (
-    AnonymousLanguage,
-)
-from crossref.models.org.crossref.schema.pkg_5.pkg_5.anonymous_name_style import (
-    AnonymousNameStyle,
-)
-from crossref.models.org.crossref.schema.pkg_5.pkg_5.anonymous_sequence import (
-    AnonymousSequence,
-)
 from crossref.models.org.crossref.schema.pkg_5.pkg_5.approval_date import (
     ApprovalDate,
 )
@@ -45,31 +33,22 @@ from crossref.models.org.crossref.schema.pkg_5.pkg_5.book_book_type import (
 from crossref.models.org.crossref.schema.pkg_5.pkg_5.book_metadata import (
     BookMetadata,
 )
-from crossref.models.org.crossref.schema.pkg_5.pkg_5.book_metadata_language import (
-    BookMetadataLanguage,
-)
 from crossref.models.org.crossref.schema.pkg_5.pkg_5.book_series_metadata import (
     BookSeriesMetadata,
-)
-from crossref.models.org.crossref.schema.pkg_5.pkg_5.book_series_metadata_language import (
-    BookSeriesMetadataLanguage,
 )
 from crossref.models.org.crossref.schema.pkg_5.pkg_5.book_set_metadata import (
     BookSetMetadata,
 )
-from crossref.models.org.crossref.schema.pkg_5.pkg_5.book_set_metadata_language import (
-    BookSetMetadataLanguage,
-)
 from crossref.models.org.crossref.schema.pkg_5.pkg_5.c_year import CYear
 from crossref.models.org.crossref.schema.pkg_5.pkg_5.citation import Citation
+from crossref.models.org.crossref.schema.pkg_5.pkg_5.citation_key_atts_type import (
+    CitationKeyAttsType,
+)
 from crossref.models.org.crossref.schema.pkg_5.pkg_5.citation_list import (
     CitationList,
 )
 from crossref.models.org.crossref.schema.pkg_5.pkg_5.citation_t import (
     CitationT,
-)
-from crossref.models.org.crossref.schema.pkg_5.pkg_5.citation_type import (
-    CitationType,
 )
 from crossref.models.org.crossref.schema.pkg_5.pkg_5.cm_update_type import (
     CmUpdateType,
@@ -87,13 +66,7 @@ from crossref.models.org.crossref.schema.pkg_5.pkg_5.collection_property import 
 from crossref.models.org.crossref.schema.pkg_5.pkg_5.competing_interest_statement import (
     CompetingInterestStatement,
 )
-from crossref.models.org.crossref.schema.pkg_5.pkg_5.competing_interest_statement_language import (
-    CompetingInterestStatementLanguage,
-)
 from crossref.models.org.crossref.schema.pkg_5.pkg_5.component import Component
-from crossref.models.org.crossref.schema.pkg_5.pkg_5.component_language import (
-    ComponentLanguage,
-)
 from crossref.models.org.crossref.schema.pkg_5.pkg_5.component_list import (
     ComponentList,
 )
@@ -124,12 +97,6 @@ from crossref.models.org.crossref.schema.pkg_5.pkg_5.conference_number import (
 from crossref.models.org.crossref.schema.pkg_5.pkg_5.conference_paper import (
     ConferencePaper,
 )
-from crossref.models.org.crossref.schema.pkg_5.pkg_5.conference_paper_language import (
-    ConferencePaperLanguage,
-)
-from crossref.models.org.crossref.schema.pkg_5.pkg_5.conference_paper_publication_type import (
-    ConferencePaperPublicationType,
-)
 from crossref.models.org.crossref.schema.pkg_5.pkg_5.conference_sponsor import (
     ConferenceSponsor,
 )
@@ -145,14 +112,17 @@ from crossref.models.org.crossref.schema.pkg_5.pkg_5.content_item import (
 from crossref.models.org.crossref.schema.pkg_5.pkg_5.content_item_component_type import (
     ContentItemComponentType,
 )
-from crossref.models.org.crossref.schema.pkg_5.pkg_5.content_item_language import (
-    ContentItemLanguage,
-)
-from crossref.models.org.crossref.schema.pkg_5.pkg_5.content_item_publication_type import (
-    ContentItemPublicationType,
-)
 from crossref.models.org.crossref.schema.pkg_5.pkg_5.contract_number import (
     ContractNumber,
+)
+from crossref.models.org.crossref.schema.pkg_5.pkg_5.contributor_atts_contributor_role import (
+    ContributorAttsContributorRole,
+)
+from crossref.models.org.crossref.schema.pkg_5.pkg_5.contributor_atts_name_style import (
+    ContributorAttsNameStyle,
+)
+from crossref.models.org.crossref.schema.pkg_5.pkg_5.contributor_atts_sequence import (
+    ContributorAttsSequence,
 )
 from crossref.models.org.crossref.schema.pkg_5.pkg_5.contributors import (
     Contributors,
@@ -186,9 +156,6 @@ from crossref.models.org.crossref.schema.pkg_5.pkg_5.database_date import (
 from crossref.models.org.crossref.schema.pkg_5.pkg_5.database_metadata import (
     DatabaseMetadata,
 )
-from crossref.models.org.crossref.schema.pkg_5.pkg_5.database_metadata_language import (
-    DatabaseMetadataLanguage,
-)
 from crossref.models.org.crossref.schema.pkg_5.pkg_5.dataset import Dataset
 from crossref.models.org.crossref.schema.pkg_5.pkg_5.dataset_dataset_type import (
     DatasetDatasetType,
@@ -200,9 +167,6 @@ from crossref.models.org.crossref.schema.pkg_5.pkg_5.date_t_media_type import (
 from crossref.models.org.crossref.schema.pkg_5.pkg_5.day import Day
 from crossref.models.org.crossref.schema.pkg_5.pkg_5.degree import Degree
 from crossref.models.org.crossref.schema.pkg_5.pkg_5.degrees import Degrees
-from crossref.models.org.crossref.schema.pkg_5.pkg_5.degrees_language import (
-    DegreesLanguage,
-)
 from crossref.models.org.crossref.schema.pkg_5.pkg_5.depositor import Depositor
 from crossref.models.org.crossref.schema.pkg_5.pkg_5.depositor_name import (
     DepositorName,
@@ -210,20 +174,11 @@ from crossref.models.org.crossref.schema.pkg_5.pkg_5.depositor_name import (
 from crossref.models.org.crossref.schema.pkg_5.pkg_5.description import (
     Description,
 )
-from crossref.models.org.crossref.schema.pkg_5.pkg_5.description_language import (
-    DescriptionLanguage,
-)
 from crossref.models.org.crossref.schema.pkg_5.pkg_5.designators import (
     Designators,
 )
 from crossref.models.org.crossref.schema.pkg_5.pkg_5.dissertation import (
     Dissertation,
-)
-from crossref.models.org.crossref.schema.pkg_5.pkg_5.dissertation_language import (
-    DissertationLanguage,
-)
-from crossref.models.org.crossref.schema.pkg_5.pkg_5.dissertation_publication_type import (
-    DissertationPublicationType,
 )
 from crossref.models.org.crossref.schema.pkg_5.pkg_5.doi import Doi
 from crossref.models.org.crossref.schema.pkg_5.pkg_5.doi_batch import DoiBatch
@@ -249,9 +204,6 @@ from crossref.models.org.crossref.schema.pkg_5.pkg_5.first_page import (
     FirstPage,
 )
 from crossref.models.org.crossref.schema.pkg_5.pkg_5.format import Format
-from crossref.models.org.crossref.schema.pkg_5.pkg_5.format_mime_type import (
-    FormatMimeType,
-)
 from crossref.models.org.crossref.schema.pkg_5.pkg_5.full_title import (
     FullTitle,
 )
@@ -292,17 +244,8 @@ from crossref.models.org.crossref.schema.pkg_5.pkg_5.institution_place import (
 from crossref.models.org.crossref.schema.pkg_5.pkg_5.intent_statement import (
     IntentStatement,
 )
-from crossref.models.org.crossref.schema.pkg_5.pkg_5.intent_statement_language import (
-    IntentStatementLanguage,
-)
 from crossref.models.org.crossref.schema.pkg_5.pkg_5.isbn import Isbn
-from crossref.models.org.crossref.schema.pkg_5.pkg_5.isbn_media_type import (
-    IsbnMediaType,
-)
 from crossref.models.org.crossref.schema.pkg_5.pkg_5.issn import Issn
-from crossref.models.org.crossref.schema.pkg_5.pkg_5.issn_media_type import (
-    IssnMediaType,
-)
 from crossref.models.org.crossref.schema.pkg_5.pkg_5.issue import Issue
 from crossref.models.org.crossref.schema.pkg_5.pkg_5.item import Item
 from crossref.models.org.crossref.schema.pkg_5.pkg_5.item_country import (
@@ -321,20 +264,11 @@ from crossref.models.org.crossref.schema.pkg_5.pkg_5.journal import Journal
 from crossref.models.org.crossref.schema.pkg_5.pkg_5.journal_article import (
     JournalArticle,
 )
-from crossref.models.org.crossref.schema.pkg_5.pkg_5.journal_article_language import (
-    JournalArticleLanguage,
-)
-from crossref.models.org.crossref.schema.pkg_5.pkg_5.journal_article_publication_type import (
-    JournalArticlePublicationType,
-)
 from crossref.models.org.crossref.schema.pkg_5.pkg_5.journal_issue import (
     JournalIssue,
 )
 from crossref.models.org.crossref.schema.pkg_5.pkg_5.journal_metadata import (
     JournalMetadata,
-)
-from crossref.models.org.crossref.schema.pkg_5.pkg_5.journal_metadata_language import (
-    JournalMetadataLanguage,
 )
 from crossref.models.org.crossref.schema.pkg_5.pkg_5.journal_title import (
     JournalTitle,
@@ -342,12 +276,18 @@ from crossref.models.org.crossref.schema.pkg_5.pkg_5.journal_title import (
 from crossref.models.org.crossref.schema.pkg_5.pkg_5.journal_volume import (
     JournalVolume,
 )
+from crossref.models.org.crossref.schema.pkg_5.pkg_5.language_atts_language import (
+    LanguageAttsLanguage,
+)
 from crossref.models.org.crossref.schema.pkg_5.pkg_5.last_page import LastPage
+from crossref.models.org.crossref.schema.pkg_5.pkg_5.media_type_atts_media_type import (
+    MediaTypeAttsMediaType,
+)
+from crossref.models.org.crossref.schema.pkg_5.pkg_5.mime_type_atts_mime_type import (
+    MimeTypeAttsMimeType,
+)
 from crossref.models.org.crossref.schema.pkg_5.pkg_5.month import Month
 from crossref.models.org.crossref.schema.pkg_5.pkg_5.name import Name
-from crossref.models.org.crossref.schema.pkg_5.pkg_5.name_language import (
-    NameLanguage,
-)
 from crossref.models.org.crossref.schema.pkg_5.pkg_5.name_name_style import (
     NameNameStyle,
 )
@@ -359,23 +299,8 @@ from crossref.models.org.crossref.schema.pkg_5.pkg_5.orcid import Orcid
 from crossref.models.org.crossref.schema.pkg_5.pkg_5.organization import (
     Organization,
 )
-from crossref.models.org.crossref.schema.pkg_5.pkg_5.organization_contributor_role import (
-    OrganizationContributorRole,
-)
-from crossref.models.org.crossref.schema.pkg_5.pkg_5.organization_language import (
-    OrganizationLanguage,
-)
-from crossref.models.org.crossref.schema.pkg_5.pkg_5.organization_name_style import (
-    OrganizationNameStyle,
-)
-from crossref.models.org.crossref.schema.pkg_5.pkg_5.organization_sequence import (
-    OrganizationSequence,
-)
 from crossref.models.org.crossref.schema.pkg_5.pkg_5.original_language_title import (
     OriginalLanguageTitle,
-)
-from crossref.models.org.crossref.schema.pkg_5.pkg_5.original_language_title_language import (
-    OriginalLanguageTitleLanguage,
 )
 from crossref.models.org.crossref.schema.pkg_5.pkg_5.other_pages import (
     OtherPages,
@@ -386,9 +311,6 @@ from crossref.models.org.crossref.schema.pkg_5.pkg_5.part_number import (
 )
 from crossref.models.org.crossref.schema.pkg_5.pkg_5.peer_review import (
     PeerReview,
-)
-from crossref.models.org.crossref.schema.pkg_5.pkg_5.peer_review_language import (
-    PeerReviewLanguage,
 )
 from crossref.models.org.crossref.schema.pkg_5.pkg_5.peer_review_recommendation import (
     PeerReviewRecommendation,
@@ -402,29 +324,11 @@ from crossref.models.org.crossref.schema.pkg_5.pkg_5.peer_review_type import (
 from crossref.models.org.crossref.schema.pkg_5.pkg_5.pending_publication import (
     PendingPublication,
 )
-from crossref.models.org.crossref.schema.pkg_5.pkg_5.pending_publication_language import (
-    PendingPublicationLanguage,
-)
 from crossref.models.org.crossref.schema.pkg_5.pkg_5.person_name import (
     PersonName,
 )
-from crossref.models.org.crossref.schema.pkg_5.pkg_5.person_name_contributor_role import (
-    PersonNameContributorRole,
-)
-from crossref.models.org.crossref.schema.pkg_5.pkg_5.person_name_language import (
-    PersonNameLanguage,
-)
-from crossref.models.org.crossref.schema.pkg_5.pkg_5.person_name_name_style import (
-    PersonNameNameStyle,
-)
-from crossref.models.org.crossref.schema.pkg_5.pkg_5.person_name_sequence import (
-    PersonNameSequence,
-)
 from crossref.models.org.crossref.schema.pkg_5.pkg_5.posted_content import (
     PostedContent,
-)
-from crossref.models.org.crossref.schema.pkg_5.pkg_5.posted_content_language import (
-    PostedContentLanguage,
 )
 from crossref.models.org.crossref.schema.pkg_5.pkg_5.posted_content_type import (
     PostedContentType,
@@ -433,14 +337,8 @@ from crossref.models.org.crossref.schema.pkg_5.pkg_5.posted_date import (
     PostedDate,
 )
 from crossref.models.org.crossref.schema.pkg_5.pkg_5.prefix import Prefix
-from crossref.models.org.crossref.schema.pkg_5.pkg_5.prefix_language import (
-    PrefixLanguage,
-)
 from crossref.models.org.crossref.schema.pkg_5.pkg_5.proceedings_metadata import (
     ProceedingsMetadata,
-)
-from crossref.models.org.crossref.schema.pkg_5.pkg_5.proceedings_metadata_language import (
-    ProceedingsMetadataLanguage,
 )
 from crossref.models.org.crossref.schema.pkg_5.pkg_5.proceedings_series_metadata import (
     ProceedingsSeriesMetadata,
@@ -456,6 +354,9 @@ from crossref.models.org.crossref.schema.pkg_5.pkg_5.publication import (
 )
 from crossref.models.org.crossref.schema.pkg_5.pkg_5.publication_date import (
     PublicationDate,
+)
+from crossref.models.org.crossref.schema.pkg_5.pkg_5.publication_type_atts_publication_type import (
+    PublicationTypeAttsPublicationType,
 )
 from crossref.models.org.crossref.schema.pkg_5.pkg_5.publisher import Publisher
 from crossref.models.org.crossref.schema.pkg_5.pkg_5.publisher_item import (
@@ -476,32 +377,22 @@ from crossref.models.org.crossref.schema.pkg_5.pkg_5.report_paper import (
 from crossref.models.org.crossref.schema.pkg_5.pkg_5.report_paper_metadata import (
     ReportPaperMetadata,
 )
-from crossref.models.org.crossref.schema.pkg_5.pkg_5.report_paper_metadata_language import (
-    ReportPaperMetadataLanguage,
-)
-from crossref.models.org.crossref.schema.pkg_5.pkg_5.report_paper_publication_type import (
-    ReportPaperPublicationType,
-)
 from crossref.models.org.crossref.schema.pkg_5.pkg_5.report_paper_series_metadata import (
     ReportPaperSeriesMetadata,
-)
-from crossref.models.org.crossref.schema.pkg_5.pkg_5.report_paper_series_metadata_language import (
-    ReportPaperSeriesMetadataLanguage,
 )
 from crossref.models.org.crossref.schema.pkg_5.pkg_5.resource import Resource
 from crossref.models.org.crossref.schema.pkg_5.pkg_5.resource_content_version import (
     ResourceContentVersion,
 )
-from crossref.models.org.crossref.schema.pkg_5.pkg_5.resource_mime_type import (
-    ResourceMimeType,
-)
 from crossref.models.org.crossref.schema.pkg_5.pkg_5.review_date import (
     ReviewDate,
 )
 from crossref.models.org.crossref.schema.pkg_5.pkg_5.role import Role
-from crossref.models.org.crossref.schema.pkg_5.pkg_5.role_type import RoleType
-from crossref.models.org.crossref.schema.pkg_5.pkg_5.role_vocab import (
-    RoleVocab,
+from crossref.models.org.crossref.schema.pkg_5.pkg_5.roles_atts_type import (
+    RolesAttsType,
+)
+from crossref.models.org.crossref.schema.pkg_5.pkg_5.roles_atts_vocab import (
+    RolesAttsVocab,
 )
 from crossref.models.org.crossref.schema.pkg_5.pkg_5.running_number import (
     RunningNumber,
@@ -537,14 +428,8 @@ from crossref.models.org.crossref.schema.pkg_5.pkg_5.standard import Standard
 from crossref.models.org.crossref.schema.pkg_5.pkg_5.standard_metadata import (
     StandardMetadata,
 )
-from crossref.models.org.crossref.schema.pkg_5.pkg_5.standard_metadata_language import (
-    StandardMetadataLanguage,
-)
 from crossref.models.org.crossref.schema.pkg_5.pkg_5.standard_metadata_publication_status import (
     StandardMetadataPublicationStatus,
-)
-from crossref.models.org.crossref.schema.pkg_5.pkg_5.standard_publication_type import (
-    StandardPublicationType,
 )
 from crossref.models.org.crossref.schema.pkg_5.pkg_5.standards_body import (
     StandardsBody,
@@ -565,8 +450,8 @@ from crossref.models.org.crossref.schema.pkg_5.pkg_5.std_adopted_from import (
 from crossref.models.org.crossref.schema.pkg_5.pkg_5.std_alt_as_published import (
     StdAltAsPublished,
 )
-from crossref.models.org.crossref.schema.pkg_5.pkg_5.std_alt_as_published_value import (
-    StdAltAsPublishedValue,
+from crossref.models.org.crossref.schema.pkg_5.pkg_5.std_alt_as_published_reason import (
+    StdAltAsPublishedReason,
 )
 from crossref.models.org.crossref.schema.pkg_5.pkg_5.std_alt_script import (
     StdAltScript,
@@ -600,9 +485,6 @@ from crossref.models.org.crossref.schema.pkg_5.pkg_5.std_variant_form import (
 )
 from crossref.models.org.crossref.schema.pkg_5.pkg_5.string_name import (
     StringName,
-)
-from crossref.models.org.crossref.schema.pkg_5.pkg_5.string_name_language import (
-    StringNameLanguage,
 )
 from crossref.models.org.crossref.schema.pkg_5.pkg_5.string_name_name_style import (
     StringNameNameStyle,
@@ -652,10 +534,6 @@ __all__ = [
     "Affiliations",
     "AltName",
     "Anonymous",
-    "AnonymousContributorRole",
-    "AnonymousLanguage",
-    "AnonymousNameStyle",
-    "AnonymousSequence",
     "ApprovalDate",
     "Archive",
     "ArchiveLocations",
@@ -668,25 +546,20 @@ __all__ = [
     "Book",
     "BookBookType",
     "BookMetadata",
-    "BookMetadataLanguage",
     "BookSeriesMetadata",
-    "BookSeriesMetadataLanguage",
     "BookSetMetadata",
-    "BookSetMetadataLanguage",
     "CYear",
     "Citation",
+    "CitationKeyAttsType",
     "CitationList",
     "CitationT",
-    "CitationType",
     "CmUpdateType",
     "Coden",
     "Collection",
     "CollectionMultiResolution",
     "CollectionProperty",
     "CompetingInterestStatement",
-    "CompetingInterestStatementLanguage",
     "Component",
-    "ComponentLanguage",
     "ComponentList",
     "ComponentNumber",
     "ComponentParentRelation",
@@ -697,16 +570,15 @@ __all__ = [
     "ConferenceName",
     "ConferenceNumber",
     "ConferencePaper",
-    "ConferencePaperLanguage",
-    "ConferencePaperPublicationType",
     "ConferenceSponsor",
     "ConferenceTheme",
     "ContentDate",
     "ContentItem",
     "ContentItemComponentType",
-    "ContentItemLanguage",
-    "ContentItemPublicationType",
     "ContractNumber",
+    "ContributorAttsContributorRole",
+    "ContributorAttsNameStyle",
+    "ContributorAttsSequence",
     "Contributors",
     "CreationDate",
     "Crossmark",
@@ -719,7 +591,6 @@ __all__ = [
     "Database",
     "DatabaseDate",
     "DatabaseMetadata",
-    "DatabaseMetadataLanguage",
     "Dataset",
     "DatasetDatasetType",
     "DateT",
@@ -727,15 +598,11 @@ __all__ = [
     "Day",
     "Degree",
     "Degrees",
-    "DegreesLanguage",
     "Depositor",
     "DepositorName",
     "Description",
-    "DescriptionLanguage",
     "Designators",
     "Dissertation",
-    "DissertationLanguage",
-    "DissertationPublicationType",
     "Doi",
     "DoiBatch",
     "DoiBatchId",
@@ -750,7 +617,6 @@ __all__ = [
     "FirstPage",
     "Font",
     "Format",
-    "FormatMimeType",
     "FullTitle",
     "GivenName",
     "GroupTitle",
@@ -766,11 +632,8 @@ __all__ = [
     "InstitutionName",
     "InstitutionPlace",
     "IntentStatement",
-    "IntentStatementLanguage",
     "Isbn",
-    "IsbnMediaType",
     "Issn",
-    "IssnMediaType",
     "Issue",
     "Item",
     "ItemCountry",
@@ -779,57 +642,43 @@ __all__ = [
     "ItemNumber",
     "Journal",
     "JournalArticle",
-    "JournalArticleLanguage",
-    "JournalArticlePublicationType",
     "JournalIssue",
     "JournalMetadata",
-    "JournalMetadataLanguage",
     "JournalTitle",
     "JournalVolume",
+    "LanguageAttsLanguage",
     "LastPage",
+    "MediaTypeAttsMediaType",
+    "MimeTypeAttsMimeType",
     "Month",
     "Name",
-    "NameLanguage",
     "NameNameStyle",
     "Noisbn",
     "NoisbnReason",
     "Orcid",
     "Organization",
-    "OrganizationContributorRole",
-    "OrganizationLanguage",
-    "OrganizationNameStyle",
-    "OrganizationSequence",
     "OriginalLanguageTitle",
-    "OriginalLanguageTitleLanguage",
     "OtherPages",
     "Ovl",
     "Pages",
     "PartNumber",
     "PeerReview",
-    "PeerReviewLanguage",
     "PeerReviewRecommendation",
     "PeerReviewStage",
     "PeerReviewType",
     "PendingPublication",
-    "PendingPublicationLanguage",
     "PersonName",
-    "PersonNameContributorRole",
-    "PersonNameLanguage",
-    "PersonNameNameStyle",
-    "PersonNameSequence",
     "PostedContent",
-    "PostedContentLanguage",
     "PostedContentType",
     "PostedDate",
     "Prefix",
-    "PrefixLanguage",
     "ProceedingsMetadata",
-    "ProceedingsMetadataLanguage",
     "ProceedingsSeriesMetadata",
     "ProceedingsSubject",
     "ProceedingsTitle",
     "Publication",
     "PublicationDate",
+    "PublicationTypeAttsPublicationType",
     "Publisher",
     "PublisherItem",
     "PublisherName",
@@ -837,17 +686,13 @@ __all__ = [
     "Registrant",
     "ReportPaper",
     "ReportPaperMetadata",
-    "ReportPaperMetadataLanguage",
-    "ReportPaperPublicationType",
     "ReportPaperSeriesMetadata",
-    "ReportPaperSeriesMetadataLanguage",
     "Resource",
     "ResourceContentVersion",
-    "ResourceMimeType",
     "ReviewDate",
     "Role",
-    "RoleType",
-    "RoleVocab",
+    "RolesAttsType",
+    "RolesAttsVocab",
     "RunningNumber",
     "SaComponent",
     "ScnPolicies",
@@ -861,9 +706,7 @@ __all__ = [
     "SpecialNumbering",
     "Standard",
     "StandardMetadata",
-    "StandardMetadataLanguage",
     "StandardMetadataPublicationStatus",
-    "StandardPublicationType",
     "StandardsBody",
     "StandardsBodyAcronym",
     "StandardsBodyName",
@@ -871,7 +714,7 @@ __all__ = [
     "StatusType",
     "StdAdoptedFrom",
     "StdAltAsPublished",
-    "StdAltAsPublishedValue",
+    "StdAltAsPublishedReason",
     "StdAltScript",
     "StdAsPublished",
     "StdDesignator",
@@ -883,7 +726,6 @@ __all__ = [
     "StdUndatedDesignator",
     "StdVariantForm",
     "StringName",
-    "StringNameLanguage",
     "StringNameNameStyle",
     "Strong",
     "Sub",

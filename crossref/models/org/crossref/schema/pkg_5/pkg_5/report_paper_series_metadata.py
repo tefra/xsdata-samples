@@ -39,15 +39,15 @@ from crossref.models.org.crossref.schema.pkg_5.pkg_5.institution import (
     Institution,
 )
 from crossref.models.org.crossref.schema.pkg_5.pkg_5.isbn import Isbn
+from crossref.models.org.crossref.schema.pkg_5.pkg_5.language_atts_language import (
+    LanguageAttsLanguage,
+)
 from crossref.models.org.crossref.schema.pkg_5.pkg_5.publication_date import (
     PublicationDate,
 )
 from crossref.models.org.crossref.schema.pkg_5.pkg_5.publisher import Publisher
 from crossref.models.org.crossref.schema.pkg_5.pkg_5.publisher_item import (
     PublisherItem,
-)
-from crossref.models.org.crossref.schema.pkg_5.pkg_5.report_paper_series_metadata_language import (
-    ReportPaperSeriesMetadataLanguage,
 )
 from crossref.models.org.crossref.schema.pkg_5.pkg_5.series_metadata import (
     SeriesMetadata,
@@ -216,7 +216,7 @@ class ReportPaperSeriesMetadata:
             "namespace": "http://www.crossref.org/relations.xsd",
         },
     )
-    language: ReportPaperSeriesMetadataLanguage | None = field(
+    language: LanguageAttsLanguage | None = field(
         default=None,
         metadata={
             "type": "Attribute",

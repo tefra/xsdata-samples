@@ -21,7 +21,7 @@ from ipxact.models.memory_maps import MemoryMaps
 from ipxact.models.model import Model
 from ipxact.models.model_type import ModelType
 from ipxact.models.parameter import Parameter
-from ipxact.models.parameter_type_resolve import ParameterTypeResolve
+from ipxact.models.parameter_resolve_att_resolve import ParameterResolveAttResolve
 from ipxact.models.parameters import Parameters
 from ipxact.models.port import Port
 from ipxact.models.port_wire_type import PortWireType
@@ -231,7 +231,7 @@ obj = Component(
                             parameter_id='addr',
                             prompt='Least mapped LSB of the address',
                             type_value=FormatType.LONGINT,
-                            resolve=ParameterTypeResolve.USER
+                            resolve=ParameterResolveAttResolve.USER
                         ),
                         Parameter(
                             name='sSteer',
@@ -244,7 +244,7 @@ obj = Component(
                             config_groups=[
                                 'requiredConfig',
                             ],
-                            resolve=ParameterTypeResolve.USER
+                            resolve=ParameterResolveAttResolve.USER
                         ),
                     ]
                 )
@@ -288,7 +288,7 @@ obj = Component(
                                         'requiredConfig',
                                     ],
                                     type_value=FormatType.LONGINT,
-                                    resolve=ParameterTypeResolve.USER
+                                    resolve=ParameterResolveAttResolve.USER
                                 ),
                                 Parameter(
                                     name='mmRange',
@@ -301,7 +301,7 @@ obj = Component(
                                         'requiredConfig',
                                     ],
                                     type_value=FormatType.LONGINT,
-                                    resolve=ParameterTypeResolve.USER
+                                    resolve=ParameterResolveAttResolve.USER
                                 ),
                                 Parameter(
                                     name='mmWidth',
@@ -314,7 +314,7 @@ obj = Component(
                                         'requiredConfig',
                                     ],
                                     type_value=FormatType.LONGINT,
-                                    resolve=ParameterTypeResolve.USER
+                                    resolve=ParameterResolveAttResolve.USER
                                 ),
                             ]
                         )
@@ -581,7 +581,7 @@ obj = Component(
                     'requiredConfig',
                 ],
                 type_value=FormatType.LONGINT,
-                resolve=ParameterTypeResolve.USER
+                resolve=ParameterResolveAttResolve.USER
             ),
         ]
     )

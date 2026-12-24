@@ -4,8 +4,8 @@ from dataclasses import dataclass, field
 
 from xsdata.models.datatype import XmlDate, XmlTime
 
-from sabre.models.air_itinerary_pricing_info_type_reissue_exchange import (
-    AirItineraryPricingInfoTypeReissueExchange,
+from sabre.models.air_itinerary_pricing_info_exchange_attribute_group_reissue_exchange import (
+    AirItineraryPricingInfoExchangeAttributeGroupReissueExchange,
 )
 from sabre.models.air_itinerary_pricing_info_type_spanish_family_discount_indicator import (
     AirItineraryPricingInfoTypeSpanishFamilyDiscountIndicator,
@@ -231,14 +231,14 @@ class AirItineraryPricingInfoType:
             "type": "Attribute",
         },
     )
-    reissue_exchange: AirItineraryPricingInfoTypeReissueExchange | None = (
-        field(
-            default=None,
-            metadata={
-                "name": "ReissueExchange",
-                "type": "Attribute",
-            },
-        )
+    reissue_exchange: (
+        AirItineraryPricingInfoExchangeAttributeGroupReissueExchange | None
+    ) = field(
+        default=None,
+        metadata={
+            "name": "ReissueExchange",
+            "type": "Attribute",
+        },
     )
     advanced_purchase_date: XmlDate | None = field(
         default=None,

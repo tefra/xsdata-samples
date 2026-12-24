@@ -2,8 +2,8 @@ from __future__ import annotations
 
 from dataclasses import dataclass, field
 
-from crossref.models.org.crossref.schema.pkg_5.pkg_5.degrees_language import (
-    DegreesLanguage,
+from crossref.models.org.crossref.schema.pkg_5.pkg_5.language_atts_language import (
+    LanguageAttsLanguage,
 )
 
 __NAMESPACE__ = "http://www.crossref.org/schema/5.5.0"
@@ -29,7 +29,7 @@ class Degrees:
             "type": "Attribute",
         },
     )
-    language: DegreesLanguage | None = field(
+    language: LanguageAttsLanguage | None = field(
         default=None,
         metadata={
             "type": "Attribute",

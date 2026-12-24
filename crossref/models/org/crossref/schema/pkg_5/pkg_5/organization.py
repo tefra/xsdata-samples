@@ -2,17 +2,17 @@ from __future__ import annotations
 
 from dataclasses import dataclass, field
 
-from crossref.models.org.crossref.schema.pkg_5.pkg_5.organization_contributor_role import (
-    OrganizationContributorRole,
+from crossref.models.org.crossref.schema.pkg_5.pkg_5.contributor_atts_contributor_role import (
+    ContributorAttsContributorRole,
 )
-from crossref.models.org.crossref.schema.pkg_5.pkg_5.organization_language import (
-    OrganizationLanguage,
+from crossref.models.org.crossref.schema.pkg_5.pkg_5.contributor_atts_name_style import (
+    ContributorAttsNameStyle,
 )
-from crossref.models.org.crossref.schema.pkg_5.pkg_5.organization_name_style import (
-    OrganizationNameStyle,
+from crossref.models.org.crossref.schema.pkg_5.pkg_5.contributor_atts_sequence import (
+    ContributorAttsSequence,
 )
-from crossref.models.org.crossref.schema.pkg_5.pkg_5.organization_sequence import (
-    OrganizationSequence,
+from crossref.models.org.crossref.schema.pkg_5.pkg_5.language_atts_language import (
+    LanguageAttsLanguage,
 )
 
 __NAMESPACE__ = "http://www.crossref.org/schema/5.5.0"
@@ -40,26 +40,26 @@ class Organization:
             "white_space": "collapse",
         }
     )
-    sequence: OrganizationSequence | None = field(
+    sequence: ContributorAttsSequence | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    contributor_role: OrganizationContributorRole | None = field(
+    contributor_role: ContributorAttsContributorRole | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    name_style: OrganizationNameStyle | None = field(
+    name_style: ContributorAttsNameStyle | None = field(
         default=None,
         metadata={
             "name": "name-style",
             "type": "Attribute",
         },
     )
-    language: OrganizationLanguage | None = field(
+    language: LanguageAttsLanguage | None = field(
         default=None,
         metadata={
             "type": "Attribute",

@@ -38,7 +38,7 @@ from ipxact.models.model import Model
 from ipxact.models.model_type import ModelType
 from ipxact.models.module_parameter_type import ModuleParameterType
 from ipxact.models.parameter import Parameter
-from ipxact.models.parameter_type_resolve import ParameterTypeResolve
+from ipxact.models.parameter_resolve_att_resolve import ParameterResolveAttResolve
 from ipxact.models.parameters import Parameters
 from ipxact.models.part_select import PartSelect
 from ipxact.models.port import Port
@@ -2324,7 +2324,7 @@ obj = Component(
                 minimum='0',
                 maximum='255',
                 type_value=FormatType.LONGINT,
-                resolve=ParameterTypeResolve.USER
+                resolve=ParameterResolveAttResolve.USER
             ),
             Parameter(
                 name='delay1',
@@ -2339,7 +2339,7 @@ obj = Component(
                 minimum='0',
                 maximum='255',
                 type_value=FormatType.LONGINT,
-                resolve=ParameterTypeResolve.USER
+                resolve=ParameterResolveAttResolve.USER
             ),
             Parameter(
                 name='delay2',
@@ -2354,7 +2354,7 @@ obj = Component(
                 minimum='0',
                 maximum='255',
                 type_value=FormatType.LONGINT,
-                resolve=ParameterTypeResolve.USER
+                resolve=ParameterResolveAttResolve.USER
             ),
             Parameter(
                 name='delay3',
@@ -2369,7 +2369,7 @@ obj = Component(
                 minimum='0',
                 maximum='255',
                 type_value=FormatType.LONGINT,
-                resolve=ParameterTypeResolve.USER
+                resolve=ParameterResolveAttResolve.USER
             ),
             Parameter(
                 name='delay4',
@@ -2384,7 +2384,7 @@ obj = Component(
                 minimum='0',
                 maximum='255',
                 type_value=FormatType.LONGINT,
-                resolve=ParameterTypeResolve.USER
+                resolve=ParameterResolveAttResolve.USER
             ),
             Parameter(
                 name='delay5',
@@ -2399,7 +2399,7 @@ obj = Component(
                 minimum='0',
                 maximum='255',
                 type_value=FormatType.LONGINT,
-                resolve=ParameterTypeResolve.USER
+                resolve=ParameterResolveAttResolve.USER
             ),
             Parameter(
                 name='delay6',
@@ -2414,7 +2414,7 @@ obj = Component(
                 minimum='0',
                 maximum='255',
                 type_value=FormatType.LONGINT,
-                resolve=ParameterTypeResolve.USER
+                resolve=ParameterResolveAttResolve.USER
             ),
             Parameter(
                 name='delay7',
@@ -2429,7 +2429,7 @@ obj = Component(
                 minimum='0',
                 maximum='255',
                 type_value=FormatType.LONGINT,
-                resolve=ParameterTypeResolve.USER
+                resolve=ParameterResolveAttResolve.USER
             ),
             Parameter(
                 name='ClockPulseValue',
@@ -2439,7 +2439,7 @@ obj = Component(
                 parameter_id='ClockPulseValue',
                 prompt='Clock Pulse Value:',
                 type_value=FormatType.LONGINT,
-                resolve=ParameterTypeResolve.USER
+                resolve=ParameterResolveAttResolve.USER
             ),
             Parameter(
                 name='ClockPeriod',
@@ -2449,7 +2449,7 @@ obj = Component(
                 parameter_id='ClockPeriod',
                 prompt='Clock Pulse Period:',
                 type_value=FormatType.REAL,
-                resolve=ParameterTypeResolve.USER
+                resolve=ParameterResolveAttResolve.USER
             ),
             Parameter(
                 name='ClockPulseDuration',
@@ -2459,7 +2459,7 @@ obj = Component(
                 parameter_id='ClockPulseDuration',
                 prompt='Clock Pulse Duration:',
                 type_value=FormatType.REAL,
-                resolve=ParameterTypeResolve.USER
+                resolve=ParameterResolveAttResolve.USER
             ),
             Parameter(
                 name='ClockPulseOffset',
@@ -2469,7 +2469,7 @@ obj = Component(
                 parameter_id='ClockPulseOffset',
                 prompt='Clock Pulse Offset:',
                 type_value=FormatType.REAL,
-                resolve=ParameterTypeResolve.USER
+                resolve=ParameterResolveAttResolve.USER
             ),
         ]
     )

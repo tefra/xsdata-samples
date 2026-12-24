@@ -29,7 +29,7 @@ from ipxact.models.memory_maps import MemoryMaps
 from ipxact.models.model import Model
 from ipxact.models.model_type import ModelType
 from ipxact.models.parameter import Parameter
-from ipxact.models.parameter_type_resolve import ParameterTypeResolve
+from ipxact.models.parameter_resolve_att_resolve import ParameterResolveAttResolve
 from ipxact.models.parameters import Parameters
 from ipxact.models.port import Port
 from ipxact.models.port_access_handle import PortAccessHandle
@@ -243,7 +243,7 @@ obj = Component(
                                     ),
                                     parameter_id='uartScmlBaseAddress',
                                     type_value=FormatType.LONGINT,
-                                    resolve=ParameterTypeResolve.USER
+                                    resolve=ParameterResolveAttResolve.USER
                                 ),
                             ]
                         ),

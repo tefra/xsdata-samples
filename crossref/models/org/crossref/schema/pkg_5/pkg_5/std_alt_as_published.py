@@ -4,8 +4,8 @@ from dataclasses import dataclass, field
 
 from xsdata.models.datatype import XmlPeriod
 
-from crossref.models.org.crossref.schema.pkg_5.pkg_5.std_alt_as_published_value import (
-    StdAltAsPublishedValue,
+from crossref.models.org.crossref.schema.pkg_5.pkg_5.std_alt_as_published_reason import (
+    StdAltAsPublishedReason,
 )
 from crossref.models.org.crossref.schema.pkg_5.pkg_5.std_designator_t import (
     StdDesignatorT,
@@ -20,7 +20,7 @@ class StdAltAsPublished(StdDesignatorT):
         name = "std_alt_as_published"
         namespace = "http://www.crossref.org/schema/5.5.0"
 
-    reason: list[StdAltAsPublishedValue] = field(
+    reason: list[StdAltAsPublishedReason] = field(
         default_factory=list,
         metadata={
             "type": "Attribute",

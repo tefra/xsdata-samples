@@ -26,7 +26,7 @@ from ipxact.models.model_type import ModelType
 from ipxact.models.other_clock_driver import OtherClockDriver
 from ipxact.models.other_clocks import OtherClocks
 from ipxact.models.parameter import Parameter
-from ipxact.models.parameter_type_resolve import ParameterTypeResolve
+from ipxact.models.parameter_resolve_att_resolve import ParameterResolveAttResolve
 from ipxact.models.parameters import Parameters
 from ipxact.models.port import Port
 from ipxact.models.port_wire_type import PortWireType
@@ -818,7 +818,7 @@ obj = Component(
                 parameter_id='ClockPulseValue',
                 prompt='Clock Pulse Value:',
                 type_value=FormatType.LONGINT,
-                resolve=ParameterTypeResolve.USER
+                resolve=ParameterResolveAttResolve.USER
             ),
             Parameter(
                 name='ClockPeriod',
@@ -828,7 +828,7 @@ obj = Component(
                 parameter_id='ClockPeriod',
                 prompt='Clock Pulse Period:',
                 type_value=FormatType.REAL,
-                resolve=ParameterTypeResolve.USER
+                resolve=ParameterResolveAttResolve.USER
             ),
             Parameter(
                 name='ClockPulseDuration',
@@ -838,7 +838,7 @@ obj = Component(
                 parameter_id='ClockPulseDuration',
                 prompt='Clock Pulse Duration:',
                 type_value=FormatType.REAL,
-                resolve=ParameterTypeResolve.USER
+                resolve=ParameterResolveAttResolve.USER
             ),
             Parameter(
                 name='ClockPulseOffset',
@@ -848,7 +848,7 @@ obj = Component(
                 parameter_id='ClockPulseOffset',
                 prompt='Clock Pulse Offset:',
                 type_value=FormatType.REAL,
-                resolve=ParameterTypeResolve.USER
+                resolve=ParameterResolveAttResolve.USER
             ),
             Parameter(
                 name='VirtualClockPeriod',
@@ -858,7 +858,7 @@ obj = Component(
                 parameter_id='VirtualClockPeriod',
                 prompt='Virtual Clock Period:',
                 type_value=FormatType.REAL,
-                resolve=ParameterTypeResolve.USER
+                resolve=ParameterResolveAttResolve.USER
             ),
             Parameter(
                 name='VirtualClockPulseDuration',
@@ -868,7 +868,7 @@ obj = Component(
                 parameter_id='VirtualClockPulseDuration',
                 prompt='Virtual Clock Pulse Duration:',
                 type_value=FormatType.REAL,
-                resolve=ParameterTypeResolve.USER
+                resolve=ParameterResolveAttResolve.USER
             ),
             Parameter(
                 name='VirtualClockPulseValue',
@@ -878,7 +878,7 @@ obj = Component(
                 parameter_id='VirtualClockPulseValue',
                 prompt='Virtual Clock Pulse Value:',
                 type_value=FormatType.LONGINT,
-                resolve=ParameterTypeResolve.USER
+                resolve=ParameterResolveAttResolve.USER
             ),
             Parameter(
                 name='VirtualClockPulseOffset',
@@ -888,7 +888,7 @@ obj = Component(
                 parameter_id='VirtualClockPulseOffset',
                 prompt='Virtual Clock Pulse Offset:',
                 type_value=FormatType.REAL,
-                resolve=ParameterTypeResolve.USER
+                resolve=ParameterResolveAttResolve.USER
             ),
         ]
     )

@@ -20,7 +20,7 @@ from ipxact.models.memory_maps import MemoryMaps
 from ipxact.models.model import Model
 from ipxact.models.model_type import ModelType
 from ipxact.models.parameter import Parameter
-from ipxact.models.parameter_type_resolve import ParameterTypeResolve
+from ipxact.models.parameter_resolve_att_resolve import ParameterResolveAttResolve
 from ipxact.models.parameters import Parameters
 from ipxact.models.port import Port
 from ipxact.models.port_wire_type import PortWireType
@@ -213,7 +213,7 @@ obj = Component(
                             parameter_id='masterAddr',
                             prompt='Least mapped LSB of the master address',
                             type_value=FormatType.LONGINT,
-                            resolve=ParameterTypeResolve.USER
+                            resolve=ParameterResolveAttResolve.USER
                         ),
                         Parameter(
                             name='asBase',
@@ -226,7 +226,7 @@ obj = Component(
                                 'requiredConfig',
                             ],
                             type_value=FormatType.LONGINT,
-                            resolve=ParameterTypeResolve.USER
+                            resolve=ParameterResolveAttResolve.USER
                         ),
                         Parameter(
                             name='masterSteer',
@@ -239,7 +239,7 @@ obj = Component(
                             config_groups=[
                                 'requiredConfig',
                             ],
-                            resolve=ParameterTypeResolve.USER
+                            resolve=ParameterResolveAttResolve.USER
                         ),
                     ]
                 )
@@ -410,7 +410,7 @@ obj = Component(
                             parameter_id='slaveAddr',
                             prompt='Least mapped LSB of the slave address',
                             type_value=FormatType.LONGINT,
-                            resolve=ParameterTypeResolve.USER
+                            resolve=ParameterResolveAttResolve.USER
                         ),
                         Parameter(
                             name='slaveSteer',
@@ -423,7 +423,7 @@ obj = Component(
                             config_groups=[
                                 'requiredConfig',
                             ],
-                            resolve=ParameterTypeResolve.USER
+                            resolve=ParameterResolveAttResolve.USER
                         ),
                     ]
                 )
@@ -456,7 +456,7 @@ obj = Component(
                                 'requiredConfig',
                             ],
                             type_value=FormatType.LONGINT,
-                            resolve=ParameterTypeResolve.USER
+                            resolve=ParameterResolveAttResolve.USER
                         ),
                         Parameter(
                             name='asWidth',
@@ -469,7 +469,7 @@ obj = Component(
                                 'requiredConfig',
                             ],
                             type_value=FormatType.LONGINT,
-                            resolve=ParameterTypeResolve.USER
+                            resolve=ParameterResolveAttResolve.USER
                         ),
                     ]
                 )
@@ -499,7 +499,7 @@ obj = Component(
                                         'requiredConfig',
                                     ],
                                     type_value=FormatType.LONGINT,
-                                    resolve=ParameterTypeResolve.USER
+                                    resolve=ParameterResolveAttResolve.USER
                                 ),
                             ]
                         ),
@@ -892,7 +892,7 @@ obj = Component(
                 config_groups=[
                     'requiredConfig',
                 ],
-                resolve=ParameterTypeResolve.USER
+                resolve=ParameterResolveAttResolve.USER
             ),
             Parameter(
                 name='swidth',
@@ -904,7 +904,7 @@ obj = Component(
                 config_groups=[
                     'requiredConfig',
                 ],
-                resolve=ParameterTypeResolve.USER
+                resolve=ParameterResolveAttResolve.USER
             ),
         ]
     )

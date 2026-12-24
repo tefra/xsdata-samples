@@ -73,6 +73,9 @@ from crossref.models.org.w3.pkg_1998.math.math_ml.codomain import Codomain
 from crossref.models.org.w3.pkg_1998.math.math_ml.columnalignstyle import (
     Columnalignstyle,
 )
+from crossref.models.org.w3.pkg_1998.math.math_ml.common_pres_att_mathbackground import (
+    CommonPresAttMathbackground,
+)
 from crossref.models.org.w3.pkg_1998.math.math_ml.complexes import Complexes
 from crossref.models.org.w3.pkg_1998.math.math_ml.compose import Compose
 from crossref.models.org.w3.pkg_1998.math.math_ml.conjugate import Conjugate
@@ -132,89 +135,15 @@ from crossref.models.org.w3.pkg_1998.math.math_ml.maligngroup import (
     Maligngroup,
 )
 from crossref.models.org.w3.pkg_1998.math.math_ml.malignmark import Malignmark
-from crossref.models.org.w3.pkg_1998.math.math_ml.math_accent import MathAccent
-from crossref.models.org.w3.pkg_1998.math.math_ml.math_accentunder import (
-    MathAccentunder,
+from crossref.models.org.w3.pkg_1998.math.math_ml.math_attributes_altimg_valign import (
+    MathAttributesAltimgValign,
 )
-from crossref.models.org.w3.pkg_1998.math.math_ml.math_align import MathAlign
-from crossref.models.org.w3.pkg_1998.math.math_ml.math_bevelled import (
-    MathBevelled,
+from crossref.models.org.w3.pkg_1998.math.math_ml.math_attributes_display import (
+    MathAttributesDisplay,
 )
-from crossref.models.org.w3.pkg_1998.math.math_ml.math_charalign import (
-    MathCharalign,
+from crossref.models.org.w3.pkg_1998.math.math_ml.math_attributes_overflow import (
+    MathAttributesOverflow,
 )
-from crossref.models.org.w3.pkg_1998.math.math_ml.math_denomalign import (
-    MathDenomalign,
-)
-from crossref.models.org.w3.pkg_1998.math.math_ml.math_dir import MathDir
-from crossref.models.org.w3.pkg_1998.math.math_ml.math_display import (
-    MathDisplay,
-)
-from crossref.models.org.w3.pkg_1998.math.math_ml.math_displaystyle import (
-    MathDisplaystyle,
-)
-from crossref.models.org.w3.pkg_1998.math.math_ml.math_edge import MathEdge
-from crossref.models.org.w3.pkg_1998.math.math_ml.math_equalcolumns import (
-    MathEqualcolumns,
-)
-from crossref.models.org.w3.pkg_1998.math.math_ml.math_equalrows import (
-    MathEqualrows,
-)
-from crossref.models.org.w3.pkg_1998.math.math_ml.math_fence import MathFence
-from crossref.models.org.w3.pkg_1998.math.math_ml.math_form import MathForm
-from crossref.models.org.w3.pkg_1998.math.math_ml.math_indentalign import (
-    MathIndentalign,
-)
-from crossref.models.org.w3.pkg_1998.math.math_ml.math_indentalignfirst import (
-    MathIndentalignfirst,
-)
-from crossref.models.org.w3.pkg_1998.math.math_ml.math_indentalignlast import (
-    MathIndentalignlast,
-)
-from crossref.models.org.w3.pkg_1998.math.math_ml.math_infixlinebreakstyle import (
-    MathInfixlinebreakstyle,
-)
-from crossref.models.org.w3.pkg_1998.math.math_ml.math_largeop import (
-    MathLargeop,
-)
-from crossref.models.org.w3.pkg_1998.math.math_ml.math_linebreak import (
-    MathLinebreak,
-)
-from crossref.models.org.w3.pkg_1998.math.math_ml.math_linebreakstyle import (
-    MathLinebreakstyle,
-)
-from crossref.models.org.w3.pkg_1998.math.math_ml.math_location import (
-    MathLocation,
-)
-from crossref.models.org.w3.pkg_1998.math.math_ml.math_longdivstyle import (
-    MathLongdivstyle,
-)
-from crossref.models.org.w3.pkg_1998.math.math_ml.math_mathvariant import (
-    MathMathvariant,
-)
-from crossref.models.org.w3.pkg_1998.math.math_ml.math_movablelimits import (
-    MathMovablelimits,
-)
-from crossref.models.org.w3.pkg_1998.math.math_ml.math_numalign import (
-    MathNumalign,
-)
-from crossref.models.org.w3.pkg_1998.math.math_ml.math_overflow import (
-    MathOverflow,
-)
-from crossref.models.org.w3.pkg_1998.math.math_ml.math_separator import (
-    MathSeparator,
-)
-from crossref.models.org.w3.pkg_1998.math.math_ml.math_side import MathSide
-from crossref.models.org.w3.pkg_1998.math.math_ml.math_stackalign import (
-    MathStackalign,
-)
-from crossref.models.org.w3.pkg_1998.math.math_ml.math_stretchy import (
-    MathStretchy,
-)
-from crossref.models.org.w3.pkg_1998.math.math_ml.math_symmetric import (
-    MathSymmetric,
-)
-from crossref.models.org.w3.pkg_1998.math.math_ml.math_value import MathValue
 from crossref.models.org.w3.pkg_1998.math.math_ml.max import Max
 from crossref.models.org.w3.pkg_1998.math.math_ml.mean import Mean
 from crossref.models.org.w3.pkg_1998.math.math_ml.median import Median
@@ -227,6 +156,126 @@ from crossref.models.org.w3.pkg_1998.math.math_ml.mode import Mode
 from crossref.models.org.w3.pkg_1998.math.math_ml.moment import Moment
 from crossref.models.org.w3.pkg_1998.math.math_ml.ms import Ms
 from crossref.models.org.w3.pkg_1998.math.math_ml.mspace import Mspace
+from crossref.models.org.w3.pkg_1998.math.math_ml.mstyle_generalattributes_accent import (
+    MstyleGeneralattributesAccent,
+)
+from crossref.models.org.w3.pkg_1998.math.math_ml.mstyle_generalattributes_accentunder import (
+    MstyleGeneralattributesAccentunder,
+)
+from crossref.models.org.w3.pkg_1998.math.math_ml.mstyle_generalattributes_align import (
+    MstyleGeneralattributesAlign,
+)
+from crossref.models.org.w3.pkg_1998.math.math_ml.mstyle_generalattributes_alignmentscope import (
+    MstyleGeneralattributesAlignmentscope,
+)
+from crossref.models.org.w3.pkg_1998.math.math_ml.mstyle_generalattributes_bevelled import (
+    MstyleGeneralattributesBevelled,
+)
+from crossref.models.org.w3.pkg_1998.math.math_ml.mstyle_generalattributes_charalign import (
+    MstyleGeneralattributesCharalign,
+)
+from crossref.models.org.w3.pkg_1998.math.math_ml.mstyle_generalattributes_charspacing import (
+    MstyleGeneralattributesCharspacing,
+)
+from crossref.models.org.w3.pkg_1998.math.math_ml.mstyle_generalattributes_columnwidth import (
+    MstyleGeneralattributesColumnwidth,
+)
+from crossref.models.org.w3.pkg_1998.math.math_ml.mstyle_generalattributes_crossout import (
+    MstyleGeneralattributesCrossout,
+)
+from crossref.models.org.w3.pkg_1998.math.math_ml.mstyle_generalattributes_denomalign import (
+    MstyleGeneralattributesDenomalign,
+)
+from crossref.models.org.w3.pkg_1998.math.math_ml.mstyle_generalattributes_dir import (
+    MstyleGeneralattributesDir,
+)
+from crossref.models.org.w3.pkg_1998.math.math_ml.mstyle_generalattributes_edge import (
+    MstyleGeneralattributesEdge,
+)
+from crossref.models.org.w3.pkg_1998.math.math_ml.mstyle_generalattributes_equalcolumns import (
+    MstyleGeneralattributesEqualcolumns,
+)
+from crossref.models.org.w3.pkg_1998.math.math_ml.mstyle_generalattributes_equalrows import (
+    MstyleGeneralattributesEqualrows,
+)
+from crossref.models.org.w3.pkg_1998.math.math_ml.mstyle_generalattributes_fence import (
+    MstyleGeneralattributesFence,
+)
+from crossref.models.org.w3.pkg_1998.math.math_ml.mstyle_generalattributes_form import (
+    MstyleGeneralattributesForm,
+)
+from crossref.models.org.w3.pkg_1998.math.math_ml.mstyle_generalattributes_indentalign import (
+    MstyleGeneralattributesIndentalign,
+)
+from crossref.models.org.w3.pkg_1998.math.math_ml.mstyle_generalattributes_indentalignfirst import (
+    MstyleGeneralattributesIndentalignfirst,
+)
+from crossref.models.org.w3.pkg_1998.math.math_ml.mstyle_generalattributes_indentalignlast import (
+    MstyleGeneralattributesIndentalignlast,
+)
+from crossref.models.org.w3.pkg_1998.math.math_ml.mstyle_generalattributes_indentshiftfirst import (
+    MstyleGeneralattributesIndentshiftfirst,
+)
+from crossref.models.org.w3.pkg_1998.math.math_ml.mstyle_generalattributes_indentshiftlast import (
+    MstyleGeneralattributesIndentshiftlast,
+)
+from crossref.models.org.w3.pkg_1998.math.math_ml.mstyle_generalattributes_largeop import (
+    MstyleGeneralattributesLargeop,
+)
+from crossref.models.org.w3.pkg_1998.math.math_ml.mstyle_generalattributes_linebreak import (
+    MstyleGeneralattributesLinebreak,
+)
+from crossref.models.org.w3.pkg_1998.math.math_ml.mstyle_generalattributes_linebreakstyle import (
+    MstyleGeneralattributesLinebreakstyle,
+)
+from crossref.models.org.w3.pkg_1998.math.math_ml.mstyle_generalattributes_linethickness import (
+    MstyleGeneralattributesLinethickness,
+)
+from crossref.models.org.w3.pkg_1998.math.math_ml.mstyle_generalattributes_location import (
+    MstyleGeneralattributesLocation,
+)
+from crossref.models.org.w3.pkg_1998.math.math_ml.mstyle_generalattributes_longdivstyle import (
+    MstyleGeneralattributesLongdivstyle,
+)
+from crossref.models.org.w3.pkg_1998.math.math_ml.mstyle_generalattributes_mathsize import (
+    MstyleGeneralattributesMathsize,
+)
+from crossref.models.org.w3.pkg_1998.math.math_ml.mstyle_generalattributes_mathvariant import (
+    MstyleGeneralattributesMathvariant,
+)
+from crossref.models.org.w3.pkg_1998.math.math_ml.mstyle_generalattributes_maxsize import (
+    MstyleGeneralattributesMaxsize,
+)
+from crossref.models.org.w3.pkg_1998.math.math_ml.mstyle_generalattributes_movablelimits import (
+    MstyleGeneralattributesMovablelimits,
+)
+from crossref.models.org.w3.pkg_1998.math.math_ml.mstyle_generalattributes_mslinethickness import (
+    MstyleGeneralattributesMslinethickness,
+)
+from crossref.models.org.w3.pkg_1998.math.math_ml.mstyle_generalattributes_numalign import (
+    MstyleGeneralattributesNumalign,
+)
+from crossref.models.org.w3.pkg_1998.math.math_ml.mstyle_generalattributes_separator import (
+    MstyleGeneralattributesSeparator,
+)
+from crossref.models.org.w3.pkg_1998.math.math_ml.mstyle_generalattributes_side import (
+    MstyleGeneralattributesSide,
+)
+from crossref.models.org.w3.pkg_1998.math.math_ml.mstyle_generalattributes_stackalign import (
+    MstyleGeneralattributesStackalign,
+)
+from crossref.models.org.w3.pkg_1998.math.math_ml.mstyle_generalattributes_stretchy import (
+    MstyleGeneralattributesStretchy,
+)
+from crossref.models.org.w3.pkg_1998.math.math_ml.mstyle_generalattributes_symmetric import (
+    MstyleGeneralattributesSymmetric,
+)
+from crossref.models.org.w3.pkg_1998.math.math_ml.mstyle_specificattributes_displaystyle import (
+    MstyleSpecificattributesDisplaystyle,
+)
+from crossref.models.org.w3.pkg_1998.math.math_ml.mstyle_specificattributes_infixlinebreakstyle import (
+    MstyleSpecificattributesInfixlinebreakstyle,
+)
 from crossref.models.org.w3.pkg_1998.math.math_ml.mtext import Mtext
 from crossref.models.org.w3.pkg_1998.math.math_ml.naturalnumbers import (
     Naturalnumbers,
@@ -1318,7 +1367,7 @@ class Math:
             "pattern": r"\s*((#[0-9a-fA-F]{3}([0-9a-fA-F]{3})?)|[aA][qQ][uU][aA]|[bB][lL][aA][cC][kK]|[bB][lL][uU][eE]|[fF][uU][cC][hH][sS][iI][aA]|[gG][rR][aA][yY]|[gG][rR][eE][eE][nN]|[lL][iI][mM][eE]|[mM][aA][rR][oO][oO][nN]|[nN][aA][vV][yY]|[oO][lL][iI][vV][eE]|[pP][uU][rR][pP][lL][eE]|[rR][eE][dD]|[sS][iI][lL][vV][eE][rR]|[tT][eE][aA][lL]|[wW][hH][iI][tT][eE]|[yY][eE][lL][lL][oO][wW])\s*",
         },
     )
-    mathbackground: str | MathValue | None = field(
+    mathbackground: str | CommonPresAttMathbackground | None = field(
         default=None,
         metadata={
             "type": "Attribute",
@@ -1331,7 +1380,7 @@ class Math:
             "type": "Attribute",
         },
     )
-    displaystyle: MathDisplaystyle | None = field(
+    displaystyle: MstyleSpecificattributesDisplaystyle | None = field(
         default=None,
         metadata={
             "type": "Attribute",
@@ -1350,11 +1399,13 @@ class Math:
             "pattern": r"\s*((-?[0-9]*([0-9]\.?|\.[0-9])[0-9]*(e[mx]|in|cm|mm|p[xtc]|%)?)|(negative)?((very){0,2}thi(n|ck)|medium)mathspace)\s*",
         },
     )
-    infixlinebreakstyle: MathInfixlinebreakstyle | None = field(
-        default=None,
-        metadata={
-            "type": "Attribute",
-        },
+    infixlinebreakstyle: MstyleSpecificattributesInfixlinebreakstyle | None = (
+        field(
+            default=None,
+            metadata={
+                "type": "Attribute",
+            },
+        )
     )
     decimalpoint: str | None = field(
         default=None,
@@ -1363,44 +1414,44 @@ class Math:
             "pattern": r"\s*\S\s*",
         },
     )
-    accent: MathAccent | None = field(
+    accent: MstyleGeneralattributesAccent | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    accentunder: MathAccentunder | None = field(
+    accentunder: MstyleGeneralattributesAccentunder | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    align: MathAlign | None = field(
+    align: MstyleGeneralattributesAlign | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    alignmentscope: list[MathValue] = field(
+    alignmentscope: list[MstyleGeneralattributesAlignmentscope] = field(
         default_factory=list,
         metadata={
             "type": "Attribute",
             "tokens": True,
         },
     )
-    bevelled: MathBevelled | None = field(
+    bevelled: MstyleGeneralattributesBevelled | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    charalign: MathCharalign | None = field(
+    charalign: MstyleGeneralattributesCharalign | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    charspacing: str | MathValue | None = field(
+    charspacing: str | MstyleGeneralattributesCharspacing | None = field(
         default=None,
         metadata={
             "type": "Attribute",
@@ -1442,21 +1493,21 @@ class Math:
             "type": "Attribute",
         },
     )
-    columnwidth: list[MathValue] = field(
+    columnwidth: list[MstyleGeneralattributesColumnwidth] = field(
         default_factory=list,
         metadata={
             "type": "Attribute",
             "tokens": True,
         },
     )
-    crossout: list[MathValue] = field(
+    crossout: list[MstyleGeneralattributesCrossout] = field(
         default_factory=list,
         metadata={
             "type": "Attribute",
             "tokens": True,
         },
     )
-    denomalign: MathDenomalign | None = field(
+    denomalign: MstyleGeneralattributesDenomalign | None = field(
         default=None,
         metadata={
             "type": "Attribute",
@@ -1469,37 +1520,37 @@ class Math:
             "pattern": r"\s*((-?[0-9]*([0-9]\.?|\.[0-9])[0-9]*(e[mx]|in|cm|mm|p[xtc]|%)?)|(negative)?((very){0,2}thi(n|ck)|medium)mathspace)\s*",
         },
     )
-    dir: MathDir | None = field(
+    dir: MstyleGeneralattributesDir | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    edge: MathEdge | None = field(
+    edge: MstyleGeneralattributesEdge | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    equalcolumns: MathEqualcolumns | None = field(
+    equalcolumns: MstyleGeneralattributesEqualcolumns | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    equalrows: MathEqualrows | None = field(
+    equalrows: MstyleGeneralattributesEqualrows | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    fence: MathFence | None = field(
+    fence: MstyleGeneralattributesFence | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    form: MathForm | None = field(
+    form: MstyleGeneralattributesForm | None = field(
         default=None,
         metadata={
             "type": "Attribute",
@@ -1533,19 +1584,19 @@ class Math:
             "pattern": r"\s*((-?[0-9]*([0-9]\.?|\.[0-9])[0-9]*(e[mx]|in|cm|mm|p[xtc]|%)?)|(negative)?((very){0,2}thi(n|ck)|medium)mathspace)\s*",
         },
     )
-    indentalign: MathIndentalign | None = field(
+    indentalign: MstyleGeneralattributesIndentalign | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    indentalignfirst: MathIndentalignfirst | None = field(
+    indentalignfirst: MstyleGeneralattributesIndentalignfirst | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    indentalignlast: MathIndentalignlast | None = field(
+    indentalignlast: MstyleGeneralattributesIndentalignlast | None = field(
         default=None,
         metadata={
             "type": "Attribute",
@@ -1558,19 +1609,23 @@ class Math:
             "pattern": r"\s*((-?[0-9]*([0-9]\.?|\.[0-9])[0-9]*(e[mx]|in|cm|mm|p[xtc]|%)?)|(negative)?((very){0,2}thi(n|ck)|medium)mathspace)\s*",
         },
     )
-    indentshiftfirst: str | MathValue | None = field(
-        default=None,
-        metadata={
-            "type": "Attribute",
-            "pattern": r"\s*((-?[0-9]*([0-9]\.?|\.[0-9])[0-9]*(e[mx]|in|cm|mm|p[xtc]|%)?)|(negative)?((very){0,2}thi(n|ck)|medium)mathspace)\s*",
-        },
+    indentshiftfirst: str | MstyleGeneralattributesIndentshiftfirst | None = (
+        field(
+            default=None,
+            metadata={
+                "type": "Attribute",
+                "pattern": r"\s*((-?[0-9]*([0-9]\.?|\.[0-9])[0-9]*(e[mx]|in|cm|mm|p[xtc]|%)?)|(negative)?((very){0,2}thi(n|ck)|medium)mathspace)\s*",
+            },
+        )
     )
-    indentshiftlast: str | MathValue | None = field(
-        default=None,
-        metadata={
-            "type": "Attribute",
-            "pattern": r"\s*((-?[0-9]*([0-9]\.?|\.[0-9])[0-9]*(e[mx]|in|cm|mm|p[xtc]|%)?)|(negative)?((very){0,2}thi(n|ck)|medium)mathspace)\s*",
-        },
+    indentshiftlast: str | MstyleGeneralattributesIndentshiftlast | None = (
+        field(
+            default=None,
+            metadata={
+                "type": "Attribute",
+                "pattern": r"\s*((-?[0-9]*([0-9]\.?|\.[0-9])[0-9]*(e[mx]|in|cm|mm|p[xtc]|%)?)|(negative)?((very){0,2}thi(n|ck)|medium)mathspace)\s*",
+            },
+        )
     )
     indenttarget: object | None = field(
         default=None,
@@ -1578,7 +1633,7 @@ class Math:
             "type": "Attribute",
         },
     )
-    largeop: MathLargeop | None = field(
+    largeop: MstyleGeneralattributesLargeop | None = field(
         default=None,
         metadata={
             "type": "Attribute",
@@ -1597,7 +1652,7 @@ class Math:
             "type": "Attribute",
         },
     )
-    linebreak: MathLinebreak | None = field(
+    linebreak: MstyleGeneralattributesLinebreak | None = field(
         default=None,
         metadata={
             "type": "Attribute",
@@ -1609,7 +1664,7 @@ class Math:
             "type": "Attribute",
         },
     )
-    linebreakstyle: MathLinebreakstyle | None = field(
+    linebreakstyle: MstyleGeneralattributesLinebreakstyle | None = field(
         default=None,
         metadata={
             "type": "Attribute",
@@ -1622,20 +1677,20 @@ class Math:
             "pattern": r"\s*((-?[0-9]*([0-9]\.?|\.[0-9])[0-9]*(e[mx]|in|cm|mm|p[xtc]|%)?)|(negative)?((very){0,2}thi(n|ck)|medium)mathspace)\s*",
         },
     )
-    linethickness: str | MathValue | None = field(
+    linethickness: str | MstyleGeneralattributesLinethickness | None = field(
         default=None,
         metadata={
             "type": "Attribute",
             "pattern": r"\s*((-?[0-9]*([0-9]\.?|\.[0-9])[0-9]*(e[mx]|in|cm|mm|p[xtc]|%)?)|(negative)?((very){0,2}thi(n|ck)|medium)mathspace)\s*",
         },
     )
-    location: MathLocation | None = field(
+    location: MstyleGeneralattributesLocation | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    longdivstyle: MathLongdivstyle | None = field(
+    longdivstyle: MstyleGeneralattributesLongdivstyle | None = field(
         default=None,
         metadata={
             "type": "Attribute",
@@ -1654,20 +1709,20 @@ class Math:
             "pattern": r"\s*((-?[0-9]*([0-9]\.?|\.[0-9])[0-9]*(e[mx]|in|cm|mm|p[xtc]|%)?)|(negative)?((very){0,2}thi(n|ck)|medium)mathspace)\s*",
         },
     )
-    mathsize: str | MathValue | None = field(
+    mathsize: str | MstyleGeneralattributesMathsize | None = field(
         default=None,
         metadata={
             "type": "Attribute",
             "pattern": r"\s*((-?[0-9]*([0-9]\.?|\.[0-9])[0-9]*(e[mx]|in|cm|mm|p[xtc]|%)?)|(negative)?((very){0,2}thi(n|ck)|medium)mathspace)\s*",
         },
     )
-    mathvariant: MathMathvariant | None = field(
+    mathvariant: MstyleGeneralattributesMathvariant | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    maxsize: str | MathValue | None = field(
+    maxsize: str | MstyleGeneralattributesMaxsize | None = field(
         default=None,
         metadata={
             "type": "Attribute",
@@ -1688,18 +1743,20 @@ class Math:
             "pattern": r"\s*((-?[0-9]*([0-9]\.?|\.[0-9])[0-9]*(e[mx]|in|cm|mm|p[xtc]|%)?)|(negative)?((very){0,2}thi(n|ck)|medium)mathspace)\s*",
         },
     )
-    movablelimits: MathMovablelimits | None = field(
+    movablelimits: MstyleGeneralattributesMovablelimits | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    mslinethickness: str | MathValue | None = field(
-        default=None,
-        metadata={
-            "type": "Attribute",
-            "pattern": r"\s*((-?[0-9]*([0-9]\.?|\.[0-9])[0-9]*(e[mx]|in|cm|mm|p[xtc]|%)?)|(negative)?((very){0,2}thi(n|ck)|medium)mathspace)\s*",
-        },
+    mslinethickness: str | MstyleGeneralattributesMslinethickness | None = (
+        field(
+            default=None,
+            metadata={
+                "type": "Attribute",
+                "pattern": r"\s*((-?[0-9]*([0-9]\.?|\.[0-9])[0-9]*(e[mx]|in|cm|mm|p[xtc]|%)?)|(negative)?((very){0,2}thi(n|ck)|medium)mathspace)\s*",
+            },
+        )
     )
     notation: object | None = field(
         default=None,
@@ -1707,7 +1764,7 @@ class Math:
             "type": "Attribute",
         },
     )
-    numalign: MathNumalign | None = field(
+    numalign: MstyleGeneralattributesNumalign | None = field(
         default=None,
         metadata={
             "type": "Attribute",
@@ -1780,7 +1837,7 @@ class Math:
             "type": "Attribute",
         },
     )
-    separator: MathSeparator | None = field(
+    separator: MstyleGeneralattributesSeparator | None = field(
         default=None,
         metadata={
             "type": "Attribute",
@@ -1798,19 +1855,19 @@ class Math:
             "type": "Attribute",
         },
     )
-    side: MathSide | None = field(
+    side: MstyleGeneralattributesSide | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    stackalign: MathStackalign | None = field(
+    stackalign: MstyleGeneralattributesStackalign | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    stretchy: MathStretchy | None = field(
+    stretchy: MstyleGeneralattributesStretchy | None = field(
         default=None,
         metadata={
             "type": "Attribute",
@@ -1830,7 +1887,7 @@ class Math:
             "pattern": r"\s*((-?[0-9]*([0-9]\.?|\.[0-9])[0-9]*(e[mx]|in|cm|mm|p[xtc]|%)?)|(negative)?((very){0,2}thi(n|ck)|medium)mathspace)\s*",
         },
     )
-    symmetric: MathSymmetric | None = field(
+    symmetric: MstyleGeneralattributesSymmetric | None = field(
         default=None,
         metadata={
             "type": "Attribute",
@@ -1895,7 +1952,7 @@ class Math:
             "namespace": "##other",
         },
     )
-    display: MathDisplay | None = field(
+    display: MathAttributesDisplay | None = field(
         default=None,
         metadata={
             "type": "Attribute",
@@ -1908,7 +1965,7 @@ class Math:
             "pattern": r"\s*((-?[0-9]*([0-9]\.?|\.[0-9])[0-9]*(e[mx]|in|cm|mm|p[xtc]|%)?)|(negative)?((very){0,2}thi(n|ck)|medium)mathspace)\s*",
         },
     )
-    overflow: MathOverflow | None = field(
+    overflow: MathAttributesOverflow | None = field(
         default=None,
         metadata={
             "type": "Attribute",
@@ -1936,7 +1993,7 @@ class Math:
             "pattern": r"\s*((-?[0-9]*([0-9]\.?|\.[0-9])[0-9]*(e[mx]|in|cm|mm|p[xtc]|%)?)|(negative)?((very){0,2}thi(n|ck)|medium)mathspace)\s*",
         },
     )
-    altimg_valign: str | MathValue | None = field(
+    altimg_valign: str | MathAttributesAltimgValign | None = field(
         default=None,
         metadata={
             "name": "altimg-valign",

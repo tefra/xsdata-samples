@@ -2,11 +2,11 @@ from __future__ import annotations
 
 from dataclasses import dataclass, field
 
-from crossref.models.org.crossref.relations.inter_work_relation_identifier_type import (
-    InterWorkRelationIdentifierType,
-)
 from crossref.models.org.crossref.relations.inter_work_relation_relationship_type import (
     InterWorkRelationRelationshipType,
+)
+from crossref.models.org.crossref.relations.relations_type_atts_identifier_type import (
+    RelationsTypeAttsIdentifierType,
 )
 
 __NAMESPACE__ = "http://www.crossref.org/relations.xsd"
@@ -34,7 +34,7 @@ class InterWorkRelation:
             "type": "Attribute",
         }
     )
-    identifier_type: InterWorkRelationIdentifierType = field(
+    identifier_type: RelationsTypeAttsIdentifierType = field(
         metadata={
             "name": "identifier-type",
             "type": "Attribute",

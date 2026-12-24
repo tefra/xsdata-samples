@@ -18,8 +18,8 @@ from crossref.models.org.crossref.schema.pkg_5.pkg_5.doi_data import DoiData
 from crossref.models.org.crossref.schema.pkg_5.pkg_5.institution import (
     Institution,
 )
-from crossref.models.org.crossref.schema.pkg_5.pkg_5.peer_review_language import (
-    PeerReviewLanguage,
+from crossref.models.org.crossref.schema.pkg_5.pkg_5.language_atts_language import (
+    LanguageAttsLanguage,
 )
 from crossref.models.org.crossref.schema.pkg_5.pkg_5.peer_review_recommendation import (
     PeerReviewRecommendation,
@@ -159,7 +159,7 @@ class PeerReview:
             "type": "Attribute",
         },
     )
-    language: PeerReviewLanguage | None = field(
+    language: LanguageAttsLanguage | None = field(
         default=None,
         metadata={
             "type": "Attribute",

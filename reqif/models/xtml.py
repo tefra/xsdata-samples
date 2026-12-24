@@ -14,7 +14,7 @@ from reqif.models.org.w3.xml.pkg_1998.namespace import (
 __NAMESPACE__ = "http://www.w3.org/1999/xhtml"
 
 
-class XhtmlColTypeAlign(StrEnum):
+class XhtmlCellHalignAttribAlign(StrEnum):
     LEFT = "left"
     CENTER = "center"
     RIGHT = "right"
@@ -22,39 +22,14 @@ class XhtmlColTypeAlign(StrEnum):
     CHAR = "char"
 
 
-class XhtmlColTypeValign(StrEnum):
+class XhtmlCellValignAttribValign(StrEnum):
     TOP = "top"
     MIDDLE = "middle"
     BOTTOM = "bottom"
     BASELINE = "baseline"
 
 
-class XhtmlColgroupTypeAlign(StrEnum):
-    LEFT = "left"
-    CENTER = "center"
-    RIGHT = "right"
-    JUSTIFY = "justify"
-    CHAR = "char"
-
-
-class XhtmlColgroupTypeValign(StrEnum):
-    TOP = "top"
-    MIDDLE = "middle"
-    BOTTOM = "bottom"
-    BASELINE = "baseline"
-
-
-class XhtmlObjectTypeDeclare(StrEnum):
-    DECLARE = "declare"
-
-
-class XhtmlParamTypeValuetype(StrEnum):
-    DATA = "data"
-    REF = "ref"
-    OBJECT = "object"
-
-
-class XhtmlTableTypeFrame(StrEnum):
+class XhtmlFrameAttribFrame(StrEnum):
     VOID = "void"
     ABOVE = "above"
     BELOW = "below"
@@ -66,7 +41,17 @@ class XhtmlTableTypeFrame(StrEnum):
     BORDER = "border"
 
 
-class XhtmlTableTypeRules(StrEnum):
+class XhtmlObjectAttlistDeclare(StrEnum):
+    DECLARE = "declare"
+
+
+class XhtmlParamAttlistValuetype(StrEnum):
+    DATA = "data"
+    REF = "ref"
+    OBJECT = "object"
+
+
+class XhtmlRulesAttribRules(StrEnum):
     NONE = "none"
     GROUPS = "groups"
     ROWS = "rows"
@@ -74,108 +59,11 @@ class XhtmlTableTypeRules(StrEnum):
     ALL = "all"
 
 
-class XhtmlTbodyTypeAlign(StrEnum):
-    LEFT = "left"
-    CENTER = "center"
-    RIGHT = "right"
-    JUSTIFY = "justify"
-    CHAR = "char"
-
-
-class XhtmlTbodyTypeValign(StrEnum):
-    TOP = "top"
-    MIDDLE = "middle"
-    BOTTOM = "bottom"
-    BASELINE = "baseline"
-
-
-class XhtmlTdTypeAlign(StrEnum):
-    LEFT = "left"
-    CENTER = "center"
-    RIGHT = "right"
-    JUSTIFY = "justify"
-    CHAR = "char"
-
-
-class XhtmlTdTypeScope(StrEnum):
+class XhtmlScopeAttribScope(StrEnum):
     ROW = "row"
     COL = "col"
     ROWGROUP = "rowgroup"
     COLGROUP = "colgroup"
-
-
-class XhtmlTdTypeValign(StrEnum):
-    TOP = "top"
-    MIDDLE = "middle"
-    BOTTOM = "bottom"
-    BASELINE = "baseline"
-
-
-class XhtmlTfootTypeAlign(StrEnum):
-    LEFT = "left"
-    CENTER = "center"
-    RIGHT = "right"
-    JUSTIFY = "justify"
-    CHAR = "char"
-
-
-class XhtmlTfootTypeValign(StrEnum):
-    TOP = "top"
-    MIDDLE = "middle"
-    BOTTOM = "bottom"
-    BASELINE = "baseline"
-
-
-class XhtmlThTypeAlign(StrEnum):
-    LEFT = "left"
-    CENTER = "center"
-    RIGHT = "right"
-    JUSTIFY = "justify"
-    CHAR = "char"
-
-
-class XhtmlThTypeScope(StrEnum):
-    ROW = "row"
-    COL = "col"
-    ROWGROUP = "rowgroup"
-    COLGROUP = "colgroup"
-
-
-class XhtmlThTypeValign(StrEnum):
-    TOP = "top"
-    MIDDLE = "middle"
-    BOTTOM = "bottom"
-    BASELINE = "baseline"
-
-
-class XhtmlTheadTypeAlign(StrEnum):
-    LEFT = "left"
-    CENTER = "center"
-    RIGHT = "right"
-    JUSTIFY = "justify"
-    CHAR = "char"
-
-
-class XhtmlTheadTypeValign(StrEnum):
-    TOP = "top"
-    MIDDLE = "middle"
-    BOTTOM = "bottom"
-    BASELINE = "baseline"
-
-
-class XhtmlTrTypeAlign(StrEnum):
-    LEFT = "left"
-    CENTER = "center"
-    RIGHT = "right"
-    JUSTIFY = "justify"
-    CHAR = "char"
-
-
-class XhtmlTrTypeValign(StrEnum):
-    TOP = "top"
-    MIDDLE = "middle"
-    BOTTOM = "bottom"
-    BASELINE = "baseline"
 
 
 @dataclass(kw_only=True)
@@ -270,7 +158,7 @@ class XhtmlColType:
             "pattern": r"\d*\*",
         },
     )
-    align: XhtmlColTypeAlign | None = field(
+    align: XhtmlCellHalignAttribAlign | None = field(
         default=None,
         metadata={
             "type": "Attribute",
@@ -290,7 +178,7 @@ class XhtmlColType:
             "pattern": r"\d+[%]|\d*\.\d+[%]",
         },
     )
-    valign: XhtmlColTypeValign | None = field(
+    valign: XhtmlCellValignAttribValign | None = field(
         default=None,
         metadata={
             "type": "Attribute",
@@ -367,8 +255,8 @@ class XhtmlParamType:
             "type": "Attribute",
         },
     )
-    valuetype: XhtmlParamTypeValuetype = field(
-        default=XhtmlParamTypeValuetype.DATA,
+    valuetype: XhtmlParamAttlistValuetype = field(
+        default=XhtmlParamAttlistValuetype.DATA,
         metadata={
             "type": "Attribute",
         },
@@ -801,7 +689,7 @@ class XhtmlColgroupType:
             "pattern": r"\d*\*",
         },
     )
-    align: XhtmlColgroupTypeAlign | None = field(
+    align: XhtmlCellHalignAttribAlign | None = field(
         default=None,
         metadata={
             "type": "Attribute",
@@ -821,7 +709,7 @@ class XhtmlColgroupType:
             "pattern": r"\d+[%]|\d*\.\d+[%]",
         },
     )
-    valign: XhtmlColgroupTypeValign | None = field(
+    valign: XhtmlCellValignAttribValign | None = field(
         default=None,
         metadata={
             "type": "Attribute",
@@ -7153,7 +7041,7 @@ class XhtmlObjectType:
             "type": "Attribute",
         },
     )
-    declare: XhtmlObjectTypeDeclare | None = field(
+    declare: XhtmlObjectAttlistDeclare | None = field(
         default=None,
         metadata={
             "type": "Attribute",
@@ -7972,7 +7860,7 @@ class XhtmlTdType:
             "tokens": True,
         },
     )
-    scope: XhtmlTdTypeScope | None = field(
+    scope: XhtmlScopeAttribScope | None = field(
         default=None,
         metadata={
             "type": "Attribute",
@@ -7990,7 +7878,7 @@ class XhtmlTdType:
             "type": "Attribute",
         },
     )
-    align: XhtmlTdTypeAlign | None = field(
+    align: XhtmlCellHalignAttribAlign | None = field(
         default=None,
         metadata={
             "type": "Attribute",
@@ -8010,7 +7898,7 @@ class XhtmlTdType:
             "pattern": r"\d+[%]|\d*\.\d+[%]",
         },
     )
-    valign: XhtmlTdTypeValign | None = field(
+    valign: XhtmlCellValignAttribValign | None = field(
         default=None,
         metadata={
             "type": "Attribute",
@@ -8328,7 +8216,7 @@ class XhtmlThType:
             "tokens": True,
         },
     )
-    scope: XhtmlThTypeScope | None = field(
+    scope: XhtmlScopeAttribScope | None = field(
         default=None,
         metadata={
             "type": "Attribute",
@@ -8346,7 +8234,7 @@ class XhtmlThType:
             "type": "Attribute",
         },
     )
-    align: XhtmlThTypeAlign | None = field(
+    align: XhtmlCellHalignAttribAlign | None = field(
         default=None,
         metadata={
             "type": "Attribute",
@@ -8366,7 +8254,7 @@ class XhtmlThType:
             "pattern": r"\d+[%]|\d*\.\d+[%]",
         },
     )
-    valign: XhtmlThTypeValign | None = field(
+    valign: XhtmlCellValignAttribValign | None = field(
         default=None,
         metadata={
             "type": "Attribute",
@@ -8679,7 +8567,7 @@ class XhtmlTrType:
             "type": "Attribute",
         },
     )
-    align: XhtmlTrTypeAlign | None = field(
+    align: XhtmlCellHalignAttribAlign | None = field(
         default=None,
         metadata={
             "type": "Attribute",
@@ -8699,7 +8587,7 @@ class XhtmlTrType:
             "pattern": r"\d+[%]|\d*\.\d+[%]",
         },
     )
-    valign: XhtmlTrTypeValign | None = field(
+    valign: XhtmlCellValignAttribValign | None = field(
         default=None,
         metadata={
             "type": "Attribute",
@@ -8760,7 +8648,7 @@ class XhtmlTbodyType:
             "type": "Attribute",
         },
     )
-    align: XhtmlTbodyTypeAlign | None = field(
+    align: XhtmlCellHalignAttribAlign | None = field(
         default=None,
         metadata={
             "type": "Attribute",
@@ -8780,7 +8668,7 @@ class XhtmlTbodyType:
             "pattern": r"\d+[%]|\d*\.\d+[%]",
         },
     )
-    valign: XhtmlTbodyTypeValign | None = field(
+    valign: XhtmlCellValignAttribValign | None = field(
         default=None,
         metadata={
             "type": "Attribute",
@@ -8841,7 +8729,7 @@ class XhtmlTfootType:
             "type": "Attribute",
         },
     )
-    align: XhtmlTfootTypeAlign | None = field(
+    align: XhtmlCellHalignAttribAlign | None = field(
         default=None,
         metadata={
             "type": "Attribute",
@@ -8861,7 +8749,7 @@ class XhtmlTfootType:
             "pattern": r"\d+[%]|\d*\.\d+[%]",
         },
     )
-    valign: XhtmlTfootTypeValign | None = field(
+    valign: XhtmlCellValignAttribValign | None = field(
         default=None,
         metadata={
             "type": "Attribute",
@@ -8922,7 +8810,7 @@ class XhtmlTheadType:
             "type": "Attribute",
         },
     )
-    align: XhtmlTheadTypeAlign | None = field(
+    align: XhtmlCellHalignAttribAlign | None = field(
         default=None,
         metadata={
             "type": "Attribute",
@@ -8942,7 +8830,7 @@ class XhtmlTheadType:
             "pattern": r"\d+[%]|\d*\.\d+[%]",
         },
     )
-    valign: XhtmlTheadTypeValign | None = field(
+    valign: XhtmlCellValignAttribValign | None = field(
         default=None,
         metadata={
             "type": "Attribute",
@@ -9063,13 +8951,13 @@ class XhtmlTableType:
             "type": "Attribute",
         },
     )
-    frame: XhtmlTableTypeFrame | None = field(
+    frame: XhtmlFrameAttribFrame | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    rules: XhtmlTableTypeRules | None = field(
+    rules: XhtmlRulesAttribRules | None = field(
         default=None,
         metadata={
             "type": "Attribute",

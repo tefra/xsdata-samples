@@ -8,11 +8,11 @@ from crossref.models.org.crossref.schema.pkg_5.pkg_5.component_list import (
 from crossref.models.org.crossref.schema.pkg_5.pkg_5.content_item import (
     ContentItem,
 )
+from crossref.models.org.crossref.schema.pkg_5.pkg_5.publication_type_atts_publication_type import (
+    PublicationTypeAttsPublicationType,
+)
 from crossref.models.org.crossref.schema.pkg_5.pkg_5.report_paper_metadata import (
     ReportPaperMetadata,
-)
-from crossref.models.org.crossref.schema.pkg_5.pkg_5.report_paper_publication_type import (
-    ReportPaperPublicationType,
 )
 from crossref.models.org.crossref.schema.pkg_5.pkg_5.report_paper_series_metadata import (
     ReportPaperSeriesMetadata,
@@ -58,8 +58,8 @@ class ReportPaper:
             "type": "Element",
         },
     )
-    publication_type: ReportPaperPublicationType = field(
-        default=ReportPaperPublicationType.FULL_TEXT,
+    publication_type: PublicationTypeAttsPublicationType = field(
+        default=PublicationTypeAttsPublicationType.FULL_TEXT,
         metadata={
             "type": "Attribute",
         },

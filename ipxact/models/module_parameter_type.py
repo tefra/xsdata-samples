@@ -7,15 +7,13 @@ from ipxact.models.display_name import DisplayName
 from ipxact.models.format_type import FormatType
 from ipxact.models.left import Left
 from ipxact.models.module_parameter_arrays import ModuleParameterArrays
-from ipxact.models.module_parameter_type_prefix import (
-    ModuleParameterTypePrefix,
-)
-from ipxact.models.module_parameter_type_resolve import (
-    ModuleParameterTypeResolve,
-)
-from ipxact.models.module_parameter_type_unit import ModuleParameterTypeUnit
 from ipxact.models.module_parameter_type_usage_type import (
     ModuleParameterTypeUsageType,
+)
+from ipxact.models.parameter_att_prefix import ParameterAttPrefix
+from ipxact.models.parameter_att_unit import ParameterAttUnit
+from ipxact.models.parameter_resolve_att_resolve import (
+    ParameterResolveAttResolve,
 )
 from ipxact.models.right import Right
 from ipxact.models.short_description import ShortDescription
@@ -223,20 +221,20 @@ class ModuleParameterType:
             "type": "Attribute",
         },
     )
-    prefix: ModuleParameterTypePrefix | None = field(
+    prefix: ParameterAttPrefix | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    unit: ModuleParameterTypeUnit | None = field(
+    unit: ParameterAttUnit | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    resolve: ModuleParameterTypeResolve = field(
-        default=ModuleParameterTypeResolve.IMMEDIATE,
+    resolve: ParameterResolveAttResolve = field(
+        default=ParameterResolveAttResolve.IMMEDIATE,
         metadata={
             "type": "Attribute",
         },

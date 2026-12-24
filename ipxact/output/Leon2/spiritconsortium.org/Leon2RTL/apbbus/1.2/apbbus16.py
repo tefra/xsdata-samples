@@ -23,7 +23,7 @@ from ipxact.models.model import Model
 from ipxact.models.model_type import ModelType
 from ipxact.models.module_parameter_type import ModuleParameterType
 from ipxact.models.parameter import Parameter
-from ipxact.models.parameter_type_resolve import ParameterTypeResolve
+from ipxact.models.parameter_resolve_att_resolve import ParameterResolveAttResolve
 from ipxact.models.parameters import Parameters
 from ipxact.models.port import Port
 from ipxact.models.port_wire_type import PortWireType
@@ -220,7 +220,7 @@ obj = Component(
                             minimum='0',
                             maximum='262144',
                             type_value=FormatType.LONGINT,
-                            resolve=ParameterTypeResolve.USER
+                            resolve=ParameterResolveAttResolve.USER
                         ),
                         Parameter(
                             name='rangeSlv0',
@@ -235,7 +235,7 @@ obj = Component(
                             minimum='0',
                             maximum='262144',
                             type_value=FormatType.LONGINT,
-                            resolve=ParameterTypeResolve.USER
+                            resolve=ParameterResolveAttResolve.USER
                         ),
                     ]
                 )
@@ -341,7 +341,7 @@ obj = Component(
                             minimum='0',
                             maximum='262144',
                             type_value=FormatType.LONGINT,
-                            resolve=ParameterTypeResolve.USER
+                            resolve=ParameterResolveAttResolve.USER
                         ),
                         Parameter(
                             name='rangeSlv1',
@@ -356,7 +356,7 @@ obj = Component(
                             minimum='0',
                             maximum='262144',
                             type_value=FormatType.LONGINT,
-                            resolve=ParameterTypeResolve.USER
+                            resolve=ParameterResolveAttResolve.USER
                         ),
                     ]
                 )
@@ -462,7 +462,7 @@ obj = Component(
                             minimum='0',
                             maximum='262144',
                             type_value=FormatType.LONGINT,
-                            resolve=ParameterTypeResolve.USER
+                            resolve=ParameterResolveAttResolve.USER
                         ),
                         Parameter(
                             name='rangeSlv2',
@@ -477,7 +477,7 @@ obj = Component(
                             minimum='0',
                             maximum='262144',
                             type_value=FormatType.LONGINT,
-                            resolve=ParameterTypeResolve.USER
+                            resolve=ParameterResolveAttResolve.USER
                         ),
                     ]
                 )
@@ -583,7 +583,7 @@ obj = Component(
                             minimum='0',
                             maximum='262144',
                             type_value=FormatType.LONGINT,
-                            resolve=ParameterTypeResolve.USER
+                            resolve=ParameterResolveAttResolve.USER
                         ),
                         Parameter(
                             name='rangeSlv3',
@@ -598,7 +598,7 @@ obj = Component(
                             minimum='0',
                             maximum='262144',
                             type_value=FormatType.LONGINT,
-                            resolve=ParameterTypeResolve.USER
+                            resolve=ParameterResolveAttResolve.USER
                         ),
                     ]
                 )
@@ -704,7 +704,7 @@ obj = Component(
                             minimum='0',
                             maximum='262144',
                             type_value=FormatType.LONGINT,
-                            resolve=ParameterTypeResolve.USER
+                            resolve=ParameterResolveAttResolve.USER
                         ),
                         Parameter(
                             name='rangeSlv4',
@@ -719,7 +719,7 @@ obj = Component(
                             minimum='0',
                             maximum='262144',
                             type_value=FormatType.LONGINT,
-                            resolve=ParameterTypeResolve.USER
+                            resolve=ParameterResolveAttResolve.USER
                         ),
                     ]
                 )
@@ -825,7 +825,7 @@ obj = Component(
                             minimum='0',
                             maximum='262144',
                             type_value=FormatType.LONGINT,
-                            resolve=ParameterTypeResolve.USER
+                            resolve=ParameterResolveAttResolve.USER
                         ),
                         Parameter(
                             name='rangeSlv5',
@@ -840,7 +840,7 @@ obj = Component(
                             minimum='0',
                             maximum='262144',
                             type_value=FormatType.LONGINT,
-                            resolve=ParameterTypeResolve.USER
+                            resolve=ParameterResolveAttResolve.USER
                         ),
                     ]
                 )
@@ -946,7 +946,7 @@ obj = Component(
                             minimum='0',
                             maximum='262144',
                             type_value=FormatType.LONGINT,
-                            resolve=ParameterTypeResolve.USER
+                            resolve=ParameterResolveAttResolve.USER
                         ),
                         Parameter(
                             name='rangeSlv6',
@@ -961,7 +961,7 @@ obj = Component(
                             minimum='0',
                             maximum='262144',
                             type_value=FormatType.LONGINT,
-                            resolve=ParameterTypeResolve.USER
+                            resolve=ParameterResolveAttResolve.USER
                         ),
                     ]
                 )
@@ -1067,7 +1067,7 @@ obj = Component(
                             minimum='0',
                             maximum='262144',
                             type_value=FormatType.LONGINT,
-                            resolve=ParameterTypeResolve.USER
+                            resolve=ParameterResolveAttResolve.USER
                         ),
                         Parameter(
                             name='rangeSlv7',
@@ -1082,7 +1082,7 @@ obj = Component(
                             minimum='0',
                             maximum='262144',
                             type_value=FormatType.LONGINT,
-                            resolve=ParameterTypeResolve.USER
+                            resolve=ParameterResolveAttResolve.USER
                         ),
                     ]
                 )
@@ -1188,7 +1188,7 @@ obj = Component(
                             minimum='0',
                             maximum='262144',
                             type_value=FormatType.LONGINT,
-                            resolve=ParameterTypeResolve.USER
+                            resolve=ParameterResolveAttResolve.USER
                         ),
                         Parameter(
                             name='rangeSlv8',
@@ -1203,7 +1203,7 @@ obj = Component(
                             minimum='0',
                             maximum='262144',
                             type_value=FormatType.LONGINT,
-                            resolve=ParameterTypeResolve.USER
+                            resolve=ParameterResolveAttResolve.USER
                         ),
                     ]
                 )
@@ -1309,7 +1309,7 @@ obj = Component(
                             minimum='0',
                             maximum='262144',
                             type_value=FormatType.LONGINT,
-                            resolve=ParameterTypeResolve.USER
+                            resolve=ParameterResolveAttResolve.USER
                         ),
                         Parameter(
                             name='rangeSlv9',
@@ -1324,7 +1324,7 @@ obj = Component(
                             minimum='0',
                             maximum='262144',
                             type_value=FormatType.LONGINT,
-                            resolve=ParameterTypeResolve.USER
+                            resolve=ParameterResolveAttResolve.USER
                         ),
                     ]
                 )
@@ -1430,7 +1430,7 @@ obj = Component(
                             minimum='0',
                             maximum='262144',
                             type_value=FormatType.LONGINT,
-                            resolve=ParameterTypeResolve.USER
+                            resolve=ParameterResolveAttResolve.USER
                         ),
                         Parameter(
                             name='rangeSlv10',
@@ -1445,7 +1445,7 @@ obj = Component(
                             minimum='0',
                             maximum='262144',
                             type_value=FormatType.LONGINT,
-                            resolve=ParameterTypeResolve.USER
+                            resolve=ParameterResolveAttResolve.USER
                         ),
                     ]
                 )
@@ -1551,7 +1551,7 @@ obj = Component(
                             minimum='0',
                             maximum='262144',
                             type_value=FormatType.LONGINT,
-                            resolve=ParameterTypeResolve.USER
+                            resolve=ParameterResolveAttResolve.USER
                         ),
                         Parameter(
                             name='rangeSlv11',
@@ -1566,7 +1566,7 @@ obj = Component(
                             minimum='0',
                             maximum='262144',
                             type_value=FormatType.LONGINT,
-                            resolve=ParameterTypeResolve.USER
+                            resolve=ParameterResolveAttResolve.USER
                         ),
                     ]
                 )
@@ -1672,7 +1672,7 @@ obj = Component(
                             minimum='0',
                             maximum='262144',
                             type_value=FormatType.LONGINT,
-                            resolve=ParameterTypeResolve.USER
+                            resolve=ParameterResolveAttResolve.USER
                         ),
                         Parameter(
                             name='rangeSlv12',
@@ -1687,7 +1687,7 @@ obj = Component(
                             minimum='0',
                             maximum='262144',
                             type_value=FormatType.LONGINT,
-                            resolve=ParameterTypeResolve.USER
+                            resolve=ParameterResolveAttResolve.USER
                         ),
                     ]
                 )
@@ -1793,7 +1793,7 @@ obj = Component(
                             minimum='0',
                             maximum='262144',
                             type_value=FormatType.LONGINT,
-                            resolve=ParameterTypeResolve.USER
+                            resolve=ParameterResolveAttResolve.USER
                         ),
                         Parameter(
                             name='rangeSlv13',
@@ -1808,7 +1808,7 @@ obj = Component(
                             minimum='0',
                             maximum='262144',
                             type_value=FormatType.LONGINT,
-                            resolve=ParameterTypeResolve.USER
+                            resolve=ParameterResolveAttResolve.USER
                         ),
                     ]
                 )
@@ -1914,7 +1914,7 @@ obj = Component(
                             minimum='0',
                             maximum='262144',
                             type_value=FormatType.LONGINT,
-                            resolve=ParameterTypeResolve.USER
+                            resolve=ParameterResolveAttResolve.USER
                         ),
                         Parameter(
                             name='rangeSlv14',
@@ -1929,7 +1929,7 @@ obj = Component(
                             minimum='0',
                             maximum='262144',
                             type_value=FormatType.LONGINT,
-                            resolve=ParameterTypeResolve.USER
+                            resolve=ParameterResolveAttResolve.USER
                         ),
                     ]
                 )
@@ -2035,7 +2035,7 @@ obj = Component(
                             minimum='0',
                             maximum='262144',
                             type_value=FormatType.LONGINT,
-                            resolve=ParameterTypeResolve.USER
+                            resolve=ParameterResolveAttResolve.USER
                         ),
                         Parameter(
                             name='rangeSlv15',
@@ -2050,7 +2050,7 @@ obj = Component(
                             minimum='0',
                             maximum='262144',
                             type_value=FormatType.LONGINT,
-                            resolve=ParameterTypeResolve.USER
+                            resolve=ParameterResolveAttResolve.USER
                         ),
                     ]
                 )

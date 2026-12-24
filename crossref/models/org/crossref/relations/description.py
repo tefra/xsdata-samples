@@ -2,8 +2,8 @@ from __future__ import annotations
 
 from dataclasses import dataclass, field
 
-from crossref.models.org.crossref.relations.description_language import (
-    DescriptionLanguage,
+from crossref.models.org.crossref.relations.language_atts_language import (
+    LanguageAttsLanguage,
 )
 from crossref.models.org.crossref.relations.xref_faces import (
     B,
@@ -32,7 +32,7 @@ class Description:
         name = "description"
         namespace = "http://www.crossref.org/relations.xsd"
 
-    language: DescriptionLanguage | None = field(
+    language: LanguageAttsLanguage | None = field(
         default=None,
         metadata={
             "type": "Attribute",

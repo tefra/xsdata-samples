@@ -2,8 +2,8 @@ from __future__ import annotations
 
 from dataclasses import dataclass, field
 
-from crossref.models.org.crossref.schema.pkg_5.pkg_5.competing_interest_statement_language import (
-    CompetingInterestStatementLanguage,
+from crossref.models.org.crossref.schema.pkg_5.pkg_5.language_atts_language import (
+    LanguageAttsLanguage,
 )
 from crossref.models.org.crossref.schema.pkg_5.pkg_5.xref_faces import (
     B,
@@ -34,7 +34,7 @@ class CompetingInterestStatement:
         name = "competing_interest_statement"
         namespace = "http://www.crossref.org/schema/5.5.0"
 
-    language: CompetingInterestStatementLanguage | None = field(
+    language: LanguageAttsLanguage | None = field(
         default=None,
         metadata={
             "type": "Attribute",

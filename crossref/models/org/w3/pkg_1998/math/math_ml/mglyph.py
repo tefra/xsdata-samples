@@ -2,17 +2,23 @@ from __future__ import annotations
 
 from dataclasses import dataclass, field
 
-from crossref.models.org.w3.pkg_1998.math.math_ml.mglyph_fontstyle import (
-    MglyphFontstyle,
+from crossref.models.org.w3.pkg_1998.math.math_ml.common_pres_att_mathbackground import (
+    CommonPresAttMathbackground,
 )
-from crossref.models.org.w3.pkg_1998.math.math_ml.mglyph_fontweight import (
-    MglyphFontweight,
+from crossref.models.org.w3.pkg_1998.math.math_ml.deprecated_token_att_background import (
+    DeprecatedTokenAttBackground,
 )
-from crossref.models.org.w3.pkg_1998.math.math_ml.mglyph_mathvariant import (
-    MglyphMathvariant,
+from crossref.models.org.w3.pkg_1998.math.math_ml.deprecated_token_att_fontstyle import (
+    DeprecatedTokenAttFontstyle,
 )
-from crossref.models.org.w3.pkg_1998.math.math_ml.mglyph_value import (
-    MglyphValue,
+from crossref.models.org.w3.pkg_1998.math.math_ml.deprecated_token_att_fontweight import (
+    DeprecatedTokenAttFontweight,
+)
+from crossref.models.org.w3.pkg_1998.math.math_ml.mglyph_deprecatedattributes_mathsize import (
+    MglyphDeprecatedattributesMathsize,
+)
+from crossref.models.org.w3.pkg_1998.math.math_ml.mglyph_deprecatedattributes_mathvariant import (
+    MglyphDeprecatedattributesMathvariant,
 )
 
 __NAMESPACE__ = "http://www.w3.org/1998/Math/MathML"
@@ -76,7 +82,7 @@ class Mglyph:
             "pattern": r"\s*((#[0-9a-fA-F]{3}([0-9a-fA-F]{3})?)|[aA][qQ][uU][aA]|[bB][lL][aA][cC][kK]|[bB][lL][uU][eE]|[fF][uU][cC][hH][sS][iI][aA]|[gG][rR][aA][yY]|[gG][rR][eE][eE][nN]|[lL][iI][mM][eE]|[mM][aA][rR][oO][oO][nN]|[nN][aA][vV][yY]|[oO][lL][iI][vV][eE]|[pP][uU][rR][pP][lL][eE]|[rR][eE][dD]|[sS][iI][lL][vV][eE][rR]|[tT][eE][aA][lL]|[wW][hH][iI][tT][eE]|[yY][eE][lL][lL][oO][wW])\s*",
         },
     )
-    mathbackground: str | MglyphValue | None = field(
+    mathbackground: str | CommonPresAttMathbackground | None = field(
         default=None,
         metadata={
             "type": "Attribute",
@@ -122,13 +128,13 @@ class Mglyph:
             "type": "Attribute",
         },
     )
-    mathvariant: MglyphMathvariant | None = field(
+    mathvariant: MglyphDeprecatedattributesMathvariant | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    mathsize: str | MglyphValue | None = field(
+    mathsize: str | MglyphDeprecatedattributesMathsize | None = field(
         default=None,
         metadata={
             "type": "Attribute",
@@ -141,13 +147,13 @@ class Mglyph:
             "type": "Attribute",
         },
     )
-    fontweight: MglyphFontweight | None = field(
+    fontweight: DeprecatedTokenAttFontweight | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    fontstyle: MglyphFontstyle | None = field(
+    fontstyle: DeprecatedTokenAttFontstyle | None = field(
         default=None,
         metadata={
             "type": "Attribute",
@@ -167,7 +173,7 @@ class Mglyph:
             "pattern": r"\s*((#[0-9a-fA-F]{3}([0-9a-fA-F]{3})?)|[aA][qQ][uU][aA]|[bB][lL][aA][cC][kK]|[bB][lL][uU][eE]|[fF][uU][cC][hH][sS][iI][aA]|[gG][rR][aA][yY]|[gG][rR][eE][eE][nN]|[lL][iI][mM][eE]|[mM][aA][rR][oO][oO][nN]|[nN][aA][vV][yY]|[oO][lL][iI][vV][eE]|[pP][uU][rR][pP][lL][eE]|[rR][eE][dD]|[sS][iI][lL][vV][eE][rR]|[tT][eE][aA][lL]|[wW][hH][iI][tT][eE]|[yY][eE][lL][lL][oO][wW])\s*",
         },
     )
-    background: str | MglyphValue | None = field(
+    background: str | DeprecatedTokenAttBackground | None = field(
         default=None,
         metadata={
             "type": "Attribute",

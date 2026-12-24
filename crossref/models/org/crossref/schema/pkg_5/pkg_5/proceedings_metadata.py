@@ -7,10 +7,10 @@ from crossref.models.org.crossref.schema.pkg_5.pkg_5.archive_locations import (
 )
 from crossref.models.org.crossref.schema.pkg_5.pkg_5.doi_data import DoiData
 from crossref.models.org.crossref.schema.pkg_5.pkg_5.isbn import Isbn
-from crossref.models.org.crossref.schema.pkg_5.pkg_5.noisbn import Noisbn
-from crossref.models.org.crossref.schema.pkg_5.pkg_5.proceedings_metadata_language import (
-    ProceedingsMetadataLanguage,
+from crossref.models.org.crossref.schema.pkg_5.pkg_5.language_atts_language import (
+    LanguageAttsLanguage,
 )
+from crossref.models.org.crossref.schema.pkg_5.pkg_5.noisbn import Noisbn
 from crossref.models.org.crossref.schema.pkg_5.pkg_5.proceedings_subject import (
     ProceedingsSubject,
 )
@@ -97,7 +97,7 @@ class ProceedingsMetadata:
             "type": "Element",
         },
     )
-    language: ProceedingsMetadataLanguage | None = field(
+    language: LanguageAttsLanguage | None = field(
         default=None,
         metadata={
             "type": "Attribute",
