@@ -20,23 +20,7 @@ COLORS = [
 ]
 RESET = "\033[0m"
 
-IHE_SOURCES = (
-    "schema/IHE/RMD.xsd",
-    "wsdl/PDQSupplier.wsdl",
-    "wsdl/PIXConsumer.wsdl",
-    "wsdl/PIXManager.wsdl",
-    "wsdl/RMU_UpdateResponder.wsdl",
-    "wsdl/XCAInitiatingGatewayQuery.wsdl",
-    "wsdl/XCAInitiatingGatewayRetrieve.wsdl",
-    "wsdl/XCARespondingGatewayQuery.wsdl",
-    "wsdl/XCARespondingGatewayRetrieve.wsdl",
-    "wsdl/XCPDRespondingGateway.wsdl",
-    "wsdl/XDS.b_DocumentConsumerQuery.wsdl",
-    "wsdl/XDS.b_DocumentConsumerRetrieve.wsdl",
-    "wsdl/XDS.b_DocumentRegistry.wsdl",
-    "wsdl/XDS.b_DocumentRepository.wsdl",
-)
-
+# The CI of xsdata and its plugins parses this, keep it a plain literal
 SUITES = {
     "aixm": "aixm/schemas/www.aixm.aero/schema/5.1.1/message/AIXM_BasicMessage.xsd",
     "autosar": "autosar/schemas/AUTOSAR_00054_COMPACT.xsd",
@@ -47,7 +31,22 @@ SUITES = {
     "datexii": "datexii/schemas/DATEXII_3_D2Payload.xsd",
     "ewp": "ewp/schemas/ewp-specs-api-discovery/stable-v6/manifest.xsd",
     "generali": "generali/schemas -r --extensions xsd,wsdl",
-    "ihe": " ".join(f"ihe/ITI-Info/{source}" for source in IHE_SOURCES),
+    "ihe": (
+        "ihe/ITI-Info/schema/IHE/RMD.xsd "
+        "ihe/ITI-Info/wsdl/PDQSupplier.wsdl "
+        "ihe/ITI-Info/wsdl/PIXConsumer.wsdl "
+        "ihe/ITI-Info/wsdl/PIXManager.wsdl "
+        "ihe/ITI-Info/wsdl/RMU_UpdateResponder.wsdl "
+        "ihe/ITI-Info/wsdl/XCAInitiatingGatewayQuery.wsdl "
+        "ihe/ITI-Info/wsdl/XCAInitiatingGatewayRetrieve.wsdl "
+        "ihe/ITI-Info/wsdl/XCARespondingGatewayQuery.wsdl "
+        "ihe/ITI-Info/wsdl/XCARespondingGatewayRetrieve.wsdl "
+        "ihe/ITI-Info/wsdl/XCPDRespondingGateway.wsdl "
+        "ihe/ITI-Info/wsdl/XDS.b_DocumentConsumerQuery.wsdl "
+        "ihe/ITI-Info/wsdl/XDS.b_DocumentConsumerRetrieve.wsdl "
+        "ihe/ITI-Info/wsdl/XDS.b_DocumentRegistry.wsdl "
+        "ihe/ITI-Info/wsdl/XDS.b_DocumentRepository.wsdl"
+    ),
     "ipxact": "ipxact/schemas/index.xsd",
     "netex": "netex/NeTEx/xsd/NeTEx_publication.xsd",
     "nfe": "nfe/schemas",
