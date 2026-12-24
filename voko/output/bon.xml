@@ -1,0 +1,2396 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<vortaro>
+  <art mrk="$Id: bon.xml,v 1.185 2026/11/02 21:55:32 revo Exp $">
+    <kap>
+      <ofc>*</ofc>
+      <rad>bon</rad>/a <fnt>
+        <bib>UV</bib>
+      </fnt>
+    </kap>
+    <drv mrk="bon.0a">
+      <kap>
+        <ofc>*</ofc>
+        <tld/>a</kap>
+      <snc mrk="bon.0a.tauga">
+        <uzo tip="klr">(io)</uzo>
+        <dif>
+      Plene <ref cel="tauxg.0a">taŭga</ref> por ĝia uzo laŭdestina,
+      posedanta ĉiujn necesajn ecojn de sia speco:
+      <ekz>
+        prenu tri mezurojn da plej <tld/>a faruno, knedu, kaj faru kukojn
+        <fnt>
+              <bib>MT</bib>
+              <lok>Genezo 18:6</lok>
+            </fnt>;
+      </ekz>
+          <ekz>
+        li prenis bovidon delikatan kaj <tld/>an kaj <klr>[…]</klr> pretigis ĝin
+        <fnt>
+              <bib>MT</bib>
+              <lok>Genezo 18:7</lok>
+            </fnt>;
+      </ekz>
+          <ekz>
+        en la plej <tld/>a loko de la lando loĝigu <klr>[…]</klr> viajn fratojn
+        <fnt>
+              <bib>MT</bib>
+              <lok>Genezo 47:6</lok>
+            </fnt>;
+      </ekz>
+          <ekz>
+        mi havas <tld/>ajn rilatojn kun preskaŭ ĉiuj
+        <fnt>
+              <bib>ChB</bib>
+            </fnt>;
+      </ekz>
+          <ekz>
+        en <tld/>a ordo tra la pordo
+        <fnt>
+              <bib>PrV</bib>
+            </fnt>;
+      </ekz>
+          <ekz>
+        interkonsento estas pli <tld/>a ol mono
+        <fnt>
+              <bib>PrV</bib>
+            </fnt>;
+      </ekz>
+          <ekz>
+        foresto de ofendo estas plej <tld/>a defendo
+        <fnt>
+              <bib>PrV</bib>
+            </fnt>;
+      </ekz>
+          <ekz>
+        eĉ plej <tld/>an ŝipon mal<tld/>igas la ventoj
+        <fnt>
+              <bib>PrV</bib>
+            </fnt>.
+      </ekz>
+        </dif>
+        <refgrp tip="vid">
+          <ref cel="konfor.0a.celkonforma">konforma<sncref/>
+          </ref>,
+      <ref cel="konven.0a.alsituacio">konvena<sncref/>
+          </ref>,
+      <ref cel="regul.0a.konforma">regula<sncref/>
+          </ref>
+        </refgrp>
+        <trd lng="ru">хороший</trd>
+        <trdgrp lng="no">
+          <trd>god</trd>,
+      <trd>bra</trd>
+        </trdgrp>
+      </snc>
+      <snc mrk="bon.0a.kompetenta">
+        <uzo tip="klr">(iu)</uzo>
+        <dif>
+          <ref tip="sin" cel="kompet.0a.kapabla">Kompetenta</ref> en sia metio, fako, okupo
+      kaj plenumanta ĝin konforme al la reguloj kaj
+      atendoj:
+      <ekz>
+        li estas <tld/>a parolanto
+        <fnt>
+              <bib>F</bib>, <lok>Ekzercaro, § 31</lok>
+            </fnt>;
+      </ekz>
+          <ekz>
+            <tld/>a mastrino
+        <fnt>
+              <bib>PrV</bib>
+            </fnt>;
+      </ekz>
+          <ekz>
+            <tld/>aj instruistoj
+        <fnt>
+              <bib>EE</bib>
+            </fnt>;
+      </ekz>
+          <ekz>
+            <tld/>a teatra aktoro
+        <fnt>
+              <bib>ChV</bib>
+            </fnt>;
+      </ekz>
+          <ekz>
+        mi estas <tld/>a meĥanikisto
+        <fnt>
+              <bib>ChB</bib>
+            </fnt>;
+      </ekz>
+          <ekz>
+            <klr>[tio]</klr> ne estas <tld/>a justico, kiu kondamnas homon senpruve
+        <fnt>
+              <bib>ChB</bib>
+            </fnt>;
+      </ekz>
+          <ekz>
+        ŝi akiros reputacion de bona tradukistino kaj ricevados multajn mendojn
+        <fnt>
+              <bib>Marta</bib>
+            </fnt>;
+      </ekz>
+          <ekz>
+        interesas min scii kion vi pensas tiurilate, ĉar vi estas <tld/>a karakterjuĝanto
+        <fnt>
+              <bib>ChB</bib>
+            </fnt>;
+      </ekz>
+          <ekz>
+            <uzo tip="stl">FIG</uzo>
+        plej <tld/>a kuracisto estas la tempo
+        <fnt>
+              <bib>PrV</bib>
+            </fnt>;
+      </ekz>
+          <ekz>
+        al <tld/>a ĉasisto iras mem la besto
+        <fnt>
+              <bib>PrV</bib>
+            </fnt>.
+      </ekz>
+        </dif>
+      </snc>
+      <snc mrk="bon.0a.felicxa">
+        <uzo tip="klr">(io)</uzo>
+        <dif>
+          <ref tip="sin" cel="felicx.0a.favora">Feliĉa</ref>, <ref tip="sin" cel="favor.0a">favora</ref>,
+      profitiga:
+      <ekz>
+        atendi <tld/>an veteron
+        <fnt>
+              <bib>PrV</bib>
+            </fnt>;
+      </ekz>
+          <ekz>
+            <ind>
+              <tld/>an matenon</ind>
+            <trd lng="be">добрый раніцы!</trd>
+            <trd lng="ca">bon <ind>dia</ind>!</trd>
+            <trd lng="cv">ырӑ <ind>ир</ind> пултӑр!</trd>
+            <trd lng="id">
+              <ind>selamat</ind> pagi!</trd>
+            <trd lng="io">bona <ind>matino</ind>!</trd>
+            <fnt>
+              <bib>F</bib>, <lok>Ekzercaro, § 10</lok>
+            </fnt>!
+      </ekz>
+          <ekz>
+            <ind>
+              <tld/>an tagon!</ind>
+            <trd lng="be">добры дзень!</trd>
+            <trd lng="br">demat!</trd>
+            <trd lng="cv">ырӑ <ind>кун</ind> пултӑр!</trd>
+            <trd lng="de">guten Tag!</trd>
+            <trd lng="en">good afternoon!</trd>
+            <trd lng="es">¡buenos días!</trd>
+            <trd lng="fr">bonjour!</trd>
+            <trd lng="id">
+              <ind>selamat</ind> siang!</trd>
+            <trd lng="nl">goedendag</trd>
+            <trd lng="no">god dag!</trd>
+            <trd lng="pl">dzień dobry</trd>
+            <trd lng="ro">bună <ind>ziuă</ind>!</trd>
+            <trd lng="ru">добрый день!</trd>
+          </ekz>
+          <ekz>
+            <ind>
+              <tld/>an vojaĝon!</ind>
+            <trd lng="br">beaj <ind>vat</ind>!</trd>
+            <trd lng="ca">bon viatge!</trd>
+            <trd lng="io">bona <ind>voyajo</ind>!</trd>
+            <trd lng="nl">goede <ind>reis</ind>!</trd>
+            <trd lng="no">god <ind>reise</ind>!</trd>
+            <trd lng="pl">szczęśliwej podróży</trd>
+            <trd lng="ru">счастливого
+        пути!</trd>
+          </ekz>
+          <ekz>
+            <ind>en <tld/>a horo</ind>
+            <fnt>
+              <bib>PrV</bib>
+            </fnt>;
+        <trd lng="br">e <ind>koulz</ind>
+            </trd>
+            <trd lng="pl">w dobrą godzinę</trd>
+            <trd lng="ru">в добрый
+        час</trd>
+          </ekz>
+          <ekz>
+            <tld/>a novaĵo, ideo;
+      </ekz>
+          <ekz>
+            <tld/>a afero;
+      </ekz>
+          <ekz>
+        plej <tld/>a estos se vi ĝin forgesos
+        <fnt>
+              <bib>Hamlet</bib>
+            </fnt>.
+      </ekz>
+        </dif>
+        <trd lng="no">god</trd>
+        <trdgrp lng="ru">
+          <trd>хороший</trd>,
+       <trd>добрый</trd>
+        </trdgrp>
+      </snc>
+      <snc mrk="bon.0a.humana">
+        <dif>
+          <ref tip="dif" cel="human.0a">Humana</ref>,
+      <ref tip="sin" cel="kompat.0ema">kompatema</ref>,
+      <ref tip="sin" cel="help.0ema">helpema</ref>:
+      <ekz>
+        mia onklino estas <tld/>a virino
+        <fnt>
+              <bib>F</bib>, <lok>Ekzercaro, § 33</lok>
+            </fnt>;
+      </ekz>
+          <ekz>
+            <tld/>aj sentoj, <tld/>a koro.
+      </ekz>
+        </dif>
+        <trd lng="no">god</trd>
+        <trd lng="ru">добрый</trd>
+      </snc>
+      <snc mrk="bon.0a.afabla">
+        <dif>
+          <ref tip="dif" cel="afabl.0a.KOMUNE">Afabla</ref>,
+      <ref tip="sin" cel="komple4.0ema">komplezema</ref>:
+      <ekz>
+            <ind>estu tiel <tld/>a</ind> kaj proksimiĝu;
+        <trd lng="pl">bądź tak dobry</trd>
+            <trd lng="ru">будьте так
+        добры</trd>
+          </ekz>
+          <ekz>
+            <ind>havi la <tld/>econ...</ind>
+            <fnt>
+              <bib>FK</bib>
+            </fnt>.
+        <trd lng="br">kaout ar vadelezh da...</trd>
+            <trd lng="de">die <ind>Güte</ind> haben</trd>
+          </ekz>
+          <ekz>
+        de <tld/>a vorto lango ne doloras
+        <fnt>
+              <bib>PrV</bib>
+            </fnt>.
+      </ekz>
+        </dif>
+        <trd lng="no">god</trd>
+        <trd lng="ru">добрый</trd>
+      </snc>
+      <trd lng="af">goed</trd>
+      <trd lng="am">ጥሩ</trd>
+      <trd lng="ar">جيد</trd>
+      <trd lng="az">yaxşı</trd>
+      <trd lng="be">добры</trd>
+      <trd lng="bg">добър</trd>
+      <trd lng="bn">ভাল</trd>
+      <trd lng="bo">ཡག་པོ་</trd>
+      <trd lng="br">mat</trd>
+      <trd lng="bs">dobro</trd>
+      <trd lng="ca">bo</trd>
+      <trd lng="co">bene</trd>
+      <trd lng="cv">аван</trd>
+      <trd lng="cy">dda</trd>
+      <trd lng="da">god</trd>
+      <trd lng="de">gut</trd>
+      <trd lng="en">good</trd>
+      <trd lng="es">bueno</trd>
+      <trd lng="et">hea</trd>
+      <trd lng="eu">ona</trd>
+      <trd lng="fr">bon</trd>
+      <trd lng="fy">goed</trd>
+      <trd lng="ga">maith</trd>
+      <trd lng="gd">math</trd>
+      <trd lng="gl">bo</trd>
+      <trd lng="gu">સારું</trd>
+      <trd lng="ha">mai kyau</trd>
+      <trd lng="he">טוֹב</trd>
+      <trd lng="hi">अच्छा</trd>
+      <trd lng="hmn">zoo</trd>
+      <trd lng="hr">dobro</trd>
+      <trd lng="ht">bon</trd>
+      <trd lng="hy">լավ</trd>
+      <trd lng="ia">bon</trd>
+      <trd lng="ig">mma</trd>
+      <trd lng="io">bona</trd>
+      <trd lng="is">gott</trd>
+      <trd lng="it">bene</trd>
+      <trd lng="ja">良い <pr>よい</pr>
+      </trd>
+      <trd lng="jbo">xamgu</trd>
+      <trd lng="jv">apik</trd>
+      <trd lng="ka">კარგი</trd>
+      <trd lng="kk">жақсы</trd>
+      <trd lng="km">ល្អ</trd>
+      <trd lng="kn">ಉತ್ತಮ</trd>
+      <trd lng="ko">좋은</trd>
+      <trd lng="ku">baş</trd>
+      <trd lng="ky">жакшы</trd>
+      <trd lng="lat">bonum</trd>
+      <trd lng="lo">ດີ</trd>
+      <trd lng="lt">geras</trd>
+      <trd lng="lv">labs</trd>
+      <trd lng="mg">tsara</trd>
+      <trd lng="mi">pai</trd>
+      <trd lng="mk">добро</trd>
+      <trd lng="ml">നല്ല</trd>
+      <trd lng="mn">сайн</trd>
+      <trd lng="mr">चांगले</trd>
+      <trd lng="ms">baik</trd>
+      <trd lng="mt">tajba</trd>
+      <trd lng="my">ကောင်းသော</trd>
+      <trd lng="ne">राम्रो</trd>
+      <trd lng="nl">goed</trd>
+      <trd lng="ny">uthenga</trd>
+      <trd lng="oc">bon</trd>
+      <trd lng="pa">ਚੰਗਾ</trd>
+      <trd lng="pl">dobry</trd>
+      <trd lng="ps">ښه</trd>
+      <trd lng="pt">bom</trd>
+      <trd lng="rw">byiza</trd>
+      <trd lng="sd">سٺو</trd>
+      <trd lng="si">හොඳ</trd>
+      <trd lng="sk">dobrý</trd>
+      <trd lng="sl">dobro</trd>
+      <trd lng="sm">lelei</trd>
+      <trd lng="sn">kugona</trd>
+      <trd lng="so">wanaag</trd>
+      <trd lng="sq">mirë</trd>
+      <trd lng="st">molemo</trd>
+      <trd lng="su">alus</trd>
+      <trd lng="sw">-zuri, -ema</trd>
+      <trd lng="ta">நல்ல</trd>
+      <trd lng="te">మంచి</trd>
+      <trd lng="tg">хуб</trd>
+      <trd lng="th">ดี</trd>
+      <trd lng="tk">ýagşy</trd>
+      <trd lng="tl">mabuti</trd>
+      <trd lng="tok">pona</trd>
+      <trd lng="tr">iyi</trd>
+      <trd lng="tt">яхшы</trd>
+      <trd lng="ug">ياخشى</trd>
+      <trd lng="uk">добре</trd>
+      <trd lng="ur">اچھا</trd>
+      <trd lng="uz">yaxshi</trd>
+      <trd lng="vi">tốt</trd>
+      <trd lng="vo">gudik</trd>
+      <trd lng="xh">kulungile</trd>
+      <trd lng="yi">ℷוט</trd>
+      <trd lng="yo">ti o dara</trd>
+      <trd lng="zh">好<klr> [hǎo]</klr>
+      </trd>
+      <trd lng="zu">okuhle</trd>
+      <trdgrp lng="cs">
+        <trd>dobrý</trd>,
+    <trd>hodný</trd>,
+    <trd>laskavý</trd>
+      </trdgrp>
+      <trdgrp lng="id">
+        <trd>baik</trd>,
+    <trd>bagus</trd>
+      </trdgrp>
+    </drv>
+    <drv mrk="bon.0e">
+      <kap>
+        <ofc>*</ofc>
+        <tld/>e</kap>
+      <snc mrk="bon.0e.maniero">
+        <dif>
+      En <tld/>a maniero:
+      <ekz>
+        la tranĉilo tranĉas <tld/>e
+        <fnt>
+              <bib>F</bib>, <lok>Ekzercaro, § 16</lok>
+            </fnt>;
+      </ekz>
+          <ekz>
+        li fartas <tld/>e
+        <fnt>
+              <bib>MT</bib>
+              <lok>Genezo 29:6</lok>
+            </fnt>;
+      </ekz>
+          <ekz>
+            <tld/>e ellerni la lingvon
+        <fnt>
+              <bib>DL</bib>
+            </fnt>;
+      </ekz>
+          <ekz>
+        tre <tld/>e vestita
+        <fnt>
+              <bib>DL</bib>
+            </fnt>;
+      </ekz>
+          <ekz>
+        mi scias tre <tld/>e, ke la verko <klr>[…]</klr> ne povas esti senerara
+        <fnt>
+              <bib>DL</bib>
+            </fnt>;
+      </ekz>
+          <ekz>
+        en tiu ĉi lernejo la infanoj estas edukataj tre <tld/>e
+        <fnt>
+              <bib>DL</bib>
+            </fnt>;
+      </ekz>
+          <ekz>
+        metiisto ne povas <tld/>e labori, se li ne majstras sian ilaron
+        <fnt>
+              <bib>Ret</bib>
+            </fnt>;
+      </ekz>
+          <ekz>
+            <ind>malsato plej <tld/>e gustigas la manĝon</ind>
+            <fnt>
+              <bib>PrV</bib>
+            </fnt>;
+        <trd lng="de">Hunger ist der beste Koch</trd>
+          </ekz>
+          <ekz>
+            <ind>nova balailo <tld/>e balaas</ind>
+            <fnt>
+              <bib>PrV</bib>
+            </fnt>;
+        <trd lng="de">neue Besen kehren gut</trd>
+          </ekz>
+          <ekz>
+        kiu <tld/>e <klr>(komforte)</klr> sidas,
+        tiu lokon ne ŝanĝu<fnt>
+              <bib>PrV</bib>
+            </fnt>;
+      </ekz>
+          <ekz>
+        pli<tld/>e <klr>(prefere)</klr> fleksiĝi ol
+        rompiĝi<fnt>
+              <bib>PrV</bib>
+            </fnt>.
+      </ekz>
+        </dif>
+        <trdgrp lng="id">
+          <trd>dengan baik</trd>,
+      <trd>dengan bagus</trd>,
+      <trd>
+            <baz>cara</baz>secara baik</trd>,
+      <trd>
+            <baz>cara</baz>secara bagus</trd>
+        </trdgrp>
+        <trdgrp lng="no">
+          <trd>godt</trd>,
+      <trd>bra</trd>
+        </trdgrp>
+        <trdgrp lng="th">
+          <trd>อย่างดี</trd>,
+      <trd>อย่างดีเยี่ยม</trd>
+        </trdgrp>
+        <trdgrp lng="zh">
+          <trd>干得好 <pr>gàndéhǎo</pr>
+          </trd>,
+    <trd>得手 <pr>déshǒu</pr>
+          </trd>
+        </trdgrp>
+      </snc>
+      <snc mrk="bon.0e.konsentite">
+        <dif>
+      Konsentite, mi aprobas:
+      <ekz>
+        nu, <tld/>e <klr>[…]</klr> se vi volas, prenu <klr>[…]</klr>
+            <fnt>
+              <bib>Revizoro</bib>
+              <lok>Akto kvara</lok>
+            </fnt>;
+      </ekz>
+          <ekz>
+        nu, <tld/>e, mi konsentas
+        <fnt>
+              <bib>Metrop</bib>
+            </fnt>!
+      </ekz>
+          <ekz>
+        „do <tld/>e“, cedis Petro, „sed mi avertas, ke ĝi estas tute
+        nefarebla“
+        <fnt>
+              <bib>KrM</bib>
+            </fnt>.
+      </ekz>
+        </dif>
+        <refgrp tip="vid">
+          <ref cel="ja.0">ja</ref>,
+      <ref cel="jes.0">jes</ref>
+        </refgrp>
+        <trd lng="de">einverstanden!</trd>
+        <trd lng="no">greit</trd>
+        <trdgrp lng="id">
+          <trd>baiklah</trd>,
+      <trd>oke</trd>
+        </trdgrp>
+        <trdgrp lng="th">
+          <trd>ตกลง</trd>,
+      <trd>โอเค</trd>
+        </trdgrp>
+        <trdgrp lng="zh">
+          <trd>好不好 <pr>hǎobùhǎo</pr>
+          </trd>,
+    <trd>好吧 <pr>hǎoba</pr>
+          </trd>
+        </trdgrp>
+      </snc>
+      <trd lng="af">goed</trd>
+      <trd lng="am">ደህና</trd>
+      <trd lng="ar">جيد</trd>
+      <trd lng="az">quyu</trd>
+      <trd lng="be">добра</trd>
+      <trd lng="bg">добре</trd>
+      <trd lng="bn">ভাল</trd>
+      <trd lng="bo">བདེ་པོ་</trd>
+      <trd lng="br">mat</trd>
+      <trd lng="bs">dobro</trd>
+      <trd lng="co">bè</trd>
+      <trd lng="cv">аван</trd>
+      <trd lng="cy">yn dda</trd>
+      <trd lng="da">godt</trd>
+      <trd lng="de">gut</trd>
+      <trd lng="en">well</trd>
+      <trd lng="es">bien<klr tip="ind"> (adv.)</klr>
+      </trd>
+      <trd lng="et">hästi</trd>
+      <trd lng="eu">ondo</trd>
+      <trd lng="fr">bien<klr tip="ind"> (adv.)</klr>
+      </trd>
+      <trd lng="fy">goed</trd>
+      <trd lng="ga">go maith</trd>
+      <trd lng="gd">gu math</trd>
+      <trd lng="gl">ben</trd>
+      <trd lng="gu">સાથે સાથે</trd>
+      <trd lng="ha">da kyau</trd>
+      <trd lng="he">היטב</trd>
+      <trd lng="hi">अच्छी तरह से</trd>
+      <trd lng="hmn">zoo</trd>
+      <trd lng="hr">dobro</trd>
+      <trd lng="ht">byen</trd>
+      <trd lng="hy">լավ</trd>
+      <trd lng="ig">ọma</trd>
+      <trd lng="io">bone</trd>
+      <trd lng="is">vel</trd>
+      <trd lng="ja">よく</trd>
+      <trd lng="jv">uga</trd>
+      <trd lng="ka">კარგად</trd>
+      <trd lng="kk">жақсы</trd>
+      <trd lng="km">ល្អ</trd>
+      <trd lng="kn">ಹಾಗೂ</trd>
+      <trd lng="ko">잘</trd>
+      <trd lng="ku">baş</trd>
+      <trd lng="ky">жакшы</trd>
+      <trd lng="lat">etiam</trd>
+      <trd lng="lo">ດີ</trd>
+      <trd lng="lt">gerai</trd>
+      <trd lng="lv">labi</trd>
+      <trd lng="mg">tsara</trd>
+      <trd lng="mi">pai</trd>
+      <trd lng="mk">добро</trd>
+      <trd lng="ml">കിണറ്</trd>
+      <trd lng="mn">сайн</trd>
+      <trd lng="mr">तसेच</trd>
+      <trd lng="ms">baik</trd>
+      <trd lng="mt">ukoll</trd>
+      <trd lng="my">ကောင်းစွာ</trd>
+      <trd lng="ne">राम्रो</trd>
+      <trd lng="nl">goed<klr tip="ind"> (bijw.)</klr>
+      </trd>
+      <trd lng="ny">bwino</trd>
+      <trd lng="oc">plan</trd>
+      <trd lng="pa">ਨਾਲ ਨਾਲ</trd>
+      <trd lng="pl">dobrze</trd>
+      <trd lng="ps">ښه</trd>
+      <trd lng="ru">хорошо</trd>
+      <trd lng="rw">neza</trd>
+      <trd lng="sd">چڱي</trd>
+      <trd lng="si">හොඳින්</trd>
+      <trd lng="sl">dobro</trd>
+      <trd lng="sm">lelei</trd>
+      <trd lng="sn">tsime</trd>
+      <trd lng="so">sidoo</trd>
+      <trd lng="sq">mirë</trd>
+      <trd lng="st">hantle</trd>
+      <trd lng="su">sumur</trd>
+      <trd lng="sw">vizuri</trd>
+      <trd lng="ta">அதே</trd>
+      <trd lng="te">బాగా</trd>
+      <trd lng="tg">хуб</trd>
+      <trd lng="tl">na rin</trd>
+      <trd lng="tok">pona</trd>
+      <trd lng="tt">әйбәт</trd>
+      <trd lng="uk">добре</trd>
+      <trd lng="ur">اچھی طرح سے</trd>
+      <trd lng="uz">yaxshi</trd>
+      <trd lng="vi">cũng</trd>
+      <trd lng="vo">gudiko</trd>
+      <trd lng="xh">kakuhle</trd>
+      <trd lng="yi">ℷעזונט</trd>
+      <trd lng="yo">daradara</trd>
+      <trd lng="zu">kahle</trd>
+      <trdgrp lng="cs">
+        <trd>bon</trd>,
+    <trd>dobře</trd>
+      </trdgrp>
+      <trdgrp lng="sk">
+        <trd>dobre</trd>,
+    <trd>no</trd>
+      </trdgrp>
+    </drv>
+    <drv mrk="bon.0i">
+      <kap>
+        <tld/>i</kap>
+      <snc mrk="bon.0i.KOMUNE">
+        <dif>
+      Esti <tld/>a:
+      <ekz>
+        la usonaj konsuloj pli <tld/>as ol ilia reputacio
+        <fnt>
+              <bib>MortulŜip</bib>
+            </fnt>;
+      </ekz>
+          <ekz>
+        ĉio ĉi kio estas, tio plej bonas
+        <fnt>
+              <bib>Kandid</bib>
+            </fnt>;
+      </ekz>
+          <ekz>
+        tiu metodo speciale bonas, se <klr>[…]</klr>
+            <fnt>
+              <bib>KFl</bib>
+            </fnt>;
+      </ekz>
+          <ekz>
+        kaj vi geedziĝis: tio <tld/>as
+        <fnt>
+              <aut>L. Couperus</aut>
+              <vrk>
+                <url ref="https://books.google.com/books?id=gM3DyPtTq08C">Pri
+          maljunuloj, la aĵoj kiuj pasas...</url>
+              </vrk>
+              <lok>2013</lok>
+            </fnt>.
+      </ekz>
+        </dif>
+      </snc>
+      <trd lng="be">быць <ind>добрым</ind>
+      </trd>
+      <trd lng="en">be good</trd>
+      <trd lng="nl">goed zijn</trd>
+      <trd lng="pl">być  <ind>dobrym</ind>
+      </trd>
+      <trdgrp lng="id">
+        <trd>baik</trd>,
+    <trd>bagus</trd>
+      </trdgrp>
+    </drv>
+    <drv mrk="bon.0o">
+      <kap>
+        <tld/>o</kap>
+      <snc mrk="bon.0o.FIL">
+        <uzo tip="fak">FIL</uzo>
+        <dif>
+      La pozitiva <ref tip="super" cel="princi.0o.praelemento">principo</ref>
+      morala:
+      <ekz>
+        fundamente kaj honeste li volis entrepreni la laboron ĉe la
+        ekkonado de la belo, vero kaj <tld/>o
+        <fnt>
+              <bib>Fab3</bib>, <lok>Ŝtono de la saĝuloj</lok>
+            </fnt>;
+      </ekz>
+          <ekz>
+        ni povas diri, „li batalas por la <tld/>o kaj belo“, ĉar tie
+        ĉi ni parolas nur simple pri la ideo de la adjektivoj
+        „<tld/>a“, „bela“
+	<fnt>
+              <bib>LR</bib>,
+	  <lok>Letero al Couturat, 17. Sep. 1905,
+          L.Z. 1. volumo p. 187.</lok>
+            </fnt>;
+      </ekz>
+          <ekz>
+        la arbo de sciado pri <tld/>o kaj mal<tld/>o
+        <fnt>
+              <bib>MT</bib>, <lok>Genezo 2:17</lok>
+            </fnt>.
+      </ekz>
+        </dif>
+        <ref tip="ant" cel="bon.mal0o.FIL">mal<tld/>o<sncref/>
+        </ref>
+        <trd lng="fr">bien<klr tip="ind"> (opp. au mal)</klr>
+        </trd>
+        <trd lng="id">
+          <baz>baik</baz>kebaikan</trd>
+      </snc>
+      <snc mrk="bon.0o.ajxo">
+        <dif>
+          <ref tip="dif" cel="bon.0ajxo">
+            <tld lit="B"/>aĵo</ref>:
+      <ekz>
+        al ili ankaŭ estis riĉe donacitaj ĉiuj <tld/>oj de la tero:
+        sano, bona humoro, riĉeco kaj honoro
+        <fnt>
+              <bib>Fab4</bib>, <lok>Historio el la dunoj</lok>
+            </fnt>;
+      </ekz>
+          <ekz>
+        la homoj <klr>[…]</klr> senĉese celadas al sia <tld/>o
+        <klr>(utilo, feliĉo)</klr>
+            <fnt>
+              <bib>EE</bib>
+            </fnt>;
+      </ekz>
+          <ekz>
+        li deziras al li multe da <tld/>o kaj antaŭ ĉio tre feliĉan vojaĝon
+        <fnt>
+              <bib>Fab1</bib>
+            </fnt>;
+      </ekz>
+          <ekz>
+        pro la bono de nia afero <klr>[ni rigardu]</klr> tiujn ĉi tri verkojn kiel la
+        solan leĝan kaj netuŝeblan fundamenton de Esperanto
+        <fnt>
+              <bib>F</bib>
+              <lok>Antaŭparolo</lok>
+            </fnt>;
+      </ekz>
+          <ekz>
+            <tld/>o posedata ne estas ŝatata
+        <fnt>
+              <bib>PrV</bib>
+            </fnt>;
+      </ekz>
+          <ekz>
+            <ind>pli<tld/>o estas malamiko de <tld/>o</ind>
+            <trd lng="fr">le <ind>mieux</ind> est l'ennemi du bien</trd>
+            <trd lng="pl">lepsze jest wrogiem dobrego</trd>
+            <trd lng="ru">лучшее враг
+        хорошего</trd>
+            <fnt>
+              <bib>PrV</bib>
+            </fnt>;
+      </ekz>
+          <ekz>
+        en ĉiu mal<tld/>o estas iom da <tld/>o
+        <fnt>
+              <bib>PrV</bib>
+            </fnt>.
+      </ekz>
+        </dif>
+        <trdgrp lng="id">
+          <trd>hal baik</trd>,
+    <trd>hal bagus</trd>
+        </trdgrp>
+      </snc>
+      <snc mrk="bon.0o.faro">
+        <dif>
+          <ref tip="dif" cel="far.bon0o">Bonfaro</ref>:
+      <ekz>
+        ĉu vi intencas <tld/>on aŭ mal<tld/>on
+        <fnt>
+              <bib>Hamlet</bib>
+            </fnt>?
+      </ekz>
+          <ekz>
+            <tld/>o farita ne estas perdita
+        <fnt>
+              <bib>PrV</bib>
+            </fnt>;
+      </ekz>
+          <ekz>
+        mal<tld/>on oni memori ne ĉesas, <tld/>on oni baldaŭ forgesas
+        <fnt>
+              <bib>PrV</bib>
+            </fnt>;
+      </ekz>
+          <ekz>
+            <ind>ne repagu <tld/>on per mal<tld/>o</ind>.
+        <trd lng="pl">nie odpłacaj pięknym za nadobne</trd>
+            <trd lng="ru">не плати злом за
+        добро</trd>
+          </ekz>
+        </dif>
+        <trd lng="fr">bonne action</trd>
+        <trdgrp lng="id">
+          <trd>
+            <baz>buat</baz>perbuatan baik</trd>,
+    <trd>
+            <baz>laku</baz>kelakuan baik</trd>,
+    <trd>
+            <baz>buat</baz>perbuatan bagus</trd>,
+    <trd>
+            <baz>laku</baz>kelakuan bagus</trd>
+        </trdgrp>
+      </snc>
+      <trd lng="be">дабро</trd>
+      <trd lng="he">טוֹב</trd>
+      <trd lng="nl">iets <ind>goeds</ind>
+      </trd>
+      <trd lng="pl">dobro</trd>
+      <trd lng="tok">pona</trd>
+      <trdgrp lng="br">
+        <trd>mad</trd>,
+    <trd>vad</trd>
+      </trdgrp>
+      <trdgrp lng="de">
+        <trd>Gutes</trd>,
+    <trd>Erfolg</trd>,
+    <trd>Nutzen</trd>
+      </trdgrp>
+      <trdgrp lng="es">
+        <trd>buena acción</trd>,
+    <trd>bien<klr tip="ind"> (opuesto a mal)</klr>
+        </trd>
+      </trdgrp>
+      <trdgrp lng="ja">
+        <trd>善  <pr>ぜん</pr>
+        </trd>,
+    <trd>ため</trd>
+      </trdgrp>
+      <trdgrp lng="ru">
+        <trd>добро</trd>,
+    <trd>благо</trd>
+      </trdgrp>
+      <trdgrp lng="sw">
+        <trd>kitu kizuri</trd>,
+    <trd>uzuri</trd>,
+    <trd>faida</trd>
+      </trdgrp>
+      <trdgrp lng="uk">
+        <trd>добро</trd>,
+    <trd>благо</trd>
+      </trdgrp>
+    </drv>
+    <drv mrk="bon.0ajxo">
+      <kap>
+        <ofc>*</ofc>
+        <tld/>aĵo</kap>
+      <snc mrk="bon.0ajxo.KOMUNE">
+        <dif>
+      Io <tld/>a:
+      <ekz>
+        domoj plenaj de ĉia <tld/>aĵo
+        <fnt>
+              <bib>MT</bib>
+              <lok>Readmono 6:11</lok>
+            </fnt>;
+      </ekz>
+          <ekz>
+        kaj ili rapidos al la <tld/>aĵoj de la Eternulo, al la greno,
+        al la mosto, al la oleo, al la ŝafidoj kaj bovidoj
+        <fnt>
+              <bib>MT</bib>, <lok>Jeremia 31:14</lok>
+            </fnt>;
+      </ekz>
+          <ekz>
+        dum via vivo vi ricevis viajn <tld/>aĵojn, kaj Lazaro tiel
+        same mal<tld/>aĵojn
+        <fnt>
+              <bib>NT</bib>, <lok>S. Luko 16:25</lok>
+            </fnt>;
+      </ekz>
+          <ekz>
+        pri la <tld/>aĵo, kiun mi faris, rakontu aliaj
+        <fnt>
+              <bib>Fab1</bib>
+              <lok>Ĝardeno de la paradizo</lok>
+            </fnt>;
+      </ekz>
+          <ekz>
+        oni devas ĝoji pri la <tld/>aĵo, kiun alportis la juneco
+        <fnt>
+              <bib>Fab3</bib>
+              <lok>Lino</lok>
+            </fnt>;
+      </ekz>
+          <ekz>
+        tiuj <tld/>aĵoj vipis lian sangon kaj igis por li la vivon ŝatinda
+        <fnt>
+              <bib>ChL</bib>
+            </fnt>;
+      </ekz>
+          <ekz>
+        estus <tld/>aĵo por mi, se mi ne havus bienojn kaj teron
+        <fnt>
+              <bib>Rob</bib>
+            </fnt>.
+      </ekz>
+        </dif>
+        <refgrp tip="vid">
+          <ref cel="avanta.0o">avantaĝo</ref>,
+      <ref cel="prefer.0indajxo">preferindaĵo</ref>,
+      <ref cel="profit.0o">profito</ref>
+        </refgrp>
+      </snc>
+      <trd lng="be">дабро</trd>
+      <trd lng="he">טוֹב</trd>
+      <trd lng="ja">善行  <pr>ぜんこう</pr>
+      </trd>
+      <trd lng="nl">iets <ind>goeds</ind>
+      </trd>
+      <trd lng="pl">dobro</trd>
+      <trd lng="tok">pona</trd>
+      <trd lng="uk">добро</trd>
+      <trdgrp lng="br">
+        <trd>mad</trd>,
+    <trd>vad</trd>
+      </trdgrp>
+      <trdgrp lng="de">
+        <trd>Gutes</trd>,
+    <trd>Erfolg</trd>,
+    <trd>Nutzen</trd>
+      </trdgrp>
+      <trdgrp lng="es">
+        <trd>buena acción</trd>,
+    <trd>bien<klr tip="ind"> (opuesto a mal)</klr>
+        </trd>
+      </trdgrp>
+      <trdgrp lng="fr">
+        <trd>bonne action</trd>,
+    <trd>bien<klr tip="ind"> (opp. au mal)</klr>
+        </trd>
+      </trdgrp>
+      <trdgrp lng="id">
+        <trd>hal baik</trd>,
+    <trd>hal bagus</trd>
+      </trdgrp>
+      <trdgrp lng="ru">
+        <trd>добро</trd>,
+    <trd>благо</trd>
+      </trdgrp>
+      <trdgrp lng="sw">
+        <trd>kitu kizuri</trd>,
+    <trd>uzuri</trd>,
+    <trd>faida</trd>
+      </trdgrp>
+    </drv>
+    <drv mrk="bon.0eco">
+      <kap>
+        <ofc>*</ofc>
+        <tld/>eco</kap>
+      <snc mrk="bon.0eco.humaneco">
+        <dif>
+          <ref tip="dif" cel="human.0eco">Humaneco</ref>, <ref tip="sin" cel="kompat.0emo">kompatemo</ref>,
+      <ref cel="help.0ema">helpemo</ref>:
+      <ekz>
+        ho Eternulo, ĝis la ĉielo atingas Via <tld/>eco
+        <fnt>
+              <bib>MT</bib>
+              <lok>Psalmaro 36:5</lok>
+            </fnt>;
+      </ekz>
+          <ekz>
+        la pli juna filino <klr>[…]</klr> estis la plena portreto de sia patro laŭ sia
+        boneco kaj honesteco
+        <fnt>
+              <bib>F</bib>
+              <lok>Ekzercaro, § 11</lok>
+            </fnt>;
+      </ekz>
+          <ekz>
+        li amas tiun ĉi knabinon pro ŝia beleco kaj boneco
+        <fnt>
+              <bib>F</bib>
+              <lok>Ekzercaro, § 35</lok>
+            </fnt>;
+      </ekz>
+          <ekz>
+        la maljunulino nur ŝajnigis bonecon
+        <fnt>
+              <bib>ElektFab</bib>
+              <lok>Haĉjo kaj Grenjo</lok>
+            </fnt>.
+      </ekz>
+        </dif>
+        <trd lng="en">goodness</trd>
+        <trd lng="fr">bonté</trd>
+        <trd lng="th">ความดี</trd>
+        <trd lng="zh">恩 <pr>ēn</pr>
+        </trd>
+      </snc>
+      <snc mrk="bon.0eco.kvalito">
+        <dif>
+      Alta <ref tip="super" cel="kvalit.0o">kvalito</ref>:
+      <ekz>
+        boneco de la stilo
+        <fnt>
+              <bib>LR</bib>
+              <lok>DUA PARTO – GRAMATIKO</lok>
+            </fnt>;
+      </ekz>
+          <ekz>
+        koncerne la pagon, ĝi dependos jam tute de la grado de boneco de via laboro
+        <fnt>
+              <bib>Marta</bib>
+            </fnt>.
+      </ekz>
+        </dif>
+        <trd lng="zh">佳度 <pr>jiādù</pr>
+        </trd>
+      </snc>
+      <snc mrk="bon.0eco.komplezemo">
+        <dif>
+      Afableco, komplezemo:
+      <ekz>
+        havu la bonecon ne zorgi
+        <fnt>
+              <bib>Revizoro</bib>
+              <lok>Akto dua</lok>
+            </fnt>;
+      </ekz>
+          <ekz>
+        ĉu sinjorino la dukino volos havi la bonecon permesi al la imperiestrino rigardi
+        <klr>[…]</klr> de proksime
+        <fnt>
+              <bib>FK</bib>
+              <lok>Fundamenta Krestomatio de la lingvo Esperanto</lok>
+            </fnt>?
+      </ekz>
+        </dif>
+      </snc>
+      <trd lng="de">Güte</trd>
+      <trd lng="pl">dobroć</trd>
+      <trd lng="ro">bunătate</trd>
+      <trd lng="uk">доброта</trd>
+      <trdgrp lng="be">
+        <trd>дабрыня</trd>,
+    <trd>дабраякаснасьць</trd>
+      </trdgrp>
+      <trdgrp lng="he">
+        <trd>חסד</trd>,
+    <trd>טוב</trd>
+      </trdgrp>
+      <trdgrp lng="id">
+        <trd>
+          <baz>baik</baz>kebaikan</trd>,
+    <trd>
+          <baz>bagus</baz>kebagusan</trd>
+      </trdgrp>
+      <trdgrp lng="ja">
+        <trd>良さ  <pr>よさ</pr>
+        </trd>,
+    <trd>善良さ  <pr>ぜんりょうさ</pr>
+        </trd>
+      </trdgrp>
+    </drv>
+    <drv mrk="bon.0ulo">
+      <kap>
+        <tld/>ulo</kap>
+      <snc mrk="bon.0ulo.virtulo">
+        <dif>
+      Virtulo:
+      <ekz>
+        iru la vojon de <tld/>uloj, kaj sekvu la paŝosignojn de piuloj
+        <fnt>
+              <bib>MT</bib>
+              <lok>Sentencoj 2:20</lok>
+            </fnt>;
+      </ekz>
+          <ekz>
+        la okuloj de la Eternulo <klr>[…]</klr> vidas la mal<tld/>ulojn kaj <tld/>ulojn
+        <fnt>
+              <bib>MT</bib>
+              <lok>Sentencoj 15:3</lok>
+            </fnt>;
+      </ekz>
+          <ekz>
+        li estis <tld/>ulo, kaj ne meritis tian finon
+        <fnt>
+              <bib>KPr</bib>
+            </fnt>.
+      </ekz>
+        </dif>
+        <trd lng="de">guter <ind>Mensch</ind>
+        </trd>
+        <trd lng="es">hombre de bien</trd>
+        <trd lng="fr">homme de bien</trd>
+        <trd lng="nl">goed mens</trd>
+        <trd lng="ru">хороший человек</trd>
+        <trd lng="sw">mtu mzuri</trd>
+      </snc>
+      <snc mrk="bon.0ulo.simplanima">
+        <dif>
+          <tld lit="B"/>kora kaj simplanima homo:
+      <ekz>
+        mi ektiris lin je la lango, kaj la <tld/>ulo ĉion elbabilis
+        <fnt>
+              <bib>QuV</bib>
+            </fnt>;
+      </ekz>
+          <ekz>
+        li senbezone legas versaĵojn kaj ne estas tre sperta en la terkulturado, sed li
+        estas <tld/>ulo
+        <fnt>
+              <bib>PatrojFiloj</bib>
+            </fnt>;
+      </ekz>
+          <ekz>
+        ili estis tro bonkoraj: <tld/>uloj, kiuj ne vidas la mal<tld/>on, ne suspektas
+        ĝin, el la pureco de sia koro
+        <fnt>
+              <bib>CKv</bib>
+            </fnt>.
+      </ekz>
+        </dif>
+        <refgrp tip="vid">
+          <ref cel="naiv.0ulo">naivulo</ref>
+        </refgrp>
+        <trd lng="es">hombre bueno</trd>
+        <trd lng="fr">brave homme</trd>
+        <trd lng="nl">goeierd</trd>
+        <trd lng="sk">dobrák</trd>
+        <trdgrp lng="de">
+          <trd>Gutmensch</trd>,
+      <trd>schlichtes <ind>Gemüt</ind>
+          </trd>
+        </trdgrp>
+        <trdgrp lng="ru">
+          <trd>добряк</trd>,
+      <trd>добрый
+      человек</trd>
+        </trdgrp>
+      </snc>
+      <trd lng="be">добры чалавек</trd>
+      <trd lng="br">den <ind>mat</ind>
+      </trd>
+      <trd lng="cs">dobrák</trd>
+      <trd lng="he">איש טוב</trd>
+      <trd lng="io">bono</trd>
+      <trd lng="ja">善人  <pr>ぜんにん</pr>
+      </trd>
+      <trd lng="pl">dobry<klr> człowiek</klr>
+      </trd>
+      <trd lng="uk">добряк</trd>
+      <trd lng="zh">恩人 <pr>ēnrén</pr>
+      </trd>
+      <trdgrp lng="id">
+        <trd>orang baik</trd>,
+    <trd>orang bagus</trd>
+      </trdgrp>
+    </drv>
+    <drv mrk="bon.mal0a">
+      <kap>
+        <ofc>*</ofc>mal<tld/>a</kap>
+      <snc mrk="bon.mal0a.maltauxga">
+        <dif>
+      Ne taŭga por sia funkcio, celo, ne konforma al la atendoj:
+      <ekz>
+            <nom>Juga</nom> havas tre mal<tld/>an memoron
+        <fnt>
+              <bib>ChM</bib>
+            </fnt>;
+      </ekz>
+          <ekz>
+        estas mal<tld/>a preparo al la vivo havigi al junulo senpagan festenon
+        <fnt>
+              <bib>ChC</bib>
+            </fnt>;
+      </ekz>
+          <ekz>
+        eminenta ŝuldanto ‐ mal<tld/>a paganto
+        <fnt>
+              <bib>PrV</bib>
+            </fnt>;
+      </ekz>
+          <ekz>
+        de elekto tro multa plej mal<tld/>a rezulto
+        <fnt>
+              <bib>PrV</bib>
+            </fnt>.
+      </ekz>
+        </dif>
+        <trd lng="de">schlecht</trd>
+        <trd lng="nl">slecht</trd>
+        <trd lng="no">dårlig</trd>
+        <trdgrp lng="zh">
+          <trd>蹩脚 <pr>biéjiǎo</pr>
+          </trd>,
+    <trd>不良 <pr>bùliáng</pr>
+          </trd>,
+    <trd>不太好 <pr>bùtàihǎo</pr>
+          </trd>
+        </trdgrp>
+      </snc>
+      <snc mrk="bon.mal0a.malfelicxa">
+        <dif>
+      Malfavora, <ref cel="cxagre.0a">ĉagrena</ref>, <ref cel="gxen.0a">ĝena</ref>:
+      <ekz>
+        en mal<tld/>a vetero oni povas facile malvarmumi
+        <fnt>
+              <bib>F</bib>, <lok>Ekzercaro, § 42</lok>
+            </fnt>.
+      </ekz>
+          <ekz>
+        malmultaj kaj mal<tld/>aj estis la jaroj de mia vivo
+        <fnt>
+              <bib>MT</bib>
+              <lok>Genezo 47:9</lok>
+            </fnt>;
+      </ekz>
+          <ekz>
+        ŝia maniero paroli kreas mal<tld/>an impreson pri li
+        <fnt>
+              <bib>ChM</bib>
+            </fnt>;
+      </ekz>
+          <ekz>
+        mi neniam faris al li ion mal<tld/>an
+        <fnt>
+              <bib>ChC</bib>
+            </fnt>;
+      </ekz>
+          <ekz>
+        pro la mal<tld/>aj politikaj cirkonstancoj en Germanio, <nom>ISEJ</nom> ĉesis funkcii
+        <fnt>
+              <bib>EeP</bib>
+            </fnt>;
+      </ekz>
+          <ekz>
+            <tld/>a famo sin trenas testude, mal<tld/>a kuras rapide
+        <fnt>
+              <bib>PrV</bib>
+            </fnt>.
+      </ekz>
+        </dif>
+        <trd lng="nl">slecht</trd>
+        <trd lng="no">slem</trd>
+        <trdgrp lng="de">
+          <trd>schlecht</trd>,
+      <trd>unvorteilhaft</trd>
+        </trdgrp>
+        <trdgrp lng="zh">
+          <trd>恶劣 <pr>èliè</pr>
+          </trd>,
+    <trd>不賺錢 <pr>bùzhuànqián</pr>
+          </trd>,
+    <trd>不順 <pr>bùshùn</pr>
+          </trd>
+        </trdgrp>
+      </snc>
+      <snc mrk="bon.mal0a.malhumana">
+        <dif>
+      Mal<tld/>aga, <ref tip="sin" cel="malic.0a">malica</ref>, kaŭzanta mison aŭ suferon:
+      <ekz>
+        el ŝiaj multaj infanoj unuj estas <tld/>aj kaj aliaj estas
+        mal<tld/>aj
+        <fnt>
+              <bib>F</bib>, <lok>Ekzercaro, § 12</lok>
+            </fnt>.
+      </ekz>
+          <ekz>
+        mal<tld/>aj infanoj amas turmenti bestojn
+        <fnt>
+              <bib>F</bib>, <lok>Ekzercaro, § 33</lok>
+            </fnt>;
+      </ekz>
+          <ekz>
+        naskiĝis en ili la mal<tld/>a intenco mortigi lin
+        <fnt>
+              <bib>MT</bib>
+              <lok>Genezo 37:18</lok>
+            </fnt>.
+      </ekz>
+        </dif>
+        <trd lng="nl">boos</trd>
+        <trdgrp lng="de">
+          <trd>böse</trd>,
+      <trd>boshaft</trd>
+        </trdgrp>
+        <trdgrp lng="zh">
+          <trd>邪恶 <pr>xiéè</pr>
+          </trd>,
+      <trd>恶性 <pr>èxìng</pr>
+          </trd>,
+      <trd>恶毒 <pr>èdú</pr>
+          </trd>,
+      <trd>孬 <pr>nāo</pr>
+          </trd>
+        </trdgrp>
+      </snc>
+      <trd lng="af">sleg</trd>
+      <trd lng="am">መጥፎ</trd>
+      <trd lng="ar">سيئة</trd>
+      <trd lng="az">pis</trd>
+      <trd lng="bn">খারাপ</trd>
+      <trd lng="bo">སྡུག་ཆགས་</trd>
+      <trd lng="br">fall</trd>
+      <trd lng="bs">loše</trd>
+      <trd lng="co">goffe</trd>
+      <trd lng="cy">drwg</trd>
+      <trd lng="da">dårlig</trd>
+      <trd lng="de">schlecht</trd>
+      <trd lng="en">bad</trd>
+      <trd lng="es">malo</trd>
+      <trd lng="et">halb</trd>
+      <trd lng="eu">txarra</trd>
+      <trd lng="fr">mauvais</trd>
+      <trd lng="fy">min</trd>
+      <trd lng="ga">dona</trd>
+      <trd lng="gd">droch</trd>
+      <trd lng="gl">malo</trd>
+      <trd lng="gu">ખરાબ</trd>
+      <trd lng="ha">mummunan</trd>
+      <trd lng="hi">बुरा</trd>
+      <trd lng="hmn">phem</trd>
+      <trd lng="hr">loše</trd>
+      <trd lng="ht">move</trd>
+      <trd lng="hy">վատ</trd>
+      <trd lng="ia">mal</trd>
+      <trd lng="ig">ọjọọ</trd>
+      <trd lng="io">mala</trd>
+      <trd lng="is">slæmt</trd>
+      <trd lng="ja">悪い <pr>にくい</pr>
+      </trd>
+      <trd lng="jbo">xlali</trd>
+      <trd lng="jv">ala</trd>
+      <trd lng="ka">ცუდი</trd>
+      <trd lng="kk">жаман</trd>
+      <trd lng="km">អាក្រក់</trd>
+      <trd lng="kn">ಕೆಟ್ಟ</trd>
+      <trd lng="ko">나쁜</trd>
+      <trd lng="ku">xerab</trd>
+      <trd lng="ky">жаман</trd>
+      <trd lng="lat">malum</trd>
+      <trd lng="lo">ບໍ່ດີ</trd>
+      <trd lng="lt">blogas</trd>
+      <trd lng="lv">slikti</trd>
+      <trd lng="mg">ratsy</trd>
+      <trd lng="mi">kino</trd>
+      <trd lng="mk">лоша</trd>
+      <trd lng="ml">ചീത്ത</trd>
+      <trd lng="mn">муу</trd>
+      <trd lng="mr">वाईट</trd>
+      <trd lng="ms">buruk</trd>
+      <trd lng="mt">ħażina</trd>
+      <trd lng="my">ဆိုးသော</trd>
+      <trd lng="ne">खराब</trd>
+      <trd lng="ny">zoipa</trd>
+      <trd lng="pa">ਬੁਰਾ</trd>
+      <trd lng="pl">zły</trd>
+      <trd lng="ps">بد</trd>
+      <trd lng="rw">bibi</trd>
+      <trd lng="sd">خراب</trd>
+      <trd lng="si">නරක</trd>
+      <trd lng="sl">slabo</trd>
+      <trd lng="sm">leaga</trd>
+      <trd lng="sn">zvakaipa</trd>
+      <trd lng="so">xun</trd>
+      <trd lng="sq">keq</trd>
+      <trd lng="st">mpe</trd>
+      <trd lng="su">awon</trd>
+      <trd lng="sw">mbaya</trd>
+      <trd lng="ta">கெட்ட</trd>
+      <trd lng="te">చెడు</trd>
+      <trd lng="tg">бад</trd>
+      <trd lng="tl">masama</trd>
+      <trd lng="tok">ike</trd>
+      <trd lng="tt">начар</trd>
+      <trd lng="uk">погано</trd>
+      <trd lng="ur">برا</trd>
+      <trd lng="uz">yomon</trd>
+      <trd lng="vi">xấu</trd>
+      <trd lng="vo">badik</trd>
+      <trd lng="xh">olubi</trd>
+      <trd lng="yi">שלעכט</trd>
+      <trd lng="yo">buburu</trd>
+      <trd lng="zu">okubi</trd>
+      <trdgrp lng="be">
+        <trd>дрэнны</trd>,
+    <trd>злы</trd>
+      </trdgrp>
+      <trdgrp lng="cs">
+        <trd>zlý</trd>,
+    <trd>špatný</trd>
+      </trdgrp>
+      <trdgrp lng="id">
+        <trd>buruk</trd>,
+    <trd>jelek</trd>,
+    <trd>jahat</trd>
+      </trdgrp>
+      <trdgrp lng="sk">
+        <trd>zlý</trd>,
+    <trd>špatný</trd>
+      </trdgrp>
+      <trdgrp lng="th">
+        <trd>ไม่ดี</trd>,
+    <trd>แย่</trd>
+      </trdgrp>
+    </drv>
+    <drv mrk="bon.mal0o">
+      <kap>mal<tld/>o</kap>
+      <snc mrk="bon.mal0o.FIL">
+        <uzo tip="fak">FIL</uzo>
+        <dif>
+      La negativa <ref tip="super" cel="princi.0o.praelemento">principo</ref> morala:
+      <ekz>
+        vi estos kiel Dio, vi scios <tld/>on kaj mal<tld/>on
+        <fnt>
+              <bib>MT</bib>
+              <lok>Genezo 3:5</lok>
+            </fnt>;
+      </ekz>
+          <ekz>
+        la lukto inter la <tld/>o kaj la mal<tld/>o
+        <fnt>
+              <bib>EeP</bib>
+            </fnt>;
+      </ekz>
+          <ekz>
+        dekliniĝu de mal<tld/>o kaj faru <tld/>on
+        <fnt>
+              <bib>MT</bib>, <lok>Psalmaro 34:14</lok>
+            </fnt>.
+      </ekz>
+        </dif>
+        <ref tip="ant" cel="bon.0o.FIL">mal<tld/>o<sncref/>
+        </ref>
+        <trd lng="de">das <ind>Böse</ind>
+        </trd>
+        <trdgrp lng="id">
+          <trd>
+            <baz>buruk</baz>keburukan</trd>,
+    <trd>
+            <baz>jelek</baz>kejelekan</trd>,
+    <trd>
+            <baz>jahat</baz>kejahatan</trd>
+        </trdgrp>
+      </snc>
+      <snc mrk="bon.mal0o.ajxo">
+        <dif>
+          <ref tip="dif" cel="bon.mal0ajxo">Mal<tld/>aĵo</ref>:
+      <ekz>
+        civilizita homo ne deziras mal<tld/>on al sia proksimulo, ĉu?
+        <fnt>
+              <bib>ChV</bib>
+            </fnt>;
+      </ekz>
+          <ekz>
+        el du mal<tld/>oj pli malgrandan elektu
+        <fnt>
+              <bib>PrV</bib>
+            </fnt>;
+      </ekz>
+          <ekz>
+        grandaj mal<tld/>oj ‐ grandaj rimedoj
+        <fnt>
+              <bib>PrV</bib>
+            </fnt>;
+      </ekz>
+          <ekz>
+        pli facile estas mal<tld/>on eviti, ol korekti
+        <fnt>
+              <bib>PrV</bib>
+            </fnt>.
+      </ekz>
+        </dif>
+        <trdgrp lng="de">
+          <trd>Missgeschick</trd>,
+      <trd>Unglück</trd>
+        </trdgrp>
+        <trdgrp lng="id">
+          <trd>hal buruk</trd>,
+      <trd>hal jelek</trd>,
+      <trd>hal jahat</trd>
+        </trdgrp>
+        <trdgrp lng="zh">
+          <trd>不順利的事 <pr>bùshùnlìdeshì</pr>
+          </trd>,
+      <trd>逆境 <pr>nìjìng</pr>
+          </trd>,
+      <trd>閃失 <pr>shǎnshī</pr>
+          </trd>,
+      <trd>不幸之事 <pr>bùxìngzhīshì</pr>
+          </trd>
+        </trdgrp>
+      </snc>
+      <snc mrk="bon.mal0o.faro">
+        <dif>
+          <ref tip="dif" cel="far.malbon0o">Mal<tld/>faro</ref>:
+      <ekz>
+        ili faros mal<tld/>on al mi
+        <fnt>
+              <bib>Gerda</bib>
+            </fnt>;
+      </ekz>
+          <ekz>
+            <nom>Connor</nom> estis eksigita el UEA per preskaŭ unuanima decido de la Komitato en 1956,
+        sed intertempe la mal<tld/>o estis farita kaj du jaroj preskaŭ komplete
+        perditaj
+        <fnt>
+              <bib>EeP</bib>
+            </fnt>;
+      </ekz>
+          <ekz>
+        la regantoj senintence postulas mal<tld/>on por si
+        <fnt>
+              <bib>Rsp</bib>
+            </fnt>;
+      </ekz>
+          <ekz>
+        eĉ plej granda mal<tld/>o al <tld/>o kondukas
+        <fnt>
+              <bib>PrV</bib>
+            </fnt>;
+      </ekz>
+          <ekz>
+        kie ĵuron vi aŭdas, mal<tld/>on suspektu
+        <fnt>
+              <bib>PrV</bib>
+            </fnt>.
+      </ekz>
+        </dif>
+        <trdgrp lng="de">
+          <trd>Unheil</trd>,
+      <trd>Untat</trd>
+        </trdgrp>
+        <trdgrp lng="id">
+          <trd>
+            <baz>buat</baz>perbuatan buruk</trd>,
+        <trd>
+            <baz>buat</baz>perbuatan jelek</trd>,
+        <trd>
+            <baz>buat</baz>perbuatan jahat</trd>,
+        <trd>
+            <baz>laku</baz>kelakuan buruk</trd>,
+        <trd>
+            <baz>laku</baz>kelakuan jelek</trd>,
+        <trd>
+            <baz>laku</baz>kelakuan jahat</trd>
+        </trdgrp>
+        <trdgrp lng="zh">
+          <trd>不幸和罪恶之源
+      <pr>bùxìnghuózuìèzhīyuán</pr>
+          </trd>,
+      <trd>浩劫 <pr>hàojié</pr>
+          </trd>
+        </trdgrp>
+      </snc>
+      <trd lng="be">зло</trd>
+      <trd lng="en">evil</trd>
+      <trd lng="ru">зло</trd>
+      <trd lng="uk">зло</trd>
+      <trdgrp lng="ja">
+        <trd>悪  <pr>わる</pr>
+        </trd>,
+    <trd>悪事  <pr>あくじ</pr>
+        </trd>
+      </trdgrp>
+      <trdgrp lng="pl">
+        <trd>zło</trd>,
+    <trd>krzywda</trd>
+      </trdgrp>
+    </drv>
+    <drv mrk="bon.mal0ajxo">
+      <kap>mal<tld/>aĵo</kap>
+      <snc mrk="bon.mal0ajxo.okazajxo">
+        <dif>
+      Mal<tld/>a afero, okazaĵo:
+      <ekz>
+        kiamaniere okazis tiu mal<tld/>aĵo
+        <fnt>
+              <bib>MT</bib>
+              <lok>Juĝistoj 20:3</lok>
+            </fnt>?
+      </ekz>
+          <ekz>
+        estis la ordinara turka mal<tld/>aĵo, kuirita tute dika kaj kun sukero, ke ĝi
+        similis al ia bruna melaso
+        <fnt>
+              <bib>VojaĝImp</bib>
+            </fnt>;
+      </ekz>
+          <ekz>
+        eviti samtempe ĉiujn tri mal<tld/>aĵojn (t.e. eraron,
+        kontraŭkutimecon kaj konfuzon) ni povas tre bone
+        <fnt>
+              <bib>LR</bib>,
+	      <lok>Respondo 47ª, Oficiala Gazeto, 1911, p. 291.</lok>
+            </fnt>;
+      </ekz>
+          <ekz>
+        mal<tld/>aĵo en ia objekto tuj fariĝis plene videbla
+        <fnt>
+              <bib>Fab2</bib>
+              <lok>Neĝa reĝino</lok>
+            </fnt>.
+      </ekz>
+        </dif>
+        <refgrp tip="vid">
+          <ref cel="akcide.0o.KOMUNE">akcidento<sncref/>
+          </ref>,
+      <ref cel="damagx.0o">damaĝo</ref>,
+      <ref cel="difekt.0o">difekto</ref>
+        </refgrp>
+        <trdgrp lng="de">
+          <trd>Missgeschick</trd>,
+      <trd>MIssstand</trd>,
+      <trd>Unglück</trd>,
+      <trd>Mist <klr>(Schlechtes)</klr>
+          </trd>
+        </trdgrp>
+        <trdgrp lng="zh">
+          <trd>不順利的事 <pr>bùshùnlìdeshì</pr>
+          </trd>,
+      <trd>背运 <pr>bèiyùn</pr>
+          </trd>,
+      <trd>恶运 <pr>èyùn</pr>
+          </trd>
+        </trdgrp>
+      </snc>
+      <snc mrk="bon.mal0ajxo.faro">
+        <dif>
+          <ref tip="dif" cel="far.malbon0o">Mal<tld/>faro</ref>:
+      <ekz>
+        ne sekvu la amason por mal<tld/>aĵoj
+        <fnt>
+              <bib>MT</bib>
+              <lok>Eliro 23:2</lok>
+            </fnt>;
+      </ekz>
+          <ekz>
+        li estas kapabla de ĉiuj mal<tld/>aĵoj
+        <fnt>
+              <bib>KPr</bib>
+            </fnt>;
+      </ekz>
+          <ekz>
+        por fini tuj kaj por ĉiam tiujn ĉi mal<tld/>aĵojn, li proponis peli min el la
+        partio
+        <fnt>
+              <bib>Ĉukĉoj</bib>
+            </fnt>.
+      </ekz>
+        </dif>
+        <trdgrp lng="de">
+          <trd>Untat</trd>,
+      <trd>Schandtat</trd>
+        </trdgrp>
+      </snc>
+      <trd lng="ru">зло</trd>
+      <trd lng="uk">зло</trd>
+      <trdgrp lng="be">
+        <trd>зло</trd>,
+    <trd>дрэнь</trd>
+      </trdgrp>
+      <trdgrp lng="id">
+        <trd>hal buruk</trd>,
+    <trd>hal jelek</trd>,
+    <trd>hal jahat</trd>
+      </trdgrp>
+      <trdgrp lng="ja">
+        <trd>悪事  <pr>あくじ</pr>
+        </trd>,
+    <trd>悪行  <pr>あくぎょう</pr>
+        </trd>,
+    <trd>災難  <pr>さいなん</pr>
+        </trd>
+      </trdgrp>
+      <trdgrp lng="pl">
+        <trd>zły uczynek</trd>,
+    <trd>lipa  <klr>(coś marnego)</klr>
+        </trd>,
+    <trd>licho</trd>
+      </trdgrp>
+    </drv>
+    <drv mrk="bon.mal0ega">
+      <kap>mal<tld/>ega</kap>
+      <snc mrk="bon.mal0ega.maltauxga">
+        <dif>
+      Tre mal<tld/>a:
+      <ekz>
+        mal<tld/>ega kanajlaĵo
+        <fnt>
+              <bib>NT</bib>
+              <lok>La agoj 18:14</lok>
+            </fnt>;
+      </ekz>
+          <ekz>
+        lia famo estis malbonega, ĉar li troviĝis en stato de senĉesa vagado
+        <fnt>
+              <bib>KPr</bib>
+            </fnt>;
+      </ekz>
+          <ekz>
+        la mal<tld/>egan veteron <klr>[…]</klr> li longan tempon antaŭe sentis en siaj
+        membroj
+        <fnt>
+              <bib>Fab3</bib>
+              <lok>Nokta ĉapo de fraŭlo</lok>
+            </fnt>;
+      </ekz>
+          <ekz>
+        ili vivas en mal<tld/>egaj kondiĉoj
+        <fnt>
+              <bib>Kon11</bib>
+            </fnt>.
+      </ekz>
+        </dif>
+        <trdgrp lng="ru">
+          <trd>прескверный</trd>,
+      <trd>очень плохой</trd>
+        </trdgrp>
+      </snc>
+      <trd lng="pl">kiepski</trd>
+      <trdgrp lng="be">
+        <trd>вельмі дрэнны</trd>,
+    <trd>гнюсны</trd>
+      </trdgrp>
+      <trdgrp lng="id">
+        <trd>sangat buruk</trd>,
+    <trd>sangat jelek</trd>,
+    <trd>sangat jahat</trd>
+      </trdgrp>
+      <trdgrp lng="uk">
+        <trd>поганющий</trd>,
+    <trd>дуже (або страшенно)
+    недобрий</trd>,
+    <trd>злющий</trd>,
+    <trd>препоганий</trd>,
+    <trd>препаскудний</trd>
+      </trdgrp>
+    </drv>
+    <drv mrk="bon.mal0igi">
+      <kap>
+        <ofc>*</ofc>mal<tld/>igi</kap>
+      <snc mrk="bon.mal0igi.KOMUNE">
+        <dif>
+      Fari ion mal<tld/>a, <ref tip="sin" cel="difekt.0i">difekti</ref> ion:
+      <ekz>
+        mi mal<tld/>igis mian tutan laboron
+        <fnt>
+              <bib>F</bib>, <lok>Ekzercaro, § 33</lok>
+            </fnt>;
+      </ekz>
+          <ekz>
+        tiu malamo <klr>[…]</klr> mal<tld/>igis liajn plej bonajn intencojn
+        <fnt>
+              <bib>KPr</bib>
+            </fnt>;
+      </ekz>
+          <ekz>
+        la ankoraŭ ne mal<tld/>igita instinkto de la infanoj
+        <fnt>
+              <bib>FK</bib>
+            </fnt>;
+      </ekz>
+          <ekz>
+        la kuiristo mal<tld/>igis la tagmanĝon
+        <fnt>
+              <bib>DL</bib>
+            </fnt>;
+      </ekz>
+          <ekz>
+        la homoj <klr>[lin]</klr> mal<tld/>igis flatante
+        <fnt>
+              <bib>IK</bib>
+            </fnt>;
+      </ekz>
+          <ekz>
+        la lastaj manovroj <nom>Herhor</nom> mal<tld/>igis al li la tutan planon
+        <fnt>
+              <bib>Far2</bib>
+              <lok>Ĉapitro XIII</lok>
+            </fnt>;
+      </ekz>
+          <ekz>
+        eĉ plej bonan ŝipon malbonigas la ventoj
+        <fnt>
+              <bib>PrV</bib>
+            </fnt>.
+      </ekz>
+        </dif>
+        <refgrp tip="vid">
+          <ref cel="damagx.0i">damaĝi</ref>,
+      <ref cel="fusx.0i">fuŝi</ref>,
+      <ref cel="korupt.0i">korupti</ref>
+        </refgrp>
+      </snc>
+      <gra>
+        <vspec>tr</vspec>
+      </gra>
+      <trd lng="es">empeorar</trd>
+      <trd lng="id">
+        <baz>buruk</baz>memperburuk</trd>
+      <trd lng="io">maligar</trd>
+      <trd lng="nl">slecht maken</trd>
+      <trd lng="tok">ike</trd>
+      <trdgrp lng="be">
+        <trd>псаваць</trd>,
+    <trd>сапсаваць</trd>,
+    <trd>пагаршаць</trd>
+      </trdgrp>
+      <trdgrp lng="br">
+        <trd>foeltrañ</trd>,
+    <trd>distresañ</trd>,
+    <trd>gwashaat<klr tip="ind"> (v.k.)</klr>
+        </trd>
+      </trdgrp>
+      <trdgrp lng="cs">
+        <trd>pokazit</trd>,
+    <trd>zhoršit</trd>
+      </trdgrp>
+      <trdgrp lng="de">
+        <trd>verschlechtern</trd>,
+    <trd>verschlimmern</trd>,
+    <trd>verderben</trd>
+      </trdgrp>
+      <trdgrp lng="fr">
+        <trd>détériorer</trd>,
+    <trd>abîmer<klr tip="ind">
+    (détériorer)</klr>
+        </trd>
+      </trdgrp>
+      <trdgrp lng="ja">
+        <trd>悪くする  <pr>わるくする</pr>
+        </trd>,
+    <trd>改悪する  <pr>かいあくする</pr>
+        </trd>
+      </trdgrp>
+      <trdgrp lng="pl">
+        <trd>pogarszać</trd>,
+    <trd>psuć</trd>
+      </trdgrp>
+      <trdgrp lng="ru">
+        <trd>ухудшать</trd>,
+    <trd>ухудшить</trd>,
+    <trd>портить</trd>,
+    <trd>испортить</trd>
+      </trdgrp>
+      <trdgrp lng="sk">
+        <trd>pokaziť</trd>,
+    <trd>šarapatiť</trd>
+      </trdgrp>
+      <trdgrp lng="uk">
+        <trd>погіршувати</trd>,
+    <trd>псувати</trd>
+      </trdgrp>
+    </drv>
+    <drv mrk="bon.mal0igxi">
+      <kap>mal<tld/>iĝi</kap>
+      <snc mrk="bon.mal0igxi.KOMUNE">
+        <dif>
+      Iĝi mal<tld/>a, ne funkcianta, difektita, misa:
+      <ekz>
+        kiam li fariĝis potenca, lia koro fieriĝis tiel, ke li mal<tld/>iĝis
+        <fnt>
+              <bib>MT</bib>
+              <lok>II. Kroniko 26:16</lok>
+            </fnt>;
+      </ekz>
+          <ekz>
+        lia sanstato pli kaj pli mal<tld/>iĝis
+        <fnt>
+              <bib>VaK</bib>
+            </fnt>;
+      </ekz>
+          <ekz>
+        mia gusto mal<tld/>iĝis
+        <fnt>
+              <bib>Metrop</bib>
+            </fnt>;
+      </ekz>
+          <ekz>
+        konservi la pomon <klr>[…]</klr> ĝis ĝi tute mal<tld/>iĝis
+        <fnt>
+              <bib>Fab4</bib>
+              <lok>Kion la patro faras, estas ĉiam ĝusta</lok>
+            </fnt>;
+      </ekz>
+          <ekz>
+        la brando ĝuste estis tre bona por mal<tld/>iĝinta stomako, ĝi havis almiksaĵon
+        de hiperiko
+        <fnt>
+              <bib>Fab3</bib>
+              <lok>Kolo de botelo</lok>
+            </fnt>;
+      </ekz>
+          <ekz>
+        por esplori ovojn, ĉu ili ne mal<tld/>iĝis,
+        oni povas teni ilin kontraŭ la lumo de la suno
+        <fnt>
+              <aut>-</aut>
+              <vrk>El la mondo</vrk>
+              <lok>
+                <url ref="http://anno.onb.ac.at/cgi-content/anno-plus?aid=e0a&amp;datum=1892&amp;page=28">
+          La esperantisto, 1892:2, p. 28a</url>
+              </lok>
+            </fnt>;
+      </ekz>
+          <ekz>
+        de pli da suko ne mal<tld/>iĝas la kuko
+        <fnt>
+              <bib>PrV</bib>
+            </fnt>;
+      </ekz>
+          <ekz>
+        de superfluo mal<tld/>iĝas la ĝuo
+        <fnt>
+              <bib>PrV</bib>
+            </fnt>.
+      </ekz>
+        </dif>
+        <refgrp tip="sub">
+          <ref cel="degene.0i">degeneri</ref>,
+      <ref cel="fal.dis0i">disfali</ref>,
+      <ref cel="kaduk.0igxi">kadukiĝi</ref>,
+      <ref cel="putr.0i">putri</ref>
+        </refgrp>
+        <trdgrp lng="zh">
+          <trd>变馊 <pr>biànsōu</pr>
+          </trd>,
+    <trd>变坏 <pr>biànhuài</pr>
+          </trd>
+        </trdgrp>
+      </snc>
+      <gra>
+        <vspec>ntr</vspec>
+      </gra>
+      <trd lng="id">
+        <baz>buruk</baz>memburuk</trd>
+      <trd lng="pl">zepsuć</trd>
+      <trdgrp lng="be">
+        <trd>псавацца</trd>,
+    <trd>сапсавацца</trd>,
+    <trd>пагаршацца</trd>,
+    <trd>дэградаваць</trd>
+      </trdgrp>
+      <trdgrp lng="de">
+        <trd>sich <ind>verschlechtern</ind>
+        </trd>,
+    <trd>sich <ind>verschlimmern</ind>
+        </trd>,
+    <trd>verderben</trd>
+      </trdgrp>
+      <trdgrp lng="fr">
+        <trd>se <ind>corrompre</ind>
+        </trd>,
+    <trd>se <ind>dégrader</ind>
+        </trd>,
+    <trd>se <ind>gâter</ind>
+        </trd>
+      </trdgrp>
+    </drv>
+    <drv mrk="bon.plej0eco">
+      <kap>plej<tld/>eco</kap>
+      <snc mrk="bon.plej0eco.KOMUNE">
+        <dif>
+      Plej alta kvalito, plej bona stato, kiun io povas atingi:
+      <ekz>
+        la verkisto, kiu <klr>[…]</klr> influos la evoluon de la lingvo
+        en la direkto de ĝia plej<tld/>eco <klr>[…]</klr>
+        ankoraŭ ne vere montriĝis
+        <fnt>
+              <bib>BonaLingvo</bib>, <lok>p. 95a</lok>
+            </fnt>.
+      </ekz>
+        </dif>
+        <refgrp tip="vid">
+          <ref cel="optimum.0o">optimumo</ref>,
+      <ref cel="perfek.0a">perfekta</ref>
+        </refgrp>
+      </snc>
+      <trd lng="br">gwellañ<klr tip="ind"> (a.k.)</klr>
+      </trd>
+      <trd lng="fr">optimum<klr> (subst.)</klr>
+      </trd>
+      <trdgrp lng="be">
+        <trd>отпымум</trd>,
+    <trd>найлепшыя
+    ўмовы</trd>,
+    <trd>найспрыяльнейшыя
+    ўмовы</trd>
+      </trdgrp>
+      <trdgrp lng="es">
+        <trd>óptimo<klr> (subst.)</klr>
+        </trd>,
+    <trd>inmejorable</trd>
+      </trdgrp>
+      <trdgrp lng="id">
+        <trd>
+          <baz>baik</baz>terbaik</trd>,
+    <trd>optimal</trd>
+      </trdgrp>
+      <trdgrp lng="pl">
+        <trd>ideał</trd>,
+    <trd>mistrzostwo</trd>,
+    <trd>optimum</trd>
+      </trdgrp>
+      <trdgrp lng="ru">
+        <trd>оптимум</trd>,
+    <trd>наилучшие
+    условия</trd>
+      </trdgrp>
+    </drv>
+    <drv mrk="bon.pli0igi">
+      <kap>
+        <ofc>*</ofc>pli<tld/>igi</kap>
+      <snc mrk="bon.pli0igi.KOMUNE">
+        <dif>
+      Meti en pli <tld/>an staton, forigante mankojn:
+      <ekz>
+        se mi volus pli<tld/>igi, tio ĉi jam estus ŝanĝo
+        <fnt>
+              <bib>F</bib>, <lok>Antaŭparolo</lok>
+            </fnt>;
+      </ekz>
+          <ekz>
+        ĉiu el tiuj projektoj penas pli<tld/>igi unu ian flankon de la lingvo, oferante
+        por tio ĉi kontraŭvole ĉiujn aliajn flankojn
+        <fnt>
+              <bib>EE</bib>
+            </fnt>;
+      </ekz>
+          <ekz>
+        pli<tld/>igu vian konduton, ne sekvu aliajn diojn
+        <fnt>
+              <bib>MT</bib>
+              <lok>Jeremia 35:15</lok>
+            </fnt>;
+      </ekz>
+          <ekz>
+        kion do mi devas fari, <klr>[…]</klr> ke mi pli<tld/>igu la sorton de la
+        kamparanoj
+        <fnt>
+              <bib>Far3</bib>
+              <lok>Ĉapitro III</lok>
+            </fnt>?
+      </ekz>
+          <ekz>
+        se ĉio en la mondo statas kiel eble plej bone, ne utilus do penadi por
+        pli<tld/>igi la sorton de l' homaro
+        <fnt>
+              <bib>Kandid</bib>
+            </fnt>;
+      </ekz>
+          <ekz>
+        jes, foje mi blasfemis, tio pli<tld/>igas la humoron
+        <fnt>
+              <bib>InfanTorent2</bib>
+            </fnt>;
+      </ekz>
+          <ekz>
+        kun sia tuta energio li dediĉis sin al la novaj devoj kaj iom post iom li
+        pli<tld/>igis sian pozicion
+        <fnt>
+              <bib>KKl</bib>
+            </fnt>;
+      </ekz>
+          <ekz>
+            <nom>Ursus</nom>
+            <klr>[…]</klr> pli<tld/>igis per fera stango la fajron sur la fajroplato,
+        tiel, ke fajreroj ekŝprucis orpluve kaj la flamo pli vive eksaltis
+        <fnt>
+              <bib>QuV</bib>
+            </fnt>.
+      </ekz>
+        </dif>
+        <refgrp tip="vid">
+          <ref cel="amend.0i">amendi</ref>,
+      <ref cel="korekt.0i">korekti</ref>,
+      <ref cel="form.re0i">reformi</ref>
+        </refgrp>
+        <trd lng="th">ทำให้ดีขึ้น</trd>
+        <trdgrp lng="zh">
+          <trd>改进 <pr>gǎijìn</pr>
+          </trd>,
+    <trd>繩正 <pr>shéngzhèng</pr>
+          </trd>,
+    <trd>完善 <pr>wánshàn</pr>
+          </trd>,
+    <trd>增強了 <pr>zēngqiángliǎo</pr>
+          </trd>,
+    <trd>矫正 <pr>jiǎozhèng</pr>
+          </trd>,
+    <trd>进步 <pr>jìnbù</pr>
+          </trd>,
+    <trd>糾正 <pr>jiūzhèng</pr>
+          </trd>
+        </trdgrp>
+      </snc>
+      <trd lng="br">gwellaat<klr tip="ind"> (v.k.)</klr>
+      </trd>
+      <trd lng="de">verbessern</trd>
+      <trd lng="es">mejorar</trd>
+      <trd lng="fr">améliorer</trd>
+      <trd lng="id">
+        <baz>baik</baz>memperbaiki</trd>
+      <trd lng="nl">verbeteren</trd>
+      <trd lng="sw">-boresha</trd>
+      <trd lng="tok">pona</trd>
+      <trdgrp lng="be">
+        <trd>паляпшаць</trd>,
+    <trd>палепшыць</trd>
+      </trdgrp>
+      <trdgrp lng="cs">
+        <trd>napravit</trd>,
+    <trd>upravit</trd>,
+    <trd>zlepšit</trd>
+      </trdgrp>
+      <trdgrp lng="en">
+        <trd>enhance</trd>,
+    <trd>improve</trd>
+      </trdgrp>
+      <trdgrp lng="ja">
+        <trd>改良する  <pr>かいりょうする</pr>
+        </trd>,
+    <trd>改善する  <pr>かいぜんする</pr>
+        </trd>
+      </trdgrp>
+      <trdgrp lng="no">
+        <trd>forbedre</trd>,
+    <trd>utbedre</trd>
+      </trdgrp>
+      <trdgrp lng="pl">
+        <trd>polepszać</trd>,
+    <trd>poprawiać</trd>
+      </trdgrp>
+      <trdgrp lng="ru">
+        <trd>улучшать</trd>,
+    <trd>улучшить</trd>
+      </trdgrp>
+      <trdgrp lng="sk">
+        <trd>napraviť</trd>,
+    <trd>upraviť</trd>,
+    <trd>zlepšiť</trd>
+      </trdgrp>
+      <trdgrp lng="uk">
+        <trd>поліпшувати</trd>,
+    <trd>покращувати</trd>,
+    <trd>удосконалювати</trd>
+      </trdgrp>
+    </drv>
+    <drv mrk="bon.re0igi">
+      <kap>re<tld/>igi</kap>
+      <snc mrk="bon.re0igi.KOMUNE">
+        <dif>
+      Meti denove en <tld/>an staton, <ref tip="sin" cel="ripar.0i">ripari</ref>:
+      <ekz>
+        ili re<tld/>igu la difektojn en la domo
+        <fnt>
+              <bib>MT</bib>
+              <lok>II. Reĝoj 12:5</lok>
+            </fnt>;
+      </ekz>
+          <ekz>
+        revenu do ĉiu de sia malbona vojo, kaj re<tld/>igu vian konduton kaj viajn agojn
+        <fnt>
+              <bib>MT</bib>
+              <lok>Jeremia 18:11</lok>
+            </fnt>;
+      </ekz>
+          <ekz>
+            <klr>[ŝi]</klr> re<tld/>igis ilian glitveturilon
+        <fnt>
+              <bib>Fab2</bib>
+              <lok>Neĝa reĝino</lok>
+            </fnt>;
+      </ekz>
+          <ekz>
+        cent mil talentoj <klr>[…]</klr> tuj povus re<tld/>igi la financan staton de l'
+        faraono
+        <fnt>
+              <bib>Far2</bib>
+              <lok>Ĉapitro V</lok>
+            </fnt>;
+      </ekz>
+          <ekz>
+        li nun havas okazon re<tld/>igi <klr>(kp <ref tip="vid" cel="regul.0igi.konformigi">reguligi<sncref/>
+              </ref>)</klr>
+        kion de multaj jaroj li ŝuldas al ili, do
+        <fnt>
+              <bib>HsT</bib>
+            </fnt>;
+      </ekz>
+          <ekz>
+        mi jam ne havas plu la povon re<tld/>igi la pasintaĵon
+        <fnt>
+              <bib>Rabistoj</bib>
+              <lok>Akto Kvina</lok>
+            </fnt>;
+      </ekz>
+          <ekz>
+        post la antaŭa letargia stato postvenos re<tld/>iganta dormado: kaj post la
+        vekiĝo aperos la resaniĝo
+        <fnt>
+              <bib>ChL</bib>
+            </fnt>.
+      </ekz>
+        </dif>
+        <ref tip="sin" cel="korekt.0i">korekti</ref>
+        <ref tip="vid" cel="san.0igi">sanigi</ref>
+        <trdgrp lng="zh">
+          <trd>葺 <pr>qì</pr>
+          </trd>,
+    <trd>补正 <pr>bǔzhèng</pr>
+          </trd>
+        </trdgrp>
+      </snc>
+      <gra>
+        <vspec>tr</vspec>
+      </gra>
+      <trd lng="br">dresañ</trd>
+      <trd lng="id">
+        <baz>baik</baz>memperbaiki kembali</trd>
+      <trd lng="io">ribonigar</trd>
+      <trd lng="nl">weer <ind>goedmaken</ind>
+      </trd>
+      <trd lng="no">reparere</trd>
+      <trd lng="ru">исправить</trd>
+      <trdgrp lng="be">
+        <trd>выпраўляць</trd>,
+    <trd>рапараваць</trd>
+      </trdgrp>
+      <trdgrp lng="cs">
+        <trd>napravit</trd>,
+    <trd>upravit</trd>,
+    <trd>zlepšit</trd>
+      </trdgrp>
+      <trdgrp lng="de">
+        <trd>wieder <ind>gut</ind>machen</trd>,
+    <trd>ausbessern</trd>,
+    <trd>sanieren</trd>
+      </trdgrp>
+      <trdgrp lng="es">
+        <trd>reparar</trd>,
+    <trd>reponer de <ind>enfermedad</ind>
+        </trd>
+      </trdgrp>
+      <trdgrp lng="fr">
+        <trd>réparer</trd>,
+    <trd>remettre en <ind>état</ind>
+        </trd>
+      </trdgrp>
+      <trdgrp lng="ja">
+        <trd>修理する  <pr>しゅうりする</pr>
+        </trd>,
+    <trd>訂正する  <pr>ていせいする</pr>
+        </trd>
+      </trdgrp>
+      <trdgrp lng="pl">
+        <trd>polepszać</trd>,
+    <trd>poprawiać</trd>
+      </trdgrp>
+      <trdgrp lng="sk">
+        <trd>napraviť</trd>,
+    <trd>odčiniť</trd>,
+    <trd>opraiť</trd>,
+    <trd>opraviť</trd>,
+    <trd>zlepšiť</trd>
+      </trdgrp>
+      <trdgrp lng="uk">
+        <trd>лагодити</trd>,
+    <trd>ремонтувати</trd>,
+    <trd>виправляти</trd>
+      </trdgrp>
+    </drv>
+    <drv mrk="bon.komuna0o">
+      <kap>komuna <tld/>o</kap>
+      <snc mrk="bon.komuna0o.FIL">
+        <uzo tip="fak">FIL</uzo>
+        <uzo tip="fak">POL</uzo>
+        <dif>
+      Bono, prospero komuna kaj utila al ĉiuj anoj
+      de la socio:
+      <ekz>
+        niaj fortoj kaj kapabloj devas servi al la komuna <tld/>o, devas servi al la
+        socio
+        <fnt>
+              <bib>InfanTorent2</bib>
+            </fnt>;
+      </ekz>
+          <ekz>
+        komuna <tld/>stato
+        <fnt>
+              <bib>VaK</bib>
+            </fnt>;
+      </ekz>
+          <ekz>
+            <uzo tip="stl">FIG</uzo>
+        ĉu vi ne povus, pro nia komuna <tld/>o, ĉiun leteron <klr>[…]</klr>, nu, iom
+        malfermi kaj tralegi
+        <fnt>
+              <bib>Revizoro</bib>
+              <lok>Akto unua</lok>
+            </fnt>;
+      </ekz>
+          <ekz>
+        ni bezonas regulojn! sen leĝoj, neniu laboras
+        por la komuna <tld/>o
+        <fnt>
+              <aut>C. McKee</aut>
+              <vrk>
+                <url ref="https://cindymckee.com/librejo/Tuboj-unua_parto.pdf">
+          Tuboj</url>
+              </vrk>
+              <lok>[vidita en 2018]</lok>
+            </fnt>.
+      </ekz>
+        </dif>
+        <trd lng="zh">公共福利 <pr>gōnggòngfúlì</pr>
+        </trd>
+      </snc>
+      <trd lng="be">агульнае
+  <ind>дабро</ind>
+      </trd>
+      <trd lng="de">aller <ind>Wohl</ind>
+      </trd>
+      <trd lng="id">
+        <baz>baik</baz>kebaikan bersama</trd>
+      <trd lng="pl">dobro wspólne</trd>
+      <trdgrp lng="fr">
+        <trd>bien commun</trd>,
+    <trd>intérêt général</trd>
+      </trdgrp>
+    </drv>
+    <drv mrk="bon.mal0avida">
+      <kap>mal<tld/>avida</kap>
+      <snc>
+        <dif>
+      Mal<tld/>farema, <ref tip="sin" cel="malic.0a">malica</ref>:
+      <ekz>
+        vi mal<tld/>avidaj servistoj de miaj barbaraj ordonoj, — de la nuna momento mi
+        ĉesas esti via hetmano
+        <fnt>
+              <bib>Rabistoj</bib>
+              <lok>Akto Kvina</lok>
+            </fnt>.
+      </ekz>
+        </dif>
+      </snc>
+      <trd lng="br">mennet <ind>fall</ind>
+      </trd>
+      <trd lng="de">gehässig</trd>
+      <trd lng="es">malintencionado</trd>
+      <trd lng="ja">悪意に満ちた
+  <pr>あくいにみちた</pr>
+      </trd>
+      <trd lng="pl">złośliwy</trd>
+      <trdgrp lng="be">
+        <trd>зласьлівы</trd>,
+    <trd>зламысны</trd>
+      </trdgrp>
+      <trdgrp lng="fr">
+        <trd>malveillant</trd>,
+    <trd>malintentionné</trd>
+      </trdgrp>
+      <trdgrp lng="id">
+        <trd>jahat</trd>,
+    <trd>
+          <baz>niat</baz>berniat buruk</trd>
+      </trdgrp>
+      <trdgrp lng="ru">
+        <trd>злобный</trd>,
+    <trd>недоброжелательный</trd>,
+    <trd>злонамеренный</trd>
+      </trdgrp>
+    </drv>
+  </art>
+</vortaro>
+

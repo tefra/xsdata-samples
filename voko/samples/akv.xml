@@ -1,0 +1,3021 @@
+<?xml version="1.0"?>
+<!DOCTYPE vortaro SYSTEM "../dtd/vokoxml.dtd">
+<vortaro>
+<art mrk="$Id: akv.xml,v 1.220 2026/12/20 10:00:22 revo Exp $">
+<kap>
+  <ofc>*</ofc>
+  <rad>akv</rad>/o <fnt><bib>UV</bib></fnt>
+</kap>
+
+<drv mrk="akv.0o">
+  <kap><ofc>*</ofc><tld/>o</kap>
+  <snc mrk="akv.0o.KOMUNE">
+    <dif>
+      <ref tip="super" cel="flu.0ajxo">Flua&jcirc;o</ref>, el kiu konsistas la riveroj, lagoj kaj maroj:
+      <ekz>
+        <tld/>o estas fluida&jcirc;o
+        <fnt>
+          <bib>F</bib>
+          <lok>&FE; 35</lok>
+        </fnt>;
+      </ekz>
+      <ekz>
+        prenu mem <tld/>on, se vi volas trinki
+        <fnt><bib>F</bib> <lok>&FE; 19</lok></fnt>;
+      </ekz>
+      <ekz>
+        <klr>[&scirc;i]</klr> &ccirc;erpis <tld/>on en la plej pura loko de la fonto
+        <fnt>
+          <bib>F</bib>
+          <lok>&FE; 15</lok>
+        </fnt>;
+      </ekz>
+      <ekz>
+        <klr>[en]</klr> la kaldrono <klr>[&#8230;]</klr> sin trovas bolanta <tld/>o, eliras
+        <ref tip="sub" cel="vapor.0o.KOMUNE">vaporo</ref>
+        <fnt>
+          <bib>F</bib>
+          <lok>&FE; 25</lok>
+        </fnt>;
+      </ekz>
+      <ekz>
+        eniris Noa <klr>[&#8230;]</klr> en la arkeon, pro la <tld/>o de la diluvo
+        <fnt>
+          <bib>MT</bib>
+          <lok>&Gen; 7:7</lok>
+        </fnt>;
+      </ekz>
+      <ekz>
+        <klr>[ili]</klr> fosis en la valo kaj trovis tie puton kun fre&scirc;a <tld/>o
+        <fnt>
+          <bib>MT</bib>
+          <lok>&Gen;26:19</lok>
+        </fnt>;
+      </ekz>
+      <ekz>
+        <klr>[ili]</klr> &ccirc;erpis <tld/>on kaj plenigis la trogojn, por trinkigi la &scirc;afojn
+        <fnt>
+          <bib>MT</bib>
+          <lok>&Eli; 2:16</lok>
+        </fnt>;
+      </ekz>
+      <ekz>
+        la <tld/>o estis tute verda kaj flava, ne klara kiel ordinare
+        <fnt>
+          <bib>ElektFab</bib>
+          <lok>Fi&scirc;kaptisto kaj lia edzino</lok>
+        </fnt>;
+      </ekz>
+      <ekz>
+        barakti kiel fi&scirc;o ekster la <tld/>o
+        <fnt>
+          <bib>PrV</bib>
+        </fnt>;
+      </ekz>
+      <ekz>
+        <ind><tld/>o silenta subfosas la bordon</ind>
+        <trd lng="fr">il faut se m&eacute;fier de l'eau qui dort</trd>
+        <klr>(iu silenta a&ubreve; senaga povas subite i&gcirc;i
+        dan&gcirc;era)</klr>
+        <trd lng="id">air tenang menghanyutkan</trd>
+        <fnt><bib>PrV</bib></fnt>.
+      </ekz>
+    </dif>
+    <trd lng="th">&#3609;&#3657;&#3635;</trd>
+  </snc>
+  <snc mrk="akv.0o.amaso">
+    <dif>
+      Ia <ref tip="super" cel="amas.0o">amaso</ref> de tia flua&jcirc;o
+      rigardata kiel tuto, ekz-e lago, rivero ks;
+      <ref tip="sub" cel="akv.0ujo.GEOG">akvujo<sncref/></ref>:
+      <ekz>
+        granda <tld/>o disfluis sur la vojo, kiun ili devis transpasi
+        <fnt>
+          <bib>ElektFab</bib>
+          <lok>Kamarado Gaja</lok>
+        </fnt>;
+      </ekz>
+      <ekz>
+        la nuboj rulfalis de la alteco, saltis sur la <tld/>ojn kaj la teron
+        <fnt>
+          <bib>Lasta</bib>
+          <lok>La Lasta</lok>
+        </fnt>;
+      </ekz>
+      <ekz>
+        la vintro estis akra, la <tld/>oj profunde glacii&gcirc;is
+        <fnt>
+          <bib>Fab4</bib>
+          <lok>Knabino, kiu pa&scirc;is sur panon</lok>
+        </fnt>.
+      </ekz>
+    </dif>
+  <trd lng="id">badan air</trd>
+  </snc>
+  <snc mrk="akv.0o.KEM">
+    <dif>
+      <ref tip="super" cel="kombin.0ajxo.KEM">Kombina&jcirc;o</ref> de
+      <ref tip="prt" cel="hidrog.0o">hidrogeno</ref> kaj
+      <ref tip="prt" cel="oksige.0o">oksigeno</ref> (<frm>H<sub>2</sub>O</frm>),
+      precipe la likva stato:
+      <ekz>
+        hidrogeno ne estas energifonto, nur energistokilo: senmiksan hidrogenon oni
+        tiras el <tld/>o per energikosta procezo
+        <fnt>
+
+          <aut>Pierre Bertrand</aut>
+          <vrk><url ref="&Monato;/2006/008926.php">La fino de malmultekosta energio</url></vrk>
+           <bib>Monato</bib>
+          <lok>2006/10, p. 22</lok>
+
+        </fnt>.
+      </ekz>
+    </dif>
+    <refgrp tip="vid">
+      <ref cel="glaci.0o">glacio</ref>,
+      <ref cel="vapor.0o.KOMUNE">vaporo</ref>
+    </refgrp>
+  </snc>
+  <snc mrk="akv.0o.simila">
+    <dif>
+      Ia klara flua&jcirc;o similanta <tld/>on:
+      <ekz>
+        boteloj da kolonja <tld/>o
+        <fnt>
+          <bib>IdO</bib>
+          <lok>Unua Parto</lok>
+        </fnt>;
+      </ekz>
+      <ekz>
+        hiperklorita <tld/>o
+        <fnt>
+
+          <aut>Ivo Durwael</aut>
+          <vrk><url ref="&Monato;/2012/010623.php">For&jcirc;etu la dezirojn, ne la pirojn</url></vrk>
+          <bib>Monato</bib>
+          <lok>2012/05, p. 22</lok>
+        </fnt>.
+      </ekz>
+    </dif>
+  <trd lng="id">cairan</trd>
+  </snc>
+  <trd lng="af">water</trd>
+  <trd lng="am">&#4813;&#4611;</trd>
+  <trd lng="ar">&a_m;&a_A;&a_hamza;</trd>
+  <trd lng="az">su</trd>
+  <trd lng="be">&c_v;&c_a;&c_d;&c_a;</trd>
+  <trd lng="bg">&c_v;&c_o;&c_d;&c_a;</trd>
+  <trd lng="bn">&#2460;&#2482;</trd>
+  <trd lng="bo">&t_cha;&t_shabchu;&t_tsheg;</trd>
+  <trd lng="br">dour</trd>
+  <trd lng="bs">vode</trd>
+  <trd lng="ca">aigua</trd>
+  <trd lng="co">acqua</trd>
+  <trdgrp lng="cs">
+    <trd>aqua</trd>,
+    <trd>voda</trd>
+  </trdgrp>
+  <trd lng="cv">&c_sh;&c_y;&c_v;</trd>
+  <trd lng="cy">d&wcirc;r</trd>
+  <trd lng="da">vand</trd>
+  <trd lng="de">Wasser</trd>
+  <trd lng="en">water</trd>
+  <trd lng="es">agua</trd>
+  <trd lng="et">vesi</trd>
+  <trd lng="eu">ura</trd>
+  <trd lng="fa">&a_A_madda;&a_b;</trd>
+  <trd lng="fr">eau</trd>
+  <trd lng="fy">wetter</trd>
+  <trd lng="ga">uisce</trd>
+  <trd lng="gd">uisge</trd>
+  <trd lng="gl">auga</trd>
+  <trd lng="gu">&#2730;&#2750;&#2723;&#2752;</trd>
+  <trd lng="ha">ruwa</trd>
+  <trd lng="he">&mem;&yod;&fmem;</trd>
+  <trd lng="hi">&#2346;&#2366;&#2344;&#2368; <pr>p&amacron;n&imacron;</pr></trd>
+  <trd lng="hmn">dej</trd>
+  <trd lng="hr">voda</trd>
+  <trd lng="ht">dlo</trd>
+  <trd lng="hy">&#1403;&#1400;&#1410;&#1408;</trd>
+  <trdgrp lng="id">
+    <trd>air</trd>,
+    <trd>tirta</trd>
+  </trdgrp>
+  <trd lng="ig">mmiri</trd>
+  <trd lng="is">vatn</trd>
+  <trd lng="it">acqua</trd>
+  <trd lng="ja">&#27700; <pr>&#12415;&#12378;</pr></trd>
+  <trd lng="jv">banyu</trd>
+  <trd lng="ka">&#4332;&#4327;&#4314;&#4312;&#4321;</trd>
+  <trd lng="kk">&c_s;&c_u;</trd>
+  <trd lng="km">&#6033;&#6073;&#6016;</trd>
+  <trd lng="kn">&#3240;&#3264;&#3248;&#3263;&#3240;</trd>
+  <trd lng="ko">&#47932;</trd>
+  <trd lng="ku">av</trd>
+  <trd lng="ky">&c_s;&c_u;&c_u;</trd>
+  <trd lng="la">aqua</trd>
+  <trd lng="lat">aquam</trd>
+  <trd lng="lo">&#3737;&#3785;&#3789;&#3762;</trd>
+  <trd lng="lt">vanduo</trd>
+  <trd lng="lv">&umacron;dens</trd>
+  <trd lng="mg">rano</trd>
+  <trd lng="mi">wai</trd>
+  <trd lng="mk">&c_v;&c_o;&c_d;&c_a;</trd>
+  <trd lng="ml">&#3381;&#3398;&#3379;&#3405;&#3379;&#3330;</trd>
+  <trd lng="mn">&c_u;&c_s;</trd>
+  <trd lng="mr">&#2346;&#2366;&#2339;&#2368;</trd>
+  <trd lng="ms">air</trd>
+  <trd lng="mt">ilma</trd>
+  <trd lng="my">&#4123;&#4145;</trd>
+  <trd lng="ne">&#2346;&#2366;&#2344;&#2368;</trd>
+  <trd lng="nl">water</trd>
+  <trd lng="ny">madzi</trd>
+  <trd lng="oc">aiga</trd>
+  <trd lng="pa">&#2602;&#2622;&#2595;&#2624; &#2598;&#2624;</trd>
+  <trd lng="pl">woda</trd>
+  <trd lng="ps">&a_d; &a_A;&a_w;&a_b;&a_w; &a_d;</trd>
+  <trd lng="pt">&aacute;gua</trd>
+  <trd lng="ro">ap&abreve;</trd>
+  <trd lng="ru">&c_v;&c_o;&c_d;&c_a;</trd>
+  <trd lng="rw">amazi</trd>
+  <trd lng="sd">&f_p;&a_A;&#1723;&a_y;</trd>
+  <trd lng="si">&#3490;&#3517;</trd>
+  <trd lng="sk">voda</trd>
+  <trd lng="sl">vode</trd>
+  <trd lng="sm">vai</trd>
+  <trd lng="sn">mvura</trd>
+  <trd lng="so">biyaha</trd>
+  <trd lng="sq">uj&euml;</trd>
+  <trd lng="st">metsi a</trd>
+  <trd lng="su">cai</trd>
+  <trd lng="sv">vatten</trd>
+  <trd lng="sw">maji</trd>
+  <trd lng="ta">&#2980;&#2979;&#3021;&#2979;&#3008;&#2992;&#3021;</trd>
+  <trd lng="te">&#3112;&#3136;&#3103;&#3135;</trd>
+  <trd lng="tg">&c_o;&c_b;</trd>
+  <trd lng="tl">tubig</trd>
+  <trd lng="tok">telo</trd>
+  <trd lng="tr">su</trd>
+  <trd lng="tt">&c_s;&c_u;</trd>
+  <trd lng="uk">&c_v;&c_o;&c_d;&c_i;</trd>
+  <trd lng="ur">&f_p;&a_A;&a_n;&f_y;</trd>
+  <trd lng="uz">suv</trd>
+  <trd lng="vi">n&#432;&#7899;c</trd>
+  <trd lng="xh">amanzi</trd>
+  <trd lng="yi">&vav;&vav;&alef;&#1463;&samekh;&ayin;&resh;</trd>
+  <trd lng="yo">omi</trd>
+  <trd lng="zh">&#27700;<klr> [shu&#464;]</klr></trd>
+  <trd lng="zu">kwamanzi</trd>
+</drv>
+
+<drv mrk="akv.0a">
+  <kap><tld/>a</kap>
+  <snc mrk="akv.0a.el_akvo">
+    <dif>
+      El <tld/>o a&ubreve; enhavanta <tld/>on:
+      <ekz>
+        <tld/>a fonto en la dezerto
+        <fnt>
+          <bib>MT</bib>
+          <lok>Genezo 16:7</lok>
+        </fnt>;
+      </ekz>
+      <ekz>
+        <tld/>aj mar&ccirc;oj
+        <fnt>
+          <bib>MT</bib>
+          <lok>Jesaja 14:23</lok>
+        </fnt>;
+      </ekz>
+      <ekz>
+        arbo plantita apud <tld/>aj torentoj
+        <fnt>
+          <bib>MT</bib>
+          <lok>Psalmaro 1:3</lok>
+        </fnt>;
+      </ekz>
+      <ekz>
+        kru&ccirc;o <klr>[&#8230;]</klr> da <tld/>a vino
+        <fnt>
+          <bib>QuV</bib>
+          <lok>&Ccirc;apitro XIII</lok>
+        </fnt>;
+      </ekz>
+      <ekz>
+        kelkajn oni jam vidis etendantajn nur al manojn en la <tld/>a &hcirc;aoso
+        <fnt>
+          <bib>QuV</bib>
+          <lok>&Ccirc;apitro XXV</lok>
+        </fnt>;
+      </ekz>
+      <ekz>
+        ili tiel similis unu la alian, kiel du <tld/>aj gutoj
+        <fnt><bib>ElektFab</bib>, <lok>Du Fratoj</lok></fnt>;
+      </ekz>
+      <ekz>
+        <tld/>a supo, spicita per <klr>[&#8230;]</klr> ranca oleo
+        <fnt>
+          <bib>Fab1</bib>
+          <lok>Galo&scirc;oj de feli&ccirc;o</lok>
+        </fnt>;
+      </ekz>
+      <ekz>
+        la <tld/>a kolono brilis kiel oro
+        <fnt>
+          <bib>FdO</bib>
+        </fnt>;
+      </ekz>
+      <ekz>
+        kelkaj <tld/>aj siteloj malavare &jcirc;etitaj
+        <fnt>
+          <bib>ChL</bib>
+          <lok>&Ccirc;apitro Dua</lok>
+        </fnt>;
+      </ekz>
+      <ekz>
+        la usona lago Erio <klr>[estas]</klr> <tld/>a landlimo inter Usono kaj Kanado
+        <fnt>
+
+          <aut>John Goodhand</aut>
+          <vrk><url ref="&Monato;/2005/008509.php">Nekutima feriejo</url></vrk>
+          <bib>Monato</bib>
+          <lok>2005/03, p. 19</lok>
+        </fnt>;
+      </ekz>
+      <ekz>
+        la parko <klr>[&#8230;]</klr> estas pitoreske trasulkita de kanaloj kaj <tld/>aj vojoj
+        <fnt>
+
+          <aut>Maxime Lechien</aut>
+          <vrk><url ref="&Monato;/2003/007206.html">La parko de kanaloj en La Louvi&egrave;re</url></vrk>
+           <bib>Monato</bib>
+          <lok>2003/6, p. 18</lok>
+        </fnt>.
+      </ekz>
+    </dif>
+    <trd lng="br">dourek</trd>
+    <trdgrp lng="ca">
+      <trd>aqu&oacute;s</trd>,
+      <trd>d'aigua</trd>
+    </trdgrp>
+    <trd lng="en">watery</trd>
+    <trdgrp lng="fr">
+      <trd>d'<ind>eau</ind></trd>,
+      <trd>aqueux</trd>
+    </trdgrp>
+    <trd lng="id"><baz>air</baz>berair</trd>
+    <trd lng="nl">waterig</trd>
+    <trd lng="ru">&c_v;&c_o;&c_d;&c_ja;&c_n;&c_o;&c_j;</trd>
+    <trd lng="sv">vatten-</trd>
+  </snc>
+  <snc mrk="akv.0a.funkcianta">
+    <dif>
+      Funkcianta per <tld/>o:
+      <ekz>
+        la kluzoj de la <tld/>a muelejo estis malfermitaj
+        <fnt>
+          <bib>Fab3</bib>
+          <lok>&Scirc;i estis tute senta&ubreve;ga</lok>
+        </fnt>;
+      </ekz>
+      <ekz>
+        <tld/>a orgeno
+        <fnt>
+          <bib>QuV</bib>
+          <lok>Epilogo</lok>
+        </fnt>;
+      </ekz>
+      <ekz>
+        <tld/>a necesejo
+        <fnt>
+
+          <aut>Garbhan MacAoidh</aut>
+          <vrk><url ref="&Monato;/2004/008265.html">Parakosmo</url></vrk>
+          <bib>Monato</bib>
+          <lok>2004/05, p. 27</lok>
+        </fnt>;
+      </ekz>
+      <ekz>
+        <tld/>aj <klr>[&#8230;]</klr> energifontoj
+        <fnt>
+
+          <aut>Evgeni Georgiev</aut>
+          <vrk><url ref="&Monato;/2003/008164.html">La prienergiaj Oscar-premioj</url></vrk>
+          <bib>Monato</bib>
+          <lok>2003/10, p. 13</lok>
+        </fnt>.
+      </ekz>
+    </dif>
+  <trd lng="en">water</trd>
+  </snc>
+  <snc mrk="akv.0a.akvomedia">
+    <dif>
+      Vivanta en <tld/>o:
+      <ekz>
+        aligatoroj kaj aliaj <tld/>aj bestoj
+        <fnt><bib>FK</bib>, <lok>5, el la vivo kaj sciencoj,
+        bagateloj</lok></fnt>;
+      </ekz>
+      <ekz>
+        <tld/>a serpento spiralis anta&ubreve; ili
+        <fnt>
+          <bib>LGA</bib>
+          <lok>III.</lok>
+        </fnt>;
+      </ekz>
+      <ekz>
+        klara ondo, plenigita da <tld/>aj kreska&jcirc;oj
+        <fnt>
+          <bib>KPr</bib>
+          <lok>&Ccirc;apitro Sesa</lok>
+        </fnt>;
+      </ekz>
+      <ekz>
+        bronzaj statuetoj, prezentantaj <tld/>ajn birdojn
+        <fnt>
+          <bib>QuV</bib>
+          <lok>&Ccirc;apitro II</lok>
+        </fnt>.
+      </ekz>
+    </dif>
+    <trd lng="br">-<ind>dour</ind></trd>
+    <trd lng="ca">aqu&agrave;tic</trd>
+    <trd lng="en">aquatic</trd>
+    <trd lng="es">acu&aacute;tico</trd>
+    <trd lng="fr">aquatique</trd>
+    <trd lng="id">akuatik</trd>
+    <trd lng="nl">water-</trd>
+    <trd lng="ru">&c_v;&c_o;&c_d;&c_n;&c_y;&c_j;</trd>
+  </snc>
+  <snc mrk="akv.0a.rilata">
+    <dif>
+      Alie rilata al <tld/>o:
+      <ekz>
+        mi malvarmumas <klr>[pro]</klr> tiu <tld/>a ekskurso
+        <fnt>
+          <bib>RBa</bib>
+          <lok>&Ccirc;apitro III</lok>
+        </fnt>;
+      </ekz>
+      <ekz>
+        kvar hidra&ubreve;likaj &scirc;ipliftoj <klr>[&#8230;]</klr> ebligas venki la <tld/>an
+        niveldiferencon de 17&#8239;m
+        <fnt>
+
+          <aut>Maxime Lechien</aut>
+          <vrk><url ref="&Monato;/2003/007206.html">La parko de kanaloj en La Louvi&egrave;re</url></vrk>
+          <bib>Monato</bib>
+          <lok>2003/6, p. 18</lok>
+        </fnt>;
+      </ekz>
+      <ekz>
+        sportaj programeroj <tld/>aj
+        <fnt>
+
+          <aut>Sergei Pa&hcirc;omov</aut>
+          <vrk><url ref="&Monato;/2006/008761.php">Al kiuj la olimpiaj ludoj justus?</url></vrk>
+          <bib>Monato</bib>
+          <lok>2006/02, p. 6</lok>
+        </fnt>.
+      </ekz>
+    </dif>
+  <trd lng="en">water</trd>
+  <trd lng="id">akuatik</trd>
+  </snc>
+  <trdgrp lng="be">
+    <trd>&c_v;&c_o;&c_d;&c_n;&c_y;</trd>,
+    <trd>&c_v;&c_a;&c_d;&c_z;&c_ja;&c_n;&c_y;</trd>
+  </trdgrp>
+  <trd lng="cs">vodn&iacute;</trd>
+  <trd lng="de">Wasser-</trd>
+  <trd lng="he">&mem;&yod;&mem;&yod;</trd>
+  <trd lng="id">... <ind>air</ind></trd>
+  <trdgrp lng="ja">
+    <trd>&#27700;&#12398;  <pr>&#12377;&#12356;&#12398;</pr></trd>,
+    <trd>&#27700;&#29983;&#12398;  <pr>&#12377;&#12356;&#12379;&#12356;&#12398;</pr></trd>
+  </trdgrp>
+  <trd lng="pl">wodny</trd>
+  <trd lng="pt">aqu&aacute;tico</trd>
+  <trdgrp lng="ro">
+    <trd>acvatic</trd>,
+    <trd>ap&abreve;tos</trd>
+  </trdgrp>
+  <trd lng="sk">vodn&yacute;</trd>
+</drv>
+
+<drv mrk="akv.0i">
+  <kap><tld/>i</kap>
+  <snc mrk="akv.0i.akvumi">
+    <dif>
+      <ref tip="dif" cel="akv.0umi.KOMUNE"><tld lit="A"/>umi</ref>:
+      <ekz>
+        plugadu plue la senfruktan grundon kaj <tld/>u &gcirc;in
+        <fnt>
+          <aut>Pavel Orsz&aacute;gh Hv&ecaron;zdoslav, trad. Milo&scirc;
+          Luka&scirc;</aut>
+          <vrk>&Ccirc;e&hcirc;a kaj slovaka antologio, Unua Parto</vrk>
+          <lok>La fina parto el la drama eposo "Kain"</lok>
+        </fnt>;
+      </ekz>
+      <ekz>
+        &scirc;i prenas <tld/>okarafon de la bufedo kaj <tld/>as la
+        floron
+        <fnt>
+          <aut>August Strindberg, trad. Stellan Engholm</aut>
+          <vrk>Pasko</vrk>
+          <lok>unua akto</lok>
+        </fnt>.
+      </ekz>
+    </dif>
+    <trdgrp lng="zh">
+    <trd>&#22103; <pr>p&umacron;</pr></trd>,
+    <trd>&#37956; <pr>zh&ugrave;</pr></trd>,
+    <trd>&#38136; <pr>zh&ugrave;</pr></trd>,
+    <trd>&#27975; <pr>ji&amacron;o</pr></trd>,
+    <trd>&#28550; <pr>ji&amacron;o</pr></trd>
+  </trdgrp>
+</snc>
+  <trdgrp lng="be">
+    <trd>&c_p;&c_a;&c_l;&c_ib;&c_v;&c_a;&c_c;&c_mol;</trd>,
+    <trd>&c_a;&c_r;&c_a;&c_sh;&c_a;&c_c;&c_mol;</trd>
+  </trdgrp>
+  <trd lng="ca">regar</trd>
+  <trd lng="cs">zavla&zcaron;ovat</trd>
+  <trdgrp lng="de">
+    <trd>gie&szlig;en</trd>,
+    <trd>w&auml;ssern</trd>
+  </trdgrp>
+  <trdgrp lng="en">
+    <trd>flush</trd>,
+    <trd>rinse</trd>,
+    <trd>irrigate</trd>,
+    <trd>water</trd>
+  </trdgrp>
+  <trd lng="es">regar</trd>
+  <trdgrp lng="fa">
+    <trd>&a_A_madda;&a_b; &a_d;&a_A;&a_d;&a_n;</trd>,
+    <trd>&a_A_madda;&a_b;&f_y;&a_A;&a_r;&f_y; &f_k;&a_r;&a_d;&a_n;</trd>
+  </trdgrp>
+  <trd lng="fr">arroser</trd>
+  <trd lng="he">&lamed;&he;&shin;&qof;&vav;&tav;</trd>
+  <trdgrp lng="id">
+    <trd><baz>air</baz>mengairi</trd>,
+    <trd>bilas</trd>,
+    <trd><baz>bilas</baz>membilas</trd>,
+    <trd>siram</trd>,
+    <trd><baz>siram</baz>menyiram</trd>
+  </trdgrp>
+  <trd lng="ja">&#27700;&#12434;&#27880;&#12368;  <pr>&#12377;&#12356;&#12434;&#12381;&#12381;&#12368;</pr></trd>
+  <trdgrp lng="pl">
+    <trd>podlewa&cacute;  <ind>wod&aogonek;</ind></trd>,
+    <trd>zaopatrzy&cacute; w  <ind>wod&eogonek;</ind></trd>
+  </trdgrp>
+  <trdgrp lng="ro">
+    <trd>pui  <ind>ap&abreve;</ind></trd>,
+    <trd>furnizarea de  <ind>ap&abreve;</ind></trd>
+  </trdgrp>
+  <trdgrp lng="sk">
+    <trd>polia&tcaron;</trd>,
+    <trd>zavla&zcaron;i&tcaron;</trd>,
+    <trd>zavodni&tcaron;</trd>
+  </trdgrp>
+  <trd lng="sv">vattna</trd>
+  <trdgrp lng="uk">
+    <trd>&c_z;&c_r;&c_o;&c_sh;&c_u;&c_v;&c_a;&c_t;&c_i;</trd>,
+    <trd>&c_p;&c_o;&c_l;&c_i;&c_v;&c_a;&c_t;&c_i;</trd>,
+    <trd>&c_z;&c_b;&c_r;&c_i;&c_z;&c_k;&c_u;&c_v;&c_a;&c_t;&c_i; &c_v;&c_o;&c_d;&c_o;&c_ju;</trd>
+  </trdgrp>
+</drv>
+
+<drv mrk="akv.0ejo">
+  <kap><tld/>ejo</kap>
+  <snc mrk="akv.0ejo.KOMUNE">
+    <dif>
+      Loko, kie kolekti&gcirc;as <tld/>o:
+      <ekz>
+        fonto kaj puto kaj <tld/>ejoj restos puraj
+        <fnt>
+          <bib>MT</bib>
+          <lok>Levidoj 11:36</lok>
+        </fnt>;
+      </ekz>
+      <ekz>
+        sidi&gcirc;is unuj &ccirc;e unu flanko de la <tld/>ejo, kaj la aliaj &ccirc;e la dua flanko de la
+        <tld/>ejo
+        <fnt>
+          <bib>MT</bib>
+          <lok>II. Samuel 2:13</lok>
+        </fnt>;
+      </ekz>
+      <ekz>
+        duono de la homaro lo&gcirc;as en landoj, en kiuj oni devas dividi <tld/>ejojn kun
+        siaj najbaroj
+        <fnt>
+       <aut>Evgeni Georgiev</aut>
+          <vrk><url ref="&Monato;/2000/006866.php">La blua &leftquot;oro&#8221; &ccirc;iam
+          malsufi&ccirc;os</url></vrk>
+          <bib>Monato</bib>
+          <lok>2000/03, p. 20</lok>
+        </fnt>;
+      </ekz>
+      <ekz>
+        la <tld/>ejoj, kie &gcirc;i restadis, estis fosoj kun malprofunda
+        klara <tld/>o
+        <fnt>
+          <aut>A.-C. M. Meeske, K. J. Rybczy&nacute;ski</aut>,
+          <vrk>Telemetriaj studoj pri la mar&ccirc;a testudo Emys
+          orbicularis
+          en suda Litovio</vrk>,
+          <lok><url ref="https://scienca-revuo.info/article/viewFile/1585/1564">
+          Scienca Revuo, 2006:2</url></lok>
+        </fnt>;
+      </ekz>
+      <ekz>
+        trinki akvon el malpurigitaj <tld/>ejoj
+        <fnt>
+
+          <aut>Vladimir Lemelev</aut>
+          <vrk><url ref="&Monato;/2010/010071.php">Antikva, sed ankora&ubreve; malica gasto</url></vrk>
+          <bib>Monato</bib>
+          <lok>2010/08, p. 16</lok>
+        </fnt>.
+      </ekz>
+    </dif>
+  </snc>
+    <trd lng="be">&c_v;&c_a;&c_d;&c_a;&c_z;&c_b;&c_o;&c_r;&c_n;&c_ib;&c_k;</trd>
+    <trdgrp lng="de">
+      <trd>Wasserstelle</trd>,
+      <trd>Wasserloch</trd>
+    </trdgrp>
+    <trdgrp lng="en">
+      <trd>watering hole</trd>,
+      <trd>waterhole</trd>,
+      <trd>watering place</trd>
+    </trdgrp>
+    <trdgrp lng="fr">
+      <trd>cours d'eau</trd>,
+      <trd>point d'eau</trd>
+    </trdgrp>
+    <trdgrp lng="id">
+      <trd>lubang air</trd>,
+      <trd>tempat minum hewan</trd>,
+      <trd>sumber air</trd>
+    </trdgrp>
+    <trdgrp lng="pl">
+      <trd>akwen</trd>,
+      <trd>jednolita cz&eogonek;&sacute;&cacute;  <ind>w&oacute;d</ind></trd>
+    </trdgrp>
+    <trd lng="pt">corpo de &aacute;gua</trd>
+    <trdgrp lng="ro">
+      <trd>ape</trd>,
+      <trd>corp de  <ind>ap&abreve;</ind></trd>
+    </trdgrp>
+    <trd lng="th">&#3649;&#3627;&#3621;&#3656;&#3591;&#3609;&#3657;&#3635;</trd>
+</drv>
+
+<drv mrk="akv.0ero">
+  <kap><tld/>ero</kap>
+  <snc mrk="akv.0ero.KOMUNE">
+    <dif>
+      Tre malgranda kvanto da <tld/>o, ordinare en formo de
+      <ref tip="sin" cel="gut.0o">guto</ref>:
+      <ekz>
+        tiel simila al li kiel du <tld/>eroj unu al la alia
+        <fnt>
+          <bib>IdO</bib>
+          <lok>Kvara Parto</lok>
+        </fnt>;
+      </ekz>
+      <ekz>
+        varmegaj <tld/>eroj gutadis al li rekte en la viza&gcirc;on
+        <fnt>
+          <bib>Fab1</bib>
+          <lok>Galo&scirc;oj de feli&ccirc;o</lok>
+        </fnt>;
+      </ekz>
+      <ekz>
+        simile al malseka kato <klr>[li]</klr> forskuis de la dorso kaj flankoj
+        riveretojn da <tld/>eroj
+        <fnt>
+          <bib>Metrop</bib>
+        </fnt>;
+      </ekz>
+      <ekz>
+        fontano de brilantaj <tld/>eroj
+        <fnt>
+          <bib>Metrop</bib>
+        </fnt>;
+      </ekz>
+      <ekz>
+        <ind>el malgrandaj <tld/>eroj fari&gcirc;as grandaj riveroj</ind>
+        <klr>(per multaj malgrandaj faroj esti&gcirc;as grandaj
+        fara&jcirc;oj)</klr>
+        <fnt><bib>PrV</bib></fnt>.
+        <trd lng="fr">les petits ruisseaux font les grandes
+        rivi&egrave;res</trd>
+      </ekz>
+    </dif>
+  </snc>
+  <trd lng="be">&c_k;&c_r;&c_o;&c_p;&c_l;&c_ja; &c_v;&c_a;&c_d;&c_y;</trd>
+  <trdgrp lng="ca">
+    <trd>gota</trd>,
+    <trd>gota d&#8217;aigua</trd>
+  </trdgrp>
+  <trd lng="cs">kapka vody</trd>
+  <trd lng="de">Wassertropfen</trd>
+  <trdgrp lng="en">
+    <trd>water drop</trd>,
+    <trd>water droplet</trd>
+  </trdgrp>
+  <trd lng="fa">&a_q;&a_T;&a_r;&a_h;&a_hamza_sure;
+  &a_A_madda;&a_b;</trd>
+  <trd lng="fr">goutte d'eau</trd>
+  <trd lng="id">tetes air</trd>
+  <trd lng="ja">&#27700;&#28404;  <pr>&#12377;&#12356;&#12390;&#12365;</pr></trd>
+  <trd lng="nl">waterdruppel</trd>
+  <trd lng="pl">kropla <ind>wody</ind></trd>
+  <trd lng="ro">pic&abreve;tur&abreve; de  <ind>ap&abreve;</ind></trd>
+  <trd lng="ru">&c_k;&c_a;&c_p;&c_l;&c_ja; &c_v;&c_o;&c_d;&c_y;</trd>
+  <trd lng="sk">kvapka vody</trd>
+  <trd lng="sv">vattendroppe</trd>
+</drv>
+
+<drv mrk="akv.A0isto">
+  <kap><tld lit="A"/>isto <fnt><bib>PIV2</bib></fnt></kap>
+  <mlg>Aqr</mlg>
+  <mlg>&#9810;&#65038;</mlg>
+  <snc mrk="akv.A0isto.AST">
+    <uzo tip="fak">AST</uzo>
+    <dif>
+      Ekvatora <ref tip="lst" cel="stel.0figuro" lst="voko:zodiakaj_signoj"
+      val="11">stelfiguro</ref>
+      kaj signo de la <ref tip="malprt" cel="zodiak.0o">zodiako</ref>
+      (<trd lng="la">Aquarius</trd>:
+      <ekz>
+        Aglo <klr>[...]</klr> situas dekstre de la <tld lit="A"/>isto,
+        kiu fakte estas Ganimedo
+        <fnt>
+          <bib>Viki</bib>
+          <lok><url ref="https://eo.wikipedia.org/?curid=115083">Aglo
+          (konstelacio)</url></lok>
+        </fnt>;
+      </ekz>
+      <ekz>
+        <nom>NGC 6985-1</nom> <klr>[...]</klr> estas galaksio en
+        konstelacio <tld lit="A"/>isto
+        <fnt>
+          <bib>Viki</bib>
+          <lok><url ref="https://eo.wikipedia.org/?curid=120331">NGC
+          6985-1</url></lok>
+        </fnt>.
+      </ekz>
+    </dif>
+    <ref tip="sin" cel="versx.V0isto">Ver&scirc;isto</ref>
+    <trdgrp lng="be">
+      <trd>&c_V;&c_a;&c_d;&c_a;&c_l;&c_je;&c_j;</trd>,
+      <trd>&c_V;&c_a;&c_d;&c_a;&c_l;&c_ib;&c_w;</trd>
+    </trdgrp>
+    <trd lng="ca">Aquari</trd>
+    <trd lng="de">Wassermann<klr tip="amb"> (Sternbild)</klr></trd>
+    <trd lng="fa">&a_d;&a_l;&a_w;<klr tip="amb"> (&a_S;&a_w;&a_r;&a_t;
+    &a_f;&a_l;&f_k;&f_y;)</klr></trd>
+    <trd lng="fr">Verseau<klr tip="ind"> (constellation)</klr></trd>
+    <trd lng="he">&mem;&zayin;&lamed; &dalet;&lamed;&yod;</trd>
+    <trd lng="hu">V&iacute;z&ouml;nt&odblac;</trd>
+    <trd lng="ja">&#23453;&#29942;&#23470;
+    <pr>&#12411;&#12358;&#12408;&#12356;&#12365;&#12421;&#12358;</pr></trd>
+    <trd lng="nl">Waterman<klr tip="ind"> (sterrebeeld)</klr></trd>
+    <trd lng="pl">Wodnik  <klr>(gwiazdozbi&oacute;r)</klr></trd>
+    <trd lng="pt">Aqu&aacute;rio<klr> (constela&ccedil;&atilde;o, signo zodiacal)</klr></trd>
+    <trd lng="ro">V&abreve;rs&abreve;torul  <klr>(constela&#539;ie)</klr></trd>
+    <trd lng="ru">&c_V;&c_o;&c_d;&c_o;&c_l;&c_je;&c_j;</trd>
+    <trd lng="sk">Vodn&aacute;r</trd>
+    <trd
+    lng="th">&#3585;&#3621;&#3640;&#3656;&#3617;&#3604;&#3634;&#3623;&#3588;&#3609;&#3649;&#3610;&#3585;&#3627;&#3617;&#3657;&#3629;&#3609;&#3657;&#3635;</trd>
+    <trdgrp lng="zh">
+    <trd>&#23453;&#29942;&#24231; <pr>b&#462;op&iacute;ngzu&ograve;</pr></trd>,
+    <trd>&#23542;&#32574;&#24231; <pr>b&#462;op&iacute;ngzu&ograve;</pr></trd>
+  </trdgrp>
+</snc>
+<trd lng="en">Aquarius<klr> (constellation)</klr></trd>
+<trdgrp lng="id">
+  <trd>Aquarius<klr tip="amb"> (konstelasi)</klr></trd>,
+  <trd>Delu</trd>,
+  <trd>Kumba</trd>
+</trdgrp>
+</drv>
+
+<drv mrk="akv.0umi">
+  <kap><tld/>umi</kap>
+  <snc mrk="akv.0umi.KOMUNE">
+    <uzo tip="fak">AGR</uzo>
+    <uzo tip="fak">HOR</uzo>
+    <dif>
+      Malsekigi per surver&scirc;o a&ubreve; trafluigo de <tld/>o:
+      <ekz>
+        vi estas kiel &gcirc;ardeno <tld/>umata
+        <fnt><bib>MT</bib>, <lok>&Jes; 58:11</lok></fnt>;
+      </ekz>
+      <ekz>
+        la plantanto kaj la akvumanto <klr>[&#8230;]</klr> &ccirc;iu ricevos sian propran rekompencon
+        <fnt>
+          <bib>NT</bib>
+          <lok>I. Korintanoj 3:8</lok>
+        </fnt>;
+      </ekz>
+      <ekz>
+        tirbestoj <tld/>umis sin en la rivero
+        <fnt><bib>Voja&gcirc;Imp</bib>, <lok>&ccirc;e Lev Tolstoj en
+        Jasnaja Poljana</lok></fnt>;
+      </ekz>
+      <ekz>
+        kelkloke aperis <klr>[&#8230;]</klr> <tld/>umma&scirc;inoj, pumpiloj
+        <fnt>
+          <bib>VaK</bib>
+          <lok>Dua &Ccirc;apitro</lok>
+        </fnt>;
+      </ekz>
+      <ekz>
+        <uzo tip="stl">FIG</uzo>
+        lia patro &#8239;kaj nutras la kreskon de racio en sia filo
+        <fnt>
+          <bib>Rsp</bib>
+          <lok>Parto Ok</lok>
+        </fnt>.
+      </ekz>
+    </dif>
+    <trdgrp lng="th">
+      <trd>&#3619;&#3604;&#3609;&#3657;&#3635;</trd>,
+      <trd>&#3626;&#3634;&#3604;&#3609;&#3657;&#3635;</trd>,
+      <trd>&#3614;&#3619;&#3617;&#3609;&#3657;&#3635;</trd>
+    </trdgrp>
+    <trd lng="zh">&#22103; <pr>p&umacron;</pr></trd>
+</snc>
+  <trdgrp lng="be">
+    <trd>&c_p;&c_a;&c_l;&c_ib;&c_v;&c_a;&c_c;&c_mol;</trd>,
+    <trd>&c_a;&c_r;&c_a;&c_sh;&c_a;&c_c;&c_mol;</trd>
+  </trdgrp>
+  <trdgrp lng="br">
+    <trd>doura<klr> [akvoprovizi]</klr></trd>,
+    <trd>doura&ntilde;</trd>
+  </trdgrp>
+  <trd lng="ca">regar</trd>
+  <trd lng="cs">zavla&zcaron;ovat</trd>
+  <trdgrp lng="de">
+    <trd>gie&szlig;en</trd>,
+    <trd>w&auml;ssern</trd>
+  </trdgrp>
+  <trdgrp lng="en">
+    <trd>flush</trd>,
+    <trd>rinse</trd>,
+    <trd>irrigate</trd>,
+    <trd>water</trd>
+  </trdgrp>
+  <trd lng="es">regar</trd>
+  <trdgrp lng="fa">
+    <trd>&a_A_madda;&a_b; &a_d;&a_A;&a_d;&a_n;</trd>,
+    <trd>&a_A_madda;&a_b;&f_y;&a_A;&a_r;&f_y; &f_k;&a_r;&a_d;&a_n;</trd>
+  </trdgrp>
+  <trdgrp lng="fr">
+    <trd>arroser</trd>,
+    <trd>irriguer</trd>
+  </trdgrp>
+  <trd lng="he">&lamed;&he;&shin;&qof;&vav;&tav;</trd>
+  <trdgrp lng="id">
+    <trd><baz>air</baz>mengairi</trd>,
+    <trd>bilas</trd>,
+    <trd><baz>bilas</baz>membilas</trd>,
+    <trd>siram</trd>,
+    <trd><baz>siram</baz>menyiram</trd>
+  </trdgrp>
+  <trdgrp lng="ja">
+    <trd>&#27700;&#12391;&#21106;&#12427;  <pr>&#12377;&#12356;&#12391;&#12431;&#12427;</pr></trd>,
+    <trd>&#27700;&#12434;&#27880;&#12368;  <pr>&#12377;&#12356;&#12434;&#12381;&#12381;&#12368;</pr></trd>
+  </trdgrp>
+  <trdgrp lng="nl">
+    <trd>gieten</trd>,
+    <trd>begieten</trd>,
+    <trd>spoelen</trd>
+  </trdgrp>
+  <trdgrp lng="pl">
+    <trd>nawadnia&cacute;</trd>,
+    <trd>podlewa&cacute;</trd>,
+    <trd>zrasza&cacute;</trd>,
+    <trd>irygowa&cacute;</trd>
+  </trdgrp>
+  <trdgrp lng="pt">
+    <trd>banhar</trd>,
+    <trd>molhar</trd>,
+    <trd>regar</trd>
+  </trdgrp>
+  <trdgrp lng="ro">
+    <trd>iriga</trd>,
+    <trd>uda</trd>,
+    <trd>stropi</trd>
+  </trdgrp>
+  <trd lng="ru">&c_p;&c_o;&c_l;&c_i;&c_v;&c_a;&c_t;&c_mol;</trd>
+  <trdgrp lng="sk">
+    <trd>polia&tcaron;</trd>,
+    <trd>zavla&zcaron;i&tcaron;</trd>,
+    <trd>zavodni&tcaron;</trd>
+  </trdgrp>
+  <trdgrp lng="sv">
+    <trd>vattna</trd>,
+    <trd>bevattna</trd>
+  </trdgrp>
+  <trdgrp lng="uk">
+    <trd>&c_z;&c_r;&c_o;&c_sh;&c_u;&c_v;&c_a;&c_t;&c_i;</trd>,
+    <trd>&c_p;&c_o;&c_l;&c_i;&c_v;&c_a;&c_t;&c_i;</trd>,
+    <trd>&c_z;&c_b;&c_r;&c_i;&c_z;&c_k;&c_u;&c_v;&c_a;&c_t;&c_i; &c_v;&c_o;&c_d;&c_o;&c_ju;</trd>
+  </trdgrp>
+</drv>
+
+<drv mrk="akv.0umilo">
+  <kap>
+    <tld/>umilo
+  </kap>
+  <snc mrk="akv.0umilo.HOR">
+    <uzo tip="fak">HOR</uzo>
+    <dif>
+      Ilo por <tld/>umi, ordinare konsistanta el <tld/>ujo, anso kaj ver&scirc;otubo:
+      <ekz>
+        &scirc;i prenas <tld/>umilon kaj supreniras la legom&gcirc;ardenojn
+        <fnt>
+          <bib>Metrop</bib>
+        </fnt>;
+      </ekz>
+      <ekz>
+        plasto kaj metalo estas ta&ubreve;gaj materialoj por bonkvalita &gcirc;ardenista <tld/>umilo
+        <fnt>
+          <aut>-</aut>
+          <vrk><url ref="https://eo.cottage-home-and-garden.com/8-best-watering-cans-2021">8 plej
+          bonaj akvujoj</url></vrk>
+          <lok>2021</lok>
+        </fnt>.
+      </ekz>
+    </dif>
+    <trdgrp lng="zh">
+    <trd>&#21943;&#22774; <pr>p&emacron;nh&uacute;</pr></trd>,
+    <trd>&#22132;&#22778; <pr>p&emacron;nh&uacute;</pr></trd>,
+    <trd>&#21943;&#27700;&#22774; <pr>p&emacron;nshu&#464;h&uacute;</pr></trd>,
+    <trd>&#22132;&#27700;&#22778; <pr>p&emacron;nshu&#464;h&uacute;</pr></trd>,
+    <trd>&#27922;&#27700;&#22774; <pr>s&#462;shu&#464;h&uacute;</pr></trd>,
+    <trd>&#28753;&#27700;&#22778; <pr>s&#462;shu&#464;h&uacute;</pr></trd>
+  </trdgrp>
+</snc>
+  <trdgrp lng="be">
+    <trd>&c_p;&c_a;&c_l;&c_ib;&c_v;&c_a;&c_ch;&c_k;&c_a;</trd>,
+    <trd>&c_l;&c_je;&c_j;&c_k;&c_a;</trd>,
+    <trd>&c_b;&c_r;&c_y;&c_z;&c_k;&c_a;&c_w;&c_k;&c_a;</trd>
+  </trdgrp>
+  <trd lng="de">Gie&szlig;kanne</trd>
+  <trdgrp lng="en">
+    <trd>watering can</trd>,
+    <trd>watering pot</trd>
+  </trdgrp>
+  <trd lng="fr">arrosoir</trd>
+  <trd lng="id"><baz>siram</baz>penyiram tanaman</trd>
+  <trd lng="pl"> konewka</trd>
+  <trd lng="ro">stropitoare</trd>
+</drv>
+
+<drv mrk="akv.0ujo">
+  <kap><tld/>ujo</kap>
+  <snc mrk="akv.0ujo.KOMUNE">
+    <dif>
+      &Ccirc;ia ujo por ricevi kaj konservi <tld/>on, &ccirc;u portebla
+      &ccirc;u konstruita en iu loko:
+      <ekz>
+        mi aran&gcirc;is al mi <tld/>ujojn, por <tld/>umi el ili arbaretojn
+        <fnt>
+          <bib>MT</bib>
+          <lok>Predikanto 2:6</lok>
+        </fnt>;
+      </ekz>
+      <ekz>
+        la &gcirc;ardenisto poste venis kun sia <tld/>ujo kaj superver&scirc;is la <klr>[&#8230;]</klr>
+        florbedon
+        <fnt>
+          <bib>Voja&gcirc;Imp</bib>
+          <lok>&Ccirc;e A&hcirc;med&#8217; Pa&scirc;a&#8217;, la granda pentristo</lok>
+        </fnt>;
+      </ekz>
+      <ekz>
+        oni konstruis <tld/>ujon, kiu povis enteni &ccirc;irka&ubreve;
+        tri miliardojn da kubaj metroj
+        <fnt><bib>Far3</bib>, <lok>&ccirc;apitro 7a</lok></fnt>;
+      </ekz>
+      <ekz>
+        <klr>[tie]</klr> trovi&gcirc;is ma<klr>[r]</klr>mora <tld/>ujo, en kiu &scirc;prucis fontano
+        <fnt>
+          <bib>I&scirc;tar</bib>
+          <lok>&Ccirc;apitro V</lok>
+        </fnt>;
+      </ekz>
+      <ekz>
+        oni uzis normalan fajroestingan veturilon de la viena fajrobrigado, sed ties
+        <tld/>ujo entenas nur 1000 litrojn da akvo
+        <fnt>
+	<aut>Walter Klag</aut>
+	<vrk><url ref="&Monato;/2000/006891.php">Batita kremo kaj akvo&jcirc;etiloj</url></vrk>
+	<bib>Monato</bib>
+	<lok>2000/04, p. 34</lok>
+        </fnt>;
+      </ekz>
+      <ekz>
+        la <tld/>ujo de la lokomotivoj enhavas 1200 litrojn
+        <fnt>
+          <aut>Walter Klag</aut>
+          <vrk><url ref="&Monato;/2000/007045.php">Et&scirc;puraj spuroj</url></vrk>
+          <bib>Monato</bib>
+          <lok>2000/09, p. 11</lok>
+        </fnt>.
+              </ekz>
+    </dif>
+    <refgrp tip="vid">
+      <ref cel="akvari.0o">akvario</ref>,
+      <ref cel="basen.0o.HOR">baseno<sncref/></ref>,
+      <ref cel="cister.0o">cisterno</ref>
+    </refgrp>
+    <trdgrp lng="be">
+      <trd>&c_r;&c_e;&c_z;&c_e;&c_r;&c_v;&c_u;&c_a;&c_r;</trd>,
+      <trd>&c_c;&c_y;&c_s;&c_t;&c_e;&c_r;&c_n;&c_a;</trd>
+    </trdgrp>
+    <trdgrp lng="ca">
+      <trd>cisterna</trd>,
+      <trd>aljub</trd>
+    </trdgrp>
+    <trd lng="de">Wasserbeh&auml;lter</trd>
+    <trd lng="en">basin</trd>
+    <trdgrp lng="fa">
+      <trd>&a_A_madda;&a_b;&zwnj;&a_A;&a_n;&a_b;&a_A;&a_r;</trd>,
+      <trd>&a_m;&a_kh;&a_z;&a_n; &a_A_madda;&a_b;</trd>
+    </trdgrp>
+    <trdgrp lng="fr">
+      <trd>citerne <klr>(d'eau)</klr></trd>,
+      <trd>r&eacute;servoir<klr tip="amb"> (d'eau)</klr></trd>
+    </trdgrp>
+    <trdgrp lng="id">
+      <trd>kolam</trd>,
+      <trd><baz>tampung</baz>penampung air</trd>
+    </trdgrp>
+    <trd lng="nl">watervat</trd>
+    <trdgrp lng="pl">
+      <trd>zbiornik<klr> wodny</klr></trd>,
+      <trd>basen<klr> z wod&aogonek;</klr></trd>,
+      <trd>cysterna<klr> z wod&aogonek;</klr></trd>,
+      <trd>rezerwuar</trd>
+    </trdgrp>
+    <trdgrp lng="pt">
+      <trd>cisterna</trd>,
+      <trd>caixa d'&aacute;gua</trd>,
+      <trd>reservat&oacute;rio</trd>
+    </trdgrp>
+    <trdgrp lng="ro">
+      <trd>ap&abreve; st&abreve;t&abreve;toare</trd>,
+      <trd>piscin&abreve; cu <ind>ap&abreve;</ind></trd>,
+      <trd>cistern&abreve; de <ind>ap&abreve;</ind></trd>,
+      <trd>rezervor</trd>
+    </trdgrp>
+    <trdgrp lng="ru">
+      <trd>&c_c;&c_i;&c_s;&c_t;&c_je;&c_r;&c_n;&c_a;</trd>,
+      <trd>&c_r;&c_je;&c_z;&c_je;&c_r;&c_v;&c_u;&c_a;&c_r;</trd>
+    </trdgrp>
+    <trd
+    lng="th">&#3629;&#3656;&#3634;&#3591;&#3648;&#3585;&#3655;&#3610;&#3609;&#3657;&#3635;</trd>
+    <trdgrp lng="zh">
+    <trd>&#22616; <pr>t&aacute;ng</pr></trd>,
+    <trd>&#22374;&#20811;&#36554; <pr>t&#462;nk&egrave;ch&emacron;</pr></trd>,
+    <trd>&#22374;&#20811;&#36710; <pr>t&#462;nk&egrave;ch&emacron;</pr></trd>,
+    <trd>&#20648;&#34255;&#22120; <pr>ch&#468;c&aacute;ngq&igrave;</pr></trd>,
+    <trd>&#20786;&#34255;&#22120; <pr>ch&#468;c&aacute;ngq&igrave;</pr></trd>
+  </trdgrp>
+</snc>
+  <snc mrk="akv.0ujo.GEOG">
+    <uzo tip="fak">GEOG</uzo>
+    <dif>
+      Terkavo kie kolekti&gcirc;is natura akvo, t.e. lago, <tld/>ofosa&jcirc;o ks:
+      <ekz>
+        ili iris kelkajn horojn kaj venis al granda <tld/>ujo, ni ne povas transiri,
+        diris Ha&ccirc;jo, mi ne vidas ponton
+        <fnt>
+          <bib>ElektFab</bib>
+          <lok>Ha&ccirc;jo kaj Grenjo</lok>
+        </fnt>;
+      </ekz>
+      <ekz>
+        mi promenadis &ccirc;i tie, strebante atingi proksime trovi&gcirc;antan <tld/>ujon kun pura
+        <tld/>o
+        <fnt>
+          <bib>Monato</bib>
+          <aut>Dmitrij Cibulevskij</aut>
+          <vrk><url ref="&Monato;/2007/009112.php">Busvoja&gcirc;o</url></vrk>
+          <lok>2007</lok>
+        </fnt>.
+      </ekz>
+    </dif>
+    <refgrp tip="vid">
+      <ref cel="akv.0o.amaso"><tld/>o<sncref/></ref>,
+      <ref cel="basen.0o.GEOG">baseno<sncref/></ref>
+    </refgrp>
+    <trdgrp lng="be">
+      <trd>&c_r;&c_e;&c_z;&c_e;&c_r;&c_v;&c_u;&c_a;&c_r;
+      <klr>(&c_n;&c_a;&c_t;&c_u;&c_r;&c_a;&c_l;&c_mol;&c_n;&c_y;)</klr></trd>,
+      <trd>&c_v;&c_a;&c_d;&c_a;&c_jo;&c_m;</trd>
+    </trdgrp>
+    <trd lng="ca">massa d'aigua</trd>
+    <trd lng="de">Gew&auml;sser</trd>
+    <trdgrp lng="en">
+      <trd>water body</trd>,
+      <trd>reservoir</trd>
+    </trdgrp>
+    <trd lng="fa">&a_A_madda;&a_b;&f_g;&f_y;&a_r;</trd>
+    <trd lng="id">badan air</trd>
+    <trdgrp lng="nl">
+      <trd>bekken<klr tip="ind"> (waterbekken)</klr></trd>,
+      <trd>waterbekken</trd>
+    </trdgrp>
+    <trd lng="ru">&c_v;&c_o;&c_d;&c_o;&c_jo;&c_m;</trd>
+    <trdgrp lng="zh">
+    <trd>&#22320;&#38754;&#27700; <pr>d&igrave;mi&agrave;nshu&#464;</pr></trd>,
+    <trd>&#23156;&#20799;&#22260;&#24062; <pr>y&imacron;ng&eacute;rw&eacute;ij&imacron;n</pr></trd>,
+    <trd>&#23344;&#20818;&#22285;&#24062; <pr>y&imacron;ng&eacute;rw&eacute;ij&imacron;n</pr></trd>
+  </trdgrp>
+</snc>
+  <trd lng="cs">vodojem</trd>
+  <trd lng="de">Wasserbecken</trd>
+  <trd lng="he">&mem;&yod;&kaf;&lamed; &mem;&yod;&fmem;</trd>
+  <trdgrp lng="ja">
+    <trd>&#27700;&#27133;  <pr>&#12377;&#12356;&#12381;&#12358;</pr></trd>,
+    <trd>&#27700;&#29942;  <pr>&#12377;&#12356;&#12403;&#12423;&#12358;</pr></trd>,
+    <trd>&#36015;&#27700;&#27744;  <pr>&#12385;&#12423;&#12377;&#12356;&#12385;</pr></trd>
+  </trdgrp>
+  <trd lng="sk">vodojem</trd>
+</drv>
+
+<drv mrk="akv.el0igxi">
+  <kap>el<tld/>i&gcirc;i</kap>
+  <gra><vspec>ntr</vspec></gra>
+  <snc mrk="akv.el0igxi.KOMUNE">
+    <dif>
+      Eliri, aperi el <tld/>o:
+      <ekz>
+        kiam &gcirc;i la duan fojon el<tld/>i&gcirc;is, la cigno estis blanka
+        <fnt>
+          <bib>Fab1</bib>
+          <lok>Vojkamarado</lok>
+        </fnt>;
+      </ekz>
+      <ekz>
+        en la mezo de Nilo oni renkontadis insulojn, kiuj, &scirc;ajnis,
+        hiera&ubreve; el<tld/>i&gcirc;is
+        <fnt><bib>Far3</bib>, <lok>&ccirc;apitro 8a</lok></fnt>;
+      </ekz>
+      <ekz>
+        la ondo &gcirc;in kovras, oni vidas nek la homojn nek la maston, <klr>[&#8230;]</klr> sed
+        unu momenton poste &gcirc;i denove el<tld/>i&gcirc;as
+        <fnt>
+          <bib>Fab4</bib>
+          <lok>Historio el la dunoj</lok>
+        </fnt>;
+      </ekz>
+      <ekz>
+        ili trempas sin en la akvon kaj rondna&gcirc;as dum kelkaj minutoj, poste ili
+        el<tld/>i&gcirc;as fieraj kaj feli&ccirc;aj
+        <fnt>
+          <bib>Monato</bib>
+          <aut>Saliko</aut>
+          <vrk><url ref="&Monato;/2009/009629.php">Vintra banado</url></vrk>
+          <lok>2009</lok>
+        </fnt>.
+      </ekz>
+    </dif>
+    <trdgrp lng="th">
+      <trd>&#3586;&#3638;&#3657;&#3609;&#3617;&#3634;&#3592;&#3634;&#3585;&#3609;&#3657;&#3635;</trd>,
+      <trd>&#3650;&#3614;&#3621;&#3656;&#3617;&#3634;&#3592;&#3634;&#3585;&#3609;&#3657;&#3635;</trd>
+    </trdgrp>
+  </snc>
+  <trdgrp lng="be">
+    <trd>&c_u;&c_s;&c_p;&c_l;&c_y;&c_c;&c_mol;</trd>,
+    <trd>&c_v;&c_y;&c_j;&c_s;&c_mol;&c_c;&c_ib; &c_n;&c_a;
+    &c_p;&c_a;&c_v;&c_je;&c_r;&c_h;&c_n;&c_ju; &c_v;&c_a;&c_d;&c_y;</trd>,
+    <trd>&c_p;&c_a;&c_k;&c_a;&c_z;&c_a;&c_c;&c_c;&c_a; &c_z; &c_v;&c_a;&c_d;&c_y;</trd>
+  </trdgrp>
+  <trd lng="ca">emergir</trd>
+  <trdgrp lng="en">
+    <trd>leave the water</trd>,
+    <trd>emerge<klr> (out of water)</klr></trd>
+  </trdgrp>
+  <trd lng="fr">&eacute;merger</trd>
+  <trd lng="id">muncul ke permukaan air</trd>
+  <trdgrp lng="ja">
+    <trd>&#27700;&#12363;&#12425;&#20986;&#12427;  <pr>&#12377;&#12356;&#12363;&#12425;&#12391;&#12427;</pr></trd>,
+    <trd>&#28014;&#12365;&#19978;&#12364;&#12427;  <pr>&#12358;&#12365;&#12354;&#12364;&#12427;</pr></trd>
+  </trdgrp>
+  <trd lng="nl">uit het <ind>water</ind> komen</trd>
+  <trdgrp lng="pl">
+    <trd>wynurza&cacute; si&eogonek;<klr> z wody</klr></trd>
+    <trd>wy&lstroke;ania&cacute; si&eogonek;<klr> z wody</klr></trd>
+  </trdgrp>
+  <trdgrp lng="ro">
+    <trd> ridic&acirc;ndu-se din<ind>ap&abreve;</ind></trd>,
+    <trd>iese din<ind>ap&abreve;</ind></trd>
+  </trdgrp>
+  <trd lng="ru">&c_v;&c_s;&c_p;&c_l;&c_y;&c_t;&c_mol;</trd>
+</drv>
+
+<drv mrk="akv.en0igxi">
+  <kap>
+    en<tld/>i&gcirc;i
+  </kap>
+  <snc>
+    <dif>
+      Eni&gcirc;i en <tld/>on:
+      <ekz>
+        la ja&hcirc;to en<tld/>i&gcirc;is
+        <fnt>
+          <bib>Monato</bib>
+          <aut>Jean-Yves Santerre</aut>
+          <vrk><url ref="&Monato;/2003/007992.html">Persistemo donis
+          plezuron!</url></vrk>
+          <lok>2003</lok>
+        </fnt>;
+      </ekz>
+      <ekz>
+        ekipinte vin per banmantelo kaj mantukoj, senvesti&gcirc;u rapide kaj en<tld/>i&gcirc;u tuj
+        <fnt>
+          <bib>Monato</bib>
+          <aut>Roberto Pigro</aut>
+          <vrk><url ref="&Monato;/2012/010845.php">Saturnia: Vintra magio</url></vrk>
+          <lok>2012</lok>
+        </fnt>;
+      </ekz>
+      <ekz>
+        ekskursoj kondukas al la rifo, dum kiuj eblas en<tld/>i&gcirc;i por sperti la ri&ccirc;econ
+        kaj belecon de la subakva pejza&gcirc;o
+        <fnt>
+          <bib>Monato</bib>
+          <aut>G&eacute;rard Mansel</aut>
+          <vrk><url ref="&Monato;/2014/011366.php">&Ccirc;arma insulo en Pacifiko</url></vrk>
+          <lok>2014</lok>
+        </fnt>;
+      </ekz>
+      <ekz>
+        la hipopotamo <klr>[&#8230;]</klr> grumblis kaj &scirc;prucigis akvon tra siaj naztruegoj,
+        anta&ubreve; ol denove en<tld/>i&gcirc;i
+        <fnt>
+          <bib>Monato</bib>
+          <aut>Jean-Louis Madzella</aut>
+          <vrk><url ref="&Monato;/2013/010841.php">&Gcirc;ua blekado</url></vrk>
+          <lok>2013</lok>
+        </fnt>.
+      </ekz>
+    </dif>
+    <refgrp tip="vid">
+       <ref cel="merg.0igxi">mergi&gcirc;i</ref>,
+       <ref cel="plongx.0i.SPO">plon&gcirc;i<sncref/></ref>
+    </refgrp>
+  </snc>
+  <trdgrp lng="be">
+    <trd>&c_a;&c_p;&c_u;&c_s;&c_mol;&c_c;&c_ib;&c_c;&c_c;&c_a; &c_w; &c_v;&c_a;&c_d;&c_u;</trd>,
+    <trd>&c_z;&c_a;&c_j;&c_s;&c_mol;&c_c;&c_ib; &c_w; &c_v;&c_a;&c_d;&c_u;</trd>
+  </trdgrp>
+  <trdgrp lng="de">
+    <trd>wassern</trd>,
+    <trd>ins <ind>Wasser</ind> gehen</trd>
+  </trdgrp>
+  <trdgrp lng="en">
+    <trd>enter the water</trd>,
+    <trd>splashdown</trd>,
+    <trd>dive</trd>
+  </trdgrp>
+  <trdgrp lng="id">
+    <trd><baz>cebur</baz>mencebur</trd>,
+    <trd><baz>masuk</baz>memasuki air</trd>,
+    <trd><baz>selam</baz>menyelam</trd>,
+    <trd>selam</trd>
+  </trdgrp>
+  <trd lng="ja">&#27700;&#12395;&#28024;&#12427;  <pr>&#12377;&#12356;&#12395;&#12402;&#12383;&#12427;</pr></trd>
+  <trd lng="nl">het <ind>water</ind> ingaan</trd>
+  <trd lng="pl">zanurza&cacute; si&eogonek;</trd>
+  <trd lng="ro">s&abreve; se scufunde</trd>
+  <trdgrp lng="uk">
+    <trd>&c_z;&c_a;&c_h;&c_o;&c_d;&c_i;&c_t;&c_i; &c_u; &c_v;&c_o;&c_d;&c_u;</trd>,
+    <trd>&c_z;&c_a;&c_n;&c_u;&c_r;&c_ju;&c_v;&c_a;&c_t;&c_i;&c_s;&c_ja;</trd>
+  </trdgrp>
+</drv>
+
+<drv mrk="akv.sen0igi">
+  <kap>
+    sen<tld/>igi
+  </kap>
+  <snc>
+    <dif>
+      Forigi la <tld/>on el io, <ref cel="sek.0igi">sekigi</ref>:
+      <ekz>
+        sen<tld/>igi vastajn mar&ccirc;ojn
+        <fnt>
+          <bib>Monato</bib>
+          <aut>Stefan Maul</aut>
+          <vrk><url ref="&Monato;/2010/010139.php"
+              >&Ccirc;u kulpas nur la naturo?</url></vrk>
+          <lok>2010</lok>
+        </fnt>;
+      </ekz>
+      <ekz>
+        la muzeo devus sen<tld/>igi la a&jcirc;ojn, trakti ilin per konserviga proceduro kaj
+        konservi ilin en ta&ubreve;ga medio
+        <fnt>
+          <bib>Monato</bib>
+          <aut>Mu Binghua</aut>
+          <vrk><url ref="&Monato;/2005/008682.php"
+              >Senmonaj muzeoj</url></vrk>
+          <lok>2005</lok>
+        </fnt>;
+      </ekz>
+      <ekz>
+        la in&gcirc;enieroj finos la laborojn sen<tld/>igajn
+        <fnt>
+          <bib>FK</bib>
+          <lok>Fundamenta Krestomatio de la lingvo Esperanto</lok>
+        </fnt>;
+      </ekz>
+      <ekz>
+        du fortaj viroj prenis la faldita&jcirc;on &ccirc;e amba&ubreve; ekstrema&jcirc;oj kaj komencis tordi kaj
+        sen<tld/>igi &gcirc;in
+        <fnt>
+          <bib>Kon11</bib>
+          <lok>&Ccirc;efartikoloj</lok>
+        </fnt>.
+      </ekz>
+    </dif>
+  </snc>
+  <trdgrp lng="de">
+    <trd>entw&auml;ssern</trd>,
+    <trd><ind>trocken</ind> legen</trd>,
+    <trd>dehydrieren</trd>
+  </trdgrp>
+  <trdgrp lng="en">
+    <trd>dewater</trd>,
+    <trd>dehydrate</trd>
+  </trdgrp>
+  <trd lng="fr">d&eacute;shydrater</trd>
+  <trd lng="nl">dehydrateren</trd>
+</drv>
+
+<drv mrk="akv.sub0igi">
+  <kap>sub<tld/>igi</kap>
+  <gra><vspec>tr</vspec></gra>
+  <snc mrk="akv.sub0igi.KOMUNE">
+    <dif>
+      Kovri per <tld/>o, meti sub la <tld/>osurfacon:
+      <ekz>
+        li sub<tld/>igu &scirc;in trifoje, <klr>[&#8230;]</klr> tiam la
+        sor&ccirc;a spirito fori&gcirc;os de &scirc;i
+        <fnt>
+          <bib>Fab1</bib>
+          <lok>Vojkamarado</lok>
+        </fnt>;
+      </ekz>
+      <ekz>
+        Duponto sin sub<tld/>igis tute vestita en la maron
+        <fnt>
+          <bib>KPr</bib>
+          <lok>&Ccirc;apitro Na&ubreve;a</lok>
+        </fnt>;
+      </ekz>
+      <ekz>
+        la senvandaj palafitoj de <nom>Naba-koi</nom> situis inter
+        forhakitaj bran&ccirc;oj en sub<tld/>igita mar&ccirc;a grundo
+        <fnt><aut>W. Schad</aut>, <vrk>Orinoko-delto: Indianoj,
+        mar&ccirc;oj, arbarego</vrk>, <bib>Monato</bib>, <lok>2000:11, p.
+        20a</lok></fnt>;
+      </ekz>
+      <ekz>
+        unu el niaj milit&scirc;ipoj povus sub<tld/>igi &ccirc;iujn iliajn &scirc;ipetojn
+        <fnt>
+          <bib>Rob</bib>
+          <lok>Parto V</lok>
+        </fnt>;
+      </ekz>
+      <ekz>
+        <uzo tip="stl">FIG</uzo>
+        vento politika povus blovi el kontra&ubreve;a flanko kaj sub<tld/>igi &ccirc;ion
+        &leftquot;internacian&rightquot; sub ondego &scirc;ovinista
+        <fnt>
+          <bib>VivZam</bib>
+          <lok>Vivo de Zamenhof</lok>
+        </fnt>.
+      </ekz>
+    </dif>
+    <trdgrp lng="th">
+      <trd>&#3607;&#3635;&#3651;&#3627;&#3657;&#3592;&#3617;&#3609;&#3657;&#3635;</trd>,
+      <trd>&#3607;&#3635;&#3651;&#3627;&#3657;&#3629;&#3618;&#3641;&#3656;&#3651;&#3605;&#3657;&#3609;&#3657;&#3635;</trd>
+    </trdgrp>
+    <trdgrp lng="zh">
+      <trd>&#19979;&#28507; <pr>xi&agrave;qi&aacute;n</pr></trd>,
+      <trd>&#19979;&#28508; <pr>xi&agrave;qi&aacute;n</pr></trd>,
+      <trd>&#20351;&#20805;&#28385; <pr>sh&#464;ch&omacron;ngm&#462;n</pr></trd>,
+      <trd>&#20351;&#20805;&#28415; <pr>sh&#464;ch&omacron;ngm&#462;n</pr></trd>
+    </trdgrp>
+  </snc>
+  <trdgrp lng="be">
+    <trd>&c_p;&c_a;&c_t;&c_a;&c_p;&c_ib;&c_c;&c_mol;</trd>,
+    <trd>&c_a;&c_p;&c_u;&c_s;&c_mol;&c_c;&c_ib;&c_c;&c_mol; <klr>(&c_u; &c_v;&c_a;&c_d;&c_u;)</klr>
+    </trd>
+  </trdgrp>
+  <trdgrp lng="br">
+    <trd>beuzi&ntilde;<klr> (tr.)</klr></trd>,
+    <trd>souba&ntilde;<klr> (en dour)</klr></trd>
+  </trdgrp>
+  <trd lng="ca">submergir</trd>
+  <trdgrp lng="cs">
+    <trd>pono&rcaron;it</trd>,
+    <trd>potopit do vody</trd>
+  </trdgrp>
+  <trdgrp lng="de">
+    <trd>untertauchen</trd>,
+    <trd>&uuml;berschwemmen</trd>
+  </trdgrp>
+  <trd lng="en">submerge</trd>
+  <trd lng="es">sumergir</trd>
+  <trdgrp lng="fa">
+    <trd>&a_z;&f_y;&a_r; <ind>&a_A_madda;&a_b;</ind>
+    &a_b;&a_r;&a_d;&a_n;</trd>,
+    <trd>&a_gh;&a_r;&a_q; &a_d;&a_r; <ind>&a_A_madda;&a_b;</ind>
+    &f_k;&a_r;&a_d;&a_n;</trd>
+  </trdgrp>
+  <trdgrp lng="fr">
+    <trd>immerger</trd>,
+    <trd>plonger <klr>(tr.)</klr></trd>,
+    <trd>submerger</trd>
+  </trdgrp>
+  <trd lng="id"><baz>tenggelam</baz>menenggelamkan</trd>
+  <trdgrp lng="ja">
+    <trd>&#27700;&#27809;&#12373;&#12379;&#12427;  <pr>&#12377;&#12356;&#12412;&#12388;&#12373;&#12379;&#12427;</pr></trd>,
+    <trd>&#27700;&#12395;&#27784;&#12417;&#12427;  <pr>&#12377;&#12356;&#12395;&#12375;&#12378;&#12417;&#12427;</pr></trd>
+  </trdgrp>
+  <trd lng="nl">onder <ind>water</ind> zetten</trd>
+  <trdgrp lng="pl">
+    <trd>zanurza&cacute; w  <ind>wodzie</ind></trd>,
+    <trd>utopi&cacute;</trd>
+  </trdgrp>
+  <trdgrp lng="pt">
+    <trd>submergir</trd>,
+    <trd>mergulhar</trd>,
+    <trd>afogar</trd>
+  </trdgrp>
+  <trdgrp lng="ro">
+    <trd>se scufund&abreve; &icirc;n  <ind>ap&abreve;</ind></trd>,
+    <trd>&icirc;neca</trd>
+  </trdgrp>
+  <trd lng="ru">&c_p;&c_o;&c_t;&c_o;&c_p;&c_i;&c_t;&c_mol;</trd>
+  <trdgrp lng="sk">
+    <trd>potopi&tcaron;</trd>,
+    <trd>potopi&tcaron; vo vode</trd>,
+    <trd>zaplavi&tcaron; vodou</trd>
+  </trdgrp>
+</drv>
+
+<drv mrk="akv.sub0igxi">
+  <kap>sub<tld/>i&gcirc;i</kap>
+  <gra><vspec>ntr</vspec></gra>
+  <snc mrk="akv.sub0igxi.KOMUNE">
+    <dif>
+      Profundi&gcirc;i sub <tld/>osurfacon:
+      <ekz>
+        komencante sub<tld/>i&gcirc;i, li ekkriis <klr>[&#8230;]</klr> &leftquot;savu min&rightquot;
+        <fnt>
+          <bib>NT</bib>
+          <lok>Mateo 14:30</lok>
+        </fnt>;
+      </ekz>
+      <ekz>
+        <uzo tip="stl">FIG</uzo>
+        kiam la suno jam duone sub<tld/>i&gcirc;is,
+        &scirc;i nur tiam rimarkis la malgrandan rokon
+        <fnt>
+          <bib>Fab1</bib>
+          <lok>Sova&gcirc;aj cignoj</lok>
+        </fnt>;
+      </ekz>
+      <ekz>
+        estas &ccirc;armege refre&scirc;igi al si la kapon en la ondoj a&ubreve;
+        sub<tld/>i&gcirc;i sur la fundon
+        <fnt>
+          <bib>Fab2</bib>
+          <lok>Malbela anasido</lok>
+        </fnt>;
+      </ekz>
+      <ekz>
+        nia &scirc;ipo trafis rifon kaj sub<tld/>i&gcirc;is, kaj
+        &gcirc;in ni ne vidis plu
+        <fnt>
+          <aut>Danielo Defoe, trad. A. Krafft</aut>
+          <vrk>Robinsono Kruso</vrk>
+          <lok>Parto I</lok>
+        </fnt>;
+      </ekz>
+      <ekz>
+        ili scivole rigardis la lutrojn, kiuj na&gcirc;is kaj
+        sub<tld/>i&gcirc;is de la bordo sen laci&gcirc;i
+        <fnt>
+          <aut>Astrid Lindgren, trad. Runo Stridell</aut>
+          <vrk>Ronjo, rabista filino</vrk>
+          <lok>&ccirc;apitro 8a</lok>
+        </fnt>.
+      </ekz>
+    </dif>
+    <trdgrp lng="th">
+      <trd>&#3604;&#3635;&#3609;&#3657;&#3635;</trd>,
+      <trd>&#3629;&#3618;&#3641;&#3656;&#3651;&#3605;&#3657;&#3609;&#3657;&#3635;</trd>
+    </trdgrp>
+    <trdgrp lng="zh">
+    <trd>&#21019;&#31435;&#32773; <pr>chu&agrave;ngl&igrave;zh&ecaron;</pr></trd>,
+    <trd>&#21109;&#31435;&#32773; <pr>chu&agrave;ngl&igrave;zh&ecaron;</pr></trd>,
+    <trd>&#21019;&#21150;&#20154; <pr>chu&agrave;ngb&agrave;nr&eacute;n</pr></trd>,
+    <trd>&#21109;&#36774;&#20154; <pr>chu&agrave;ngb&agrave;nr&eacute;n</pr></trd>
+  </trdgrp>
+</snc>
+  <trdgrp lng="be">
+    <trd>&c_z;&c_a;&c_t;&c_a;&c_n;&c_u;&c_c;&c_mol;</trd>,
+    <trd>&c_a;&c_p;&c_u;&c_s;&c_mol;&c_c;&c_ib;&c_c;&c_c;&c_a; <klr>(&c_u;
+    &c_v;&c_a;&c_d;&c_u;)</klr>
+    </trd>
+  </trdgrp>
+  <trd lng="br">
+    spluja&ntilde;<klr tip="ind"> (dindan an dour)</klr>
+  </trd>
+  <trd lng="ca">submergir-se</trd>
+  <trdgrp lng="de">
+    <trd>untergehen</trd>,
+    <trd>untertauchen</trd>
+  </trdgrp>
+  <trd lng="en">become submerged</trd>
+  <trdgrp lng="fa">
+    <trd>&a_d;&a_r; <ind>&a_A_madda;&a_b;</ind> &a_f;&a_r;&a_w;
+    &a_r;&a_f;&a_t;&a_n;</trd>,
+    <trd>&a_gh;&a_w;&a_T;&a_h;&zwnj;&a_w;&a_r; &a_sh;&a_d;&a_n;</trd>
+  </trdgrp>
+  <trdgrp lng="fr">
+    <trd>plonger <klr>(intr.)</klr></trd>,
+    <trd>s'<ind>immerger</ind></trd>
+  </trdgrp>
+  <trd lng="id">tenggelam</trd>
+  <trdgrp lng="ja">
+    <trd>&#27700;&#27809;&#12377;&#12427;  <pr>&#12377;&#12356;&#12412;&#12388;&#12377;&#12427;</pr></trd>,
+    <trd>&#27700;&#12395;&#27784;&#12416;  <pr>&#12377;&#12356;&#12395;&#12375;&#12378;&#12416;</pr></trd>
+  </trdgrp>
+  <trd lng="nl">ondergaan<klr tip="ind"> (onder water)</klr></trd>
+  <trdgrp lng="pl">
+    <trd>zanurza&cacute; si&eogonek; w  <ind>wodzie</ind></trd>,
+    <trd>zaton&aogonek;&cacute;</trd>
+  </trdgrp>
+  <trdgrp lng="pt">
+    <trd>submergir-se</trd>,
+    <trd>mergulhar-se</trd>,
+    <trd>afogar-se</trd>
+  </trdgrp>
+  <trdgrp lng="ro">
+    <trd>s&abreve; intre &icirc;n <ind>ap&abreve;</ind></trd>,
+    <trd>scufunda</trd>
+  </trdgrp>
+  <trdgrp lng="ru">
+    <trd>&c_z;&c_a;&c_t;&c_o;&c_n;&c_u;&c_t;&c_mol;</trd>,
+    <trd>&c_u;&c_j;&c_t;&c_i; &c_p;&c_o;&c_d; &c_v;&c_o;&c_d;&c_u;</trd>
+  </trdgrp>
+  <trd lng="sk">potopi&tcaron; sa</trd>
+</drv>
+
+<drv mrk="akv.sub0igxo">
+  <kap>sub<tld/>i&gcirc;o</kap>
+  <snc mrk="akv.sub0igxo.KOMUNE">
+    <dif>
+      Profundi&gcirc;o sub <tld/>on por sportaj a&ubreve; profesiaj
+      celoj:
+      <ekz>
+        iam lia hobio estis sub<tld/>i&gcirc;o
+        <fnt><aut>Anne Tilmont</aut> <vrk><url ref="&Monato;/1998/005932.php">Kosmopolita
+        civitano kun okulo al la universo</url></vrk>
+        <bib>Monato</bib>
+        <lok>1998/04, p. 9</lok></fnt>;
+      </ekz>
+      <ekz>
+        krom skoltismo la geknaboj en <klr>[la klubo]</klr> okupi&gcirc;as pri
+        sub<tld/>i&gcirc;o kaj para&scirc;utismo
+        <fnt>
+          <aut>Vera Matvejeva</aut>
+          <vrk><url ref="&LOdE;Ondo/114-lode.htm#114-22">Esperanto
+          kaj kaza&hcirc;stanaj skoltoj</url></vrk>
+          <lok>La Ondo de Esperanto, 2004:4</lok>
+        </fnt>;
+      </ekz>
+      <ekz>
+        pro sub<tld/>i&gcirc;o de la nafto&scirc;ipo <klr>[&#8230;]</klr> denove esti&gcirc;is naftotajdo sur
+        e&ubreve;ropaj marbordoj
+        <fnt>
+          <aut>Christian Bertin</aut>
+          <vrk><url ref="&Monato;/2003/008085.html">&Ccirc;u revo iam fari&gcirc;os realo?</url></vrk>
+              <bib>Monato</bib>
+          <lok>2003/06, p. 13</lok>
+        </fnt>;
+      </ekz>
+      <ekz>
+        tio okazis en Atlantis, unu monaton anta&ubreve; dia sub<tld/>i&gcirc;o
+        <fnt>
+          <bib>SatirRak</bib>
+          <lok>La falsa a&ubreve;guro</lok>
+        </fnt>.
+      </ekz>
+    </dif>
+    <trd lng="th">&#3585;&#3634;&#3619;&#3604;&#3635;&#3609;&#3657;&#3635;</trd>
+  </snc>
+  <trd lng="be">&c_a;&c_p;&c_u;&c_s;&c_k;&c_a;&c_n;&c_mol;&c_n;&c_je; <klr>(&c_u;
+  &c_v;&c_a;&c_d;&c_u;)</klr></trd>
+  <trd lng="ca">immersionisme</trd>
+  <trdgrp lng="de">
+    <trd>Eintauchen</trd>,
+    <trd>Untergang <klr>(im Wasser)</klr></trd>
+  </trdgrp>
+  <trdgrp lng="en">
+    <trd>submerging</trd>,
+    <trd>immersion</trd>
+  </trdgrp>
+  <trd lng="fr">immersion</trd>
+  <trd lng="id">selam<klr> (olahraga)</klr></trd>
+  <trd lng="nl">duiken<klr tip="ind"> (zn.)</klr></trd>
+  <trdgrp lng="pl">
+    <trd>zanurzenie</trd>,
+    <trd>zalew</trd>
+  </trdgrp>
+  <trdgrp lng="ro">
+    <trd>pescaj</trd>,
+    <trd>afluen&#539;&abreve;</trd>
+  </trdgrp>
+ </drv>
+
+<drv mrk="akv.sub0igxanto">
+  <kap>sub<tld/>i&gcirc;anto</kap>
+  <snc mrk="akv.sub0igxanto.KOMUNE">
+    <dif>
+      Persono, kiu sub<tld/>i&gcirc;as por sportaj a&ubreve; profesiaj
+      celoj:
+      <ekz>
+        en la litova urbo <nom>Trakai</nom> estas klubo de
+        sub<tld/>i&gcirc;antoj <nom>Amfibija</nom>
+        <fnt>
+          <aut>last</aut>
+          <vrk><url ref="&Monato;/2002/007864.html">Subakvaj emocioj</url></vrk>
+          <bib>Monato</bib>
+          <lok>2002/11, p. 16</lok>
+        </fnt>.
+      </ekz>
+    </dif>
+    <trdgrp lng="th">
+      <trd>&#3609;&#3633;&#3585;&#3611;&#3619;&#3632;&#3604;&#3634;&#3609;&#3657;&#3635;</trd>,
+      <trd>&#3609;&#3633;&#3585;&#3604;&#3635;&#3609;&#3657;&#3635;</trd>
+    </trdgrp>
+  </snc>
+  <trd lng="be">&c_n;&c_y;&c_r;&c_e;&c_c; <klr
+  tip="amb">(&c_ch;&c_a;&c_l;&c_a;&c_v;&c_je;&c_k;)</klr></trd>
+  <trd lng="ca">immersionista</trd>
+  <trd lng="de">Taucher</trd>
+  <trd lng="en">diver</trd>
+  <trd lng="fr">plongeur</trd>
+  <trd lng="id"><baz>selam</baz>penyelam</trd>
+  <trd lng="nl">duiker</trd>
+  <trd lng="pl">nurek</trd>
+  <trd lng="ro">scufund&abreve;tor</trd>
+ </drv>
+
+<drv mrk="akv.sub0isto">
+  <kap>
+    sub<tld/>isto
+  </kap>
+  <snc>
+    <dif>
+      Homo trejnita por na&gcirc;i sub la <tld/>osurfaco, kutime uzante spiraparaton
+      a&ubreve; -tubon  kaj piedna&gcirc;ilojn:
+      <ekz>
+        li rakontis al &scirc;i pri <klr>[&#8230;]</klr> mirindaj fi&scirc;oj en
+        la profunda&jcirc;o kaj kion la
+        sub<tld/>i&gcirc;istoj tie vidis
+        <fnt>
+          <bib>Fab1</bib>
+          <lok>La virineto de maro</lok>
+        </fnt>;
+      </ekz>
+      <ekz>
+        &scirc;ia fian&ccirc;o estis sub<tld/>isto &ccirc;e la maristaro
+        <fnt>
+          <bib>LOdE</bib>
+          <vrk><url ref="&Tekstaro;?nomo=ondo-de-esperanto">Spritaj
+          splitoj kaj
+          preskeraroj (14) &#8208; el la kolekto de la reduktoro</url></vrk>
+        </fnt>;
+      </ekz>
+      <ekz>
+        la zoologo kaj sub<tld/>isto <nom>Tadas Laurinavi&ccaron;ius</nom>
+        <klr>[&#8230;]</klr> zorgas pri
+        akvariaj vivuloj en <klr>[&#8230;]</klr> la litova urbo <nom>Kaunas</nom>
+        <fnt>
+          <aut>last</aut>
+          <vrk><url ref="&Monato;/2007/009350.php">&Scirc;arko-&scirc;oko</url></vrk>
+          <bib>Monato</bib>
+          <lok>2007/12, p. 13</lok>
+        </fnt>.
+      </ekz>
+    </dif>
+    <ref tip="sin" cel="plongx.0isto">plon&gcirc;isto</ref>
+  </snc>
+  <trd lng="be">&c_v;&c_a;&c_d;&c_a;&c_l;&c_a;&c_z;</trd>
+  <trd lng="de">Taucher</trd>
+  <trd lng="en">diver</trd>
+  <trd lng="fr">plongeur</trd>
+  <trd lng="id"><baz>selam</baz>penyelam</trd>
+  <trdgrp lng="ja">
+    <trd>&#28508;&#27700;&#22827;  <pr>&#12379;&#12435;&#12377;&#12356;&#12405;</pr></trd>,
+    <trd>&#12480;&#12452;&#12496;&#12540;</trd>
+  </trdgrp>
+  <trd lng="pl">pracownik podwodny</trd>
+  <trd lng="ro">muncitor subacvatic</trd>
+  <trdgrp lng="uk">
+    <trd>&c_p;&c_ib;&c_d;&c_v;&c_o;&c_d;&c_n;&c_i;&c_k;</trd>,
+    <trd>&c_v;&c_o;&c_d;&c_o;&c_l;&c_a;&c_z;</trd>
+  </trdgrp>
+</drv>
+
+<drv mrk="akv.super0i">
+  <kap><ofc>*</ofc>super<tld/>i <fnt><bib>F</bib>, <lok>Universala
+  Vortaro, <url
+  ref="&AdE;/fundamento/universala_vortaro.html#av-5213">super'akv'</url></lok></fnt></kap>
+  <gra><vspec>tr</vspec></gra>
+  <snc mrk="akv.super0i.KOMUNE">
+    <dif>
+      Kovri per nenormala superfluo da <tld/>o,
+      <ref tip="sin" cel="inund.0i.MET">inundi</ref>:
+      <ekz>
+        la tuta vila&gcirc;o estis super<tld/>ita, kaj oni remis per
+        kanoto inter la domoj
+        <fnt>
+          <aut>S. Bergman, trad. B. Gerdman</aut>
+          <vrk>Tra sova&gcirc;a Kam&ccirc;atko</vrk>
+          <lok>1932</lok>
+        </fnt>;
+      </ekz>
+      <ekz>
+        granda <tld/>o ne povas estingi la amon, kaj riveroj ne povas
+        super<tld/>i &gcirc;in
+        <fnt>
+          <bib>MT</bib>
+          <lok>&Alt; 8:7</lok>
+        </fnt>.
+      </ekz>
+    </dif>
+    <trd lng="th">&#3609;&#3657;&#3635;&#3607;&#3656;&#3623;&#3617;</trd>
+    <trdgrp lng="zh">
+    <trd>&#20351;&#20805;&#28385; <pr>sh&#464;ch&omacron;ngm&#462;n</pr></trd>,
+    <trd>&#20351;&#20805;&#28415; <pr>sh&#464;ch&omacron;ngm&#462;n</pr></trd>,
+    <trd>&#27794; <pr>m&ograve;</pr></trd>,
+    <trd>&#27809; <pr>m&ograve;</pr></trd>,
+    <trd>&#28153; <pr>y&amacron;n</pr></trd>,
+    <trd>&#28153;&#27794; <pr>y&amacron;nm&ograve;</pr></trd>,
+    <trd>&#28153;&#27809; <pr>y&amacron;nm&ograve;</pr></trd>
+  </trdgrp>
+</snc>
+  <trd lng="be">&c_z;&c_a;&c_t;&c_a;&c_p;&c_ib;&c_c;&c_mol;</trd>
+  <trd lng="br">li&ntilde;va&ntilde;</trd>
+  <trdgrp lng="ca">
+    <trd>inundar</trd>,
+    <trd>negar</trd>
+  </trdgrp>
+  <trdgrp lng="cs">
+    <trd>vytopit</trd>,
+    <trd>zaplavit</trd>,
+    <trd>zatopit <klr>(povode&ncaron;)</klr></trd>
+  </trdgrp>
+  <trd lng="de">&uuml;berschwemmen</trd>
+  <trdgrp lng="en">
+    <trd>flood</trd>,
+    <trd>inundate</trd>
+  </trdgrp>
+  <trd lng="fa">&a_gh;&a_r;&a_q; &a_d;&a_r; &a_A_madda;&a_b;
+  &f_k;&a_r;&a_d;&a_n;</trd>
+  <trd lng="fr">inonder</trd>
+  <trd lng="id"><baz>banjir</baz>membanjiri</trd>
+  <trdgrp lng="ja">
+    <trd>&#12354;&#12405;&#12428;&#12427;</trd>,
+    <trd>&#27700;&#28024;&#12375;&#12395;&#12377;&#12427;
+    <pr>&#12415;&#12378;&#12403;&#12383;&#12375;&#12395;&#12377;&#12427;</pr></trd>
+  </trdgrp>
+  <trd lng="nl">overstromen</trd>
+  <trdgrp lng="pl">
+    <trd>zalewa&cacute;<klr> wod&aogonek;</klr></trd>,
+    <trd>zatapia&cacute;</trd>
+  </trdgrp>
+  <trdgrp lng="pt">
+    <trd>inundar</trd>,
+    <trd>alagar</trd>
+  </trdgrp>
+  <trdgrp lng="ro">
+    <trd>toarn&abreve; ap&abreve;</trd>,
+    <trd>afunda</trd>
+  </trdgrp>
+  <trd lng="ru">&c_z;&c_a;&c_t;&c_o;&c_p;&c_i;&c_t;&c_mol;</trd>
+  <trdgrp lng="sk">
+    <trd>vytopi&tcaron;</trd>,
+    <trd>zaplavi&tcaron;</trd>,
+    <trd>zatopi&tcaron;</trd>
+  </trdgrp>
+  <trdgrp lng="uk">
+    <trd>&c_z;&c_a;&c_t;&c_o;&c_p;&c_l;&c_ju;&c_v;&c_a;&c_t;&c_i;</trd>,
+    <trd>&c_z;&c_a;&c_l;&c_i;&c_v;&c_a;&c_t;&c_i;</trd>,
+    <trd>&c_n;&c_a;&c_v;&c_o;&c_d;&c_n;&c_ja;&c_t;&c_i;</trd>
+  </trdgrp>
+</drv>
+
+<drv mrk="akv.super0o">
+  <kap>
+    super<tld/>o
+  </kap>
+  <snc mrk="akv.super0o.MET">
+    <uzo tip="fak">MET</uzo>
+    <dif>
+      Superfluo de <tld/>o, kiu kovras la teron,
+      <ref tip="sin" cel="inund.0o.MET">inundo</ref>:
+      <ekz>
+        por gardi sin kontra&ubreve; troaj super<tld/>oj,
+        ili konstruis potencajn digojn kaj fosis <tld/>ujojn
+        <fnt>
+          <bib>Far1</bib>
+          <lok>Anta&ubreve;parolo</lok>
+        </fnt>.
+      </ekz>
+    </dif>
+    <trdgrp lng="zh">
+    <trd>&#22823;&#27700; <pr>d&agrave;shu&#464;</pr></trd>,
+    <trd>&#27700;&#24739; <pr>shu&#464;hu&agrave;n</pr></trd>,
+    <trd>&#27700;&#28797; <pr>shu&#464;z&amacron;i</pr></trd>,
+    <trd>&#27700;&#28798; <pr>shu&#464;z&amacron;i</pr></trd>,
+    <trd>&#27796; <pr>mi&#462;n</pr></trd>,
+    <trd>&#27930; <pr>ji&agrave;ng</pr></trd>,
+    <trd>&#27941;&#27700; <pr>j&imacron;nshu&#464;</pr></trd>,
+    <trd>&#27946;&#28061; <pr>h&oacute;ngl&agrave;o</pr></trd>,
+    <trd>&#27946;&#28551; <pr>h&oacute;ngl&agrave;o</pr></trd>
+  </trdgrp>
+</snc>
+  <trd lng="be">&c_n;&c_a;&c_v;&c_a;&c_d;&c_n;&c_je;&c_n;&c_mol;&c_n;&c_je;</trd>
+  <trd lng="de">&Uuml;berschwemmung</trd>
+  <trd lng="en">flood</trd>
+  <trdgrp lng="fr">
+    <trd>crue</trd>,
+    <trd>inondation</trd>
+  </trdgrp>
+  <trdgrp lng="hu">
+    <trd>&aacute;rad&aacute;s</trd>,
+    <trd>&aacute;rv&iacute;z</trd>
+  </trdgrp>
+  <trd lng="id">banjir</trd>
+  <trdgrp lng="ja">
+    <trd>&#27946;&#27700;  <pr>&#12371;&#12358;&#12378;&#12356;</pr></trd>,
+    <trd>&#28024;&#27700;  <pr>&#12375;&#12435;&#12377;&#12356;</pr></trd>
+  </trdgrp>
+  <trdgrp lng="pl">
+    <trd>pow&oacute;d&zacute;</trd>,
+    <trd>wylew</trd>
+  </trdgrp>
+  <trdgrp lng="ro">
+    <trd>inunda&#539;ie</trd>,
+    <trd>rev&abreve;rsa</trd>
+  </trdgrp>
+  <trd lng="ru">&c_n;&c_a;&c_v;&c_o;&c_d;&c_n;&c_je;&c_n;&c_i;&c_je;</trd>
+</drv>
+
+<drv mrk="akv.super0ego">
+  <kap>super<tld/>ego</kap>
+  <snc mrk="akv.super0ego.MET">
+    <uzo tip="fak">MET</uzo>
+    <dif>
+      Granda super<tld/>o abunde kovranta tutan regionon,
+      <ref tip="sin" cel="diluv.0o">diluvo</ref>:
+      <ekz>
+        la fino de la mondo povas esti ka&ubreve;zita de super<tld/>ego
+        <fnt><bib>FK</bib>, <lok>5, el la vivo kaj sciencoj,
+        bagateloj</lok></fnt>;
+      </ekz>
+      <ekz>
+        super<tld/>ego forportis kelkajn el la tabuloj <klr>[de la ponto]</klr>
+        <fnt>
+          <bib>MrA</bib>
+          <lok>&Ccirc;apitro V</lok>
+        </fnt>;
+      </ekz>
+      <ekz>
+        ili riskas sian vivon <klr>[&#8230;]</klr>, ni falos sur ilin kiel super<tld/>ego
+        <fnt>
+          <bib>Rabistoj</bib>
+          <lok>Akto Dua</lok>
+        </fnt>.
+      </ekz>
+    </dif>
+    <trdgrp lng="zh">
+    <trd>&#27946;&#28797; <pr>h&oacute;ngz&amacron;i</pr></trd>,
+    <trd>&#27946;&#28798; <pr>h&oacute;ngz&amacron;i</pr></trd>,
+    <trd>&#27700;&#28797; <pr>shu&#464;z&amacron;i</pr></trd>,
+    <trd>&#27700;&#28798; <pr>shu&#464;z&amacron;i</pr></trd>,
+    <trd>&#27739; <pr>x&ugrave;n</pr></trd>,
+    <trd>&#27782; <pr>h&agrave;ng</pr></trd>,
+    <trd>&#27946;&#27700; <pr>h&oacute;ngshu&#464;</pr></trd>
+  </trdgrp>
+</snc>
+  <trdgrp lng="be">
+    <trd>&c_n;&c_a;&c_v;&c_a;&c_d;&c_n;&c_je;&c_n;&c_mol;&c_n;&c_je;</trd>,
+    <trd>&c_p;&c_a;&c_t;&c_o;&c_p;</trd>
+  </trdgrp>
+  <trdgrp lng="br">
+    <trd>li&ntilde;vadenn</trd>,
+    <trd>dour-beuz</trd>
+  </trdgrp>
+  <trdgrp lng="ca">
+    <trd>barrumbada</trd>,
+    <trd>x&agrave;fec</trd>
+  </trdgrp>
+  <trdgrp lng="cs">
+    <trd>z&aacute;plava</trd>,
+    <trd>z&aacute;topa</trd>
+  </trdgrp>
+  <trd lng="de">Hochwasser</trd>
+  <trdgrp lng="en">
+    <trd>flood</trd>,
+    <trd>deluge</trd>
+  </trdgrp>
+  <trd lng="fa">&a_s;&f_y;&a_l;</trd>
+  <trd lng="fr">d&eacute;luge</trd>
+  <trd lng="id">banjir bandang</trd>
+  <trd lng="ja">&#22823;&#27946;&#27700;  <pr>&#12384;&#12356;&#12371;&#12358;&#12378;&#12356;</pr></trd>
+  <trd lng="nl">overstroming</trd>
+  <trdgrp lng="pl">
+    <trd>pow&oacute;d&zacute;</trd>,
+    <trd>potop</trd>
+  </trdgrp>
+  <trd lng="pt">dil&uacute;vio</trd>
+  <trdgrp lng="ro">
+    <trd>inunda&#539;ie</trd>,
+    <trd>potop</trd>
+  </trdgrp>
+  <trd lng="ru">&c_p;&c_o;&c_t;&c_o;&c_p;</trd>
+  <trdgrp lng="sk">
+    <trd>biblick&aacute; potopa</trd>,
+    <trd>potopa</trd>
+  </trdgrp>
+ <trd lng="th">&#3609;&#3657;&#3635;&#3607;&#3656;&#3623;&#3617;&#3651;&#3627;&#3597;&#3656;</trd>
+  <trd lng="uk">&c_p;&c_o;&c_t;&c_o;&c_p;</trd>
+</drv>
+
+<drv mrk="akv.sur0igi">
+  <kap>
+    sur<tld/>igi
+  </kap>
+  <snc>
+    <dif>
+      Meti sur <tld/>an surfacon:
+      <ekz>
+        la&ubreve; mia kapablo <klr>[mi]</klr> &ccirc;arpentis &scirc;ipeton, per takeloj mi malfacile
+        sur<tld/>igis &gcirc;in kaj komencis la enmunton de la motoro
+        <fnt>
+          <bib>VaK</bib>
+          <lok>Dekna&ubreve;a &Ccirc;apitro</lok>
+        </fnt>;
+      </ekz>
+      <ekz>
+        alvenis franca patrol&scirc;ipo, &gcirc;uste kiam la &scirc;ipestro jam kun gaja humoro kaj sen
+        hasto lasis sur<tld/>igi la boatojn
+        <fnt>
+          <bib>Mortul&Scirc;ip</bib>
+          <lok>&Ccirc;apitro 44</lok>
+        </fnt>.
+      </ekz>
+    </dif>
+  </snc>
+  <trd lng="be">&c_s;&c_t;&c_a;&c_v;&c_ib;&c_c;&c_mol; &c_n;&c_a;
+  <ind>&c_v;&c_a;&c_d;&c_u;</ind></trd>
+  <trdgrp lng="de">
+    <trd>zu <ind>Wasser</ind> lassen</trd>,
+    <trd>wassern</trd>,
+    <trd>vom <ind>Stapel</ind> lassen</trd>
+  </trdgrp>
+  <trdgrp lng="en">
+    <trd>splash down</trd>,
+    <trd>launch <klr>(put on water)</klr></trd>
+  </trdgrp>
+<trd lng="id"><baz>taruh</baz>menaruh di atas air</trd>
+</drv>
+
+<drv mrk="akv.sur0igxi">
+  <kap>
+    sur<tld/>i&gcirc;i
+  </kap>
+  <snc>
+    <dif>
+      Atingi la <tld/>an surfacon:
+      <ekz>
+        maristo ankora&ubreve; &jcirc;etis post ni en la savboaton <klr>[&#8230;]</klr>, ni rapide
+        sur<tld/>i&gcirc;is kaj forremis, por ke ni evitu la kirlakvon
+        <fnt>
+          <bib>VaK</bib>
+          <lok>Unua &Ccirc;apitro</lok>
+        </fnt>;
+      </ekz>
+      <ekz>
+        la glacirompilo haltas en la maro por ellasi kura&gcirc;emulojn, vestitajn per
+        akvoimunaj varmokostumoj, en<tld/>i&gcirc;i a&ubreve; pli precize sur<tld/>i&gcirc;i, &ccirc;ar pro la
+        speciala vesto ili nur flosas
+        <fnt>
+          <aut>Saliko</aut>
+          <vrk><url ref="&Monato;/2007/009120.php">Krozi en glacio</url></vrk>
+              <bib>Monato</bib>
+          <lok>2007/01, p. 15</lok>
+        </fnt>.
+      </ekz>
+    </dif>
+  </snc>
+  <trdgrp lng="be">
+    <trd>&c_p;&c_r;&c_y;&c_v;&c_a;&c_d;&c_n;&c_ja;&c_c;&c_c;&c_a;</trd>,
+    <trd>&c_d;&c_a;&c_s;&c_ja;&c_g;&c_a;&c_c;&c_mol; &c_p;&c_a;&c_v;&c_je;&c_r;&c_h;&c_n;&c_ib;
+    <ind>&c_v;&c_a;&c_d;&c_y;</ind></trd>
+  </trdgrp>
+  <trd lng="de">auftauchen</trd>
+<trdgrp lng="en">
+  <trd>emerge<klr> (out of water)</klr></trd>,
+  <trd>surface</trd>
+</trdgrp>
+  <trd lng="id"><baz>taruh</baz>ditaruh di atas air</trd>
+  <trdgrp lng="ja">
+    <trd>&#28014;&#12363;&#12403;&#19978;&#12364;&#12427;  <pr>&#12358;&#12363;&#12403;&#12354;&#12364;&#12427;</pr></trd>,
+    <trd>&#30528;&#27700;&#12377;&#12427;  <pr>&#12385;&#12419;&#12367;&#12377;&#12356;&#12377;&#12427;</pr></trd>
+  </trdgrp>
+</drv>
+
+<drv mrk="akv.tra0igi">
+  <kap>tra<tld/>igi</kap>
+  <gra><vspec>tr</vspec></gra>
+  <snc mrk="akv.tra0igi.AGR">
+    <uzo tip="fak">AGR</uzo>
+    <dif>
+      Alkonduki <tld/>on sur kulturatan terspacon,
+      <ref tip="sin" cel="irigac.0i.AGR">irigacii</ref>:
+      <ekz>
+        Bambuo <klr>[...]</klr> tradicie utilis <klr>[por]</klr>
+        tra<tld/>igi la
+        kampojn per la &scirc;almoj kaj rikolti per bamburastilo
+        <fnt>
+          <bib>Viki</bib>
+          <lok><url ref="https://eo.wikipedia.org/?curid=40002">Bambuo</url></lok>
+        </fnt>.
+      </ekz>
+    </dif>
+    <trd lng="zh">&#22103; <pr>p&umacron;</pr></trd>
+</snc>
+  <trdgrp lng="be">
+    <trd>&c_a;&c_b;&c_v;&c_a;&c_d;&c_n;&c_ja;&c_c;&c_mol;</trd>,
+    <trd>&c_ib;&c_r;&c_y;&c_g;&c_a;&c_v;&c_a;&c_c;&c_mol;</trd>,
+    <trd>&c_a;&c_r;&c_a;&c_sh;&c_a;&c_c;&c_mol;</trd>
+  </trdgrp>
+  <trd lng="br">
+    doura&ntilde;<klr tip="ind"> (un dachenn douar)</klr>
+  </trd>
+  <trd lng="ca">irrigar</trd>
+  <trd lng="cs">zavla&zcaron;it</trd>
+  <trd lng="de">bew&auml;ssern</trd>
+  <trd lng="en">irrigate</trd>
+  <trd lng="es">irrigar</trd>
+  <trd lng="fa">&a_A_madda;&a_b;&f_y;&a_A;&a_r;&f_y;
+  &f_k;&a_r;&a_d;&a_n;</trd>
+  <trd lng="fr">irriguer</trd>
+  <trd lng="hu">&ouml;nt&ouml;z</trd>
+  <trd lng="id"><baz>air</baz>mengairi</trd>
+  <trdgrp lng="ja">
+    <trd>&#27700;&#12434;&#24341;&#12367;  <pr>&#12415;&#12378;&#12434;&#12402;&#12367;</pr></trd>,
+    <trd>&#28748;&#28433;&#12377;&#12427;  <pr>&#12363;&#12435;&#12364;&#12356;&#12377;&#12427;</pr></trd>
+  </trdgrp>
+  <trdgrp lng="nl">
+    <trd>bevloeien</trd>,
+    <trd>irrigeren</trd>
+  </trdgrp>
+  <trdgrp lng="pl">
+    <trd>irygowa&cacute;</trd>,
+    <trd>nawadnia&cacute;</trd>
+  </trdgrp>
+  <trd lng="pt">irrigar</trd>
+  <trdgrp lng="ro">
+    <trd>iriga</trd>,
+    <trd>ap&abreve; &icirc;n jos</trd>
+  </trdgrp>
+  <trdgrp lng="ru">
+    <trd>&c_o;&c_b;&c_v;&c_o;&c_d;&c_n;&c_ja;&c_t;&c_mol;</trd>,
+    <trd>&c_o;&c_r;&c_o;&c_sh;&c_a;&c_t;&c_mol;</trd>
+  </trdgrp>
+  <trdgrp lng="sk">
+    <trd>zavla&zcaron;i&tcaron;</trd>,
+    <trd>zvla&zcaron;i&tcaron;</trd>
+  </trdgrp>
+</drv>
+
+<drv mrk="akv.fal0o">
+  <kap>fal<tld/>o</kap>
+  <uzo tip="stl">ARK</uzo>
+  <snc mrk="akv.fal0o.GEOG">
+    <uzo tip="fak">GEOG</uzo>
+    <dif>
+      <ref tip="dif" cel="fal.akvo0o.GEOG"><tld lit="A"/>ofalo</ref>:
+      <ekz>
+        li rakontis <klr>[&#8230;]</klr> pri la fal<tld/>oj, kiuj
+        &scirc;a&ubreve;mante falegas malsupren kun bruo simila al frapoj
+        de tondro
+        <fnt><bib>Fab2</bib> <lok>monteto de elfoj</lok></fnt>.
+      </ekz>
+      <ekz>
+        la &scirc;a&ubreve;mo el la maro <klr>[&#8230;]</klr> ruli&gcirc;adis sur la bordon kiel bolanta fal<tld/>o
+        <fnt>
+          <bib>Fab4</bib>
+          <lok>Historio el la dunoj</lok>
+        </fnt>.
+      </ekz>
+    </dif>
+    <trdgrp lng="zh">
+    <trd>&#24748;&#27849; <pr>xu&aacute;nqu&aacute;n</pr></trd>,
+    <trd>&#25080;&#27849; <pr>xu&aacute;nqu&aacute;n</pr></trd>
+  </trdgrp>
+</snc>
+  <trd lng="be">&c_v;&c_a;&c_d;&c_a;&c_s;&c_p;&c_a;&c_d;</trd>
+  <trd lng="bg">&c_v;&c_o;&c_d;&c_o;&c_p;&c_a;&c_d;</trd>
+  <trd lng="br">lamm-dour</trd>
+  <trdgrp lng="ca">
+    <trd>cascada</trd>,
+    <trd>saltant</trd>
+  </trdgrp>
+  <trd lng="cs">vodop&aacute;d</trd>
+  <trd lng="de">Wasserfall</trd>
+  <trdgrp lng="en">
+    <trd>waterfall</trd>,
+    <trd>cascade</trd>
+  </trdgrp>
+  <trd lng="es">cascada</trd>
+  <trd lng="fa">&a_A_madda;&a_b;&a_sh;&a_A;&a_r;</trd>
+  <trdgrp lng="fr">
+    <trd>cascade</trd>,
+    <trd>chute d'eau</trd>
+  </trdgrp>
+  <trd lng="id">air terjun</trd>
+  <trd lng="nl">waterval</trd>
+  <trdgrp lng="pl">
+    <trd>wodospad</trd>,
+    <trd>siklawa</trd>
+  </trdgrp>
+  <trdgrp lng="pt">
+    <trd>cachoeira</trd>,
+    <trd>cascata</trd>,
+    <trd>queda-d'&aacute;gua</trd>
+  </trdgrp>
+  <trd lng="ro">cascad&abreve;</trd>
+  <trd lng="ru">&c_v;&c_o;&c_d;&c_o;&c_p;&c_a;&c_d;</trd>
+  <trd lng="sk">vodop&aacute;d</trd>
+  <trd lng="sv">vattenfall</trd>
+  <trd lng="uk">&c_v;&c_o;&c_d;&c_o;&c_s;&c_p;&c_a;&c_d;</trd>
+</drv>
+
+<drv mrk="akv.grund0o">
+  <kap>grund<tld/>o</kap>
+  <snc mrk="akv.grund0o.GEOL">
+    <uzo tip="fak">GEOL</uzo>
+    <dif>
+      &Ccirc;ia <tld/>o trovi&gcirc;anta sub la tero, en la grundo,
+      rigardebla kiel disponebla natura rezervo:
+      <ekz>
+        apena&ubreve; pliboni&gcirc;is la stato de la grund<tld/>o, esploroj da&ubreve;ras
+        <fnt>
+	<aut>Walter Klag</aut>
+	<vrk><url ref="&Monato;/2000/006917.php">&Ccirc;u ri-vere kanalo?</url></vrk>
+	<bib>Monato</bib>
+	<lok>2000/096, p. 24</lok>
+        </fnt>;
+      </ekz>
+      <ekz>
+        &ccirc;ar la tunelo iros <klr>[&#8230;]</klr> anka&ubreve; sub Danuba Kanalo, oni devos glaciigi la
+        tiean grund<tld/>on
+        <fnt>
+          <bib>Monato</bib>
+          <aut>Walter Klag</aut>
+          <vrk><url ref="&Monato;/2005/008408.php">Pli da metroo-metroj</url></vrk>
+          <lok>2005</lok>
+        </fnt>;
+      </ekz>
+      <ekz>
+        la <tld lit="A"/>a Servo de <nom>Siem Reap</nom> devas &ccirc;erpi
+        po &ccirc;irka&ubreve;e 27&#8239;900 kubajn metrojn da grund<tld/>o
+        tage
+        <fnt>
+          <aut>Chamroeun Sok, trad. G.-P. Morin k. a.</aut>
+          <vrk>Akva krizo en Angkor</vrk>
+          <lok><url ref="&UEA;pdf/Unesko-Kuriero_1-2017.pdf">
+          Unesko-kuriero, 2017-04 &gcirc;is 06 (1)</url></lok>
+        </fnt>;
+      </ekz>
+      <ekz>
+        se oni boras truegojn en la teron, povas sinki la grund<tld/>o, tiel ke domoj
+        malstabili&gcirc;as
+        <fnt>
+          <bib>Monato</bib>
+          <aut>Walter Klag</aut>
+          <vrk><url ref="&Monato;/2015/011454.php">Tramo-amo</url></vrk>
+          <lok>2015</lok>
+        </fnt>.
+      </ekz>
+    </dif>
+    <trd lng="zh">&#22320;&#19979;&#27700; <pr>d&igrave;xi&agrave;shu&#464;</pr></trd>
+</snc>
+  <trd lng="be">&c_p;&c_a;&c_d;&c_z;&c_je;&c_m;&c_n;&c_y;&c_ja;
+  <ind>&c_v;&c_o;&c_d;&c_y;</ind></trd>
+  <trd lng="ca">aq&uuml;&iacute;fer</trd>
+  <trd lng="de">Grundwasser</trd>
+  <trd lng="en">groundwater</trd>
+  <trd lng="fr">eaux souterraines</trd>
+  <trd lng="id">air tanah</trd>
+  <trd lng="ja">&#22320;&#19979;&#27700;  <pr>&#12385;&#12363;&#12377;&#12356;</pr></trd>
+  <trd lng="pl">woda gruntowa</trd>
+  <trd lng="ro">ap&abreve; subteran&abreve;</trd>
+</drv>
+
+<drv mrk="akv.klor0o">
+  <kap>klor<tld/>o</kap>
+  <snc mrk="akv.klor0o.KOMUNE">
+    <dif>
+      Solva&jcirc;o de natria hipoklorito en <tld/>o,
+      uzata kontra&ubreve; mikroboj kaj por senkolorigo de &scirc;tofoj:
+      <ekz>
+        mia avino <klr>[&#8230;]</klr> plenigas tinon per akvo varma kun
+        klor<tld/>o
+        <fnt>
+          <aut>A. LeQuint</aut>,
+          <vrk>Infantraviva&jcirc;oj</vrk>,
+          <lok>2006</lok>
+        </fnt>.
+      </ekz>
+    </dif>
+  </snc>
+  <trd lng="be">&c_h;&c_l;&c_ja;&c_r;&c_a;&c_v;&c_a;&c_n;&c_a;&c_ja;
+  <ind>&c_v;&c_a;&c_d;&c_a;</ind></trd>
+  <trd lng="ca">lleixiu</trd>
+  <trd lng="cs">chlorov&aacute; voda</trd>
+  <trd lng="de">Chlorwasser</trd>
+  <trdgrp lng="en">
+    <trd>chlorine water</trd>,
+    <trd>chlorinated water</trd>
+  </trdgrp>
+  <trd lng="fa">&a_A_madda;&a_b; &f_zh;&a_A;&a_w;&a_l;</trd>
+  <trd lng="fr">eau de javel</trd>
+  <trd lng="id">air berklorin</trd>
+  <trd lng="pl">woda chlorowana</trd>
+  <trd lng="ro">ap&abreve; clorat&abreve;</trd>
+  <trd lng="sk">chl&oacute;rov&aacute; voda</trd>
+</drv>
+<drv mrk="akv.kolonja_0o">
+  <kap>
+    Kolonja <tld/>o
+  </kap>
+  <snc>
+    <dif>
+      <ref tip="super" cel="parfum.0o.odorilo">Parfumo</ref>, kiun kreis la italo
+      <nom>Johann (Giovanni) Maria Farina</nom> en 1709 en la
+      germana urbo <ref cel="kolonj.K0o">Kolonjo</ref>, kaj tie plu produktata de la firmao
+      &leftquot;4711&rightquot;:
+      <ekz>
+        boteloj da kolonja <tld/>o, naztukoj kaj parfumigita sapo por la gastigintino
+        <fnt>
+          <bib>IdO</bib>
+          <lok>Unua Parto</lok>
+        </fnt>;
+      </ekz>
+      <ekz>
+        <nom>Margarita Nikolavna</nom> iris en la dormo&ccirc;ambron kaj revenis de tie tenante en la
+        manoj paron da &scirc;trumpoj kaj flakonon da Kolonja <tld/>o
+        <fnt>
+          <bib>MkM</bib>
+          <lok>19</lok>
+        </fnt>;
+      </ekz>
+      <ekz>
+        mia patro nur post du&scirc;ado odoras je sia kolonja <tld/>o
+        <fnt>
+          <bib>OIP</bib>
+          <lok>Ombro sur interna pejza&gcirc;o</lok>
+        </fnt>.
+      </ekz>
+    </dif>
+    <ref tip="sin" cel="odekolon.0o">odekolono</ref>
+  </snc>
+  <trd lng="be">&c_a;&c_d;&c_e;&c_k;&c_a;&c_l;&c_jo;&c_n;</trd>
+  <trdgrp lng="ca">
+    <trd>col&ograve;nia</trd>,
+    <trd>aigua de col&ograve;nia</trd>
+  </trdgrp>
+  <trd lng="cs">kol&iacute;nsk&aacute; voda</trd>
+  <trd lng="de">K&ouml;lnisch Wasser</trd>
+  <trdgrp lng="en">
+    <trd>cologne</trd>,
+    <trd>eau de cologne</trd>,
+    <trd>toilet water</trd>
+  </trdgrp>
+  <trdgrp lng="fr">
+    <trd>eau de Cologne</trd>
+  </trdgrp>
+  <trdgrp lng="hu">
+    <trd>k&ouml;lni</trd>,
+    <trd>k&ouml;lniv&iacute;z</trd>,
+  </trdgrp>
+  <trdgrp lng="id">
+    <trd>kolonye</trd>,
+    <trd>kelonyo</trd>
+  </trdgrp>
+  <trd lng="ja">&#12458;&#12540;&#12487;&#12467;&#12525;&#12531;</trd>
+  <trdgrp lng="nl">
+    <trd>eau de cologne</trd>
+  </trdgrp>
+  <trd lng="pl">woda <ind>kolo&nacute;ska</ind></trd>
+  <trdgrp lng="pt">
+    <trd>&aacute;gua-de-col&ocirc;nia</trd>,
+    <trd>col&ocirc;nia</trd>
+    <trd>&aacute;gua-da-col&ocirc;nia</trd>
+    <trd>&aacute;gua-de-cheiro</trd>
+  </trdgrp>
+  <trd lng="ru">&c_o;&c_d;&c_je;&c_k;&c_o;&c_l;&c_o;&c_n;</trd>
+  <trd lng="sk">kol&iacute;nska voda</trd></drv>
+
+<drv mrk="akv.mar0o">
+  <kap>mar<tld/>o</kap>
+  <snc mrk="akv.mar0o.KOMUNE">
+    <dif>
+      Sala <tld/>o el maro, kontraste al
+      <ref cel="sal.ne0a">nesala</ref> akvo pluva, rivera...:
+      <ekz>
+        en mar<tld/>o oni ja ne povas lavi sin
+        <fnt>
+          <bib>Mortul&Scirc;ip</bib>
+          <lok>&Ccirc;apitro 30</lok>
+        </fnt>;
+      </ekz>
+      <ekz>
+        vi ne aspektas kvaza&ubreve; vi hiera&ubreve; glutis mar<tld/>on unuafoje
+        <fnt>
+          <bib>Mortul&Scirc;ip</bib>
+          <lok>&Ccirc;apitro 44</lok>
+        </fnt>;
+      </ekz>
+      <ekz>
+        tie sur la roko en la sala vipata mar<tld/>o sidis la somero mem
+        <fnt>
+          <bib>Fab3</bib>
+          <lok>Historio de la jaro</lok>
+        </fnt>;
+      </ekz>
+      <ekz>
+        instala&jcirc;oj por sensaligi mar<tld/>on
+        <fnt>
+          <bib>Monato</bib>
+          <aut>Hori Yasuo</aut>
+          <vrk><url ref="&Monato;/2003/008059.html">Fermi&gcirc;as la arbaro-domo</url></vrk>
+          <lok>2003</lok>
+        </fnt>;
+      </ekz>
+      <ekz>
+        pro pluvo mar<tld/>o estis neklara
+        <fnt>
+        <aut>Segilo</aut>,
+        <vrk><url ref="http://segilo.cocolog-nifty.com/taglibro/">
+        Taglibro</url></vrk>,
+        <lok>2006-07-23</lok>
+        </fnt>;
+      </ekz>
+      <ekz>
+        parto solvi&gcirc;as en la mar<tld/>o, alia parto iras en la sedimenton, &gcirc;is kiu grado
+        kalcia karbonato solvi&gcirc;as en la profunda oceano dependas de la premo (do
+        profundo) kaj de la pH-valoro
+        <fnt>
+          <bib>Monato</bib>
+          <aut>Marco van Hulten</aut>
+          <vrk><url ref="&Monato;/2015/011605.php">Interrilato de la oceano kaj
+          klimat&scirc;an&gcirc;i&gcirc;o</url></vrk>
+          <lok>2015</lok>
+        </fnt>.
+      </ekz>
+    </dif>
+    <trd lng="th">&#3609;&#3657;&#3635;&#3607;&#3632;&#3648;&#3621;</trd>
+    <trd lng="zh">&#28023;&#27700; <pr>h&#462;ishu&#464;</pr></trd>
+</snc>
+  <trd lng="be">&c_m;&c_a;&c_r;&c_s;&c_k;&c_a;&c_ja;
+  <ind>&c_v;&c_a;&c_d;&c_a;</ind></trd>
+  <trd lng="ca">aigua marina</trd>
+  <trd lng="cs">mo&rcaron;sk&aacute; voda</trd>
+  <trd lng="de">Meerwasser</trd>
+  <trd lng="en">seawater</trd>
+  <trd lng="fa">&a_A_madda;&a_b; &a_d;&a_r;&f_y;&a_A;</trd>
+  <trd lng="fr">eau de mer</trd>
+  <trd lng="id">air laut</trd>
+  <trd lng="ja">&#28023;&#27700;
+<pr>&#12363;&#12356;&#12377;&#12356;</pr></trd>
+  <trd lng="nl">zeewater</trd>
+  <trd lng="pl">woda morska</trd>
+  <trd lng="ro">ap&abreve; de mare</trd>
+  <trd lng="ru">&c_m;&c_o;&c_r;&c_s;&c_k;&c_a;&c_ja; &c_v;&c_o;&c_d;&c_a;</trd>
+  <trd lng="sk">morsk&aacute; voda</trd>
+  <trd lng="sv">havsvatten</trd>
+  <trd lng="uk">&c_m;&c_o;&c_r;&c_s;&c_mol;&c_k;&c_a; &c_v;&c_o;&c_d;&c_a;</trd>
+</drv>
+
+<drv mrk="akv.miel0o">
+  <kap>
+    miel<tld/>o
+  </kap>
+  <snc>
+    <dif>
+      <ref tip="dif" cel="miel.trink0o">Trinkmielo</ref>,
+      kutime fermentinta (vd <ref tip="sub" cel="vin.miel0o">mielvino</ref>):
+      <ekz>
+        <klr>[ili]</klr> trinkis fortan vinon el la montoj de <nom>Elam</nom> kaj miel<tld/>on pli
+        libere ol prudente
+        <fnt>
+          <bib>I&scirc;tar</bib>
+          <lok>&Ccirc;apitro III</lok>
+        </fnt>;
+      </ekz>
+      <ekz>
+        oni enportis la kru&ccirc;ojn kun miel<tld/>o
+        <fnt>
+          <bib>Fab4</bib>
+          <lok>Filino de la mar&ccirc;a re&gcirc;o</lok>
+        </fnt>.
+      </ekz>
+    </dif>
+    <refgrp tip="vid">
+      <ref cel="limona.0o">limonado</ref>,
+      <ref cel="sirop.0o">siropo</ref>
+    </refgrp>
+  </snc>
+  <trdgrp lng="be">
+    <trd>&c_m;&c_je;&c_d;&c_a;&c_v;&c_u;&c_h;&c_a;</trd>,
+    <trd>&c_m;&c_ja;&c_d;&c_o;&c_k; <klr
+    tip="amb">(&c_n;&c_a;&c_p;&c_ib;&c_t;&c_a;&c_k;)</klr></trd>
+  </trdgrp>
+  <trdgrp lng="ca">
+    <trd>aiguamel</trd>,
+    <trd>hidromel</trd>
+  </trdgrp>
+  <trdgrp lng="de">
+    <trd>Met</trd>,
+    <trd>Honigwasser</trd>
+  </trdgrp>
+  <trdgrp lng="en">
+    <trd>mead</trd>,
+    <trd>hydromel</trd>,
+    <trd>honey wine</trd>
+  </trdgrp>
+  <trdgrp lng="id">
+    <trd>mead</trd>,
+    <trd>anggur madu</trd>
+  </trdgrp>
+  <trdgrp lng="ja">
+    <trd>&#34562;&#34588;&#27700;  <pr>&#12399;&#12385;&#12415;&#12388;&#12377;&#12356;</pr></trd>,
+    <trd>&#34562;&#34588;&#37202;  <pr>&#12399;&#12385;&#12415;&#12388;&#12375;&#12421;</pr></trd>
+  </trdgrp>
+  <trd lng="pl">mi&oacute;d pitny</trd>
+  <trdgrp lng="ro">
+    <trd>mied</trd>,
+    <trd>hidromel</trd>
+  </trdgrp>
+</drv>
+
+<drv mrk="akv.mineral0o">
+  <kap>mineral<tld/>o</kap>
+  <snc mrk="akv.mineral0o.KUI">
+    <uzo tip="fak">KUI</uzo>
+    <dif>
+      Trink<tld/>o el aparta fonto,
+      kun konstantaj kvantoj de diversaj mineraloj:
+      <ekz>
+        fra&ubreve;lino Emilio <klr>[&#8230;]</klr> glutis la
+        lastajn gutojn el sia botelo da mineral<tld/>o
+        <fnt>
+          <aut>M. Boulton</aut>,
+          <vrk>Ebrivirgeco</vrk>,
+          <lok>Nica Literatura Revuo, 1958 (3/3)</lok>
+        </fnt>;
+      </ekz>
+      <ekz>
+        la mineral<tld/>o el amba&ubreve; fontoj estas tre utila por kuracado de diversaj
+        malsanoj
+        <fnt>
+          <bib>Monato</bib>
+          <aut>Dimitrije Jani&ccaron;i&cacute;</aut>
+          <vrk><url ref="&Monato;/2008/009444.php">Diabla urbeto</url></vrk>
+          <lok>2008</lok>
+        </fnt>;
+      </ekz>
+      <ekz>
+        la el&scirc;prucoj <klr>[&#8230;]</klr> da&ubreve;ras &ccirc;irka&ubreve; 25 minutojn kaj liveras 600
+        hektolitrojn da mineral<tld/>o
+        <fnt>
+          <bib>Monato</bib>
+          <aut>Julius Hauser</aut>
+          <vrk><url ref="&Monato;/2012/010472.php">Varmaj vortoj por malvarmaj akvoj</url></vrk>
+          <lok>2012</lok>
+        </fnt>.
+      </ekz>
+    </dif>
+    <trd lng="th">&#3609;&#3657;&#3635;&#3649;&#3619;&#3656;</trd>
+    <trdgrp lng="zh">
+    <trd>&#24102;&#27773;&#30340;&#30719;&#27849;&#27700;
+    <pr>d&agrave;iq&igrave;deku&agrave;ngqu&aacute;nshu&#464;</pr></trd>,
+    <trd>&#24118;&#27773;&#30340;&#31014;&#27849;&#27700;
+    <pr>d&agrave;iq&igrave;deku&agrave;ngqu&aacute;nshu&#464;</pr></trd>
+  </trdgrp>
+</snc>
+  <trd lng="be">&c_m;&c_ib;&c_n;&c_e;&c_r;&c_a;&c_l;&c_mol;&c_n;&c_a;&c_ja;
+  <ind>&c_v;&c_a;&c_d;&c_a;</ind></trd>
+  <trd lng="ca">aigua mineral</trd>
+  <trdgrp lng="cs">
+    <trd>miner&aacute;lka</trd>,
+    <trd>miner&aacute;ln&iacute; voda</trd>
+  </trdgrp>
+  <trd lng="de">Mineralwasser</trd>
+  <trd lng="en">mineral water</trd>
+  <trd lng="fr">eau min&eacute;rale</trd>
+  <trd lng="id">air mineral</trd>
+  <trd lng="pl">woda mineralna</trd>
+  <trd lng="pt">&aacute;gua mineral</trd>
+  <trd lng="ro">ap&abreve; mineral&abreve;</trd>
+  <trdgrp lng="sk">
+    <trd>kyselka</trd>,
+    <trd>medok&yacute;&scaron;</trd>,
+    <trd>miner&aacute;lka</trd>
+  </trdgrp>
+</drv>
+
+<drv mrk="akv.pluv0o">
+  <kap>pluv<tld/>o</kap>
+  <snc mrk="akv.pluv0o.KOMUNE">
+    <dif>
+      <tld lit="A"/>o falanta a&ubreve; falinta en formo de pluvo:
+      <ekz>
+        pluv<tld/>o kolekti&gcirc;as sur la tegmento en cisternojn
+        <fnt>
+          <bib>Monato</bib>
+          <aut>Ivo Durwael</aut>
+          <vrk><url ref="&Monato;/2004/008236.html">La rikolto de la nova tempo</url></vrk>
+          <lok>2004</lok>
+        </fnt>;
+      </ekz>
+      <ekz>
+        por irigacii oni uzas pluv<tld/>on
+        <fnt>
+          <bib>Monato</bib>
+          <aut>Walter Klag</aut>
+          <vrk><url ref="&Monato;/2015/011520.php">Bera paradizo</url></vrk>
+          <lok>2015</lok>
+        </fnt>;
+      </ekz>
+      <ekz>
+        tiujn truojn, plenajn je varmeta pluv<tld/>o, la knaboj nomas
+        putoj
+        <fnt>
+          <aut>I. Andri&cacute;, trad. A. Sekelj</aut>
+          <vrk>La ponto super Drino</vrk>
+          <lok>2018</lok>
+        </fnt>;
+      </ekz>
+      <ekz>
+        la &scirc;tonoj estos aran&gcirc;itaj &scirc;tupare kaj la pluv<tld/>o venos tra tuboj el la
+        tegmento de la gara&gcirc;o, estigante dum pluvo akvofaleton
+        <fnt>
+          <aut>M&aacute;ire NicAoidh</aut>
+          <vrk><url ref="&Monato;/2000/006878.php">&Gcirc;ardenumi</url></vrk>
+          <bib>Monato</bib>
+          <lok>2000/04, p. 20</lok>
+          </fnt>.
+      </ekz>
+    </dif>
+  </snc>
+  <trd lng="be">&c_d;&c_a;&c_zh;&c_d;&c_zh;&c_a;&c_v;&c_a;&c_ja;
+  <ind>&c_v;&c_a;&c_d;&c_a;</ind></trd>
+  <trd lng="de">Regenwasser</trd>
+  <trd lng="en">rainwater</trd>
+  <trd lng="fr">eau de pluie</trd>
+  <trd lng="id">air hujan</trd>
+  <trd lng="ja">&#38632;&#27700;  <pr>&#12354;&#12414;&#12415;&#12378;</pr></trd>
+  <trd lng="pl">deszcz&oacute;wka  <klr>(woda)</klr></trd>
+  <trdgrp lng="pt">
+  <trd>&aacute;gua de chuva</trd>
+  <trd>&aacute;gua pluvial</trd>
+  </trdgrp>
+  <trd lng="ro">ap&abreve; de ploaie</trd>
+  <trd lng="uk">&c_d;&c_o;&c_shch;&c_ib;&c_v;&c_k;&c_a;</trd>
+</drv>
+
+<drv mrk="akv.roz0o">
+  <kap>roz<tld/>o</kap>
+  <snc mrk="akv.roz0o.KUI">
+    <uzo tip="fak">KUI</uzo>
+    <dif>
+      <tld lit="A"/>o el distilado de rozpetaloj, la&ubreve; la speco
+      a&ubreve; uzata kiel bonodora&jcirc;o
+      a&ubreve; uzata kiel gustigilo de dol&ccirc;a&jcirc;oj:
+      <ekz>
+        kuiru sur forta fajro 30 minutojn &gcirc;is la miksa&jcirc;o estos tre
+        malfluida, aldonu la roz-<tld/>on kaj citronsukon, kaj zorge
+        miksu
+        <fnt>
+          <aut>-</aut>,
+          <vrk>Konfita&jcirc;o el karotoj</vrk>,
+          <lok>en: <url ref="http://eo.wikibooks.org/wiki/Kuirlibro">
+          Kuirlibro</url>, 2005-02-25</lok>,
+        </fnt>.
+      </ekz>
+    </dif>
+    <trd
+    lng="th">&#3609;&#3657;&#3635;&#3604;&#3629;&#3585;&#3652;&#3617;&#3657;&#3648;&#3607;&#3624;</trd>
+  </snc>
+  <trd lng="be">&c_r;&c_u;&c_zh;&c_a;&c_v;&c_a;&c_ja; <ind>&c_v;&c_a;&c_d;&c_a;</ind></trd>
+  <trd lng="bg">&c_r;&c_o;&c_z;&c_o;&c_v;&c_a;
+  &c_v;&c_o;&c_d;&c_a;</trd>
+  <trd lng="ca">aigua de roses</trd>
+  <trd lng="de">Rosenwasser</trd>
+  <trd lng="en">rose water</trd>
+  <trd lng="fa">&f_g;&a_l;&a_A;&a_b;</trd>
+  <trd lng="fr">eau de rose</trd>
+  <trd lng="id">air mawar</trd>
+  <trd lng="ja">&#12496;&#12521;&#27700;  <pr>&#12496;&#12521;&#12377;&#12356;</pr></trd>
+  <trd lng="nl">rozenwater</trd>
+  <trd lng="pl">woda r&oacute;&zdot;ana</trd>
+  <trd lng="ro">ap&abreve; de trandafiri</trd>
+  <trd lng="ru">&c_r;&c_o;&c_z;&c_o;&c_v;&c_a;&c_ja;
+  &c_v;&c_o;&c_d;&c_a;</trd>
+  <trd lng="sv">rosenvatten</trd>
+</drv>
+
+<drv mrk="akv.rub0o">
+  <kap>
+    rub<tld/>o
+  </kap>
+  <snc mrk="akv.rub0o.AKV">
+    <dif>
+      Akvo uzita, malpurigita, eventuale anka&ubreve; poluita de homoj:
+      <ekz>
+        en la dua duono de la dudeka jarcento, oni inter&scirc;an&gcirc;is la anta&ubreve;an akvofonton de
+        la lago per purigita rub<tld/>o
+        <fnt>
+          <aut>F. van Hertrooij</aut>
+          <vrk><url
+          ref="https://scivolemo.wordpress.com/2018/10/03/la-salamandro-kiu-neniam-igas-plenkreska/">La
+          salamandro kiu neniam i&gcirc;as plenkreska</url></vrk>
+          <lok>Scivolemo, 2018-10-03</lok>
+        </fnt>.
+      </ekz>
+    </dif>
+    <trdgrp lng="zh">
+    <trd>&#24223;&#27700; <pr>f&egrave;ishu&#464;</pr></trd>,
+    <trd>&#24290;&#27700; <pr>f&egrave;ishu&#464;</pr></trd>,
+    <trd>&#27745;&#27700; <pr>w&umacron;shu&#464;</pr></trd>
+  </trdgrp>
+</snc>
+  <trdgrp lng="be">
+    <trd>&c_s;&c_mol;&c_c;&c_jo;&c_k;&c_a;&c_v;&c_a;&c_ja; <ind>&c_v;&c_a;&c_d;&c_a;</ind></trd>,
+    <trd>&c_s;&c_t;&c_c;&c_jo;&c_k;&c_ib;</trd>
+  </trdgrp>
+  <trd lng="de">Abwasser</trd>
+  <trd lng="en">wastewater</trd>
+  <trd lng="fr">eaux us&eacute;es</trd>
+  <trd lng="id">air limbah</trd>
+  <trd lng="pl">&sacute;ciek</trd>
+  <trdgrp lng="ro">
+    <trd>ap&abreve; uzat&abreve;</trd>,
+    <trd>ap&abreve; rezidual&abreve;</trd>
+  </trdgrp>
+</drv>
+
+<drv mrk="akv.sankt0ujo">
+  <kap>sankt<tld/>ujo</kap>
+  <snc mrk="akv.sankt0ujo.KRI">
+    <uzo tip="fak">KRI</uzo>
+    <dif>
+      En tradicia kristanismo, baseneto,
+      de kiu oni fingroprenas <tld/>on por krucosigni,
+      memorige pri bapto:
+      <ekz>
+        mi la koloron de la sankt<tld/>ujoj atribuis al la sanktigita
+        akvo mem
+        <fnt><aut>B. Vaha</aut>, <vrk>Adolesko</vrk>,
+        <lok>1987</lok></fnt>.
+      </ekz>
+    </dif>
+    <trdgrp lng="ca">
+      <trd>beneitera</trd>,
+      <trd>pica d'aigua beneita</trd>
+    </trdgrp>
+    <trd lng="fr">b&eacute;nitier</trd>
+  </snc>
+  <trd lng="be">&c_k;&c_r;&c_a;&c_p;&c_ib;&c_l;&c_mol;&c_n;&c_ib;&c_c;&c_a;</trd>
+  <trdgrp lng="cs">
+    <trd>kropenka</trd>,
+    <trd>kropi&ccaron;ka <klr>(se sv&ecaron;cenou vodou)</klr></trd>
+  </trdgrp>
+  <trd lng="de">Weihwasserbecken</trd>
+  <trdgrp lng="en">
+    <trd>holy water font</trd>,
+    <trd>stoup</trd>
+  </trdgrp>
+  <trd lng="id">aspersorium</trd>
+  <trd lng="ja">&#32854;&#27700;&#30436;  <pr>&#12379;&#12356;&#12377;&#12356;&#12400;&#12435;</pr></trd>
+  <trd lng="pl">kropielnica</trd>
+  <trd lng="ro">agheasmatar</trd>
+  <trd lng="sk">n&aacute;dr&zcaron;ka na sv&auml;ten&uacute; vodu</trd>
+  <trdgrp lng="uk">
+    <trd>&c_p;&c_o;&c_s;&c_u;&c_d; &c_z;&c_ib; &c_s;&c_v;&c_ja;&c_ch;&c_je;&c_n;&c_o;&c_ju;
+    &c_v;&c_o;&c_d;&c_o;&c_ju; (&c_u; &c_p;&c_r;&c_i;&c_t;&c_v;&c_o;&c_r;&c_ib;
+    &c_h;&c_r;&c_a;&c_m;&c_u;)</trd>,
+    <trd>&c_k;&c_r;&c_o;&c_p;&c_i;&c_l;&c_mol;&c_n;&c_i;&c_c;&c_ja;</trd>
+  </trdgrp>
+</drv>
+
+<drv mrk="akv.sod0o">
+  <kap>sod<tld/>o</kap>
+  <snc mrk="akv.sod0o.KUI">
+    <uzo tip="fak">KUI</uzo>
+    <dif>
+      <ref tip="super" cel="trink.0ajxo.KUI">Trinka&jcirc;o</ref> el
+      <tld/>o entenanta karbondioksidajn veziketojn:
+      <ekz>
+        jen viro eksoifas kaj aliras trinka&jcirc;a&ubreve;tomaton por
+        a&ccirc;eti skatolon da sod<tld/>o
+        <fnt>
+          <aut>R. Cash</aut>,
+          <vrk><url ref="http://www.kafejo.com/humuro/01.htm">
+          &Scirc;ercaro unua</url></vrk>,
+          <lok>2006-01-01</lok>
+        </fnt>.
+      </ekz>
+    </dif>
+    <trd lng="th">&#3650;&#3595;&#3604;&#3634;</trd>
+  </snc>
+  <trd lng="be">&c_s;&c_o;&c_d;&c_a;&c_v;&c_a;&c_ja; <ind>&c_v;&c_a;&c_d;&c_a;</ind></trd>
+  <trdgrp lng="ca">
+    <trd>soda</trd>,
+    <trd>aigua amb gas</trd>
+  </trdgrp>
+  <trdgrp lng="cs">
+    <trd>sodovka</trd>,
+    <trd>sodov&aacute; voda</trd>
+  </trdgrp>
+  <trdgrp lng="de">
+    <trd>Sodawasser</trd>,
+    <trd>Selterswasser</trd>,
+    <trd>Sprudel</trd>
+  </trdgrp>
+  <trdgrp lng="en">
+    <trd>soda water</trd>,
+    <trd>carbonated water</trd>,
+    <trd>bubbly water</trd>,
+    <trd>sparkling water</trd>,
+    <trd>fizzy water</trd>,
+    <trd>club soda</trd>,
+    <trd>water with gas</trd>,
+    <trd>seltzer</trd>,
+    <trd>seltzer water</trd>
+  </trdgrp>
+  <trdgrp lng="fr">
+    <trd>eau gazeuse</trd>,
+    <trd>soda</trd>
+  </trdgrp>
+  <trd lng="id">air soda</trd>
+  <trd lng="ja">&#12477;&#12540;&#12480;&#27700;  <pr>&#12477;&#12540;&#12480;&#12377;&#12356;</pr></trd>
+  <trdgrp lng="kek"><trd>aaw</trd><trd>kaxlan ha&#700;</trd></trdgrp>
+  <trdgrp lng="nl">
+    <trd>soda<klr tip="ind"> (water)</klr></trd>,
+    <trd>spuitwater</trd>
+  </trdgrp>
+  <trd lng="pl">woda sodowa</trd>
+  <trd lng="ro">ap&abreve; gazoas&abreve;</trd>
+  <trdgrp lng="ru">
+    <trd>&c_s;&c_o;&c_d;&c_o;&c_v;&c_a;&c_ja;
+    &c_v;&c_o;&c_d;&c_a;</trd>,
+    <trd>&c_g;&c_a;&c_z;&c_i;&c_r;&c_o;&c_v;&c_a;&c_n;&c_n;&c_a;&c_ja;
+    &c_v;&c_o;&c_d;&c_a;</trd>
+  </trdgrp>
+  <trdgrp lng="sk">
+    <trd>limon&aacute;da</trd>,
+    <trd>s&oacute;dovka</trd>
+  </trdgrp>
+  <trd lng="uk">&c_g;&c_a;&c_z;&c_o;&c_v;&c_a;&c_n;&c_a; &c_v;&c_o;&c_d;&c_a;</trd>
+</drv>
+
+<drv mrk="akv.trink0o">
+  <kap>trink<tld/>o</kap>
+  <snc mrk="akv.trink0o.KOMUNE">
+    <dif>
+      <tld lit="A"/>o tia, ke &gcirc;i estas trinkebla sen dan&gcirc;ero por homa
+      sano:
+      <ekz>
+        mankis nur la provizo de trink<tld/>o, sed mi ne havis konvenan ujon
+        <fnt>
+          <bib>VaK</bib>
+          <lok>Dekna&ubreve;a &Ccirc;apitro</lok>
+        </fnt>;
+      </ekz>
+      <ekz>
+        estis anka&ubreve; du malgrandaj cisternoj en unu el la kajutoj,
+        unu por lav<tld/>o kaj la alia por trink<tld/>o
+        <fnt><bib>Mortul&Scirc;ip</bib>,
+        <lok>tria libro, &ccirc;apitro 47a</lok></fnt>;
+      </ekz>
+      <ekz>
+        <tld/>odukto de la <tld/>ofontoj <klr>[&#8230;]</klr> en suda Albanio provizos per
+        trink<tld/>o la italan regionon de <nom>Puglia</nom>
+        <fnt>
+          <aut>Bardhyl Selimi</aut>
+          <vrk><url ref="&Monato;/2003/007967.html">La Oka Koridoro</url></vrk>
+              <bib>Monato</bib>
+          <lok>2003/03, p. 13</lok>
+        </fnt>.
+      </ekz>
+    </dif>
+    <trd lng="th">&#3609;&#3657;&#3635;&#3604;&#3639;&#3656;&#3617;</trd>
+    <trd lng="zh">&#27700;&#28129; <pr>shu&#464;d&agrave;n</pr></trd>
+</snc>
+  <trd lng="be">&c_p;&c_ib;&c_t;&c_n;&c_a;&c_ja; <ind>&c_v;&c_a;&c_d;&c_a;</ind></trd>
+  <trd lng="ca">aigua potable</trd>
+  <trd lng="cs">pitn&aacute; voda</trd>
+  <trd lng="de">Trinkwasser</trd>
+  <trd lng="en">drinking water</trd>
+  <trd lng="fa">&a_A_madda;&a_b;
+  &a_A_madda;&a_sh;&a_A;&a_m;&f_y;&a_d;&a_n;&f_y;</trd>
+  <trd lng="fr">eau potable</trd>
+  <trd lng="id">air minum</trd>
+  <trd lng="ja">&#39154;&#12415;&#27700;
+<pr>&#12398;&#12415;&#12415;&#12378;</pr></trd>
+  <trd lng="nl">drinkwater</trd>
+  <trd lng="pl">woda pitna</trd>
+  <trd lng="ro">ap&abreve; potabil&abreve;</trd>
+  <trd lng="ru">&c_p;&c_i;&c_t;&c_mol;&c_je;&c_v;&c_a;&c_ja;
+&c_v;&c_o;&c_d;&c_a;</trd>
+  <trdgrp lng="sk">
+    <trd>pitn&aacute; voda</trd>,
+    <trd>voda na pitie</trd>
+  </trdgrp>
+  <trd lng="sv">dricksvatten</trd>
+  <trd lng="uk">&c_p;&c_i;&c_t;&c_n;&c_a; &c_v;&c_o;&c_d;&c_a;</trd>
+</drv>
+
+<drv mrk="akv.tualet0o">
+  <kap>
+    tualet<tld/>o
+  </kap>
+  <snc>
+    <dif>
+      <ref tip="super" cel="parfum.0ajxo">Parfuma&jcirc;o</ref> el akvo, alkoholo kaj bonodoraj
+      substancoj:
+      <ekz>
+        tualet<tld/>o de marko &leftquot;Aktivisto&rightquot;
+        <fnt>
+          <vrk><url ref="https://eo.mondediplo.com/2004/02/article876.html"
+              >Tiu Usono kiu vo&ccirc;donas por George W. Bush</url></vrk>
+          <lok>Le Monde diplomatique en Esperanto, 02/2004</lok>
+        </fnt>;
+      </ekz>
+      <ekz>
+        <nom>Gnetov</nom> <klr>[&#8230;]</klr>alportis al <nom>Aglaja Petrovna</nom> flakonon da
+        tualet<tld/>o
+        <fnt>
+          <aut>Jurij German, trad. Jurij Finkel</aut>
+          <vrk><url ref="https://www.esperanto.mv.ru/German/mi_responsas-09-3.html"
+              >Mi responsas pri &ccirc;io</url></vrk>
+          <lok>Sed se mi mem ne komprenas?</lok>
+        </fnt>.
+      </ekz>
+    </dif>
+    <ref tip="sub" cel="akv.kolonja_0o">Kolonja akvo</ref>
+  </snc>
+  <trd lng="be">&c_t;&c_u;&c_a;&c_l;&c_je;&c_t;&c_n;&c_a;&c_ja;
+  <ind>&c_v;&c_a;&c_d;&c_a;</ind></trd>
+  <trdgrp lng="ca">
+    <trd>col&ograve;nia</trd>,
+    <trd>aigua de col&ograve;nia</trd>
+  </trdgrp>
+  <trd lng="de">Duftwasser</trd>
+  <trd lng="fr">eau de parfum</trd>
+<trdgrp lng="id">
+  <trd>air toilet<klr> (parfum)</klr></trd>,
+  <trd>air aromatik</trd>,
+  <trd>eau de toilette</trd>
+</trdgrp>
+</drv>
+
+<drv mrk="akv.0oscienco">
+  <kap><tld/>oscienco</kap>
+  <snc mrk="akv.0oscienco.SCI">
+    <uzo tip="fak">SCI</uzo>
+    <dif>
+      <ref tip="lst" cel="scienc.0o.fako" lst="voko:sciencoj">Scienco</ref> pri <tld/>o,
+      pri &gcirc;ia konsisto kaj &gcirc;ia natura cirkulado tra tero, aero, maroj;
+      <ref tip="sin" cel="hidrologi.0o">hidrologio</ref>:
+      <ekz>
+        pro grandaj klopodoj dum jarcentoj sur la tereno de
+        <tld/>oscienco Nederlando akiris la respekton kiun &gcirc;i nun
+        havas
+        <fnt>
+          <aut>-</aut>,
+          <vrk>
+<url ref="http://www.esperanto-nederland.nl/bonvenon/nederlando.php">
+          Nederlando, malalta lando...</url></vrk>,
+          <lok>2006-03</lok>
+        </fnt>.
+      </ekz>
+    </dif>
+    <trd lng="th">&#3629;&#3640;&#3607;&#3585;&#3623;&#3636;&#3607;&#3618;&#3634;</trd>
+    <trdgrp lng="zh">
+    <trd>&#27700;&#25991;&#23398; <pr>shu&#464;w&eacute;nxu&eacute;</pr></trd>,
+    <trd>&#27700;&#25991;&#23416; <pr>shu&#464;w&eacute;nxu&eacute;</pr></trd>,
+    <trd>&#27700;&#25991; <pr>shu&#464;w&eacute;n</pr></trd>
+  </trdgrp>
+</snc>
+  <trd lng="be">&c_g;&c_ib;&c_d;&c_r;&c_a;&c_l;&c_jo;&c_g;&c_ib;&c_ja;</trd>
+  <trd lng="ca">hidrologia</trd>
+  <trd lng="de">Hydrologie</trd>
+  <trd lng="en">hydrology</trd>
+  <trd lng="fa">&a_A_madda;&a_b;&zwnj;&a_sh;&a_n;&a_A;&a_s;&f_y;</trd>
+  <trd lng="fr">hydrologie</trd>
+  <trd lng="id">hidrologi</trd>
+  <trdgrp lng="nl">
+    <trd>waterbouwkunde</trd>,
+    <trd>hydrologie</trd>
+  </trdgrp>
+  <trd lng="pl">hydrologia</trd>
+  <trd lng="ro">hidrologie</trd>
+  <trd lng="ru">&c_g;&c_i;&c_d;&c_r;&c_o;&c_l;&c_o;&c_g;&c_i;&c_ja;</trd>
+</drv>
+
+<drv mrk="akv.0osciencisto">
+  <kap><tld/>osciencisto</kap>
+  <snc mrk="akv.0osciencisto.SCI">
+    <uzo tip="fak">SCI</uzo>
+    <dif>
+      Fakulo pri <tld/>oscienco; <ref tip="sin" cel="hidrolog.0o">hidrologo</ref>.
+    </dif>
+    <trd lng="th">&#3609;&#3633;&#3585;&#3629;&#3640;&#3607;&#3585;&#3623;&#3636;&#3607;&#3618;&#3634;</trd>
+  </snc>
+  <trd lng="be">&c_g;&c_ib;&c_d;&c_r;&c_o;&c_l;&c_ja;&c_g;</trd>
+  <trd lng="ca">hidr&ograve;leg</trd>
+  <trd lng="de">Hydrologe</trd>
+  <trd lng="en">hydrologist</trd>
+  <trd lng="fa">&a_A_madda;&a_b;&zwnj;&a_sh;&a_n;&a_A;&a_s;</trd>
+  <trdgrp lng="fr">
+    <trd>hydrologiste</trd>,
+    <trd>hydrologue</trd>
+  </trdgrp>
+  <trdgrp lng="id">
+    <trd>hidrolog</trd>,
+    <trd>ahli hidrologi</trd>
+  </trdgrp>
+  <trd lng="it">idrologo</trd>
+  <trdgrp lng="nl">
+    <trd>waterbouwkundige</trd>,
+    <trd>hydroloog</trd>
+  </trdgrp>
+  <trd lng="pl">hydrolog</trd>
+  <trd lng="ro">hidrolog</trd>
+  <trd lng="ru">&c_g;&c_i;&c_d;&c_r;&c_o;&c_l;&c_o;&c_g;</trd>
+</drv>
+</art>
+<!--
+$Log$
+versio 1.220 2026/12/20 10:00:22
+Hector Alos i Font: +trd ca (kompletigo)
+
+versio 1.219 2026/11/25 14:15:28
+Paul Peeraerts: +lok +nl +url
+
+versio 1.218 2026/08/12 11:12:19
+Wolfram Diestel: trd-ordo
+
+versio 1.217 2026/06/10 06:00:21
+Hector Alos i Font: +trd ca
+
+versio 1.216 2026/03/17 07:20:19
+Wolfram Diestel: +sen~igi
+
+versio 1.215 2025/10/19 04:36:25
+Eko Nur Syah Hidayat: +trd id 2
+
+versio 1.214 2025/07/20 10:00:27
+Hector Alos i Font: +trd cv
+
+versio 1.213 2025/06/01 20:31:48
+-->
+</vortaro>
