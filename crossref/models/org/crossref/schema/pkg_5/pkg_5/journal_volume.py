@@ -1,0 +1,53 @@
+from __future__ import annotations
+
+from dataclasses import dataclass, field
+
+from crossref.models.org.crossref.schema.pkg_5.pkg_5.archive_locations import (
+    ArchiveLocations,
+)
+from crossref.models.org.crossref.schema.pkg_5.pkg_5.doi_data import DoiData
+from crossref.models.org.crossref.schema.pkg_5.pkg_5.publisher_item import (
+    PublisherItem,
+)
+from crossref.models.org.crossref.schema.pkg_5.pkg_5.volume import Volume
+
+__NAMESPACE__ = "http://www.crossref.org/schema/5.5.0"
+
+
+@dataclass(kw_only=True)
+class JournalVolume:
+    """
+    Container for the journal volume and DOI assigned to an entire journal
+    volume.
+
+    You may register a DOI for an entire volume by including doi_data in
+    journal_volume.
+    """
+
+    class Meta:
+        name = "journal_volume"
+        namespace = "http://www.crossref.org/schema/5.5.0"
+
+    volume: Volume = field(
+        metadata={
+            "type": "Element",
+        }
+    )
+    publisher_item: PublisherItem | None = field(
+        default=None,
+        metadata={
+            "type": "Element",
+        },
+    )
+    archive_locations: ArchiveLocations | None = field(
+        default=None,
+        metadata={
+            "type": "Element",
+        },
+    )
+    doi_data: DoiData | None = field(
+        default=None,
+        metadata={
+            "type": "Element",
+        },
+    )

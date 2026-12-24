@@ -25,7 +25,7 @@ SUITES = {
     "autosar": "autosar/schemas/AUTOSAR_00054_COMPACT.xsd",
     "bpmn": "bpmn/schemas/BPMN20.xsd",
     "common_types": "common_types/Common-Types/src/main/resources/schemas/nhinc/hl7",
-    "crossref": "crossref/schema/schemas/crossref5.3.1.xsd",
+    "crossref": "crossref/schema/schemas/crossref5.5.0.xsd",
     "databinding": "databinding/schemas/examples.wsdl",
     "datexii": "datexii/schemas",
     "ewp": "ewp/schemas/ewp-specs-api-discovery/stable-v5/manifest.xsd",

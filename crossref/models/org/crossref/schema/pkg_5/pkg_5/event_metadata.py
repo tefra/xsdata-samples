@@ -1,0 +1,84 @@
+from __future__ import annotations
+
+from dataclasses import dataclass, field
+
+from crossref.models.org.crossref.schema.pkg_5.pkg_5.conference_acronym import (
+    ConferenceAcronym,
+)
+from crossref.models.org.crossref.schema.pkg_5.pkg_5.conference_date import (
+    ConferenceDate,
+)
+from crossref.models.org.crossref.schema.pkg_5.pkg_5.conference_location import (
+    ConferenceLocation,
+)
+from crossref.models.org.crossref.schema.pkg_5.pkg_5.conference_name import (
+    ConferenceName,
+)
+from crossref.models.org.crossref.schema.pkg_5.pkg_5.conference_number import (
+    ConferenceNumber,
+)
+from crossref.models.org.crossref.schema.pkg_5.pkg_5.conference_sponsor import (
+    ConferenceSponsor,
+)
+from crossref.models.org.crossref.schema.pkg_5.pkg_5.conference_theme import (
+    ConferenceTheme,
+)
+
+__NAMESPACE__ = "http://www.crossref.org/schema/5.5.0"
+
+
+@dataclass(kw_only=True)
+class EventMetadata:
+    """
+    A container for all information that applies to a conference event.
+    event_metadata captures information about a conference event.
+
+    Data about conference proceedings is captured in proceedings_metadata.
+    """
+
+    class Meta:
+        name = "event_metadata"
+        namespace = "http://www.crossref.org/schema/5.5.0"
+
+    conference_name: ConferenceName = field(
+        metadata={
+            "type": "Element",
+        }
+    )
+    conference_theme: ConferenceTheme | None = field(
+        default=None,
+        metadata={
+            "type": "Element",
+        },
+    )
+    conference_acronym: ConferenceAcronym | None = field(
+        default=None,
+        metadata={
+            "type": "Element",
+        },
+    )
+    conference_sponsor: list[ConferenceSponsor] = field(
+        default_factory=list,
+        metadata={
+            "type": "Element",
+            "max_occurs": 10,
+        },
+    )
+    conference_number: ConferenceNumber | None = field(
+        default=None,
+        metadata={
+            "type": "Element",
+        },
+    )
+    conference_location: ConferenceLocation | None = field(
+        default=None,
+        metadata={
+            "type": "Element",
+        },
+    )
+    conference_date: ConferenceDate | None = field(
+        default=None,
+        metadata={
+            "type": "Element",
+        },
+    )

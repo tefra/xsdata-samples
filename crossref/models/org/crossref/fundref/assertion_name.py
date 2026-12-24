@@ -8,5 +8,7 @@ __NAMESPACE__ = "http://www.crossref.org/fundref.xsd"
 class AssertionName(StrEnum):
     FUNDGROUP = "fundgroup"
     FUNDER_IDENTIFIER = "funder_identifier"
+    ROR = "ror"
     FUNDER_NAME = "funder_name"
     AWARD_NUMBER = "award_number"
+    GRANT_DOI = "grant_doi"

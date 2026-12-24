@@ -1,0 +1,27 @@
+from __future__ import annotations
+
+from dataclasses import dataclass, field
+
+__NAMESPACE__ = "http://www.crossref.org/schema/5.5.0"
+
+
+@dataclass(kw_only=True)
+class Day:
+    """
+    Day of publication.
+
+    The day must be expressed with a leading zero if it is less than 10
+    (e.g. submit "05", not "5").
+    """
+
+    class Meta:
+        name = "day"
+        namespace = "http://www.crossref.org/schema/5.5.0"
+
+    value: int = field(
+        metadata={
+            "min_inclusive": 1,
+            "max_inclusive": 31,
+            "total_digits": 2,
+        }
+    )

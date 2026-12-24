@@ -1,0 +1,169 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<doi_batch xmlns="http://www.crossref.org/schema/5.5.0" xmlns:ai="http://www.crossref.org/AccessIndicators.xsd" xmlns:fr="http://www.crossref.org/fundref.xsd">
+  <head>
+    <doi_batch_id>arg_123_954</doi_batch_id>
+    <timestamp>20190430133711</timestamp>
+    <depositor>
+      <depositor_name>Crossref</depositor_name>
+      <email_address>pfeeney@crossref.org</email_address>
+    </depositor>
+    <registrant>Society of Metadata Idealists</registrant>
+  </head>
+  <body>
+    <journal>
+      <journal_metadata language="eng">
+        <full_title>Journal of Metadata Perfection</full_title>
+        <abbrev_title>JOMPer</abbrev_title>
+        <doi_data>
+          <doi>10.32013/487529</doi>
+          <resource>https://www.crossref.org/jomper</resource>
+        </doi_data>
+      </journal_metadata>
+      <journal_issue>
+        <publication_date media_type="online">
+          <month>8</month>
+          <day>13</day>
+          <year>2024</year>
+        </publication_date>
+        <publication_date>
+          <month>8</month>
+          <day>14</day>
+          <year>2024</year>
+        </publication_date>
+        <journal_volume>
+          <volume>5</volume>
+        </journal_volume>
+        <issue>11</issue>
+      </journal_issue>
+      <journal_article>
+        <titles>
+          <title> When your best metadata isn't good enough: working with an imperfect specification </title>
+          <original_language_title language="fr">Quand vos meilleures métadonnées ne suffisent pas: travailler avec une spécification imparfaite</original_language_title>
+        </titles>
+        <contributors>
+          <person_name sequence="first">
+            <given_name>Minerva</given_name>
+            <surname>Surname</surname>
+            <role type="author" vocab="crossref"/>
+            <role type="corresponding-author" vocab="crossref"/>
+            <role type="funding-acquisition" vocab="credit"/>
+            <affiliations>
+              <institution>
+                <institution_name>Crossref</institution_name>
+                <institution_id type="ror">https://ror.org/02twcfp32</institution_id>
+              </institution>
+            </affiliations>
+            <ORCID authenticated="true">https://orcid.org/0000-0002-4011-3590</ORCID>
+          </person_name>
+        </contributors>
+        <ns3:abstract xmlns:ns3="http://www.ncbi.nlm.nih.gov/JATS1">
+          <ns3:p>Agile best practices, thought leadership collective impact impact investing to families. And equal opportunity vibrant, the, storytelling synergy metadata matters B-corp unprecedented challenge. Venture philanthropy cultivate impact, state of play; white paper collaborative consumption entrepreneur collaborative cities inclusive. Parse empower communities movements targeted; radical; social enterprise issue outcomes big data venture philanthropy. </ns3:p>
+        </ns3:abstract>
+        <publication_date media_type="online">
+          <month>10</month>
+          <day>23</day>
+          <year>2024</year>
+        </publication_date>
+        <publication_date>
+          <month>8</month>
+          <day>14</day>
+          <year>2024</year>
+        </publication_date>
+        <acceptance_date>
+          <month>5</month>
+          <day>21</day>
+          <year>2024</year>
+        </acceptance_date>
+        <pages>
+          <first_page>1</first_page>
+          <last_page>3</last_page>
+        </pages>
+        <publisher_item>
+          <item_number item_number_type="article_number">2347854-0</item_number>
+        </publisher_item>
+        <crossmark>
+          <crossmark_version>1</crossmark_version>
+          <crossmark_policy>10.32013/hK7vasW</crossmark_policy>
+          <custom_metadata>
+            <assertion group_label="Publication History" group_name="publication_history" label="Received" name="received" order="0">2024-07-24</assertion>
+            <assertion group_label="Publication History" group_name="publication_history" label="Accepted" name="accepted" order="1">2024-08-29</assertion>
+            <fr:program>
+              <fr:assertion name="fundgroup">
+                <fr:assertion name="funder_name"> National Science Foundation
+										<fr:assertion name="funder_identifier">100000001</fr:assertion>
+                </fr:assertion>
+                <fr:assertion name="award_number">CHE-1152342</fr:assertion>
+              </fr:assertion>
+            </fr:program>
+            <ai:program>
+              <ai:free_to_read/>
+              <ai:license_ref start_date="2008-08-13" applies_to="vor">http://creativecommons.org/licenses/by/3.0/deed.en_US</ai:license_ref>
+            </ai:program>
+            <ns3:program xmlns:ns3="http://www.crossref.org/clinicaltrials.xsd">
+              <ns3:clinical-trial-number registry="10.18810/isrctn">isrctn12345</ns3:clinical-trial-number>
+            </ns3:program>
+          </custom_metadata>
+        </crossmark>
+        <ns3:program xmlns:ns3="http://www.crossref.org/relations.xsd">
+          <ns3:related_item>
+            <ns3:intra_work_relation relationship-type="isVersionOf" identifier-type="doi">10.32013/12345678</ns3:intra_work_relation>
+          </ns3:related_item>
+        </ns3:program>
+        <archive_locations>
+          <archive name="CLOCKSS"/>
+          <archive name="Internet Archive"/>
+          <archive name="Portico"/>
+          <archive name="KB"/>
+        </archive_locations>
+        <version_info>
+          <version>2</version>
+        </version_info>
+        <doi_data>
+          <doi>10.32013/8GKA-G0P5</doi>
+          <resource content_version="vor">https://www.crossref.org/xml-samples/</resource>
+          <collection property="crawler-based">
+            <item crawler="similarity-check">
+              <resource>https://www.crossref.org/faqs.html</resource>
+            </item>
+          </collection>
+          <collection property="text-mining">
+            <item>
+              <resource mime_type="text/xml" content_version="vor">https://www.crossref.org/example.xml</resource>
+            </item>
+          </collection>
+        </doi_data>
+        <citation_list>
+          <citation type="journal_article" key="ref1">
+            <doi>10.32013/12345678</doi>
+            <unstructured_citation>Housecat, M., &amp; Carberry, J. (2018). When your best metadata isn’t good enough: working with an imperfect specification. Journal of Metadata Perfection, 5(11), 1–3. https://doi.org/10.32013/12345678 </unstructured_citation>
+          </citation>
+          <citation type="book" key="ref2">
+            <doi>10.32013/ptdhshx</doi>
+            <unstructured_citation>Housecat, M., &amp; Carberry, J. (2018). Eighth in a series. In Awesome Book Series. Crossref Publishing. https://doi.org/10.32013/ptdhshx</unstructured_citation>
+          </citation>
+          <citation type="dataset" key="ref3">
+            <doi>10.32013/woygbn8</doi>
+            <unstructured_citation>Feeney, P. (2019). Really bad metadata [Dataset]. In Metadata Quality Analysis. Society of Psychoceramics. https://doi.org/10.32013/woygbn8</unstructured_citation>
+          </citation>
+          <citation type="conference_paper" key="ref4">
+            <doi>10.32013/aubxxagie</doi>
+            <unstructured_citation>Carberry, J. (2018). The importance of good examples. In Crossref LIVE Example Proceedings (Vol. 1). Crossref LIVE18. Crossref. https://doi.org/10.32013/aubxxagie</unstructured_citation>
+          </citation>
+          <citation type="report" key="ref5">
+            <doi>10.32013/tkq96e0</doi>
+            <unstructured_citation>Housecat, M. (2001). Title Sludge Handling System Conceptual Design Document. Office of Scientific and Technical Information. https://doi.org/10.32013/tkq96e0 </unstructured_citation>
+          </citation>
+          <citation type="preprint" key="ref6">
+            <doi>10.32013/gruklja</doi>
+            <unstructured_citation>Housecat, M., &amp; Carberry, J. (2018). When your best metadata isn’t good enough: working with an imperfect specification. Society of Psychoceramics. https://doi.org/10.32013/gruklja
+						</unstructured_citation>
+          </citation>
+          <citation type="other" key="ref7">
+            <doi>10.32013/tm9b6mw</doi>
+            <unstructured_citation>Figure 1: Best practices by industry. (n.d.). Society of Psychoceramics. https://doi.org/10.32013/tm9b6mw</unstructured_citation>
+          </citation>
+        </citation_list>
+      </journal_article>
+    </journal>
+  </body>
+</doi_batch>

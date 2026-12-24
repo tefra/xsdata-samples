@@ -1,0 +1,35 @@
+from __future__ import annotations
+
+from dataclasses import dataclass, field
+
+from crossref.models.org.crossref.schema.pkg_5.pkg_5.institution_id_type import (
+    InstitutionIdType,
+)
+
+__NAMESPACE__ = "http://www.crossref.org/schema/5.5.0"
+
+
+@dataclass(kw_only=True)
+class InstitutionId:
+    """
+    Identifier for an institution or organization (currently supported:
+    ROR, ISNI, Wikidata).
+
+    Identifiers must be included as a URI.
+    """
+
+    class Meta:
+        name = "institution_id"
+        namespace = "http://www.crossref.org/schema/5.5.0"
+
+    value: str = field(
+        metadata={
+            "pattern": r"[hH][tT][tT][pP][sS]://.{1,50}",
+        }
+    )
+    type_value: InstitutionIdType = field(
+        metadata={
+            "name": "type",
+            "type": "Attribute",
+        }
+    )
