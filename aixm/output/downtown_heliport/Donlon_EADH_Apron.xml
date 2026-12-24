@@ -40,7 +40,7 @@
             </aixm:SurfaceCharacteristics>
           </aixm:surfaceProperties>
           <aixm:associatedAirportHeliport xlink:href="urn:uuid:dd062d88-3e64-4a5d-bebd-89476db9ebea" xlink:title="EADH DONLON/DOWNTOWN HELIPORT"/>
-          <aixm:contaminant xsi:nil="true"/>
+          <aixm:contaminant nilReason="inapplicable" xsi:nil="true"/>
           <aixm:annotation xsi:nil="true"/>
           <aixm:availability xsi:nil="true"/>
         </aixm:ApronTimeSlice>
@@ -87,7 +87,7 @@
             </aixm:SurfaceCharacteristics>
           </aixm:surfaceProperties>
           <aixm:associatedAirportHeliport xlink:href="urn:uuid:dd062d88-3e64-4a5d-bebd-89476db9ebea" xlink:title="EADH DONLON/DOWNTOWN HELIPORT"/>
-          <aixm:contaminant xsi:nil="true"/>
+          <aixm:contaminant nilReason="inapplicable" xsi:nil="true"/>
           <aixm:annotation xsi:nil="true"/>
           <aixm:availability xsi:nil="true"/>
         </aixm:ApronTimeSlice>

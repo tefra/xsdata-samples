@@ -10,7 +10,7 @@ __NAMESPACE__ = "http://www.aixm.aero/schema/5.1.1"
 
 @dataclass(kw_only=True)
 class AirportHeliportUsagePropertyType(AbstractAixmpropertyType):
-    airport_heliport_usage: AirportHeliportUsage = field(
+    airport_heliport_usage: AirportHeliportUsage | None = field(
         metadata={
             "name": "AirportHeliportUsage",
             "type": "Element",

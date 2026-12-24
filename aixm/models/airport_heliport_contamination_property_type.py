@@ -12,10 +12,12 @@ __NAMESPACE__ = "http://www.aixm.aero/schema/5.1.1"
 
 @dataclass(kw_only=True)
 class AirportHeliportContaminationPropertyType(AbstractAixmpropertyType):
-    airport_heliport_contamination: AirportHeliportContamination = field(
-        metadata={
-            "name": "AirportHeliportContamination",
-            "type": "Element",
-            "namespace": "http://www.aixm.aero/schema/5.1.1",
-        }
+    airport_heliport_contamination: AirportHeliportContamination | None = (
+        field(
+            metadata={
+                "name": "AirportHeliportContamination",
+                "type": "Element",
+                "namespace": "http://www.aixm.aero/schema/5.1.1",
+            }
+        )
     )

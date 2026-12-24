@@ -50,9 +50,10 @@
             </aixm:SurfaceCharacteristics>
           </aixm:surfaceProperties>
           <aixm:associatedAirportHeliport xlink:href="urn:uuid:dd062d88-3e64-4a5d-bebd-89476db9ebea" xlink:title="EADH DONLON DOWNTOWN HELIPORT"/>
-          <aixm:overallContaminant xsi:nil="true"/>
+          <aixm:overallContaminant nilReason="inapplicable" xsi:nil="true"/>
           <aixm:annotation>
             <aixm:Note gml:id="id_3e4479ce-7a03-4269-86ca-8b3f06bfc362_1_0_B_4">
+              <aixm:propertyName xsi:nil="true"/>
               <aixm:purpose>DESCRIPTION</aixm:purpose>
               <aixm:translatedNote>
                 <aixm:LinguisticNote gml:id="id_3e4479ce-7a03-4269-86ca-8b3f06bfc362_1_0_B_5">
@@ -63,6 +64,7 @@
           </aixm:annotation>
           <aixm:annotation>
             <aixm:Note gml:id="id_3e4479ce-7a03-4269-86ca-8b3f06bfc362_1_0_B_6">
+              <aixm:propertyName xsi:nil="true"/>
               <aixm:purpose>DESCRIPTION</aixm:purpose>
               <aixm:translatedNote>
                 <aixm:LinguisticNote gml:id="id_3e4479ce-7a03-4269-86ca-8b3f06bfc362_1_0_B_7">
@@ -72,7 +74,7 @@ Precision 03/21: nil</aixm:note>
               </aixm:translatedNote>
             </aixm:Note>
           </aixm:annotation>
-          <aixm:areaContaminant xsi:nil="true"/>
+          <aixm:areaContaminant nilReason="inapplicable" xsi:nil="true"/>
         </aixm:RunwayTimeSlice>
       </aixm:timeSlice>
     </aixm:Runway>

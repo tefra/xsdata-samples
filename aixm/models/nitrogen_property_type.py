@@ -10,7 +10,7 @@ __NAMESPACE__ = "http://www.aixm.aero/schema/5.1.1"
 
 @dataclass(kw_only=True)
 class NitrogenPropertyType(AbstractAixmpropertyType):
-    nitrogen: Nitrogen = field(
+    nitrogen: Nitrogen | None = field(
         metadata={
             "name": "Nitrogen",
             "type": "Element",

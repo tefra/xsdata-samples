@@ -24,6 +24,7 @@
           <aixm:rank>PRIMARY</aixm:rank>
           <aixm:compliantICAO>YES</aixm:compliantICAO>
           <aixm:name>AMSWELL INFORMATION</aixm:name>
+          <aixm:location nilReason="unknown" xsi:nil="true"/>
           <aixm:serviceProvider xlink:href="urn:uuid:d07e1049-418a-4d43-a2d0-3637eb36f0c1" xlink:title="UNIT AMSWELL FIC"/>
           <aixm:call-sign>
             <aixm:CallsignDetail gml:id="id_eb920191-3290-4a2f-83ea-a3d90e0d3c01_1_0_B_3">
@@ -35,7 +36,7 @@
           <aixm:radioCommunication xlink:href="urn:uuid:10d90001-d726-4b10-b7ee-8c90d907624f" xlink:title="RCC AMSWELL-FIS PRIMARY 121.100MHZ"/>
           <aixm:radioCommunication xlink:href="urn:uuid:05be714a-94d3-49cd-8f5e-3f7673a54636" xlink:title="RCC AMSWELL-FIS MIL 116.100MHZ"/>
           <aixm:radioCommunication xlink:href="urn:uuid:69d1db03-7135-4bd5-8177-9a98e9a72742" xlink:title="RCC AMSWELL EMERG 121.500MHZ"/>
-          <aixm:groundCommunication xsi:nil="true"/>
+          <aixm:groundCommunication nilReason="unknown" xsi:nil="true"/>
           <aixm:availability>
             <aixm:ServiceOperationalStatus gml:id="id_eb920191-3290-4a2f-83ea-a3d90e0d3c01_1_0_B_4">
               <aixm:timeInterval>

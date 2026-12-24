@@ -10,7 +10,7 @@ __NAMESPACE__ = "http://www.aixm.aero/schema/5.1.1"
 
 @dataclass(kw_only=True)
 class CallsignDetailPropertyType(AbstractAixmpropertyType):
-    callsign_detail: CallsignDetail = field(
+    callsign_detail: CallsignDetail | None = field(
         metadata={
             "name": "CallsignDetail",
             "type": "Element",

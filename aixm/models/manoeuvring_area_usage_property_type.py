@@ -10,7 +10,7 @@ __NAMESPACE__ = "http://www.aixm.aero/schema/5.1.1"
 
 @dataclass(kw_only=True)
 class ManoeuvringAreaUsagePropertyType(AbstractAixmpropertyType):
-    manoeuvring_area_usage: ManoeuvringAreaUsage = field(
+    manoeuvring_area_usage: ManoeuvringAreaUsage | None = field(
         metadata={
             "name": "ManoeuvringAreaUsage",
             "type": "Element",

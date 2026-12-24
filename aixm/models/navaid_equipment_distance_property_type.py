@@ -10,7 +10,7 @@ __NAMESPACE__ = "http://www.aixm.aero/schema/5.1.1"
 
 @dataclass(kw_only=True)
 class NavaidEquipmentDistancePropertyType(AbstractAixmpropertyType):
-    navaid_equipment_distance: NavaidEquipmentDistance = field(
+    navaid_equipment_distance: NavaidEquipmentDistance | None = field(
         metadata={
             "name": "NavaidEquipmentDistance",
             "type": "Element",

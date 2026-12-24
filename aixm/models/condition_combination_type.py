@@ -121,7 +121,7 @@ class ConditionCombination(ConditionCombinationType):
 
 @dataclass(kw_only=True)
 class ConditionCombinationPropertyType(AbstractAixmpropertyType):
-    condition_combination: ConditionCombination = field(
+    condition_combination: ConditionCombination | None = field(
         metadata={
             "name": "ConditionCombination",
             "type": "Element",

@@ -10,7 +10,7 @@ __NAMESPACE__ = "http://www.aixm.aero/schema/5.1.1"
 
 @dataclass(kw_only=True)
 class DepartureArrivalConditionPropertyType(AbstractAixmpropertyType):
-    departure_arrival_condition: DepartureArrivalCondition = field(
+    departure_arrival_condition: DepartureArrivalCondition | None = field(
         metadata={
             "name": "DepartureArrivalCondition",
             "type": "Element",

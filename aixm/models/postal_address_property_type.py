@@ -10,7 +10,7 @@ __NAMESPACE__ = "http://www.aixm.aero/schema/5.1.1"
 
 @dataclass(kw_only=True)
 class PostalAddressPropertyType(AbstractAixmpropertyType):
-    postal_address: PostalAddress = field(
+    postal_address: PostalAddress | None = field(
         metadata={
             "name": "PostalAddress",
             "type": "Element",

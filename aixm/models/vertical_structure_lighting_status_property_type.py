@@ -12,12 +12,12 @@ __NAMESPACE__ = "http://www.aixm.aero/schema/5.1.1"
 
 @dataclass(kw_only=True)
 class VerticalStructureLightingStatusPropertyType(AbstractAixmpropertyType):
-    vertical_structure_lighting_status: VerticalStructureLightingStatus = (
-        field(
-            metadata={
-                "name": "VerticalStructureLightingStatus",
-                "type": "Element",
-                "namespace": "http://www.aixm.aero/schema/5.1.1",
-            }
-        )
+    vertical_structure_lighting_status: (
+        VerticalStructureLightingStatus | None
+    ) = field(
+        metadata={
+            "name": "VerticalStructureLightingStatus",
+            "type": "Element",
+            "namespace": "http://www.aixm.aero/schema/5.1.1",
+        }
     )

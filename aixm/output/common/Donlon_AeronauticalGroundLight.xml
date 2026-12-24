@@ -36,6 +36,7 @@
           </aixm:location>
           <aixm:annotation>
             <aixm:Note gml:id="id_1a0d9efd-d7f5-4f84-8b2f-d280376c68d9_1_0_B_4">
+              <aixm:propertyName xsi:nil="true"/>
               <aixm:purpose>REMARK</aixm:purpose>
               <aixm:translatedNote>
                 <aixm:LinguisticNote gml:id="id_1a0d9efd-d7f5-4f84-8b2f-d280376c68d9_1_0_B_5">
@@ -106,6 +107,7 @@
           </aixm:location>
           <aixm:annotation>
             <aixm:Note gml:id="id_aaff24da-e8da-410e-83c1-a422e1c3a7d3_1_0_B_4">
+              <aixm:propertyName xsi:nil="true"/>
               <aixm:purpose>REMARK</aixm:purpose>
               <aixm:translatedNote>
                 <aixm:LinguisticNote gml:id="id_aaff24da-e8da-410e-83c1-a422e1c3a7d3_1_0_B_5">
@@ -176,6 +178,7 @@
           </aixm:location>
           <aixm:annotation>
             <aixm:Note gml:id="id_a9c31fc4-5ddf-4be4-be2d-2f76cd7924f4_1_0_B_4">
+              <aixm:propertyName xsi:nil="true"/>
               <aixm:purpose>REMARK</aixm:purpose>
               <aixm:translatedNote>
                 <aixm:LinguisticNote gml:id="id_a9c31fc4-5ddf-4be4-be2d-2f76cd7924f4_1_0_B_5">
@@ -246,6 +249,7 @@
           </aixm:location>
           <aixm:annotation>
             <aixm:Note gml:id="id_b3c2a7d3-6ee8-4498-89eb-5bc07d922923_1_0_B_4">
+              <aixm:propertyName xsi:nil="true"/>
               <aixm:purpose>REMARK</aixm:purpose>
               <aixm:translatedNote>
                 <aixm:LinguisticNote gml:id="id_b3c2a7d3-6ee8-4498-89eb-5bc07d922923_1_0_B_5">
@@ -317,6 +321,7 @@
           </aixm:location>
           <aixm:annotation>
             <aixm:Note gml:id="id_b118ff6c-9db0-4bf1-98f4-f510a508ff0f_1_0_B_4">
+              <aixm:propertyName xsi:nil="true"/>
               <aixm:purpose>REMARK</aixm:purpose>
               <aixm:translatedNote>
                 <aixm:LinguisticNote gml:id="id_b118ff6c-9db0-4bf1-98f4-f510a508ff0f_1_0_B_5">

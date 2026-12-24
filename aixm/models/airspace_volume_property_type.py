@@ -10,7 +10,7 @@ __NAMESPACE__ = "http://www.aixm.aero/schema/5.1.1"
 
 @dataclass(kw_only=True)
 class AirspaceVolumePropertyType(AbstractAixmpropertyType):
-    airspace_volume: AirspaceVolume = field(
+    airspace_volume: AirspaceVolume | None = field(
         metadata={
             "name": "AirspaceVolume",
             "type": "Element",

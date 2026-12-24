@@ -24,6 +24,7 @@
           <aixm:standardICAO>YES</aixm:standardICAO>
           <aixm:annotation>
             <aixm:Note gml:id="id_8e810271-a3bf-4832-a951-9f17d04e2d5b_1_0_B_3">
+              <aixm:propertyName xsi:nil="true"/>
               <aixm:purpose>DESCRIPTION</aixm:purpose>
               <aixm:translatedNote>
                 <aixm:LinguisticNote gml:id="id_8e810271-a3bf-4832-a951-9f17d04e2d5b_1_0_B_4">
@@ -60,6 +61,7 @@
           <aixm:standardICAO>YES</aixm:standardICAO>
           <aixm:annotation>
             <aixm:Note gml:id="id_01852a35-2eeb-4860-90c9-caa70f58ea0a_1_0_B_3">
+              <aixm:propertyName xsi:nil="true"/>
               <aixm:purpose>DESCRIPTION</aixm:purpose>
               <aixm:translatedNote>
                 <aixm:LinguisticNote gml:id="id_01852a35-2eeb-4860-90c9-caa70f58ea0a_1_0_B_4">
@@ -96,6 +98,7 @@
           <aixm:standardICAO>YES</aixm:standardICAO>
           <aixm:annotation>
             <aixm:Note gml:id="id_1c6f820b-f9e2-4e20-b612-4bfda76cd071_1_0_B_3">
+              <aixm:propertyName xsi:nil="true"/>
               <aixm:purpose>DESCRIPTION</aixm:purpose>
               <aixm:translatedNote>
                 <aixm:LinguisticNote gml:id="id_1c6f820b-f9e2-4e20-b612-4bfda76cd071_1_0_B_4">
@@ -132,6 +135,7 @@
           <aixm:standardICAO>YES</aixm:standardICAO>
           <aixm:annotation>
             <aixm:Note gml:id="id_49ee7b43-c0ad-4b11-b9c6-37ce2c91366d_1_0_B_3">
+              <aixm:propertyName xsi:nil="true"/>
               <aixm:purpose>DESCRIPTION</aixm:purpose>
               <aixm:translatedNote>
                 <aixm:LinguisticNote gml:id="id_49ee7b43-c0ad-4b11-b9c6-37ce2c91366d_1_0_B_4">

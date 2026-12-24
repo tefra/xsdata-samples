@@ -10,7 +10,7 @@ __NAMESPACE__ = "http://www.aixm.aero/schema/5.1.1"
 
 @dataclass(kw_only=True)
 class AngleUsePropertyType(AbstractAixmpropertyType):
-    angle_use: AngleUse = field(
+    angle_use: AngleUse | None = field(
         metadata={
             "name": "AngleUse",
             "type": "Element",

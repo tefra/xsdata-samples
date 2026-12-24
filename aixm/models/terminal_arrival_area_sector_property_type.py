@@ -10,7 +10,7 @@ __NAMESPACE__ = "http://www.aixm.aero/schema/5.1.1"
 
 @dataclass(kw_only=True)
 class TerminalArrivalAreaSectorPropertyType(AbstractAixmpropertyType):
-    terminal_arrival_area_sector: TerminalArrivalAreaSector = field(
+    terminal_arrival_area_sector: TerminalArrivalAreaSector | None = field(
         metadata={
             "name": "TerminalArrivalAreaSector",
             "type": "Element",

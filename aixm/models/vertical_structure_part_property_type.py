@@ -10,7 +10,7 @@ __NAMESPACE__ = "http://www.aixm.aero/schema/5.1.1"
 
 @dataclass(kw_only=True)
 class VerticalStructurePartPropertyType(AbstractAixmpropertyType):
-    vertical_structure_part: VerticalStructurePart = field(
+    vertical_structure_part: VerticalStructurePart | None = field(
         metadata={
             "name": "VerticalStructurePart",
             "type": "Element",

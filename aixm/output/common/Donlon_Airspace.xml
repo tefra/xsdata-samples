@@ -29,13 +29,14 @@
           <aixm:upperLowerSeparation uom="FL">195</aixm:upperLowerSeparation>
           <aixm:class>
             <aixm:AirspaceLayerClass gml:id="id_07b0bd1e-c719-4757-b034-0f1c91fd7c39_1_0_B_3">
-              <aixm:timeInterval xsi:nil="true"/>
+              <aixm:timeInterval nilReason="other:H24" xsi:nil="true"/>
               <aixm:annotation xsi:nil="true"/>
               <aixm:specialDateAuthority xsi:nil="true"/>
               <aixm:classification>A</aixm:classification>
               <aixm:associatedLevels>
                 <aixm:AirspaceLayer gml:id="id_07b0bd1e-c719-4757-b034-0f1c91fd7c39_1_0_B_4">
                   <aixm:upperLimit>UNL</aixm:upperLimit>
+                  <aixm:upperLimitReference xsi:nil="true"/>
                   <aixm:lowerLimit uom="FL">195</aixm:lowerLimit>
                   <aixm:lowerLimitReference>STD</aixm:lowerLimitReference>
                   <aixm:altitudeInterpretation>BETWEEN</aixm:altitudeInterpretation>
@@ -46,7 +47,7 @@
           </aixm:class>
           <aixm:class>
             <aixm:AirspaceLayerClass gml:id="id_07b0bd1e-c719-4757-b034-0f1c91fd7c39_1_0_B_5">
-              <aixm:timeInterval xsi:nil="true"/>
+              <aixm:timeInterval nilReason="other:H24" xsi:nil="true"/>
               <aixm:annotation xsi:nil="true"/>
               <aixm:specialDateAuthority xsi:nil="true"/>
               <aixm:classification>D</aixm:classification>
@@ -64,7 +65,7 @@
           </aixm:class>
           <aixm:class>
             <aixm:AirspaceLayerClass gml:id="id_07b0bd1e-c719-4757-b034-0f1c91fd7c39_1_0_B_7">
-              <aixm:timeInterval xsi:nil="true"/>
+              <aixm:timeInterval nilReason="other:H24" xsi:nil="true"/>
               <aixm:annotation>
                 <aixm:Note gml:id="id_07b0bd1e-c719-4757-b034-0f1c91fd7c39_1_0_B_8">
                   <aixm:propertyName>classification</aixm:propertyName>
@@ -99,8 +100,12 @@
                 <aixm:AirspaceVolume gml:id="id_07b0bd1e-c719-4757-b034-0f1c91fd7c39_1_0_B_12">
                   <aixm:upperLimit>UNL</aixm:upperLimit>
                   <aixm:upperLimitReference nilReason="inapplicable" xsi:nil="true"/>
+                  <aixm:maximumLimit xsi:nil="true"/>
+                  <aixm:maximumLimitReference xsi:nil="true"/>
                   <aixm:lowerLimit>GND</aixm:lowerLimit>
                   <aixm:lowerLimitReference nilReason="inapplicable" xsi:nil="true"/>
+                  <aixm:minimumLimit xsi:nil="true"/>
+                  <aixm:minimumLimitReference xsi:nil="true"/>
                   <aixm:width nilReason="inapplicable" xsi:nil="true"/>
                   <aixm:horizontalProjection>
                     <aixm:Surface gml:id="id_07b0bd1e-c719-4757-b034-0f1c91fd7c39_1_0_B_13" srsName="urn:ogc:def:crs:EPSG::4326">
@@ -141,7 +146,7 @@
           </aixm:geometryComponent>
           <aixm:activation>
             <aixm:AirspaceActivation gml:id="id_07b0bd1e-c719-4757-b034-0f1c91fd7c39_1_0_B_17">
-              <aixm:timeInterval xsi:nil="true"/>
+              <aixm:timeInterval nilReason="other:H24" xsi:nil="true"/>
               <aixm:annotation xsi:nil="true"/>
               <aixm:specialDateAuthority xsi:nil="true"/>
               <aixm:activity>ATS</aixm:activity>
@@ -238,7 +243,7 @@
           <aixm:upperLowerSeparation nilReason="inapplicable" xsi:nil="true"/>
           <aixm:class>
             <aixm:AirspaceLayerClass gml:id="id_151ca50e-d2da-45d1-a292-ae35e571664d_1_0_B_3">
-              <aixm:timeInterval xsi:nil="true"/>
+              <aixm:timeInterval nilReason="other:H24" xsi:nil="true"/>
               <aixm:annotation>
                 <aixm:Note gml:id="id_151ca50e-d2da-45d1-a292-ae35e571664d_1_0_B_4">
                   <aixm:propertyName>classification</aixm:propertyName>
@@ -273,8 +278,12 @@
                 <aixm:AirspaceVolume gml:id="id_151ca50e-d2da-45d1-a292-ae35e571664d_1_0_B_8">
                   <aixm:upperLimit uom="FL">180</aixm:upperLimit>
                   <aixm:upperLimitReference>STD</aixm:upperLimitReference>
+                  <aixm:maximumLimit xsi:nil="true"/>
+                  <aixm:maximumLimitReference xsi:nil="true"/>
                   <aixm:lowerLimit>GND</aixm:lowerLimit>
                   <aixm:lowerLimitReference nilReason="inapplicable" xsi:nil="true"/>
+                  <aixm:minimumLimit xsi:nil="true"/>
+                  <aixm:minimumLimitReference xsi:nil="true"/>
                   <aixm:width nilReason="inapplicable" xsi:nil="true"/>
                   <aixm:horizontalProjection>
                     <aixm:Surface gml:id="id_151ca50e-d2da-45d1-a292-ae35e571664d_1_0_B_9" srsName="urn:ogc:def:crs:EPSG::4326">
@@ -305,7 +314,7 @@
           </aixm:geometryComponent>
           <aixm:activation>
             <aixm:AirspaceActivation gml:id="id_151ca50e-d2da-45d1-a292-ae35e571664d_1_0_B_11">
-              <aixm:timeInterval xsi:nil="true"/>
+              <aixm:timeInterval nilReason="other:H24" xsi:nil="true"/>
               <aixm:annotation xsi:nil="true"/>
               <aixm:specialDateAuthority xsi:nil="true"/>
               <aixm:activity>ATS</aixm:activity>
@@ -392,7 +401,7 @@
           <aixm:upperLowerSeparation nilReason="inapplicable" xsi:nil="true"/>
           <aixm:class>
             <aixm:AirspaceLayerClass gml:id="id_3ec3e4ba-bded-4b42-bd3f-eedbcb0a70a0_1_0_B_3">
-              <aixm:timeInterval xsi:nil="true"/>
+              <aixm:timeInterval nilReason="other:H24" xsi:nil="true"/>
               <aixm:annotation xsi:nil="true"/>
               <aixm:specialDateAuthority xsi:nil="true"/>
               <aixm:classification>C</aixm:classification>
@@ -417,8 +426,12 @@
                 <aixm:AirspaceVolume gml:id="id_3ec3e4ba-bded-4b42-bd3f-eedbcb0a70a0_1_0_B_6">
                   <aixm:upperLimit>UNL</aixm:upperLimit>
                   <aixm:upperLimitReference nilReason="inapplicable" xsi:nil="true"/>
+                  <aixm:maximumLimit xsi:nil="true"/>
+                  <aixm:maximumLimitReference xsi:nil="true"/>
                   <aixm:lowerLimit uom="FL">180</aixm:lowerLimit>
                   <aixm:lowerLimitReference>STD</aixm:lowerLimitReference>
+                  <aixm:minimumLimit xsi:nil="true"/>
+                  <aixm:minimumLimitReference xsi:nil="true"/>
                   <aixm:width nilReason="inapplicable" xsi:nil="true"/>
                   <aixm:contributorAirspace>
                     <aixm:AirspaceVolumeDependency gml:id="id_3ec3e4ba-bded-4b42-bd3f-eedbcb0a70a0_1_0_B_7">
@@ -434,7 +447,7 @@
           </aixm:geometryComponent>
           <aixm:activation>
             <aixm:AirspaceActivation gml:id="id_3ec3e4ba-bded-4b42-bd3f-eedbcb0a70a0_1_0_B_8">
-              <aixm:timeInterval xsi:nil="true"/>
+              <aixm:timeInterval nilReason="other:H24" xsi:nil="true"/>
               <aixm:annotation xsi:nil="true"/>
               <aixm:specialDateAuthority xsi:nil="true"/>
               <aixm:activity>ATS</aixm:activity>
@@ -519,7 +532,7 @@
           <aixm:designatorICAO>NO</aixm:designatorICAO>
           <aixm:controlType nilReason="unknown" xsi:nil="true"/>
           <aixm:upperLowerSeparation nilReason="inapplicable" xsi:nil="true"/>
-          <aixm:class xsi:nil="true"/>
+          <aixm:class nilReason="inapplicable" xsi:nil="true"/>
           <aixm:geometryComponent>
             <aixm:AirspaceGeometryComponent gml:id="id_7beb6456-0d24-4149-a648-2c7ce2463ad9_1_0_B_3">
               <aixm:operation nilReason="inapplicable" xsi:nil="true"/>
@@ -529,8 +542,12 @@
                 <aixm:AirspaceVolume gml:id="id_7beb6456-0d24-4149-a648-2c7ce2463ad9_1_0_B_4">
                   <aixm:upperLimit uom="FT">10000</aixm:upperLimit>
                   <aixm:upperLimitReference>MSL</aixm:upperLimitReference>
+                  <aixm:maximumLimit xsi:nil="true"/>
+                  <aixm:maximumLimitReference xsi:nil="true"/>
                   <aixm:lowerLimit>GND</aixm:lowerLimit>
                   <aixm:lowerLimitReference nilReason="inapplicable" xsi:nil="true"/>
+                  <aixm:minimumLimit xsi:nil="true"/>
+                  <aixm:minimumLimitReference xsi:nil="true"/>
                   <aixm:width uom="M">30000.0</aixm:width>
                   <aixm:centreline>
                     <aixm:Curve gml:id="id_7beb6456-0d24-4149-a648-2c7ce2463ad9_1_0_B_5" srsName="urn:ogc:def:crs:EPSG::4326">
@@ -549,7 +566,7 @@
           </aixm:geometryComponent>
           <aixm:activation>
             <aixm:AirspaceActivation gml:id="id_7beb6456-0d24-4149-a648-2c7ce2463ad9_1_0_B_6">
-              <aixm:timeInterval xsi:nil="true"/>
+              <aixm:timeInterval nilReason="other:NOTAM" xsi:nil="true"/>
               <aixm:annotation>
                 <aixm:Note gml:id="id_7beb6456-0d24-4149-a648-2c7ce2463ad9_1_0_B_7">
                   <aixm:propertyName>timeInterval</aixm:propertyName>
@@ -575,7 +592,7 @@
                 </aixm:AirspaceLayer>
               </aixm:levels>
               <aixm:user xsi:nil="true"/>
-              <aixm:aircraft xsi:nil="true"/>
+              <aixm:aircraft nilReason="unknown" xsi:nil="true"/>
             </aixm:AirspaceActivation>
           </aixm:activation>
           <aixm:annotation xsi:nil="true"/>
@@ -605,11 +622,12 @@
           </aixm:featureLifetime>
           <aixm:type>P</aixm:type>
           <aixm:designator>EAP2</aixm:designator>
+          <aixm:localType xsi:nil="true"/>
           <aixm:name>VAARDNOR</aixm:name>
           <aixm:designatorICAO>NO</aixm:designatorICAO>
           <aixm:controlType nilReason="unknown" xsi:nil="true"/>
           <aixm:upperLowerSeparation nilReason="inapplicable" xsi:nil="true"/>
-          <aixm:class xsi:nil="true"/>
+          <aixm:class nilReason="inapplicable" xsi:nil="true"/>
           <aixm:geometryComponent>
             <aixm:AirspaceGeometryComponent gml:id="id_1664947e-b92c-4a2d-ae9b-db97c5b2c416_1_0_B_3">
               <aixm:operation nilReason="inapplicable" xsi:nil="true"/>
@@ -619,8 +637,12 @@
                 <aixm:AirspaceVolume gml:id="id_1664947e-b92c-4a2d-ae9b-db97c5b2c416_1_0_B_4">
                   <aixm:upperLimit>UNL</aixm:upperLimit>
                   <aixm:upperLimitReference nilReason="inapplicable" xsi:nil="true"/>
+                  <aixm:maximumLimit xsi:nil="true"/>
+                  <aixm:maximumLimitReference xsi:nil="true"/>
                   <aixm:lowerLimit>GND</aixm:lowerLimit>
                   <aixm:lowerLimitReference nilReason="inapplicable" xsi:nil="true"/>
+                  <aixm:minimumLimit xsi:nil="true"/>
+                  <aixm:minimumLimitReference xsi:nil="true"/>
                   <aixm:width nilReason="inapplicable" xsi:nil="true"/>
                   <aixm:horizontalProjection>
                     <aixm:Surface gml:id="id_1664947e-b92c-4a2d-ae9b-db97c5b2c416_1_0_B_5" srsName="urn:ogc:def:crs:EPSG::4326">
@@ -652,7 +674,7 @@
           </aixm:geometryComponent>
           <aixm:activation>
             <aixm:AirspaceActivation gml:id="id_1664947e-b92c-4a2d-ae9b-db97c5b2c416_1_0_B_7">
-              <aixm:timeInterval xsi:nil="true"/>
+              <aixm:timeInterval nilReason="other:H24" xsi:nil="true"/>
               <aixm:annotation xsi:nil="true"/>
               <aixm:specialDateAuthority xsi:nil="true"/>
               <aixm:activity>NUCLEAR</aixm:activity>
@@ -698,11 +720,12 @@
           </aixm:featureLifetime>
           <aixm:type>R</aixm:type>
           <aixm:designator>EAR1</aixm:designator>
+          <aixm:localType xsi:nil="true"/>
           <aixm:name>BRAVO</aixm:name>
           <aixm:designatorICAO>NO</aixm:designatorICAO>
           <aixm:controlType>MIL</aixm:controlType>
           <aixm:upperLowerSeparation nilReason="inapplicable" xsi:nil="true"/>
-          <aixm:class xsi:nil="true"/>
+          <aixm:class nilReason="inapplicable" xsi:nil="true"/>
           <aixm:geometryComponent>
             <aixm:AirspaceGeometryComponent gml:id="id_afbf52ad-09e7-4d14-891c-f475f1c4d2dc_1_0_B_3">
               <aixm:operation nilReason="inapplicable" xsi:nil="true"/>
@@ -712,8 +735,12 @@
                 <aixm:AirspaceVolume gml:id="id_afbf52ad-09e7-4d14-891c-f475f1c4d2dc_1_0_B_4">
                   <aixm:upperLimit uom="M">1525</aixm:upperLimit>
                   <aixm:upperLimitReference>SFC</aixm:upperLimitReference>
+                  <aixm:maximumLimit xsi:nil="true"/>
+                  <aixm:maximumLimitReference xsi:nil="true"/>
                   <aixm:lowerLimit>GND</aixm:lowerLimit>
                   <aixm:lowerLimitReference nilReason="inapplicable" xsi:nil="true"/>
+                  <aixm:minimumLimit xsi:nil="true"/>
+                  <aixm:minimumLimitReference xsi:nil="true"/>
                   <aixm:width nilReason="inapplicable" xsi:nil="true"/>
                   <aixm:horizontalProjection>
                     <aixm:Surface gml:id="id_afbf52ad-09e7-4d14-891c-f475f1c4d2dc_1_0_B_5" srsName="urn:ogc:def:crs:EPSG::4326">
@@ -753,7 +780,7 @@
           </aixm:geometryComponent>
           <aixm:activation>
             <aixm:AirspaceActivation gml:id="id_afbf52ad-09e7-4d14-891c-f475f1c4d2dc_1_0_B_7">
-              <aixm:timeInterval xsi:nil="true"/>
+              <aixm:timeInterval nilReason="other:NOTAM" xsi:nil="true"/>
               <aixm:annotation>
                 <aixm:Note gml:id="id_afbf52ad-09e7-4d14-891c-f475f1c4d2dc_1_0_B_8">
                   <aixm:propertyName>timeInterval</aixm:propertyName>
@@ -809,11 +836,12 @@
           </aixm:featureLifetime>
           <aixm:type>R</aixm:type>
           <aixm:designator>EAR2</aixm:designator>
+          <aixm:localType xsi:nil="true"/>
           <aixm:name>PASOUND</aixm:name>
           <aixm:designatorICAO>NO</aixm:designatorICAO>
           <aixm:controlType>MIL</aixm:controlType>
           <aixm:upperLowerSeparation nilReason="inapplicable" xsi:nil="true"/>
-          <aixm:class xsi:nil="true"/>
+          <aixm:class nilReason="inapplicable" xsi:nil="true"/>
           <aixm:geometryComponent>
             <aixm:AirspaceGeometryComponent gml:id="id_9c5bd862-2579-4904-ac98-0da4bcbd595b_1_0_B_3">
               <aixm:operation nilReason="inapplicable" xsi:nil="true"/>
@@ -823,8 +851,12 @@
                 <aixm:AirspaceVolume gml:id="id_9c5bd862-2579-4904-ac98-0da4bcbd595b_1_0_B_4">
                   <aixm:upperLimit uom="FL">350</aixm:upperLimit>
                   <aixm:upperLimitReference>STD</aixm:upperLimitReference>
+                  <aixm:maximumLimit xsi:nil="true"/>
+                  <aixm:maximumLimitReference xsi:nil="true"/>
                   <aixm:lowerLimit uom="FL">250</aixm:lowerLimit>
                   <aixm:lowerLimitReference>STD</aixm:lowerLimitReference>
+                  <aixm:minimumLimit xsi:nil="true"/>
+                  <aixm:minimumLimitReference xsi:nil="true"/>
                   <aixm:width nilReason="inapplicable" xsi:nil="true"/>
                   <aixm:horizontalProjection>
                     <aixm:Surface gml:id="id_9c5bd862-2579-4904-ac98-0da4bcbd595b_1_0_B_5" srsName="urn:ogc:def:crs:EPSG::4326">
@@ -865,7 +897,7 @@
           </aixm:geometryComponent>
           <aixm:activation>
             <aixm:AirspaceActivation gml:id="id_9c5bd862-2579-4904-ac98-0da4bcbd595b_1_0_B_9">
-              <aixm:timeInterval xsi:nil="true"/>
+              <aixm:timeInterval nilReason="other:NOTAM" xsi:nil="true"/>
               <aixm:annotation>
                 <aixm:Note gml:id="id_9c5bd862-2579-4904-ac98-0da4bcbd595b_1_0_B_10">
                   <aixm:propertyName>timeInterval</aixm:propertyName>
@@ -921,11 +953,12 @@
           </aixm:featureLifetime>
           <aixm:type>R</aixm:type>
           <aixm:designator>EAR3</aixm:designator>
+          <aixm:localType xsi:nil="true"/>
           <aixm:name>BURGENVALK</aixm:name>
           <aixm:designatorICAO>NO</aixm:designatorICAO>
           <aixm:controlType>MIL</aixm:controlType>
           <aixm:upperLowerSeparation nilReason="inapplicable" xsi:nil="true"/>
-          <aixm:class xsi:nil="true"/>
+          <aixm:class nilReason="inapplicable" xsi:nil="true"/>
           <aixm:geometryComponent>
             <aixm:AirspaceGeometryComponent gml:id="id_a90f90ee-f06a-41d4-aed0-3c676bbe97f2_1_0_B_3">
               <aixm:operation nilReason="inapplicable" xsi:nil="true"/>
@@ -935,8 +968,12 @@
                 <aixm:AirspaceVolume gml:id="id_a90f90ee-f06a-41d4-aed0-3c676bbe97f2_1_0_B_4">
                   <aixm:upperLimit uom="FL">360</aixm:upperLimit>
                   <aixm:upperLimitReference>STD</aixm:upperLimitReference>
+                  <aixm:maximumLimit xsi:nil="true"/>
+                  <aixm:maximumLimitReference xsi:nil="true"/>
                   <aixm:lowerLimit uom="FL">230</aixm:lowerLimit>
                   <aixm:lowerLimitReference>STD</aixm:lowerLimitReference>
+                  <aixm:minimumLimit xsi:nil="true"/>
+                  <aixm:minimumLimitReference xsi:nil="true"/>
                   <aixm:width nilReason="inapplicable" xsi:nil="true"/>
                   <aixm:horizontalProjection>
                     <aixm:Surface gml:id="id_a90f90ee-f06a-41d4-aed0-3c676bbe97f2_1_0_B_5" srsName="urn:ogc:def:crs:EPSG::4326">
@@ -977,7 +1014,7 @@
           </aixm:geometryComponent>
           <aixm:activation>
             <aixm:AirspaceActivation gml:id="id_a90f90ee-f06a-41d4-aed0-3c676bbe97f2_1_0_B_9">
-              <aixm:timeInterval xsi:nil="true"/>
+              <aixm:timeInterval nilReason="other:NOTAM" xsi:nil="true"/>
               <aixm:annotation>
                 <aixm:Note gml:id="id_a90f90ee-f06a-41d4-aed0-3c676bbe97f2_1_0_B_10">
                   <aixm:propertyName>timeInterval</aixm:propertyName>
@@ -1008,6 +1045,7 @@
           </aixm:activation>
           <aixm:annotation>
             <aixm:Note gml:id="id_a90f90ee-f06a-41d4-aed0-3c676bbe97f2_1_0_B_13">
+              <aixm:propertyName xsi:nil="true"/>
               <aixm:purpose>REMARK</aixm:purpose>
               <aixm:translatedNote>
                 <aixm:LinguisticNote gml:id="id_a90f90ee-f06a-41d4-aed0-3c676bbe97f2_1_0_B_14">
@@ -1042,11 +1080,12 @@
           </aixm:featureLifetime>
           <aixm:type>R</aixm:type>
           <aixm:designator>EAR4</aixm:designator>
+          <aixm:localType xsi:nil="true"/>
           <aixm:name>DELTA</aixm:name>
           <aixm:designatorICAO>NO</aixm:designatorICAO>
           <aixm:controlType>MIL</aixm:controlType>
           <aixm:upperLowerSeparation nilReason="inapplicable" xsi:nil="true"/>
-          <aixm:class xsi:nil="true"/>
+          <aixm:class nilReason="inapplicable" xsi:nil="true"/>
           <aixm:geometryComponent>
             <aixm:AirspaceGeometryComponent gml:id="id_02de2994-5372-4185-bf8e-ddcd8329930f_1_0_B_3">
               <aixm:operation nilReason="inapplicable" xsi:nil="true"/>
@@ -1056,8 +1095,12 @@
                 <aixm:AirspaceVolume gml:id="id_02de2994-5372-4185-bf8e-ddcd8329930f_1_0_B_4">
                   <aixm:upperLimit uom="FL">360</aixm:upperLimit>
                   <aixm:upperLimitReference>STD</aixm:upperLimitReference>
+                  <aixm:maximumLimit xsi:nil="true"/>
+                  <aixm:maximumLimitReference xsi:nil="true"/>
                   <aixm:lowerLimit uom="FL">230</aixm:lowerLimit>
                   <aixm:lowerLimitReference>STD</aixm:lowerLimitReference>
+                  <aixm:minimumLimit xsi:nil="true"/>
+                  <aixm:minimumLimitReference xsi:nil="true"/>
                   <aixm:width nilReason="inapplicable" xsi:nil="true"/>
                   <aixm:horizontalProjection>
                     <aixm:Surface gml:id="id_02de2994-5372-4185-bf8e-ddcd8329930f_1_0_B_5" srsName="urn:ogc:def:crs:EPSG::4326">
@@ -1098,7 +1141,7 @@
           </aixm:geometryComponent>
           <aixm:activation>
             <aixm:AirspaceActivation gml:id="id_02de2994-5372-4185-bf8e-ddcd8329930f_1_0_B_9">
-              <aixm:timeInterval xsi:nil="true"/>
+              <aixm:timeInterval nilReason="other:NOTAM" xsi:nil="true"/>
               <aixm:annotation>
                 <aixm:Note gml:id="id_02de2994-5372-4185-bf8e-ddcd8329930f_1_0_B_10">
                   <aixm:propertyName>timeInterval</aixm:propertyName>
@@ -1129,6 +1172,7 @@
           </aixm:activation>
           <aixm:annotation>
             <aixm:Note gml:id="id_02de2994-5372-4185-bf8e-ddcd8329930f_1_0_B_13">
+              <aixm:propertyName xsi:nil="true"/>
               <aixm:purpose>REMARK</aixm:purpose>
               <aixm:translatedNote>
                 <aixm:LinguisticNote gml:id="id_02de2994-5372-4185-bf8e-ddcd8329930f_1_0_B_14">
@@ -1163,11 +1207,12 @@
           </aixm:featureLifetime>
           <aixm:type>R</aixm:type>
           <aixm:designator>EAR5</aixm:designator>
+          <aixm:localType xsi:nil="true"/>
           <aixm:name>WINSWUK</aixm:name>
           <aixm:designatorICAO>NO</aixm:designatorICAO>
           <aixm:controlType>MIL</aixm:controlType>
           <aixm:upperLowerSeparation nilReason="inapplicable" xsi:nil="true"/>
-          <aixm:class xsi:nil="true"/>
+          <aixm:class nilReason="inapplicable" xsi:nil="true"/>
           <aixm:geometryComponent>
             <aixm:AirspaceGeometryComponent gml:id="id_971dbbba-d0e7-4de7-bada-c32c7b482c7b_1_0_B_3">
               <aixm:operation nilReason="inapplicable" xsi:nil="true"/>
@@ -1177,8 +1222,12 @@
                 <aixm:AirspaceVolume gml:id="id_971dbbba-d0e7-4de7-bada-c32c7b482c7b_1_0_B_4">
                   <aixm:upperLimit uom="FL">360</aixm:upperLimit>
                   <aixm:upperLimitReference>STD</aixm:upperLimitReference>
+                  <aixm:maximumLimit xsi:nil="true"/>
+                  <aixm:maximumLimitReference xsi:nil="true"/>
                   <aixm:lowerLimit>GND</aixm:lowerLimit>
                   <aixm:lowerLimitReference nilReason="inapplicable" xsi:nil="true"/>
+                  <aixm:minimumLimit xsi:nil="true"/>
+                  <aixm:minimumLimitReference xsi:nil="true"/>
                   <aixm:width nilReason="inapplicable" xsi:nil="true"/>
                   <aixm:horizontalProjection>
                     <aixm:Surface gml:id="id_971dbbba-d0e7-4de7-bada-c32c7b482c7b_1_0_B_5" srsName="urn:ogc:def:crs:EPSG::4326">
@@ -1209,7 +1258,7 @@
           </aixm:geometryComponent>
           <aixm:activation>
             <aixm:AirspaceActivation gml:id="id_971dbbba-d0e7-4de7-bada-c32c7b482c7b_1_0_B_7">
-              <aixm:timeInterval xsi:nil="true"/>
+              <aixm:timeInterval nilReason="other:NOTAM" xsi:nil="true"/>
               <aixm:annotation>
                 <aixm:Note gml:id="id_971dbbba-d0e7-4de7-bada-c32c7b482c7b_1_0_B_8">
                   <aixm:propertyName>timeInterval</aixm:propertyName>
@@ -1240,6 +1289,7 @@
           </aixm:activation>
           <aixm:annotation>
             <aixm:Note gml:id="id_971dbbba-d0e7-4de7-bada-c32c7b482c7b_1_0_B_11">
+              <aixm:propertyName xsi:nil="true"/>
               <aixm:purpose>WARNING</aixm:purpose>
               <aixm:translatedNote>
                 <aixm:LinguisticNote gml:id="id_971dbbba-d0e7-4de7-bada-c32c7b482c7b_1_0_B_12">
@@ -1274,11 +1324,12 @@
           </aixm:featureLifetime>
           <aixm:type>D</aixm:type>
           <aixm:designator>EAD4</aixm:designator>
+          <aixm:localType xsi:nil="true"/>
           <aixm:name>HORSHAM</aixm:name>
           <aixm:designatorICAO>NO</aixm:designatorICAO>
           <aixm:controlType>MIL</aixm:controlType>
           <aixm:upperLowerSeparation nilReason="inapplicable" xsi:nil="true"/>
-          <aixm:class xsi:nil="true"/>
+          <aixm:class nilReason="inapplicable" xsi:nil="true"/>
           <aixm:geometryComponent>
             <aixm:AirspaceGeometryComponent gml:id="id_baff5df4-a5c9-44e3-843d-d1887d88f040_1_0_B_3">
               <aixm:operation nilReason="inapplicable" xsi:nil="true"/>
@@ -1288,8 +1339,12 @@
                 <aixm:AirspaceVolume gml:id="id_baff5df4-a5c9-44e3-843d-d1887d88f040_1_0_B_4">
                   <aixm:upperLimit uom="FL">360</aixm:upperLimit>
                   <aixm:upperLimitReference>STD</aixm:upperLimitReference>
+                  <aixm:maximumLimit xsi:nil="true"/>
+                  <aixm:maximumLimitReference xsi:nil="true"/>
                   <aixm:lowerLimit>GND</aixm:lowerLimit>
                   <aixm:lowerLimitReference nilReason="inapplicable" xsi:nil="true"/>
+                  <aixm:minimumLimit xsi:nil="true"/>
+                  <aixm:minimumLimitReference xsi:nil="true"/>
                   <aixm:width nilReason="inapplicable" xsi:nil="true"/>
                   <aixm:horizontalProjection>
                     <aixm:Surface gml:id="id_baff5df4-a5c9-44e3-843d-d1887d88f040_1_0_B_5" srsName="urn:ogc:def:crs:EPSG::4326">
@@ -1480,6 +1535,7 @@
               </aixm:timeInterval>
               <aixm:annotation xsi:nil="true"/>
               <aixm:specialDateAuthority xlink:href="urn:uuid:709c64da-44e4-47c7-9d57-326a04cbdd3c" xlink:title="REPUBLIC OF DONLON EA STATE"/>
+              <aixm:activity xsi:nil="true"/>
               <aixm:status>INACTIVE</aixm:status>
               <aixm:levels>
                 <aixm:AirspaceLayer gml:id="id_baff5df4-a5c9-44e3-843d-d1887d88f040_1_0_B_24">
@@ -1522,11 +1578,12 @@
           </aixm:featureLifetime>
           <aixm:type>D</aixm:type>
           <aixm:designator>EAD5</aixm:designator>
+          <aixm:localType xsi:nil="true"/>
           <aixm:name>LEIGHTON</aixm:name>
           <aixm:designatorICAO>NO</aixm:designatorICAO>
           <aixm:controlType>MIL</aixm:controlType>
           <aixm:upperLowerSeparation nilReason="inapplicable" xsi:nil="true"/>
-          <aixm:class xsi:nil="true"/>
+          <aixm:class nilReason="inapplicable" xsi:nil="true"/>
           <aixm:geometryComponent>
             <aixm:AirspaceGeometryComponent gml:id="id_486bf811-2467-44d8-894e-5c2699867382_1_0_B_3">
               <aixm:operation nilReason="inapplicable" xsi:nil="true"/>
@@ -1536,8 +1593,12 @@
                 <aixm:AirspaceVolume gml:id="id_486bf811-2467-44d8-894e-5c2699867382_1_0_B_4">
                   <aixm:upperLimit uom="FL">360</aixm:upperLimit>
                   <aixm:upperLimitReference>STD</aixm:upperLimitReference>
+                  <aixm:maximumLimit xsi:nil="true"/>
+                  <aixm:maximumLimitReference xsi:nil="true"/>
                   <aixm:lowerLimit>GND</aixm:lowerLimit>
                   <aixm:lowerLimitReference nilReason="inapplicable" xsi:nil="true"/>
+                  <aixm:minimumLimit xsi:nil="true"/>
+                  <aixm:minimumLimitReference xsi:nil="true"/>
                   <aixm:width nilReason="inapplicable" xsi:nil="true"/>
                   <aixm:horizontalProjection>
                     <aixm:Surface gml:id="id_486bf811-2467-44d8-894e-5c2699867382_1_0_B_5" srsName="urn:ogc:def:crs:EPSG::4326">
@@ -1569,7 +1630,7 @@
           </aixm:geometryComponent>
           <aixm:activation>
             <aixm:AirspaceActivation gml:id="id_486bf811-2467-44d8-894e-5c2699867382_1_0_B_7">
-              <aixm:timeInterval xsi:nil="true"/>
+              <aixm:timeInterval nilReason="other:NOTAM" xsi:nil="true"/>
               <aixm:annotation>
                 <aixm:Note gml:id="id_486bf811-2467-44d8-894e-5c2699867382_1_0_B_8">
                   <aixm:propertyName>timeInterval</aixm:propertyName>
@@ -1625,11 +1686,12 @@
           </aixm:featureLifetime>
           <aixm:type>D</aixm:type>
           <aixm:designator>EAD6</aixm:designator>
+          <aixm:localType xsi:nil="true"/>
           <aixm:name>DONLON</aixm:name>
           <aixm:designatorICAO>NO</aixm:designatorICAO>
           <aixm:controlType>MIL</aixm:controlType>
           <aixm:upperLowerSeparation nilReason="inapplicable" xsi:nil="true"/>
-          <aixm:class xsi:nil="true"/>
+          <aixm:class nilReason="inapplicable" xsi:nil="true"/>
           <aixm:geometryComponent>
             <aixm:AirspaceGeometryComponent gml:id="id_7f426d8c-30eb-4b54-9c2a-2e04a7bb4ddb_1_0_B_3">
               <aixm:operation nilReason="inapplicable" xsi:nil="true"/>
@@ -1639,8 +1701,12 @@
                 <aixm:AirspaceVolume gml:id="id_7f426d8c-30eb-4b54-9c2a-2e04a7bb4ddb_1_0_B_4">
                   <aixm:upperLimit uom="FL">360</aixm:upperLimit>
                   <aixm:upperLimitReference>STD</aixm:upperLimitReference>
+                  <aixm:maximumLimit xsi:nil="true"/>
+                  <aixm:maximumLimitReference xsi:nil="true"/>
                   <aixm:lowerLimit>GND</aixm:lowerLimit>
                   <aixm:lowerLimitReference nilReason="inapplicable" xsi:nil="true"/>
+                  <aixm:minimumLimit xsi:nil="true"/>
+                  <aixm:minimumLimitReference xsi:nil="true"/>
                   <aixm:width nilReason="inapplicable" xsi:nil="true"/>
                   <aixm:horizontalProjection>
                     <aixm:Surface gml:id="id_7f426d8c-30eb-4b54-9c2a-2e04a7bb4ddb_1_0_B_5" srsName="urn:ogc:def:crs:EPSG::4326">
@@ -1821,6 +1887,7 @@
               </aixm:timeInterval>
               <aixm:annotation xsi:nil="true"/>
               <aixm:specialDateAuthority xlink:href="urn:uuid:709c64da-44e4-47c7-9d57-326a04cbdd3c" xlink:title="REPUBLIC OF DONLON EA STATE"/>
+              <aixm:activity xsi:nil="true"/>
               <aixm:status>INACTIVE</aixm:status>
               <aixm:levels>
                 <aixm:AirspaceLayer gml:id="id_7f426d8c-30eb-4b54-9c2a-2e04a7bb4ddb_1_0_B_22">
@@ -1863,11 +1930,12 @@
           </aixm:featureLifetime>
           <aixm:type>D</aixm:type>
           <aixm:designator>EAD21A</aixm:designator>
+          <aixm:localType xsi:nil="true"/>
           <aixm:name>ECLIPTA1</aixm:name>
           <aixm:designatorICAO>NO</aixm:designatorICAO>
           <aixm:controlType>MIL</aixm:controlType>
           <aixm:upperLowerSeparation nilReason="inapplicable" xsi:nil="true"/>
-          <aixm:class xsi:nil="true"/>
+          <aixm:class nilReason="inapplicable" xsi:nil="true"/>
           <aixm:geometryComponent>
             <aixm:AirspaceGeometryComponent gml:id="id_d8443e80-33cb-484f-80ff-c5561c477b98_1_0_B_3">
               <aixm:operation nilReason="inapplicable" xsi:nil="true"/>
@@ -1877,8 +1945,12 @@
                 <aixm:AirspaceVolume gml:id="id_d8443e80-33cb-484f-80ff-c5561c477b98_1_0_B_4">
                   <aixm:upperLimit uom="FL">300</aixm:upperLimit>
                   <aixm:upperLimitReference>STD</aixm:upperLimitReference>
+                  <aixm:maximumLimit xsi:nil="true"/>
+                  <aixm:maximumLimitReference xsi:nil="true"/>
                   <aixm:lowerLimit uom="FL">200</aixm:lowerLimit>
                   <aixm:lowerLimitReference>STD</aixm:lowerLimitReference>
+                  <aixm:minimumLimit xsi:nil="true"/>
+                  <aixm:minimumLimitReference xsi:nil="true"/>
                   <aixm:width nilReason="inapplicable" xsi:nil="true"/>
                   <aixm:horizontalProjection>
                     <aixm:Surface gml:id="id_d8443e80-33cb-484f-80ff-c5561c477b98_1_0_B_5" srsName="urn:ogc:def:crs:EPSG::4326">
@@ -1909,7 +1981,7 @@
           </aixm:geometryComponent>
           <aixm:activation>
             <aixm:AirspaceActivation gml:id="id_d8443e80-33cb-484f-80ff-c5561c477b98_1_0_B_7">
-              <aixm:timeInterval xsi:nil="true"/>
+              <aixm:timeInterval nilReason="other:NOTAM" xsi:nil="true"/>
               <aixm:annotation>
                 <aixm:Note gml:id="id_d8443e80-33cb-484f-80ff-c5561c477b98_1_0_B_8">
                   <aixm:propertyName>timeInterval</aixm:propertyName>
@@ -1965,11 +2037,12 @@
           </aixm:featureLifetime>
           <aixm:type>D</aixm:type>
           <aixm:designator>EAD21B</aixm:designator>
+          <aixm:localType xsi:nil="true"/>
           <aixm:name>ECLIPTA2</aixm:name>
           <aixm:designatorICAO>NO</aixm:designatorICAO>
           <aixm:controlType>MIL</aixm:controlType>
           <aixm:upperLowerSeparation nilReason="inapplicable" xsi:nil="true"/>
-          <aixm:class xsi:nil="true"/>
+          <aixm:class nilReason="inapplicable" xsi:nil="true"/>
           <aixm:geometryComponent>
             <aixm:AirspaceGeometryComponent gml:id="id_5612bbab-a256-4438-a1e2-729d878ef63e_1_0_B_3">
               <aixm:operation nilReason="inapplicable" xsi:nil="true"/>
@@ -1979,8 +2052,12 @@
                 <aixm:AirspaceVolume gml:id="id_5612bbab-a256-4438-a1e2-729d878ef63e_1_0_B_4">
                   <aixm:upperLimit uom="FL">300</aixm:upperLimit>
                   <aixm:upperLimitReference>STD</aixm:upperLimitReference>
+                  <aixm:maximumLimit xsi:nil="true"/>
+                  <aixm:maximumLimitReference xsi:nil="true"/>
                   <aixm:lowerLimit uom="FL">200</aixm:lowerLimit>
                   <aixm:lowerLimitReference>STD</aixm:lowerLimitReference>
+                  <aixm:minimumLimit xsi:nil="true"/>
+                  <aixm:minimumLimitReference xsi:nil="true"/>
                   <aixm:width nilReason="inapplicable" xsi:nil="true"/>
                   <aixm:horizontalProjection>
                     <aixm:Surface gml:id="id_5612bbab-a256-4438-a1e2-729d878ef63e_1_0_B_5" srsName="urn:ogc:def:crs:EPSG::4326">
@@ -2011,7 +2088,7 @@
           </aixm:geometryComponent>
           <aixm:activation>
             <aixm:AirspaceActivation gml:id="id_5612bbab-a256-4438-a1e2-729d878ef63e_1_0_B_7">
-              <aixm:timeInterval xsi:nil="true"/>
+              <aixm:timeInterval nilReason="other:NOTAM" xsi:nil="true"/>
               <aixm:annotation>
                 <aixm:Note gml:id="id_5612bbab-a256-4438-a1e2-729d878ef63e_1_0_B_8">
                   <aixm:propertyName>timeInterval</aixm:propertyName>
@@ -2067,11 +2144,12 @@
           </aixm:featureLifetime>
           <aixm:type>D</aixm:type>
           <aixm:designator>EAD21C</aixm:designator>
+          <aixm:localType xsi:nil="true"/>
           <aixm:name>ECLIPTA3</aixm:name>
           <aixm:designatorICAO>NO</aixm:designatorICAO>
           <aixm:controlType>MIL</aixm:controlType>
           <aixm:upperLowerSeparation nilReason="inapplicable" xsi:nil="true"/>
-          <aixm:class xsi:nil="true"/>
+          <aixm:class nilReason="inapplicable" xsi:nil="true"/>
           <aixm:geometryComponent>
             <aixm:AirspaceGeometryComponent gml:id="id_562bdc75-28dd-46da-942c-57a89f039630_1_0_B_3">
               <aixm:operation nilReason="inapplicable" xsi:nil="true"/>
@@ -2081,8 +2159,12 @@
                 <aixm:AirspaceVolume gml:id="id_562bdc75-28dd-46da-942c-57a89f039630_1_0_B_4">
                   <aixm:upperLimit uom="FL">300</aixm:upperLimit>
                   <aixm:upperLimitReference>STD</aixm:upperLimitReference>
+                  <aixm:maximumLimit xsi:nil="true"/>
+                  <aixm:maximumLimitReference xsi:nil="true"/>
                   <aixm:lowerLimit uom="FL">200</aixm:lowerLimit>
                   <aixm:lowerLimitReference>STD</aixm:lowerLimitReference>
+                  <aixm:minimumLimit xsi:nil="true"/>
+                  <aixm:minimumLimitReference xsi:nil="true"/>
                   <aixm:width nilReason="inapplicable" xsi:nil="true"/>
                   <aixm:horizontalProjection>
                     <aixm:Surface gml:id="id_562bdc75-28dd-46da-942c-57a89f039630_1_0_B_5" srsName="urn:ogc:def:crs:EPSG::4326">
@@ -2113,7 +2195,7 @@
           </aixm:geometryComponent>
           <aixm:activation>
             <aixm:AirspaceActivation gml:id="id_562bdc75-28dd-46da-942c-57a89f039630_1_0_B_7">
-              <aixm:timeInterval xsi:nil="true"/>
+              <aixm:timeInterval nilReason="other:NOTAM" xsi:nil="true"/>
               <aixm:annotation>
                 <aixm:Note gml:id="id_562bdc75-28dd-46da-942c-57a89f039630_1_0_B_8">
                   <aixm:propertyName>timeInterval</aixm:propertyName>
@@ -2169,11 +2251,12 @@
           </aixm:featureLifetime>
           <aixm:type>D</aixm:type>
           <aixm:designator>EAD21</aixm:designator>
+          <aixm:localType xsi:nil="true"/>
           <aixm:name>ECLIPTA</aixm:name>
           <aixm:designatorICAO>NO</aixm:designatorICAO>
           <aixm:controlType>MIL</aixm:controlType>
           <aixm:upperLowerSeparation nilReason="inapplicable" xsi:nil="true"/>
-          <aixm:class xsi:nil="true"/>
+          <aixm:class nilReason="inapplicable" xsi:nil="true"/>
           <aixm:geometryComponent>
             <aixm:AirspaceGeometryComponent gml:id="id_6c688b11-559c-4144-b479-2a30487fc9ce_1_0_B_3">
               <aixm:operation>BASE</aixm:operation>
@@ -2181,6 +2264,14 @@
               <aixm:annotation xsi:nil="true"/>
               <aixm:theAirspaceVolume>
                 <aixm:AirspaceVolume gml:id="id_6c688b11-559c-4144-b479-2a30487fc9ce_1_0_B_4">
+                  <aixm:upperLimit xsi:nil="true"/>
+                  <aixm:upperLimitReference xsi:nil="true"/>
+                  <aixm:maximumLimit xsi:nil="true"/>
+                  <aixm:maximumLimitReference xsi:nil="true"/>
+                  <aixm:lowerLimit xsi:nil="true"/>
+                  <aixm:lowerLimitReference xsi:nil="true"/>
+                  <aixm:minimumLimit xsi:nil="true"/>
+                  <aixm:minimumLimitReference xsi:nil="true"/>
                   <aixm:width nilReason="inapplicable" xsi:nil="true"/>
                   <aixm:contributorAirspace>
                     <aixm:AirspaceVolumeDependency gml:id="id_6c688b11-559c-4144-b479-2a30487fc9ce_1_0_B_5">
@@ -2201,6 +2292,14 @@
               <aixm:annotation xsi:nil="true"/>
               <aixm:theAirspaceVolume>
                 <aixm:AirspaceVolume gml:id="id_6c688b11-559c-4144-b479-2a30487fc9ce_1_0_B_7">
+                  <aixm:upperLimit xsi:nil="true"/>
+                  <aixm:upperLimitReference xsi:nil="true"/>
+                  <aixm:maximumLimit xsi:nil="true"/>
+                  <aixm:maximumLimitReference xsi:nil="true"/>
+                  <aixm:lowerLimit xsi:nil="true"/>
+                  <aixm:lowerLimitReference xsi:nil="true"/>
+                  <aixm:minimumLimit xsi:nil="true"/>
+                  <aixm:minimumLimitReference xsi:nil="true"/>
                   <aixm:width nilReason="inapplicable" xsi:nil="true"/>
                   <aixm:contributorAirspace>
                     <aixm:AirspaceVolumeDependency gml:id="id_6c688b11-559c-4144-b479-2a30487fc9ce_1_0_B_8">
@@ -2221,6 +2320,14 @@
               <aixm:annotation xsi:nil="true"/>
               <aixm:theAirspaceVolume>
                 <aixm:AirspaceVolume gml:id="id_6c688b11-559c-4144-b479-2a30487fc9ce_1_0_B_10">
+                  <aixm:upperLimit xsi:nil="true"/>
+                  <aixm:upperLimitReference xsi:nil="true"/>
+                  <aixm:maximumLimit xsi:nil="true"/>
+                  <aixm:maximumLimitReference xsi:nil="true"/>
+                  <aixm:lowerLimit xsi:nil="true"/>
+                  <aixm:lowerLimitReference xsi:nil="true"/>
+                  <aixm:minimumLimit xsi:nil="true"/>
+                  <aixm:minimumLimitReference xsi:nil="true"/>
                   <aixm:width nilReason="inapplicable" xsi:nil="true"/>
                   <aixm:contributorAirspace>
                     <aixm:AirspaceVolumeDependency gml:id="id_6c688b11-559c-4144-b479-2a30487fc9ce_1_0_B_11">
@@ -2236,7 +2343,7 @@
           </aixm:geometryComponent>
           <aixm:activation>
             <aixm:AirspaceActivation gml:id="id_6c688b11-559c-4144-b479-2a30487fc9ce_1_0_B_12">
-              <aixm:timeInterval xsi:nil="true"/>
+              <aixm:timeInterval nilReason="other:NOTAM" xsi:nil="true"/>
               <aixm:annotation>
                 <aixm:Note gml:id="id_6c688b11-559c-4144-b479-2a30487fc9ce_1_0_B_13">
                   <aixm:propertyName>timeInterval</aixm:propertyName>
@@ -2292,13 +2399,14 @@
           </aixm:featureLifetime>
           <aixm:type>TMA</aixm:type>
           <aixm:designator>EADD</aixm:designator>
+          <aixm:localType xsi:nil="true"/>
           <aixm:name>DONLON TMA</aixm:name>
           <aixm:designatorICAO>YES</aixm:designatorICAO>
           <aixm:controlType>CIVIL</aixm:controlType>
           <aixm:upperLowerSeparation nilReason="inapplicable" xsi:nil="true"/>
           <aixm:class>
             <aixm:AirspaceLayerClass gml:id="id_34fb1c7a-4c32-4776-a562-8d70c99e8b50_1_0_B_3">
-              <aixm:timeInterval xsi:nil="true"/>
+              <aixm:timeInterval nilReason="other:H24" xsi:nil="true"/>
               <aixm:annotation xsi:nil="true"/>
               <aixm:specialDateAuthority xsi:nil="true"/>
               <aixm:classification>C</aixm:classification>
@@ -2323,8 +2431,12 @@
                 <aixm:AirspaceVolume gml:id="id_34fb1c7a-4c32-4776-a562-8d70c99e8b50_1_0_B_6">
                   <aixm:upperLimit uom="FL">245</aixm:upperLimit>
                   <aixm:upperLimitReference>STD</aixm:upperLimitReference>
+                  <aixm:maximumLimit xsi:nil="true"/>
+                  <aixm:maximumLimitReference xsi:nil="true"/>
                   <aixm:lowerLimit uom="FT">3000</aixm:lowerLimit>
                   <aixm:lowerLimitReference>MSL</aixm:lowerLimitReference>
+                  <aixm:minimumLimit xsi:nil="true"/>
+                  <aixm:minimumLimitReference xsi:nil="true"/>
                   <aixm:width nilReason="inapplicable" xsi:nil="true"/>
                   <aixm:horizontalProjection>
                     <aixm:Surface gml:id="id_34fb1c7a-4c32-4776-a562-8d70c99e8b50_1_0_B_7" srsName="urn:ogc:def:crs:EPSG::4326">
@@ -2365,7 +2477,7 @@
           </aixm:geometryComponent>
           <aixm:activation>
             <aixm:AirspaceActivation gml:id="id_34fb1c7a-4c32-4776-a562-8d70c99e8b50_1_0_B_11">
-              <aixm:timeInterval xsi:nil="true"/>
+              <aixm:timeInterval nilReason="other:H24" xsi:nil="true"/>
               <aixm:annotation xsi:nil="true"/>
               <aixm:specialDateAuthority xsi:nil="true"/>
               <aixm:activity>ATS</aixm:activity>
@@ -2411,13 +2523,14 @@
           </aixm:featureLifetime>
           <aixm:type>TMA</aixm:type>
           <aixm:designator>EAWB</aixm:designator>
+          <aixm:localType xsi:nil="true"/>
           <aixm:name>WOODBANK TMA</aixm:name>
           <aixm:designatorICAO>YES</aixm:designatorICAO>
           <aixm:controlType>CIVIL</aixm:controlType>
           <aixm:upperLowerSeparation nilReason="inapplicable" xsi:nil="true"/>
           <aixm:class>
             <aixm:AirspaceLayerClass gml:id="id_556e56c4-1b6d-449a-bbd3-d60bd7eaf469_1_0_B_3">
-              <aixm:timeInterval xsi:nil="true"/>
+              <aixm:timeInterval nilReason="other:H24" xsi:nil="true"/>
               <aixm:annotation xsi:nil="true"/>
               <aixm:specialDateAuthority xsi:nil="true"/>
               <aixm:classification>C</aixm:classification>
@@ -2442,8 +2555,12 @@
                 <aixm:AirspaceVolume gml:id="id_556e56c4-1b6d-449a-bbd3-d60bd7eaf469_1_0_B_6">
                   <aixm:upperLimit uom="FL">245</aixm:upperLimit>
                   <aixm:upperLimitReference>STD</aixm:upperLimitReference>
+                  <aixm:maximumLimit xsi:nil="true"/>
+                  <aixm:maximumLimitReference xsi:nil="true"/>
                   <aixm:lowerLimit uom="M">450</aixm:lowerLimit>
                   <aixm:lowerLimitReference>SFC</aixm:lowerLimitReference>
+                  <aixm:minimumLimit xsi:nil="true"/>
+                  <aixm:minimumLimitReference xsi:nil="true"/>
                   <aixm:width nilReason="inapplicable" xsi:nil="true"/>
                   <aixm:horizontalProjection>
                     <aixm:Surface gml:id="id_556e56c4-1b6d-449a-bbd3-d60bd7eaf469_1_0_B_7" srsName="urn:ogc:def:crs:EPSG::4326">
@@ -2484,7 +2601,7 @@
           </aixm:geometryComponent>
           <aixm:activation>
             <aixm:AirspaceActivation gml:id="id_556e56c4-1b6d-449a-bbd3-d60bd7eaf469_1_0_B_11">
-              <aixm:timeInterval xsi:nil="true"/>
+              <aixm:timeInterval nilReason="other:H24" xsi:nil="true"/>
               <aixm:annotation xsi:nil="true"/>
               <aixm:specialDateAuthority xsi:nil="true"/>
               <aixm:activity>ATS</aixm:activity>
@@ -2530,13 +2647,14 @@
           </aixm:featureLifetime>
           <aixm:type>TMA</aixm:type>
           <aixm:designator>EANB</aixm:designator>
+          <aixm:localType xsi:nil="true"/>
           <aixm:name>NIBORD TMA</aixm:name>
           <aixm:designatorICAO>YES</aixm:designatorICAO>
           <aixm:controlType>CIVIL</aixm:controlType>
           <aixm:upperLowerSeparation nilReason="inapplicable" xsi:nil="true"/>
           <aixm:class>
             <aixm:AirspaceLayerClass gml:id="id_dc9039a9-a7ab-452c-ac85-e7e90ea65d94_1_0_B_3">
-              <aixm:timeInterval xsi:nil="true"/>
+              <aixm:timeInterval nilReason="other:H24" xsi:nil="true"/>
               <aixm:annotation xsi:nil="true"/>
               <aixm:specialDateAuthority xsi:nil="true"/>
               <aixm:classification>C</aixm:classification>
@@ -2561,8 +2679,12 @@
                 <aixm:AirspaceVolume gml:id="id_dc9039a9-a7ab-452c-ac85-e7e90ea65d94_1_0_B_6">
                   <aixm:upperLimit uom="FL">245</aixm:upperLimit>
                   <aixm:upperLimitReference>STD</aixm:upperLimitReference>
+                  <aixm:maximumLimit xsi:nil="true"/>
+                  <aixm:maximumLimitReference xsi:nil="true"/>
                   <aixm:lowerLimit uom="M">450</aixm:lowerLimit>
                   <aixm:lowerLimitReference>SFC</aixm:lowerLimitReference>
+                  <aixm:minimumLimit xsi:nil="true"/>
+                  <aixm:minimumLimitReference xsi:nil="true"/>
                   <aixm:width nilReason="inapplicable" xsi:nil="true"/>
                   <aixm:horizontalProjection>
                     <aixm:Surface gml:id="id_dc9039a9-a7ab-452c-ac85-e7e90ea65d94_1_0_B_7" srsName="urn:ogc:def:crs:EPSG::4326">
@@ -2579,6 +2701,7 @@
                                           <gml:pos>48.83 -23.2</gml:pos>
                                           <aixm:annotation>
                                             <aixm:Note gml:id="id_dc9039a9-a7ab-452c-ac85-e7e90ea65d94_1_0_B_10">
+                                              <aixm:propertyName xsi:nil="true"/>
                                               <aixm:purpose>REMARK</aixm:purpose>
                                               <aixm:translatedNote>
                                                 <aixm:LinguisticNote gml:id="id_dc9039a9-a7ab-452c-ac85-e7e90ea65d94_1_0_B_11">
@@ -2618,7 +2741,7 @@
           </aixm:geometryComponent>
           <aixm:activation>
             <aixm:AirspaceActivation gml:id="id_dc9039a9-a7ab-452c-ac85-e7e90ea65d94_1_0_B_14">
-              <aixm:timeInterval xsi:nil="true"/>
+              <aixm:timeInterval nilReason="other:H24" xsi:nil="true"/>
               <aixm:annotation xsi:nil="true"/>
               <aixm:specialDateAuthority xsi:nil="true"/>
               <aixm:activity>ATS</aixm:activity>
@@ -2669,7 +2792,7 @@
           <aixm:designatorICAO>NO</aixm:designatorICAO>
           <aixm:controlType>MIL</aixm:controlType>
           <aixm:upperLowerSeparation nilReason="inapplicable" xsi:nil="true"/>
-          <aixm:class xsi:nil="true"/>
+          <aixm:class nilReason="inapplicable" xsi:nil="true"/>
           <aixm:geometryComponent>
             <aixm:AirspaceGeometryComponent gml:id="id_5bd59641-4b7c-44a1-951e-798794fef059_1_0_B_3">
               <aixm:operation nilReason="inapplicable" xsi:nil="true"/>
@@ -2679,8 +2802,12 @@
                 <aixm:AirspaceVolume gml:id="id_5bd59641-4b7c-44a1-951e-798794fef059_1_0_B_4">
                   <aixm:upperLimit uom="FL">135</aixm:upperLimit>
                   <aixm:upperLimitReference>STD</aixm:upperLimitReference>
+                  <aixm:maximumLimit xsi:nil="true"/>
+                  <aixm:maximumLimitReference xsi:nil="true"/>
                   <aixm:lowerLimit uom="FT">1000</aixm:lowerLimit>
                   <aixm:lowerLimitReference>SFC</aixm:lowerLimitReference>
+                  <aixm:minimumLimit xsi:nil="true"/>
+                  <aixm:minimumLimitReference xsi:nil="true"/>
                   <aixm:width nilReason="inapplicable" xsi:nil="true"/>
                   <aixm:horizontalProjection>
                     <aixm:Surface gml:id="id_5bd59641-4b7c-44a1-951e-798794fef059_1_0_B_5" srsName="urn:ogc:def:crs:EPSG::4326">
@@ -2779,6 +2906,7 @@
               </aixm:timeInterval>
               <aixm:annotation xsi:nil="true"/>
               <aixm:specialDateAuthority xlink:href="urn:uuid:709c64da-44e4-47c7-9d57-326a04cbdd3c" xlink:title="REPUBLIC OF DONLON EA STATE"/>
+              <aixm:activity xsi:nil="true"/>
               <aixm:status>INACTIVE</aixm:status>
               <aixm:levels>
                 <aixm:AirspaceLayer gml:id="id_5bd59641-4b7c-44a1-951e-798794fef059_1_0_B_16">
@@ -2821,13 +2949,14 @@
           </aixm:featureLifetime>
           <aixm:type>TMA</aixm:type>
           <aixm:designator>EAMN</aixm:designator>
+          <aixm:localType xsi:nil="true"/>
           <aixm:name>MAGNETO TMA</aixm:name>
           <aixm:designatorICAO>YES</aixm:designatorICAO>
           <aixm:controlType>CIVIL</aixm:controlType>
           <aixm:upperLowerSeparation nilReason="inapplicable" xsi:nil="true"/>
           <aixm:class>
             <aixm:AirspaceLayerClass gml:id="id_f5b4b5c3-2198-44fa-b60f-222f1e1db910_1_0_B_3">
-              <aixm:timeInterval xsi:nil="true"/>
+              <aixm:timeInterval nilReason="other:H24" xsi:nil="true"/>
               <aixm:annotation xsi:nil="true"/>
               <aixm:specialDateAuthority xsi:nil="true"/>
               <aixm:classification>C</aixm:classification>
@@ -2850,6 +2979,14 @@
               <aixm:annotation xsi:nil="true"/>
               <aixm:theAirspaceVolume>
                 <aixm:AirspaceVolume gml:id="id_f5b4b5c3-2198-44fa-b60f-222f1e1db910_1_0_B_6">
+                  <aixm:upperLimit xsi:nil="true"/>
+                  <aixm:upperLimitReference xsi:nil="true"/>
+                  <aixm:maximumLimit xsi:nil="true"/>
+                  <aixm:maximumLimitReference xsi:nil="true"/>
+                  <aixm:lowerLimit xsi:nil="true"/>
+                  <aixm:lowerLimitReference xsi:nil="true"/>
+                  <aixm:minimumLimit xsi:nil="true"/>
+                  <aixm:minimumLimitReference xsi:nil="true"/>
                   <aixm:width nilReason="inapplicable" xsi:nil="true"/>
                   <aixm:contributorAirspace>
                     <aixm:AirspaceVolumeDependency gml:id="id_f5b4b5c3-2198-44fa-b60f-222f1e1db910_1_0_B_7">
@@ -2870,6 +3007,14 @@
               <aixm:annotation xsi:nil="true"/>
               <aixm:theAirspaceVolume>
                 <aixm:AirspaceVolume gml:id="id_f5b4b5c3-2198-44fa-b60f-222f1e1db910_1_0_B_9">
+                  <aixm:upperLimit xsi:nil="true"/>
+                  <aixm:upperLimitReference xsi:nil="true"/>
+                  <aixm:maximumLimit xsi:nil="true"/>
+                  <aixm:maximumLimitReference xsi:nil="true"/>
+                  <aixm:lowerLimit xsi:nil="true"/>
+                  <aixm:lowerLimitReference xsi:nil="true"/>
+                  <aixm:minimumLimit xsi:nil="true"/>
+                  <aixm:minimumLimitReference xsi:nil="true"/>
                   <aixm:width nilReason="inapplicable" xsi:nil="true"/>
                   <aixm:contributorAirspace>
                     <aixm:AirspaceVolumeDependency gml:id="id_f5b4b5c3-2198-44fa-b60f-222f1e1db910_1_0_B_10">
@@ -2890,6 +3035,14 @@
               <aixm:annotation xsi:nil="true"/>
               <aixm:theAirspaceVolume>
                 <aixm:AirspaceVolume gml:id="id_f5b4b5c3-2198-44fa-b60f-222f1e1db910_1_0_B_12">
+                  <aixm:upperLimit xsi:nil="true"/>
+                  <aixm:upperLimitReference xsi:nil="true"/>
+                  <aixm:maximumLimit xsi:nil="true"/>
+                  <aixm:maximumLimitReference xsi:nil="true"/>
+                  <aixm:lowerLimit xsi:nil="true"/>
+                  <aixm:lowerLimitReference xsi:nil="true"/>
+                  <aixm:minimumLimit xsi:nil="true"/>
+                  <aixm:minimumLimitReference xsi:nil="true"/>
                   <aixm:width nilReason="inapplicable" xsi:nil="true"/>
                   <aixm:contributorAirspace>
                     <aixm:AirspaceVolumeDependency gml:id="id_f5b4b5c3-2198-44fa-b60f-222f1e1db910_1_0_B_13">
@@ -2991,13 +3144,14 @@
           </aixm:featureLifetime>
           <aixm:type>TMA_P</aixm:type>
           <aixm:designator>EAMN1</aixm:designator>
+          <aixm:localType xsi:nil="true"/>
           <aixm:name>MAGNETO TMA PART 1</aixm:name>
           <aixm:designatorICAO>NO</aixm:designatorICAO>
           <aixm:controlType>CIVIL</aixm:controlType>
           <aixm:upperLowerSeparation nilReason="inapplicable" xsi:nil="true"/>
           <aixm:class>
             <aixm:AirspaceLayerClass gml:id="id_1a9f2a77-3cbf-456a-bfb9-507e2ee9dac0_1_0_B_3">
-              <aixm:timeInterval xsi:nil="true"/>
+              <aixm:timeInterval nilReason="other:H24" xsi:nil="true"/>
               <aixm:annotation xsi:nil="true"/>
               <aixm:specialDateAuthority xsi:nil="true"/>
               <aixm:classification>C</aixm:classification>
@@ -3022,8 +3176,12 @@
                 <aixm:AirspaceVolume gml:id="id_1a9f2a77-3cbf-456a-bfb9-507e2ee9dac0_1_0_B_6">
                   <aixm:upperLimit uom="FL">460</aixm:upperLimit>
                   <aixm:upperLimitReference>STD</aixm:upperLimitReference>
+                  <aixm:maximumLimit xsi:nil="true"/>
+                  <aixm:maximumLimitReference xsi:nil="true"/>
                   <aixm:lowerLimit uom="FL">210</aixm:lowerLimit>
                   <aixm:lowerLimitReference>STD</aixm:lowerLimitReference>
+                  <aixm:minimumLimit xsi:nil="true"/>
+                  <aixm:minimumLimitReference xsi:nil="true"/>
                   <aixm:width nilReason="inapplicable" xsi:nil="true"/>
                   <aixm:horizontalProjection>
                     <aixm:Surface gml:id="id_1a9f2a77-3cbf-456a-bfb9-507e2ee9dac0_1_0_B_7">
@@ -3151,13 +3309,14 @@
           </aixm:featureLifetime>
           <aixm:type>TMA_P</aixm:type>
           <aixm:designator>EAMN2</aixm:designator>
+          <aixm:localType xsi:nil="true"/>
           <aixm:name>MAGNETO TMA PART 2</aixm:name>
           <aixm:designatorICAO>NO</aixm:designatorICAO>
           <aixm:controlType>CIVIL</aixm:controlType>
           <aixm:upperLowerSeparation nilReason="inapplicable" xsi:nil="true"/>
           <aixm:class>
             <aixm:AirspaceLayerClass gml:id="id_a1ac5e8b-8f42-4ab7-9d4c-d35985c3f9a7_1_0_B_3">
-              <aixm:timeInterval xsi:nil="true"/>
+              <aixm:timeInterval nilReason="other:H24" xsi:nil="true"/>
               <aixm:annotation xsi:nil="true"/>
               <aixm:specialDateAuthority xsi:nil="true"/>
               <aixm:classification>C</aixm:classification>
@@ -3182,8 +3341,12 @@
                 <aixm:AirspaceVolume gml:id="id_a1ac5e8b-8f42-4ab7-9d4c-d35985c3f9a7_1_0_B_6">
                   <aixm:upperLimit uom="FL">460</aixm:upperLimit>
                   <aixm:upperLimitReference>STD</aixm:upperLimitReference>
+                  <aixm:maximumLimit xsi:nil="true"/>
+                  <aixm:maximumLimitReference xsi:nil="true"/>
                   <aixm:lowerLimit uom="FL">210</aixm:lowerLimit>
                   <aixm:lowerLimitReference>STD</aixm:lowerLimitReference>
+                  <aixm:minimumLimit xsi:nil="true"/>
+                  <aixm:minimumLimitReference xsi:nil="true"/>
                   <aixm:width nilReason="inapplicable" xsi:nil="true"/>
                   <aixm:horizontalProjection>
                     <aixm:Surface gml:id="id_a1ac5e8b-8f42-4ab7-9d4c-d35985c3f9a7_1_0_B_7">
@@ -3224,7 +3387,7 @@
           </aixm:geometryComponent>
           <aixm:activation>
             <aixm:AirspaceActivation gml:id="id_a1ac5e8b-8f42-4ab7-9d4c-d35985c3f9a7_1_0_B_11">
-              <aixm:timeInterval xsi:nil="true"/>
+              <aixm:timeInterval nilReason="other:H24" xsi:nil="true"/>
               <aixm:annotation xsi:nil="true"/>
               <aixm:specialDateAuthority xsi:nil="true"/>
               <aixm:activity>ATS</aixm:activity>
@@ -3271,13 +3434,14 @@
           </aixm:featureLifetime>
           <aixm:type>TMA_P</aixm:type>
           <aixm:designator>EAMN3</aixm:designator>
+          <aixm:localType xsi:nil="true"/>
           <aixm:name>MAGNETO TMA PART 3</aixm:name>
           <aixm:designatorICAO>NO</aixm:designatorICAO>
           <aixm:controlType>CIVIL</aixm:controlType>
           <aixm:upperLowerSeparation nilReason="inapplicable" xsi:nil="true"/>
           <aixm:class>
             <aixm:AirspaceLayerClass gml:id="id_95a0bfcf-4706-49e2-84df-48bf3c90c025_1_0_B_3">
-              <aixm:timeInterval xsi:nil="true"/>
+              <aixm:timeInterval nilReason="other:H24" xsi:nil="true"/>
               <aixm:annotation xsi:nil="true"/>
               <aixm:specialDateAuthority xsi:nil="true"/>
               <aixm:classification>C</aixm:classification>
@@ -3302,8 +3466,12 @@
                 <aixm:AirspaceVolume gml:id="id_95a0bfcf-4706-49e2-84df-48bf3c90c025_1_0_B_6">
                   <aixm:upperLimit uom="FL">460</aixm:upperLimit>
                   <aixm:upperLimitReference>STD</aixm:upperLimitReference>
+                  <aixm:maximumLimit xsi:nil="true"/>
+                  <aixm:maximumLimitReference xsi:nil="true"/>
                   <aixm:lowerLimit uom="FL">210</aixm:lowerLimit>
                   <aixm:lowerLimitReference>STD</aixm:lowerLimitReference>
+                  <aixm:minimumLimit xsi:nil="true"/>
+                  <aixm:minimumLimitReference xsi:nil="true"/>
                   <aixm:width nilReason="inapplicable" xsi:nil="true"/>
                   <aixm:horizontalProjection>
                     <aixm:Surface gml:id="id_95a0bfcf-4706-49e2-84df-48bf3c90c025_1_0_B_7">
@@ -3344,7 +3512,7 @@
           </aixm:geometryComponent>
           <aixm:activation>
             <aixm:AirspaceActivation gml:id="id_95a0bfcf-4706-49e2-84df-48bf3c90c025_1_0_B_11">
-              <aixm:timeInterval xsi:nil="true"/>
+              <aixm:timeInterval nilReason="other:H24" xsi:nil="true"/>
               <aixm:annotation xsi:nil="true"/>
               <aixm:specialDateAuthority xsi:nil="true"/>
               <aixm:activity>ATS</aixm:activity>
@@ -3390,13 +3558,14 @@
           </aixm:featureLifetime>
           <aixm:type>CTR</aixm:type>
           <aixm:designator>EADD</aixm:designator>
+          <aixm:localType xsi:nil="true"/>
           <aixm:name>DONLON CTR</aixm:name>
           <aixm:designatorICAO>YES</aixm:designatorICAO>
           <aixm:controlType>CIVIL</aixm:controlType>
           <aixm:upperLowerSeparation nilReason="inapplicable" xsi:nil="true"/>
           <aixm:class>
             <aixm:AirspaceLayerClass gml:id="id_94af4c2e-75b0-4274-a8ef-9872329b5680_1_0_B_3">
-              <aixm:timeInterval xsi:nil="true"/>
+              <aixm:timeInterval nilReason="other:H24" xsi:nil="true"/>
               <aixm:annotation xsi:nil="true"/>
               <aixm:specialDateAuthority xsi:nil="true"/>
               <aixm:classification>D</aixm:classification>
@@ -3421,8 +3590,12 @@
                 <aixm:AirspaceVolume gml:id="id_94af4c2e-75b0-4274-a8ef-9872329b5680_1_0_B_6">
                   <aixm:upperLimit uom="FT">3000</aixm:upperLimit>
                   <aixm:upperLimitReference>MSL</aixm:upperLimitReference>
+                  <aixm:maximumLimit xsi:nil="true"/>
+                  <aixm:maximumLimitReference xsi:nil="true"/>
                   <aixm:lowerLimit>GND</aixm:lowerLimit>
                   <aixm:lowerLimitReference nilReason="inapplicable" xsi:nil="true"/>
+                  <aixm:minimumLimit xsi:nil="true"/>
+                  <aixm:minimumLimitReference xsi:nil="true"/>
                   <aixm:width nilReason="inapplicable" xsi:nil="true"/>
                   <aixm:horizontalProjection>
                     <aixm:Surface gml:id="id_94af4c2e-75b0-4274-a8ef-9872329b5680_1_0_B_7" srsName="urn:ogc:def:crs:EPSG::4326">
@@ -3439,6 +3612,7 @@
                                           <gml:pos>52.37166667 -31.94944444</gml:pos>
                                           <aixm:annotation>
                                             <aixm:Note gml:id="id_94af4c2e-75b0-4274-a8ef-9872329b5680_1_0_B_10">
+                                              <aixm:propertyName xsi:nil="true"/>
                                               <aixm:purpose>REMARK</aixm:purpose>
                                               <aixm:translatedNote>
                                                 <aixm:LinguisticNote gml:id="id_94af4c2e-75b0-4274-a8ef-9872329b5680_1_0_B_11">
@@ -3657,13 +3831,14 @@
           </aixm:featureLifetime>
           <aixm:type>CTR</aixm:type>
           <aixm:designator>EADA</aixm:designator>
+          <aixm:localType xsi:nil="true"/>
           <aixm:name>AKVIN CTR</aixm:name>
           <aixm:designatorICAO>YES</aixm:designatorICAO>
           <aixm:controlType>CIVIL</aixm:controlType>
           <aixm:upperLowerSeparation nilReason="inapplicable" xsi:nil="true"/>
           <aixm:class>
             <aixm:AirspaceLayerClass gml:id="id_5c1cdcb7-ab12-4e60-b500-3a6463bbee77_1_0_B_3">
-              <aixm:timeInterval xsi:nil="true"/>
+              <aixm:timeInterval nilReason="other:H24" xsi:nil="true"/>
               <aixm:annotation xsi:nil="true"/>
               <aixm:specialDateAuthority xsi:nil="true"/>
               <aixm:classification>D</aixm:classification>
@@ -3688,8 +3863,12 @@
                 <aixm:AirspaceVolume gml:id="id_5c1cdcb7-ab12-4e60-b500-3a6463bbee77_1_0_B_6">
                   <aixm:upperLimit uom="FT">3000</aixm:upperLimit>
                   <aixm:upperLimitReference>MSL</aixm:upperLimitReference>
+                  <aixm:maximumLimit xsi:nil="true"/>
+                  <aixm:maximumLimitReference xsi:nil="true"/>
                   <aixm:lowerLimit>GND</aixm:lowerLimit>
                   <aixm:lowerLimitReference nilReason="inapplicable" xsi:nil="true"/>
+                  <aixm:minimumLimit xsi:nil="true"/>
+                  <aixm:minimumLimitReference xsi:nil="true"/>
                   <aixm:width nilReason="inapplicable" xsi:nil="true"/>
                   <aixm:horizontalProjection>
                     <aixm:Surface gml:id="id_5c1cdcb7-ab12-4e60-b500-3a6463bbee77_1_0_B_7" srsName="urn:ogc:def:crs:EPSG::4326">
@@ -3706,6 +3885,7 @@
                                           <gml:pos>52.60166667 -32.92</gml:pos>
                                           <aixm:annotation>
                                             <aixm:Note gml:id="id_5c1cdcb7-ab12-4e60-b500-3a6463bbee77_1_0_B_10">
+                                              <aixm:propertyName xsi:nil="true"/>
                                               <aixm:purpose>REMARK</aixm:purpose>
                                               <aixm:translatedNote>
                                                 <aixm:LinguisticNote gml:id="id_5c1cdcb7-ab12-4e60-b500-3a6463bbee77_1_0_B_11">
@@ -3821,13 +4001,14 @@
           </aixm:featureLifetime>
           <aixm:type>CTA</aixm:type>
           <aixm:designator>EADD</aixm:designator>
+          <aixm:localType xsi:nil="true"/>
           <aixm:name>DONLON CTA</aixm:name>
           <aixm:designatorICAO>YES</aixm:designatorICAO>
           <aixm:controlType>CIVIL</aixm:controlType>
           <aixm:upperLowerSeparation nilReason="inapplicable" xsi:nil="true"/>
           <aixm:class>
             <aixm:AirspaceLayerClass gml:id="id_ea948655-4f84-47c2-af10-9ec5f2d686a8_1_0_B_3">
-              <aixm:timeInterval xsi:nil="true"/>
+              <aixm:timeInterval nilReason="other:H24" xsi:nil="true"/>
               <aixm:annotation xsi:nil="true"/>
               <aixm:specialDateAuthority xsi:nil="true"/>
               <aixm:classification>C</aixm:classification>
@@ -3850,6 +4031,14 @@
               <aixm:annotation xsi:nil="true"/>
               <aixm:theAirspaceVolume>
                 <aixm:AirspaceVolume gml:id="id_ea948655-4f84-47c2-af10-9ec5f2d686a8_1_0_B_6">
+                  <aixm:upperLimit xsi:nil="true"/>
+                  <aixm:upperLimitReference xsi:nil="true"/>
+                  <aixm:maximumLimit xsi:nil="true"/>
+                  <aixm:maximumLimitReference xsi:nil="true"/>
+                  <aixm:lowerLimit xsi:nil="true"/>
+                  <aixm:lowerLimitReference xsi:nil="true"/>
+                  <aixm:minimumLimit xsi:nil="true"/>
+                  <aixm:minimumLimitReference xsi:nil="true"/>
                   <aixm:width nilReason="inapplicable" xsi:nil="true"/>
                   <aixm:contributorAirspace>
                     <aixm:AirspaceVolumeDependency gml:id="id_ea948655-4f84-47c2-af10-9ec5f2d686a8_1_0_B_7">
@@ -3870,6 +4059,14 @@
               <aixm:annotation xsi:nil="true"/>
               <aixm:theAirspaceVolume>
                 <aixm:AirspaceVolume gml:id="id_ea948655-4f84-47c2-af10-9ec5f2d686a8_1_0_B_9">
+                  <aixm:upperLimit xsi:nil="true"/>
+                  <aixm:upperLimitReference xsi:nil="true"/>
+                  <aixm:maximumLimit xsi:nil="true"/>
+                  <aixm:maximumLimitReference xsi:nil="true"/>
+                  <aixm:lowerLimit xsi:nil="true"/>
+                  <aixm:lowerLimitReference xsi:nil="true"/>
+                  <aixm:minimumLimit xsi:nil="true"/>
+                  <aixm:minimumLimitReference xsi:nil="true"/>
                   <aixm:width nilReason="inapplicable" xsi:nil="true"/>
                   <aixm:contributorAirspace>
                     <aixm:AirspaceVolumeDependency gml:id="id_ea948655-4f84-47c2-af10-9ec5f2d686a8_1_0_B_10">
@@ -3911,13 +4108,14 @@
           </aixm:featureLifetime>
           <aixm:type>CTA_P</aixm:type>
           <aixm:designator>EADD1</aixm:designator>
+          <aixm:localType xsi:nil="true"/>
           <aixm:name>SECTOR DONLON EAST</aixm:name>
           <aixm:designatorICAO>NO</aixm:designatorICAO>
           <aixm:controlType>CIVIL</aixm:controlType>
           <aixm:upperLowerSeparation nilReason="inapplicable" xsi:nil="true"/>
           <aixm:class>
             <aixm:AirspaceLayerClass gml:id="id_278c58f9-4457-4fd0-afce-73fd9220f662_1_0_B_3">
-              <aixm:timeInterval xsi:nil="true"/>
+              <aixm:timeInterval nilReason="other:H24" xsi:nil="true"/>
               <aixm:annotation xsi:nil="true"/>
               <aixm:specialDateAuthority xsi:nil="true"/>
               <aixm:classification>C</aixm:classification>
@@ -3942,8 +4140,12 @@
                 <aixm:AirspaceVolume gml:id="id_278c58f9-4457-4fd0-afce-73fd9220f662_1_0_B_6">
                   <aixm:upperLimit uom="FL">460</aixm:upperLimit>
                   <aixm:upperLimitReference>STD</aixm:upperLimitReference>
+                  <aixm:maximumLimit xsi:nil="true"/>
+                  <aixm:maximumLimitReference xsi:nil="true"/>
                   <aixm:lowerLimit uom="FL">030</aixm:lowerLimit>
                   <aixm:lowerLimitReference>STD</aixm:lowerLimitReference>
+                  <aixm:minimumLimit xsi:nil="true"/>
+                  <aixm:minimumLimitReference xsi:nil="true"/>
                   <aixm:width nilReason="inapplicable" xsi:nil="true"/>
                   <aixm:horizontalProjection>
                     <aixm:Surface gml:id="id_278c58f9-4457-4fd0-afce-73fd9220f662_1_0_B_7" srsName="urn:ogc:def:crs:EPSG::4326">
@@ -3984,7 +4186,7 @@
           </aixm:geometryComponent>
           <aixm:activation>
             <aixm:AirspaceActivation gml:id="id_278c58f9-4457-4fd0-afce-73fd9220f662_1_0_B_11">
-              <aixm:timeInterval xsi:nil="true"/>
+              <aixm:timeInterval nilReason="other:H24" xsi:nil="true"/>
               <aixm:annotation xsi:nil="true"/>
               <aixm:specialDateAuthority xsi:nil="true"/>
               <aixm:activity>ATS</aixm:activity>
@@ -4030,13 +4232,14 @@
           </aixm:featureLifetime>
           <aixm:type>CTA_P</aixm:type>
           <aixm:designator>EADD2</aixm:designator>
+          <aixm:localType xsi:nil="true"/>
           <aixm:name>SECTOR DONLON WEST</aixm:name>
           <aixm:designatorICAO>NO</aixm:designatorICAO>
           <aixm:controlType>CIVIL</aixm:controlType>
           <aixm:upperLowerSeparation nilReason="inapplicable" xsi:nil="true"/>
           <aixm:class>
             <aixm:AirspaceLayerClass gml:id="id_4dc86467-9967-4e63-b8ec-e33c95eddbfe_1_0_B_3">
-              <aixm:timeInterval xsi:nil="true"/>
+              <aixm:timeInterval nilReason="other:H24" xsi:nil="true"/>
               <aixm:annotation xsi:nil="true"/>
               <aixm:specialDateAuthority xsi:nil="true"/>
               <aixm:classification>C</aixm:classification>
@@ -4061,8 +4264,12 @@
                 <aixm:AirspaceVolume gml:id="id_4dc86467-9967-4e63-b8ec-e33c95eddbfe_1_0_B_6">
                   <aixm:upperLimit uom="FL">460</aixm:upperLimit>
                   <aixm:upperLimitReference>STD</aixm:upperLimitReference>
+                  <aixm:maximumLimit xsi:nil="true"/>
+                  <aixm:maximumLimitReference xsi:nil="true"/>
                   <aixm:lowerLimit uom="FL">050</aixm:lowerLimit>
                   <aixm:lowerLimitReference>STD</aixm:lowerLimitReference>
+                  <aixm:minimumLimit xsi:nil="true"/>
+                  <aixm:minimumLimitReference xsi:nil="true"/>
                   <aixm:width nilReason="inapplicable" xsi:nil="true"/>
                   <aixm:horizontalProjection>
                     <aixm:Surface gml:id="id_4dc86467-9967-4e63-b8ec-e33c95eddbfe_1_0_B_7" srsName="urn:ogc:def:crs:EPSG::4326">
@@ -4103,7 +4310,7 @@
           </aixm:geometryComponent>
           <aixm:activation>
             <aixm:AirspaceActivation gml:id="id_4dc86467-9967-4e63-b8ec-e33c95eddbfe_1_0_B_11">
-              <aixm:timeInterval xsi:nil="true"/>
+              <aixm:timeInterval nilReason="other:H24" xsi:nil="true"/>
               <aixm:annotation xsi:nil="true"/>
               <aixm:specialDateAuthority xsi:nil="true"/>
               <aixm:activity>ATS</aixm:activity>
@@ -4149,13 +4356,14 @@
           </aixm:featureLifetime>
           <aixm:type>ATZ</aixm:type>
           <aixm:designator>EADH</aixm:designator>
+          <aixm:localType xsi:nil="true"/>
           <aixm:name>DONLON ATZ</aixm:name>
           <aixm:designatorICAO>YES</aixm:designatorICAO>
           <aixm:controlType>CIVIL</aixm:controlType>
           <aixm:upperLowerSeparation nilReason="inapplicable" xsi:nil="true"/>
           <aixm:class>
             <aixm:AirspaceLayerClass gml:id="id_41397d91-7397-4c8e-9a89-25512d12dd7a_1_0_B_3">
-              <aixm:timeInterval xsi:nil="true"/>
+              <aixm:timeInterval nilReason="other:H24" xsi:nil="true"/>
               <aixm:annotation xsi:nil="true"/>
               <aixm:specialDateAuthority xsi:nil="true"/>
               <aixm:classification>D</aixm:classification>
@@ -4180,8 +4388,12 @@
                 <aixm:AirspaceVolume gml:id="id_41397d91-7397-4c8e-9a89-25512d12dd7a_1_0_B_6">
                   <aixm:upperLimit uom="M">150</aixm:upperLimit>
                   <aixm:upperLimitReference>MSL</aixm:upperLimitReference>
+                  <aixm:maximumLimit xsi:nil="true"/>
+                  <aixm:maximumLimitReference xsi:nil="true"/>
                   <aixm:lowerLimit>GND</aixm:lowerLimit>
                   <aixm:lowerLimitReference nilReason="inapplicable" xsi:nil="true"/>
+                  <aixm:minimumLimit xsi:nil="true"/>
+                  <aixm:minimumLimitReference xsi:nil="true"/>
                   <aixm:width nilReason="inapplicable" xsi:nil="true"/>
                   <aixm:horizontalProjection>
                     <aixm:Surface gml:id="id_41397d91-7397-4c8e-9a89-25512d12dd7a_1_0_B_7" srsName="urn:ogc:def:crs:EPSG::4326">
@@ -4198,6 +4410,7 @@
                                           <gml:pos>52.28888889 -32.035</gml:pos>
                                           <aixm:annotation>
                                             <aixm:Note gml:id="id_41397d91-7397-4c8e-9a89-25512d12dd7a_1_0_B_10">
+                                              <aixm:propertyName xsi:nil="true"/>
                                               <aixm:purpose>REMARK</aixm:purpose>
                                               <aixm:translatedNote>
                                                 <aixm:LinguisticNote gml:id="id_41397d91-7397-4c8e-9a89-25512d12dd7a_1_0_B_11">
@@ -4475,7 +4688,7 @@
           <aixm:designatorICAO>NO</aixm:designatorICAO>
           <aixm:controlType>MIL</aixm:controlType>
           <aixm:upperLowerSeparation nilReason="inapplicable" xsi:nil="true"/>
-          <aixm:class xsi:nil="true"/>
+          <aixm:class nilReason="inapplicable" xsi:nil="true"/>
           <aixm:geometryComponent>
             <aixm:AirspaceGeometryComponent gml:id="id_248cef85-97c0-4498-b530-a215aa0b8e69_1_0_B_3">
               <aixm:operation nilReason="inapplicable" xsi:nil="true"/>
@@ -4485,8 +4698,12 @@
                 <aixm:AirspaceVolume gml:id="id_248cef85-97c0-4498-b530-a215aa0b8e69_1_0_B_4">
                   <aixm:upperLimit uom="FL">450</aixm:upperLimit>
                   <aixm:upperLimitReference>STD</aixm:upperLimitReference>
+                  <aixm:maximumLimit xsi:nil="true"/>
+                  <aixm:maximumLimitReference xsi:nil="true"/>
                   <aixm:lowerLimit uom="M">700</aixm:lowerLimit>
                   <aixm:lowerLimitReference>SFC</aixm:lowerLimitReference>
+                  <aixm:minimumLimit xsi:nil="true"/>
+                  <aixm:minimumLimitReference xsi:nil="true"/>
                   <aixm:width nilReason="inapplicable" xsi:nil="true"/>
                   <aixm:horizontalProjection>
                     <aixm:Surface gml:id="id_248cef85-97c0-4498-b530-a215aa0b8e69_1_0_B_5" srsName="urn:ogc:def:crs:EPSG::4326">
@@ -4697,6 +4914,7 @@
           </aixm:activation>
           <aixm:annotation>
             <aixm:Note gml:id="id_248cef85-97c0-4498-b530-a215aa0b8e69_1_0_B_25">
+              <aixm:propertyName xsi:nil="true"/>
               <aixm:purpose>REMARK</aixm:purpose>
               <aixm:translatedNote>
                 <aixm:LinguisticNote gml:id="id_248cef85-97c0-4498-b530-a215aa0b8e69_1_0_B_26">
@@ -4736,7 +4954,7 @@
           <aixm:designatorICAO>NO</aixm:designatorICAO>
           <aixm:controlType>MIL</aixm:controlType>
           <aixm:upperLowerSeparation nilReason="inapplicable" xsi:nil="true"/>
-          <aixm:class xsi:nil="true"/>
+          <aixm:class nilReason="inapplicable" xsi:nil="true"/>
           <aixm:geometryComponent>
             <aixm:AirspaceGeometryComponent gml:id="id_bfdcf352-db65-4050-89f5-e32497143efc_1_0_B_3">
               <aixm:operation nilReason="inapplicable" xsi:nil="true"/>
@@ -4746,8 +4964,12 @@
                 <aixm:AirspaceVolume gml:id="id_bfdcf352-db65-4050-89f5-e32497143efc_1_0_B_4">
                   <aixm:upperLimit uom="FL">450</aixm:upperLimit>
                   <aixm:upperLimitReference>STD</aixm:upperLimitReference>
+                  <aixm:maximumLimit xsi:nil="true"/>
+                  <aixm:maximumLimitReference xsi:nil="true"/>
                   <aixm:lowerLimit uom="M">700</aixm:lowerLimit>
                   <aixm:lowerLimitReference>SFC</aixm:lowerLimitReference>
+                  <aixm:minimumLimit xsi:nil="true"/>
+                  <aixm:minimumLimitReference xsi:nil="true"/>
                   <aixm:width nilReason="inapplicable" xsi:nil="true"/>
                   <aixm:horizontalProjection>
                     <aixm:Surface gml:id="id_bfdcf352-db65-4050-89f5-e32497143efc_1_0_B_5" srsName="urn:ogc:def:crs:EPSG::4326">
@@ -4940,6 +5162,7 @@
               </aixm:timeInterval>
               <aixm:annotation xsi:nil="true"/>
               <aixm:specialDateAuthority xlink:href="urn:uuid:709c64da-44e4-47c7-9d57-326a04cbdd3c" xlink:title="REPUBLIC OF DONLON EA STATE"/>
+              <aixm:activity xsi:nil="true"/>
               <aixm:status>INACTIVE</aixm:status>
               <aixm:levels>
                 <aixm:AirspaceLayer gml:id="id_bfdcf352-db65-4050-89f5-e32497143efc_1_0_B_24">
@@ -4957,6 +5180,7 @@
           </aixm:activation>
           <aixm:annotation>
             <aixm:Note gml:id="id_bfdcf352-db65-4050-89f5-e32497143efc_1_0_B_25">
+              <aixm:propertyName xsi:nil="true"/>
               <aixm:purpose>REMARK</aixm:purpose>
               <aixm:translatedNote>
                 <aixm:LinguisticNote gml:id="id_bfdcf352-db65-4050-89f5-e32497143efc_1_0_B_26">
@@ -4996,7 +5220,7 @@
           <aixm:designatorICAO>NO</aixm:designatorICAO>
           <aixm:controlType>MIL</aixm:controlType>
           <aixm:upperLowerSeparation nilReason="inapplicable" xsi:nil="true"/>
-          <aixm:class xsi:nil="true"/>
+          <aixm:class nilReason="inapplicable" xsi:nil="true"/>
           <aixm:geometryComponent>
             <aixm:AirspaceGeometryComponent gml:id="id_43816478-b036-4693-838c-a6732ad34e2d_1_0_B_3">
               <aixm:operation nilReason="inapplicable" xsi:nil="true"/>
@@ -5006,8 +5230,12 @@
                 <aixm:AirspaceVolume gml:id="id_43816478-b036-4693-838c-a6732ad34e2d_1_0_B_4">
                   <aixm:upperLimit uom="FL">450</aixm:upperLimit>
                   <aixm:upperLimitReference>STD</aixm:upperLimitReference>
+                  <aixm:maximumLimit xsi:nil="true"/>
+                  <aixm:maximumLimitReference xsi:nil="true"/>
                   <aixm:lowerLimit uom="M">700</aixm:lowerLimit>
                   <aixm:lowerLimitReference>SFC</aixm:lowerLimitReference>
+                  <aixm:minimumLimit xsi:nil="true"/>
+                  <aixm:minimumLimitReference xsi:nil="true"/>
                   <aixm:width nilReason="inapplicable" xsi:nil="true"/>
                   <aixm:horizontalProjection>
                     <aixm:Surface gml:id="id_43816478-b036-4693-838c-a6732ad34e2d_1_0_B_5" srsName="urn:ogc:def:crs:EPSG::4326">
@@ -5200,6 +5428,7 @@
               </aixm:timeInterval>
               <aixm:annotation xsi:nil="true"/>
               <aixm:specialDateAuthority xlink:href="urn:uuid:709c64da-44e4-47c7-9d57-326a04cbdd3c" xlink:title="REPUBLIC OF DONLON EA STATE"/>
+              <aixm:activity xsi:nil="true"/>
               <aixm:status>INACTIVE</aixm:status>
               <aixm:levels>
                 <aixm:AirspaceLayer gml:id="id_43816478-b036-4693-838c-a6732ad34e2d_1_0_B_24">
@@ -5217,6 +5446,7 @@
           </aixm:activation>
           <aixm:annotation>
             <aixm:Note gml:id="id_43816478-b036-4693-838c-a6732ad34e2d_1_0_B_25">
+              <aixm:propertyName xsi:nil="true"/>
               <aixm:purpose>REMARK</aixm:purpose>
               <aixm:translatedNote>
                 <aixm:LinguisticNote gml:id="id_43816478-b036-4693-838c-a6732ad34e2d_1_0_B_26">
@@ -5256,7 +5486,7 @@
           <aixm:designatorICAO>NO</aixm:designatorICAO>
           <aixm:controlType>MIL</aixm:controlType>
           <aixm:upperLowerSeparation nilReason="inapplicable" xsi:nil="true"/>
-          <aixm:class xsi:nil="true"/>
+          <aixm:class nilReason="inapplicable" xsi:nil="true"/>
           <aixm:geometryComponent>
             <aixm:AirspaceGeometryComponent gml:id="id_b2310985-18a8-492f-9394-a0f911a5bb7a_1_0_B_3">
               <aixm:operation nilReason="inapplicable" xsi:nil="true"/>
@@ -5266,8 +5496,12 @@
                 <aixm:AirspaceVolume gml:id="id_b2310985-18a8-492f-9394-a0f911a5bb7a_1_0_B_4">
                   <aixm:upperLimit>UNL</aixm:upperLimit>
                   <aixm:upperLimitReference nilReason="inapplicable" xsi:nil="true"/>
+                  <aixm:maximumLimit xsi:nil="true"/>
+                  <aixm:maximumLimitReference xsi:nil="true"/>
                   <aixm:lowerLimit>GND</aixm:lowerLimit>
                   <aixm:lowerLimitReference nilReason="inapplicable" xsi:nil="true"/>
+                  <aixm:minimumLimit xsi:nil="true"/>
+                  <aixm:minimumLimitReference xsi:nil="true"/>
                   <aixm:width nilReason="inapplicable" xsi:nil="true"/>
                   <aixm:horizontalProjection>
                     <aixm:Surface gml:id="id_b2310985-18a8-492f-9394-a0f911a5bb7a_1_0_B_5" srsName="urn:ogc:def:crs:EPSG::4326">
@@ -5317,7 +5551,7 @@
           </aixm:geometryComponent>
           <aixm:activation>
             <aixm:AirspaceActivation gml:id="id_b2310985-18a8-492f-9394-a0f911a5bb7a_1_0_B_9">
-              <aixm:timeInterval xsi:nil="true"/>
+              <aixm:timeInterval nilReason="other:NOTAM" xsi:nil="true"/>
               <aixm:annotation>
                 <aixm:Note gml:id="id_b2310985-18a8-492f-9394-a0f911a5bb7a_1_0_B_10">
                   <aixm:propertyName>timeInterval</aixm:propertyName>
@@ -5370,6 +5604,7 @@
           </aixm:annotation>
           <aixm:annotation>
             <aixm:Note gml:id="id_b2310985-18a8-492f-9394-a0f911a5bb7a_1_0_B_17">
+              <aixm:propertyName xsi:nil="true"/>
               <aixm:purpose>WARNING</aixm:purpose>
               <aixm:translatedNote>
                 <aixm:LinguisticNote gml:id="id_b2310985-18a8-492f-9394-a0f911a5bb7a_1_0_B_18">
@@ -5409,7 +5644,7 @@
           <aixm:designatorICAO>NO</aixm:designatorICAO>
           <aixm:controlType>MIL</aixm:controlType>
           <aixm:upperLowerSeparation nilReason="inapplicable" xsi:nil="true"/>
-          <aixm:class xsi:nil="true"/>
+          <aixm:class nilReason="inapplicable" xsi:nil="true"/>
           <aixm:geometryComponent>
             <aixm:AirspaceGeometryComponent gml:id="id_e63c5350-550a-4e80-b29a-8a184c6daee2_1_0_B_3">
               <aixm:operation nilReason="inapplicable" xsi:nil="true"/>
@@ -5419,8 +5654,12 @@
                 <aixm:AirspaceVolume gml:id="id_e63c5350-550a-4e80-b29a-8a184c6daee2_1_0_B_4">
                   <aixm:upperLimit>UNL</aixm:upperLimit>
                   <aixm:upperLimitReference nilReason="inapplicable" xsi:nil="true"/>
+                  <aixm:maximumLimit xsi:nil="true"/>
+                  <aixm:maximumLimitReference xsi:nil="true"/>
                   <aixm:lowerLimit>GND</aixm:lowerLimit>
                   <aixm:lowerLimitReference nilReason="inapplicable" xsi:nil="true"/>
+                  <aixm:minimumLimit xsi:nil="true"/>
+                  <aixm:minimumLimitReference xsi:nil="true"/>
                   <aixm:width nilReason="inapplicable" xsi:nil="true"/>
                   <aixm:horizontalProjection>
                     <aixm:Surface gml:id="id_e63c5350-550a-4e80-b29a-8a184c6daee2_1_0_B_5">
@@ -5470,7 +5709,7 @@
           </aixm:geometryComponent>
           <aixm:activation>
             <aixm:AirspaceActivation gml:id="id_e63c5350-550a-4e80-b29a-8a184c6daee2_1_0_B_9">
-              <aixm:timeInterval xsi:nil="true"/>
+              <aixm:timeInterval nilReason="other:NOTAM" xsi:nil="true"/>
               <aixm:annotation>
                 <aixm:Note gml:id="id_e63c5350-550a-4e80-b29a-8a184c6daee2_1_0_B_10">
                   <aixm:propertyName>timeInterval</aixm:propertyName>
@@ -5523,6 +5762,7 @@
           </aixm:annotation>
           <aixm:annotation>
             <aixm:Note gml:id="id_e63c5350-550a-4e80-b29a-8a184c6daee2_1_0_B_17">
+              <aixm:propertyName xsi:nil="true"/>
               <aixm:purpose>WARNING</aixm:purpose>
               <aixm:translatedNote>
                 <aixm:LinguisticNote gml:id="id_e63c5350-550a-4e80-b29a-8a184c6daee2_1_0_B_18">
@@ -5557,11 +5797,12 @@
           </aixm:featureLifetime>
           <aixm:type>ADIZ</aixm:type>
           <aixm:designator>EAZ1</aixm:designator>
+          <aixm:localType xsi:nil="true"/>
           <aixm:name>AMSWELL ADIZ SOUTH</aixm:name>
           <aixm:designatorICAO>NO</aixm:designatorICAO>
           <aixm:controlType>MIL</aixm:controlType>
           <aixm:upperLowerSeparation nilReason="inapplicable" xsi:nil="true"/>
-          <aixm:class xsi:nil="true"/>
+          <aixm:class nilReason="inapplicable" xsi:nil="true"/>
           <aixm:geometryComponent>
             <aixm:AirspaceGeometryComponent gml:id="id_c9dab1e4-5cfb-479c-95ef-adb59fec07c5_1_0_B_3">
               <aixm:operation nilReason="inapplicable" xsi:nil="true"/>
@@ -5571,8 +5812,12 @@
                 <aixm:AirspaceVolume gml:id="id_c9dab1e4-5cfb-479c-95ef-adb59fec07c5_1_0_B_4">
                   <aixm:upperLimit>UNL</aixm:upperLimit>
                   <aixm:upperLimitReference nilReason="inapplicable" xsi:nil="true"/>
+                  <aixm:maximumLimit xsi:nil="true"/>
+                  <aixm:maximumLimitReference xsi:nil="true"/>
                   <aixm:lowerLimit>GND</aixm:lowerLimit>
                   <aixm:lowerLimitReference nilReason="inapplicable" xsi:nil="true"/>
+                  <aixm:minimumLimit xsi:nil="true"/>
+                  <aixm:minimumLimitReference xsi:nil="true"/>
                   <aixm:width nilReason="inapplicable" xsi:nil="true"/>
                   <aixm:horizontalProjection>
                     <aixm:Surface gml:id="id_c9dab1e4-5cfb-479c-95ef-adb59fec07c5_1_0_B_5" srsName="urn:ogc:def:crs:EPSG::4326">
@@ -5616,6 +5861,7 @@
               </aixm:timeInterval>
               <aixm:annotation xsi:nil="true"/>
               <aixm:specialDateAuthority xsi:nil="true"/>
+              <aixm:activity xsi:nil="true"/>
               <aixm:status>ACTIVE</aixm:status>
               <aixm:levels>
                 <aixm:AirspaceLayer gml:id="id_c9dab1e4-5cfb-479c-95ef-adb59fec07c5_1_0_B_9">
@@ -5633,6 +5879,7 @@
           </aixm:activation>
           <aixm:annotation>
             <aixm:Note gml:id="id_c9dab1e4-5cfb-479c-95ef-adb59fec07c5_1_0_B_10">
+              <aixm:propertyName xsi:nil="true"/>
               <aixm:purpose>WARNING</aixm:purpose>
               <aixm:translatedNote>
                 <aixm:LinguisticNote gml:id="id_c9dab1e4-5cfb-479c-95ef-adb59fec07c5_1_0_B_11">
@@ -5643,6 +5890,7 @@
           </aixm:annotation>
           <aixm:annotation>
             <aixm:Note gml:id="id_c9dab1e4-5cfb-479c-95ef-adb59fec07c5_1_0_B_12">
+              <aixm:propertyName xsi:nil="true"/>
               <aixm:purpose>WARNING</aixm:purpose>
               <aixm:translatedNote>
                 <aixm:LinguisticNote gml:id="id_c9dab1e4-5cfb-479c-95ef-adb59fec07c5_1_0_B_13">
@@ -5677,13 +5925,14 @@
           </aixm:featureLifetime>
           <aixm:type>HTZ</aixm:type>
           <aixm:designator>EAHTZCB</aixm:designator>
+          <aixm:localType xsi:nil="true"/>
           <aixm:name>CAYBIS HELICOPTER TRAFFIC ZONE</aixm:name>
           <aixm:designatorICAO>NO</aixm:designatorICAO>
           <aixm:controlType nilReason="unknown" xsi:nil="true"/>
           <aixm:upperLowerSeparation nilReason="inapplicable" xsi:nil="true"/>
           <aixm:class>
             <aixm:AirspaceLayerClass gml:id="id_2d637437-ae27-459e-ae28-0a0e0257ecd2_1_0_B_3">
-              <aixm:timeInterval xsi:nil="true"/>
+              <aixm:timeInterval nilReason="other:H24" xsi:nil="true"/>
               <aixm:annotation xsi:nil="true"/>
               <aixm:specialDateAuthority xsi:nil="true"/>
               <aixm:classification>D</aixm:classification>
@@ -5708,8 +5957,12 @@
                 <aixm:AirspaceVolume gml:id="id_2d637437-ae27-459e-ae28-0a0e0257ecd2_1_0_B_6">
                   <aixm:upperLimit uom="M">3000</aixm:upperLimit>
                   <aixm:upperLimitReference>SFC</aixm:upperLimitReference>
+                  <aixm:maximumLimit xsi:nil="true"/>
+                  <aixm:maximumLimitReference xsi:nil="true"/>
                   <aixm:lowerLimit>GND</aixm:lowerLimit>
                   <aixm:lowerLimitReference nilReason="inapplicable" xsi:nil="true"/>
+                  <aixm:minimumLimit xsi:nil="true"/>
+                  <aixm:minimumLimitReference xsi:nil="true"/>
                   <aixm:width nilReason="inapplicable" xsi:nil="true"/>
                   <aixm:horizontalProjection>
                     <aixm:Surface gml:id="id_2d637437-ae27-459e-ae28-0a0e0257ecd2_1_0_B_7" srsName="urn:ogc:def:crs:EPSG::4326">
@@ -5792,6 +6045,7 @@
               </aixm:timeInterval>
               <aixm:annotation xsi:nil="true"/>
               <aixm:specialDateAuthority xlink:href="urn:uuid:709c64da-44e4-47c7-9d57-326a04cbdd3c" xlink:title="REPUBLIC OF DONLON EA STATE"/>
+              <aixm:activity xsi:nil="true"/>
               <aixm:status>INACTIVE</aixm:status>
               <aixm:levels>
                 <aixm:AirspaceLayer gml:id="id_2d637437-ae27-459e-ae28-0a0e0257ecd2_1_0_B_14">
@@ -5809,6 +6063,7 @@
           </aixm:activation>
           <aixm:annotation>
             <aixm:Note gml:id="id_2d637437-ae27-459e-ae28-0a0e0257ecd2_1_0_B_15">
+              <aixm:propertyName xsi:nil="true"/>
               <aixm:purpose>WARNING</aixm:purpose>
               <aixm:translatedNote>
                 <aixm:LinguisticNote gml:id="id_2d637437-ae27-459e-ae28-0a0e0257ecd2_1_0_B_16">
@@ -5819,6 +6074,7 @@
           </aixm:annotation>
           <aixm:annotation>
             <aixm:Note gml:id="id_2d637437-ae27-459e-ae28-0a0e0257ecd2_1_0_B_17">
+              <aixm:propertyName xsi:nil="true"/>
               <aixm:purpose>REMARK</aixm:purpose>
               <aixm:translatedNote>
                 <aixm:LinguisticNote gml:id="id_2d637437-ae27-459e-ae28-0a0e0257ecd2_1_0_B_18">
@@ -5853,11 +6109,12 @@
           </aixm:featureLifetime>
           <aixm:type>D_OTHER</aixm:type>
           <aixm:designator>EAV1</aixm:designator>
+          <aixm:localType xsi:nil="true"/>
           <aixm:name>FIELD ALPHA</aixm:name>
           <aixm:designatorICAO>NO</aixm:designatorICAO>
           <aixm:controlType nilReason="unknown" xsi:nil="true"/>
           <aixm:upperLowerSeparation nilReason="inapplicable" xsi:nil="true"/>
-          <aixm:class xsi:nil="true"/>
+          <aixm:class nilReason="inapplicable" xsi:nil="true"/>
           <aixm:geometryComponent>
             <aixm:AirspaceGeometryComponent gml:id="id_1b156f91-494c-4522-9fe5-197a56aa2754_1_0_B_3">
               <aixm:operation nilReason="inapplicable" xsi:nil="true"/>
@@ -5867,8 +6124,12 @@
                 <aixm:AirspaceVolume gml:id="id_1b156f91-494c-4522-9fe5-197a56aa2754_1_0_B_4">
                   <aixm:upperLimit uom="M">700</aixm:upperLimit>
                   <aixm:upperLimitReference>SFC</aixm:upperLimitReference>
+                  <aixm:maximumLimit xsi:nil="true"/>
+                  <aixm:maximumLimitReference xsi:nil="true"/>
                   <aixm:lowerLimit>GND</aixm:lowerLimit>
                   <aixm:lowerLimitReference nilReason="inapplicable" xsi:nil="true"/>
+                  <aixm:minimumLimit xsi:nil="true"/>
+                  <aixm:minimumLimitReference xsi:nil="true"/>
                   <aixm:width nilReason="inapplicable" xsi:nil="true"/>
                   <aixm:horizontalProjection>
                     <aixm:Surface gml:id="id_1b156f91-494c-4522-9fe5-197a56aa2754_1_0_B_5" srsName="urn:ogc:def:crs:EPSG::4326">
@@ -5900,7 +6161,7 @@
           </aixm:geometryComponent>
           <aixm:activation>
             <aixm:AirspaceActivation gml:id="id_1b156f91-494c-4522-9fe5-197a56aa2754_1_0_B_7">
-              <aixm:timeInterval xsi:nil="true"/>
+              <aixm:timeInterval nilReason="other:H24" xsi:nil="true"/>
               <aixm:annotation xsi:nil="true"/>
               <aixm:specialDateAuthority xsi:nil="true"/>
               <aixm:activity>OTHER:COLD_FLARING</aixm:activity>
@@ -5921,6 +6182,7 @@
           </aixm:activation>
           <aixm:annotation>
             <aixm:Note gml:id="id_1b156f91-494c-4522-9fe5-197a56aa2754_1_0_B_9">
+              <aixm:propertyName xsi:nil="true"/>
               <aixm:purpose>WARNING</aixm:purpose>
               <aixm:translatedNote>
                 <aixm:LinguisticNote gml:id="id_1b156f91-494c-4522-9fe5-197a56aa2754_1_0_B_10">
@@ -5931,6 +6193,7 @@
           </aixm:annotation>
           <aixm:annotation>
             <aixm:Note gml:id="id_1b156f91-494c-4522-9fe5-197a56aa2754_1_0_B_11">
+              <aixm:propertyName xsi:nil="true"/>
               <aixm:purpose>WARNING</aixm:purpose>
               <aixm:translatedNote>
                 <aixm:LinguisticNote gml:id="id_1b156f91-494c-4522-9fe5-197a56aa2754_1_0_B_12">
@@ -5941,6 +6204,7 @@
           </aixm:annotation>
           <aixm:annotation>
             <aixm:Note gml:id="id_1b156f91-494c-4522-9fe5-197a56aa2754_1_0_B_13">
+              <aixm:propertyName xsi:nil="true"/>
               <aixm:purpose>REMARK</aixm:purpose>
               <aixm:translatedNote>
                 <aixm:LinguisticNote gml:id="id_1b156f91-494c-4522-9fe5-197a56aa2754_1_0_B_14">
@@ -5975,11 +6239,12 @@
           </aixm:featureLifetime>
           <aixm:type>D_OTHER</aixm:type>
           <aixm:designator>EAV2</aixm:designator>
+          <aixm:localType xsi:nil="true"/>
           <aixm:name>FIELD BRAVO</aixm:name>
           <aixm:designatorICAO>NO</aixm:designatorICAO>
           <aixm:controlType nilReason="unknown" xsi:nil="true"/>
           <aixm:upperLowerSeparation nilReason="inapplicable" xsi:nil="true"/>
-          <aixm:class xsi:nil="true"/>
+          <aixm:class nilReason="inapplicable" xsi:nil="true"/>
           <aixm:geometryComponent>
             <aixm:AirspaceGeometryComponent gml:id="id_8b5fe518-3303-4511-9718-e2c05a16bcea_1_0_B_3">
               <aixm:operation nilReason="inapplicable" xsi:nil="true"/>
@@ -5989,8 +6254,12 @@
                 <aixm:AirspaceVolume gml:id="id_8b5fe518-3303-4511-9718-e2c05a16bcea_1_0_B_4">
                   <aixm:upperLimit uom="M">700</aixm:upperLimit>
                   <aixm:upperLimitReference>SFC</aixm:upperLimitReference>
+                  <aixm:maximumLimit xsi:nil="true"/>
+                  <aixm:maximumLimitReference xsi:nil="true"/>
                   <aixm:lowerLimit>GND</aixm:lowerLimit>
                   <aixm:lowerLimitReference nilReason="inapplicable" xsi:nil="true"/>
+                  <aixm:minimumLimit xsi:nil="true"/>
+                  <aixm:minimumLimitReference xsi:nil="true"/>
                   <aixm:width nilReason="inapplicable" xsi:nil="true"/>
                   <aixm:horizontalProjection>
                     <aixm:Surface gml:id="id_8b5fe518-3303-4511-9718-e2c05a16bcea_1_0_B_5" srsName="urn:ogc:def:crs:EPSG::4326">
@@ -6022,7 +6291,7 @@
           </aixm:geometryComponent>
           <aixm:activation>
             <aixm:AirspaceActivation gml:id="id_8b5fe518-3303-4511-9718-e2c05a16bcea_1_0_B_7">
-              <aixm:timeInterval xsi:nil="true"/>
+              <aixm:timeInterval nilReason="other:H24" xsi:nil="true"/>
               <aixm:annotation xsi:nil="true"/>
               <aixm:specialDateAuthority xsi:nil="true"/>
               <aixm:activity>OTHER:COLD_FLARING</aixm:activity>
@@ -6043,6 +6312,7 @@
           </aixm:activation>
           <aixm:annotation>
             <aixm:Note gml:id="id_8b5fe518-3303-4511-9718-e2c05a16bcea_1_0_B_9">
+              <aixm:propertyName xsi:nil="true"/>
               <aixm:purpose>WARNING</aixm:purpose>
               <aixm:translatedNote>
                 <aixm:LinguisticNote gml:id="id_8b5fe518-3303-4511-9718-e2c05a16bcea_1_0_B_10">
@@ -6053,6 +6323,7 @@
           </aixm:annotation>
           <aixm:annotation>
             <aixm:Note gml:id="id_8b5fe518-3303-4511-9718-e2c05a16bcea_1_0_B_11">
+              <aixm:propertyName xsi:nil="true"/>
               <aixm:purpose>WARNING</aixm:purpose>
               <aixm:translatedNote>
                 <aixm:LinguisticNote gml:id="id_8b5fe518-3303-4511-9718-e2c05a16bcea_1_0_B_12">
@@ -6063,6 +6334,7 @@
           </aixm:annotation>
           <aixm:annotation>
             <aixm:Note gml:id="id_8b5fe518-3303-4511-9718-e2c05a16bcea_1_0_B_13">
+              <aixm:propertyName xsi:nil="true"/>
               <aixm:purpose>REMARK</aixm:purpose>
               <aixm:translatedNote>
                 <aixm:LinguisticNote gml:id="id_8b5fe518-3303-4511-9718-e2c05a16bcea_1_0_B_14">
@@ -6097,11 +6369,12 @@
           </aixm:featureLifetime>
           <aixm:type>D_OTHER</aixm:type>
           <aixm:designator>EAV3</aixm:designator>
+          <aixm:localType xsi:nil="true"/>
           <aixm:name>FIELD CHARLIE</aixm:name>
           <aixm:designatorICAO>NO</aixm:designatorICAO>
           <aixm:controlType nilReason="unknown" xsi:nil="true"/>
           <aixm:upperLowerSeparation nilReason="inapplicable" xsi:nil="true"/>
-          <aixm:class xsi:nil="true"/>
+          <aixm:class nilReason="inapplicable" xsi:nil="true"/>
           <aixm:geometryComponent>
             <aixm:AirspaceGeometryComponent gml:id="id_f4923310-e2ef-4717-9e6a-502060157052_1_0_B_3">
               <aixm:operation nilReason="inapplicable" xsi:nil="true"/>
@@ -6111,8 +6384,12 @@
                 <aixm:AirspaceVolume gml:id="id_f4923310-e2ef-4717-9e6a-502060157052_1_0_B_4">
                   <aixm:upperLimit uom="M">700</aixm:upperLimit>
                   <aixm:upperLimitReference>SFC</aixm:upperLimitReference>
+                  <aixm:maximumLimit xsi:nil="true"/>
+                  <aixm:maximumLimitReference xsi:nil="true"/>
                   <aixm:lowerLimit>GND</aixm:lowerLimit>
                   <aixm:lowerLimitReference nilReason="inapplicable" xsi:nil="true"/>
+                  <aixm:minimumLimit xsi:nil="true"/>
+                  <aixm:minimumLimitReference xsi:nil="true"/>
                   <aixm:width nilReason="inapplicable" xsi:nil="true"/>
                   <aixm:horizontalProjection>
                     <aixm:Surface gml:id="id_f4923310-e2ef-4717-9e6a-502060157052_1_0_B_5" srsName="urn:ogc:def:crs:EPSG::4326">
@@ -6144,7 +6421,7 @@
           </aixm:geometryComponent>
           <aixm:activation>
             <aixm:AirspaceActivation gml:id="id_f4923310-e2ef-4717-9e6a-502060157052_1_0_B_7">
-              <aixm:timeInterval xsi:nil="true"/>
+              <aixm:timeInterval nilReason="other:H24" xsi:nil="true"/>
               <aixm:annotation xsi:nil="true"/>
               <aixm:specialDateAuthority xsi:nil="true"/>
               <aixm:activity>OTHER:COLD_FLARING</aixm:activity>
@@ -6165,6 +6442,7 @@
           </aixm:activation>
           <aixm:annotation>
             <aixm:Note gml:id="id_f4923310-e2ef-4717-9e6a-502060157052_1_0_B_9">
+              <aixm:propertyName xsi:nil="true"/>
               <aixm:purpose>WARNING</aixm:purpose>
               <aixm:translatedNote>
                 <aixm:LinguisticNote gml:id="id_f4923310-e2ef-4717-9e6a-502060157052_1_0_B_10">
@@ -6175,6 +6453,7 @@
           </aixm:annotation>
           <aixm:annotation>
             <aixm:Note gml:id="id_f4923310-e2ef-4717-9e6a-502060157052_1_0_B_11">
+              <aixm:propertyName xsi:nil="true"/>
               <aixm:purpose>WARNING</aixm:purpose>
               <aixm:translatedNote>
                 <aixm:LinguisticNote gml:id="id_f4923310-e2ef-4717-9e6a-502060157052_1_0_B_12">
@@ -6185,6 +6464,7 @@
           </aixm:annotation>
           <aixm:annotation>
             <aixm:Note gml:id="id_f4923310-e2ef-4717-9e6a-502060157052_1_0_B_13">
+              <aixm:propertyName xsi:nil="true"/>
               <aixm:purpose>REMARK</aixm:purpose>
               <aixm:translatedNote>
                 <aixm:LinguisticNote gml:id="id_f4923310-e2ef-4717-9e6a-502060157052_1_0_B_14">
@@ -6219,11 +6499,12 @@
           </aixm:featureLifetime>
           <aixm:type>D_OTHER</aixm:type>
           <aixm:designator>EAV4</aixm:designator>
+          <aixm:localType xsi:nil="true"/>
           <aixm:name>DONLON RADIOSONDE</aixm:name>
           <aixm:designatorICAO>NO</aixm:designatorICAO>
           <aixm:controlType nilReason="unknown" xsi:nil="true"/>
           <aixm:upperLowerSeparation nilReason="inapplicable" xsi:nil="true"/>
-          <aixm:class xsi:nil="true"/>
+          <aixm:class nilReason="inapplicable" xsi:nil="true"/>
           <aixm:geometryComponent>
             <aixm:AirspaceGeometryComponent gml:id="id_b006c98f-3ba4-471e-bd85-894675037078_1_0_B_3">
               <aixm:operation nilReason="inapplicable" xsi:nil="true"/>
@@ -6233,8 +6514,12 @@
                 <aixm:AirspaceVolume gml:id="id_b006c98f-3ba4-471e-bd85-894675037078_1_0_B_4">
                   <aixm:upperLimit uom="M">31000</aixm:upperLimit>
                   <aixm:upperLimitReference>SFC</aixm:upperLimitReference>
+                  <aixm:maximumLimit xsi:nil="true"/>
+                  <aixm:maximumLimitReference xsi:nil="true"/>
                   <aixm:lowerLimit>GND</aixm:lowerLimit>
                   <aixm:lowerLimitReference nilReason="inapplicable" xsi:nil="true"/>
+                  <aixm:minimumLimit xsi:nil="true"/>
+                  <aixm:minimumLimitReference xsi:nil="true"/>
                   <aixm:width nilReason="inapplicable" xsi:nil="true"/>
                   <aixm:horizontalProjection>
                     <aixm:Surface gml:id="id_b006c98f-3ba4-471e-bd85-894675037078_1_0_B_5" srsName="urn:ogc:def:crs:EPSG::4326">
@@ -6369,6 +6654,7 @@
               </aixm:timeInterval>
               <aixm:annotation xsi:nil="true"/>
               <aixm:specialDateAuthority xlink:href="urn:uuid:709c64da-44e4-47c7-9d57-326a04cbdd3c" xlink:title="REPUBLIC OF DONLON EA STATE"/>
+              <aixm:activity xsi:nil="true"/>
               <aixm:status>INACTIVE</aixm:status>
               <aixm:levels>
                 <aixm:AirspaceLayer gml:id="id_b006c98f-3ba4-471e-bd85-894675037078_1_0_B_18">
@@ -6386,6 +6672,7 @@
           </aixm:activation>
           <aixm:annotation>
             <aixm:Note gml:id="id_b006c98f-3ba4-471e-bd85-894675037078_1_0_B_19">
+              <aixm:propertyName xsi:nil="true"/>
               <aixm:purpose>DESCRIPTION</aixm:purpose>
               <aixm:translatedNote>
                 <aixm:LinguisticNote gml:id="id_b006c98f-3ba4-471e-bd85-894675037078_1_0_B_20">
@@ -6396,6 +6683,7 @@
           </aixm:annotation>
           <aixm:annotation>
             <aixm:Note gml:id="id_b006c98f-3ba4-471e-bd85-894675037078_1_0_B_21">
+              <aixm:propertyName xsi:nil="true"/>
               <aixm:purpose>WARNING</aixm:purpose>
               <aixm:translatedNote>
                 <aixm:LinguisticNote gml:id="id_b006c98f-3ba4-471e-bd85-894675037078_1_0_B_22">
@@ -6430,11 +6718,12 @@
           </aixm:featureLifetime>
           <aixm:type>D_OTHER</aixm:type>
           <aixm:designator>EAV5</aixm:designator>
+          <aixm:localType xsi:nil="true"/>
           <aixm:name>VOLCANO TAMALS</aixm:name>
           <aixm:designatorICAO>NO</aixm:designatorICAO>
           <aixm:controlType nilReason="unknown" xsi:nil="true"/>
           <aixm:upperLowerSeparation nilReason="inapplicable" xsi:nil="true"/>
-          <aixm:class xsi:nil="true"/>
+          <aixm:class nilReason="inapplicable" xsi:nil="true"/>
           <aixm:geometryComponent>
             <aixm:AirspaceGeometryComponent gml:id="id_44a3cf23-f3b0-473b-9a39-064ceee66cfe_1_0_B_3">
               <aixm:operation nilReason="inapplicable" xsi:nil="true"/>
@@ -6444,8 +6733,12 @@
                 <aixm:AirspaceVolume gml:id="id_44a3cf23-f3b0-473b-9a39-064ceee66cfe_1_0_B_4">
                   <aixm:upperLimit uom="M">11000</aixm:upperLimit>
                   <aixm:upperLimitReference>SFC</aixm:upperLimitReference>
+                  <aixm:maximumLimit xsi:nil="true"/>
+                  <aixm:maximumLimitReference xsi:nil="true"/>
                   <aixm:lowerLimit>GND</aixm:lowerLimit>
                   <aixm:lowerLimitReference nilReason="inapplicable" xsi:nil="true"/>
+                  <aixm:minimumLimit xsi:nil="true"/>
+                  <aixm:minimumLimitReference xsi:nil="true"/>
                   <aixm:width nilReason="inapplicable" xsi:nil="true"/>
                   <aixm:horizontalProjection>
                     <aixm:Surface gml:id="id_44a3cf23-f3b0-473b-9a39-064ceee66cfe_1_0_B_5" srsName="urn:ogc:def:crs:EPSG::4326">
@@ -6477,7 +6770,7 @@
           </aixm:geometryComponent>
           <aixm:activation>
             <aixm:AirspaceActivation gml:id="id_44a3cf23-f3b0-473b-9a39-064ceee66cfe_1_0_B_7">
-              <aixm:timeInterval xsi:nil="true"/>
+              <aixm:timeInterval nilReason="other:H24" xsi:nil="true"/>
               <aixm:annotation xsi:nil="true"/>
               <aixm:specialDateAuthority xsi:nil="true"/>
               <aixm:activity>OTHER:VOLCANO</aixm:activity>
@@ -6498,6 +6791,7 @@
           </aixm:activation>
           <aixm:annotation>
             <aixm:Note gml:id="id_44a3cf23-f3b0-473b-9a39-064ceee66cfe_1_0_B_9">
+              <aixm:propertyName xsi:nil="true"/>
               <aixm:purpose>WARNING</aixm:purpose>
               <aixm:translatedNote>
                 <aixm:LinguisticNote gml:id="id_44a3cf23-f3b0-473b-9a39-064ceee66cfe_1_0_B_10">
@@ -6508,6 +6802,7 @@
           </aixm:annotation>
           <aixm:annotation>
             <aixm:Note gml:id="id_44a3cf23-f3b0-473b-9a39-064ceee66cfe_1_0_B_11">
+              <aixm:propertyName xsi:nil="true"/>
               <aixm:purpose>WARNING</aixm:purpose>
               <aixm:translatedNote>
                 <aixm:LinguisticNote gml:id="id_44a3cf23-f3b0-473b-9a39-064ceee66cfe_1_0_B_12">
@@ -6547,7 +6842,7 @@
           <aixm:designatorICAO>NO</aixm:designatorICAO>
           <aixm:controlType nilReason="unknown" xsi:nil="true"/>
           <aixm:upperLowerSeparation nilReason="inapplicable" xsi:nil="true"/>
-          <aixm:class xsi:nil="true"/>
+          <aixm:class nilReason="inapplicable" xsi:nil="true"/>
           <aixm:geometryComponent>
             <aixm:AirspaceGeometryComponent gml:id="id_ad71c97c-6c6f-42ac-aeea-55843f9be615_1_0_B_3">
               <aixm:operation nilReason="inapplicable" xsi:nil="true"/>
@@ -6557,8 +6852,12 @@
                 <aixm:AirspaceVolume gml:id="id_ad71c97c-6c6f-42ac-aeea-55843f9be615_1_0_B_4">
                   <aixm:upperLimit uom="FL">080</aixm:upperLimit>
                   <aixm:upperLimitReference>STD</aixm:upperLimitReference>
+                  <aixm:maximumLimit xsi:nil="true"/>
+                  <aixm:maximumLimitReference xsi:nil="true"/>
                   <aixm:lowerLimit uom="FT">3500</aixm:lowerLimit>
                   <aixm:lowerLimitReference>MSL</aixm:lowerLimitReference>
+                  <aixm:minimumLimit xsi:nil="true"/>
+                  <aixm:minimumLimitReference xsi:nil="true"/>
                   <aixm:width nilReason="inapplicable" xsi:nil="true"/>
                   <aixm:horizontalProjection>
                     <aixm:Surface gml:id="id_ad71c97c-6c6f-42ac-aeea-55843f9be615_1_0_B_5" srsName="urn:ogc:def:crs:EPSG::4326">
@@ -6653,6 +6952,7 @@
               </aixm:timeInterval>
               <aixm:annotation xsi:nil="true"/>
               <aixm:specialDateAuthority xlink:href="urn:uuid:709c64da-44e4-47c7-9d57-326a04cbdd3c" xlink:title="REPUBLIC OF DONLON EA STATE"/>
+              <aixm:activity xsi:nil="true"/>
               <aixm:status>INACTIVE</aixm:status>
               <aixm:levels>
                 <aixm:AirspaceLayer gml:id="id_ad71c97c-6c6f-42ac-aeea-55843f9be615_1_0_B_16">
@@ -6670,6 +6970,7 @@
           </aixm:activation>
           <aixm:annotation>
             <aixm:Note gml:id="id_ad71c97c-6c6f-42ac-aeea-55843f9be615_1_0_B_17">
+              <aixm:propertyName xsi:nil="true"/>
               <aixm:purpose>REMARK</aixm:purpose>
               <aixm:translatedNote>
                 <aixm:LinguisticNote gml:id="id_ad71c97c-6c6f-42ac-aeea-55843f9be615_1_0_B_18">
@@ -6709,7 +7010,7 @@
           <aixm:designatorICAO>NO</aixm:designatorICAO>
           <aixm:controlType nilReason="unknown" xsi:nil="true"/>
           <aixm:upperLowerSeparation nilReason="inapplicable" xsi:nil="true"/>
-          <aixm:class xsi:nil="true"/>
+          <aixm:class nilReason="inapplicable" xsi:nil="true"/>
           <aixm:geometryComponent>
             <aixm:AirspaceGeometryComponent gml:id="id_e374553e-eae5-4d74-bf70-c1843c2f2dce_1_0_B_3">
               <aixm:operation nilReason="inapplicable" xsi:nil="true"/>
@@ -6719,8 +7020,12 @@
                 <aixm:AirspaceVolume gml:id="id_e374553e-eae5-4d74-bf70-c1843c2f2dce_1_0_B_4">
                   <aixm:upperLimit uom="FL">070</aixm:upperLimit>
                   <aixm:upperLimitReference>STD</aixm:upperLimitReference>
+                  <aixm:maximumLimit xsi:nil="true"/>
+                  <aixm:maximumLimitReference xsi:nil="true"/>
                   <aixm:lowerLimit uom="FT">3000</aixm:lowerLimit>
                   <aixm:lowerLimitReference>MSL</aixm:lowerLimitReference>
+                  <aixm:minimumLimit xsi:nil="true"/>
+                  <aixm:minimumLimitReference xsi:nil="true"/>
                   <aixm:width nilReason="inapplicable" xsi:nil="true"/>
                   <aixm:horizontalProjection>
                     <aixm:Surface gml:id="id_e374553e-eae5-4d74-bf70-c1843c2f2dce_1_0_B_5" srsName="urn:ogc:def:crs:EPSG::4326">
@@ -6815,6 +7120,7 @@
               </aixm:timeInterval>
               <aixm:annotation xsi:nil="true"/>
               <aixm:specialDateAuthority xlink:href="urn:uuid:709c64da-44e4-47c7-9d57-326a04cbdd3c" xlink:title="REPUBLIC OF DONLON EA STATE"/>
+              <aixm:activity xsi:nil="true"/>
               <aixm:status>INACTIVE</aixm:status>
               <aixm:levels>
                 <aixm:AirspaceLayer gml:id="id_e374553e-eae5-4d74-bf70-c1843c2f2dce_1_0_B_16">
@@ -6832,6 +7138,7 @@
           </aixm:activation>
           <aixm:annotation>
             <aixm:Note gml:id="id_e374553e-eae5-4d74-bf70-c1843c2f2dce_1_0_B_17">
+              <aixm:propertyName xsi:nil="true"/>
               <aixm:purpose>REMARK</aixm:purpose>
               <aixm:translatedNote>
                 <aixm:LinguisticNote gml:id="id_e374553e-eae5-4d74-bf70-c1843c2f2dce_1_0_B_18">
@@ -6871,7 +7178,7 @@
           <aixm:designatorICAO>NO</aixm:designatorICAO>
           <aixm:controlType nilReason="unknown" xsi:nil="true"/>
           <aixm:upperLowerSeparation nilReason="inapplicable" xsi:nil="true"/>
-          <aixm:class xsi:nil="true"/>
+          <aixm:class nilReason="inapplicable" xsi:nil="true"/>
           <aixm:geometryComponent>
             <aixm:AirspaceGeometryComponent gml:id="id_a1b761e3-bae8-4c99-a7fc-606848432f50_1_0_B_3">
               <aixm:operation nilReason="inapplicable" xsi:nil="true"/>
@@ -6881,8 +7188,12 @@
                 <aixm:AirspaceVolume gml:id="id_a1b761e3-bae8-4c99-a7fc-606848432f50_1_0_B_4">
                   <aixm:upperLimit uom="FL">060</aixm:upperLimit>
                   <aixm:upperLimitReference>STD</aixm:upperLimitReference>
+                  <aixm:maximumLimit xsi:nil="true"/>
+                  <aixm:maximumLimitReference xsi:nil="true"/>
                   <aixm:lowerLimit uom="FT">2500</aixm:lowerLimit>
                   <aixm:lowerLimitReference>MSL</aixm:lowerLimitReference>
+                  <aixm:minimumLimit xsi:nil="true"/>
+                  <aixm:minimumLimitReference xsi:nil="true"/>
                   <aixm:width nilReason="inapplicable" xsi:nil="true"/>
                   <aixm:horizontalProjection>
                     <aixm:Surface gml:id="id_a1b761e3-bae8-4c99-a7fc-606848432f50_1_0_B_5" srsName="urn:ogc:def:crs:EPSG::4326">
@@ -6977,6 +7288,7 @@
               </aixm:timeInterval>
               <aixm:annotation xsi:nil="true"/>
               <aixm:specialDateAuthority xlink:href="urn:uuid:709c64da-44e4-47c7-9d57-326a04cbdd3c" xlink:title="REPUBLIC OF DONLON EA STATE"/>
+              <aixm:activity xsi:nil="true"/>
               <aixm:status>INACTIVE</aixm:status>
               <aixm:levels>
                 <aixm:AirspaceLayer gml:id="id_a1b761e3-bae8-4c99-a7fc-606848432f50_1_0_B_16">
@@ -6994,6 +7306,7 @@
           </aixm:activation>
           <aixm:annotation>
             <aixm:Note gml:id="id_a1b761e3-bae8-4c99-a7fc-606848432f50_1_0_B_17">
+              <aixm:propertyName xsi:nil="true"/>
               <aixm:purpose>REMARK</aixm:purpose>
               <aixm:translatedNote>
                 <aixm:LinguisticNote gml:id="id_a1b761e3-bae8-4c99-a7fc-606848432f50_1_0_B_18">
@@ -7033,7 +7346,7 @@
           <aixm:designatorICAO>NO</aixm:designatorICAO>
           <aixm:controlType nilReason="unknown" xsi:nil="true"/>
           <aixm:upperLowerSeparation nilReason="inapplicable" xsi:nil="true"/>
-          <aixm:class xsi:nil="true"/>
+          <aixm:class nilReason="inapplicable" xsi:nil="true"/>
           <aixm:geometryComponent>
             <aixm:AirspaceGeometryComponent gml:id="id_b92c3a0a-3a5b-4c96-a6e0-5906e033056a_1_0_B_3">
               <aixm:operation nilReason="inapplicable" xsi:nil="true"/>
@@ -7043,8 +7356,12 @@
                 <aixm:AirspaceVolume gml:id="id_b92c3a0a-3a5b-4c96-a6e0-5906e033056a_1_0_B_4">
                   <aixm:upperLimit uom="FL">070</aixm:upperLimit>
                   <aixm:upperLimitReference>STD</aixm:upperLimitReference>
+                  <aixm:maximumLimit xsi:nil="true"/>
+                  <aixm:maximumLimitReference xsi:nil="true"/>
                   <aixm:lowerLimit uom="FT">2500</aixm:lowerLimit>
                   <aixm:lowerLimitReference>MSL</aixm:lowerLimitReference>
+                  <aixm:minimumLimit xsi:nil="true"/>
+                  <aixm:minimumLimitReference xsi:nil="true"/>
                   <aixm:width nilReason="inapplicable" xsi:nil="true"/>
                   <aixm:horizontalProjection>
                     <aixm:Surface gml:id="id_b92c3a0a-3a5b-4c96-a6e0-5906e033056a_1_0_B_5" srsName="urn:ogc:def:crs:EPSG::4326">
@@ -7139,6 +7456,7 @@
               </aixm:timeInterval>
               <aixm:annotation xsi:nil="true"/>
               <aixm:specialDateAuthority xlink:href="urn:uuid:709c64da-44e4-47c7-9d57-326a04cbdd3c" xlink:title="REPUBLIC OF DONLON EA STATE"/>
+              <aixm:activity xsi:nil="true"/>
               <aixm:status>INACTIVE</aixm:status>
               <aixm:levels>
                 <aixm:AirspaceLayer gml:id="id_b92c3a0a-3a5b-4c96-a6e0-5906e033056a_1_0_B_16">
@@ -7156,6 +7474,7 @@
           </aixm:activation>
           <aixm:annotation>
             <aixm:Note gml:id="id_b92c3a0a-3a5b-4c96-a6e0-5906e033056a_1_0_B_17">
+              <aixm:propertyName xsi:nil="true"/>
               <aixm:purpose>REMARK</aixm:purpose>
               <aixm:translatedNote>
                 <aixm:LinguisticNote gml:id="id_b92c3a0a-3a5b-4c96-a6e0-5906e033056a_1_0_B_18">
@@ -7195,7 +7514,7 @@
           <aixm:designatorICAO>NO</aixm:designatorICAO>
           <aixm:controlType nilReason="unknown" xsi:nil="true"/>
           <aixm:upperLowerSeparation nilReason="inapplicable" xsi:nil="true"/>
-          <aixm:class xsi:nil="true"/>
+          <aixm:class nilReason="inapplicable" xsi:nil="true"/>
           <aixm:geometryComponent>
             <aixm:AirspaceGeometryComponent gml:id="id_2b88b1cd-1cea-4cde-b1f5-864f5fff132a_1_0_B_3">
               <aixm:operation nilReason="inapplicable" xsi:nil="true"/>
@@ -7205,8 +7524,12 @@
                 <aixm:AirspaceVolume gml:id="id_2b88b1cd-1cea-4cde-b1f5-864f5fff132a_1_0_B_4">
                   <aixm:upperLimit uom="M">1000</aixm:upperLimit>
                   <aixm:upperLimitReference>SFC</aixm:upperLimitReference>
+                  <aixm:maximumLimit xsi:nil="true"/>
+                  <aixm:maximumLimitReference xsi:nil="true"/>
                   <aixm:lowerLimit>GND</aixm:lowerLimit>
                   <aixm:lowerLimitReference nilReason="inapplicable" xsi:nil="true"/>
+                  <aixm:minimumLimit xsi:nil="true"/>
+                  <aixm:minimumLimitReference xsi:nil="true"/>
                   <aixm:width nilReason="inapplicable" xsi:nil="true"/>
                   <aixm:horizontalProjection>
                     <aixm:Surface gml:id="id_2b88b1cd-1cea-4cde-b1f5-864f5fff132a_1_0_B_5" srsName="urn:ogc:def:crs:EPSG::4326">
@@ -7302,6 +7625,7 @@
               </aixm:timeInterval>
               <aixm:annotation xsi:nil="true"/>
               <aixm:specialDateAuthority xlink:href="urn:uuid:709c64da-44e4-47c7-9d57-326a04cbdd3c" xlink:title="REPUBLIC OF DONLON EA STATE"/>
+              <aixm:activity xsi:nil="true"/>
               <aixm:status>INACTIVE</aixm:status>
               <aixm:levels>
                 <aixm:AirspaceLayer gml:id="id_2b88b1cd-1cea-4cde-b1f5-864f5fff132a_1_0_B_14">
@@ -7319,6 +7643,7 @@
           </aixm:activation>
           <aixm:annotation>
             <aixm:Note gml:id="id_2b88b1cd-1cea-4cde-b1f5-864f5fff132a_1_0_B_15">
+              <aixm:propertyName xsi:nil="true"/>
               <aixm:purpose>REMARK</aixm:purpose>
               <aixm:translatedNote>
                 <aixm:LinguisticNote gml:id="id_2b88b1cd-1cea-4cde-b1f5-864f5fff132a_1_0_B_16">
@@ -7358,7 +7683,7 @@
           <aixm:designatorICAO>NO</aixm:designatorICAO>
           <aixm:controlType nilReason="unknown" xsi:nil="true"/>
           <aixm:upperLowerSeparation nilReason="inapplicable" xsi:nil="true"/>
-          <aixm:class xsi:nil="true"/>
+          <aixm:class nilReason="inapplicable" xsi:nil="true"/>
           <aixm:geometryComponent>
             <aixm:AirspaceGeometryComponent gml:id="id_82e44caf-7f12-43f1-ba95-a711df96abab_1_0_B_3">
               <aixm:operation nilReason="inapplicable" xsi:nil="true"/>
@@ -7368,8 +7693,12 @@
                 <aixm:AirspaceVolume gml:id="id_82e44caf-7f12-43f1-ba95-a711df96abab_1_0_B_4">
                   <aixm:upperLimit uom="M">1000</aixm:upperLimit>
                   <aixm:upperLimitReference>SFC</aixm:upperLimitReference>
+                  <aixm:maximumLimit xsi:nil="true"/>
+                  <aixm:maximumLimitReference xsi:nil="true"/>
                   <aixm:lowerLimit>GND</aixm:lowerLimit>
                   <aixm:lowerLimitReference nilReason="inapplicable" xsi:nil="true"/>
+                  <aixm:minimumLimit xsi:nil="true"/>
+                  <aixm:minimumLimitReference xsi:nil="true"/>
                   <aixm:width nilReason="inapplicable" xsi:nil="true"/>
                   <aixm:horizontalProjection>
                     <aixm:Surface gml:id="id_82e44caf-7f12-43f1-ba95-a711df96abab_1_0_B_5" srsName="urn:ogc:def:crs:EPSG::4326">
@@ -7465,6 +7794,7 @@
               </aixm:timeInterval>
               <aixm:annotation xsi:nil="true"/>
               <aixm:specialDateAuthority xlink:href="urn:uuid:709c64da-44e4-47c7-9d57-326a04cbdd3c" xlink:title="REPUBLIC OF DONLON EA STATE"/>
+              <aixm:activity xsi:nil="true"/>
               <aixm:status>INACTIVE</aixm:status>
               <aixm:levels>
                 <aixm:AirspaceLayer gml:id="id_82e44caf-7f12-43f1-ba95-a711df96abab_1_0_B_14">
@@ -7482,6 +7812,7 @@
           </aixm:activation>
           <aixm:annotation>
             <aixm:Note gml:id="id_82e44caf-7f12-43f1-ba95-a711df96abab_1_0_B_15">
+              <aixm:propertyName xsi:nil="true"/>
               <aixm:purpose>REMARK</aixm:purpose>
               <aixm:translatedNote>
                 <aixm:LinguisticNote gml:id="id_82e44caf-7f12-43f1-ba95-a711df96abab_1_0_B_16">
@@ -7521,7 +7852,7 @@
           <aixm:designatorICAO>NO</aixm:designatorICAO>
           <aixm:controlType nilReason="unknown" xsi:nil="true"/>
           <aixm:upperLowerSeparation nilReason="inapplicable" xsi:nil="true"/>
-          <aixm:class xsi:nil="true"/>
+          <aixm:class nilReason="inapplicable" xsi:nil="true"/>
           <aixm:geometryComponent>
             <aixm:AirspaceGeometryComponent gml:id="id_9bcb2306-9395-4f88-b8b9-d1cb6d3dc07c_1_0_B_3">
               <aixm:operation nilReason="inapplicable" xsi:nil="true"/>
@@ -7531,8 +7862,12 @@
                 <aixm:AirspaceVolume gml:id="id_9bcb2306-9395-4f88-b8b9-d1cb6d3dc07c_1_0_B_4">
                   <aixm:upperLimit uom="M">2000</aixm:upperLimit>
                   <aixm:upperLimitReference>SFC</aixm:upperLimitReference>
+                  <aixm:maximumLimit xsi:nil="true"/>
+                  <aixm:maximumLimitReference xsi:nil="true"/>
                   <aixm:lowerLimit>GND</aixm:lowerLimit>
                   <aixm:lowerLimitReference nilReason="inapplicable" xsi:nil="true"/>
+                  <aixm:minimumLimit xsi:nil="true"/>
+                  <aixm:minimumLimitReference xsi:nil="true"/>
                   <aixm:width nilReason="inapplicable" xsi:nil="true"/>
                   <aixm:horizontalProjection>
                     <aixm:Surface gml:id="id_9bcb2306-9395-4f88-b8b9-d1cb6d3dc07c_1_0_B_5" srsName="urn:ogc:def:crs:EPSG::4326">
@@ -7628,6 +7963,7 @@
               </aixm:timeInterval>
               <aixm:annotation xsi:nil="true"/>
               <aixm:specialDateAuthority xlink:href="urn:uuid:709c64da-44e4-47c7-9d57-326a04cbdd3c" xlink:title="REPUBLIC OF DONLON EA STATE"/>
+              <aixm:activity xsi:nil="true"/>
               <aixm:status>INACTIVE</aixm:status>
               <aixm:levels>
                 <aixm:AirspaceLayer gml:id="id_9bcb2306-9395-4f88-b8b9-d1cb6d3dc07c_1_0_B_14">
@@ -7645,6 +7981,7 @@
           </aixm:activation>
           <aixm:annotation>
             <aixm:Note gml:id="id_9bcb2306-9395-4f88-b8b9-d1cb6d3dc07c_1_0_B_15">
+              <aixm:propertyName xsi:nil="true"/>
               <aixm:purpose>REMARK</aixm:purpose>
               <aixm:translatedNote>
                 <aixm:LinguisticNote gml:id="id_9bcb2306-9395-4f88-b8b9-d1cb6d3dc07c_1_0_B_16">
@@ -7684,7 +8021,7 @@
           <aixm:designatorICAO>NO</aixm:designatorICAO>
           <aixm:controlType nilReason="unknown" xsi:nil="true"/>
           <aixm:upperLowerSeparation nilReason="inapplicable" xsi:nil="true"/>
-          <aixm:class xsi:nil="true"/>
+          <aixm:class nilReason="inapplicable" xsi:nil="true"/>
           <aixm:geometryComponent>
             <aixm:AirspaceGeometryComponent gml:id="id_f51d56a6-0993-4e9f-b41a-4b0b548f5c34_1_0_B_3">
               <aixm:operation nilReason="inapplicable" xsi:nil="true"/>
@@ -7694,8 +8031,12 @@
                 <aixm:AirspaceVolume gml:id="id_f51d56a6-0993-4e9f-b41a-4b0b548f5c34_1_0_B_4">
                   <aixm:upperLimit uom="M">2000</aixm:upperLimit>
                   <aixm:upperLimitReference>SFC</aixm:upperLimitReference>
+                  <aixm:maximumLimit xsi:nil="true"/>
+                  <aixm:maximumLimitReference xsi:nil="true"/>
                   <aixm:lowerLimit>GND</aixm:lowerLimit>
                   <aixm:lowerLimitReference nilReason="inapplicable" xsi:nil="true"/>
+                  <aixm:minimumLimit xsi:nil="true"/>
+                  <aixm:minimumLimitReference xsi:nil="true"/>
                   <aixm:width nilReason="inapplicable" xsi:nil="true"/>
                   <aixm:horizontalProjection>
                     <aixm:Surface gml:id="id_f51d56a6-0993-4e9f-b41a-4b0b548f5c34_1_0_B_5" srsName="urn:ogc:def:crs:EPSG::4326">
@@ -7780,6 +8121,7 @@
               </aixm:timeInterval>
               <aixm:annotation xsi:nil="true"/>
               <aixm:specialDateAuthority xlink:href="urn:uuid:709c64da-44e4-47c7-9d57-326a04cbdd3c" xlink:title="REPUBLIC OF DONLON EA STATE"/>
+              <aixm:activity xsi:nil="true"/>
               <aixm:status>INACTIVE</aixm:status>
               <aixm:levels>
                 <aixm:AirspaceLayer gml:id="id_f51d56a6-0993-4e9f-b41a-4b0b548f5c34_1_0_B_14">
@@ -7797,6 +8139,7 @@
           </aixm:activation>
           <aixm:annotation>
             <aixm:Note gml:id="id_f51d56a6-0993-4e9f-b41a-4b0b548f5c34_1_0_B_15">
+              <aixm:propertyName xsi:nil="true"/>
               <aixm:purpose>REMARK</aixm:purpose>
               <aixm:translatedNote>
                 <aixm:LinguisticNote gml:id="id_f51d56a6-0993-4e9f-b41a-4b0b548f5c34_1_0_B_16">
@@ -7838,7 +8181,7 @@
           <aixm:upperLowerSeparation nilReason="inapplicable" xsi:nil="true"/>
           <aixm:class>
             <aixm:AirspaceLayerClass gml:id="id_798df57d-ee25-408d-b32e-078f0e8c2c7f_1_0_B_3">
-              <aixm:timeInterval xsi:nil="true"/>
+              <aixm:timeInterval nilReason="other:H24" xsi:nil="true"/>
               <aixm:annotation xsi:nil="true"/>
               <aixm:specialDateAuthority xsi:nil="true"/>
               <aixm:classification>C</aixm:classification>
@@ -7864,8 +8207,12 @@
                 <aixm:AirspaceVolume gml:id="id_798df57d-ee25-408d-b32e-078f0e8c2c7f_1_0_B_6">
                   <aixm:upperLimit uom="FL">195</aixm:upperLimit>
                   <aixm:upperLimitReference>STD</aixm:upperLimitReference>
+                  <aixm:maximumLimit xsi:nil="true"/>
+                  <aixm:maximumLimitReference xsi:nil="true"/>
                   <aixm:lowerLimit uom="M">900</aixm:lowerLimit>
                   <aixm:lowerLimitReference>MSL</aixm:lowerLimitReference>
+                  <aixm:minimumLimit xsi:nil="true"/>
+                  <aixm:minimumLimitReference xsi:nil="true"/>
                   <aixm:width uom="KM">18</aixm:width>
                   <aixm:centreline>
                     <aixm:Curve gml:id="id_798df57d-ee25-408d-b32e-078f0e8c2c7f_1_0_B_7" srsName="urn:ogc:def:crs:EPSG::4326">
@@ -7884,9 +8231,10 @@
           </aixm:geometryComponent>
           <aixm:activation>
             <aixm:AirspaceActivation gml:id="id_798df57d-ee25-408d-b32e-078f0e8c2c7f_1_0_B_8">
-              <aixm:timeInterval xsi:nil="true"/>
+              <aixm:timeInterval nilReason="other:H24" xsi:nil="true"/>
               <aixm:annotation xsi:nil="true"/>
               <aixm:specialDateAuthority xsi:nil="true"/>
+              <aixm:activity xsi:nil="true"/>
               <aixm:status>ACTIVE</aixm:status>
               <aixm:levels>
                 <aixm:AirspaceLayer gml:id="id_798df57d-ee25-408d-b32e-078f0e8c2c7f_1_0_B_9">
@@ -7970,7 +8318,7 @@
           <aixm:upperLowerSeparation nilReason="inapplicable" xsi:nil="true"/>
           <aixm:class>
             <aixm:AirspaceLayerClass gml:id="id_6908b5a6-cb24-4b39-8ca4-edf44c740dda_1_0_B_3">
-              <aixm:timeInterval xsi:nil="true"/>
+              <aixm:timeInterval nilReason="other:H24" xsi:nil="true"/>
               <aixm:annotation xsi:nil="true"/>
               <aixm:specialDateAuthority xsi:nil="true"/>
               <aixm:classification>A</aixm:classification>
@@ -7988,7 +8336,7 @@
           </aixm:class>
           <aixm:class>
             <aixm:AirspaceLayerClass gml:id="id_6908b5a6-cb24-4b39-8ca4-edf44c740dda_1_0_B_5">
-              <aixm:timeInterval xsi:nil="true"/>
+              <aixm:timeInterval nilReason="other:H24" xsi:nil="true"/>
               <aixm:annotation xsi:nil="true"/>
               <aixm:specialDateAuthority xsi:nil="true"/>
               <aixm:classification>C</aixm:classification>
@@ -8014,8 +8362,12 @@
                 <aixm:AirspaceVolume gml:id="id_6908b5a6-cb24-4b39-8ca4-edf44c740dda_1_0_B_8">
                   <aixm:upperLimit uom="FL">460</aixm:upperLimit>
                   <aixm:upperLimitReference>STD</aixm:upperLimitReference>
+                  <aixm:maximumLimit xsi:nil="true"/>
+                  <aixm:maximumLimitReference xsi:nil="true"/>
                   <aixm:lowerLimit uom="M">900</aixm:lowerLimit>
                   <aixm:lowerLimitReference>MSL</aixm:lowerLimitReference>
+                  <aixm:minimumLimit xsi:nil="true"/>
+                  <aixm:minimumLimitReference xsi:nil="true"/>
                   <aixm:width uom="KM">18</aixm:width>
                   <aixm:centreline>
                     <aixm:Curve gml:id="id_6908b5a6-cb24-4b39-8ca4-edf44c740dda_1_0_B_9" srsName="urn:ogc:def:crs:EPSG::4326">
@@ -8041,8 +8393,12 @@
                 <aixm:AirspaceVolume gml:id="id_6908b5a6-cb24-4b39-8ca4-edf44c740dda_1_0_B_11">
                   <aixm:upperLimit uom="FL">460</aixm:upperLimit>
                   <aixm:upperLimitReference>STD</aixm:upperLimitReference>
+                  <aixm:maximumLimit xsi:nil="true"/>
+                  <aixm:maximumLimitReference xsi:nil="true"/>
                   <aixm:lowerLimit uom="FL">245</aixm:lowerLimit>
                   <aixm:lowerLimitReference>STD</aixm:lowerLimitReference>
+                  <aixm:minimumLimit xsi:nil="true"/>
+                  <aixm:minimumLimitReference xsi:nil="true"/>
                   <aixm:width uom="KM">18</aixm:width>
                   <aixm:centreline>
                     <aixm:Curve gml:id="id_6908b5a6-cb24-4b39-8ca4-edf44c740dda_1_0_B_12" srsName="urn:ogc:def:crs:EPSG::4326">
@@ -8068,8 +8424,12 @@
                 <aixm:AirspaceVolume gml:id="id_6908b5a6-cb24-4b39-8ca4-edf44c740dda_1_0_B_14">
                   <aixm:upperLimit uom="FL">460</aixm:upperLimit>
                   <aixm:upperLimitReference>STD</aixm:upperLimitReference>
+                  <aixm:maximumLimit xsi:nil="true"/>
+                  <aixm:maximumLimitReference xsi:nil="true"/>
                   <aixm:lowerLimit uom="M">1350</aixm:lowerLimit>
                   <aixm:lowerLimitReference>MSL</aixm:lowerLimitReference>
+                  <aixm:minimumLimit xsi:nil="true"/>
+                  <aixm:minimumLimitReference xsi:nil="true"/>
                   <aixm:width uom="KM">18</aixm:width>
                   <aixm:centreline>
                     <aixm:Curve gml:id="id_6908b5a6-cb24-4b39-8ca4-edf44c740dda_1_0_B_15" srsName="urn:ogc:def:crs:EPSG::4326">
@@ -8095,8 +8455,12 @@
                 <aixm:AirspaceVolume gml:id="id_6908b5a6-cb24-4b39-8ca4-edf44c740dda_1_0_B_17">
                   <aixm:upperLimit uom="FL">460</aixm:upperLimit>
                   <aixm:upperLimitReference>STD</aixm:upperLimitReference>
+                  <aixm:maximumLimit xsi:nil="true"/>
+                  <aixm:maximumLimitReference xsi:nil="true"/>
                   <aixm:lowerLimit uom="FL">245</aixm:lowerLimit>
                   <aixm:lowerLimitReference>STD</aixm:lowerLimitReference>
+                  <aixm:minimumLimit xsi:nil="true"/>
+                  <aixm:minimumLimitReference xsi:nil="true"/>
                   <aixm:width uom="KM">18</aixm:width>
                   <aixm:centreline>
                     <aixm:Curve gml:id="id_6908b5a6-cb24-4b39-8ca4-edf44c740dda_1_0_B_18" srsName="urn:ogc:def:crs:EPSG::4326">
@@ -8122,8 +8486,12 @@
                 <aixm:AirspaceVolume gml:id="id_6908b5a6-cb24-4b39-8ca4-edf44c740dda_1_0_B_20">
                   <aixm:upperLimit uom="FL">460</aixm:upperLimit>
                   <aixm:upperLimitReference>STD</aixm:upperLimitReference>
+                  <aixm:maximumLimit xsi:nil="true"/>
+                  <aixm:maximumLimitReference xsi:nil="true"/>
                   <aixm:lowerLimit uom="M">750</aixm:lowerLimit>
                   <aixm:lowerLimitReference>MSL</aixm:lowerLimitReference>
+                  <aixm:minimumLimit xsi:nil="true"/>
+                  <aixm:minimumLimitReference xsi:nil="true"/>
                   <aixm:width uom="KM">18</aixm:width>
                   <aixm:centreline>
                     <aixm:Curve gml:id="id_6908b5a6-cb24-4b39-8ca4-edf44c740dda_1_0_B_21" srsName="urn:ogc:def:crs:EPSG::4326">
@@ -8142,9 +8510,10 @@
           </aixm:geometryComponent>
           <aixm:activation>
             <aixm:AirspaceActivation gml:id="id_6908b5a6-cb24-4b39-8ca4-edf44c740dda_1_0_B_22">
-              <aixm:timeInterval xsi:nil="true"/>
+              <aixm:timeInterval nilReason="other:H24" xsi:nil="true"/>
               <aixm:annotation xsi:nil="true"/>
               <aixm:specialDateAuthority xsi:nil="true"/>
+              <aixm:activity xsi:nil="true"/>
               <aixm:status>ACTIVE</aixm:status>
               <aixm:levels>
                 <aixm:AirspaceLayer gml:id="id_6908b5a6-cb24-4b39-8ca4-edf44c740dda_1_0_B_23">
@@ -8228,7 +8597,7 @@
           <aixm:upperLowerSeparation nilReason="inapplicable" xsi:nil="true"/>
           <aixm:class>
             <aixm:AirspaceLayerClass gml:id="id_bf8fc82a-df25-4134-bf30-58c78da6909b_1_0_B_3">
-              <aixm:timeInterval xsi:nil="true"/>
+              <aixm:timeInterval nilReason="other:H24" xsi:nil="true"/>
               <aixm:annotation xsi:nil="true"/>
               <aixm:specialDateAuthority xsi:nil="true"/>
               <aixm:classification>A</aixm:classification>
@@ -8246,7 +8615,7 @@
           </aixm:class>
           <aixm:class>
             <aixm:AirspaceLayerClass gml:id="id_bf8fc82a-df25-4134-bf30-58c78da6909b_1_0_B_5">
-              <aixm:timeInterval xsi:nil="true"/>
+              <aixm:timeInterval nilReason="other:H24" xsi:nil="true"/>
               <aixm:annotation xsi:nil="true"/>
               <aixm:specialDateAuthority xsi:nil="true"/>
               <aixm:classification>C</aixm:classification>
@@ -8272,8 +8641,12 @@
                 <aixm:AirspaceVolume gml:id="id_bf8fc82a-df25-4134-bf30-58c78da6909b_1_0_B_8">
                   <aixm:upperLimit uom="FL">460</aixm:upperLimit>
                   <aixm:upperLimitReference>STD</aixm:upperLimitReference>
+                  <aixm:maximumLimit xsi:nil="true"/>
+                  <aixm:maximumLimitReference xsi:nil="true"/>
                   <aixm:lowerLimit uom="M">750</aixm:lowerLimit>
                   <aixm:lowerLimitReference>MSL</aixm:lowerLimitReference>
+                  <aixm:minimumLimit xsi:nil="true"/>
+                  <aixm:minimumLimitReference xsi:nil="true"/>
                   <aixm:width uom="KM">18</aixm:width>
                   <aixm:centreline>
                     <aixm:Curve gml:id="id_bf8fc82a-df25-4134-bf30-58c78da6909b_1_0_B_9" srsName="urn:ogc:def:crs:EPSG::4326">
@@ -8299,8 +8672,12 @@
                 <aixm:AirspaceVolume gml:id="id_bf8fc82a-df25-4134-bf30-58c78da6909b_1_0_B_11">
                   <aixm:upperLimit uom="FL">460</aixm:upperLimit>
                   <aixm:upperLimitReference>STD</aixm:upperLimitReference>
+                  <aixm:maximumLimit xsi:nil="true"/>
+                  <aixm:maximumLimitReference xsi:nil="true"/>
                   <aixm:lowerLimit uom="FL">245</aixm:lowerLimit>
                   <aixm:lowerLimitReference>STD</aixm:lowerLimitReference>
+                  <aixm:minimumLimit xsi:nil="true"/>
+                  <aixm:minimumLimitReference xsi:nil="true"/>
                   <aixm:width uom="KM">18</aixm:width>
                   <aixm:centreline>
                     <aixm:Curve gml:id="id_bf8fc82a-df25-4134-bf30-58c78da6909b_1_0_B_12" srsName="urn:ogc:def:crs:EPSG::4326">
@@ -8326,8 +8703,12 @@
                 <aixm:AirspaceVolume gml:id="id_bf8fc82a-df25-4134-bf30-58c78da6909b_1_0_B_14">
                   <aixm:upperLimit uom="FL">460</aixm:upperLimit>
                   <aixm:upperLimitReference>STD</aixm:upperLimitReference>
+                  <aixm:maximumLimit xsi:nil="true"/>
+                  <aixm:maximumLimitReference xsi:nil="true"/>
                   <aixm:lowerLimit uom="M">750</aixm:lowerLimit>
                   <aixm:lowerLimitReference>MSL</aixm:lowerLimitReference>
+                  <aixm:minimumLimit xsi:nil="true"/>
+                  <aixm:minimumLimitReference xsi:nil="true"/>
                   <aixm:width uom="KM">18</aixm:width>
                   <aixm:centreline>
                     <aixm:Curve gml:id="id_bf8fc82a-df25-4134-bf30-58c78da6909b_1_0_B_15" srsName="urn:ogc:def:crs:EPSG::4326">
@@ -8353,8 +8734,12 @@
                 <aixm:AirspaceVolume gml:id="id_bf8fc82a-df25-4134-bf30-58c78da6909b_1_0_B_17">
                   <aixm:upperLimit uom="FL">460</aixm:upperLimit>
                   <aixm:upperLimitReference>STD</aixm:upperLimitReference>
+                  <aixm:maximumLimit xsi:nil="true"/>
+                  <aixm:maximumLimitReference xsi:nil="true"/>
                   <aixm:lowerLimit uom="M">1350</aixm:lowerLimit>
                   <aixm:lowerLimitReference>MSL</aixm:lowerLimitReference>
+                  <aixm:minimumLimit xsi:nil="true"/>
+                  <aixm:minimumLimitReference xsi:nil="true"/>
                   <aixm:width uom="KM">18</aixm:width>
                   <aixm:centreline>
                     <aixm:Curve gml:id="id_bf8fc82a-df25-4134-bf30-58c78da6909b_1_0_B_18" srsName="urn:ogc:def:crs:EPSG::4326">
@@ -8373,9 +8758,10 @@
           </aixm:geometryComponent>
           <aixm:activation>
             <aixm:AirspaceActivation gml:id="id_bf8fc82a-df25-4134-bf30-58c78da6909b_1_0_B_19">
-              <aixm:timeInterval xsi:nil="true"/>
+              <aixm:timeInterval nilReason="other:H24" xsi:nil="true"/>
               <aixm:annotation xsi:nil="true"/>
               <aixm:specialDateAuthority xsi:nil="true"/>
+              <aixm:activity xsi:nil="true"/>
               <aixm:status>ACTIVE</aixm:status>
               <aixm:levels>
                 <aixm:AirspaceLayer gml:id="id_bf8fc82a-df25-4134-bf30-58c78da6909b_1_0_B_20">
@@ -8459,7 +8845,7 @@
           <aixm:upperLowerSeparation nilReason="inapplicable" xsi:nil="true"/>
           <aixm:class>
             <aixm:AirspaceLayerClass gml:id="id_f3a175b0-83f3-4775-b76e-e3ada7f07a1c_1_0_B_3">
-              <aixm:timeInterval xsi:nil="true"/>
+              <aixm:timeInterval nilReason="other:H24" xsi:nil="true"/>
               <aixm:annotation xsi:nil="true"/>
               <aixm:specialDateAuthority xsi:nil="true"/>
               <aixm:classification>C</aixm:classification>
@@ -8485,8 +8871,12 @@
                 <aixm:AirspaceVolume gml:id="id_f3a175b0-83f3-4775-b76e-e3ada7f07a1c_1_0_B_6">
                   <aixm:upperLimit uom="FL">245</aixm:upperLimit>
                   <aixm:upperLimitReference>STD</aixm:upperLimitReference>
+                  <aixm:maximumLimit xsi:nil="true"/>
+                  <aixm:maximumLimitReference xsi:nil="true"/>
                   <aixm:lowerLimit uom="M">900</aixm:lowerLimit>
                   <aixm:lowerLimitReference>MSL</aixm:lowerLimitReference>
+                  <aixm:minimumLimit xsi:nil="true"/>
+                  <aixm:minimumLimitReference xsi:nil="true"/>
                   <aixm:width uom="KM">18</aixm:width>
                   <aixm:centreline>
                     <aixm:Curve gml:id="id_f3a175b0-83f3-4775-b76e-e3ada7f07a1c_1_0_B_7" srsName="urn:ogc:def:crs:EPSG::4326">
@@ -8505,9 +8895,10 @@
           </aixm:geometryComponent>
           <aixm:activation>
             <aixm:AirspaceActivation gml:id="id_f3a175b0-83f3-4775-b76e-e3ada7f07a1c_1_0_B_8">
-              <aixm:timeInterval xsi:nil="true"/>
+              <aixm:timeInterval nilReason="other:H24" xsi:nil="true"/>
               <aixm:annotation xsi:nil="true"/>
               <aixm:specialDateAuthority xsi:nil="true"/>
+              <aixm:activity xsi:nil="true"/>
               <aixm:status>ACTIVE</aixm:status>
               <aixm:levels>
                 <aixm:AirspaceLayer gml:id="id_f3a175b0-83f3-4775-b76e-e3ada7f07a1c_1_0_B_9">
@@ -8591,7 +8982,7 @@
           <aixm:upperLowerSeparation nilReason="inapplicable" xsi:nil="true"/>
           <aixm:class>
             <aixm:AirspaceLayerClass gml:id="id_0672f354-1405-47a3-a4c1-f0da5b88520a_1_0_B_3">
-              <aixm:timeInterval xsi:nil="true"/>
+              <aixm:timeInterval nilReason="other:H24" xsi:nil="true"/>
               <aixm:annotation xsi:nil="true"/>
               <aixm:specialDateAuthority xsi:nil="true"/>
               <aixm:classification>A</aixm:classification>
@@ -8609,7 +9000,7 @@
           </aixm:class>
           <aixm:class>
             <aixm:AirspaceLayerClass gml:id="id_0672f354-1405-47a3-a4c1-f0da5b88520a_1_0_B_5">
-              <aixm:timeInterval xsi:nil="true"/>
+              <aixm:timeInterval nilReason="other:H24" xsi:nil="true"/>
               <aixm:annotation xsi:nil="true"/>
               <aixm:specialDateAuthority xsi:nil="true"/>
               <aixm:classification>C</aixm:classification>
@@ -8635,8 +9026,12 @@
                 <aixm:AirspaceVolume gml:id="id_0672f354-1405-47a3-a4c1-f0da5b88520a_1_0_B_8">
                   <aixm:upperLimit uom="FL">460</aixm:upperLimit>
                   <aixm:upperLimitReference>STD</aixm:upperLimitReference>
+                  <aixm:maximumLimit xsi:nil="true"/>
+                  <aixm:maximumLimitReference xsi:nil="true"/>
                   <aixm:lowerLimit uom="M">900</aixm:lowerLimit>
                   <aixm:lowerLimitReference>MSL</aixm:lowerLimitReference>
+                  <aixm:minimumLimit xsi:nil="true"/>
+                  <aixm:minimumLimitReference xsi:nil="true"/>
                   <aixm:width uom="KM">18</aixm:width>
                   <aixm:centreline>
                     <aixm:Curve gml:id="id_0672f354-1405-47a3-a4c1-f0da5b88520a_1_0_B_9" srsName="urn:ogc:def:crs:EPSG::4326">
@@ -8655,9 +9050,10 @@
           </aixm:geometryComponent>
           <aixm:activation>
             <aixm:AirspaceActivation gml:id="id_0672f354-1405-47a3-a4c1-f0da5b88520a_1_0_B_10">
-              <aixm:timeInterval xsi:nil="true"/>
+              <aixm:timeInterval nilReason="other:H24" xsi:nil="true"/>
               <aixm:annotation xsi:nil="true"/>
               <aixm:specialDateAuthority xsi:nil="true"/>
+              <aixm:activity xsi:nil="true"/>
               <aixm:status>ACTIVE</aixm:status>
               <aixm:levels>
                 <aixm:AirspaceLayer gml:id="id_0672f354-1405-47a3-a4c1-f0da5b88520a_1_0_B_11">
@@ -8741,7 +9137,7 @@
           <aixm:upperLowerSeparation nilReason="inapplicable" xsi:nil="true"/>
           <aixm:class>
             <aixm:AirspaceLayerClass gml:id="id_28c185a3-83d0-401f-823c-c7654a29707b_1_0_B_3">
-              <aixm:timeInterval xsi:nil="true"/>
+              <aixm:timeInterval nilReason="other:H24" xsi:nil="true"/>
               <aixm:annotation xsi:nil="true"/>
               <aixm:specialDateAuthority xsi:nil="true"/>
               <aixm:classification>A</aixm:classification>
@@ -8759,7 +9155,7 @@
           </aixm:class>
           <aixm:class>
             <aixm:AirspaceLayerClass gml:id="id_28c185a3-83d0-401f-823c-c7654a29707b_1_0_B_5">
-              <aixm:timeInterval xsi:nil="true"/>
+              <aixm:timeInterval nilReason="other:H24" xsi:nil="true"/>
               <aixm:annotation xsi:nil="true"/>
               <aixm:specialDateAuthority xsi:nil="true"/>
               <aixm:classification>C</aixm:classification>
@@ -8785,8 +9181,12 @@
                 <aixm:AirspaceVolume gml:id="id_28c185a3-83d0-401f-823c-c7654a29707b_1_0_B_8">
                   <aixm:upperLimit uom="FL">460</aixm:upperLimit>
                   <aixm:upperLimitReference>STD</aixm:upperLimitReference>
+                  <aixm:maximumLimit xsi:nil="true"/>
+                  <aixm:maximumLimitReference xsi:nil="true"/>
                   <aixm:lowerLimit uom="M">750</aixm:lowerLimit>
                   <aixm:lowerLimitReference>MSL</aixm:lowerLimitReference>
+                  <aixm:minimumLimit xsi:nil="true"/>
+                  <aixm:minimumLimitReference xsi:nil="true"/>
                   <aixm:width uom="KM">18</aixm:width>
                   <aixm:centreline>
                     <aixm:Curve gml:id="id_28c185a3-83d0-401f-823c-c7654a29707b_1_0_B_9" srsName="urn:ogc:def:crs:EPSG::4326">
@@ -8812,8 +9212,12 @@
                 <aixm:AirspaceVolume gml:id="id_28c185a3-83d0-401f-823c-c7654a29707b_1_0_B_11">
                   <aixm:upperLimit uom="FL">460</aixm:upperLimit>
                   <aixm:upperLimitReference>STD</aixm:upperLimitReference>
+                  <aixm:maximumLimit xsi:nil="true"/>
+                  <aixm:maximumLimitReference xsi:nil="true"/>
                   <aixm:lowerLimit uom="M">900</aixm:lowerLimit>
                   <aixm:lowerLimitReference>MSL</aixm:lowerLimitReference>
+                  <aixm:minimumLimit xsi:nil="true"/>
+                  <aixm:minimumLimitReference xsi:nil="true"/>
                   <aixm:width uom="KM">18</aixm:width>
                   <aixm:centreline>
                     <aixm:Curve gml:id="id_28c185a3-83d0-401f-823c-c7654a29707b_1_0_B_12" srsName="urn:ogc:def:crs:EPSG::4326">
@@ -8839,8 +9243,12 @@
                 <aixm:AirspaceVolume gml:id="id_28c185a3-83d0-401f-823c-c7654a29707b_1_0_B_14">
                   <aixm:upperLimit uom="FL">460</aixm:upperLimit>
                   <aixm:upperLimitReference>STD</aixm:upperLimitReference>
+                  <aixm:maximumLimit xsi:nil="true"/>
+                  <aixm:maximumLimitReference xsi:nil="true"/>
                   <aixm:lowerLimit uom="FL">245</aixm:lowerLimit>
                   <aixm:lowerLimitReference>STD</aixm:lowerLimitReference>
+                  <aixm:minimumLimit xsi:nil="true"/>
+                  <aixm:minimumLimitReference xsi:nil="true"/>
                   <aixm:width uom="KM">18</aixm:width>
                   <aixm:centreline>
                     <aixm:Curve gml:id="id_28c185a3-83d0-401f-823c-c7654a29707b_1_0_B_15" srsName="urn:ogc:def:crs:EPSG::4326">
@@ -8860,9 +9268,10 @@
           </aixm:geometryComponent>
           <aixm:activation>
             <aixm:AirspaceActivation gml:id="id_28c185a3-83d0-401f-823c-c7654a29707b_1_0_B_16">
-              <aixm:timeInterval xsi:nil="true"/>
+              <aixm:timeInterval nilReason="other:H24" xsi:nil="true"/>
               <aixm:annotation xsi:nil="true"/>
               <aixm:specialDateAuthority xsi:nil="true"/>
+              <aixm:activity xsi:nil="true"/>
               <aixm:status>ACTIVE</aixm:status>
               <aixm:levels>
                 <aixm:AirspaceLayer gml:id="id_28c185a3-83d0-401f-823c-c7654a29707b_1_0_B_17">
@@ -8946,7 +9355,7 @@
           <aixm:upperLowerSeparation nilReason="inapplicable" xsi:nil="true"/>
           <aixm:class>
             <aixm:AirspaceLayerClass gml:id="id_37b9c812-5c1d-4742-9ecc-601e8ba0debf_1_0_B_3">
-              <aixm:timeInterval xsi:nil="true"/>
+              <aixm:timeInterval nilReason="other:H24" xsi:nil="true"/>
               <aixm:annotation xsi:nil="true"/>
               <aixm:specialDateAuthority xsi:nil="true"/>
               <aixm:classification>C</aixm:classification>
@@ -8972,8 +9381,12 @@
                 <aixm:AirspaceVolume gml:id="id_37b9c812-5c1d-4742-9ecc-601e8ba0debf_1_0_B_6">
                   <aixm:upperLimit uom="FL">245</aixm:upperLimit>
                   <aixm:upperLimitReference>STD</aixm:upperLimitReference>
+                  <aixm:maximumLimit xsi:nil="true"/>
+                  <aixm:maximumLimitReference xsi:nil="true"/>
                   <aixm:lowerLimit uom="FL">195</aixm:lowerLimit>
                   <aixm:lowerLimitReference>STD</aixm:lowerLimitReference>
+                  <aixm:minimumLimit xsi:nil="true"/>
+                  <aixm:minimumLimitReference xsi:nil="true"/>
                   <aixm:width uom="KM">18</aixm:width>
                   <aixm:centreline>
                     <aixm:Curve gml:id="id_37b9c812-5c1d-4742-9ecc-601e8ba0debf_1_0_B_7" srsName="urn:ogc:def:crs:EPSG::4326">
@@ -8992,9 +9405,10 @@
           </aixm:geometryComponent>
           <aixm:activation>
             <aixm:AirspaceActivation gml:id="id_37b9c812-5c1d-4742-9ecc-601e8ba0debf_1_0_B_8">
-              <aixm:timeInterval xsi:nil="true"/>
+              <aixm:timeInterval nilReason="other:H24" xsi:nil="true"/>
               <aixm:annotation xsi:nil="true"/>
               <aixm:specialDateAuthority xsi:nil="true"/>
+              <aixm:activity xsi:nil="true"/>
               <aixm:status>ACTIVE</aixm:status>
               <aixm:levels>
                 <aixm:AirspaceLayer gml:id="id_37b9c812-5c1d-4742-9ecc-601e8ba0debf_1_0_B_9">
@@ -9044,7 +9458,7 @@
           <aixm:upperLowerSeparation nilReason="inapplicable" xsi:nil="true"/>
           <aixm:class>
             <aixm:AirspaceLayerClass gml:id="id_32d60282-13ee-4d1d-b778-55c98ef7c9a0_1_0_B_3">
-              <aixm:timeInterval xsi:nil="true"/>
+              <aixm:timeInterval nilReason="other:H24" xsi:nil="true"/>
               <aixm:annotation xsi:nil="true"/>
               <aixm:specialDateAuthority xsi:nil="true"/>
               <aixm:classification>A</aixm:classification>
@@ -9070,8 +9484,12 @@
                 <aixm:AirspaceVolume gml:id="id_32d60282-13ee-4d1d-b778-55c98ef7c9a0_1_0_B_6">
                   <aixm:upperLimit uom="FL">460</aixm:upperLimit>
                   <aixm:upperLimitReference>STD</aixm:upperLimitReference>
+                  <aixm:maximumLimit xsi:nil="true"/>
+                  <aixm:maximumLimitReference xsi:nil="true"/>
                   <aixm:lowerLimit uom="FL">245</aixm:lowerLimit>
                   <aixm:lowerLimitReference>STD</aixm:lowerLimitReference>
+                  <aixm:minimumLimit xsi:nil="true"/>
+                  <aixm:minimumLimitReference xsi:nil="true"/>
                   <aixm:width uom="KM">8</aixm:width>
                   <aixm:centreline>
                     <aixm:Curve gml:id="id_32d60282-13ee-4d1d-b778-55c98ef7c9a0_1_0_B_7" srsName="urn:ogc:def:crs:EPSG::4326">
@@ -9090,9 +9508,10 @@
           </aixm:geometryComponent>
           <aixm:activation>
             <aixm:AirspaceActivation gml:id="id_32d60282-13ee-4d1d-b778-55c98ef7c9a0_1_0_B_8">
-              <aixm:timeInterval xsi:nil="true"/>
+              <aixm:timeInterval nilReason="other:H24" xsi:nil="true"/>
               <aixm:annotation xsi:nil="true"/>
               <aixm:specialDateAuthority xsi:nil="true"/>
+              <aixm:activity xsi:nil="true"/>
               <aixm:status>ACTIVE</aixm:status>
               <aixm:levels>
                 <aixm:AirspaceLayer gml:id="id_32d60282-13ee-4d1d-b778-55c98ef7c9a0_1_0_B_9">
@@ -9142,7 +9561,7 @@
           <aixm:upperLowerSeparation nilReason="inapplicable" xsi:nil="true"/>
           <aixm:class>
             <aixm:AirspaceLayerClass gml:id="id_1084a8b9-c113-480c-82cb-10228724147a_1_0_B_3">
-              <aixm:timeInterval xsi:nil="true"/>
+              <aixm:timeInterval nilReason="other:H24" xsi:nil="true"/>
               <aixm:annotation xsi:nil="true"/>
               <aixm:specialDateAuthority xsi:nil="true"/>
               <aixm:classification>A</aixm:classification>
@@ -9168,8 +9587,12 @@
                 <aixm:AirspaceVolume gml:id="id_1084a8b9-c113-480c-82cb-10228724147a_1_0_B_6">
                   <aixm:upperLimit uom="FL">460</aixm:upperLimit>
                   <aixm:upperLimitReference>STD</aixm:upperLimitReference>
+                  <aixm:maximumLimit xsi:nil="true"/>
+                  <aixm:maximumLimitReference xsi:nil="true"/>
                   <aixm:lowerLimit uom="FL">245</aixm:lowerLimit>
                   <aixm:lowerLimitReference>STD</aixm:lowerLimitReference>
+                  <aixm:minimumLimit xsi:nil="true"/>
+                  <aixm:minimumLimitReference xsi:nil="true"/>
                   <aixm:width uom="KM">18</aixm:width>
                   <aixm:centreline>
                     <aixm:Curve gml:id="id_1084a8b9-c113-480c-82cb-10228724147a_1_0_B_7" srsName="urn:ogc:def:crs:EPSG::4326">
@@ -9188,9 +9611,10 @@
           </aixm:geometryComponent>
           <aixm:activation>
             <aixm:AirspaceActivation gml:id="id_1084a8b9-c113-480c-82cb-10228724147a_1_0_B_8">
-              <aixm:timeInterval xsi:nil="true"/>
+              <aixm:timeInterval nilReason="other:H24" xsi:nil="true"/>
               <aixm:annotation xsi:nil="true"/>
               <aixm:specialDateAuthority xsi:nil="true"/>
+              <aixm:activity xsi:nil="true"/>
               <aixm:status>ACTIVE</aixm:status>
               <aixm:levels>
                 <aixm:AirspaceLayer gml:id="id_1084a8b9-c113-480c-82cb-10228724147a_1_0_B_9">
@@ -9240,7 +9664,7 @@
           <aixm:upperLowerSeparation nilReason="inapplicable" xsi:nil="true"/>
           <aixm:class>
             <aixm:AirspaceLayerClass gml:id="id_11941a16-7e7e-4dc3-8f3f-10b102ac24ab_1_0_B_3">
-              <aixm:timeInterval xsi:nil="true"/>
+              <aixm:timeInterval nilReason="other:H24" xsi:nil="true"/>
               <aixm:annotation xsi:nil="true"/>
               <aixm:specialDateAuthority xsi:nil="true"/>
               <aixm:classification>A</aixm:classification>
@@ -9266,8 +9690,12 @@
                 <aixm:AirspaceVolume gml:id="id_11941a16-7e7e-4dc3-8f3f-10b102ac24ab_1_0_B_6">
                   <aixm:upperLimit uom="FL">460</aixm:upperLimit>
                   <aixm:upperLimitReference>STD</aixm:upperLimitReference>
+                  <aixm:maximumLimit xsi:nil="true"/>
+                  <aixm:maximumLimitReference xsi:nil="true"/>
                   <aixm:lowerLimit uom="FL">245</aixm:lowerLimit>
                   <aixm:lowerLimitReference>STD</aixm:lowerLimitReference>
+                  <aixm:minimumLimit xsi:nil="true"/>
+                  <aixm:minimumLimitReference xsi:nil="true"/>
                   <aixm:width uom="KM">18</aixm:width>
                   <aixm:centreline>
                     <aixm:Curve gml:id="id_11941a16-7e7e-4dc3-8f3f-10b102ac24ab_1_0_B_7" srsName="urn:ogc:def:crs:EPSG::4326">
@@ -9286,9 +9714,10 @@
           </aixm:geometryComponent>
           <aixm:activation>
             <aixm:AirspaceActivation gml:id="id_11941a16-7e7e-4dc3-8f3f-10b102ac24ab_1_0_B_8">
-              <aixm:timeInterval xsi:nil="true"/>
+              <aixm:timeInterval nilReason="other:H24" xsi:nil="true"/>
               <aixm:annotation xsi:nil="true"/>
               <aixm:specialDateAuthority xsi:nil="true"/>
+              <aixm:activity xsi:nil="true"/>
               <aixm:status>ACTIVE</aixm:status>
               <aixm:levels>
                 <aixm:AirspaceLayer gml:id="id_11941a16-7e7e-4dc3-8f3f-10b102ac24ab_1_0_B_9">

@@ -10,7 +10,7 @@ __NAMESPACE__ = "http://www.aixm.aero/schema/5.1.1"
 
 @dataclass(kw_only=True)
 class RadarComponentPropertyType(AbstractAixmpropertyType):
-    radar_component: RadarComponent = field(
+    radar_component: RadarComponent | None = field(
         metadata={
             "name": "RadarComponent",
             "type": "Element",

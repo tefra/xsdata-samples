@@ -74,6 +74,7 @@
             </aixm:EnRouteSegmentPoint>
           </aixm:start>
           <aixm:routeFormed xlink:href="urn:uuid:80548a75-4d82-4a85-b779-40df99359a6b" xlink:title="RTE A4"/>
+          <aixm:evaluationArea nilReason="unknown" xsi:nil="true"/>
           <aixm:curveExtent>
             <aixm:Curve gml:id="id_d48ffa49-5d6a-4a6c-91a2-2af25b5d7984_1_0_B_6" srsName="urn:ogc:def:crs:EPSG::4326">
               <gml:segments>
@@ -269,6 +270,7 @@
             </aixm:EnRouteSegmentPoint>
           </aixm:start>
           <aixm:routeFormed xlink:href="urn:uuid:80548a75-4d82-4a85-b779-40df99359a6b" xlink:title="RTE A4"/>
+          <aixm:evaluationArea nilReason="unknown" xsi:nil="true"/>
           <aixm:curveExtent>
             <aixm:Curve gml:id="id_892ea982-09bf-4554-ae80-9ffa90a84419_1_0_B_6" srsName="urn:ogc:def:crs:EPSG::4326">
               <gml:segments>
@@ -285,7 +287,7 @@
               <aixm:flyOver>NO</aixm:flyOver>
               <aixm:waypoint>NO</aixm:waypoint>
               <aixm:radarGuidance>YES</aixm:radarGuidance>
-              <aixm:facilityMakeup xsi:nil="true"/>
+              <aixm:facilityMakeup nilReason="inapplicable" xsi:nil="true"/>
               <aixm:pointChoice_navaidSystem xlink:href="urn:uuid:cc271a99-e28c-49e6-86ac-53078e6e59e3" xlink:title="NAV VOR EKO EKCOMBE"/>
               <aixm:roleFreeFlight nilReason="unknown" xsi:nil="true"/>
               <aixm:roleRVSM nilReason="unknown" xsi:nil="true"/>
@@ -425,7 +427,7 @@
               <aixm:flyOver>NO</aixm:flyOver>
               <aixm:waypoint>NO</aixm:waypoint>
               <aixm:radarGuidance>YES</aixm:radarGuidance>
-              <aixm:facilityMakeup xsi:nil="true"/>
+              <aixm:facilityMakeup nilReason="inapplicable" xsi:nil="true"/>
               <aixm:pointChoice_navaidSystem xlink:href="urn:uuid:cc271a99-e28c-49e6-86ac-53078e6e59e3" xlink:title="NAV VOR EKO EKCOMBE"/>
               <aixm:roleFreeFlight nilReason="unknown" xsi:nil="true"/>
               <aixm:roleRVSM nilReason="unknown" xsi:nil="true"/>
@@ -434,6 +436,7 @@
             </aixm:EnRouteSegmentPoint>
           </aixm:start>
           <aixm:routeFormed xlink:href="urn:uuid:80548a75-4d82-4a85-b779-40df99359a6b" xlink:title="RTE A4"/>
+          <aixm:evaluationArea nilReason="unknown" xsi:nil="true"/>
           <aixm:curveExtent>
             <aixm:Curve gml:id="id_368981d0-4709-47d7-a9a1-c82fea4cd862_1_0_B_4" srsName="urn:ogc:def:crs:EPSG::4326">
               <gml:segments>
@@ -610,7 +613,7 @@
               <aixm:flyOver>NO</aixm:flyOver>
               <aixm:waypoint>NO</aixm:waypoint>
               <aixm:radarGuidance>YES</aixm:radarGuidance>
-              <aixm:facilityMakeup xsi:nil="true"/>
+              <aixm:facilityMakeup nilReason="unknown" xsi:nil="true"/>
               <aixm:pointChoice_fixDesignatedPoint xlink:href="urn:uuid:81e47548-9f00-4970-b641-8ff8f99098a5" xlink:title="DPN TEMPO"/>
               <aixm:roleFreeFlight nilReason="unknown" xsi:nil="true"/>
               <aixm:roleRVSM nilReason="unknown" xsi:nil="true"/>
@@ -619,6 +622,7 @@
             </aixm:EnRouteSegmentPoint>
           </aixm:start>
           <aixm:routeFormed xlink:href="urn:uuid:3b31528e-4c89-436f-85a5-dce41f298f20" xlink:title="RTE A6"/>
+          <aixm:evaluationArea nilReason="unknown" xsi:nil="true"/>
           <aixm:curveExtent>
             <aixm:Curve gml:id="id_2a43224f-bdc7-41b2-ae57-7469e7a3c46b_1_0_B_4" srsName="urn:ogc:def:crs:EPSG::4326">
               <gml:segments>
@@ -635,7 +639,7 @@
               <aixm:flyOver>NO</aixm:flyOver>
               <aixm:waypoint>NO</aixm:waypoint>
               <aixm:radarGuidance>YES</aixm:radarGuidance>
-              <aixm:facilityMakeup xsi:nil="true"/>
+              <aixm:facilityMakeup nilReason="inapplicable" xsi:nil="true"/>
               <aixm:pointChoice_navaidSystem xlink:href="urn:uuid:20194ddb-6d5d-48ea-ac41-c242b177bcd8" xlink:title="NAV NDB RNB RAINBY"/>
               <aixm:roleFreeFlight nilReason="unknown" xsi:nil="true"/>
               <aixm:roleRVSM nilReason="unknown" xsi:nil="true"/>
@@ -775,7 +779,7 @@
               <aixm:flyOver>NO</aixm:flyOver>
               <aixm:waypoint>NO</aixm:waypoint>
               <aixm:radarGuidance>YES</aixm:radarGuidance>
-              <aixm:facilityMakeup xsi:nil="true"/>
+              <aixm:facilityMakeup nilReason="inapplicable" xsi:nil="true"/>
               <aixm:pointChoice_navaidSystem xlink:href="urn:uuid:20194ddb-6d5d-48ea-ac41-c242b177bcd8" xlink:title="NAV NDB RNB RAINBY"/>
               <aixm:roleFreeFlight nilReason="unknown" xsi:nil="true"/>
               <aixm:roleRVSM nilReason="unknown" xsi:nil="true"/>
@@ -784,6 +788,7 @@
             </aixm:EnRouteSegmentPoint>
           </aixm:start>
           <aixm:routeFormed xlink:href="urn:uuid:3b31528e-4c89-436f-85a5-dce41f298f20" xlink:title="RTE A6"/>
+          <aixm:evaluationArea nilReason="unknown" xsi:nil="true"/>
           <aixm:curveExtent>
             <aixm:Curve gml:id="id_267102f1-19fd-4c4f-a920-8b4475715179_1_0_B_4" srsName="urn:ogc:def:crs:EPSG::4326">
               <gml:segments>
@@ -800,7 +805,7 @@
               <aixm:flyOver>NO</aixm:flyOver>
               <aixm:waypoint>NO</aixm:waypoint>
               <aixm:radarGuidance>YES</aixm:radarGuidance>
-              <aixm:facilityMakeup xsi:nil="true"/>
+              <aixm:facilityMakeup nilReason="inapplicable" xsi:nil="true"/>
               <aixm:pointChoice_navaidSystem xlink:href="urn:uuid:9f727d64-61a2-4dd2-87ef-afa3a52c66d3" xlink:title="NAV NDB DON DONNARD"/>
               <aixm:roleFreeFlight nilReason="unknown" xsi:nil="true"/>
               <aixm:roleRVSM nilReason="unknown" xsi:nil="true"/>
@@ -940,7 +945,7 @@
               <aixm:flyOver>NO</aixm:flyOver>
               <aixm:waypoint>NO</aixm:waypoint>
               <aixm:radarGuidance>YES</aixm:radarGuidance>
-              <aixm:facilityMakeup xsi:nil="true"/>
+              <aixm:facilityMakeup nilReason="inapplicable" xsi:nil="true"/>
               <aixm:pointChoice_navaidSystem xlink:href="urn:uuid:9f727d64-61a2-4dd2-87ef-afa3a52c66d3" xlink:title="NAV NDB DON DONNARD"/>
               <aixm:roleFreeFlight nilReason="unknown" xsi:nil="true"/>
               <aixm:roleRVSM nilReason="unknown" xsi:nil="true"/>
@@ -949,6 +954,7 @@
             </aixm:EnRouteSegmentPoint>
           </aixm:start>
           <aixm:routeFormed xlink:href="urn:uuid:3b31528e-4c89-436f-85a5-dce41f298f20" xlink:title="RTE A6"/>
+          <aixm:evaluationArea nilReason="unknown" xsi:nil="true"/>
           <aixm:curveExtent>
             <aixm:Curve gml:id="id_8fa484f6-65bf-46df-8515-90a8b466a643_1_0_B_4" srsName="urn:ogc:def:crs:EPSG::4326">
               <gml:segments>
@@ -965,7 +971,7 @@
               <aixm:flyOver>NO</aixm:flyOver>
               <aixm:waypoint>NO</aixm:waypoint>
               <aixm:radarGuidance>YES</aixm:radarGuidance>
-              <aixm:facilityMakeup xsi:nil="true"/>
+              <aixm:facilityMakeup nilReason="inapplicable" xsi:nil="true"/>
               <aixm:pointChoice_navaidSystem xlink:href="urn:uuid:08a1bbd5-ea70-4fe3-836a-ea9686349495" xlink:title="NAV VOR/DME BOR BOORSPIJK"/>
               <aixm:roleFreeFlight nilReason="unknown" xsi:nil="true"/>
               <aixm:roleRVSM nilReason="unknown" xsi:nil="true"/>
@@ -1074,7 +1080,7 @@
               <aixm:flyOver>NO</aixm:flyOver>
               <aixm:waypoint>NO</aixm:waypoint>
               <aixm:radarGuidance>YES</aixm:radarGuidance>
-              <aixm:facilityMakeup xsi:nil="true"/>
+              <aixm:facilityMakeup nilReason="inapplicable" xsi:nil="true"/>
               <aixm:pointChoice_navaidSystem xlink:href="urn:uuid:08a1bbd5-ea70-4fe3-836a-ea9686349495" xlink:title="NAV VOR/DME BOR BOORSPIJK"/>
               <aixm:roleFreeFlight nilReason="unknown" xsi:nil="true"/>
               <aixm:roleRVSM nilReason="unknown" xsi:nil="true"/>
@@ -1083,6 +1089,7 @@
             </aixm:EnRouteSegmentPoint>
           </aixm:start>
           <aixm:routeFormed xlink:href="urn:uuid:3b31528e-4c89-436f-85a5-dce41f298f20" xlink:title="RTE A6"/>
+          <aixm:evaluationArea nilReason="unknown" xsi:nil="true"/>
           <aixm:curveExtent>
             <aixm:Curve gml:id="id_433b085a-71fa-474f-a1a0-f8a18435588b_1_0_B_4" srsName="urn:ogc:def:crs:EPSG::4326">
               <gml:segments>
@@ -1099,7 +1106,7 @@
               <aixm:flyOver>NO</aixm:flyOver>
               <aixm:waypoint>NO</aixm:waypoint>
               <aixm:radarGuidance>YES</aixm:radarGuidance>
-              <aixm:facilityMakeup xsi:nil="true"/>
+              <aixm:facilityMakeup nilReason="inapplicable" xsi:nil="true"/>
               <aixm:pointChoice_navaidSystem xlink:href="urn:uuid:2d2c95dc-cfec-4eae-96ca-dc95fff03756" xlink:title="NAV NDB ROB ROBINE"/>
               <aixm:roleFreeFlight nilReason="unknown" xsi:nil="true"/>
               <aixm:roleRVSM nilReason="unknown" xsi:nil="true"/>
@@ -1208,7 +1215,7 @@
               <aixm:flyOver>NO</aixm:flyOver>
               <aixm:waypoint>NO</aixm:waypoint>
               <aixm:radarGuidance>YES</aixm:radarGuidance>
-              <aixm:facilityMakeup xsi:nil="true"/>
+              <aixm:facilityMakeup nilReason="inapplicable" xsi:nil="true"/>
               <aixm:pointChoice_navaidSystem xlink:href="urn:uuid:2d2c95dc-cfec-4eae-96ca-dc95fff03756" xlink:title="NAV NDB ROB ROBINE"/>
               <aixm:roleFreeFlight nilReason="unknown" xsi:nil="true"/>
               <aixm:roleRVSM nilReason="unknown" xsi:nil="true"/>
@@ -1217,6 +1224,7 @@
             </aixm:EnRouteSegmentPoint>
           </aixm:start>
           <aixm:routeFormed xlink:href="urn:uuid:3b31528e-4c89-436f-85a5-dce41f298f20" xlink:title="RTE A6"/>
+          <aixm:evaluationArea nilReason="unknown" xsi:nil="true"/>
           <aixm:curveExtent>
             <aixm:Curve gml:id="id_02c87f23-c8f2-4554-982d-29f5834dfc36_1_0_B_4" srsName="urn:ogc:def:crs:EPSG::4326">
               <gml:segments>
@@ -1233,7 +1241,7 @@
               <aixm:flyOver>NO</aixm:flyOver>
               <aixm:waypoint>NO</aixm:waypoint>
               <aixm:radarGuidance>YES</aixm:radarGuidance>
-              <aixm:facilityMakeup xsi:nil="true"/>
+              <aixm:facilityMakeup nilReason="inapplicable" xsi:nil="true"/>
               <aixm:pointChoice_navaidSystem xlink:href="urn:uuid:2d2c95dc-cfec-4eae-96ca-dc95fff03757" xlink:title="NAV NDB ROK ROCKBY"/>
               <aixm:roleFreeFlight nilReason="unknown" xsi:nil="true"/>
               <aixm:roleRVSM nilReason="unknown" xsi:nil="true"/>
@@ -1384,7 +1392,7 @@
               <aixm:flyOver>NO</aixm:flyOver>
               <aixm:waypoint>NO</aixm:waypoint>
               <aixm:radarGuidance>YES</aixm:radarGuidance>
-              <aixm:facilityMakeup xsi:nil="true"/>
+              <aixm:facilityMakeup nilReason="inapplicable" xsi:nil="true"/>
               <aixm:pointChoice_navaidSystem xlink:href="urn:uuid:2d2c95dc-cfec-4eae-96ca-dc95fff03757" xlink:title="NAV NDB ROK ROCKBY"/>
               <aixm:roleFreeFlight nilReason="unknown" xsi:nil="true"/>
               <aixm:roleRVSM nilReason="unknown" xsi:nil="true"/>
@@ -1393,6 +1401,7 @@
             </aixm:EnRouteSegmentPoint>
           </aixm:start>
           <aixm:routeFormed xlink:href="urn:uuid:3b31528e-4c89-436f-85a5-dce41f298f20" xlink:title="RTE A6"/>
+          <aixm:evaluationArea nilReason="unknown" xsi:nil="true"/>
           <aixm:curveExtent>
             <aixm:Curve gml:id="id_fe054540-4aec-4e7e-9273-36fd73584002_1_0_B_4" srsName="urn:ogc:def:crs:EPSG::4326">
               <gml:segments>
@@ -1599,6 +1608,7 @@
             </aixm:EnRouteSegmentPoint>
           </aixm:start>
           <aixm:routeFormed xlink:href="urn:uuid:3b31528e-4c89-436f-85a5-dce41f298f20" xlink:title="RTE A6"/>
+          <aixm:evaluationArea nilReason="unknown" xsi:nil="true"/>
           <aixm:curveExtent>
             <aixm:Curve gml:id="id_d657dbf4-063e-4138-9675-b753ee2f5e3c_1_0_B_6" srsName="urn:ogc:def:crs:EPSG::4326">
               <gml:segments>
@@ -1805,6 +1815,7 @@
             </aixm:EnRouteSegmentPoint>
           </aixm:start>
           <aixm:routeFormed xlink:href="urn:uuid:3b31528e-4c89-436f-85a5-dce41f298f20" xlink:title="RTE A6"/>
+          <aixm:evaluationArea nilReason="unknown" xsi:nil="true"/>
           <aixm:curveExtent>
             <aixm:Curve gml:id="id_30b20821-6f72-4300-9f2f-a5355e8339bf_1_0_B_6" srsName="urn:ogc:def:crs:EPSG::4326">
               <gml:segments>
@@ -1821,7 +1832,7 @@
               <aixm:flyOver>NO</aixm:flyOver>
               <aixm:waypoint>NO</aixm:waypoint>
               <aixm:radarGuidance>YES</aixm:radarGuidance>
-              <aixm:facilityMakeup xsi:nil="true"/>
+              <aixm:facilityMakeup nilReason="inapplicable" xsi:nil="true"/>
               <aixm:pointChoice_navaidSystem xlink:href="urn:uuid:882e849c-682d-4e95-ac19-a7808d55cdbb" xlink:title="NAV VOR/DME WOB WOODBANK"/>
               <aixm:roleFreeFlight nilReason="unknown" xsi:nil="true"/>
               <aixm:roleRVSM nilReason="unknown" xsi:nil="true"/>
@@ -1930,7 +1941,7 @@
               <aixm:flyOver>NO</aixm:flyOver>
               <aixm:waypoint>NO</aixm:waypoint>
               <aixm:radarGuidance>YES</aixm:radarGuidance>
-              <aixm:facilityMakeup xsi:nil="true"/>
+              <aixm:facilityMakeup nilReason="inapplicable" xsi:nil="true"/>
               <aixm:pointChoice_navaidSystem xlink:href="urn:uuid:882e849c-682d-4e95-ac19-a7808d55cdbb" xlink:title="NAV VOR/DME WOB WOODBANK"/>
               <aixm:roleFreeFlight nilReason="unknown" xsi:nil="true"/>
               <aixm:roleRVSM nilReason="unknown" xsi:nil="true"/>
@@ -1939,6 +1950,7 @@
             </aixm:EnRouteSegmentPoint>
           </aixm:start>
           <aixm:routeFormed xlink:href="urn:uuid:3b31528e-4c89-436f-85a5-dce41f298f20" xlink:title="RTE A6"/>
+          <aixm:evaluationArea nilReason="unknown" xsi:nil="true"/>
           <aixm:curveExtent>
             <aixm:Curve gml:id="id_c796318a-133d-47ea-9df4-a13f946e4dd5_1_0_B_4" srsName="urn:ogc:def:crs:EPSG::4326">
               <gml:segments>
@@ -2103,6 +2115,7 @@
             </aixm:EnRouteSegmentPoint>
           </aixm:start>
           <aixm:routeFormed xlink:href="urn:uuid:3b31528e-4c89-436f-85a5-dce41f298f20" xlink:title="RTE A6"/>
+          <aixm:evaluationArea nilReason="unknown" xsi:nil="true"/>
           <aixm:curveExtent>
             <aixm:Curve gml:id="id_ffeb9941-ff8a-425b-8be8-d32af1af60fa_1_0_B_6" srsName="urn:ogc:def:crs:EPSG::4326">
               <gml:segments>
@@ -2274,7 +2287,7 @@
               <aixm:flyOver>NO</aixm:flyOver>
               <aixm:waypoint>NO</aixm:waypoint>
               <aixm:radarGuidance>YES</aixm:radarGuidance>
-              <aixm:facilityMakeup xsi:nil="true"/>
+              <aixm:facilityMakeup nilReason="unknown" xsi:nil="true"/>
               <aixm:pointChoice_fixDesignatedPoint xlink:href="urn:uuid:363838d8-edcc-4085-a608-96b45ceef14e" xlink:title="DPN ATLIM"/>
               <aixm:roleFreeFlight nilReason="unknown" xsi:nil="true"/>
               <aixm:roleRVSM nilReason="unknown" xsi:nil="true"/>
@@ -2283,6 +2296,7 @@
             </aixm:EnRouteSegmentPoint>
           </aixm:start>
           <aixm:routeFormed xlink:href="urn:uuid:c04c853e-c651-4553-949a-de219e4e26a9" xlink:title="RTE G456"/>
+          <aixm:evaluationArea nilReason="unknown" xsi:nil="true"/>
           <aixm:curveExtent>
             <aixm:Curve gml:id="id_e7eac604-7d56-47fe-b1e8-e39f7ee47bde_1_0_B_4" srsName="urn:ogc:def:crs:EPSG::4326">
               <gml:segments>
@@ -2478,6 +2492,7 @@
             </aixm:EnRouteSegmentPoint>
           </aixm:start>
           <aixm:routeFormed xlink:href="urn:uuid:c04c853e-c651-4553-949a-de219e4e26a9" xlink:title="RTE G456"/>
+          <aixm:evaluationArea nilReason="unknown" xsi:nil="true"/>
           <aixm:curveExtent>
             <aixm:Curve gml:id="id_9d508ea2-25d3-491e-95da-5f568def63ae_1_0_B_6" srsName="urn:ogc:def:crs:EPSG::4326">
               <gml:segments>
@@ -2494,7 +2509,7 @@
               <aixm:flyOver>NO</aixm:flyOver>
               <aixm:waypoint>NO</aixm:waypoint>
               <aixm:radarGuidance>YES</aixm:radarGuidance>
-              <aixm:facilityMakeup xsi:nil="true"/>
+              <aixm:facilityMakeup nilReason="inapplicable" xsi:nil="true"/>
               <aixm:pointChoice_navaidSystem xlink:href="urn:uuid:4316fc95-f2f7-4789-a249-3afc0b5cc27a" xlink:title="NAV TACAN OST OSTO"/>
               <aixm:roleFreeFlight nilReason="unknown" xsi:nil="true"/>
               <aixm:roleRVSM nilReason="unknown" xsi:nil="true"/>
@@ -2634,7 +2649,7 @@
               <aixm:flyOver>NO</aixm:flyOver>
               <aixm:waypoint>NO</aixm:waypoint>
               <aixm:radarGuidance>YES</aixm:radarGuidance>
-              <aixm:facilityMakeup xsi:nil="true"/>
+              <aixm:facilityMakeup nilReason="inapplicable" xsi:nil="true"/>
               <aixm:pointChoice_navaidSystem xlink:href="urn:uuid:4316fc95-f2f7-4789-a249-3afc0b5cc27a" xlink:title="NAV TACAN OST OSTO"/>
               <aixm:roleFreeFlight nilReason="unknown" xsi:nil="true"/>
               <aixm:roleRVSM nilReason="unknown" xsi:nil="true"/>
@@ -2643,6 +2658,7 @@
             </aixm:EnRouteSegmentPoint>
           </aixm:start>
           <aixm:routeFormed xlink:href="urn:uuid:c04c853e-c651-4553-949a-de219e4e26a9" xlink:title="RTE G456"/>
+          <aixm:evaluationArea nilReason="unknown" xsi:nil="true"/>
           <aixm:curveExtent>
             <aixm:Curve gml:id="id_b09bcda8-4d65-49dd-907f-6c5fa6cc79d9_1_0_B_4" srsName="urn:ogc:def:crs:EPSG::4326">
               <gml:segments>
@@ -2659,7 +2675,7 @@
               <aixm:flyOver>NO</aixm:flyOver>
               <aixm:waypoint>NO</aixm:waypoint>
               <aixm:radarGuidance>YES</aixm:radarGuidance>
-              <aixm:facilityMakeup xsi:nil="true"/>
+              <aixm:facilityMakeup nilReason="inapplicable" xsi:nil="true"/>
               <aixm:pointChoice_navaidSystem xlink:href="urn:uuid:08a1bbd5-ea70-4fe3-836a-ea9686349495" xlink:title="NAV VOR/DME BOR BOORSPIJK"/>
               <aixm:roleFreeFlight nilReason="unknown" xsi:nil="true"/>
               <aixm:roleRVSM nilReason="unknown" xsi:nil="true"/>
@@ -2768,7 +2784,7 @@
               <aixm:flyOver>NO</aixm:flyOver>
               <aixm:waypoint>NO</aixm:waypoint>
               <aixm:radarGuidance>YES</aixm:radarGuidance>
-              <aixm:facilityMakeup xsi:nil="true"/>
+              <aixm:facilityMakeup nilReason="inapplicable" xsi:nil="true"/>
               <aixm:pointChoice_navaidSystem xlink:href="urn:uuid:08a1bbd5-ea70-4fe3-836a-ea9686349495" xlink:title="NAV VOR/DME BOR BOORSPIJK"/>
               <aixm:roleFreeFlight nilReason="unknown" xsi:nil="true"/>
               <aixm:roleRVSM nilReason="unknown" xsi:nil="true"/>
@@ -2777,6 +2793,7 @@
             </aixm:EnRouteSegmentPoint>
           </aixm:start>
           <aixm:routeFormed xlink:href="urn:uuid:c04c853e-c651-4553-949a-de219e4e26a9" xlink:title="RTE G456"/>
+          <aixm:evaluationArea nilReason="unknown" xsi:nil="true"/>
           <aixm:curveExtent>
             <aixm:Curve gml:id="id_b96666b8-ddd6-4241-a481-ef3a5d1a8c68_1_0_B_4" srsName="urn:ogc:def:crs:EPSG::4326">
               <gml:segments>
@@ -2793,7 +2810,7 @@
               <aixm:flyOver>NO</aixm:flyOver>
               <aixm:waypoint>NO</aixm:waypoint>
               <aixm:radarGuidance>YES</aixm:radarGuidance>
-              <aixm:facilityMakeup xsi:nil="true"/>
+              <aixm:facilityMakeup nilReason="inapplicable" xsi:nil="true"/>
               <aixm:pointChoice_navaidSystem xlink:href="urn:uuid:bd263bba-8a37-4ccb-bb18-80ad4e77bfce" xlink:title="NAV VOR DNS DONEST"/>
               <aixm:roleFreeFlight nilReason="unknown" xsi:nil="true"/>
               <aixm:roleRVSM nilReason="unknown" xsi:nil="true"/>
@@ -2910,6 +2927,7 @@
             </aixm:EnRouteSegmentPoint>
           </aixm:start>
           <aixm:routeFormed xlink:href="urn:uuid:c04c853e-c651-4553-949a-de219e4e26a9" xlink:title="RTE G456"/>
+          <aixm:evaluationArea nilReason="unknown" xsi:nil="true"/>
           <aixm:curveExtent>
             <aixm:Curve gml:id="id_1c236b62-93e7-41a3-9b57-72a55a6f4336_1_0_B_4" srsName="urn:ogc:def:crs:EPSG::4326">
               <gml:segments>
@@ -2926,7 +2944,7 @@
               <aixm:flyOver>NO</aixm:flyOver>
               <aixm:waypoint>NO</aixm:waypoint>
               <aixm:radarGuidance>YES</aixm:radarGuidance>
-              <aixm:facilityMakeup xsi:nil="true"/>
+              <aixm:facilityMakeup nilReason="inapplicable" xsi:nil="true"/>
               <aixm:pointChoice_navaidSystem xlink:href="urn:uuid:8993baa1-6718-4a7a-9584-dc0af6a966c6" xlink:title="NAV NDB WIK WIJKARD"/>
               <aixm:roleFreeFlight nilReason="unknown" xsi:nil="true"/>
               <aixm:roleRVSM nilReason="unknown" xsi:nil="true"/>
@@ -3066,7 +3084,7 @@
               <aixm:flyOver>NO</aixm:flyOver>
               <aixm:waypoint>NO</aixm:waypoint>
               <aixm:radarGuidance>YES</aixm:radarGuidance>
-              <aixm:facilityMakeup xsi:nil="true"/>
+              <aixm:facilityMakeup nilReason="inapplicable" xsi:nil="true"/>
               <aixm:pointChoice_navaidSystem xlink:href="urn:uuid:8993baa1-6718-4a7a-9584-dc0af6a966c6" xlink:title="NAV NDB WIK WIJKARD"/>
               <aixm:roleFreeFlight nilReason="unknown" xsi:nil="true"/>
               <aixm:roleRVSM nilReason="unknown" xsi:nil="true"/>
@@ -3075,6 +3093,7 @@
             </aixm:EnRouteSegmentPoint>
           </aixm:start>
           <aixm:routeFormed xlink:href="urn:uuid:c04c853e-c651-4553-949a-de219e4e26a9" xlink:title="RTE G456"/>
+          <aixm:evaluationArea nilReason="unknown" xsi:nil="true"/>
           <aixm:curveExtent>
             <aixm:Curve gml:id="id_9a0d4f60-9ad2-4f80-b267-ddb6e1de39da_1_0_B_4" srsName="urn:ogc:def:crs:EPSG::4326">
               <gml:segments>
@@ -3091,7 +3110,7 @@
               <aixm:flyOver>NO</aixm:flyOver>
               <aixm:waypoint>NO</aixm:waypoint>
               <aixm:radarGuidance>YES</aixm:radarGuidance>
-              <aixm:facilityMakeup xsi:nil="true"/>
+              <aixm:facilityMakeup nilReason="inapplicable" xsi:nil="true"/>
               <aixm:pointChoice_navaidSystem xlink:href="urn:uuid:30fd1588-4fdd-411d-aa08-1afe8e2e4e54" xlink:title="NAV NDB WIN WINSWUK"/>
               <aixm:roleFreeFlight nilReason="unknown" xsi:nil="true"/>
               <aixm:roleRVSM nilReason="unknown" xsi:nil="true"/>
@@ -3231,7 +3250,7 @@
               <aixm:flyOver>NO</aixm:flyOver>
               <aixm:waypoint>NO</aixm:waypoint>
               <aixm:radarGuidance>YES</aixm:radarGuidance>
-              <aixm:facilityMakeup xsi:nil="true"/>
+              <aixm:facilityMakeup nilReason="inapplicable" xsi:nil="true"/>
               <aixm:pointChoice_navaidSystem xlink:href="urn:uuid:3afcdd1d-1ca4-4667-95af-1725ca17a70f" xlink:title="NAV VOR LMD LIMADOR"/>
               <aixm:roleFreeFlight nilReason="unknown" xsi:nil="true"/>
               <aixm:roleRVSM nilReason="unknown" xsi:nil="true"/>
@@ -3240,6 +3259,7 @@
             </aixm:EnRouteSegmentPoint>
           </aixm:start>
           <aixm:routeFormed xlink:href="urn:uuid:d507f634-43fe-4013-b912-f40bd3089502" xlink:title="RTE G789"/>
+          <aixm:evaluationArea nilReason="unknown" xsi:nil="true"/>
           <aixm:curveExtent>
             <aixm:Curve gml:id="id_363f5d6e-c3fe-44fe-90d0-de31748dbf94_1_0_B_4" srsName="urn:ogc:def:crs:EPSG::4326">
               <gml:segments>
@@ -3256,7 +3276,7 @@
               <aixm:flyOver>NO</aixm:flyOver>
               <aixm:waypoint>NO</aixm:waypoint>
               <aixm:radarGuidance>YES</aixm:radarGuidance>
-              <aixm:facilityMakeup xsi:nil="true"/>
+              <aixm:facilityMakeup nilReason="inapplicable" xsi:nil="true"/>
               <aixm:pointChoice_navaidSystem xlink:href="urn:uuid:d138d6ab-a83c-4a0c-97ed-f46a22ccafb4" xlink:title="NAV VOR JUS JUSTINE"/>
               <aixm:roleFreeFlight nilReason="unknown" xsi:nil="true"/>
               <aixm:roleRVSM nilReason="unknown" xsi:nil="true"/>
@@ -3396,7 +3416,7 @@
               <aixm:flyOver>NO</aixm:flyOver>
               <aixm:waypoint>NO</aixm:waypoint>
               <aixm:radarGuidance>YES</aixm:radarGuidance>
-              <aixm:facilityMakeup xsi:nil="true"/>
+              <aixm:facilityMakeup nilReason="unknown" xsi:nil="true"/>
               <aixm:pointChoice_fixDesignatedPoint xlink:href="urn:uuid:625e4f6a-2e56-477a-bcac-b9b0e5b29976" xlink:title="DPN SAGON"/>
               <aixm:roleFreeFlight nilReason="unknown" xsi:nil="true"/>
               <aixm:roleRVSM nilReason="unknown" xsi:nil="true"/>
@@ -3405,6 +3425,7 @@
             </aixm:EnRouteSegmentPoint>
           </aixm:start>
           <aixm:routeFormed xlink:href="urn:uuid:e12fd35a-5d1d-4934-81c3-59a877aafd84" xlink:title="RTE R789"/>
+          <aixm:evaluationArea nilReason="unknown" xsi:nil="true"/>
           <aixm:curveExtent>
             <aixm:Curve gml:id="id_5d8b0518-6332-45e4-98e1-f579900b96bf_1_0_B_4" srsName="urn:ogc:def:crs:EPSG::4326">
               <gml:segments>
@@ -3421,7 +3442,7 @@
               <aixm:flyOver>NO</aixm:flyOver>
               <aixm:waypoint>NO</aixm:waypoint>
               <aixm:radarGuidance>YES</aixm:radarGuidance>
-              <aixm:facilityMakeup xsi:nil="true"/>
+              <aixm:facilityMakeup nilReason="inapplicable" xsi:nil="true"/>
               <aixm:pointChoice_navaidSystem xlink:href="urn:uuid:737a4371-e964-4bf5-91fd-6f6d3f185da2" xlink:title="NAV VOR NHS NEUHANS"/>
               <aixm:roleFreeFlight nilReason="unknown" xsi:nil="true"/>
               <aixm:roleRVSM nilReason="unknown" xsi:nil="true"/>
@@ -3561,7 +3582,7 @@
               <aixm:flyOver>NO</aixm:flyOver>
               <aixm:waypoint>NO</aixm:waypoint>
               <aixm:radarGuidance>YES</aixm:radarGuidance>
-              <aixm:facilityMakeup xsi:nil="true"/>
+              <aixm:facilityMakeup nilReason="inapplicable" xsi:nil="true"/>
               <aixm:pointChoice_navaidSystem xlink:href="urn:uuid:737a4371-e964-4bf5-91fd-6f6d3f185da2" xlink:title="NAV VOR NHS NEUHANS"/>
               <aixm:roleFreeFlight nilReason="unknown" xsi:nil="true"/>
               <aixm:roleRVSM nilReason="unknown" xsi:nil="true"/>
@@ -3570,6 +3591,7 @@
             </aixm:EnRouteSegmentPoint>
           </aixm:start>
           <aixm:routeFormed xlink:href="urn:uuid:e12fd35a-5d1d-4934-81c3-59a877aafd84" xlink:title="RTE R789"/>
+          <aixm:evaluationArea nilReason="unknown" xsi:nil="true"/>
           <aixm:curveExtent>
             <aixm:Curve gml:id="id_a66f6f64-1b02-410a-a9d2-bb0c25c683e9_1_0_B_4" srsName="urn:ogc:def:crs:EPSG::4326">
               <gml:segments>
@@ -3586,7 +3608,7 @@
               <aixm:flyOver>NO</aixm:flyOver>
               <aixm:waypoint>NO</aixm:waypoint>
               <aixm:radarGuidance>YES</aixm:radarGuidance>
-              <aixm:facilityMakeup xsi:nil="true"/>
+              <aixm:facilityMakeup nilReason="inapplicable" xsi:nil="true"/>
               <aixm:pointChoice_navaidSystem xlink:href="urn:uuid:3afcdd1d-1ca4-4667-95af-1725ca17a70f" xlink:title="NAV VOR LMD LIMADOR"/>
               <aixm:roleFreeFlight nilReason="unknown" xsi:nil="true"/>
               <aixm:roleRVSM nilReason="unknown" xsi:nil="true"/>
@@ -3726,7 +3748,7 @@
               <aixm:flyOver>NO</aixm:flyOver>
               <aixm:waypoint>NO</aixm:waypoint>
               <aixm:radarGuidance>YES</aixm:radarGuidance>
-              <aixm:facilityMakeup xsi:nil="true"/>
+              <aixm:facilityMakeup nilReason="unknown" xsi:nil="true"/>
               <aixm:pointChoice_fixDesignatedPoint xlink:href="urn:uuid:7f443c8b-d407-4c41-aa9f-1d56a688a432" xlink:title="DPN EBOTO"/>
               <aixm:roleFreeFlight nilReason="unknown" xsi:nil="true"/>
               <aixm:roleRVSM nilReason="unknown" xsi:nil="true"/>
@@ -3735,6 +3757,7 @@
             </aixm:EnRouteSegmentPoint>
           </aixm:start>
           <aixm:routeFormed xlink:href="urn:uuid:686a7367-9463-4b04-95e8-f9ca23ac08e9" xlink:title="RTE A876"/>
+          <aixm:evaluationArea nilReason="unknown" xsi:nil="true"/>
           <aixm:curveExtent>
             <aixm:Curve gml:id="id_c43a9c03-00cd-4d22-b0be-7acbfe0fa326_1_0_B_4" srsName="urn:ogc:def:crs:EPSG::4326">
               <gml:segments>
@@ -3751,7 +3774,7 @@
               <aixm:flyOver>NO</aixm:flyOver>
               <aixm:waypoint>NO</aixm:waypoint>
               <aixm:radarGuidance>YES</aixm:radarGuidance>
-              <aixm:facilityMakeup xsi:nil="true"/>
+              <aixm:facilityMakeup nilReason="inapplicable" xsi:nil="true"/>
               <aixm:pointChoice_navaidSystem xlink:href="urn:uuid:cc271a99-e28c-49e6-86ac-53078e6e59e3" xlink:title="NAV VOR EKO EKCOMBE"/>
               <aixm:roleFreeFlight nilReason="unknown" xsi:nil="true"/>
               <aixm:roleRVSM nilReason="unknown" xsi:nil="true"/>
@@ -3891,7 +3914,7 @@
               <aixm:flyOver>NO</aixm:flyOver>
               <aixm:waypoint>NO</aixm:waypoint>
               <aixm:radarGuidance>YES</aixm:radarGuidance>
-              <aixm:facilityMakeup xsi:nil="true"/>
+              <aixm:facilityMakeup nilReason="inapplicable" xsi:nil="true"/>
               <aixm:pointChoice_navaidSystem xlink:href="urn:uuid:cc271a99-e28c-49e6-86ac-53078e6e59e3" xlink:title="NAV VOR EKO EKCOMBE"/>
               <aixm:roleFreeFlight nilReason="unknown" xsi:nil="true"/>
               <aixm:roleRVSM nilReason="unknown" xsi:nil="true"/>
@@ -3900,6 +3923,7 @@
             </aixm:EnRouteSegmentPoint>
           </aixm:start>
           <aixm:routeFormed xlink:href="urn:uuid:686a7367-9463-4b04-95e8-f9ca23ac08e9" xlink:title="RTE A876"/>
+          <aixm:evaluationArea nilReason="unknown" xsi:nil="true"/>
           <aixm:curveExtent>
             <aixm:Curve gml:id="id_8cd7b6c2-4ccf-4690-a583-e86aa539901c_1_0_B_4" srsName="urn:ogc:def:crs:EPSG::4326">
               <gml:segments>
@@ -3916,7 +3940,7 @@
               <aixm:flyOver>NO</aixm:flyOver>
               <aixm:waypoint>NO</aixm:waypoint>
               <aixm:radarGuidance>YES</aixm:radarGuidance>
-              <aixm:facilityMakeup xsi:nil="true"/>
+              <aixm:facilityMakeup nilReason="inapplicable" xsi:nil="true"/>
               <aixm:pointChoice_navaidSystem xlink:href="urn:uuid:d138d6ab-a83c-4a0c-97ed-f46a22ccafb4" xlink:title="NAV VOR JUS JUSTINE"/>
               <aixm:roleFreeFlight nilReason="unknown" xsi:nil="true"/>
               <aixm:roleRVSM nilReason="unknown" xsi:nil="true"/>
@@ -4056,7 +4080,7 @@
               <aixm:flyOver>NO</aixm:flyOver>
               <aixm:waypoint>NO</aixm:waypoint>
               <aixm:radarGuidance>YES</aixm:radarGuidance>
-              <aixm:facilityMakeup xsi:nil="true"/>
+              <aixm:facilityMakeup nilReason="inapplicable" xsi:nil="true"/>
               <aixm:pointChoice_navaidSystem xlink:href="urn:uuid:d138d6ab-a83c-4a0c-97ed-f46a22ccafb4" xlink:title="NAV VOR JUS JUSTINE"/>
               <aixm:roleFreeFlight nilReason="unknown" xsi:nil="true"/>
               <aixm:roleRVSM nilReason="unknown" xsi:nil="true"/>
@@ -4065,6 +4089,7 @@
             </aixm:EnRouteSegmentPoint>
           </aixm:start>
           <aixm:routeFormed xlink:href="urn:uuid:686a7367-9463-4b04-95e8-f9ca23ac08e9" xlink:title="RTE A876"/>
+          <aixm:evaluationArea nilReason="unknown" xsi:nil="true"/>
           <aixm:curveExtent>
             <aixm:Curve gml:id="id_51beb5f7-dbc0-4922-b4e5-356fc8f9bc00_1_0_B_4" srsName="urn:ogc:def:crs:EPSG::4326">
               <gml:segments>
@@ -4252,6 +4277,7 @@
             </aixm:EnRouteSegmentPoint>
           </aixm:start>
           <aixm:routeFormed xlink:href="urn:uuid:686a7367-9463-4b04-95e8-f9ca23ac08e9" xlink:title="RTE A876"/>
+          <aixm:evaluationArea nilReason="unknown" xsi:nil="true"/>
           <aixm:curveExtent>
             <aixm:Curve gml:id="id_7738dbfa-1103-49ad-ba53-422b773a0c47_1_0_B_6" srsName="urn:ogc:def:crs:EPSG::4326">
               <gml:segments>
@@ -4268,7 +4294,7 @@
               <aixm:flyOver>NO</aixm:flyOver>
               <aixm:waypoint>NO</aixm:waypoint>
               <aixm:radarGuidance>YES</aixm:radarGuidance>
-              <aixm:facilityMakeup xsi:nil="true"/>
+              <aixm:facilityMakeup nilReason="inapplicable" xsi:nil="true"/>
               <aixm:pointChoice_navaidSystem xlink:href="urn:uuid:08a1bbd5-ea70-4fe3-836a-ea9686349495" xlink:title="NAV VOR/DME BOR BOORSPIJK"/>
               <aixm:roleFreeFlight nilReason="unknown" xsi:nil="true"/>
               <aixm:roleRVSM nilReason="unknown" xsi:nil="true"/>
@@ -4412,6 +4438,7 @@
             </aixm:EnRouteSegmentPoint>
           </aixm:start>
           <aixm:routeFormed xlink:href="urn:uuid:a14a8751-5428-46bc-a2d1-32ef84d37b5c" xlink:title="RTE UA4"/>
+          <aixm:evaluationArea nilReason="unknown" xsi:nil="true"/>
           <aixm:curveExtent>
             <aixm:Curve gml:id="id_b06e61dc-68ae-4f23-8adc-23fa8600f90e_1_0_B_6" srsName="urn:ogc:def:crs:EPSG::4326">
               <gml:segments>
@@ -4576,6 +4603,7 @@
             </aixm:EnRouteSegmentPoint>
           </aixm:start>
           <aixm:routeFormed xlink:href="urn:uuid:a14a8751-5428-46bc-a2d1-32ef84d37b5c" xlink:title="RTE UA4"/>
+          <aixm:evaluationArea nilReason="unknown" xsi:nil="true"/>
           <aixm:curveExtent>
             <aixm:Curve gml:id="id_74cdbd0d-5bc9-4cc5-aa62-170f74efaab6_1_0_B_6" srsName="urn:ogc:def:crs:EPSG::4326">
               <gml:segments>
@@ -4592,7 +4620,7 @@
               <aixm:flyOver>NO</aixm:flyOver>
               <aixm:waypoint>NO</aixm:waypoint>
               <aixm:radarGuidance>YES</aixm:radarGuidance>
-              <aixm:facilityMakeup xsi:nil="true"/>
+              <aixm:facilityMakeup nilReason="inapplicable" xsi:nil="true"/>
               <aixm:pointChoice_navaidSystem xlink:href="urn:uuid:cc271a99-e28c-49e6-86ac-53078e6e59e3" xlink:title="NAV VOR EKO EKCOMBE"/>
               <aixm:roleFreeFlight nilReason="unknown" xsi:nil="true"/>
               <aixm:roleRVSM nilReason="unknown" xsi:nil="true"/>
@@ -4701,7 +4729,7 @@
               <aixm:flyOver>NO</aixm:flyOver>
               <aixm:waypoint>NO</aixm:waypoint>
               <aixm:radarGuidance>YES</aixm:radarGuidance>
-              <aixm:facilityMakeup xsi:nil="true"/>
+              <aixm:facilityMakeup nilReason="inapplicable" xsi:nil="true"/>
               <aixm:pointChoice_navaidSystem xlink:href="urn:uuid:cc271a99-e28c-49e6-86ac-53078e6e59e3" xlink:title="NAV VOR EKO EKCOMBE"/>
               <aixm:roleFreeFlight nilReason="unknown" xsi:nil="true"/>
               <aixm:roleRVSM nilReason="unknown" xsi:nil="true"/>
@@ -4710,6 +4738,7 @@
             </aixm:EnRouteSegmentPoint>
           </aixm:start>
           <aixm:routeFormed xlink:href="urn:uuid:a14a8751-5428-46bc-a2d1-32ef84d37b5c" xlink:title="RTE UA4"/>
+          <aixm:evaluationArea nilReason="unknown" xsi:nil="true"/>
           <aixm:curveExtent>
             <aixm:Curve gml:id="id_edf9db25-637c-4414-b15f-4c98fd8e93b6_1_0_B_4" srsName="urn:ogc:def:crs:EPSG::4326">
               <gml:segments>
@@ -4855,7 +4884,7 @@
               <aixm:flyOver>NO</aixm:flyOver>
               <aixm:waypoint>YES</aixm:waypoint>
               <aixm:radarGuidance>YES</aixm:radarGuidance>
-              <aixm:facilityMakeup xsi:nil="true"/>
+              <aixm:facilityMakeup nilReason="unknown" xsi:nil="true"/>
               <aixm:pointChoice_fixDesignatedPoint xlink:href="urn:uuid:fe3bbf89-9a15-49e4-b987-f7225b7484bb" xlink:title="DPN SANOK"/>
               <aixm:roleFreeFlight nilReason="unknown" xsi:nil="true"/>
               <aixm:roleRVSM nilReason="unknown" xsi:nil="true"/>
@@ -4864,6 +4893,7 @@
             </aixm:EnRouteSegmentPoint>
           </aixm:start>
           <aixm:routeFormed xlink:href="urn:uuid:40cc05ef-3ca8-47f8-ab1f-65d05ee3d836" xlink:title="RTE UL123"/>
+          <aixm:evaluationArea nilReason="unknown" xsi:nil="true"/>
           <aixm:curveExtent>
             <aixm:Curve gml:id="id_c6d647fc-ac98-4e3a-989d-3a37f9955272_1_0_B_4" srsName="urn:ogc:def:crs:EPSG::4326">
               <gml:segments>
@@ -5028,6 +5058,7 @@
             </aixm:EnRouteSegmentPoint>
           </aixm:start>
           <aixm:routeFormed xlink:href="urn:uuid:40cc05ef-3ca8-47f8-ab1f-65d05ee3d836" xlink:title="RTE UL123"/>
+          <aixm:evaluationArea nilReason="unknown" xsi:nil="true"/>
           <aixm:curveExtent>
             <aixm:Curve gml:id="id_c420a9be-eb10-4187-8e9d-57f86236e770_1_0_B_6" srsName="urn:ogc:def:crs:EPSG::4326">
               <gml:segments>
@@ -5192,6 +5223,7 @@
             </aixm:EnRouteSegmentPoint>
           </aixm:start>
           <aixm:routeFormed xlink:href="urn:uuid:40cc05ef-3ca8-47f8-ab1f-65d05ee3d836" xlink:title="RTE UL123"/>
+          <aixm:evaluationArea nilReason="unknown" xsi:nil="true"/>
           <aixm:curveExtent>
             <aixm:Curve gml:id="id_f928b384-6b2b-4700-af5c-90fff8d0f62f_1_0_B_6" srsName="urn:ogc:def:crs:EPSG::4326">
               <gml:segments>
@@ -5208,7 +5240,7 @@
               <aixm:flyOver>NO</aixm:flyOver>
               <aixm:waypoint>YES</aixm:waypoint>
               <aixm:radarGuidance>YES</aixm:radarGuidance>
-              <aixm:facilityMakeup xsi:nil="true"/>
+              <aixm:facilityMakeup nilReason="inapplicable" xsi:nil="true"/>
               <aixm:pointChoice_fixDesignatedPoint xlink:href="urn:uuid:b35409d8-f236-4303-a12d-795e9e9c8759" xlink:title="DPN ILURU"/>
               <aixm:roleFreeFlight nilReason="unknown" xsi:nil="true"/>
               <aixm:roleRVSM nilReason="unknown" xsi:nil="true"/>
@@ -5317,7 +5349,7 @@
               <aixm:flyOver>NO</aixm:flyOver>
               <aixm:waypoint>NO</aixm:waypoint>
               <aixm:radarGuidance>YES</aixm:radarGuidance>
-              <aixm:facilityMakeup xsi:nil="true"/>
+              <aixm:facilityMakeup nilReason="inapplicable" xsi:nil="true"/>
               <aixm:pointChoice_navaidSystem xlink:href="urn:uuid:e10319da-34de-404f-a5e1-0ebfd3d07e34" xlink:title="NAV VOR ALM ALMA"/>
               <aixm:roleFreeFlight nilReason="unknown" xsi:nil="true"/>
               <aixm:roleRVSM nilReason="unknown" xsi:nil="true"/>
@@ -5326,6 +5358,7 @@
             </aixm:EnRouteSegmentPoint>
           </aixm:start>
           <aixm:routeFormed xlink:href="urn:uuid:0b8cb97c-0429-4d9f-9ac7-e959b7d91202" xlink:title="RTE UL345"/>
+          <aixm:evaluationArea nilReason="unknown" xsi:nil="true"/>
           <aixm:curveExtent>
             <aixm:Curve gml:id="id_5268a904-d053-4858-97a3-dc5128b2748c_1_0_B_4" srsName="urn:ogc:def:crs:EPSG::4326">
               <gml:segments>
@@ -5490,6 +5523,7 @@
             </aixm:EnRouteSegmentPoint>
           </aixm:start>
           <aixm:routeFormed xlink:href="urn:uuid:0b8cb97c-0429-4d9f-9ac7-e959b7d91202" xlink:title="RTE UL345"/>
+          <aixm:evaluationArea nilReason="unknown" xsi:nil="true"/>
           <aixm:curveExtent>
             <aixm:Curve gml:id="id_1f26c19f-a8f8-453f-b146-1206b63fb21f_1_0_B_6" srsName="urn:ogc:def:crs:EPSG::4326">
               <gml:segments>
@@ -5506,7 +5540,7 @@
               <aixm:flyOver>NO</aixm:flyOver>
               <aixm:waypoint>NO</aixm:waypoint>
               <aixm:radarGuidance>YES</aixm:radarGuidance>
-              <aixm:facilityMakeup xsi:nil="true"/>
+              <aixm:facilityMakeup nilReason="inapplicable" xsi:nil="true"/>
               <aixm:pointChoice_navaidSystem xlink:href="urn:uuid:882e849c-682d-4e95-ac19-a7808d55cdbb" xlink:title="NAV VOR/DME WOB WOODBANK"/>
               <aixm:roleFreeFlight nilReason="unknown" xsi:nil="true"/>
               <aixm:roleRVSM nilReason="unknown" xsi:nil="true"/>
@@ -5615,7 +5649,7 @@
               <aixm:flyOver>NO</aixm:flyOver>
               <aixm:waypoint>NO</aixm:waypoint>
               <aixm:radarGuidance>YES</aixm:radarGuidance>
-              <aixm:facilityMakeup xsi:nil="true"/>
+              <aixm:facilityMakeup nilReason="inapplicable" xsi:nil="true"/>
               <aixm:pointChoice_navaidSystem xlink:href="urn:uuid:882e849c-682d-4e95-ac19-a7808d55cdbb" xlink:title="NAV VOR/DME WOB WOODBANK"/>
               <aixm:roleFreeFlight nilReason="unknown" xsi:nil="true"/>
               <aixm:roleRVSM nilReason="unknown" xsi:nil="true"/>
@@ -5624,6 +5658,7 @@
             </aixm:EnRouteSegmentPoint>
           </aixm:start>
           <aixm:routeFormed xlink:href="urn:uuid:40cc05ef-3ca8-47f8-ab1f-65d05ee3d836" xlink:title="RTE UA345"/>
+          <aixm:evaluationArea nilReason="unknown" xsi:nil="true"/>
           <aixm:curveExtent>
             <aixm:Curve gml:id="id_f3c6625a-8b32-4a0a-93b9-2648b1187dd1_1_0_B_4" srsName="urn:ogc:def:crs:EPSG::4326">
               <gml:segments>
@@ -5788,6 +5823,7 @@
             </aixm:EnRouteSegmentPoint>
           </aixm:start>
           <aixm:routeFormed xlink:href="urn:uuid:40cc05ef-3ca8-47f8-ab1f-65d05ee3d836" xlink:title="RTE UA345"/>
+          <aixm:evaluationArea nilReason="unknown" xsi:nil="true"/>
           <aixm:curveExtent>
             <aixm:Curve gml:id="id_a4cb15f7-7851-46b4-b5a4-2578b17c1644_1_0_B_6" srsName="urn:ogc:def:crs:EPSG::4326">
               <gml:segments>
@@ -5952,6 +5988,7 @@
             </aixm:EnRouteSegmentPoint>
           </aixm:start>
           <aixm:routeFormed xlink:href="urn:uuid:40cc05ef-3ca8-47f8-ab1f-65d05ee3d836" xlink:title="RTE UA345"/>
+          <aixm:evaluationArea nilReason="unknown" xsi:nil="true"/>
           <aixm:curveExtent>
             <aixm:Curve gml:id="id_05304529-8cd5-4da5-9b3a-4ca4718fd574_1_0_B_6" srsName="urn:ogc:def:crs:EPSG::4326">
               <gml:segments>
@@ -5968,7 +6005,7 @@
               <aixm:flyOver>NO</aixm:flyOver>
               <aixm:waypoint>NO</aixm:waypoint>
               <aixm:radarGuidance>YES</aixm:radarGuidance>
-              <aixm:facilityMakeup xsi:nil="true"/>
+              <aixm:facilityMakeup nilReason="inapplicable" xsi:nil="true"/>
               <aixm:pointChoice_navaidSystem xlink:href="urn:uuid:cc271a99-e28c-49e6-86ac-53078e6e59e3" xlink:title="NAV VOR EKO EKCOMBE"/>
               <aixm:roleFreeFlight nilReason="unknown" xsi:nil="true"/>
               <aixm:roleRVSM nilReason="unknown" xsi:nil="true"/>
@@ -6077,7 +6114,7 @@
               <aixm:flyOver>NO</aixm:flyOver>
               <aixm:waypoint>NO</aixm:waypoint>
               <aixm:radarGuidance>YES</aixm:radarGuidance>
-              <aixm:facilityMakeup xsi:nil="true"/>
+              <aixm:facilityMakeup nilReason="inapplicable" xsi:nil="true"/>
               <aixm:pointChoice_navaidSystem xlink:href="urn:uuid:cc271a99-e28c-49e6-86ac-53078e6e59e3" xlink:title="NAV VOR EKO EKCOMBE"/>
               <aixm:roleFreeFlight nilReason="unknown" xsi:nil="true"/>
               <aixm:roleRVSM nilReason="unknown" xsi:nil="true"/>
@@ -6086,6 +6123,7 @@
             </aixm:EnRouteSegmentPoint>
           </aixm:start>
           <aixm:routeFormed xlink:href="urn:uuid:40cc05ef-3ca8-47f8-ab1f-65d05ee3d836" xlink:title="RTE UA345"/>
+          <aixm:evaluationArea nilReason="unknown" xsi:nil="true"/>
           <aixm:curveExtent>
             <aixm:Curve gml:id="id_0ab72cb2-b680-480b-a25d-2253dd82c661_1_0_B_4" srsName="urn:ogc:def:crs:EPSG::4326">
               <gml:segments>
@@ -6260,6 +6298,7 @@
             </aixm:EnRouteSegmentPoint>
           </aixm:start>
           <aixm:routeFormed xlink:href="urn:uuid:40cc05ef-3ca8-47f8-ab1f-65d05ee3d836" xlink:title="RTE UA345"/>
+          <aixm:evaluationArea nilReason="unknown" xsi:nil="true"/>
           <aixm:curveExtent>
             <aixm:Curve gml:id="id_08de12f6-80c3-43e2-829a-7c34e0406dae_1_0_B_7" srsName="urn:ogc:def:crs:EPSG::4326">
               <gml:segments>
@@ -6276,7 +6315,7 @@
               <aixm:flyOver>YES</aixm:flyOver>
               <aixm:waypoint>NO</aixm:waypoint>
               <aixm:radarGuidance>YES</aixm:radarGuidance>
-              <aixm:facilityMakeup xsi:nil="true"/>
+              <aixm:facilityMakeup nilReason="inapplicable" xsi:nil="true"/>
               <aixm:pointChoice_navaidSystem xlink:href="urn:uuid:3afcdd1d-1ca4-4667-95af-1725ca17a70f" xlink:title="NAV VOR LMD LIMADOR"/>
               <aixm:roleFreeFlight nilReason="unknown" xsi:nil="true"/>
               <aixm:roleRVSM nilReason="unknown" xsi:nil="true"/>
@@ -6385,7 +6424,7 @@
               <aixm:flyOver>YES</aixm:flyOver>
               <aixm:waypoint>NO</aixm:waypoint>
               <aixm:radarGuidance>YES</aixm:radarGuidance>
-              <aixm:facilityMakeup xsi:nil="true"/>
+              <aixm:facilityMakeup nilReason="inapplicable" xsi:nil="true"/>
               <aixm:pointChoice_navaidSystem xlink:href="urn:uuid:3afcdd1d-1ca4-4667-95af-1725ca17a70f" xlink:title="NAV VOR LMD LIMADOR"/>
               <aixm:roleFreeFlight nilReason="unknown" xsi:nil="true"/>
               <aixm:roleRVSM nilReason="unknown" xsi:nil="true"/>
@@ -6394,6 +6433,7 @@
             </aixm:EnRouteSegmentPoint>
           </aixm:start>
           <aixm:routeFormed xlink:href="urn:uuid:40cc05ef-3ca8-47f8-ab1f-65d05ee3d836" xlink:title="RTE UA345"/>
+          <aixm:evaluationArea nilReason="unknown" xsi:nil="true"/>
           <aixm:curveExtent>
             <aixm:Curve gml:id="id_289041fd-6ac4-4813-a547-45506bdb465c_1_0_B_4" srsName="urn:ogc:def:crs:EPSG::4326">
               <gml:segments>
@@ -6410,7 +6450,7 @@
               <aixm:flyOver>NO</aixm:flyOver>
               <aixm:waypoint>NO</aixm:waypoint>
               <aixm:radarGuidance>YES</aixm:radarGuidance>
-              <aixm:facilityMakeup xsi:nil="true"/>
+              <aixm:facilityMakeup nilReason="unknown" xsi:nil="true"/>
               <aixm:pointChoice_fixDesignatedPoint xlink:href="urn:uuid:26009f76-2e05-418d-a631-bec02f84ac5b" xlink:title="DPN ODMUS"/>
               <aixm:roleFreeFlight nilReason="unknown" xsi:nil="true"/>
               <aixm:roleRVSM nilReason="unknown" xsi:nil="true"/>
@@ -6519,7 +6559,7 @@
               <aixm:flyOver>NO</aixm:flyOver>
               <aixm:waypoint>NO</aixm:waypoint>
               <aixm:radarGuidance>YES</aixm:radarGuidance>
-              <aixm:facilityMakeup xsi:nil="true"/>
+              <aixm:facilityMakeup nilReason="unknown" xsi:nil="true"/>
               <aixm:pointChoice_fixDesignatedPoint xlink:href="urn:uuid:26009f76-2e05-418d-a631-bec02f84ac5b" xlink:title="DPN ODMUS"/>
               <aixm:roleFreeFlight nilReason="unknown" xsi:nil="true"/>
               <aixm:roleRVSM nilReason="unknown" xsi:nil="true"/>
@@ -6528,6 +6568,7 @@
             </aixm:EnRouteSegmentPoint>
           </aixm:start>
           <aixm:routeFormed xlink:href="urn:uuid:40cc05ef-3ca8-47f8-ab1f-65d05ee3d836" xlink:title="RTE UA345"/>
+          <aixm:evaluationArea nilReason="unknown" xsi:nil="true"/>
           <aixm:curveExtent>
             <aixm:Curve gml:id="id_cb29d25b-f506-4640-b272-d3998601e8bc_1_0_B_4" srsName="urn:ogc:def:crs:EPSG::4326">
               <gml:segments>
@@ -6544,7 +6585,7 @@
               <aixm:flyOver>NO</aixm:flyOver>
               <aixm:waypoint>NO</aixm:waypoint>
               <aixm:radarGuidance>YES</aixm:radarGuidance>
-              <aixm:facilityMakeup xsi:nil="true"/>
+              <aixm:facilityMakeup nilReason="unknown" xsi:nil="true"/>
               <aixm:pointChoice_fixDesignatedPoint xlink:href="urn:uuid:de8ce196-e85d-450d-abbe-20180081170f" xlink:title="DPN ILIDA"/>
               <aixm:roleFreeFlight nilReason="unknown" xsi:nil="true"/>
               <aixm:roleRVSM nilReason="unknown" xsi:nil="true"/>

@@ -25,6 +25,7 @@
           <aixm:compliantICAO>YES</aixm:compliantICAO>
           <aixm:designator>EA-ACC</aixm:designator>
           <aixm:military>CIVIL</aixm:military>
+          <aixm:position xsi:nil="true"/>
           <aixm:airportLocation xlink:href="urn:uuid:1b54b2d6-a5ff-4e57-94c2-f4047a381c64" xlink:title="EADD DONLON/INTL."/>
           <aixm:ownerOrganisation xlink:href="urn:uuid:68bc1798-44c0-4cd9-8b1e-d7243ccc492e" xlink:title="DONATSA - DONLON AIR TRAFFIC SERVICES ADMINISTRATION EA-ATS ATS"/>
           <aixm:contact>
@@ -33,7 +34,7 @@
               <aixm:title nilReason="inapplicable" xsi:nil="true"/>
               <aixm:address>
                 <aixm:PostalAddress gml:id="id_3ccf219a-8f74-4850-8a36-974bc8bcf565_1_0_B_4">
-                  <aixm:timeInterval xsi:nil="true"/>
+                  <aixm:timeInterval nilReason="inapplicable" xsi:nil="true"/>
                   <aixm:annotation xsi:nil="true"/>
                   <aixm:specialDateAuthority xsi:nil="true"/>
                   <aixm:deliveryPoint>134 Airport Road</aixm:deliveryPoint>
@@ -45,7 +46,7 @@
               </aixm:address>
               <aixm:networkNode>
                 <aixm:OnlineContact gml:id="id_3ccf219a-8f74-4850-8a36-974bc8bcf565_1_0_B_5">
-                  <aixm:timeInterval xsi:nil="true"/>
+                  <aixm:timeInterval nilReason="inapplicable" xsi:nil="true"/>
                   <aixm:annotation xsi:nil="true"/>
                   <aixm:specialDateAuthority xsi:nil="true"/>
                   <aixm:network>INTERNET</aixm:network>
@@ -56,7 +57,7 @@
               </aixm:networkNode>
               <aixm:networkNode>
                 <aixm:OnlineContact gml:id="id_3ccf219a-8f74-4850-8a36-974bc8bcf565_1_0_B_6">
-                  <aixm:timeInterval xsi:nil="true"/>
+                  <aixm:timeInterval nilReason="inapplicable" xsi:nil="true"/>
                   <aixm:annotation xsi:nil="true"/>
                   <aixm:specialDateAuthority xsi:nil="true"/>
                   <aixm:network>AFTN</aixm:network>
@@ -67,7 +68,7 @@
               </aixm:networkNode>
               <aixm:phoneFax>
                 <aixm:TelephoneContact gml:id="id_3ccf219a-8f74-4850-8a36-974bc8bcf565_1_0_B_7">
-                  <aixm:timeInterval xsi:nil="true"/>
+                  <aixm:timeInterval nilReason="inapplicable" xsi:nil="true"/>
                   <aixm:annotation xsi:nil="true"/>
                   <aixm:specialDateAuthority xsi:nil="true"/>
                   <aixm:voice>0123 4567399</aixm:voice>
@@ -126,6 +127,7 @@
           <aixm:compliantICAO>YES</aixm:compliantICAO>
           <aixm:designator>EA-FIC</aixm:designator>
           <aixm:military>CIVIL</aixm:military>
+          <aixm:position xsi:nil="true"/>
           <aixm:ownerOrganisation xlink:href="urn:uuid:68bc1798-44c0-4cd9-8b1e-d7243ccc492e" xlink:title="DONATSA - DONLON AIR TRAFFIC SERVICES ADMINISTRATION EA-ATS ATS"/>
           <aixm:contact>
             <aixm:ContactInformation gml:id="id_cdfa40bb-1ac9-405c-b901-10fefc250b4a_1_0_B_3">
@@ -133,7 +135,7 @@
               <aixm:title nilReason="inapplicable" xsi:nil="true"/>
               <aixm:address>
                 <aixm:PostalAddress gml:id="id_cdfa40bb-1ac9-405c-b901-10fefc250b4a_1_0_B_4">
-                  <aixm:timeInterval xsi:nil="true"/>
+                  <aixm:timeInterval nilReason="inapplicable" xsi:nil="true"/>
                   <aixm:annotation xsi:nil="true"/>
                   <aixm:specialDateAuthority xsi:nil="true"/>
                   <aixm:deliveryPoint>134 Airport Road</aixm:deliveryPoint>
@@ -145,7 +147,7 @@
               </aixm:address>
               <aixm:networkNode>
                 <aixm:OnlineContact gml:id="id_cdfa40bb-1ac9-405c-b901-10fefc250b4a_1_0_B_5">
-                  <aixm:timeInterval xsi:nil="true"/>
+                  <aixm:timeInterval nilReason="inapplicable" xsi:nil="true"/>
                   <aixm:annotation xsi:nil="true"/>
                   <aixm:specialDateAuthority xsi:nil="true"/>
                   <aixm:network>INTERNET</aixm:network>
@@ -156,7 +158,7 @@
               </aixm:networkNode>
               <aixm:networkNode>
                 <aixm:OnlineContact gml:id="id_cdfa40bb-1ac9-405c-b901-10fefc250b4a_1_0_B_6">
-                  <aixm:timeInterval xsi:nil="true"/>
+                  <aixm:timeInterval nilReason="inapplicable" xsi:nil="true"/>
                   <aixm:annotation xsi:nil="true"/>
                   <aixm:specialDateAuthority xsi:nil="true"/>
                   <aixm:network>AFTN</aixm:network>
@@ -167,7 +169,7 @@
               </aixm:networkNode>
               <aixm:phoneFax>
                 <aixm:TelephoneContact gml:id="id_cdfa40bb-1ac9-405c-b901-10fefc250b4a_1_0_B_7">
-                  <aixm:timeInterval xsi:nil="true"/>
+                  <aixm:timeInterval nilReason="inapplicable" xsi:nil="true"/>
                   <aixm:annotation xsi:nil="true"/>
                   <aixm:specialDateAuthority xsi:nil="true"/>
                   <aixm:voice>0123 4567377</aixm:voice>
@@ -226,6 +228,7 @@
           <aixm:compliantICAO>YES</aixm:compliantICAO>
           <aixm:designator>EA-RADIO</aixm:designator>
           <aixm:military>CIVIL</aixm:military>
+          <aixm:position xsi:nil="true"/>
           <aixm:ownerOrganisation xlink:href="urn:uuid:68bc1798-44c0-4cd9-8b1e-d7243ccc492e" xlink:title="DONATSA - DONLON AIR TRAFFIC SERVICES ADMINISTRATION EA-ATS ATS"/>
           <aixm:contact>
             <aixm:ContactInformation gml:id="id_91939983-8d28-4fa2-b0d2-f047c633e013_1_0_B_3">
@@ -233,7 +236,7 @@
               <aixm:title nilReason="inapplicable" xsi:nil="true"/>
               <aixm:address>
                 <aixm:PostalAddress gml:id="id_91939983-8d28-4fa2-b0d2-f047c633e013_1_0_B_4">
-                  <aixm:timeInterval xsi:nil="true"/>
+                  <aixm:timeInterval nilReason="inapplicable" xsi:nil="true"/>
                   <aixm:annotation xsi:nil="true"/>
                   <aixm:specialDateAuthority xsi:nil="true"/>
                   <aixm:deliveryPoint>134 Airport Road</aixm:deliveryPoint>
@@ -245,7 +248,7 @@
               </aixm:address>
               <aixm:networkNode>
                 <aixm:OnlineContact gml:id="id_91939983-8d28-4fa2-b0d2-f047c633e013_1_0_B_5">
-                  <aixm:timeInterval xsi:nil="true"/>
+                  <aixm:timeInterval nilReason="inapplicable" xsi:nil="true"/>
                   <aixm:annotation xsi:nil="true"/>
                   <aixm:specialDateAuthority xsi:nil="true"/>
                   <aixm:network>INTERNET</aixm:network>
@@ -256,7 +259,7 @@
               </aixm:networkNode>
               <aixm:networkNode>
                 <aixm:OnlineContact gml:id="id_91939983-8d28-4fa2-b0d2-f047c633e013_1_0_B_6">
-                  <aixm:timeInterval xsi:nil="true"/>
+                  <aixm:timeInterval nilReason="inapplicable" xsi:nil="true"/>
                   <aixm:annotation xsi:nil="true"/>
                   <aixm:specialDateAuthority xsi:nil="true"/>
                   <aixm:network>AFTN</aixm:network>
@@ -267,7 +270,7 @@
               </aixm:networkNode>
               <aixm:phoneFax>
                 <aixm:TelephoneContact gml:id="id_91939983-8d28-4fa2-b0d2-f047c633e013_1_0_B_7">
-                  <aixm:timeInterval xsi:nil="true"/>
+                  <aixm:timeInterval nilReason="inapplicable" xsi:nil="true"/>
                   <aixm:annotation xsi:nil="true"/>
                   <aixm:specialDateAuthority xsi:nil="true"/>
                   <aixm:voice>0123 4567355</aixm:voice>
@@ -326,13 +329,15 @@
           <aixm:compliantICAO>YES</aixm:compliantICAO>
           <aixm:designator>EA-ATFMU</aixm:designator>
           <aixm:military>CIVIL</aixm:military>
+          <aixm:position xsi:nil="true"/>
           <aixm:ownerOrganisation xlink:href="urn:uuid:68bc1798-44c0-4cd9-8b1e-d7243ccc492e" xlink:title="DONATSA - DONLON AIR TRAFFIC SERVICES ADMINISTRATION EA-ATS ATS"/>
           <aixm:contact>
             <aixm:ContactInformation gml:id="id_85799cfa-bcc3-4e1e-ad74-c6331d1494a1_1_0_B_3">
               <aixm:name>DONLON ATFMU</aixm:name>
+              <aixm:title xsi:nil="true"/>
               <aixm:address>
                 <aixm:PostalAddress gml:id="id_85799cfa-bcc3-4e1e-ad74-c6331d1494a1_1_0_B_4">
-                  <aixm:timeInterval xsi:nil="true"/>
+                  <aixm:timeInterval nilReason="inapplicable" xsi:nil="true"/>
                   <aixm:annotation xsi:nil="true"/>
                   <aixm:specialDateAuthority xsi:nil="true"/>
                   <aixm:deliveryPoint>7 Airport Road, Donlon/International</aixm:deliveryPoint>
@@ -344,7 +349,7 @@
               </aixm:address>
               <aixm:networkNode>
                 <aixm:OnlineContact gml:id="id_85799cfa-bcc3-4e1e-ad74-c6331d1494a1_1_0_B_5">
-                  <aixm:timeInterval xsi:nil="true"/>
+                  <aixm:timeInterval nilReason="inapplicable" xsi:nil="true"/>
                   <aixm:annotation xsi:nil="true"/>
                   <aixm:specialDateAuthority xsi:nil="true"/>
                   <aixm:network>INTERNET</aixm:network>
@@ -355,7 +360,7 @@
               </aixm:networkNode>
               <aixm:networkNode>
                 <aixm:OnlineContact gml:id="id_85799cfa-bcc3-4e1e-ad74-c6331d1494a1_1_0_B_6">
-                  <aixm:timeInterval xsi:nil="true"/>
+                  <aixm:timeInterval nilReason="inapplicable" xsi:nil="true"/>
                   <aixm:annotation xsi:nil="true"/>
                   <aixm:specialDateAuthority xsi:nil="true"/>
                   <aixm:network>AFTN</aixm:network>
@@ -366,7 +371,7 @@
               </aixm:networkNode>
               <aixm:phoneFax>
                 <aixm:TelephoneContact gml:id="id_85799cfa-bcc3-4e1e-ad74-c6331d1494a1_1_0_B_7">
-                  <aixm:timeInterval xsi:nil="true"/>
+                  <aixm:timeInterval nilReason="inapplicable" xsi:nil="true"/>
                   <aixm:annotation xsi:nil="true"/>
                   <aixm:specialDateAuthority xsi:nil="true"/>
                   <aixm:voice>0123 8686</aixm:voice>
@@ -462,6 +467,7 @@
           <aixm:compliantICAO>YES</aixm:compliantICAO>
           <aixm:designator>EA-AIS</aixm:designator>
           <aixm:military>CIVIL</aixm:military>
+          <aixm:position xsi:nil="true"/>
           <aixm:ownerOrganisation xlink:href="urn:uuid:68bc1798-44c0-4cd9-8b1e-d7243ccc492e" xlink:title="DONATSA - DONLON AIR TRAFFIC SERVICES ADMINISTRATION EA-ATS ATS"/>
           <aixm:contact>
             <aixm:ContactInformation gml:id="id_41be5f03-6d8a-47ab-8138-91408eec0d33_1_0_B_3">
@@ -469,7 +475,7 @@
               <aixm:title nilReason="inapplicable" xsi:nil="true"/>
               <aixm:address>
                 <aixm:PostalAddress gml:id="id_41be5f03-6d8a-47ab-8138-91408eec0d33_1_0_B_4">
-                  <aixm:timeInterval xsi:nil="true"/>
+                  <aixm:timeInterval nilReason="inapplicable" xsi:nil="true"/>
                   <aixm:annotation xsi:nil="true"/>
                   <aixm:specialDateAuthority xsi:nil="true"/>
                   <aixm:deliveryPoint>P.O. Box 744, 1050 State Street</aixm:deliveryPoint>
@@ -481,7 +487,7 @@
               </aixm:address>
               <aixm:networkNode>
                 <aixm:OnlineContact gml:id="id_41be5f03-6d8a-47ab-8138-91408eec0d33_1_0_B_5">
-                  <aixm:timeInterval xsi:nil="true"/>
+                  <aixm:timeInterval nilReason="inapplicable" xsi:nil="true"/>
                   <aixm:annotation xsi:nil="true"/>
                   <aixm:specialDateAuthority xsi:nil="true"/>
                   <aixm:network>INTERNET</aixm:network>
@@ -492,7 +498,7 @@
               </aixm:networkNode>
               <aixm:networkNode>
                 <aixm:OnlineContact gml:id="id_41be5f03-6d8a-47ab-8138-91408eec0d33_1_0_B_6">
-                  <aixm:timeInterval xsi:nil="true"/>
+                  <aixm:timeInterval nilReason="inapplicable" xsi:nil="true"/>
                   <aixm:annotation xsi:nil="true"/>
                   <aixm:specialDateAuthority xsi:nil="true"/>
                   <aixm:network>AFTN</aixm:network>
@@ -503,7 +509,7 @@
               </aixm:networkNode>
               <aixm:phoneFax>
                 <aixm:TelephoneContact gml:id="id_41be5f03-6d8a-47ab-8138-91408eec0d33_1_0_B_7">
-                  <aixm:timeInterval xsi:nil="true"/>
+                  <aixm:timeInterval nilReason="inapplicable" xsi:nil="true"/>
                   <aixm:annotation xsi:nil="true"/>
                   <aixm:specialDateAuthority xsi:nil="true"/>
                   <aixm:voice>0123 697 3464</aixm:voice>
@@ -562,6 +568,7 @@
           <aixm:compliantICAO>YES</aixm:compliantICAO>
           <aixm:designator>EADD</aixm:designator>
           <aixm:military>CIVIL</aixm:military>
+          <aixm:position xsi:nil="true"/>
           <aixm:ownerOrganisation xlink:href="urn:uuid:68bc1798-44c0-4cd9-8b1e-d7243ccc492e" xlink:title="DONATSA - DONLON AIR TRAFFIC SERVICES ADMINISTRATION EA-ATS ATS"/>
           <aixm:contact>
             <aixm:ContactInformation gml:id="id_bc9e30ee-0cf0-45c2-964c-2c78ff59ce2f_1_0_B_3">
@@ -569,7 +576,7 @@
               <aixm:title nilReason="inapplicable" xsi:nil="true"/>
               <aixm:address>
                 <aixm:PostalAddress gml:id="id_bc9e30ee-0cf0-45c2-964c-2c78ff59ce2f_1_0_B_4">
-                  <aixm:timeInterval xsi:nil="true"/>
+                  <aixm:timeInterval nilReason="inapplicable" xsi:nil="true"/>
                   <aixm:annotation xsi:nil="true"/>
                   <aixm:specialDateAuthority xsi:nil="true"/>
                   <aixm:deliveryPoint>134 Airport Road</aixm:deliveryPoint>
@@ -581,7 +588,7 @@
               </aixm:address>
               <aixm:networkNode>
                 <aixm:OnlineContact gml:id="id_bc9e30ee-0cf0-45c2-964c-2c78ff59ce2f_1_0_B_5">
-                  <aixm:timeInterval xsi:nil="true"/>
+                  <aixm:timeInterval nilReason="inapplicable" xsi:nil="true"/>
                   <aixm:annotation xsi:nil="true"/>
                   <aixm:specialDateAuthority xsi:nil="true"/>
                   <aixm:network>INTERNET</aixm:network>
@@ -592,7 +599,7 @@
               </aixm:networkNode>
               <aixm:networkNode>
                 <aixm:OnlineContact gml:id="id_bc9e30ee-0cf0-45c2-964c-2c78ff59ce2f_1_0_B_6">
-                  <aixm:timeInterval xsi:nil="true"/>
+                  <aixm:timeInterval nilReason="inapplicable" xsi:nil="true"/>
                   <aixm:annotation xsi:nil="true"/>
                   <aixm:specialDateAuthority xsi:nil="true"/>
                   <aixm:network>AFTN</aixm:network>
@@ -603,7 +610,7 @@
               </aixm:networkNode>
               <aixm:phoneFax>
                 <aixm:TelephoneContact gml:id="id_bc9e30ee-0cf0-45c2-964c-2c78ff59ce2f_1_0_B_7">
-                  <aixm:timeInterval xsi:nil="true"/>
+                  <aixm:timeInterval nilReason="inapplicable" xsi:nil="true"/>
                   <aixm:annotation xsi:nil="true"/>
                   <aixm:specialDateAuthority xsi:nil="true"/>
                   <aixm:voice>0123 696 5698</aixm:voice>
@@ -662,6 +669,7 @@
           <aixm:compliantICAO>YES</aixm:compliantICAO>
           <aixm:designator>EADD-APP</aixm:designator>
           <aixm:military>CIVIL</aixm:military>
+          <aixm:position xsi:nil="true"/>
           <aixm:ownerOrganisation xlink:href="urn:uuid:68bc1798-44c0-4cd9-8b1e-d7243ccc492e" xlink:title="DONATSA - DONLON AIR TRAFFIC SERVICES ADMINISTRATION EA-ATS ATS"/>
           <aixm:contact>
             <aixm:ContactInformation gml:id="id_1c9aa2d6-9620-4609-b3ed-78b702ff94e6_1_0_B_3">
@@ -669,7 +677,7 @@
               <aixm:title nilReason="inapplicable" xsi:nil="true"/>
               <aixm:address>
                 <aixm:PostalAddress gml:id="id_1c9aa2d6-9620-4609-b3ed-78b702ff94e6_1_0_B_4">
-                  <aixm:timeInterval xsi:nil="true"/>
+                  <aixm:timeInterval nilReason="inapplicable" xsi:nil="true"/>
                   <aixm:annotation xsi:nil="true"/>
                   <aixm:specialDateAuthority xsi:nil="true"/>
                   <aixm:deliveryPoint>134 Airport Road, Donlon Airport</aixm:deliveryPoint>
@@ -681,7 +689,7 @@
               </aixm:address>
               <aixm:networkNode>
                 <aixm:OnlineContact gml:id="id_1c9aa2d6-9620-4609-b3ed-78b702ff94e6_1_0_B_5">
-                  <aixm:timeInterval xsi:nil="true"/>
+                  <aixm:timeInterval nilReason="inapplicable" xsi:nil="true"/>
                   <aixm:annotation xsi:nil="true"/>
                   <aixm:specialDateAuthority xsi:nil="true"/>
                   <aixm:network>INTERNET</aixm:network>
@@ -692,7 +700,7 @@
               </aixm:networkNode>
               <aixm:networkNode>
                 <aixm:OnlineContact gml:id="id_1c9aa2d6-9620-4609-b3ed-78b702ff94e6_1_0_B_6">
-                  <aixm:timeInterval xsi:nil="true"/>
+                  <aixm:timeInterval nilReason="inapplicable" xsi:nil="true"/>
                   <aixm:annotation xsi:nil="true"/>
                   <aixm:specialDateAuthority xsi:nil="true"/>
                   <aixm:network>AFTN</aixm:network>
@@ -703,7 +711,7 @@
               </aixm:networkNode>
               <aixm:phoneFax>
                 <aixm:TelephoneContact gml:id="id_1c9aa2d6-9620-4609-b3ed-78b702ff94e6_1_0_B_7">
-                  <aixm:timeInterval xsi:nil="true"/>
+                  <aixm:timeInterval nilReason="inapplicable" xsi:nil="true"/>
                   <aixm:annotation xsi:nil="true"/>
                   <aixm:specialDateAuthority xsi:nil="true"/>
                   <aixm:voice>0123 5678695</aixm:voice>
@@ -762,6 +770,7 @@
           <aixm:compliantICAO>YES</aixm:compliantICAO>
           <aixm:designator>EA-RCC</aixm:designator>
           <aixm:military>JOINT</aixm:military>
+          <aixm:position xsi:nil="true"/>
           <aixm:ownerOrganisation xlink:href="urn:uuid:c225ae5c-540f-4a48-8867-809b393b2407" xlink:title="DONLON CIVIL AVIATION ADMINISTRATION EA-CAA NTL-AUTH"/>
           <aixm:contact>
             <aixm:ContactInformation gml:id="id_f0a3a6be-a891-4953-bca7-fd991dec3146_1_0_B_3">
@@ -769,7 +778,7 @@
               <aixm:title>SEARCH AND RESCUE COORDINATOR</aixm:title>
               <aixm:address>
                 <aixm:PostalAddress gml:id="id_f0a3a6be-a891-4953-bca7-fd991dec3146_1_0_B_4">
-                  <aixm:timeInterval xsi:nil="true"/>
+                  <aixm:timeInterval nilReason="inapplicable" xsi:nil="true"/>
                   <aixm:annotation xsi:nil="true"/>
                   <aixm:specialDateAuthority xsi:nil="true"/>
                   <aixm:deliveryPoint>Government Square</aixm:deliveryPoint>
@@ -781,7 +790,7 @@
               </aixm:address>
               <aixm:networkNode>
                 <aixm:OnlineContact gml:id="id_f0a3a6be-a891-4953-bca7-fd991dec3146_1_0_B_5">
-                  <aixm:timeInterval xsi:nil="true"/>
+                  <aixm:timeInterval nilReason="inapplicable" xsi:nil="true"/>
                   <aixm:annotation xsi:nil="true"/>
                   <aixm:specialDateAuthority xsi:nil="true"/>
                   <aixm:network>INTERNET</aixm:network>
@@ -792,7 +801,7 @@
               </aixm:networkNode>
               <aixm:networkNode>
                 <aixm:OnlineContact gml:id="id_f0a3a6be-a891-4953-bca7-fd991dec3146_1_0_B_6">
-                  <aixm:timeInterval xsi:nil="true"/>
+                  <aixm:timeInterval nilReason="inapplicable" xsi:nil="true"/>
                   <aixm:annotation xsi:nil="true"/>
                   <aixm:specialDateAuthority xsi:nil="true"/>
                   <aixm:network>AFTN</aixm:network>
@@ -803,7 +812,7 @@
               </aixm:networkNode>
               <aixm:phoneFax>
                 <aixm:TelephoneContact gml:id="id_f0a3a6be-a891-4953-bca7-fd991dec3146_1_0_B_7">
-                  <aixm:timeInterval xsi:nil="true"/>
+                  <aixm:timeInterval nilReason="inapplicable" xsi:nil="true"/>
                   <aixm:annotation xsi:nil="true"/>
                   <aixm:specialDateAuthority xsi:nil="true"/>
                   <aixm:voice>0 123 697 9111</aixm:voice>
@@ -819,7 +828,7 @@
               <aixm:title nilReason="inapplicable" xsi:nil="true"/>
               <aixm:address>
                 <aixm:PostalAddress gml:id="id_f0a3a6be-a891-4953-bca7-fd991dec3146_1_0_B_9">
-                  <aixm:timeInterval xsi:nil="true"/>
+                  <aixm:timeInterval nilReason="inapplicable" xsi:nil="true"/>
                   <aixm:annotation xsi:nil="true"/>
                   <aixm:specialDateAuthority xsi:nil="true"/>
                   <aixm:deliveryPoint>134 Airport Road</aixm:deliveryPoint>
@@ -831,7 +840,7 @@
               </aixm:address>
               <aixm:networkNode>
                 <aixm:OnlineContact gml:id="id_f0a3a6be-a891-4953-bca7-fd991dec3146_1_0_B_10">
-                  <aixm:timeInterval xsi:nil="true"/>
+                  <aixm:timeInterval nilReason="inapplicable" xsi:nil="true"/>
                   <aixm:annotation xsi:nil="true"/>
                   <aixm:specialDateAuthority xsi:nil="true"/>
                   <aixm:network>INTERNET</aixm:network>
@@ -842,7 +851,7 @@
               </aixm:networkNode>
               <aixm:networkNode>
                 <aixm:OnlineContact gml:id="id_f0a3a6be-a891-4953-bca7-fd991dec3146_1_0_B_11">
-                  <aixm:timeInterval xsi:nil="true"/>
+                  <aixm:timeInterval nilReason="inapplicable" xsi:nil="true"/>
                   <aixm:annotation xsi:nil="true"/>
                   <aixm:specialDateAuthority xsi:nil="true"/>
                   <aixm:network>AFTN</aixm:network>
@@ -853,7 +862,7 @@
               </aixm:networkNode>
               <aixm:phoneFax>
                 <aixm:TelephoneContact gml:id="id_f0a3a6be-a891-4953-bca7-fd991dec3146_1_0_B_12">
-                  <aixm:timeInterval xsi:nil="true"/>
+                  <aixm:timeInterval nilReason="inapplicable" xsi:nil="true"/>
                   <aixm:annotation xsi:nil="true"/>
                   <aixm:specialDateAuthority xsi:nil="true"/>
                   <aixm:voice>0 123 5788</aixm:voice>

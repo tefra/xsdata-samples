@@ -10,7 +10,7 @@ __NAMESPACE__ = "http://www.aixm.aero/schema/5.1.1"
 
 @dataclass(kw_only=True)
 class SectorDesignPropertyType(AbstractAixmpropertyType):
-    sector_design: SectorDesign = field(
+    sector_design: SectorDesign | None = field(
         metadata={
             "name": "SectorDesign",
             "type": "Element",

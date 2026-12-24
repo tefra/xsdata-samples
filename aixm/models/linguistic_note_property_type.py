@@ -10,7 +10,7 @@ __NAMESPACE__ = "http://www.aixm.aero/schema/5.1.1"
 
 @dataclass(kw_only=True)
 class LinguisticNotePropertyType(AbstractAixmpropertyType):
-    linguistic_note: LinguisticNote = field(
+    linguistic_note: LinguisticNote | None = field(
         metadata={
             "name": "LinguisticNote",
             "type": "Element",

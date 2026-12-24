@@ -10,7 +10,7 @@ __NAMESPACE__ = "http://www.aixm.aero/schema/5.1.1"
 
 @dataclass(kw_only=True)
 class AircraftCharacteristicPropertyType(AbstractAixmpropertyType):
-    aircraft_characteristic: AircraftCharacteristic = field(
+    aircraft_characteristic: AircraftCharacteristic | None = field(
         metadata={
             "name": "AircraftCharacteristic",
             "type": "Element",

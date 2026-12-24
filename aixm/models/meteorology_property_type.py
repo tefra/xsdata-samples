@@ -10,7 +10,7 @@ __NAMESPACE__ = "http://www.aixm.aero/schema/5.1.1"
 
 @dataclass(kw_only=True)
 class MeteorologyPropertyType(AbstractAixmpropertyType):
-    meteorology: Meteorology = field(
+    meteorology: Meteorology | None = field(
         metadata={
             "name": "Meteorology",
             "type": "Element",

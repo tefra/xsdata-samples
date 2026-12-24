@@ -13,7 +13,7 @@ class FasdataBlockPropertyType(AbstractAixmpropertyType):
     class Meta:
         name = "FASDataBlockPropertyType"
 
-    fasdata_block: FasdataBlock = field(
+    fasdata_block: FasdataBlock | None = field(
         metadata={
             "name": "FASDataBlock",
             "type": "Element",

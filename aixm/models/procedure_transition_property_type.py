@@ -10,7 +10,7 @@ __NAMESPACE__ = "http://www.aixm.aero/schema/5.1.1"
 
 @dataclass(kw_only=True)
 class ProcedureTransitionPropertyType(AbstractAixmpropertyType):
-    procedure_transition: ProcedureTransition = field(
+    procedure_transition: ProcedureTransition | None = field(
         metadata={
             "name": "ProcedureTransition",
             "type": "Element",

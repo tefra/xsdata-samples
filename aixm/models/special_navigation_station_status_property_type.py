@@ -12,7 +12,9 @@ __NAMESPACE__ = "http://www.aixm.aero/schema/5.1.1"
 
 @dataclass(kw_only=True)
 class SpecialNavigationStationStatusPropertyType(AbstractAixmpropertyType):
-    special_navigation_station_status: SpecialNavigationStationStatus = field(
+    special_navigation_station_status: (
+        SpecialNavigationStationStatus | None
+    ) = field(
         metadata={
             "name": "SpecialNavigationStationStatus",
             "type": "Element",

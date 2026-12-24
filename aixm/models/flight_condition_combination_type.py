@@ -136,7 +136,7 @@ class FlightConditionCombination(FlightConditionCombinationType):
 
 @dataclass(kw_only=True)
 class FlightConditionCombinationPropertyType(AbstractAixmpropertyType):
-    flight_condition_combination: FlightConditionCombination = field(
+    flight_condition_combination: FlightConditionCombination | None = field(
         metadata={
             "name": "FlightConditionCombination",
             "type": "Element",
@@ -368,7 +368,7 @@ class FlightConditionElement(FlightConditionElementType):
 
 @dataclass(kw_only=True)
 class FlightConditionElementPropertyType(AbstractAixmpropertyType):
-    flight_condition_element: FlightConditionElement = field(
+    flight_condition_element: FlightConditionElement | None = field(
         metadata={
             "name": "FlightConditionElement",
             "type": "Element",

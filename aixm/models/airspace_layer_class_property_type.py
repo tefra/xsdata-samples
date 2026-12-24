@@ -10,7 +10,7 @@ __NAMESPACE__ = "http://www.aixm.aero/schema/5.1.1"
 
 @dataclass(kw_only=True)
 class AirspaceLayerClassPropertyType(AbstractAixmpropertyType):
-    airspace_layer_class: AirspaceLayerClass = field(
+    airspace_layer_class: AirspaceLayerClass | None = field(
         metadata={
             "name": "AirspaceLayerClass",
             "type": "Element",

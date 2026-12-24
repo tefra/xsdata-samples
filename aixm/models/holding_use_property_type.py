@@ -10,7 +10,7 @@ __NAMESPACE__ = "http://www.aixm.aero/schema/5.1.1"
 
 @dataclass(kw_only=True)
 class HoldingUsePropertyType(AbstractAixmpropertyType):
-    holding_use: HoldingUse = field(
+    holding_use: HoldingUse | None = field(
         metadata={
             "name": "HoldingUse",
             "type": "Element",

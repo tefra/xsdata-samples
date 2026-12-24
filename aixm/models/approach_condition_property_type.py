@@ -10,7 +10,7 @@ __NAMESPACE__ = "http://www.aixm.aero/schema/5.1.1"
 
 @dataclass(kw_only=True)
 class ApproachConditionPropertyType(AbstractAixmpropertyType):
-    approach_condition: ApproachCondition = field(
+    approach_condition: ApproachCondition | None = field(
         metadata={
             "name": "ApproachCondition",
             "type": "Element",

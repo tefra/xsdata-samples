@@ -12,10 +12,12 @@ __NAMESPACE__ = "http://www.aixm.aero/schema/5.1.1"
 
 @dataclass(kw_only=True)
 class AuthorityForAerialRefuellingPropertyType(AbstractAixmpropertyType):
-    authority_for_aerial_refuelling: AuthorityForAerialRefuelling = field(
-        metadata={
-            "name": "AuthorityForAerialRefuelling",
-            "type": "Element",
-            "namespace": "http://www.aixm.aero/schema/5.1.1",
-        }
+    authority_for_aerial_refuelling: AuthorityForAerialRefuelling | None = (
+        field(
+            metadata={
+                "name": "AuthorityForAerialRefuelling",
+                "type": "Element",
+                "namespace": "http://www.aixm.aero/schema/5.1.1",
+            }
+        )
     )

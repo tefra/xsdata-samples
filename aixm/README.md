@@ -15,10 +15,9 @@ The EUROCONTROL and FAA standard for aeronautical data, version 5.1.1.
 
 ## Known limitations
 
-- An optional nil element without attributes isn't written. An absent element and a nil
-  one are both parsed as `None`
-- Nil elements of types with required child elements, like `timeInterval`, lose their
-  `nilReason`
+- A nil element isn't written, if its type has only attributes, like the links to other
+  features. An object without content can't say it's nil. In a list it's written,
+  without its `nilReason`
 
 ## Sources
 

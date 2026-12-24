@@ -10,7 +10,7 @@ __NAMESPACE__ = "http://www.aixm.aero/schema/5.1.1"
 
 @dataclass(kw_only=True)
 class OnlineContactPropertyType(AbstractAixmpropertyType):
-    online_contact: OnlineContact = field(
+    online_contact: OnlineContact | None = field(
         metadata={
             "name": "OnlineContact",
             "type": "Element",

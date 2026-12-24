@@ -14,7 +14,9 @@ __NAMESPACE__ = "http://www.aixm.aero/schema/5.1.1"
 class RadioCommunicationOperationalStatusPropertyType(
     AbstractAixmpropertyType
 ):
-    radio_communication_operational_status: RadioCommunicationOperationalStatus = field(
+    radio_communication_operational_status: (
+        RadioCommunicationOperationalStatus | None
+    ) = field(
         metadata={
             "name": "RadioCommunicationOperationalStatus",
             "type": "Element",

@@ -10,7 +10,7 @@ __NAMESPACE__ = "http://www.aixm.aero/schema/5.1.1"
 
 @dataclass(kw_only=True)
 class FuelPropertyType(AbstractAixmpropertyType):
-    fuel: Fuel = field(
+    fuel: Fuel | None = field(
         metadata={
             "name": "Fuel",
             "type": "Element",

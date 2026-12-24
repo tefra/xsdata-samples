@@ -24,7 +24,7 @@
           <aixm:designator>EA</aixm:designator>
           <aixm:type>STATE</aixm:type>
           <aixm:military nilReason="inapplicable" xsi:nil="true"/>
-          <aixm:contact xsi:nil="true"/>
+          <aixm:contact nilReason="inapplicable" xsi:nil="true"/>
           <aixm:relatedOrganisationAuthority xsi:nil="true"/>
           <aixm:annotation xsi:nil="true"/>
         </aixm:OrganisationAuthorityTimeSlice>
@@ -61,7 +61,7 @@
               <aixm:title nilReason="inapplicable" xsi:nil="true"/>
               <aixm:address>
                 <aixm:PostalAddress gml:id="id_7791f460-da5a-4942-b6bb-44361849bbc7_1_0_B_4">
-                  <aixm:timeInterval xsi:nil="true"/>
+                  <aixm:timeInterval nilReason="inapplicable" xsi:nil="true"/>
                   <aixm:annotation xsi:nil="true"/>
                   <aixm:specialDateAuthority xsi:nil="true"/>
                   <aixm:deliveryPoint>Government Square</aixm:deliveryPoint>
@@ -73,7 +73,7 @@
               </aixm:address>
               <aixm:networkNode>
                 <aixm:OnlineContact gml:id="id_7791f460-da5a-4942-b6bb-44361849bbc7_1_0_B_5">
-                  <aixm:timeInterval xsi:nil="true"/>
+                  <aixm:timeInterval nilReason="inapplicable" xsi:nil="true"/>
                   <aixm:annotation xsi:nil="true"/>
                   <aixm:specialDateAuthority xsi:nil="true"/>
                   <aixm:network>INTERNET</aixm:network>
@@ -84,7 +84,7 @@
               </aixm:networkNode>
               <aixm:phoneFax>
                 <aixm:TelephoneContact gml:id="id_7791f460-da5a-4942-b6bb-44361849bbc7_1_0_B_6">
-                  <aixm:timeInterval xsi:nil="true"/>
+                  <aixm:timeInterval nilReason="inapplicable" xsi:nil="true"/>
                   <aixm:annotation xsi:nil="true"/>
                   <aixm:specialDateAuthority xsi:nil="true"/>
                   <aixm:voice>0123 607 1111</aixm:voice>
@@ -136,7 +136,7 @@
               <aixm:title nilReason="inapplicable" xsi:nil="true"/>
               <aixm:address>
                 <aixm:PostalAddress gml:id="id_9a8a9a97-a385-4752-833f-c50cba36f8c8_1_0_B_4">
-                  <aixm:timeInterval xsi:nil="true"/>
+                  <aixm:timeInterval nilReason="inapplicable" xsi:nil="true"/>
                   <aixm:annotation xsi:nil="true"/>
                   <aixm:specialDateAuthority xsi:nil="true"/>
                   <aixm:deliveryPoint>Government Square</aixm:deliveryPoint>
@@ -148,7 +148,7 @@
               </aixm:address>
               <aixm:networkNode>
                 <aixm:OnlineContact gml:id="id_9a8a9a97-a385-4752-833f-c50cba36f8c8_1_0_B_5">
-                  <aixm:timeInterval xsi:nil="true"/>
+                  <aixm:timeInterval nilReason="inapplicable" xsi:nil="true"/>
                   <aixm:annotation xsi:nil="true"/>
                   <aixm:specialDateAuthority xsi:nil="true"/>
                   <aixm:network>INTERNET</aixm:network>
@@ -159,7 +159,7 @@
               </aixm:networkNode>
               <aixm:networkNode>
                 <aixm:OnlineContact gml:id="id_9a8a9a97-a385-4752-833f-c50cba36f8c8_1_0_B_6">
-                  <aixm:timeInterval xsi:nil="true"/>
+                  <aixm:timeInterval nilReason="inapplicable" xsi:nil="true"/>
                   <aixm:annotation xsi:nil="true"/>
                   <aixm:specialDateAuthority xsi:nil="true"/>
                   <aixm:network>AFTN</aixm:network>
@@ -170,7 +170,7 @@
               </aixm:networkNode>
               <aixm:phoneFax>
                 <aixm:TelephoneContact gml:id="id_9a8a9a97-a385-4752-833f-c50cba36f8c8_1_0_B_7">
-                  <aixm:timeInterval xsi:nil="true"/>
+                  <aixm:timeInterval nilReason="inapplicable" xsi:nil="true"/>
                   <aixm:annotation xsi:nil="true"/>
                   <aixm:specialDateAuthority xsi:nil="true"/>
                   <aixm:voice>0123 697 3434</aixm:voice>
@@ -229,7 +229,7 @@
               <aixm:title nilReason="inapplicable" xsi:nil="true"/>
               <aixm:address>
                 <aixm:PostalAddress gml:id="id_7a79383c-7a61-4010-bc70-1f7015da7985_1_0_B_4">
-                  <aixm:timeInterval xsi:nil="true"/>
+                  <aixm:timeInterval nilReason="inapplicable" xsi:nil="true"/>
                   <aixm:annotation xsi:nil="true"/>
                   <aixm:specialDateAuthority xsi:nil="true"/>
                   <aixm:deliveryPoint>Government Square</aixm:deliveryPoint>
@@ -241,7 +241,7 @@
               </aixm:address>
               <aixm:networkNode>
                 <aixm:OnlineContact gml:id="id_7a79383c-7a61-4010-bc70-1f7015da7985_1_0_B_5">
-                  <aixm:timeInterval xsi:nil="true"/>
+                  <aixm:timeInterval nilReason="inapplicable" xsi:nil="true"/>
                   <aixm:annotation xsi:nil="true"/>
                   <aixm:specialDateAuthority xsi:nil="true"/>
                   <aixm:network>INTERNET</aixm:network>
@@ -252,7 +252,7 @@
               </aixm:networkNode>
               <aixm:phoneFax>
                 <aixm:TelephoneContact gml:id="id_7a79383c-7a61-4010-bc70-1f7015da7985_1_0_B_6">
-                  <aixm:timeInterval xsi:nil="true"/>
+                  <aixm:timeInterval nilReason="inapplicable" xsi:nil="true"/>
                   <aixm:annotation xsi:nil="true"/>
                   <aixm:specialDateAuthority xsi:nil="true"/>
                   <aixm:voice>0123 697 8989</aixm:voice>
@@ -311,18 +311,19 @@
               <aixm:title nilReason="inapplicable" xsi:nil="true"/>
               <aixm:address>
                 <aixm:PostalAddress gml:id="id_e1755c30-7770-44cb-af6c-cb56d081f9d0_1_0_B_4">
-                  <aixm:timeInterval xsi:nil="true"/>
+                  <aixm:timeInterval nilReason="inapplicable" xsi:nil="true"/>
                   <aixm:annotation xsi:nil="true"/>
                   <aixm:specialDateAuthority xsi:nil="true"/>
                   <aixm:deliveryPoint>101 West Avenue</aixm:deliveryPoint>
                   <aixm:city>DONLON</aixm:city>
+                  <aixm:administrativeArea xsi:nil="true"/>
                   <aixm:postalCode>1</aixm:postalCode>
                   <aixm:country>REPUBLIC OF DONLON</aixm:country>
                 </aixm:PostalAddress>
               </aixm:address>
               <aixm:networkNode>
                 <aixm:OnlineContact gml:id="id_e1755c30-7770-44cb-af6c-cb56d081f9d0_1_0_B_5">
-                  <aixm:timeInterval xsi:nil="true"/>
+                  <aixm:timeInterval nilReason="inapplicable" xsi:nil="true"/>
                   <aixm:annotation xsi:nil="true"/>
                   <aixm:specialDateAuthority xsi:nil="true"/>
                   <aixm:network>INTERNET</aixm:network>
@@ -333,7 +334,7 @@
               </aixm:networkNode>
               <aixm:networkNode>
                 <aixm:OnlineContact gml:id="id_e1755c30-7770-44cb-af6c-cb56d081f9d0_1_0_B_6">
-                  <aixm:timeInterval xsi:nil="true"/>
+                  <aixm:timeInterval nilReason="inapplicable" xsi:nil="true"/>
                   <aixm:annotation xsi:nil="true"/>
                   <aixm:specialDateAuthority xsi:nil="true"/>
                   <aixm:network>AFTN</aixm:network>
@@ -344,7 +345,7 @@
               </aixm:networkNode>
               <aixm:phoneFax>
                 <aixm:TelephoneContact gml:id="id_e1755c30-7770-44cb-af6c-cb56d081f9d0_1_0_B_7">
-                  <aixm:timeInterval xsi:nil="true"/>
+                  <aixm:timeInterval nilReason="inapplicable" xsi:nil="true"/>
                   <aixm:annotation xsi:nil="true"/>
                   <aixm:specialDateAuthority xsi:nil="true"/>
                   <aixm:voice>0123 695 3333</aixm:voice>
@@ -396,7 +397,7 @@
               <aixm:title nilReason="inapplicable" xsi:nil="true"/>
               <aixm:address>
                 <aixm:PostalAddress gml:id="id_01eb0a86-1e7a-4c9c-a87e-9f2488f2c5c4_1_0_B_4">
-                  <aixm:timeInterval xsi:nil="true"/>
+                  <aixm:timeInterval nilReason="inapplicable" xsi:nil="true"/>
                   <aixm:annotation xsi:nil="true"/>
                   <aixm:specialDateAuthority xsi:nil="true"/>
                   <aixm:deliveryPoint>Government Square</aixm:deliveryPoint>
@@ -408,7 +409,7 @@
               </aixm:address>
               <aixm:networkNode>
                 <aixm:OnlineContact gml:id="id_01eb0a86-1e7a-4c9c-a87e-9f2488f2c5c4_1_0_B_5">
-                  <aixm:timeInterval xsi:nil="true"/>
+                  <aixm:timeInterval nilReason="inapplicable" xsi:nil="true"/>
                   <aixm:annotation xsi:nil="true"/>
                   <aixm:specialDateAuthority xsi:nil="true"/>
                   <aixm:network>INTERNET</aixm:network>
@@ -419,7 +420,7 @@
               </aixm:networkNode>
               <aixm:networkNode>
                 <aixm:OnlineContact gml:id="id_01eb0a86-1e7a-4c9c-a87e-9f2488f2c5c4_1_0_B_6">
-                  <aixm:timeInterval xsi:nil="true"/>
+                  <aixm:timeInterval nilReason="inapplicable" xsi:nil="true"/>
                   <aixm:annotation xsi:nil="true"/>
                   <aixm:specialDateAuthority xsi:nil="true"/>
                   <aixm:network>AFTN</aixm:network>
@@ -430,7 +431,7 @@
               </aixm:networkNode>
               <aixm:phoneFax>
                 <aixm:TelephoneContact gml:id="id_01eb0a86-1e7a-4c9c-a87e-9f2488f2c5c4_1_0_B_7">
-                  <aixm:timeInterval xsi:nil="true"/>
+                  <aixm:timeInterval nilReason="inapplicable" xsi:nil="true"/>
                   <aixm:annotation xsi:nil="true"/>
                   <aixm:specialDateAuthority xsi:nil="true"/>
                   <aixm:voice>0123 697 1212</aixm:voice>
@@ -482,7 +483,7 @@
               <aixm:title nilReason="inapplicable" xsi:nil="true"/>
               <aixm:address>
                 <aixm:PostalAddress gml:id="id_42d4a6c5-2674-4d38-9cc7-04ad35c64410_1_0_B_4">
-                  <aixm:timeInterval xsi:nil="true"/>
+                  <aixm:timeInterval nilReason="inapplicable" xsi:nil="true"/>
                   <aixm:annotation xsi:nil="true"/>
                   <aixm:specialDateAuthority xsi:nil="true"/>
                   <aixm:deliveryPoint>Government Square</aixm:deliveryPoint>
@@ -494,7 +495,7 @@
               </aixm:address>
               <aixm:networkNode>
                 <aixm:OnlineContact gml:id="id_42d4a6c5-2674-4d38-9cc7-04ad35c64410_1_0_B_5">
-                  <aixm:timeInterval xsi:nil="true"/>
+                  <aixm:timeInterval nilReason="inapplicable" xsi:nil="true"/>
                   <aixm:annotation xsi:nil="true"/>
                   <aixm:specialDateAuthority xsi:nil="true"/>
                   <aixm:network>INTERNET</aixm:network>
@@ -505,7 +506,7 @@
               </aixm:networkNode>
               <aixm:networkNode>
                 <aixm:OnlineContact gml:id="id_42d4a6c5-2674-4d38-9cc7-04ad35c64410_1_0_B_6">
-                  <aixm:timeInterval xsi:nil="true"/>
+                  <aixm:timeInterval nilReason="inapplicable" xsi:nil="true"/>
                   <aixm:annotation xsi:nil="true"/>
                   <aixm:specialDateAuthority xsi:nil="true"/>
                   <aixm:network>AFTN</aixm:network>
@@ -516,7 +517,7 @@
               </aixm:networkNode>
               <aixm:phoneFax>
                 <aixm:TelephoneContact gml:id="id_42d4a6c5-2674-4d38-9cc7-04ad35c64410_1_0_B_7">
-                  <aixm:timeInterval xsi:nil="true"/>
+                  <aixm:timeInterval nilReason="inapplicable" xsi:nil="true"/>
                   <aixm:annotation xsi:nil="true"/>
                   <aixm:specialDateAuthority xsi:nil="true"/>
                   <aixm:voice>0123 697 5555</aixm:voice>
@@ -568,7 +569,7 @@
               <aixm:title nilReason="inapplicable" xsi:nil="true"/>
               <aixm:address>
                 <aixm:PostalAddress gml:id="id_27caa997-4fa4-40f4-8584-8403e1963cdc_1_0_B_4">
-                  <aixm:timeInterval xsi:nil="true"/>
+                  <aixm:timeInterval nilReason="inapplicable" xsi:nil="true"/>
                   <aixm:annotation xsi:nil="true"/>
                   <aixm:specialDateAuthority xsi:nil="true"/>
                   <aixm:deliveryPoint>Government Square</aixm:deliveryPoint>
@@ -580,7 +581,7 @@
               </aixm:address>
               <aixm:networkNode>
                 <aixm:OnlineContact gml:id="id_27caa997-4fa4-40f4-8584-8403e1963cdc_1_0_B_5">
-                  <aixm:timeInterval xsi:nil="true"/>
+                  <aixm:timeInterval nilReason="inapplicable" xsi:nil="true"/>
                   <aixm:annotation xsi:nil="true"/>
                   <aixm:specialDateAuthority xsi:nil="true"/>
                   <aixm:network>INTERNET</aixm:network>
@@ -591,7 +592,7 @@
               </aixm:networkNode>
               <aixm:networkNode>
                 <aixm:OnlineContact gml:id="id_27caa997-4fa4-40f4-8584-8403e1963cdc_1_0_B_6">
-                  <aixm:timeInterval xsi:nil="true"/>
+                  <aixm:timeInterval nilReason="inapplicable" xsi:nil="true"/>
                   <aixm:annotation xsi:nil="true"/>
                   <aixm:specialDateAuthority xsi:nil="true"/>
                   <aixm:network>AFTN</aixm:network>
@@ -602,7 +603,7 @@
               </aixm:networkNode>
               <aixm:phoneFax>
                 <aixm:TelephoneContact gml:id="id_27caa997-4fa4-40f4-8584-8403e1963cdc_1_0_B_7">
-                  <aixm:timeInterval xsi:nil="true"/>
+                  <aixm:timeInterval nilReason="inapplicable" xsi:nil="true"/>
                   <aixm:annotation xsi:nil="true"/>
                   <aixm:specialDateAuthority xsi:nil="true"/>
                   <aixm:voice>0123 697 4444</aixm:voice>
@@ -654,7 +655,7 @@
               <aixm:title nilReason="inapplicable" xsi:nil="true"/>
               <aixm:address>
                 <aixm:PostalAddress gml:id="id_b7f35789-9913-40ad-824e-68cedb16559d_1_0_B_4">
-                  <aixm:timeInterval xsi:nil="true"/>
+                  <aixm:timeInterval nilReason="inapplicable" xsi:nil="true"/>
                   <aixm:annotation xsi:nil="true"/>
                   <aixm:specialDateAuthority xsi:nil="true"/>
                   <aixm:deliveryPoint>Government Square</aixm:deliveryPoint>
@@ -666,7 +667,7 @@
               </aixm:address>
               <aixm:networkNode>
                 <aixm:OnlineContact gml:id="id_b7f35789-9913-40ad-824e-68cedb16559d_1_0_B_5">
-                  <aixm:timeInterval xsi:nil="true"/>
+                  <aixm:timeInterval nilReason="inapplicable" xsi:nil="true"/>
                   <aixm:annotation xsi:nil="true"/>
                   <aixm:specialDateAuthority xsi:nil="true"/>
                   <aixm:network>INTERNET</aixm:network>
@@ -677,7 +678,7 @@
               </aixm:networkNode>
               <aixm:networkNode>
                 <aixm:OnlineContact gml:id="id_b7f35789-9913-40ad-824e-68cedb16559d_1_0_B_6">
-                  <aixm:timeInterval xsi:nil="true"/>
+                  <aixm:timeInterval nilReason="inapplicable" xsi:nil="true"/>
                   <aixm:annotation xsi:nil="true"/>
                   <aixm:specialDateAuthority xsi:nil="true"/>
                   <aixm:network>AFTN</aixm:network>
@@ -688,7 +689,7 @@
               </aixm:networkNode>
               <aixm:phoneFax>
                 <aixm:TelephoneContact gml:id="id_b7f35789-9913-40ad-824e-68cedb16559d_1_0_B_7">
-                  <aixm:timeInterval xsi:nil="true"/>
+                  <aixm:timeInterval nilReason="inapplicable" xsi:nil="true"/>
                   <aixm:annotation xsi:nil="true"/>
                   <aixm:specialDateAuthority xsi:nil="true"/>
                   <aixm:voice>0123 697 6768</aixm:voice>
@@ -740,18 +741,19 @@
               <aixm:title nilReason="inapplicable" xsi:nil="true"/>
               <aixm:address>
                 <aixm:PostalAddress gml:id="id_99cdd8c7-c650-4f8f-b093-4beadb8ce2a7_1_0_B_4">
-                  <aixm:timeInterval xsi:nil="true"/>
+                  <aixm:timeInterval nilReason="inapplicable" xsi:nil="true"/>
                   <aixm:annotation xsi:nil="true"/>
                   <aixm:specialDateAuthority xsi:nil="true"/>
                   <aixm:deliveryPoint>45 Aviation Road, first floor</aixm:deliveryPoint>
                   <aixm:city>DONLON</aixm:city>
+                  <aixm:administrativeArea xsi:nil="true"/>
                   <aixm:postalCode>1</aixm:postalCode>
                   <aixm:country>REPUBLIC OF DONLON</aixm:country>
                 </aixm:PostalAddress>
               </aixm:address>
               <aixm:networkNode>
                 <aixm:OnlineContact gml:id="id_99cdd8c7-c650-4f8f-b093-4beadb8ce2a7_1_0_B_5">
-                  <aixm:timeInterval xsi:nil="true"/>
+                  <aixm:timeInterval nilReason="inapplicable" xsi:nil="true"/>
                   <aixm:annotation xsi:nil="true"/>
                   <aixm:specialDateAuthority xsi:nil="true"/>
                   <aixm:network>INTERNET</aixm:network>
@@ -762,7 +764,7 @@
               </aixm:networkNode>
               <aixm:networkNode>
                 <aixm:OnlineContact gml:id="id_99cdd8c7-c650-4f8f-b093-4beadb8ce2a7_1_0_B_6">
-                  <aixm:timeInterval xsi:nil="true"/>
+                  <aixm:timeInterval nilReason="inapplicable" xsi:nil="true"/>
                   <aixm:annotation xsi:nil="true"/>
                   <aixm:specialDateAuthority xsi:nil="true"/>
                   <aixm:network>AFTN</aixm:network>
@@ -773,7 +775,7 @@
               </aixm:networkNode>
               <aixm:phoneFax>
                 <aixm:TelephoneContact gml:id="id_99cdd8c7-c650-4f8f-b093-4beadb8ce2a7_1_0_B_7">
-                  <aixm:timeInterval xsi:nil="true"/>
+                  <aixm:timeInterval nilReason="inapplicable" xsi:nil="true"/>
                   <aixm:annotation xsi:nil="true"/>
                   <aixm:specialDateAuthority xsi:nil="true"/>
                   <aixm:voice>0123 696 7222</aixm:voice>
@@ -825,7 +827,7 @@
               <aixm:title nilReason="inapplicable" xsi:nil="true"/>
               <aixm:address>
                 <aixm:PostalAddress gml:id="id_97229ff3-bebe-486a-aa9e-fee69657e4e6_1_0_B_4">
-                  <aixm:timeInterval xsi:nil="true"/>
+                  <aixm:timeInterval nilReason="inapplicable" xsi:nil="true"/>
                   <aixm:annotation xsi:nil="true"/>
                   <aixm:specialDateAuthority xsi:nil="true"/>
                   <aixm:deliveryPoint>4 W</aixm:deliveryPoint>
@@ -837,7 +839,7 @@
               </aixm:address>
               <aixm:networkNode>
                 <aixm:OnlineContact gml:id="id_97229ff3-bebe-486a-aa9e-fee69657e4e6_1_0_B_5">
-                  <aixm:timeInterval xsi:nil="true"/>
+                  <aixm:timeInterval nilReason="inapplicable" xsi:nil="true"/>
                   <aixm:annotation xsi:nil="true"/>
                   <aixm:specialDateAuthority xsi:nil="true"/>
                   <aixm:network>INTERNET</aixm:network>
@@ -848,7 +850,7 @@
               </aixm:networkNode>
               <aixm:networkNode>
                 <aixm:OnlineContact gml:id="id_97229ff3-bebe-486a-aa9e-fee69657e4e6_1_0_B_6">
-                  <aixm:timeInterval xsi:nil="true"/>
+                  <aixm:timeInterval nilReason="inapplicable" xsi:nil="true"/>
                   <aixm:annotation xsi:nil="true"/>
                   <aixm:specialDateAuthority xsi:nil="true"/>
                   <aixm:network>AFTN</aixm:network>
@@ -859,7 +861,7 @@
               </aixm:networkNode>
               <aixm:phoneFax>
                 <aixm:TelephoneContact gml:id="id_97229ff3-bebe-486a-aa9e-fee69657e4e6_1_0_B_7">
-                  <aixm:timeInterval xsi:nil="true"/>
+                  <aixm:timeInterval nilReason="inapplicable" xsi:nil="true"/>
                   <aixm:annotation xsi:nil="true"/>
                   <aixm:specialDateAuthority xsi:nil="true"/>
                   <aixm:voice>01238282</aixm:voice>
@@ -911,7 +913,7 @@
               <aixm:title nilReason="inapplicable" xsi:nil="true"/>
               <aixm:address>
                 <aixm:PostalAddress gml:id="id_2e80c85d-a2eb-4942-8c2f-3e67d6e4975b_1_0_B_4">
-                  <aixm:timeInterval xsi:nil="true"/>
+                  <aixm:timeInterval nilReason="inapplicable" xsi:nil="true"/>
                   <aixm:annotation xsi:nil="true"/>
                   <aixm:specialDateAuthority xsi:nil="true"/>
                   <aixm:deliveryPoint>4 W</aixm:deliveryPoint>
@@ -923,7 +925,7 @@
               </aixm:address>
               <aixm:networkNode>
                 <aixm:OnlineContact gml:id="id_2e80c85d-a2eb-4942-8c2f-3e67d6e4975b_1_0_B_5">
-                  <aixm:timeInterval xsi:nil="true"/>
+                  <aixm:timeInterval nilReason="inapplicable" xsi:nil="true"/>
                   <aixm:annotation xsi:nil="true"/>
                   <aixm:specialDateAuthority xsi:nil="true"/>
                   <aixm:network>INTERNET</aixm:network>
@@ -934,7 +936,7 @@
               </aixm:networkNode>
               <aixm:phoneFax>
                 <aixm:TelephoneContact gml:id="id_2e80c85d-a2eb-4942-8c2f-3e67d6e4975b_1_0_B_6">
-                  <aixm:timeInterval xsi:nil="true"/>
+                  <aixm:timeInterval nilReason="inapplicable" xsi:nil="true"/>
                   <aixm:annotation xsi:nil="true"/>
                   <aixm:specialDateAuthority xsi:nil="true"/>
                   <aixm:voice>01235353</aixm:voice>
@@ -993,7 +995,7 @@
               <aixm:title nilReason="inapplicable" xsi:nil="true"/>
               <aixm:address>
                 <aixm:PostalAddress gml:id="id_6de3d5cc-51b0-450b-bec4-15e4c2b11259_1_0_B_4">
-                  <aixm:timeInterval xsi:nil="true"/>
+                  <aixm:timeInterval nilReason="inapplicable" xsi:nil="true"/>
                   <aixm:annotation xsi:nil="true"/>
                   <aixm:specialDateAuthority xsi:nil="true"/>
                   <aixm:deliveryPoint>924 Riverside St.</aixm:deliveryPoint>
@@ -1005,7 +1007,7 @@
               </aixm:address>
               <aixm:networkNode>
                 <aixm:OnlineContact gml:id="id_6de3d5cc-51b0-450b-bec4-15e4c2b11259_1_0_B_5">
-                  <aixm:timeInterval xsi:nil="true"/>
+                  <aixm:timeInterval nilReason="inapplicable" xsi:nil="true"/>
                   <aixm:annotation xsi:nil="true"/>
                   <aixm:specialDateAuthority xsi:nil="true"/>
                   <aixm:network>INTERNET</aixm:network>
@@ -1016,7 +1018,7 @@
               </aixm:networkNode>
               <aixm:networkNode>
                 <aixm:OnlineContact gml:id="id_6de3d5cc-51b0-450b-bec4-15e4c2b11259_1_0_B_6">
-                  <aixm:timeInterval xsi:nil="true"/>
+                  <aixm:timeInterval nilReason="inapplicable" xsi:nil="true"/>
                   <aixm:annotation xsi:nil="true"/>
                   <aixm:specialDateAuthority xsi:nil="true"/>
                   <aixm:network>AFTN</aixm:network>
@@ -1027,7 +1029,7 @@
               </aixm:networkNode>
               <aixm:phoneFax>
                 <aixm:TelephoneContact gml:id="id_6de3d5cc-51b0-450b-bec4-15e4c2b11259_1_0_B_7">
-                  <aixm:timeInterval xsi:nil="true"/>
+                  <aixm:timeInterval nilReason="inapplicable" xsi:nil="true"/>
                   <aixm:annotation xsi:nil="true"/>
                   <aixm:specialDateAuthority xsi:nil="true"/>
                   <aixm:voice>06958238</aixm:voice>
@@ -1079,7 +1081,7 @@
               <aixm:title nilReason="inapplicable" xsi:nil="true"/>
               <aixm:address>
                 <aixm:PostalAddress gml:id="id_26dbc715-d40c-425b-b131-6087c66ecc41_1_0_B_4">
-                  <aixm:timeInterval xsi:nil="true"/>
+                  <aixm:timeInterval nilReason="inapplicable" xsi:nil="true"/>
                   <aixm:annotation xsi:nil="true"/>
                   <aixm:specialDateAuthority xsi:nil="true"/>
                   <aixm:deliveryPoint nilReason="unknown" xsi:nil="true"/>
@@ -1091,7 +1093,7 @@
               </aixm:address>
               <aixm:networkNode>
                 <aixm:OnlineContact gml:id="id_26dbc715-d40c-425b-b131-6087c66ecc41_1_0_B_5">
-                  <aixm:timeInterval xsi:nil="true"/>
+                  <aixm:timeInterval nilReason="inapplicable" xsi:nil="true"/>
                   <aixm:annotation xsi:nil="true"/>
                   <aixm:specialDateAuthority xsi:nil="true"/>
                   <aixm:network>INTERNET</aixm:network>
@@ -1102,7 +1104,7 @@
               </aixm:networkNode>
               <aixm:networkNode>
                 <aixm:OnlineContact gml:id="id_26dbc715-d40c-425b-b131-6087c66ecc41_1_0_B_6">
-                  <aixm:timeInterval xsi:nil="true"/>
+                  <aixm:timeInterval nilReason="inapplicable" xsi:nil="true"/>
                   <aixm:annotation xsi:nil="true"/>
                   <aixm:specialDateAuthority xsi:nil="true"/>
                   <aixm:network>AFTN</aixm:network>
@@ -1113,7 +1115,7 @@
               </aixm:networkNode>
               <aixm:phoneFax>
                 <aixm:TelephoneContact gml:id="id_26dbc715-d40c-425b-b131-6087c66ecc41_1_0_B_7">
-                  <aixm:timeInterval xsi:nil="true"/>
+                  <aixm:timeInterval nilReason="inapplicable" xsi:nil="true"/>
                   <aixm:annotation xsi:nil="true"/>
                   <aixm:specialDateAuthority xsi:nil="true"/>
                   <aixm:voice>01238202</aixm:voice>
@@ -1165,7 +1167,7 @@
               <aixm:title nilReason="inapplicable" xsi:nil="true"/>
               <aixm:address>
                 <aixm:PostalAddress gml:id="id_10602fb1-9f61-4eac-81e2-da504ac8b7e6_1_0_B_4">
-                  <aixm:timeInterval xsi:nil="true"/>
+                  <aixm:timeInterval nilReason="inapplicable" xsi:nil="true"/>
                   <aixm:annotation xsi:nil="true"/>
                   <aixm:specialDateAuthority xsi:nil="true"/>
                   <aixm:deliveryPoint nilReason="unknown" xsi:nil="true"/>
@@ -1177,7 +1179,7 @@
               </aixm:address>
               <aixm:networkNode>
                 <aixm:OnlineContact gml:id="id_10602fb1-9f61-4eac-81e2-da504ac8b7e6_1_0_B_5">
-                  <aixm:timeInterval xsi:nil="true"/>
+                  <aixm:timeInterval nilReason="inapplicable" xsi:nil="true"/>
                   <aixm:annotation xsi:nil="true"/>
                   <aixm:specialDateAuthority xsi:nil="true"/>
                   <aixm:network>INTERNET</aixm:network>
@@ -1188,7 +1190,7 @@
               </aixm:networkNode>
               <aixm:networkNode>
                 <aixm:OnlineContact gml:id="id_10602fb1-9f61-4eac-81e2-da504ac8b7e6_1_0_B_6">
-                  <aixm:timeInterval xsi:nil="true"/>
+                  <aixm:timeInterval nilReason="inapplicable" xsi:nil="true"/>
                   <aixm:annotation xsi:nil="true"/>
                   <aixm:specialDateAuthority xsi:nil="true"/>
                   <aixm:network>AFTN</aixm:network>
@@ -1199,7 +1201,7 @@
               </aixm:networkNode>
               <aixm:phoneFax>
                 <aixm:TelephoneContact gml:id="id_10602fb1-9f61-4eac-81e2-da504ac8b7e6_1_0_B_7">
-                  <aixm:timeInterval xsi:nil="true"/>
+                  <aixm:timeInterval nilReason="inapplicable" xsi:nil="true"/>
                   <aixm:annotation xsi:nil="true"/>
                   <aixm:specialDateAuthority xsi:nil="true"/>
                   <aixm:voice>05379238</aixm:voice>
@@ -1249,10 +1251,10 @@
             <aixm:ContactInformation gml:id="id_d97ee8cd-6c7d-4f88-9a15-32e26311ecf9_1_0_B_3">
               <aixm:name>DONBURG AEROCLUB</aixm:name>
               <aixm:title nilReason="inapplicable" xsi:nil="true"/>
-              <aixm:address xsi:nil="true"/>
+              <aixm:address nilReason="unknown" xsi:nil="true"/>
               <aixm:networkNode>
                 <aixm:OnlineContact gml:id="id_d97ee8cd-6c7d-4f88-9a15-32e26311ecf9_1_0_B_4">
-                  <aixm:timeInterval xsi:nil="true"/>
+                  <aixm:timeInterval nilReason="inapplicable" xsi:nil="true"/>
                   <aixm:annotation xsi:nil="true"/>
                   <aixm:specialDateAuthority xsi:nil="true"/>
                   <aixm:network>INTERNET</aixm:network>
@@ -1263,7 +1265,7 @@
               </aixm:networkNode>
               <aixm:phoneFax>
                 <aixm:TelephoneContact gml:id="id_d97ee8cd-6c7d-4f88-9a15-32e26311ecf9_1_0_B_5">
-                  <aixm:timeInterval xsi:nil="true"/>
+                  <aixm:timeInterval nilReason="inapplicable" xsi:nil="true"/>
                   <aixm:annotation xsi:nil="true"/>
                   <aixm:specialDateAuthority xsi:nil="true"/>
                   <aixm:voice>0531302546</aixm:voice>
@@ -1313,10 +1315,10 @@
             <aixm:ContactInformation gml:id="id_732307d1-c964-4bd6-be6c-75e0e127f925_1_0_B_3">
               <aixm:name>LONGBURG AEROCLUB</aixm:name>
               <aixm:title nilReason="inapplicable" xsi:nil="true"/>
-              <aixm:address xsi:nil="true"/>
+              <aixm:address nilReason="unknown" xsi:nil="true"/>
               <aixm:networkNode>
                 <aixm:OnlineContact gml:id="id_732307d1-c964-4bd6-be6c-75e0e127f925_1_0_B_4">
-                  <aixm:timeInterval xsi:nil="true"/>
+                  <aixm:timeInterval nilReason="inapplicable" xsi:nil="true"/>
                   <aixm:annotation xsi:nil="true"/>
                   <aixm:specialDateAuthority xsi:nil="true"/>
                   <aixm:network>INTERNET</aixm:network>
@@ -1327,7 +1329,7 @@
               </aixm:networkNode>
               <aixm:phoneFax>
                 <aixm:TelephoneContact gml:id="id_732307d1-c964-4bd6-be6c-75e0e127f925_1_0_B_5">
-                  <aixm:timeInterval xsi:nil="true"/>
+                  <aixm:timeInterval nilReason="inapplicable" xsi:nil="true"/>
                   <aixm:annotation xsi:nil="true"/>
                   <aixm:specialDateAuthority xsi:nil="true"/>
                   <aixm:voice>0542359546</aixm:voice>

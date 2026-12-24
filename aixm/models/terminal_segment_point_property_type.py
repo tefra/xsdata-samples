@@ -10,7 +10,7 @@ __NAMESPACE__ = "http://www.aixm.aero/schema/5.1.1"
 
 @dataclass(kw_only=True)
 class TerminalSegmentPointPropertyType(AbstractAixmpropertyType):
-    terminal_segment_point: TerminalSegmentPoint = field(
+    terminal_segment_point: TerminalSegmentPoint | None = field(
         metadata={
             "name": "TerminalSegmentPoint",
             "type": "Element",

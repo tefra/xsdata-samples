@@ -14,7 +14,9 @@ __NAMESPACE__ = "http://www.aixm.aero/schema/5.1.1"
 class AirportHeliportResponsibilityOrganisationPropertyType(
     AbstractAixmpropertyType
 ):
-    airport_heliport_responsibility_organisation: AirportHeliportResponsibilityOrganisation = field(
+    airport_heliport_responsibility_organisation: (
+        AirportHeliportResponsibilityOrganisation | None
+    ) = field(
         metadata={
             "name": "AirportHeliportResponsibilityOrganisation",
             "type": "Element",

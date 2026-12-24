@@ -10,7 +10,7 @@ __NAMESPACE__ = "http://www.aixm.aero/schema/5.1.1"
 
 @dataclass(kw_only=True)
 class ProcedureAvailabilityPropertyType(AbstractAixmpropertyType):
-    procedure_availability: ProcedureAvailability = field(
+    procedure_availability: ProcedureAvailability | None = field(
         metadata={
             "name": "ProcedureAvailability",
             "type": "Element",

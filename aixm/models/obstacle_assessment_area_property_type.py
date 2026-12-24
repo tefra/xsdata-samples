@@ -10,7 +10,7 @@ __NAMESPACE__ = "http://www.aixm.aero/schema/5.1.1"
 
 @dataclass(kw_only=True)
 class ObstacleAssessmentAreaPropertyType(AbstractAixmpropertyType):
-    obstacle_assessment_area: ObstacleAssessmentArea = field(
+    obstacle_assessment_area: ObstacleAssessmentArea | None = field(
         metadata={
             "name": "ObstacleAssessmentArea",
             "type": "Element",

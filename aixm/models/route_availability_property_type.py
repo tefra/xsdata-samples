@@ -10,7 +10,7 @@ __NAMESPACE__ = "http://www.aixm.aero/schema/5.1.1"
 
 @dataclass(kw_only=True)
 class RouteAvailabilityPropertyType(AbstractAixmpropertyType):
-    route_availability: RouteAvailability = field(
+    route_availability: RouteAvailability | None = field(
         metadata={
             "name": "RouteAvailability",
             "type": "Element",

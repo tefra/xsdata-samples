@@ -30,7 +30,7 @@
           <aixm:selectiveCall nilReason="unknown" xsi:nil="true"/>
           <aixm:flightChecked>YES</aixm:flightChecked>
           <aixm:trafficDirection>BIDIRECTIONAL</aixm:trafficDirection>
-          <aixm:location xsi:nil="true"/>
+          <aixm:location nilReason="unknown" xsi:nil="true"/>
           <aixm:availability>
             <aixm:RadioCommunicationOperationalStatus gml:id="id_81abe2af-6320-4a4b-bee8-4b4a337578a1_1_0_B_3">
               <aixm:timeInterval>

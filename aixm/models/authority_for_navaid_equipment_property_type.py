@@ -12,7 +12,7 @@ __NAMESPACE__ = "http://www.aixm.aero/schema/5.1.1"
 
 @dataclass(kw_only=True)
 class AuthorityForNavaidEquipmentPropertyType(AbstractAixmpropertyType):
-    authority_for_navaid_equipment: AuthorityForNavaidEquipment = field(
+    authority_for_navaid_equipment: AuthorityForNavaidEquipment | None = field(
         metadata={
             "name": "AuthorityForNavaidEquipment",
             "type": "Element",

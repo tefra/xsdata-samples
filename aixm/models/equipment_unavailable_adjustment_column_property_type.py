@@ -14,7 +14,9 @@ __NAMESPACE__ = "http://www.aixm.aero/schema/5.1.1"
 class EquipmentUnavailableAdjustmentColumnPropertyType(
     AbstractAixmpropertyType
 ):
-    equipment_unavailable_adjustment_column: EquipmentUnavailableAdjustmentColumn = field(
+    equipment_unavailable_adjustment_column: (
+        EquipmentUnavailableAdjustmentColumn | None
+    ) = field(
         metadata={
             "name": "EquipmentUnavailableAdjustmentColumn",
             "type": "Element",

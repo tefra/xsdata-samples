@@ -10,7 +10,7 @@ __NAMESPACE__ = "http://www.aixm.aero/schema/5.1.1"
 
 @dataclass(kw_only=True)
 class AirspaceGeometryComponentPropertyType(AbstractAixmpropertyType):
-    airspace_geometry_component: AirspaceGeometryComponent = field(
+    airspace_geometry_component: AirspaceGeometryComponent | None = field(
         metadata={
             "name": "AirspaceGeometryComponent",
             "type": "Element",

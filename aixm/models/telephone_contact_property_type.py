@@ -10,7 +10,7 @@ __NAMESPACE__ = "http://www.aixm.aero/schema/5.1.1"
 
 @dataclass(kw_only=True)
 class TelephoneContactPropertyType(AbstractAixmpropertyType):
-    telephone_contact: TelephoneContact = field(
+    telephone_contact: TelephoneContact | None = field(
         metadata={
             "name": "TelephoneContact",
             "type": "Element",

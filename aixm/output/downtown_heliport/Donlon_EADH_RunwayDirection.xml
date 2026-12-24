@@ -56,7 +56,7 @@
                 <aixm:ManoeuvringAreaUsage gml:id="id_2e4b4b51-40b9-4211-a35d-7a6f3d6ba70a_1_0_B_6">
                   <aixm:type>PERMIT</aixm:type>
                   <aixm:priorPermission nilReason="inapplicable" xsi:nil="true"/>
-                  <aixm:contact xsi:nil="true"/>
+                  <aixm:contact nilReason="inapplicable" xsi:nil="true"/>
                   <aixm:selection>
                     <aixm:ConditionCombination gml:id="id_2e4b4b51-40b9-4211-a35d-7a6f3d6ba70a_1_0_B_7">
                       <aixm:timeInterval xsi:nil="true"/>
@@ -148,7 +148,7 @@
                 <aixm:ManoeuvringAreaUsage gml:id="id_ee778156-77f6-4615-97f0-c4d9e8dbdf85_1_0_B_6">
                   <aixm:type>PERMIT</aixm:type>
                   <aixm:priorPermission nilReason="inapplicable" xsi:nil="true"/>
-                  <aixm:contact xsi:nil="true"/>
+                  <aixm:contact nilReason="inapplicable" xsi:nil="true"/>
                   <aixm:selection>
                     <aixm:ConditionCombination gml:id="id_ee778156-77f6-4615-97f0-c4d9e8dbdf85_1_0_B_7">
                       <aixm:timeInterval xsi:nil="true"/>

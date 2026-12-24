@@ -10,7 +10,7 @@ __NAMESPACE__ = "http://www.aixm.aero/schema/5.1.1"
 
 @dataclass(kw_only=True)
 class WorkareaActivityPropertyType(AbstractAixmpropertyType):
-    workarea_activity: WorkareaActivity = field(
+    workarea_activity: WorkareaActivity | None = field(
         metadata={
             "name": "WorkareaActivity",
             "type": "Element",

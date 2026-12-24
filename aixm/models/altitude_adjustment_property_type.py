@@ -10,7 +10,7 @@ __NAMESPACE__ = "http://www.aixm.aero/schema/5.1.1"
 
 @dataclass(kw_only=True)
 class AltitudeAdjustmentPropertyType(AbstractAixmpropertyType):
-    altitude_adjustment: AltitudeAdjustment = field(
+    altitude_adjustment: AltitudeAdjustment | None = field(
         metadata={
             "name": "AltitudeAdjustment",
             "type": "Element",
