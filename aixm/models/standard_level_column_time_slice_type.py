@@ -34,6 +34,7 @@ class StandardLevelColumnTimeSliceType(AbstractAixmtimeSliceType):
             "type": "Element",
             "namespace": "http://www.aixm.aero/schema/5.1.1",
             "pattern": r"OTHER(:(\w|_){1,58})?",
+            "nillable": True,
         },
     )
     separation: CodeRvsmtype | None = field(
