@@ -2,9 +2,7 @@ from __future__ import annotations
 
 from dataclasses import dataclass, field
 
-from ubl.models.common.ubl_signature_aggregate_components_2_5 import (
-    SignatureInformation,
-)
+from .ubl_signature_aggregate_components_2_5 import SignatureInformation
 
 __NAMESPACE__ = (
     "urn:oasis:names:specification:ubl:schema:xsd:CommonSignatureComponents-2"

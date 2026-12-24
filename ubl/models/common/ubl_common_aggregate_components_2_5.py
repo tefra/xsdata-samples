@@ -2,7 +2,7 @@ from __future__ import annotations
 
 from dataclasses import dataclass, field
 
-from ubl.models.common.ubl_common_basic_components_2_5 import (
+from .ubl_common_basic_components_2_5 import (
     AcceptanceIndicator,
     AcceptedVariantsDescription,
     AccessToolsUri,
@@ -1092,43 +1092,43 @@ from ubl.models.common.ubl_common_basic_components_2_5 import (
     WorkTypeDescription,
     Xpath,
 )
-from ubl.models.common.ubl_common_basic_components_2_5 import (
+from .ubl_common_basic_components_2_5 import (
     CertificateType as UblCommonBasicComponents25CertificateType,
 )
-from ubl.models.common.ubl_common_basic_components_2_5 import (
+from .ubl_common_basic_components_2_5 import (
     Condition as UblCommonBasicComponents25Condition,
 )
-from ubl.models.common.ubl_common_basic_components_2_5 import (
+from .ubl_common_basic_components_2_5 import (
     ConsumptionType as UblCommonBasicComponents25ConsumptionType,
 )
-from ubl.models.common.ubl_common_basic_components_2_5 import (
+from .ubl_common_basic_components_2_5 import (
     ContractType as UblCommonBasicComponents25ContractType,
 )
-from ubl.models.common.ubl_common_basic_components_2_5 import (
+from .ubl_common_basic_components_2_5 import (
     Duty as UblCommonBasicComponents25Duty,
 )
-from ubl.models.common.ubl_common_basic_components_2_5 import (
+from .ubl_common_basic_components_2_5 import (
     Location as UblCommonBasicComponents25Location,
 )
-from ubl.models.common.ubl_common_basic_components_2_5 import (
+from .ubl_common_basic_components_2_5 import (
     MeterReadingType as UblCommonBasicComponents25MeterReadingType,
 )
-from ubl.models.common.ubl_common_basic_components_2_5 import (
+from .ubl_common_basic_components_2_5 import (
     PartyType as UblCommonBasicComponents25PartyType,
 )
-from ubl.models.common.ubl_common_basic_components_2_5 import (
+from .ubl_common_basic_components_2_5 import (
     PriceType as UblCommonBasicComponents25PriceType,
 )
-from ubl.models.common.ubl_common_basic_components_2_5 import (
+from .ubl_common_basic_components_2_5 import (
     Response as UblCommonBasicComponents25Response,
 )
-from ubl.models.common.ubl_common_basic_components_2_5 import (
+from .ubl_common_basic_components_2_5 import (
     ShipmentStageType as UblCommonBasicComponents25ShipmentStageType,
 )
-from ubl.models.common.ubl_common_basic_components_2_5 import (
+from .ubl_common_basic_components_2_5 import (
     TelecommunicationsSupplyType as UblCommonBasicComponents25TelecommunicationsSupplyType,
 )
-from ubl.models.common.ubl_common_extension_components_2_5 import Ublextensions
+from .ubl_common_extension_components_2_5 import Ublextensions
 
 __NAMESPACE__ = (
     "urn:oasis:names:specification:ubl:schema:xsd:CommonAggregateComponents-2"

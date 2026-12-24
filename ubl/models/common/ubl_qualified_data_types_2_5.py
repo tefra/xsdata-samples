@@ -2,7 +2,7 @@ from __future__ import annotations
 
 from dataclasses import dataclass
 
-from ubl.models.common.bdndr_unqualified_data_types_1_1 import CodeType
+from .bdndr_unqualified_data_types_1_1 import CodeType
 
 __NAMESPACE__ = (
     "urn:oasis:names:specification:ubl:schema:xsd:QualifiedDataTypes-2"

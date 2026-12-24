@@ -2,11 +2,9 @@ from __future__ import annotations
 
 from dataclasses import dataclass, field
 
-from ubl.models.common.ubl_common_basic_components_2_5 import Id
-from ubl.models.common.ubl_signature_basic_components_2_5 import (
-    ReferencedSignatureId,
-)
-from ubl.models.common.ubl_xmldsig_core_schema_2_5 import Signature
+from .ubl_common_basic_components_2_5 import Id
+from .ubl_signature_basic_components_2_5 import ReferencedSignatureId
+from .ubl_xmldsig_core_schema_2_5 import Signature
 
 __NAMESPACE__ = "urn:oasis:names:specification:ubl:schema:xsd:SignatureAggregateComponents-2"
 

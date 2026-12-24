@@ -6,7 +6,7 @@ from typing import Any
 
 from xsdata.models.datatype import XmlDateTime
 
-from ubl.models.common.ubl_xmldsig_core_schema_2_5 import (
+from .ubl_xmldsig_core_schema_2_5 import (
     CanonicalizationMethod,
     DigestMethod,
     DigestValue,

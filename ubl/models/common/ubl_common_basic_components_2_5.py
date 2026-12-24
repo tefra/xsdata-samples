@@ -2,90 +2,90 @@ from __future__ import annotations
 
 from dataclasses import dataclass
 
-from ubl.models.common.bdndr_unqualified_data_types_1_1 import (
+from .bdndr_unqualified_data_types_1_1 import (
     AmountType as BdndrUnqualifiedDataTypes11AmountType,
 )
-from ubl.models.common.bdndr_unqualified_data_types_1_1 import (
+from .bdndr_unqualified_data_types_1_1 import (
     BinaryObjectType,
     IdentifierType,
     IndicatorType,
     NumericType,
     TimeType,
 )
-from ubl.models.common.bdndr_unqualified_data_types_1_1 import (
+from .bdndr_unqualified_data_types_1_1 import (
     CodeType as BdndrUnqualifiedDataTypes11CodeType,
 )
-from ubl.models.common.bdndr_unqualified_data_types_1_1 import (
+from .bdndr_unqualified_data_types_1_1 import (
     DateType as BdndrUnqualifiedDataTypes11DateType,
 )
-from ubl.models.common.bdndr_unqualified_data_types_1_1 import (
+from .bdndr_unqualified_data_types_1_1 import (
     MeasureType as BdndrUnqualifiedDataTypes11MeasureType,
 )
-from ubl.models.common.bdndr_unqualified_data_types_1_1 import (
+from .bdndr_unqualified_data_types_1_1 import (
     NameType as BdndrUnqualifiedDataTypes11NameType,
 )
-from ubl.models.common.bdndr_unqualified_data_types_1_1 import (
+from .bdndr_unqualified_data_types_1_1 import (
     PercentType as BdndrUnqualifiedDataTypes11PercentType,
 )
-from ubl.models.common.bdndr_unqualified_data_types_1_1 import (
+from .bdndr_unqualified_data_types_1_1 import (
     QuantityType as BdndrUnqualifiedDataTypes11QuantityType,
 )
-from ubl.models.common.bdndr_unqualified_data_types_1_1 import (
+from .bdndr_unqualified_data_types_1_1 import (
     RateType as BdndrUnqualifiedDataTypes11RateType,
 )
-from ubl.models.common.bdndr_unqualified_data_types_1_1 import (
+from .bdndr_unqualified_data_types_1_1 import (
     TextType as BdndrUnqualifiedDataTypes11TextType,
 )
-from ubl.models.common.ubl_qualified_data_types_2_5 import (
+from .ubl_qualified_data_types_2_5 import (
     AllowanceChargeReasonCodeType as UblQualifiedDataTypes25AllowanceChargeReasonCodeType,
 )
-from ubl.models.common.ubl_qualified_data_types_2_5 import (
+from .ubl_qualified_data_types_2_5 import (
     ChannelCodeType as UblQualifiedDataTypes25ChannelCodeType,
 )
-from ubl.models.common.ubl_qualified_data_types_2_5 import (
+from .ubl_qualified_data_types_2_5 import (
     ChipCodeType,
     CountryIdentificationCodeType,
     LanguageCodeType,
     OperatorCodeType,
     UnitOfMeasureCodeType,
 )
-from ubl.models.common.ubl_qualified_data_types_2_5 import (
+from .ubl_qualified_data_types_2_5 import (
     CurrencyCodeType as UblQualifiedDataTypes25CurrencyCodeType,
 )
-from ubl.models.common.ubl_qualified_data_types_2_5 import (
+from .ubl_qualified_data_types_2_5 import (
     DocumentStatusCodeType as UblQualifiedDataTypes25DocumentStatusCodeType,
 )
-from ubl.models.common.ubl_qualified_data_types_2_5 import (
+from .ubl_qualified_data_types_2_5 import (
     LatitudeDirectionCodeType as UblQualifiedDataTypes25LatitudeDirectionCodeType,
 )
-from ubl.models.common.ubl_qualified_data_types_2_5 import (
+from .ubl_qualified_data_types_2_5 import (
     LineStatusCodeType as UblQualifiedDataTypes25LineStatusCodeType,
 )
-from ubl.models.common.ubl_qualified_data_types_2_5 import (
+from .ubl_qualified_data_types_2_5 import (
     LongitudeDirectionCodeType as UblQualifiedDataTypes25LongitudeDirectionCodeType,
 )
-from ubl.models.common.ubl_qualified_data_types_2_5 import (
+from .ubl_qualified_data_types_2_5 import (
     PackagingTypeCodeType as UblQualifiedDataTypes25PackagingTypeCodeType,
 )
-from ubl.models.common.ubl_qualified_data_types_2_5 import (
+from .ubl_qualified_data_types_2_5 import (
     PaymentMeansCodeType as UblQualifiedDataTypes25PaymentMeansCodeType,
 )
-from ubl.models.common.ubl_qualified_data_types_2_5 import (
+from .ubl_qualified_data_types_2_5 import (
     ReceiptAdviceTypeCodeType as UblQualifiedDataTypes25ReceiptAdviceTypeCodeType,
 )
-from ubl.models.common.ubl_qualified_data_types_2_5 import (
+from .ubl_qualified_data_types_2_5 import (
     SubstitutionStatusCodeType as UblQualifiedDataTypes25SubstitutionStatusCodeType,
 )
-from ubl.models.common.ubl_qualified_data_types_2_5 import (
+from .ubl_qualified_data_types_2_5 import (
     TransportEquipmentTypeCodeType as UblQualifiedDataTypes25TransportEquipmentTypeCodeType,
 )
-from ubl.models.common.ubl_qualified_data_types_2_5 import (
+from .ubl_qualified_data_types_2_5 import (
     TransportModeCodeType as UblQualifiedDataTypes25TransportModeCodeType,
 )
-from ubl.models.common.ubl_qualified_data_types_2_5 import (
+from .ubl_qualified_data_types_2_5 import (
     WeekDayCodeType as UblQualifiedDataTypes25WeekDayCodeType,
 )
-from ubl.models.common.ubl_qualified_data_types_2_5 import (
+from .ubl_qualified_data_types_2_5 import (
     WeighingMethodCodeType as UblQualifiedDataTypes25WeighingMethodCodeType,
 )
 
