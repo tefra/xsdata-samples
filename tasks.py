@@ -25,6 +25,7 @@ SUITES = {
     "amadeus": "amadeus/schemas",
     "autosar": "autosar/schemas/AUTOSAR_00054_COMPACT.xsd",
     "bpmn": "bpmn/schemas/BPMN20.xsd",
+    "cda": "cda/CDA-core-2.0/schema/extensions/SDTC/infrastructure/cda/CDA_SDTC.xsd",
     "common_types": "common_types/Common-Types/src/main/resources/schemas/nhinc/hl7",
     "crossref": "crossref/schema/schemas/crossref5.5.0.xsd",
     "databinding": "databinding/schemas/examples.wsdl",

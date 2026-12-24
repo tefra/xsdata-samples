@@ -1,0 +1,233 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<cda:ClinicalDocument xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:cda="urn:hl7-org:v3" xmlns:sdtc="urn:hl7-org:sdtc">
+  <cda:realmCode code="US"/>
+  <cda:typeId root="2.16.840.1.113883.1.3" extension="POCD_HD000040"/>
+  <cda:templateId root="2.16.840.1.113883.10.20.22.1.1" extension="2014-06-09"/>
+  <cda:templateId root="2.16.840.1.113883.10.20.22.1.10" extension="2014-06-09"/>
+  <cda:id root="2.16.840.1.113883.19.5.99999.1" extension="TT988"/>
+  <cda:code code="11490-0" codeSystem="2.16.840.1.113883.6.1" codeSystemName="LOINC" displayName="Physician Discharge summary"/>
+  <cda:title>Community Health and Hospitals: Discharge Summary (UD)</cda:title>
+  <cda:effectiveTime value="201209161918-0400"/>
+  <cda:confidentialityCode code="N" codeSystem="2.16.840.1.113883.5.25" displayName="normal"/>
+  <cda:languageCode code="en-US"/>
+  <cda:setId root="2.16.840.1.113883.19.5.99999.19" extension="sTT988"/>
+  <cda:versionNumber value="1"/>
+  <cda:recordTarget>
+    <cda:patientRole>
+      <cda:id root="2.16.840.1.113883.4.1" extension="111-00-2330"/>
+      <cda:addr use="HP">
+        <cda:streetAddressLine>1357 Amber Drive</cda:streetAddressLine>
+        <cda:city>Beaverton</cda:city>
+        <cda:state>OR</cda:state>
+        <cda:postalCode>97867</cda:postalCode>
+        <cda:country>US</cda:country>
+      </cda:addr>
+      <cda:telecom value="tel:(816)276-6909" use="HP"/>
+      <cda:patient>
+        <cda:name use="L">
+          <cda:given>Henry</cda:given>
+          <cda:given>L</cda:given>
+          <cda:family>Levin</cda:family>
+        </cda:name>
+        <cda:administrativeGenderCode code="M" codeSystem="2.16.840.1.113883.5.1" displayName="Male"/>
+        <cda:birthTime value="19530302"/>
+        <cda:maritalStatusCode code="M" codeSystem="2.16.840.1.113883.5.2" codeSystemName="MaritalStatusCode" displayName="Married"/>
+        <cda:religiousAffiliationCode code="1013" codeSystem="2.16.840.1.113883.5.1076" codeSystemName="HL7 Religious Affiliation" displayName="Christian (non-Catholic, non-specific)"/>
+        <cda:raceCode code="1966-1" codeSystem="2.16.840.1.113883.6.238" codeSystemName="Race &amp; Ethnicity - CDC" displayName="Aleut"/>
+        <cda:ethnicGroupCode code="2186-5" codeSystem="2.16.840.1.113883.6.238" codeSystemName="Race &amp; Ethnicity - CDC" displayName="Not Hispanic or Latino"/>
+        <cda:guardian>
+          <cda:code code="GRPRN" codeSystem="2.16.840.1.113883.5.111" codeSystemName="HL7 Role code" displayName="grandparent"/>
+          <cda:addr use="HP">
+            <cda:streetAddressLine>1357 Amber Drive</cda:streetAddressLine>
+            <cda:city>Beaverton</cda:city>
+            <cda:state>OR</cda:state>
+            <cda:postalCode>97867</cda:postalCode>
+            <cda:country>US</cda:country>
+          </cda:addr>
+          <cda:telecom value="tel:(816)276-6909" use="HP"/>
+          <cda:guardianPerson>
+            <cda:name>
+              <cda:given>Ralph</cda:given>
+              <cda:family>Jones</cda:family>
+            </cda:name>
+          </cda:guardianPerson>
+        </cda:guardian>
+        <cda:birthplace>
+          <cda:place>
+            <cda:addr>
+              <cda:city>Beaverton</cda:city>
+              <cda:state>OR</cda:state>
+              <cda:postalCode>97867</cda:postalCode>
+              <cda:country>US</cda:country>
+            </cda:addr>
+          </cda:place>
+        </cda:birthplace>
+        <cda:languageCommunication>
+          <cda:languageCode code="en"/>
+          <cda:modeCode code="ESP" codeSystem="2.16.840.1.113883.5.60" codeSystemName="LanguageAbilityMode" displayName="Expressed spoken"/>
+          <cda:preferenceInd value="true"/>
+        </cda:languageCommunication>
+      </cda:patient>
+      <cda:providerOrganization>
+        <cda:id root="2.16.840.1.113883.19.5.9999.1393"/>
+        <cda:name>Community Health Hospital</cda:name>
+        <cda:telecom value="tel: 555-555-5000" use="WP"/>
+        <cda:addr>
+          <cda:streetAddressLine>1001 Village Avenue</cda:streetAddressLine>
+          <cda:city>Portland</cda:city>
+          <cda:state>OR</cda:state>
+          <cda:postalCode>99123</cda:postalCode>
+          <cda:country>US</cda:country>
+        </cda:addr>
+      </cda:providerOrganization>
+    </cda:patientRole>
+  </cda:recordTarget>
+  <cda:author>
+    <cda:time value="20050329224411-0500"/>
+    <cda:assignedAuthor>
+      <cda:id root="2.16.840.1.113883.4.6" extension="99999999"/>
+      <cda:code code="200000000X" codeSystem="2.16.840.1.113883.6.101" displayName="Allopathic &amp; Osteopathic Physicians"/>
+      <cda:addr>
+        <cda:streetAddressLine>1002 Healthcare Drive </cda:streetAddressLine>
+        <cda:city>Portland</cda:city>
+        <cda:state>OR</cda:state>
+        <cda:postalCode>99123</cda:postalCode>
+        <cda:country>US</cda:country>
+      </cda:addr>
+      <cda:telecom value="tel:555-555-1002" use="WP"/>
+      <cda:assignedPerson>
+        <cda:name>
+          <cda:given>Henry</cda:given>
+          <cda:family>Seven</cda:family>
+        </cda:name>
+      </cda:assignedPerson>
+    </cda:assignedAuthor>
+  </cda:author>
+  <cda:dataEnterer>
+    <cda:assignedEntity>
+      <cda:id root="2.16.840.1.113883.4.6" extension="999999943252"/>
+      <cda:addr>
+        <cda:streetAddressLine>1001 Village Avenue</cda:streetAddressLine>
+        <cda:city>Portland</cda:city>
+        <cda:state>OR</cda:state>
+        <cda:postalCode>99123</cda:postalCode>
+        <cda:country>US</cda:country>
+      </cda:addr>
+      <cda:telecom value="tel:555-555-1002" use="WP"/>
+      <cda:assignedPerson>
+        <cda:name>
+          <cda:given>Henry</cda:given>
+          <cda:family>Seven</cda:family>
+        </cda:name>
+      </cda:assignedPerson>
+    </cda:assignedEntity>
+  </cda:dataEnterer>
+  <cda:informant>
+    <cda:assignedEntity>
+      <cda:id root="2.16.840.1.113883.19.5" extension="KP00017"/>
+      <cda:addr>
+        <cda:streetAddressLine>1001 Village Avenue</cda:streetAddressLine>
+        <cda:city>Portland</cda:city>
+        <cda:state>OR</cda:state>
+        <cda:postalCode>99123</cda:postalCode>
+        <cda:country>US</cda:country>
+      </cda:addr>
+      <cda:telecom value="tel:555-555-1002" use="WP"/>
+      <cda:assignedPerson>
+        <cda:name>
+          <cda:given>Henry</cda:given>
+          <cda:family>Seven</cda:family>
+        </cda:name>
+      </cda:assignedPerson>
+    </cda:assignedEntity>
+  </cda:informant>
+  <cda:informant>
+    <cda:relatedEntity classCode="PRS">
+      <cda:code code="SPS" codeSystem="2.16.840.1.113883.1.11.19563" codeSystemName="Personal Relationship Role Type Value Set" displayName="SPOUSE"/>
+      <cda:relatedPerson>
+        <cda:name>
+          <cda:given>Frank</cda:given>
+          <cda:family>Jones</cda:family>
+        </cda:name>
+      </cda:relatedPerson>
+    </cda:relatedEntity>
+  </cda:informant>
+  <cda:custodian>
+    <cda:assignedCustodian>
+      <cda:representedCustodianOrganization>
+        <cda:id root="2.16.840.1.113883.4.6" extension="99999999"/>
+        <cda:name>Community Health and Hospitals</cda:name>
+        <cda:telecom value="tel: 555-555-1002" use="WP"/>
+        <cda:addr use="WP">
+          <cda:streetAddressLine>1002 Healthcare Drive </cda:streetAddressLine>
+          <cda:city>Portland</cda:city>
+          <cda:state>OR</cda:state>
+          <cda:postalCode>99123</cda:postalCode>
+          <cda:country>US</cda:country>
+        </cda:addr>
+      </cda:representedCustodianOrganization>
+    </cda:assignedCustodian>
+  </cda:custodian>
+  <cda:informationRecipient>
+    <cda:intendedRecipient>
+      <cda:informationRecipient>
+        <cda:name>
+          <cda:given>Henry</cda:given>
+          <cda:family>Seven</cda:family>
+        </cda:name>
+      </cda:informationRecipient>
+      <cda:receivedOrganization>
+        <cda:name>Community Health and Hospitals</cda:name>
+      </cda:receivedOrganization>
+    </cda:intendedRecipient>
+  </cda:informationRecipient>
+  <cda:legalAuthenticator>
+    <cda:time value="200902271300-0500"/>
+    <cda:signatureCode code="S"/>
+    <cda:assignedEntity>
+      <cda:id root="2.16.840.1.113883.4.6" extension="999999999"/>
+      <cda:addr>
+        <cda:streetAddressLine>1001 Village Avenue</cda:streetAddressLine>
+        <cda:city>Portland</cda:city>
+        <cda:state>OR</cda:state>
+        <cda:postalCode>99123</cda:postalCode>
+        <cda:country>US</cda:country>
+      </cda:addr>
+      <cda:telecom value="tel:555-555-1002" use="WP"/>
+      <cda:assignedPerson>
+        <cda:name>
+          <cda:given>Henry</cda:given>
+          <cda:family>Seven</cda:family>
+        </cda:name>
+      </cda:assignedPerson>
+    </cda:assignedEntity>
+  </cda:legalAuthenticator>
+  <cda:authenticator>
+    <cda:time value="200902271300-0500"/>
+    <cda:signatureCode code="S"/>
+    <cda:assignedEntity>
+      <cda:id root="2.16.840.1.113883.4.6" extension="999999999"/>
+      <cda:addr>
+        <cda:streetAddressLine>1001 Village Avenue</cda:streetAddressLine>
+        <cda:city>Portland</cda:city>
+        <cda:state>OR</cda:state>
+        <cda:postalCode>99123</cda:postalCode>
+        <cda:country>US</cda:country>
+      </cda:addr>
+      <cda:telecom value="tel:555-555-1002" use="WP"/>
+      <cda:assignedPerson>
+        <cda:name>
+          <cda:given>Henry</cda:given>
+          <cda:family>Seven</cda:family>
+        </cda:name>
+      </cda:assignedPerson>
+    </cda:assignedEntity>
+  </cda:authenticator>
+  <cda:component>
+    <cda:nonXMLBody>
+      <cda:text>
+        <cda:reference value="UD_sample.pdf"/>
+      </cda:text>
+    </cda:nonXMLBody>
+  </cda:component>
+</cda:ClinicalDocument>

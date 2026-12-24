@@ -16,3 +16,9 @@
 [submodule "siri/SIRI"]
 	path = siri/SIRI
 	url = https://github.com/TransmodelEcosystem/SIRI.git
+[submodule "cda/CDA-core-2.0"]
+	path = cda/CDA-core-2.0
+	url = https://github.com/HL7/CDA-core-2.0.git
+[submodule "cda/C-CDA-Examples"]
+	path = cda/C-CDA-Examples
+	url = https://github.com/HL7/C-CDA-Examples.git
