@@ -13,6 +13,7 @@ class AccessFeatureEnumeration(StrEnum):
     RAMP = "ramp"
     STAIRS = "stairs"
     SERIES_OF_STAIRS = "seriesOfStairs"
+    LADDER = "ladder"
     SHUTTLE = "shuttle"
     CROSSING = "crossing"
     BARRIER = "barrier"

@@ -202,7 +202,6 @@
             </AvailabilityCondition>
           </validityConditions>
           <Name>Winter timetable for route 23 outbound</Name>
-          <BaselineVersionFrameRef nameOfRefClass="TimetableFrame" ref="hde:1"/>
           <interchangeRules>
             <InterchangeRule id="hde:IR_25_all_f" version="any">
               <Name>Main Station - All  inbound</Name>
@@ -300,7 +299,6 @@
         </TimetableFrame>
         <ResourceFrame id="hde:RS_23_O" version="2">
           <Name>Resoucres</Name>
-          <BaselineVersionFrameRef nameOfRefClass="ResourceFrame" ref="hde:1"/>
           <organisations>
             <Authority id="hde:TFO" version="101">
               <Name>Mission Central</Name>

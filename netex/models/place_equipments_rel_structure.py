@@ -5,7 +5,9 @@ from dataclasses import dataclass, field
 
 from .access_vehicle_equipment import AccessVehicleEquipment
 from .access_vehicle_equipment_ref import AccessVehicleEquipmentRef
+from .actual_vehicle_equipment import ActualVehicleEquipment
 from .battery_equipment import BatteryEquipment
+from .bed_equipment import BedEquipment
 from .containment_aggregation_structure import ContainmentAggregationStructure
 from .crossing_equipment import CrossingEquipment
 from .crossing_equipment_ref import CrossingEquipmentRef
@@ -13,6 +15,7 @@ from .cycle_storage_equipment import CycleStorageEquipment
 from .cycle_storage_equipment_ref import CycleStorageEquipmentRef
 from .entrance_equipment import EntranceEquipment
 from .entrance_equipment_ref import EntranceEquipmentRef
+from .entrance_sensor import EntranceSensor
 from .escalator_equipment import EscalatorEquipment
 from .escalator_equipment_ref import EscalatorEquipmentRef
 from .general_sign import GeneralSign
@@ -27,6 +30,7 @@ from .lift_equipment import LiftEquipment
 from .lift_equipment_ref import LiftEquipmentRef
 from .luggage_locker_equipment import LuggageLockerEquipment
 from .luggage_locker_equipment_ref import LuggageLockerEquipmentRef
+from .luggage_spot_equipment import LuggageSpotEquipment
 from .passenger_beacon_equipment import PassengerBeaconEquipment
 from .passenger_beacon_equipment_ref import PassengerBeaconEquipmentRef
 from .passenger_equipment_ref import PassengerEquipmentRef
@@ -52,13 +56,17 @@ from .rubbish_disposal_equipment import RubbishDisposalEquipment
 from .rubbish_disposal_equipment_ref import RubbishDisposalEquipmentRef
 from .sanitary_equipment import SanitaryEquipment
 from .sanitary_equipment_ref import SanitaryEquipmentRef
+from .seat_equipment import SeatEquipment
 from .seating_equipment import SeatingEquipment
 from .seating_equipment_ref import SeatingEquipmentRef
+from .sensor_equipment import SensorEquipment
 from .shelter_equipment import ShelterEquipment
 from .shelter_equipment_ref import ShelterEquipmentRef
 from .sign_equipment import SignEquipment
 from .sign_equipment_ref import SignEquipmentRef
 from .site_equipment_ref import SiteEquipmentRef
+from .spot_equipment import SpotEquipment
+from .spot_sensor import SpotSensor
 from .staircase_equipment import StaircaseEquipment
 from .staircase_equipment_ref import StaircaseEquipmentRef
 from .ticket_validator_equipment import TicketValidatorEquipment
@@ -74,6 +82,7 @@ from .waiting_equipment_ref import WaitingEquipmentRef
 from .waiting_room_equipment import WaitingRoomEquipment
 from .waiting_room_equipment_ref import WaitingRoomEquipmentRef
 from .wheelchair_vehicle_equipment import WheelchairVehicleEquipment
+from .wheelchair_vehicle_equipment_ref import WheelchairVehicleEquipmentRef
 from .wheelchair_vehicle_ref import WheelchairVehicleRef
 
 __NAMESPACE__ = "http://www.netex.org.uk/netex"
@@ -114,12 +123,20 @@ class PlaceEquipmentsRelStructure(ContainmentAggregationStructure):
         | HelpPointEquipmentRef
         | PassengerSafetyEquipmentRef
         | SanitaryEquipmentRef
+        | WheelchairVehicleEquipmentRef
         | WheelchairVehicleRef
         | AccessVehicleEquipmentRef
         | VehicleEquipmentRef
         | PassengerEquipmentRef
         | RetailDevice
         | BatteryEquipment
+        | EntranceSensor
+        | SpotSensor
+        | SensorEquipment
+        | LuggageSpotEquipment
+        | BedEquipment
+        | SeatEquipment
+        | SpotEquipment
         | VehicleReleaseEquipment
         | RefuellingEquipment
         | VehicleChargingEquipment
@@ -154,6 +171,7 @@ class PlaceEquipmentsRelStructure(ContainmentAggregationStructure):
         | TicketingEquipment
         | WheelchairVehicleEquipment
         | AccessVehicleEquipment
+        | ActualVehicleEquipment
     ] = field(
         default_factory=list,
         metadata={
@@ -305,6 +323,11 @@ class PlaceEquipmentsRelStructure(ContainmentAggregationStructure):
                     "namespace": "http://www.netex.org.uk/netex",
                 },
                 {
+                    "name": "WheelchairVehicleEquipmentRef",
+                    "type": WheelchairVehicleEquipmentRef,
+                    "namespace": "http://www.netex.org.uk/netex",
+                },
+                {
                     "name": "WheelchairVehicleRef",
                     "type": WheelchairVehicleRef,
                     "namespace": "http://www.netex.org.uk/netex",
@@ -332,6 +355,41 @@ class PlaceEquipmentsRelStructure(ContainmentAggregationStructure):
                 {
                     "name": "BatteryEquipment",
                     "type": BatteryEquipment,
+                    "namespace": "http://www.netex.org.uk/netex",
+                },
+                {
+                    "name": "EntranceSensor",
+                    "type": EntranceSensor,
+                    "namespace": "http://www.netex.org.uk/netex",
+                },
+                {
+                    "name": "SpotSensor",
+                    "type": SpotSensor,
+                    "namespace": "http://www.netex.org.uk/netex",
+                },
+                {
+                    "name": "SensorEquipment",
+                    "type": SensorEquipment,
+                    "namespace": "http://www.netex.org.uk/netex",
+                },
+                {
+                    "name": "LuggageSpotEquipment",
+                    "type": LuggageSpotEquipment,
+                    "namespace": "http://www.netex.org.uk/netex",
+                },
+                {
+                    "name": "BedEquipment",
+                    "type": BedEquipment,
+                    "namespace": "http://www.netex.org.uk/netex",
+                },
+                {
+                    "name": "SeatEquipment",
+                    "type": SeatEquipment,
+                    "namespace": "http://www.netex.org.uk/netex",
+                },
+                {
+                    "name": "SpotEquipment",
+                    "type": SpotEquipment,
                     "namespace": "http://www.netex.org.uk/netex",
                 },
                 {
@@ -502,6 +560,11 @@ class PlaceEquipmentsRelStructure(ContainmentAggregationStructure):
                 {
                     "name": "AccessVehicleEquipment",
                     "type": AccessVehicleEquipment,
+                    "namespace": "http://www.netex.org.uk/netex",
+                },
+                {
+                    "name": "ActualVehicleEquipment",
+                    "type": ActualVehicleEquipment,
                     "namespace": "http://www.netex.org.uk/netex",
                 },
             ),

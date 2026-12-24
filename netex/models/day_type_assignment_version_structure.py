@@ -5,7 +5,7 @@ from dataclasses import dataclass, field
 
 from xsdata.models.datatype import XmlDate
 
-from .assignment_version_structure_1 import AssignmentVersionStructure1
+from .assignment_version_structure import AssignmentVersionStructure
 from .day_type_ref import DayTypeRef
 from .fare_day_type_ref import FareDayTypeRef
 from .operating_day_ref import OperatingDayRef
@@ -18,7 +18,7 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 
 @dataclass(kw_only=True)
-class DayTypeAssignmentVersionStructure(AssignmentVersionStructure1):
+class DayTypeAssignmentVersionStructure(AssignmentVersionStructure):
     class Meta:
         name = "DayTypeAssignment_VersionStructure"
 

@@ -3,14 +3,15 @@ from __future__ import annotations
 from dataclasses import dataclass, field
 
 from .accessibility_assessment import AccessibilityAssessment
-from .all_vehicle_modes_of_transport_enumeration import (
-    AllVehicleModesOfTransportEnumeration,
+from .all_public_transport_modes_enumeration import (
+    AllPublicTransportModesEnumeration,
 )
 from .external_object_ref_structure import ExternalObjectRefStructure
 from .journey_accountings_rel_structure import JourneyAccountingsRelStructure
 from .link_sequence_projection import LinkSequenceProjection
 from .link_sequence_projection_ref import LinkSequenceProjectionRef
 from .notice_assignments_rel_structure import NoticeAssignmentsRelStructure
+from .occupancy_view_rel_structure import OccupancyViewRelStructure
 from .sections_in_sequence_rel_structure import LinkSequenceVersionStructure
 from .transport_submode import TransportSubmode
 from .type_of_product_category_ref import TypeOfProductCategoryRef
@@ -24,7 +25,7 @@ class JourneyVersionStructure(LinkSequenceVersionStructure):
     class Meta:
         name = "Journey_VersionStructure"
 
-    transport_mode: AllVehicleModesOfTransportEnumeration | None = field(
+    transport_mode: AllPublicTransportModesEnumeration | None = field(
         default=None,
         metadata={
             "name": "TransportMode",
@@ -112,6 +113,13 @@ class JourneyVersionStructure(LinkSequenceVersionStructure):
         default=None,
         metadata={
             "name": "noticeAssignments",
+            "type": "Element",
+            "namespace": "http://www.netex.org.uk/netex",
+        },
+    )
+    occupancies: OccupancyViewRelStructure | None = field(
+        default=None,
+        metadata={
             "type": "Element",
             "namespace": "http://www.netex.org.uk/netex",
         },

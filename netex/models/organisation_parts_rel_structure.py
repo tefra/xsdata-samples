@@ -22,7 +22,7 @@ class OrganisationPartsRelStructure(ContainmentAggregationStructure):
     class Meta:
         name = "organisationParts_RelStructure"
 
-    organisation_part_ref_or_organisation_part: Sequence[
+    organisation_part_ref_or_organisation_part_dummy: Sequence[
         ControlCentreRef
         | OrganisationalUnitRef
         | DepartmentRef

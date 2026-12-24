@@ -1,6 +1,6 @@
 from __future__ import annotations
 
-from dataclasses import dataclass
+from dataclasses import dataclass, field
 
 from .onboard_stay_versioned_chlld_structure import (
     OnboardStayVersionedChlldStructure,
@@ -13,3 +13,9 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 class OnboardStay(OnboardStayVersionedChlldStructure):
     class Meta:
         namespace = "http://www.netex.org.uk/netex"
+
+    id: str = field(
+        metadata={
+            "type": "Attribute",
+        }
+    )

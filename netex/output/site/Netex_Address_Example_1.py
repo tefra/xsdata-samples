@@ -107,12 +107,14 @@ obj = PublicationDelivery(
                                 id='mysite:PP01_OpeningHours',
                                 version='any',
                                 day_types=DayTypesRelStructure(
-                                    day_type_ref_or_day_type=[
+                                    day_type_ref_or_day_type_dummy=[
                                         DayType(
                                             id='mysite:EveryDay',
                                             version='any',
                                             name=MultilingualString(
-                                                value='Every day'
+                                                content=[
+                                                    'Every day',
+                                                ]
                                             ),
                                             properties=PropertiesOfDayRelStructure(
                                                 property_of_day=[
@@ -147,12 +149,14 @@ obj = PublicationDelivery(
                                 id='mysite:PP01_ExitHours',
                                 version='any',
                                 day_types=DayTypesRelStructure(
-                                    day_type_ref_or_day_type=[
+                                    day_type_ref_or_day_type_dummy=[
                                         DayType(
                                             id='mysite:24HrsEveryDay',
                                             version='any',
                                             name=MultilingualString(
-                                                value='Every day'
+                                                content=[
+                                                    'Every day',
+                                                ]
                                             ),
                                             properties=PropertiesOfDayRelStructure(
                                                 property_of_day=[
@@ -181,7 +185,11 @@ obj = PublicationDelivery(
                             id='mypark',
                             xmlns='mypark',
                             xmlns_url='http://www.pkgdata.co.uk/data',
-                            description='Other interchange DATA SOURCE '
+                            description=MultilingualString(
+                                content=[
+                                    'Other interchange DATA SOURCE ',
+                                ]
+                            )
                         ),
                     ]
                 ),
@@ -192,7 +200,7 @@ obj = PublicationDelivery(
                     )
                 ),
                 parkings=ParkingsInFrameRelStructure(
-                    parking=[
+                    parking_dummy=[
                         Parking(
                             id='mysite::PP01',
                             validity_conditions_or_valid_between=[
@@ -209,13 +217,19 @@ obj = PublicationDelivery(
                             data_source_ref_attribute='parkopedia',
                             version='any',
                             name=MultilingualString(
-                                value='Barcester  CIty centre  Car Park'
+                                content=[
+                                    'Barcester  CIty centre  Car Park',
+                                ]
                             ),
                             short_name=MultilingualString(
-                                value='CIty Car Park'
+                                content=[
+                                    'CIty Car Park',
+                                ]
                             ),
                             description=MultilingualString(
-                                value='Mult storey next to Sainsbury . Three storeys 220 public and 30 disabled places '
+                                content=[
+                                    'Mult storey next to Sainsbury . Three storeys 220 public and 30 disabled places ',
+                                ]
                             ),
                             centroid=SimplePointVersionStructure(
                                 id='xyz',
@@ -237,15 +251,21 @@ obj = PublicationDelivery(
                                 ),
                                 house_number='27',
                                 street=MultilingualString(
-                                    value='High Street'
+                                    content=[
+                                        'High Street',
+                                    ]
                                 ),
                                 town=MultilingualString(
-                                    value='Barcester'
+                                    content=[
+                                        'Barcester',
+                                    ]
                                 ),
                                 post_code='BXC 24P'
                             ),
                             landmark=MultilingualString(
-                                value="Sainsbury's"
+                                content=[
+                                    "Sainsbury's",
+                                ]
                             ),
                             public_use=PublicUseEnumeration.ALL,
                             covered=CoveredEnumeration.INDOORS,
@@ -267,7 +287,7 @@ obj = PublicationDelivery(
                             site_type=SiteTypeEnumeration.RETAIL,
                             at_centre=True,
                             entrances=SiteEntrancesRelStructure(
-                                entrance_ref_or_parking_entrance_ref_or_entrance=[
+                                parking_entrance_ref_or_entrance_ref_or_entrance=[
                                     ParkingEntranceForVehicles(
                                         id='mysite:PP_E11_Entrance',
                                         validity_conditions_or_valid_between=[
@@ -283,7 +303,9 @@ obj = PublicationDelivery(
                                         ],
                                         version='any',
                                         name=MultilingualString(
-                                            value='Main Vehicle Entrance from street'
+                                            content=[
+                                                'Main Vehicle Entrance from street',
+                                            ]
                                         ),
                                         parent_zone_ref=ZoneRefStructure(
                                             value='',
@@ -291,7 +313,9 @@ obj = PublicationDelivery(
                                             ref='mysite::PP01'
                                         ),
                                         label=MultilingualString(
-                                            value='IN'
+                                            content=[
+                                                'IN',
+                                            ]
                                         ),
                                         entrance_type=EntranceEnumeration.GATE,
                                         is_external=True,
@@ -315,7 +339,9 @@ obj = PublicationDelivery(
                                         ],
                                         version='any',
                                         name=MultilingualString(
-                                            value='Main Vehicle Exit to street'
+                                            content=[
+                                                'Main Vehicle Exit to street',
+                                            ]
                                         ),
                                         parent_zone_ref=ZoneRefStructure(
                                             value='',
@@ -323,7 +349,9 @@ obj = PublicationDelivery(
                                             ref='mysite::PP01'
                                         ),
                                         label=MultilingualString(
-                                            value='Exit'
+                                            content=[
+                                                'Exit',
+                                            ]
                                         ),
                                         entrance_type=EntranceEnumeration.GATE,
                                         is_external=True,
@@ -340,7 +368,9 @@ obj = PublicationDelivery(
                                         id='mysite:PP_01',
                                         version='any',
                                         description=MultilingualString(
-                                            value='Walk to Station'
+                                            content=[
+                                                'Walk to Station',
+                                            ]
                                         ),
                                         transfer_duration=TransferDurationStructure(
                                             default_duration=XmlDuration("PT10M"),
@@ -455,24 +485,30 @@ obj = PublicationDelivery(
                                             id='mysite:ParkingChargeHours',
                                             version='any',
                                             name=MultilingualString(
-                                                value='Charged Parking times'
+                                                content=[
+                                                    'Charged Parking times',
+                                                ]
                                             ),
                                             description=MultilingualString(
-                                                value='Modnay to friday not PublicHolidays'
+                                                content=[
+                                                    'Modnay to friday not PublicHolidays',
+                                                ]
                                             ),
                                             day_types=DayTypesRelStructure(
-                                                day_type_ref_or_day_type=[
+                                                day_type_ref_or_day_type_dummy=[
                                                     DayType(
                                                         id='mysite:WorkingDay',
                                                         version='any',
                                                         name=MultilingualString(
-                                                            value='Working day'
+                                                            content=[
+                                                                'Working day',
+                                                            ]
                                                         ),
                                                         properties=PropertiesOfDayRelStructure(
                                                             property_of_day=[
                                                                 PropertyOfDay(
                                                                     description=MultilingualString(
-                                                                        value=''
+
                                                                     ),
                                                                     days_of_week=[
                                                                         DayOfWeekEnumeration.MONDAY,
@@ -513,13 +549,19 @@ obj = PublicationDelivery(
                             data_source_ref_attribute='parkopedia',
                             version='any',
                             name=MultilingualString(
-                                value='Barcester  High street Parking '
+                                content=[
+                                    'Barcester  High street Parking ',
+                                ]
                             ),
                             short_name=MultilingualString(
-                                value='CIty Car Park'
+                                content=[
+                                    'CIty Car Park',
+                                ]
                             ),
                             description=MultilingualString(
-                                value='On street parking metered 8.30 to 6 pm Mondat to Friday  '
+                                content=[
+                                    'On street parking metered 8.30 to 6 pm Mondat to Friday  ',
+                                ]
                             ),
                             url='http://www.barpccyparkingregs.co.uk',
                             accessibility_assessment=AccessibilityAssessment(
@@ -539,7 +581,9 @@ obj = PublicationDelivery(
                                         id='mysite:PS_s2',
                                         version='any',
                                         description=MultilingualString(
-                                            value='Walk to Station'
+                                            content=[
+                                                'Walk to Station',
+                                            ]
                                         ),
                                         transfer_duration=TransferDurationStructure(
                                             default_duration=XmlDuration("PT15M"),

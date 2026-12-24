@@ -11,9 +11,12 @@ from .operating_day_ref import OperatingDayRef
 from .single_journey_path_ref import SingleJourneyPathRef
 from .target_passing_times_rel_structure import TargetPassingTimesRelStructure
 from .taxi_service_ref import TaxiServiceRef
+from .tractive_rolling_stock_item_ref import TractiveRollingStockItemRef
+from .trailing_rolling_stock_item_ref import TrailingRollingStockItemRef
 from .vehicle_meeting_point_assignments_rel_structure import (
     VehicleMeetingPointAssignmentsRelStructure,
 )
+from .vehicle_pooling_driver_info_ref import VehiclePoolingDriverInfoRef
 from .vehicle_ref import VehicleRef
 from .vehicle_rental_service_ref import VehicleRentalServiceRef
 from .vehicle_sharing_service_ref import VehicleSharingServiceRef
@@ -66,12 +69,32 @@ class SingleJourneyVersionStructure(JourneyVersionStructure):
             ),
         },
     )
-    vehicle_ref: VehicleRef | None = field(
+    rolling_stock_item_ref_or_vehicle_ref: (
+        TrailingRollingStockItemRef
+        | TractiveRollingStockItemRef
+        | VehicleRef
+        | None
+    ) = field(
         default=None,
         metadata={
-            "name": "VehicleRef",
-            "type": "Element",
-            "namespace": "http://www.netex.org.uk/netex",
+            "type": "Elements",
+            "choices": (
+                {
+                    "name": "TrailingRollingStockItemRef",
+                    "type": TrailingRollingStockItemRef,
+                    "namespace": "http://www.netex.org.uk/netex",
+                },
+                {
+                    "name": "TractiveRollingStockItemRef",
+                    "type": TractiveRollingStockItemRef,
+                    "namespace": "http://www.netex.org.uk/netex",
+                },
+                {
+                    "name": "VehicleRef",
+                    "type": VehicleRef,
+                    "namespace": "http://www.netex.org.uk/netex",
+                },
+            ),
         },
     )
     single_journey_path_ref: SingleJourneyPathRef | None = field(
@@ -123,4 +146,14 @@ class SingleJourneyVersionStructure(JourneyVersionStructure):
             "type": "Element",
             "namespace": "http://www.netex.org.uk/netex",
         },
+    )
+    vehicle_pooling_driver_info_ref: VehiclePoolingDriverInfoRef | None = (
+        field(
+            default=None,
+            metadata={
+                "name": "VehiclePoolingDriverInfoRef",
+                "type": "Element",
+                "namespace": "http://www.netex.org.uk/netex",
+            },
+        )
     )

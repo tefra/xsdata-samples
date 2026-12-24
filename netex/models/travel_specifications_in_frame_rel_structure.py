@@ -4,7 +4,7 @@ from collections.abc import Sequence
 from dataclasses import dataclass, field
 
 from .frame_containment_structure import FrameContainmentStructure
-from .travel_specification_1 import TravelSpecification1
+from .travel_specification import TravelSpecification
 
 __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
@@ -14,7 +14,7 @@ class TravelSpecificationsInFrameRelStructure(FrameContainmentStructure):
     class Meta:
         name = "travelSpecificationsInFrame_RelStructure"
 
-    travel_specification: Sequence[TravelSpecification1] = field(
+    travel_specification: Sequence[TravelSpecification] = field(
         default_factory=list,
         metadata={
             "name": "TravelSpecification",

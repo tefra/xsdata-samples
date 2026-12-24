@@ -17,7 +17,7 @@ class TimingPointsRelStructure(ContainmentAggregationStructure):
     class Meta:
         name = "timingPoints_RelStructure"
 
-    relief_point_or_parking_point_or_timing_point: Sequence[
+    relief_point_dummy_or_parking_point_dummy_or_timing_point_dummy: Sequence[
         ParkingPoint | GaragePoint | ReliefPoint | TimingPoint
     ] = field(
         default_factory=list,

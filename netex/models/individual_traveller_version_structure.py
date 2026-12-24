@@ -2,6 +2,7 @@ from __future__ import annotations
 
 from collections.abc import Sequence
 from dataclasses import dataclass, field
+from decimal import Decimal
 
 from .customer_ref import CustomerRef
 from .entity_in_version_structure import DataManagedObjectStructure
@@ -46,12 +47,14 @@ class IndividualTravellerVersionStructure(DataManagedObjectStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    ranking: int | None = field(
+    ranking: Decimal | None = field(
         default=None,
         metadata={
             "name": "Ranking",
             "type": "Element",
             "namespace": "http://www.netex.org.uk/netex",
+            "min_inclusive": Decimal("1.0"),
+            "max_inclusive": Decimal("5.0"),
         },
     )
     gender: GenderEnumeration | None = field(

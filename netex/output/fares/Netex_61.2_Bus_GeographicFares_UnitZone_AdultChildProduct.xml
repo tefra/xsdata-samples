@@ -34,7 +34,7 @@
         </Codespace>
         <Codespace id="myfares">
           <Xmlns>myfares</Xmlns>
-          <XmlnsUrl>http://www.myfares,com/fares</XmlnsUrl>
+          <XmlnsUrl>http://www.myfares.com/fares</XmlnsUrl>
           <Description>Fare  data</Description>
         </Codespace>
       </codespaces>
@@ -545,7 +545,7 @@
             </PreassignedFareProduct>
           </fareProducts>
         </FareFrame>
-        <FareFrame id="myfares:DTA@Unit_zone@prices" version="1.0">
+        <FarePriceFrame id="myfares:DTA@Unit_zone@prices" version="1.0">
           <Name>Prices for unit zone </Name>
           <prerequisites>
             <FareFrameRef version="1.0" ref="myfares:DTA@Unit_zone@products"/>
@@ -593,7 +593,7 @@
               </members>
             </PriceGroup>
           </priceGroups>
-        </FareFrame>
+        </FarePriceFrame>
         <ResourceFrame id="mybus:DTA@Common_Resources" version="1.0">
           <codespaces>
             <Codespace id="ntx">

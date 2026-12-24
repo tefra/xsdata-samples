@@ -21,7 +21,7 @@ class ParkingAreasRelStructure(ContainmentAggregationStructure):
     class Meta:
         name = "parkingAreas_RelStructure"
 
-    parking_area_ref_or_parking_area: Sequence[
+    parking_area_ref_or_parking_area_dummy: Sequence[
         VehiclePoolingParkingAreaRef
         | VehicleSharingParkingAreaRef
         | TaxiParkingAreaRef

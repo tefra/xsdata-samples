@@ -1,0 +1,1822 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<PublicationDelivery xmlns="http://www.netex.org.uk/netex" xmlns:siri="http://www.siri.org.uk/siri" xmlns:gml="http://www.opengis.net/gml/3.2" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="1.2.2">
+  <PublicationTimestamp>2020-12-17T09:30:47Z</PublicationTimestamp>
+  <ParticipantRef>SYS001</ParticipantRef>
+  <PublicationRequest>
+    <RequestTimestamp>2020-12-17T09:30:46Z</RequestTimestamp>
+    <ParticipantRef>SYS002</ParticipantRef>
+    <Description>Request for Erebus 1 tariff</Description>
+    <topics>
+      <NetworkFrameTopic>
+        <selectionValidityConditions>
+          <AvailabilityCondition id="r1" version="any">
+            <FromDate>2020-01-01T00:00:00Z</FromDate>
+          </AvailabilityCondition>
+        </selectionValidityConditions>
+        <NetworkFilterByValue>
+          <objectReferences>
+            <OperatorRef version="any" ref="noc:OP-erebus"/>
+          </objectReferences>
+        </NetworkFilterByValue>
+      </NetworkFrameTopic>
+    </topics>
+  </PublicationRequest>
+  <PublicationRefreshInterval>P1M</PublicationRefreshInterval>
+  <Description>Example of DeckPlans</Description>
+  <dataObjects>
+    <CompositeFrame id="mb:CF-deck_plan_example_bus" dataSourceRef="mb:DS-erebus" version="1.0" responsibilitySetRef="mb:RS-infra">
+      <ValidBetween>
+        <FromDate>2023-01-01T00:00:00</FromDate>
+        <ToDate>2023-12-31T12:00:00</ToDate>
+      </ValidBetween>
+      <Name>Deck Plan  Example for Double Decker Bus </Name>
+      <Description>This is an example showing how one might encode a Deck plan for a double decker bus in NeTEx. It includes seat,  an entrance and sensor equipment.</Description>
+      <codespaces>
+        <Codespace id="CS-mb_data">
+          <Xmlns>mb</Xmlns>
+          <XmlnsUrl>http://www.erebus.eu/</XmlnsUrl>
+          <Description>erebus data</Description>
+        </Codespace>
+      </codespaces>
+      <FrameDefaults>
+        <DefaultCodespaceRef ref="CS-mb_data"/>
+        <DefaultDataSourceRef version="any" ref="mb:DS-erebus"/>
+      </FrameDefaults>
+      <frames>
+        <ResourceFrame id="mb:RF-deck_plan_example_bus" version="1.0" responsibilitySetRef="mb:RS-vehicle_data">
+          <Name>erebus Operator specific common resources</Name>
+          <FrameDefaults>
+            <DefaultCodespaceRef ref="CS-mb_data"/>
+          </FrameDefaults>
+          <dataSources>
+            <DataSource id="mb:DS-erebus" version="any">
+              <Email>feedback@erebus.eu</Email>
+            </DataSource>
+          </dataSources>
+          <responsibilitySets>
+            <ResponsibilitySet id="mb:RS-vehicle_data" version="any">
+              <Name>Operator data</Name>
+              <roles>
+                <ResponsibilityRoleAssignment id="mb:RRA-vehicle_data@creates" version="any">
+                  <DataRoleType>creates</DataRoleType>
+                  <StakeholderRoleType>operation</StakeholderRoleType>
+                  <ResponsibleOrganisationRef version="any" ref="noc:OP-erebus">erebus</ResponsibleOrganisationRef>
+                </ResponsibilityRoleAssignment>
+              </roles>
+            </ResponsibilitySet>
+            <ResponsibilitySet id="mb:RS-timetable_data" version="any">
+              <Name>Operator  timetable data</Name>
+              <roles>
+                <ResponsibilityRoleAssignment id="mb:RRA-timetable_data@creates" version="any">
+                  <DataRoleType>creates</DataRoleType>
+                  <StakeholderRoleType>planning</StakeholderRoleType>
+                  <ResponsibleOrganisationRef version="any" ref="noc:OP-erebus">erebus</ResponsibleOrganisationRef>
+                </ResponsibilityRoleAssignment>
+              </roles>
+            </ResponsibilitySet>
+          </responsibilitySets>
+          <organisations>
+            <Operator id="noc:OP-erebus" version="any">
+              <PublicCode>MBK</PublicCode>
+              <Name>erebus</Name>
+              <ShortName>erebus</ShortName>
+              <TradingName>erebus SA</TradingName>
+              <OrganisationType>operator</OrganisationType>
+              <Address>
+                <Street>Alpha1</Street>
+                <Town>Metropolis</Town>
+                <PostCode>RH10 9UA</PostCode>
+                <PostalRegion>Metroland</PostalRegion>
+              </Address>
+              <PrimaryMode>bus</PrimaryMode>
+            </Operator>
+          </organisations>
+          <equipments>
+            <SeatEquipment id="mb:SEq-ddb_bench_seat" version="any">
+              <Name>Bench seat</Name>
+              <Description>Bench Seat contiguous with neighbour</Description>
+              <HeightFromFloor>0.48</HeightFromFloor>
+              <SeatBackHeight>0.50</SeatBackHeight>
+              <SeatDepth>0.50</SeatDepth>
+              <IsFoldup>false</IsFoldup>
+            </SeatEquipment>
+            <SeatEquipment id="mb:SEq-ddb_pulldown_seat" version="any">
+              <Name>Pulldown seat</Name>
+              <HeightFromFloor>0.48</HeightFromFloor>
+              <SeatBackHeight>0.40</SeatBackHeight>
+              <SeatDepth>0.40</SeatDepth>
+              <IsFoldup>true</IsFoldup>
+            </SeatEquipment>
+            <SeatEquipment id="mb:SEq-ddb_single_seat" version="any">
+              <Name>Single seat</Name>
+              <HeightFromFloor>0.48</HeightFromFloor>
+              <SeatBackHeight>0.50</SeatBackHeight>
+              <SeatDepth>0.45</SeatDepth>
+              <IsFoldup>false</IsFoldup>
+            </SeatEquipment>
+            <SpotSensor id="mb:SS-ddb_seat_sensor" version="any">
+              <Name>Seat sensor</Name>
+              <CommunicationMethod>cable</CommunicationMethod>
+            </SpotSensor>
+            <WheelchairVehicleEquipment id="mb:WVE-ddb_wheelchair_space" version="any">
+              <HasWheelchairSpaces>true</HasWheelchairSpaces>
+              <NumberOfWheelchairAreas>1</NumberOfWheelchairAreas>
+              <WidthOfAccessArea>2.00</WidthOfAccessArea>
+              <HeightOfAccessArea>1.80</HeightOfAccessArea>
+              <WheelchairTurningCircle>2.00</WheelchairTurningCircle>
+              <CompanionSeat>true</CompanionSeat>
+            </WheelchairVehicleEquipment>
+            <LuggageSpotEquipment id="mb:LSE-ddb_luggage_space@bottom_rack" version="any">
+              <Width>0.90</Width>
+              <Length>1.00</Length>
+              <Height>0.45</Height>
+              <HeightFromFloor>0</HeightFromFloor>
+            </LuggageSpotEquipment>
+            <LuggageSpotEquipment id="mb:LSE-ddb_luggage_space@top_rack" version="any">
+              <Width>0.90</Width>
+              <Length>1.00</Length>
+              <Height>0.80</Height>
+              <HeightFromFloor>1.0</HeightFromFloor>
+            </LuggageSpotEquipment>
+            <HelpPointEquipment id="mb:HPE-ddb_stop_request_button" version="any">
+              <HeightFromGround>1.20</HeightFromGround>
+              <StopRequestButton>true</StopRequestButton>
+              <StopRequestTimeout>PT90S</StopRequestTimeout>
+            </HelpPointEquipment>
+            <EntranceEquipment id="mb:EE-ddb_external_automatic_door" version="any">
+              <SafeForGuideDog>true</SafeForGuideDog>
+              <DoorType>foldingPair</DoorType>
+              <AutomaticDoor>true</AutomaticDoor>
+              <WheelchairPassable>true</WheelchairPassable>
+              <WheelchairUnaided>false</WheelchairUnaided>
+            </EntranceEquipment>
+            <EntranceSensor id="mb:ES-ddb_door_sensor" version="any">
+              <Name>External Door sensor</Name>
+              <CommunicationMethod>cable</CommunicationMethod>
+            </EntranceSensor>
+            <StaircaseEquipment id="mb:SE-ddb_staircase" version="any">
+              <Name>Spiral staircase from deck1 to deck2</Name>
+              <Width>2.0</Width>
+              <DirectionOfUse>both</DirectionOfUse>
+              <PassengersPerMinute>6</PassengersPerMinute>
+              <SafeForGuideDog>false</SafeForGuideDog>
+              <Depth>8.00</Depth>
+              <NumberOfSteps>12</NumberOfSteps>
+              <StepHeight>0.10</StepHeight>
+              <StepColourContrast>true</StepColourContrast>
+              <HandrailType>oneSide</HandrailType>
+              <HandrailHeight>1.00</HandrailHeight>
+              <TopEnd>
+                <ContinuingHandrail>false</ContinuingHandrail>
+              </TopEnd>
+              <BottomEnd>
+                <ContinuingHandrail>false</ContinuingHandrail>
+              </BottomEnd>
+              <ContinuousHandrail>true</ContinuousHandrail>
+              <SpiralStair>true</SpiralStair>
+              <NumberOfFlights>1</NumberOfFlights>
+            </StaircaseEquipment>
+            <EntranceSensor id="mb:ES-ddb_step_sensor" version="any">
+              <Name>Internal sensor on   step</Name>
+              <CommunicationMethod>cable</CommunicationMethod>
+            </EntranceSensor>
+            <TicketingEquipment id="mb:TE-ddb_onboard_ticket_machine" version="any">
+              <TicketMachines>true</TicketMachines>
+              <PaymentMethods>cashAndCard contactlessPaymentCard travelCard</PaymentMethods>
+            </TicketingEquipment>
+            <TicketValidatorEquipment id="mb:TVE-ddb_onboard_ticket_validator" version="any">
+              <TicketValidatorType>paperStamp</TicketValidatorType>
+              <AudioValidationFeedback>true</AudioValidationFeedback>
+              <VisualValidationFeedback>true</VisualValidationFeedback>
+              <ValidationGuidance>Insert ticket into machine to obtain validation stamp</ValidationGuidance>
+            </TicketValidatorEquipment>
+          </equipments>
+          <serviceFacilitySets>
+            <ServiceFacilitySet id="mb:SFS-ddb_facilities" version="any">
+              <PassengerCommsFacilityList>freeWifi</PassengerCommsFacilityList>
+              <TicketingServiceFacilityList>purchase</TicketingServiceFacilityList>
+              <VehicleAccessFacilityList>steps</VehicleAccessFacilityList>
+              <AccommodationAccessList>freeSeating standing</AccommodationAccessList>
+              <AccommodationFacilityList>seating pushchair wheelchair</AccommodationFacilityList>
+              <LuggageCarriageFacilityList>noCycles baggageStorage pushchairsAllowed</LuggageCarriageFacilityList>
+              <ServiceReservationFacilityList>noReservationsPossible</ServiceReservationFacilityList>
+            </ServiceFacilitySet>
+          </serviceFacilitySets>
+          <vehicleTypes>
+            <VehicleType id="mb:VT-double_decker" version="any">
+              <Name>Double Decker Bus</Name>
+              <Description>Double decker bus with staircase. Wheelchair and luggage spaces on lower deck.</Description>
+              <ReversingDirection>false</ReversingDirection>
+              <SelfPropelled>true</SelfPropelled>
+              <PropulsionTypes>human</PropulsionTypes>
+              <FuelTypes>diesel</FuelTypes>
+              <TransportMode>bus</TransportMode>
+              <PassengerCapacity id="mb:PC-double_decker" version="any">
+                <SeatingCapacity>60</SeatingCapacity>
+                <StandingCapacity>20</StandingCapacity>
+                <PushchairCapacity>2</PushchairCapacity>
+                <WheelchairPlaceCapacity>1</WheelchairPlaceCapacity>
+              </PassengerCapacity>
+              <DeckPlanRef version="any" ref="mb:DP-double_decker_bus">Default to use.</DeckPlanRef>
+              <LowFloor>false</LowFloor>
+              <BoardingHeight>0.15</BoardingHeight>
+              <Length>10.00</Length>
+              <Height>4</Height>
+              <Weight>2000</Weight>
+            </VehicleType>
+          </vehicleTypes>
+          <deckPlans>
+            <DeckPlan id="mb:DP-double_decker_bus" version="any">
+              <Name>Double decker bus</Name>
+              <configurationConditions>
+                <ValidityCondition id="mb:VC-ddb_doors_open" version="any">
+                  <Name>Doors open Configuration</Name>
+                </ValidityCondition>
+                <ValidityCondition id="mb:VC-ddb_doors_shut" version="any">
+                  <Name>Doors shut Configuration</Name>
+                </ValidityCondition>
+              </configurationConditions>
+              <deckLevels>
+                <DeckLevel id="mb:DL-ddb_level_1" version="any">
+                  <Label>Lower</Label>
+                </DeckLevel>
+                <DeckLevel id="mb:DL-ddb_level_2" version="any">
+                  <Label>Upper</Label>
+                </DeckLevel>
+              </deckLevels>
+              <decks>
+                <Deck id="mb:Dk-ddb_deck_1" version="any">
+                  <Name>Lower Deck</Name>
+                  <Label>1</Label>
+                  <DeckLevelRef version="any" ref="mb:DL-ddb_level_1"/>
+                  <deckSpaces>
+                    <OtherDeckSpace id="mb:ODS-ddb_deck_1@driver_area" version="any">
+                      <Name>Driver seat</Name>
+                      <actualVehicleEquipments>
+                        <ActualVehicleEquipment id="mb:AVE-ddb_deck_1@driver_area@ddb_onboard_ticket_machine" version="any">
+                          <Units>1</Units>
+                          <TicketingEquipmentRef version="any" ref="mb:TE-ddb_onboard_ticket_machine"/>
+                        </ActualVehicleEquipment>
+                        <ActualVehicleEquipment id="mb:AVE-ddb_deck_1@driver_area@ddb_onboard_ticket_validator" version="any">
+                          <Units>1</Units>
+                          <TicketValidatorEquipmentRef version="any" ref="mb:TVE-ddb_onboard_ticket_validator"/>
+                        </ActualVehicleEquipment>
+                      </actualVehicleEquipments>
+                      <PublicUse>false</PublicUse>
+                      <TotalCapacity>1</TotalCapacity>
+                    </OtherDeckSpace>
+                    <PassengerSpace id="mb:PS-ddb_deck_1@seating" version="any">
+                      <Name>Lower Deck seating area</Name>
+                      <ServiceFacilitySetRef version="any" ref="mb:SFS-ddb_facilities"/>
+                      <PublicUse>true</PublicUse>
+                      <FareClass>standardClass</FareClass>
+                      <AccessibilityAssessment id="mb:AA-ddb_deck_1@seating" version="any">
+                        <MobilityImpairedAccess>true</MobilityImpairedAccess>
+                        <limitations>
+                          <AccessibilityLimitation id="mb:AA-ddb_deck_1@seating" version="any">
+                            <WheelchairAccess>true</WheelchairAccess>
+                            <StepFreeAccess>true</StepFreeAccess>
+                            <AudibleSignalsAvailable>true</AudibleSignalsAvailable>
+                          </AccessibilityLimitation>
+                        </limitations>
+                      </AccessibilityAssessment>
+                      <AirConditioned>true</AirConditioned>
+                      <SmokingAllowed>false</SmokingAllowed>
+                      <deckEntrances>
+                        <PassengerEntrance id="mb:PE-ddb_deck_1@seating_area@forward_left_entrance" version="any">
+                          <Name>Front Door</Name>
+                          <Label>D1</Label>
+                          <Width>1.00</Width>
+                          <Height>1.90</Height>
+                          <actualVehicleEquipments>
+                            <ActualVehicleEquipment id="mb:AVE-ddb_deck_1@seating_area@forward_left_entrance@door" version="any">
+                              <Units>1</Units>
+                              <EntranceEquipmentRef version="any" ref="mb:EE-ddb_external_automatic_door"/>
+                            </ActualVehicleEquipment>
+                          </actualVehicleEquipments>
+                          <PublicUse>true</PublicUse>
+                          <VehicleSide>leftSide</VehicleSide>
+                          <SequenceFromFront>1</SequenceFromFront>
+                          <HeightFromGround>0.20</HeightFromGround>
+                          <DeckEntranceType>external</DeckEntranceType>
+                          <IsEmergencyExit>true</IsEmergencyExit>
+                          <HasDoor>true</HasDoor>
+                          <IsAutomatic>true</IsAutomatic>
+                          <sensorsInEntrance>
+                            <SensorInEntrance id="mb:SIE-ddb_deck_1@seating_area@forward_left_entrance" version="any">
+                              <EntranceSensorRef version="any" ref="mb:ES-ddb_door_sensor"/>
+                            </SensorInEntrance>
+                          </sensorsInEntrance>
+                        </PassengerEntrance>
+                        <PassengerEntrance id="mb:PE-ddb_deck_1@seating_area@rear_entrance" version="any">
+                          <Name>Rear Door</Name>
+                          <Label>D2</Label>
+                          <Width>0.95</Width>
+                          <Height>1.90</Height>
+                          <actualVehicleEquipments>
+                            <ActualVehicleEquipment id="mb:AVE-ddb_deck_1@seating_area@rear_left_entrance@door" version="any">
+                              <Units>1</Units>
+                              <EntranceEquipmentRef ref="mb:EE-automatic_door" versionRef="any"/>
+                            </ActualVehicleEquipment>
+                            <ActualVehicleEquipment id="mb:AVE-ddb_deck_1@seating_area@rear_left_entrance@ddb_stop_request_button" version="any">
+                              <HelpPointEquipmentRef version="any" ref="mb:HPE-ddb_stop_request_button"/>
+                            </ActualVehicleEquipment>
+                          </actualVehicleEquipments>
+                          <PublicUse>true</PublicUse>
+                          <VehicleSide>leftSide</VehicleSide>
+                          <SequenceFromFront>2</SequenceFromFront>
+                          <HeightFromGround>0.20</HeightFromGround>
+                          <DeckEntranceType>external</DeckEntranceType>
+                          <IsEmergencyExit>true</IsEmergencyExit>
+                          <HasDoor>true</HasDoor>
+                          <IsAutomatic>true</IsAutomatic>
+                          <sensorsInEntrance>
+                            <SensorInEntrance id="mb:SIE-ddb_deck_1@seating_area@rear_left_entrance" version="any">
+                              <EntranceSensorRef ref="mb:ES-door_sensor" versionRef="any"/>
+                            </SensorInEntrance>
+                          </sensorsInEntrance>
+                        </PassengerEntrance>
+                        <PassengerEntrance id="mb:PE-ddb_deck_1@seating_area@stairs_bottom_entrance" version="any">
+                          <Name>Downstairs Entrance to stairs</Name>
+                          <Label>Ii</Label>
+                          <Width>0.80</Width>
+                          <Height>1.90</Height>
+                          <actualVehicleEquipments>
+                            <ActualVehicleEquipment id="mb:AVE-ddb_deck_1@seating_area@stairs_bottom_entrance@sensor" version="any">
+                              <EntranceSensorRef version="any" ref="mb:ES-ddb_step_sensor"/>
+                            </ActualVehicleEquipment>
+                          </actualVehicleEquipments>
+                          <VehicleSide>internal</VehicleSide>
+                          <DeckEntranceType>internal</DeckEntranceType>
+                          <HasDoor>false</HasDoor>
+                          <sensorsInEntrance>
+                            <SensorInEntrance id="mb:SIE-ddb_deck_1@seating_area@stairs_bottom_entrance" version="any">
+                              <EntranceSensorRef version="any" ref="mb:ES-ddb_step_sensor"/>
+                            </SensorInEntrance>
+                          </sensorsInEntrance>
+                        </PassengerEntrance>
+                      </deckEntrances>
+                      <deckEntranceUsages>
+                        <DeckEntranceUsage id="mb:DEU-ddb_deck_1@front" version="any">
+                          <EntranceUsageType>entry</EntranceUsageType>
+                        </DeckEntranceUsage>
+                        <DeckEntranceUsage id="mb:DEU-ddb_deck_1@rear@doors_open" version="any">
+                          <validityConditions>
+                            <ValidityConditionRef version="any" ref="mb:VC-ddb_doors_open"/>
+                          </validityConditions>
+                          <Name>With rear door set open so passengers can alight when stopped  in town</Name>
+                          <EntranceUsageType>exit</EntranceUsageType>
+                          <EntranceSetting>open</EntranceSetting>
+                        </DeckEntranceUsage>
+                        <DeckEntranceUsage id="mb:DEU-ddb_deck_1@rear@doors_shut" version="any">
+                          <validityConditions>
+                            <ValidityConditionRef version="any" ref="mb:VC-ddb_doors_shut"/>
+                          </validityConditions>
+                          <Name>With rear door set shut</Name>
+                          <EntranceUsageType>exit</EntranceUsageType>
+                          <EntranceSetting>shut</EntranceSetting>
+                          <ControlledLocking>true</ControlledLocking>
+                        </DeckEntranceUsage>
+                      </deckEntranceUsages>
+                      <deckWindows>
+                        <DeckWindow id="mb:DW-ddb_deck_2@window_left" version="any">
+                          <HeightFromFloor>1.50</HeightFromFloor>
+                          <HasBlind>false</HasBlind>
+                          <CanBeOpened>false</CanBeOpened>
+                        </DeckWindow>
+                      </deckWindows>
+                      <TotalCapacity>43</TotalCapacity>
+                      <deckSpaceCapacities>
+                        <DeckSpaceCapacity id="mb:DSC-ddb_deck_1@seat" version="any">
+                          <LocatableSpotType>seat</LocatableSpotType>
+                          <Capacity>22</Capacity>
+                        </DeckSpaceCapacity>
+                        <DeckSpaceCapacity id="mb:DSC-ddb_deck_1@standingSpace" version="any">
+                          <LocatableSpotType>standingSpace</LocatableSpotType>
+                          <Capacity>20</Capacity>
+                        </DeckSpaceCapacity>
+                        <DeckSpaceCapacity id="mb:DSC-ddb_deck_1@wheelchair" version="any">
+                          <LocatableSpotType>wheelchairSpace</LocatableSpotType>
+                          <Capacity>1</Capacity>
+                        </DeckSpaceCapacity>
+                        <DeckSpaceCapacity id="mb:DSC-ddb_deck_1@pushchair" version="any">
+                          <LocatableSpotType>pushchairSpace</LocatableSpotType>
+                          <Capacity>2</Capacity>
+                        </DeckSpaceCapacity>
+                      </deckSpaceCapacities>
+                      <passengerSpots>
+                        <PassengerSpot id="mb:PS-ddb_deck_1@seating_area@1A" version="any">
+                          <Label>1A</Label>
+                          <Orientation>leftwards</Orientation>
+                          <actualVehicleEquipments>
+                            <ActualVehicleEquipment id="mb:AVE-ddb_deck_1@seating_area@1A" version="any">
+                              <SeatEquipmentRef version="any" ref="mb:SEq-ddb_single_seat"/>
+                            </ActualVehicleEquipment>
+                          </actualVehicleEquipments>
+                          <SpotRowRef version="any" ref="mb:SR-ddb_deck_1@r01"/>
+                          <SpotColumnRef version="any" ref="mb:SC-ddb_deck_1@c1"/>
+                          <IsByWindow>true</IsByWindow>
+                          <IsByAisle>true</IsByAisle>
+                        </PassengerSpot>
+                        <PassengerSpot id="mb:PS-ddb_deck_1@seating_area@1D" version="any">
+                          <Label>1D</Label>
+                          <Orientation>rightwards</Orientation>
+                          <actualVehicleEquipments>
+                            <ActualVehicleEquipment id="mb:AVE-ddb_deck_1@seating_area@1D" version="any">
+                              <SeatEquipmentRef version="any" ref="mb:SEq-ddb_pulldown_seat"/>
+                            </ActualVehicleEquipment>
+                          </actualVehicleEquipments>
+                          <SpotRowRef version="any" ref="mb:SR-ddb_deck_1@r01"/>
+                          <SpotColumnRef version="any" ref="mb:SC-ddb_deck_1@c4"/>
+                          <IsByWindow>true</IsByWindow>
+                          <IsByAisle>true</IsByAisle>
+                        </PassengerSpot>
+                        <PassengerSpot id="mb:PS-ddb_deck_1@seating_area@2A" version="any">
+                          <Label>2A</Label>
+                          <Orientation>leftwards</Orientation>
+                          <actualVehicleEquipments>
+                            <ActualVehicleEquipment id="mb:AVE-ddb_deck_1@seating_area@2A" version="any">
+                              <SeatEquipmentRef version="any" ref="mb:SEq-ddb_single_seat"/>
+                            </ActualVehicleEquipment>
+                          </actualVehicleEquipments>
+                          <SpotRowRef version="any" ref="mb:SR-ddb_deck_1@r02"/>
+                          <SpotColumnRef version="any" ref="mb:SC-ddb_deck_1@c1"/>
+                          <IsByWindow>true</IsByWindow>
+                          <IsByAisle>true</IsByAisle>
+                        </PassengerSpot>
+                        <PassengerSpot id="mb:PS-ddb_deck_1@seating_area@2D" version="any">
+                          <Label>2D</Label>
+                          <Orientation>rightwards</Orientation>
+                          <actualVehicleEquipments>
+                            <ActualVehicleEquipment id="mb:AVE-ddb_deck_1@seating_area@2D" version="any">
+                              <SeatEquipmentRef version="any" ref="mb:SEq-ddb_pulldown_seat"/>
+                            </ActualVehicleEquipment>
+                          </actualVehicleEquipments>
+                          <SpotRowRef version="any" ref="mb:SR-ddb_deck_1@r02"/>
+                          <SpotColumnRef version="any" ref="mb:SC-ddb_deck_1@c4"/>
+                          <IsByWindow>true</IsByWindow>
+                          <IsByAisle>true</IsByAisle>
+                        </PassengerSpot>
+                        <PassengerSpot id="mb:PS-ddb_deck_1@seating_area@3A" version="any">
+                          <Label>3A</Label>
+                          <Orientation>leftwards</Orientation>
+                          <actualVehicleEquipments>
+                            <ActualVehicleEquipment id="mb:AVE-ddb_deck_1@seating_area@3A" version="any">
+                              <SeatEquipmentRef version="any" ref="mb:SEq-ddb_single_seat"/>
+                            </ActualVehicleEquipment>
+                          </actualVehicleEquipments>
+                          <SpotRowRef version="any" ref="mb:SR-ddb_deck_1@r03"/>
+                          <SpotColumnRef version="any" ref="mb:SC-ddb_deck_1@c1"/>
+                          <IsByWindow>true</IsByWindow>
+                          <IsByAisle>true</IsByAisle>
+                        </PassengerSpot>
+                        <PassengerSpot id="mb:PS-ddb_deck_1@seating_area@3D" version="any">
+                          <Label>Wheelchair space</Label>
+                          <Orientation>rightwards</Orientation>
+                          <actualVehicleEquipments>
+                            <ActualVehicleEquipment id="mb:AVE-ddb_deck_1@seating_area@3D" version="any">
+                              <Units>1</Units>
+                              <WheelchairVehicleEquipmentRef version="any" ref="mb:WVE-ddb_wheelchair_space"/>
+                            </ActualVehicleEquipment>
+                          </actualVehicleEquipments>
+                          <SpotRowRef version="any" ref="mb:SR-ddb_deck_1@r03"/>
+                          <SpotColumnRef version="any" ref="mb:SC-ddb_deck_1@c4"/>
+                          <IsByWindow>true</IsByWindow>
+                          <IsByAisle>true</IsByAisle>
+                        </PassengerSpot>
+                        <PassengerSpot id="mb:PS-ddb_deck_1@seating_area@4A" version="any">
+                          <Label>4A</Label>
+                          <Orientation>leftwards</Orientation>
+                          <actualVehicleEquipments>
+                            <ActualVehicleEquipment id="mb:AVE-ddb_deck_1@seating_area@4A" version="any">
+                              <SeatEquipmentRef version="any" ref="mb:SEq-ddb_single_seat"/>
+                            </ActualVehicleEquipment>
+                          </actualVehicleEquipments>
+                          <SpotRowRef version="any" ref="mb:SR-ddb_deck_1@r04"/>
+                          <SpotColumnRef version="any" ref="mb:SC-ddb_deck_1@c1"/>
+                          <IsByWindow>true</IsByWindow>
+                          <IsByAisle>true</IsByAisle>
+                        </PassengerSpot>
+                        <PassengerSpot id="mb:PS-ddb_deck_1@seating_area@4D" version="any">
+                          <Label>Wheelchair space</Label>
+                          <Orientation>rightwards</Orientation>
+                          <actualVehicleEquipments>
+                            <ActualVehicleEquipment id="mb:AVE-ddb_deck_1@seating_area@34" version="any">
+                              <Units>1</Units>
+                              <WheelchairVehicleEquipmentRef version="any" ref="mb:WVE-ddb_wheelchair_space"/>
+                            </ActualVehicleEquipment>
+                          </actualVehicleEquipments>
+                          <SpotRowRef version="any" ref="mb:SR-ddb_deck_1@r03"/>
+                          <SpotColumnRef version="any" ref="mb:SC-ddb_deck_1@c4"/>
+                          <IsByWindow>true</IsByWindow>
+                          <IsByAisle>true</IsByAisle>
+                        </PassengerSpot>
+                        <PassengerSpot id="mb:PS-ddb_deck_1@seating_area@5A" version="any">
+                          <Label>5A</Label>
+                          <Orientation>forwards</Orientation>
+                          <actualVehicleEquipments>
+                            <ActualVehicleEquipment id="mb:AVE-ddb_deck_1@seating_area@5A" version="any">
+                              <SeatEquipmentRef version="any" ref="mb:SEq-ddb_bench_seat"/>
+                            </ActualVehicleEquipment>
+                          </actualVehicleEquipments>
+                          <SpotRowRef version="any" ref="mb:SR-ddb_deck_1@r05"/>
+                          <SpotColumnRef version="any" ref="mb:SC-ddb_deck_1@c1"/>
+                          <IsByWindow>false</IsByWindow>
+                          <IsByAisle>true</IsByAisle>
+                        </PassengerSpot>
+                        <PassengerSpot id="mb:PS-ddb_deck_1@seating_area@5B" version="any">
+                          <Label>5A</Label>
+                          <Orientation>forwards</Orientation>
+                          <actualVehicleEquipments>
+                            <ActualVehicleEquipment id="mb:AVE-ddb_deck_1@seating_area@5B" version="any">
+                              <SeatEquipmentRef version="any" ref="mb:SEq-ddb_bench_seat"/>
+                            </ActualVehicleEquipment>
+                          </actualVehicleEquipments>
+                          <SpotRowRef version="any" ref="mb:SR-ddb_deck_1@r05"/>
+                          <SpotColumnRef version="any" ref="mb:SC-ddb_deck_1@c2"/>
+                          <IsByWindow>false</IsByWindow>
+                          <IsByAisle>true</IsByAisle>
+                        </PassengerSpot>
+                        <PassengerSpot id="mb:PS-ddb_deck_1@seating_area@5C" version="any">
+                          <Label>5C</Label>
+                          <Orientation>forwards</Orientation>
+                          <actualVehicleEquipments>
+                            <ActualVehicleEquipment id="mb:AVE-ddb_deck_1@seating_area@5C" version="any">
+                              <SeatEquipmentRef version="any" ref="mb:SEq-ddb_single_seat"/>
+                            </ActualVehicleEquipment>
+                          </actualVehicleEquipments>
+                          <SpotRowRef version="any" ref="mb:SR-ddb_deck_1@r05"/>
+                          <SpotColumnRef version="any" ref="mb:SC-ddb_deck_1@c3"/>
+                          <IsByWindow>false</IsByWindow>
+                          <IsByAisle>true</IsByAisle>
+                        </PassengerSpot>
+                        <PassengerSpot id="mb:PS-ddb_deck_1@seating_area@5D" version="any">
+                          <Label>5D</Label>
+                          <Orientation>forwards</Orientation>
+                          <actualVehicleEquipments>
+                            <ActualVehicleEquipment id="mb:AVE-ddb_deck_1@seating_area@5D" version="any">
+                              <SeatEquipmentRef version="any" ref="mb:SEq-ddb_bench_seat"/>
+                            </ActualVehicleEquipment>
+                          </actualVehicleEquipments>
+                          <SpotRowRef version="any" ref="mb:SR-ddb_deck_1@r05"/>
+                          <SpotColumnRef version="any" ref="mb:SC-ddb_deck_1@c4"/>
+                          <IsByWindow>true</IsByWindow>
+                          <IsByAisle>false</IsByAisle>
+                        </PassengerSpot>
+                        <PassengerSpot id="mb:PS-ddb_deck_1@seating_area@6A" version="any">
+                          <Label>6A</Label>
+                          <Orientation>forwards</Orientation>
+                          <actualVehicleEquipments>
+                            <ActualVehicleEquipment id="mb:AVE-ddb_deck_1@seating_area@6A" version="any">
+                              <SeatEquipmentRef version="any" ref="mb:SEq-ddb_bench_seat"/>
+                            </ActualVehicleEquipment>
+                          </actualVehicleEquipments>
+                          <SpotRowRef version="any" ref="mb:SR-ddb_deck_1@r06"/>
+                          <SpotColumnRef version="any" ref="mb:SC-ddb_deck_1@c1"/>
+                          <IsByWindow>true</IsByWindow>
+                          <IsByAisle>false</IsByAisle>
+                        </PassengerSpot>
+                        <PassengerSpot id="mb:PS-ddb_deck_1@seating_area@6B" version="any">
+                          <Label>6B</Label>
+                          <Orientation>forwards</Orientation>
+                          <actualVehicleEquipments>
+                            <ActualVehicleEquipment id="mb:AVE-ddb_deck_1@seating_area@6B" version="any">
+                              <SeatEquipmentRef version="any" ref="mb:SEq-ddb_bench_seat"/>
+                            </ActualVehicleEquipment>
+                          </actualVehicleEquipments>
+                          <SpotRowRef version="any" ref="mb:SR-ddb_deck_1@r06"/>
+                          <SpotColumnRef version="any" ref="mb:SC-ddb_deck_1@c2"/>
+                          <IsByWindow>false</IsByWindow>
+                          <IsByAisle>true</IsByAisle>
+                        </PassengerSpot>
+                        <PassengerSpot id="mb:PS-ddb_deck_1@seating_area@6C" version="any">
+                          <Label>6C</Label>
+                          <Orientation>forwards</Orientation>
+                          <actualVehicleEquipments>
+                            <ActualVehicleEquipment id="mb:AVE-ddb_deck_1@seating_area@6C" version="any">
+                              <SeatEquipmentRef version="any" ref="mb:SEq-ddb_bench_seat"/>
+                            </ActualVehicleEquipment>
+                          </actualVehicleEquipments>
+                          <SpotRowRef version="any" ref="mb:SR-ddb_deck_1@r06"/>
+                          <SpotColumnRef version="any" ref="mb:SC-ddb_deck_1@c3"/>
+                          <IsByWindow>false</IsByWindow>
+                          <IsByAisle>true</IsByAisle>
+                        </PassengerSpot>
+                        <PassengerSpot id="mb:PS-ddb_deck_1@seating_area@6D" version="any">
+                          <Label>6D</Label>
+                          <Orientation>forwards</Orientation>
+                          <actualVehicleEquipments>
+                            <ActualVehicleEquipment id="mb:AVE-ddb_deck_1@seating_area@6D" version="any">
+                              <SeatEquipmentRef version="any" ref="mb:SEq-ddb_bench_seat"/>
+                            </ActualVehicleEquipment>
+                          </actualVehicleEquipments>
+                          <SpotRowRef version="any" ref="mb:SR-ddb_deck_1@r06"/>
+                          <SpotColumnRef version="any" ref="mb:SC-ddb_deck_1@c4"/>
+                          <IsByWindow>true</IsByWindow>
+                          <IsByAisle>false</IsByAisle>
+                        </PassengerSpot>
+                        <PassengerSpot id="mb:PS-ddb_deck_1@seating_area@7A" version="any">
+                          <Label>7A</Label>
+                          <Orientation>forwards</Orientation>
+                          <actualVehicleEquipments>
+                            <ActualVehicleEquipment id="mb:AVE-ddb_deck_1@seating_area@7A" version="any">
+                              <SeatEquipmentRef version="any" ref="mb:SEq-ddb_bench_seat"/>
+                            </ActualVehicleEquipment>
+                          </actualVehicleEquipments>
+                          <SpotRowRef version="any" ref="mb:SR-ddb_deck_1@r07"/>
+                          <SpotColumnRef version="any" ref="mb:SC-ddb_deck_1@c1"/>
+                          <IsByWindow>true</IsByWindow>
+                          <IsByAisle>false</IsByAisle>
+                        </PassengerSpot>
+                        <PassengerSpot id="mb:PS-ddb_deck_1@seating_area@7B" version="any">
+                          <Label>7B</Label>
+                          <Orientation>forwards</Orientation>
+                          <actualVehicleEquipments>
+                            <ActualVehicleEquipment id="mb:AVE-ddb_deck_1@seating_area@7B" version="any">
+                              <SeatEquipmentRef version="any" ref="mb:SEq-ddb_bench_seat"/>
+                            </ActualVehicleEquipment>
+                          </actualVehicleEquipments>
+                          <SpotRowRef version="any" ref="mb:SR-ddb_deck_1@r07"/>
+                          <SpotColumnRef version="any" ref="mb:SC-ddb_deck_1@c2"/>
+                          <IsByWindow>false</IsByWindow>
+                          <IsByAisle>true</IsByAisle>
+                        </PassengerSpot>
+                        <PassengerSpot id="mb:PS-ddb_deck_1@seating_area@7C" version="any">
+                          <Label>7C</Label>
+                          <Orientation>forwards</Orientation>
+                          <actualVehicleEquipments>
+                            <ActualVehicleEquipment id="mb:AVE-ddb_deck_1@seating_area@7C" version="any">
+                              <SeatEquipmentRef version="any" ref="mb:SEq-ddb_bench_seat"/>
+                            </ActualVehicleEquipment>
+                          </actualVehicleEquipments>
+                          <SpotRowRef version="any" ref="mb:SR-ddb_deck_1@r07"/>
+                          <SpotColumnRef version="any" ref="mb:SC-ddb_deck_1@c3"/>
+                          <IsByWindow>false</IsByWindow>
+                          <IsByAisle>true</IsByAisle>
+                        </PassengerSpot>
+                        <PassengerSpot id="mb:PS-ddb_deck_1@seating_area@7D" version="any">
+                          <Label>7D</Label>
+                          <Orientation>forwards</Orientation>
+                          <actualVehicleEquipments>
+                            <ActualVehicleEquipment id="mb:AVE-ddb_deck_1@seating_area@7D" version="any">
+                              <SeatEquipmentRef version="any" ref="mb:SEq-ddb_bench_seat"/>
+                            </ActualVehicleEquipment>
+                          </actualVehicleEquipments>
+                          <SpotRowRef version="any" ref="mb:SR-ddb_deck_1@r07"/>
+                          <SpotColumnRef version="any" ref="mb:SC-ddb_deck_1@c4"/>
+                          <IsByWindow>true</IsByWindow>
+                          <IsByAisle>false</IsByAisle>
+                        </PassengerSpot>
+                        <PassengerSpot id="mb:PS-ddb_deck_1@seating_area@8A" version="any">
+                          <Label>8A</Label>
+                          <Orientation>forwards</Orientation>
+                          <actualVehicleEquipments>
+                            <ActualVehicleEquipment id="mb:AVE-ddb_deck_1@seating_area@8A" version="any">
+                              <SeatEquipmentRef version="any" ref="mb:SEq-ddb_bench_seat"/>
+                            </ActualVehicleEquipment>
+                          </actualVehicleEquipments>
+                          <SpotRowRef version="any" ref="mb:SR-ddb_deck_1@r08"/>
+                          <SpotColumnRef version="any" ref="mb:SC-ddb_deck_1@c1"/>
+                          <IsByWindow>true</IsByWindow>
+                          <IsByAisle>false</IsByAisle>
+                        </PassengerSpot>
+                        <PassengerSpot id="mb:PS-ddb_deck_1@seating_area@8B" version="any">
+                          <Label>8B</Label>
+                          <Orientation>forwards</Orientation>
+                          <actualVehicleEquipments>
+                            <ActualVehicleEquipment id="mb:AVE-ddb_deck_1@seating_area@8B" version="any">
+                              <SeatEquipmentRef version="any" ref="mb:SEq-ddb_bench_seat"/>
+                            </ActualVehicleEquipment>
+                          </actualVehicleEquipments>
+                          <SpotRowRef version="any" ref="mb:SR-ddb_deck_1@r08"/>
+                          <SpotColumnRef version="any" ref="mb:SC-ddb_deck_1@c2"/>
+                          <IsByWindow>false</IsByWindow>
+                          <IsByAisle>false</IsByAisle>
+                          <IsBetweenSeats>true</IsBetweenSeats>
+                        </PassengerSpot>
+                        <PassengerSpot id="mb:PS-ddb_deck_1@seating_area@8E" version="any">
+                          <Label>8E</Label>
+                          <Orientation>forwards</Orientation>
+                          <actualVehicleEquipments>
+                            <ActualVehicleEquipment id="mb:AVE-ddb_deck_1@seating_area@8E" version="any">
+                              <SeatEquipmentRef version="any" ref="mb:SEq-ddb_bench_seat"/>
+                            </ActualVehicleEquipment>
+                          </actualVehicleEquipments>
+                          <SpotRowRef version="any" ref="mb:SR-ddb_deck_1@r08"/>
+                          <SpotColumnRef version="any" ref="mb:SC-ddb_deck_1@c5"/>
+                          <IsByWindow>false</IsByWindow>
+                          <IsByAisle>false</IsByAisle>
+                          <IsBetweenSeats>true</IsBetweenSeats>
+                          <IsFacingAisle>true</IsFacingAisle>
+                        </PassengerSpot>
+                        <PassengerSpot id="mb:PS-ddb_deck_1@seating_area@8C" version="any">
+                          <Label>8C</Label>
+                          <Orientation>forwards</Orientation>
+                          <actualVehicleEquipments>
+                            <ActualVehicleEquipment id="mb:AVE-ddb_deck_1@seating_area@8C" version="any">
+                              <SeatEquipmentRef version="any" ref="mb:SEq-ddb_bench_seat"/>
+                            </ActualVehicleEquipment>
+                          </actualVehicleEquipments>
+                          <SpotRowRef version="any" ref="mb:SR-ddb_deck_1@r08"/>
+                          <SpotColumnRef version="any" ref="mb:SC-ddb_deck_1@c3"/>
+                          <IsByWindow>false</IsByWindow>
+                          <IsByAisle>false</IsByAisle>
+                          <IsBetweenSeats>true</IsBetweenSeats>
+                        </PassengerSpot>
+                        <PassengerSpot id="mb:PS-ddb_deck_1@seating_area@8D" version="any">
+                          <Label>8D</Label>
+                          <Orientation>forwards</Orientation>
+                          <actualVehicleEquipments>
+                            <ActualVehicleEquipment id="mb:AVE-ddb_deck_1@seating_area@8D" version="any">
+                              <SeatEquipmentRef version="any" ref="mb:SEq-ddb_bench_seat"/>
+                            </ActualVehicleEquipment>
+                          </actualVehicleEquipments>
+                          <SpotRowRef version="any" ref="mb:SR-ddb_deck_1@r08"/>
+                          <SpotColumnRef version="any" ref="mb:SC-ddb_deck_1@c4"/>
+                          <IsByWindow>true</IsByWindow>
+                          <IsByAisle>false</IsByAisle>
+                        </PassengerSpot>
+                      </passengerSpots>
+                      <luggageSpots>
+                        <LuggageSpot id="mb:ddb_deck_1@seating_area@4B" version="any">
+                          <Label>4B</Label>
+                          <Orientation>leftwards</Orientation>
+                          <actualVehicleEquipments>
+                            <ActualVehicleEquipment id="mb:AVE-ddb_deck_1@seating_area@4B@luggage" version="any"/>
+                          </actualVehicleEquipments>
+                          <SpotRowRef version="any" ref="mb:SR-ddb_deck_1@r04"/>
+                          <SpotColumnRef version="any" ref="mb:SC-ddb_deck_1@c4"/>
+                        </LuggageSpot>
+                      </luggageSpots>
+                    </PassengerSpace>
+                    <PassengerSpace id="mb:PS-ddb_deck_1@stairwell" version="any">
+                      <Name>Stairwell to upper deck</Name>
+                      <Centroid>
+                        <Location>
+                          <gml:pos srsName="urn:ietf:params:geopriv:relative:2d" srsDimension="2">3.0 10.0</gml:pos>
+                        </Location>
+                      </Centroid>
+                      <ServiceFacilitySetRef version="any" ref="mb:SFS-ddb_facilities"/>
+                      <actualVehicleEquipments>
+                        <ActualVehicleEquipment id="mb:AVE-ddb_deck_1@seating_area@stairwell@staircase" version="any">
+                          <Units>1</Units>
+                          <StaircaseEquipmentRef version="any" ref="mb:SE-ddb_staircase"/>
+                        </ActualVehicleEquipment>
+                        <ActualVehicleEquipment id="mb:AVE-ddb_deck_1@seating_area@stairwell@stop_button" version="any">
+                          <Name>Stop button at top of stairs</Name>
+                          <HelpPointEquipmentRef version="any" ref="mb:HPE-ddb_stop_request_button"/>
+                        </ActualVehicleEquipment>
+                      </actualVehicleEquipments>
+                      <SmokingAllowed>false</SmokingAllowed>
+                      <deckEntrances>
+                        <PassengerEntrance id="mb:PE-ddb_deck_1@stairwell@base" version="any">
+                          <Name>Bottom of stairwell</Name>
+                          <Label>Up</Label>
+                          <Width>1.00</Width>
+                          <Height>1.90</Height>
+                          <DeckEntranceType>internal</DeckEntranceType>
+                          <IsAutomatic>true</IsAutomatic>
+                        </PassengerEntrance>
+                        <PassengerEntrance id="mb:PE-ddb_deck_1@stairwell@top" version="any">
+                          <Name>Top of Stairwell</Name>
+                          <Label>Down</Label>
+                          <Width>1.00</Width>
+                          <Height>1.90</Height>
+                          <DeckEntranceType>internal</DeckEntranceType>
+                          <IsAutomatic>true</IsAutomatic>
+                        </PassengerEntrance>
+                      </deckEntrances>
+                      <deckEntranceCouples>
+                        <DeckEntranceCouple id="mb:DEC-ddb_deck_1@stairwell@base" version="any">
+                          <FromDeckEntranceRef version="any" ref="mb:PE-ddb_deck_1@seating_area@stairs_bottom_entrance"/>
+                          <ToDeckEntranceRef version="any" ref="mb:PE-ddb_deck_1@stairwell@base"/>
+                        </DeckEntranceCouple>
+                        <DeckEntranceCouple id="mb:DEC-ddb_deck_1@stairwell@top" version="any">
+                          <FromDeckEntranceRef version="any" ref="mb:PE-ddb_deck_1@stairwell@top"/>
+                          <ToDeckEntranceRef version="any" ref="mb:PE-ddb_deck_2@seating_area@stairs_top_entrance"/>
+                        </DeckEntranceCouple>
+                      </deckEntranceCouples>
+                      <deckEntranceUsages>
+                        <DeckEntranceUsage id="mb:DEU-ddb_deck_1@stairwell@top" version="any">
+                          <EntranceUsageType>entryAndExit</EntranceUsageType>
+                        </DeckEntranceUsage>
+                        <DeckEntranceUsage id="mb:DEU-ddb_deck_1@stairwell@base" version="any">
+                          <EntranceUsageType>entryAndExit</EntranceUsageType>
+                        </DeckEntranceUsage>
+                      </deckEntranceUsages>
+                    </PassengerSpace>
+                  </deckSpaces>
+                  <spotRows>
+                    <SpotRow id="mb:SR-ddb_deck_1@r01" version="any">
+                      <Label>Row 1</Label>
+                    </SpotRow>
+                    <SpotRow id="mb:SR-ddb_deck_1@r02" version="any">
+                      <Label>Row 2</Label>
+                    </SpotRow>
+                    <SpotRow id="mb:SR-ddb_deck_1@r03" version="any">
+                      <Label>Row 3</Label>
+                    </SpotRow>
+                    <SpotRow id="mb:SR-ddb_deck_1@r04" version="any">
+                      <Label>Row 4</Label>
+                    </SpotRow>
+                    <SpotRow id="mb:SR-ddb_deck_1@r05" version="any">
+                      <Label>Row 5</Label>
+                    </SpotRow>
+                    <SpotRow id="mb:SR-ddb_deck_1@r06" version="any">
+                      <Label>Row 6</Label>
+                    </SpotRow>
+                    <SpotRow id="mb:SR-ddb_deck_1@r07" version="any">
+                      <Label>Row </Label>
+                    </SpotRow>
+                    <SpotRow id="mb:SR-ddb_deck_1@r08" version="any">
+                      <Label>Row 8</Label>
+                    </SpotRow>
+                  </spotRows>
+                  <spotColumns>
+                    <SpotColumn id="mb:SC-ddb_deck_1@c1" version="any">
+                      <Label>Column A</Label>
+                    </SpotColumn>
+                    <SpotColumn id="mb:SC-ddb_deck_1@c2" version="any">
+                      <Label>Column B</Label>
+                    </SpotColumn>
+                    <SpotColumn id="mb:SC-ddb_deck_1@c3" version="any">
+                      <Label>Column C</Label>
+                    </SpotColumn>
+                    <SpotColumn id="mb:SC-ddb_deck_1@c4" version="any">
+                      <Label>Column D</Label>
+                    </SpotColumn>
+                    <SpotColumn id="mb:SC-ddb_deck_1@c5" version="any">
+                      <Label>Column E</Label>
+                    </SpotColumn>
+                  </spotColumns>
+                </Deck>
+                <Deck id="mb:Dk-ddb_deck_2" version="any">
+                  <Name>Upper Deck</Name>
+                  <Label>2</Label>
+                  <DeckLevelRef version="any" ref="mb:DL-ddb_level_2"/>
+                  <deckSpaces>
+                    <PassengerSpace id="mb:PS-ddb_deck_2@seating" version="any">
+                      <Name>Upper Deck seating area</Name>
+                      <AccessibilityAssessment id="mb:AA-ddb_deck_2@seating" version="any">
+                        <MobilityImpairedAccess>false</MobilityImpairedAccess>
+                        <limitations>
+                          <AccessibilityLimitation id="mb:AA-ddb_deck_2@seating" version="any">
+                            <WheelchairAccess>false</WheelchairAccess>
+                            <StepFreeAccess>false</StepFreeAccess>
+                            <AudibleSignalsAvailable>true</AudibleSignalsAvailable>
+                          </AccessibilityLimitation>
+                        </limitations>
+                      </AccessibilityAssessment>
+                      <AirConditioned>true</AirConditioned>
+                      <SmokingAllowed>false</SmokingAllowed>
+                      <deckEntrances>
+                        <PassengerEntrance id="mb:PE-ddb_deck_2@seating_area@stairs_top_entrance" version="any">
+                          <Name>Entrance to top of  stairs</Name>
+                          <Width>0.80</Width>
+                          <Height>2.00</Height>
+                          <DeckEntranceType>internal</DeckEntranceType>
+                        </PassengerEntrance>
+                      </deckEntrances>
+                      <deckWindows>
+                        <DeckWindow id="mb:DW-ddb_deck_2@window_left" version="any">
+                          <Description>Side windows continuous with thin strios</Description>
+                          <Orientation>leftwards</Orientation>
+                          <Length>9.50</Length>
+                          <Height>0.90</Height>
+                          <HeightFromFloor>1.50</HeightFromFloor>
+                          <DeckWindowType>continuous</DeckWindowType>
+                          <HasBlind>false</HasBlind>
+                          <CanBeOpened>false</CanBeOpened>
+                        </DeckWindow>
+                        <DeckWindow id="mb:DW-ddb_deck_2@window_left" version="any">
+                          <Description>LeftSide windows continuous with thin strips</Description>
+                          <Orientation>leftwards</Orientation>
+                          <Length>9.50</Length>
+                          <Height>0.90</Height>
+                          <HeightFromFloor>1.50</HeightFromFloor>
+                          <DeckWindowType>continuous</DeckWindowType>
+                          <HasBlind>false</HasBlind>
+                          <CanBeOpened>false</CanBeOpened>
+                        </DeckWindow>
+                        <DeckWindow id="mb:DW-ddb_deck_2@window_right_forward" version="any">
+                          <Description>Right Side window in front of starirwells continuous with thin strios</Description>
+                          <Orientation>rightwards</Orientation>
+                          <Length>4.0</Length>
+                          <Height>0.90</Height>
+                          <SequenceFromFront>1</SequenceFromFront>
+                          <HeightFromFloor>1.50</HeightFromFloor>
+                          <DeckWindowType>continuous</DeckWindowType>
+                          <HasBlind>false</HasBlind>
+                          <CanBeOpened>false</CanBeOpened>
+                        </DeckWindow>
+                        <DeckWindow id="mb:DW-ddb_deck_2@window_right_rear" version="any">
+                          <Description>Right Side window in front of starirwells continuous with thin strips</Description>
+                          <Orientation>rightwards</Orientation>
+                          <Length>4.0</Length>
+                          <Height>0.90</Height>
+                          <SequenceFromFront>2</SequenceFromFront>
+                          <HeightFromFloor>1.50</HeightFromFloor>
+                          <DeckWindowType>continuous</DeckWindowType>
+                          <HasBlind>false</HasBlind>
+                          <CanBeOpened>false</CanBeOpened>
+                        </DeckWindow>
+                        <DeckWindow id="mb:DW-ddb_deck_2@window_front" version="any">
+                          <Description>Front window window  </Description>
+                          <Orientation>forwards</Orientation>
+                          <Length>3.0</Length>
+                          <Height>0.90</Height>
+                          <HeightFromFloor>1.50</HeightFromFloor>
+                          <DeckWindowType>continuous</DeckWindowType>
+                          <HasBlind>false</HasBlind>
+                          <CanBeOpened>false</CanBeOpened>
+                        </DeckWindow>
+                        <DeckWindow id="mb:DW-ddb_deck_2@window_back" version="any">
+                          <Description>Back window  </Description>
+                          <Orientation>forwards</Orientation>
+                          <Length>2.0</Length>
+                          <Height>0.30</Height>
+                          <HeightFromFloor>1.70</HeightFromFloor>
+                          <DeckWindowType>continuous</DeckWindowType>
+                          <HasBlind>false</HasBlind>
+                          <CanBeOpened>false</CanBeOpened>
+                        </DeckWindow>
+                      </deckWindows>
+                      <deckSpaceCapacities>
+                        <DeckSpaceCapacity id="mb:DSC-ddb_deck_2@seat" version="any">
+                          <LocatableSpotType>seat</LocatableSpotType>
+                          <Capacity>37</Capacity>
+                        </DeckSpaceCapacity>
+                        <DeckSpaceCapacity id="mb:DSC-ddb_deck_2@standingSpace" version="any">
+                          <LocatableSpotType>standingSpace</LocatableSpotType>
+                          <Capacity>12</Capacity>
+                        </DeckSpaceCapacity>
+                      </deckSpaceCapacities>
+                      <passengerSpots>
+                        <PassengerSpot id="mb:PS-ddb_deck_2@01A" version="any">
+                          <Label>01A</Label>
+                          <Orientation>forwards</Orientation>
+                          <actualVehicleEquipments>
+                            <ActualVehicleEquipment id="mb:AVE-ddb_deck_2@seating_area@01A" version="any">
+                              <SeatEquipmentRef version="any" ref="mb:SEq-ddb_bench_seat"/>
+                            </ActualVehicleEquipment>
+                          </actualVehicleEquipments>
+                          <SpotRowRef version="any" ref="mb:SR-ddb_deck_2@r01"/>
+                          <SpotColumnRef version="any" ref="mb:SC-ddb_deck_2@c1"/>
+                          <sensorsInSpot>
+                            <SensorInSpot id="mb:ddb_deck_2@01A" version="any">
+                              <SpotSensorRef version="any" ref="mb:SS-ddb_seat_sensor"/>
+                            </SensorInSpot>
+                          </sensorsInSpot>
+                          <IsByWindow>true</IsByWindow>
+                          <IsByAisle>false</IsByAisle>
+                        </PassengerSpot>
+                        <PassengerSpot id="mb:PS-ddb_deck_2@01B" version="any">
+                          <Label>01B</Label>
+                          <Orientation>forwards</Orientation>
+                          <actualVehicleEquipments>
+                            <ActualVehicleEquipment id="mb:AVE-ddb_deck_2@seating_area@01B" version="any">
+                              <SeatEquipmentRef version="any" ref="mb:SEq-ddb_bench_seat"/>
+                            </ActualVehicleEquipment>
+                          </actualVehicleEquipments>
+                          <SpotRowRef version="any" ref="mb:SR-ddb_deck_2@r01"/>
+                          <SpotColumnRef version="any" ref="mb:SC-ddb_deck_2@c2"/>
+                          <sensorsInSpot>
+                            <SensorInSpot id="mb:ddb_deck_2@01B" version="any">
+                              <SpotSensorRef version="any" ref="mb:SS-ddb_seat_sensor"/>
+                            </SensorInSpot>
+                          </sensorsInSpot>
+                          <IsByWindow>true</IsByWindow>
+                          <IsByAisle>true</IsByAisle>
+                        </PassengerSpot>
+                        <PassengerSpot id="mb:PS-ddb_deck_2@01C" version="any">
+                          <Label>01C</Label>
+                          <Orientation>forwards</Orientation>
+                          <actualVehicleEquipments>
+                            <ActualVehicleEquipment id="mb:AVE-ddb_deck_12seating_area@01C" version="any">
+                              <SeatEquipmentRef version="any" ref="mb:SEq-ddb_bench_seat"/>
+                            </ActualVehicleEquipment>
+                          </actualVehicleEquipments>
+                          <SpotRowRef version="any" ref="mb:SR-ddb_deck_2@r01"/>
+                          <SpotColumnRef version="any" ref="mb:SC-ddb_deck_2@c3"/>
+                          <sensorsInSpot>
+                            <SensorInSpot id="mb:ddb_deck_2@01C" version="any">
+                              <SpotSensorRef version="any" ref="mb:SS-ddb_seat_sensor"/>
+                            </SensorInSpot>
+                          </sensorsInSpot>
+                          <IsByWindow>false</IsByWindow>
+                          <IsByAisle>true</IsByAisle>
+                        </PassengerSpot>
+                        <PassengerSpot id="mb:PS-ddb_deck_2@01D" version="any">
+                          <Label>01D</Label>
+                          <Orientation>forwards</Orientation>
+                          <actualVehicleEquipments>
+                            <ActualVehicleEquipment id="mb:AVE-ddb_deck_2@seating_area@01D" version="any">
+                              <SeatEquipmentRef version="any" ref="mb:SEq-ddb_bench_seat"/>
+                            </ActualVehicleEquipment>
+                          </actualVehicleEquipments>
+                          <SpotRowRef version="any" ref="mb:SR-ddb_deck_2@r01"/>
+                          <SpotColumnRef version="any" ref="mb:SC-ddb_deck_2@c4"/>
+                          <sensorsInSpot>
+                            <SensorInSpot id="mb:ddb_deck_2@01D" version="any">
+                              <SpotSensorRef version="any" ref="mb:SS-ddb_seat_sensor"/>
+                            </SensorInSpot>
+                          </sensorsInSpot>
+                          <IsByWindow>true</IsByWindow>
+                          <IsByAisle>false</IsByAisle>
+                        </PassengerSpot>
+                        <PassengerSpot id="mb:PS-ddb_deck_2@02A" version="any">
+                          <Label>02A</Label>
+                          <Orientation>forwards</Orientation>
+                          <actualVehicleEquipments>
+                            <ActualVehicleEquipment id="mb:AVE-ddb_deck_2@seating_area@02A" version="any">
+                              <SeatEquipmentRef version="any" ref="mb:SEq-ddb_bench_seat"/>
+                            </ActualVehicleEquipment>
+                          </actualVehicleEquipments>
+                          <SpotRowRef version="any" ref="mb:SR-ddb_deck_2@r02"/>
+                          <SpotColumnRef version="any" ref="mb:SC-ddb_deck_2@c1"/>
+                          <sensorsInSpot>
+                            <SensorInSpot id="mb:ddb_deck_2@02A" version="any">
+                              <SpotSensorRef version="any" ref="mb:SS-ddb_seat_sensor"/>
+                            </SensorInSpot>
+                          </sensorsInSpot>
+                          <IsByWindow>true</IsByWindow>
+                          <IsByAisle>false</IsByAisle>
+                        </PassengerSpot>
+                        <PassengerSpot id="mb:PS-ddb_deck_2@02B" version="any">
+                          <Label>02B</Label>
+                          <Orientation>forwards</Orientation>
+                          <actualVehicleEquipments>
+                            <ActualVehicleEquipment id="mb:AVE-ddb_deck_2@seating_area@02B" version="any">
+                              <SeatEquipmentRef version="any" ref="mb:SEq-ddb_bench_seat"/>
+                            </ActualVehicleEquipment>
+                          </actualVehicleEquipments>
+                          <SpotRowRef version="any" ref="mb:SR-ddb_deck_2@r02"/>
+                          <SpotColumnRef version="any" ref="mb:SC-ddb_deck_2@c2"/>
+                          <sensorsInSpot>
+                            <SensorInSpot id="mb:ddb_deck_2@02" version="any">
+                              <SpotSensorRef version="any" ref="mb:SS-ddb_seat_sensor"/>
+                            </SensorInSpot>
+                          </sensorsInSpot>
+                          <IsByWindow>false</IsByWindow>
+                          <IsByAisle>true</IsByAisle>
+                        </PassengerSpot>
+                        <PassengerSpot id="mb:PS-ddb_deck_2@02C" version="any">
+                          <Label>02C</Label>
+                          <Orientation>forwards</Orientation>
+                          <actualVehicleEquipments>
+                            <ActualVehicleEquipment id="mb:AVE-ddb_deck_2@seating_area@02C" version="any">
+                              <SeatEquipmentRef version="any" ref="mb:SEq-ddb_bench_seat"/>
+                            </ActualVehicleEquipment>
+                          </actualVehicleEquipments>
+                          <SpotRowRef version="any" ref="mb:SR-ddb_deck_2@r02"/>
+                          <SpotColumnRef version="any" ref="mb:SC-ddb_deck_2@c3"/>
+                          <sensorsInSpot>
+                            <SensorInSpot id="mb:ddb_deck_2@02C" version="any">
+                              <SpotSensorRef version="any" ref="mb:SS-ddb_seat_sensor"/>
+                            </SensorInSpot>
+                          </sensorsInSpot>
+                          <IsByWindow>false</IsByWindow>
+                          <IsByAisle>true</IsByAisle>
+                        </PassengerSpot>
+                        <PassengerSpot id="mb:PS-ddb_deck_2@02D" version="any">
+                          <Label>02D</Label>
+                          <Orientation>forwards</Orientation>
+                          <actualVehicleEquipments>
+                            <ActualVehicleEquipment id="mb:AVE-ddb_deck_2@seating_area@02D" version="any">
+                              <SeatEquipmentRef version="any" ref="mb:SEq-ddb_bench_seat"/>
+                            </ActualVehicleEquipment>
+                          </actualVehicleEquipments>
+                          <SpotRowRef version="any" ref="mb:SR-ddb_deck_2@r02"/>
+                          <SpotColumnRef version="any" ref="mb:SC-ddb_deck_2@c4"/>
+                          <sensorsInSpot>
+                            <SensorInSpot id="mb:ddb_deck_2@02D" version="any">
+                              <SpotSensorRef version="any" ref="mb:SS-ddb_seat_sensor"/>
+                            </SensorInSpot>
+                          </sensorsInSpot>
+                          <IsByWindow>true</IsByWindow>
+                          <IsByAisle>false</IsByAisle>
+                        </PassengerSpot>
+                        <PassengerSpot id="mb:PS-ddb_deck_2@03A" version="any">
+                          <Label>03A</Label>
+                          <Orientation>forwards</Orientation>
+                          <actualVehicleEquipments>
+                            <ActualVehicleEquipment id="mb:AVE-ddb_deck_2@seating_area@03A" version="any">
+                              <SeatEquipmentRef version="any" ref="mb:SEq-ddb_bench_seat"/>
+                            </ActualVehicleEquipment>
+                          </actualVehicleEquipments>
+                          <SpotRowRef version="any" ref="mb:SR-ddb_deck_2@r03"/>
+                          <SpotColumnRef version="any" ref="mb:SC-ddb_deck_2@c1"/>
+                          <sensorsInSpot>
+                            <SensorInSpot id="mb:ddb_deck_2@03A" version="any">
+                              <SpotSensorRef version="any" ref="mb:SS-ddb_seat_sensor"/>
+                            </SensorInSpot>
+                          </sensorsInSpot>
+                          <IsByWindow>true</IsByWindow>
+                          <IsByAisle>false</IsByAisle>
+                        </PassengerSpot>
+                        <PassengerSpot id="mb:PS-ddb_deck_2@03B" version="any">
+                          <Label>03B</Label>
+                          <Orientation>forwards</Orientation>
+                          <actualVehicleEquipments>
+                            <ActualVehicleEquipment id="mb:AVE-ddb_deck_2@seating_area@03B" version="any">
+                              <SeatEquipmentRef version="any" ref="mb:SEq-ddb_bench_seat"/>
+                            </ActualVehicleEquipment>
+                          </actualVehicleEquipments>
+                          <SpotRowRef version="any" ref="mb:SR-ddb_deck_2@r03"/>
+                          <SpotColumnRef version="any" ref="mb:SC-ddb_deck_2@c2"/>
+                          <sensorsInSpot>
+                            <SensorInSpot id="mb:ddb_deck_2@03B" version="any">
+                              <SpotSensorRef version="any" ref="mb:SS-ddb_seat_sensor"/>
+                            </SensorInSpot>
+                          </sensorsInSpot>
+                          <IsByWindow>false</IsByWindow>
+                          <IsByAisle>true</IsByAisle>
+                        </PassengerSpot>
+                        <PassengerSpot id="mb:PS-ddb_deck_2@03C" version="any">
+                          <Label>03C</Label>
+                          <Orientation>forwards</Orientation>
+                          <actualVehicleEquipments>
+                            <ActualVehicleEquipment id="mb:AVE-ddb_deck_2@seating_area@03C" version="any">
+                              <SeatEquipmentRef version="any" ref="mb:SEq-ddb_bench_seat"/>
+                            </ActualVehicleEquipment>
+                          </actualVehicleEquipments>
+                          <SpotRowRef version="any" ref="mb:SR-ddb_deck_2@r03"/>
+                          <SpotColumnRef version="any" ref="mb:SC-ddb_deck_2@c3"/>
+                          <sensorsInSpot>
+                            <SensorInSpot id="mb:ddb_deck_2@03C" version="any">
+                              <SpotSensorRef version="any" ref="mb:SS-ddb_seat_sensor"/>
+                            </SensorInSpot>
+                          </sensorsInSpot>
+                          <IsByWindow>false</IsByWindow>
+                          <IsByAisle>true</IsByAisle>
+                        </PassengerSpot>
+                        <PassengerSpot id="mb:PS-ddb_deck_2@03D" version="any">
+                          <Label>03D</Label>
+                          <Orientation>forwards</Orientation>
+                          <actualVehicleEquipments>
+                            <ActualVehicleEquipment id="mb:AVE-ddb_deck_1@seating_area@003D" version="any">
+                              <SeatEquipmentRef version="any" ref="mb:SEq-ddb_bench_seat"/>
+                            </ActualVehicleEquipment>
+                          </actualVehicleEquipments>
+                          <SpotRowRef version="any" ref="mb:SR-ddb_deck_2@r03"/>
+                          <SpotColumnRef version="any" ref="mb:SC-ddb_deck_2@c4"/>
+                          <sensorsInSpot>
+                            <SensorInSpot id="mb:ddb_deck_2@03D" version="any">
+                              <SpotSensorRef version="any" ref="mb:SS-ddb_seat_sensor"/>
+                            </SensorInSpot>
+                          </sensorsInSpot>
+                          <IsByWindow>true</IsByWindow>
+                          <IsByAisle>false</IsByAisle>
+                        </PassengerSpot>
+                        <PassengerSpot id="mb:PS-ddb_deck_2@04A" version="any">
+                          <Label>04A</Label>
+                          <Orientation>forwards</Orientation>
+                          <actualVehicleEquipments>
+                            <ActualVehicleEquipment id="mb:AVE-ddb_deck_2@seating_area@04A" version="any">
+                              <SeatEquipmentRef version="any" ref="mb:SEq-ddb_bench_seat"/>
+                            </ActualVehicleEquipment>
+                          </actualVehicleEquipments>
+                          <SpotRowRef version="any" ref="mb:SR-ddb_deck_2@r04"/>
+                          <SpotColumnRef version="any" ref="mb:SC-ddb_deck_2@c1"/>
+                          <sensorsInSpot>
+                            <SensorInSpot id="mb:ddb_deck_2@04A" version="any">
+                              <SpotSensorRef version="any" ref="mb:SS-ddb_seat_sensor"/>
+                            </SensorInSpot>
+                          </sensorsInSpot>
+                          <IsByWindow>true</IsByWindow>
+                          <IsByAisle>false</IsByAisle>
+                        </PassengerSpot>
+                        <PassengerSpot id="mb:PS-ddb_deck_2@04B" version="any">
+                          <Label>04B</Label>
+                          <Orientation>forwards</Orientation>
+                          <actualVehicleEquipments>
+                            <ActualVehicleEquipment id="mb:AVE-ddb_deck_2@seating_area@04B" version="any">
+                              <SeatEquipmentRef version="any" ref="mb:SEq-ddb_bench_seat"/>
+                            </ActualVehicleEquipment>
+                          </actualVehicleEquipments>
+                          <SpotRowRef version="any" ref="mb:SR-ddb_deck_2@r04"/>
+                          <SpotColumnRef version="any" ref="mb:SC-ddb_deck_2@c2"/>
+                          <sensorsInSpot>
+                            <SensorInSpot id="mb:ddb_deck_2@04B" version="any">
+                              <SpotSensorRef version="any" ref="mb:SS-ddb_seat_sensor"/>
+                            </SensorInSpot>
+                          </sensorsInSpot>
+                          <IsByWindow>true</IsByWindow>
+                          <IsByAisle>true</IsByAisle>
+                        </PassengerSpot>
+                        <PassengerSpot id="mb:PS-ddb_deck_2@05A" version="any">
+                          <Label>05A</Label>
+                          <Orientation>forwards</Orientation>
+                          <actualVehicleEquipments>
+                            <ActualVehicleEquipment id="mb:AVE-ddb_deck_2@seating_area@05A" version="any">
+                              <SeatEquipmentRef version="any" ref="mb:SEq-ddb_bench_seat"/>
+                            </ActualVehicleEquipment>
+                          </actualVehicleEquipments>
+                          <SpotRowRef version="any" ref="mb:SR-ddb_deck_2@r05"/>
+                          <SpotColumnRef version="any" ref="mb:SC-ddb_deck_2@c1"/>
+                          <sensorsInSpot>
+                            <SensorInSpot id="mb:ddb_deck_2@05A" version="any">
+                              <SpotSensorRef version="any" ref="mb:SS-ddb_seat_sensor"/>
+                            </SensorInSpot>
+                          </sensorsInSpot>
+                          <IsByWindow>true</IsByWindow>
+                          <IsByAisle>false</IsByAisle>
+                        </PassengerSpot>
+                        <PassengerSpot id="mb:PS-ddb_deck_2@05B" version="any">
+                          <Label>05B</Label>
+                          <Orientation>forwards</Orientation>
+                          <actualVehicleEquipments>
+                            <ActualVehicleEquipment id="mb:AVE-ddb_deck_2@seating_area@05B" version="any">
+                              <SeatEquipmentRef version="any" ref="mb:SEq-ddb_bench_seat"/>
+                            </ActualVehicleEquipment>
+                          </actualVehicleEquipments>
+                          <SpotRowRef version="any" ref="mb:SR-ddb_deck_2@r05"/>
+                          <SpotColumnRef version="any" ref="mb:SC-ddb_deck_2@c2"/>
+                          <sensorsInSpot>
+                            <SensorInSpot id="mb:ddb_deck_2@05B" version="any">
+                              <SpotSensorRef version="any" ref="mb:SS-ddb_seat_sensor"/>
+                            </SensorInSpot>
+                          </sensorsInSpot>
+                          <IsByWindow>false</IsByWindow>
+                          <IsByAisle>true</IsByAisle>
+                        </PassengerSpot>
+                        <PassengerSpot id="mb:PS-ddb_deck_2@06A" version="any">
+                          <Label>06A</Label>
+                          <Orientation>forwards</Orientation>
+                          <actualVehicleEquipments>
+                            <ActualVehicleEquipment id="mb:AVE-ddb_deck_2@seating_area@06A" version="any">
+                              <SeatEquipmentRef version="any" ref="mb:SEq-ddb_bench_seat"/>
+                            </ActualVehicleEquipment>
+                          </actualVehicleEquipments>
+                          <SpotRowRef version="any" ref="mb:SR-ddb_deck_2@r06"/>
+                          <SpotColumnRef version="any" ref="mb:SC-ddb_deck_2@c1"/>
+                          <sensorsInSpot>
+                            <SensorInSpot id="mb:ddb_deck_2@06A" version="any">
+                              <SpotSensorRef version="any" ref="mb:SS-ddb_seat_sensor"/>
+                            </SensorInSpot>
+                          </sensorsInSpot>
+                          <IsByWindow>true</IsByWindow>
+                          <IsByAisle>false</IsByAisle>
+                        </PassengerSpot>
+                        <PassengerSpot id="mb:PS-ddb_deck_2@06B" version="any">
+                          <Label>06B</Label>
+                          <Orientation>forwards</Orientation>
+                          <actualVehicleEquipments>
+                            <ActualVehicleEquipment id="mb:AVE-ddb_deck_2@seating_area@06B" version="any">
+                              <SeatEquipmentRef version="any" ref="mb:SEq-ddb_bench_seat"/>
+                            </ActualVehicleEquipment>
+                          </actualVehicleEquipments>
+                          <SpotRowRef version="any" ref="mb:SR-ddb_deck_2@r06"/>
+                          <SpotColumnRef version="any" ref="mb:SC-ddb_deck_2@c2"/>
+                          <sensorsInSpot>
+                            <SensorInSpot id="mb:ddb_deck_2@06B" version="any">
+                              <SpotSensorRef version="any" ref="mb:SS-ddb_seat_sensor"/>
+                            </SensorInSpot>
+                          </sensorsInSpot>
+                          <IsByWindow>false</IsByWindow>
+                          <IsByAisle>true</IsByAisle>
+                        </PassengerSpot>
+                        <PassengerSpot id="mb:PS-ddb_deck_2@06C" version="any">
+                          <Label>06C</Label>
+                          <Orientation>forwards</Orientation>
+                          <actualVehicleEquipments>
+                            <ActualVehicleEquipment id="mb:AVE-ddb_deck_2@seating_area@06C" version="any">
+                              <SeatEquipmentRef version="any" ref="mb:SEq-ddb_bench_seat"/>
+                            </ActualVehicleEquipment>
+                          </actualVehicleEquipments>
+                          <SpotRowRef version="any" ref="mb:SR-ddb_deck_2@r06"/>
+                          <SpotColumnRef version="any" ref="mb:SC-ddb_deck_2@c3"/>
+                          <sensorsInSpot>
+                            <SensorInSpot id="mb:ddb_deck_2@06C" version="any">
+                              <SpotSensorRef version="any" ref="mb:SS-ddb_seat_sensor"/>
+                            </SensorInSpot>
+                          </sensorsInSpot>
+                          <IsByWindow>false</IsByWindow>
+                          <IsByAisle>true</IsByAisle>
+                        </PassengerSpot>
+                        <PassengerSpot id="mb:PS-ddb_deck_2@06D" version="any">
+                          <Label>06D</Label>
+                          <Orientation>forwards</Orientation>
+                          <actualVehicleEquipments>
+                            <ActualVehicleEquipment id="mb:AVE-ddb_deck_2@seating_area@06D" version="any">
+                              <SeatEquipmentRef version="any" ref="mb:SEq-ddb_bench_seat"/>
+                            </ActualVehicleEquipment>
+                          </actualVehicleEquipments>
+                          <SpotRowRef version="any" ref="mb:SR-ddb_deck_2@r06"/>
+                          <SpotColumnRef version="any" ref="mb:SC-ddb_deck_2@c4"/>
+                          <sensorsInSpot>
+                            <SensorInSpot id="mb:ddb_deck_2@06D" version="any">
+                              <SpotSensorRef version="any" ref="mb:SS-ddb_seat_sensor"/>
+                            </SensorInSpot>
+                          </sensorsInSpot>
+                          <IsByWindow>true</IsByWindow>
+                          <IsByAisle>false</IsByAisle>
+                        </PassengerSpot>
+                        <PassengerSpot id="mb:PS-ddb_deck_2@07A" version="any">
+                          <Label>07A</Label>
+                          <Orientation>forwards</Orientation>
+                          <actualVehicleEquipments>
+                            <ActualVehicleEquipment id="mb:AVE-ddb_deck_2@seating_area@07A" version="any">
+                              <SeatEquipmentRef version="any" ref="mb:SEq-ddb_bench_seat"/>
+                            </ActualVehicleEquipment>
+                          </actualVehicleEquipments>
+                          <SpotRowRef version="any" ref="mb:SR-ddb_deck_2@r07"/>
+                          <SpotColumnRef version="any" ref="mb:SC-ddb_deck_2@c1"/>
+                          <sensorsInSpot>
+                            <SensorInSpot id="mb:ddb_deck_2@07A" version="any">
+                              <SpotSensorRef version="any" ref="mb:SS-ddb_seat_sensor"/>
+                            </SensorInSpot>
+                          </sensorsInSpot>
+                          <IsByWindow>true</IsByWindow>
+                          <IsByAisle>false</IsByAisle>
+                        </PassengerSpot>
+                        <PassengerSpot id="mb:PS-ddb_deck_2@07B" version="any">
+                          <Label>07B</Label>
+                          <Orientation>forwards</Orientation>
+                          <actualVehicleEquipments>
+                            <ActualVehicleEquipment id="mb:AVE-ddb_deck_2@seating_area@07B" version="any">
+                              <SeatEquipmentRef version="any" ref="mb:SEq-ddb_bench_seat"/>
+                            </ActualVehicleEquipment>
+                          </actualVehicleEquipments>
+                          <SpotRowRef version="any" ref="mb:SR-ddb_deck_2@r07"/>
+                          <SpotColumnRef version="any" ref="mb:SC-ddb_deck_2@c2"/>
+                          <sensorsInSpot>
+                            <SensorInSpot id="mb:ddb_deck_2@07B" version="any">
+                              <SpotSensorRef version="any" ref="mb:SS-ddb_seat_sensor"/>
+                            </SensorInSpot>
+                          </sensorsInSpot>
+                          <IsByWindow>false</IsByWindow>
+                          <IsByAisle>true</IsByAisle>
+                        </PassengerSpot>
+                        <PassengerSpot id="mb:PS-ddb_deck_2@07C" version="any">
+                          <Label>07C</Label>
+                          <Orientation>forwards</Orientation>
+                          <actualVehicleEquipments>
+                            <ActualVehicleEquipment id="mb:AVE-ddb_deck_2@seating_area@07C" version="any">
+                              <SeatEquipmentRef version="any" ref="mb:SEq-ddb_bench_seat"/>
+                            </ActualVehicleEquipment>
+                          </actualVehicleEquipments>
+                          <SpotRowRef version="any" ref="mb:SR-ddb_deck_2@r07"/>
+                          <SpotColumnRef version="any" ref="mb:SC-ddb_deck_2@c3"/>
+                          <sensorsInSpot>
+                            <SensorInSpot id="mb:ddb_deck_2@07C" version="any">
+                              <SpotSensorRef version="any" ref="mb:SS-ddb_seat_sensor"/>
+                            </SensorInSpot>
+                          </sensorsInSpot>
+                          <IsByWindow>false</IsByWindow>
+                          <IsByAisle>true</IsByAisle>
+                        </PassengerSpot>
+                        <PassengerSpot id="mb:PS-ddb_deck_2@07D" version="any">
+                          <Label>07D</Label>
+                          <Orientation>forwards</Orientation>
+                          <actualVehicleEquipments>
+                            <ActualVehicleEquipment id="mb:AVE-ddb_deck_2@seating_area@07D" version="any">
+                              <SeatEquipmentRef version="any" ref="mb:SEq-ddb_bench_seat"/>
+                            </ActualVehicleEquipment>
+                          </actualVehicleEquipments>
+                          <SpotRowRef version="any" ref="mb:SR-ddb_deck_2@r07"/>
+                          <SpotColumnRef version="any" ref="mb:SC-ddb_deck_2@c4"/>
+                          <sensorsInSpot>
+                            <SensorInSpot id="mb:ddb_deck_2@07D" version="any">
+                              <SpotSensorRef version="any" ref="mb:SS-ddb_seat_sensor"/>
+                            </SensorInSpot>
+                          </sensorsInSpot>
+                          <IsByWindow>true</IsByWindow>
+                          <IsByAisle>false</IsByAisle>
+                        </PassengerSpot>
+                        <PassengerSpot id="mb:PS-ddb_deck_2@08A" version="any">
+                          <Label>08A</Label>
+                          <Orientation>forwards</Orientation>
+                          <actualVehicleEquipments>
+                            <ActualVehicleEquipment id="mb:AVE-ddb_deck_2@seating_area@08A" version="any">
+                              <SeatEquipmentRef version="any" ref="mb:SEq-ddb_bench_seat"/>
+                            </ActualVehicleEquipment>
+                          </actualVehicleEquipments>
+                          <SpotRowRef version="any" ref="mb:SR-ddb_deck_2@r08"/>
+                          <SpotColumnRef version="any" ref="mb:SC-ddb_deck_2@c1"/>
+                          <sensorsInSpot>
+                            <SensorInSpot id="mb:ddb_deck_2@08A" version="any">
+                              <SpotSensorRef version="any" ref="mb:SS-ddb_seat_sensor"/>
+                            </SensorInSpot>
+                          </sensorsInSpot>
+                          <IsByWindow>true</IsByWindow>
+                          <IsByAisle>false</IsByAisle>
+                        </PassengerSpot>
+                        <PassengerSpot id="mb:PS-ddb_deck_2@08B" version="any">
+                          <Label>08B</Label>
+                          <Orientation>forwards</Orientation>
+                          <actualVehicleEquipments>
+                            <ActualVehicleEquipment id="mb:AVE-ddb_deck_2@seating_area@08B" version="any">
+                              <SeatEquipmentRef version="any" ref="mb:SEq-ddb_bench_seat"/>
+                            </ActualVehicleEquipment>
+                          </actualVehicleEquipments>
+                          <SpotRowRef version="any" ref="mb:SR-ddb_deck_2@r08"/>
+                          <SpotColumnRef version="any" ref="mb:SC-ddb_deck_2@c2"/>
+                          <sensorsInSpot>
+                            <SensorInSpot id="mb:ddb_deck_2@08B" version="any">
+                              <SpotSensorRef version="any" ref="mb:SS-ddb_seat_sensor"/>
+                            </SensorInSpot>
+                          </sensorsInSpot>
+                          <IsByWindow>false</IsByWindow>
+                          <IsByAisle>true</IsByAisle>
+                        </PassengerSpot>
+                        <PassengerSpot id="mb:PS-ddb_deck_2@08C" version="any">
+                          <Label>08C</Label>
+                          <Orientation>forwards</Orientation>
+                          <actualVehicleEquipments>
+                            <ActualVehicleEquipment id="mb:AVE-ddb_deck_2@seating_area@08C" version="any">
+                              <SeatEquipmentRef version="any" ref="mb:SEq-ddb_bench_seat"/>
+                            </ActualVehicleEquipment>
+                          </actualVehicleEquipments>
+                          <SpotRowRef version="any" ref="mb:SR-ddb_deck_2@r08"/>
+                          <SpotColumnRef version="any" ref="mb:SC-ddb_deck_2@c3"/>
+                          <sensorsInSpot>
+                            <SensorInSpot id="mb:ddb_deck_2@08C" version="any">
+                              <SpotSensorRef version="any" ref="mb:SS-ddb_seat_sensor"/>
+                            </SensorInSpot>
+                          </sensorsInSpot>
+                          <IsByWindow>false</IsByWindow>
+                          <IsByAisle>true</IsByAisle>
+                        </PassengerSpot>
+                        <PassengerSpot id="mb:PS-ddb_deck_2@08D" version="any">
+                          <Label>08D</Label>
+                          <Orientation>forwards</Orientation>
+                          <actualVehicleEquipments>
+                            <ActualVehicleEquipment id="mb:AVE-ddb_deck_2@seating_area@08D" version="any">
+                              <SeatEquipmentRef version="any" ref="mb:SEq-ddb_bench_seat"/>
+                            </ActualVehicleEquipment>
+                          </actualVehicleEquipments>
+                          <SpotRowRef version="any" ref="mb:SR-ddb_deck_2@r08"/>
+                          <SpotColumnRef version="any" ref="mb:SC-ddb_deck_2@c4"/>
+                          <sensorsInSpot>
+                            <SensorInSpot id="mb:ddb_deck_2@08D" version="any">
+                              <SpotSensorRef version="any" ref="mb:SS-ddb_seat_sensor"/>
+                            </SensorInSpot>
+                          </sensorsInSpot>
+                          <IsByWindow>true</IsByWindow>
+                          <IsByAisle>false</IsByAisle>
+                        </PassengerSpot>
+                        <PassengerSpot id="mb:PS-ddb_deck_2@09A" version="any">
+                          <Label>09A</Label>
+                          <Orientation>forwards</Orientation>
+                          <actualVehicleEquipments>
+                            <ActualVehicleEquipment id="mb:AVE-ddb_deck_2@seating_area@09A" version="any">
+                              <SeatEquipmentRef version="any" ref="mb:SEq-ddb_bench_seat"/>
+                            </ActualVehicleEquipment>
+                          </actualVehicleEquipments>
+                          <SpotRowRef version="any" ref="mb:SR-ddb_deck_2@r09"/>
+                          <SpotColumnRef version="any" ref="mb:SC-ddb_deck_2@c1"/>
+                          <sensorsInSpot>
+                            <SensorInSpot id="mb:ddb_deck_2@09A" version="any">
+                              <SpotSensorRef version="any" ref="mb:SS-ddb_seat_sensor"/>
+                            </SensorInSpot>
+                          </sensorsInSpot>
+                          <IsByWindow>true</IsByWindow>
+                          <IsByAisle>false</IsByAisle>
+                        </PassengerSpot>
+                        <PassengerSpot id="mb:PS-ddb_deck_2@09B" version="any">
+                          <Label>09B</Label>
+                          <Orientation>forwards</Orientation>
+                          <actualVehicleEquipments>
+                            <ActualVehicleEquipment id="mb:AVE-ddb_deck_2@seating_area@09B" version="any">
+                              <SeatEquipmentRef version="any" ref="mb:SEq-ddb_bench_seat"/>
+                            </ActualVehicleEquipment>
+                          </actualVehicleEquipments>
+                          <SpotRowRef version="any" ref="mb:SR-ddb_deck_2@r09"/>
+                          <SpotColumnRef version="any" ref="mb:SC-ddb_deck_2@c2"/>
+                          <sensorsInSpot>
+                            <SensorInSpot id="mb:ddb_deck_2@09B" version="any">
+                              <SpotSensorRef version="any" ref="mb:SS-ddb_seat_sensor"/>
+                            </SensorInSpot>
+                          </sensorsInSpot>
+                          <IsByWindow>false</IsByWindow>
+                          <IsByAisle>true</IsByAisle>
+                        </PassengerSpot>
+                        <PassengerSpot id="mb:PS-ddb_deck_2@09C" version="any">
+                          <Label>09C</Label>
+                          <Orientation>forwards</Orientation>
+                          <actualVehicleEquipments>
+                            <ActualVehicleEquipment id="mb:AVE-ddb_deck_2@seating_area@09C" version="any">
+                              <SeatEquipmentRef version="any" ref="mb:SEq-ddb_bench_seat"/>
+                            </ActualVehicleEquipment>
+                          </actualVehicleEquipments>
+                          <SpotRowRef version="any" ref="mb:SR-ddb_deck_2@r09"/>
+                          <SpotColumnRef version="any" ref="mb:SC-ddb_deck_2@c3"/>
+                          <sensorsInSpot>
+                            <SensorInSpot id="mb:ddb_deck_2@09C" version="any">
+                              <SpotSensorRef version="any" ref="mb:SS-ddb_seat_sensor"/>
+                            </SensorInSpot>
+                          </sensorsInSpot>
+                          <IsByWindow>false</IsByWindow>
+                          <IsByAisle>true</IsByAisle>
+                        </PassengerSpot>
+                        <PassengerSpot id="mb:PS-ddb_deck_2@09D" version="any">
+                          <Label>09D</Label>
+                          <Orientation>forwards</Orientation>
+                          <actualVehicleEquipments>
+                            <ActualVehicleEquipment id="mb:AVE-ddb_deck_2@seating_area@09D" version="any">
+                              <SeatEquipmentRef version="any" ref="mb:SEq-ddb_bench_seat"/>
+                            </ActualVehicleEquipment>
+                          </actualVehicleEquipments>
+                          <SpotRowRef version="any" ref="mb:SR-ddb_deck_2@r09"/>
+                          <SpotColumnRef version="any" ref="mb:SC-ddb_deck_2@c4"/>
+                          <sensorsInSpot>
+                            <SensorInSpot id="mb:ddb_deck_2@09D" version="any">
+                              <SpotSensorRef version="any" ref="mb:SS-ddb_seat_sensor"/>
+                            </SensorInSpot>
+                          </sensorsInSpot>
+                          <IsByWindow>true</IsByWindow>
+                          <IsByAisle>false</IsByAisle>
+                        </PassengerSpot>
+                        <PassengerSpot id="mb:PS-ddb_deck_2@10A" version="any">
+                          <Label>10A</Label>
+                          <Orientation>forwards</Orientation>
+                          <actualVehicleEquipments>
+                            <ActualVehicleEquipment id="mb:AVE-ddb_deck_2@seating_area@10A" version="any">
+                              <SeatEquipmentRef version="any" ref="mb:SEq-ddb_bench_seat"/>
+                            </ActualVehicleEquipment>
+                          </actualVehicleEquipments>
+                          <SpotRowRef version="any" ref="mb:SR-ddb_deck_2@r10"/>
+                          <SpotColumnRef version="any" ref="mb:SC-ddb_deck_2@c1"/>
+                          <sensorsInSpot>
+                            <SensorInSpot id="mb:ddb_deck_2@10A" version="any">
+                              <SpotSensorRef version="any" ref="mb:SS-ddb_seat_sensor"/>
+                            </SensorInSpot>
+                          </sensorsInSpot>
+                          <IsByWindow>true</IsByWindow>
+                          <IsByAisle>false</IsByAisle>
+                        </PassengerSpot>
+                        <PassengerSpot id="mb:PS-ddb_deck_2@10B" version="any">
+                          <Label>10B</Label>
+                          <Orientation>forwards</Orientation>
+                          <actualVehicleEquipments>
+                            <ActualVehicleEquipment id="mb:AVE-ddb_deck_2@seating_area@10B" version="any">
+                              <SeatEquipmentRef version="any" ref="mb:SEq-ddb_bench_seat"/>
+                            </ActualVehicleEquipment>
+                          </actualVehicleEquipments>
+                          <SpotRowRef version="any" ref="mb:SR-ddb_deck_2@r10"/>
+                          <SpotColumnRef version="any" ref="mb:SC-ddb_deck_2@c2"/>
+                          <sensorsInSpot>
+                            <SensorInSpot id="mb:ddb_deck_2@10B" version="any">
+                              <SpotSensorRef version="any" ref="mb:SS-ddb_seat_sensor"/>
+                            </SensorInSpot>
+                          </sensorsInSpot>
+                          <IsByWindow>false</IsByWindow>
+                          <IsByAisle>false</IsByAisle>
+                          <IsBetweenSeats>true</IsBetweenSeats>
+                        </PassengerSpot>
+                        <PassengerSpot id="mb:PS-ddb_deck_2@10E" version="any">
+                          <Label>10E</Label>
+                          <Orientation>forwards</Orientation>
+                          <actualVehicleEquipments>
+                            <ActualVehicleEquipment id="mb:AVE-ddb_deck_2@seating_area@10E" version="any">
+                              <SeatEquipmentRef version="any" ref="mb:SEq-ddb_bench_seat"/>
+                            </ActualVehicleEquipment>
+                          </actualVehicleEquipments>
+                          <SpotRowRef version="any" ref="mb:SR-ddb_deck_2@r10"/>
+                          <SpotColumnRef version="any" ref="mb:SC-ddb_deck_2@c5"/>
+                          <sensorsInSpot>
+                            <SensorInSpot id="mb:ddb_deck_2@10E" version="any">
+                              <SpotSensorRef version="any" ref="mb:SS-ddb_seat_sensor"/>
+                            </SensorInSpot>
+                          </sensorsInSpot>
+                          <IsByWindow>false</IsByWindow>
+                          <IsByAisle>false</IsByAisle>
+                          <IsBetweenSeats>true</IsBetweenSeats>
+                          <IsFacingAisle>true</IsFacingAisle>
+                        </PassengerSpot>
+                        <PassengerSpot id="mb:PS-ddb_deck_2@10C" version="any">
+                          <Label>10C</Label>
+                          <Orientation>forwards</Orientation>
+                          <actualVehicleEquipments>
+                            <ActualVehicleEquipment id="mb:AVE-ddb_deck_2@seating_area@10C" version="any">
+                              <SeatEquipmentRef version="any" ref="mb:SEq-ddb_bench_seat"/>
+                            </ActualVehicleEquipment>
+                          </actualVehicleEquipments>
+                          <SpotRowRef version="any" ref="mb:SR-ddb_deck_2@r10"/>
+                          <SpotColumnRef version="any" ref="mb:SC-ddb_deck_2@c3"/>
+                          <sensorsInSpot>
+                            <SensorInSpot id="mb:ddb_deck_2@10C" version="any">
+                              <SpotSensorRef version="any" ref="mb:SS-ddb_seat_sensor"/>
+                            </SensorInSpot>
+                          </sensorsInSpot>
+                          <IsByWindow>false</IsByWindow>
+                          <IsByAisle>false</IsByAisle>
+                          <IsBetweenSeats>true</IsBetweenSeats>
+                        </PassengerSpot>
+                        <PassengerSpot id="mb:PS-ddb_deck_2@10D" version="any">
+                          <Label>10D</Label>
+                          <Orientation>forwards</Orientation>
+                          <actualVehicleEquipments>
+                            <ActualVehicleEquipment id="mb:AVE-ddb_deck_2@seating_area@10D" version="any">
+                              <SeatEquipmentRef version="any" ref="mb:SEq-ddb_bench_seat"/>
+                            </ActualVehicleEquipment>
+                          </actualVehicleEquipments>
+                          <SpotRowRef version="any" ref="mb:SR-ddb_deck_2@r10"/>
+                          <SpotColumnRef version="any" ref="mb:SC-ddb_deck_2@c4"/>
+                          <sensorsInSpot>
+                            <SensorInSpot id="mb:ddb_deck_2@10D" version="any">
+                              <SpotSensorRef version="any" ref="mb:SS-ddb_seat_sensor"/>
+                            </SensorInSpot>
+                          </sensorsInSpot>
+                          <IsByWindow>true</IsByWindow>
+                          <IsByAisle>false</IsByAisle>
+                        </PassengerSpot>
+                      </passengerSpots>
+                    </PassengerSpace>
+                  </deckSpaces>
+                  <spotRows>
+                    <SpotRow id="mb:SR-ddb_deck_2@r01" version="any">
+                      <Label>Row 1</Label>
+                    </SpotRow>
+                    <SpotRow id="mb:SR-ddb_deck_2@r02" version="any">
+                      <Label>Row 2</Label>
+                    </SpotRow>
+                    <SpotRow id="mb:SR-ddb_deck_2@r03" version="any">
+                      <Label>Row 3</Label>
+                    </SpotRow>
+                    <SpotRow id="mb:SR-ddb_deck_2@r04" version="any">
+                      <Label>Row 4</Label>
+                    </SpotRow>
+                    <SpotRow id="mb:SR-ddb_deck_2@r05" version="any">
+                      <Label>Row 5</Label>
+                    </SpotRow>
+                    <SpotRow id="mb:SR-ddb_deck_2@r06" version="any">
+                      <Label>Row 6</Label>
+                    </SpotRow>
+                    <SpotRow id="mb:SR-ddb_deck_2@r07" version="any">
+                      <Label>Row </Label>
+                    </SpotRow>
+                    <SpotRow id="mb:SR-ddb_deck_2@r08" version="any">
+                      <Label>Row 8</Label>
+                    </SpotRow>
+                    <SpotRow id="mb:SR-ddb_deck_2@r09" version="any">
+                      <Label>Row 9</Label>
+                    </SpotRow>
+                    <SpotRow id="mb:SR-ddb_deck_2@r10" version="any">
+                      <Label>Row 10</Label>
+                    </SpotRow>
+                  </spotRows>
+                  <spotColumns>
+                    <SpotColumn id="mb:SC-ddb_deck_2@c1" version="any">
+                      <Label>Column A</Label>
+                    </SpotColumn>
+                    <SpotColumn id="mb:SC-ddb_deck_2@c2" version="any">
+                      <Label>Column B</Label>
+                    </SpotColumn>
+                    <SpotColumn id="mb:SC-ddb_deck_2@c3" version="any">
+                      <Label>Column C</Label>
+                    </SpotColumn>
+                    <SpotColumn id="mb:SC-ddb_deck_2@c4" version="any">
+                      <Label>Column D</Label>
+                    </SpotColumn>
+                    <SpotColumn id="mb:SC-ddb_deck_2@c5" version="any">
+                      <Label>Column E</Label>
+                    </SpotColumn>
+                  </spotColumns>
+                </Deck>
+              </decks>
+            </DeckPlan>
+          </deckPlans>
+          <schematicMaps>
+            <SchematicMap id="mb:SM-ddb_deck_1" version="any">
+              <Name>Basic Elements for  map of bus</Name>
+              <ImageUri>http:erebus.eu/plans/double_decker_floor_plan</ImageUri>
+              <members>
+                <SchematicMapMember id="mb:SME-ddb_deck_1" version="any">
+                  <Name>Bottom Deck</Name>
+                  <DeckRef version="any" ref="mb:Dk-ddb_deck_1"/>
+                </SchematicMapMember>
+                <SchematicMapMember id="mb:SME-ddb_deck_1@front" version="any">
+                  <Name>Forward Entrance</Name>
+                  <PassengerEntranceRef version="any" ref="mb:PE-ddb_deck_1@seating_area@forward_left_entrance"/>
+                  <DisplayAsIcon>true</DisplayAsIcon>
+                </SchematicMapMember>
+                <SchematicMapMember id="mb:SME-ddb_deck_1@rear" version="any">
+                  <Name>Rear Entrance</Name>
+                  <PassengerEntranceRef version="any" ref="mb:PE-ddb_deck_1@seating_area@rear_entrance"/>
+                  <DisplayAsIcon>true</DisplayAsIcon>
+                </SchematicMapMember>
+                <SchematicMapMember id="mb:SME-ddb_deck_1@stairs" version="any">
+                  <Name>Stairs </Name>
+                  <PassengerSpaceRef version="any" ref="mb:PS-ddb_deck_1@stairwell"/>
+                  <DisplayAsIcon>true</DisplayAsIcon>
+                </SchematicMapMember>
+                <SchematicMapMember id="mb:SME-ddb_deck_2" version="any">
+                  <Name>Top Deck</Name>
+                  <DeckRef version="any" ref="mb:Dk-ddb_deck_2"/>
+                </SchematicMapMember>
+              </members>
+            </SchematicMap>
+          </schematicMaps>
+        </ResourceFrame>
+        <ServiceFrame id="mb:SF-deck_plan_example" version="1.0" responsibilitySetRef="mb:RS-vehicle_data">
+          <Name>Deck Plan  Assignment   Example</Name>
+          <Description>This is an example showing how one might assign a Deck Entrance to a journey so as to state which entrance will be at which point on the platform .  More sense for a train of ferry .</Description>
+          <stopAssignments>
+            <PassengerStopAssignment id="mb:PSA-sj001a" version="any" order="1">
+              <Name>To a particular stopt</Name>
+              <ScheduledStopPointRef ref="mb:SPP-Gotham_bus_station" versionRef="EXTERNAL"/>
+              <StopPlaceRef ref="mb:SP-Gotham_bus_interchange" versionRef="EXTERNAL"/>
+              <QuayRef ref="mb:Qy-Gotham_bus_interchange@P1" versionRef="EXTERNAL"/>
+              <BoardingPositionRef ref="mb:BP-Gotham_bus_interchange@P1@A" versionRef="EXTERNAL"/>
+              <passengerBoardingPositionAssignments>
+                <DeckEntranceAssignment id="mb:DEA-sj001a@front" version="any" order="1">
+                  <Name>Board at front from position A</Name>
+                  <BoardingUse>true</BoardingUse>
+                  <AlightingUse>false</AlightingUse>
+                  <PositionOfTrainElement>1</PositionOfTrainElement>
+                  <BoardingPositionRef ref="mb:BP-Gotham_bus_interchange@P1@A" versionRef="EXTERNAL"/>
+                  <EntranceToVehicle>Board at front</EntranceToVehicle>
+                  <PassengerEntranceRef version="any" ref="mb:PE-ddb_deck_1@seating_area@forward_left_entrance"/>
+                </DeckEntranceAssignment>
+                <DeckEntranceAssignment id="mb:DEA-sj001a@rear" version="any" order="2">
+                  <Name>Exit at rear from position A</Name>
+                  <BoardingUse>false</BoardingUse>
+                  <AlightingUse>true</AlightingUse>
+                  <PositionOfTrainElement>1</PositionOfTrainElement>
+                  <BoardingPositionRef ref="mb:BP-Gotham_bus_interchange@P1@B" versionRef="EXTERNAL"/>
+                  <EntranceToVehicle>exit  at rear</EntranceToVehicle>
+                  <PassengerEntranceRef version="any" ref="mb:PE-ddb_deck_1@seating_area@rear_entrance"/>
+                </DeckEntranceAssignment>
+              </passengerBoardingPositionAssignments>
+            </PassengerStopAssignment>
+          </stopAssignments>
+        </ServiceFrame>
+        <TimetableFrame id="mb:TF-deck_plan_example" version="1.0" responsibilitySetRef="mb:RS-journey_data">
+          <Name>Deck Plan    Example</Name>
+          <Description>This is an example showing how one might assign a deck plan to a journey and also apply conditions.</Description>
+          <vehicleJourneys>
+            <ServiceJourney id="mb:SJ-sj001" version="any">
+              <DepartureTime>10:10:00</DepartureTime>
+              <dayTypes>
+                <DayTypeRef ref="weekday" versionRef="EXTERNAL"/>
+              </dayTypes>
+              <ServicePatternRef ref="r123" versionRef="EXTERNAL"/>
+              <VehicleTypeRef version="any" ref="mb:VT-double_decker"/>
+              <OperatorRef version="any" ref="noc:OP-erebus"/>
+              <parts>
+                <JourneyPart id="mb:JP-sj001@a" version="any">
+                  <Description>In to centre </Description>
+                  <MainPartRef version="any" ref="mb:JP-sj001@a"/>
+                  <FromStopPointRef ref="mb:SSP-stop001" versionRef="EXTERNAL"/>
+                  <ToStopPointRef ref="mb:SSP-stop015" versionRef="EXTERNAL"/>
+                  <StartTime>10:10:00</StartTime>
+                  <EndTime>10:30:00</EndTime>
+                </JourneyPart>
+                <JourneyPart id="mb:JP-sj001@b" version="any">
+                  <Description>Across centre - doors open </Description>
+                  <MainPartRef version="any" ref="mb:JP-sj001@a"/>
+                  <FromStopPointRef ref="mb:SSP-stop015" versionRef="EXTERNAL"/>
+                  <ToStopPointRef ref="mb:SSP-stop021" versionRef="EXTERNAL"/>
+                  <StartTime>10:31:00</StartTime>
+                  <EndTime>10:50:00</EndTime>
+                </JourneyPart>
+                <JourneyPart id="mb:JP-sj001@c" version="any">
+                  <Description>Out of to centre doors open </Description>
+                  <MainPartRef version="any" ref="mb:JP-sj001@a"/>
+                  <FromStopPointRef ref="mb:SSP-stop015" versionRef="EXTERNAL"/>
+                  <ToStopPointRef ref="mb:SSP-stop030" versionRef="EXTERNAL"/>
+                  <StartTime>10:50:00</StartTime>
+                  <EndTime>11:20:00</EndTime>
+                </JourneyPart>
+              </parts>
+            </ServiceJourney>
+          </vehicleJourneys>
+          <deckPlanAssignments>
+            <DeckPlanAssignment id="mb:DPA-sj001a" version="any" order="1">
+              <Name>Assign double decker bus to Journey - doors shut</Name>
+              <DeckPlanRef version="any" ref="mb:DP-double_decker_bus"/>
+              <VehicleTypeRef version="any" ref="mb:VT-double_decker"/>
+              <ServiceJourneyRef version="any" ref="mb:SJ-sj001"/>
+              <JourneyPartRef version="any" ref="mb:JP-sj001@a"/>
+            </DeckPlanAssignment>
+            <DeckPlanAssignment id="mb:DPA-sj001b" version="any" order="2">
+              <Name>Assign double decker bus to Journey - doors open</Name>
+              <DeckPlanRef ref="double_decker_bus@doors_open" versionRef="EXTERNAL"/>
+              <VehicleTypeRef version="any" ref="mb:VT-double_decker"/>
+              <ServiceJourneyRef version="any" ref="mb:SJ-sj001"/>
+              <JourneyPartRef version="any" ref="mb:JP-sj001@b"/>
+            </DeckPlanAssignment>
+            <DeckPlanAssignment id="mb:DPA-sj001c" version="any" order="1">
+              <Name>Assign double decker bus to Journey - doors shut</Name>
+              <DeckPlanRef version="any" ref="mb:DP-double_decker_bus"/>
+              <VehicleTypeRef version="any" ref="mb:VT-double_decker"/>
+              <ServiceJourneyRef version="any" ref="mb:SJ-sj001"/>
+              <JourneyPartRef version="any" ref="mb:JP-sj001@c"/>
+            </DeckPlanAssignment>
+          </deckPlanAssignments>
+          <vehicleJourneyStopAssignments>
+            <VehicleJourneyStopAssignment id="mb:VJSA-sj001a" version="any" order="1">
+              <Name>Ties a STOP ASSIGNMENT to a specific  VEHICLE JOURNEY  </Name>
+              <Description>Will use a specific assignment at a specifc stiop just for this journey</Description>
+              <VehicleJourneyRef version="any" ref="mb:SJ-sj001"/>
+              <PassengerStopAssignmentRef version="any" ref="mb:PSA-sj001a"/>
+            </VehicleJourneyStopAssignment>
+          </vehicleJourneyStopAssignments>
+        </TimetableFrame>
+      </frames>
+    </CompositeFrame>
+  </dataObjects>
+</PublicationDelivery>
+

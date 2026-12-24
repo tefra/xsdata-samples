@@ -17,21 +17,23 @@ class PointsOnSectionRelStructure(StrictContainmentAggregationStructure):
     class Meta:
         name = "pointsOnSection_RelStructure"
 
-    point_on_section: Sequence[PointOnLineSection | PointOnSection] = field(
-        default_factory=list,
-        metadata={
-            "type": "Elements",
-            "choices": (
-                {
-                    "name": "PointOnLineSection",
-                    "type": PointOnLineSection,
-                    "namespace": "http://www.netex.org.uk/netex",
-                },
-                {
-                    "name": "PointOnSection",
-                    "type": PointOnSection,
-                    "namespace": "http://www.netex.org.uk/netex",
-                },
-            ),
-        },
+    point_on_section_dummy: Sequence[PointOnLineSection | PointOnSection] = (
+        field(
+            default_factory=list,
+            metadata={
+                "type": "Elements",
+                "choices": (
+                    {
+                        "name": "PointOnLineSection",
+                        "type": PointOnLineSection,
+                        "namespace": "http://www.netex.org.uk/netex",
+                    },
+                    {
+                        "name": "PointOnSection",
+                        "type": PointOnSection,
+                        "namespace": "http://www.netex.org.uk/netex",
+                    },
+                ),
+            },
+        )
     )

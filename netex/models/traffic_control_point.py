@@ -1,6 +1,6 @@
 from __future__ import annotations
 
-from dataclasses import dataclass
+from dataclasses import dataclass, field
 
 from .traffic_control_point_version_structure import (
     TrafficControlPointVersionStructure,
@@ -13,3 +13,9 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 class TrafficControlPoint(TrafficControlPointVersionStructure):
     class Meta:
         namespace = "http://www.netex.org.uk/netex"
+
+    id: str = field(
+        metadata={
+            "type": "Attribute",
+        }
+    )

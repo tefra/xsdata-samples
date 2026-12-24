@@ -1,5 +1,5 @@
 from decimal import Decimal
-from netex.models.all_vehicle_modes_of_transport_enumeration import AllVehicleModesOfTransportEnumeration
+from netex.models.all_public_transport_modes_enumeration import AllPublicTransportModesEnumeration
 from netex.models.arrival_structure import ArrivalStructure
 from netex.models.assistance_facility_enumeration import AssistanceFacilityEnumeration
 from netex.models.assistance_facility_list import AssistanceFacilityList
@@ -74,6 +74,7 @@ from netex.models.points_in_journey_pattern_rel_structure import PointsInJourney
 from netex.models.properties_of_day_rel_structure import PropertiesOfDayRelStructure
 from netex.models.property_of_day import PropertyOfDay
 from netex.models.property_of_day_structure import PropertyOfDayStructure
+from netex.models.public_code_structure import PublicCodeStructure
 from netex.models.publication_delivery import PublicationDelivery
 from netex.models.publication_request_structure import PublicationRequestStructure
 from netex.models.route import Route
@@ -132,7 +133,6 @@ from netex.models.timing_points_in_frame_rel_structure import TimingPointsInFram
 from netex.models.timing_points_in_journey_pattern_rel_structure import TimingPointsInJourneyPatternRelStructure
 from netex.models.vehicle_journey_run_time import VehicleJourneyRunTime
 from netex.models.vehicle_journey_run_times_rel_structure import VehicleJourneyRunTimesRelStructure
-from netex.models.vehicle_mode_enumeration import VehicleModeEnumeration
 from netex.models.version_frame_defaults_structure import VersionFrameDefaultsStructure
 from netex.models.via_versioned_child_structure import ViaVersionedChildStructure
 from netex.models.vias_rel_structure import ViasRelStructure
@@ -158,7 +158,7 @@ obj = PublicationDelivery(
             network_frame_topic=[
                 NetworkFrameTopicStructure(
                     choice=NetworkFrameTopicStructure.SelectionValidityConditions(
-                        validity_condition=[
+                        validity_condition_dummy=[
                             AvailabilityCondition(
                                 id='ao:CAL_02',
                                 version='any',
@@ -178,7 +178,9 @@ obj = PublicationDelivery(
     ),
     publication_refresh_interval=XmlDuration("P1M"),
     description=MultilingualString(
-        value='Example  of simple timetable frame with two journeys and service calendar, with detailed timings'
+        content=[
+            'Example  of simple timetable frame with two journeys and service calendar, with detailed timings',
+        ]
     ),
     data_objects=DataObjectsRelStructure(
         choice=[
@@ -191,13 +193,21 @@ obj = PublicationDelivery(
                             id='mybus',
                             xmlns='mybus',
                             xmlns_url='http://www.mybuses.eu/stuff',
-                            description='My buses'
+                            description=MultilingualString(
+                                content=[
+                                    'My buses',
+                                ]
+                            )
                         ),
                         Codespace(
                             id='hde',
                             xmlns='hde',
                             xmlns_url='http://www.halt.de/',
-                            description='Stop data  data'
+                            description=MultilingualString(
+                                content=[
+                                    'Stop data  data',
+                                ]
+                            )
                         ),
                     ]
                 ),
@@ -213,7 +223,9 @@ obj = PublicationDelivery(
                             id='ao:svf_12',
                             version='1',
                             name=MultilingualString(
-                                value='Stops for Winter timetable for route 24 '
+                                content=[
+                                    'Stops for Winter timetable for route 24 ',
+                                ]
                             ),
                             directions=DirectionsInFrameRelStructure(
                                 direction=[
@@ -221,25 +233,31 @@ obj = PublicationDelivery(
                                         id='ao:DR_Westbound',
                                         version='any',
                                         name=MultilingualString(
-                                            value='Westbound'
+                                            content=[
+                                                'Westbound',
+                                            ]
                                         )
                                     ),
                                     Direction(
                                         id='ao:DR_Southbound',
                                         version='any',
                                         name=MultilingualString(
-                                            value='Eastbound'
+                                            content=[
+                                                'Eastbound',
+                                            ]
                                         )
                                     ),
                                 ]
                             ),
                             routes=RoutesInFrameRelStructure(
-                                route=[
+                                route_dummy=[
                                     Route(
                                         id='ao:RT_24o',
                                         version='any',
                                         name=MultilingualString(
-                                            value='Line 24 Alpha to Charley  (Details not GIVEN)'
+                                            content=[
+                                                'Line 24 Alpha to Charley  (Details not GIVEN)',
+                                            ]
                                         ),
                                         direction_type=DirectionType(
 
@@ -253,18 +271,24 @@ obj = PublicationDelivery(
                                 ]
                             ),
                             lines=LinesInFrameRelStructure(
-                                line=[
+                                line_dummy=[
                                     Line(
                                         id='ao:K66',
                                         version='any',
                                         name=MultilingualString(
-                                            value='Kocevje - Petrina'
+                                            content=[
+                                                'Kocevje - Petrina',
+                                            ]
                                         ),
                                         short_name=MultilingualString(
+                                            content=[
+                                                'K66',
+                                            ]
+                                        ),
+                                        transport_mode=AllPublicTransportModesEnumeration.BUS,
+                                        public_code=PublicCodeStructure(
                                             value='K66'
                                         ),
-                                        transport_mode=AllVehicleModesOfTransportEnumeration.BUS,
-                                        public_code='K66',
                                         routes=RouteRefsRelStructure(
                                             route_ref=[
                                                 RouteRef(
@@ -282,23 +306,35 @@ obj = PublicationDelivery(
                                         id='ao:DST_Bravo',
                                         version='any',
                                         name=MultilingualString(
-                                            value='Bravo'
+                                            content=[
+                                                'Bravo',
+                                            ]
                                         ),
                                         short_name=MultilingualString(
-                                            value='Bravo'
+                                            content=[
+                                                'Bravo',
+                                            ]
                                         ),
-                                        public_code='Bravo'
+                                        public_code=PublicCodeStructure(
+                                            value='Bravo'
+                                        )
                                     ),
                                     DestinationDisplay(
                                         id='ao:DST_Charley',
                                         version='any',
                                         name=MultilingualString(
-                                            value='Charley'
+                                            content=[
+                                                'Charley',
+                                            ]
                                         ),
                                         short_name=MultilingualString(
-                                            value='Charley G'
+                                            content=[
+                                                'Charley G',
+                                            ]
                                         ),
-                                        public_code='Charley'
+                                        public_code=PublicCodeStructure(
+                                            value='Charley'
+                                        )
                                     ),
                                 ]
                             ),
@@ -308,84 +344,96 @@ obj = PublicationDelivery(
                                         id='ao:Briga-p',
                                         version='any',
                                         name=MultilingualString(
-                                            value='Briga smer Petrina'
+                                            content=[
+                                                'Briga smer Petrina',
+                                            ]
                                         ),
                                         location=LocationStructure2(
                                             longitude=Decimal('53.0000'),
                                             latitude=Decimal('0.1000')
                                         ),
                                         vehicle_modes=[
-                                            VehicleModeEnumeration.BUS,
+                                            AllPublicTransportModesEnumeration.BUS,
                                         ]
                                     ),
                                     ScheduledStopPoint(
                                         id='ao:Briga-k',
                                         version='any',
                                         name=MultilingualString(
-                                            value='Briga smer  Kocevje'
+                                            content=[
+                                                'Briga smer  Kocevje',
+                                            ]
                                         ),
                                         location=LocationStructure2(
                                             longitude=Decimal('53.0000'),
                                             latitude=Decimal('0.1000')
                                         ),
                                         vehicle_modes=[
-                                            VehicleModeEnumeration.BUS,
+                                            AllPublicTransportModesEnumeration.BUS,
                                         ]
                                     ),
                                     ScheduledStopPoint(
                                         id='ao:Banjaloka-p',
                                         version='any',
                                         name=MultilingualString(
-                                            value='BANJALOKA smer Petrina'
+                                            content=[
+                                                'BANJALOKA smer Petrina',
+                                            ]
                                         ),
                                         location=LocationStructure2(
                                             longitude=Decimal('53.2000'),
                                             latitude=Decimal('0.2000')
                                         ),
                                         vehicle_modes=[
-                                            VehicleModeEnumeration.BUS,
+                                            AllPublicTransportModesEnumeration.BUS,
                                         ]
                                     ),
                                     ScheduledStopPoint(
                                         id='ao:Banjaloka-k',
                                         version='any',
                                         name=MultilingualString(
-                                            value='BANJALOKA smer Kocevje'
+                                            content=[
+                                                'BANJALOKA smer Kocevje',
+                                            ]
                                         ),
                                         location=LocationStructure2(
                                             longitude=Decimal('53.2000'),
                                             latitude=Decimal('0.2000')
                                         ),
                                         vehicle_modes=[
-                                            VehicleModeEnumeration.BUS,
+                                            AllPublicTransportModesEnumeration.BUS,
                                         ]
                                     ),
                                     ScheduledStopPoint(
                                         id='ao:NovaSela-p',
                                         version='any',
                                         name=MultilingualString(
-                                            value='NOVA SELA  smer Kocevje'
+                                            content=[
+                                                'NOVA SELA  smer Kocevje',
+                                            ]
                                         ),
                                         location=LocationStructure2(
                                             longitude=Decimal('53.3000'),
                                             latitude=Decimal('0.3000')
                                         ),
                                         vehicle_modes=[
-                                            VehicleModeEnumeration.BUS,
+                                            AllPublicTransportModesEnumeration.BUS,
                                         ]
                                     ),
                                     ScheduledStopPoint(
                                         id='ao:NovaSela-k',
                                         version='any',
                                         name=MultilingualString(
-                                            value='NOVA SELA smer Petrina'
+                                            content=[
+                                                'NOVA SELA smer Petrina',
+                                            ]
                                         ),
                                         location=LocationStructure2(
                                             longitude=Decimal('53.3000'),
                                             latitude=Decimal('0.3000')
                                         ),
                                         vehicle_modes=[
-                                            VehicleModeEnumeration.BUS,
+                                            AllPublicTransportModesEnumeration.BUS,
                                         ]
                                     ),
                                 ]
@@ -451,14 +499,18 @@ obj = PublicationDelivery(
                                 ]
                             ),
                             service_patterns=ServicePatternsInFrameRelStructure(
-                                service_pattern=[
+                                service_pattern_or_journey_pattern_view=[
                                     ServicePattern(
                                         id='ao:K66_outbound',
                                         version='any',
                                         name=MultilingualString(
-                                            value='Kocevje - Petrina'
+                                            content=[
+                                                'Kocevje - Petrina',
+                                            ]
                                         ),
-                                        direction_type=DirectionTypeEnumeration.OUTBOUND,
+                                        direction_type=DirectionType(
+
+                                        ),
                                         journey_patterns=JourneyPatternRefsRelStructure(
                                             journey_pattern_ref=[
                                                 ServiceJourneyPatternRef(
@@ -544,7 +596,9 @@ obj = PublicationDelivery(
                                         id='ao:Briga-p_to_NovaSela-p',
                                         version='any',
                                         name=MultilingualString(
-                                            value='Overall timing Alpha  to  Charley reen'
+                                            content=[
+                                                'Overall timing Alpha  to  Charley reen',
+                                            ]
                                         ),
                                         from_point_ref=ScheduledStopPointRefStructure(
                                             value='',
@@ -561,7 +615,9 @@ obj = PublicationDelivery(
                                         id='ao:Briga-p_to_Briga-p_t1',
                                         version='any',
                                         name=MultilingualString(
-                                            value='After Alpha   t1'
+                                            content=[
+                                                'After Alpha   t1',
+                                            ]
                                         ),
                                         from_point_ref=ScheduledStopPointRefStructure(
                                             value='',
@@ -578,7 +634,9 @@ obj = PublicationDelivery(
                                         id='ao:Briga-p_t1_to_Briga-p_t2',
                                         version='any',
                                         name=MultilingualString(
-                                            value='After Alpha   t1 to After Alpha  t2'
+                                            content=[
+                                                'After Alpha   t1 to After Alpha  t2',
+                                            ]
                                         ),
                                         from_point_ref=TimingPointRefStructure(
                                             value='',
@@ -595,7 +653,9 @@ obj = PublicationDelivery(
                                         id='ao:Briga-p_t2_to_Banjaloka-p',
                                         version='any',
                                         name=MultilingualString(
-                                            value='After Alpha  t2 to Bravo'
+                                            content=[
+                                                'After Alpha  t2 to Bravo',
+                                            ]
                                         ),
                                         from_point_ref=TimingPointRefStructure(
                                             value='',
@@ -612,7 +672,9 @@ obj = PublicationDelivery(
                                         id='ao:Banjaloka-p_to_Banjaloka-p_t3',
                                         version='any',
                                         name=MultilingualString(
-                                            value='Bravo to After Bravo t1'
+                                            content=[
+                                                'Bravo to After Bravo t1',
+                                            ]
                                         ),
                                         from_point_ref=ScheduledStopPointRefStructure(
                                             value='',
@@ -629,7 +691,9 @@ obj = PublicationDelivery(
                                         id='ao:Banjaloka-p_t3_to_NovaSela-p',
                                         version='any',
                                         name=MultilingualString(
-                                            value='After Bravo t1 to Charley'
+                                            content=[
+                                                'After Bravo t1 to Charley',
+                                            ]
                                         ),
                                         from_point_ref=TimingPointRefStructure(
                                             value='',
@@ -650,7 +714,9 @@ obj = PublicationDelivery(
                                         id='ao:tp_24o',
                                         version='any',
                                         name=MultilingualString(
-                                            value='Route 24'
+                                            content=[
+                                                'Route 24',
+                                            ]
                                         ),
                                         route_ref=RouteRefStructure(
                                             value='',
@@ -757,19 +823,23 @@ obj = PublicationDelivery(
                                 ]
                             ),
                             journey_patterns=JourneyPatternsInFrameRelStructure(
-                                journey_pattern=[
+                                journey_pattern_dummy=[
                                     ServiceJourneyPattern(
                                         id='ao:sjp_24o',
                                         version='any',
                                         name=MultilingualString(
-                                            value='Alpha to Charley - All POINTs'
+                                            content=[
+                                                'Alpha to Charley - All POINTs',
+                                            ]
                                         ),
                                         route_ref_or_route_view=RouteRef(
                                             value='',
                                             version='any',
                                             ref='ao:RT_24o'
                                         ),
-                                        direction_type=DirectionTypeEnumeration.OUTBOUND,
+                                        direction_type=DirectionType(
+
+                                        ),
                                         run_times=JourneyPatternRunTimesRelStructure(
                                             journey_pattern_run_time_ref_or_journey_pattern_run_time=[
                                                 JourneyPatternRunTime(
@@ -886,7 +956,9 @@ obj = PublicationDelivery(
                                         id='ao:tdt_01',
                                         version='any',
                                         name=MultilingualString(
-                                            value='Normal Day'
+                                            content=[
+                                                'Normal Day',
+                                            ]
                                         ),
                                         run_times=JourneyRunTimesRelStructure(
                                             journey_run_time=[
@@ -948,7 +1020,9 @@ obj = PublicationDelivery(
                                                     id='ao:tdwt_24o1_Banjaloka-p',
                                                     version='any',
                                                     name=MultilingualString(
-                                                        value='Wait at Stop B'
+                                                        content=[
+                                                            'Wait at Stop B',
+                                                        ]
                                                     ),
                                                     choice=ScheduledStopPointRef(
                                                         value='',
@@ -991,10 +1065,12 @@ obj = PublicationDelivery(
                                         id='ao:Bogus',
                                         version='any',
                                         name=MultilingualString(
-                                            value='bogus group'
+                                            content=[
+                                                'bogus group',
+                                            ]
                                         ),
                                         members=LinkRefsRelStructure(
-                                            link_ref_or_infrastructure_link_ref_or_link_ref_by_value=[
+                                            choice=[
                                                 TimingLinkRef(
                                                     value='',
                                                     version='any',
@@ -1020,7 +1096,9 @@ obj = PublicationDelivery(
                                             id='ao:Cnd001',
                                             version='any',
                                             description=MultilingualString(
-                                                value='Sept  to April'
+                                                content=[
+                                                    'Sept  to April',
+                                                ]
                                             ),
                                             from_date=XmlDateTime(2009, 1, 1, 0, 0, 0, 0, 0),
                                             to_date=XmlDateTime(2009, 12, 31, 0, 0, 0, 0, 0)
@@ -1030,10 +1108,12 @@ obj = PublicationDelivery(
                             ],
                             version='1',
                             name=MultilingualString(
-                                value='Winter timetable for route 66 outbound'
+                                content=[
+                                    'Winter timetable for route 66 outbound',
+                                ]
                             ),
                             vehicle_modes=[
-                                VehicleModeEnumeration.BUS,
+                                AllPublicTransportModesEnumeration.BUS,
                             ],
                             vehicle_journeys=JourneysInFrameRelStructure(
                                 choice=[
@@ -1115,7 +1195,9 @@ obj = PublicationDelivery(
                                                 version='any',
                                                 ref='ao:RT_24o'
                                             ),
-                                            direction_type=DirectionTypeEnumeration.OUTBOUND,
+                                            direction_type=DirectionType(
+
+                                            ),
                                             destination_display_ref_or_destination_display_view=DestinationDisplayRef(
                                                 value='',
                                                 version='any',
@@ -1127,7 +1209,9 @@ obj = PublicationDelivery(
                                                 VehicleJourneyRunTime(
                                                     id='ao:vjrt_sj_24o_01',
                                                     name=MultilingualString(
-                                                        value='Overall run time'
+                                                        content=[
+                                                            'Overall run time',
+                                                        ]
                                                     ),
                                                     time_demand_type_ref_or_timeband_ref=TimeDemandTypeRef(
                                                         value='',
@@ -1211,7 +1295,9 @@ obj = PublicationDelivery(
                                                         wait_time=XmlDuration("PT2M")
                                                     ),
                                                     note=MultilingualString(
-                                                        value='Arrival at Terminus'
+                                                        content=[
+                                                            'Arrival at Terminus',
+                                                        ]
                                                     ),
                                                     order=2
                                                 ),
@@ -1262,7 +1348,9 @@ obj = PublicationDelivery(
                                                 version='any',
                                                 ref='ao:RT_24o'
                                             ),
-                                            direction_type=DirectionTypeEnumeration.INBOUND,
+                                            direction_type=DirectionType(
+                                                value=DirectionTypeEnumeration.INBOUND
+                                            ),
                                             destination_display_ref_or_destination_display_view=DestinationDisplayRef(
                                                 value='',
                                                 version='any',
@@ -1274,7 +1362,9 @@ obj = PublicationDelivery(
                                                 VehicleJourneyRunTime(
                                                     id='ao:vjrt_sj_24o_02',
                                                     name=MultilingualString(
-                                                        value='Overall run time'
+                                                        content=[
+                                                            'Overall run time',
+                                                        ]
                                                     ),
                                                     time_demand_type_ref_or_timeband_ref=TimeDemandTypeRef(
                                                         value='',
@@ -1390,7 +1480,7 @@ obj = PublicationDelivery(
                                             ]
                                         ),
                                         facilities=ServiceFacilitySetsRelStructure(
-                                            service_facility_set_ref_or_service_facility_set=[
+                                            restricted_service_facility_set_ref_or_service_facility_set_ref_or_service_facility_set=[
                                                 ServiceFacilitySetRef(
                                                     value='',
                                                     version='any',
@@ -1458,7 +1548,9 @@ obj = PublicationDelivery(
                             id='ao:CAL_02',
                             version='1',
                             name=MultilingualString(
-                                value='Service Calendar Nov to April 2010  (Compact Coding) '
+                                content=[
+                                    'Service Calendar Nov to April 2010  (Compact Coding) ',
+                                ]
                             ),
                             service_calendar=ServiceCalendar(
                                 id='ao:CAL_02',
@@ -1467,12 +1559,14 @@ obj = PublicationDelivery(
                                 to_date=XmlDate(2010, 11, 14)
                             ),
                             day_types=DayTypesInFrameRelStructure(
-                                day_type=[
+                                day_type_dummy=[
                                     DayType(
                                         id='ao:DT_01-MF-NotHoliday',
                                         version='any',
                                         name=MultilingualString(
-                                            value='Weekdays unless a holiday'
+                                            content=[
+                                                'Weekdays unless a holiday',
+                                            ]
                                         ),
                                         properties=PropertiesOfDayRelStructure(
                                             property_of_day=[
@@ -1495,7 +1589,9 @@ obj = PublicationDelivery(
                                         id='ao:DT_02-Everyday-NotHoliday',
                                         version='any',
                                         name=MultilingualString(
-                                            value='Everyday unless a holiday'
+                                            content=[
+                                                'Everyday unless a holiday',
+                                            ]
                                         ),
                                         properties=PropertiesOfDayRelStructure(
                                             property_of_day=[
@@ -1514,7 +1610,9 @@ obj = PublicationDelivery(
                                         id='ao:DT_03-WE-NotHoliday',
                                         version='any',
                                         name=MultilingualString(
-                                            value='Weekends unless a holiday'
+                                            content=[
+                                                'Weekends unless a holiday',
+                                            ]
                                         ),
                                         properties=PropertiesOfDayRelStructure(
                                             property_of_day=[
@@ -1534,7 +1632,9 @@ obj = PublicationDelivery(
                                         id='ao:DT_04-AA-NotHoliday',
                                         version='any',
                                         name=MultilingualString(
-                                            value='Holidays'
+                                            content=[
+                                                'Holidays',
+                                            ]
                                         ),
                                         properties=PropertiesOfDayRelStructure(
                                             property_of_day=[
@@ -1553,7 +1653,9 @@ obj = PublicationDelivery(
                                         id='ao:DT_ChristmasEve',
                                         version='any',
                                         name=MultilingualString(
-                                            value='Christmas Ev e  '
+                                            content=[
+                                                'Christmas Ev e  ',
+                                            ]
                                         ),
                                         properties=PropertiesOfDayRelStructure(
                                             property_of_day=[
@@ -1572,7 +1674,9 @@ obj = PublicationDelivery(
                                         id='ao:DT_ChristmasDay',
                                         version='any',
                                         name=MultilingualString(
-                                            value='Christmas Day  '
+                                            content=[
+                                                'Christmas Day  ',
+                                            ]
                                         ),
                                         properties=PropertiesOfDayRelStructure(
                                             property_of_day=[
@@ -1591,7 +1695,9 @@ obj = PublicationDelivery(
                                         id='ao:DT_ChristmasDayDisplacement',
                                         version='any',
                                         name=MultilingualString(
-                                            value='Christmas Day Displacement holidday '
+                                            content=[
+                                                'Christmas Day Displacement holidday ',
+                                            ]
                                         ),
                                         properties=PropertiesOfDayRelStructure(
                                             property_of_day=[
@@ -1614,7 +1720,9 @@ obj = PublicationDelivery(
                                         id='ao:DT_NewYearsEve',
                                         version='any',
                                         name=MultilingualString(
-                                            value="NewYear's Eve  "
+                                            content=[
+                                                "NewYear's Eve  ",
+                                            ]
                                         ),
                                         properties=PropertiesOfDayRelStructure(
                                             property_of_day=[
@@ -1633,7 +1741,9 @@ obj = PublicationDelivery(
                                         id='ao:DT_NewYearsDay',
                                         version='any',
                                         name=MultilingualString(
-                                            value="NewYear's  Day  "
+                                            content=[
+                                                "NewYear's  Day  ",
+                                            ]
                                         ),
                                         properties=PropertiesOfDayRelStructure(
                                             property_of_day=[
@@ -1652,7 +1762,9 @@ obj = PublicationDelivery(
                                         id='ao:DT_2ndJanuary',
                                         version='any',
                                         name=MultilingualString(
-                                            value='2nd January Holiday (Scotland)  '
+                                            content=[
+                                                '2nd January Holiday (Scotland)  ',
+                                            ]
                                         ),
                                         properties=PropertiesOfDayRelStructure(
                                             property_of_day=[
@@ -1671,7 +1783,9 @@ obj = PublicationDelivery(
                                         id='ao:DT_NewYearsDayDisplacement',
                                         version='any',
                                         name=MultilingualString(
-                                            value="NewYear's  Day Displacement holiday "
+                                            content=[
+                                                "NewYear's  Day Displacement holiday ",
+                                            ]
                                         ),
                                         properties=PropertiesOfDayRelStructure(
                                             property_of_day=[
@@ -1694,7 +1808,9 @@ obj = PublicationDelivery(
                                         id='ao:DT_GoodFriday',
                                         version='any',
                                         name=MultilingualString(
-                                            value='Good Friday '
+                                            content=[
+                                                'Good Friday ',
+                                            ]
                                         ),
                                         properties=PropertiesOfDayRelStructure(
                                             property_of_day=[
@@ -1713,7 +1829,9 @@ obj = PublicationDelivery(
                                         id='ao:DT_EasterSunday',
                                         version='any',
                                         name=MultilingualString(
-                                            value='Easter Sunday  '
+                                            content=[
+                                                'Easter Sunday  ',
+                                            ]
                                         ),
                                         properties=PropertiesOfDayRelStructure(
                                             property_of_day=[
@@ -1732,7 +1850,9 @@ obj = PublicationDelivery(
                                         id='ao:DT_EasterMonday',
                                         version='any',
                                         name=MultilingualString(
-                                            value='Easter Monday'
+                                            content=[
+                                                'Easter Monday',
+                                            ]
                                         ),
                                         properties=PropertiesOfDayRelStructure(
                                             property_of_day=[
@@ -1756,7 +1876,9 @@ obj = PublicationDelivery(
                                         version='any',
                                         calendar_date=XmlDate(2010, 11, 1),
                                         name=MultilingualString(
-                                            value='Monday 2010-11-01'
+                                            content=[
+                                                'Monday 2010-11-01',
+                                            ]
                                         ),
                                         earliest_time=XmlTime(2, 0, 0, 0),
                                         day_length=XmlDuration("PT24H")
@@ -1766,7 +1888,9 @@ obj = PublicationDelivery(
                                         version='any',
                                         calendar_date=XmlDate(2011, 4, 30),
                                         name=MultilingualString(
-                                            value='Saturday 2011-04-30'
+                                            content=[
+                                                'Saturday 2011-04-30',
+                                            ]
                                         ),
                                         earliest_time=XmlTime(2, 0, 0, 0),
                                         day_length=XmlDuration("PT24H")
@@ -1779,7 +1903,9 @@ obj = PublicationDelivery(
                                         id='ao:op_010',
                                         version='any',
                                         name=MultilingualString(
-                                            value='WInter 2011'
+                                            content=[
+                                                'WInter 2011',
+                                            ]
                                         ),
                                         from_operating_day_ref_or_from_date=OperatingDayRefStructure(
                                             value='',
@@ -1806,7 +1932,9 @@ obj = PublicationDelivery(
                                         id='ao:DayAsgn_2010-11-01',
                                         version='any',
                                         description=MultilingualString(
-                                            value='Monday 2010-11-01'
+                                            content=[
+                                                'Monday 2010-11-01',
+                                            ]
                                         ),
                                         order=1,
                                         choice=OperatingDayRef(
@@ -1824,7 +1952,9 @@ obj = PublicationDelivery(
                                         id='ao:DayAsgn_2010-11-02',
                                         version='any',
                                         description=MultilingualString(
-                                            value='Tuesday 2010-11-02'
+                                            content=[
+                                                'Tuesday 2010-11-02',
+                                            ]
                                         ),
                                         order=1,
                                         choice=XmlDate(2010, 11, 2),
@@ -1838,7 +1968,9 @@ obj = PublicationDelivery(
                                         id='ao:DayAsgn_2010-11-03',
                                         version='any',
                                         description=MultilingualString(
-                                            value='Wednesday 2010-11-03'
+                                            content=[
+                                                'Wednesday 2010-11-03',
+                                            ]
                                         ),
                                         order=1,
                                         choice=XmlDate(2010, 11, 3),
@@ -1852,7 +1984,9 @@ obj = PublicationDelivery(
                                         id='ao:DayAsgn_2010-11-04',
                                         version='any',
                                         description=MultilingualString(
-                                            value='Thusday 2010-11-04'
+                                            content=[
+                                                'Thusday 2010-11-04',
+                                            ]
                                         ),
                                         order=1,
                                         choice=XmlDate(2010, 11, 4),
@@ -1866,7 +2000,9 @@ obj = PublicationDelivery(
                                         id='ao:DayAsgn_2010-11-05',
                                         version='any',
                                         description=MultilingualString(
-                                            value='MFriday 2010-11-05'
+                                            content=[
+                                                'MFriday 2010-11-05',
+                                            ]
                                         ),
                                         order=1,
                                         choice=XmlDate(2010, 11, 5),
@@ -1880,7 +2016,9 @@ obj = PublicationDelivery(
                                         id='ao:DayAsgn_2010-11-06',
                                         version='any',
                                         description=MultilingualString(
-                                            value='Saturday 2010-11-06'
+                                            content=[
+                                                'Saturday 2010-11-06',
+                                            ]
                                         ),
                                         order=1,
                                         choice=XmlDate(2010, 11, 6),
@@ -1894,7 +2032,9 @@ obj = PublicationDelivery(
                                         id='ao:DayAsgn_2010-11-07',
                                         version='any',
                                         description=MultilingualString(
-                                            value='Sunday 2010-11-07'
+                                            content=[
+                                                'Sunday 2010-11-07',
+                                            ]
                                         ),
                                         order=1,
                                         choice=XmlDate(2010, 11, 7),
@@ -1908,7 +2048,9 @@ obj = PublicationDelivery(
                                         id='ao:DayAsgn_2010-11-08',
                                         version='any',
                                         description=MultilingualString(
-                                            value='Monday 2010-11-08'
+                                            content=[
+                                                'Monday 2010-11-08',
+                                            ]
                                         ),
                                         order=1,
                                         choice=XmlDate(2010, 11, 8),
@@ -1922,7 +2064,9 @@ obj = PublicationDelivery(
                                         id='ao:DayAsgn_2010-11-09',
                                         version='any',
                                         description=MultilingualString(
-                                            value='Tuesday 2010-11-09'
+                                            content=[
+                                                'Tuesday 2010-11-09',
+                                            ]
                                         ),
                                         order=1,
                                         choice=XmlDate(2010, 11, 9),
@@ -1936,7 +2080,9 @@ obj = PublicationDelivery(
                                         id='ao:DayAsgn_2010-11-10',
                                         version='any',
                                         description=MultilingualString(
-                                            value='Wednesday 2010-11-10'
+                                            content=[
+                                                'Wednesday 2010-11-10',
+                                            ]
                                         ),
                                         order=1,
                                         choice=XmlDate(2010, 11, 10),
@@ -1950,7 +2096,9 @@ obj = PublicationDelivery(
                                         id='ao:DayAsgn_2010-11-11',
                                         version='any',
                                         description=MultilingualString(
-                                            value='Thusday 2010-11-11'
+                                            content=[
+                                                'Thusday 2010-11-11',
+                                            ]
                                         ),
                                         order=1,
                                         choice=XmlDate(2010, 11, 11),
@@ -1964,7 +2112,9 @@ obj = PublicationDelivery(
                                         id='ao:DayAsgn_2010-11-12',
                                         version='any',
                                         description=MultilingualString(
-                                            value='MFriday 2010-11-12'
+                                            content=[
+                                                'MFriday 2010-11-12',
+                                            ]
                                         ),
                                         order=1,
                                         choice=XmlDate(2010, 11, 12),
@@ -1978,7 +2128,9 @@ obj = PublicationDelivery(
                                         id='ao:DayAsgn_2010-11-13',
                                         version='any',
                                         description=MultilingualString(
-                                            value='Saturday 2010-11-13'
+                                            content=[
+                                                'Saturday 2010-11-13',
+                                            ]
                                         ),
                                         order=1,
                                         choice=XmlDate(2010, 11, 13),
@@ -1992,7 +2144,9 @@ obj = PublicationDelivery(
                                         id='ao:DayAsgn_2010-11-14',
                                         version='any',
                                         description=MultilingualString(
-                                            value='Sunday 2010-11-14'
+                                            content=[
+                                                'Sunday 2010-11-14',
+                                            ]
                                         ),
                                         order=1,
                                         choice=XmlDate(2010, 11, 14),
@@ -2006,7 +2160,9 @@ obj = PublicationDelivery(
                                         id='ao:DayAsgn_2010-12-24',
                                         version='any',
                                         description=MultilingualString(
-                                            value='Sunday 2010-12-24'
+                                            content=[
+                                                'Sunday 2010-12-24',
+                                            ]
                                         ),
                                         order=1,
                                         choice=XmlDate(2010, 12, 31),
@@ -2020,7 +2176,9 @@ obj = PublicationDelivery(
                                         id='ao:DayAsgn_2010-12-25',
                                         version='any',
                                         description=MultilingualString(
-                                            value='Saturday 2010-12-25 Christams Day'
+                                            content=[
+                                                'Saturday 2010-12-25 Christams Day',
+                                            ]
                                         ),
                                         order=1,
                                         choice=XmlDate(2010, 12, 25),
@@ -2034,7 +2192,9 @@ obj = PublicationDelivery(
                                         id='ao:DayAsgn_2010-12-27',
                                         version='any',
                                         description=MultilingualString(
-                                            value='Monday 2010-12-27 (Christjmas Day displacement holiday)'
+                                            content=[
+                                                'Monday 2010-12-27 (Christjmas Day displacement holiday)',
+                                            ]
                                         ),
                                         order=1,
                                         choice=XmlDate(2010, 12, 27),
@@ -2048,7 +2208,9 @@ obj = PublicationDelivery(
                                         id='ao:DayAsgn_2010-12-31',
                                         version='any',
                                         description=MultilingualString(
-                                            value='Friday 2010-12-31  New Years eve'
+                                            content=[
+                                                'Friday 2010-12-31  New Years eve',
+                                            ]
                                         ),
                                         order=1,
                                         choice=XmlDate(2010, 12, 31),
@@ -2062,7 +2224,9 @@ obj = PublicationDelivery(
                                         id='ao:DayAsgn_2011-01-01',
                                         version='any',
                                         description=MultilingualString(
-                                            value='Saturday  2011-01-01 New Years day'
+                                            content=[
+                                                'Saturday  2011-01-01 New Years day',
+                                            ]
                                         ),
                                         order=1,
                                         choice=XmlDate(2011, 1, 1),
@@ -2076,7 +2240,9 @@ obj = PublicationDelivery(
                                         id='ao:DayAsgn_2011-01-03',
                                         version='any',
                                         description=MultilingualString(
-                                            value='Satuurday  2011-01-03 New Years day displacement'
+                                            content=[
+                                                'Satuurday  2011-01-03 New Years day displacement',
+                                            ]
                                         ),
                                         order=1,
                                         choice=XmlDate(2011, 1, 3),
@@ -2090,7 +2256,9 @@ obj = PublicationDelivery(
                                         id='ao:DayAsgn_>2011-04-22',
                                         version='any',
                                         description=MultilingualString(
-                                            value='Friday 2011-04-22 Good Friday'
+                                            content=[
+                                                'Friday 2011-04-22 Good Friday',
+                                            ]
                                         ),
                                         order=1,
                                         choice=XmlDate(2011, 4, 22),
@@ -2104,7 +2272,9 @@ obj = PublicationDelivery(
                                         id='ao:DayAsgn_>2011-04-24',
                                         version='any',
                                         description=MultilingualString(
-                                            value='Sunday 2011-04-24 Easter Sunday'
+                                            content=[
+                                                'Sunday 2011-04-24 Easter Sunday',
+                                            ]
                                         ),
                                         order=1,
                                         choice=XmlDate(2011, 4, 24),
@@ -2118,7 +2288,9 @@ obj = PublicationDelivery(
                                         id='ao:DayAsgn_>2011-04-25',
                                         version='any',
                                         description=MultilingualString(
-                                            value='Monday 2011-04-25 Easter Monday'
+                                            content=[
+                                                'Monday 2011-04-25 Easter Monday',
+                                            ]
                                         ),
                                         order=1,
                                         choice=XmlDate(2011, 4, 25),
@@ -2132,7 +2304,9 @@ obj = PublicationDelivery(
                                         id='ao:DayAsgn_2011-04-29',
                                         version='any',
                                         description=MultilingualString(
-                                            value='Friday2011-04-29'
+                                            content=[
+                                                'Friday2011-04-29',
+                                            ]
                                         ),
                                         order=1,
                                         choice=XmlDate(2011, 4, 29),
@@ -2146,7 +2320,9 @@ obj = PublicationDelivery(
                                         id='ao:DayAsgn_2011-04-30',
                                         version='any',
                                         description=MultilingualString(
-                                            value='Saturday 2011-04-30'
+                                            content=[
+                                                'Saturday 2011-04-30',
+                                            ]
                                         ),
                                         order=1,
                                         choice=OperatingDayRef(

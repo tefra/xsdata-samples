@@ -4,8 +4,8 @@ from collections.abc import Sequence
 from dataclasses import dataclass, field
 
 from .access_space_ref import AccessSpaceRef
-from .all_vehicle_modes_of_transport_enumeration import (
-    AllVehicleModesOfTransportEnumeration,
+from .all_public_transport_modes_enumeration import (
+    AllPublicTransportModesEnumeration,
 )
 from .authority_ref import AuthorityRef
 from .boarding_position_ref import BoardingPositionRef
@@ -22,6 +22,7 @@ from .point_of_interest_ref import PointOfInterestRef
 from .point_of_interest_space_ref import PointOfInterestSpaceRef
 from .point_ref_structure import PointRefStructure
 from .quay_ref import QuayRef
+from .recharging_station_ref import RechargingStationRef
 from .scheduled_stop_point_ref_structure import ScheduledStopPointRefStructure
 from .stop_area_ref_structure import StopAreaRefStructure
 from .stop_place_entrance_ref import StopPlaceEntranceRef
@@ -37,7 +38,7 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class SiteConnectionEndStructure:
-    transport_mode: AllVehicleModesOfTransportEnumeration | None = field(
+    transport_mode: AllPublicTransportModesEnumeration | None = field(
         default=None,
         metadata={
             "name": "TransportMode",
@@ -85,6 +86,7 @@ class SiteConnectionEndStructure:
         | PointOfInterestRef
         | PointOfInterestSpaceRef
         | PointOfInterestEntranceRef
+        | RechargingStationRef
         | ParkingRef
         | VehiclePoolingParkingAreaRef
         | VehicleSharingParkingAreaRef
@@ -149,6 +151,11 @@ class SiteConnectionEndStructure:
                     "namespace": "http://www.netex.org.uk/netex",
                 },
                 {
+                    "name": "RechargingStationRef",
+                    "type": RechargingStationRef,
+                    "namespace": "http://www.netex.org.uk/netex",
+                },
+                {
                     "name": "ParkingRef",
                     "type": ParkingRef,
                     "namespace": "http://www.netex.org.uk/netex",
@@ -189,7 +196,7 @@ class SiteConnectionEndStructure:
                     "namespace": "http://www.netex.org.uk/netex",
                 },
             ),
-            "max_occurs": 8,
+            "max_occurs": 9,
         },
     )
     authority_ref_or_operator_ref_or_operator_view: (

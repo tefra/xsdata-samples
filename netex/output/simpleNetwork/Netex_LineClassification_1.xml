@@ -1,0 +1,95 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<PublicationDelivery xmlns="http://www.netex.org.uk/netex" xmlns:siri="http://www.siri.org.uk/siri" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:gml="http://www.opengis.net/gml/3.2">
+  <PublicationTimestamp>2010-12-17T09:30:47Z</PublicationTimestamp>
+  <ParticipantRef>SYS001</ParticipantRef>
+  <PublicationRequest>
+    <RequestTimestamp>2010-12-17T09:30:47Z</RequestTimestamp>
+    <ParticipantRef>SYS002</ParticipantRef>
+    <topics>
+      <NetworkFrameTopic>
+        <Current/>
+        <InfrastructureFrameRef ref="mybus:ifwkf001">REQUEST</InfrastructureFrameRef>
+        <ServiceFrameRef ref="mybus:ntwkf001">REQUEST</ServiceFrameRef>
+      </NetworkFrameTopic>
+    </topics>
+  </PublicationRequest>
+  <PublicationRefreshInterval>P7D</PublicationRefreshInterval>
+  <Description>Netex basic Versioning Example Step 05</Description>
+  <dataObjects>
+    <CompositeFrame id="mybus:SVC_01@composite" version="1">
+      <codespaces>
+        <Codespace id="mybus">
+          <Xmlns>mybus</Xmlns>
+          <XmlnsUrl>http://www.mybuses.eu/stuff</XmlnsUrl>
+          <Description>My buses</Description>
+        </Codespace>
+        <Codespace id="hde">
+          <Xmlns>hde</Xmlns>
+          <XmlnsUrl>http://www.halt.de/</XmlnsUrl>
+          <Description>Stop data  data</Description>
+        </Codespace>
+        <Codespace id="gis">
+          <Xmlns>gis</Xmlns>
+          <XmlnsUrl>http://www.gisdata.com/data</XmlnsUrl>
+          <Description>GIS   data</Description>
+        </Codespace>
+      </codespaces>
+      <frames>
+        <ServiceFrame id="mybus:LineClassiifactionExample" version="1.0">
+          <lines>
+            <Line id="mybus:0066" version="any">
+              <Name>Private School bus Line</Name>
+              <TransportMode>bus</TransportMode>
+              <TransportSubmode>
+                <BusSubmode>schoolBus</BusSubmode>
+              </TransportSubmode>
+              <PublicCode>SB11</PublicCode>
+              <OperatorRef ref="mybus:Org_TL001" versionRef="EXTERNAL"/>
+              <LineType>local</LineType>
+              <RestrictedLine>true</RestrictedLine>
+              <UserTypes>schoolPupil</UserTypes>
+              <Monitored>true</Monitored>
+              <Presentation>
+                <ColourName>yellow</ColourName>
+              </Presentation>
+              <AccessibilityAssessment id="mybus:0066" version="any">
+                <MobilityImpairedAccess>true</MobilityImpairedAccess>
+                <limitations>
+                  <AccessibilityLimitation id="mybus:0066" version="any">
+                    <WheelchairAccess>true</WheelchairAccess>
+                  </AccessibilityLimitation>
+                </limitations>
+              </AccessibilityAssessment>
+              <bookingArrangements>
+                <BookingArrangement id="mybus:0066" version="any">
+                  <BookingContact>
+                    <ContactPerson>Miss S. Place</ContactPerson>
+                    <Email>busbook@bigschool.edu</Email>
+                    <Phone>+331234567</Phone>
+                  </BookingContact>
+                </BookingArrangement>
+              </bookingArrangements>
+            </Line>
+            <Line id="morail:05" version="any">
+              <Name>Motor rail Line 5</Name>
+              <TransportMode>rail</TransportMode>
+              <TransportSubmode>
+                <RailSubmode>carTransportRailService</RailSubmode>
+              </TransportSubmode>
+              <PublicCode>MOTORAIL5</PublicCode>
+              <OperatorRef ref="mybus:Org_TL001" versionRef="EXTERNAL"/>
+              <LineType>longDistance</LineType>
+              <AccessModes>motorcycle car</AccessModes>
+              <Presentation>
+                <ColourName>blue</ColourName>
+              </Presentation>
+              <PaymentMethods>creditCard debitCard epayDevice mobileApp</PaymentMethods>
+              <PurchaseMoment>inAdvanceOnly</PurchaseMoment>
+            </Line>
+          </lines>
+        </ServiceFrame>
+      </frames>
+    </CompositeFrame>
+  </dataObjects>
+</PublicationDelivery>
+

@@ -3,12 +3,17 @@ from __future__ import annotations
 from dataclasses import dataclass, field
 
 from .blacklists_in_frame_rel_structure import BlacklistsInFrameRelStructure
+from .booking_arrangements_in_frame_rel_structure import (
+    BookingArrangementsInFrameRelStructure,
+)
 from .common_version_frame_structure import CommonVersionFrameStructure
 from .contacts_rel_structure import ContactsRelStructure
+from .contracts_in_frame_rel_structure import ContractsInFrameRelStructure
 from .control_centres_in_frame_rel_structure import (
     ControlCentresInFrameRelStructure,
 )
 from .data_sources_in_frame_rel_structure import DataSourcesInFrameRelStructure
+from .deck_plans_rel_structure import DeckPlansRelStructure
 from .equipments_in_frame_rel_structure import EquipmentsInFrameRelStructure
 from .group_of_entities_in_frame_rel_structure import (
     GroupOfEntitiesInFrameRelStructure,
@@ -30,8 +35,14 @@ from .responsibility_roles_in_frame_rel_structure import (
 from .responsibility_sets_in_frame_rel_structure import (
     ResponsibilitySetsInFrameRelStructure,
 )
+from .rolling_stock_inventories_rel_structure import (
+    RollingStockInventoriesRelStructure,
+)
 from .schematic_maps_in_frame_rel_structure import (
     SchematicMapsInFrameRelStructure,
+)
+from .service_booking_arrangements_in_frame_rel_structure import (
+    ServiceBookingArrangementsInFrameRelStructure,
 )
 from .service_facility_sets_in_frame_rel_structure import (
     ServiceFacilitySetsInFrameRelStructure,
@@ -39,11 +50,14 @@ from .service_facility_sets_in_frame_rel_structure import (
 from .site_facility_sets_in_frame_rel_structure import (
     SiteFacilitySetsInFrameRelStructure,
 )
+from .train_element_types_in_frame_rel_structure import (
+    TrainElementTypesInFrameRelStructure,
+)
 from .types_of_value_in_frame_rel_structure import (
     TypesOfValueInFrameRelStructure,
 )
-from .vehicle_equipmen_profiles_in_frame_rel_structure import (
-    VehicleEquipmenProfilesInFrameRelStructure,
+from .vehicle_equipment_profiles_in_frame_rel_structure import (
+    VehicleEquipmentProfilesInFrameRelStructure,
 )
 from .vehicle_model_profiles_in_frame_rel_structure import (
     VehicleModelProfilesInFrameRelStructure,
@@ -88,6 +102,13 @@ class ResourceFrameVersionFrameStructure(CommonVersionFrameStructure):
         default=None,
         metadata={
             "name": "responsibilitySets",
+            "type": "Element",
+            "namespace": "http://www.netex.org.uk/netex",
+        },
+    )
+    contracts: ContractsInFrameRelStructure | None = field(
+        default=None,
+        metadata={
             "type": "Element",
             "namespace": "http://www.netex.org.uk/netex",
         },
@@ -198,7 +219,7 @@ class ResourceFrameVersionFrameStructure(CommonVersionFrameStructure):
         },
     )
     vehicle_equipment_profiles: (
-        VehicleEquipmenProfilesInFrameRelStructure | None
+        VehicleEquipmentProfilesInFrameRelStructure | None
     ) = field(
         default=None,
         metadata={
@@ -217,9 +238,35 @@ class ResourceFrameVersionFrameStructure(CommonVersionFrameStructure):
             },
         )
     )
+    train_element_types: TrainElementTypesInFrameRelStructure | None = field(
+        default=None,
+        metadata={
+            "name": "trainElementTypes",
+            "type": "Element",
+            "namespace": "http://www.netex.org.uk/netex",
+        },
+    )
     vehicles: VehiclesInFrameRelStructure | None = field(
         default=None,
         metadata={
+            "type": "Element",
+            "namespace": "http://www.netex.org.uk/netex",
+        },
+    )
+    rolling_stock_inventories: RollingStockInventoriesRelStructure | None = (
+        field(
+            default=None,
+            metadata={
+                "name": "rollingStockInventories",
+                "type": "Element",
+                "namespace": "http://www.netex.org.uk/netex",
+            },
+        )
+    )
+    deck_plans: DeckPlansRelStructure | None = field(
+        default=None,
+        metadata={
+            "name": "deckPlans",
             "type": "Element",
             "namespace": "http://www.netex.org.uk/netex",
         },
@@ -257,6 +304,26 @@ class ResourceFrameVersionFrameStructure(CommonVersionFrameStructure):
     whitelists: WhitelistsInFrameRelStructure | None = field(
         default=None,
         metadata={
+            "type": "Element",
+            "namespace": "http://www.netex.org.uk/netex",
+        },
+    )
+    booking_arrangements: BookingArrangementsInFrameRelStructure | None = (
+        field(
+            default=None,
+            metadata={
+                "name": "bookingArrangements",
+                "type": "Element",
+                "namespace": "http://www.netex.org.uk/netex",
+            },
+        )
+    )
+    service_booking_arrangements: (
+        ServiceBookingArrangementsInFrameRelStructure | None
+    ) = field(
+        default=None,
+        metadata={
+            "name": "serviceBookingArrangements",
             "type": "Element",
             "namespace": "http://www.netex.org.uk/netex",
         },

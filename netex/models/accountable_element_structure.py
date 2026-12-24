@@ -1,6 +1,7 @@
 from __future__ import annotations
 
 from dataclasses import dataclass, field
+from decimal import Decimal
 
 from xsdata.models.datatype import XmlDuration
 
@@ -28,7 +29,7 @@ class AccountableElementStructure(DataManagedObjectStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    accounting_factor: XmlDuration | None = field(
+    accounting_factor: Decimal | None = field(
         default=None,
         metadata={
             "name": "AccountingFactor",

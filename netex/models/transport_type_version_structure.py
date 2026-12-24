@@ -1,12 +1,14 @@
 from __future__ import annotations
 
+from collections.abc import Sequence
 from dataclasses import dataclass, field
 from decimal import Decimal
 from typing import ForwardRef
 
-from .all_vehicle_modes_of_transport_enumeration import (
-    AllVehicleModesOfTransportEnumeration,
+from .all_public_transport_modes_enumeration import (
+    AllPublicTransportModesEnumeration,
 )
+from .deck_plan_ref import DeckPlanRef
 from .entity_in_version_structure import DataManagedObjectStructure
 from .fuel_type_enumeration import FuelTypeEnumeration
 from .multilingual_string import MultilingualString
@@ -80,12 +82,30 @@ class TransportTypeVersionStructure(DataManagedObjectStructure):
             "empty_value": "true",
         },
     )
+    propulsion_types: Sequence[PropulsionTypeEnumeration] = field(
+        default_factory=list,
+        metadata={
+            "name": "PropulsionTypes",
+            "type": "Element",
+            "namespace": "http://www.netex.org.uk/netex",
+            "tokens": True,
+        },
+    )
     propulsion_type: PropulsionTypeEnumeration | None = field(
         default=None,
         metadata={
             "name": "PropulsionType",
             "type": "Element",
             "namespace": "http://www.netex.org.uk/netex",
+        },
+    )
+    fuel_types: Sequence[FuelTypeEnumeration] = field(
+        default_factory=list,
+        metadata={
+            "name": "FuelTypes",
+            "type": "Element",
+            "namespace": "http://www.netex.org.uk/netex",
+            "tokens": True,
         },
     )
     fuel_type_or_type_of_fuel: (
@@ -122,7 +142,15 @@ class TransportTypeVersionStructure(DataManagedObjectStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    transport_mode: AllVehicleModesOfTransportEnumeration | None = field(
+    maximum_velocity: Decimal | None = field(
+        default=None,
+        metadata={
+            "name": "MaximumVelocity",
+            "type": "Element",
+            "namespace": "http://www.netex.org.uk/netex",
+        },
+    )
+    transport_mode: AllPublicTransportModesEnumeration | None = field(
         default=None,
         metadata={
             "name": "TransportMode",
@@ -134,6 +162,14 @@ class TransportTypeVersionStructure(DataManagedObjectStructure):
         default=None,
         metadata={
             "name": "PassengerCapacity",
+            "type": "Element",
+            "namespace": "http://www.netex.org.uk/netex",
+        },
+    )
+    deck_plan_ref: DeckPlanRef | None = field(
+        default=None,
+        metadata={
+            "name": "DeckPlanRef",
             "type": "Element",
             "namespace": "http://www.netex.org.uk/netex",
         },

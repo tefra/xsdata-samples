@@ -9,6 +9,7 @@ from .monitored_vehicle_sharing_parking_bay_ref import (
 from .parking_bay_ref import ParkingBayRef
 from .parking_bay_status_enumeration import ParkingBayStatusEnumeration
 from .parking_bay_status_ref import ParkingBayStatusRef
+from .recharging_bay_ref import RechargingBayRef
 from .vehicle_pooling_parking_bay_ref import VehiclePoolingParkingBayRef
 from .vehicle_sharing_parking_bay_ref import VehicleSharingParkingBayRef
 
@@ -24,6 +25,7 @@ class ParkingBayConditionVersionStructure(LogEntryVersionStructure):
         VehiclePoolingParkingBayRef
         | MonitoredVehicleSharingParkingBayRef
         | VehicleSharingParkingBayRef
+        | RechargingBayRef
         | ParkingBayRef
         | None
     ) = field(
@@ -44,6 +46,11 @@ class ParkingBayConditionVersionStructure(LogEntryVersionStructure):
                 {
                     "name": "VehicleSharingParkingBayRef",
                     "type": VehicleSharingParkingBayRef,
+                    "namespace": "http://www.netex.org.uk/netex",
+                },
+                {
+                    "name": "RechargingBayRef",
+                    "type": RechargingBayRef,
                     "namespace": "http://www.netex.org.uk/netex",
                 },
                 {

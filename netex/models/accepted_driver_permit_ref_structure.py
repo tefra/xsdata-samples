@@ -1,7 +1,10 @@
 from __future__ import annotations
 
-from dataclasses import dataclass
+from dataclasses import dataclass, field
 
+from .name_of_class_accepted_driver_permit_ref_structure_type import (
+    NameOfClassAcceptedDriverPermitRefStructureType,
+)
 from .type_of_value_ref_structure import TypeOfValueRefStructure
 
 __NAMESPACE__ = "http://www.netex.org.uk/netex"
@@ -9,4 +12,10 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class AcceptedDriverPermitRefStructure(TypeOfValueRefStructure):
-    pass
+    name_of_ref_class: NameOfClassAcceptedDriverPermitRefStructureType = field(
+        default=NameOfClassAcceptedDriverPermitRefStructureType.ACCEPTED_DRIVER_PERMIT,
+        metadata={
+            "name": "nameOfRefClass",
+            "type": "Attribute",
+        },
+    )

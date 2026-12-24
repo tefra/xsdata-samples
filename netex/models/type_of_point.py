@@ -12,11 +12,8 @@ class TypeOfPoint(TypeOfPointValueStructure):
     class Meta:
         namespace = "http://www.netex.org.uk/netex"
 
-    name_of_classified_entity_class: str = field(
-        init=False,
-        default="Point",
+    id: str = field(
         metadata={
-            "name": "nameOfClassifiedEntityClass",
             "type": "Attribute",
-        },
+        }
     )

@@ -1,6 +1,6 @@
 from decimal import Decimal
 from netex.models.all_modes_enumeration import AllModesEnumeration
-from netex.models.all_vehicle_modes_of_transport_enumeration import AllVehicleModesOfTransportEnumeration
+from netex.models.all_public_transport_modes_enumeration import AllPublicTransportModesEnumeration
 from netex.models.authority import Authority
 from netex.models.authority_ref import AuthorityRef
 from netex.models.codespace import Codespace
@@ -33,6 +33,7 @@ from netex.models.multilingual_string import MultilingualString
 from netex.models.network_frame_topic_structure import NetworkFrameTopicStructure
 from netex.models.organisations_in_frame_rel_structure import OrganisationsInFrameRelStructure
 from netex.models.participant_ref import ParticipantRef
+from netex.models.public_code_structure import PublicCodeStructure
 from netex.models.publication_delivery import PublicationDelivery
 from netex.models.publication_request_structure import PublicationRequestStructure
 from netex.models.resource_frame import ResourceFrame
@@ -47,9 +48,7 @@ from netex.models.timetable_frame_ref import TimetableFrameRef
 from netex.models.timing_point_status_enumeration import TimingPointStatusEnumeration
 from netex.models.transfer_duration_structure import TransferDurationStructure
 from netex.models.transfers_in_frame_rel_structure import TransfersInFrameRelStructure
-from netex.models.vehicle_mode_enumeration import VehicleModeEnumeration
 from netex.models.version_frame_defaults_structure import VersionFrameDefaultsStructure
-from netex.models.version_ref_structure import VersionRefStructure
 from xsdata.models.datatype import XmlDateTime
 from xsdata.models.datatype import XmlDuration
 
@@ -68,7 +67,7 @@ obj = PublicationDelivery(
             network_frame_topic=[
                 NetworkFrameTopicStructure(
                     choice=NetworkFrameTopicStructure.SelectionValidityConditions(
-                        validity_condition=[
+                        validity_condition_dummy=[
                             AvailabilityCondition(
                                 id='hde:CAL_02',
                                 version='any',
@@ -88,7 +87,9 @@ obj = PublicationDelivery(
     ),
     publication_refresh_interval=XmlDuration("P1M"),
     description=MultilingualString(
-        value='Example  of simple intyerchange rulkes'
+        content=[
+            'Example  of simple intyerchange rulkes',
+        ]
     ),
     data_objects=DataObjectsRelStructure(
         choice=[
@@ -101,13 +102,21 @@ obj = PublicationDelivery(
                             id='mybus',
                             xmlns='mybus',
                             xmlns_url='http://www.mybuses.eu/stuff',
-                            description='My buses'
+                            description=MultilingualString(
+                                content=[
+                                    'My buses',
+                                ]
+                            )
                         ),
                         Codespace(
                             id='hde',
                             xmlns='hde',
                             xmlns_url='http://www.halt.de/',
-                            description='Stop data  data'
+                            description=MultilingualString(
+                                content=[
+                                    'Stop data  data',
+                                ]
+                            )
                         ),
                     ]
                 ),
@@ -123,7 +132,9 @@ obj = PublicationDelivery(
                             id='mybus:svf_12',
                             version='1',
                             name=MultilingualString(
-                                value='Stops for Winter timetable for route 24 '
+                                content=[
+                                    'Stops for Winter timetable for route 24 ',
+                                ]
                             ),
                             directions=DirectionsInFrameRelStructure(
                                 direction=[
@@ -131,171 +142,235 @@ obj = PublicationDelivery(
                                         id='mybus:DR_hbf',
                                         version='any',
                                         name=MultilingualString(
-                                            value='Main Station'
+                                            content=[
+                                                'Main Station',
+                                            ]
                                         ),
                                         short_name=MultilingualString(
-                                            value='HBFd'
+                                            content=[
+                                                'HBFd',
+                                            ]
                                         )
                                     ),
                                     Direction(
                                         id='mybus:DR_Lake',
                                         version='any',
                                         name=MultilingualString(
-                                            value='Lake'
+                                            content=[
+                                                'Lake',
+                                            ]
                                         )
                                     ),
                                     Direction(
                                         id='mybus:DR_Forest',
                                         version='any',
                                         name=MultilingualString(
-                                            value='Forest'
+                                            content=[
+                                                'Forest',
+                                            ]
                                         )
                                     ),
                                     Direction(
                                         id='mybus:DR_MarketHall',
                                         version='any',
                                         name=MultilingualString(
-                                            value='Market Hall'
+                                            content=[
+                                                'Market Hall',
+                                            ]
                                         )
                                     ),
                                     Direction(
                                         id='mybus:DR_Museum',
                                         version='any',
                                         name=MultilingualString(
-                                            value='Museum'
+                                            content=[
+                                                'Museum',
+                                            ]
                                         )
                                     ),
                                     Direction(
                                         id='mybus:DR_Tower',
                                         version='any',
                                         name=MultilingualString(
-                                            value='Tower'
+                                            content=[
+                                                'Tower',
+                                            ]
                                         )
                                     ),
                                     Direction(
                                         id='mybus:DR_TownHall',
                                         version='any',
                                         name=MultilingualString(
-                                            value='Town Hall'
+                                            content=[
+                                                'Town Hall',
+                                            ]
                                         )
                                     ),
                                     Direction(
                                         id='mybus:DR_Outskirts',
                                         version='any',
                                         name=MultilingualString(
-                                            value='Outskirts'
+                                            content=[
+                                                'Outskirts',
+                                            ]
                                         )
                                     ),
                                     Direction(
                                         id='mybus:DR_Opera',
                                         version='any',
                                         name=MultilingualString(
-                                            value='Opera'
+                                            content=[
+                                                'Opera',
+                                            ]
                                         )
                                     ),
                                     Direction(
                                         id='mybus:DR_IndustrieparkWest',
                                         version='any',
                                         name=MultilingualString(
-                                            value='Industriepark West'
+                                            content=[
+                                                'Industriepark West',
+                                            ]
                                         )
                                     ),
                                     Direction(
                                         id='mybus:DR_CarPArk',
                                         version='any',
                                         name=MultilingualString(
-                                            value='Car Park'
+                                            content=[
+                                                'Car Park',
+                                            ]
                                         )
                                     ),
                                     Direction(
                                         id='mybus:DR_Stadium',
                                         version='any',
                                         name=MultilingualString(
-                                            value='Stadium'
+                                            content=[
+                                                'Stadium',
+                                            ]
                                         )
                                     ),
                                     Direction(
                                         id='mybus:DR_Hospital',
                                         version='any',
                                         name=MultilingualString(
-                                            value='Hospital'
+                                            content=[
+                                                'Hospital',
+                                            ]
                                         )
                                     ),
                                 ]
                             ),
                             lines=LinesInFrameRelStructure(
-                                line=[
+                                line_dummy=[
                                     Line(
                                         id='mybus:LN_1',
                                         version='any',
                                         name=MultilingualString(
-                                            value='Line 1  Lake to Forest'
+                                            content=[
+                                                'Line 1  Lake to Forest',
+                                            ]
                                         ),
                                         short_name=MultilingualString(
-                                            value='Line 1'
+                                            content=[
+                                                'Line 1',
+                                            ]
                                         ),
-                                        transport_mode=AllVehicleModesOfTransportEnumeration.BUS,
-                                        public_code='1'
+                                        transport_mode=AllPublicTransportModesEnumeration.BUS,
+                                        public_code=PublicCodeStructure(
+                                            value='1'
+                                        )
                                     ),
                                     Line(
                                         id='mybus:LN_2',
                                         version='any',
                                         name=MultilingualString(
-                                            value='Line 2  Market hall to Museum'
+                                            content=[
+                                                'Line 2  Market hall to Museum',
+                                            ]
                                         ),
                                         short_name=MultilingualString(
-                                            value='Line 2'
+                                            content=[
+                                                'Line 2',
+                                            ]
                                         ),
-                                        transport_mode=AllVehicleModesOfTransportEnumeration.BUS,
-                                        public_code='2'
+                                        transport_mode=AllPublicTransportModesEnumeration.BUS,
+                                        public_code=PublicCodeStructure(
+                                            value='2'
+                                        )
                                     ),
                                     Line(
                                         id='mybus:LN_3',
                                         version='any',
                                         name=MultilingualString(
-                                            value='Line 3 Tower to Town Hall'
+                                            content=[
+                                                'Line 3 Tower to Town Hall',
+                                            ]
                                         ),
                                         short_name=MultilingualString(
-                                            value='Line 3'
+                                            content=[
+                                                'Line 3',
+                                            ]
                                         ),
-                                        transport_mode=AllVehicleModesOfTransportEnumeration.BUS,
-                                        public_code='3'
+                                        transport_mode=AllPublicTransportModesEnumeration.BUS,
+                                        public_code=PublicCodeStructure(
+                                            value='3'
+                                        )
                                     ),
                                     Line(
                                         id='mybus:LN_4',
                                         version='any',
                                         name=MultilingualString(
-                                            value='Line 4  Outskirts to Opera'
+                                            content=[
+                                                'Line 4  Outskirts to Opera',
+                                            ]
                                         ),
                                         short_name=MultilingualString(
-                                            value='Line 5'
+                                            content=[
+                                                'Line 5',
+                                            ]
                                         ),
-                                        transport_mode=AllVehicleModesOfTransportEnumeration.BUS,
-                                        public_code='5'
+                                        transport_mode=AllPublicTransportModesEnumeration.BUS,
+                                        public_code=PublicCodeStructure(
+                                            value='5'
+                                        )
                                     ),
                                     Line(
                                         id='mybus:LN_5',
                                         version='any',
                                         name=MultilingualString(
-                                            value='Line 5 IndustriePark West  to Carparkl'
+                                            content=[
+                                                'Line 5 IndustriePark West  to Carparkl',
+                                            ]
                                         ),
                                         short_name=MultilingualString(
-                                            value='Line 5'
+                                            content=[
+                                                'Line 5',
+                                            ]
                                         ),
-                                        transport_mode=AllVehicleModesOfTransportEnumeration.BUS,
-                                        public_code='5'
+                                        transport_mode=AllPublicTransportModesEnumeration.BUS,
+                                        public_code=PublicCodeStructure(
+                                            value='5'
+                                        )
                                     ),
                                     Line(
                                         id='mybus:LN_6',
                                         version='any',
                                         name=MultilingualString(
-                                            value='Line 6 Stadium to Hospitall'
+                                            content=[
+                                                'Line 6 Stadium to Hospitall',
+                                            ]
                                         ),
                                         short_name=MultilingualString(
-                                            value='Line 6'
+                                            content=[
+                                                'Line 6',
+                                            ]
                                         ),
-                                        transport_mode=AllVehicleModesOfTransportEnumeration.BUS,
-                                        public_code='6'
+                                        transport_mode=AllPublicTransportModesEnumeration.BUS,
+                                        public_code=PublicCodeStructure(
+                                            value='6'
+                                        )
                                     ),
                                 ]
                             ),
@@ -305,7 +380,9 @@ obj = PublicationDelivery(
                                         id='mybus:SSP_025',
                                         version='any',
                                         name=MultilingualString(
-                                            value='Main Station'
+                                            content=[
+                                                'Main Station',
+                                            ]
                                         ),
                                         location=LocationStructure2(
                                             longitude=Decimal('53.0000'),
@@ -313,20 +390,24 @@ obj = PublicationDelivery(
                                         ),
                                         timing_point_status=TimingPointStatusEnumeration.TIMING_POINT,
                                         short_name=MultilingualString(
-                                            value='Main Station'
+                                            content=[
+                                                'Main Station',
+                                            ]
                                         ),
                                         stop_type=StopTypeEnumeration.RAIL_STATION,
                                         vehicle_modes=[
-                                            VehicleModeEnumeration.RAIL,
-                                            VehicleModeEnumeration.BUS,
-                                            VehicleModeEnumeration.BUS,
+                                            AllPublicTransportModesEnumeration.RAIL,
+                                            AllPublicTransportModesEnumeration.BUS,
+                                            AllPublicTransportModesEnumeration.BUS,
                                         ]
                                     ),
                                     ScheduledStopPoint(
                                         id='mybus:SSP_002',
                                         version='any',
                                         name=MultilingualString(
-                                            value='Bravo Street'
+                                            content=[
+                                                'Bravo Street',
+                                            ]
                                         ),
                                         location=LocationStructure2(
                                             longitude=Decimal('53.2000'),
@@ -334,18 +415,22 @@ obj = PublicationDelivery(
                                         ),
                                         timing_point_status=TimingPointStatusEnumeration.TIMING_POINT,
                                         short_name=MultilingualString(
-                                            value='Bravo'
+                                            content=[
+                                                'Bravo',
+                                            ]
                                         ),
                                         stop_type=StopTypeEnumeration.ONSTREET_BUS,
                                         vehicle_modes=[
-                                            VehicleModeEnumeration.BUS,
+                                            AllPublicTransportModesEnumeration.BUS,
                                         ]
                                     ),
                                     ScheduledStopPoint(
                                         id='mybus:SSP_003',
                                         version='any',
                                         name=MultilingualString(
-                                            value='Charley Crescent'
+                                            content=[
+                                                'Charley Crescent',
+                                            ]
                                         ),
                                         location=LocationStructure2(
                                             longitude=Decimal('53.3000'),
@@ -353,18 +438,22 @@ obj = PublicationDelivery(
                                         ),
                                         timing_point_status=TimingPointStatusEnumeration.TIMING_POINT,
                                         short_name=MultilingualString(
-                                            value='Charley'
+                                            content=[
+                                                'Charley',
+                                            ]
                                         ),
                                         stop_type=StopTypeEnumeration.ONSTREET_BUS,
                                         vehicle_modes=[
-                                            VehicleModeEnumeration.BUS,
+                                            AllPublicTransportModesEnumeration.BUS,
                                         ]
                                     ),
                                     ScheduledStopPoint(
                                         id='mybus:SSP_011',
                                         version='any',
                                         name=MultilingualString(
-                                            value='Park Lane'
+                                            content=[
+                                                'Park Lane',
+                                            ]
                                         ),
                                         location=LocationStructure2(
                                             longitude=Decimal('53.34000'),
@@ -372,18 +461,22 @@ obj = PublicationDelivery(
                                         ),
                                         timing_point_status=TimingPointStatusEnumeration.TIMING_POINT,
                                         short_name=MultilingualString(
-                                            value='Park Lane'
+                                            content=[
+                                                'Park Lane',
+                                            ]
                                         ),
                                         stop_type=StopTypeEnumeration.ONSTREET_BUS,
                                         vehicle_modes=[
-                                            VehicleModeEnumeration.BUS,
+                                            AllPublicTransportModesEnumeration.BUS,
                                         ]
                                     ),
                                     ScheduledStopPoint(
                                         id='mybus:SSP_012',
                                         version='any',
                                         name=MultilingualString(
-                                            value='Hospital'
+                                            content=[
+                                                'Hospital',
+                                            ]
                                         ),
                                         location=LocationStructure2(
                                             longitude=Decimal('53.34000'),
@@ -391,11 +484,13 @@ obj = PublicationDelivery(
                                         ),
                                         timing_point_status=TimingPointStatusEnumeration.TIMING_POINT,
                                         short_name=MultilingualString(
-                                            value='Hospital   '
+                                            content=[
+                                                'Hospital   ',
+                                            ]
                                         ),
                                         stop_type=StopTypeEnumeration.ONSTREET_BUS,
                                         vehicle_modes=[
-                                            VehicleModeEnumeration.BUS,
+                                            AllPublicTransportModesEnumeration.BUS,
                                         ]
                                     ),
                                 ]
@@ -406,7 +501,9 @@ obj = PublicationDelivery(
                                         id='mybus:CX_25',
                                         version='any',
                                         name=MultilingualString(
-                                            value='Connect at Main station'
+                                            content=[
+                                                'Connect at Main station',
+                                            ]
                                         ),
                                         transfer_duration=TransferDurationStructure(
                                             default_duration=XmlDuration("PT5M")
@@ -441,7 +538,9 @@ obj = PublicationDelivery(
                                             id='hde:Cnd001',
                                             version='any',
                                             description=MultilingualString(
-                                                value='Sept  to March'
+                                                content=[
+                                                    'Sept  to March',
+                                                ]
                                             ),
                                             from_date=XmlDateTime(2010, 11, 1, 0, 0, 0, 0, 0),
                                             to_date=XmlDateTime(2011, 3, 31, 0, 0, 0, 0, 0)
@@ -451,12 +550,9 @@ obj = PublicationDelivery(
                             ],
                             version='2',
                             name=MultilingualString(
-                                value='Winter timetable for route 23 outbound'
-                            ),
-                            baseline_version_frame_ref=VersionRefStructure(
-                                value='',
-                                name_of_ref_class='TimetableFrame',
-                                ref='hde:1'
+                                content=[
+                                    'Winter timetable for route 23 outbound',
+                                ]
                             ),
                             interchange_rules=InterchangeRulesInFrameRelStructure(
                                 interchange_rule=[
@@ -464,7 +560,9 @@ obj = PublicationDelivery(
                                         id='hde:IR_25_all_f',
                                         version='any',
                                         name=MultilingualString(
-                                            value='Main Station - All  inbound'
+                                            content=[
+                                                'Main Station - All  inbound',
+                                            ]
                                         ),
                                         connection_ref=ConnectionRefStructure(
                                             value='',
@@ -487,7 +585,7 @@ obj = PublicationDelivery(
                                             ref='hde:123'
                                         ),
                                         feeder_filter=InterchangeRuleParameterStructure(
-                                            transport_mode=AllVehicleModesOfTransportEnumeration.BUS,
+                                            transport_mode=AllPublicTransportModesEnumeration.BUS,
                                             all_lines_or_lines_in_direction_refs_or_line_in_direction_ref=[
                                                 EmptyType2.VALUE,
                                             ],
@@ -498,7 +596,9 @@ obj = PublicationDelivery(
                                         id='hde:IR_25_LN1_f',
                                         version='any',
                                         name=MultilingualString(
-                                            value='Main Station - Line 1 inbound Special rule'
+                                            content=[
+                                                'Main Station - Line 1 inbound Special rule',
+                                            ]
                                         ),
                                         connection_ref=ConnectionRefStructure(
                                             value='',
@@ -519,7 +619,7 @@ obj = PublicationDelivery(
                                             ref='hde:123'
                                         ),
                                         feeder_filter=InterchangeRuleParameterStructure(
-                                            transport_mode=AllVehicleModesOfTransportEnumeration.BUS,
+                                            transport_mode=AllPublicTransportModesEnumeration.BUS,
                                             all_lines_or_lines_in_direction_refs_or_line_in_direction_ref=[
                                                 LineInDirectionRef(
                                                     line_ref=LineRef(
@@ -556,7 +656,9 @@ obj = PublicationDelivery(
                                         id='hde:IR_25_all_d',
                                         version='any',
                                         name=MultilingualString(
-                                            value='Main Station - All lines outboundv '
+                                            content=[
+                                                'Main Station - All lines outboundv ',
+                                            ]
                                         ),
                                         connection_ref=ConnectionRefStructure(
                                             value='',
@@ -580,7 +682,7 @@ obj = PublicationDelivery(
                                             ref='hde:123'
                                         ),
                                         distributor_filter=InterchangeRuleParameterStructure(
-                                            transport_mode=AllVehicleModesOfTransportEnumeration.BUS,
+                                            transport_mode=AllPublicTransportModesEnumeration.BUS,
                                             all_lines_or_lines_in_direction_refs_or_line_in_direction_ref=[
                                                 EmptyType2.VALUE,
                                             ],
@@ -591,7 +693,9 @@ obj = PublicationDelivery(
                                         id='hde:IR_25_LN6_d',
                                         version='any',
                                         name=MultilingualString(
-                                            value='Main Station - Line 6 outbound '
+                                            content=[
+                                                'Main Station - Line 6 outbound ',
+                                            ]
                                         ),
                                         connection_ref=ConnectionRefStructure(
                                             value='',
@@ -615,7 +719,7 @@ obj = PublicationDelivery(
                                             ref='hde:123'
                                         ),
                                         distributor_filter=InterchangeRuleParameterStructure(
-                                            transport_mode=AllVehicleModesOfTransportEnumeration.BUS,
+                                            transport_mode=AllPublicTransportModesEnumeration.BUS,
                                             all_lines_or_lines_in_direction_refs_or_line_in_direction_ref=[
                                                 LineInDirectionRef(
                                                     line_ref=LineRef(
@@ -655,20 +759,19 @@ obj = PublicationDelivery(
                             id='hde:RS_23_O',
                             version='2',
                             name=MultilingualString(
-                                value='Resoucres'
-                            ),
-                            baseline_version_frame_ref=VersionRefStructure(
-                                value='',
-                                name_of_ref_class='ResourceFrame',
-                                ref='hde:1'
+                                content=[
+                                    'Resoucres',
+                                ]
                             ),
                             organisations=OrganisationsInFrameRelStructure(
-                                organisation_or_transport_organisation=[
+                                organisation_dummy_or_transport_organisation_dummy=[
                                     Authority(
                                         id='hde:TFO',
                                         version='101',
                                         name=MultilingualString(
-                                            value='Mission Central'
+                                            content=[
+                                                'Mission Central',
+                                            ]
                                         )
                                     ),
                                 ]
@@ -679,9 +782,11 @@ obj = PublicationDelivery(
                                         id='hde:123',
                                         version='101',
                                         name=MultilingualString(
-                                            value='Mission Central'
+                                            content=[
+                                                'Mission Central',
+                                            ]
                                         ),
-                                        organisation_ref_or_other_organisation_ref_or_transport_organisation_ref=AuthorityRef(
+                                        organisation_ref_dummy_or_other_organisation_ref_or_transport_organisation_ref=AuthorityRef(
                                             value='',
                                             version='101',
                                             ref='hde:TFO'

@@ -2,6 +2,8 @@ from __future__ import annotations
 
 from dataclasses import dataclass, field
 
+from xsdata.models.datatype import XmlDateTime
+
 from .customer_purchase_package_element_ref import (
     CustomerPurchasePackageElementRef,
 )
@@ -74,6 +76,22 @@ class CustomerPurchasePackageElementAccessVersionedChildStructure(
         default=None,
         metadata={
             "name": "AccessNumber",
+            "type": "Element",
+            "namespace": "http://www.netex.org.uk/netex",
+        },
+    )
+    start_of_validity: XmlDateTime | None = field(
+        default=None,
+        metadata={
+            "name": "StartOfValidity",
+            "type": "Element",
+            "namespace": "http://www.netex.org.uk/netex",
+        },
+    )
+    end_of_validity: XmlDateTime | None = field(
+        default=None,
+        metadata={
+            "name": "EndOfValidity",
             "type": "Element",
             "namespace": "http://www.netex.org.uk/netex",
         },

@@ -3,13 +3,15 @@ from __future__ import annotations
 from collections.abc import Sequence
 from dataclasses import dataclass, field
 
+from .all_public_transport_modes_enumeration import (
+    AllPublicTransportModesEnumeration,
+)
 from .local_service_version_structure import LocalServiceVersionStructure
 from .payment_method_enumeration import PaymentMethodEnumeration
 from .ticket_type_enumeration import TicketTypeEnumeration
 from .ticketing_service_facility_enumeration import (
     TicketingServiceFacilityEnumeration,
 )
-from .vehicle_mode_enumeration import VehicleModeEnumeration
 
 __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
@@ -19,7 +21,7 @@ class TicketingServiceVersionStructure(LocalServiceVersionStructure):
     class Meta:
         name = "TicketingService_VersionStructure"
 
-    vehicle_modes: Sequence[VehicleModeEnumeration] = field(
+    vehicle_modes: Sequence[AllPublicTransportModesEnumeration] = field(
         default_factory=list,
         metadata={
             "name": "VehicleModes",

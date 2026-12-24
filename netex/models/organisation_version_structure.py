@@ -17,7 +17,7 @@ from .organisation_parts_rel_structure import OrganisationPartsRelStructure
 from .organisation_refs_rel_structure import OrganisationRefsRelStructure
 from .organisation_type_enumeration import OrganisationTypeEnumeration
 from .private_code import PrivateCode
-from .private_code_structure import PrivateCodeStructure
+from .public_code_structure import PublicCodeStructure
 from .related_organisations_rel_structure import (
     RelatedOrganisationsRelStructure,
 )
@@ -34,7 +34,7 @@ class OrganisationVersionStructure(DataManagedObjectStructure):
     class Meta:
         name = "Organisation_VersionStructure"
 
-    public_code: PrivateCodeStructure | None = field(
+    public_code: PublicCodeStructure | None = field(
         default=None,
         metadata={
             "name": "PublicCode",
@@ -263,6 +263,13 @@ class OrganisationVersionStructure(DataManagedObjectStructure):
             },
         )
         key_list: Any = field(
+            init=False,
+            default=None,
+            metadata={
+                "type": "Ignore",
+            },
+        )
+        private_codes: Any = field(
             init=False,
             default=None,
             metadata={

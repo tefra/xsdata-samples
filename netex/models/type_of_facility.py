@@ -27,3 +27,8 @@ class TypeOfFacility(TypeOfFacilityVersionStructure):
             "type": "Ignore",
         },
     )
+    id: str = field(
+        metadata={
+            "type": "Attribute",
+        }
+    )

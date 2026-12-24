@@ -7,7 +7,7 @@ from xsdata.models.datatype import XmlTime
 from .block_ref import BlockRef
 from .entity_in_version_structure import DataManagedObjectStructure
 from .journey_part_ref_structure import JourneyPartRefStructure
-from .journey_part_refs_rel_structure import JourneyPartRefsRelStructure
+from .journey_parts_rel_structure import JourneyPartsRelStructure
 from .multilingual_string import MultilingualString
 from .scheduled_stop_point_ref_structure import ScheduledStopPointRefStructure
 from .train_block_ref import TrainBlockRef
@@ -100,7 +100,7 @@ class JourneyPartCoupleVersionStructure(DataManagedObjectStructure):
             ),
         },
     )
-    journey_parts: JourneyPartRefsRelStructure | None = field(
+    journey_parts: JourneyPartsRelStructure | None = field(
         default=None,
         metadata={
             "name": "journeyParts",
@@ -116,8 +116,9 @@ class JourneyPartCoupleVersionStructure(DataManagedObjectStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    order: int = field(
+    order: int | None = field(
+        default=None,
         metadata={
             "type": "Attribute",
-        }
+        },
     )

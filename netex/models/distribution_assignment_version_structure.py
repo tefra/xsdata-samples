@@ -13,7 +13,7 @@ from .all_public_transport_organisations_ref import (
 )
 from .all_transport_organisations_ref import AllTransportOrganisationsRef
 from .amount_of_price_unit_product_ref import AmountOfPriceUnitProductRef
-from .assignment_version_structure_2 import AssignmentVersionStructure2
+from .assignment_version_structure_dummy import AssignmentVersionStructureDummy
 from .authority_ref import AuthorityRef
 from .capped_discount_right_ref import CappedDiscountRightRef
 from .country_ref import CountryRef
@@ -53,7 +53,7 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 
 @dataclass(kw_only=True)
-class DistributionAssignmentVersionStructure(AssignmentVersionStructure2):
+class DistributionAssignmentVersionStructure(AssignmentVersionStructureDummy):
     class Meta:
         name = "DistributionAssignment_VersionStructure"
 

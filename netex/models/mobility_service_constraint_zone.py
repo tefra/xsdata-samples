@@ -1,6 +1,6 @@
 from __future__ import annotations
 
-from dataclasses import dataclass
+from dataclasses import dataclass, field
 
 from .mobility_service_constraint_zone_version_structure import (
     MobilityServiceConstraintZoneVersionStructure,
@@ -15,3 +15,9 @@ class MobilityServiceConstraintZone(
 ):
     class Meta:
         namespace = "http://www.netex.org.uk/netex"
+
+    id: str = field(
+        metadata={
+            "type": "Attribute",
+        }
+    )

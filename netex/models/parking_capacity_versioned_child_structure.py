@@ -10,9 +10,12 @@ from .parking_ref import ParkingRef
 from .parking_stay_enumeration import ParkingStayEnumeration
 from .parking_user_enumeration import ParkingUserEnumeration
 from .parking_vehicle_enumeration import ParkingVehicleEnumeration
+from .powered_train_ref import PoweredTrainRef
+from .recharging_station_ref import RechargingStationRef
 from .simple_vehicle_type_ref import SimpleVehicleTypeRef
 from .train_ref import TrainRef
 from .transport_type_ref import TransportTypeRef
+from .unpowered_train_ref import UnpoweredTrainRef
 from .vehicle_type_ref import VehicleTypeRef
 
 __NAMESPACE__ = "http://www.netex.org.uk/netex"
@@ -23,12 +26,22 @@ class ParkingCapacityVersionedChildStructure(VersionedChildStructure):
     class Meta:
         name = "ParkingCapacity_VersionedChildStructure"
 
-    parking_ref: ParkingRef | None = field(
+    parking_ref: RechargingStationRef | ParkingRef | None = field(
         default=None,
         metadata={
-            "name": "ParkingRef",
-            "type": "Element",
-            "namespace": "http://www.netex.org.uk/netex",
+            "type": "Elements",
+            "choices": (
+                {
+                    "name": "RechargingStationRef",
+                    "type": RechargingStationRef,
+                    "namespace": "http://www.netex.org.uk/netex",
+                },
+                {
+                    "name": "ParkingRef",
+                    "type": ParkingRef,
+                    "namespace": "http://www.netex.org.uk/netex",
+                },
+            ),
         },
     )
     parent_ref: ParkingPropertiesRefStructure | None = field(
@@ -63,9 +76,11 @@ class ParkingCapacityVersionedChildStructure(VersionedChildStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    transport_type_ref_or_vehicle_type_ref: (
+    transport_type_ref_or_vehicle_type_ref_or_train_ref: (
         SimpleVehicleTypeRef
         | CompoundTrainRef
+        | UnpoweredTrainRef
+        | PoweredTrainRef
         | TrainRef
         | VehicleTypeRef
         | TransportTypeRef
@@ -83,6 +98,16 @@ class ParkingCapacityVersionedChildStructure(VersionedChildStructure):
                 {
                     "name": "CompoundTrainRef",
                     "type": CompoundTrainRef,
+                    "namespace": "http://www.netex.org.uk/netex",
+                },
+                {
+                    "name": "UnpoweredTrainRef",
+                    "type": UnpoweredTrainRef,
+                    "namespace": "http://www.netex.org.uk/netex",
+                },
+                {
+                    "name": "PoweredTrainRef",
+                    "type": PoweredTrainRef,
                     "namespace": "http://www.netex.org.uk/netex",
                 },
                 {

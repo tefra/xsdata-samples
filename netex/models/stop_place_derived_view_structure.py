@@ -2,11 +2,12 @@ from __future__ import annotations
 
 from dataclasses import dataclass, field
 
-from .all_vehicle_modes_of_transport_enumeration import (
-    AllVehicleModesOfTransportEnumeration,
+from .all_public_transport_modes_enumeration import (
+    AllPublicTransportModesEnumeration,
 )
 from .derived_view_structure import DerivedViewStructure
 from .multilingual_string import MultilingualString
+from .public_code_structure import PublicCodeStructure
 from .stop_place_ref import StopPlaceRef
 from .stop_type_enumeration import StopTypeEnumeration
 from .taxi_rank_ref import TaxiRankRef
@@ -62,7 +63,7 @@ class StopPlaceDerivedViewStructure(DerivedViewStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    public_code: str | None = field(
+    public_code: PublicCodeStructure | None = field(
         default=None,
         metadata={
             "name": "PublicCode",
@@ -78,7 +79,7 @@ class StopPlaceDerivedViewStructure(DerivedViewStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    transport_mode: AllVehicleModesOfTransportEnumeration | None = field(
+    transport_mode: AllPublicTransportModesEnumeration | None = field(
         default=None,
         metadata={
             "name": "TransportMode",

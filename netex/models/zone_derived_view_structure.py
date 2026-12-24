@@ -24,7 +24,7 @@ class ZoneDerivedViewStructure(DerivedViewStructure):
     class Meta:
         name = "Zone_DerivedViewStructure"
 
-    zone_ref_or_tariff_zone_ref: (
+    zone_ref_or_tariff_zone_ref_dummy: (
         MobilityServiceConstraintZoneRef
         | StopAreaRef
         | TransportAdministrativeZoneRef

@@ -1,6 +1,6 @@
 from __future__ import annotations
 
-from dataclasses import dataclass
+from dataclasses import dataclass, field
 
 from .garage_version_structure import GarageVersionStructure
 
@@ -11,3 +11,9 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 class Garage(GarageVersionStructure):
     class Meta:
         namespace = "http://www.netex.org.uk/netex"
+
+    id: str = field(
+        metadata={
+            "type": "Attribute",
+        }
+    )

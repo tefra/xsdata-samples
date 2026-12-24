@@ -1,0 +1,21 @@
+from __future__ import annotations
+
+from dataclasses import dataclass, field
+
+from .name_of_class_point_ref_structure_type import (
+    NameOfClassPointRefStructureType,
+)
+from .point_on_link_ref_structure_dummy import PointOnLinkRefStructureDummy
+
+__NAMESPACE__ = "http://www.netex.org.uk/netex"
+
+
+@dataclass(kw_only=True)
+class PointOnLinkRefStructure(PointOnLinkRefStructureDummy):
+    name_of_ref_class: NameOfClassPointRefStructureType = field(
+        default=NameOfClassPointRefStructureType.POINT_ON_LINK,
+        metadata={
+            "name": "nameOfRefClass",
+            "type": "Attribute",
+        },
+    )

@@ -6,6 +6,7 @@ from dataclasses import dataclass, field
 from .composite_frame_ref import CompositeFrameRef
 from .driver_schedule_frame_ref import DriverScheduleFrameRef
 from .fare_frame_ref import FareFrameRef
+from .fare_price_frame_ref import FarePriceFrameRef
 from .general_frame_ref import GeneralFrameRef
 from .infrastructure_frame_ref import InfrastructureFrameRef
 from .mobility_journey_frame_ref import MobilityJourneyFrameRef
@@ -31,6 +32,7 @@ class VersionFrameRefsRelStructure(OneToManyRelationshipStructure):
         MobilityJourneyFrameRef
         | MobilityServiceFrameRef
         | SalesTransactionFrameRef
+        | FarePriceFrameRef
         | FareFrameRef
         | ServiceFrameRef
         | DriverScheduleFrameRef
@@ -60,6 +62,11 @@ class VersionFrameRefsRelStructure(OneToManyRelationshipStructure):
                 {
                     "name": "SalesTransactionFrameRef",
                     "type": SalesTransactionFrameRef,
+                    "namespace": "http://www.netex.org.uk/netex",
+                },
+                {
+                    "name": "FarePriceFrameRef",
+                    "type": FarePriceFrameRef,
                     "namespace": "http://www.netex.org.uk/netex",
                 },
                 {

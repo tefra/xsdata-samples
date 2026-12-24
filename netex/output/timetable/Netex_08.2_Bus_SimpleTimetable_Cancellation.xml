@@ -122,7 +122,6 @@
             </AvailabilityCondition>
           </validityConditions>
           <Name>Winter timetable for route 23 outbound</Name>
-          <BaselineVersionFrameRef nameOfRefClass="TimetableFrame" ref="hde:1"/>
           <VehicleModes>bus</VehicleModes>
           <vehicleJourneys>
             <ServiceJourney id="hde:sj_24o_01" version="2">
@@ -141,7 +140,7 @@
                 <DestinationDisplayRef version="any" ref="mybus:DST_Charley"/>
               </JourneyPatternView>
               <calls>
-                <Call id="hde:sj_24o_01_001" version="any" order="1">
+                <Call id="hde:sj_24o_01_001-1" version="any">
                   <ScheduledStopPointRef version="any" ref="mybus:SSP_001"/>
                   <Arrival>
                     <ForAlighting>false</ForAlighting>
@@ -150,7 +149,7 @@
                     <Time>14:20:00Z</Time>
                   </Departure>
                 </Call>
-                <Call id="hde:sj_24o_01_002" version="any" order="2">
+                <Call id="hde:sj_24o_01_002-2" version="any">
                   <ScheduledStopPointRef version="any" ref="mybus:SSP_002"/>
                   <Arrival>
                     <Time>14:30:00Z</Time>
@@ -161,7 +160,7 @@
                   </Departure>
                   <Note>Arrival at Terminus</Note>
                 </Call>
-                <Call id="hde:sj_24o_01_003" version="any" order="3">
+                <Call id="hde:sj_24o_01_003-3" version="any">
                   <ScheduledStopPointRef version="any" ref="mybus:SSP_077"/>
                   <Arrival>
                     <Time>15:10:00Z</Time>
@@ -191,7 +190,7 @@
                 <DestinationDisplayRef version="any" ref="mybus:DST_Charley"/>
               </JourneyPatternView>
               <calls>
-                <Call id="hde:sj_24o_02" version="any" order="1">
+                <Call id="hde:sj_24o_02-1" version="any">
                   <ScheduledStopPointRef version="any" ref="mybus:SSP_001"/>
                   <Arrival>
                     <ForAlighting>false</ForAlighting>
@@ -206,7 +205,7 @@
                   </vias>
                   <ChangeOfDestinationDisplay>true</ChangeOfDestinationDisplay>
                 </Call>
-                <Call id="hde:sj_24o_02" version="any" order="2">
+                <Call id="hde:sj_24o_02-2" version="any">
                   <ScheduledStopPointRef version="any" ref="mybus:SSP_002"/>
                   <Arrival>
                     <Time>15:40:00Z</Time>
@@ -216,7 +215,7 @@
                     <WaitTime>PT2M</WaitTime>
                   </Departure>
                 </Call>
-                <Call id="hde:sj_24o_02" version="any" order="3">
+                <Call id="hde:sj_24o_02-3" version="any">
                   <ScheduledStopPointRef version="any" ref="mybus:SSP_077"/>
                   <Arrival>
                     <Time>16:20:00Z</Time>
@@ -252,7 +251,7 @@
                 <DestinationDisplayRef version="any" ref="mybus:DST_Charley"/>
               </JourneyPatternView>
               <calls>
-                <Call id="hde:sj_24o_03" version="any" order="1">
+                <Call id="hde:sj_24o_03-1" version="any">
                   <ScheduledStopPointRef version="any" ref="mybus:SSP_001"/>
                   <Arrival>
                     <ForAlighting>false</ForAlighting>
@@ -267,7 +266,7 @@
                   </vias>
                   <ChangeOfDestinationDisplay>true</ChangeOfDestinationDisplay>
                 </Call>
-                <Call id="hde:sj_24o_03" version="any" order="2">
+                <Call id="hde:sj_24o_03-2" version="any">
                   <ScheduledStopPointRef version="any" ref="mybus:SSP_002"/>
                   <Arrival>
                     <Time>16:30:00Z</Time>
@@ -277,7 +276,7 @@
                     <WaitTime>PT2M</WaitTime>
                   </Departure>
                 </Call>
-                <Call id="hde:sj_24o_03" version="any" order="3">
+                <Call id="hde:sj_24o_03-3" version="any">
                   <ScheduledStopPointRef version="any" ref="mybus:SSP_077"/>
                   <Arrival>
                     <Time>17:10:00Z</Time>
@@ -349,72 +348,72 @@
             </DayType>
           </dayTypes>
           <dayTypeAssignments>
-            <DayTypeAssignment id="hde:DayAsgn_2010-11-01" version="any" order="1">
+            <DayTypeAssignment id="hde:DayAsgn_2010-11-01-1" version="any">
               <Description>Monday 2010-11-01</Description>
               <Date>2010-11-01</Date>
               <DayTypeRef version="any" ref="hde:DT_01-MF-NH"/>
             </DayTypeAssignment>
-            <DayTypeAssignment id="hde:DayAsgn_2010-11-02" version="any" order="1">
+            <DayTypeAssignment id="hde:DayAsgn_2010-11-02-1" version="any">
               <Description>Tuesday 2010-11-02</Description>
               <Date>2010-11-02</Date>
               <DayTypeRef version="any" ref="hde:DT_01-MF-NH"/>
             </DayTypeAssignment>
-            <DayTypeAssignment id="hde:DayAsgn_2010-11-03" version="any" order="1">
+            <DayTypeAssignment id="hde:DayAsgn_2010-11-03-1" version="any">
               <Description>Wednesday 2010-11-03</Description>
               <Date>2010-11-03</Date>
               <DayTypeRef version="any" ref="hde:DT_01-MF-NH"/>
             </DayTypeAssignment>
-            <DayTypeAssignment id="hde:DayAsgn_2010-11-04" version="any" order="1">
+            <DayTypeAssignment id="hde:DayAsgn_2010-11-04-1" version="any">
               <Description>Thusday 2010-11-04</Description>
               <Date>2010-11-04</Date>
               <DayTypeRef version="any" ref="hde:DT_01-MF-NH"/>
             </DayTypeAssignment>
-            <DayTypeAssignment id="hde:DayAsgn_2010-11-05" version="any" order="1">
+            <DayTypeAssignment id="hde:DayAsgn_2010-11-05-1" version="any">
               <Description>MFriday 2010-11-05</Description>
               <Date>2010-11-05</Date>
               <DayTypeRef version="any" ref="hde:DT_01-MF-NH"/>
             </DayTypeAssignment>
-            <DayTypeAssignment id="hde:DayAsgn_2010-11-06" version="any" order="1">
+            <DayTypeAssignment id="hde:DayAsgn_2010-11-06-1" version="any">
               <Description>Saturday 2010-11-06</Description>
               <Date>2010-11-06</Date>
               <DayTypeRef version="any" ref="hde:DT_03-WE-NH"/>
             </DayTypeAssignment>
-            <DayTypeAssignment id="hde:DayAsgn_2010-11-07" version="any" order="1">
+            <DayTypeAssignment id="hde:DayAsgn_2010-11-07-1" version="any">
               <Description>Sunday 2010-11-07</Description>
               <Date>2010-11-07</Date>
               <DayTypeRef version="any" ref="hde:DT_03-WE-NH"/>
             </DayTypeAssignment>
-            <DayTypeAssignment id="hde:DayAsgn_2010-11-08" version="any" order="1">
+            <DayTypeAssignment id="hde:DayAsgn_2010-11-08-1" version="any">
               <Description>Monday 2010-11-08</Description>
               <Date>2010-11-08</Date>
               <DayTypeRef version="any" ref="hde:DT_01-MF-NH"/>
             </DayTypeAssignment>
-            <DayTypeAssignment id="hde:DayAsgn_2010-11-09" version="any" order="1">
+            <DayTypeAssignment id="hde:DayAsgn_2010-11-09-1" version="any">
               <Description>Tuesday 2010-11-09</Description>
               <Date>2010-11-09</Date>
               <DayTypeRef version="any" ref="hde:DT_01-MF-NH"/>
             </DayTypeAssignment>
-            <DayTypeAssignment id="hde:DayAsgn_2010-11-10" version="any" order="1">
+            <DayTypeAssignment id="hde:DayAsgn_2010-11-10-1" version="any">
               <Description>Wednesday 2010-11-10</Description>
               <Date>2010-11-10</Date>
               <DayTypeRef version="any" ref="hde:DT_01-MF-NH"/>
             </DayTypeAssignment>
-            <DayTypeAssignment id="hde:DayAsgn_2010-11-11" version="any" order="1">
+            <DayTypeAssignment id="hde:DayAsgn_2010-11-11-1" version="any">
               <Description>Thusday 2010-11-11</Description>
               <Date>2010-11-11</Date>
               <DayTypeRef version="any" ref="hde:DT_01-MF-NH"/>
             </DayTypeAssignment>
-            <DayTypeAssignment id="hde:DayAsgn_2010-11-12" version="any" order="1">
+            <DayTypeAssignment id="hde:DayAsgn_2010-11-12-1" version="any">
               <Description>MFriday 2010-11-12</Description>
               <Date>2010-11-12</Date>
               <DayTypeRef version="any" ref="hde:DT_01-MF-NH"/>
             </DayTypeAssignment>
-            <DayTypeAssignment id="hde:DayAsgn_2010-11-113" version="any" order="1">
+            <DayTypeAssignment id="hde:DayAsgn_2010-11-113-1" version="any">
               <Description>Saturday 2010-11-13</Description>
               <Date>2010-11-13</Date>
               <DayTypeRef version="any" ref="hde:DT_03-WE-NH"/>
             </DayTypeAssignment>
-            <DayTypeAssignment id="hde:DayAsgn_2010-11-14" version="any" order="1">
+            <DayTypeAssignment id="hde:DayAsgn_2010-11-14-1" version="any">
               <Description>Sunday 2010-11-14</Description>
               <Date>2010-11-14</Date>
               <DayTypeRef version="any" ref="hde:DT_03-WE-NH"/>

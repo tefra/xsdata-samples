@@ -115,7 +115,7 @@
           <AccessibilityAssessment id="mypark:PP01" version="any">
             <MobilityImpairedAccess>partial</MobilityImpairedAccess>
             <limitations>
-              <AccessibilityLimitation>
+              <AccessibilityLimitation id="mypark:PP01" version="any">
                 <WheelchairAccess>true</WheelchairAccess>
                 <StepFreeAccess>true</StepFreeAccess>
                 <EscalatorFreeAccess>true</EscalatorFreeAccess>
@@ -146,12 +146,15 @@
           <levels>
             <Level id="mypark:PP01@Level@01" version="any">
               <Name>Street Level</Name>
+              <RelativeLevelOrder>0</RelativeLevelOrder>
             </Level>
             <Level id="mypark:PP01@Level@02" version="any">
               <Name>Level 1</Name>
+              <RelativeLevelOrder>1</RelativeLevelOrder>
             </Level>
             <Level id="mypark:PP01@Level@03" version="any">
               <Name>Level 3 (Walkway to STore)</Name>
+              <RelativeLevelOrder>3</RelativeLevelOrder>
             </Level>
           </levels>
           <entrances>
@@ -492,7 +495,7 @@
                 </spaces>
               </ParkingProperties>
               <entrances>
-                <ParkingEntranceRef version="any" ref="mypark:PP01@EP01"/>
+                <ParkingPassengerEntranceRef version="any" ref="mypark:PP01@EP01"/>
                 <ParkingEntranceForVehiclesRef version="any" ref="mypark:PP01@EV11@Entrance"/>
                 <ParkingEntranceForVehiclesRef version="any" ref="mypark:PP01@EV12@Exit"/>
                 <ParkingEntranceForVehiclesRef version="any" ref="mypark:PP01@EV01+02"/>
@@ -559,7 +562,7 @@
                 </spaces>
               </ParkingProperties>
               <entrances>
-                <ParkingEntranceRef version="any" ref="mypark:PP01@EP02 "/>
+                <ParkingPassengerEntranceRef version="any" ref="mypark:PP01@EP02"/>
                 <ParkingEntranceForVehiclesRef version="any" ref="mypark:PP01@EV02+03"/>
                 <ParkingEntranceForVehiclesRef version="any" ref="mypark:PP01@EV03+02"/>
               </entrances>

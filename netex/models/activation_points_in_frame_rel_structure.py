@@ -15,7 +15,7 @@ class ActivationPointsInFrameRelStructure(ContainmentAggregationStructure):
     class Meta:
         name = "activationPointsInFrame_RelStructure"
 
-    activation_point: Sequence[BeaconPoint | ActivationPoint] = field(
+    activation_point_dummy: Sequence[BeaconPoint | ActivationPoint] = field(
         default_factory=list,
         metadata={
             "type": "Elements",

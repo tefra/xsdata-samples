@@ -25,7 +25,7 @@ class OrganisationDerivedViewStructure(DerivedViewStructure):
     class Meta:
         name = "Organisation_DerivedViewStructure"
 
-    organisation_ref_or_other_organisation_ref_or_transport_organisation_ref: (
+    organisation_ref_dummy_or_other_organisation_ref_or_transport_organisation_ref: (
         RetailConsortiumRef
         | OnlineServiceOperatorRef
         | GeneralOrganisationRef

@@ -2,14 +2,15 @@ from __future__ import annotations
 
 from dataclasses import dataclass, field
 
-from .all_vehicle_modes_of_transport_enumeration import (
-    AllVehicleModesOfTransportEnumeration,
+from .all_public_transport_modes_enumeration import (
+    AllPublicTransportModesEnumeration,
 )
 from .derived_view_structure import DerivedViewStructure
 from .flexible_line_ref import FlexibleLineRef
 from .line_ref import LineRef
 from .multilingual_string import MultilingualString
 from .operator_ref import OperatorRef
+from .public_code_structure import PublicCodeStructure
 from .transport_submode import TransportSubmode
 from .type_of_line_ref import TypeOfLineRef
 
@@ -39,7 +40,7 @@ class LineDerivedViewStructure(DerivedViewStructure):
             ),
         },
     )
-    public_code: str | None = field(
+    public_code: PublicCodeStructure | None = field(
         default=None,
         metadata={
             "name": "PublicCode",
@@ -63,7 +64,7 @@ class LineDerivedViewStructure(DerivedViewStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    transport_mode: AllVehicleModesOfTransportEnumeration | None = field(
+    transport_mode: AllPublicTransportModesEnumeration | None = field(
         default=None,
         metadata={
             "name": "TransportMode",

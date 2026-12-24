@@ -21,7 +21,7 @@ class SecurityListingsRelStructure(ContainmentAggregationStructure):
     class Meta:
         name = "securityListings_RelStructure"
 
-    security_listing: Sequence[
+    security_listing_dummy: Sequence[
         MediumAccessDeviceSecurityListing
         | TravelDocumentSecurityListing
         | RetailDeviceSecurityListing

@@ -1,9 +1,13 @@
 from __future__ import annotations
 
+from collections.abc import Sequence
 from dataclasses import dataclass, field
 
 from .boarding_position import BoardingPosition
 from .boarding_position_ref import BoardingPositionRef
+from .passenger_boarding_position_assignments_rel_structure import (
+    PassengerBoardingPositionAssignmentsRelStructure,
+)
 from .quay import Quay
 from .quay_ref import QuayRef
 from .stop_assignment_version_structure import StopAssignmentVersionStructure
@@ -93,11 +97,24 @@ class PassengerStopAssignmentVersionStructure(StopAssignmentVersionStructure):
             ),
         },
     )
-    train_elements: TrainStopAssignmentsRelStructure | None = field(
-        default=None,
+    passenger_boarding_position_assignments_or_train_elements: Sequence[
+        PassengerBoardingPositionAssignmentsRelStructure
+        | TrainStopAssignmentsRelStructure
+    ] = field(
+        default_factory=list,
         metadata={
-            "name": "trainElements",
-            "type": "Element",
-            "namespace": "http://www.netex.org.uk/netex",
+            "type": "Elements",
+            "choices": (
+                {
+                    "name": "passengerBoardingPositionAssignments",
+                    "type": PassengerBoardingPositionAssignmentsRelStructure,
+                    "namespace": "http://www.netex.org.uk/netex",
+                },
+                {
+                    "name": "trainElements",
+                    "type": TrainStopAssignmentsRelStructure,
+                    "namespace": "http://www.netex.org.uk/netex",
+                },
+            ),
         },
     )

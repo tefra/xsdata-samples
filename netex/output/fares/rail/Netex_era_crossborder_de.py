@@ -1,8 +1,9 @@
 from decimal import Decimal
 from netex.models.access_right_in_product import AccessRightInProduct
 from netex.models.access_rights_in_product_rel_structure import AccessRightsInProductRelStructure
+from netex.models.administrative_zone_ref_structure import AdministrativeZoneRefStructure
 from netex.models.all_modes_enumeration import AllModesEnumeration
-from netex.models.all_vehicle_modes_of_transport_enumeration import AllVehicleModesOfTransportEnumeration
+from netex.models.all_public_transport_modes_enumeration import AllPublicTransportModesEnumeration
 from netex.models.alternative_name import AlternativeName
 from netex.models.alternative_names_rel_structure import AlternativeNamesRelStructure
 from netex.models.branding import Branding
@@ -47,6 +48,7 @@ from netex.models.entity_in_version_structure import TimebandsRelStructure
 from netex.models.entity_in_version_structure import ValidBetween
 from netex.models.fare_contract import FareContract
 from netex.models.fare_contract_entries_rel_structure import FareContractEntriesRelStructure
+from netex.models.fare_contract_entries_rel_structure import SalesTransaction
 from netex.models.fare_contracts_in_frame_rel_structure import FareContractsInFrameRelStructure
 from netex.models.fare_element_in_sequence_refs_rel_structure import FareElementInSequenceRefsRelStructure
 from netex.models.fare_frame import FareFrame
@@ -108,6 +110,7 @@ from netex.models.logical_operation_enumeration import LogicalOperationEnumerati
 from netex.models.machine_readable_enumeration import MachineReadableEnumeration
 from netex.models.media_type_enumeration import MediaTypeEnumeration
 from netex.models.multilingual_string import MultilingualString
+from netex.models.name_of_class import NameOfClass
 from netex.models.network import Network
 from netex.models.operator import Operator
 from netex.models.operator_ref import OperatorRef
@@ -137,9 +140,10 @@ from netex.models.priceable_object_version_structure import PriceGroup
 from netex.models.priceable_object_version_structure import PriceGroupsRelStructure
 from netex.models.pricing_parameter_set import PricingParameterSet
 from netex.models.private_code import PrivateCode
-from netex.models.private_code_structure import PrivateCodeStructure
+from netex.models.private_codes import PrivateCodes
 from netex.models.properties_of_day_rel_structure import PropertiesOfDayRelStructure
 from netex.models.property_of_day import PropertyOfDay
+from netex.models.public_code_structure import PublicCodeStructure
 from netex.models.publication_delivery import PublicationDelivery
 from netex.models.purpose_of_grouping import PurposeOfGrouping
 from netex.models.rail_submode import RailSubmode
@@ -159,7 +163,6 @@ from netex.models.sales_offer_package_elements_rel_structure import SalesOfferPa
 from netex.models.sales_offer_package_price import SalesOfferPackagePrice
 from netex.models.sales_offer_package_ref import SalesOfferPackageRef
 from netex.models.sales_offer_packages_in_frame_rel_structure import SalesOfferPackagesInFrameRelStructure
-from netex.models.sales_transaction import SalesTransaction
 from netex.models.sales_transaction_frame import SalesTransactionFrame
 from netex.models.sections_in_sequence_rel_structure import FareSection
 from netex.models.series_constraint import SeriesConstraint
@@ -180,7 +183,7 @@ from netex.models.transport_organisation_version_structure import TransportOrgan
 from netex.models.transport_submode import TransportSubmode
 from netex.models.travel_document_ref import TravelDocumentRef
 from netex.models.travel_documents_rel_structure import TravelDocumentsRelStructure
-from netex.models.travel_specification_1 import TravelSpecification1
+from netex.models.travel_specification import TravelSpecification
 from netex.models.travel_specifications_rel_structure import TravelSpecificationsRelStructure
 from netex.models.type_of_access_right_assignment import TypeOfAccessRightAssignment
 from netex.models.type_of_access_right_assignment_ref import TypeOfAccessRightAssignmentRef
@@ -204,7 +207,7 @@ from netex.models.type_of_travel_document_refs_rel_structure import TypeOfTravel
 from netex.models.types_of_frame_rel_structure import TypeOfFrame
 from netex.models.types_of_travel_document_in_frame_rel_structure import TypesOfTravelDocumentInFrameRelStructure
 from netex.models.types_of_value_in_frame_rel_structure import TypesOfValueInFrameRelStructure
-from netex.models.types_of_value_structure import TypesOfValueStructure
+from netex.models.types_of_value_rel_structure import TypesOfValueRelStructure
 from netex.models.usage_end_enumeration import UsageEndEnumeration
 from netex.models.usage_parameter_price import UsageParameterPrice
 from netex.models.usage_parameter_price_ref import UsageParameterPriceRef
@@ -223,9 +226,7 @@ from netex.models.validable_elements_rel_structure import ValidableElementsRelSt
 from netex.models.validity_parameter_assignments_rel_structure import ValidityParameterAssignmentsRelStructure
 from netex.models.validity_parameters_rel_structure import ValidityParametersRelStructure
 from netex.models.value_set import ValueSet
-from netex.models.vehicle_mode_enumeration import VehicleModeEnumeration
 from netex.models.version_frame_defaults_structure import VersionFrameDefaultsStructure
-from netex.models.version_of_object_ref_structure import VersionOfObjectRefStructure
 from netex.models.zone_topology_enumeration import ZoneTopologyEnumeration
 from xsdata.models.datatype import XmlDateTime
 from xsdata.models.datatype import XmlDuration
@@ -238,7 +239,9 @@ obj = PublicationDelivery(
         value='SYS001'
     ),
     description=MultilingualString(
-        value='Example of Cross border tariffs from multiple operators De'
+        content=[
+            'Example of Cross border tariffs from multiple operators De',
+        ]
     ),
     data_objects=DataObjectsRelStructure(
         choice=[
@@ -253,7 +256,9 @@ obj = PublicationDelivery(
                 version='any',
                 responsibility_set_ref_attribute='tlx:products@TLX',
                 name=MultilingualString(
-                    value='Trilex Tariffs'
+                    content=[
+                        'Trilex Tariffs',
+                    ]
                 ),
                 frame_defaults=VersionFrameDefaultsStructure(
                     default_codespace_ref=CodespaceRefStructure(
@@ -278,7 +283,9 @@ obj = PublicationDelivery(
                             version='01',
                             responsibility_set_ref_attribute='tlx:products@TLX',
                             name=MultilingualString(
-                                value='This frame holds stop points and distance matrix elements referenced by other frames'
+                                content=[
+                                    'This frame holds stop points and distance matrix elements referenced by other frames',
+                                ]
                             ),
                             codespaces=CodespacesRelStructure(
                                 codespace_ref_or_codespace=[
@@ -294,8 +301,10 @@ obj = PublicationDelivery(
                                         id='tlx:Trilex@Tagesticket@zones',
                                         version='01',
                                         name=MultilingualString(
-                                            value='Fare sections',
-                                            lang='en'
+                                            lang='en',
+                                            content=[
+                                                'Fare sections',
+                                            ]
                                         ),
                                         fare_sections=FareSectionsRelStructure(
                                             fare_section_ref_or_fare_section=[
@@ -303,7 +312,9 @@ obj = PublicationDelivery(
                                                     id='tlx:Trilex@Dresden-to-Bischofswerda',
                                                     version='01',
                                                     name=MultilingualString(
-                                                        value='Bischofswerda'
+                                                        content=[
+                                                            'Bischofswerda',
+                                                        ]
                                                     ),
                                                     from_point_in_pattern_ref=FarePointInPatternRefStructure(
                                                         value='Dresden',
@@ -322,7 +333,9 @@ obj = PublicationDelivery(
                                                     id='tlx:Trilex@Dresden-to-Bautzen',
                                                     version='01',
                                                     name=MultilingualString(
-                                                        value='Dresden - Bautzen'
+                                                        content=[
+                                                            'Dresden - Bautzen',
+                                                        ]
                                                     ),
                                                     from_point_in_pattern_ref=FarePointInPatternRefStructure(
                                                         value='Dresden',
@@ -341,7 +354,9 @@ obj = PublicationDelivery(
                                                     id='tlx:Trilex@Dresden-to-Goerlitz',
                                                     version='01',
                                                     name=MultilingualString(
-                                                        value='Dresden - Goerlitz'
+                                                        content=[
+                                                            'Dresden - Goerlitz',
+                                                        ]
                                                     ),
                                                     from_point_in_pattern_ref=FarePointInPatternRefStructure(
                                                         value='Dresden',
@@ -360,7 +375,9 @@ obj = PublicationDelivery(
                                                     id='tlx:Trilex@Dresden-to-Wroclaw',
                                                     version='01',
                                                     name=MultilingualString(
-                                                        value='Dresden - Wroclaw'
+                                                        content=[
+                                                            'Dresden - Wroclaw',
+                                                        ]
                                                     ),
                                                     from_point_in_pattern_ref=FarePointInPatternRefStructure(
                                                         value='Dresden',
@@ -379,7 +396,9 @@ obj = PublicationDelivery(
                                                     id='tlx:Trilex@Dresden-to-Wilthen',
                                                     version='01',
                                                     name=MultilingualString(
-                                                        value='Dresden - Wilthen'
+                                                        content=[
+                                                            'Dresden - Wilthen',
+                                                        ]
                                                     ),
                                                     from_point_in_pattern_ref=FarePointInPatternRefStructure(
                                                         value='Dresden',
@@ -398,7 +417,9 @@ obj = PublicationDelivery(
                                                     id='tlx:Trilex@Dresden-to-Liberec',
                                                     version='01',
                                                     name=MultilingualString(
-                                                        value='Liberec -Dresden - Spexial'
+                                                        content=[
+                                                            'Liberec -Dresden - Spexial',
+                                                        ]
                                                     ),
                                                     from_point_in_pattern_ref=FarePointInPatternRefStructure(
                                                         value='Dresden',
@@ -417,12 +438,14 @@ obj = PublicationDelivery(
                                                     id='tlx:Trilex@Rybniste-to-Liberec',
                                                     version='01',
                                                     name=MultilingualString(
-                                                        value='Rybniste to Liberec'
+                                                        content=[
+                                                            'Rybniste to Liberec',
+                                                        ]
                                                     ),
                                                     points_on_section=PointsOnSectionRelStructure(
-                                                        point_on_section=[
+                                                        point_on_section_dummy=[
                                                             PointOnSection(
-                                                                id='tlx:Rybniste-to-Liberec',
+                                                                id='tlx:Rybniste-to-Liberec_01',
                                                                 version='01',
                                                                 order=1,
                                                                 choice_1=FareScheduledStopPointRef(
@@ -432,7 +455,7 @@ obj = PublicationDelivery(
                                                                 )
                                                             ),
                                                             PointOnSection(
-                                                                id='tlx:Rybniste-to-Liberec',
+                                                                id='tlx:Rybniste-to-Liberec_02',
                                                                 version='01',
                                                                 order=2,
                                                                 choice_1=FareScheduledStopPointRef(
@@ -442,7 +465,7 @@ obj = PublicationDelivery(
                                                                 )
                                                             ),
                                                             PointOnSection(
-                                                                id='tlx:Rybniste-to-Liberec',
+                                                                id='tlx:Rybniste-to-Liberec_05',
                                                                 version='01',
                                                                 order=5,
                                                                 choice_1=FareScheduledStopPointRef(
@@ -452,7 +475,7 @@ obj = PublicationDelivery(
                                                                 )
                                                             ),
                                                             PointOnSection(
-                                                                id='tlx:Rybniste-to-Liberec',
+                                                                id='tlx:Rybniste-to-Liberec_06',
                                                                 version='01',
                                                                 order=6,
                                                                 choice_1=FareScheduledStopPointRef(
@@ -468,12 +491,14 @@ obj = PublicationDelivery(
                                                     id='tlx:Trilex@Seifhennersdorf-to-Liberec',
                                                     version='01',
                                                     name=MultilingualString(
-                                                        value='Seifhennersdorf to Liberec'
+                                                        content=[
+                                                            'Seifhennersdorf to Liberec',
+                                                        ]
                                                     ),
                                                     points_on_section=PointsOnSectionRelStructure(
-                                                        point_on_section=[
+                                                        point_on_section_dummy=[
                                                             PointOnSection(
-                                                                id='tlx:Seifhennersdorf-to-Liberec',
+                                                                id='tlx:Seifhennersdorf-to-Liberec_01',
                                                                 version='01',
                                                                 order=1,
                                                                 choice_1=FareScheduledStopPointRef(
@@ -483,7 +508,7 @@ obj = PublicationDelivery(
                                                                 )
                                                             ),
                                                             PointOnSection(
-                                                                id='tlx:Seifhennersdorf-to-Liberec',
+                                                                id='tlx:Seifhennersdorf-to-Liberec_02',
                                                                 version='01',
                                                                 order=2,
                                                                 choice_1=FareScheduledStopPointRef(
@@ -493,7 +518,7 @@ obj = PublicationDelivery(
                                                                 )
                                                             ),
                                                             PointOnSection(
-                                                                id='tlx:Seifhennersdorf-to-Liberec',
+                                                                id='tlx:Seifhennersdorf-to-Liberec_03',
                                                                 version='01',
                                                                 order=5,
                                                                 choice_1=FareScheduledStopPointRef(
@@ -503,7 +528,7 @@ obj = PublicationDelivery(
                                                                 )
                                                             ),
                                                             PointOnSection(
-                                                                id='tlx:Seifhennersdorf-to-Liberec',
+                                                                id='tlx:Seifhennersdorf-to-Liberec_04',
                                                                 version='01',
                                                                 order=6,
                                                                 choice_1=FareScheduledStopPointRef(
@@ -526,7 +551,9 @@ obj = PublicationDelivery(
                                         id='tlx:Trilex@Tariff@Tagesticket',
                                         version='01',
                                         name=MultilingualString(
-                                            value='Flat fares   based fares for  Tagesticket'
+                                            content=[
+                                                'Flat fares   based fares for  Tagesticket',
+                                            ]
                                         ),
                                         choice=OperatorRef(
                                             value='',
@@ -544,7 +571,9 @@ obj = PublicationDelivery(
                                                     id='tlx:Trilex@1day',
                                                     version='01',
                                                     name=MultilingualString(
-                                                        value='1 day'
+                                                        content=[
+                                                            '1 day',
+                                                        ]
                                                     ),
                                                     start_time=XmlTime(0, 0, 0, 0),
                                                     end_time=XmlTime(2, 30, 0, 0),
@@ -558,7 +587,9 @@ obj = PublicationDelivery(
                                                     id='tlx:Trilex@Tariff@Tagesticket@sections',
                                                     version='01',
                                                     name=MultilingualString(
-                                                        value='Dresden to Goerlitz section'
+                                                        content=[
+                                                            'Dresden to Goerlitz section',
+                                                        ]
                                                     ),
                                                     validity_parameter_assignments_or_generic_parameter_assignment_or_generic_parameter_assignment_in_context=GenericParameterAssignment(
                                                         id='tlx:Trilex@Tariff@Tagesticket@sections',
@@ -568,7 +599,7 @@ obj = PublicationDelivery(
                                                         validity_parameters=ValidityParametersRelStructure(
                                                             vehicle_modes_or_transport_modes=[
                                                                 [
-                                                                    VehicleModeEnumeration.RAIL,
+                                                                    AllPublicTransportModesEnumeration.RAIL,
                                                                 ],
                                                             ],
                                                             transport_submode=[
@@ -607,7 +638,9 @@ obj = PublicationDelivery(
                                                     id='tlx:Trilex@Tariff@Tagesticket@groups',
                                                     version='01',
                                                     name=MultilingualString(
-                                                        value='Group tickets'
+                                                        content=[
+                                                            'Group tickets',
+                                                        ]
                                                     ),
                                                     validity_parameter_assignments_or_generic_parameter_assignment_or_generic_parameter_assignment_in_context=GenericParameterAssignment(
                                                         id='tlx:Trilex@Tariff@Tagesticket@groups',
@@ -620,10 +653,12 @@ obj = PublicationDelivery(
                                                                     id='tlx:Trilex@Tariff@Tagesticket@group',
                                                                     version='01',
                                                                     name=MultilingualString(
-                                                                        value='Group'
+                                                                        content=[
+                                                                            'Group',
+                                                                        ]
                                                                     ),
                                                                     description=MultilingualString(
-                                                                        value=''
+
                                                                     ),
                                                                     url='https://www.laenderbahn.com/trilex/tarife/trilex-Tagesticket/',
                                                                     prices=UsageParameterPricesRelStructure(
@@ -631,7 +666,7 @@ obj = PublicationDelivery(
                                                                             UsageParameterPrice(
                                                                                 id='tlx:Trilex@Tariff@Tagesticket@group',
                                                                                 version='any',
-                                                                                discounting_rule_ref_or_pricing_rule_ref_or_pricing_rule=DiscountingRule(
+                                                                                discounting_rule_ref_or_pricing_rule_ref_or_pricing_rule_dummy=DiscountingRule(
                                                                                     id='tlx:Trilex@Tariff@Tagesticket@group@rate',
                                                                                     version='any',
                                                                                     can_be_cumulative=False
@@ -659,7 +694,9 @@ obj = PublicationDelivery(
                                                                                 id='tlx:Trilex@Tariff@Tagesticket@child',
                                                                                 version='any',
                                                                                 description=MultilingualString(
-                                                                                    value='Children up to the age of five are free of charge.'
+                                                                                    content=[
+                                                                                        'Children up to the age of five are free of charge.',
+                                                                                    ]
                                                                                 ),
                                                                                 user_profile_ref=UserProfileRef(
                                                                                     value='',
@@ -674,7 +711,9 @@ obj = PublicationDelivery(
                                                                                 id='tlx:Trilex@Tariff@Tagesticket@small_animal',
                                                                                 version='any',
                                                                                 description=MultilingualString(
-                                                                                    value='Accompanied dogs liable for pay are counted as persons in the determination of the number of persons. Further reductions can not be granted.'
+                                                                                    content=[
+                                                                                        'Accompanied dogs liable for pay are counted as persons in the determination of the number of persons. Further reductions can not be granted.',
+                                                                                    ]
                                                                                 ),
                                                                                 user_profile_ref=UserProfileRef(
                                                                                     value='',
@@ -699,16 +738,22 @@ obj = PublicationDelivery(
                                                     id='tlx:Trilex@Tariff@Tagesticket@validities',
                                                     version='01',
                                                     name=MultilingualString(
-                                                        value='Day pass'
+                                                        content=[
+                                                            'Day pass',
+                                                        ]
                                                     ),
                                                     description=MultilingualString(
-                                                        value='3. Period of validity\nThe day ticket is valid on the day of validity stated on the ticket for any number of journeys within the scope of validity at the following times:\n\nMondays to Fridays: 9:00 am to 3:00 pm following day (opening for certain trains before 9:00 am 3 )\nSaturdays / Sundays / public holidays: 00:00 to 03:00 the following day'
+                                                        content=[
+                                                            '3. Period of validity\nThe day ticket is valid on the day of validity stated on the ticket for any number of journeys within the scope of validity at the following times:\n\nMondays to Fridays: 9:00 am to 3:00 pm following day (opening for certain trains before 9:00 am 3 )\nSaturdays / Sundays / public holidays: 00:00 to 03:00 the following day',
+                                                        ]
                                                     ),
                                                     validity_parameter_assignments_or_generic_parameter_assignment_or_generic_parameter_assignment_in_context=GenericParameterAssignment(
                                                         id='tlx:Trilex@Tarif@Tagesticket@validity',
                                                         version='01',
                                                         description=MultilingualString(
-                                                            value='Product entitles'
+                                                            content=[
+                                                                'Product entitles',
+                                                            ]
                                                         ),
                                                         order=1,
                                                         type_of_access_right_assignment_ref=TypeOfAccessRightAssignmentRef(
@@ -777,10 +822,14 @@ obj = PublicationDelivery(
                                                     id='tlx:Trilex@Tariff@Tagesticket@COMPOSITION',
                                                     version='01',
                                                     name=MultilingualString(
-                                                        value='Season'
+                                                        content=[
+                                                            'Season',
+                                                        ]
                                                     ),
                                                     description=MultilingualString(
-                                                        value='Available for any1D'
+                                                        content=[
+                                                            'Available for any1D',
+                                                        ]
                                                     ),
                                                     time_interval_ref_or_time_intervals_or_time_structure_factors=TimeIntervalsRelStructure(
                                                         time_interval_ref_or_time_interval=[
@@ -797,7 +846,9 @@ obj = PublicationDelivery(
                                                                 id='tlx:Trilex@Tariff@Tagesticket@COMPOSITION@trips',
                                                                 version='01',
                                                                 name=MultilingualString(
-                                                                    value='Unlimited travel between two points'
+                                                                    content=[
+                                                                        'Unlimited travel between two points',
+                                                                    ]
                                                                 ),
                                                                 order=1,
                                                                 validable_element_ref=ValidableElementRef(
@@ -812,7 +863,9 @@ obj = PublicationDelivery(
                                                         id='tlx:Trilex@Tariff@Tagesticket@frequency',
                                                         version='01',
                                                         description=MultilingualString(
-                                                            value='Repeated use'
+                                                            content=[
+                                                                'Repeated use',
+                                                            ]
                                                         ),
                                                         order=5,
                                                         type_of_access_right_assignment_ref=TypeOfAccessRightAssignmentRef(
@@ -989,7 +1042,7 @@ obj = PublicationDelivery(
                                             ]
                                         ),
                                         fare_tables=FareTablesRelStructure(
-                                            fare_table_ref_or_fare_table=[
+                                            fare_table_ref_or_fare_table_dummy=[
                                                 FareTable(
                                                     id='tlx:Trilex@Tariff@Tagesticket',
                                                     validity_conditions_or_valid_between=[
@@ -1000,10 +1053,14 @@ obj = PublicationDelivery(
                                                     ],
                                                     version='01',
                                                     name=MultilingualString(
-                                                        value='Prices for  Trilex Tagesticket '
+                                                        content=[
+                                                            'Prices for  Trilex Tagesticket ',
+                                                        ]
                                                     ),
                                                     description=MultilingualString(
-                                                        value='Prices\n1 person with up to 3 children (6-14 y.) 21,00  EURO \n2 persons with a total of up to 3 children (6-14 y.) 28,00  EURO \n3 persons with a total of up to 3 children (6-14 years)  EURO  35.00\n4 persons with a total of up to 3 children (6-14 years)  EURO  42.00\n5 persons with a total of up to 3 children (6-14 years) 49,00  EURO '
+                                                        content=[
+                                                            'Prices\n1 person with up to 3 children (6-14 y.) 21,00  EURO \n2 persons with a total of up to 3 children (6-14 y.) 28,00  EURO \n3 persons with a total of up to 3 children (6-14 years)  EURO  35.00\n4 persons with a total of up to 3 children (6-14 years)  EURO  42.00\n5 persons with a total of up to 3 children (6-14 years) 49,00  EURO ',
+                                                        ]
                                                     ),
                                                     prices_for=PriceableObjectRefsRelStructure(
                                                         choice=[
@@ -1025,7 +1082,7 @@ obj = PublicationDelivery(
                                                                     amount=Decimal('21.00'),
                                                                     currency='EUR',
                                                                     units=Decimal(1),
-                                                                    discounting_rule_ref_or_pricing_rule_ref_or_pricing_rule=LimitingRule(
+                                                                    discounting_rule_ref_or_pricing_rule_ref_or_pricing_rule_dummy=LimitingRule(
                                                                         id='tlx:Trilex@Tariff@Tagesticket@price_per_person',
                                                                         version='01',
                                                                         minimum_price=Decimal(7),
@@ -1202,7 +1259,9 @@ obj = PublicationDelivery(
                                         id='tlx:Trilex@Tariff@Dresden-Wroclaw-Spezial@de_pl',
                                         version='01',
                                         name=MultilingualString(
-                                            value='Flat fare  based fares for  internal germany routes'
+                                            content=[
+                                                'Flat fare  based fares for  internal germany routes',
+                                            ]
                                         ),
                                         choice=OperatorRef(
                                             value='',
@@ -1229,7 +1288,9 @@ obj = PublicationDelivery(
                                                     id='tlx:Trilex@Tariff@Dresden-Wroclaw-Spezial@de_pl',
                                                     version='01',
                                                     name=MultilingualString(
-                                                        value='Dresden to Wroclaw section'
+                                                        content=[
+                                                            'Dresden to Wroclaw section',
+                                                        ]
                                                     ),
                                                     validity_parameter_assignments_or_generic_parameter_assignment_or_generic_parameter_assignment_in_context=GenericParameterAssignment(
                                                         id='tlx:Trilex@Tariff@Dresden-Wroclaw-Spezial@de_pl',
@@ -1262,7 +1323,9 @@ obj = PublicationDelivery(
                                                     id='tlx:Trilex@Tariff@Dresden-Wroclaw-Spezial@groups',
                                                     version='01',
                                                     name=MultilingualString(
-                                                        value='Group tickets'
+                                                        content=[
+                                                            'Group tickets',
+                                                        ]
                                                     ),
                                                     validity_parameter_assignments_or_generic_parameter_assignment_or_generic_parameter_assignment_in_context=GenericParameterAssignment(
                                                         id='tlx:Trilex@Tariff@Dresden-Wroclaw-Spezial@groups',
@@ -1275,10 +1338,14 @@ obj = PublicationDelivery(
                                                                     id='tlx:Trilex@Tariff@Dresden-Wroclaw-Spezial',
                                                                     version='01',
                                                                     name=MultilingualString(
-                                                                        value='Group'
+                                                                        content=[
+                                                                            'Group',
+                                                                        ]
                                                                     ),
                                                                     description=MultilingualString(
-                                                                        value='\nHow much is the ticket\n1 person with up to 2 children (6-14 y.) 35,00  EURO \n2 persons with a total of up to 2 children (6-14 y.) 69,00  EURO \n3 persons with a total of up to 2 children (6-14 years)  EURO  89.00\n4 persons with a total of up to 2 children (6-14 y.) 94,00  EURO \n5 persons with a total of up to 2 children (6-14 years)  EURO  99.00\nFurther fare reductions will not be granted. '
+                                                                        content=[
+                                                                            '\nHow much is the ticket\n1 person with up to 2 children (6-14 y.) 35,00  EURO \n2 persons with a total of up to 2 children (6-14 y.) 69,00  EURO \n3 persons with a total of up to 2 children (6-14 years)  EURO  89.00\n4 persons with a total of up to 2 children (6-14 y.) 94,00  EURO \n5 persons with a total of up to 2 children (6-14 years)  EURO  99.00\nFurther fare reductions will not be granted. ',
+                                                                        ]
                                                                     ),
                                                                     url='https://www.laenderbahn.com/trilex/tarife/dresden-wroclaw-spezial/',
                                                                     prices=UsageParameterPricesRelStructure(
@@ -1286,7 +1353,7 @@ obj = PublicationDelivery(
                                                                             UsageParameterPrice(
                                                                                 id='tlx:Trilex@Tariff@Dresden-Wroclaw-Spezial@group',
                                                                                 version='any',
-                                                                                discounting_rule_ref_or_pricing_rule_ref_or_pricing_rule=DiscountingRule(
+                                                                                discounting_rule_ref_or_pricing_rule_ref_or_pricing_rule_dummy=DiscountingRule(
                                                                                     id='tlx:Trilex@Tariff@Dresden-Wroclaw-Spezial@group@rate',
                                                                                     version='any',
                                                                                     can_be_cumulative=False
@@ -1314,7 +1381,9 @@ obj = PublicationDelivery(
                                                                                 id='tlx:Trilex@Tariff@Dresden-Wroclaw-Spezial@child',
                                                                                 version='any',
                                                                                 description=MultilingualString(
-                                                                                    value='Children up to the age of five are free of charge.'
+                                                                                    content=[
+                                                                                        'Children up to the age of five are free of charge.',
+                                                                                    ]
                                                                                 ),
                                                                                 user_profile_ref=UserProfileRef(
                                                                                     value='',
@@ -1458,13 +1527,17 @@ obj = PublicationDelivery(
                                                     ],
                                                     version='01',
                                                     name=MultilingualString(
-                                                        value='Prices for  Trilex Dresden-Wroclaw-Spezial '
+                                                        content=[
+                                                            'Prices for  Trilex Dresden-Wroclaw-Spezial ',
+                                                        ]
                                                     ),
                                                     description=MultilingualString(
-                                                        value='How much is the ticket\n1 person with up to 2 children (6-14 y.) 35,00  EURO \n2 persons with a total of up to 2 children (6-14 y.) 69,00  EURO \n3 persons with a total of up to 2 children (6-14 years)  EURO  89.00\n4 persons with a total of up to 2 children (6-14 y.) 94,00  EURO \n5 persons with a total of up to 2 children (6-14 years)  EURO  99.00\nFurther fare reductions will not be granted.  '
+                                                        content=[
+                                                            'How much is the ticket\n1 person with up to 2 children (6-14 y.) 35,00  EURO \n2 persons with a total of up to 2 children (6-14 y.) 69,00  EURO \n3 persons with a total of up to 2 children (6-14 years)  EURO  89.00\n4 persons with a total of up to 2 children (6-14 y.) 94,00  EURO \n5 persons with a total of up to 2 children (6-14 years)  EURO  99.00\nFurther fare reductions will not be granted.  ',
+                                                        ]
                                                     ),
                                                     members=FarePricesRelStructure(
-                                                        fare_price_ref_or_cell_ref_or_fare_price=[
+                                                        fare_price_ref_or_cell_ref_dummy_or_fare_price_dummy=[
                                                             SalesOfferPackagePrice(
                                                                 id='tlx:Trilex@Pass@Dresden-Wroclaw-Spezial@1',
                                                                 version='01',
@@ -1515,7 +1588,9 @@ obj = PublicationDelivery(
                                         id='tlx:Trilex@Tariff@Katzensprungticket@',
                                         version='01',
                                         name=MultilingualString(
-                                            value='Flat fare  Dresden Bautzen'
+                                            content=[
+                                                'Flat fare  Dresden Bautzen',
+                                            ]
                                         ),
                                         choice=OperatorRef(
                                             value='',
@@ -1542,7 +1617,9 @@ obj = PublicationDelivery(
                                                     id='tlx:Trilex@Tariff@Katzensprungticket@eligibilities',
                                                     version='01',
                                                     name=MultilingualString(
-                                                        value='User types'
+                                                        content=[
+                                                            'User types',
+                                                        ]
                                                     ),
                                                     validity_parameter_assignments_or_generic_parameter_assignment_or_generic_parameter_assignment_in_context=GenericParameterAssignment(
                                                         id='tlx:Trilex@Tariff@Tagesticket@eligibilities',
@@ -1560,10 +1637,14 @@ obj = PublicationDelivery(
                                                                     id='@eligibilities',
                                                                     version='any',
                                                                     name=MultilingualString(
-                                                                        value='Adult Fare - 15 or over'
+                                                                        content=[
+                                                                            'Adult Fare - 15 or over',
+                                                                        ]
                                                                     ),
                                                                     description=MultilingualString(
-                                                                        value='Adult  - if not eligible for CONCESSION'
+                                                                        content=[
+                                                                            'Adult  - if not eligible for CONCESSION',
+                                                                        ]
                                                                     ),
                                                                     type_of_concession_ref=TypeOfConcessionRef(
                                                                         value='',
@@ -1577,10 +1658,14 @@ obj = PublicationDelivery(
                                                                                 id='tlx:Trilex@Tariff@Tagesticket@eligibilities@adult@companion@infant',
                                                                                 version='any',
                                                                                 name=MultilingualString(
-                                                                                    value='AccompanyingI nfant'
+                                                                                    content=[
+                                                                                        'AccompanyingI nfant',
+                                                                                    ]
                                                                                 ),
                                                                                 description=MultilingualString(
-                                                                                    value=' Children up to the age of five are free of charge.  '
+                                                                                    content=[
+                                                                                        ' Children up to the age of five are free of charge.  ',
+                                                                                    ]
                                                                                 ),
                                                                                 user_profile_ref=UserProfileRef(
                                                                                     value='',
@@ -1594,10 +1679,14 @@ obj = PublicationDelivery(
                                                                                 id='tlx:Trilex@Tariff@Tagesticket@eligibilities@adult@companion@child',
                                                                                 version='any',
                                                                                 name=MultilingualString(
-                                                                                    value='Accompanying Child'
+                                                                                    content=[
+                                                                                        'Accompanying Child',
+                                                                                    ]
                                                                                 ),
                                                                                 description=MultilingualString(
-                                                                                    value='A short jump ticket can be used by one person with up to 3 children aged 6-14 years.  Further reductions can not be granted.'
+                                                                                    content=[
+                                                                                        'A short jump ticket can be used by one person with up to 3 children aged 6-14 years.  Further reductions can not be granted.',
+                                                                                    ]
                                                                                 ),
                                                                                 user_profile_ref=UserProfileRef(
                                                                                     value='',
@@ -1612,10 +1701,14 @@ obj = PublicationDelivery(
                                                                                 id='tlx:Trilex@Tariff@Tagesticket@eligibilities@adult@companion@small_animal',
                                                                                 version='any',
                                                                                 name=MultilingualString(
-                                                                                    value='AccompanyingI animal'
+                                                                                    content=[
+                                                                                        'AccompanyingI animal',
+                                                                                    ]
                                                                                 ),
                                                                                 description=MultilingualString(
-                                                                                    value=' Living pets, small (up to the size of a domestic cat), non-hazardous and housed in containers such as carry-on luggage, can be taken for free. The transport containers must be such as to preclude any damage to persons or property. The entrainment may not take place on passenger seats. \nGuide dogs and handicapped dogs are excluded from the muzzle force. These dogs are transported free of charge according to  Section8 paragraph 2 of the tariff regulations (TBL 200).\nDogs that are not housed or can not be accommodated in containers such as carry-on luggage can be carried on the condition that they are leashed and equipped with a suitable muzzle. The entrainment may not take place on passenger seats. For these dogs tickets are to be solved according to the tariff regulations  Section 8 (TBL 200) .\n\nAll other animals and animals with infectious diseases are excluded from carriage.'
+                                                                                    content=[
+                                                                                        ' Living pets, small (up to the size of a domestic cat), non-hazardous and housed in containers such as carry-on luggage, can be taken for free. The transport containers must be such as to preclude any damage to persons or property. The entrainment may not take place on passenger seats. \nGuide dogs and handicapped dogs are excluded from the muzzle force. These dogs are transported free of charge according to  Section8 paragraph 2 of the tariff regulations (TBL 200).\nDogs that are not housed or can not be accommodated in containers such as carry-on luggage can be carried on the condition that they are leashed and equipped with a suitable muzzle. The entrainment may not take place on passenger seats. For these dogs tickets are to be solved according to the tariff regulations  Section 8 (TBL 200) .\n\nAll other animals and animals with infectious diseases are excluded from carriage.',
+                                                                                    ]
                                                                                 ),
                                                                                 user_profile_ref=UserProfileRef(
                                                                                     value='',
@@ -1636,7 +1729,9 @@ obj = PublicationDelivery(
                                                     id='tlx:Trilex@Tariff@Katzensprungticket@sections@Dresden-to-Bautzen',
                                                     version='01',
                                                     name=MultilingualString(
-                                                        value='Dresden to Bautzen  '
+                                                        content=[
+                                                            'Dresden to Bautzen  ',
+                                                        ]
                                                     ),
                                                     validity_parameter_assignments_or_generic_parameter_assignment_or_generic_parameter_assignment_in_context=GenericParameterAssignment(
                                                         id='tlx:Trilex@Tariff@Katzensprungticket@sections@Dresden-to-Bautzen',
@@ -1658,7 +1753,9 @@ obj = PublicationDelivery(
                                                     id='tlx:Trilex@Tariff@Katzensprungticket@sections@Dresden-to-Wilthen',
                                                     version='01',
                                                     name=MultilingualString(
-                                                        value='Dresden to   or Withen    '
+                                                        content=[
+                                                            'Dresden to   or Withen    ',
+                                                        ]
                                                     ),
                                                     validity_parameter_assignments_or_generic_parameter_assignment_or_generic_parameter_assignment_in_context=GenericParameterAssignment(
                                                         id='tlx:Trilex@Tariff@Katzensprungticket@sections@Dresden-to-Wilthen',
@@ -1680,7 +1777,9 @@ obj = PublicationDelivery(
                                                     id='tlx:Trilex@Tariff@Katzensprungticket@sections@Dresden-to-Bischofswerda',
                                                     version='01',
                                                     name=MultilingualString(
-                                                        value='Dresden to  Bischoswerda'
+                                                        content=[
+                                                            'Dresden to  Bischoswerda',
+                                                        ]
                                                     ),
                                                     validity_parameter_assignments_or_generic_parameter_assignment_or_generic_parameter_assignment_in_context=GenericParameterAssignment(
                                                         id='tlx:Trilex@Tariff@Katzensprungticket@sections@Dresden-to-Bischofswerda',
@@ -1702,7 +1801,9 @@ obj = PublicationDelivery(
                                                     id='tlx:Trilex@Tariff@Katzensprungticket@sections',
                                                     version='01',
                                                     name=MultilingualString(
-                                                        value='Dresden to Bautzen  '
+                                                        content=[
+                                                            'Dresden to Bautzen  ',
+                                                        ]
                                                     ),
                                                     validity_parameter_assignments_or_generic_parameter_assignment_or_generic_parameter_assignment_in_context=GenericParameterAssignment(
                                                         id='tlx:Trilex@Tariff@Katzensprungticket@sections',
@@ -1734,7 +1835,9 @@ obj = PublicationDelivery(
                                                     id='tlx:Trilex@Tariff@Katzensprungticket@groups',
                                                     version='01',
                                                     name=MultilingualString(
-                                                        value='Group tickets'
+                                                        content=[
+                                                            'Group tickets',
+                                                        ]
                                                     ),
                                                     validity_parameter_assignments_or_generic_parameter_assignment_or_generic_parameter_assignment_in_context=GenericParameterAssignment(
                                                         id='tlx:Trilex@Tariff@Katzensprungticket@groups',
@@ -1747,10 +1850,12 @@ obj = PublicationDelivery(
                                                                     id='tlx:Trilex@Tariff@Katzensprungticket',
                                                                     version='01',
                                                                     name=MultilingualString(
-                                                                        value='Group'
+                                                                        content=[
+                                                                            'Group',
+                                                                        ]
                                                                     ),
                                                                     description=MultilingualString(
-                                                                        value=''
+
                                                                     ),
                                                                     url='https://www.laenderbahn.com/trilex/tarife/katzensprungtickets/',
                                                                     minimum_number_of_persons=1,
@@ -1772,7 +1877,9 @@ obj = PublicationDelivery(
                                                                                 id='tlx:Trilex@Tariff@Katzensprungticket@child',
                                                                                 version='any',
                                                                                 description=MultilingualString(
-                                                                                    value='Three free children.'
+                                                                                    content=[
+                                                                                        'Three free children.',
+                                                                                    ]
                                                                                 ),
                                                                                 user_profile_ref=UserProfileRef(
                                                                                     value='',
@@ -1872,7 +1979,7 @@ obj = PublicationDelivery(
                                             ]
                                         ),
                                         fare_tables=FareTablesRelStructure(
-                                            fare_table_ref_or_fare_table=[
+                                            fare_table_ref_or_fare_table_dummy=[
                                                 FareTable(
                                                     id='tlx:Trilex@Tariff@Katzensprungticket',
                                                     validity_conditions_or_valid_between=[
@@ -1883,7 +1990,9 @@ obj = PublicationDelivery(
                                                     ],
                                                     version='01',
                                                     name=MultilingualString(
-                                                        value='Prices for Katzensprungticket '
+                                                        content=[
+                                                            'Prices for Katzensprungticket ',
+                                                        ]
                                                     ),
                                                     prices_for=PriceableObjectRefsRelStructure(
                                                         choice=[
@@ -1963,7 +2072,9 @@ obj = PublicationDelivery(
                                         id='tlx:Trilex@Tariff@L7@',
                                         version='01',
                                         name=MultilingualString(
-                                            value='L7 tariff'
+                                            content=[
+                                                'L7 tariff',
+                                            ]
                                         ),
                                         choice=OperatorRef(
                                             value='',
@@ -1990,7 +2101,9 @@ obj = PublicationDelivery(
                                                     id='tlx:Trilex@Tariff@L7@eligibilities',
                                                     version='01',
                                                     name=MultilingualString(
-                                                        value='User types'
+                                                        content=[
+                                                            'User types',
+                                                        ]
                                                     ),
                                                     validity_parameter_assignments_or_generic_parameter_assignment_or_generic_parameter_assignment_in_context=GenericParameterAssignment(
                                                         id='tlx:Trilex@Tariff@L7@eligibilities',
@@ -2008,10 +2121,14 @@ obj = PublicationDelivery(
                                                                     id='tlx:Trilex@Tariff@L7@eligibilities@adult',
                                                                     version='01',
                                                                     name=MultilingualString(
-                                                                        value='Adult Fare - 15 or over'
+                                                                        content=[
+                                                                            'Adult Fare - 15 or over',
+                                                                        ]
                                                                     ),
                                                                     description=MultilingualString(
-                                                                        value='Adult  - if not eligible for CONCESSION'
+                                                                        content=[
+                                                                            'Adult  - if not eligible for CONCESSION',
+                                                                        ]
                                                                     ),
                                                                     type_of_concession_ref=TypeOfConcessionRef(
                                                                         value='',
@@ -2025,10 +2142,14 @@ obj = PublicationDelivery(
                                                                                 id='tlx:Trilex@Tariff@L7@eligibilities@adult@companion@infant',
                                                                                 version='any',
                                                                                 name=MultilingualString(
-                                                                                    value='Accompanying  Infant'
+                                                                                    content=[
+                                                                                        'Accompanying  Infant',
+                                                                                    ]
                                                                                 ),
                                                                                 description=MultilingualString(
-                                                                                    value=' Children up to the age of five are free of charge.  '
+                                                                                    content=[
+                                                                                        ' Children up to the age of five are free of charge.  ',
+                                                                                    ]
                                                                                 ),
                                                                                 user_profile_ref=UserProfileRef(
                                                                                     value='',
@@ -2042,10 +2163,14 @@ obj = PublicationDelivery(
                                                                                 id='tlx:Trilex@Tariff@L7@eligibilities@adult@companion@child',
                                                                                 version='any',
                                                                                 name=MultilingualString(
-                                                                                    value='Accompanying Child'
+                                                                                    content=[
+                                                                                        'Accompanying Child',
+                                                                                    ]
                                                                                 ),
                                                                                 description=MultilingualString(
-                                                                                    value='A short jump ticket can be used by one person with up to 3 children aged 6-14 years.  Further reductions can not be granted.'
+                                                                                    content=[
+                                                                                        'A short jump ticket can be used by one person with up to 3 children aged 6-14 years.  Further reductions can not be granted.',
+                                                                                    ]
                                                                                 ),
                                                                                 user_profile_ref=UserProfileRef(
                                                                                     value='',
@@ -2060,10 +2185,14 @@ obj = PublicationDelivery(
                                                                                 id='tlx:Trilex@Tariff@L7@eligibilities@adult@companion@small_animal',
                                                                                 version='any',
                                                                                 name=MultilingualString(
-                                                                                    value='AccompanyingI animal'
+                                                                                    content=[
+                                                                                        'AccompanyingI animal',
+                                                                                    ]
                                                                                 ),
                                                                                 description=MultilingualString(
-                                                                                    value=' Living pets, small (up to the size of a domestic cat), non-hazardous and housed in containers such as carry-on luggage, can be taken for free. The transport containers must be such as to preclude any damage to persons or property. The entrainment may not take place on passenger seats. \nGuide dogs and handicapped dogs are excluded from the muzzle force. These dogs are transported free of charge according to  Section8 paragraph 2 of the tariff regulations (TBL 200).\nDogs that are not housed or can not be accommodated in containers such as carry-on luggage can be carried on the condition that they are leashed and equipped with a suitable muzzle. The entrainment may not take place on passenger seats. For these dogs tickets are to be solved according to the tariff regulations  Section 8 (TBL 200) .\n\nAll other animals and animals with infectious diseases are excluded from carriage.'
+                                                                                    content=[
+                                                                                        ' Living pets, small (up to the size of a domestic cat), non-hazardous and housed in containers such as carry-on luggage, can be taken for free. The transport containers must be such as to preclude any damage to persons or property. The entrainment may not take place on passenger seats. \nGuide dogs and handicapped dogs are excluded from the muzzle force. These dogs are transported free of charge according to  Section8 paragraph 2 of the tariff regulations (TBL 200).\nDogs that are not housed or can not be accommodated in containers such as carry-on luggage can be carried on the condition that they are leashed and equipped with a suitable muzzle. The entrainment may not take place on passenger seats. For these dogs tickets are to be solved according to the tariff regulations  Section 8 (TBL 200) .\n\nAll other animals and animals with infectious diseases are excluded from carriage.',
+                                                                                    ]
                                                                                 ),
                                                                                 user_profile_ref=UserProfileRef(
                                                                                     value='',
@@ -2080,7 +2209,9 @@ obj = PublicationDelivery(
                                                                     id='tlx:Trilex@Tariff@L7@eligibilities@child',
                                                                     version='01',
                                                                     name=MultilingualString(
-                                                                        value='Child fare 5e - 15 or over'
+                                                                        content=[
+                                                                            'Child fare 5e - 15 or over',
+                                                                        ]
                                                                     ),
                                                                     type_of_concession_ref=TypeOfConcessionRef(
                                                                         value='',
@@ -2098,7 +2229,9 @@ obj = PublicationDelivery(
                                                     id='tlx:Trilex@Tariff@L7@groups',
                                                     version='01',
                                                     name=MultilingualString(
-                                                        value='Group tickets'
+                                                        content=[
+                                                            'Group tickets',
+                                                        ]
                                                     ),
                                                     validity_parameter_assignments_or_generic_parameter_assignment_or_generic_parameter_assignment_in_context=GenericParameterAssignment(
                                                         id='tlx:Trilex@Tariff@L7@groups',
@@ -2111,10 +2244,12 @@ obj = PublicationDelivery(
                                                                     id='tlx:Trilex@Tariff@L7',
                                                                     version='01',
                                                                     name=MultilingualString(
-                                                                        value='Group'
+                                                                        content=[
+                                                                            'Group',
+                                                                        ]
                                                                     ),
                                                                     description=MultilingualString(
-                                                                        value=''
+
                                                                     ),
                                                                     url='https://www.laenderbahn.com/trilex/tarife/katzensprungtickets/',
                                                                     minimum_number_of_persons=1,
@@ -2136,7 +2271,9 @@ obj = PublicationDelivery(
                                                                                 id='tlx:Trilex@Tariff@L7@child',
                                                                                 version='any',
                                                                                 description=MultilingualString(
-                                                                                    value='Three free children.'
+                                                                                    content=[
+                                                                                        'Three free children.',
+                                                                                    ]
                                                                                 ),
                                                                                 user_profile_ref=UserProfileRef(
                                                                                     value='',
@@ -2206,7 +2343,7 @@ obj = PublicationDelivery(
                                             ]
                                         ),
                                         fare_tables=FareTablesRelStructure(
-                                            fare_table_ref_or_fare_table=[
+                                            fare_table_ref_or_fare_table_dummy=[
                                                 FareTable(
                                                     id='tlx:Trilex@Tariff@L7',
                                                     validity_conditions_or_valid_between=[
@@ -2217,7 +2354,9 @@ obj = PublicationDelivery(
                                                     ],
                                                     version='01',
                                                     name=MultilingualString(
-                                                        value='Prices for Trilexex:    Rynbiste / Seifhennersdorf /Varnsdorf / Zittau  / Liberec   '
+                                                        content=[
+                                                            'Prices for Trilexex:    Rynbiste / Seifhennersdorf /Varnsdorf / Zittau  / Liberec   ',
+                                                        ]
                                                     ),
                                                     prices_for=PriceableObjectRefsRelStructure(
                                                         choice=[
@@ -2229,12 +2368,14 @@ obj = PublicationDelivery(
                                                         ]
                                                     ),
                                                     includes=FareTablesRelStructure(
-                                                        fare_table_ref_or_fare_table=[
+                                                        fare_table_ref_or_fare_table_dummy=[
                                                             FareTable(
                                                                 id='tlx:Trilex@Tariff@L7@adult',
                                                                 version='01',
                                                                 name=MultilingualString(
-                                                                    value='Adult Prices for Trilexex:    Rynbiste / Seifhennersdorf /Varnsdorf / Zittau  / Liberec   '
+                                                                    content=[
+                                                                        'Adult Prices for Trilexex:    Rynbiste / Seifhennersdorf /Varnsdorf / Zittau  / Liberec   ',
+                                                                    ]
                                                                 ),
                                                                 limitations=UsageParameterRefsRelStructure(
                                                                     choice=[
@@ -2246,12 +2387,14 @@ obj = PublicationDelivery(
                                                                     ]
                                                                 ),
                                                                 includes=FareTablesRelStructure(
-                                                                    fare_table_ref_or_fare_table=[
+                                                                    fare_table_ref_or_fare_table_dummy=[
                                                                         FareTable(
                                                                             id='tlx:Trilex@Tariff@L7@adult@Seifhennersdorf',
                                                                             version='01',
                                                                             name=MultilingualString(
-                                                                                value='Seifhennersdorf  '
+                                                                                content=[
+                                                                                    'Seifhennersdorf  ',
+                                                                                ]
                                                                             ),
                                                                             cells=CellsRelStructure(
                                                                                 choice=[
@@ -2319,7 +2462,9 @@ obj = PublicationDelivery(
                                                                             id='tlx:Trilex@Tariff@L7@adult@Rybniste',
                                                                             version='01',
                                                                             name=MultilingualString(
-                                                                                value='Rybniste '
+                                                                                content=[
+                                                                                    'Rybniste ',
+                                                                                ]
                                                                             ),
                                                                             cells=CellsRelStructure(
                                                                                 choice=[
@@ -2387,7 +2532,9 @@ obj = PublicationDelivery(
                                                                             id='tlx:Trilex@Tariff@L7@adult@Varnsdorf',
                                                                             version='01',
                                                                             name=MultilingualString(
-                                                                                value='Varnsdorf '
+                                                                                content=[
+                                                                                    'Varnsdorf ',
+                                                                                ]
                                                                             ),
                                                                             cells=CellsRelStructure(
                                                                                 choice=[
@@ -2436,7 +2583,9 @@ obj = PublicationDelivery(
                                                                             id='tlx:Trilex@Tariff@L7@adult@Zittau',
                                                                             version='01',
                                                                             name=MultilingualString(
-                                                                                value='Zittau '
+                                                                                content=[
+                                                                                    'Zittau ',
+                                                                                ]
                                                                             ),
                                                                             cells=CellsRelStructure(
                                                                                 choice=[
@@ -2469,7 +2618,9 @@ obj = PublicationDelivery(
                                                                 id='tlx:Trilex@Tariff@L7@child',
                                                                 version='01',
                                                                 name=MultilingualString(
-                                                                    value='child Prices for Trilexex:    Rynbiste / Seifhennersdorf /Varnsdorf / Zittau  / Liberec   '
+                                                                    content=[
+                                                                        'child Prices for Trilexex:    Rynbiste / Seifhennersdorf /Varnsdorf / Zittau  / Liberec   ',
+                                                                    ]
                                                                 ),
                                                                 limitations=UsageParameterRefsRelStructure(
                                                                     choice=[
@@ -2481,12 +2632,14 @@ obj = PublicationDelivery(
                                                                     ]
                                                                 ),
                                                                 includes=FareTablesRelStructure(
-                                                                    fare_table_ref_or_fare_table=[
+                                                                    fare_table_ref_or_fare_table_dummy=[
                                                                         FareTable(
                                                                             id='tlx:Trilex@Tariff@L7@child@Seifhennersdorf',
                                                                             version='01',
                                                                             name=MultilingualString(
-                                                                                value='Seifhennersdorf  '
+                                                                                content=[
+                                                                                    'Seifhennersdorf  ',
+                                                                                ]
                                                                             ),
                                                                             cells=CellsRelStructure(
                                                                                 choice=[
@@ -2554,7 +2707,9 @@ obj = PublicationDelivery(
                                                                             id='tlx:Trilex@Tariff@L7@child@Rybniste',
                                                                             version='01',
                                                                             name=MultilingualString(
-                                                                                value='Rybniste '
+                                                                                content=[
+                                                                                    'Rybniste ',
+                                                                                ]
                                                                             ),
                                                                             cells=CellsRelStructure(
                                                                                 choice=[
@@ -2622,7 +2777,9 @@ obj = PublicationDelivery(
                                                                             id='tlx:Trilex@Tariff@L7@child@Varnsdorf',
                                                                             version='01',
                                                                             name=MultilingualString(
-                                                                                value='Varnsdorf '
+                                                                                content=[
+                                                                                    'Varnsdorf ',
+                                                                                ]
                                                                             ),
                                                                             cells=CellsRelStructure(
                                                                                 choice=[
@@ -2671,7 +2828,9 @@ obj = PublicationDelivery(
                                                                             id='tlx:Trilex@Tariff@L7@child@Zittau',
                                                                             version='01',
                                                                             name=MultilingualString(
-                                                                                value='Zittau '
+                                                                                content=[
+                                                                                    'Zittau ',
+                                                                                ]
                                                                             ),
                                                                             cells=CellsRelStructure(
                                                                                 choice=[
@@ -2714,7 +2873,9 @@ obj = PublicationDelivery(
                                         id='tlx:Trilex@Product@Pass@Tagesticket@repeated_trip',
                                         version='01',
                                         name=MultilingualString(
-                                            value='Day  Pass '
+                                            content=[
+                                                'Day  Pass ',
+                                            ]
                                         ),
                                         fare_structure_elements=FareStructureElementRefsRelStructure(
                                             fare_structure_element_ref=[
@@ -2755,7 +2916,9 @@ obj = PublicationDelivery(
                                         id='tlx:Trilex@Product@Pass@Katzensprungticket@repeated_trip',
                                         version='01',
                                         name=MultilingualString(
-                                            value='Day  Pass A Train Ride'
+                                            content=[
+                                                'Day  Pass A Train Ride',
+                                            ]
                                         ),
                                         fare_structure_elements=FareStructureElementRefsRelStructure(
                                             fare_structure_element_ref=[
@@ -2796,7 +2959,9 @@ obj = PublicationDelivery(
                                         id='tlx:Trilex@Product@Trip@return@outbound@COMMON_rail_leg',
                                         version='01',
                                         name=MultilingualString(
-                                            value='Outbound rail leg'
+                                            content=[
+                                                'Outbound rail leg',
+                                            ]
                                         ),
                                         fare_structure_elements=FareStructureElementRefsRelStructure(
                                             fare_structure_element_ref=[
@@ -2813,7 +2978,7 @@ obj = PublicationDelivery(
                                             ]
                                         ),
                                         validity_parameter_assignments=ValidityParameterAssignmentsRelStructure(
-                                            access_right_parameter_assignment=[
+                                            access_right_parameter_assignment_dummy=[
                                                 GenericParameterAssignment(
                                                     id='tlx:Trilex@Product@Trip@return@outbound@COMMON_rail_leg@access',
                                                     version='01',
@@ -2860,7 +3025,7 @@ obj = PublicationDelivery(
                                             ]
                                         ),
                                         validity_parameter_assignments=ValidityParameterAssignmentsRelStructure(
-                                            access_right_parameter_assignment=[
+                                            access_right_parameter_assignment_dummy=[
                                                 GenericParameterAssignment(
                                                     id='tlx:Trilex@Product@Trip@return@inbound@COMMON_rail_leg@access',
                                                     version='01',
@@ -2893,7 +3058,9 @@ obj = PublicationDelivery(
                                         id='tlx:Trilex@Product@Trip@single@rail_leg',
                                         version='01',
                                         name=MultilingualString(
-                                            value='Outbound rail leg'
+                                            content=[
+                                                'Outbound rail leg',
+                                            ]
                                         ),
                                         fare_structure_elements=FareStructureElementRefsRelStructure(
                                             fare_structure_element_ref=[
@@ -2910,7 +3077,7 @@ obj = PublicationDelivery(
                                             ]
                                         ),
                                         validity_parameter_assignments=ValidityParameterAssignmentsRelStructure(
-                                            access_right_parameter_assignment=[
+                                            access_right_parameter_assignment_dummy=[
                                                 GenericParameterAssignment(
                                                     id='tlx:Trilex@Product@Trip@single@rail_leg@access',
                                                     version='01',
@@ -2942,12 +3109,14 @@ obj = PublicationDelivery(
                                 ]
                             ),
                             fare_products=FareProductsInFrameRelStructure(
-                                fare_product=[
+                                fare_product_dummy=[
                                     PreassignedFareProduct(
                                         id='tlx:Trilex@Product@Pass@Tagesticket',
                                         version='01',
                                         name=MultilingualString(
-                                            value='Trilex Day pass - rail'
+                                            content=[
+                                                'Trilex Day pass - rail',
+                                            ]
                                         ),
                                         info_url='https://www.laenderbahn.com/trilex/tarife/trilex-Tagesticket/',
                                         charging_moment_ref=ChargingMomentRef(
@@ -2960,7 +3129,7 @@ obj = PublicationDelivery(
                                             version='any',
                                             ref='eura:standard_product@single_toc'
                                         ),
-                                        organisation_ref_or_other_organisation_ref_or_transport_organisation_ref=OperatorRef(
+                                        organisation_ref_dummy_or_other_organisation_ref_or_transport_organisation_ref=OperatorRef(
                                             value='',
                                             version='any',
                                             ref='db:TLX'
@@ -2971,7 +3140,9 @@ obj = PublicationDelivery(
                                                     id='tlx:Trilex@Product@Pass@Tagesticket@user_profiles@classes',
                                                     version='01',
                                                     name=MultilingualString(
-                                                        value='Available seat classes'
+                                                        content=[
+                                                            'Available seat classes',
+                                                        ]
                                                     ),
                                                     order=1,
                                                     type_of_access_right_assignment_ref=TypeOfAccessRightAssignmentRef(
@@ -3034,7 +3205,9 @@ obj = PublicationDelivery(
                                         id='tlx:Trilex@Product@Pass@Katzensprungticket',
                                         version='01',
                                         name=MultilingualString(
-                                            value='Trilex Day pass - rail'
+                                            content=[
+                                                'Trilex Day pass - rail',
+                                            ]
                                         ),
                                         info_url='https://www.laenderbahn.com/trilex/tarife/trilex-Tagesticket/',
                                         charging_moment_ref=ChargingMomentRef(
@@ -3047,7 +3220,7 @@ obj = PublicationDelivery(
                                             version='any',
                                             ref='eura:standard_product@single_toc'
                                         ),
-                                        organisation_ref_or_other_organisation_ref_or_transport_organisation_ref=OperatorRef(
+                                        organisation_ref_dummy_or_other_organisation_ref_or_transport_organisation_ref=OperatorRef(
                                             value='',
                                             version='any',
                                             ref='db:TLX'
@@ -3058,7 +3231,9 @@ obj = PublicationDelivery(
                                                     id='tlx:Trilex@Product@Pass@Katzensprungticket@user_profiles@classes',
                                                     version='01',
                                                     name=MultilingualString(
-                                                        value='Available seat classes'
+                                                        content=[
+                                                            'Available seat classes',
+                                                        ]
                                                     ),
                                                     order=1,
                                                     type_of_access_right_assignment_ref=TypeOfAccessRightAssignmentRef(
@@ -3121,10 +3296,14 @@ obj = PublicationDelivery(
                                         id='tlx:Trilex@Product@Trip@Dresden-Wroclaw-Spezial@return',
                                         version='01',
                                         name=MultilingualString(
-                                            value='Special return Fare'
+                                            content=[
+                                                'Special return Fare',
+                                            ]
                                         ),
                                         description=MultilingualString(
-                                            value='The Dresden Wrocław Special is valid from the date of validity stated on the ticket and entitles you to a one-way return journey within 14 days. It is possible to change between the direct connections (Dresden - Wrocław) and the non-interchangeable KD trains (eg Węgliniec - Görlitz). Longer breaks (eg stopover during outward or return journey) are not permitted.'
+                                            content=[
+                                                'The Dresden Wrocław Special is valid from the date of validity stated on the ticket and entitles you to a one-way return journey within 14 days. It is possible to change between the direct connections (Dresden - Wrocław) and the non-interchangeable KD trains (eg Węgliniec - Görlitz). Longer breaks (eg stopover during outward or return journey) are not permitted.',
+                                            ]
                                         ),
                                         url='https://www.laenderbahn.com/trilex/tarife/dresden-wroclaw-spezial/',
                                         validity_parameter_assignments_or_generic_parameter_assignment_or_generic_parameter_assignment_in_context=GenericParameterAssignmentsRelStructure(
@@ -3133,7 +3312,9 @@ obj = PublicationDelivery(
                                                     id='tlx:Trilex@Product@Trip@Dresden-Wroclaw-Spezial@return@user_profiles',
                                                     version='01',
                                                     name=MultilingualString(
-                                                        value='Available seat classes'
+                                                        content=[
+                                                            'Available seat classes',
+                                                        ]
                                                     ),
                                                     order=1,
                                                     type_of_access_right_assignment_ref=TypeOfAccessRightAssignmentRef(
@@ -3169,7 +3350,9 @@ obj = PublicationDelivery(
                                                     id='tlx:Trilex@Product@Trip@Dresden-Wroclaw-Spezial@return@usage',
                                                     version='01',
                                                     name=MultilingualString(
-                                                        value='The Dresden Wrocław Special is valid from the date of validity stated on the ticket and entitles you to a one-way return journey within 14 days. It is possible to change between the direct connections (Dresden - Wrocław) and the non-interchangeable KD trains (eg Węgliniec - Görlitz). Longer breaks (eg stopover during outward or return journey) are not permitted.'
+                                                        content=[
+                                                            'The Dresden Wrocław Special is valid from the date of validity stated on the ticket and entitles you to a one-way return journey within 14 days. It is possible to change between the direct connections (Dresden - Wrocław) and the non-interchangeable KD trains (eg Węgliniec - Görlitz). Longer breaks (eg stopover during outward or return journey) are not permitted.',
+                                                        ]
                                                     ),
                                                     order=1,
                                                     type_of_access_right_assignment_ref=TypeOfAccessRightAssignmentRef(
@@ -3217,7 +3400,9 @@ obj = PublicationDelivery(
                                                     id='tlx:Trilex@Product@Trip@Dresden-Wroclaw-Spezial@return@outbound',
                                                     version='01',
                                                     name=MultilingualString(
-                                                        value='Outbound legs'
+                                                        content=[
+                                                            'Outbound legs',
+                                                        ]
                                                     ),
                                                     is_first_in_sequence=True,
                                                     is_last_in_sequence=False,
@@ -3232,7 +3417,9 @@ obj = PublicationDelivery(
                                                     id='tlx:Trilex@Product@Trip@Dresden-Wroclaw-Spezial@return@inbound',
                                                     version='01',
                                                     name=MultilingualString(
-                                                        value='Inbound legs'
+                                                        content=[
+                                                            'Inbound legs',
+                                                        ]
                                                     ),
                                                     is_first_in_sequence=False,
                                                     is_last_in_sequence=True,
@@ -3250,7 +3437,9 @@ obj = PublicationDelivery(
                                         id='tlx:Trilex@Product@Trip@single',
                                         version='01',
                                         name=MultilingualString(
-                                            value='Standrd single Fare'
+                                            content=[
+                                                'Standrd single Fare',
+                                            ]
                                         ),
                                         url='https://www.laenderbahn.com/downloads/trilex-files/TBB-TRILEX-Einzelfahrten-2013-08-01.pdf',
                                         validity_parameter_assignments_or_generic_parameter_assignment_or_generic_parameter_assignment_in_context=GenericParameterAssignmentsRelStructure(
@@ -3259,7 +3448,9 @@ obj = PublicationDelivery(
                                                     id='tlx:Trilex@Product@Trip@single@user_profiles',
                                                     version='01',
                                                     name=MultilingualString(
-                                                        value='Available seat classes'
+                                                        content=[
+                                                            'Available seat classes',
+                                                        ]
                                                     ),
                                                     order=1,
                                                     type_of_access_right_assignment_ref=TypeOfAccessRightAssignmentRef(
@@ -3315,10 +3506,14 @@ obj = PublicationDelivery(
                                             ref='tlx:Trilex@brand'
                                         ),
                                         name=MultilingualString(
-                                            value='Day Pass   - Flat rate '
+                                            content=[
+                                                'Day Pass   - Flat rate ',
+                                            ]
                                         ),
                                         description=MultilingualString(
-                                            value='THE TRILEX DAY TICKET\nWith the trilex day ticket you discover our home. \nDrive from 21  EURO  all day  between Dresden, Goerlitz and Zittau or on the L7 between Liberec, Zittau, Seifhennersdorf and Rybniste. \n\nUse the trilex day ticket even if you are traveling in groups of up to 5 people . Children up to 6 years drive free of charge and per day ticket up to 3 children between 6-14 years travel free of charge .\n\nThe trilex day ticket is available in our online shop  or directly on the train at our customer service.\n\nDetails about this tariff\n1. Prices\n1 person with up to 3 children (6-14 y.) 21,00  EURO \n2 persons with a total of up to 3 children (6-14 y.) 28,00  EURO \n3 persons with a total of up to 3 children (6-14 years)  EURO  35.00\n4 persons with a total of up to 3 children (6-14 years)  EURO  42.00\n5 persons with a total of up to 3 children (6-14 years) 49,00  EURO \nA trilex day ticket can be used by up to 5 people with up to 3 children aged 6-14 years. Children up to the age of five are free of charge. Accompanied dogs liable for pay are counted as persons in the determination of the number of persons. Further reductions can not be granted.\n\n2. Scope\nValid in the trilex trains of the Deutsche Bahn GmbH DLB (TL, TLX), DB Regio (S) 2 , Städtebahnen Sachsen (SBS) 2  and ODEG (OE) 2  for any number of journeys in the 2nd class on the following routes:\n\nDresden central station - Bischofswerda - Görlitz\nDresden central station - Bischofswerda - Zittau - Liberec\nZittau - Varnsdorf - Seifhennersdorf / Rybniště\nA transition to the 1st class is excluded.\n\n3. Period of validity\nThe day ticket is valid on the day of validity stated on the ticket for any number of journeys within the scope of validity at the following times:\n\nMondays to Fridays: 9:00 am to 3:00 pm following day (opening for certain trains before 9:00 am 3 )\nSaturdays / Sundays / public holidays: 00:00 to 03:00 the following day\n4th sale\nIn  trilex trains at the train attendant\ntrilex Agencies\nDB outlets (travel center, agency)\nDB ticket machines'
+                                            content=[
+                                                'THE TRILEX DAY TICKET\nWith the trilex day ticket you discover our home. \nDrive from 21  EURO  all day  between Dresden, Goerlitz and Zittau or on the L7 between Liberec, Zittau, Seifhennersdorf and Rybniste. \n\nUse the trilex day ticket even if you are traveling in groups of up to 5 people . Children up to 6 years drive free of charge and per day ticket up to 3 children between 6-14 years travel free of charge .\n\nThe trilex day ticket is available in our online shop  or directly on the train at our customer service.\n\nDetails about this tariff\n1. Prices\n1 person with up to 3 children (6-14 y.) 21,00  EURO \n2 persons with a total of up to 3 children (6-14 y.) 28,00  EURO \n3 persons with a total of up to 3 children (6-14 years)  EURO  35.00\n4 persons with a total of up to 3 children (6-14 years)  EURO  42.00\n5 persons with a total of up to 3 children (6-14 years) 49,00  EURO \nA trilex day ticket can be used by up to 5 people with up to 3 children aged 6-14 years. Children up to the age of five are free of charge. Accompanied dogs liable for pay are counted as persons in the determination of the number of persons. Further reductions can not be granted.\n\n2. Scope\nValid in the trilex trains of the Deutsche Bahn GmbH DLB (TL, TLX), DB Regio (S) 2 , Städtebahnen Sachsen (SBS) 2  and ODEG (OE) 2  for any number of journeys in the 2nd class on the following routes:\n\nDresden central station - Bischofswerda - Görlitz\nDresden central station - Bischofswerda - Zittau - Liberec\nZittau - Varnsdorf - Seifhennersdorf / Rybniště\nA transition to the 1st class is excluded.\n\n3. Period of validity\nThe day ticket is valid on the day of validity stated on the ticket for any number of journeys within the scope of validity at the following times:\n\nMondays to Fridays: 9:00 am to 3:00 pm following day (opening for certain trains before 9:00 am 3 )\nSaturdays / Sundays / public holidays: 00:00 to 03:00 the following day\n4th sale\nIn  trilex trains at the train attendant\ntrilex Agencies\nDB outlets (travel center, agency)\nDB ticket machines',
+                                            ]
                                         ),
                                         url='https://www.laenderbahn.com/trilex/tarife/trilex-tagesticket/',
                                         distribution_assignments=DistributionAssignmentsRelStructure(
@@ -3361,10 +3556,14 @@ obj = PublicationDelivery(
                                                     id='tlx:Trilex@Product@Pass@Tagesticket@travel_document@pass',
                                                     version='01',
                                                     name=MultilingualString(
-                                                        value='As separate pass'
+                                                        content=[
+                                                            'As separate pass',
+                                                        ]
                                                     ),
                                                     description=MultilingualString(
-                                                        value='Supported type supported by all operators'
+                                                        content=[
+                                                            'Supported type supported by all operators',
+                                                        ]
                                                     ),
                                                     type_of_travel_document_ref=TypeOfTravelDocumentRef(
                                                         value='',
@@ -3390,10 +3589,14 @@ obj = PublicationDelivery(
                                             ref='tlx:Trilex@brand'
                                         ),
                                         name=MultilingualString(
-                                            value='Day Pass   - Flat rate '
+                                            content=[
+                                                'Day Pass   - Flat rate ',
+                                            ]
                                         ),
                                         description=MultilingualString(
-                                            value='Directly to Wrocław\nThe ideal ticket for your city trip to Wrocław. Whether you travel in family, as a group or alone, with the Dresden-Wrocław-Spezial you drive conveniently and conveniently to your destination and within 14 days.'
+                                            content=[
+                                                'Directly to Wrocław\nThe ideal ticket for your city trip to Wrocław. Whether you travel in family, as a group or alone, with the Dresden-Wrocław-Spezial you drive conveniently and conveniently to your destination and within 14 days.',
+                                            ]
                                         ),
                                         url='https://www.laenderbahn.com/trilex/tarife/trilex-tagesticket/',
                                         distribution_assignments=DistributionAssignmentsRelStructure(
@@ -3469,10 +3672,14 @@ obj = PublicationDelivery(
                                             ref='tlx:Trilex@brand'
                                         ),
                                         name=MultilingualString(
-                                            value='Day Pass   - Flat rate '
+                                            content=[
+                                                'Day Pass   - Flat rate ',
+                                            ]
                                         ),
                                         description=MultilingualString(
-                                            value='Details about this tariff\n1. Prices\nThe tickets are in scope\n\nKatzenspung-Ticket Dresden - Bischofswerda: 10,00  EURO \nKatzenspung Dresden - Bautzen: 15,00  EURO \nCat show ticket Dresden - Wilthen: 15,00  EURO \nA short jump ticket can be used by one person with up to 3 children aged 6-14 years. Children up to the age of five are free of charge. Further reductions can not be granted.\n\n2. Scope\nValid in the trilex trains of the Landbahn GmbH DLB (TL, TLX), DB Regio (S) 1 , Städtebahnen Sachsen (SBS) 1 and ODEG (OE) 1  for any number of journeys in the 2nd class on the following routes:\n\nDresden central station - Bischofswerda\nDresden central station - Bischofswerda - Bautzen\nDresden central station - Bischofswerda - Wilthen\nA transition to the 1st class is excluded.\n\n3. Period of validity\nThe skip-ticket is valid on the day of validity stated on the ticket for any number of trips within the scope of validity at the following times:\n\nMondays to Fridays from 9:00 am to 3:00 pm the following day\nOn Saturdays, Sundays and on days which are statutory public holidays in the entire Free State of Saxony, from 0.00 am until the following day at 3.00 am, breaks within the validity period are possible.\n4th sale\nof  trilex Agencies, \nof  trilex train attendants on the train, \nDB outlets (DB Travel Centers, DB Agencies) \nissued to DB ticket vending machines.'
+                                            content=[
+                                                'Details about this tariff\n1. Prices\nThe tickets are in scope\n\nKatzenspung-Ticket Dresden - Bischofswerda: 10,00  EURO \nKatzenspung Dresden - Bautzen: 15,00  EURO \nCat show ticket Dresden - Wilthen: 15,00  EURO \nA short jump ticket can be used by one person with up to 3 children aged 6-14 years. Children up to the age of five are free of charge. Further reductions can not be granted.\n\n2. Scope\nValid in the trilex trains of the Landbahn GmbH DLB (TL, TLX), DB Regio (S) 1 , Städtebahnen Sachsen (SBS) 1 and ODEG (OE) 1  for any number of journeys in the 2nd class on the following routes:\n\nDresden central station - Bischofswerda\nDresden central station - Bischofswerda - Bautzen\nDresden central station - Bischofswerda - Wilthen\nA transition to the 1st class is excluded.\n\n3. Period of validity\nThe skip-ticket is valid on the day of validity stated on the ticket for any number of trips within the scope of validity at the following times:\n\nMondays to Fridays from 9:00 am to 3:00 pm the following day\nOn Saturdays, Sundays and on days which are statutory public holidays in the entire Free State of Saxony, from 0.00 am until the following day at 3.00 am, breaks within the validity period are possible.\n4th sale\nof  trilex Agencies, \nof  trilex train attendants on the train, \nDB outlets (DB Travel Centers, DB Agencies) \nissued to DB ticket vending machines.',
+                                            ]
                                         ),
                                         url='https://www.laenderbahn.com/trilex/tarife/katzensprungtickets/',
                                         distribution_assignments=DistributionAssignmentsRelStructure(
@@ -3515,7 +3722,9 @@ obj = PublicationDelivery(
                                                     id='tlx:Trilex@Product@Pass@Katzensprungticket@travel_document@pass',
                                                     version='01',
                                                     name=MultilingualString(
-                                                        value='As separate pass'
+                                                        content=[
+                                                            'As separate pass',
+                                                        ]
                                                     ),
                                                     type_of_travel_document_ref=TypeOfTravelDocumentRef(
                                                         value='',
@@ -3541,7 +3750,9 @@ obj = PublicationDelivery(
                                             ref='tlx:Trilex@brand'
                                         ),
                                         name=MultilingualString(
-                                            value='Single P2P fare '
+                                            content=[
+                                                'Single P2P fare ',
+                                            ]
                                         ),
                                         distribution_assignments=DistributionAssignmentsRelStructure(
                                             distribution_assignment_ref_or_distribution_assignment=[
@@ -3605,7 +3816,9 @@ obj = PublicationDelivery(
                             version='any',
                             responsibility_set_ref_attribute='tlx:products@TLX',
                             name=MultilingualString(
-                                value='TLX   Specific  Calendar'
+                                content=[
+                                    'TLX   Specific  Calendar',
+                                ]
                             ),
                             frame_defaults=VersionFrameDefaultsStructure(
                                 default_codespace_ref=CodespaceRefStructure(
@@ -3624,15 +3837,19 @@ obj = PublicationDelivery(
                                 )
                             ),
                             day_types=DayTypesInFrameRelStructure(
-                                day_type=[
+                                day_type_dummy=[
                                     FareDayType(
                                         id='tlx::everyday',
                                         version='any',
                                         name=MultilingualString(
-                                            value='Every day'
+                                            content=[
+                                                'Every day',
+                                            ]
                                         ),
                                         description=MultilingualString(
-                                            value='Any time'
+                                            content=[
+                                                'Any time',
+                                            ]
                                         ),
                                         earliest_time=XmlTime(0, 0, 0, 0),
                                         day_length=XmlDuration("P1DT3H"),
@@ -3653,10 +3870,14 @@ obj = PublicationDelivery(
                                         id='tlx:working_day@off_peak',
                                         version='any',
                                         name=MultilingualString(
-                                            value='Working day'
+                                            content=[
+                                                'Working day',
+                                            ]
                                         ),
                                         description=MultilingualString(
-                                            value='After 9.00 end at 4.30 next day.'
+                                            content=[
+                                                'After 9.00 end at 4.30 next day.',
+                                            ]
                                         ),
                                         properties=PropertiesOfDayRelStructure(
                                             property_of_day=[
@@ -3684,7 +3905,9 @@ obj = PublicationDelivery(
                                         id='tlx:not_working_day',
                                         version='any',
                                         name=MultilingualString(
-                                            value='Non Working day'
+                                            content=[
+                                                'Non Working day',
+                                            ]
                                         ),
                                         earliest_time=XmlTime(0, 0, 0, 0),
                                         day_length=XmlDuration("P1DT3H"),
@@ -3706,7 +3929,9 @@ obj = PublicationDelivery(
                             version='any',
                             responsibility_set_ref_attribute='tlx:products@TLX',
                             name=MultilingualString(
-                                value='Germany Specifc  code values'
+                                content=[
+                                    'Germany Specifc  code values',
+                                ]
                             ),
                             codespaces=CodespacesRelStructure(
                                 codespace_ref_or_codespace=[
@@ -3714,7 +3939,11 @@ obj = PublicationDelivery(
                                         id='tlx_data',
                                         xmlns='tlx',
                                         xmlns_url='https://www.trilex.de/',
-                                        description='Trilex  rail'
+                                        description=MultilingualString(
+                                            content=[
+                                                'Trilex  rail',
+                                            ]
+                                        )
                                     ),
                                 ]
                             ),
@@ -3770,7 +3999,9 @@ obj = PublicationDelivery(
                                         id='tlx:products@TLX',
                                         version='any',
                                         name=MultilingualString(
-                                            value='Trilex Rail Products'
+                                            content=[
+                                                'Trilex Rail Products',
+                                            ]
                                         ),
                                         roles=ResponsibilityRoleAssignmentsRelStructure(
                                             responsibility_role_assignment=[
@@ -3785,7 +4016,7 @@ obj = PublicationDelivery(
                                                         version='any',
                                                         ref='db:TLX'
                                                     ),
-                                                    responsible_area_ref=VersionOfObjectRefStructure(
+                                                    responsible_area_ref=AdministrativeZoneRefStructure(
                                                         value='',
                                                         ref='tlx:de',
                                                         version_ref='TODO'
@@ -3798,7 +4029,9 @@ obj = PublicationDelivery(
                                         id='tlx-t:sales@TLX',
                                         version='any',
                                         name=MultilingualString(
-                                            value='Trilex Rail Products'
+                                            content=[
+                                                'Trilex Rail Products',
+                                            ]
                                         ),
                                         roles=ResponsibilityRoleAssignmentsRelStructure(
                                             responsibility_role_assignment=[
@@ -3825,37 +4058,45 @@ obj = PublicationDelivery(
                                         id='tlx:Trilex@Branding',
                                         version='any',
                                         name=MultilingualString(
-                                            value='Branding'
+                                            content=[
+                                                'Branding',
+                                            ]
                                         ),
-                                        values=TypesOfValueStructure(
+                                        values=TypesOfValueRelStructure(
                                             type_of_value_or_type_of_entity=[
                                                 Branding(
                                                     id='tlx:Trilex@brand',
                                                     version='any',
                                                     name=MultilingualString(
-                                                        value='Trilex'
+                                                        content=[
+                                                            'Trilex',
+                                                        ]
                                                     ),
                                                     url='https://www.trilex.de/logo.png'
                                                 ),
                                             ]
                                         ),
-                                        class_of_values='Branding'
+                                        class_of_values=NameOfClass.BRANDING
                                     ),
                                 ]
                             ),
                             organisations=OrganisationsInFrameRelStructure(
-                                organisation_or_transport_organisation=[
+                                organisation_dummy_or_transport_organisation_dummy=[
                                     Operator(
                                         id='db:TLX',
                                         version='any',
-                                        public_code=PrivateCodeStructure(
+                                        public_code=PublicCodeStructure(
                                             value='TLX'
                                         ),
                                         name=MultilingualString(
-                                            value='Trilex '
+                                            content=[
+                                                'Trilex ',
+                                            ]
                                         ),
                                         short_name=MultilingualString(
-                                            value='Trilex'
+                                            content=[
+                                                'Trilex',
+                                            ]
                                         ),
                                         country_ref=CountryRef(
                                             value='',
@@ -3879,7 +4120,9 @@ obj = PublicationDelivery(
                 version='any',
                 responsibility_set_ref_attribute='vvo:products@VVO',
                 name=MultilingualString(
-                    value='VVO Tariffs'
+                    content=[
+                        'VVO Tariffs',
+                    ]
                 ),
                 frame_defaults=VersionFrameDefaultsStructure(
                     default_codespace_ref=CodespaceRefStructure(
@@ -3904,7 +4147,9 @@ obj = PublicationDelivery(
                             version='01',
                             responsibility_set_ref_attribute='vvo:products@VVO',
                             name=MultilingualString(
-                                value='This frame holds stop points and distance matrix elements referenced by other frames'
+                                content=[
+                                    'This frame holds stop points and distance matrix elements referenced by other frames',
+                                ]
                             ),
                             codespaces=CodespacesRelStructure(
                                 codespace_ref_or_codespace=[
@@ -3920,10 +4165,14 @@ obj = PublicationDelivery(
                                         id='vvo:VVO@Tariff@de_de',
                                         version='01',
                                         name=MultilingualString(
-                                            value='VVO Tariff'
+                                            content=[
+                                                'VVO Tariff',
+                                            ]
                                         ),
                                         description=MultilingualString(
-                                            value="On the section Dresden Hbf - Arnsdorf (Re1, RB60, RE2 and RB61)\nThe Verbundraum Oberelbe (VVO) around Dresden is divided into 21 tariff zones. The trilex trains pass through Tarizonen 10 (Dresden) and 31 (Radeberg) in the section Dresden Hbf - Arnsdorf. Tariff zones 10 and 31 are highlighted in color in the trilex network (yellow or light blue). Between Langebrück and Radeberg there is a border area.\n\nThe price level and validity period of the respective ticket result from the number of fare zones that are passed through. Within the validity range of the ticket, all city and regional buses, trams and commuter trains (S-Bahn, RB / RE etc.) as well as almost all ferries can be used.\n\nThe following tickets are offered in the VVO tariff (selection):\n\nSingle tickets\n\nSingle journeys *\n4-Card\nDay tickets\n\nDay passes for individuals\nFamily day passes\nBicycle Day Tickets\nnight ticket\nSmall group tickets\nElbe-Labe-Ticket\nSeason tickets\nweekly tickets\n\n(ABO) monthly passes\n9 o'clock (ABO) monthly passes\nannual passes\nBicycle monthly pass\n* Sections of the 4-card short-haul 1 are valid on the following sections (from / to):\n\nDresden central station - Dresden center\nDresden Mitte - Dresden central station or Dresden-Neustadt\nDresden-Neustadt - Dresden center\nDetails on tickets and fares in the VVO joint area.  s."
+                                            content=[
+                                                "On the section Dresden Hbf - Arnsdorf (Re1, RB60, RE2 and RB61)\nThe Verbundraum Oberelbe (VVO) around Dresden is divided into 21 tariff zones. The trilex trains pass through Tarizonen 10 (Dresden) and 31 (Radeberg) in the section Dresden Hbf - Arnsdorf. Tariff zones 10 and 31 are highlighted in color in the trilex network (yellow or light blue). Between Langebrück and Radeberg there is a border area.\n\nThe price level and validity period of the respective ticket result from the number of fare zones that are passed through. Within the validity range of the ticket, all city and regional buses, trams and commuter trains (S-Bahn, RB / RE etc.) as well as almost all ferries can be used.\n\nThe following tickets are offered in the VVO tariff (selection):\n\nSingle tickets\n\nSingle journeys *\n4-Card\nDay tickets\n\nDay passes for individuals\nFamily day passes\nBicycle Day Tickets\nnight ticket\nSmall group tickets\nElbe-Labe-Ticket\nSeason tickets\nweekly tickets\n\n(ABO) monthly passes\n9 o'clock (ABO) monthly passes\nannual passes\nBicycle monthly pass\n* Sections of the 4-card short-haul 1 are valid on the following sections (from / to):\n\nDresden central station - Dresden center\nDresden Mitte - Dresden central station or Dresden-Neustadt\nDresden-Neustadt - Dresden center\nDetails on tickets and fares in the VVO joint area.  s.",
+                                            ]
                                         ),
                                         choice=OperatorRef(
                                             value='',
@@ -3977,10 +4226,14 @@ obj = PublicationDelivery(
                                         id='vvo:VVO_ZVON@Ubergangstarif@de_de',
                                         version='01',
                                         name=MultilingualString(
-                                            value='VVO / ZVON Ubergangstarif '
+                                            content=[
+                                                'VVO / ZVON Ubergangstarif ',
+                                            ]
                                         ),
                                         description=MultilingualString(
-                                            value='Frequent drivers who regularly travel between the Oberlausitz Lower Silesia (ZVON) and Verkehrsverbund Oberelbe (VVO) transport networks and use the Dresden - Bautzen - Görlitz / Zittau railway lines can use a common time ticket service. It can be purchased from any tariff point in the ZVON to each tariff zone in the VVO a continuous ticket. This allows you to use local buses and trams as well as the Elbe ferries included in the VVO tariff in both interconnected areas within the scope of the spatial validity of your season ticket.\nTobe offered:\n\nWeekly tickets (reduced and normal)\nMonthly passes (reduced and normal)\nSubscription monthly pass (reduced and normal)\nIn conjunction with a subscription-monthly or annual ticket to the ZVON-VVO transitional tariff, the fleXX ticket from or to Arnsdorf applies to the usual fare regulations of the ZVON.\nDriving privilege:\n\nThe respective take-off arrangements for time cards of the corresponding transport associations apply. \nSeason tickets at the regular fare, except week tickets, entitle to carry 5 persons on weekends and public holidays within the period from 6 pm on the day before until 6 am on the following day, of which a maximum of one person may be older than 14 years. \nThe ZVON bicycle day pass and monthly pass is valid in conjunction with the ZVON-VVO transition tariff from or to Arnsdorf. From Arnsdorf bike transport to VVO fare.'
+                                            content=[
+                                                'Frequent drivers who regularly travel between the Oberlausitz Lower Silesia (ZVON) and Verkehrsverbund Oberelbe (VVO) transport networks and use the Dresden - Bautzen - Görlitz / Zittau railway lines can use a common time ticket service. It can be purchased from any tariff point in the ZVON to each tariff zone in the VVO a continuous ticket. This allows you to use local buses and trams as well as the Elbe ferries included in the VVO tariff in both interconnected areas within the scope of the spatial validity of your season ticket.\nTobe offered:\n\nWeekly tickets (reduced and normal)\nMonthly passes (reduced and normal)\nSubscription monthly pass (reduced and normal)\nIn conjunction with a subscription-monthly or annual ticket to the ZVON-VVO transitional tariff, the fleXX ticket from or to Arnsdorf applies to the usual fare regulations of the ZVON.\nDriving privilege:\n\nThe respective take-off arrangements for time cards of the corresponding transport associations apply. \nSeason tickets at the regular fare, except week tickets, entitle to carry 5 persons on weekends and public holidays within the period from 6 pm on the day before until 6 am on the following day, of which a maximum of one person may be older than 14 years. \nThe ZVON bicycle day pass and monthly pass is valid in conjunction with the ZVON-VVO transition tariff from or to Arnsdorf. From Arnsdorf bike transport to VVO fare.',
+                                            ]
                                         ),
                                         choice=OperatorRef(
                                             value='',
@@ -3998,7 +4251,9 @@ obj = PublicationDelivery(
                                                     id='vvo:VVO_ZVON@Ubergangstarif@de_de',
                                                     version='01',
                                                     name=MultilingualString(
-                                                        value='VVO and ZVON '
+                                                        content=[
+                                                            'VVO and ZVON ',
+                                                        ]
                                                     ),
                                                     validity_parameter_assignments_or_generic_parameter_assignment_or_generic_parameter_assignment_in_context=GenericParameterAssignment(
                                                         id='vvo:VVO_ZVON@Ubergangstarif@de_de',
@@ -4120,7 +4375,9 @@ obj = PublicationDelivery(
                             version='any',
                             responsibility_set_ref_attribute='vvo:products@VVO',
                             name=MultilingualString(
-                                value='Germany Specifc  code values'
+                                content=[
+                                    'Germany Specifc  code values',
+                                ]
                             ),
                             codespaces=CodespacesRelStructure(
                                 codespace_ref_or_codespace=[
@@ -4128,7 +4385,11 @@ obj = PublicationDelivery(
                                         id='wo_data',
                                         xmlns='vvo',
                                         xmlns_url='https://www.trilex.de/',
-                                        description='Trilez  rail'
+                                        description=MultilingualString(
+                                            content=[
+                                                'Trilez  rail',
+                                            ]
+                                        )
                                     ),
                                 ]
                             ),
@@ -4184,7 +4445,9 @@ obj = PublicationDelivery(
                                         id='vvo:products@VVO',
                                         version='any',
                                         name=MultilingualString(
-                                            value='Trilex Rail Products'
+                                            content=[
+                                                'Trilex Rail Products',
+                                            ]
                                         ),
                                         roles=ResponsibilityRoleAssignmentsRelStructure(
                                             responsibility_role_assignment=[
@@ -4199,7 +4462,7 @@ obj = PublicationDelivery(
                                                         version='any',
                                                         ref='db:VVO'
                                                     ),
-                                                    responsible_area_ref=VersionOfObjectRefStructure(
+                                                    responsible_area_ref=AdministrativeZoneRefStructure(
                                                         value='',
                                                         ref='vvo:de',
                                                         version_ref='TODO'
@@ -4211,18 +4474,22 @@ obj = PublicationDelivery(
                                 ]
                             ),
                             organisations=OrganisationsInFrameRelStructure(
-                                organisation_or_transport_organisation=[
+                                organisation_dummy_or_transport_organisation_dummy=[
                                     Operator(
                                         id='db:VVO',
                                         version='any',
-                                        public_code=PrivateCodeStructure(
+                                        public_code=PublicCodeStructure(
                                             value='VVO'
                                         ),
                                         name=MultilingualString(
-                                            value='Verkehrsverbund Oberelbe'
+                                            content=[
+                                                'Verkehrsverbund Oberelbe',
+                                            ]
                                         ),
                                         short_name=MultilingualString(
-                                            value='VVO'
+                                            content=[
+                                                'VVO',
+                                            ]
                                         ),
                                         country_ref=CountryRef(
                                             value='',
@@ -4246,7 +4513,9 @@ obj = PublicationDelivery(
                 version='any',
                 responsibility_set_ref_attribute='zvo:products@ZVON',
                 name=MultilingualString(
-                    value='ZVON Tariffs'
+                    content=[
+                        'ZVON Tariffs',
+                    ]
                 ),
                 frame_defaults=VersionFrameDefaultsStructure(
                     default_codespace_ref=CodespaceRefStructure(
@@ -4271,7 +4540,9 @@ obj = PublicationDelivery(
                             version='01',
                             responsibility_set_ref_attribute='zvo:products@ZVON',
                             name=MultilingualString(
-                                value='This frame holds stop points and distance matrix elements referenced by other ZVON frames'
+                                content=[
+                                    'This frame holds stop points and distance matrix elements referenced by other ZVON frames',
+                                ]
                             ),
                             codespaces=CodespacesRelStructure(
                                 codespace_ref_or_codespace=[
@@ -4287,10 +4558,14 @@ obj = PublicationDelivery(
                                         id='zvo:ZVON@Tariff@de_de',
                                         version='01',
                                         name=MultilingualString(
-                                            value='ZVON Tariff'
+                                            content=[
+                                                'ZVON Tariff',
+                                            ]
                                         ),
                                         description=MultilingualString(
-                                            value='On the lines RE1, RB60, RE2 and RB61  , only the ZVON tariff applies for journeys within the ZVON area. On line L7  you can choose to travel to the ZVON tariff or the trilex tariff. Travelers who change from and to other means of transport within the scope of the ZVON tariff are recommended to use the ZVON tariff. The sale of the tickets to the ZVON tariff takes place in the trilex trains at no extra charge.\n\nExample: If you are traveling with the trilex from Hainewalde to Zittau and transfer there to the city bus, then we recommend the ZVON tariff.'
+                                            content=[
+                                                'On the lines RE1, RB60, RE2 and RB61  , only the ZVON tariff applies for journeys within the ZVON area. On line L7  you can choose to travel to the ZVON tariff or the trilex tariff. Travelers who change from and to other means of transport within the scope of the ZVON tariff are recommended to use the ZVON tariff. The sale of the tickets to the ZVON tariff takes place in the trilex trains at no extra charge.\n\nExample: If you are traveling with the trilex from Hainewalde to Zittau and transfer there to the city bus, then we recommend the ZVON tariff.',
+                                            ]
                                         ),
                                         choice=OperatorRef(
                                             value='',
@@ -4427,15 +4702,19 @@ obj = PublicationDelivery(
                             version='any',
                             responsibility_set_ref_attribute='zvo:products@ZVON',
                             name=MultilingualString(
-                                value='ZVON   Network'
+                                content=[
+                                    'ZVON   Network',
+                                ]
                             ),
                             network=Network(
                                 id='zvo:ZVON@Lines@Network',
                                 version='01',
                                 name=MultilingualString(
-                                    value='ZVON Rail Network'
+                                    content=[
+                                        'ZVON Rail Network',
+                                    ]
                                 ),
-                                transport_mode=AllVehicleModesOfTransportEnumeration.RAIL,
+                                transport_mode=AllPublicTransportModesEnumeration.RAIL,
                                 transport_organisation_ref=OperatorRef(
                                     value='DBN',
                                     version='any',
@@ -4443,15 +4722,17 @@ obj = PublicationDelivery(
                                 )
                             ),
                             lines=LinesInFrameRelStructure(
-                                line=[
+                                line_dummy=[
                                     Line(
                                         id='zvo:L7',
                                         version='01',
                                         name=MultilingualString(
-                                            value='Seifhennersdorf - Zittau',
-                                            lang='de'
+                                            lang='de',
+                                            content=[
+                                                'Seifhennersdorf - Zittau',
+                                            ]
                                         ),
-                                        transport_mode=AllVehicleModesOfTransportEnumeration.RAIL,
+                                        transport_mode=AllPublicTransportModesEnumeration.RAIL,
                                         line_type=LineTypeEnumeration.LOCAL
                                     ),
                                 ]
@@ -4462,7 +4743,9 @@ obj = PublicationDelivery(
                             version='any',
                             responsibility_set_ref_attribute='zvo:products@ZVON',
                             name=MultilingualString(
-                                value='Germany Specifc  code values'
+                                content=[
+                                    'Germany Specifc  code values',
+                                ]
                             ),
                             codespaces=CodespacesRelStructure(
                                 codespace_ref_or_codespace=[
@@ -4470,7 +4753,11 @@ obj = PublicationDelivery(
                                         id='zvo_data',
                                         xmlns='zvo',
                                         xmlns_url='https://www.trilex.de/',
-                                        description='Trilez  rail'
+                                        description=MultilingualString(
+                                            content=[
+                                                'Trilez  rail',
+                                            ]
+                                        )
                                     ),
                                 ]
                             ),
@@ -4526,7 +4813,9 @@ obj = PublicationDelivery(
                                         id='zvo:products@ZVON',
                                         version='any',
                                         name=MultilingualString(
-                                            value='Trilex Rail Products'
+                                            content=[
+                                                'Trilex Rail Products',
+                                            ]
                                         ),
                                         roles=ResponsibilityRoleAssignmentsRelStructure(
                                             responsibility_role_assignment=[
@@ -4541,7 +4830,7 @@ obj = PublicationDelivery(
                                                         version='any',
                                                         ref='db:ZVON'
                                                     ),
-                                                    responsible_area_ref=VersionOfObjectRefStructure(
+                                                    responsible_area_ref=AdministrativeZoneRefStructure(
                                                         value='',
                                                         ref='zvo:de',
                                                         version_ref='TODO'
@@ -4553,18 +4842,22 @@ obj = PublicationDelivery(
                                 ]
                             ),
                             organisations=OrganisationsInFrameRelStructure(
-                                organisation_or_transport_organisation=[
+                                organisation_dummy_or_transport_organisation_dummy=[
                                     Operator(
                                         id='db:ZVON',
                                         version='any',
-                                        public_code=PrivateCodeStructure(
+                                        public_code=PublicCodeStructure(
                                             value='ZVON'
                                         ),
                                         name=MultilingualString(
-                                            value='Zweckverband Verkehrsverbund Oberlausitz-Niederschlesien'
+                                            content=[
+                                                'Zweckverband Verkehrsverbund Oberlausitz-Niederschlesien',
+                                            ]
                                         ),
                                         short_name=MultilingualString(
-                                            value='ZVON'
+                                            content=[
+                                                'ZVON',
+                                            ]
                                         ),
                                         country_ref=CountryRef(
                                             value='',
@@ -4588,7 +4881,9 @@ obj = PublicationDelivery(
                 version='any',
                 responsibility_set_ref_attribute='db:products@DB',
                 name=MultilingualString(
-                    value='DB  Network and Tariffss'
+                    content=[
+                        'DB  Network and Tariffss',
+                    ]
                 ),
                 frame_defaults=VersionFrameDefaultsStructure(
                     default_codespace_ref=CodespaceRefStructure(
@@ -4613,7 +4908,9 @@ obj = PublicationDelivery(
                             version='01',
                             responsibility_set_ref_attribute='db:products@DB',
                             name=MultilingualString(
-                                value='This frame holds DB Tariffs '
+                                content=[
+                                    'This frame holds DB Tariffs ',
+                                ]
                             ),
                             codespaces=CodespacesRelStructure(
                                 codespace_ref_or_codespace=[
@@ -4629,10 +4926,14 @@ obj = PublicationDelivery(
                                         id='dbn:DB@Tariff@General@de_de',
                                         version='01',
                                         name=MultilingualString(
-                                            value='DB Domestic Tariff'
+                                            content=[
+                                                'DB Domestic Tariff',
+                                            ]
                                         ),
                                         description=MultilingualString(
-                                            value='P2P  based fares for  domestic germany routes'
+                                            content=[
+                                                'P2P  based fares for  domestic germany routes',
+                                            ]
                                         ),
                                         choice=OperatorRef(
                                             value='DBN',
@@ -4650,7 +4951,9 @@ obj = PublicationDelivery(
                                                     id='db:DB@Tariff@General@access@modes',
                                                     version='01',
                                                     name=MultilingualString(
-                                                        value='Available Classes'
+                                                        content=[
+                                                            'Available Classes',
+                                                        ]
                                                     ),
                                                     validity_parameter_assignments_or_generic_parameter_assignment_or_generic_parameter_assignment_in_context=GenericParameterAssignment(
                                                         id='db:DB@Tariff@General@access@modes@rail',
@@ -4665,7 +4968,7 @@ obj = PublicationDelivery(
                                                         validity_parameters=ValidityParametersRelStructure(
                                                             vehicle_modes_or_transport_modes=[
                                                                 [
-                                                                    VehicleModeEnumeration.RAIL,
+                                                                    AllPublicTransportModesEnumeration.RAIL,
                                                                 ],
                                                             ]
                                                         ),
@@ -4705,7 +5008,9 @@ obj = PublicationDelivery(
                                                     id='db:DB@Tariff@General@access@classes',
                                                     version='01',
                                                     name=MultilingualString(
-                                                        value='Available Classes'
+                                                        content=[
+                                                            'Available Classes',
+                                                        ]
                                                     ),
                                                     validity_parameter_assignments_or_generic_parameter_assignment_or_generic_parameter_assignment_in_context=GenericParameterAssignment(
                                                         id='db:DB@Tariff@General@access@classes',
@@ -4735,7 +5040,9 @@ obj = PublicationDelivery(
                                                     id='db:DB@Tariff@General@eligibility',
                                                     version='01',
                                                     name=MultilingualString(
-                                                        value='eligible user types'
+                                                        content=[
+                                                            'eligible user types',
+                                                        ]
                                                     ),
                                                     validity_parameter_assignments_or_generic_parameter_assignment_or_generic_parameter_assignment_in_context=GenericParameterAssignment(
                                                         id='db:DB@Tariff@General@eligibility',
@@ -4753,10 +5060,14 @@ obj = PublicationDelivery(
                                                                     id='db:adult',
                                                                     version='any',
                                                                     name=MultilingualString(
-                                                                        value='Adult Fare - 15 or over'
+                                                                        content=[
+                                                                            'Adult Fare - 15 or over',
+                                                                        ]
                                                                     ),
                                                                     description=MultilingualString(
-                                                                        value='Adult  - if not eligible for CONCESSION'
+                                                                        content=[
+                                                                            'Adult  - if not eligible for CONCESSION',
+                                                                        ]
                                                                     ),
                                                                     type_of_concession_ref=TypeOfConcessionRef(
                                                                         value='',
@@ -4770,7 +5081,9 @@ obj = PublicationDelivery(
                                                                                 id='db:adult@companion@infant',
                                                                                 version='any',
                                                                                 name=MultilingualString(
-                                                                                    value='Up to 2 Infants  under 5 are free for each adult'
+                                                                                    content=[
+                                                                                        'Up to 2 Infants  under 5 are free for each adult',
+                                                                                    ]
                                                                                 ),
                                                                                 user_profile_ref=UserProfileRef(
                                                                                     value='',
@@ -4784,7 +5097,9 @@ obj = PublicationDelivery(
                                                                                 id='db:adult@companion@small_animal',
                                                                                 version='any',
                                                                                 name=MultilingualString(
-                                                                                    value='Small animals are free'
+                                                                                    content=[
+                                                                                        'Small animals are free',
+                                                                                    ]
                                                                                 ),
                                                                                 user_profile_ref=UserProfileRef(
                                                                                     value='',
@@ -4800,11 +5115,15 @@ obj = PublicationDelivery(
                                                                     id='db:infant',
                                                                     version='any',
                                                                     name=MultilingualString(
-                                                                        value='Child under 6',
-                                                                        lang='en'
+                                                                        lang='en',
+                                                                        content=[
+                                                                            'Child under 6',
+                                                                        ]
                                                                     ),
                                                                     description=MultilingualString(
-                                                                        value='Children aged up to and including 5 always travel for free within Germany, and they do not need a ticket. This is also the case if they are not travelling with parents or grandparents. To ensure that your children get a place on board the train, you can purchase a seat reservation for them as well.'
+                                                                        content=[
+                                                                            'Children aged up to and including 5 always travel for free within Germany, and they do not need a ticket. This is also the case if they are not travelling with parents or grandparents. To ensure that your children get a place on board the train, you can purchase a seat reservation for them as well.',
+                                                                        ]
                                                                     ),
                                                                     url='https://www.bahn.de/hilfe/view/pk/en/kindermitnahme.shtml',
                                                                     type_of_concession_ref=TypeOfConcessionRef(
@@ -4821,7 +5140,9 @@ obj = PublicationDelivery(
                                                                                 id='db:infant@companion',
                                                                                 version='any',
                                                                                 name=MultilingualString(
-                                                                                    value='Infants must have paying adult with them. No seat'
+                                                                                    content=[
+                                                                                        'Infants must have paying adult with them. No seat',
+                                                                                    ]
                                                                                 ),
                                                                                 user_profile_ref=UserProfileRef(
                                                                                     value='',
@@ -4838,11 +5159,15 @@ obj = PublicationDelivery(
                                                                     id='db:child',
                                                                     version='any',
                                                                     name=MultilingualString(
-                                                                        value='Child',
-                                                                        lang='en'
+                                                                        lang='en',
+                                                                        content=[
+                                                                            'Child',
+                                                                        ]
                                                                     ),
                                                                     description=MultilingualString(
-                                                                        value='Children aged 6 to 14 travel for free if accompanying their own parents or grandparents. When the adult is buying their own ticket, they must specify any children/grandchildren and write their names on the ticket.'
+                                                                        content=[
+                                                                            'Children aged 6 to 14 travel for free if accompanying their own parents or grandparents. When the adult is buying their own ticket, they must specify any children/grandchildren and write their names on the ticket.',
+                                                                        ]
                                                                     ),
                                                                     url='https://www.bahn.de/hilfe/view/pk/en/kindermitnahme.shtml',
                                                                     discounting_rule_ref_or_pricing_rule_ref=LimitingRuleRef(
@@ -4855,7 +5180,7 @@ obj = PublicationDelivery(
                                                                             UsageParameterPrice(
                                                                                 id='db:child@rate',
                                                                                 version='any',
-                                                                                discounting_rule_ref_or_pricing_rule_ref_or_pricing_rule=LimitingRule(
+                                                                                discounting_rule_ref_or_pricing_rule_ref_or_pricing_rule_dummy=LimitingRule(
                                                                                     id='db:child@rate',
                                                                                     version='any',
                                                                                     discount_as_percentage=Decimal('0.50'),
@@ -4877,7 +5202,9 @@ obj = PublicationDelivery(
                                                                     id='db:youth',
                                                                     version='any',
                                                                     name=MultilingualString(
-                                                                        value='Youth - Withc ard only'
+                                                                        content=[
+                                                                            'Youth - Withc ard only',
+                                                                        ]
                                                                     ),
                                                                     url='https://www.bahn.de/p/view/bahncard/ueberblick/jugendbahncard25.shtml',
                                                                     type_of_concession_ref=TypeOfConcessionRef(
@@ -4893,10 +5220,14 @@ obj = PublicationDelivery(
                                                                     id='db:senior',
                                                                     version='any',
                                                                     name=MultilingualString(
-                                                                        value='Senior'
+                                                                        content=[
+                                                                            'Senior',
+                                                                        ]
                                                                     ),
                                                                     description=MultilingualString(
-                                                                        value='Only with railcard'
+                                                                        content=[
+                                                                            'Only with railcard',
+                                                                        ]
                                                                     ),
                                                                     url='https://www.bahn.de/p/view/bahncard/ueberblick/bahncard_senioren.shtml',
                                                                     prices=UsageParameterPricesRelStructure(
@@ -4904,7 +5235,7 @@ obj = PublicationDelivery(
                                                                             UsageParameterPrice(
                                                                                 id='db:senior@25',
                                                                                 version='any',
-                                                                                discounting_rule_ref_or_pricing_rule_ref_or_pricing_rule=DiscountingRule(
+                                                                                discounting_rule_ref_or_pricing_rule_ref_or_pricing_rule_dummy=DiscountingRule(
                                                                                     id='db:senior_rate@25',
                                                                                     version='any',
                                                                                     discount_as_percentage=Decimal('0.25')
@@ -4913,7 +5244,7 @@ obj = PublicationDelivery(
                                                                             UsageParameterPrice(
                                                                                 id='db:senior@50',
                                                                                 version='any',
-                                                                                discounting_rule_ref_or_pricing_rule_ref_or_pricing_rule=DiscountingRule(
+                                                                                discounting_rule_ref_or_pricing_rule_ref_or_pricing_rule_dummy=DiscountingRule(
                                                                                     id='db:senior_rate@50',
                                                                                     version='any',
                                                                                     discount_as_percentage=Decimal('0.25')
@@ -4933,7 +5264,9 @@ obj = PublicationDelivery(
                                                                     id='db:small_animal',
                                                                     version='any',
                                                                     name=MultilingualString(
-                                                                        value='Small Animal'
+                                                                        content=[
+                                                                            'Small Animal',
+                                                                        ]
                                                                     ),
                                                                     type_of_concession_ref=TypeOfConcessionRef(
                                                                         value='',
@@ -4950,7 +5283,9 @@ obj = PublicationDelivery(
                                                     id='db:DB@Tariff@General@trip_types',
                                                     version='01',
                                                     name=MultilingualString(
-                                                        value='Available trip types'
+                                                        content=[
+                                                            'Available trip types',
+                                                        ]
                                                     ),
                                                     validity_parameter_assignments_or_generic_parameter_assignment_or_generic_parameter_assignment_in_context=GenericParameterAssignment(
                                                         id='db:DB@Tariff@Trip@trip_type',
@@ -4968,7 +5303,9 @@ obj = PublicationDelivery(
                                                                     id='db:DB@Tariff@Trip@trip_type@single',
                                                                     version='any',
                                                                     name=MultilingualString(
-                                                                        value='Single'
+                                                                        content=[
+                                                                            'Single',
+                                                                        ]
                                                                     ),
                                                                     trip_type=RoundTripTypeEnumeration.SINGLE
                                                                 ),
@@ -4976,7 +5313,9 @@ obj = PublicationDelivery(
                                                                     id='db:DB@Tariff@Trip@trip_type@return',
                                                                     version='any',
                                                                     name=MultilingualString(
-                                                                        value='Single'
+                                                                        content=[
+                                                                            'Single',
+                                                                        ]
                                                                     ),
                                                                     trip_type=RoundTripTypeEnumeration.RETURN
                                                                 ),
@@ -4984,7 +5323,9 @@ obj = PublicationDelivery(
                                                                     id='db:DB@Tariff@Trip@trip_type@return@outbound',
                                                                     version='any',
                                                                     name=MultilingualString(
-                                                                        value='Return  any sort - Outbound'
+                                                                        content=[
+                                                                            'Return  any sort - Outbound',
+                                                                        ]
                                                                     ),
                                                                     trip_type=RoundTripTypeEnumeration.SINGLE
                                                                 ),
@@ -4992,7 +5333,9 @@ obj = PublicationDelivery(
                                                                     id='db:DB@Tariff@Trip@trip_type@return@inbound',
                                                                     version='any',
                                                                     name=MultilingualString(
-                                                                        value='Return  any sort - Inbound'
+                                                                        content=[
+                                                                            'Return  any sort - Inbound',
+                                                                        ]
                                                                     ),
                                                                     trip_type=RoundTripTypeEnumeration.RETURN_ONLY
                                                                 ),
@@ -5000,7 +5343,9 @@ obj = PublicationDelivery(
                                                                     id='db:DB@Tariff@Trip@trip_type@period_return@outbound',
                                                                     version='any',
                                                                     name=MultilingualString(
-                                                                        value='Period Return - Outbound'
+                                                                        content=[
+                                                                            'Period Return - Outbound',
+                                                                        ]
                                                                     ),
                                                                     trip_type=RoundTripTypeEnumeration.SINGLE
                                                                 ),
@@ -5008,7 +5353,9 @@ obj = PublicationDelivery(
                                                                     id='db:DB@Tariff@Trip@trip_type@period_return@inbound',
                                                                     version='any',
                                                                     name=MultilingualString(
-                                                                        value='Period Return - Inbound'
+                                                                        content=[
+                                                                            'Period Return - Inbound',
+                                                                        ]
                                                                     ),
                                                                     trip_type=RoundTripTypeEnumeration.RETURN_ONLY
                                                                 ),
@@ -5016,7 +5363,9 @@ obj = PublicationDelivery(
                                                                     id='db:DB@Tariff@Trip@trip_type@day_return',
                                                                     version='any',
                                                                     name=MultilingualString(
-                                                                        value='Single'
+                                                                        content=[
+                                                                            'Single',
+                                                                        ]
                                                                     ),
                                                                     trip_type=RoundTripTypeEnumeration.RETURN
                                                                 ),
@@ -5024,7 +5373,9 @@ obj = PublicationDelivery(
                                                                     id='db:DB@Tariff@Trip@trip_type@day_return@outbound',
                                                                     version='any',
                                                                     name=MultilingualString(
-                                                                        value='Day Return - Outbound'
+                                                                        content=[
+                                                                            'Day Return - Outbound',
+                                                                        ]
                                                                     ),
                                                                     trip_type=RoundTripTypeEnumeration.SINGLE
                                                                 ),
@@ -5032,7 +5383,9 @@ obj = PublicationDelivery(
                                                                     id='db:DB@Tariff@Trip@trip_type@day_return@inbound',
                                                                     version='any',
                                                                     name=MultilingualString(
-                                                                        value='Day Return - Inbound'
+                                                                        content=[
+                                                                            'Day Return - Inbound',
+                                                                        ]
                                                                     ),
                                                                     trip_type=RoundTripTypeEnumeration.RETURN_ONLY
                                                                 ),
@@ -5044,7 +5397,9 @@ obj = PublicationDelivery(
                                                     id='db:DB@Tariff@General@frequency@single_use',
                                                     version='01',
                                                     name=MultilingualString(
-                                                        value='Group ticket'
+                                                        content=[
+                                                            'Group ticket',
+                                                        ]
                                                     ),
                                                     validity_parameter_assignments_or_generic_parameter_assignment_or_generic_parameter_assignment_in_context=GenericParameterAssignment(
                                                         id='db:DB@Tariff@Trip@frequency',
@@ -5087,7 +5442,9 @@ obj = PublicationDelivery(
                                                     id='dbn:DB@ODs@de_de',
                                                     version='01',
                                                     name=MultilingualString(
-                                                        value='OD Pairs - Germany'
+                                                        content=[
+                                                            'OD Pairs - Germany',
+                                                        ]
                                                     ),
                                                     members=DistanceMatrixElementsRelStructure(
                                                         distance_matrix_element_ref_or_distance_matrix_element=[
@@ -5221,10 +5578,14 @@ obj = PublicationDelivery(
                                         id='db:DB@Sachsen_Ticket@de_de',
                                         version='01',
                                         name=MultilingualString(
-                                            value='Saxony Ticket  Tariff'
+                                            content=[
+                                                'Saxony Ticket  Tariff',
+                                            ]
                                         ),
                                         description=MultilingualString(
-                                            value='The Saxony ticket is a Deutsche Bahn promotion .\n\nWith the Saxony ticket up to five people travelling together can use 2nd class local trains belonging to any rail company in Saxony, Saxony-Anhalt and Thuringia for the whole day.\n\nIt is valid on the day indicated on the ticket (Monday to Friday) for any number of journeys between 9am and 3am the following day. On Saturdays, Sundays and any bank holiday that applies throughout Saxony, you may use the Saxony ticket to travel before 9am.\n \n1. Prices\n1 person 24,00  EURO  7\n2 persons 31,00  EURO  7\n3 persons 38,00  EURO  7\n4 persons 45,00  EURO  7\n5 persons 52,00  EURO  7\nIt is valid for single travelers or groups up to 5 persons (with a corresponding purchase). If you buy a ticket for 1 or 2 people, your own children and grandchildren up to and including the age of 14 pay the first person for free. \n\nThe prices apply when buying tickets at ticket vending machines or at the trilex customer service representative or in the  online shop . An acquisition of the Sachsen-Ticket at Länderbahn- and trilex- Agencies as well as at DB-sales outlets has a surcharge of 2.00  EURO .   \n\nAt the start of the journey, the ticket must be labeled with the name of the passenger who covers the furthest distance with this ticket.\n'
+                                            content=[
+                                                'The Saxony ticket is a Deutsche Bahn promotion .\n\nWith the Saxony ticket up to five people travelling together can use 2nd class local trains belonging to any rail company in Saxony, Saxony-Anhalt and Thuringia for the whole day.\n\nIt is valid on the day indicated on the ticket (Monday to Friday) for any number of journeys between 9am and 3am the following day. On Saturdays, Sundays and any bank holiday that applies throughout Saxony, you may use the Saxony ticket to travel before 9am.\n \n1. Prices\n1 person 24,00  EURO  7\n2 persons 31,00  EURO  7\n3 persons 38,00  EURO  7\n4 persons 45,00  EURO  7\n5 persons 52,00  EURO  7\nIt is valid for single travelers or groups up to 5 persons (with a corresponding purchase). If you buy a ticket for 1 or 2 people, your own children and grandchildren up to and including the age of 14 pay the first person for free. \n\nThe prices apply when buying tickets at ticket vending machines or at the trilex customer service representative or in the  online shop . An acquisition of the Sachsen-Ticket at Länderbahn- and trilex- Agencies as well as at DB-sales outlets has a surcharge of 2.00  EURO .   \n\nAt the start of the journey, the ticket must be labeled with the name of the passenger who covers the furthest distance with this ticket.\n',
+                                            ]
                                         ),
                                         choice=OperatorRef(
                                             value='DBN',
@@ -5242,7 +5603,9 @@ obj = PublicationDelivery(
                                                     id='db:DB@Sachsen_Ticket@1day',
                                                     version='01',
                                                     name=MultilingualString(
-                                                        value='1 day'
+                                                        content=[
+                                                            '1 day',
+                                                        ]
                                                     ),
                                                     start_time=XmlTime(0, 0, 0, 0),
                                                     end_time=XmlTime(2, 30, 0, 0),
@@ -5256,7 +5619,9 @@ obj = PublicationDelivery(
                                                     id='tlx:Trilex@Tariff@Sachsen_Ticket@zones',
                                                     version='01',
                                                     name=MultilingualString(
-                                                        value='Dresden to Goerlitz section'
+                                                        content=[
+                                                            'Dresden to Goerlitz section',
+                                                        ]
                                                     ),
                                                     validity_parameter_assignments_or_generic_parameter_assignment_or_generic_parameter_assignment_in_context=GenericParameterAssignment(
                                                         id='tlx:Trilex@Tariff@Sachsen_Ticket@sections',
@@ -5289,10 +5654,14 @@ obj = PublicationDelivery(
                                         id='db:EURO-NEISSE@Tariff@de_cz',
                                         version='01',
                                         name=MultilingualString(
-                                            value='EURO-NEISSE interregional  Tariff'
+                                            content=[
+                                                'EURO-NEISSE interregional  Tariff',
+                                            ]
                                         ),
                                         description=MultilingualString(
-                                            value='EURO NEISSE ticket\nThe EURO-NEISSE-Ticket is a cheap day ticket if you want to continue in the Czech Republic or in Poland with other trains, buses and / or trams. It applies to any trips up to 4:00 each day of the following day.\n\ndetails\nPrices\nEURO-NEISSE-day ticket (1 person): 13,00  EURO \nEURO-NEISSE small group card (up to 5 persons): 27,00  EURO \nEURO-NEISSE bicycle day ticket: 4,00  EURO  \nAn overview of the validity of EURO-NEISSE tickets can be found here. Further information can be found at  www.zvon.de/EURO-NEISSE-Ticket .'
+                                            content=[
+                                                'EURO NEISSE ticket\nThe EURO-NEISSE-Ticket is a cheap day ticket if you want to continue in the Czech Republic or in Poland with other trains, buses and / or trams. It applies to any trips up to 4:00 each day of the following day.\n\ndetails\nPrices\nEURO-NEISSE-day ticket (1 person): 13,00  EURO \nEURO-NEISSE small group card (up to 5 persons): 27,00  EURO \nEURO-NEISSE bicycle day ticket: 4,00  EURO  \nAn overview of the validity of EURO-NEISSE tickets can be found here. Further information can be found at  www.zvon.de/EURO-NEISSE-Ticket .',
+                                            ]
                                         ),
                                         choice=OperatorRef(
                                             value='DBN',
@@ -5391,7 +5760,9 @@ obj = PublicationDelivery(
                                         id='db:DB@International_Tariff@de_de',
                                         version='01',
                                         name=MultilingualString(
-                                            value='DB International Tariff'
+                                            content=[
+                                                'DB International Tariff',
+                                            ]
                                         ),
                                         choice=OperatorRef(
                                             value='DB',
@@ -5426,7 +5797,9 @@ obj = PublicationDelivery(
                             version='01',
                             responsibility_set_ref_attribute='dbn:network@DBN',
                             name=MultilingualString(
-                                value='This frame holds stop points and distance matrix elements referenced by other frames'
+                                content=[
+                                    'This frame holds stop points and distance matrix elements referenced by other frames',
+                                ]
                             ),
                             codespaces=CodespacesRelStructure(
                                 codespace_ref_or_codespace=[
@@ -5448,8 +5821,10 @@ obj = PublicationDelivery(
                                         version='01',
                                         responsibility_set_ref_attribute='uic:Station_Management@0080',
                                         name=MultilingualString(
-                                            value='ARNSDORF(DRESDEN)',
-                                            lang='de'
+                                            lang='de',
+                                            content=[
+                                                'ARNSDORF(DRESDEN)',
+                                            ]
                                         ),
                                         types=TypeOfPointRefsRelStructure(
                                             type_of_point_ref=[
@@ -5464,12 +5839,14 @@ obj = PublicationDelivery(
                                             ]
                                         ),
                                         short_name=MultilingualString(
-                                            value='ARNSDORF'
+                                            content=[
+                                                'ARNSDORF',
+                                            ]
                                         ),
                                         vehicle_modes=[
-                                            VehicleModeEnumeration.RAIL,
-                                            VehicleModeEnumeration.COACH,
-                                            VehicleModeEnumeration.BUS,
+                                            AllPublicTransportModesEnumeration.RAIL,
+                                            AllPublicTransportModesEnumeration.COACH,
+                                            AllPublicTransportModesEnumeration.BUS,
                                         ],
                                         country_ref=CountryRef(
                                             value='',
@@ -5486,8 +5863,10 @@ obj = PublicationDelivery(
                                         version='01',
                                         responsibility_set_ref_attribute='uic:Station_Management@0080',
                                         name=MultilingualString(
-                                            value='BAUTZEN',
-                                            lang='de'
+                                            lang='de',
+                                            content=[
+                                                'BAUTZEN',
+                                            ]
                                         ),
                                         types=TypeOfPointRefsRelStructure(
                                             type_of_point_ref=[
@@ -5502,12 +5881,14 @@ obj = PublicationDelivery(
                                             ]
                                         ),
                                         short_name=MultilingualString(
-                                            value='BAUTZEN'
+                                            content=[
+                                                'BAUTZEN',
+                                            ]
                                         ),
                                         vehicle_modes=[
-                                            VehicleModeEnumeration.RAIL,
-                                            VehicleModeEnumeration.COACH,
-                                            VehicleModeEnumeration.BUS,
+                                            AllPublicTransportModesEnumeration.RAIL,
+                                            AllPublicTransportModesEnumeration.COACH,
+                                            AllPublicTransportModesEnumeration.BUS,
                                         ],
                                         country_ref=CountryRef(
                                             value='',
@@ -5524,8 +5905,10 @@ obj = PublicationDelivery(
                                         version='01',
                                         responsibility_set_ref_attribute='uic:Station_Management@0080',
                                         name=MultilingualString(
-                                            value='BISCHOFSWERDA',
-                                            lang='de'
+                                            lang='de',
+                                            content=[
+                                                'BISCHOFSWERDA',
+                                            ]
                                         ),
                                         types=TypeOfPointRefsRelStructure(
                                             type_of_point_ref=[
@@ -5540,12 +5923,14 @@ obj = PublicationDelivery(
                                             ]
                                         ),
                                         short_name=MultilingualString(
-                                            value='BISCHOFSWERDA'
+                                            content=[
+                                                'BISCHOFSWERDA',
+                                            ]
                                         ),
                                         vehicle_modes=[
-                                            VehicleModeEnumeration.RAIL,
-                                            VehicleModeEnumeration.COACH,
-                                            VehicleModeEnumeration.BUS,
+                                            AllPublicTransportModesEnumeration.RAIL,
+                                            AllPublicTransportModesEnumeration.COACH,
+                                            AllPublicTransportModesEnumeration.BUS,
                                         ],
                                         country_ref=CountryRef(
                                             value='',
@@ -5563,9 +5948,11 @@ obj = PublicationDelivery(
                                             alternative_text=[
                                                 AlternativeText(
                                                     text=MultilingualString(
-                                                        value='Dresden hbf',
                                                         lang='en',
-                                                        text_id_type='Name'
+                                                        text_id_type='Name',
+                                                        content=[
+                                                            'Dresden hbf',
+                                                        ]
                                                     )
                                                 ),
                                             ]
@@ -5573,8 +5960,10 @@ obj = PublicationDelivery(
                                         version='01',
                                         responsibility_set_ref_attribute='uic:Station_Management@0080',
                                         name=MultilingualString(
-                                            value='Dresden hbf',
-                                            lang='de'
+                                            lang='de',
+                                            content=[
+                                                'Dresden hbf',
+                                            ]
                                         ),
                                         types=TypeOfPointRefsRelStructure(
                                             type_of_point_ref=[
@@ -5589,12 +5978,14 @@ obj = PublicationDelivery(
                                             ]
                                         ),
                                         short_name=MultilingualString(
-                                            value='DRESDEN'
+                                            content=[
+                                                'DRESDEN',
+                                            ]
                                         ),
                                         vehicle_modes=[
-                                            VehicleModeEnumeration.RAIL,
-                                            VehicleModeEnumeration.COACH,
-                                            VehicleModeEnumeration.BUS,
+                                            AllPublicTransportModesEnumeration.RAIL,
+                                            AllPublicTransportModesEnumeration.COACH,
+                                            AllPublicTransportModesEnumeration.BUS,
                                         ],
                                         country_ref=CountryRef(
                                             value='',
@@ -5611,8 +6002,10 @@ obj = PublicationDelivery(
                                         version='01',
                                         responsibility_set_ref_attribute='uic:Station_Management@0080',
                                         name=MultilingualString(
-                                            value='GOERLITZ',
-                                            lang='de'
+                                            lang='de',
+                                            content=[
+                                                'GOERLITZ',
+                                            ]
                                         ),
                                         types=TypeOfPointRefsRelStructure(
                                             type_of_point_ref=[
@@ -5627,11 +6020,13 @@ obj = PublicationDelivery(
                                             ]
                                         ),
                                         short_name=MultilingualString(
-                                            value='GOERLITZ'
+                                            content=[
+                                                'GOERLITZ',
+                                            ]
                                         ),
                                         vehicle_modes=[
-                                            VehicleModeEnumeration.RAIL,
-                                            VehicleModeEnumeration.BUS,
+                                            AllPublicTransportModesEnumeration.RAIL,
+                                            AllPublicTransportModesEnumeration.BUS,
                                         ],
                                         country_ref=CountryRef(
                                             value='',
@@ -5648,8 +6043,10 @@ obj = PublicationDelivery(
                                         version='01',
                                         responsibility_set_ref_attribute='uic:Station_Management@0080',
                                         name=MultilingualString(
-                                            value='GROSSHARTHAU',
-                                            lang='de'
+                                            lang='de',
+                                            content=[
+                                                'GROSSHARTHAU',
+                                            ]
                                         ),
                                         types=TypeOfPointRefsRelStructure(
                                             type_of_point_ref=[
@@ -5664,12 +6061,14 @@ obj = PublicationDelivery(
                                             ]
                                         ),
                                         short_name=MultilingualString(
-                                            value='GROSSHARTHAU'
+                                            content=[
+                                                'GROSSHARTHAU',
+                                            ]
                                         ),
                                         vehicle_modes=[
-                                            VehicleModeEnumeration.RAIL,
-                                            VehicleModeEnumeration.COACH,
-                                            VehicleModeEnumeration.BUS,
+                                            AllPublicTransportModesEnumeration.RAIL,
+                                            AllPublicTransportModesEnumeration.COACH,
+                                            AllPublicTransportModesEnumeration.BUS,
                                         ],
                                         country_ref=CountryRef(
                                             value='',
@@ -5686,8 +6085,10 @@ obj = PublicationDelivery(
                                         version='01',
                                         responsibility_set_ref_attribute='uic:Station_Management@0054',
                                         name=MultilingualString(
-                                            value='LIBEREC',
-                                            lang='cz'
+                                            lang='cz',
+                                            content=[
+                                                'LIBEREC',
+                                            ]
                                         ),
                                         types=TypeOfPointRefsRelStructure(
                                             type_of_point_ref=[
@@ -5702,11 +6103,13 @@ obj = PublicationDelivery(
                                             ]
                                         ),
                                         short_name=MultilingualString(
-                                            value='LIBEREC'
+                                            content=[
+                                                'LIBEREC',
+                                            ]
                                         ),
                                         vehicle_modes=[
-                                            VehicleModeEnumeration.RAIL,
-                                            VehicleModeEnumeration.BUS,
+                                            AllPublicTransportModesEnumeration.RAIL,
+                                            AllPublicTransportModesEnumeration.BUS,
                                         ],
                                         country_ref=CountryRef(
                                             value='',
@@ -5723,8 +6126,10 @@ obj = PublicationDelivery(
                                         version='01',
                                         responsibility_set_ref_attribute='uic:Station_Management@0054',
                                         name=MultilingualString(
-                                            value='RYBNISTE',
-                                            lang='de'
+                                            lang='de',
+                                            content=[
+                                                'RYBNISTE',
+                                            ]
                                         ),
                                         types=TypeOfPointRefsRelStructure(
                                             type_of_point_ref=[
@@ -5739,11 +6144,13 @@ obj = PublicationDelivery(
                                             ]
                                         ),
                                         short_name=MultilingualString(
-                                            value='RYBNISTE'
+                                            content=[
+                                                'RYBNISTE',
+                                            ]
                                         ),
                                         vehicle_modes=[
-                                            VehicleModeEnumeration.RAIL,
-                                            VehicleModeEnumeration.BUS,
+                                            AllPublicTransportModesEnumeration.RAIL,
+                                            AllPublicTransportModesEnumeration.BUS,
                                         ],
                                         country_ref=CountryRef(
                                             value='',
@@ -5760,8 +6167,10 @@ obj = PublicationDelivery(
                                         version='01',
                                         responsibility_set_ref_attribute='uic:Station_Management@0080',
                                         name=MultilingualString(
-                                            value='SEIFHENNERSDORF',
-                                            lang='de'
+                                            lang='de',
+                                            content=[
+                                                'SEIFHENNERSDORF',
+                                            ]
                                         ),
                                         types=TypeOfPointRefsRelStructure(
                                             type_of_point_ref=[
@@ -5776,11 +6185,13 @@ obj = PublicationDelivery(
                                             ]
                                         ),
                                         short_name=MultilingualString(
-                                            value='SEIFHENNERSDORF'
+                                            content=[
+                                                'SEIFHENNERSDORF',
+                                            ]
                                         ),
                                         vehicle_modes=[
-                                            VehicleModeEnumeration.RAIL,
-                                            VehicleModeEnumeration.BUS,
+                                            AllPublicTransportModesEnumeration.RAIL,
+                                            AllPublicTransportModesEnumeration.BUS,
                                         ],
                                         country_ref=CountryRef(
                                             value='',
@@ -5797,8 +6208,10 @@ obj = PublicationDelivery(
                                         version='01',
                                         responsibility_set_ref_attribute='uic:Station_Management@0080',
                                         name=MultilingualString(
-                                            value='VARNSDORF',
-                                            lang='de'
+                                            lang='de',
+                                            content=[
+                                                'VARNSDORF',
+                                            ]
                                         ),
                                         types=TypeOfPointRefsRelStructure(
                                             type_of_point_ref=[
@@ -5809,11 +6222,13 @@ obj = PublicationDelivery(
                                             ]
                                         ),
                                         short_name=MultilingualString(
-                                            value='VARNSDORF'
+                                            content=[
+                                                'VARNSDORF',
+                                            ]
                                         ),
                                         vehicle_modes=[
-                                            VehicleModeEnumeration.RAIL,
-                                            VehicleModeEnumeration.BUS,
+                                            AllPublicTransportModesEnumeration.RAIL,
+                                            AllPublicTransportModesEnumeration.BUS,
                                         ],
                                         country_ref=CountryRef(
                                             value='',
@@ -5830,8 +6245,10 @@ obj = PublicationDelivery(
                                         version='01',
                                         responsibility_set_ref_attribute='uic:Station_Management@0080',
                                         name=MultilingualString(
-                                            value='WILTHEN',
-                                            lang='de'
+                                            lang='de',
+                                            content=[
+                                                'WILTHEN',
+                                            ]
                                         ),
                                         types=TypeOfPointRefsRelStructure(
                                             type_of_point_ref=[
@@ -5846,11 +6263,13 @@ obj = PublicationDelivery(
                                             ]
                                         ),
                                         short_name=MultilingualString(
-                                            value='WILTHEN'
+                                            content=[
+                                                'WILTHEN',
+                                            ]
                                         ),
                                         vehicle_modes=[
-                                            VehicleModeEnumeration.RAIL,
-                                            VehicleModeEnumeration.BUS,
+                                            AllPublicTransportModesEnumeration.RAIL,
+                                            AllPublicTransportModesEnumeration.BUS,
                                         ],
                                         country_ref=CountryRef(
                                             value='',
@@ -5867,8 +6286,10 @@ obj = PublicationDelivery(
                                         version='01',
                                         responsibility_set_ref_attribute='uic:Station_Management@0051',
                                         name=MultilingualString(
-                                            value='WROCLAW GLOWNY',
-                                            lang='pl'
+                                            lang='pl',
+                                            content=[
+                                                'WROCLAW GLOWNY',
+                                            ]
                                         ),
                                         types=TypeOfPointRefsRelStructure(
                                             type_of_point_ref=[
@@ -5883,11 +6304,13 @@ obj = PublicationDelivery(
                                             ]
                                         ),
                                         short_name=MultilingualString(
-                                            value='WROCLAW'
+                                            content=[
+                                                'WROCLAW',
+                                            ]
                                         ),
                                         vehicle_modes=[
-                                            VehicleModeEnumeration.RAIL,
-                                            VehicleModeEnumeration.BUS,
+                                            AllPublicTransportModesEnumeration.RAIL,
+                                            AllPublicTransportModesEnumeration.BUS,
                                         ],
                                         country_ref=CountryRef(
                                             value='',
@@ -5904,8 +6327,10 @@ obj = PublicationDelivery(
                                         version='01',
                                         responsibility_set_ref_attribute='uic:Station_Management@0080',
                                         name=MultilingualString(
-                                            value='ZITTAU',
-                                            lang='de'
+                                            lang='de',
+                                            content=[
+                                                'ZITTAU',
+                                            ]
                                         ),
                                         types=TypeOfPointRefsRelStructure(
                                             type_of_point_ref=[
@@ -5920,12 +6345,14 @@ obj = PublicationDelivery(
                                             ]
                                         ),
                                         short_name=MultilingualString(
-                                            value='ZITTAU'
+                                            content=[
+                                                'ZITTAU',
+                                            ]
                                         ),
                                         vehicle_modes=[
-                                            VehicleModeEnumeration.RAIL,
-                                            VehicleModeEnumeration.COACH,
-                                            VehicleModeEnumeration.BUS,
+                                            AllPublicTransportModesEnumeration.RAIL,
+                                            AllPublicTransportModesEnumeration.COACH,
+                                            AllPublicTransportModesEnumeration.BUS,
                                         ],
                                         country_ref=CountryRef(
                                             value='',
@@ -5940,20 +6367,26 @@ obj = PublicationDelivery(
                                         id='dbn:Saxony@all',
                                         version='01',
                                         name=MultilingualString(
-                                            value='Ganz Sachsen',
-                                            lang='de'
+                                            lang='de',
+                                            content=[
+                                                'Ganz Sachsen',
+                                            ]
                                         )
                                     ),
                                     FareZone(
                                         id='dbn:Saxony@Saxony',
                                         version='01',
                                         name=MultilingualString(
-                                            value='Sachsen',
-                                            lang='de'
+                                            lang='de',
+                                            content=[
+                                                'Sachsen',
+                                            ]
                                         ),
                                         short_name=MultilingualString(
-                                            value='Sachsen',
-                                            lang='de'
+                                            lang='de',
+                                            content=[
+                                                'Sachsen',
+                                            ]
                                         ),
                                         parent_fare_zone_ref=FareZoneRefStructure(
                                             value='',
@@ -5965,12 +6398,16 @@ obj = PublicationDelivery(
                                         id='dbn:Saxony@Anhalt',
                                         version='01',
                                         name=MultilingualString(
-                                            value='Sachsen-Anhalt',
-                                            lang='de'
+                                            lang='de',
+                                            content=[
+                                                'Sachsen-Anhalt',
+                                            ]
                                         ),
                                         short_name=MultilingualString(
-                                            value='Sachsen-Anhalt',
-                                            lang='de'
+                                            lang='de',
+                                            content=[
+                                                'Sachsen-Anhalt',
+                                            ]
                                         ),
                                         parent_fare_zone_ref=FareZoneRefStructure(
                                             value='',
@@ -5982,12 +6419,16 @@ obj = PublicationDelivery(
                                         id='dbn:Saxony@Thuringia',
                                         version='01',
                                         name=MultilingualString(
-                                            value='Thüringen',
-                                            lang='de'
+                                            lang='de',
+                                            content=[
+                                                'Thüringen',
+                                            ]
                                         ),
                                         short_name=MultilingualString(
-                                            value='Thüringen ',
-                                            lang='de'
+                                            lang='de',
+                                            content=[
+                                                'Thüringen ',
+                                            ]
                                         ),
                                         parent_fare_zone_ref=FareZoneRefStructure(
                                             value='',
@@ -5999,10 +6440,14 @@ obj = PublicationDelivery(
                                         id='dbn:Saxony@10@Dresden',
                                         version='01',
                                         name=MultilingualString(
-                                            value='Dresden fare zone'
+                                            content=[
+                                                'Dresden fare zone',
+                                            ]
                                         ),
                                         short_name=MultilingualString(
-                                            value='10'
+                                            content=[
+                                                '10',
+                                            ]
                                         ),
                                         members=PointRefsRelStructure(
                                             choice=[
@@ -6049,10 +6494,14 @@ obj = PublicationDelivery(
                                         id='dbn:Saxony@30@ZVON',
                                         version='01',
                                         name=MultilingualString(
-                                            value='ZVON fare zone'
+                                            content=[
+                                                'ZVON fare zone',
+                                            ]
                                         ),
                                         short_name=MultilingualString(
-                                            value='30'
+                                            content=[
+                                                '30',
+                                            ]
                                         ),
                                         members=PointRefsRelStructure(
                                             choice=[
@@ -6114,10 +6563,14 @@ obj = PublicationDelivery(
                                         id='dbn:Saxony@31@Radeburg',
                                         version='01',
                                         name=MultilingualString(
-                                            value='Radeburg'
+                                            content=[
+                                                'Radeburg',
+                                            ]
                                         ),
                                         short_name=MultilingualString(
-                                            value='31'
+                                            content=[
+                                                '31',
+                                            ]
                                         ),
                                         members=PointRefsRelStructure(
                                             choice=[
@@ -6144,7 +6597,9 @@ obj = PublicationDelivery(
                                         id='dbn:TL70',
                                         version='01',
                                         name=MultilingualString(
-                                            value='TL70 crossborder '
+                                            content=[
+                                                'TL70 crossborder ',
+                                            ]
                                         ),
                                         members=PointRefsRelStructure(
                                             choice=[
@@ -6185,7 +6640,9 @@ obj = PublicationDelivery(
                                         id='dbn:DBN@ODs@de_de',
                                         version='01',
                                         name=MultilingualString(
-                                            value='OD Pairs - Germany'
+                                            content=[
+                                                'OD Pairs - Germany',
+                                            ]
                                         ),
                                         members=DistanceMatrixElementsRelStructure(
                                             distance_matrix_element_ref_or_distance_matrix_element=[
@@ -6193,7 +6650,9 @@ obj = PublicationDelivery(
                                                     id='dbn:6050-to-6176',
                                                     version='01',
                                                     name=MultilingualString(
-                                                        value='Dresden hbf to Arnsdorf'
+                                                        content=[
+                                                            'Dresden hbf to Arnsdorf',
+                                                        ]
                                                     ),
                                                     choice=FareScheduledStopPointRefStructure(
                                                         value='',
@@ -6210,7 +6669,9 @@ obj = PublicationDelivery(
                                                     id='dbn:6050-to-6105',
                                                     version='01',
                                                     name=MultilingualString(
-                                                        value='Dresden hbf to Grossharthau'
+                                                        content=[
+                                                            'Dresden hbf to Grossharthau',
+                                                        ]
                                                     ),
                                                     choice=FareScheduledStopPointRefStructure(
                                                         value='',
@@ -6227,7 +6688,9 @@ obj = PublicationDelivery(
                                                     id='dbn:6050-to-6103',
                                                     version='01',
                                                     name=MultilingualString(
-                                                        value='Dresden hbf to Bischofswerda'
+                                                        content=[
+                                                            'Dresden hbf to Bischofswerda',
+                                                        ]
                                                     ),
                                                     choice=FareScheduledStopPointRefStructure(
                                                         value='',
@@ -6244,7 +6707,9 @@ obj = PublicationDelivery(
                                                     id='dbn:6050-to-56145',
                                                     version='01',
                                                     name=MultilingualString(
-                                                        value='Dresden hbf to Bautzen'
+                                                        content=[
+                                                            'Dresden hbf to Bautzen',
+                                                        ]
                                                     ),
                                                     choice=FareScheduledStopPointRefStructure(
                                                         value='',
@@ -6261,7 +6726,9 @@ obj = PublicationDelivery(
                                                     id='dbn:6050-to-56715',
                                                     version='01',
                                                     name=MultilingualString(
-                                                        value='Dresden hbf to Goerlitz'
+                                                        content=[
+                                                            'Dresden hbf to Goerlitz',
+                                                        ]
                                                     ),
                                                     choice=FareScheduledStopPointRefStructure(
                                                         value='',
@@ -6278,7 +6745,9 @@ obj = PublicationDelivery(
                                                     id='dbn:6176-to-6105',
                                                     version='01',
                                                     name=MultilingualString(
-                                                        value='Arnsdorf to Grossharthau'
+                                                        content=[
+                                                            'Arnsdorf to Grossharthau',
+                                                        ]
                                                     ),
                                                     choice=FareScheduledStopPointRefStructure(
                                                         value='',
@@ -6295,7 +6764,9 @@ obj = PublicationDelivery(
                                                     id='dbn:6176-to-6103',
                                                     version='01',
                                                     name=MultilingualString(
-                                                        value='Arnsdorf to Bischofswerda'
+                                                        content=[
+                                                            'Arnsdorf to Bischofswerda',
+                                                        ]
                                                     ),
                                                     choice=FareScheduledStopPointRefStructure(
                                                         value='',
@@ -6312,7 +6783,9 @@ obj = PublicationDelivery(
                                                     id='dbn:6176-to-56145',
                                                     version='01',
                                                     name=MultilingualString(
-                                                        value='Arnsdorf to Bautzen'
+                                                        content=[
+                                                            'Arnsdorf to Bautzen',
+                                                        ]
                                                     ),
                                                     choice=FareScheduledStopPointRefStructure(
                                                         value='',
@@ -6329,7 +6802,9 @@ obj = PublicationDelivery(
                                                     id='dbn:6176-to-56715',
                                                     version='01',
                                                     name=MultilingualString(
-                                                        value='Arnsdorf to Goerlitz'
+                                                        content=[
+                                                            'Arnsdorf to Goerlitz',
+                                                        ]
                                                     ),
                                                     choice=FareScheduledStopPointRefStructure(
                                                         value='',
@@ -6346,7 +6821,9 @@ obj = PublicationDelivery(
                                                     id='dbn:6105-to-6103',
                                                     version='01',
                                                     name=MultilingualString(
-                                                        value='Grossharthau to Bischofswerda'
+                                                        content=[
+                                                            'Grossharthau to Bischofswerda',
+                                                        ]
                                                     ),
                                                     choice=FareScheduledStopPointRefStructure(
                                                         value='',
@@ -6363,7 +6840,9 @@ obj = PublicationDelivery(
                                                     id='dbn:6105-to-56145',
                                                     version='01',
                                                     name=MultilingualString(
-                                                        value='Grossharthau to Bautzen'
+                                                        content=[
+                                                            'Grossharthau to Bautzen',
+                                                        ]
                                                     ),
                                                     choice=FareScheduledStopPointRefStructure(
                                                         value='',
@@ -6380,7 +6859,9 @@ obj = PublicationDelivery(
                                                     id='dbn:6105-to-56715',
                                                     version='01',
                                                     name=MultilingualString(
-                                                        value='Grossharthau to Goerlitz'
+                                                        content=[
+                                                            'Grossharthau to Goerlitz',
+                                                        ]
                                                     ),
                                                     choice=FareScheduledStopPointRefStructure(
                                                         value='',
@@ -6397,7 +6878,9 @@ obj = PublicationDelivery(
                                                     id='dbn:6103-to-56145',
                                                     version='01',
                                                     name=MultilingualString(
-                                                        value='Bischofswerda to Bautzen'
+                                                        content=[
+                                                            'Bischofswerda to Bautzen',
+                                                        ]
                                                     ),
                                                     choice=FareScheduledStopPointRefStructure(
                                                         value='',
@@ -6414,7 +6897,9 @@ obj = PublicationDelivery(
                                                     id='dbn:6103-to-56715',
                                                     version='01',
                                                     name=MultilingualString(
-                                                        value='Bischofswerda to Goerlitz'
+                                                        content=[
+                                                            'Bischofswerda to Goerlitz',
+                                                        ]
                                                     ),
                                                     choice=FareScheduledStopPointRefStructure(
                                                         value='',
@@ -6431,7 +6916,9 @@ obj = PublicationDelivery(
                                                     id='dbn:56145-to-56715',
                                                     version='01',
                                                     name=MultilingualString(
-                                                        value='Bautzen to Goerlitz'
+                                                        content=[
+                                                            'Bautzen to Goerlitz',
+                                                        ]
                                                     ),
                                                     choice=FareScheduledStopPointRefStructure(
                                                         value='',
@@ -6448,7 +6935,9 @@ obj = PublicationDelivery(
                                                     id='dbn:6050-to-6129',
                                                     version='01',
                                                     name=MultilingualString(
-                                                        value='Dresden hbf to Wilthen'
+                                                        content=[
+                                                            'Dresden hbf to Wilthen',
+                                                        ]
                                                     ),
                                                     choice=FareScheduledStopPointRefStructure(
                                                         value='',
@@ -6465,7 +6954,9 @@ obj = PublicationDelivery(
                                                     id='dbn:6050-to-6113',
                                                     version='01',
                                                     name=MultilingualString(
-                                                        value='Dresden hbf to Zittau'
+                                                        content=[
+                                                            'Dresden hbf to Zittau',
+                                                        ]
                                                     ),
                                                     choice=FareScheduledStopPointRefStructure(
                                                         value='',
@@ -6482,7 +6973,9 @@ obj = PublicationDelivery(
                                                     id='dbn:6176-to-6129',
                                                     version='01',
                                                     name=MultilingualString(
-                                                        value='Arnsdorf to Wilthen'
+                                                        content=[
+                                                            'Arnsdorf to Wilthen',
+                                                        ]
                                                     ),
                                                     choice=FareScheduledStopPointRefStructure(
                                                         value='',
@@ -6499,7 +6992,9 @@ obj = PublicationDelivery(
                                                     id='dbn:6176-to-6113',
                                                     version='01',
                                                     name=MultilingualString(
-                                                        value='Arnsdorf to Zittau'
+                                                        content=[
+                                                            'Arnsdorf to Zittau',
+                                                        ]
                                                     ),
                                                     choice=FareScheduledStopPointRefStructure(
                                                         value='',
@@ -6516,7 +7011,9 @@ obj = PublicationDelivery(
                                                     id='dbn:6105-to-6129',
                                                     version='01',
                                                     name=MultilingualString(
-                                                        value='Grossharthau to Wilthen'
+                                                        content=[
+                                                            'Grossharthau to Wilthen',
+                                                        ]
                                                     ),
                                                     choice=FareScheduledStopPointRefStructure(
                                                         value='',
@@ -6533,7 +7030,9 @@ obj = PublicationDelivery(
                                                     id='dbn:6105-to-6113',
                                                     version='01',
                                                     name=MultilingualString(
-                                                        value='Grossharthau to Zittau'
+                                                        content=[
+                                                            'Grossharthau to Zittau',
+                                                        ]
                                                     ),
                                                     choice=FareScheduledStopPointRefStructure(
                                                         value='',
@@ -6550,7 +7049,9 @@ obj = PublicationDelivery(
                                                     id='dbn:6103-to-6129',
                                                     version='01',
                                                     name=MultilingualString(
-                                                        value='Bischofswerda to Wilthen'
+                                                        content=[
+                                                            'Bischofswerda to Wilthen',
+                                                        ]
                                                     ),
                                                     choice=FareScheduledStopPointRefStructure(
                                                         value='',
@@ -6567,7 +7068,9 @@ obj = PublicationDelivery(
                                                     id='dbn:6103-to-6113',
                                                     version='01',
                                                     name=MultilingualString(
-                                                        value='Bischofswerda to Zittau'
+                                                        content=[
+                                                            'Bischofswerda to Zittau',
+                                                        ]
                                                     ),
                                                     choice=FareScheduledStopPointRefStructure(
                                                         value='',
@@ -6584,7 +7087,9 @@ obj = PublicationDelivery(
                                                     id='dbn:6129-to-6113',
                                                     version='01',
                                                     name=MultilingualString(
-                                                        value='Wilthen to Zittau'
+                                                        content=[
+                                                            'Wilthen to Zittau',
+                                                        ]
                                                     ),
                                                     choice=FareScheduledStopPointRefStructure(
                                                         value='',
@@ -6601,7 +7106,9 @@ obj = PublicationDelivery(
                                                     id='dbn:6113-to-96045',
                                                     version='01',
                                                     name=MultilingualString(
-                                                        value='Zittau  to Varnsdorf'
+                                                        content=[
+                                                            'Zittau  to Varnsdorf',
+                                                        ]
                                                     ),
                                                     choice=FareScheduledStopPointRefStructure(
                                                         value='',
@@ -6618,7 +7125,9 @@ obj = PublicationDelivery(
                                                     id='dbn:6113-to-6121',
                                                     version='01',
                                                     name=MultilingualString(
-                                                        value='Zittau  to Seifhennersdorf'
+                                                        content=[
+                                                            'Zittau  to Seifhennersdorf',
+                                                        ]
                                                     ),
                                                     choice=FareScheduledStopPointRefStructure(
                                                         value='',
@@ -6635,7 +7144,9 @@ obj = PublicationDelivery(
                                                     id='dbn:6113-to-56719',
                                                     version='01',
                                                     name=MultilingualString(
-                                                        value='Zittau  to Rybniste'
+                                                        content=[
+                                                            'Zittau  to Rybniste',
+                                                        ]
                                                     ),
                                                     choice=FareScheduledStopPointRefStructure(
                                                         value='',
@@ -6652,7 +7163,9 @@ obj = PublicationDelivery(
                                                     id='dbn:96045-to-6121',
                                                     version='01',
                                                     name=MultilingualString(
-                                                        value='Varnsdorf  to Seifhennersdorf'
+                                                        content=[
+                                                            'Varnsdorf  to Seifhennersdorf',
+                                                        ]
                                                     ),
                                                     choice=FareScheduledStopPointRefStructure(
                                                         value='',
@@ -6669,7 +7182,9 @@ obj = PublicationDelivery(
                                                     id='dbn:96045-to-56719',
                                                     version='01',
                                                     name=MultilingualString(
-                                                        value='Varnsdorf  to Rybniste'
+                                                        content=[
+                                                            'Varnsdorf  to Rybniste',
+                                                        ]
                                                     ),
                                                     choice=FareScheduledStopPointRefStructure(
                                                         value='',
@@ -6689,7 +7204,9 @@ obj = PublicationDelivery(
                                         id='dbn:DBN@ODs@de@saxony',
                                         version='01',
                                         name=MultilingualString(
-                                            value='OD Pairs - Saxony'
+                                            content=[
+                                                'OD Pairs - Saxony',
+                                            ]
                                         ),
                                         members=DistanceMatrixElementsRelStructure(
                                             distance_matrix_element_ref_or_distance_matrix_element=[
@@ -6820,7 +7337,9 @@ obj = PublicationDelivery(
                                         id='dbn:DBN@ODs@de_cz',
                                         version='01',
                                         name=MultilingualString(
-                                            value='OD Pairs'
+                                            content=[
+                                                'OD Pairs',
+                                            ]
                                         ),
                                         members=DistanceMatrixElementsRelStructure(
                                             distance_matrix_element_ref_or_distance_matrix_element=[
@@ -6828,7 +7347,9 @@ obj = PublicationDelivery(
                                                     id='dbn:6050-to-54212',
                                                     version='01',
                                                     name=MultilingualString(
-                                                        value='Dresden hbf to Liberec'
+                                                        content=[
+                                                            'Dresden hbf to Liberec',
+                                                        ]
                                                     ),
                                                     choice=FareScheduledStopPointRefStructure(
                                                         value='',
@@ -6846,7 +7367,9 @@ obj = PublicationDelivery(
                                                                 id='dbn:6050-to-54212',
                                                                 version='01',
                                                                 name=MultilingualString(
-                                                                    value='Dresden hbf to Liberec'
+                                                                    content=[
+                                                                        'Dresden hbf to Liberec',
+                                                                    ]
                                                                 ),
                                                                 fare_points_in_pattern=[
                                                                     FarePointsInPatternRelStructure(
@@ -6933,7 +7456,9 @@ obj = PublicationDelivery(
                                                     id='dbn:6176-to-54212',
                                                     version='01',
                                                     name=MultilingualString(
-                                                        value='Arnsdorf to Liberec'
+                                                        content=[
+                                                            'Arnsdorf to Liberec',
+                                                        ]
                                                     ),
                                                     choice=FareScheduledStopPointRefStructure(
                                                         value='',
@@ -6950,7 +7475,9 @@ obj = PublicationDelivery(
                                                     id='dbn:6105-to-54212',
                                                     version='01',
                                                     name=MultilingualString(
-                                                        value='Grossharthau to Liberec'
+                                                        content=[
+                                                            'Grossharthau to Liberec',
+                                                        ]
                                                     ),
                                                     choice=FareScheduledStopPointRefStructure(
                                                         value='',
@@ -6967,7 +7494,9 @@ obj = PublicationDelivery(
                                                     id='dbn:6103-to-54212',
                                                     version='01',
                                                     name=MultilingualString(
-                                                        value='Bischofswerda to Liberec'
+                                                        content=[
+                                                            'Bischofswerda to Liberec',
+                                                        ]
                                                     ),
                                                     choice=FareScheduledStopPointRefStructure(
                                                         value='',
@@ -6984,7 +7513,9 @@ obj = PublicationDelivery(
                                                     id='dbn:6129-to-54212',
                                                     version='01',
                                                     name=MultilingualString(
-                                                        value='Wilthen to Liberec'
+                                                        content=[
+                                                            'Wilthen to Liberec',
+                                                        ]
                                                     ),
                                                     choice=FareScheduledStopPointRefStructure(
                                                         value='',
@@ -7001,7 +7532,9 @@ obj = PublicationDelivery(
                                                     id='dbn:6113-to-54212',
                                                     version='01',
                                                     name=MultilingualString(
-                                                        value='Zittau to Liberec'
+                                                        content=[
+                                                            'Zittau to Liberec',
+                                                        ]
                                                     ),
                                                     choice=FareScheduledStopPointRefStructure(
                                                         value='',
@@ -7018,7 +7551,9 @@ obj = PublicationDelivery(
                                                     id='dbn:6121-to-96045',
                                                     version='01',
                                                     name=MultilingualString(
-                                                        value='Seifhennersdorf to Varnsdorf'
+                                                        content=[
+                                                            'Seifhennersdorf to Varnsdorf',
+                                                        ]
                                                     ),
                                                     choice=FareScheduledStopPointRefStructure(
                                                         value='',
@@ -7035,7 +7570,9 @@ obj = PublicationDelivery(
                                                     id='dbn:6121-to-6113',
                                                     version='01',
                                                     name=MultilingualString(
-                                                        value='Seifhennersdorf to Zittau'
+                                                        content=[
+                                                            'Seifhennersdorf to Zittau',
+                                                        ]
                                                     ),
                                                     choice=FareScheduledStopPointRefStructure(
                                                         value='',
@@ -7052,7 +7589,9 @@ obj = PublicationDelivery(
                                                     id='dbn:6121-to-54212',
                                                     version='01',
                                                     name=MultilingualString(
-                                                        value='Seifhennersdorf to Liberec'
+                                                        content=[
+                                                            'Seifhennersdorf to Liberec',
+                                                        ]
                                                     ),
                                                     choice=FareScheduledStopPointRefStructure(
                                                         value='',
@@ -7069,7 +7608,9 @@ obj = PublicationDelivery(
                                                     id='dbn:56719-to-96045',
                                                     version='01',
                                                     name=MultilingualString(
-                                                        value='Rybniste to Varnsdorf'
+                                                        content=[
+                                                            'Rybniste to Varnsdorf',
+                                                        ]
                                                     ),
                                                     choice=FareScheduledStopPointRefStructure(
                                                         value='',
@@ -7086,7 +7627,9 @@ obj = PublicationDelivery(
                                                     id='dbn:56719-to-6113',
                                                     version='01',
                                                     name=MultilingualString(
-                                                        value='Rybniste to Zittau'
+                                                        content=[
+                                                            'Rybniste to Zittau',
+                                                        ]
                                                     ),
                                                     choice=FareScheduledStopPointRefStructure(
                                                         value='',
@@ -7103,7 +7646,9 @@ obj = PublicationDelivery(
                                                     id='dbn:56719-to-54212',
                                                     version='01',
                                                     name=MultilingualString(
-                                                        value='Rybniste to Liberec'
+                                                        content=[
+                                                            'Rybniste to Liberec',
+                                                        ]
                                                     ),
                                                     choice=FareScheduledStopPointRefStructure(
                                                         value='',
@@ -7120,7 +7665,9 @@ obj = PublicationDelivery(
                                                     id='dbn:96045-to-6113',
                                                     version='01',
                                                     name=MultilingualString(
-                                                        value='Varnsdorf to Zittau'
+                                                        content=[
+                                                            'Varnsdorf to Zittau',
+                                                        ]
                                                     ),
                                                     choice=FareScheduledStopPointRefStructure(
                                                         value='',
@@ -7137,7 +7684,9 @@ obj = PublicationDelivery(
                                                     id='dbn:96045-to-54212',
                                                     version='01',
                                                     name=MultilingualString(
-                                                        value='Varnsdorf to Liberec'
+                                                        content=[
+                                                            'Varnsdorf to Liberec',
+                                                        ]
                                                     ),
                                                     choice=FareScheduledStopPointRefStructure(
                                                         value='',
@@ -7162,7 +7711,9 @@ obj = PublicationDelivery(
                                         id='dbn:DBN@ODs@de_pl',
                                         version='01',
                                         name=MultilingualString(
-                                            value='OD Pairs'
+                                            content=[
+                                                'OD Pairs',
+                                            ]
                                         ),
                                         members=DistanceMatrixElementsRelStructure(
                                             distance_matrix_element_ref_or_distance_matrix_element=[
@@ -7170,7 +7721,9 @@ obj = PublicationDelivery(
                                                     id='dbn:6050-to-6010',
                                                     version='01',
                                                     name=MultilingualString(
-                                                        value='Dresden hbf to Wroclaw'
+                                                        content=[
+                                                            'Dresden hbf to Wroclaw',
+                                                        ]
                                                     ),
                                                     choice=FareScheduledStopPointRefStructure(
                                                         value='',
@@ -7272,7 +7825,9 @@ obj = PublicationDelivery(
                                                     id='dbn:6176-to-6010',
                                                     version='01',
                                                     name=MultilingualString(
-                                                        value='Arnsdorf to Wroclaw'
+                                                        content=[
+                                                            'Arnsdorf to Wroclaw',
+                                                        ]
                                                     ),
                                                     choice=FareScheduledStopPointRefStructure(
                                                         value='',
@@ -7289,7 +7844,9 @@ obj = PublicationDelivery(
                                                     id='dbn:6105-to-6010',
                                                     version='01',
                                                     name=MultilingualString(
-                                                        value='Grossharthau to Wroclaw'
+                                                        content=[
+                                                            'Grossharthau to Wroclaw',
+                                                        ]
                                                     ),
                                                     choice=FareScheduledStopPointRefStructure(
                                                         value='',
@@ -7306,7 +7863,9 @@ obj = PublicationDelivery(
                                                     id='dbn:6103-to-6010',
                                                     version='01',
                                                     name=MultilingualString(
-                                                        value='Bischofswerda to Wroclaw'
+                                                        content=[
+                                                            'Bischofswerda to Wroclaw',
+                                                        ]
                                                     ),
                                                     choice=FareScheduledStopPointRefStructure(
                                                         value='',
@@ -7323,7 +7882,9 @@ obj = PublicationDelivery(
                                                     id='dbn:56145-to-6010',
                                                     version='01',
                                                     name=MultilingualString(
-                                                        value='Bautzen to Wroclaw'
+                                                        content=[
+                                                            'Bautzen to Wroclaw',
+                                                        ]
                                                     ),
                                                     choice=FareScheduledStopPointRefStructure(
                                                         value='',
@@ -7340,7 +7901,9 @@ obj = PublicationDelivery(
                                                     id='dbn:56715-to-6010',
                                                     version='01',
                                                     name=MultilingualString(
-                                                        value='Goerlitz to Wroclaw'
+                                                        content=[
+                                                            'Goerlitz to Wroclaw',
+                                                        ]
                                                     ),
                                                     choice=FareScheduledStopPointRefStructure(
                                                         value='',
@@ -7364,7 +7927,9 @@ obj = PublicationDelivery(
                             version='any',
                             responsibility_set_ref_attribute='dbn:network@DB',
                             name=MultilingualString(
-                                value='Deutsche Bahn Network'
+                                content=[
+                                    'Deutsche Bahn Network',
+                                ]
                             ),
                             codespaces=CodespacesRelStructure(
                                 codespace_ref_or_codespace=[
@@ -7378,9 +7943,11 @@ obj = PublicationDelivery(
                                 id='dbn:DBN@Lines@Network',
                                 version='01',
                                 name=MultilingualString(
-                                    value='UK Rail Network'
+                                    content=[
+                                        'UK Rail Network',
+                                    ]
                                 ),
-                                transport_mode=AllVehicleModesOfTransportEnumeration.RAIL,
+                                transport_mode=AllPublicTransportModesEnumeration.RAIL,
                                 transport_organisation_ref=OperatorRef(
                                     value='DBN',
                                     version='any',
@@ -7388,55 +7955,65 @@ obj = PublicationDelivery(
                                 )
                             ),
                             lines=LinesInFrameRelStructure(
-                                line=[
+                                line_dummy=[
                                     Line(
                                         id='db:RE1',
                                         version='01',
                                         name=MultilingualString(
-                                            value='Dresden - Wroclaw',
-                                            lang='de'
+                                            lang='de',
+                                            content=[
+                                                'Dresden - Wroclaw',
+                                            ]
                                         ),
-                                        transport_mode=AllVehicleModesOfTransportEnumeration.RAIL,
+                                        transport_mode=AllPublicTransportModesEnumeration.RAIL,
                                         line_type=LineTypeEnumeration.EXPRESS
                                     ),
                                     Line(
                                         id='db:RB60',
                                         version='01',
                                         name=MultilingualString(
-                                            value='Dresden - Wroclaw',
-                                            lang='de'
+                                            lang='de',
+                                            content=[
+                                                'Dresden - Wroclaw',
+                                            ]
                                         ),
-                                        transport_mode=AllVehicleModesOfTransportEnumeration.RAIL,
+                                        transport_mode=AllPublicTransportModesEnumeration.RAIL,
                                         line_type=LineTypeEnumeration.LOCAL
                                     ),
                                     Line(
                                         id='db:RE2',
                                         version='01',
                                         name=MultilingualString(
-                                            value='Dresden - Liberec',
-                                            lang='de'
+                                            lang='de',
+                                            content=[
+                                                'Dresden - Liberec',
+                                            ]
                                         ),
-                                        transport_mode=AllVehicleModesOfTransportEnumeration.RAIL,
+                                        transport_mode=AllPublicTransportModesEnumeration.RAIL,
                                         line_type=LineTypeEnumeration.EXPRESS
                                     ),
                                     Line(
                                         id='db:RB61',
                                         version='01',
                                         name=MultilingualString(
-                                            value='Dresden - Liberec',
-                                            lang='de'
+                                            lang='de',
+                                            content=[
+                                                'Dresden - Liberec',
+                                            ]
                                         ),
-                                        transport_mode=AllVehicleModesOfTransportEnumeration.RAIL,
+                                        transport_mode=AllPublicTransportModesEnumeration.RAIL,
                                         line_type=LineTypeEnumeration.LOCAL
                                     ),
                                     Line(
                                         id='db:TL70',
                                         version='01',
                                         name=MultilingualString(
-                                            value='Rybniste  - Liberec',
-                                            lang='de'
+                                            lang='de',
+                                            content=[
+                                                'Rybniste  - Liberec',
+                                            ]
                                         ),
-                                        transport_mode=AllVehicleModesOfTransportEnumeration.RAIL,
+                                        transport_mode=AllPublicTransportModesEnumeration.RAIL,
                                         line_type=LineTypeEnumeration.LOCAL
                                     ),
                                 ]
@@ -7447,7 +8024,9 @@ obj = PublicationDelivery(
                             version='any',
                             responsibility_set_ref_attribute='dbn:network@DBN',
                             name=MultilingualString(
-                                value='Germany Specifc  code values'
+                                content=[
+                                    'Germany Specifc  code values',
+                                ]
                             ),
                             codespaces=CodespacesRelStructure(
                                 codespace_ref_or_codespace=[
@@ -7455,19 +8034,31 @@ obj = PublicationDelivery(
                                         id='db_common',
                                         xmlns='db',
                                         xmlns_url='https://www.bahn.de/',
-                                        description='  common rail'
+                                        description=MultilingualString(
+                                            content=[
+                                                '  common rail',
+                                            ]
+                                        )
                                     ),
                                     Codespace(
                                         id='dbn_data',
                                         xmlns='dbn',
                                         xmlns_url='https://www.bahn.de/',
-                                        description='DB network'
+                                        description=MultilingualString(
+                                            content=[
+                                                'DB network',
+                                            ]
+                                        )
                                     ),
                                     Codespace(
                                         id='dbn:operator',
                                         xmlns='dbn:operator',
                                         xmlns_url='https://www.nationalrail.co.uk/',
-                                        description='Uk operators'
+                                        description=MultilingualString(
+                                            content=[
+                                                'Uk operators',
+                                            ]
+                                        )
                                     ),
                                 ]
                             ),
@@ -7537,7 +8128,9 @@ obj = PublicationDelivery(
                                         id='db:products@DB',
                                         version='any',
                                         name=MultilingualString(
-                                            value='National Rail Products'
+                                            content=[
+                                                'National Rail Products',
+                                            ]
                                         ),
                                         roles=ResponsibilityRoleAssignmentsRelStructure(
                                             responsibility_role_assignment=[
@@ -7552,7 +8145,7 @@ obj = PublicationDelivery(
                                                         version='any',
                                                         ref='uic:0080'
                                                     ),
-                                                    responsible_area_ref=VersionOfObjectRefStructure(
+                                                    responsible_area_ref=AdministrativeZoneRefStructure(
                                                         value='',
                                                         ref='dbn:de',
                                                         version_ref='TODO'
@@ -7565,7 +8158,9 @@ obj = PublicationDelivery(
                                         id='dbn:network@DB',
                                         version='any',
                                         name=MultilingualString(
-                                            value='National Rail Products'
+                                            content=[
+                                                'National Rail Products',
+                                            ]
                                         ),
                                         roles=ResponsibilityRoleAssignmentsRelStructure(
                                             responsibility_role_assignment=[
@@ -7580,7 +8175,7 @@ obj = PublicationDelivery(
                                                         version='any',
                                                         ref='uic:0080'
                                                     ),
-                                                    responsible_area_ref=VersionOfObjectRefStructure(
+                                                    responsible_area_ref=AdministrativeZoneRefStructure(
                                                         value='',
                                                         ref='dbn:de',
                                                         version_ref='TODO'
@@ -7597,34 +8192,42 @@ obj = PublicationDelivery(
                                         id='db:Types_of_FareContract',
                                         version='any',
                                         name=MultilingualString(
-                                            value='Types of Fare Contract'
+                                            content=[
+                                                'Types of Fare Contract',
+                                            ]
                                         ),
-                                        values=TypesOfValueStructure(
+                                        values=TypesOfValueRelStructure(
                                             type_of_value_or_type_of_entity=[
                                                 TypeOfFareContract(
                                                     id='db:contract@pass@day',
                                                     version='any',
                                                     name=MultilingualString(
-                                                        value='da Pass'
+                                                        content=[
+                                                            'da Pass',
+                                                        ]
                                                     )
                                                 ),
                                                 TypeOfFareContract(
                                                     id='db:contract@trip',
                                                     version='any',
                                                     name=MultilingualString(
-                                                        value='Trip contract'
+                                                        content=[
+                                                            'Trip contract',
+                                                        ]
                                                     )
                                                 ),
                                                 TypeOfFareContract(
                                                     id='db:contract@railcard',
                                                     version='any',
                                                     name=MultilingualString(
-                                                        value='Railcard contract'
+                                                        content=[
+                                                            'Railcard contract',
+                                                        ]
                                                     )
                                                 ),
                                             ]
                                         ),
-                                        class_of_values='TypeOfFareContract'
+                                        class_of_values=NameOfClass.TYPE_OF_FARE_CONTRACT
                                     ),
                                 ]
                             )
@@ -7667,10 +8270,14 @@ obj = PublicationDelivery(
                             version='any',
                             responsibility_set_ref_attribute='tlx-t:sales@TLX',
                             name=MultilingualString(
-                                value='Sample Transactions'
+                                content=[
+                                    'Sample Transactions',
+                                ]
                             ),
                             description=MultilingualString(
-                                value='Netex code example based on   Trilex de  data'
+                                content=[
+                                    'Netex code example based on   Trilex de  data',
+                                ]
                             ),
                             codespaces=CodespacesRelStructure(
                                 codespace_ref_or_codespace=[
@@ -7678,7 +8285,11 @@ obj = PublicationDelivery(
                                         id='tlx_transactions',
                                         xmlns='tlx-t',
                                         xmlns_url='https://www.trilex.de/',
-                                        description='Trilex transactions'
+                                        description=MultilingualString(
+                                            content=[
+                                                'Trilex transactions',
+                                            ]
+                                        )
                                     ),
                                 ]
                             ),
@@ -7704,7 +8315,9 @@ obj = PublicationDelivery(
                                         id='tlx-t:ANONYMOUS@transactions',
                                         version='any',
                                         name=MultilingualString(
-                                            value='Anonymous transactions for 2018 07'
+                                            content=[
+                                                'Anonymous transactions for 2018 07',
+                                            ]
                                         ),
                                         start_date=XmlDateTime(2018, 7, 8, 4, 30, 0),
                                         end_date=XmlDateTime(2018, 8, 8, 4, 29, 0),
@@ -7729,7 +8342,9 @@ obj = PublicationDelivery(
                                                         ref='tlx:Trilex@brand'
                                                     ),
                                                     description=MultilingualString(
-                                                        value='Purchase of  Tagesticket for four passengers '
+                                                        content=[
+                                                            'Purchase of  Tagesticket for four passengers ',
+                                                        ]
                                                     ),
                                                     date=XmlDateTime(2018, 7, 8, 1, 7, 0),
                                                     type_of_fare_contract_entry_ref=TypeOfFareContractEntryRef(
@@ -7740,12 +8355,12 @@ obj = PublicationDelivery(
                                                     amount=Decimal('42.00'),
                                                     payment_method=PaymentMethodEnumeration.CASH,
                                                     travel_specifications=TravelSpecificationsRelStructure(
-                                                        travel_specification_ref_or_travel_specification=[
-                                                            TravelSpecification1(
+                                                        travel_specification_ref_or_travel_specification_dummy=[
+                                                            TravelSpecification(
                                                                 id='tlx-t:Anon001@trans001@purchase_ticket',
                                                                 version='any',
                                                                 date=XmlDateTime(2018, 7, 8, 1, 7, 0),
-                                                                fare_price_ref_or_cell_ref=UsageParameterPriceRef(
+                                                                fare_price_ref_or_cell_ref_dummy=UsageParameterPriceRef(
                                                                     value='',
                                                                     version='01',
                                                                     ref='tlx:Trilex@Tariff@Tagesticket@4'
@@ -7882,7 +8497,9 @@ obj = PublicationDelivery(
                             version='any',
                             responsibility_set_ref_attribute='eura:code_sets',
                             name=MultilingualString(
-                                value='EURA Common Country independent  code values'
+                                content=[
+                                    'EURA Common Country independent  code values',
+                                ]
                             ),
                             codespaces=CodespacesRelStructure(
                                 codespace_ref_or_codespace=[
@@ -7890,13 +8507,21 @@ obj = PublicationDelivery(
                                         id='uic',
                                         xmlns='uic',
                                         xmlns_url='http://www.uic.org/',
-                                        description='UIC data'
+                                        description=MultilingualString(
+                                            content=[
+                                                'UIC data',
+                                            ]
+                                        )
                                     ),
                                     Codespace(
                                         id='eura_data',
                                         xmlns='eura',
                                         xmlns_url='http://www.era.eu/codes',
-                                        description='European Rail Authority'
+                                        description=MultilingualString(
+                                            content=[
+                                                'European Rail Authority',
+                                            ]
+                                        )
                                     ),
                                 ]
                             ),
@@ -7937,7 +8562,9 @@ obj = PublicationDelivery(
                                         id='uic:Station_Management@0080',
                                         version='any',
                                         name=MultilingualString(
-                                            value='National Rail Stations'
+                                            content=[
+                                                'National Rail Stations',
+                                            ]
                                         ),
                                         roles=ResponsibilityRoleAssignmentsRelStructure(
                                             responsibility_role_assignment=[
@@ -7952,7 +8579,7 @@ obj = PublicationDelivery(
                                                         version='any',
                                                         ref='uic:Station_Management@0080'
                                                     ),
-                                                    responsible_area_ref=VersionOfObjectRefStructure(
+                                                    responsible_area_ref=AdministrativeZoneRefStructure(
                                                         value='TODO',
                                                         ref='dbn:uk'
                                                     )
@@ -7964,7 +8591,9 @@ obj = PublicationDelivery(
                                         id='eura:code_sets',
                                         version='any',
                                         name=MultilingualString(
-                                            value='Common'
+                                            content=[
+                                                'Common',
+                                            ]
                                         ),
                                         roles=ResponsibilityRoleAssignmentsRelStructure(
                                             responsibility_role_assignment=[
@@ -7983,7 +8612,7 @@ obj = PublicationDelivery(
                                                         version='any',
                                                         ref='eura:EURA'
                                                     ),
-                                                    responsible_area_ref=VersionOfObjectRefStructure(
+                                                    responsible_area_ref=AdministrativeZoneRefStructure(
                                                         value='TODO',
                                                         ref='eura:Europe'
                                                     )
@@ -7999,542 +8628,684 @@ obj = PublicationDelivery(
                                         id='eura:Fare',
                                         version='any',
                                         name=MultilingualString(
-                                            value='Fares Frame'
+                                            content=[
+                                                'Fares Frame',
+                                            ]
                                         )
                                     ),
                                     ValueSet(
                                         id='eura:Types_of_ProductCategory',
                                         version='any',
                                         name=MultilingualString(
-                                            value='Types of Product Category'
+                                            content=[
+                                                'Types of Product Category',
+                                            ]
                                         ),
-                                        values=TypesOfValueStructure(
+                                        values=TypesOfValueRelStructure(
                                             type_of_value_or_type_of_entity=[
                                                 TypeOfProductCategory(
                                                     id='eura:tgv',
                                                     version='any',
                                                     name=MultilingualString(
-                                                        value='High Speed Train'
+                                                        content=[
+                                                            'High Speed Train',
+                                                        ]
                                                     )
                                                 ),
                                                 TypeOfProductCategory(
                                                     id='eura:ice',
                                                     version='any',
                                                     name=MultilingualString(
-                                                        value='Intercity'
+                                                        content=[
+                                                            'Intercity',
+                                                        ]
                                                     )
                                                 ),
                                                 TypeOfProductCategory(
                                                     id='eura:local',
                                                     version='any',
                                                     name=MultilingualString(
-                                                        value='local train'
+                                                        content=[
+                                                            'local train',
+                                                        ]
                                                     )
                                                 ),
                                                 TypeOfProductCategory(
                                                     id='eura:interregional',
                                                     version='any',
                                                     name=MultilingualString(
-                                                        value='Inter-regional train'
+                                                        content=[
+                                                            'Inter-regional train',
+                                                        ]
                                                     )
                                                 ),
                                                 TypeOfProductCategory(
                                                     id='eura:regional',
                                                     version='any',
                                                     name=MultilingualString(
-                                                        value='Regional train'
+                                                        content=[
+                                                            'Regional train',
+                                                        ]
                                                     )
                                                 ),
                                             ]
                                         ),
-                                        class_of_values='TypeOfProductCategory'
+                                        class_of_values=NameOfClass.TYPE_OF_PRODUCT_CATEGORY
                                     ),
                                     ValueSet(
                                         id='eura:ChargingMoments',
                                         version='any',
                                         name=MultilingualString(
-                                            value='Charging Moments'
+                                            content=[
+                                                'Charging Moments',
+                                            ]
                                         ),
-                                        values=TypesOfValueStructure(
+                                        values=TypesOfValueRelStructure(
                                             type_of_value_or_type_of_entity=[
                                                 ChargingMoment(
                                                     id='eura:prepaid',
                                                     version='any',
                                                     name=MultilingualString(
-                                                        value='Prepaid'
+                                                        content=[
+                                                            'Prepaid',
+                                                        ]
                                                     )
                                                 ),
                                                 ChargingMoment(
                                                     id='eura:prepaid@pay_as_you_go',
                                                     version='any',
                                                     name=MultilingualString(
-                                                        value='Prepaid - pay as you go'
+                                                        content=[
+                                                            'Prepaid - pay as you go',
+                                                        ]
                                                     )
                                                 ),
                                                 ChargingMoment(
                                                     id='eura:prepaid@bundled',
                                                     version='any',
                                                     name=MultilingualString(
-                                                        value='Prepaid - paid along with a base product'
+                                                        content=[
+                                                            'Prepaid - paid along with a base product',
+                                                        ]
                                                     )
                                                 ),
                                                 ChargingMoment(
                                                     id='eura:prepaid@free',
                                                     version='any',
                                                     name=MultilingualString(
-                                                        value='Prepaid - free issue'
+                                                        content=[
+                                                            'Prepaid - free issue',
+                                                        ]
                                                     )
                                                 ),
                                                 ChargingMoment(
                                                     id='eura:post_paid',
                                                     version='any',
                                                     name=MultilingualString(
-                                                        value='Prepaid'
+                                                        content=[
+                                                            'Prepaid',
+                                                        ]
                                                     )
                                                 ),
                                                 ChargingMoment(
                                                     id='eura:prepaid@freebie',
                                                     version='any',
                                                     name=MultilingualString(
-                                                        value='Comes with other Prepaid purchase'
+                                                        content=[
+                                                            'Comes with other Prepaid purchase',
+                                                        ]
                                                     )
                                                 ),
                                             ]
                                         ),
-                                        class_of_values='ChargingMoment'
+                                        class_of_values=NameOfClass.CHARGING_MOMENT
                                     ),
                                     ValueSet(
                                         id='eura:Types_of_FareProduct@operator',
                                         version='any',
                                         name=MultilingualString(
-                                            value='Types Of Fare Product  - Classify as  single of multi operator'
+                                            content=[
+                                                'Types Of Fare Product  - Classify as  single of multi operator',
+                                            ]
                                         ),
-                                        values=TypesOfValueStructure(
+                                        values=TypesOfValueRelStructure(
                                             type_of_value_or_type_of_entity=[
                                                 TypeOfFareProduct(
                                                     id='eura:standard_product@single_toc',
                                                     version='any',
                                                     name=MultilingualString(
-                                                        value='Standard Product single toc'
+                                                        content=[
+                                                            'Standard Product single toc',
+                                                        ]
                                                     )
                                                 ),
                                                 TypeOfFareProduct(
                                                     id='eura:standard_product@selected_tocs',
                                                     version='any',
                                                     name=MultilingualString(
-                                                        value='Standard product - selected  tocs'
+                                                        content=[
+                                                            'Standard product - selected  tocs',
+                                                        ]
                                                     )
                                                 ),
                                                 TypeOfFareProduct(
                                                     id='eura:era:standard_product@all_tocs',
                                                     version='any',
                                                     name=MultilingualString(
-                                                        value='Standard product - all tocs'
+                                                        content=[
+                                                            'Standard product - all tocs',
+                                                        ]
                                                     )
                                                 ),
                                                 TypeOfFareProduct(
                                                     id='eura:special_product@single_toc',
                                                     version='any',
                                                     name=MultilingualString(
-                                                        value='Special  Product single toc'
+                                                        content=[
+                                                            'Special  Product single toc',
+                                                        ]
                                                     )
                                                 ),
                                                 TypeOfFareProduct(
                                                     id='eura:era:special_product@selected_tocs',
                                                     version='any',
                                                     name=MultilingualString(
-                                                        value='Special product - selected  tocs'
+                                                        content=[
+                                                            'Special product - selected  tocs',
+                                                        ]
                                                     )
                                                 ),
                                             ]
                                         ),
-                                        class_of_values='TypeOfFareProduct'
+                                        class_of_values=NameOfClass.TYPE_OF_FARE_PRODUCT
                                     ),
                                     ValueSet(
                                         id='eura:Purposes_Of_Grouping@Fare Tables',
                                         version='any',
                                         name=MultilingualString(
-                                            value='Fare Table Types'
+                                            content=[
+                                                'Fare Table Types',
+                                            ]
                                         ),
-                                        values=TypesOfValueStructure(
+                                        values=TypesOfValueRelStructure(
                                             type_of_value_or_type_of_entity=[
                                                 PurposeOfGrouping(
                                                     id='eura:distance',
                                                     version='any',
                                                     name=MultilingualString(
-                                                        value='H DistanceRoute Fare Price Table'
+                                                        content=[
+                                                            'H DistanceRoute Fare Price Table',
+                                                        ]
                                                     )
                                                 ),
                                                 PurposeOfGrouping(
                                                     id='eura:route',
                                                     version='any',
                                                     name=MultilingualString(
-                                                        value='I Route Fare Price Table'
+                                                        content=[
+                                                            'I Route Fare Price Table',
+                                                        ]
                                                     )
                                                 ),
                                                 PurposeOfGrouping(
                                                     id='eura:set',
                                                     version='any',
                                                     name=MultilingualString(
-                                                        value='J Set  Fare Price Table'
+                                                        content=[
+                                                            'J Set  Fare Price Table',
+                                                        ]
                                                     )
                                                 ),
                                             ]
                                         ),
-                                        class_of_values='PurposeOfGrouping'
+                                        class_of_values=NameOfClass.PURPOSE_OF_GROUPING
                                     ),
                                     ValueSet(
                                         id='eura:Classes_of_Use',
                                         version='any',
                                         name=MultilingualString(
-                                            value='Classes of Use'
+                                            content=[
+                                                'Classes of Use',
+                                            ]
                                         ),
-                                        values=TypesOfValueStructure(
+                                        values=TypesOfValueRelStructure(
                                             type_of_value_or_type_of_entity=[
                                                 ClassOfUse(
                                                     id='eura:first',
                                                     version='any',
                                                     name=MultilingualString(
-                                                        value='First Class'
+                                                        content=[
+                                                            'First Class',
+                                                        ]
                                                     )
                                                 ),
                                                 ClassOfUse(
                                                     id='eura:second',
                                                     version='any',
                                                     name=MultilingualString(
-                                                        value='Second Class'
+                                                        content=[
+                                                            'Second Class',
+                                                        ]
                                                     )
                                                 ),
                                             ]
                                         ),
-                                        class_of_values='ClassOfUse'
+                                        class_of_values=NameOfClass.CLASS_OF_USE
                                     ),
                                     ValueSet(
                                         id='eura:Types_of_FareContractEntry',
                                         version='any',
                                         name=MultilingualString(
-                                            value='Types of fare contract entry'
+                                            content=[
+                                                'Types of fare contract entry',
+                                            ]
                                         ),
-                                        values=TypesOfValueStructure(
+                                        values=TypesOfValueRelStructure(
                                             type_of_value_or_type_of_entity=[
                                                 TypeOfFareContractEntry(
                                                     id='eura:product_purchase',
                                                     version='any',
                                                     name=MultilingualString(
-                                                        value='Purchase'
+                                                        content=[
+                                                            'Purchase',
+                                                        ]
                                                     )
                                                 ),
                                                 TypeOfFareContractEntry(
                                                     id='eura:product_refund',
                                                     version='any',
                                                     name=MultilingualString(
-                                                        value='Refund'
+                                                        content=[
+                                                            'Refund',
+                                                        ]
                                                     )
                                                 ),
                                             ]
                                         ),
-                                        class_of_values='TypeOfFareContractEntry'
+                                        class_of_values=NameOfClass.TYPE_OF_FARE_CONTRACT_ENTRY
                                     ),
                                     ValueSet(
                                         id='eura:Types_of_Concession',
                                         version='any',
                                         name=MultilingualString(
-                                            value='Types of concession'
+                                            content=[
+                                                'Types of concession',
+                                            ]
                                         ),
-                                        values=TypesOfValueStructure(
+                                        values=TypesOfValueRelStructure(
                                             type_of_value_or_type_of_entity=[
                                                 TypeOfConcession(
                                                     id='eura:adult',
                                                     version='any',
                                                     name=MultilingualString(
-                                                        value='Adult'
+                                                        content=[
+                                                            'Adult',
+                                                        ]
                                                     )
                                                 ),
                                                 TypeOfConcession(
                                                     id='eura:infant',
                                                     version='any',
                                                     name=MultilingualString(
-                                                        value='Infant'
+                                                        content=[
+                                                            'Infant',
+                                                        ]
                                                     )
                                                 ),
                                                 TypeOfConcession(
                                                     id='eura:child',
                                                     version='any',
                                                     name=MultilingualString(
-                                                        value='Child'
+                                                        content=[
+                                                            'Child',
+                                                        ]
                                                     )
                                                 ),
                                                 TypeOfConcession(
                                                     id='eura:youth',
                                                     version='any',
                                                     name=MultilingualString(
-                                                        value='Youth'
+                                                        content=[
+                                                            'Youth',
+                                                        ]
                                                     )
                                                 ),
                                                 TypeOfConcession(
                                                     id='eura:student',
                                                     version='any',
                                                     name=MultilingualString(
-                                                        value='Student'
+                                                        content=[
+                                                            'Student',
+                                                        ]
                                                     )
                                                 ),
                                                 TypeOfConcession(
                                                     id='eura:young_adult',
                                                     version='any',
                                                     name=MultilingualString(
-                                                        value='Youth'
+                                                        content=[
+                                                            'Youth',
+                                                        ]
                                                     )
                                                 ),
                                                 TypeOfConcession(
                                                     id='eura:senior',
                                                     version='any',
                                                     name=MultilingualString(
-                                                        value='Senior'
+                                                        content=[
+                                                            'Senior',
+                                                        ]
                                                     )
                                                 ),
                                                 TypeOfConcession(
                                                     id='eura:animal',
                                                     version='any',
                                                     name=MultilingualString(
-                                                        value='Animal'
+                                                        content=[
+                                                            'Animal',
+                                                        ]
                                                     )
                                                 ),
                                                 TypeOfConcession(
                                                     id='eura:social',
                                                     version='any',
                                                     name=MultilingualString(
-                                                        value='Social'
+                                                        content=[
+                                                            'Social',
+                                                        ]
                                                     )
                                                 ),
                                                 TypeOfConcession(
                                                     id='eura:statutory',
                                                     version='any',
                                                     name=MultilingualString(
-                                                        value='Statutory'
+                                                        content=[
+                                                            'Statutory',
+                                                        ]
                                                     )
                                                 ),
                                             ]
                                         ),
-                                        class_of_values='TypeOfConcession'
+                                        class_of_values=NameOfClass.TYPE_OF_CONCESSION
                                     ),
                                     ValueSet(
                                         id='eura:Types_of_Tariff',
                                         version='any',
                                         name=MultilingualString(
-                                            value='Types of Tariff'
+                                            content=[
+                                                'Types of Tariff',
+                                            ]
                                         ),
-                                        values=TypesOfValueStructure(
+                                        values=TypesOfValueRelStructure(
                                             type_of_value_or_type_of_entity=[
                                                 TypeOfTariff(
                                                     id='eura:Distance_kilometers',
                                                     version='any',
                                                     name=MultilingualString(
-                                                        value='Kilometer Distance Kilometers'
+                                                        content=[
+                                                            'Kilometer Distance Kilometers',
+                                                        ]
                                                     )
                                                 ),
                                                 TypeOfTariff(
                                                     id='eura:point_to_point',
                                                     version='any',
                                                     name=MultilingualString(
-                                                        value='Point to point'
+                                                        content=[
+                                                            'Point to point',
+                                                        ]
                                                     )
                                                 ),
                                                 TypeOfTariff(
                                                     id='eura:zonal',
                                                     version='any',
                                                     name=MultilingualString(
-                                                        value='Zonal'
+                                                        content=[
+                                                            'Zonal',
+                                                        ]
                                                     )
                                                 ),
                                                 TypeOfTariff(
                                                     id='eura:flat',
                                                     version='any',
                                                     name=MultilingualString(
-                                                        value='Flat'
+                                                        content=[
+                                                            'Flat',
+                                                        ]
                                                     )
                                                 ),
                                                 TypeOfTariff(
                                                     id='eura:section',
                                                     version='any',
                                                     name=MultilingualString(
-                                                        value='Section'
+                                                        content=[
+                                                            'Section',
+                                                        ]
                                                     )
                                                 ),
                                                 TypeOfTariff(
                                                     id='eura:banded',
                                                     version='any',
                                                     name=MultilingualString(
-                                                        value='Section'
+                                                        content=[
+                                                            'Section',
+                                                        ]
                                                     )
                                                 ),
                                             ]
                                         ),
-                                        class_of_values='TypeOfTariff'
+                                        class_of_values=NameOfClass.TYPE_OF_TARIFF
                                     ),
                                     ValueSet(
                                         id='eura:Types_of_AccessRightAssignment',
                                         version='any',
                                         name=MultilingualString(
-                                            value='Types of  Access right Assignment'
+                                            content=[
+                                                'Types of  Access right Assignment',
+                                            ]
                                         ),
-                                        values=TypesOfValueStructure(
+                                        values=TypesOfValueRelStructure(
                                             type_of_value_or_type_of_entity=[
                                                 TypeOfAccessRightAssignment(
                                                     id='eura:eligible',
                                                     version='any',
                                                     name=MultilingualString(
-                                                        value='Eligible for  a product or discount'
+                                                        content=[
+                                                            'Eligible for  a product or discount',
+                                                        ]
                                                     )
                                                 ),
                                                 TypeOfAccessRightAssignment(
                                                     id='eura:can_access',
                                                     version='any',
                                                     name=MultilingualString(
-                                                        value='Grants access rights  to use or travel on'
+                                                        content=[
+                                                            'Grants access rights  to use or travel on',
+                                                        ]
                                                     )
                                                 ),
                                                 TypeOfAccessRightAssignment(
                                                     id='eura:cannot_access',
                                                     version='any',
                                                     name=MultilingualString(
-                                                        value='Revokes access rights  to use or travel on'
+                                                        content=[
+                                                            'Revokes access rights  to use or travel on',
+                                                        ]
                                                     )
                                                 ),
                                                 TypeOfAccessRightAssignment(
                                                     id='eura:must_access',
                                                     version='any',
                                                     name=MultilingualString(
-                                                        value='Requires access rights  to use or travel on'
+                                                        content=[
+                                                            'Requires access rights  to use or travel on',
+                                                        ]
                                                     )
                                                 ),
                                                 TypeOfAccessRightAssignment(
                                                     id='eura:can_access_when',
                                                     version='any',
                                                     name=MultilingualString(
-                                                        value='Grants access rights  to use or travel during some period'
+                                                        content=[
+                                                            'Grants access rights  to use or travel during some period',
+                                                        ]
                                                     )
                                                 ),
                                                 TypeOfAccessRightAssignment(
                                                     id='eura:can_access_if_purchased',
                                                     version='any',
                                                     name=MultilingualString(
-                                                        value='Right defines a property that may be Accessed if purchased'
+                                                        content=[
+                                                            'Right defines a property that may be Accessed if purchased',
+                                                        ]
                                                     )
                                                 ),
                                                 TypeOfAccessRightAssignment(
                                                     id='eura:can_use_with_type_of_travel_document',
                                                     version='any',
                                                     name=MultilingualString(
-                                                        value='Right defines tyoe travel document  condition'
+                                                        content=[
+                                                            'Right defines tyoe travel document  condition',
+                                                        ]
                                                     )
                                                 ),
                                                 TypeOfAccessRightAssignment(
                                                     id='eura:condition_of_use',
                                                     version='any',
                                                     name=MultilingualString(
-                                                        value='Defines a condition or restriction on use'
+                                                        content=[
+                                                            'Defines a condition or restriction on use',
+                                                        ]
                                                     )
                                                 ),
                                                 TypeOfAccessRightAssignment(
                                                     id='eura:condition_of_sale',
                                                     version='any',
                                                     name=MultilingualString(
-                                                        value='Defines a condition or restriction on purchase'
+                                                        content=[
+                                                            'Defines a condition or restriction on purchase',
+                                                        ]
                                                     )
                                                 ),
                                                 TypeOfAccessRightAssignment(
                                                     id='eura:can_purchase',
                                                     version='any',
                                                     name=MultilingualString(
-                                                        value='Gives right to purchase'
+                                                        content=[
+                                                            'Gives right to purchase',
+                                                        ]
                                                     )
                                                 ),
                                                 TypeOfAccessRightAssignment(
                                                     id='eura:can_purchase_when',
                                                     version='any',
                                                     name=MultilingualString(
-                                                        value='Specifies when a purchase can be made'
+                                                        content=[
+                                                            'Specifies when a purchase can be made',
+                                                        ]
                                                     )
                                                 ),
                                                 TypeOfAccessRightAssignment(
                                                     id='eura:can_purchase_where',
                                                     version='any',
                                                     name=MultilingualString(
-                                                        value='Specifies where a purchase can be made'
+                                                        content=[
+                                                            'Specifies where a purchase can be made',
+                                                        ]
                                                     )
                                                 ),
                                                 TypeOfAccessRightAssignment(
                                                     id='eura:gives_entitlement',
                                                     version='any',
                                                     name=MultilingualString(
-                                                        value='Gives right to other products'
+                                                        content=[
+                                                            'Gives right to other products',
+                                                        ]
                                                     )
                                                 ),
                                                 TypeOfAccessRightAssignment(
                                                     id='eura:prerequisites',
                                                     version='any',
                                                     name=MultilingualString(
-                                                        value='Requires right to other products'
+                                                        content=[
+                                                            'Requires right to other products',
+                                                        ]
                                                     )
                                                 ),
                                                 TypeOfAccessRightAssignment(
                                                     id='eura:penalties',
                                                     version='any',
                                                     name=MultilingualString(
-                                                        value='Penalties for misuuse'
+                                                        content=[
+                                                            'Penalties for misuuse',
+                                                        ]
                                                     )
                                                 ),
                                                 TypeOfAccessRightAssignment(
                                                     id='eura:can_use_to_pay_for',
                                                     version='any',
                                                     name=MultilingualString(
-                                                        value='Gives ability  to purchase automatically using'
+                                                        content=[
+                                                            'Gives ability  to purchase automatically using',
+                                                        ]
                                                     )
                                                 ),
                                                 TypeOfAccessRightAssignment(
                                                     id='eura:reservation_condition',
                                                     version='any',
                                                     name=MultilingualString(
-                                                        value='Indicates need for reservation'
+                                                        content=[
+                                                            'Indicates need for reservation',
+                                                        ]
                                                     )
                                                 ),
                                                 TypeOfAccessRightAssignment(
                                                     id='eura:distribution_channel_restriction',
                                                     version='any',
                                                     name=MultilingualString(
-                                                        value='Constrains availability for distribution by a channel'
+                                                        content=[
+                                                            'Constrains availability for distribution by a channel',
+                                                        ]
                                                     )
                                                 ),
                                                 TypeOfAccessRightAssignment(
                                                     id='eura:takes_properties_from_group',
                                                     version='any',
                                                     name=MultilingualString(
-                                                        value='Takes properties from group package'
+                                                        content=[
+                                                            'Takes properties from group package',
+                                                        ]
                                                     )
                                                 ),
                                                 TypeOfAccessRightAssignment(
                                                     id='eura:quota_applies',
                                                     version='any',
                                                     name=MultilingualString(
-                                                        value='Quota applies'
+                                                        content=[
+                                                            'Quota applies',
+                                                        ]
                                                     )
                                                 ),
                                             ]
                                         ),
-                                        class_of_values='TypeOfAccessRightAssignment'
+                                        class_of_values=NameOfClass.TYPE_OF_ACCESS_RIGHT_ASSIGNMENT
                                     ),
                                 ]
                             ),
                             organisations=OrganisationsInFrameRelStructure(
-                                organisation_or_transport_organisation=[
+                                organisation_dummy_or_transport_organisation_dummy=[
                                     GeneralOrganisation(
                                         id='eura:EURA',
                                         version='any',
                                         name=MultilingualString(
-                                            value='European Union Agency for Railways'
+                                            content=[
+                                                'European Union Agency for Railways',
+                                            ]
                                         ),
                                         short_name=MultilingualString(
-                                            value='EURA'
+                                            content=[
+                                                'EURA',
+                                            ]
                                         ),
                                         organisation_type=[
                                             OrganisationTypeEnumeration.STATUTORY_BODY,
@@ -8543,22 +9314,28 @@ obj = PublicationDelivery(
                                     Operator(
                                         id='uic:0051',
                                         version='any',
-                                        public_code=PrivateCodeStructure(
+                                        public_code=PublicCodeStructure(
                                             value='PKP'
                                         ),
                                         name=MultilingualString(
-                                            value='PKP Polskie Linie Kolejowe S.A.',
-                                            lang='pl'
+                                            lang='pl',
+                                            content=[
+                                                'PKP Polskie Linie Kolejowe S.A.',
+                                            ]
                                         ),
                                         short_name=MultilingualString(
-                                            value='PKP PLK S.A.'
+                                            content=[
+                                                'PKP PLK S.A.',
+                                            ]
                                         ),
                                         alternative_names=AlternativeNamesRelStructure(
                                             alternative_name=[
                                                 AlternativeName(
                                                     name=MultilingualString(
-                                                        value='Polish Railways.',
-                                                        lang='en'
+                                                        lang='en',
+                                                        content=[
+                                                            'Polish Railways.',
+                                                        ]
                                                     )
                                                 ),
                                             ]
@@ -8574,22 +9351,28 @@ obj = PublicationDelivery(
                                     Operator(
                                         id='uic:0054',
                                         version='any',
-                                        public_code=PrivateCodeStructure(
+                                        public_code=PublicCodeStructure(
                                             value='SŽDC'
                                         ),
                                         name=MultilingualString(
-                                            value='Správa železniční dopravní cesty, s.o.',
-                                            lang='cz'
+                                            lang='cz',
+                                            content=[
+                                                'Správa železniční dopravní cesty, s.o.',
+                                            ]
                                         ),
                                         short_name=MultilingualString(
-                                            value='SŽDC.'
+                                            content=[
+                                                'SŽDC.',
+                                            ]
                                         ),
                                         alternative_names=AlternativeNamesRelStructure(
                                             alternative_name=[
                                                 AlternativeName(
                                                     name=MultilingualString(
-                                                        value='Czech Railways.',
-                                                        lang='en'
+                                                        lang='en',
+                                                        content=[
+                                                            'Czech Railways.',
+                                                        ]
                                                     )
                                                 ),
                                             ]
@@ -8614,14 +9397,18 @@ obj = PublicationDelivery(
                                     Operator(
                                         id='uic:0080',
                                         version='any',
-                                        public_code=PrivateCodeStructure(
+                                        public_code=PublicCodeStructure(
                                             value='DB'
                                         ),
                                         name=MultilingualString(
-                                            value='Deutsche Bahn '
+                                            content=[
+                                                'Deutsche Bahn ',
+                                            ]
                                         ),
                                         short_name=MultilingualString(
-                                            value='Bahn'
+                                            content=[
+                                                'Bahn',
+                                            ]
                                         ),
                                         validity_period=OrganisationVersionStructure.ValidityPeriod(
                                             from_date=XmlDateTime(1999, 11, 29, 0, 0, 0, 0, 0)
@@ -8634,14 +9421,18 @@ obj = PublicationDelivery(
                                     Operator(
                                         id='uic:Station_Management@0080',
                                         version='any',
-                                        public_code=PrivateCodeStructure(
+                                        public_code=PublicCodeStructure(
                                             value='DBN'
                                         ),
                                         name=MultilingualString(
-                                            value='DB Netz AG'
+                                            content=[
+                                                'DB Netz AG',
+                                            ]
                                         ),
                                         short_name=MultilingualString(
-                                            value='DB Netz AG'
+                                            content=[
+                                                'DB Netz AG',
+                                            ]
                                         ),
                                         validity_period=OrganisationVersionStructure.ValidityPeriod(
                                             from_date=XmlDateTime(1999, 11, 29, 0, 0, 0, 0, 0),
@@ -8655,14 +9446,18 @@ obj = PublicationDelivery(
                                     Operator(
                                         id='uic:0003',
                                         version='any',
-                                        public_code=PrivateCodeStructure(
+                                        public_code=PublicCodeStructure(
                                             value='UIC'
                                         ),
                                         name=MultilingualString(
-                                            value='International Union of Railways'
+                                            content=[
+                                                'International Union of Railways',
+                                            ]
                                         ),
                                         short_name=MultilingualString(
-                                            value='UIC'
+                                            content=[
+                                                'UIC',
+                                            ]
                                         ),
                                         validity_period=OrganisationVersionStructure.ValidityPeriod(
                                             from_date=XmlDateTime(2001, 1, 1, 0, 0, 0, 0, 0),
@@ -8677,7 +9472,9 @@ obj = PublicationDelivery(
                             version='any',
                             responsibility_set_ref_attribute='eura:code_sets',
                             name=MultilingualString(
-                                value='Common Country independent  fare component'
+                                content=[
+                                    'Common Country independent  fare component',
+                                ]
                             ),
                             frame_defaults=VersionFrameDefaultsStructure(
                                 default_codespace_ref=CodespaceRefStructure(
@@ -8704,22 +9501,34 @@ obj = PublicationDelivery(
                                         PriceUnit(
                                             id='eura:EUR',
                                             version='any',
-                                            name=MultilingualString(
-                                                value='Euro'
+                                            private_codes=PrivateCodes(
+                                                private_code=[
+                                                    PrivateCode(
+                                                        value='€'
+                                                    ),
+                                                ]
                                             ),
-                                            private_code=PrivateCode(
-                                                value='€'
+                                            name=MultilingualString(
+                                                content=[
+                                                    'Euro',
+                                                ]
                                             ),
                                             precision=2
                                         ),
                                         PriceUnit(
                                             id='eura:GBP',
                                             version='any',
-                                            name=MultilingualString(
-                                                value='Pound Sterling'
+                                            private_codes=PrivateCodes(
+                                                private_code=[
+                                                    PrivateCode(
+                                                        value='£'
+                                                    ),
+                                                ]
                                             ),
-                                            private_code=PrivateCode(
-                                                value='£'
+                                            name=MultilingualString(
+                                                content=[
+                                                    'Pound Sterling',
+                                                ]
                                             ),
                                             precision=2
                                         ),
@@ -8727,7 +9536,9 @@ obj = PublicationDelivery(
                                             id='eura:SFR',
                                             version='any',
                                             name=MultilingualString(
-                                                value='Swiss Francs'
+                                                content=[
+                                                    'Swiss Francs',
+                                                ]
                                             ),
                                             precision=2
                                         ),
@@ -8740,7 +9551,9 @@ obj = PublicationDelivery(
                                         id='eura:km',
                                         version='any',
                                         name=MultilingualString(
-                                            value='Distance Unit Kilometres'
+                                            content=[
+                                                'Distance Unit Kilometres',
+                                            ]
                                         )
                                     ),
                                 ]
@@ -8751,7 +9564,9 @@ obj = PublicationDelivery(
                                         id='eura:online',
                                         version='01',
                                         short_name=MultilingualString(
-                                            value='Internet sales'
+                                            content=[
+                                                'Internet sales',
+                                            ]
                                         ),
                                         alternative_names=AlternativeNamesRelStructure(
                                             alternative_name=[
@@ -8759,8 +9574,10 @@ obj = PublicationDelivery(
                                                     id='eura:online_de',
                                                     version='01',
                                                     name=MultilingualString(
-                                                        value='Internetverkauf',
-                                                        lang='de'
+                                                        lang='de',
+                                                        content=[
+                                                            'Internetverkauf',
+                                                        ]
                                                     ),
                                                     order=1
                                                 ),
@@ -8768,8 +9585,10 @@ obj = PublicationDelivery(
                                                     id='eura:online_fr',
                                                     version='01',
                                                     name=MultilingualString(
-                                                        value="A vendre par l'internet",
-                                                        lang='fr'
+                                                        lang='fr',
+                                                        content=[
+                                                            "A vendre par l'internet",
+                                                        ]
                                                     ),
                                                     order=1
                                                 ),
@@ -8782,7 +9601,9 @@ obj = PublicationDelivery(
                                         id='eura:in_station',
                                         version='01',
                                         short_name=MultilingualString(
-                                            value='Instation sale by machine, counter or payg'
+                                            content=[
+                                                'Instation sale by machine, counter or payg',
+                                            ]
                                         ),
                                         distribution_channel_type=DistributionChannelTypeEnumeration.AT_STOP,
                                         is_obligatory=False
@@ -8791,7 +9612,9 @@ obj = PublicationDelivery(
                                         id='eura:self_service_ticket_machine',
                                         version='01',
                                         short_name=MultilingualString(
-                                            value='Automatic Ticket Machine'
+                                            content=[
+                                                'Automatic Ticket Machine',
+                                            ]
                                         ),
                                         distribution_channel_type=DistributionChannelTypeEnumeration.AT_STOP
                                     ),
@@ -8799,7 +9622,9 @@ obj = PublicationDelivery(
                                         id='eura:pay_as_you_go_device',
                                         version='01',
                                         short_name=MultilingualString(
-                                            value='Automatic Ticket Machine'
+                                            content=[
+                                                'Automatic Ticket Machine',
+                                            ]
                                         ),
                                         distribution_channel_type=DistributionChannelTypeEnumeration.AT_STOP
                                     ),
@@ -8807,7 +9632,9 @@ obj = PublicationDelivery(
                                         id='eura:at_counter',
                                         version='01',
                                         short_name=MultilingualString(
-                                            value='Ticket counter sale'
+                                            content=[
+                                                'Ticket counter sale',
+                                            ]
                                         ),
                                         alternative_names=AlternativeNamesRelStructure(
                                             alternative_name=[
@@ -8815,8 +9642,10 @@ obj = PublicationDelivery(
                                                     id='eura:at_counter_de',
                                                     version='01',
                                                     name=MultilingualString(
-                                                        value='Schalter',
-                                                        lang='de'
+                                                        lang='de',
+                                                        content=[
+                                                            'Schalter',
+                                                        ]
                                                     ),
                                                     order=1
                                                 ),
@@ -8824,8 +9653,10 @@ obj = PublicationDelivery(
                                                     id='eura:at_counter_fr',
                                                     version='01',
                                                     name=MultilingualString(
-                                                        value='A vendre par le guichet',
-                                                        lang='fr'
+                                                        lang='fr',
+                                                        content=[
+                                                            'A vendre par le guichet',
+                                                        ]
                                                     ),
                                                     order=1
                                                 ),
@@ -8838,7 +9669,9 @@ obj = PublicationDelivery(
                                         id='eura:onboard',
                                         version='01',
                                         short_name=MultilingualString(
-                                            value='onboard'
+                                            content=[
+                                                'onboard',
+                                            ]
                                         ),
                                         alternative_names=AlternativeNamesRelStructure(
                                             alternative_name=[
@@ -8846,8 +9679,10 @@ obj = PublicationDelivery(
                                                     id='eura:onboard_ro',
                                                     version='01',
                                                     name=MultilingualString(
-                                                        value='in Tren',
-                                                        lang='en'
+                                                        lang='en',
+                                                        content=[
+                                                            'in Tren',
+                                                        ]
                                                     ),
                                                     order=1
                                                 ),
@@ -8860,7 +9695,9 @@ obj = PublicationDelivery(
                                         id='eura:call_centre',
                                         version='01',
                                         short_name=MultilingualString(
-                                            value='Call Centre'
+                                            content=[
+                                                'Call Centre',
+                                            ]
                                         ),
                                         distribution_channel_type=DistributionChannelTypeEnumeration.TELEPHONE,
                                         is_obligatory=False
@@ -8869,7 +9706,9 @@ obj = PublicationDelivery(
                                         id='eura:travel_agent',
                                         version='01',
                                         short_name=MultilingualString(
-                                            value='Travel Agent'
+                                            content=[
+                                                'Travel Agent',
+                                            ]
                                         ),
                                         distribution_channel_type=DistributionChannelTypeEnumeration.AGENCY,
                                         is_obligatory=False
@@ -8878,7 +9717,9 @@ obj = PublicationDelivery(
                                         id='eura:employee_organisation',
                                         version='01',
                                         short_name=MultilingualString(
-                                            value='Employee Organisation'
+                                            content=[
+                                                'Employee Organisation',
+                                            ]
                                         ),
                                         distribution_channel_type=DistributionChannelTypeEnumeration.OTHER,
                                         is_obligatory=False
@@ -8887,7 +9728,9 @@ obj = PublicationDelivery(
                                         id='eura:statutory_organisation',
                                         version='01',
                                         short_name=MultilingualString(
-                                            value='Statutory Organisation'
+                                            content=[
+                                                'Statutory Organisation',
+                                            ]
                                         ),
                                         distribution_channel_type=DistributionChannelTypeEnumeration.OTHER,
                                         is_obligatory=False
@@ -8900,7 +9743,9 @@ obj = PublicationDelivery(
                                         id='eura:post',
                                         version='01',
                                         name=MultilingualString(
-                                            value='Send ticket by post'
+                                            content=[
+                                                'Send ticket by post',
+                                            ]
                                         ),
                                         fulfilment_method_type=FulfilmentMethodTypeEnumeration.POST,
                                         types_of_travel_document=TypeOfTravelDocumentRefsRelStructure(
@@ -8932,7 +9777,9 @@ obj = PublicationDelivery(
                                         id='eura:courier',
                                         version='01',
                                         name=MultilingualString(
-                                            value='Send ticket by courier'
+                                            content=[
+                                                'Send ticket by courier',
+                                            ]
                                         ),
                                         fulfilment_method_type=FulfilmentMethodTypeEnumeration.OTHER,
                                         types_of_travel_document=TypeOfTravelDocumentRefsRelStructure(
@@ -8964,7 +9811,9 @@ obj = PublicationDelivery(
                                         id='eura:collect_at_counter',
                                         version='01',
                                         name=MultilingualString(
-                                            value='Collect at counter'
+                                            content=[
+                                                'Collect at counter',
+                                            ]
                                         ),
                                         fulfilment_method_type=FulfilmentMethodTypeEnumeration.TICKET_OFFICE,
                                         types_of_travel_document=TypeOfTravelDocumentRefsRelStructure(
@@ -9006,7 +9855,9 @@ obj = PublicationDelivery(
                                         id='eura:collect_on_board',
                                         version='01',
                                         name=MultilingualString(
-                                            value='Collect  on board'
+                                            content=[
+                                                'Collect  on board',
+                                            ]
                                         ),
                                         fulfilment_method_type=FulfilmentMethodTypeEnumeration.CONDUCTOR,
                                         types_of_travel_document=TypeOfTravelDocumentRefsRelStructure(
@@ -9028,7 +9879,9 @@ obj = PublicationDelivery(
                                         id='eura:collect_from_machine',
                                         version='01',
                                         name=MultilingualString(
-                                            value='Collect   from machine'
+                                            content=[
+                                                'Collect   from machine',
+                                            ]
                                         ),
                                         fulfilment_method_type=FulfilmentMethodTypeEnumeration.TICKET_MACHINE,
                                         requires_booking_reference=True,
@@ -9051,7 +9904,9 @@ obj = PublicationDelivery(
                                         id='eura:collect_from_agent',
                                         version='01',
                                         name=MultilingualString(
-                                            value='Travel agent issues ticket directly'
+                                            content=[
+                                                'Travel agent issues ticket directly',
+                                            ]
                                         ),
                                         fulfilment_method_type=FulfilmentMethodTypeEnumeration.AGENT,
                                         types_of_travel_document=TypeOfTravelDocumentRefsRelStructure(
@@ -9073,7 +9928,9 @@ obj = PublicationDelivery(
                                         id='eura:mobile_app',
                                         version='01',
                                         name=MultilingualString(
-                                            value='Mobile App'
+                                            content=[
+                                                'Mobile App',
+                                            ]
                                         ),
                                         fulfilment_method_type=FulfilmentMethodTypeEnumeration.MOBILE_APP,
                                         types_of_travel_document=TypeOfTravelDocumentRefsRelStructure(
@@ -9090,7 +9947,9 @@ obj = PublicationDelivery(
                                         id='eura:self_print',
                                         version='01',
                                         name=MultilingualString(
-                                            value='Self Print'
+                                            content=[
+                                                'Self Print',
+                                            ]
                                         ),
                                         fulfilment_method_type=FulfilmentMethodTypeEnumeration.SELFPRINT,
                                         types_of_travel_document=TypeOfTravelDocumentRefsRelStructure(
@@ -9112,7 +9971,9 @@ obj = PublicationDelivery(
                                         id='eura:email',
                                         version='01',
                                         name=MultilingualString(
-                                            value='EMAIL'
+                                            content=[
+                                                'EMAIL',
+                                            ]
                                         ),
                                         fulfilment_method_type=FulfilmentMethodTypeEnumeration.EMAIL,
                                         types_of_travel_document=TypeOfTravelDocumentRefsRelStructure(
@@ -9133,7 +9994,9 @@ obj = PublicationDelivery(
                                         id='eura:distribution_channel_dependent',
                                         version='01',
                                         name=MultilingualString(
-                                            value='Depends on channel used'
+                                            content=[
+                                                'Depends on channel used',
+                                            ]
                                         ),
                                         media_type=MediaTypeEnumeration.OTHER
                                     ),
@@ -9141,7 +10004,9 @@ obj = PublicationDelivery(
                                         id='eura:printed_ticket',
                                         version='01',
                                         name=MultilingualString(
-                                            value='Printed Ticket'
+                                            content=[
+                                                'Printed Ticket',
+                                            ]
                                         ),
                                         media_type=MediaTypeEnumeration.PAPER_TICKET,
                                         machine_readable=[
@@ -9152,7 +10017,9 @@ obj = PublicationDelivery(
                                         id='eura:hand_written_ticket',
                                         version='01',
                                         name=MultilingualString(
-                                            value='Hand written ticket'
+                                            content=[
+                                                'Hand written ticket',
+                                            ]
                                         ),
                                         media_type=MediaTypeEnumeration.PAPER_TICKET
                                     ),
@@ -9160,7 +10027,9 @@ obj = PublicationDelivery(
                                         id='eura:magstripe_printed_ticket',
                                         version='01',
                                         name=MultilingualString(
-                                            value='Printed Ticket with magnetic Stripe'
+                                            content=[
+                                                'Printed Ticket with magnetic Stripe',
+                                            ]
                                         ),
                                         media_type=MediaTypeEnumeration.PAPER_TICKET,
                                         machine_readable=[

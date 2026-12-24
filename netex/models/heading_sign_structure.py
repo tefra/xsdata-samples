@@ -2,14 +2,15 @@ from __future__ import annotations
 
 from dataclasses import dataclass, field
 
-from .all_vehicle_modes_of_transport_enumeration import (
-    AllVehicleModesOfTransportEnumeration,
+from .all_public_transport_modes_enumeration import (
+    AllPublicTransportModesEnumeration,
 )
 from .destination_display_ref import DestinationDisplayRef
 from .direction_ref import DirectionRef
 from .flexible_line_ref import FlexibleLineRef
 from .line_ref import LineRef
 from .multilingual_string import MultilingualString
+from .public_code_structure import PublicCodeStructure
 from .sign_equipment_version_structure import SignEquipmentVersionStructure
 from .transport_submode import TransportSubmode
 
@@ -18,12 +19,13 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class HeadingSignStructure(SignEquipmentVersionStructure):
-    place_name: MultilingualString = field(
+    place_name: MultilingualString | None = field(
+        default=None,
         metadata={
             "name": "PlaceName",
             "type": "Element",
             "namespace": "http://www.netex.org.uk/netex",
-        }
+        },
     )
     line_ref: FlexibleLineRef | LineRef | None = field(
         default=None,
@@ -51,7 +53,7 @@ class HeadingSignStructure(SignEquipmentVersionStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    transport_mode: AllVehicleModesOfTransportEnumeration | None = field(
+    transport_mode: AllPublicTransportModesEnumeration | None = field(
         default=None,
         metadata={
             "name": "TransportMode",
@@ -99,7 +101,7 @@ class HeadingSignStructure(SignEquipmentVersionStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    line_public_code: str | None = field(
+    line_public_code: PublicCodeStructure | None = field(
         default=None,
         metadata={
             "name": "LinePublicCode",

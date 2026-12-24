@@ -644,11 +644,11 @@
               <TimeDemandTypeRef version="any" ref="kx:tdt_45_Day"/>
               <BlockRef version="any" ref="ops:blk_L24_01"/>
               <passingTimes>
-                <TimetabledPassingTime id="kx:tpt_dr_L24_01o_001">
+                <TimetabledPassingTime id="kx:tpt_dr_L24_01o_001" version="any">
                   <TimingPointInJourneyPatternRef version="any" ref="kx:pijp_drjp_L24_01o_001"/>
                   <DepartureTime>11:00:00Z</DepartureTime>
                 </TimetabledPassingTime>
-                <TimetabledPassingTime id="kx:tpt_dr_L24_01o_002">
+                <TimetabledPassingTime id="kx:tpt_dr_L24_01o_002" version="any">
                   <StopPointInJourneyPatternRef version="any" ref="kx:pijp_drjp_L24_01o_002"/>
                   <ArrivalTime>11:10:00Z</ArrivalTime>
                   <WaitingTime>PT5M</WaitingTime>
@@ -819,11 +819,11 @@
               <TimeDemandTypeRef version="any" ref="kx:tdt_45_Day"/>
               <BlockRef version="any" ref="ops:blk_L24_01"/>
               <passingTimes>
-                <TimetabledPassingTime id="kx:tpt_dr_L24_03o_001">
+                <TimetabledPassingTime id="kx:tpt_dr_L24_03o_001" version="any">
                   <StopPointInJourneyPatternRef version="any" ref="kx:pijp_drjp_L24_02o_001"/>
                   <DepartureTime>12:50:00Z</DepartureTime>
                 </TimetabledPassingTime>
-                <TimetabledPassingTime id="kx:tpt_dr_L24_03o_002">
+                <TimetabledPassingTime id="kx:tpt_dr_L24_03o_002" version="any">
                   <TimingPointInJourneyPatternRef version="any" ref="kx:pijp_drjp_L24_02o_002"/>
                   <ArrivalTime>12:55:00Z</ArrivalTime>
                 </TimetabledPassingTime>
@@ -848,11 +848,11 @@
               <TimeDemandTypeRef version="any" ref="kx:tdt_45_Day"/>
               <BlockRef version="any" ref="ops:blk_L24_02"/>
               <passingTimes>
-                <TimetabledPassingTime id="kx:tpt_dr_L24_04i_001">
+                <TimetabledPassingTime id="kx:tpt_dr_L24_04i_001" version="any">
                   <TimingPointInJourneyPatternRef version="any" ref="kx:pijp_drjp_L24_03i_001"/>
                   <DepartureTime>13:00:00Z</DepartureTime>
                 </TimetabledPassingTime>
-                <TimetabledPassingTime id="kx:tpt_dr_L24_04i_002">
+                <TimetabledPassingTime id="kx:tpt_dr_L24_04i_002" version="any">
                   <StopPointInJourneyPatternRef version="any" ref="kx:pijp_drjp_L24_03i_002"/>
                   <ArrivalTime>13:05:00Z</ArrivalTime>
                 </TimetabledPassingTime>
@@ -1069,11 +1069,11 @@
               <TimeDemandTypeRef version="any" ref="kx:tdt_45_Day"/>
               <BlockRef version="any" ref="ops:blk_L24_02"/>
               <passingTimes>
-                <TimetabledPassingTime id="kx:tpt_dr_L24_07o_001">
+                <TimetabledPassingTime id="kx:tpt_dr_L24_07o_001" version="any">
                   <StopPointInJourneyPatternRef version="any" ref="kx:pijp_drjp_L24_02o_001"/>
                   <DepartureTime>16:25:00Z</DepartureTime>
                 </TimetabledPassingTime>
-                <TimetabledPassingTime id="kx:tpt_dr_L24_07o_002">
+                <TimetabledPassingTime id="kx:tpt_dr_L24_07o_002" version="any">
                   <TimingPointInJourneyPatternRef version="any" ref="kx:pijp_drjp_L24_02o_002"/>
                   <ArrivalTime>16:30:00Z</ArrivalTime>
                 </TimetabledPassingTime>
@@ -1098,11 +1098,11 @@
               <TimeDemandTypeRef version="any" ref="kx:tdt_45_Day"/>
               <BlockRef version="any" ref="ops:blk_L24_03"/>
               <passingTimes>
-                <TimetabledPassingTime id="kx:tpt_dr_L24_08i_001">
+                <TimetabledPassingTime id="kx:tpt_dr_L24_08i_001" version="any">
                   <TimingPointInJourneyPatternRef version="any" ref="kx:pijp_drjp_L24_03i_001"/>
                   <DepartureTime>16:50:00Z</DepartureTime>
                 </TimetabledPassingTime>
-                <TimetabledPassingTime id="kx:tpt_dr_L24_08i_002">
+                <TimetabledPassingTime id="kx:tpt_dr_L24_08i_002" version="any">
                   <StopPointInJourneyPatternRef version="any" ref="kx:pijp_drjp_L24_03i_002"/>
                   <ArrivalTime>16:55:00Z</ArrivalTime>
                 </TimetabledPassingTime>
@@ -1273,11 +1273,11 @@
               <TimeDemandTypeRef version="any" ref="kx:tdt_45_Day"/>
               <BlockRef version="any" ref="ops:blk_L24_03"/>
               <passingTimes>
-                <TimetabledPassingTime id="kx:tpt_dr_L24_10i_001">
+                <TimetabledPassingTime id="kx:tpt_dr_L24_10i_001" version="any">
                   <StopPointInJourneyPatternRef version="any" ref="kx:pijp_drjp_L24_04i_001"/>
                   <DepartureTime>16:35:00Z</DepartureTime>
                 </TimetabledPassingTime>
-                <TimetabledPassingTime id="kx:tpt_dr_L24_10i_002">
+                <TimetabledPassingTime id="kx:tpt_dr_L24_10i_002" version="any">
                   <TimingPointInJourneyPatternRef version="any" ref="kx:pijp_drjp_L24_04i_002"/>
                   <ArrivalTime>16:45:00Z</ArrivalTime>
                 </TimetabledPassingTime>
@@ -1302,11 +1302,11 @@
               <TimeDemandTypeRef version="any" ref="kx:tdt_46_Night"/>
               <BlockRef version="any" ref="ops:blk_L24N_04"/>
               <passingTimes>
-                <TimetabledPassingTime id="kx:tpt_dr_L24N_11o_001">
+                <TimetabledPassingTime id="kx:tpt_dr_L24N_11o_001" version="any">
                   <TimingPointInJourneyPatternRef version="any" ref="kx:pijp_drjp_L24_01o_001"/>
                   <DepartureTime>16:25:00Z</DepartureTime>
                 </TimetabledPassingTime>
-                <TimetabledPassingTime id="kx:tpt_dr_L24N_11o_002">
+                <TimetabledPassingTime id="kx:tpt_dr_L24N_11o_002" version="any">
                   <StopPointInJourneyPatternRef version="any" ref="kx:pijp_drjp_L24_01o_002"/>
                   <ArrivalTime>16:30:00Z</ArrivalTime>
                 </TimetabledPassingTime>
@@ -1428,11 +1428,11 @@
               <TimeDemandTypeRef version="any" ref="kx:tdt_46_Night"/>
               <BlockRef version="any" ref="ops:blk_L24N_04"/>
               <passingTimes>
-                <TimetabledPassingTime id="kx:tpt_dr_L24_10i_001">
+                <TimetabledPassingTime id="kx:tpt_dr_L24_10i_001a" version="any">
                   <StopPointInJourneyPatternRef version="any" ref="kx:pijp_drjp_L24_04i_001"/>
                   <DepartureTime>21:15:00Z</DepartureTime>
                 </TimetabledPassingTime>
-                <TimetabledPassingTime id="kx:tpt_dr_L24_10i_002">
+                <TimetabledPassingTime id="kx:tpt_dr_L24_10i_002a" version="any">
                   <TimingPointInJourneyPatternRef version="any" ref="kx:pijp_drjp_L24_04i_002"/>
                   <ArrivalTime>21:25:00Z</ArrivalTime>
                 </TimetabledPassingTime>
@@ -1636,7 +1636,7 @@
           <vehicleTypes>
             <VehicleType id="xj:vt-447" created="2010-12-17T09:30:47Z" version="any">
               <Name>Big red bus</Name>
-              <PassengerCapacity>
+              <PassengerCapacity id="xj:vt-447" version="any">
                 <SeatingCapacity>50</SeatingCapacity>
                 <StandingCapacity>20</StandingCapacity>
                 <WheelchairPlaceCapacity>2</WheelchairPlaceCapacity>
@@ -1645,7 +1645,7 @@
             </VehicleType>
             <VehicleType id="xj:vt-450" created="2010-12-17T09:30:47Z" version="any">
               <Name>Small blue red bus</Name>
-              <PassengerCapacity>
+              <PassengerCapacity id="xj:vt-450" version="any">
                 <SeatingCapacity>20</SeatingCapacity>
                 <StandingCapacity>120</StandingCapacity>
                 <WheelchairPlaceCapacity>0</WheelchairPlaceCapacity>

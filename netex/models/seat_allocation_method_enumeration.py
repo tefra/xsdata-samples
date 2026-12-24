@@ -9,3 +9,4 @@ class SeatAllocationMethodEnumeration(StrEnum):
     AUTO_ASSIGNED = "autoAssigned"
     SEAT_MAP = "seatMap"
     OPEN_SEATING = "openSeating"
+    MANUAL_ASSIGNMENT = "manualAssignment"

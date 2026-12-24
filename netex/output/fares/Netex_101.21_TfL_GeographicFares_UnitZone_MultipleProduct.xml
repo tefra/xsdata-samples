@@ -539,11 +539,13 @@ Special peak and off-peak times apply on journeys that start at stations north o
           </directions>
           <lines>
             <Line id="lul:BAK" created="2011-01-17T09:30:47Z" changed="2011-02-08T09:30:47Z" version="002">
+              <privateCodes>
+                <PrivateCode>B</PrivateCode>
+              </privateCodes>
               <Name>Bakerloo Line</Name>
               <ShortName>Bakerloo</ShortName>
               <TransportMode>metro</TransportMode>
               <PublicCode>BAK</PublicCode>
-              <PrivateCode>B</PrivateCode>
               <Presentation>
                 <ColourName>brown</ColourName>
               </Presentation>
@@ -563,11 +565,13 @@ Special peak and off-peak times apply on journeys that start at stations north o
               </allowedDirections>
             </Line>
             <Line id="lul:CEN" created="2011-01-17T09:30:47Z" changed="2011-02-08T09:30:47Z" version="002">
+              <privateCodes>
+                <PrivateCode>C</PrivateCode>
+              </privateCodes>
               <Name>Central Line</Name>
               <ShortName>Central</ShortName>
               <TransportMode>metro</TransportMode>
               <PublicCode>CEN</PublicCode>
-              <PrivateCode>C</PrivateCode>
               <Presentation>
                 <ColourName>red</ColourName>
               </Presentation>
@@ -581,11 +585,13 @@ Special peak and off-peak times apply on journeys that start at stations north o
               </allowedDirections>
             </Line>
             <Line id="lul:CIR" created="2011-01-17T09:30:47Z" changed="2011-02-08T09:30:47Z" version="002">
+              <privateCodes>
+                <PrivateCode>R</PrivateCode>
+              </privateCodes>
               <Name>Circle Line</Name>
               <ShortName>Circle</ShortName>
               <TransportMode>metro</TransportMode>
               <PublicCode>CIR</PublicCode>
-              <PrivateCode>R</PrivateCode>
               <Presentation>
                 <ColourName>yellow</ColourName>
               </Presentation>
@@ -599,11 +605,13 @@ Special peak and off-peak times apply on journeys that start at stations north o
               </allowedDirections>
             </Line>
             <Line id="lul:TRM" created="2011-01-17T09:30:47Z" changed="2011-02-08T09:30:47Z" version="002">
+              <privateCodes>
+                <PrivateCode>T</PrivateCode>
+              </privateCodes>
               <Name>Croydon DLR</Name>
               <ShortName>DLR </ShortName>
               <TransportMode>tram</TransportMode>
               <PublicCode>TRM</PublicCode>
-              <PrivateCode>T</PrivateCode>
               <Presentation>
                 <ColourName>green</ColourName>
               </Presentation>
@@ -623,11 +631,13 @@ Special peak and off-peak times apply on journeys that start at stations north o
               </allowedDirections>
             </Line>
             <Line id="lul:DIS" created="2011-01-17T09:30:47Z" changed="2011-02-08T09:30:47Z" version="002">
+              <privateCodes>
+                <PrivateCode>D</PrivateCode>
+              </privateCodes>
               <Name>District Line</Name>
               <ShortName>District </ShortName>
               <TransportMode>metro</TransportMode>
               <PublicCode>DIS</PublicCode>
-              <PrivateCode>D</PrivateCode>
               <Presentation>
                 <ColourName>green</ColourName>
               </Presentation>
@@ -641,11 +651,13 @@ Special peak and off-peak times apply on journeys that start at stations north o
               </allowedDirections>
             </Line>
             <Line id="lul:JUB" created="2011-01-17T09:30:47Z" changed="2011-02-08T09:30:47Z" version="002">
+              <privateCodes>
+                <PrivateCode>J</PrivateCode>
+              </privateCodes>
               <Name>Jubilee Line</Name>
               <ShortName>Jubilee </ShortName>
               <TransportMode>metro</TransportMode>
               <PublicCode>JUB</PublicCode>
-              <PrivateCode>J</PrivateCode>
               <Presentation>
                 <ColourName>silver</ColourName>
               </Presentation>
@@ -665,11 +677,13 @@ Special peak and off-peak times apply on journeys that start at stations north o
               </allowedDirections>
             </Line>
             <Line id="lul:DLR" created="2011-01-17T09:30:47Z" changed="2011-02-08T09:30:47Z" version="002">
+              <privateCodes>
+                <PrivateCode>L</PrivateCode>
+              </privateCodes>
               <Name>Docklands light railway</Name>
               <ShortName>DLR</ShortName>
               <TransportMode>metro</TransportMode>
               <PublicCode>DLR</PublicCode>
-              <PrivateCode>L</PrivateCode>
               <Presentation>
                 <ColourName>lightGreen</ColourName>
               </Presentation>
@@ -689,11 +703,13 @@ Special peak and off-peak times apply on journeys that start at stations north o
               </allowedDirections>
             </Line>
             <Line id="lul:HAM" created="2011-01-17T09:30:47Z" changed="2011-02-08T09:30:47Z" version="002">
+              <privateCodes>
+                <PrivateCode>H</PrivateCode>
+              </privateCodes>
               <Name>Hammersmith  &amp;  City Line</Name>
               <ShortName>Hammersmith  &amp; City</ShortName>
               <TransportMode>metro</TransportMode>
               <PublicCode>HAM</PublicCode>
-              <PrivateCode>H</PrivateCode>
               <Presentation>
                 <ColourName>pink</ColourName>
               </Presentation>
@@ -707,11 +723,13 @@ Special peak and off-peak times apply on journeys that start at stations north o
               </allowedDirections>
             </Line>
             <Line id="lul:MET" created="2011-01-17T09:30:47Z" changed="2011-02-08T09:30:47Z" version="002">
+              <privateCodes>
+                <PrivateCode>M</PrivateCode>
+              </privateCodes>
               <Name>Metropolitan Line</Name>
               <ShortName>Metropolitan</ShortName>
               <TransportMode>metro</TransportMode>
               <PublicCode>MET</PublicCode>
-              <PrivateCode>M</PrivateCode>
               <Presentation>
                 <ColourName>maroon</ColourName>
               </Presentation>
@@ -731,11 +749,13 @@ Special peak and off-peak times apply on journeys that start at stations north o
               </allowedDirections>
             </Line>
             <Line id="lul:NTN" created="2011-01-17T09:30:47Z" changed="2011-02-08T09:30:47Z" version="002">
+              <privateCodes>
+                <PrivateCode>N</PrivateCode>
+              </privateCodes>
               <Name>Northern Line</Name>
               <ShortName>Northern</ShortName>
               <TransportMode>metro</TransportMode>
               <PublicCode>NTN</PublicCode>
-              <PrivateCode>N</PrivateCode>
               <Presentation>
                 <ColourName>black</ColourName>
               </Presentation>
@@ -749,11 +769,13 @@ Special peak and off-peak times apply on journeys that start at stations north o
               </allowedDirections>
             </Line>
             <Line id="lul:OVR" created="2011-01-17T09:30:47Z" changed="2011-02-08T09:30:47Z" version="002">
+              <privateCodes>
+                <PrivateCode>O</PrivateCode>
+              </privateCodes>
               <Name>London Overground</Name>
               <ShortName>Overground </ShortName>
               <TransportMode>rail</TransportMode>
               <PublicCode>OVR</PublicCode>
-              <PrivateCode>O</PrivateCode>
               <Presentation>
                 <ColourName>orange</ColourName>
               </Presentation>
@@ -770,11 +792,13 @@ Special peak and off-peak times apply on journeys that start at stations north o
               </allowedDirections>
             </Line>
             <Line id="lul:PIC" created="2011-01-17T09:30:47Z" changed="2011-02-08T09:30:47Z" version="002">
+              <privateCodes>
+                <PrivateCode>P</PrivateCode>
+              </privateCodes>
               <Name>Piccadilly Line</Name>
               <ShortName>Piccadilly</ShortName>
               <TransportMode>metro</TransportMode>
               <PublicCode>PIC</PublicCode>
-              <PrivateCode>P</PrivateCode>
               <Presentation>
                 <ColourName>darkblue</ColourName>
               </Presentation>
@@ -788,11 +812,13 @@ Special peak and off-peak times apply on journeys that start at stations north o
               </allowedDirections>
             </Line>
             <Line id="lul:VIC" created="2011-01-17T09:30:47Z" changed="2011-02-08T09:30:47Z" version="002">
+              <privateCodes>
+                <PrivateCode>V</PrivateCode>
+              </privateCodes>
               <Name>VictoriaLine</Name>
               <ShortName>Victoria</ShortName>
               <TransportMode>metro</TransportMode>
               <PublicCode>VIC</PublicCode>
-              <PrivateCode>V</PrivateCode>
               <Presentation>
                 <ColourName>lightblue</ColourName>
               </Presentation>
@@ -806,11 +832,13 @@ Special peak and off-peak times apply on journeys that start at stations north o
               </allowedDirections>
             </Line>
             <Line id="lul:WAC" created="2011-01-17T09:30:47Z" changed="2011-02-08T09:30:47Z" version="002">
+              <privateCodes>
+                <PrivateCode>W</PrivateCode>
+              </privateCodes>
               <Name>Waterloo &amp; City Line</Name>
               <ShortName>Waterloo &amp; City </ShortName>
               <TransportMode>metro</TransportMode>
               <PublicCode>WAC</PublicCode>
-              <PrivateCode>W</PrivateCode>
               <Presentation>
                 <ColourName>turquoise</ColourName>
               </Presentation>
@@ -5239,9 +5267,7 @@ You can only get these as paper tickets, not on an Oyster card, and they must be
             </SalesOfferPackage>
             <SalesOfferPackage id="tfl:Adult_OysterCard-SOP" version="any">
               <Name>Adult  Oyster Product is carried on Oyster card</Name>
-              <Description> 
-
-</Description>
+              <Description/>
               <validityParameterAssignments>
                 <GenericParameterAssignment id="tfl:Adult_OysterCard-SOP@profiles" version="any" order="1">
                   <Name>Who can use a Visitor Oyster card</Name>
@@ -5348,9 +5374,7 @@ Visitor Oyster card are only available for adults. However, an adult with a Visi
             </SalesOfferPackage>
             <SalesOfferPackage id="tfl:11-15Zip_OysterPhotoCard-SOP" version="any">
               <Name>11-15 ZIP  Oyster Product is carried on Oyster card</Name>
-              <Description>							
-			 
-							</Description>
+              <Description/>
               <validityParameterAssignments>
                 <GenericParameterAssignment id="tfl:11-15Zip_OysterPhotoCard-SOP@user_profile" version="any" order="1">
                   <Name>Who can use a Visitor Oyster card</Name>

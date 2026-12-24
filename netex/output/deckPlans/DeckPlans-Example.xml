@@ -1,0 +1,1632 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<PublicationDelivery xmlns="http://www.netex.org.uk/netex" xmlns:siri="http://www.siri.org.uk/siri" xmlns:gml="http://www.opengis.net/gml/3.2" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="1.2.2">
+  <PublicationTimestamp>2020-12-17T09:30:47Z</PublicationTimestamp>
+  <ParticipantRef>SYS001</ParticipantRef>
+  <PublicationRequest>
+    <RequestTimestamp>2020-12-17T09:30:46Z</RequestTimestamp>
+    <ParticipantRef>SYS002</ParticipantRef>
+    <Description>Request for Erebus 1 tariff</Description>
+    <topics>
+      <NetworkFrameTopic>
+        <selectionValidityConditions>
+          <AvailabilityCondition id="r1" version="any">
+            <FromDate>2020-01-01T00:00:00Z</FromDate>
+          </AvailabilityCondition>
+        </selectionValidityConditions>
+        <NetworkFilterByValue>
+          <objectReferences>
+            <OperatorRef version="any" ref="noc:erebus"/>
+          </objectReferences>
+        </NetworkFilterByValue>
+      </NetworkFrameTopic>
+    </topics>
+  </PublicationRequest>
+  <PublicationRefreshInterval>P1M</PublicationRefreshInterval>
+  <Description>Example of DeckPlans</Description>
+  <dataObjects>
+    <CompositeFrame id="mb:deck_plan_example" dataSourceRef="mb:erebus" version="1.0" responsibilitySetRef="mb:tariffs">
+      <ValidBetween>
+        <FromDate>2023-01-01T00:00:00</FromDate>
+        <ToDate>2023-12-31T12:00:00</ToDate>
+      </ValidBetween>
+      <Name>Deck Plan Example</Name>
+      <Description>This is an example showing how one might encode a Deck plan for a double decker bus in NeTEx. It includes seats, an entrance and sensor equipment.</Description>
+      <codespaces>
+        <CodespaceRef ref="mb_data"/>
+      </codespaces>
+      <FrameDefaults>
+        <DefaultCodespaceRef ref="mb_data"/>
+        <DefaultDataSourceRef version="any" ref="mb:erebus"/>
+        <DefaultCurrency>EUR</DefaultCurrency>
+      </FrameDefaults>
+      <frames>
+        <ResourceFrame id="mb:deck_plan_example" version="1.0" responsibilitySetRef="mb:vehicle_data">
+          <Name>erebus Operator specific common resources</Name>
+          <codespaces>
+            <Codespace id="mb_data">
+              <Xmlns>mb</Xmlns>
+              <XmlnsUrl>http://www.erebus.eu/</XmlnsUrl>
+              <Description>erebus data</Description>
+            </Codespace>
+          </codespaces>
+          <dataSources>
+            <DataSource id="mb:erebus" version="any">
+              <Email>feedback@erebus.eu</Email>
+            </DataSource>
+          </dataSources>
+          <responsibilitySets>
+            <ResponsibilitySet id="mb:vehicle_data" version="any">
+              <Name>Operator data</Name>
+              <roles>
+                <ResponsibilityRoleAssignment id="mb:vehicle_data@creates" version="any">
+                  <DataRoleType>creates</DataRoleType>
+                  <StakeholderRoleType>planning</StakeholderRoleType>
+                  <ResponsibleOrganisationRef version="any" ref="noc:erebus">erebus</ResponsibleOrganisationRef>
+                </ResponsibilityRoleAssignment>
+              </roles>
+            </ResponsibilitySet>
+          </responsibilitySets>
+          <typesOfValue>
+            <ValueSet id="BikeEquip" version="any" classOfValues="TypeOfEquipment">
+              <Name>Bike equipment</Name>
+              <values>
+                <TypeOfEquipment id="battery" version="any">
+                  <Name>Battery</Name>
+                </TypeOfEquipment>
+                <TypeOfEquipment id="charger" version="any">
+                  <Name>Charger</Name>
+                </TypeOfEquipment>
+              </values>
+            </ValueSet>
+          </typesOfValue>
+          <organisations>
+            <Operator id="noc:erebus" version="any">
+              <PublicCode>MBK</PublicCode>
+              <Name>erebus</Name>
+              <ShortName>erebus</ShortName>
+              <TradingName>erebus SA</TradingName>
+              <OrganisationType>operator</OrganisationType>
+              <Address>
+                <Street>Alpha1</Street>
+                <Town>Metropolis</Town>
+                <PostCode>RH10 9UA</PostCode>
+                <PostalRegion>Metroland</PostalRegion>
+              </Address>
+              <PrimaryMode>bus</PrimaryMode>
+            </Operator>
+          </organisations>
+          <equipments>
+            <SeatEquipment id="bench_seat" version="any">
+              <Name>Bench seat</Name>
+              <HeightFromFloor>0.48</HeightFromFloor>
+              <SeatBackHeight>0.50</SeatBackHeight>
+              <SeatDepth>0.50</SeatDepth>
+              <IsFoldup>false</IsFoldup>
+            </SeatEquipment>
+            <SeatEquipment id="pulldown_seat" version="any">
+              <Name>Pulldown seat</Name>
+              <HeightFromFloor>0.48</HeightFromFloor>
+              <SeatBackHeight>0.40</SeatBackHeight>
+              <SeatDepth>0.40</SeatDepth>
+              <IsFoldup>true</IsFoldup>
+            </SeatEquipment>
+            <SeatEquipment id="single_seat" version="any">
+              <Name>Bench seat</Name>
+              <HeightFromFloor>0.48</HeightFromFloor>
+              <SeatBackHeight>0.50</SeatBackHeight>
+              <SeatDepth>0.45</SeatDepth>
+              <IsFoldup>false</IsFoldup>
+            </SeatEquipment>
+            <EntranceSensor id="door_sensor" version="any">
+              <Name>External Door sensor</Name>
+              <CommunicationMethod>cable</CommunicationMethod>
+            </EntranceSensor>
+            <EntranceSensor id="entrance_sensor" version="any">
+              <Name>Internal sensor on bottom step</Name>
+              <CommunicationMethod>cable</CommunicationMethod>
+            </EntranceSensor>
+            <SpotSensor id="seat_sensor" version="any">
+              <Name>Seat sensor</Name>
+              <CommunicationMethod>cable</CommunicationMethod>
+            </SpotSensor>
+            <WheelchairVehicleEquipment id="wheelchair_space" version="any">
+              <HasWheelchairSpaces>true</HasWheelchairSpaces>
+              <NumberOfWheelchairAreas>1</NumberOfWheelchairAreas>
+              <WidthOfAccessArea>2.00</WidthOfAccessArea>
+              <HeightOfAccessArea>1.80</HeightOfAccessArea>
+              <WheelchairTurningCircle>2.00</WheelchairTurningCircle>
+              <CompanionSeat>true</CompanionSeat>
+            </WheelchairVehicleEquipment>
+            <TicketingEquipment id="onboard_ticket_machine" version="any">
+              <TicketMachines>true</TicketMachines>
+              <PaymentMethods>cashAndCard contactlessPaymentCard travelCard</PaymentMethods>
+            </TicketingEquipment>
+            <HelpPointEquipment id="stop_button" version="any">
+              <HeightFromGround>1.00</HeightFromGround>
+              <StopRequestButton>true</StopRequestButton>
+            </HelpPointEquipment>
+            <EntranceEquipment id="automatic_door" version="any">
+              <SafeForGuideDog>true</SafeForGuideDog>
+              <AutomaticDoor>true</AutomaticDoor>
+              <WheelchairPassable>true</WheelchairPassable>
+            </EntranceEquipment>
+            <StaircaseEquipment id="dd_staircase" version="any">
+              <NumberOfSteps>12</NumberOfSteps>
+              <StepHeight>0.10</StepHeight>
+              <HandrailType>oneSide</HandrailType>
+              <HandrailHeight>1.00</HandrailHeight>
+              <ContinuousHandrail>true</ContinuousHandrail>
+              <SpiralStair>true</SpiralStair>
+              <NumberOfFlights>1</NumberOfFlights>
+            </StaircaseEquipment>
+          </equipments>
+          <serviceFacilitySets>
+            <ServiceFacilitySet id="dd_facilities" version="any">
+              <PassengerCommsFacilityList>freeWifi</PassengerCommsFacilityList>
+              <TicketingServiceFacilityList>purchase</TicketingServiceFacilityList>
+              <LuggageCarriageFacilityList>noCycles</LuggageCarriageFacilityList>
+            </ServiceFacilitySet>
+          </serviceFacilitySets>
+          <vehicleTypes>
+            <VehicleType id="double_decker" version="any">
+              <Name>Double Decker Bus</Name>
+              <Description>Double decker bus with staircase. Wheelchair and luggage spaces on lower deck.</Description>
+              <ReversingDirection>false</ReversingDirection>
+              <SelfPropelled>true</SelfPropelled>
+              <PropulsionTypes>human</PropulsionTypes>
+              <FuelTypes>diesel</FuelTypes>
+              <TransportMode>bus</TransportMode>
+              <PassengerCapacity id="double_decker" version="any">
+                <SeatingCapacity>60</SeatingCapacity>
+                <StandingCapacity>20</StandingCapacity>
+                <PushchairCapacity>2</PushchairCapacity>
+                <WheelchairPlaceCapacity>1</WheelchairPlaceCapacity>
+              </PassengerCapacity>
+              <LowFloor>false</LowFloor>
+              <BoardingHeight>0.15</BoardingHeight>
+              <Length>10</Length>
+              <Height>4</Height>
+              <Weight>2000</Weight>
+            </VehicleType>
+          </vehicleTypes>
+          <deckPlans>
+            <DeckPlan id="double_decker_bus" version="any">
+              <deckLevels>
+                <DeckLevel id="dd@level_1" version="any">
+                  <Label>Lower</Label>
+                </DeckLevel>
+                <DeckLevel id="dd@level_2" version="any">
+                  <Label>Upper</Label>
+                </DeckLevel>
+              </deckLevels>
+              <decks>
+                <Deck id="dd@deck_1" version="any">
+                  <Name>Lower Deck</Name>
+                  <Label>1</Label>
+                  <DeckLevelRef version="any" ref="dd@level_1"/>
+                  <deckSpaces>
+                    <OtherDeckSpace id="dd@deck_1@driver_area" version="any">
+                      <Name>Driver seat</Name>
+                      <actualVehicleEquipments>
+                        <ActualVehicleEquipment id="dd@deck_1@driver_area" version="any">
+                          <Units>1</Units>
+                          <TicketingEquipmentRef version="any" ref="onboard_ticket_machine"/>
+                        </ActualVehicleEquipment>
+                      </actualVehicleEquipments>
+                      <PublicUse>false</PublicUse>
+                      <TotalCapacity>1</TotalCapacity>
+                    </OtherDeckSpace>
+                    <PassengerSpace id="dd@deck_1@seating" version="any">
+                      <Name>Lower Deck seating area</Name>
+                      <ServiceFacilitySetRef version="any" ref="dd_facilities"/>
+                      <PublicUse>true</PublicUse>
+                      <FareClass>standardClass</FareClass>
+                      <AccessibilityAssessment id="dd@deck_1@seating" version="any">
+                        <MobilityImpairedAccess>true</MobilityImpairedAccess>
+                        <limitations>
+                          <AccessibilityLimitation id="dd@deck_1@seating" version="any">
+                            <WheelchairAccess>true</WheelchairAccess>
+                            <StepFreeAccess>false</StepFreeAccess>
+                            <AudibleSignalsAvailable>true</AudibleSignalsAvailable>
+                          </AccessibilityLimitation>
+                        </limitations>
+                      </AccessibilityAssessment>
+                      <AirConditioned>true</AirConditioned>
+                      <SmokingAllowed>false</SmokingAllowed>
+                      <deckEntrances>
+                        <PassengerEntrance id="dd@deck_1@front" version="any">
+                          <Name>Front Door</Name>
+                          <Label>D1</Label>
+                          <Width>1.00</Width>
+                          <Height>1.90</Height>
+                          <actualVehicleEquipments>
+                            <ActualVehicleEquipment id="dd@deck_1@front@door" version="any">
+                              <Units>1</Units>
+                              <EntranceEquipmentRef version="any" ref="automatic_door"/>
+                            </ActualVehicleEquipment>
+                            <ActualVehicleEquipment id="dd@deck_1@front@sensor" version="any">
+                              <Units>1</Units>
+                              <EntranceSensorRef version="any" ref="door_sensor"/>
+                            </ActualVehicleEquipment>
+                          </actualVehicleEquipments>
+                          <DeckEntranceType>external</DeckEntranceType>
+                          <IsAutomatic>true</IsAutomatic>
+                          <sensorsInEntrance>
+                            <SensorInEntrance id="dd@deck_1@front" version="any">
+                              <EntranceSensorRef version="any" ref="door_sensor"/>
+                            </SensorInEntrance>
+                          </sensorsInEntrance>
+                        </PassengerEntrance>
+                        <PassengerEntrance id="dd@deck_1@rear" version="any">
+                          <Name>Rear Door</Name>
+                          <Label>D2</Label>
+                          <Width>0.95</Width>
+                          <Height>1.90</Height>
+                          <actualVehicleEquipments>
+                            <ActualVehicleEquipment id="dd@deck_1@rear@door" version="any">
+                              <Units>1</Units>
+                              <EntranceEquipmentRef version="any" ref="automatic_door"/>
+                            </ActualVehicleEquipment>
+                            <ActualVehicleEquipment id="dd@deck_1@rear@sensor" version="any">
+                              <EntranceSensorRef version="any" ref="door_sensor"/>
+                            </ActualVehicleEquipment>
+                            <ActualVehicleEquipment id="dd@deck_1@rear@stop_button" version="any">
+                              <HelpPointEquipmentRef version="any" ref="stop_button"/>
+                            </ActualVehicleEquipment>
+                          </actualVehicleEquipments>
+                          <DeckEntranceType>external</DeckEntranceType>
+                          <IsAutomatic>true</IsAutomatic>
+                          <sensorsInEntrance>
+                            <SensorInEntrance id="dd@deck_1@rear" version="any">
+                              <EntranceSensorRef version="any" ref="door_sensor"/>
+                            </SensorInEntrance>
+                          </sensorsInEntrance>
+                        </PassengerEntrance>
+                        <PassengerEntrance id="dd@deck_1@stairs" version="any">
+                          <Name>Entrance to stairs</Name>
+                          <Label>Ii</Label>
+                          <Width>0.80</Width>
+                          <Height>1.90</Height>
+                          <actualVehicleEquipments>
+                            <ActualVehicleEquipment id="dd@deck_1@stairs@sensor" version="any">
+                              <EntranceSensorRef version="any" ref="entrance_sensor"/>
+                            </ActualVehicleEquipment>
+                          </actualVehicleEquipments>
+                          <DeckEntranceType>internal</DeckEntranceType>
+                          <sensorsInEntrance>
+                            <SensorInEntrance id="dd@deck_1@stairs" version="any">
+                              <EntranceSensorRef version="any" ref="entrance_sensor"/>
+                            </SensorInEntrance>
+                          </sensorsInEntrance>
+                        </PassengerEntrance>
+                      </deckEntrances>
+                      <deckEntranceUsages>
+                        <DeckEntranceUsage id="dd@deck_1@front" version="any">
+                          <EntranceUsageType>entry</EntranceUsageType>
+                        </DeckEntranceUsage>
+                        <DeckEntranceUsage id="dd@deck_1@rear" version="any">
+                          <EntranceUsageType>exit</EntranceUsageType>
+                        </DeckEntranceUsage>
+                      </deckEntranceUsages>
+                      <TotalCapacity>43</TotalCapacity>
+                      <deckSpaceCapacities>
+                        <DeckSpaceCapacity id="dd@deck_1@seat" version="any">
+                          <LocatableSpotType>seat</LocatableSpotType>
+                          <Capacity>22</Capacity>
+                        </DeckSpaceCapacity>
+                        <DeckSpaceCapacity id="dd@deck_1@standingSpace" version="any">
+                          <LocatableSpotType>standingSpace</LocatableSpotType>
+                          <Capacity>20</Capacity>
+                        </DeckSpaceCapacity>
+                        <DeckSpaceCapacity id="dd@deck_1@wheelchair" version="any">
+                          <LocatableSpotType>wheelchairSpace</LocatableSpotType>
+                          <Capacity>1</Capacity>
+                        </DeckSpaceCapacity>
+                        <DeckSpaceCapacity id="dd@deck_1@pushchair" version="any">
+                          <LocatableSpotType>pushchairSpace</LocatableSpotType>
+                          <Capacity>2</Capacity>
+                        </DeckSpaceCapacity>
+                      </deckSpaceCapacities>
+                      <passengerSpots>
+                        <PassengerSpot id="dd@deck_1@1A" version="any">
+                          <Label>1A</Label>
+                          <Orientation>leftwards</Orientation>
+                          <actualVehicleEquipments>
+                            <ActualVehicleEquipment id="dd@deck_1@1A" version="any">
+                              <SeatEquipmentRef version="any" ref="pulldown_seat"/>
+                            </ActualVehicleEquipment>
+                          </actualVehicleEquipments>
+                          <SpotRowRef version="any" ref="dd@l1@r1"/>
+                          <SpotColumnRef version="any" ref="dd@l1@c1"/>
+                          <IsByWindow>true</IsByWindow>
+                          <IsByAisle>true</IsByAisle>
+                        </PassengerSpot>
+                        <PassengerSpot id="dd@deck_1@1D" version="any">
+                          <Label>1D</Label>
+                          <Orientation>rightwards</Orientation>
+                          <actualVehicleEquipments>
+                            <ActualVehicleEquipment id="dd@deck_1@1D" version="any">
+                              <SeatEquipmentRef version="any" ref="pulldown_seat"/>
+                            </ActualVehicleEquipment>
+                          </actualVehicleEquipments>
+                          <SpotRowRef version="any" ref="dd@l1@r1"/>
+                          <SpotColumnRef version="any" ref="dd@l1@c4"/>
+                          <IsByWindow>true</IsByWindow>
+                          <IsByAisle>true</IsByAisle>
+                        </PassengerSpot>
+                        <PassengerSpot id="dd@deck_1@3A" version="any">
+                          <Label>3A</Label>
+                          <Orientation>leftwards</Orientation>
+                          <actualVehicleEquipments>
+                            <ActualVehicleEquipment id="dd@deck_1@3A" version="any">
+                              <SeatEquipmentRef version="any" ref="pulldown_seat"/>
+                            </ActualVehicleEquipment>
+                          </actualVehicleEquipments>
+                          <SpotRowRef version="any" ref="dd@l1@r3"/>
+                          <SpotColumnRef version="any" ref="dd@l1@c1"/>
+                          <IsByWindow>true</IsByWindow>
+                          <IsByAisle>true</IsByAisle>
+                        </PassengerSpot>
+                        <PassengerSpot id="dd@deck_1@3D" version="any">
+                          <Label>3D</Label>
+                          <Orientation>rightwards</Orientation>
+                          <actualVehicleEquipments>
+                            <ActualVehicleEquipment id="dd@deck_1@3D" version="any">
+                              <SeatEquipmentRef version="any" ref="pulldown_seat"/>
+                            </ActualVehicleEquipment>
+                          </actualVehicleEquipments>
+                          <SpotRowRef version="any" ref="dd@l1@r3"/>
+                          <SpotColumnRef version="any" ref="dd@l1@c4"/>
+                          <IsByWindow>true</IsByWindow>
+                          <IsByAisle>true</IsByAisle>
+                        </PassengerSpot>
+                        <PassengerSpot id="dd@deck_1@4A" version="any">
+                          <Label>4A</Label>
+                          <Orientation>leftwards</Orientation>
+                          <actualVehicleEquipments>
+                            <ActualVehicleEquipment id="dd@deck_1@4A" version="any">
+                              <SeatEquipmentRef version="any" ref="single_seat"/>
+                            </ActualVehicleEquipment>
+                          </actualVehicleEquipments>
+                          <SpotRowRef version="any" ref="dd@l1@r4"/>
+                          <SpotColumnRef version="any" ref="dd@l1@c1"/>
+                          <IsByWindow>true</IsByWindow>
+                          <IsByAisle>true</IsByAisle>
+                        </PassengerSpot>
+                        <PassengerSpot id="dd@deck_1@4D" version="any">
+                          <Label>Wheelchair space</Label>
+                          <Orientation>rightwards</Orientation>
+                          <actualVehicleEquipments>
+                            <ActualVehicleEquipment id="dd@deck_1@4D" version="any">
+                              <Units>1</Units>
+                              <WheelchairVehicleEquipmentRef version="any" ref="wheelchair_space"/>
+                            </ActualVehicleEquipment>
+                          </actualVehicleEquipments>
+                          <SpotRowRef version="any" ref="dd@l1@r4"/>
+                          <SpotColumnRef version="any" ref="dd@l1@c4"/>
+                          <IsByWindow>true</IsByWindow>
+                          <IsByAisle>true</IsByAisle>
+                        </PassengerSpot>
+                        <PassengerSpot id="dd@deck_1@5A" version="any">
+                          <Label>5A</Label>
+                          <Orientation>forwards</Orientation>
+                          <actualVehicleEquipments>
+                            <ActualVehicleEquipment id="dd@deck_1@5A" version="any">
+                              <SeatEquipmentRef version="any" ref="bench_seat"/>
+                            </ActualVehicleEquipment>
+                          </actualVehicleEquipments>
+                          <SpotRowRef version="any" ref="dd@l1@r5"/>
+                          <SpotColumnRef version="any" ref="dd@l1@c1"/>
+                          <IsByWindow>true</IsByWindow>
+                          <IsByAisle>false</IsByAisle>
+                        </PassengerSpot>
+                        <PassengerSpot id="dd@deck_1@5B" version="any">
+                          <Label>5B</Label>
+                          <Orientation>forwards</Orientation>
+                          <actualVehicleEquipments>
+                            <ActualVehicleEquipment id="dd@deck_1@5B" version="any">
+                              <SeatEquipmentRef version="any" ref="bench_seat"/>
+                            </ActualVehicleEquipment>
+                          </actualVehicleEquipments>
+                          <SpotRowRef version="any" ref="dd@l1@r5"/>
+                          <SpotColumnRef version="any" ref="dd@l1@c2"/>
+                          <IsByWindow>false</IsByWindow>
+                          <IsByAisle>true</IsByAisle>
+                        </PassengerSpot>
+                        <PassengerSpot id="dd@deck_1@5C" version="any">
+                          <Label>5C</Label>
+                          <Orientation>forwards</Orientation>
+                          <actualVehicleEquipments>
+                            <ActualVehicleEquipment id="dd@deck_1@5C" version="any">
+                              <SeatEquipmentRef version="any" ref="bench_seat"/>
+                            </ActualVehicleEquipment>
+                          </actualVehicleEquipments>
+                          <SpotRowRef version="any" ref="dd@l1@r5"/>
+                          <SpotColumnRef version="any" ref="dd@l1@c3"/>
+                          <IsByWindow>false</IsByWindow>
+                          <IsByAisle>true</IsByAisle>
+                        </PassengerSpot>
+                        <PassengerSpot id="dd@deck_1@5D" version="any">
+                          <Label>5D</Label>
+                          <Orientation>forwards</Orientation>
+                          <actualVehicleEquipments>
+                            <ActualVehicleEquipment id="dd@deck_1@5D" version="any">
+                              <SeatEquipmentRef version="any" ref="bench_seat"/>
+                            </ActualVehicleEquipment>
+                          </actualVehicleEquipments>
+                          <SpotRowRef version="any" ref="dd@l1@r5"/>
+                          <SpotColumnRef version="any" ref="dd@l1@c4"/>
+                          <IsByWindow>true</IsByWindow>
+                          <IsByAisle>false</IsByAisle>
+                        </PassengerSpot>
+                        <PassengerSpot id="dd@deck_1@6A" version="any">
+                          <Label>6A</Label>
+                          <Orientation>forwards</Orientation>
+                          <actualVehicleEquipments>
+                            <ActualVehicleEquipment id="dd@deck_1@6A" version="any">
+                              <SeatEquipmentRef version="any" ref="bench_seat"/>
+                            </ActualVehicleEquipment>
+                          </actualVehicleEquipments>
+                          <SpotRowRef version="any" ref="dd@l1@r6"/>
+                          <SpotColumnRef version="any" ref="dd@l1@c1"/>
+                          <IsByWindow>true</IsByWindow>
+                          <IsByAisle>false</IsByAisle>
+                        </PassengerSpot>
+                        <PassengerSpot id="dd@deck_1@6B" version="any">
+                          <Label>6B</Label>
+                          <Orientation>forwards</Orientation>
+                          <actualVehicleEquipments>
+                            <ActualVehicleEquipment id="dd@deck_1@6B" version="any">
+                              <SeatEquipmentRef version="any" ref="bench_seat"/>
+                            </ActualVehicleEquipment>
+                          </actualVehicleEquipments>
+                          <SpotRowRef version="any" ref="dd@l1@r6"/>
+                          <SpotColumnRef version="any" ref="dd@l1@c2"/>
+                          <IsByWindow>false</IsByWindow>
+                          <IsByAisle>true</IsByAisle>
+                        </PassengerSpot>
+                        <PassengerSpot id="dd@deck_1@6C" version="any">
+                          <Label>6C</Label>
+                          <Orientation>forwards</Orientation>
+                          <actualVehicleEquipments>
+                            <ActualVehicleEquipment id="dd@deck_1@6C" version="any">
+                              <SeatEquipmentRef version="any" ref="bench_seat"/>
+                            </ActualVehicleEquipment>
+                          </actualVehicleEquipments>
+                          <SpotRowRef version="any" ref="dd@l1@r6"/>
+                          <SpotColumnRef version="any" ref="dd@l1@c3"/>
+                          <IsByWindow>false</IsByWindow>
+                          <IsByAisle>true</IsByAisle>
+                        </PassengerSpot>
+                        <PassengerSpot id="dd@deck_1@6D" version="any">
+                          <Label>6D</Label>
+                          <Orientation>forwards</Orientation>
+                          <actualVehicleEquipments>
+                            <ActualVehicleEquipment id="dd@deck_1@6D" version="any">
+                              <SeatEquipmentRef version="any" ref="bench_seat"/>
+                            </ActualVehicleEquipment>
+                          </actualVehicleEquipments>
+                          <SpotRowRef version="any" ref="dd@l1@r6"/>
+                          <SpotColumnRef version="any" ref="dd@l1@c4"/>
+                          <IsByWindow>true</IsByWindow>
+                          <IsByAisle>false</IsByAisle>
+                        </PassengerSpot>
+                        <PassengerSpot id="dd@deck_1@7A" version="any">
+                          <Label>7A</Label>
+                          <Orientation>forwards</Orientation>
+                          <actualVehicleEquipments>
+                            <ActualVehicleEquipment id="dd@deck_1@7A" version="any">
+                              <SeatEquipmentRef version="any" ref="bench_seat"/>
+                            </ActualVehicleEquipment>
+                          </actualVehicleEquipments>
+                          <SpotRowRef version="any" ref="dd@l1@r7"/>
+                          <SpotColumnRef version="any" ref="dd@l1@c1"/>
+                          <IsByWindow>true</IsByWindow>
+                          <IsByAisle>false</IsByAisle>
+                        </PassengerSpot>
+                        <PassengerSpot id="dd@deck_1@7B" version="any">
+                          <Label>7B</Label>
+                          <Orientation>forwards</Orientation>
+                          <actualVehicleEquipments>
+                            <ActualVehicleEquipment id="dd@deck_1@7B" version="any">
+                              <SeatEquipmentRef version="any" ref="bench_seat"/>
+                            </ActualVehicleEquipment>
+                          </actualVehicleEquipments>
+                          <SpotRowRef version="any" ref="dd@l1@r7"/>
+                          <SpotColumnRef version="any" ref="dd@l1@c2"/>
+                          <IsByWindow>false</IsByWindow>
+                          <IsByAisle>true</IsByAisle>
+                        </PassengerSpot>
+                        <PassengerSpot id="dd@deck_1@7C" version="any">
+                          <Label>7C</Label>
+                          <Orientation>forwards</Orientation>
+                          <actualVehicleEquipments>
+                            <ActualVehicleEquipment id="dd@deck_1@7C" version="any">
+                              <SeatEquipmentRef version="any" ref="bench_seat"/>
+                            </ActualVehicleEquipment>
+                          </actualVehicleEquipments>
+                          <SpotRowRef version="any" ref="dd@l1@r7"/>
+                          <SpotColumnRef version="any" ref="dd@l1@c3"/>
+                          <IsByWindow>false</IsByWindow>
+                          <IsByAisle>true</IsByAisle>
+                        </PassengerSpot>
+                        <PassengerSpot id="dd@deck_1@7D" version="any">
+                          <Label>7D</Label>
+                          <Orientation>forwards</Orientation>
+                          <actualVehicleEquipments>
+                            <ActualVehicleEquipment id="dd@deck_1@7D" version="any">
+                              <SeatEquipmentRef version="any" ref="bench_seat"/>
+                            </ActualVehicleEquipment>
+                          </actualVehicleEquipments>
+                          <SpotRowRef version="any" ref="dd@l1@r7"/>
+                          <SpotColumnRef version="any" ref="dd@l1@c4"/>
+                          <IsByWindow>true</IsByWindow>
+                          <IsByAisle>false</IsByAisle>
+                        </PassengerSpot>
+                        <PassengerSpot id="dd@deck_1@8A" version="any">
+                          <Label>8A</Label>
+                          <Orientation>forwards</Orientation>
+                          <actualVehicleEquipments>
+                            <ActualVehicleEquipment id="dd@deck_1@8A" version="any">
+                              <SeatEquipmentRef version="any" ref="bench_seat"/>
+                            </ActualVehicleEquipment>
+                          </actualVehicleEquipments>
+                          <SpotRowRef version="any" ref="dd@l1@r8"/>
+                          <SpotColumnRef version="any" ref="dd@l1@c1"/>
+                          <IsByWindow>true</IsByWindow>
+                          <IsByAisle>false</IsByAisle>
+                        </PassengerSpot>
+                        <PassengerSpot id="dd@deck_1@8B" version="any">
+                          <Label>8B</Label>
+                          <Orientation>forwards</Orientation>
+                          <actualVehicleEquipments>
+                            <ActualVehicleEquipment id="dd@deck_1@8B" version="any">
+                              <SeatEquipmentRef version="any" ref="bench_seat"/>
+                            </ActualVehicleEquipment>
+                          </actualVehicleEquipments>
+                          <SpotRowRef version="any" ref="dd@l1@r8"/>
+                          <SpotColumnRef version="any" ref="dd@l1@c2"/>
+                          <IsByWindow>false</IsByWindow>
+                          <IsByAisle>false</IsByAisle>
+                          <IsBetweenSeats>true</IsBetweenSeats>
+                        </PassengerSpot>
+                        <PassengerSpot id="dd@deck_1@8E" version="any">
+                          <Label>8E</Label>
+                          <Orientation>forwards</Orientation>
+                          <actualVehicleEquipments>
+                            <ActualVehicleEquipment id="dd@deck_1@8E" version="any">
+                              <SeatEquipmentRef version="any" ref="bench_seat"/>
+                            </ActualVehicleEquipment>
+                          </actualVehicleEquipments>
+                          <SpotRowRef version="any" ref="dd@l1@r8"/>
+                          <SpotColumnRef version="any" ref="dd@l1@c5"/>
+                          <IsByWindow>false</IsByWindow>
+                          <IsByAisle>false</IsByAisle>
+                          <IsBetweenSeats>true</IsBetweenSeats>
+                          <IsFacingAisle>true</IsFacingAisle>
+                        </PassengerSpot>
+                        <PassengerSpot id="dd@deck_1@8C" version="any">
+                          <Label>8C</Label>
+                          <Orientation>forwards</Orientation>
+                          <actualVehicleEquipments>
+                            <ActualVehicleEquipment id="dd@deck_1@8C" version="any">
+                              <SeatEquipmentRef version="any" ref="bench_seat"/>
+                            </ActualVehicleEquipment>
+                          </actualVehicleEquipments>
+                          <SpotRowRef version="any" ref="dd@l1@r8"/>
+                          <SpotColumnRef version="any" ref="dd@l1@c3"/>
+                          <IsByWindow>false</IsByWindow>
+                          <IsByAisle>false</IsByAisle>
+                          <IsBetweenSeats>true</IsBetweenSeats>
+                        </PassengerSpot>
+                        <PassengerSpot id="dd@deck_1@8D" version="any">
+                          <Label>8D</Label>
+                          <Orientation>forwards</Orientation>
+                          <actualVehicleEquipments>
+                            <ActualVehicleEquipment id="dd@deck_1@8D" version="any">
+                              <SeatEquipmentRef version="any" ref="bench_seat"/>
+                            </ActualVehicleEquipment>
+                          </actualVehicleEquipments>
+                          <SpotRowRef version="any" ref="dd@l1@r8"/>
+                          <SpotColumnRef version="any" ref="dd@l1@c4"/>
+                          <IsByWindow>true</IsByWindow>
+                          <IsByAisle>false</IsByAisle>
+                        </PassengerSpot>
+                      </passengerSpots>
+                      <luggageSpots>
+                        <LuggageSpot id="dd@deck_1@4B" version="any">
+                          <Label>4B</Label>
+                          <Orientation>leftwards</Orientation>
+                          <SpotRowRef version="any" ref="dd@l1@r4"/>
+                          <SpotColumnRef version="any" ref="dd@l1@c4"/>
+                        </LuggageSpot>
+                      </luggageSpots>
+                    </PassengerSpace>
+                    <PassengerSpace id="dd@stairwell" version="any">
+                      <Name>Stairwell to upper deck</Name>
+                      <ServiceFacilitySetRef version="any" ref="dd_facilities"/>
+                      <actualVehicleEquipments>
+                        <ActualVehicleEquipment id="dd@stairwell@staircase" version="any">
+                          <Units>1</Units>
+                          <StaircaseEquipmentRef version="any" ref="dd_staircase"/>
+                        </ActualVehicleEquipment>
+                        <ActualVehicleEquipment id="dd@stairwell@stop_button" version="any">
+                          <Name>Stop button at top of stairs</Name>
+                          <HelpPointEquipmentRef version="any" ref="stop_button"/>
+                        </ActualVehicleEquipment>
+                      </actualVehicleEquipments>
+                      <SmokingAllowed>false</SmokingAllowed>
+                      <deckEntrances>
+                        <DeckVehicleEntrance id="dd@stairwell@base" version="any">
+                          <Name>Bottom of stairwell</Name>
+                          <Label>Up</Label>
+                          <Width>1.00</Width>
+                          <Height>1.90</Height>
+                          <DeckEntranceType>internal</DeckEntranceType>
+                          <IsAutomatic>true</IsAutomatic>
+                        </DeckVehicleEntrance>
+                        <DeckVehicleEntrance id="dd@stairwell@top" version="any">
+                          <Name>Top of Stairwell</Name>
+                          <Label>Down</Label>
+                          <Width>1.00</Width>
+                          <Height>1.90</Height>
+                          <DeckEntranceType>internal</DeckEntranceType>
+                          <IsAutomatic>true</IsAutomatic>
+                        </DeckVehicleEntrance>
+                      </deckEntrances>
+                      <deckEntranceCouples>
+                        <DeckEntranceCouple id="dd@stairwell@base" version="any">
+                          <FromDeckEntranceRef ref="dd@deck_1@stairs"/>
+                          <ToDeckEntranceRef ref="dd@stairwell@base"/>
+                        </DeckEntranceCouple>
+                        <DeckEntranceCouple id="dd@stairwell@top" version="any">
+                          <FromDeckEntranceRef ref="dd@stairwell@top"/>
+                          <ToDeckEntranceRef ref="dd@deck_2@stairs"/>
+                        </DeckEntranceCouple>
+                      </deckEntranceCouples>
+                      <deckEntranceUsages>
+                        <DeckEntranceUsage id="dd@stairwell@top" version="any">
+                          <EntranceUsageType>entryAndExit</EntranceUsageType>
+                        </DeckEntranceUsage>
+                        <DeckEntranceUsage id="dd@stairwell@base" version="any">
+                          <EntranceUsageType>entryAndExit</EntranceUsageType>
+                        </DeckEntranceUsage>
+                      </deckEntranceUsages>
+                    </PassengerSpace>
+                  </deckSpaces>
+                  <spotRows>
+                    <SpotRow id="dd@l1@r1" version="any">
+                      <Label>Row 1</Label>
+                    </SpotRow>
+                    <SpotRow id="dd@l1@r2" version="any">
+                      <Label>Row 2</Label>
+                    </SpotRow>
+                    <SpotRow id="dd@l1@r3" version="any">
+                      <Label>Row 3</Label>
+                    </SpotRow>
+                    <SpotRow id="dd@l1@r4" version="any">
+                      <Label>Row 4</Label>
+                    </SpotRow>
+                    <SpotRow id="dd@l1@r5" version="any">
+                      <Label>Row 5</Label>
+                    </SpotRow>
+                    <SpotRow id="dd@l1@r6" version="any">
+                      <Label>Row 6</Label>
+                    </SpotRow>
+                    <SpotRow id="dd@l1@r7" version="any">
+                      <Label>Row </Label>
+                    </SpotRow>
+                    <SpotRow id="dd@l1@r8" version="any">
+                      <Label>Row 8</Label>
+                    </SpotRow>
+                  </spotRows>
+                  <spotColumns>
+                    <SpotColumn id="dd@l1@c1" version="any">
+                      <Label>Column A</Label>
+                    </SpotColumn>
+                    <SpotColumn id="dd@l1@c2" version="any">
+                      <Label>Column B</Label>
+                    </SpotColumn>
+                    <SpotColumn id="dd@l1@c3" version="any">
+                      <Label>Column C</Label>
+                    </SpotColumn>
+                    <SpotColumn id="dd@l1@c4" version="any">
+                      <Label>Column D</Label>
+                    </SpotColumn>
+                    <SpotColumn id="dd@l1@c5" version="any">
+                      <Label>Column E</Label>
+                    </SpotColumn>
+                  </spotColumns>
+                </Deck>
+                <Deck id="dd@deck_2" version="any">
+                  <Name>Upper Deck</Name>
+                  <Label>2</Label>
+                  <DeckLevelRef version="any" ref="dd@level_2"/>
+                  <deckSpaces>
+                    <PassengerSpace id="dd@deck_2@seating" version="any">
+                      <Name>Upper Deck seating area</Name>
+                      <AccessibilityAssessment id="dd@deck_2@seating" version="any">
+                        <MobilityImpairedAccess>false</MobilityImpairedAccess>
+                        <limitations>
+                          <AccessibilityLimitation id="dd@deck_2@seating" version="any">
+                            <WheelchairAccess>false</WheelchairAccess>
+                            <StepFreeAccess>false</StepFreeAccess>
+                            <AudibleSignalsAvailable>true</AudibleSignalsAvailable>
+                          </AccessibilityLimitation>
+                        </limitations>
+                      </AccessibilityAssessment>
+                      <AirConditioned>true</AirConditioned>
+                      <SmokingAllowed>false</SmokingAllowed>
+                      <deckEntrances>
+                        <DeckVehicleEntrance id="dd@deck_2@stairs" version="any">
+                          <Name>Entrance to top of  stairs</Name>
+                          <Width>0.80</Width>
+                          <Height>2.00</Height>
+                          <DeckEntranceType>internal</DeckEntranceType>
+                        </DeckVehicleEntrance>
+                      </deckEntrances>
+                      <deckSpaceCapacities>
+                        <DeckSpaceCapacity id="dd@deck_2@seat" version="any">
+                          <LocatableSpotType>seat</LocatableSpotType>
+                          <Capacity>37</Capacity>
+                        </DeckSpaceCapacity>
+                        <DeckSpaceCapacity id="dd@deck_2@standingSpace" version="any">
+                          <LocatableSpotType>standingSpace</LocatableSpotType>
+                          <Capacity>12</Capacity>
+                        </DeckSpaceCapacity>
+                      </deckSpaceCapacities>
+                      <passengerSpots>
+                        <PassengerSpot id="dd@deck_2@01A" version="any">
+                          <Label>01A</Label>
+                          <Orientation>forwards</Orientation>
+                          <actualVehicleEquipments>
+                            <ActualVehicleEquipment id="dd@deck_2@01A" version="any">
+                              <SeatEquipmentRef version="any" ref="bench_seat"/>
+                            </ActualVehicleEquipment>
+                          </actualVehicleEquipments>
+                          <SpotRowRef version="any" ref="dd@l2@r01"/>
+                          <SpotColumnRef version="any" ref="dd@l2@c1"/>
+                          <sensorsInSpot>
+                            <SensorInSpot id="dd@deck_2@01A" version="any">
+                              <SpotSensorRef version="any" ref="seat_sensor"/>
+                            </SensorInSpot>
+                          </sensorsInSpot>
+                          <IsByWindow>true</IsByWindow>
+                          <IsByAisle>false</IsByAisle>
+                        </PassengerSpot>
+                        <PassengerSpot id="dd@deck_2@01B" version="any">
+                          <Label>01B</Label>
+                          <Orientation>forwards</Orientation>
+                          <actualVehicleEquipments>
+                            <ActualVehicleEquipment id="dd@deck_2@01B" version="any">
+                              <SeatEquipmentRef version="any" ref="bench_seat"/>
+                            </ActualVehicleEquipment>
+                          </actualVehicleEquipments>
+                          <SpotRowRef version="any" ref="dd@l2@r01"/>
+                          <SpotColumnRef version="any" ref="dd@l2@c2"/>
+                          <sensorsInSpot>
+                            <SensorInSpot id="dd@deck_2@01B" version="any">
+                              <SpotSensorRef version="any" ref="seat_sensor"/>
+                            </SensorInSpot>
+                          </sensorsInSpot>
+                          <IsByWindow>false</IsByWindow>
+                          <IsByAisle>true</IsByAisle>
+                        </PassengerSpot>
+                        <PassengerSpot id="dd@deck_2@01C" version="any">
+                          <Label>01C</Label>
+                          <Orientation>forwards</Orientation>
+                          <actualVehicleEquipments>
+                            <ActualVehicleEquipment id="dd@deck_2@01C" version="any">
+                              <SeatEquipmentRef version="any" ref="bench_seat"/>
+                            </ActualVehicleEquipment>
+                          </actualVehicleEquipments>
+                          <SpotRowRef version="any" ref="dd@l2@r01"/>
+                          <SpotColumnRef version="any" ref="dd@l2@c3"/>
+                          <sensorsInSpot>
+                            <SensorInSpot id="dd@deck_2@01C" version="any">
+                              <SpotSensorRef version="any" ref="seat_sensor"/>
+                            </SensorInSpot>
+                          </sensorsInSpot>
+                          <IsByWindow>false</IsByWindow>
+                          <IsByAisle>true</IsByAisle>
+                        </PassengerSpot>
+                        <PassengerSpot id="dd@deck_2@01D" version="any">
+                          <Label>01D</Label>
+                          <Orientation>forwards</Orientation>
+                          <actualVehicleEquipments>
+                            <ActualVehicleEquipment id="dd@deck_2@01D" version="any">
+                              <SeatEquipmentRef version="any" ref="bench_seat"/>
+                            </ActualVehicleEquipment>
+                          </actualVehicleEquipments>
+                          <SpotRowRef version="any" ref="dd@l2@r01"/>
+                          <SpotColumnRef version="any" ref="dd@l2@c4"/>
+                          <sensorsInSpot>
+                            <SensorInSpot id="dd@deck_2@01D" version="any">
+                              <SpotSensorRef version="any" ref="seat_sensor"/>
+                            </SensorInSpot>
+                          </sensorsInSpot>
+                          <IsByWindow>true</IsByWindow>
+                          <IsByAisle>false</IsByAisle>
+                        </PassengerSpot>
+                        <PassengerSpot id="dd@deck_2@02A" version="any">
+                          <Label>02A</Label>
+                          <Orientation>forwards</Orientation>
+                          <actualVehicleEquipments>
+                            <ActualVehicleEquipment id="dd@deck_2@02A" version="any">
+                              <SeatEquipmentRef version="any" ref="bench_seat"/>
+                            </ActualVehicleEquipment>
+                          </actualVehicleEquipments>
+                          <SpotRowRef version="any" ref="dd@l2@r02"/>
+                          <SpotColumnRef version="any" ref="dd@l2@c1"/>
+                          <sensorsInSpot>
+                            <SensorInSpot id="dd@deck_2@02A" version="any">
+                              <SpotSensorRef version="any" ref="seat_sensor"/>
+                            </SensorInSpot>
+                          </sensorsInSpot>
+                          <IsByWindow>true</IsByWindow>
+                          <IsByAisle>false</IsByAisle>
+                        </PassengerSpot>
+                        <PassengerSpot id="dd@deck_2@02B" version="any">
+                          <Label>02B</Label>
+                          <Orientation>forwards</Orientation>
+                          <actualVehicleEquipments>
+                            <ActualVehicleEquipment id="dd@deck_2@02B" version="any">
+                              <SeatEquipmentRef version="any" ref="bench_seat"/>
+                            </ActualVehicleEquipment>
+                          </actualVehicleEquipments>
+                          <SpotRowRef version="any" ref="dd@l2@r02"/>
+                          <SpotColumnRef version="any" ref="dd@l2@c2"/>
+                          <sensorsInSpot>
+                            <SensorInSpot id="dd@deck_2@02" version="any">
+                              <SpotSensorRef version="any" ref="seat_sensor"/>
+                            </SensorInSpot>
+                          </sensorsInSpot>
+                          <IsByWindow>false</IsByWindow>
+                          <IsByAisle>true</IsByAisle>
+                        </PassengerSpot>
+                        <PassengerSpot id="dd@deck_2@02C" version="any">
+                          <Label>02C</Label>
+                          <Orientation>forwards</Orientation>
+                          <actualVehicleEquipments>
+                            <ActualVehicleEquipment id="dd@deck_2@02C" version="any">
+                              <SeatEquipmentRef version="any" ref="bench_seat"/>
+                            </ActualVehicleEquipment>
+                          </actualVehicleEquipments>
+                          <SpotRowRef version="any" ref="dd@l2@r02"/>
+                          <SpotColumnRef version="any" ref="dd@l2@c3"/>
+                          <sensorsInSpot>
+                            <SensorInSpot id="dd@deck_2@02C" version="any">
+                              <SpotSensorRef version="any" ref="seat_sensor"/>
+                            </SensorInSpot>
+                          </sensorsInSpot>
+                          <IsByWindow>false</IsByWindow>
+                          <IsByAisle>true</IsByAisle>
+                        </PassengerSpot>
+                        <PassengerSpot id="dd@deck_2@02D" version="any">
+                          <Label>02D</Label>
+                          <Orientation>forwards</Orientation>
+                          <actualVehicleEquipments>
+                            <ActualVehicleEquipment id="dd@deck_2@02D" version="any">
+                              <SeatEquipmentRef version="any" ref="bench_seat"/>
+                            </ActualVehicleEquipment>
+                          </actualVehicleEquipments>
+                          <SpotRowRef version="any" ref="dd@l2@r02"/>
+                          <SpotColumnRef version="any" ref="dd@l2@c4"/>
+                          <sensorsInSpot>
+                            <SensorInSpot id="dd@deck_2@02D" version="any">
+                              <SpotSensorRef version="any" ref="seat_sensor"/>
+                            </SensorInSpot>
+                          </sensorsInSpot>
+                          <IsByWindow>true</IsByWindow>
+                          <IsByAisle>false</IsByAisle>
+                        </PassengerSpot>
+                        <PassengerSpot id="dd@deck_2@03A" version="any">
+                          <Label>03A</Label>
+                          <Orientation>forwards</Orientation>
+                          <actualVehicleEquipments>
+                            <ActualVehicleEquipment id="dd@deck_2@03A" version="any">
+                              <SeatEquipmentRef version="any" ref="bench_seat"/>
+                            </ActualVehicleEquipment>
+                          </actualVehicleEquipments>
+                          <SpotRowRef version="any" ref="dd@l2@r03"/>
+                          <SpotColumnRef version="any" ref="dd@l2@c1"/>
+                          <sensorsInSpot>
+                            <SensorInSpot id="dd@deck_2@03A" version="any">
+                              <SpotSensorRef version="any" ref="seat_sensor"/>
+                            </SensorInSpot>
+                          </sensorsInSpot>
+                          <IsByWindow>true</IsByWindow>
+                          <IsByAisle>false</IsByAisle>
+                        </PassengerSpot>
+                        <PassengerSpot id="dd@deck_2@03B" version="any">
+                          <Label>03B</Label>
+                          <Orientation>forwards</Orientation>
+                          <actualVehicleEquipments>
+                            <ActualVehicleEquipment id="dd@deck_2@03B" version="any">
+                              <SeatEquipmentRef version="any" ref="bench_seat"/>
+                            </ActualVehicleEquipment>
+                          </actualVehicleEquipments>
+                          <SpotRowRef version="any" ref="dd@l2@r03"/>
+                          <SpotColumnRef version="any" ref="dd@l2@c2"/>
+                          <sensorsInSpot>
+                            <SensorInSpot id="dd@deck_2@03B" version="any">
+                              <SpotSensorRef version="any" ref="seat_sensor"/>
+                            </SensorInSpot>
+                          </sensorsInSpot>
+                          <IsByWindow>false</IsByWindow>
+                          <IsByAisle>true</IsByAisle>
+                        </PassengerSpot>
+                        <PassengerSpot id="dd@deck_2@03C" version="any">
+                          <Label>03C</Label>
+                          <Orientation>forwards</Orientation>
+                          <actualVehicleEquipments>
+                            <ActualVehicleEquipment id="dd@deck_2@03C" version="any">
+                              <SeatEquipmentRef version="any" ref="bench_seat"/>
+                            </ActualVehicleEquipment>
+                          </actualVehicleEquipments>
+                          <SpotRowRef version="any" ref="dd@l2@r03"/>
+                          <SpotColumnRef version="any" ref="dd@l2@c3"/>
+                          <sensorsInSpot>
+                            <SensorInSpot id="dd@deck_2@03C" version="any">
+                              <SpotSensorRef version="any" ref="seat_sensor"/>
+                            </SensorInSpot>
+                          </sensorsInSpot>
+                          <IsByWindow>false</IsByWindow>
+                          <IsByAisle>true</IsByAisle>
+                        </PassengerSpot>
+                        <PassengerSpot id="dd@deck_2@03D" version="any">
+                          <Label>03D</Label>
+                          <Orientation>forwards</Orientation>
+                          <actualVehicleEquipments>
+                            <ActualVehicleEquipment id="dd@deck_2@03D" version="any">
+                              <SeatEquipmentRef version="any" ref="bench_seat"/>
+                            </ActualVehicleEquipment>
+                          </actualVehicleEquipments>
+                          <SpotRowRef version="any" ref="dd@l2@r03"/>
+                          <SpotColumnRef version="any" ref="dd@l2@c4"/>
+                          <sensorsInSpot>
+                            <SensorInSpot id="dd@deck_2@03D" version="any">
+                              <SpotSensorRef version="any" ref="seat_sensor"/>
+                            </SensorInSpot>
+                          </sensorsInSpot>
+                          <IsByWindow>true</IsByWindow>
+                          <IsByAisle>false</IsByAisle>
+                        </PassengerSpot>
+                        <PassengerSpot id="dd@deck_2@04A" version="any">
+                          <Label>04A</Label>
+                          <Orientation>forwards</Orientation>
+                          <actualVehicleEquipments>
+                            <ActualVehicleEquipment id="dd@deck_2@04A" version="any">
+                              <SeatEquipmentRef version="any" ref="bench_seat"/>
+                            </ActualVehicleEquipment>
+                          </actualVehicleEquipments>
+                          <SpotRowRef version="any" ref="dd@l2@r04"/>
+                          <SpotColumnRef version="any" ref="dd@l2@c1"/>
+                          <sensorsInSpot>
+                            <SensorInSpot id="dd@deck_2@04A" version="any">
+                              <SpotSensorRef version="any" ref="seat_sensor"/>
+                            </SensorInSpot>
+                          </sensorsInSpot>
+                          <IsByWindow>true</IsByWindow>
+                          <IsByAisle>false</IsByAisle>
+                        </PassengerSpot>
+                        <PassengerSpot id="dd@deck_2@04B" version="any">
+                          <Label>04B</Label>
+                          <Orientation>forwards</Orientation>
+                          <actualVehicleEquipments>
+                            <ActualVehicleEquipment id="dd@deck_2@04B" version="any">
+                              <SeatEquipmentRef version="any" ref="bench_seat"/>
+                            </ActualVehicleEquipment>
+                          </actualVehicleEquipments>
+                          <SpotRowRef version="any" ref="dd@l2@r04"/>
+                          <SpotColumnRef version="any" ref="dd@l2@c2"/>
+                          <sensorsInSpot>
+                            <SensorInSpot id="dd@deck_2@04B" version="any">
+                              <SpotSensorRef version="any" ref="seat_sensor"/>
+                            </SensorInSpot>
+                          </sensorsInSpot>
+                          <IsByWindow>false</IsByWindow>
+                          <IsByAisle>true</IsByAisle>
+                        </PassengerSpot>
+                        <PassengerSpot id="dd@deck_2@05A" version="any">
+                          <Label>05A</Label>
+                          <Orientation>forwards</Orientation>
+                          <actualVehicleEquipments>
+                            <ActualVehicleEquipment id="dd@deck_2@05A" version="any">
+                              <SeatEquipmentRef version="any" ref="bench_seat"/>
+                            </ActualVehicleEquipment>
+                          </actualVehicleEquipments>
+                          <SpotRowRef version="any" ref="dd@l2@r05"/>
+                          <SpotColumnRef version="any" ref="dd@l2@c1"/>
+                          <sensorsInSpot>
+                            <SensorInSpot id="dd@deck_2@05A" version="any">
+                              <SpotSensorRef version="any" ref="seat_sensor"/>
+                            </SensorInSpot>
+                          </sensorsInSpot>
+                          <IsByWindow>true</IsByWindow>
+                          <IsByAisle>false</IsByAisle>
+                        </PassengerSpot>
+                        <PassengerSpot id="dd@deck_2@05B" version="any">
+                          <Label>05B</Label>
+                          <Orientation>forwards</Orientation>
+                          <actualVehicleEquipments>
+                            <ActualVehicleEquipment id="dd@deck_2@05B" version="any">
+                              <SeatEquipmentRef version="any" ref="bench_seat"/>
+                            </ActualVehicleEquipment>
+                          </actualVehicleEquipments>
+                          <SpotRowRef version="any" ref="dd@l2@r05"/>
+                          <SpotColumnRef version="any" ref="dd@l2@c2"/>
+                          <sensorsInSpot>
+                            <SensorInSpot id="dd@deck_2@05B" version="any">
+                              <SpotSensorRef version="any" ref="seat_sensor"/>
+                            </SensorInSpot>
+                          </sensorsInSpot>
+                          <IsByWindow>false</IsByWindow>
+                          <IsByAisle>true</IsByAisle>
+                        </PassengerSpot>
+                        <PassengerSpot id="dd@deck_2@06A" version="any">
+                          <Label>06A</Label>
+                          <Orientation>forwards</Orientation>
+                          <actualVehicleEquipments>
+                            <ActualVehicleEquipment id="dd@deck_2@06A" version="any">
+                              <SeatEquipmentRef version="any" ref="bench_seat"/>
+                            </ActualVehicleEquipment>
+                          </actualVehicleEquipments>
+                          <SpotRowRef version="any" ref="dd@l2@r06"/>
+                          <SpotColumnRef version="any" ref="dd@l2@c1"/>
+                          <sensorsInSpot>
+                            <SensorInSpot id="dd@deck_2@06A" version="any">
+                              <SpotSensorRef version="any" ref="seat_sensor"/>
+                            </SensorInSpot>
+                          </sensorsInSpot>
+                          <IsByWindow>true</IsByWindow>
+                          <IsByAisle>false</IsByAisle>
+                        </PassengerSpot>
+                        <PassengerSpot id="dd@deck_2@06B" version="any">
+                          <Label>06B</Label>
+                          <Orientation>forwards</Orientation>
+                          <actualVehicleEquipments>
+                            <ActualVehicleEquipment id="dd@deck_2@06B" version="any">
+                              <SeatEquipmentRef version="any" ref="bench_seat"/>
+                            </ActualVehicleEquipment>
+                          </actualVehicleEquipments>
+                          <SpotRowRef version="any" ref="dd@l2@r06"/>
+                          <SpotColumnRef version="any" ref="dd@l2@c2"/>
+                          <sensorsInSpot>
+                            <SensorInSpot id="dd@deck_2@06B" version="any">
+                              <SpotSensorRef version="any" ref="seat_sensor"/>
+                            </SensorInSpot>
+                          </sensorsInSpot>
+                          <IsByWindow>false</IsByWindow>
+                          <IsByAisle>true</IsByAisle>
+                        </PassengerSpot>
+                        <PassengerSpot id="dd@deck_2@06C" version="any">
+                          <Label>06C</Label>
+                          <Orientation>forwards</Orientation>
+                          <actualVehicleEquipments>
+                            <ActualVehicleEquipment id="dd@deck_2@06C" version="any">
+                              <SeatEquipmentRef version="any" ref="bench_seat"/>
+                            </ActualVehicleEquipment>
+                          </actualVehicleEquipments>
+                          <SpotRowRef version="any" ref="dd@l2@r06"/>
+                          <SpotColumnRef version="any" ref="dd@l2@c3"/>
+                          <sensorsInSpot>
+                            <SensorInSpot id="dd@deck_2@06C" version="any">
+                              <SpotSensorRef version="any" ref="seat_sensor"/>
+                            </SensorInSpot>
+                          </sensorsInSpot>
+                          <IsByWindow>false</IsByWindow>
+                          <IsByAisle>true</IsByAisle>
+                        </PassengerSpot>
+                        <PassengerSpot id="dd@deck_2@06D" version="any">
+                          <Label>06D</Label>
+                          <Orientation>forwards</Orientation>
+                          <actualVehicleEquipments>
+                            <ActualVehicleEquipment id="dd@deck_2@06D" version="any">
+                              <SeatEquipmentRef version="any" ref="bench_seat"/>
+                            </ActualVehicleEquipment>
+                          </actualVehicleEquipments>
+                          <SpotRowRef version="any" ref="dd@l2@r06"/>
+                          <SpotColumnRef version="any" ref="dd@l2@c4"/>
+                          <sensorsInSpot>
+                            <SensorInSpot id="dd@deck_2@06D" version="any">
+                              <SpotSensorRef version="any" ref="seat_sensor"/>
+                            </SensorInSpot>
+                          </sensorsInSpot>
+                          <IsByWindow>true</IsByWindow>
+                          <IsByAisle>false</IsByAisle>
+                        </PassengerSpot>
+                        <PassengerSpot id="dd@deck_2@07A" version="any">
+                          <Label>07A</Label>
+                          <Orientation>forwards</Orientation>
+                          <actualVehicleEquipments>
+                            <ActualVehicleEquipment id="dd@deck_2@07A" version="any">
+                              <SeatEquipmentRef version="any" ref="bench_seat"/>
+                            </ActualVehicleEquipment>
+                          </actualVehicleEquipments>
+                          <SpotRowRef version="any" ref="dd@l2@r07"/>
+                          <SpotColumnRef version="any" ref="dd@l2@c1"/>
+                          <sensorsInSpot>
+                            <SensorInSpot id="dd@deck_2@07A" version="any">
+                              <SpotSensorRef version="any" ref="seat_sensor"/>
+                            </SensorInSpot>
+                          </sensorsInSpot>
+                          <IsByWindow>true</IsByWindow>
+                          <IsByAisle>false</IsByAisle>
+                        </PassengerSpot>
+                        <PassengerSpot id="dd@deck_2@07B" version="any">
+                          <Label>07B</Label>
+                          <Orientation>forwards</Orientation>
+                          <actualVehicleEquipments>
+                            <ActualVehicleEquipment id="dd@deck_2@07B" version="any">
+                              <SeatEquipmentRef version="any" ref="bench_seat"/>
+                            </ActualVehicleEquipment>
+                          </actualVehicleEquipments>
+                          <SpotRowRef version="any" ref="dd@l2@r07"/>
+                          <SpotColumnRef version="any" ref="dd@l2@c2"/>
+                          <sensorsInSpot>
+                            <SensorInSpot id="dd@deck_2@07B" version="any">
+                              <SpotSensorRef version="any" ref="seat_sensor"/>
+                            </SensorInSpot>
+                          </sensorsInSpot>
+                          <IsByWindow>false</IsByWindow>
+                          <IsByAisle>true</IsByAisle>
+                        </PassengerSpot>
+                        <PassengerSpot id="dd@deck_2@07C" version="any">
+                          <Label>07C</Label>
+                          <Orientation>forwards</Orientation>
+                          <actualVehicleEquipments>
+                            <ActualVehicleEquipment id="dd@deck_2@07C" version="any">
+                              <SeatEquipmentRef version="any" ref="bench_seat"/>
+                            </ActualVehicleEquipment>
+                          </actualVehicleEquipments>
+                          <SpotRowRef version="any" ref="dd@l2@r07"/>
+                          <SpotColumnRef version="any" ref="dd@l2@c3"/>
+                          <sensorsInSpot>
+                            <SensorInSpot id="dd@deck_2@07C" version="any">
+                              <SpotSensorRef version="any" ref="seat_sensor"/>
+                            </SensorInSpot>
+                          </sensorsInSpot>
+                          <IsByWindow>false</IsByWindow>
+                          <IsByAisle>true</IsByAisle>
+                        </PassengerSpot>
+                        <PassengerSpot id="dd@deck_2@07D" version="any">
+                          <Label>07D</Label>
+                          <Orientation>forwards</Orientation>
+                          <actualVehicleEquipments>
+                            <ActualVehicleEquipment id="dd@deck_2@07D" version="any">
+                              <SeatEquipmentRef version="any" ref="bench_seat"/>
+                            </ActualVehicleEquipment>
+                          </actualVehicleEquipments>
+                          <SpotRowRef version="any" ref="dd@l2@r07"/>
+                          <SpotColumnRef version="any" ref="dd@l2@c4"/>
+                          <sensorsInSpot>
+                            <SensorInSpot id="dd@deck_2@07D" version="any">
+                              <SpotSensorRef version="any" ref="seat_sensor"/>
+                            </SensorInSpot>
+                          </sensorsInSpot>
+                          <IsByWindow>true</IsByWindow>
+                          <IsByAisle>false</IsByAisle>
+                        </PassengerSpot>
+                        <PassengerSpot id="dd@deck_2@08A" version="any">
+                          <Label>08A</Label>
+                          <Orientation>forwards</Orientation>
+                          <actualVehicleEquipments>
+                            <ActualVehicleEquipment id="dd@deck_2@08A" version="any">
+                              <SeatEquipmentRef version="any" ref="bench_seat"/>
+                            </ActualVehicleEquipment>
+                          </actualVehicleEquipments>
+                          <SpotRowRef version="any" ref="dd@l2@r08"/>
+                          <SpotColumnRef version="any" ref="dd@l2@c1"/>
+                          <sensorsInSpot>
+                            <SensorInSpot id="dd@deck_2@08A" version="any">
+                              <SpotSensorRef version="any" ref="seat_sensor"/>
+                            </SensorInSpot>
+                          </sensorsInSpot>
+                          <IsByWindow>true</IsByWindow>
+                          <IsByAisle>false</IsByAisle>
+                        </PassengerSpot>
+                        <PassengerSpot id="dd@deck_2@08B" version="any">
+                          <Label>08B</Label>
+                          <Orientation>forwards</Orientation>
+                          <actualVehicleEquipments>
+                            <ActualVehicleEquipment id="dd@deck_2@08B" version="any">
+                              <SeatEquipmentRef version="any" ref="bench_seat"/>
+                            </ActualVehicleEquipment>
+                          </actualVehicleEquipments>
+                          <SpotRowRef version="any" ref="dd@l2@r08"/>
+                          <SpotColumnRef version="any" ref="dd@l2@c2"/>
+                          <sensorsInSpot>
+                            <SensorInSpot id="dd@deck_2@08B" version="any">
+                              <SpotSensorRef version="any" ref="seat_sensor"/>
+                            </SensorInSpot>
+                          </sensorsInSpot>
+                          <IsByWindow>false</IsByWindow>
+                          <IsByAisle>true</IsByAisle>
+                        </PassengerSpot>
+                        <PassengerSpot id="dd@deck_2@08C" version="any">
+                          <Label>08C</Label>
+                          <Orientation>forwards</Orientation>
+                          <actualVehicleEquipments>
+                            <ActualVehicleEquipment id="dd@deck_2@08C" version="any">
+                              <SeatEquipmentRef version="any" ref="bench_seat"/>
+                            </ActualVehicleEquipment>
+                          </actualVehicleEquipments>
+                          <SpotRowRef version="any" ref="dd@l2@r08"/>
+                          <SpotColumnRef version="any" ref="dd@l2@c3"/>
+                          <sensorsInSpot>
+                            <SensorInSpot id="dd@deck_2@08C" version="any">
+                              <SpotSensorRef version="any" ref="seat_sensor"/>
+                            </SensorInSpot>
+                          </sensorsInSpot>
+                          <IsByWindow>false</IsByWindow>
+                          <IsByAisle>true</IsByAisle>
+                        </PassengerSpot>
+                        <PassengerSpot id="dd@deck_2@08D" version="any">
+                          <Label>08D</Label>
+                          <Orientation>forwards</Orientation>
+                          <actualVehicleEquipments>
+                            <ActualVehicleEquipment id="dd@deck_2@08D" version="any">
+                              <SeatEquipmentRef version="any" ref="bench_seat"/>
+                            </ActualVehicleEquipment>
+                          </actualVehicleEquipments>
+                          <SpotRowRef version="any" ref="dd@l2@r08"/>
+                          <SpotColumnRef version="any" ref="dd@l2@c4"/>
+                          <sensorsInSpot>
+                            <SensorInSpot id="dd@deck_2@08D" version="any">
+                              <SpotSensorRef version="any" ref="seat_sensor"/>
+                            </SensorInSpot>
+                          </sensorsInSpot>
+                          <IsByWindow>true</IsByWindow>
+                          <IsByAisle>false</IsByAisle>
+                        </PassengerSpot>
+                        <PassengerSpot id="dd@deck_2@09A" version="any">
+                          <Label>09A</Label>
+                          <Orientation>forwards</Orientation>
+                          <actualVehicleEquipments>
+                            <ActualVehicleEquipment id="dd@deck_2@09A" version="any">
+                              <SeatEquipmentRef version="any" ref="bench_seat"/>
+                            </ActualVehicleEquipment>
+                          </actualVehicleEquipments>
+                          <SpotRowRef version="any" ref="dd@l2@r09"/>
+                          <SpotColumnRef version="any" ref="dd@l2@c1"/>
+                          <sensorsInSpot>
+                            <SensorInSpot id="dd@deck_2@09A" version="any">
+                              <SpotSensorRef version="any" ref="seat_sensor"/>
+                            </SensorInSpot>
+                          </sensorsInSpot>
+                          <IsByWindow>true</IsByWindow>
+                          <IsByAisle>false</IsByAisle>
+                        </PassengerSpot>
+                        <PassengerSpot id="dd@deck_2@09B" version="any">
+                          <Label>09B</Label>
+                          <Orientation>forwards</Orientation>
+                          <actualVehicleEquipments>
+                            <ActualVehicleEquipment id="dd@deck_2@09B" version="any">
+                              <SeatEquipmentRef version="any" ref="bench_seat"/>
+                            </ActualVehicleEquipment>
+                          </actualVehicleEquipments>
+                          <SpotRowRef version="any" ref="dd@l2@r09"/>
+                          <SpotColumnRef version="any" ref="dd@l2@c2"/>
+                          <sensorsInSpot>
+                            <SensorInSpot id="dd@deck_2@09B" version="any">
+                              <SpotSensorRef version="any" ref="seat_sensor"/>
+                            </SensorInSpot>
+                          </sensorsInSpot>
+                          <IsByWindow>false</IsByWindow>
+                          <IsByAisle>true</IsByAisle>
+                        </PassengerSpot>
+                        <PassengerSpot id="dd@deck_2@09C" version="any">
+                          <Label>09C</Label>
+                          <Orientation>forwards</Orientation>
+                          <actualVehicleEquipments>
+                            <ActualVehicleEquipment id="dd@deck_2@09C" version="any">
+                              <SeatEquipmentRef version="any" ref="bench_seat"/>
+                            </ActualVehicleEquipment>
+                          </actualVehicleEquipments>
+                          <SpotRowRef version="any" ref="dd@l2@r09"/>
+                          <SpotColumnRef version="any" ref="dd@l2@c3"/>
+                          <sensorsInSpot>
+                            <SensorInSpot id="dd@deck_2@09C" version="any">
+                              <SpotSensorRef version="any" ref="seat_sensor"/>
+                            </SensorInSpot>
+                          </sensorsInSpot>
+                          <IsByWindow>false</IsByWindow>
+                          <IsByAisle>true</IsByAisle>
+                        </PassengerSpot>
+                        <PassengerSpot id="dd@deck_2@09D" version="any">
+                          <Label>09D</Label>
+                          <Orientation>forwards</Orientation>
+                          <actualVehicleEquipments>
+                            <ActualVehicleEquipment id="dd@deck_2@09D" version="any">
+                              <SeatEquipmentRef version="any" ref="bench_seat"/>
+                            </ActualVehicleEquipment>
+                          </actualVehicleEquipments>
+                          <SpotRowRef version="any" ref="dd@l2@r09"/>
+                          <SpotColumnRef version="any" ref="dd@l2@c4"/>
+                          <sensorsInSpot>
+                            <SensorInSpot id="dd@deck_2@09D" version="any">
+                              <SpotSensorRef version="any" ref="seat_sensor"/>
+                            </SensorInSpot>
+                          </sensorsInSpot>
+                          <IsByWindow>true</IsByWindow>
+                          <IsByAisle>false</IsByAisle>
+                        </PassengerSpot>
+                        <PassengerSpot id="dd@deck_2@10A" version="any">
+                          <Label>10A</Label>
+                          <Orientation>forwards</Orientation>
+                          <actualVehicleEquipments>
+                            <ActualVehicleEquipment id="dd@deck_2@10A" version="any">
+                              <SeatEquipmentRef version="any" ref="bench_seat"/>
+                            </ActualVehicleEquipment>
+                          </actualVehicleEquipments>
+                          <SpotRowRef version="any" ref="dd@l2@r10"/>
+                          <SpotColumnRef version="any" ref="dd@l2@c1"/>
+                          <sensorsInSpot>
+                            <SensorInSpot id="dd@deck_2@10A" version="any">
+                              <SpotSensorRef version="any" ref="seat_sensor"/>
+                            </SensorInSpot>
+                          </sensorsInSpot>
+                          <IsByWindow>true</IsByWindow>
+                          <IsByAisle>false</IsByAisle>
+                        </PassengerSpot>
+                        <PassengerSpot id="dd@deck_2@10B" version="any">
+                          <Label>10B</Label>
+                          <Orientation>forwards</Orientation>
+                          <actualVehicleEquipments>
+                            <ActualVehicleEquipment id="dd@deck_2@10B" version="any">
+                              <SeatEquipmentRef version="any" ref="bench_seat"/>
+                            </ActualVehicleEquipment>
+                          </actualVehicleEquipments>
+                          <SpotRowRef version="any" ref="dd@l2@r10"/>
+                          <SpotColumnRef version="any" ref="dd@l2@c2"/>
+                          <sensorsInSpot>
+                            <SensorInSpot id="dd@deck_2@10B" version="any">
+                              <SpotSensorRef version="any" ref="seat_sensor"/>
+                            </SensorInSpot>
+                          </sensorsInSpot>
+                          <IsByWindow>false</IsByWindow>
+                          <IsByAisle>false</IsByAisle>
+                          <IsBetweenSeats>true</IsBetweenSeats>
+                        </PassengerSpot>
+                        <PassengerSpot id="dd@deck_2@10E" version="any">
+                          <Label>10E</Label>
+                          <Orientation>forwards</Orientation>
+                          <actualVehicleEquipments>
+                            <ActualVehicleEquipment id="dd@deck_2@10E" version="any">
+                              <SeatEquipmentRef version="any" ref="bench_seat"/>
+                            </ActualVehicleEquipment>
+                          </actualVehicleEquipments>
+                          <SpotRowRef version="any" ref="dd@l2@r10"/>
+                          <SpotColumnRef version="any" ref="dd@l2@c5"/>
+                          <sensorsInSpot>
+                            <SensorInSpot id="dd@deck_2@10E" version="any">
+                              <SpotSensorRef version="any" ref="seat_sensor"/>
+                            </SensorInSpot>
+                          </sensorsInSpot>
+                          <IsByWindow>false</IsByWindow>
+                          <IsByAisle>false</IsByAisle>
+                          <IsBetweenSeats>true</IsBetweenSeats>
+                          <IsFacingAisle>true</IsFacingAisle>
+                        </PassengerSpot>
+                        <PassengerSpot id="dd@deck_2@10C" version="any">
+                          <Label>10C</Label>
+                          <Orientation>forwards</Orientation>
+                          <actualVehicleEquipments>
+                            <ActualVehicleEquipment id="dd@deck_2@10C" version="any">
+                              <SeatEquipmentRef version="any" ref="bench_seat"/>
+                            </ActualVehicleEquipment>
+                          </actualVehicleEquipments>
+                          <SpotRowRef version="any" ref="dd@l2@r10"/>
+                          <SpotColumnRef version="any" ref="dd@l2@c3"/>
+                          <sensorsInSpot>
+                            <SensorInSpot id="dd@deck_2@10C" version="any">
+                              <SpotSensorRef version="any" ref="seat_sensor"/>
+                            </SensorInSpot>
+                          </sensorsInSpot>
+                          <IsByWindow>false</IsByWindow>
+                          <IsByAisle>false</IsByAisle>
+                          <IsBetweenSeats>true</IsBetweenSeats>
+                        </PassengerSpot>
+                        <PassengerSpot id="dd@deck_2@10D" version="any">
+                          <Label>10D</Label>
+                          <Orientation>forwards</Orientation>
+                          <actualVehicleEquipments>
+                            <ActualVehicleEquipment id="dd@deck_2@10D" version="any">
+                              <SeatEquipmentRef version="any" ref="bench_seat"/>
+                            </ActualVehicleEquipment>
+                          </actualVehicleEquipments>
+                          <SpotRowRef version="any" ref="dd@l2@r10"/>
+                          <SpotColumnRef version="any" ref="dd@l2@c4"/>
+                          <sensorsInSpot>
+                            <SensorInSpot id="dd@deck_2@10D" version="any">
+                              <SpotSensorRef version="any" ref="seat_sensor"/>
+                            </SensorInSpot>
+                          </sensorsInSpot>
+                          <IsByWindow>true</IsByWindow>
+                          <IsByAisle>false</IsByAisle>
+                        </PassengerSpot>
+                      </passengerSpots>
+                    </PassengerSpace>
+                  </deckSpaces>
+                  <spotRows>
+                    <SpotRow id="dd@l2@r01" version="any">
+                      <Label>Row 1</Label>
+                    </SpotRow>
+                    <SpotRow id="dd@l2@r02" version="any">
+                      <Label>Row 2</Label>
+                    </SpotRow>
+                    <SpotRow id="dd@l2@r03" version="any">
+                      <Label>Row 3</Label>
+                    </SpotRow>
+                    <SpotRow id="dd@l2@r04" version="any">
+                      <Label>Row 4</Label>
+                    </SpotRow>
+                    <SpotRow id="dd@l2@r05" version="any">
+                      <Label>Row 5</Label>
+                    </SpotRow>
+                    <SpotRow id="dd@l2@r06" version="any">
+                      <Label>Row 6</Label>
+                    </SpotRow>
+                    <SpotRow id="dd@l2@r07" version="any">
+                      <Label>Row </Label>
+                    </SpotRow>
+                    <SpotRow id="dd@l2@r08" version="any">
+                      <Label>Row 8</Label>
+                    </SpotRow>
+                    <SpotRow id="dd@l2@r09" version="any">
+                      <Label>Row 9</Label>
+                    </SpotRow>
+                    <SpotRow id="dd@l2@r10" version="any">
+                      <Label>Row 10</Label>
+                    </SpotRow>
+                  </spotRows>
+                  <spotColumns>
+                    <SpotColumn id="dd@l2@c1" version="any">
+                      <Label>Column A</Label>
+                    </SpotColumn>
+                    <SpotColumn id="dd@l2@c2" version="any">
+                      <Label>Column B</Label>
+                    </SpotColumn>
+                    <SpotColumn id="dd@l2@c3" version="any">
+                      <Label>Column C</Label>
+                    </SpotColumn>
+                    <SpotColumn id="dd@l2@c4" version="any">
+                      <Label>Column D</Label>
+                    </SpotColumn>
+                    <SpotColumn id="dd@l2@c5" version="any">
+                      <Label>Column E</Label>
+                    </SpotColumn>
+                  </spotColumns>
+                </Deck>
+              </decks>
+            </DeckPlan>
+          </deckPlans>
+          <schematicMaps>
+            <SchematicMap id="dd" version="any">
+              <Name>Basic Elements for  map of bus</Name>
+              <ImageUri>http:erebus.eu/plans/double_decker_floor_plan</ImageUri>
+              <members>
+                <SchematicMapMember id="dd@deck_1@" version="any">
+                  <Name>Bottom Deck</Name>
+                  <DeckRef version="any" ref="dd@deck_1"/>
+                </SchematicMapMember>
+                <SchematicMapMember id="dd@deck_1@front_entrance" version="any">
+                  <Name>Forward Entrance</Name>
+                  <PassengerEntranceRef version="any" ref="dd@deck_1@front"/>
+                </SchematicMapMember>
+                <SchematicMapMember id="dd@deck_1@rear_entrance" version="any">
+                  <Name>Rear Entrance</Name>
+                  <PassengerEntranceRef version="any" ref="dd@deck_1@rear"/>
+                </SchematicMapMember>
+                <SchematicMapMember id="dd@deck_1@stairs" version="any">
+                  <Name>Stairs </Name>
+                  <PassengerEntranceRef version="any" ref="dd@deck_1@stairs"/>
+                </SchematicMapMember>
+                <SchematicMapMember id="dd@deck_2@" version="any">
+                  <Name>Top Deck</Name>
+                  <DeckRef version="any" ref="dd@deck_2"/>
+                </SchematicMapMember>
+              </members>
+            </SchematicMap>
+          </schematicMaps>
+        </ResourceFrame>
+        <ServiceFrame id="mb:deck_plan_example" version="1.0" responsibilitySetRef="mb:vehicle_data">
+          <Name>Deck Plan  Assignment   Example</Name>
+          <Description>This is an example showing how one might assign a Deck Entrance to a journey so as to state which entrance will be at which point on teh platform .  More sense for a train of ferry .</Description>
+          <stopAssignments>
+            <PassengerStopAssignment id="sj001a-1" version="any">
+              <Name>To a particalr stopt</Name>
+              <ScheduledStopPointRef ref="Gotham_bus_station" versionRef="EXTERNAL"/>
+              <StopPlaceRef ref="Gotham_bus" versionRef="EXTERNAL"/>
+              <QuayRef ref="Gotham_bus@P1" versionRef="EXTERNAL"/>
+              <BoardingPositionRef ref="Gotham_bus@P1@A" versionRef="EXTERNAL"/>
+              <trainElements>
+                <TrainStopAssignment id="sj001a-1" version="any">
+                  <BoardingUse>true</BoardingUse>
+                  <AlightingUse>false</AlightingUse>
+                  <PositionOfTrainElement>1</PositionOfTrainElement>
+                  <BoardingPositionRef ref="Gotham_bus@P1@A" versionRef="EXTERNAL"/>
+                  <EntranceToVehicle>Board at front</EntranceToVehicle>
+                  <deckEntranceAssignments>
+                    <DeckEntranceAssignment id="sj001a@front" version="any">
+                      <PassengerEntranceRef version="any" ref="dd@deck_1@front"/>
+                    </DeckEntranceAssignment>
+                  </deckEntranceAssignments>
+                </TrainStopAssignment>
+                <TrainStopAssignment id="sj001a-2" version="any">
+                  <BoardingUse>false</BoardingUse>
+                  <AlightingUse>true</AlightingUse>
+                  <PositionOfTrainElement>1</PositionOfTrainElement>
+                  <BoardingPositionRef ref="Gotham_bus@P1@B" versionRef="EXTERNAL"/>
+                  <EntranceToVehicle>exit  at rear</EntranceToVehicle>
+                  <deckEntranceAssignments>
+                    <DeckEntranceAssignment id="sj001a@rear" version="any">
+                      <PassengerEntranceRef version="any" ref="dd@deck_1@rear"/>
+                    </DeckEntranceAssignment>
+                  </deckEntranceAssignments>
+                </TrainStopAssignment>
+              </trainElements>
+            </PassengerStopAssignment>
+          </stopAssignments>
+        </ServiceFrame>
+        <TimetableFrame id="mb:deck_plan_example" version="1.0" responsibilitySetRef="mb:vehicle_data">
+          <Name>Deck Plan    Example</Name>
+          <Description>This is an example showing how one might assign a deck plan to a journey.</Description>
+          <vehicleJourneys>
+            <ServiceJourney id="sj001" version="any">
+              <DepartureTime>10:10:00</DepartureTime>
+              <dayTypes>
+                <DayTypeRef ref="weekday" versionRef="EXTERNAL"/>
+              </dayTypes>
+              <ServicePatternRef ref="r123" versionRef="EXTERNAL"/>
+              <VehicleTypeRef version="any" ref="double_decker"/>
+              <parts>
+                <JourneyPart id="sj001@a" version="any">
+                  <Description>In to centre </Description>
+                  <MainPartRef version="any" ref="sj001@a"/>
+                  <FromStopPointRef ref="stop001" versionRef="EXTERNAL"/>
+                  <ToStopPointRef ref="stop015" versionRef="EXTERNAL"/>
+                  <StartTime>10:10:00</StartTime>
+                  <EndTime>10:30:00</EndTime>
+                </JourneyPart>
+                <JourneyPart id="sj001@b" version="any">
+                  <Description>Across centre - doors open </Description>
+                  <MainPartRef version="any" ref="sj001@a"/>
+                  <FromStopPointRef ref="stop015" versionRef="EXTERNAL"/>
+                  <ToStopPointRef ref="stop021" versionRef="EXTERNAL"/>
+                  <StartTime>10:31:00</StartTime>
+                  <EndTime>10:50:00</EndTime>
+                </JourneyPart>
+              </parts>
+            </ServiceJourney>
+          </vehicleJourneys>
+          <deckPlanAssignments>
+            <DeckPlanAssignment id="sj001a-1" version="any">
+              <Name>Assign double decker bus to Journey - doors shut</Name>
+              <DeckPlanRef version="any" ref="double_decker_bus"/>
+              <VehicleTypeRef version="any" ref="double_decker"/>
+              <ServiceJourneyRef version="any" ref="sj001"/>
+              <JourneyPartRef version="any" ref="sj001@a"/>
+            </DeckPlanAssignment>
+            <DeckPlanAssignment id="sj001b-2" version="any">
+              <Name>Assign double decker bus to Journey - doors open</Name>
+              <DeckPlanRef ref="double_decker_bus_ALTERNATIVE_CONFIG" versionRef="EXTERNAL"/>
+              <VehicleTypeRef version="any" ref="double_decker"/>
+              <ServiceJourneyRef version="any" ref="sj001"/>
+              <JourneyPartRef version="any" ref="sj001@b"/>
+            </DeckPlanAssignment>
+          </deckPlanAssignments>
+          <vehicleJourneyStopAssignments>
+            <VehicleJourneyStopAssignment id="sj001a-1" version="any">
+              <Name>Ties  a STOP ASSIGNMENT to a specific  VEHICLE JOURNEY  </Name>
+              <VehicleJourneyRef version="any" ref="sj001"/>
+              <PassengerStopAssignmentRef version="any" ref="sj001a-1"/>
+            </VehicleJourneyStopAssignment>
+          </vehicleJourneyStopAssignments>
+        </TimetableFrame>
+      </frames>
+    </CompositeFrame>
+  </dataObjects>
+</PublicationDelivery>
+

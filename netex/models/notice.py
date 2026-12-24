@@ -1,6 +1,6 @@
 from __future__ import annotations
 
-from dataclasses import dataclass
+from dataclasses import dataclass, field
 
 from .notice_version_structure import NoticeVersionStructure
 
@@ -11,3 +11,9 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 class Notice(NoticeVersionStructure):
     class Meta:
         namespace = "http://www.netex.org.uk/netex"
+
+    id: str = field(
+        metadata={
+            "type": "Attribute",
+        }
+    )

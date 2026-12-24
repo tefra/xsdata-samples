@@ -29,3 +29,8 @@ class ObservedPassingTime(ObservedPassingTimeVersionedChildStructure):
             "type": "Ignore",
         },
     )
+    id: str = field(
+        metadata={
+            "type": "Attribute",
+        }
+    )

@@ -31,7 +31,9 @@ obj = PublicationDelivery(
     ),
     publication_refresh_interval=XmlDuration("PT5M0S"),
     description=MultilingualString(
-        value='OPK Example - exchange of just the delays for a previously exchanged site. '
+        content=[
+            'OPK Example - exchange of just the delays for a previously exchanged site. ',
+        ]
     ),
     data_objects=DataObjectsRelStructure(
         choice=[
@@ -44,13 +46,21 @@ obj = PublicationDelivery(
                             id='naptPoi_data',
                             xmlns='naptPoi',
                             xmlns_url='http://www.naptan.org.uk/pois',
-                            description='UK NaPTAN POIs'
+                            description=MultilingualString(
+                                content=[
+                                    'UK NaPTAN POIs',
+                                ]
+                            )
                         ),
                         Codespace(
                             id='oda_data',
                             xmlns='oda',
                             xmlns_url='http://www.oda.org.uk/data/',
-                            description='data from Olympica Developmnet Authority'
+                            description=MultilingualString(
+                                content=[
+                                    'data from Olympica Developmnet Authority',
+                                ]
+                            )
                         ),
                     ]
                 ),

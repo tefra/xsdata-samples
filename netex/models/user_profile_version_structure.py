@@ -131,6 +131,14 @@ class UserProfileVersionStructure(UsageParameterVersionStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
+    types_of_proof_accepted_ref: TypesOfProofRefsRelStructure | None = field(
+        default=None,
+        metadata={
+            "name": "typesOfProofAcceptedRef",
+            "type": "Element",
+            "namespace": "http://www.netex.org.uk/netex",
+        },
+    )
     discount_basis: DiscountBasisEnumeration | None = field(
         default=None,
         metadata={

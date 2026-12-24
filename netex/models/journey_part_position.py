@@ -29,3 +29,8 @@ class JourneyPartPosition(JourneyPartPositionVersionedChildStructure):
             "type": "Ignore",
         },
     )
+    id: str = field(
+        metadata={
+            "type": "Attribute",
+        }
+    )

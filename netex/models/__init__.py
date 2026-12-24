@@ -79,16 +79,14 @@ from .abstract_subscription_structure import AbstractSubscriptionStructure
 from .abstract_surface import AbstractSurface
 from .abstract_surface_type import AbstractSurfaceType
 from .abstract_tracked_request import AbstractTrackedRequest
-from .accepted_driver_permit import AcceptedDriverPermit
 from .accepted_driver_permit_ref import AcceptedDriverPermitRef
 from .accepted_driver_permit_ref_structure import (
     AcceptedDriverPermitRefStructure,
 )
-from .accepted_driver_permit_version_structure import (
-    AcceptedDriverPermitVersionStructure,
-)
 from .accepted_driver_permits_rel_structure import (
+    AcceptedDriverPermit,
     AcceptedDriverPermitsRelStructure,
+    AcceptedDriverPermitVersionStructure,
 )
 from .access import Access
 from .access_end_structure import AccessEndStructure
@@ -100,6 +98,8 @@ from .access_facility import AccessFacility
 from .access_facility_enumeration import AccessFacilityEnumeration
 from .access_facility_list import AccessFacilityList
 from .access_feature_enumeration import AccessFeatureEnumeration
+from .access_leg_ref import AccessLegRef
+from .access_leg_ref_structure import AccessLegRefStructure
 from .access_mode import AccessMode
 from .access_mode_enumeration import AccessModeEnumeration
 from .access_not_allowed_error import AccessNotAllowedError
@@ -116,8 +116,8 @@ from .access_right_in_product_versioned_child_structure import (
     AccessRightInProductVersionedChildStructure,
 )
 from .access_right_parameter_assignment import AccessRightParameterAssignment
-from .access_right_parameter_assignment_abstract import (
-    AccessRightParameterAssignmentAbstract,
+from .access_right_parameter_assignment_dummy import (
+    AccessRightParameterAssignmentDummy,
 )
 from .access_right_parameter_assignment_ref_structure import (
     AccessRightParameterAssignmentRefStructure,
@@ -241,7 +241,7 @@ from .activation_links_in_frame_rel_structure import (
 )
 from .activation_means_enumeration import ActivationMeansEnumeration
 from .activation_point import ActivationPoint
-from .activation_point_abstract import ActivationPointAbstract
+from .activation_point_dummy import ActivationPointDummy
 from .activation_point_ref import ActivationPointRef
 from .activation_point_ref_structure import ActivationPointRefStructure
 from .activation_point_version_structure import ActivationPointVersionStructure
@@ -252,6 +252,9 @@ from .activation_type_refs_rel_structure import ActivationTypeRefsRelStructure
 from .actual_vehicle_equipment import ActualVehicleEquipment
 from .actual_vehicle_equipment_version_structure import (
     ActualVehicleEquipmentVersionStructure,
+)
+from .actual_vehicle_equipments_rel_structure import (
+    ActualVehicleEquipmentsRelStructure,
 )
 from .additional_driver_option import AdditionalDriverOption
 from .additional_driver_option_ref import AdditionalDriverOptionRef
@@ -273,7 +276,7 @@ from .addressable_place_version_structure import (
     AddressablePlaceVersionStructure,
 )
 from .addresses_in_frame_rel_structure import AddressesInFrameRelStructure
-from .administrative_zone_abstract import AdministrativeZoneAbstract
+from .administrative_zone_dummy import AdministrativeZoneDummy
 from .administrative_zone_ref import AdministrativeZoneRef
 from .administrative_zone_ref_structure import AdministrativeZoneRefStructure
 from .administrative_zone_refs_rel_structure import (
@@ -303,11 +306,17 @@ from .all_operators_ref import AllOperatorsRef
 from .all_operators_ref_structure import AllOperatorsRefStructure
 from .all_organisations_ref import AllOrganisationsRef
 from .all_organisations_ref_structure import AllOrganisationsRefStructure
+from .all_public_transport_modes_enumeration import (
+    AllPublicTransportModesEnumeration,
+)
 from .all_public_transport_organisations_ref import (
     AllPublicTransportOrganisationsRef,
 )
 from .all_public_transport_organisations_ref_structure import (
     AllPublicTransportOrganisationsRefStructure,
+)
+from .all_road_vehicle_category_enumeration import (
+    AllRoadVehicleCategoryEnumeration,
 )
 from .all_submode_structure import AllSubmodeStructure
 from .all_transport_organisations_ref import AllTransportOrganisationsRef
@@ -315,9 +324,6 @@ from .all_transport_organisations_ref_structure import (
     AllTransportOrganisationsRefStructure,
 )
 from .all_vehicle_modes import AllVehicleModes
-from .all_vehicle_modes_of_transport_enumeration import (
-    AllVehicleModesOfTransportEnumeration,
-)
 from .allowed_line_direction import AllowedLineDirection
 from .allowed_line_direction_ref import AllowedLineDirectionRef
 from .allowed_line_direction_ref_structure import (
@@ -338,9 +344,11 @@ from .allowed_resource_usage_exceeded_error import (
 from .allowed_resource_usage_exceeded_error_structure import (
     AllowedResourceUsageExceededErrorStructure,
 )
+from .alternative_mode_leg_ref import AlternativeModeLegRef
+from .alternative_mode_leg_ref_structure import AlternativeModeLegRefStructure
 from .alternative_mode_of_operation import AlternativeModeOfOperation
-from .alternative_mode_of_operation_abstract import (
-    AlternativeModeOfOperationAbstract,
+from .alternative_mode_of_operation_dummy import (
+    AlternativeModeOfOperationDummy,
 )
 from .alternative_mode_of_operation_ref import AlternativeModeOfOperationRef
 from .alternative_mode_of_operation_ref_structure import (
@@ -375,12 +383,12 @@ from .amount_of_price_unit_refs_rel_structure import (
     AmountOfPriceUnitRefsRelStructure,
 )
 from .arrival_structure import ArrivalStructure
-from .assignment_1 import Assignment1
-from .assignment_2 import Assignment2
+from .assignment import Assignment
+from .assignment_dummy import AssignmentDummy
 from .assignment_ref import AssignmentRef
 from .assignment_ref_structure import AssignmentRefStructure
-from .assignment_version_structure_1 import AssignmentVersionStructure1
-from .assignment_version_structure_2 import AssignmentVersionStructure2
+from .assignment_version_structure import AssignmentVersionStructure
+from .assignment_version_structure_dummy import AssignmentVersionStructureDummy
 from .assistance_availability_enumeration import (
     AssistanceAvailabilityEnumeration,
 )
@@ -444,6 +452,11 @@ from .beacon_point_ref_structure import BeaconPointRefStructure
 from .beacon_point_version_structure import BeaconPointVersionStructure
 from .beacon_protocol_enumeration import BeaconProtocolEnumeration
 from .beacon_type_enumeration import BeaconTypeEnumeration
+from .bed_equipment import BedEquipment
+from .bed_equipment_ref import BedEquipmentRef
+from .bed_equipment_ref_structure import BedEquipmentRefStructure
+from .bed_equipment_version_structure import BedEquipmentVersionStructure
+from .bed_type_enumeration import BedTypeEnumeration
 from .berth_facility import BerthFacility
 from .berth_facility_enumeration import BerthFacilityEnumeration
 from .beyond_data_horizon import BeyondDataHorizon
@@ -466,6 +479,7 @@ from .block_part_version_structure import BlockPartVersionStructure
 from .block_parts_rel_structure import BlockPartsRelStructure
 from .block_ref import BlockRef
 from .block_ref_structure import BlockRefStructure
+from .block_refs_rel_structure import BlockRefsRelStructure
 from .block_version_structure import BlockVersionStructure
 from .blocks_in_frame_rel_structure import BlocksInFrameRelStructure
 from .boarding_permission import BoardingPermission
@@ -483,8 +497,22 @@ from .boarding_position_version_structure import (
 from .boarding_positions_rel_structure import BoardingPositionsRelStructure
 from .bollard_crossing_enumeration import BollardCrossingEnumeration
 from .booking_access_enumeration import BookingAccessEnumeration
+from .booking_arrangement import BookingArrangement
+from .booking_arrangement_ref import BookingArrangementRef
+from .booking_arrangement_ref_structure import BookingArrangementRefStructure
+from .booking_arrangement_version_structure import (
+    BookingArrangementVersionStructure,
+)
+from .booking_arrangements_in_frame_rel_structure import (
+    BookingArrangementsInFrameRelStructure,
+)
+from .booking_arrangements_rel_structure import BookingArrangementsRelStructure
 from .booking_arrangements_structure import BookingArrangementsStructure
 from .booking_charge_type_enumeration import BookingChargeTypeEnumeration
+from .booking_debit import BookingDebit
+from .booking_debit_ref import BookingDebitRef
+from .booking_debit_ref_structure import BookingDebitRefStructure
+from .booking_debit_version_structure import BookingDebitVersionStructure
 from .booking_method_enumeration import BookingMethodEnumeration
 from .booking_policy import BookingPolicy
 from .booking_policy_ref import BookingPolicyRef
@@ -510,7 +538,8 @@ from .branding_version_structure import BrandingVersionStructure
 from .bus_submode import BusSubmode
 from .bus_submode_enumeration import BusSubmodeEnumeration
 from .call import Call
-from .call_abstract import CallAbstract
+from .call_ref import CallRef
+from .call_ref_structure import CallRefStructure
 from .call_versioned_child_structure import CallVersionedChildStructure
 from .calls_rel_structure import CallsRelStructure
 from .cancelling import Cancelling
@@ -581,24 +610,13 @@ from .catering_service_enumeration import CateringServiceEnumeration
 from .catering_service_ref import CateringServiceRef
 from .catering_service_ref_structure import CateringServiceRefStructure
 from .catering_service_version_structure import CateringServiceVersionStructure
-from .cell_abstract import CellAbstract
+from .cell_dummy import CellDummy
 from .cell_price_structure import CellPriceStructure
 from .cell_ref import CellRef
-from .cell_ref_abstract import CellRefAbstract
+from .cell_ref_dummy import CellRefDummy
 from .cell_ref_structure import CellRefStructure
 from .cell_refs_rel_structure import CellRefsRelStructure
 from .charging_basis_enumeration import ChargingBasisEnumeration
-from .charging_equipmen_profiles_in_frame_rel_structure import (
-    ChargingEquipmenProfilesInFrameRelStructure,
-)
-from .charging_equipment_profile import ChargingEquipmentProfile
-from .charging_equipment_profile_ref import ChargingEquipmentProfileRef
-from .charging_equipment_profile_ref_structure import (
-    ChargingEquipmentProfileRefStructure,
-)
-from .charging_equipment_profile_version_structure import (
-    ChargingEquipmentProfileVersionStructure,
-)
 from .charging_moment import ChargingMoment
 from .charging_moment_enumeration import ChargingMomentEnumeration
 from .charging_moment_ref import ChargingMomentRef
@@ -691,6 +709,9 @@ from .classification_descriptor_version_structure import (
 from .classification_descriptors_rel_structure import (
     ClassificationDescriptorsRelStructure,
 )
+from .climate_control import ClimateControl
+from .climate_control_enumeration import ClimateControlEnumeration
+from .climate_control_list import ClimateControlList
 from .closed_time_range_structure import ClosedTimeRangeStructure
 from .closed_timestamp_range_structure import ClosedTimestampRangeStructure
 from .coach_submode import CoachSubmode
@@ -740,8 +761,8 @@ from .common_section_ref_structure import CommonSectionRefStructure
 from .common_sections_in_frame_rel_structure import (
     CommonSectionsInFrameRelStructure,
 )
-from .common_vehicle_service_1 import CommonVehicleService1
-from .common_vehicle_service_2 import CommonVehicleService2
+from .common_vehicle_service import CommonVehicleService
+from .common_vehicle_service_dummy import CommonVehicleServiceDummy
 from .common_vehicle_service_ref import CommonVehicleServiceRef
 from .common_vehicle_service_ref_structure import (
     CommonVehicleServiceRefStructure,
@@ -777,6 +798,9 @@ from .companion_relationship_enumeration import (
 )
 from .compass_bearing8_enumeration import CompassBearing8Enumeration
 from .compass_bearing16_enumeration import CompassBearing16Enumeration
+from .compatible_equipment_refs_rel_structure import (
+    CompatibleEquipmentRefsRelStructure,
+)
 from .complaints_service import ComplaintsService
 from .complaints_service_ref import ComplaintsServiceRef
 from .complaints_service_ref_structure import ComplaintsServiceRefStructure
@@ -802,6 +826,7 @@ from .complex_feature_ref import ComplexFeatureRef
 from .complex_feature_ref_structure import ComplexFeatureRefStructure
 from .complex_feature_refs_rel_structure import ComplexFeatureRefsRelStructure
 from .complex_feature_version_structure import ComplexFeatureVersionStructure
+from .component_orientation_enumeration import ComponentOrientationEnumeration
 from .composite_frame_ref import CompositeFrameRef
 from .composite_frame_ref_structure import CompositeFrameRefStructure
 from .composite_prices_rel_structure import CompositePricesRelStructure
@@ -817,10 +842,11 @@ from .compression_method_enumeration import CompressionMethodEnumeration
 from .condition_summary import ConditionSummary
 from .condition_summary_structure import ConditionSummaryStructure
 from .congestion_enumeration import CongestionEnumeration
-from .connecting_journey_derived_view_structure import (
-    ConnectingJourneyDerivedViewStructure,
-)
 from .connecting_journey_view import ConnectingJourneyView
+from .connecting_service_journey_derived_view_structure import (
+    ConnectingServiceJourneyDerivedViewStructure,
+)
+from .connecting_service_journey_view import ConnectingServiceJourneyView
 from .connection import Connection
 from .connection_certainty_enumeration import ConnectionCertaintyEnumeration
 from .connection_end import ConnectionEnd
@@ -849,7 +875,14 @@ from .contained_availability_conditions_rel_structure import (
 from .containment_aggregation_structure import ContainmentAggregationStructure
 from .containment_enumeration import ContainmentEnumeration
 from .contextualised_request_structure import ContextualisedRequestStructure
+from .contract import Contract
+from .contract_ref import ContractRef
+from .contract_ref_rel_structure import ContractRefRelStructure
+from .contract_ref_structure import ContractRefStructure
 from .contract_refs_rel_structure import ContractRefsRelStructure
+from .contract_type_enumeration import ContractTypeEnumeration
+from .contract_version_structure import ContractVersionStructure
+from .contracts_in_frame_rel_structure import ContractsInFrameRelStructure
 from .control_centre import ControlCentre
 from .control_centre_ref import ControlCentreRef
 from .control_centre_ref_structure import ControlCentreRefStructure
@@ -897,8 +930,10 @@ from .controllable_elements_in_sequence_rel_structure import (
 from .controllable_elements_rel_structure import (
     ControllableElementsRelStructure,
 )
-from .conventional_mode_of_operation_1 import ConventionalModeOfOperation1
-from .conventional_mode_of_operation_2 import ConventionalModeOfOperation2
+from .conventional_mode_of_operation import ConventionalModeOfOperation
+from .conventional_mode_of_operation_dummy import (
+    ConventionalModeOfOperationDummy,
+)
 from .conventional_mode_of_operation_ref import ConventionalModeOfOperationRef
 from .conventional_mode_of_operation_ref_structure import (
     ConventionalModeOfOperationRefStructure,
@@ -925,7 +960,6 @@ from .coupled_journeys_in_frame_rel_structure import (
     CoupledJourneysInFrameRelStructure,
 )
 from .coupled_journeys_rel_structure import CoupledJourneysRelStructure
-from .coupling_type_enumeration import CouplingTypeEnumeration
 from .course_of_journeys import CourseOfJourneys
 from .course_of_journeys_ref import CourseOfJourneysRef
 from .course_of_journeys_ref_structure import CourseOfJourneysRefStructure
@@ -994,8 +1028,8 @@ from .customer_accounts_rel_structure import CustomerAccountsRelStructure
 from .customer_eligibilities_rel_structure import (
     CustomerEligibilitiesRelStructure,
 )
-from .customer_eligibility_1 import CustomerEligibility1
-from .customer_eligibility_2 import CustomerEligibility2
+from .customer_eligibility import CustomerEligibility
+from .customer_eligibility_dummy import CustomerEligibilityDummy
 from .customer_eligibility_ref import CustomerEligibilityRef
 from .customer_eligibility_ref_structure import CustomerEligibilityRefStructure
 from .customer_eligibility_refs_rel_structure import (
@@ -1018,7 +1052,6 @@ from .customer_payment_means_rel_structure import (
 from .customer_payment_means_versioned_child_structure import (
     CustomerPaymentMeansVersionedChildStructure,
 )
-from .customer_purchase_package import CustomerPurchasePackage
 from .customer_purchase_package_element import CustomerPurchasePackageElement
 from .customer_purchase_package_element_access import (
     CustomerPurchasePackageElementAccess,
@@ -1067,14 +1100,8 @@ from .customer_purchase_package_refs_rel_structure import (
 from .customer_purchase_package_status_enumeration import (
     CustomerPurchasePackageStatusEnumeration,
 )
-from .customer_purchase_package_version_structure import (
-    CustomerPurchasePackageVersionStructure,
-)
 from .customer_purchase_packages_in_frame_rel_structure import (
     CustomerPurchasePackagesInFrameRelStructure,
-)
-from .customer_purchase_packages_rel_structure import (
-    CustomerPurchasePackagesRelStructure,
 )
 from .customer_purchase_parameter_assignment import (
     CustomerPurchaseParameterAssignment,
@@ -1167,11 +1194,6 @@ from .data_sources_rel_structure import DataSourcesRelStructure
 from .data_supply_request import DataSupplyRequest
 from .data_supply_request_body_structure import DataSupplyRequestBodyStructure
 from .data_supply_request_structure import DataSupplyRequestStructure
-from .dated_call import DatedCall
-from .dated_call_versioned_child_structure import (
-    DatedCallVersionedChildStructure,
-)
-from .dated_calls_rel_structure import DatedCallsRelStructure
 from .dated_passing_time import DatedPassingTime
 from .dated_passing_time_versioned_child_structure import (
     DatedPassingTimeVersionedChildStructure,
@@ -1201,7 +1223,6 @@ from .dated_vehicle_journey_version_structure import (
 )
 from .day_event_enumeration import DayEventEnumeration
 from .day_of_week_enumeration import DayOfWeekEnumeration
-from .day_type_abstract import DayTypeAbstract
 from .day_type_assignment import DayTypeAssignment
 from .day_type_assignment_ref import DayTypeAssignmentRef
 from .day_type_assignment_ref_structure import DayTypeAssignmentRefStructure
@@ -1212,6 +1233,7 @@ from .day_type_assignments_in_frame_rel_structure import (
     DayTypeAssignmentsInFrameRelStructure,
 )
 from .day_type_assignments_rel_structure import DayTypeAssignmentsRelStructure
+from .day_type_dummy import DayTypeDummy
 from .day_type_ref import DayTypeRef
 from .day_type_ref_structure import DayTypeRefStructure
 from .day_type_refs_rel_structure import DayTypeRefsRelStructure
@@ -1238,6 +1260,146 @@ from .dead_run_version_structure import DeadRunVersionStructure
 from .dead_run_with_calls_version_structure import (
     DeadRunWithCallsVersionStructure,
 )
+from .deck import Deck
+from .deck_component import DeckComponent
+from .deck_component_ref import DeckComponentRef
+from .deck_component_ref_structure import DeckComponentRefStructure
+from .deck_component_version_structure import DeckComponentVersionStructure
+from .deck_entrance import DeckEntrance
+from .deck_entrance_assignment_ref import DeckEntranceAssignmentRef
+from .deck_entrance_assignment_ref_structure import (
+    DeckEntranceAssignmentRefStructure,
+)
+from .deck_entrance_assignment_refs_rel_structure import (
+    DeckEntranceAssignmentRefsRelStructure,
+)
+from .deck_entrance_assignments_rel_structure import (
+    DeckEntranceAssignment,
+    DeckEntranceAssignmentsRelStructure,
+    DeckEntranceAssignmentVersionStructure,
+    PassengerBoardingPositionAssignmentVersionStructure,
+)
+from .deck_entrance_couple import DeckEntranceCouple
+from .deck_entrance_couple_ref import DeckEntranceCoupleRef
+from .deck_entrance_couple_ref_structure import DeckEntranceCoupleRefStructure
+from .deck_entrance_couple_versioned_child_structure import (
+    DeckEntranceCoupleVersionedChildStructure,
+)
+from .deck_entrance_couples_rel_structure import (
+    DeckEntranceCouplesRelStructure,
+)
+from .deck_entrance_dummy import DeckEntranceDummy
+from .deck_entrance_ref import DeckEntranceRef
+from .deck_entrance_ref_structure import DeckEntranceRefStructure
+from .deck_entrance_type_enumeration import DeckEntranceTypeEnumeration
+from .deck_entrance_usage import DeckEntranceUsage
+from .deck_entrance_usage_ref import DeckEntranceUsageRef
+from .deck_entrance_usage_ref_structure import DeckEntranceUsageRefStructure
+from .deck_entrance_usage_versioned_child_structure import (
+    DeckEntranceUsageVersionedChildStructure,
+)
+from .deck_entrance_usages_rel_structure import DeckEntranceUsagesRelStructure
+from .deck_entrance_version_structure import DeckEntranceVersionStructure
+from .deck_entrances_rel_structure import DeckEntrancesRelStructure
+from .deck_level import DeckLevel
+from .deck_level_ref import DeckLevelRef
+from .deck_level_ref_structure import DeckLevelRefStructure
+from .deck_level_version_structure import DeckLevelVersionStructure
+from .deck_levels_rel_structure import DeckLevelsRelStructure
+from .deck_navigation_path import DeckNavigationPath
+from .deck_navigation_path_ref import DeckNavigationPathRef
+from .deck_navigation_path_ref_structure import DeckNavigationPathRefStructure
+from .deck_navigation_path_refs_rel_structure import (
+    DeckNavigationPathRefsRelStructure,
+)
+from .deck_navigation_path_type_enumeration import (
+    DeckNavigationPathTypeEnumeration,
+)
+from .deck_navigation_path_version_structure import (
+    DeckNavigationPathVersionStructure,
+)
+from .deck_navigation_paths_rel_structure import (
+    DeckNavigationPathsRelStructure,
+)
+from .deck_path_junction import DeckPathJunction
+from .deck_path_junction_ref import DeckPathJunctionRef
+from .deck_path_junction_ref_structure import DeckPathJunctionRefStructure
+from .deck_path_junction_refs_rel_structure import (
+    DeckPathJunctionRefsRelStructure,
+)
+from .deck_path_junction_version_structure import (
+    DeckPathJunctionVersionStructure,
+)
+from .deck_path_link import DeckPathLink
+from .deck_path_link_end_structure import DeckPathLinkEndStructure
+from .deck_path_link_ref import DeckPathLinkRef
+from .deck_path_link_ref_structure import DeckPathLinkRefStructure
+from .deck_path_link_refs_rel_structure import DeckPathLinkRefsRelStructure
+from .deck_path_link_version_structure import DeckPathLinkVersionStructure
+from .deck_place_in_sequence import DeckPlaceInSequence
+from .deck_place_in_sequence_ref import DeckPlaceInSequenceRef
+from .deck_place_in_sequence_ref_structure import (
+    DeckPlaceInSequenceRefStructure,
+)
+from .deck_place_in_sequence_versioned_child_structure import (
+    DeckPlaceInSequenceVersionedChildStructure,
+)
+from .deck_places_in_sequence_rel_structure import (
+    DeckPlacesInSequenceRelStructure,
+)
+from .deck_plan import DeckPlan
+from .deck_plan_assignment import DeckPlanAssignment
+from .deck_plan_assignment_ref import DeckPlanAssignmentRef
+from .deck_plan_assignment_ref_structure import DeckPlanAssignmentRefStructure
+from .deck_plan_assignment_refs_rel_structure import (
+    DeckPlanAssignmentRefsRelStructure,
+)
+from .deck_plan_assignment_version_structure import (
+    DeckPlanAssignmentVersionStructure,
+)
+from .deck_plan_assignments_rel_structure import (
+    DeckPlanAssignmentsRelStructure,
+)
+from .deck_plan_ref import DeckPlanRef
+from .deck_plan_ref_structure import DeckPlanRefStructure
+from .deck_plan_refs_rel_structure import DeckPlanRefsRelStructure
+from .deck_plan_version_structure import DeckPlanVersionStructure
+from .deck_plans_rel_structure import DeckPlansRelStructure
+from .deck_point_structure import DeckPointStructure
+from .deck_ref import DeckRef
+from .deck_ref_structure import DeckRefStructure
+from .deck_refs_rel_structure import DeckRefsRelStructure
+from .deck_space import DeckSpace
+from .deck_space_capacities_rel_structure import (
+    DeckSpaceCapacitiesRelStructure,
+)
+from .deck_space_capacity import DeckSpaceCapacity
+from .deck_space_capacity_ref import DeckSpaceCapacityRef
+from .deck_space_capacity_ref_structure import DeckSpaceCapacityRefStructure
+from .deck_space_capacity_versioned_child_structure import (
+    DeckSpaceCapacityVersionedChildStructure,
+)
+from .deck_space_dummy import DeckSpaceDummy
+from .deck_space_ref import DeckSpaceRef
+from .deck_space_ref_structure import DeckSpaceRefStructure
+from .deck_space_version_structure import DeckSpaceVersionStructure
+from .deck_spaces_rel_structure import DeckSpacesRelStructure
+from .deck_vehicle_entrance import DeckVehicleEntrance
+from .deck_vehicle_entrance_ref import DeckVehicleEntranceRef
+from .deck_vehicle_entrance_ref_structure import (
+    DeckVehicleEntranceRefStructure,
+)
+from .deck_vehicle_entrance_version_structure import (
+    DeckVehicleEntranceVersionStructure,
+)
+from .deck_version_structure import DeckVersionStructure
+from .deck_window import DeckWindow
+from .deck_window_ref import DeckWindowRef
+from .deck_window_ref_structure import DeckWindowRefStructure
+from .deck_window_type_enumeration import DeckWindowTypeEnumeration
+from .deck_window_version_structure import DeckWindowVersionStructure
+from .deck_windows_rel_structure import DeckWindowsRelStructure
+from .decks_rel_structure import DecksRelStructure
 from .default_code_space import DefaultCodeSpace
 from .default_connection import DefaultConnection
 from .default_connection_end_structure import DefaultConnectionEndStructure
@@ -1379,6 +1541,7 @@ from .distance_matrix_element import DistanceMatrixElement
 from .distance_matrix_element_derived_view_structure import (
     DistanceMatrixElementDerivedViewStructure,
 )
+from .distance_matrix_element_dummy import DistanceMatrixElementDummy
 from .distance_matrix_element_inverse_ref import (
     DistanceMatrixElementInverseRef,
 )
@@ -1449,6 +1612,7 @@ from .distribution_channels_in_frame_rel_structure import (
 )
 from .distribution_rights_enumeration import DistributionRightsEnumeration
 from .door_handle_enumeration import DoorHandleEnumeration
+from .door_type_enumeration import DoorTypeEnumeration
 from .driver_ref import DriverRef
 from .driver_ref_structure import DriverRefStructure
 from .driver_schedule_frame import DriverScheduleFrame
@@ -1484,6 +1648,10 @@ from .duty_ref import DutyRef
 from .duty_ref_structure import DutyRefStructure
 from .duty_version_structure import DutyVersionStructure
 from .dynamic_advertisement_enumeration import DynamicAdvertisementEnumeration
+from .dynamic_distance_matrix_element import DynamicDistanceMatrixElement
+from .dynamic_distance_matrix_element_version_structure import (
+    DynamicDistanceMatrixElementVersionStructure,
+)
 from .dynamic_stop_assignment import DynamicStopAssignment
 from .dynamic_stop_assignment_ref import DynamicStopAssignmentRef
 from .dynamic_stop_assignment_ref_structure import (
@@ -1612,12 +1780,19 @@ from .entrance_equipment_ref_structure import EntranceEquipmentRefStructure
 from .entrance_equipment_version_structure import (
     EntranceEquipmentVersionStructure,
 )
+from .entrance_purpose_enumeration import EntrancePurposeEnumeration
 from .entrance_ref import EntranceRef
 from .entrance_ref_structure import EntranceRefStructure
 from .entrance_refs_rel_structure import EntranceRefsRelStructure
+from .entrance_sensor import EntranceSensor
+from .entrance_sensor_ref import EntranceSensorRef
+from .entrance_sensor_ref_structure import EntranceSensorRefStructure
+from .entrance_sensor_version_structure import EntranceSensorVersionStructure
+from .entrance_setting_enumeration import EntranceSettingEnumeration
 from .entrance_turning_space_position_enumeration import (
     EntranceTurningSpacePositionEnumeration,
 )
+from .entrance_usage_enumeration import EntranceUsageEnumeration
 from .envelope import Envelope
 from .envelope_type import EnvelopeType
 from .equipment import Equipment
@@ -1710,10 +1885,15 @@ from .fare_class_enumeration import FareClassEnumeration
 from .fare_classes import FareClasses
 from .fare_contract import FareContract
 from .fare_contract_entries_rel_structure import (
+    CustomerPurchasePackage,
+    CustomerPurchasePackagesRelStructure,
+    CustomerPurchasePackageVersionStructure,
     FareContractEntriesRelStructure,
+    SalesTransaction,
+    SalesTransactionVersionStructure,
 )
 from .fare_contract_entry import FareContractEntry
-from .fare_contract_entry_abstract import FareContractEntryAbstract
+from .fare_contract_entry_dummy import FareContractEntryDummy
 from .fare_contract_entry_ref import FareContractEntryRef
 from .fare_contract_entry_ref_structure import FareContractEntryRefStructure
 from .fare_contract_entry_version_structure import (
@@ -1739,6 +1919,12 @@ from .fare_contracts_in_frame_rel_structure import (
 from .fare_contracts_rel_structure import FareContractsRelStructure
 from .fare_day_type_ref import FareDayTypeRef
 from .fare_day_type_ref_structure import FareDayTypeRefStructure
+from .fare_debit import FareDebit
+from .fare_debit_dummy import FareDebitDummy
+from .fare_debit_ref import FareDebitRef
+from .fare_debit_ref_structure import FareDebitRefStructure
+from .fare_debit_refs_rel_structure import FareDebitRefsRelStructure
+from .fare_debit_version_structure import FareDebitVersionStructure
 from .fare_demand_factor import FareDemandFactor
 from .fare_demand_factor_ref import FareDemandFactorRef
 from .fare_demand_factor_ref_structure import FareDemandFactorRefStructure
@@ -1775,16 +1961,22 @@ from .fare_point_in_pattern_versioned_child_structure import (
 from .fare_points_in_pattern_rel_structure import (
     FarePointsInPatternRelStructure,
 )
-from .fare_price_1 import FarePrice1
-from .fare_price_2 import FarePrice2
+from .fare_price import FarePrice
+from .fare_price_dummy import FarePriceDummy
+from .fare_price_frame import FarePriceFrame
+from .fare_price_frame_ref import FarePriceFrameRef
+from .fare_price_frame_ref_structure import FarePriceFrameRefStructure
+from .fare_price_frame_version_frame_structure import (
+    FarePriceFrameVersionFrameStructure,
+)
 from .fare_price_ref import FarePriceRef
 from .fare_price_ref_structure import FarePriceRefStructure
 from .fare_price_versioned_child_structure import (
     FarePriceVersionedChildStructure,
 )
 from .fare_prices_in_frame_rel_structure import FarePricesInFrameRelStructure
-from .fare_product_1 import FareProduct1
-from .fare_product_2 import FareProduct2
+from .fare_product import FareProduct
+from .fare_product_dummy import FareProductDummy
 from .fare_product_price import FareProductPrice
 from .fare_product_price_ref import FareProductPriceRef
 from .fare_product_price_ref_structure import FareProductPriceRefStructure
@@ -1795,6 +1987,14 @@ from .fare_product_prices_rel_structure import FareProductPricesRelStructure
 from .fare_product_ref import FareProductRef
 from .fare_product_ref_structure import FareProductRefStructure
 from .fare_product_refs_rel_structure import FareProductRefsRelStructure
+from .fare_product_sale_debit import FareProductSaleDebit
+from .fare_product_sale_debit_ref import FareProductSaleDebitRef
+from .fare_product_sale_debit_ref_structure import (
+    FareProductSaleDebitRefStructure,
+)
+from .fare_product_sale_debit_version_structure import (
+    FareProductSaleDebitVersionStructure,
+)
 from .fare_product_version_structure import FareProductVersionStructure
 from .fare_products_in_frame_rel_structure import (
     FareProductsInFrameRelStructure,
@@ -1879,7 +2079,6 @@ from .fare_structure_factors_rel_structure import (
     FareStructureFactorsRelStructure,
 )
 from .fare_structure_type_enumeration import FareStructureTypeEnumeration
-from .fare_table_abstract import FareTableAbstract
 from .fare_table_column_ref import FareTableColumnRef
 from .fare_table_column_ref_structure import FareTableColumnRefStructure
 from .fare_table_columns_rel_structure import (
@@ -1887,6 +2086,7 @@ from .fare_table_columns_rel_structure import (
     FareTableColumnsRelStructure,
     FareTableColumnVersionedChildStructure,
 )
+from .fare_table_dummy import FareTableDummy
 from .fare_table_ref import FareTableRef
 from .fare_table_ref_structure import FareTableRefStructure
 from .fare_table_refs_rel_structure import FareTableRefsRelStructure
@@ -2010,6 +2210,7 @@ from .flexible_stop_places_in_frame_rel_structure import (
     FlexibleStopPlacesInFrameRelStructure,
 )
 from .flexible_stop_places_rel_structure import FlexibleStopPlacesRelStructure
+from .flooring_status_enumeration import FlooringStatusEnumeration
 from .flooring_type_enumeration import FlooringTypeEnumeration
 from .font_size_enumeration import FontSizeEnumeration
 from .frame_containment_structure import FrameContainmentStructure
@@ -2087,6 +2288,9 @@ from .general_organisation_ref_structure import GeneralOrganisationRefStructure
 from .general_organisation_version_structure import (
     GeneralOrganisationVersionStructure,
 )
+from .general_path_junction_refs_rel_structure import (
+    GeneralPathJunctionRefsRelStructure,
+)
 from .general_section_ref import GeneralSectionRef
 from .general_section_ref_structure import GeneralSectionRefStructure
 from .general_sections_in_frame_rel_structure import (
@@ -2109,6 +2313,17 @@ from .general_version_frame_structure import (
 )
 from .general_zone import GeneralZone
 from .general_zone_version_structure import GeneralZoneVersionStructure
+from .generic_navigation_path import GenericNavigationPath
+from .generic_navigation_path_ref import GenericNavigationPathRef
+from .generic_navigation_path_ref_structure import (
+    GenericNavigationPathRefStructure,
+)
+from .generic_navigation_path_refs_rel_structure import (
+    GenericNavigationPathRefsRelStructure,
+)
+from .generic_navigation_path_version_structure import (
+    GenericNavigationPathVersionStructure,
+)
 from .generic_parameter_assignment_ref_structure import (
     GenericParameterAssignmentRefStructure,
 )
@@ -2117,6 +2332,26 @@ from .generic_parameter_assignments_rel_structure import (
     GenericParameterAssignmentInContext,
     GenericParameterAssignmentsRelStructure,
     GenericParameterAssignmentVersionStructure,
+)
+from .generic_path_junction import GenericPathJunction
+from .generic_path_junction_ref import GenericPathJunctionRef
+from .generic_path_junction_ref_structure import (
+    GenericPathJunctionRefStructure,
+)
+from .generic_path_junction_version_structure import (
+    GenericPathJunctionVersionStructure,
+)
+from .generic_path_link import GenericPathLink
+from .generic_path_link_derived_view_structure import (
+    GenericPathLinkDerivedViewStructure,
+)
+from .generic_path_link_ref import GenericPathLinkRef
+from .generic_path_link_ref_structure import GenericPathLinkRefStructure
+from .generic_path_link_refs_rel_structure import (
+    GenericPathLinkRefsRelStructure,
+)
+from .generic_path_link_version_structure import (
+    GenericPathLinkVersionStructure,
 )
 from .geographical_interval import GeographicalInterval
 from .geographical_interval_price import GeographicalIntervalPrice
@@ -2217,10 +2452,12 @@ from .group_of_entities import GroupOfEntities
 from .group_of_entities_in_frame_rel_structure import (
     GroupOfEntitiesInFrameRelStructure,
 )
-from .group_of_entities_ref_1 import GroupOfEntitiesRef1
-from .group_of_entities_ref_2 import GroupOfEntitiesRef2
-from .group_of_entities_ref_structure_1 import GroupOfEntitiesRefStructure1
-from .group_of_entities_ref_structure_2 import GroupOfEntitiesRefStructure2
+from .group_of_entities_ref import GroupOfEntitiesRef
+from .group_of_entities_ref_dummy import GroupOfEntitiesRefDummy
+from .group_of_entities_ref_structure import GroupOfEntitiesRefStructure
+from .group_of_entities_ref_structure_dummy import (
+    GroupOfEntitiesRefStructureDummy,
+)
 from .group_of_entities_version_structure import (
     GroupOfEntitiesVersionStructure,
 )
@@ -2255,8 +2492,8 @@ from .group_of_places_ref import GroupOfPlacesRef
 from .group_of_places_ref_structure import GroupOfPlacesRefStructure
 from .group_of_places_version_structure import GroupOfPlacesVersionStructure
 from .group_of_points import GroupOfPoints
-from .group_of_points_ref_1 import GroupOfPointsRef1
-from .group_of_points_ref_2 import GroupOfPointsRef2
+from .group_of_points_ref import GroupOfPointsRef
+from .group_of_points_ref_dummy import GroupOfPointsRefDummy
 from .group_of_points_ref_structure import GroupOfPointsRefStructure
 from .group_of_points_rel_structure import GroupOfPointsRelStructure
 from .group_of_points_version_structure import GroupOfPointsVersionStructure
@@ -2295,10 +2532,17 @@ from .group_of_single_journeys_ref_structure import (
 from .group_of_single_journeys_version_structure import (
     GroupOfSingleJourneysVersionStructure,
 )
+from .group_of_sites import GroupOfSites
+from .group_of_sites_ref import GroupOfSitesRef
+from .group_of_sites_ref_structure import GroupOfSitesRefStructure
+from .group_of_sites_version_structure import GroupOfSitesVersionStructure
 from .group_of_stop_places import GroupOfStopPlaces
 from .group_of_stop_places_ref import GroupOfStopPlacesRef
 from .group_of_stop_places_ref_structure import GroupOfStopPlacesRefStructure
 from .group_of_stop_places_structure import GroupOfStopPlacesStructure
+from .group_of_tariff_zone_refs_rel_structure import (
+    GroupOfTariffZoneRefsRelStructure,
+)
 from .group_of_tariff_zones import GroupOfTariffZones
 from .group_of_tariff_zones_ref import GroupOfTariffZonesRef
 from .group_of_tariff_zones_ref_structure import GroupOfTariffZonesRefStructure
@@ -2325,6 +2569,7 @@ from .group_of_timing_links_rel_structure import GroupOfTimingLinksRelStructure
 from .group_ofcustomer_purchase_package_refs_rel_structure import (
     GroupOfcustomerPurchasePackageRefsRelStructure,
 )
+from .group_reservation_structure import GroupReservationStructure
 from .group_size_changes_enumeration import GroupSizeChangesEnumeration
 from .group_ticket import GroupTicket
 from .group_ticket_ref import GroupTicketRef
@@ -2361,6 +2606,7 @@ from .groups_of_services_in_frame_rel_structure import (
 from .groups_of_single_journeys_rel_structure import (
     GroupsOfSingleJourneysRelStructure,
 )
+from .groups_of_sites_rel_structure import GroupsOfSitesRelStructure
 from .groups_of_stop_places_in_frame_rel_structure import (
     GroupsOfStopPlacesInFrameRelStructure,
 )
@@ -2457,8 +2703,8 @@ from .infrastructure_frame_ref_structure import InfrastructureFrameRefStructure
 from .infrastructure_junctions_in_frame_rel_structure import (
     InfrastructureJunctionsInFrameRelStructure,
 )
-from .infrastructure_link_1 import InfrastructureLink1
-from .infrastructure_link_2 import InfrastructureLink2
+from .infrastructure_link import InfrastructureLink
+from .infrastructure_link_dummy import InfrastructureLinkDummy
 from .infrastructure_link_ref import InfrastructureLinkRef
 from .infrastructure_link_ref_structure import InfrastructureLinkRefStructure
 from .infrastructure_link_restriction import InfrastructureLinkRestriction
@@ -2490,8 +2736,8 @@ from .installed_equipment_ref_structure import InstalledEquipmentRefStructure
 from .installed_equipment_version_structure import (
     InstalledEquipmentVersionStructure,
 )
-from .interchange_1 import Interchange1
-from .interchange_2 import Interchange2
+from .interchange import Interchange
+from .interchange_dummy import InterchangeDummy
 from .interchange_ref import InterchangeRef
 from .interchange_ref_structure import InterchangeRefStructure
 from .interchange_rule import InterchangeRule
@@ -2536,8 +2782,7 @@ from .invalid_data_references_error_structure import (
     InvalidDataReferencesErrorStructure,
 )
 from .item_ref_structure import ItemRefStructure
-from .journey_1 import Journey1
-from .journey_2 import Journey2
+from .journey import Journey
 from .journey_accounting import JourneyAccounting
 from .journey_accounting_enumeration import JourneyAccountingEnumeration
 from .journey_accounting_ref import JourneyAccountingRef
@@ -2551,6 +2796,7 @@ from .journey_accountings_in_frame_rel_structure import (
 from .journey_accountings_rel_structure import JourneyAccountingsRelStructure
 from .journey_designator import JourneyDesignator
 from .journey_designator_structure import JourneyDesignatorStructure
+from .journey_dummy import JourneyDummy
 from .journey_endpoint_structure import JourneyEndpointStructure
 from .journey_frequency_group import JourneyFrequencyGroup
 from .journey_frequency_group_ref import JourneyFrequencyGroupRef
@@ -2611,10 +2857,10 @@ from .journey_parts_in_frame_rel_structure import (
     JourneyPartsInFrameRelStructure,
 )
 from .journey_parts_rel_structure import JourneyPartsRelStructure
-from .journey_pattern_abstract import JourneyPatternAbstract
 from .journey_pattern_derived_view_structure import (
     JourneyPatternDerivedViewStructure,
 )
+from .journey_pattern_dummy import JourneyPatternDummy
 from .journey_pattern_headway import JourneyPatternHeadway
 from .journey_pattern_headway_ref import JourneyPatternHeadwayRef
 from .journey_pattern_headway_ref_structure import (
@@ -2701,11 +2947,21 @@ from .left_luggage_service_ref_structure import LeftLuggageServiceRefStructure
 from .left_luggage_service_version_structure import (
     LeftLuggageServiceVersionStructure,
 )
+from .leg_ref import LegRef
+from .leg_ref_structure import LegRefStructure
+from .legal_status_enumeration import LegalStatusEnumeration
 from .level import Level
 from .level_access_into_vehicle import LevelAccessIntoVehicle
+from .level_in_structure import LevelInStructure
+from .level_in_structure_ref import LevelInStructureRef
+from .level_in_structure_ref_structure import LevelInStructureRefStructure
+from .level_in_structure_version_structure import (
+    LevelInStructureVersionStructure,
+)
 from .level_ref import LevelRef
 from .level_ref_structure import LevelRefStructure
 from .level_version_structure import LevelVersionStructure
+from .levels_in_structure_rel_structure import LevelsInStructureRelStructure
 from .levels_rel_structure import LevelsRelStructure
 from .licence_requirements_enumeration import LicenceRequirementsEnumeration
 from .lift_call_equipment import LiftCallEquipment
@@ -2719,6 +2975,11 @@ from .lift_equipment_ref import LiftEquipmentRef
 from .lift_equipment_ref_structure import LiftEquipmentRefStructure
 from .lift_equipment_version_structure import LiftEquipmentVersionStructure
 from .lift_free_access import LiftFreeAccess
+from .lighting_control_facility import LightingControlFacility
+from .lighting_control_facility_enumeration import (
+    LightingControlFacilityEnumeration,
+)
+from .lighting_control_facility_list import LightingControlFacilityList
 from .lighting_enumeration import LightingEnumeration
 from .lighting_on_method_enumeration import LightingOnMethodEnumeration
 from .limitation_ref_structure import LimitationRefStructure
@@ -2730,8 +2991,8 @@ from .limiting_rule_ref import LimitingRuleRef
 from .limiting_rule_ref_structure import LimitingRuleRefStructure
 from .limiting_rule_versioned_structure import LimitingRuleVersionedStructure
 from .line import Line
-from .line_abstract import LineAbstract
 from .line_derived_view_structure import LineDerivedViewStructure
+from .line_dummy import LineDummy
 from .line_in_direction_ref import LineInDirectionRef
 from .line_in_direction_ref_structure import LineInDirectionRefStructure
 from .line_link_ref import LineLinkRef
@@ -2823,6 +3084,12 @@ from .local_service_version_structure import LocalServiceVersionStructure
 from .local_services_rel_structure import LocalServicesRelStructure
 from .locale import Locale
 from .locale_structure import LocaleStructure
+from .locatable_spot import LocatableSpot
+from .locatable_spot_range_ref_structure import LocatableSpotRangeRefStructure
+from .locatable_spot_ref import LocatableSpotRef
+from .locatable_spot_ref_structure import LocatableSpotRefStructure
+from .locatable_spot_refs_rel_structure import LocatableSpotRefsRelStructure
+from .locatable_spot_version_structure import LocatableSpotVersionStructure
 from .location_structure_1 import LocationStructure1
 from .location_structure_2 import LocationStructure2
 from .locker_type_enumeration import LockerTypeEnumeration
@@ -2886,6 +3153,20 @@ from .luggage_service_facility_list import LuggageServiceFacilityList
 from .luggage_service_ref import LuggageServiceRef
 from .luggage_service_ref_structure import LuggageServiceRefStructure
 from .luggage_service_version_structure import LuggageServiceVersionStructure
+from .luggage_spot import LuggageSpot
+from .luggage_spot_equipment import LuggageSpotEquipment
+from .luggage_spot_equipment_ref import LuggageSpotEquipmentRef
+from .luggage_spot_equipment_ref_structure import (
+    LuggageSpotEquipmentRefStructure,
+)
+from .luggage_spot_equipment_version_structure import (
+    LuggageSpotEquipmentVersionStructure,
+)
+from .luggage_spot_ref import LuggageSpotRef
+from .luggage_spot_ref_structure import LuggageSpotRefStructure
+from .luggage_spot_type_enumeration import LuggageSpotTypeEnumeration
+from .luggage_spot_version_structure import LuggageSpotVersionStructure
+from .luggage_spots_rel_structure import LuggageSpotsRelStructure
 from .machine_readable_enumeration import MachineReadableEnumeration
 from .management_agent import ManagementAgent
 from .management_agent_ref import ManagementAgentRef
@@ -2906,7 +3187,7 @@ from .medical_facility_enumeration import MedicalFacilityEnumeration
 from .medical_facility_list import MedicalFacilityList
 from .medical_need_enumeration import MedicalNeedEnumeration
 from .medium_access_device import MediumAccessDevice
-from .medium_access_device_abstract import MediumAccessDeviceAbstract
+from .medium_access_device_dummy import MediumAccessDeviceDummy
 from .medium_access_device_ref import MediumAccessDeviceRef
 from .medium_access_device_ref_structure import MediumAccessDeviceRefStructure
 from .medium_access_device_refs_rel_structure import (
@@ -2988,8 +3269,7 @@ from .mobility_journey_frame_ref_structure import (
 from .mobility_journey_version_frame_structure import (
     MobilityJourneyVersionFrameStructure,
 )
-from .mobility_service_1 import MobilityService1
-from .mobility_service_2 import MobilityService2
+from .mobility_service import MobilityService
 from .mobility_service_constraint_zone import MobilityServiceConstraintZone
 from .mobility_service_constraint_zone_ref import (
     MobilityServiceConstraintZoneRef,
@@ -3009,6 +3289,7 @@ from .mobility_service_constraint_zones_in_frame_rel_structure import (
 from .mobility_service_constraint_zones_rel_structure import (
     MobilityServiceConstraintZonesRelStructure,
 )
+from .mobility_service_dummy import MobilityServiceDummy
 from .mobility_service_frame import MobilityServiceFrame
 from .mobility_service_frame_ref import MobilityServiceFrameRef
 from .mobility_service_frame_ref_structure import (
@@ -3027,8 +3308,8 @@ from .mobility_services_rel_structure import MobilityServicesRelStructure
 from .modal_link_ref_by_value import ModalLinkRefByValue
 from .modal_link_ref_by_value2_structure import ModalLinkRefByValue2Structure
 from .modal_link_ref_by_value_structure import ModalLinkRefByValueStructure
-from .mode_of_operation_1 import ModeOfOperation1
-from .mode_of_operation_2 import ModeOfOperation2
+from .mode_of_operation import ModeOfOperation
+from .mode_of_operation_dummy import ModeOfOperationDummy
 from .mode_of_operation_ref import ModeOfOperationRef
 from .mode_of_operation_ref_structure import ModeOfOperationRefStructure
 from .mode_of_operation_value_structure import ModeOfOperationValueStructure
@@ -3090,6 +3371,2002 @@ from .multi_surface_property_type import MultiSurfacePropertyType
 from .multi_surface_type import MultiSurfaceType
 from .multilingual_string import MultilingualString
 from .name import Name
+from .name_of_class import NameOfClass
+from .name_of_class_accepted_driver_permit_ref_structure_type import (
+    NameOfClassAcceptedDriverPermitRefStructureType,
+)
+from .name_of_class_access_equipment_ref_structure_type import (
+    NameOfClassAccessEquipmentRefStructureType,
+)
+from .name_of_class_access_ref_structure_type import (
+    NameOfClassAccessRefStructureType,
+)
+from .name_of_class_access_right_in_product_ref_structure_type import (
+    NameOfClassAccessRightInProductRefStructureType,
+)
+from .name_of_class_access_space_ref_structure_type import (
+    NameOfClassAccessSpaceRefStructureType,
+)
+from .name_of_class_access_vehicle_equipment_ref_structure_type import (
+    NameOfClassAccessVehicleEquipmentRefStructureType,
+)
+from .name_of_class_access_zone_ref_structure_type import (
+    NameOfClassAccessZoneRefStructureType,
+)
+from .name_of_class_accessibility_assessment_ref_structure_type import (
+    NameOfClassAccessibilityAssessmentRefStructureType,
+)
+from .name_of_class_accommodation_ref_structure_type import (
+    NameOfClassAccommodationRefStructureType,
+)
+from .name_of_class_accountable_element_ref_structure_type import (
+    NameOfClassAccountableElementRefStructureType,
+)
+from .name_of_class_activated_equipment_ref_structure_type import (
+    NameOfClassActivatedEquipmentRefStructureType,
+)
+from .name_of_class_activation_assignment_ref_structure_type import (
+    NameOfClassActivationAssignmentRefStructureType,
+)
+from .name_of_class_activation_link_ref_structure_type import (
+    NameOfClassActivationLinkRefStructureType,
+)
+from .name_of_class_activation_point_ref_structure_type import (
+    NameOfClassActivationPointRefStructureType,
+)
+from .name_of_class_additional_driver_option_ref_structure_type import (
+    NameOfClassAdditionalDriverOptionRefStructureType,
+)
+from .name_of_class_address_ref_structure_type import (
+    NameOfClassAddressRefStructureType,
+)
+from .name_of_class_addressable_place_ref_structure_type import (
+    NameOfClassAddressablePlaceRefStructureType,
+)
+from .name_of_class_administrative_zone_ref_structure_type import (
+    NameOfClassAdministrativeZoneRefStructureType,
+)
+from .name_of_class_allowed_line_direction_ref_structure_type import (
+    NameOfClassAllowedLineDirectionRefStructureType,
+)
+from .name_of_class_alternative_mode_of_operation_ref_structure_type import (
+    NameOfClassAlternativeModeOfOperationRefStructureType,
+)
+from .name_of_class_alternative_name_ref_structure_type import (
+    NameOfClassAlternativeNameRefStructureType,
+)
+from .name_of_class_alternative_text_ref_structure_type import (
+    NameOfClassAlternativeTextRefStructureType,
+)
+from .name_of_class_amount_of_price_unit_product_ref_structure_type import (
+    NameOfClassAmountOfPriceUnitProductRefStructureType,
+)
+from .name_of_class_assignment_ref_structure_type import (
+    NameOfClassAssignmentRefStructureType,
+)
+from .name_of_class_assistance_booking_service_ref_structure_type import (
+    NameOfClassAssistanceBookingServiceRefStructureType,
+)
+from .name_of_class_assistance_service_ref_structure_type import (
+    NameOfClassAssistanceServiceRefStructureType,
+)
+from .name_of_class_authority_ref_structure_type import (
+    NameOfClassAuthorityRefStructureType,
+)
+from .name_of_class_availability_condition_ref_structure_type import (
+    NameOfClassAvailabilityConditionRefStructureType,
+)
+from .name_of_class_battery_equipment_ref_structure_type import (
+    NameOfClassBatteryEquipmentRefStructureType,
+)
+from .name_of_class_beacon_point_ref_structure_type import (
+    NameOfClassBeaconPointRefStructureType,
+)
+from .name_of_class_bed_equipment_ref_structure_type import (
+    NameOfClassBedEquipmentRefStructureType,
+)
+from .name_of_class_blacklist_ref_structure_type import (
+    NameOfClassBlacklistRefStructureType,
+)
+from .name_of_class_block_part_ref_structure_type import (
+    NameOfClassBlockPartRefStructureType,
+)
+from .name_of_class_block_ref_structure_type import (
+    NameOfClassBlockRefStructureType,
+)
+from .name_of_class_boarding_position_ref_structure_type import (
+    NameOfClassBoardingPositionRefStructureType,
+)
+from .name_of_class_booking_arrangement_ref_structure_type import (
+    NameOfClassBookingArrangementRefStructureType,
+)
+from .name_of_class_booking_debit_ref_structure_type import (
+    NameOfClassBookingDebitRefStructureType,
+)
+from .name_of_class_booking_policy_ref_structure_type import (
+    NameOfClassBookingPolicyRefStructureType,
+)
+from .name_of_class_border_point_ref_structure_type import (
+    NameOfClassBorderPointRefStructureType,
+)
+from .name_of_class_branding_ref_structure_type import (
+    NameOfClassBrandingRefStructureType,
+)
+from .name_of_class_call_ref_structure_type import (
+    NameOfClassCallRefStructureType,
+)
+from .name_of_class_cancelling_ref_structure_type import (
+    NameOfClassCancellingRefStructureType,
+)
+from .name_of_class_capped_discount_right_ref_structure_type import (
+    NameOfClassCappedDiscountRightRefStructureType,
+)
+from .name_of_class_capping_rule_price_ref_structure_type import (
+    NameOfClassCappingRulePriceRefStructureType,
+)
+from .name_of_class_capping_rule_ref_structure_type import (
+    NameOfClassCappingRuleRefStructureType,
+)
+from .name_of_class_car_model_profile_ref_structure_type import (
+    NameOfClassCarModelProfileRefStructureType,
+)
+from .name_of_class_car_pooling_service_ref_structure_type import (
+    NameOfClassCarPoolingServiceRefStructureType,
+)
+from .name_of_class_catering_service_ref_structure_type import (
+    NameOfClassCateringServiceRefStructureType,
+)
+from .name_of_class_cell_ref_structure_type import (
+    NameOfClassCellRefStructureType,
+)
+from .name_of_class_charging_moment_ref_structure_type import (
+    NameOfClassChargingMomentRefStructureType,
+)
+from .name_of_class_charging_policy_ref_structure_type import (
+    NameOfClassChargingPolicyRefStructureType,
+)
+from .name_of_class_chauffeured_vehicle_service_ref_structure_type import (
+    NameOfClassChauffeuredVehicleServiceRefStructureType,
+)
+from .name_of_class_check_constraint_delay_ref_structure_type import (
+    NameOfClassCheckConstraintDelayRefStructureType,
+)
+from .name_of_class_check_constraint_ref_structure_type import (
+    NameOfClassCheckConstraintRefStructureType,
+)
+from .name_of_class_check_constraint_throughput_ref_structure_type import (
+    NameOfClassCheckConstraintThroughputRefStructureType,
+)
+from .name_of_class_class_of_use_ref_structure_type import (
+    NameOfClassClassOfUseRefStructureType,
+)
+from .name_of_class_commercial_profile_eligibility_ref_structure_type import (
+    NameOfClassCommercialProfileEligibilityRefStructureType,
+)
+from .name_of_class_commercial_profile_ref_structure_type import (
+    NameOfClassCommercialProfileRefStructureType,
+)
+from .name_of_class_common_section_ref_structure_type import (
+    NameOfClassCommonSectionRefStructureType,
+)
+from .name_of_class_common_vehicle_service_ref_structure_type import (
+    NameOfClassCommonVehicleServiceRefStructureType,
+)
+from .name_of_class_communication_service_ref_structure_type import (
+    NameOfClassCommunicationServiceRefStructureType,
+)
+from .name_of_class_companion_profile_ref_structure_type import (
+    NameOfClassCompanionProfileRefStructureType,
+)
+from .name_of_class_complaints_service_ref_structure_type import (
+    NameOfClassComplaintsServiceRefStructureType,
+)
+from .name_of_class_complex_feature_projection_ref_structure_type import (
+    NameOfClassComplexFeatureProjectionRefStructureType,
+)
+from .name_of_class_complex_feature_ref_structure_type import (
+    NameOfClassComplexFeatureRefStructureType,
+)
+from .name_of_class_composite_frame_ref_structure_type import (
+    NameOfClassCompositeFrameRefStructureType,
+)
+from .name_of_class_compound_block_ref_structure_type import (
+    NameOfClassCompoundBlockRefStructureType,
+)
+from .name_of_class_compound_train_ref_structure_type import (
+    NameOfClassCompoundTrainRefStructureType,
+)
+from .name_of_class_connection_ref_structure_type import (
+    NameOfClassConnectionRefStructureType,
+)
+from .name_of_class_contact_ref_structure_type import (
+    NameOfClassContactRefStructureType,
+)
+from .name_of_class_contract_ref_structure_type import (
+    NameOfClassContractRefStructureType,
+)
+from .name_of_class_control_centre_ref_structure_type import (
+    NameOfClassControlCentreRefStructureType,
+)
+from .name_of_class_controllable_element_in_sequence_ref_structure_type import (
+    NameOfClassControllableElementInSequenceRefStructureType,
+)
+from .name_of_class_controllable_element_price_ref_structure_type import (
+    NameOfClassControllableElementPriceRefStructureType,
+)
+from .name_of_class_controllable_element_ref_structure_type import (
+    NameOfClassControllableElementRefStructureType,
+)
+from .name_of_class_coupled_journey_ref_structure_type import (
+    NameOfClassCoupledJourneyRefStructureType,
+)
+from .name_of_class_course_of_journeys_ref_structure_type import (
+    NameOfClassCourseOfJourneysRefStructureType,
+)
+from .name_of_class_crew_base_ref_structure_type import (
+    NameOfClassCrewBaseRefStructureType,
+)
+from .name_of_class_customer_account_ref_structure_type import (
+    NameOfClassCustomerAccountRefStructureType,
+)
+from .name_of_class_customer_account_security_listing_ref_structure_type import (
+    NameOfClassCustomerAccountSecurityListingRefStructureType,
+)
+from .name_of_class_customer_account_status_ref_structure_type import (
+    NameOfClassCustomerAccountStatusRefStructureType,
+)
+from .name_of_class_customer_eligibility_ref_structure_type import (
+    NameOfClassCustomerEligibilityRefStructureType,
+)
+from .name_of_class_customer_payment_means_ref_structure_type import (
+    NameOfClassCustomerPaymentMeansRefStructureType,
+)
+from .name_of_class_customer_purchase_package_element_ref_structure_type import (
+    NameOfClassCustomerPurchasePackageElementRefStructureType,
+)
+from .name_of_class_customer_purchase_package_price_ref_structure_type import (
+    NameOfClassCustomerPurchasePackagePriceRefStructureType,
+)
+from .name_of_class_customer_purchase_package_ref_structure_type import (
+    NameOfClassCustomerPurchasePackageRefStructureType,
+)
+from .name_of_class_customer_ref_structure_type import (
+    NameOfClassCustomerRefStructureType,
+)
+from .name_of_class_customer_security_listing_ref_structure_type import (
+    NameOfClassCustomerSecurityListingRefStructureType,
+)
+from .name_of_class_customer_service_ref_structure_type import (
+    NameOfClassCustomerServiceRefStructureType,
+)
+from .name_of_class_cycle_model_profile_ref_structure_type import (
+    NameOfClassCycleModelProfileRefStructureType,
+)
+from .name_of_class_cycle_storage_equipment_ref_structure_type import (
+    NameOfClassCycleStorageEquipmentRefStructureType,
+)
+from .name_of_class_data_source_ref_structure_type import (
+    NameOfClassDataSourceRefStructureType,
+)
+from .name_of_class_dated_special_service_ref_structure_type import (
+    NameOfClassDatedSpecialServiceRefStructureType,
+)
+from .name_of_class_day_type_assignment_ref_structure_type import (
+    NameOfClassDayTypeAssignmentRefStructureType,
+)
+from .name_of_class_day_type_ref_structure_type import (
+    NameOfClassDayTypeRefStructureType,
+)
+from .name_of_class_dead_run_journey_pattern_ref_structure_type import (
+    NameOfClassDeadRunJourneyPatternRefStructureType,
+)
+from .name_of_class_dead_run_ref_structure_type import (
+    NameOfClassDeadRunRefStructureType,
+)
+from .name_of_class_deck_component_ref_structure_type import (
+    NameOfClassDeckComponentRefStructureType,
+)
+from .name_of_class_deck_entrance_couple_ref_structure_type import (
+    NameOfClassDeckEntranceCoupleRefStructureType,
+)
+from .name_of_class_deck_entrance_ref_structure_type import (
+    NameOfClassDeckEntranceRefStructureType,
+)
+from .name_of_class_deck_entrance_usage_ref_structure_type import (
+    NameOfClassDeckEntranceUsageRefStructureType,
+)
+from .name_of_class_deck_level_ref_structure_type import (
+    NameOfClassDeckLevelRefStructureType,
+)
+from .name_of_class_deck_navigation_path_ref_structure_type import (
+    NameOfClassDeckNavigationPathRefStructureType,
+)
+from .name_of_class_deck_path_link_ref_structure_type import (
+    NameOfClassDeckPathLinkRefStructureType,
+)
+from .name_of_class_deck_place_in_sequence_ref_structure_type import (
+    NameOfClassDeckPlaceInSequenceRefStructureType,
+)
+from .name_of_class_deck_plan_assignment_ref_structure_type import (
+    NameOfClassDeckPlanAssignmentRefStructureType,
+)
+from .name_of_class_deck_plan_ref_structure_type import (
+    NameOfClassDeckPlanRefStructureType,
+)
+from .name_of_class_deck_ref_structure_type import (
+    NameOfClassDeckRefStructureType,
+)
+from .name_of_class_deck_space_capacity_ref_structure_type import (
+    NameOfClassDeckSpaceCapacityRefStructureType,
+)
+from .name_of_class_deck_space_ref_structure_type import (
+    NameOfClassDeckSpaceRefStructureType,
+)
+from .name_of_class_deck_vehicle_entrance_ref_structure_type import (
+    NameOfClassDeckVehicleEntranceRefStructureType,
+)
+from .name_of_class_deck_window_ref_structure_type import (
+    NameOfClassDeckWindowRefStructureType,
+)
+from .name_of_class_default_connection_ref_structure_type import (
+    NameOfClassDefaultConnectionRefStructureType,
+)
+from .name_of_class_default_dead_run_run_time_ref_structure_type import (
+    NameOfClassDefaultDeadRunRunTimeRefStructureType,
+)
+from .name_of_class_default_interchange_ref_structure_type import (
+    NameOfClassDefaultInterchangeRefStructureType,
+)
+from .name_of_class_delivery_variant_ref_structure_type import (
+    NameOfClassDeliveryVariantRefStructureType,
+)
+from .name_of_class_department_ref_structure_type import (
+    NameOfClassDepartmentRefStructureType,
+)
+from .name_of_class_destination_display_ref_structure_type import (
+    NameOfClassDestinationDisplayRefStructureType,
+)
+from .name_of_class_destination_display_variant_ref_structure_type import (
+    NameOfClassDestinationDisplayVariantRefStructureType,
+)
+from .name_of_class_direction_ref_structure_type import (
+    NameOfClassDirectionRefStructureType,
+)
+from .name_of_class_display_assignment_ref_structure_type import (
+    NameOfClassDisplayAssignmentRefStructureType,
+)
+from .name_of_class_distance_matrix_element_price_ref_structure_type import (
+    NameOfClassDistanceMatrixElementPriceRefStructureType,
+)
+from .name_of_class_distance_matrix_element_ref_structure_type import (
+    NameOfClassDistanceMatrixElementRefStructureType,
+)
+from .name_of_class_distribution_assignment_ref_structure_type import (
+    NameOfClassDistributionAssignmentRefStructureType,
+)
+from .name_of_class_driver_schedule_frame_ref_structure_type import (
+    NameOfClassDriverScheduleFrameRefStructureType,
+)
+from .name_of_class_driver_trip_ref_structure_type import (
+    NameOfClassDriverTripRefStructureType,
+)
+from .name_of_class_driver_trip_time_ref_structure_type import (
+    NameOfClassDriverTripTimeRefStructureType,
+)
+from .name_of_class_duty_part_ref_structure_type import (
+    NameOfClassDutyPartRefStructureType,
+)
+from .name_of_class_duty_ref_structure_type import (
+    NameOfClassDutyRefStructureType,
+)
+from .name_of_class_dynamic_stop_assignment_ref_structure_type import (
+    NameOfClassDynamicStopAssignmentRefStructureType,
+)
+from .name_of_class_dynamic_vehicle_meeting_point_assignment_ref_structure_type import (
+    NameOfClassDynamicVehicleMeetingPointAssignmentRefStructureType,
+)
+from .name_of_class_eligibility_change_policy_ref_structure_type import (
+    NameOfClassEligibilityChangePolicyRefStructureType,
+)
+from .name_of_class_emv_card_ref_structure_type import (
+    NameOfClassEmvCardRefStructureType,
+)
+from .name_of_class_entitlement_given_ref_structure_type import (
+    NameOfClassEntitlementGivenRefStructureType,
+)
+from .name_of_class_entitlement_product_ref_structure_type import (
+    NameOfClassEntitlementProductRefStructureType,
+)
+from .name_of_class_entitlement_required_ref_structure_type import (
+    NameOfClassEntitlementRequiredRefStructureType,
+)
+from .name_of_class_entrance_equipment_ref_structure_type import (
+    NameOfClassEntranceEquipmentRefStructureType,
+)
+from .name_of_class_entrance_ref_structure_type import (
+    NameOfClassEntranceRefStructureType,
+)
+from .name_of_class_entrance_sensor_ref_structure_type import (
+    NameOfClassEntranceSensorRefStructureType,
+)
+from .name_of_class_equipment_place_ref_structure_type import (
+    NameOfClassEquipmentPlaceRefStructureType,
+)
+from .name_of_class_equipment_position_ref_structure_type import (
+    NameOfClassEquipmentPositionRefStructureType,
+)
+from .name_of_class_equipment_ref_structure_type import (
+    NameOfClassEquipmentRefStructureType,
+)
+from .name_of_class_estimated_passing_time_ref_structure_type import (
+    NameOfClassEstimatedPassingTimeRefStructureType,
+)
+from .name_of_class_exchanging_ref_structure_type import (
+    NameOfClassExchangingRefStructureType,
+)
+from .name_of_class_facility_requirement_ref_structure_type import (
+    NameOfClassFacilityRequirementRefStructureType,
+)
+from .name_of_class_facility_set_ref_structure_type import (
+    NameOfClassFacilitySetRefStructureType,
+)
+from .name_of_class_fare_contract_entry_ref_structure_type import (
+    NameOfClassFareContractEntryRefStructureType,
+)
+from .name_of_class_fare_contract_ref_structure_type import (
+    NameOfClassFareContractRefStructureType,
+)
+from .name_of_class_fare_contract_security_listing_ref_structure_type import (
+    NameOfClassFareContractSecurityListingRefStructureType,
+)
+from .name_of_class_fare_day_type_ref_structure_type import (
+    NameOfClassFareDayTypeRefStructureType,
+)
+from .name_of_class_fare_debit_ref_structure_type import (
+    NameOfClassFareDebitRefStructureType,
+)
+from .name_of_class_fare_demand_factor_ref_structure_type import (
+    NameOfClassFareDemandFactorRefStructureType,
+)
+from .name_of_class_fare_element_in_sequence_ref_structure_type import (
+    NameOfClassFareElementInSequenceRefStructureType,
+)
+from .name_of_class_fare_frame_ref_structure_type import (
+    NameOfClassFareFrameRefStructureType,
+)
+from .name_of_class_fare_interval_ref_structure_type import (
+    NameOfClassFareIntervalRefStructureType,
+)
+from .name_of_class_fare_point_in_pattern_ref_structure_type import (
+    NameOfClassFarePointInPatternRefStructureType,
+)
+from .name_of_class_fare_price_frame_ref_structure_type import (
+    NameOfClassFarePriceFrameRefStructureType,
+)
+from .name_of_class_fare_price_ref_structure_type import (
+    NameOfClassFarePriceRefStructureType,
+)
+from .name_of_class_fare_product_price_ref_structure_type import (
+    NameOfClassFareProductPriceRefStructureType,
+)
+from .name_of_class_fare_product_ref_structure_type import (
+    NameOfClassFareProductRefStructureType,
+)
+from .name_of_class_fare_product_sale_debit_ref_structure_type import (
+    NameOfClassFareProductSaleDebitRefStructureType,
+)
+from .name_of_class_fare_quota_factor_ref_structure_type import (
+    NameOfClassFareQuotaFactorRefStructureType,
+)
+from .name_of_class_fare_scheduled_stop_point_ref_structure_type import (
+    NameOfClassFareScheduledStopPointRefStructureType,
+)
+from .name_of_class_fare_section_ref_structure_type import (
+    NameOfClassFareSectionRefStructureType,
+)
+from .name_of_class_fare_structure_element_in_sequence_ref_structure_type import (
+    NameOfClassFareStructureElementInSequenceRefStructureType,
+)
+from .name_of_class_fare_structure_element_price_ref_structure_type import (
+    NameOfClassFareStructureElementPriceRefStructureType,
+)
+from .name_of_class_fare_structure_element_ref_structure_type import (
+    NameOfClassFareStructureElementRefStructureType,
+)
+from .name_of_class_fare_structure_factor_ref_structure_type import (
+    NameOfClassFareStructureFactorRefStructureType,
+)
+from .name_of_class_fare_table_column_ref_structure_type import (
+    NameOfClassFareTableColumnRefStructureType,
+)
+from .name_of_class_fare_table_ref_structure_type import (
+    NameOfClassFareTableRefStructureType,
+)
+from .name_of_class_fare_table_row_ref_structure_type import (
+    NameOfClassFareTableRowRefStructureType,
+)
+from .name_of_class_fare_unit_ref_structure_type import (
+    NameOfClassFareUnitRefStructureType,
+)
+from .name_of_class_fare_zone_ref_structure_type import (
+    NameOfClassFareZoneRefStructureType,
+)
+from .name_of_class_fleet_ref_structure_type import (
+    NameOfClassFleetRefStructureType,
+)
+from .name_of_class_flexible_area_ref_structure_type import (
+    NameOfClassFlexibleAreaRefStructureType,
+)
+from .name_of_class_flexible_line_ref_structure_type import (
+    NameOfClassFlexibleLineRefStructureType,
+)
+from .name_of_class_flexible_link_properties_ref_structure_type import (
+    NameOfClassFlexibleLinkPropertiesRefStructureType,
+)
+from .name_of_class_flexible_point_properties_ref_structure_type import (
+    NameOfClassFlexiblePointPropertiesRefStructureType,
+)
+from .name_of_class_flexible_quay_ref_structure_type import (
+    NameOfClassFlexibleQuayRefStructureType,
+)
+from .name_of_class_flexible_service_properties_ref_structure_type import (
+    NameOfClassFlexibleServicePropertiesRefStructureType,
+)
+from .name_of_class_flexible_stop_place_ref_structure_type import (
+    NameOfClassFlexibleStopPlaceRefStructureType,
+)
+from .name_of_class_frequency_of_use_ref_structure_type import (
+    NameOfClassFrequencyOfUseRefStructureType,
+)
+from .name_of_class_fulfilment_method_price_ref_structure_type import (
+    NameOfClassFulfilmentMethodPriceRefStructureType,
+)
+from .name_of_class_fulfilment_method_ref_structure_type import (
+    NameOfClassFulfilmentMethodRefStructureType,
+)
+from .name_of_class_garage_point_ref_structure_type import (
+    NameOfClassGaragePointRefStructureType,
+)
+from .name_of_class_garage_ref_structure_type import (
+    NameOfClassGarageRefStructureType,
+)
+from .name_of_class_general_frame_member_ref_structure_type import (
+    NameOfClassGeneralFrameMemberRefStructureType,
+)
+from .name_of_class_general_frame_ref_structure_type import (
+    NameOfClassGeneralFrameRefStructureType,
+)
+from .name_of_class_general_group_of_entities_ref_structure_type import (
+    NameOfClassGeneralGroupOfEntitiesRefStructureType,
+)
+from .name_of_class_general_organisation_ref_structure_type import (
+    NameOfClassGeneralOrganisationRefStructureType,
+)
+from .name_of_class_general_section_ref_structure_type import (
+    NameOfClassGeneralSectionRefStructureType,
+)
+from .name_of_class_general_sign_ref_structure_type import (
+    NameOfClassGeneralSignRefStructureType,
+)
+from .name_of_class_generic_navigation_path_ref_structure_type import (
+    NameOfClassGenericNavigationPathRefStructureType,
+)
+from .name_of_class_generic_path_link_ref_structure_type import (
+    NameOfClassGenericPathLinkRefStructureType,
+)
+from .name_of_class_geographical_interval_price_ref_structure_type import (
+    NameOfClassGeographicalIntervalPriceRefStructureType,
+)
+from .name_of_class_geographical_interval_ref_structure_type import (
+    NameOfClassGeographicalIntervalRefStructureType,
+)
+from .name_of_class_geographical_structure_factor_ref_structure_type import (
+    NameOfClassGeographicalStructureFactorRefStructureType,
+)
+from .name_of_class_geographical_unit_price_ref_structure_type import (
+    NameOfClassGeographicalUnitPriceRefStructureType,
+)
+from .name_of_class_geographical_unit_ref_structure_type import (
+    NameOfClassGeographicalUnitRefStructureType,
+)
+from .name_of_class_group_of_distribution_channels_ref_structure_type import (
+    NameOfClassGroupOfDistributionChannelsRefStructureType,
+)
+from .name_of_class_group_of_entities_ref_structure_type import (
+    NameOfClassGroupOfEntitiesRefStructureType,
+)
+from .name_of_class_group_of_lines_ref_structure_type import (
+    NameOfClassGroupOfLinesRefStructureType,
+)
+from .name_of_class_group_of_operators_ref_structure_type import (
+    NameOfClassGroupOfOperatorsRefStructureType,
+)
+from .name_of_class_group_of_places_ref_structure_type import (
+    NameOfClassGroupOfPlacesRefStructureType,
+)
+from .name_of_class_group_of_points_ref_structure_type import (
+    NameOfClassGroupOfPointsRefStructureType,
+)
+from .name_of_class_group_of_sales_offer_packages_ref_structure_type import (
+    NameOfClassGroupOfSalesOfferPackagesRefStructureType,
+)
+from .name_of_class_group_of_services_ref_structure_type import (
+    NameOfClassGroupOfServicesRefStructureType,
+)
+from .name_of_class_group_of_single_journeys_ref_structure_type import (
+    NameOfClassGroupOfSingleJourneysRefStructureType,
+)
+from .name_of_class_group_of_sites_ref_structure_type import (
+    NameOfClassGroupOfSitesRefStructureType,
+)
+from .name_of_class_group_of_stop_places_ref_structure_type import (
+    NameOfClassGroupOfStopPlacesRefStructureType,
+)
+from .name_of_class_group_of_tariff_zones_ref_structure_type import (
+    NameOfClassGroupOfTariffZonesRefStructureType,
+)
+from .name_of_class_group_of_timebands_ref_structure_type import (
+    NameOfClassGroupOfTimebandsRefStructureType,
+)
+from .name_of_class_group_of_timing_links_ref_structure_type import (
+    NameOfClassGroupOfTimingLinksRefStructureType,
+)
+from .name_of_class_group_ticket_ref_structure_type import (
+    NameOfClassGroupTicketRefStructureType,
+)
+from .name_of_class_hail_and_ride_area_ref_structure_type import (
+    NameOfClassHailAndRideAreaRefStructureType,
+)
+from .name_of_class_heading_sign_ref_structure_type import (
+    NameOfClassHeadingSignRefStructureType,
+)
+from .name_of_class_headway_journey_group_ref_structure_type import (
+    NameOfClassHeadwayJourneyGroupRefStructureType,
+)
+from .name_of_class_headway_ref_structure_type import (
+    NameOfClassHeadwayRefStructureType,
+)
+from .name_of_class_help_point_equipment_ref_structure_type import (
+    NameOfClassHelpPointEquipmentRefStructureType,
+)
+from .name_of_class_hire_service_ref_structure_type import (
+    NameOfClassHireServiceRefStructureType,
+)
+from .name_of_class_individual_passenger_info_ref_structure_type import (
+    NameOfClassIndividualPassengerInfoRefStructureType,
+)
+from .name_of_class_individual_traveller_ref_structure_type import (
+    NameOfClassIndividualTravellerRefStructureType,
+)
+from .name_of_class_infrastructure_frame_ref_structure_type import (
+    NameOfClassInfrastructureFrameRefStructureType,
+)
+from .name_of_class_infrastructure_link_ref_structure_type import (
+    NameOfClassInfrastructureLinkRefStructureType,
+)
+from .name_of_class_infrastructure_link_restriction_ref_structure_type import (
+    NameOfClassInfrastructureLinkRestrictionRefStructureType,
+)
+from .name_of_class_infrastructure_point_ref_structure_type import (
+    NameOfClassInfrastructurePointRefStructureType,
+)
+from .name_of_class_installed_equipment_ref_structure_type import (
+    NameOfClassInstalledEquipmentRefStructureType,
+)
+from .name_of_class_interchange_ref_structure_type import (
+    NameOfClassInterchangeRefStructureType,
+)
+from .name_of_class_interchange_rule_ref_structure_type import (
+    NameOfClassInterchangeRuleRefStructureType,
+)
+from .name_of_class_interchange_rule_timing_ref_structure_type import (
+    NameOfClassInterchangeRuleTimingRefStructureType,
+)
+from .name_of_class_interchanging_ref_structure_type import (
+    NameOfClassInterchangingRefStructureType,
+)
+from .name_of_class_journey_accounting_ref_structure_type import (
+    NameOfClassJourneyAccountingRefStructureType,
+)
+from .name_of_class_journey_frequency_group_ref_structure_type import (
+    NameOfClassJourneyFrequencyGroupRefStructureType,
+)
+from .name_of_class_journey_meeting_ref_structure_type import (
+    NameOfClassJourneyMeetingRefStructureType,
+)
+from .name_of_class_journey_part_couple_ref_structure_type import (
+    NameOfClassJourneyPartCoupleRefStructureType,
+)
+from .name_of_class_journey_part_ref_structure_type import (
+    NameOfClassJourneyPartRefStructureType,
+)
+from .name_of_class_journey_pattern_layover_ref_structure_type import (
+    NameOfClassJourneyPatternLayoverRefStructureType,
+)
+from .name_of_class_journey_pattern_ref_structure_type import (
+    NameOfClassJourneyPatternRefStructureType,
+)
+from .name_of_class_journey_pattern_run_time_ref_structure_type import (
+    NameOfClassJourneyPatternRunTimeRefStructureType,
+)
+from .name_of_class_journey_ref_structure_type import (
+    NameOfClassJourneyRefStructureType,
+)
+from .name_of_class_journey_timing_ref_structure_type import (
+    NameOfClassJourneyTimingRefStructureType,
+)
+from .name_of_class_layer_ref_structure_type import (
+    NameOfClassLayerRefStructureType,
+)
+from .name_of_class_left_luggage_service_ref_structure_type import (
+    NameOfClassLeftLuggageServiceRefStructureType,
+)
+from .name_of_class_level_in_structure_ref_structure_type import (
+    NameOfClassLevelInStructureRefStructureType,
+)
+from .name_of_class_level_ref_structure_type import (
+    NameOfClassLevelRefStructureType,
+)
+from .name_of_class_line_network_ref_structure_type import (
+    NameOfClassLineNetworkRefStructureType,
+)
+from .name_of_class_line_ref_structure_type import (
+    NameOfClassLineRefStructureType,
+)
+from .name_of_class_line_section_ref_structure_type import (
+    NameOfClassLineSectionRefStructureType,
+)
+from .name_of_class_link_in_journey_pattern_ref_structure_type import (
+    NameOfClassLinkInJourneyPatternRefStructureType,
+)
+from .name_of_class_link_projection_ref_structure_type import (
+    NameOfClassLinkProjectionRefStructureType,
+)
+from .name_of_class_link_ref_structure_type import (
+    NameOfClassLinkRefStructureType,
+)
+from .name_of_class_link_sequence_projection_ref_structure_type import (
+    NameOfClassLinkSequenceProjectionRefStructureType,
+)
+from .name_of_class_link_sequence_ref_structure_type import (
+    NameOfClassLinkSequenceRefStructureType,
+)
+from .name_of_class_local_service_ref_structure_type import (
+    NameOfClassLocalServiceRefStructureType,
+)
+from .name_of_class_locatable_spot_ref_structure_type import (
+    NameOfClassLocatableSpotRefStructureType,
+)
+from .name_of_class_log_entry_ref_structure_type import (
+    NameOfClassLogEntryRefStructureType,
+)
+from .name_of_class_logical_display_ref_structure_type import (
+    NameOfClassLogicalDisplayRefStructureType,
+)
+from .name_of_class_lost_property_service_ref_structure_type import (
+    NameOfClassLostPropertyServiceRefStructureType,
+)
+from .name_of_class_luggage_allowance_ref_structure_type import (
+    NameOfClassLuggageAllowanceRefStructureType,
+)
+from .name_of_class_luggage_service_ref_structure_type import (
+    NameOfClassLuggageServiceRefStructureType,
+)
+from .name_of_class_luggage_spot_equipment_ref_structure_type import (
+    NameOfClassLuggageSpotEquipmentRefStructureType,
+)
+from .name_of_class_luggage_spot_ref_structure_type import (
+    NameOfClassLuggageSpotRefStructureType,
+)
+from .name_of_class_management_agent_ref_structure_type import (
+    NameOfClassManagementAgentRefStructureType,
+)
+from .name_of_class_medium_access_device_ref_structure_type import (
+    NameOfClassMediumAccessDeviceRefStructureType,
+)
+from .name_of_class_medium_access_device_security_listing_ref_structure_type import (
+    NameOfClassMediumAccessDeviceSecurityListingRefStructureType,
+)
+from .name_of_class_medium_application_instance_ref_structure_type import (
+    NameOfClassMediumApplicationInstanceRefStructureType,
+)
+from .name_of_class_meeting_point_service_ref_structure_type import (
+    NameOfClassMeetingPointServiceRefStructureType,
+)
+from .name_of_class_meeting_restriction_ref_structure_type import (
+    NameOfClassMeetingRestrictionRefStructureType,
+)
+from .name_of_class_minimum_stay_ref_structure_type import (
+    NameOfClassMinimumStayRefStructureType,
+)
+from .name_of_class_mobile_device_ref_structure_type import (
+    NameOfClassMobileDeviceRefStructureType,
+)
+from .name_of_class_mobility_journey_frame_ref_structure_type import (
+    NameOfClassMobilityJourneyFrameRefStructureType,
+)
+from .name_of_class_mobility_service_constraint_zone_ref_structure_type import (
+    NameOfClassMobilityServiceConstraintZoneRefStructureType,
+)
+from .name_of_class_mobility_service_frame_ref_structure_type import (
+    NameOfClassMobilityServiceFrameRefStructureType,
+)
+from .name_of_class_mobility_service_ref_structure_type import (
+    NameOfClassMobilityServiceRefStructureType,
+)
+from .name_of_class_mode_of_operation_ref_structure_type import (
+    NameOfClassModeOfOperationRefStructureType,
+)
+from .name_of_class_mode_restriction_assessment_ref_structure_type import (
+    NameOfClassModeRestrictionAssessmentRefStructureType,
+)
+from .name_of_class_money_service_ref_structure_type import (
+    NameOfClassMoneyServiceRefStructureType,
+)
+from .name_of_class_monitored_vehicle_sharing_parking_bay_ref_structure_type import (
+    NameOfClassMonitoredVehicleSharingParkingBayRefStructureType,
+)
+from .name_of_class_month_validity_offset_ref_structure_type import (
+    NameOfClassMonthValidityOffsetRefStructureType,
+)
+from .name_of_class_network_ref_structure_type import (
+    NameOfClassNetworkRefStructureType,
+)
+from .name_of_class_network_restriction_ref_structure_type import (
+    NameOfClassNetworkRestrictionRefStructureType,
+)
+from .name_of_class_notice_ref_structure_type import (
+    NameOfClassNoticeRefStructureType,
+)
+from .name_of_class_observed_passing_time_ref_structure_type import (
+    NameOfClassObservedPassingTimeRefStructureType,
+)
+from .name_of_class_occupancy_view_ref_structure_type import (
+    NameOfClassOccupancyViewRefStructureType,
+)
+from .name_of_class_off_site_path_link_ref_structure_type import (
+    NameOfClassOffSitePathLinkRefStructureType,
+)
+from .name_of_class_offence_debit_ref_structure_type import (
+    NameOfClassOffenceDebitRefStructureType,
+)
+from .name_of_class_offered_travel_specification_ref_structure_type import (
+    NameOfClassOfferedTravelSpecificationRefStructureType,
+)
+from .name_of_class_onboard_space_ref_structure_type import (
+    NameOfClassOnboardSpaceRefStructureType,
+)
+from .name_of_class_onboard_stay_ref_structure_type import (
+    NameOfClassOnboardStayRefStructureType,
+)
+from .name_of_class_online_service_operator_ref_structure_type import (
+    NameOfClassOnlineServiceOperatorRefStructureType,
+)
+from .name_of_class_online_service_ref_structure_type import (
+    NameOfClassOnlineServiceRefStructureType,
+)
+from .name_of_class_open_transport_mode_ref_structure_type import (
+    NameOfClassOpenTransportModeRefStructureType,
+)
+from .name_of_class_operating_day_ref_structure_type import (
+    NameOfClassOperatingDayRefStructureType,
+)
+from .name_of_class_operating_department_ref_structure_type import (
+    NameOfClassOperatingDepartmentRefStructureType,
+)
+from .name_of_class_operating_period_ref_structure_type import (
+    NameOfClassOperatingPeriodRefStructureType,
+)
+from .name_of_class_operational_context_ref_structure_type import (
+    NameOfClassOperationalContextRefStructureType,
+)
+from .name_of_class_operator_ref_structure_type import (
+    NameOfClassOperatorRefStructureType,
+)
+from .name_of_class_organisation_part_ref_structure_type import (
+    NameOfClassOrganisationPartRefStructureType,
+)
+from .name_of_class_organisation_ref_structure_type import (
+    NameOfClassOrganisationRefStructureType,
+)
+from .name_of_class_organisational_unit_ref_structure_type import (
+    NameOfClassOrganisationalUnitRefStructureType,
+)
+from .name_of_class_other_debit_ref_structure_type import (
+    NameOfClassOtherDebitRefStructureType,
+)
+from .name_of_class_other_deck_entrance_ref_structure_type import (
+    NameOfClassOtherDeckEntranceRefStructureType,
+)
+from .name_of_class_other_deck_space_ref_structure_type import (
+    NameOfClassOtherDeckSpaceRefStructureType,
+)
+from .name_of_class_other_organisation_ref_structure_type import (
+    NameOfClassOtherOrganisationRefStructureType,
+)
+from .name_of_class_overtaking_possibility_ref_structure_type import (
+    NameOfClassOvertakingPossibilityRefStructureType,
+)
+from .name_of_class_parking_area_ref_structure_type import (
+    NameOfClassParkingAreaRefStructureType,
+)
+from .name_of_class_parking_bay_ref_structure_type import (
+    NameOfClassParkingBayRefStructureType,
+)
+from .name_of_class_parking_bay_status_ref_structure_type import (
+    NameOfClassParkingBayStatusRefStructureType,
+)
+from .name_of_class_parking_capacity_ref_structure_type import (
+    NameOfClassParkingCapacityRefStructureType,
+)
+from .name_of_class_parking_charge_band_ref_structure_type import (
+    NameOfClassParkingChargeBandRefStructureType,
+)
+from .name_of_class_parking_point_ref_structure_type import (
+    NameOfClassParkingPointRefStructureType,
+)
+from .name_of_class_parking_price_ref_structure_type import (
+    NameOfClassParkingPriceRefStructureType,
+)
+from .name_of_class_parking_properties_ref_structure_type import (
+    NameOfClassParkingPropertiesRefStructureType,
+)
+from .name_of_class_parking_ref_structure_type import (
+    NameOfClassParkingRefStructureType,
+)
+from .name_of_class_parking_tariff_ref_structure_type import (
+    NameOfClassParkingTariffRefStructureType,
+)
+from .name_of_class_passenger_at_stop_time_ref_structure_type import (
+    NameOfClassPassengerAtStopTimeRefStructureType,
+)
+from .name_of_class_passenger_beacon_equipment_ref_structure_type import (
+    NameOfClassPassengerBeaconEquipmentRefStructureType,
+)
+from .name_of_class_passenger_boarding_position_assignment_ref_structure_type import (
+    NameOfClassPassengerBoardingPositionAssignmentRefStructureType,
+)
+from .name_of_class_passenger_capacity_ref_structure_type import (
+    NameOfClassPassengerCapacityRefStructureType,
+)
+from .name_of_class_passenger_carrying_requirement_ref_structure_type import (
+    NameOfClassPassengerCarryingRequirementRefStructureType,
+)
+from .name_of_class_passenger_entrance_ref_structure_type import (
+    NameOfClassPassengerEntranceRefStructureType,
+)
+from .name_of_class_passenger_equipment_ref_structure_type import (
+    NameOfClassPassengerEquipmentRefStructureType,
+)
+from .name_of_class_passenger_information_equipment_ref_structure_type import (
+    NameOfClassPassengerInformationEquipmentRefStructureType,
+)
+from .name_of_class_passenger_safety_equipment_ref_structure_type import (
+    NameOfClassPassengerSafetyEquipmentRefStructureType,
+)
+from .name_of_class_passenger_space_ref_structure_type import (
+    NameOfClassPassengerSpaceRefStructureType,
+)
+from .name_of_class_passenger_spot_allocation_ref_structure_type import (
+    NameOfClassPassengerSpotAllocationRefStructureType,
+)
+from .name_of_class_passenger_spot_ref_structure_type import (
+    NameOfClassPassengerSpotRefStructureType,
+)
+from .name_of_class_passenger_stop_assignment_ref_structure_type import (
+    NameOfClassPassengerStopAssignmentRefStructureType,
+)
+from .name_of_class_passenger_vehicle_capacity_ref_structure_type import (
+    NameOfClassPassengerVehicleCapacityRefStructureType,
+)
+from .name_of_class_passenger_vehicle_spot_ref_structure_type import (
+    NameOfClassPassengerVehicleSpotRefStructureType,
+)
+from .name_of_class_passing_time_ref_structure_type import (
+    NameOfClassPassingTimeRefStructureType,
+)
+from .name_of_class_path_instruction_ref_structure_type import (
+    NameOfClassPathInstructionRefStructureType,
+)
+from .name_of_class_path_link_in_sequence_ref_structure_type import (
+    NameOfClassPathLinkInSequenceRefStructureType,
+)
+from .name_of_class_penalty_policy_ref_structure_type import (
+    NameOfClassPenaltyPolicyRefStructureType,
+)
+from .name_of_class_personal_mode_of_operation_ref_structure_type import (
+    NameOfClassPersonalModeOfOperationRefStructureType,
+)
+from .name_of_class_place_equipment_ref_structure_type import (
+    NameOfClassPlaceEquipmentRefStructureType,
+)
+from .name_of_class_place_in_sequence_ref_structure_type import (
+    NameOfClassPlaceInSequenceRefStructureType,
+)
+from .name_of_class_place_ref_structure_type import (
+    NameOfClassPlaceRefStructureType,
+)
+from .name_of_class_place_sign_ref_structure_type import (
+    NameOfClassPlaceSignRefStructureType,
+)
+from .name_of_class_point_in_journey_pattern_ref_structure_type import (
+    NameOfClassPointInJourneyPatternRefStructureType,
+)
+from .name_of_class_point_of_interest_classification_ref_structure_type import (
+    NameOfClassPointOfInterestClassificationRefStructureType,
+)
+from .name_of_class_point_of_interest_ref_structure_type import (
+    NameOfClassPointOfInterestRefStructureType,
+)
+from .name_of_class_point_of_interest_vehicle_entrance_ref_structure_type import (
+    NameOfClassPointOfInterestVehicleEntranceRefStructureType,
+)
+from .name_of_class_point_on_route_ref_structure_type import (
+    NameOfClassPointOnRouteRefStructureType,
+)
+from .name_of_class_point_projection_ref_structure_type import (
+    NameOfClassPointProjectionRefStructureType,
+)
+from .name_of_class_point_ref_structure_type import (
+    NameOfClassPointRefStructureType,
+)
+from .name_of_class_pool_of_vehicles_ref_structure_type import (
+    NameOfClassPoolOfVehiclesRefStructureType,
+)
+from .name_of_class_postal_address_ref_structure_type import (
+    NameOfClassPostalAddressRefStructureType,
+)
+from .name_of_class_powered_train_ref_structure_type import (
+    NameOfClassPoweredTrainRefStructureType,
+)
+from .name_of_class_preassigned_fare_product_ref_structure_type import (
+    NameOfClassPreassignedFareProductRefStructureType,
+)
+from .name_of_class_price_group_ref_structure_type import (
+    NameOfClassPriceGroupRefStructureType,
+)
+from .name_of_class_price_unit_ref_structure_type import (
+    NameOfClassPriceUnitRefStructureType,
+)
+from .name_of_class_priceable_object_ref_structure_type import (
+    NameOfClassPriceableObjectRefStructureType,
+)
+from .name_of_class_pricing_parameter_set_ref_structure_type import (
+    NameOfClassPricingParameterSetRefStructureType,
+)
+from .name_of_class_pricing_service_ref_structure_type import (
+    NameOfClassPricingServiceRefStructureType,
+)
+from .name_of_class_projection_ref_structure_type import (
+    NameOfClassProjectionRefStructureType,
+)
+from .name_of_class_purchase_window_ref_structure_type import (
+    NameOfClassPurchaseWindowRefStructureType,
+)
+from .name_of_class_purpose_of_equipment_profile_ref_structure_type import (
+    NameOfClassPurposeOfEquipmentProfileRefStructureType,
+)
+from .name_of_class_purpose_of_grouping_ref_structure_type import (
+    NameOfClassPurposeOfGroupingRefStructureType,
+)
+from .name_of_class_purpose_of_journey_partition_ref_structure_type import (
+    NameOfClassPurposeOfJourneyPartitionRefStructureType,
+)
+from .name_of_class_quality_structure_factor_price_ref_structure_type import (
+    NameOfClassQualityStructureFactorPriceRefStructureType,
+)
+from .name_of_class_quality_structure_factor_ref_structure_type import (
+    NameOfClassQualityStructureFactorRefStructureType,
+)
+from .name_of_class_quay_ref_structure_type import (
+    NameOfClassQuayRefStructureType,
+)
+from .name_of_class_recharging_bay_ref_structure_type import (
+    NameOfClassRechargingBayRefStructureType,
+)
+from .name_of_class_recharging_equipment_profile_ref_structure_type import (
+    NameOfClassRechargingEquipmentProfileRefStructureType,
+)
+from .name_of_class_recharging_plan_ref_structure_type import (
+    NameOfClassRechargingPlanRefStructureType,
+)
+from .name_of_class_recharging_point_assignment_ref_structure_type import (
+    NameOfClassRechargingPointAssignmentRefStructureType,
+)
+from .name_of_class_recharging_station_ref_structure_type import (
+    NameOfClassRechargingStationRefStructureType,
+)
+from .name_of_class_recharging_step_ref_structure_type import (
+    NameOfClassRechargingStepRefStructureType,
+)
+from .name_of_class_refuelling_equipment_ref_structure_type import (
+    NameOfClassRefuellingEquipmentRefStructureType,
+)
+from .name_of_class_refunding_ref_structure_type import (
+    NameOfClassRefundingRefStructureType,
+)
+from .name_of_class_relief_opportunity_ref_structure_type import (
+    NameOfClassReliefOpportunityRefStructureType,
+)
+from .name_of_class_relief_point_ref_structure_type import (
+    NameOfClassReliefPointRefStructureType,
+)
+from .name_of_class_rental_option_ref_structure_type import (
+    NameOfClassRentalOptionRefStructureType,
+)
+from .name_of_class_rental_penalty_policy_ref_structure_type import (
+    NameOfClassRentalPenaltyPolicyRefStructureType,
+)
+from .name_of_class_replacing_ref_structure_type import (
+    NameOfClassReplacingRefStructureType,
+)
+from .name_of_class_requested_travel_specification_ref_structure_type import (
+    NameOfClassRequestedTravelSpecificationRefStructureType,
+)
+from .name_of_class_reselling_ref_structure_type import (
+    NameOfClassResellingRefStructureType,
+)
+from .name_of_class_reserving_ref_structure_type import (
+    NameOfClassReservingRefStructureType,
+)
+from .name_of_class_residential_qualification_eligibility_ref_structure_type import (
+    NameOfClassResidentialQualificationEligibilityRefStructureType,
+)
+from .name_of_class_residential_qualification_ref_structure_type import (
+    NameOfClassResidentialQualificationRefStructureType,
+)
+from .name_of_class_resource_frame_ref_structure_type import (
+    NameOfClassResourceFrameRefStructureType,
+)
+from .name_of_class_responsibility_role_ref_structure_type import (
+    NameOfClassResponsibilityRoleRefStructureType,
+)
+from .name_of_class_responsibility_set_ref_structure_type import (
+    NameOfClassResponsibilitySetRefStructureType,
+)
+from .name_of_class_restricted_manoeuvre_ref_structure_type import (
+    NameOfClassRestrictedManoeuvreRefStructureType,
+)
+from .name_of_class_restricted_service_facility_set_ref_structure_type import (
+    NameOfClassRestrictedServiceFacilitySetRefStructureType,
+)
+from .name_of_class_retail_consortium_ref_structure_type import (
+    NameOfClassRetailConsortiumRefStructureType,
+)
+from .name_of_class_retail_device_ref_structure_type import (
+    NameOfClassRetailDeviceRefStructureType,
+)
+from .name_of_class_retail_device_security_listing_ref_structure_type import (
+    NameOfClassRetailDeviceSecurityListingRefStructureType,
+)
+from .name_of_class_retail_service_ref_structure_type import (
+    NameOfClassRetailServiceRefStructureType,
+)
+from .name_of_class_rhythmical_journey_group_ref_structure_type import (
+    NameOfClassRhythmicalJourneyGroupRefStructureType,
+)
+from .name_of_class_rolling_stock_inventory_ref_structure_type import (
+    NameOfClassRollingStockInventoryRefStructureType,
+)
+from .name_of_class_rolling_stock_item_ref_structure_type import (
+    NameOfClassRollingStockItemRefStructureType,
+)
+from .name_of_class_rough_surface_ref_structure_type import (
+    NameOfClassRoughSurfaceRefStructureType,
+)
+from .name_of_class_round_trip_ref_structure_type import (
+    NameOfClassRoundTripRefStructureType,
+)
+from .name_of_class_rounding_ref_structure_type import (
+    NameOfClassRoundingRefStructureType,
+)
+from .name_of_class_rounding_step_ref_structure_type import (
+    NameOfClassRoundingStepRefStructureType,
+)
+from .name_of_class_route_instruction_ref_structure_type import (
+    NameOfClassRouteInstructionRefStructureType,
+)
+from .name_of_class_route_link_ref_structure_type import (
+    NameOfClassRouteLinkRefStructureType,
+)
+from .name_of_class_route_point_ref_structure_type import (
+    NameOfClassRoutePointRefStructureType,
+)
+from .name_of_class_route_ref_structure_type import (
+    NameOfClassRouteRefStructureType,
+)
+from .name_of_class_routing_constraint_zone_ref_structure_type import (
+    NameOfClassRoutingConstraintZoneRefStructureType,
+)
+from .name_of_class_routing_ref_structure_type import (
+    NameOfClassRoutingRefStructureType,
+)
+from .name_of_class_rubbish_disposal_equipment_ref_structure_type import (
+    NameOfClassRubbishDisposalEquipmentRefStructureType,
+)
+from .name_of_class_sale_discount_right_ref_structure_type import (
+    NameOfClassSaleDiscountRightRefStructureType,
+)
+from .name_of_class_sales_offer_package_element_ref_structure_type import (
+    NameOfClassSalesOfferPackageElementRefStructureType,
+)
+from .name_of_class_sales_offer_package_entitlement_given_ref_structure_type import (
+    NameOfClassSalesOfferPackageEntitlementGivenRefStructureType,
+)
+from .name_of_class_sales_offer_package_entitlement_required_ref_structure_type import (
+    NameOfClassSalesOfferPackageEntitlementRequiredRefStructureType,
+)
+from .name_of_class_sales_offer_package_price_ref_structure_type import (
+    NameOfClassSalesOfferPackagePriceRefStructureType,
+)
+from .name_of_class_sales_offer_package_ref_structure_type import (
+    NameOfClassSalesOfferPackageRefStructureType,
+)
+from .name_of_class_sales_offer_package_substitution_ref_structure_type import (
+    NameOfClassSalesOfferPackageSubstitutionRefStructureType,
+)
+from .name_of_class_sales_transaction_frame_ref_structure_type import (
+    NameOfClassSalesTransactionFrameRefStructureType,
+)
+from .name_of_class_sales_transaction_ref_structure_type import (
+    NameOfClassSalesTransactionRefStructureType,
+)
+from .name_of_class_sanitary_equipment_ref_structure_type import (
+    NameOfClassSanitaryEquipmentRefStructureType,
+)
+from .name_of_class_scheduled_stop_point_ref_structure_type import (
+    NameOfClassScheduledStopPointRefStructureType,
+)
+from .name_of_class_schematic_map_ref_structure_type import (
+    NameOfClassSchematicMapRefStructureType,
+)
+from .name_of_class_seat_equipment_ref_structure_type import (
+    NameOfClassSeatEquipmentRefStructureType,
+)
+from .name_of_class_seating_equipment_ref_structure_type import (
+    NameOfClassSeatingEquipmentRefStructureType,
+)
+from .name_of_class_section_ref_structure_type import (
+    NameOfClassSectionRefStructureType,
+)
+from .name_of_class_security_list_ref_structure_type import (
+    NameOfClassSecurityListRefStructureType,
+)
+from .name_of_class_security_listing_ref_structure_type import (
+    NameOfClassSecurityListingRefStructureType,
+)
+from .name_of_class_sensor_equipment_ref_structure_type import (
+    NameOfClassSensorEquipmentRefStructureType,
+)
+from .name_of_class_sensor_in_entrance_ref_structure_type import (
+    NameOfClassSensorInEntranceRefStructureType,
+)
+from .name_of_class_sensor_in_spot_ref_structure_type import (
+    NameOfClassSensorInSpotRefStructureType,
+)
+from .name_of_class_series_constraint_price_ref_structure_type import (
+    NameOfClassSeriesConstraintPriceRefStructureType,
+)
+from .name_of_class_series_constraint_ref_structure_type import (
+    NameOfClassSeriesConstraintRefStructureType,
+)
+from .name_of_class_service_access_code_ref_structure_type import (
+    NameOfClassServiceAccessCodeRefStructureType,
+)
+from .name_of_class_service_access_right_ref_structure_type import (
+    NameOfClassServiceAccessRightRefStructureType,
+)
+from .name_of_class_service_booking_arrangement_ref_structure_type import (
+    NameOfClassServiceBookingArrangementRefStructureType,
+)
+from .name_of_class_service_calendar_frame_ref_structure_type import (
+    NameOfClassServiceCalendarFrameRefStructureType,
+)
+from .name_of_class_service_calendar_ref_structure_type import (
+    NameOfClassServiceCalendarRefStructureType,
+)
+from .name_of_class_service_exclusion_ref_structure_type import (
+    NameOfClassServiceExclusionRefStructureType,
+)
+from .name_of_class_service_facility_set_ref_structure_type import (
+    NameOfClassServiceFacilitySetRefStructureType,
+)
+from .name_of_class_service_frame_ref_structure_type import (
+    NameOfClassServiceFrameRefStructureType,
+)
+from .name_of_class_service_journey_interchange_ref_structure_type import (
+    NameOfClassServiceJourneyInterchangeRefStructureType,
+)
+from .name_of_class_service_journey_pattern_interchange_ref_structure_type import (
+    NameOfClassServiceJourneyPatternInterchangeRefStructureType,
+)
+from .name_of_class_service_journey_pattern_ref_structure_type import (
+    NameOfClassServiceJourneyPatternRefStructureType,
+)
+from .name_of_class_service_journey_ref_structure_type import (
+    NameOfClassServiceJourneyRefStructureType,
+)
+from .name_of_class_service_link_ref_structure_type import (
+    NameOfClassServiceLinkRefStructureType,
+)
+from .name_of_class_service_pattern_ref_structure_type import (
+    NameOfClassServicePatternRefStructureType,
+)
+from .name_of_class_service_site_ref_structure_type import (
+    NameOfClassServiceSiteRefStructureType,
+)
+from .name_of_class_serviced_organisation_ref_structure_type import (
+    NameOfClassServicedOrganisationRefStructureType,
+)
+from .name_of_class_shelter_equipment_ref_structure_type import (
+    NameOfClassShelterEquipmentRefStructureType,
+)
+from .name_of_class_simple_feature_ref_structure_type import (
+    NameOfClassSimpleFeatureRefStructureType,
+)
+from .name_of_class_simple_vehicle_type_ref_structure_type import (
+    NameOfClassSimpleVehicleTypeRefStructureType,
+)
+from .name_of_class_single_journey_path_ref_structure_type import (
+    NameOfClassSingleJourneyPathRefStructureType,
+)
+from .name_of_class_single_journey_ref_structure_type import (
+    NameOfClassSingleJourneyRefStructureType,
+)
+from .name_of_class_site_component_ref_structure_type import (
+    NameOfClassSiteComponentRefStructureType,
+)
+from .name_of_class_site_connection_ref_structure_type import (
+    NameOfClassSiteConnectionRefStructureType,
+)
+from .name_of_class_site_element_ref_structure_type import (
+    NameOfClassSiteElementRefStructureType,
+)
+from .name_of_class_site_equipment_ref_structure_type import (
+    NameOfClassSiteEquipmentRefStructureType,
+)
+from .name_of_class_site_facility_set_ref_structure_type import (
+    NameOfClassSiteFacilitySetRefStructureType,
+)
+from .name_of_class_site_frame_ref_structure_type import (
+    NameOfClassSiteFrameRefStructureType,
+)
+from .name_of_class_site_navigation_path_ref_structure_type import (
+    NameOfClassSiteNavigationPathRefStructureType,
+)
+from .name_of_class_site_path_link_ref_structure_type import (
+    NameOfClassSitePathLinkRefStructureType,
+)
+from .name_of_class_site_ref_structure_type import (
+    NameOfClassSiteRefStructureType,
+)
+from .name_of_class_site_structure_ref_structure_type import (
+    NameOfClassSiteStructureRefStructureType,
+)
+from .name_of_class_smartcard_ref_structure_type import (
+    NameOfClassSmartcardRefStructureType,
+)
+from .name_of_class_special_service_ref_structure_type import (
+    NameOfClassSpecialServiceRefStructureType,
+)
+from .name_of_class_spot_affinity_ref_structure_type import (
+    NameOfClassSpotAffinityRefStructureType,
+)
+from .name_of_class_spot_column_ref_structure_type import (
+    NameOfClassSpotColumnRefStructureType,
+)
+from .name_of_class_spot_equipment_ref_structure_type import (
+    NameOfClassSpotEquipmentRefStructureType,
+)
+from .name_of_class_spot_row_ref_structure_type import (
+    NameOfClassSpotRowRefStructureType,
+)
+from .name_of_class_spot_sensor_ref_structure_type import (
+    NameOfClassSpotSensorRefStructureType,
+)
+from .name_of_class_staircase_equipment_ref_structure_type import (
+    NameOfClassStaircaseEquipmentRefStructureType,
+)
+from .name_of_class_standard_fare_table_ref_structure_type import (
+    NameOfClassStandardFareTableRefStructureType,
+)
+from .name_of_class_step_limit_ref_structure_type import (
+    NameOfClassStepLimitRefStructureType,
+)
+from .name_of_class_stop_area_ref_structure_type import (
+    NameOfClassStopAreaRefStructureType,
+)
+from .name_of_class_stop_assignment_ref_structure_type import (
+    NameOfClassStopAssignmentRefStructureType,
+)
+from .name_of_class_stop_place_entrance_ref_structure_type import (
+    NameOfClassStopPlaceEntranceRefStructureType,
+)
+from .name_of_class_stop_place_ref_structure_type import (
+    NameOfClassStopPlaceRefStructureType,
+)
+from .name_of_class_stop_place_space_ref_structure_type import (
+    NameOfClassStopPlaceSpaceRefStructureType,
+)
+from .name_of_class_stop_place_vehicle_entrance_ref_structure_type import (
+    NameOfClassStopPlaceVehicleEntranceRefStructureType,
+)
+from .name_of_class_stop_point_in_journey_pattern_ref_structure_type import (
+    NameOfClassStopPointInJourneyPatternRefStructureType,
+)
+from .name_of_class_submode_ref_structure_type import (
+    NameOfClassSubmodeRefStructureType,
+)
+from .name_of_class_subscribing_ref_structure_type import (
+    NameOfClassSubscribingRefStructureType,
+)
+from .name_of_class_supplement_product_ref_structure_type import (
+    NameOfClassSupplementProductRefStructureType,
+)
+from .name_of_class_suspending_ref_structure_type import (
+    NameOfClassSuspendingRefStructureType,
+)
+from .name_of_class_target_passing_time_ref_structure_type import (
+    NameOfClassTargetPassingTimeRefStructureType,
+)
+from .name_of_class_tariff_ref_structure_type import (
+    NameOfClassTariffRefStructureType,
+)
+from .name_of_class_tariff_zone_ref_structure_type import (
+    NameOfClassTariffZoneRefStructureType,
+)
+from .name_of_class_taxi_parking_area_ref_structure_type import (
+    NameOfClassTaxiParkingAreaRefStructureType,
+)
+from .name_of_class_taxi_rank_ref_structure_type import (
+    NameOfClassTaxiRankRefStructureType,
+)
+from .name_of_class_taxi_service_place_assignment_ref_structure_type import (
+    NameOfClassTaxiServicePlaceAssignmentRefStructureType,
+)
+from .name_of_class_taxi_service_ref_structure_type import (
+    NameOfClassTaxiServiceRefStructureType,
+)
+from .name_of_class_taxi_stand_ref_structure_type import (
+    NameOfClassTaxiStandRefStructureType,
+)
+from .name_of_class_template_service_journey_ref_structure_type import (
+    NameOfClassTemplateServiceJourneyRefStructureType,
+)
+from .name_of_class_third_party_product_ref_structure_type import (
+    NameOfClassThirdPartyProductRefStructureType,
+)
+from .name_of_class_ticket_validator_equipment_ref_structure_type import (
+    NameOfClassTicketValidatorEquipmentRefStructureType,
+)
+from .name_of_class_ticketing_equipment_ref_structure_type import (
+    NameOfClassTicketingEquipmentRefStructureType,
+)
+from .name_of_class_ticketing_service_ref_structure_type import (
+    NameOfClassTicketingServiceRefStructureType,
+)
+from .name_of_class_time_demand_profile_ref_structure_type import (
+    NameOfClassTimeDemandProfileRefStructureType,
+)
+from .name_of_class_time_demand_type_assignment_ref_structure_type import (
+    NameOfClassTimeDemandTypeAssignmentRefStructureType,
+)
+from .name_of_class_time_demand_type_ref_structure_type import (
+    NameOfClassTimeDemandTypeRefStructureType,
+)
+from .name_of_class_time_interval_price_ref_structure_type import (
+    NameOfClassTimeIntervalPriceRefStructureType,
+)
+from .name_of_class_time_interval_ref_structure_type import (
+    NameOfClassTimeIntervalRefStructureType,
+)
+from .name_of_class_time_structure_factor_ref_structure_type import (
+    NameOfClassTimeStructureFactorRefStructureType,
+)
+from .name_of_class_time_unit_price_ref_structure_type import (
+    NameOfClassTimeUnitPriceRefStructureType,
+)
+from .name_of_class_time_unit_ref_structure_type import (
+    NameOfClassTimeUnitRefStructureType,
+)
+from .name_of_class_timeband_ref_structure_type import (
+    NameOfClassTimebandRefStructureType,
+)
+from .name_of_class_timetable_frame_ref_structure_type import (
+    NameOfClassTimetableFrameRefStructureType,
+)
+from .name_of_class_timetabled_passing_time_ref_structure_type import (
+    NameOfClassTimetabledPassingTimeRefStructureType,
+)
+from .name_of_class_timing_algorithm_type_ref_structure_type import (
+    NameOfClassTimingAlgorithmTypeRefStructureType,
+)
+from .name_of_class_timing_link_in_journey_pattern_ref_structure_type import (
+    NameOfClassTimingLinkInJourneyPatternRefStructureType,
+)
+from .name_of_class_timing_link_ref_structure_type import (
+    NameOfClassTimingLinkRefStructureType,
+)
+from .name_of_class_timing_pattern_ref_structure_type import (
+    NameOfClassTimingPatternRefStructureType,
+)
+from .name_of_class_timing_point_in_journey_pattern_ref_structure_type import (
+    NameOfClassTimingPointInJourneyPatternRefStructureType,
+)
+from .name_of_class_timing_point_ref_structure_type import (
+    NameOfClassTimingPointRefStructureType,
+)
+from .name_of_class_topographic_place_ref_structure_type import (
+    NameOfClassTopographicPlaceRefStructureType,
+)
+from .name_of_class_topographic_projection_ref_structure_type import (
+    NameOfClassTopographicProjectionRefStructureType,
+)
+from .name_of_class_tractive_element_type_ref_structure_type import (
+    NameOfClassTractiveElementTypeRefStructureType,
+)
+from .name_of_class_tractive_rolling_stock_item_ref_structure_type import (
+    NameOfClassTractiveRollingStockItemRefStructureType,
+)
+from .name_of_class_traffic_control_point_ref_structure_type import (
+    NameOfClassTrafficControlPointRefStructureType,
+)
+from .name_of_class_trailing_element_type_ref_structure_type import (
+    NameOfClassTrailingElementTypeRefStructureType,
+)
+from .name_of_class_trailing_rolling_stock_item_ref_structure_type import (
+    NameOfClassTrailingRollingStockItemRefStructureType,
+)
+from .name_of_class_train_block_part_ref_structure_type import (
+    NameOfClassTrainBlockPartRefStructureType,
+)
+from .name_of_class_train_block_ref_structure_type import (
+    NameOfClassTrainBlockRefStructureType,
+)
+from .name_of_class_train_component_label_assignment_ref_structure_type import (
+    NameOfClassTrainComponentLabelAssignmentRefStructureType,
+)
+from .name_of_class_train_component_ref_structure_type import (
+    NameOfClassTrainComponentRefStructureType,
+)
+from .name_of_class_train_component_stop_assignment_ref_structure_type import (
+    NameOfClassTrainComponentStopAssignmentRefStructureType,
+)
+from .name_of_class_train_element_type_ref_structure_type import (
+    NameOfClassTrainElementTypeRefStructureType,
+)
+from .name_of_class_train_in_compound_train_ref_structure_type import (
+    NameOfClassTrainInCompoundTrainRefStructureType,
+)
+from .name_of_class_train_number_ref_structure_type import (
+    NameOfClassTrainNumberRefStructureType,
+)
+from .name_of_class_train_ref_structure_type import (
+    NameOfClassTrainRefStructureType,
+)
+from .name_of_class_train_stop_assignment_ref_structure_type import (
+    NameOfClassTrainStopAssignmentRefStructureType,
+)
+from .name_of_class_transfer_ref_structure_type import (
+    NameOfClassTransferRefStructureType,
+)
+from .name_of_class_transfer_restriction_ref_structure_type import (
+    NameOfClassTransferRestrictionRefStructureType,
+)
+from .name_of_class_transferability_ref_structure_type import (
+    NameOfClassTransferabilityRefStructureType,
+)
+from .name_of_class_transport_administrative_zone_ref_structure_type import (
+    NameOfClassTransportAdministrativeZoneRefStructureType,
+)
+from .name_of_class_transport_organisation_ref_structure_type import (
+    NameOfClassTransportOrganisationRefStructureType,
+)
+from .name_of_class_transport_type_ref_structure_type import (
+    NameOfClassTransportTypeRefStructureType,
+)
+from .name_of_class_travel_agent_ref_structure_type import (
+    NameOfClassTravelAgentRefStructureType,
+)
+from .name_of_class_travel_document_ref_structure_type import (
+    NameOfClassTravelDocumentRefStructureType,
+)
+from .name_of_class_travel_document_security_listing_ref_structure_type import (
+    NameOfClassTravelDocumentSecurityListingRefStructureType,
+)
+from .name_of_class_travel_specification_ref_structure_type import (
+    NameOfClassTravelSpecificationRefStructureType,
+)
+from .name_of_class_travelator_equipment_ref_structure_type import (
+    NameOfClassTravelatorEquipmentRefStructureType,
+)
+from .name_of_class_trip_debit_ref_structure_type import (
+    NameOfClassTripDebitRefStructureType,
+)
+from .name_of_class_trolley_stand_equipment_ref_structure_type import (
+    NameOfClassTrolleyStandEquipmentRefStructureType,
+)
+from .name_of_class_turnaround_time_limit_time_ref_structure_type import (
+    NameOfClassTurnaroundTimeLimitTimeRefStructureType,
+)
+from .name_of_class_type_of_access_right_assignment_ref_structure_type import (
+    NameOfClassTypeOfAccessRightAssignmentRefStructureType,
+)
+from .name_of_class_type_of_activation_ref_structure_type import (
+    NameOfClassTypeOfActivationRefStructureType,
+)
+from .name_of_class_type_of_battery_chemistry_ref_structure_type import (
+    NameOfClassTypeOfBatteryChemistryRefStructureType,
+)
+from .name_of_class_type_of_codespace_assignment_ref_structure_type import (
+    NameOfClassTypeOfCodespaceAssignmentRefStructureType,
+)
+from .name_of_class_type_of_concession_ref_structure_type import (
+    NameOfClassTypeOfConcessionRefStructureType,
+)
+from .name_of_class_type_of_congestion_ref_structure_type import (
+    NameOfClassTypeOfCongestionRefStructureType,
+)
+from .name_of_class_type_of_customer_account_ref_structure_type import (
+    NameOfClassTypeOfCustomerAccountRefStructureType,
+)
+from .name_of_class_type_of_deck_entrance_ref_structure_type import (
+    NameOfClassTypeOfDeckEntranceRefStructureType,
+)
+from .name_of_class_type_of_deck_entrance_usage_ref_structure_type import (
+    NameOfClassTypeOfDeckEntranceUsageRefStructureType,
+)
+from .name_of_class_type_of_delivery_variant_ref_structure_type import (
+    NameOfClassTypeOfDeliveryVariantRefStructureType,
+)
+from .name_of_class_type_of_driver_permit_ref_structure_type import (
+    NameOfClassTypeOfDriverPermitRefStructureType,
+)
+from .name_of_class_type_of_equipment_ref_structure_type import (
+    NameOfClassTypeOfEquipmentRefStructureType,
+)
+from .name_of_class_type_of_facility_ref_structure_type import (
+    NameOfClassTypeOfFacilityRefStructureType,
+)
+from .name_of_class_type_of_fare_contract_entry_ref_structure_type import (
+    NameOfClassTypeOfFareContractEntryRefStructureType,
+)
+from .name_of_class_type_of_fare_contract_ref_structure_type import (
+    NameOfClassTypeOfFareContractRefStructureType,
+)
+from .name_of_class_type_of_fare_product_ref_structure_type import (
+    NameOfClassTypeOfFareProductRefStructureType,
+)
+from .name_of_class_type_of_fare_structure_element_ref_structure_type import (
+    NameOfClassTypeOfFareStructureElementRefStructureType,
+)
+from .name_of_class_type_of_fare_structure_factor_ref_structure_type import (
+    NameOfClassTypeOfFareStructureFactorRefStructureType,
+)
+from .name_of_class_type_of_fare_table_ref_structure_type import (
+    NameOfClassTypeOfFareTableRefStructureType,
+)
+from .name_of_class_type_of_feature_ref_structure_type import (
+    NameOfClassTypeOfFeatureRefStructureType,
+)
+from .name_of_class_type_of_fleet_ref_structure_type import (
+    NameOfClassTypeOfFleetRefStructureType,
+)
+from .name_of_class_type_of_flexible_service_ref_structure_type import (
+    NameOfClassTypeOfFlexibleServiceRefStructureType,
+)
+from .name_of_class_type_of_frame_ref_structure_type import (
+    NameOfClassTypeOfFrameRefStructureType,
+)
+from .name_of_class_type_of_journey_pattern_ref_structure_type import (
+    NameOfClassTypeOfJourneyPatternRefStructureType,
+)
+from .name_of_class_type_of_line_ref_structure_type import (
+    NameOfClassTypeOfLineRefStructureType,
+)
+from .name_of_class_type_of_link_ref_structure_type import (
+    NameOfClassTypeOfLinkRefStructureType,
+)
+from .name_of_class_type_of_link_sequence_ref_structure_type import (
+    NameOfClassTypeOfLinkSequenceRefStructureType,
+)
+from .name_of_class_type_of_locatable_spot_ref_structure_type import (
+    NameOfClassTypeOfLocatableSpotRefStructureType,
+)
+from .name_of_class_type_of_machine_readability_ref_structure_type import (
+    NameOfClassTypeOfMachineReadabilityRefStructureType,
+)
+from .name_of_class_type_of_medium_access_device_ref_structure_type import (
+    NameOfClassTypeOfMediumAccessDeviceRefStructureType,
+)
+from .name_of_class_type_of_mobility_service_ref_structure_type import (
+    NameOfClassTypeOfMobilityServiceRefStructureType,
+)
+from .name_of_class_type_of_mode_of_operation_ref_structure_type import (
+    NameOfClassTypeOfModeOfOperationRefStructureType,
+)
+from .name_of_class_type_of_notice_ref_structure_type import (
+    NameOfClassTypeOfNoticeRefStructureType,
+)
+from .name_of_class_type_of_operation_ref_structure_type import (
+    NameOfClassTypeOfOperationRefStructureType,
+)
+from .name_of_class_type_of_organisation_part_ref_structure_type import (
+    NameOfClassTypeOfOrganisationPartRefStructureType,
+)
+from .name_of_class_type_of_organisation_ref_structure_type import (
+    NameOfClassTypeOfOrganisationRefStructureType,
+)
+from .name_of_class_type_of_parking_ref_structure_type import (
+    NameOfClassTypeOfParkingRefStructureType,
+)
+from .name_of_class_type_of_passenger_information_equipment_ref_structure_type import (
+    NameOfClassTypeOfPassengerInformationEquipmentRefStructureType,
+)
+from .name_of_class_type_of_payment_method_ref_structure_type import (
+    NameOfClassTypeOfPaymentMethodRefStructureType,
+)
+from .name_of_class_type_of_place_ref_structure_type import (
+    NameOfClassTypeOfPlaceRefStructureType,
+)
+from .name_of_class_type_of_plug_ref_structure_type import (
+    NameOfClassTypeOfPlugRefStructureType,
+)
+from .name_of_class_type_of_point_ref_structure_type import (
+    NameOfClassTypeOfPointRefStructureType,
+)
+from .name_of_class_type_of_pricing_rule_ref_structure_type import (
+    NameOfClassTypeOfPricingRuleRefStructureType,
+)
+from .name_of_class_type_of_product_category_ref_structure_type import (
+    NameOfClassTypeOfProductCategoryRefStructureType,
+)
+from .name_of_class_type_of_projection_ref_structure_type import (
+    NameOfClassTypeOfProjectionRefStructureType,
+)
+from .name_of_class_type_of_proof_ref_structure_type import (
+    NameOfClassTypeOfProofRefStructureType,
+)
+from .name_of_class_type_of_responsibility_role_ref_structure_type import (
+    NameOfClassTypeOfResponsibilityRoleRefStructureType,
+)
+from .name_of_class_type_of_retail_device_ref_structure_type import (
+    NameOfClassTypeOfRetailDeviceRefStructureType,
+)
+from .name_of_class_type_of_rolling_stock_ref_structure_type import (
+    NameOfClassTypeOfRollingStockRefStructureType,
+)
+from .name_of_class_type_of_sales_offer_package_ref_structure_type import (
+    NameOfClassTypeOfSalesOfferPackageRefStructureType,
+)
+from .name_of_class_type_of_security_list_ref_structure_type import (
+    NameOfClassTypeOfSecurityListRefStructureType,
+)
+from .name_of_class_type_of_service_feature_ref_structure_type import (
+    NameOfClassTypeOfServiceFeatureRefStructureType,
+)
+from .name_of_class_type_of_service_ref_structure_type import (
+    NameOfClassTypeOfServiceRefStructureType,
+)
+from .name_of_class_type_of_tariff_ref_structure_type import (
+    NameOfClassTypeOfTariffRefStructureType,
+)
+from .name_of_class_type_of_time_demand_type_ref_structure_type import (
+    NameOfClassTypeOfTimeDemandTypeRefStructureType,
+)
+from .name_of_class_type_of_transfer_ref_structure_type import (
+    NameOfClassTypeOfTransferRefStructureType,
+)
+from .name_of_class_type_of_travel_document_ref_structure_type import (
+    NameOfClassTypeOfTravelDocumentRefStructureType,
+)
+from .name_of_class_type_of_usage_parameter_ref_structure_type import (
+    NameOfClassTypeOfUsageParameterRefStructureType,
+)
+from .name_of_class_type_of_validity_ref_structure_type import (
+    NameOfClassTypeOfValidityRefStructureType,
+)
+from .name_of_class_type_of_value_ref_structure_type import (
+    NameOfClassTypeOfValueRefStructureType,
+)
+from .name_of_class_type_of_wheelchair_ref_structure_type import (
+    NameOfClassTypeOfWheelchairRefStructureType,
+)
+from .name_of_class_type_of_zone_ref_structure_type import (
+    NameOfClassTypeOfZoneRefStructureType,
+)
+from .name_of_class_unpowered_train_ref_structure_type import (
+    NameOfClassUnpoweredTrainRefStructureType,
+)
+from .name_of_class_usage_discount_right_ref_structure_type import (
+    NameOfClassUsageDiscountRightRefStructureType,
+)
+from .name_of_class_usage_parameter_price_ref_structure_type import (
+    NameOfClassUsageParameterPriceRefStructureType,
+)
+from .name_of_class_usage_parameter_ref_structure_type import (
+    NameOfClassUsageParameterRefStructureType,
+)
+from .name_of_class_usage_validity_period_ref_structure_type import (
+    NameOfClassUsageValidityPeriodRefStructureType,
+)
+from .name_of_class_user_profile_eligibility_ref_structure_type import (
+    NameOfClassUserProfileEligibilityRefStructureType,
+)
+from .name_of_class_user_profile_ref_structure_type import (
+    NameOfClassUserProfileRefStructureType,
+)
+from .name_of_class_validable_element_price_ref_structure_type import (
+    NameOfClassValidableElementPriceRefStructureType,
+)
+from .name_of_class_validable_element_ref_structure_type import (
+    NameOfClassValidableElementRefStructureType,
+)
+from .name_of_class_validity_condition_ref_structure_type import (
+    NameOfClassValidityConditionRefStructureType,
+)
+from .name_of_class_validity_rule_parameter_ref_structure_type import (
+    NameOfClassValidityRuleParameterRefStructureType,
+)
+from .name_of_class_validity_trigger_ref_structure_type import (
+    NameOfClassValidityTriggerRefStructureType,
+)
+from .name_of_class_vehicle_access_credentials_assignment_ref_structure_type import (
+    NameOfClassVehicleAccessCredentialsAssignmentRefStructureType,
+)
+from .name_of_class_vehicle_charging_equipment_ref_structure_type import (
+    NameOfClassVehicleChargingEquipmentRefStructureType,
+)
+from .name_of_class_vehicle_entrance_ref_structure_type import (
+    NameOfClassVehicleEntranceRefStructureType,
+)
+from .name_of_class_vehicle_equipment_profile_member_ref_structure_type import (
+    NameOfClassVehicleEquipmentProfileMemberRefStructureType,
+)
+from .name_of_class_vehicle_equipment_profile_ref_structure_type import (
+    NameOfClassVehicleEquipmentProfileRefStructureType,
+)
+from .name_of_class_vehicle_equipment_ref_structure_type import (
+    NameOfClassVehicleEquipmentRefStructureType,
+)
+from .name_of_class_vehicle_journey_ref_structure_type import (
+    NameOfClassVehicleJourneyRefStructureType,
+)
+from .name_of_class_vehicle_journey_spot_allocation_ref_structure_type import (
+    NameOfClassVehicleJourneySpotAllocationRefStructureType,
+)
+from .name_of_class_vehicle_journey_stop_assignment_ref_structure_type import (
+    NameOfClassVehicleJourneyStopAssignmentRefStructureType,
+)
+from .name_of_class_vehicle_manoeuvring_requirement_ref_structure_type import (
+    NameOfClassVehicleManoeuvringRequirementRefStructureType,
+)
+from .name_of_class_vehicle_meeting_link_ref_structure_type import (
+    NameOfClassVehicleMeetingLinkRefStructureType,
+)
+from .name_of_class_vehicle_meeting_place_ref_structure_type import (
+    NameOfClassVehicleMeetingPlaceRefStructureType,
+)
+from .name_of_class_vehicle_meeting_point_assignment_ref_structure_type import (
+    NameOfClassVehicleMeetingPointAssignmentRefStructureType,
+)
+from .name_of_class_vehicle_model_profile_ref_structure_type import (
+    NameOfClassVehicleModelProfileRefStructureType,
+)
+from .name_of_class_vehicle_model_ref_structure_type import (
+    NameOfClassVehicleModelRefStructureType,
+)
+from .name_of_class_vehicle_pooler_profile_ref_structure_type import (
+    NameOfClassVehiclePoolerProfileRefStructureType,
+)
+from .name_of_class_vehicle_pooling_driver_info_ref_structure_type import (
+    NameOfClassVehiclePoolingDriverInfoRefStructureType,
+)
+from .name_of_class_vehicle_pooling_meeting_place_ref_structure_type import (
+    NameOfClassVehiclePoolingMeetingPlaceRefStructureType,
+)
+from .name_of_class_vehicle_pooling_parking_area_ref_structure_type import (
+    NameOfClassVehiclePoolingParkingAreaRefStructureType,
+)
+from .name_of_class_vehicle_pooling_parking_bay_ref_structure_type import (
+    NameOfClassVehiclePoolingParkingBayRefStructureType,
+)
+from .name_of_class_vehicle_pooling_place_assignment_ref_structure_type import (
+    NameOfClassVehiclePoolingPlaceAssignmentRefStructureType,
+)
+from .name_of_class_vehicle_pooling_service_ref_structure_type import (
+    NameOfClassVehiclePoolingServiceRefStructureType,
+)
+from .name_of_class_vehicle_position_alignment_ref_structure_type import (
+    NameOfClassVehiclePositionAlignmentRefStructureType,
+)
+from .name_of_class_vehicle_quay_alignment_ref_structure_type import (
+    NameOfClassVehicleQuayAlignmentRefStructureType,
+)
+from .name_of_class_vehicle_ref_structure_type import (
+    NameOfClassVehicleRefStructureType,
+)
+from .name_of_class_vehicle_release_equipment_ref_structure_type import (
+    NameOfClassVehicleReleaseEquipmentRefStructureType,
+)
+from .name_of_class_vehicle_rental_service_ref_structure_type import (
+    NameOfClassVehicleRentalServiceRefStructureType,
+)
+from .name_of_class_vehicle_requirement_ref_structure_type import (
+    NameOfClassVehicleRequirementRefStructureType,
+)
+from .name_of_class_vehicle_schedule_frame_ref_structure_type import (
+    NameOfClassVehicleScheduleFrameRefStructureType,
+)
+from .name_of_class_vehicle_service_part_ref_structure_type import (
+    NameOfClassVehicleServicePartRefStructureType,
+)
+from .name_of_class_vehicle_service_place_assignment_ref_structure_type import (
+    NameOfClassVehicleServicePlaceAssignmentRefStructureType,
+)
+from .name_of_class_vehicle_service_ref_structure_type import (
+    NameOfClassVehicleServiceRefStructureType,
+)
+from .name_of_class_vehicle_sharing_parking_area_ref_structure_type import (
+    NameOfClassVehicleSharingParkingAreaRefStructureType,
+)
+from .name_of_class_vehicle_sharing_parking_bay_ref_structure_type import (
+    NameOfClassVehicleSharingParkingBayRefStructureType,
+)
+from .name_of_class_vehicle_sharing_place_assignment_ref_structure_type import (
+    NameOfClassVehicleSharingPlaceAssignmentRefStructureType,
+)
+from .name_of_class_vehicle_sharing_service_ref_structure_type import (
+    NameOfClassVehicleSharingServiceRefStructureType,
+)
+from .name_of_class_vehicle_stopping_place_ref_structure_type import (
+    NameOfClassVehicleStoppingPlaceRefStructureType,
+)
+from .name_of_class_vehicle_stopping_position_ref_structure_type import (
+    NameOfClassVehicleStoppingPositionRefStructureType,
+)
+from .name_of_class_vehicle_type_at_point_ref_structure_type import (
+    NameOfClassVehicleTypeAtPointRefStructureType,
+)
+from .name_of_class_vehicle_type_preference_ref_structure_type import (
+    NameOfClassVehicleTypePreferenceRefStructureType,
+)
+from .name_of_class_vehicle_type_ref_structure_type import (
+    NameOfClassVehicleTypeRefStructureType,
+)
+from .name_of_class_vehicle_type_stop_assignment_ref_structure_type import (
+    NameOfClassVehicleTypeStopAssignmentRefStructureType,
+)
+from .name_of_class_vehicle_type_zone_restriction_ref_structure_type import (
+    NameOfClassVehicleTypeZoneRestrictionRefStructureType,
+)
+from .name_of_class_version_frame_ref_structure_type import (
+    NameOfClassVersionFrameRefStructureType,
+)
+from .name_of_class_version_ref_structure_type import (
+    NameOfClassVersionRefStructureType,
+)
+from .name_of_class_waiting_equipment_ref_structure_type import (
+    NameOfClassWaitingEquipmentRefStructureType,
+)
+from .name_of_class_waiting_room_equipment_ref_structure_type import (
+    NameOfClassWaitingRoomEquipmentRefStructureType,
+)
+from .name_of_class_wheelchair_vehicle_equipment_ref_structure_type import (
+    NameOfClassWheelchairVehicleEquipmentRefStructureType,
+)
+from .name_of_class_whitelist_ref_structure_type import (
+    NameOfClassWhitelistRefStructureType,
+)
+from .name_of_class_zone_in_series_ref_structure_type import (
+    NameOfClassZoneInSeriesRefStructureType,
+)
+from .name_of_class_zone_projection_ref_structure_type import (
+    NameOfClassZoneProjectionRefStructureType,
+)
+from .name_of_class_zone_ref_structure_type import (
+    NameOfClassZoneRefStructureType,
+)
 from .name_type_enumeration import NameTypeEnumeration
 from .natural_language_place_name_structure import (
     NaturalLanguagePlaceNameStructure,
@@ -3101,9 +5378,6 @@ from .navigation_path_assignment_version_structure import (
     NavigationPathAssignmentVersionStructure,
 )
 from .navigation_path_ref import NavigationPathRef
-from .navigation_path_ref_structure import NavigationPathRefStructure
-from .navigation_path_refs_rel_structure import NavigationPathRefsRelStructure
-from .navigation_path_version_structure import NavigationPathVersionStructure
 from .navigation_paths_in_frame_rel_structure import (
     NavigationPathsInFrameRelStructure,
 )
@@ -3139,15 +5413,19 @@ from .nil_reason_enumeration_value import NilReasonEnumerationValue
 from .no_info_for_topic_error import NoInfoForTopicError
 from .no_info_for_topic_error_structure import NoInfoForTopicErrorStructure
 from .normal_dated_vehicle_journey import NormalDatedVehicleJourney
+from .normal_dated_vehicle_journey_ref import NormalDatedVehicleJourneyRef
+from .normal_dated_vehicle_journey_ref_structure import (
+    NormalDatedVehicleJourneyRefStructure,
+)
 from .normal_dated_vehicle_journey_version_structure import (
     NormalDatedVehicleJourneyVersionStructure,
 )
 from .notice import Notice
 from .notice_assignment import NoticeAssignment
-from .notice_assignment_abstract import NoticeAssignmentAbstract
 from .notice_assignment_derived_view_structure import (
     NoticeAssignmentDerivedViewStructure,
 )
+from .notice_assignment_dummy import NoticeAssignmentDummy
 from .notice_assignment_ref_structure import NoticeAssignmentRefStructure
 from .notice_assignment_version_structure import (
     NoticeAssignmentVersionStructure,
@@ -3186,6 +5464,27 @@ from .observed_passing_time_view_structure import (
 from .observed_passing_times_rel_structure import (
     ObservedPassingTimesRelStructure,
 )
+from .occupancy_enumeration import OccupancyEnumeration
+from .occupancy_view import OccupancyView
+from .occupancy_view_in_frame_rel_structure import (
+    OccupancyViewInFrameRelStructure,
+)
+from .occupancy_view_ref_structure import OccupancyViewRefStructure
+from .occupancy_view_rel_structure import OccupancyViewRelStructure
+from .occupancy_view_version_structure import OccupancyViewVersionStructure
+from .off_site_path_link import OffSitePathLink
+from .off_site_path_link_ref import OffSitePathLinkRef
+from .off_site_path_link_ref_structure import OffSitePathLinkRefStructure
+from .off_site_path_link_refs_rel_structure import (
+    OffSitePathLinkRefsRelStructure,
+)
+from .off_site_path_link_version_structure import (
+    OffSitePathLinkVersionStructure,
+)
+from .offence_debit import OffenceDebit
+from .offence_debit_ref import OffenceDebitRef
+from .offence_debit_ref_structure import OffenceDebitRefStructure
+from .offence_debit_version_structure import OffenceDebitVersionStructure
 from .offered_travel_specification import OfferedTravelSpecification
 from .offered_travel_specification_ref import OfferedTravelSpecificationRef
 from .offered_travel_specification_ref_structure import (
@@ -3199,6 +5498,10 @@ from .offered_travel_specifications_rel_structure import (
 )
 from .on_becoming_enumeration import OnBecomingEnumeration
 from .on_ceasing_enumeration import OnCeasingEnumeration
+from .onboard_space import OnboardSpace
+from .onboard_space_ref import OnboardSpaceRef
+from .onboard_space_ref_structure import OnboardSpaceRefStructure
+from .onboard_space_version_structure import OnboardSpaceVersionStructure
 from .onboard_stay import OnboardStay
 from .onboard_stay_ref import OnboardStayRef
 from .onboard_stay_ref_structure import OnboardStayRefStructure
@@ -3250,8 +5553,12 @@ from .open_transport_mode_refs_rel_structure import (
 from .open_transport_mode_value_structure import (
     OpenTransportModeValueStructure,
 )
+from .operating_day_derived_view_structure import (
+    OperatingDayDerivedViewStructure,
+)
 from .operating_day_ref import OperatingDayRef
 from .operating_day_ref_structure import OperatingDayRefStructure
+from .operating_day_view import OperatingDayView
 from .operating_days_in_frame_rel_structure import (
     OperatingDaysInFrameRelStructure,
 )
@@ -3262,7 +5569,7 @@ from .operating_department_version_structure import (
     OperatingDepartmentVersionStructure,
 )
 from .operating_period import OperatingPeriod
-from .operating_period_abstract import OperatingPeriodAbstract
+from .operating_period_dummy import OperatingPeriodDummy
 from .operating_period_ref import OperatingPeriodRef
 from .operating_period_ref_structure import OperatingPeriodRefStructure
 from .operating_period_version_structure import OperatingPeriodVersionStructure
@@ -3294,13 +5601,13 @@ from .ordered_version_of_object_ref import OrderedVersionOfObjectRef
 from .ordered_version_of_object_ref_structure import (
     OrderedVersionOfObjectRefStructure,
 )
-from .organisation_1 import Organisation1
-from .organisation_2 import Organisation2
+from .organisation import Organisation
 from .organisation_derived_view_structure import (
     OrganisationDerivedViewStructure,
 )
+from .organisation_dummy import OrganisationDummy
 from .organisation_part import OrganisationPart
-from .organisation_part_abstract import OrganisationPartAbstract
+from .organisation_part_dummy import OrganisationPartDummy
 from .organisation_part_ref import OrganisationPartRef
 from .organisation_part_ref_structure import OrganisationPartRefStructure
 from .organisation_part_version_structure import (
@@ -3308,7 +5615,7 @@ from .organisation_part_version_structure import (
 )
 from .organisation_parts_rel_structure import OrganisationPartsRelStructure
 from .organisation_ref import OrganisationRef
-from .organisation_ref_abstract import OrganisationRefAbstract
+from .organisation_ref_dummy import OrganisationRefDummy
 from .organisation_ref_structure import OrganisationRefStructure
 from .organisation_refs_rel_structure import OrganisationRefsRelStructure
 from .organisation_role_enumeration import OrganisationRoleEnumeration
@@ -3328,6 +5635,21 @@ from .organisational_units_rel_structure import OrganisationalUnitsRelStructure
 from .organisations_in_frame_rel_structure import (
     OrganisationsInFrameRelStructure,
 )
+from .other_debit import OtherDebit
+from .other_debit_ref import OtherDebitRef
+from .other_debit_ref_structure import OtherDebitRefStructure
+from .other_debit_version_structure import OtherDebitVersionStructure
+from .other_deck_entrance import OtherDeckEntrance
+from .other_deck_entrance_ref import OtherDeckEntranceRef
+from .other_deck_entrance_ref_structure import OtherDeckEntranceRefStructure
+from .other_deck_entrance_version_structure import (
+    OtherDeckEntranceVersionStructure,
+)
+from .other_deck_space import OtherDeckSpace
+from .other_deck_space_ref import OtherDeckSpaceRef
+from .other_deck_space_ref_structure import OtherDeckSpaceRefStructure
+from .other_deck_space_version_structure import OtherDeckSpaceVersionStructure
+from .other_deck_spaces_rel_structure import OtherDeckSpacesRelStructure
 from .other_error import OtherError
 from .other_error_structure import OtherErrorStructure
 from .other_organisation import OtherOrganisation
@@ -3352,14 +5674,13 @@ from .parent_common_section_ref import ParentCommonSectionRef
 from .parent_section_ref import ParentSectionRef
 from .parking import Parking
 from .parking_area import ParkingArea
-from .parking_area_abstract import ParkingAreaAbstract
+from .parking_area_dummy import ParkingAreaDummy
 from .parking_area_ref import ParkingAreaRef
 from .parking_area_ref_structure import ParkingAreaRefStructure
 from .parking_area_refs_rel_structure import ParkingAreaRefsRelStructure
 from .parking_area_version_structure import ParkingAreaVersionStructure
 from .parking_areas_rel_structure import ParkingAreasRelStructure
 from .parking_bay import ParkingBay
-from .parking_bay_abstract import ParkingBayAbstract
 from .parking_bay_condition import ParkingBayCondition
 from .parking_bay_condition_ref import ParkingBayConditionRef
 from .parking_bay_condition_ref_structure import (
@@ -3368,6 +5689,7 @@ from .parking_bay_condition_ref_structure import (
 from .parking_bay_condition_version_structure import (
     ParkingBayConditionVersionStructure,
 )
+from .parking_bay_dummy import ParkingBayDummy
 from .parking_bay_ref import ParkingBayRef
 from .parking_bay_ref_structure import ParkingBayRefStructure
 from .parking_bay_refs_rel_structure import ParkingBayRefsRelStructure
@@ -3395,6 +5717,7 @@ from .parking_component_refs_rel_structure import (
 from .parking_component_version_structure import (
     ParkingComponentVersionStructure,
 )
+from .parking_dummy import ParkingDummy
 from .parking_entrance_for_vehicles import ParkingEntranceForVehicles
 from .parking_entrance_for_vehicles_ref import ParkingEntranceForVehiclesRef
 from .parking_entrance_for_vehicles_ref_structure import (
@@ -3416,7 +5739,7 @@ from .parking_log_entries_in_frame_rel_structure import (
     ParkingLogEntriesInFrameRelStructure,
 )
 from .parking_log_entries_rel_structure import ParkingLogEntriesRelStructure
-from .parking_log_entry import ParkingLogEntry
+from .parking_log_entry_dummy import ParkingLogEntryDummy
 from .parking_passenger_entrance import ParkingPassengerEntrance
 from .parking_passenger_entrance_ref import ParkingPassengerEntranceRef
 from .parking_passenger_entrance_ref_structure import (
@@ -3429,7 +5752,7 @@ from .parking_payment_process_enumeration import (
     ParkingPaymentProcessEnumeration,
 )
 from .parking_point import ParkingPoint
-from .parking_point_abstract import ParkingPointAbstract
+from .parking_point_dummy import ParkingPointDummy
 from .parking_point_ref import ParkingPointRef
 from .parking_point_ref_structure import ParkingPointRefStructure
 from .parking_point_version_structure import ParkingPointVersionStructure
@@ -3469,6 +5792,17 @@ from .passenger_accessibility_needs import PassengerAccessibilityNeeds
 from .passenger_accessibility_needs_structure import (
     PassengerAccessibilityNeedsStructure,
 )
+from .passenger_at_stop_time import PassengerAtStopTime
+from .passenger_at_stop_time_ref import PassengerAtStopTimeRef
+from .passenger_at_stop_time_ref_structure import (
+    PassengerAtStopTimeRefStructure,
+)
+from .passenger_at_stop_time_versioned_child_structure import (
+    PassengerAtStopTimeVersionedChildStructure,
+)
+from .passenger_at_stop_times_rel_structure import (
+    PassengerAtStopTimesRelStructure,
+)
 from .passenger_beacon_equipment import PassengerBeaconEquipment
 from .passenger_beacon_equipment_ref import PassengerBeaconEquipmentRef
 from .passenger_beacon_equipment_ref_structure import (
@@ -3476,6 +5810,21 @@ from .passenger_beacon_equipment_ref_structure import (
 )
 from .passenger_beacon_equipment_version_structure import (
     PassengerBeaconEquipmentVersionStructure,
+)
+from .passenger_boarding_position_assignment import (
+    PassengerBoardingPositionAssignment,
+)
+from .passenger_boarding_position_assignment_dummy import (
+    PassengerBoardingPositionAssignmentDummy,
+)
+from .passenger_boarding_position_assignment_ref import (
+    PassengerBoardingPositionAssignmentRef,
+)
+from .passenger_boarding_position_assignment_ref_structure import (
+    PassengerBoardingPositionAssignmentRefStructure,
+)
+from .passenger_boarding_position_assignments_rel_structure import (
+    PassengerBoardingPositionAssignmentsRelStructure,
 )
 from .passenger_capacities_rel_structure import PassengerCapacitiesRelStructure
 from .passenger_capacity import PassengerCapacity
@@ -3504,6 +5853,12 @@ from .passenger_comms_facility_enumeration import (
     PassengerCommsFacilityEnumeration,
 )
 from .passenger_comms_facility_list import PassengerCommsFacilityList
+from .passenger_entrance import PassengerEntrance
+from .passenger_entrance_ref import PassengerEntranceRef
+from .passenger_entrance_ref_structure import PassengerEntranceRefStructure
+from .passenger_entrance_version_structure import (
+    PassengerEntranceVersionStructure,
+)
 from .passenger_equipment import PassengerEquipment
 from .passenger_equipment_ref import PassengerEquipmentRef
 from .passenger_equipment_ref_structure import PassengerEquipmentRefStructure
@@ -3551,6 +5906,31 @@ from .passenger_safety_equipment_version_structure import (
 )
 from .passenger_seat_ref import PassengerSeatRef
 from .passenger_seat_ref_structure import PassengerSeatRefStructure
+from .passenger_space import PassengerSpace
+from .passenger_space_ref import PassengerSpaceRef
+from .passenger_space_ref_structure import PassengerSpaceRefStructure
+from .passenger_space_type_enumeration import PassengerSpaceTypeEnumeration
+from .passenger_space_version_structure import PassengerSpaceVersionStructure
+from .passenger_spaces_rel_structure import PassengerSpacesRelStructure
+from .passenger_spot import PassengerSpot
+from .passenger_spot_allocation import PassengerSpotAllocation
+from .passenger_spot_allocation_ref import PassengerSpotAllocationRef
+from .passenger_spot_allocation_ref_structure import (
+    PassengerSpotAllocationRefStructure,
+)
+from .passenger_spot_allocation_refs_rel_structure import (
+    PassengerSpotAllocationRefsRelStructure,
+)
+from .passenger_spot_allocation_versioned_child_structure import (
+    PassengerSpotAllocationVersionedChildStructure,
+)
+from .passenger_spot_allocations_rel_structure import (
+    PassengerSpotAllocationsRelStructure,
+)
+from .passenger_spot_ref import PassengerSpotRef
+from .passenger_spot_ref_structure import PassengerSpotRefStructure
+from .passenger_spot_version_structure import PassengerSpotVersionStructure
+from .passenger_spots_rel_structure import PassengerSpotsRelStructure
 from .passenger_stop_assignment import PassengerStopAssignment
 from .passenger_stop_assignment_derived_view_structure import (
     PassengerStopAssignmentDerivedViewStructure,
@@ -3563,6 +5943,25 @@ from .passenger_stop_assignment_version_structure import (
     PassengerStopAssignmentVersionStructure,
 )
 from .passenger_stop_assignment_view import PassengerStopAssignmentView
+from .passenger_vehicle_capacity import PassengerVehicleCapacity
+from .passenger_vehicle_capacity_ref import PassengerVehicleCapacityRef
+from .passenger_vehicle_capacity_ref_structure import (
+    PassengerVehicleCapacityRefStructure,
+)
+from .passenger_vehicle_capacity_structure import (
+    PassengerVehicleCapacityStructure,
+)
+from .passenger_vehicle_spot import PassengerVehicleSpot
+from .passenger_vehicle_spot_ref import PassengerVehicleSpotRef
+from .passenger_vehicle_spot_ref_structure import (
+    PassengerVehicleSpotRefStructure,
+)
+from .passenger_vehicle_spot_version_structure import (
+    PassengerVehicleSpotVersionStructure,
+)
+from .passenger_vehicle_spots_rel_structure import (
+    PassengerVehicleSpotsRelStructure,
+)
 from .passing_time import PassingTime
 from .passing_time_ref import PassingTimeRef
 from .passing_time_ref_structure import PassingTimeRefStructure
@@ -3575,16 +5974,16 @@ from .path_assignment_ref import PathAssignmentRef
 from .path_assignment_ref_structure import PathAssignmentRefStructure
 from .path_direction_enumeration import PathDirectionEnumeration
 from .path_heading_enumeration import PathHeadingEnumeration
+from .path_instruction import PathInstruction
+from .path_instruction_ref import PathInstructionRef
+from .path_instruction_ref_structure import PathInstructionRefStructure
+from .path_instruction_versioned_child_structure import (
+    PathInstructionVersionedChildStructure,
+)
+from .path_instructions_rel_structure import PathInstructionsRelStructure
 from .path_junction import PathJunction
 from .path_junction_ref import PathJunctionRef
-from .path_junction_ref_structure import PathJunctionRefStructure
-from .path_junction_version_structure import PathJunctionVersionStructure
-from .path_junctions_in_frame_rel_structure import (
-    PathJunctionsInFrameRelStructure,
-)
-from .path_junctions_rel_structure import PathJunctionsRelStructure
 from .path_link import PathLink
-from .path_link_derived_view_structure import PathLinkDerivedViewStructure
 from .path_link_end_structure import PathLinkEndStructure
 from .path_link_in_sequence import PathLinkInSequence
 from .path_link_in_sequence_ref import PathLinkInSequenceRef
@@ -3595,11 +5994,10 @@ from .path_link_in_sequence_versioned_child_structure import (
 from .path_link_ref import PathLinkRef
 from .path_link_ref_by_value import PathLinkRefByValue
 from .path_link_ref_by_value_structure import PathLinkRefByValueStructure
-from .path_link_ref_structure import PathLinkRefStructure
-from .path_link_refs_rel_structure import PathLinkRefsRelStructure
-from .path_link_version_structure import PathLinkVersionStructure
 from .path_link_view import PathLinkView
-from .path_links_in_frame_rel_structure import PathLinksInFrameRelStructure
+from .path_links_in_sequence_refs_rel_structure import (
+    PathLinksInSequenceRefsRelStructure,
+)
 from .path_links_in_sequence_rel_structure import (
     PathLinksInSequenceRelStructure,
 )
@@ -3641,7 +6039,7 @@ from .place_lighting_equipment_ref_structure import (
 )
 from .place_lighting_version_structure import PlaceLightingVersionStructure
 from .place_ref import PlaceRef
-from .place_ref_abstract import PlaceRefAbstract
+from .place_ref_dummy import PlaceRefDummy
 from .place_ref_structure import PlaceRefStructure
 from .place_refs_rel_structure import PlaceRefsRelStructure
 from .place_sign import PlaceSign
@@ -3785,8 +6183,8 @@ from .point_on_line_sections_rel_structure import (
 from .point_on_link import PointOnLink
 from .point_on_link_by_value_structure import PointOnLinkByValueStructure
 from .point_on_link_ref import PointOnLinkRef
-from .point_on_link_ref_structure_1 import PointOnLinkRefStructure1
-from .point_on_link_ref_structure_2 import PointOnLinkRefStructure2
+from .point_on_link_ref_structure import PointOnLinkRefStructure
+from .point_on_link_ref_structure_dummy import PointOnLinkRefStructureDummy
 from .point_on_link_versioned_child_structure import (
     PointOnLinkVersionedChildStructure,
 )
@@ -3797,7 +6195,7 @@ from .point_on_route_versioned_child_structure import (
     PointOnRouteVersionedChildStructure,
 )
 from .point_on_section import PointOnSection
-from .point_on_section_abstract import PointOnSectionAbstract
+from .point_on_section_dummy import PointOnSectionDummy
 from .point_on_section_versioned_child_structure import (
     PointOnSectionVersionedChildStructure,
 )
@@ -3838,6 +6236,11 @@ from .postal_address import PostalAddress
 from .postal_address_ref import PostalAddressRef
 from .postal_address_ref_structure import PostalAddressRefStructure
 from .postal_address_version_structure import PostalAddressVersionStructure
+from .power_coupling_type_enumeration import PowerCouplingTypeEnumeration
+from .powered_train import PoweredTrain
+from .powered_train_ref import PoweredTrainRef
+from .powered_train_ref_structure import PoweredTrainRefStructure
+from .powered_train_version_structure import PoweredTrainVersionStructure
 from .preassigned_fare_product import PreassignedFareProduct
 from .preassigned_fare_product_enumeration import (
     PreassignedFareProductEnumeration,
@@ -3856,7 +6259,7 @@ from .previous_call_versioned_child_structure import (
     PreviousCallVersionedChildStructure,
 )
 from .previous_calls_rel_structure import PreviousCallsRelStructure
-from .price_group_abstract import PriceGroupAbstract
+from .price_group_dummy import PriceGroupDummy
 from .price_group_ref import PriceGroupRef
 from .price_group_ref_structure import PriceGroupRefStructure
 from .price_rule_step_result_structure import PriceRuleStepResultStructure
@@ -3869,8 +6272,8 @@ from .price_unit_ref_structure import PriceUnitRefStructure
 from .price_unit_refs_rel_structure import PriceUnitRefsRelStructure
 from .price_unit_version_structure import PriceUnitVersionStructure
 from .price_units_rel_structure import PriceUnitsRelStructure
-from .priceable_object_1 import PriceableObject1
-from .priceable_object_2 import PriceableObject2
+from .priceable_object import PriceableObject
+from .priceable_object_dummy import PriceableObjectDummy
 from .priceable_object_ref import PriceableObjectRef
 from .priceable_object_ref_structure import PriceableObjectRefStructure
 from .priceable_object_refs_rel_structure import (
@@ -3905,7 +6308,7 @@ from .pricing_parameter_set_versioned_structure import (
     PricingParameterSetVersionedStructure,
 )
 from .pricing_rule import PricingRule
-from .pricing_rule_abstract import PricingRuleAbstract
+from .pricing_rule_dummy import PricingRuleDummy
 from .pricing_rule_ref import PricingRuleRef
 from .pricing_rule_ref_structure import PricingRuleRefStructure
 from .pricing_rule_versioned_structure import PricingRuleVersionedStructure
@@ -3920,6 +6323,10 @@ from .pricing_services_rel_structure import PricingServicesRelStructure
 from .print_presentation_structure import PrintPresentationStructure
 from .private_code import PrivateCode
 from .private_code_structure import PrivateCodeStructure
+from .private_codes import PrivateCodes
+from .private_codes_structure import PrivateCodesStructure
+from .private_leg_ref import PrivateLegRef
+from .private_leg_ref_structure import PrivateLegRefStructure
 from .producer_request import ProducerRequest
 from .producer_request_endpoint_structure import (
     ProducerRequestEndpointStructure,
@@ -3941,6 +6348,11 @@ from .property_of_day import PropertyOfDay
 from .property_of_day_structure import PropertyOfDayStructure
 from .propulsion_type_enumeration import PropulsionTypeEnumeration
 from .psychosensory_need_enumeration import PsychosensoryNeedEnumeration
+from .pt_connection_leg_ref import PtConnectionLegRef
+from .pt_connection_leg_ref_structure import PtConnectionLegRefStructure
+from .pt_ride_leg_ref import PtRideLegRef
+from .pt_ride_leg_ref_structure import PtRideLegRefStructure
+from .public_code_structure import PublicCodeStructure
 from .public_use_enumeration import PublicUseEnumeration
 from .publication_delivery import PublicationDelivery
 from .publication_delivery_structure import PublicationDeliveryStructure
@@ -3980,7 +6392,7 @@ from .purposes_of_grouping_in_frame_rel_structure import (
     PurposesOfGroupingInFrameRelStructure,
 )
 from .quality_structure_factor import QualityStructureFactor
-from .quality_structure_factor_abstract import QualityStructureFactorAbstract
+from .quality_structure_factor_dummy import QualityStructureFactorDummy
 from .quality_structure_factor_price import QualityStructureFactorPrice
 from .quality_structure_factor_price_ref import QualityStructureFactorPriceRef
 from .quality_structure_factor_price_ref_structure import (
@@ -4003,8 +6415,8 @@ from .quality_structure_factors_rel_structure import (
     QualityStructureFactorsRelStructure,
 )
 from .quay import Quay
-from .quay_abstract import QuayAbstract
 from .quay_assignment_view import QuayAssignmentView
+from .quay_dummy import QuayDummy
 from .quay_ref import QuayRef
 from .quay_ref_structure import QuayRefStructure
 from .quay_refs_rel_structure import QuayRefsRelStructure
@@ -4042,6 +6454,48 @@ from .reached_floor_announcement_enumeration import (
     ReachedFloorAnnouncementEnumeration,
 )
 from .reason_for_meeting_enumeration import ReasonForMeetingEnumeration
+from .recharging_bay import RechargingBay
+from .recharging_bay_ref import RechargingBayRef
+from .recharging_bay_ref_structure import RechargingBayRefStructure
+from .recharging_bay_version_structure import RechargingBayVersionStructure
+from .recharging_bays_rel_structure import RechargingBaysRelStructure
+from .recharging_equipment_profile import RechargingEquipmentProfile
+from .recharging_equipment_profile_ref import RechargingEquipmentProfileRef
+from .recharging_equipment_profile_ref_structure import (
+    RechargingEquipmentProfileRefStructure,
+)
+from .recharging_equipment_profile_version_structure import (
+    RechargingEquipmentProfileVersionStructure,
+)
+from .recharging_plan import RechargingPlan
+from .recharging_plan_ref import RechargingPlanRef
+from .recharging_plan_ref_structure import RechargingPlanRefStructure
+from .recharging_plan_version_structure import RechargingPlanVersionStructure
+from .recharging_plans_rel_structure import RechargingPlansRelStructure
+from .recharging_point_assignment import RechargingPointAssignment
+from .recharging_point_assignment_ref import RechargingPointAssignmentRef
+from .recharging_point_assignment_ref_structure import (
+    RechargingPointAssignmentRefStructure,
+)
+from .recharging_point_assignment_version_structure import (
+    RechargingPointAssignmentVersionStructure,
+)
+from .recharging_point_assignments_rel_structure import (
+    RechargingPointAssignmentsRelStructure,
+)
+from .recharging_process_enumeration import RechargingProcessEnumeration
+from .recharging_station import RechargingStation
+from .recharging_station_ref import RechargingStationRef
+from .recharging_station_ref_structure import RechargingStationRefStructure
+from .recharging_station_version_structure import (
+    RechargingStationVersionStructure,
+)
+from .recharging_stations_rel_structure import RechargingStationsRelStructure
+from .recharging_step import RechargingStep
+from .recharging_step_ref import RechargingStepRef
+from .recharging_step_ref_structure import RechargingStepRefStructure
+from .recharging_step_version_structure import RechargingStepVersionStructure
+from .recharging_steps_rel_structure import RechargingStepsRelStructure
 from .reference_type import ReferenceType
 from .refuelling_equipment import RefuellingEquipment
 from .refuelling_equipment_ref import RefuellingEquipmentRef
@@ -4082,7 +6536,7 @@ from .relief_opportunity_version_structure import (
     ReliefOpportunityVersionStructure,
 )
 from .relief_point import ReliefPoint
-from .relief_point_abstract import ReliefPointAbstract
+from .relief_point_dummy import ReliefPointDummy
 from .relief_point_ref import ReliefPointRef
 from .relief_point_ref_structure import ReliefPointRefStructure
 from .relief_point_version_structure import ReliefPointVersionStructure
@@ -4114,6 +6568,7 @@ from .repeated_trip_fare_request_ref import RepeatedTripFareRequestRef
 from .repeated_trip_fare_request_ref_structure import (
     RepeatedTripFareRequestRefStructure,
 )
+from .replaced_journeys_rel_structure import ReplacedJourneysRelStructure
 from .replacing import Replacing
 from .replacing_ref import ReplacingRef
 from .replacing_ref_structure import ReplacingRefStructure
@@ -4216,6 +6671,22 @@ from .restricted_manoeuvre_ref_structure import RestrictedManoeuvreRefStructure
 from .restricted_manoeuvre_version_structure import (
     RestrictedManoeuvreVersionStructure,
 )
+from .restricted_service_facility_set import RestrictedServiceFacilitySet
+from .restricted_service_facility_set_ref import (
+    RestrictedServiceFacilitySetRef,
+)
+from .restricted_service_facility_set_ref_structure import (
+    RestrictedServiceFacilitySetRefStructure,
+)
+from .restricted_service_facility_set_version_structure import (
+    RestrictedServiceFacilitySetVersionStructure,
+)
+from .restricted_service_facility_sets_in_frame_rel_structure import (
+    RestrictedServiceFacilitySetsInFrameRelStructure,
+)
+from .restricted_service_facility_sets_rel_structure import (
+    RestrictedServiceFacilitySetsRelStructure,
+)
 from .retail_consortium import RetailConsortium
 from .retail_consortium_ref import RetailConsortiumRef
 from .retail_consortium_ref_structure import RetailConsortiumRefStructure
@@ -4258,6 +6729,9 @@ from .retail_service_ref import RetailServiceRef
 from .retail_service_ref_structure import RetailServiceRefStructure
 from .retail_service_version_structure import RetailServiceVersionStructure
 from .reverse_property_name import ReversePropertyName
+from .review import Review
+from .review_structure import ReviewStructure
+from .reviews_rel_structure import ReviewsRelStructure
 from .rhythmical_journey_group import RhythmicalJourneyGroup
 from .rhythmical_journey_group_ref import RhythmicalJourneyGroupRef
 from .rhythmical_journey_group_ref_structure import (
@@ -4266,6 +6740,10 @@ from .rhythmical_journey_group_ref_structure import (
 from .rhythmical_journey_group_version_structure import (
     RhythmicalJourneyGroupVersionStructure,
 )
+from .ride_leg_ref import RideLegRef
+from .ride_leg_ref_structure import RideLegRefStructure
+from .ride_part_ref import RidePartRef
+from .ride_part_ref_structure import RidePartRefStructure
 from .road_address import RoadAddress
 from .road_address_ref import RoadAddressRef
 from .road_address_ref_structure import RoadAddressRefStructure
@@ -4282,6 +6760,32 @@ from .road_number_range_structure import RoadNumberRangeStructure
 from .road_point_ref import RoadPointRef
 from .road_point_ref_structure import RoadPointRefStructure
 from .road_vehicle_mode import RoadVehicleMode
+from .road_vehicle_mode_enumeration import RoadVehicleModeEnumeration
+from .rolling_stock_inventories_rel_structure import (
+    RollingStockInventoriesRelStructure,
+)
+from .rolling_stock_inventory import RollingStockInventory
+from .rolling_stock_inventory_ref import RollingStockInventoryRef
+from .rolling_stock_inventory_ref_structure import (
+    RollingStockInventoryRefStructure,
+)
+from .rolling_stock_inventory_refs_rel_structure import (
+    RollingStockInventoryRefsRelStructure,
+)
+from .rolling_stock_inventory_version_structure import (
+    RollingStockInventoryVersionStructure,
+)
+from .rolling_stock_item import RollingStockItem
+from .rolling_stock_item_dummy import RollingStockItemDummy
+from .rolling_stock_item_ref import RollingStockItemRef
+from .rolling_stock_item_ref_structure import RollingStockItemRefStructure
+from .rolling_stock_item_refs_rel_structure import (
+    RollingStockItemRefsRelStructure,
+)
+from .rolling_stock_item_version_structure import (
+    RollingStockItemVersionStructure,
+)
+from .rolling_stock_items_rel_structure import RollingStockItemsRelStructure
 from .rough_surface import RoughSurface
 from .rough_surface_ref import RoughSurfaceRef
 from .rough_surface_ref_structure import RoughSurfaceRefStructure
@@ -4305,8 +6809,8 @@ from .rounding_steps_rel_structure import RoundingStepsRelStructure
 from .rounding_versioned_structure import RoundingVersionedStructure
 from .roundings_rel_structure import RoundingsRelStructure
 from .route import Route
-from .route_abstract import RouteAbstract
 from .route_derived_view_structure import RouteDerivedViewStructure
+from .route_dummy import RouteDummy
 from .route_instruction import RouteInstruction
 from .route_instruction_ref import RouteInstructionRef
 from .route_instruction_ref_structure import RouteInstructionRefStructure
@@ -4452,7 +6956,6 @@ from .sales_offer_package_version_structure import (
 from .sales_offer_packages_in_frame_rel_structure import (
     SalesOfferPackagesInFrameRelStructure,
 )
-from .sales_transaction import SalesTransaction
 from .sales_transaction_frame import SalesTransactionFrame
 from .sales_transaction_frame_ref import SalesTransactionFrameRef
 from .sales_transaction_frame_ref_structure import (
@@ -4465,9 +6968,6 @@ from .sales_transaction_ref import SalesTransactionRef
 from .sales_transaction_ref_structure import SalesTransactionRefStructure
 from .sales_transaction_refs_rel_structure import (
     SalesTransactionRefsRelStructure,
-)
-from .sales_transaction_version_structure import (
-    SalesTransactionVersionStructure,
 )
 from .sales_transactions_in_frame_rel_structure import (
     SalesTransactionsInFrameRelStructure,
@@ -4549,14 +7049,18 @@ from .scope_of_ticket_list import ScopeOfTicketList
 from .scoping_method_enumeration import ScopingMethodEnumeration
 from .season_enumeration import SeasonEnumeration
 from .seat_allocation_method_enumeration import SeatAllocationMethodEnumeration
+from .seat_equipment import SeatEquipment
+from .seat_equipment_ref import SeatEquipmentRef
+from .seat_equipment_ref_structure import SeatEquipmentRefStructure
+from .seat_equipment_version_structure import SeatEquipmentVersionStructure
 from .seating_equipment import SeatingEquipment
 from .seating_equipment_ref import SeatingEquipmentRef
 from .seating_equipment_ref_structure import SeatingEquipmentRefStructure
 from .seating_equipment_version_structure import (
     SeatingEquipmentVersionStructure,
 )
-from .section_1 import Section1
-from .section_2 import Section2
+from .section import Section
+from .section_dummy import SectionDummy
 from .section_ref import SectionRef
 from .section_ref_structure import SectionRefStructure
 from .section_type_enumeration import SectionTypeEnumeration
@@ -4581,8 +7085,8 @@ from .security_list import SecurityList
 from .security_list_ref import SecurityListRef
 from .security_list_ref_structure import SecurityListRefStructure
 from .security_list_version_structure import SecurityListVersionStructure
-from .security_listing_1 import SecurityListing1
-from .security_listing_2 import SecurityListing2
+from .security_listing import SecurityListing
+from .security_listing_dummy import SecurityListingDummy
 from .security_listing_ref import SecurityListingRef
 from .security_listing_ref_structure import SecurityListingRefStructure
 from .security_listing_refs_rel_structure import (
@@ -4596,6 +7100,26 @@ from .security_lists_rel_structure import SecurityListsRelStructure
 from .securitylist_refs_rel_structure import SecuritylistRefsRelStructure
 from .self_drive_submode import SelfDriveSubmode
 from .self_drive_submode_enumeration import SelfDriveSubmodeEnumeration
+from .sensor_communications_enumeration import SensorCommunicationsEnumeration
+from .sensor_equipment import SensorEquipment
+from .sensor_equipment_dummy import SensorEquipmentDummy
+from .sensor_equipment_ref import SensorEquipmentRef
+from .sensor_equipment_ref_structure import SensorEquipmentRefStructure
+from .sensor_equipment_version_structure import SensorEquipmentVersionStructure
+from .sensor_in_entrance import SensorInEntrance
+from .sensor_in_entrance_ref import SensorInEntranceRef
+from .sensor_in_entrance_ref_structure import SensorInEntranceRefStructure
+from .sensor_in_entrance_versioned_child_structure import (
+    SensorInEntranceVersionedChildStructure,
+)
+from .sensor_in_spot import SensorInSpot
+from .sensor_in_spot_ref import SensorInSpotRef
+from .sensor_in_spot_ref_structure import SensorInSpotRefStructure
+from .sensor_in_spot_versioned_child_structure import (
+    SensorInSpotVersionedChildStructure,
+)
+from .sensors_in_entrance_rel_structure import SensorsInEntranceRelStructure
+from .sensors_in_spot_rel_structure import SensorsInSpotRelStructure
 from .series_constraint import SeriesConstraint
 from .series_constraint_price import SeriesConstraintPrice
 from .series_constraint_price_ref import SeriesConstraintPriceRef
@@ -4609,8 +7133,10 @@ from .series_constraint_prices_rel_structure import (
     SeriesConstraintPricesRelStructure,
 )
 from .series_constraint_ref import SeriesConstraintRef
-from .series_constraint_ref_structure_1 import SeriesConstraintRefStructure1
-from .series_constraint_ref_structure_2 import SeriesConstraintRefStructure2
+from .series_constraint_ref_structure import SeriesConstraintRefStructure
+from .series_constraint_ref_structure_dummy import (
+    SeriesConstraintRefStructureDummy,
+)
 from .series_constraint_refs_rel_structure import (
     SeriesConstraintRefsRelStructure,
 )
@@ -4629,8 +7155,8 @@ from .service_access_code_refs_rel_structure import (
 from .service_access_code_version_structure import (
     ServiceAccessCodeVersionStructure,
 )
-from .service_access_right_1 import ServiceAccessRight1
-from .service_access_right_2 import ServiceAccessRight2
+from .service_access_right import ServiceAccessRight
+from .service_access_right_dummy import ServiceAccessRightDummy
 from .service_access_right_ref import ServiceAccessRightRef
 from .service_access_right_ref_structure import ServiceAccessRightRefStructure
 from .service_access_right_refs_rel_structure import (
@@ -4640,8 +7166,19 @@ from .service_access_right_version_structure import (
     ServiceAccessRightVersionStructure,
 )
 from .service_alteration_enumeration import ServiceAlterationEnumeration
-from .service_booking_arrangements_structure import (
-    ServiceBookingArrangementsStructure,
+from .service_booking_arrangement import ServiceBookingArrangement
+from .service_booking_arrangement_ref import ServiceBookingArrangementRef
+from .service_booking_arrangement_ref_structure import (
+    ServiceBookingArrangementRefStructure,
+)
+from .service_booking_arrangement_version_structure import (
+    ServiceBookingArrangementVersionStructure,
+)
+from .service_booking_arrangements_in_frame_rel_structure import (
+    ServiceBookingArrangementsInFrameRelStructure,
+)
+from .service_booking_arrangements_rel_structure import (
+    ServiceBookingArrangementsRelStructure,
 )
 from .service_calendar import ServiceCalendar
 from .service_calendar_frame import ServiceCalendarFrame
@@ -4694,7 +7231,7 @@ from .service_frame import ServiceFrame
 from .service_frame_ref import ServiceFrameRef
 from .service_frame_ref_structure import ServiceFrameRefStructure
 from .service_journey import ServiceJourney
-from .service_journey_abstract import ServiceJourneyAbstract
+from .service_journey_dummy import ServiceJourneyDummy
 from .service_journey_interchange import ServiceJourneyInterchange
 from .service_journey_interchange_derived_view_structure import (
     ServiceJourneyInterchangeDerivedViewStructure,
@@ -4875,13 +7412,44 @@ from .site_facility_sets_rel_structure import SiteFacilitySetsRelStructure
 from .site_frame import SiteFrame
 from .site_frame_ref import SiteFrameRef
 from .site_frame_ref_structure import SiteFrameRefStructure
+from .site_navigation_path import SiteNavigationPath
+from .site_navigation_path_ref import SiteNavigationPathRef
+from .site_navigation_path_ref_structure import SiteNavigationPathRefStructure
+from .site_navigation_path_refs_rel_structure import (
+    SiteNavigationPathRefsRelStructure,
+)
+from .site_navigation_path_version_structure import (
+    SiteNavigationPathVersionStructure,
+)
+from .site_path_junction import SitePathJunction
+from .site_path_junction_ref import SitePathJunctionRef
+from .site_path_junction_ref_structure import SitePathJunctionRefStructure
+from .site_path_junction_version_structure import (
+    SitePathJunctionVersionStructure,
+)
+from .site_path_junctions_in_frame_rel_structure import (
+    SitePathJunctionsInFrameRelStructure,
+)
+from .site_path_junctions_rel_structure import SitePathJunctionsRelStructure
 from .site_path_link import SitePathLink
+from .site_path_link_end_structure import SitePathLinkEndStructure
+from .site_path_link_ref import SitePathLinkRef
 from .site_path_link_ref_structure import SitePathLinkRefStructure
+from .site_path_link_refs_rel_structure import SitePathLinkRefsRelStructure
 from .site_path_link_version_structure import SitePathLinkVersionStructure
+from .site_path_links_in_frame_rel_structure import (
+    SitePathLinksInFrameRelStructure,
+)
 from .site_path_links_rel_structure import SitePathLinksRelStructure
 from .site_ref import SiteRef
 from .site_ref_structure import SiteRefStructure
 from .site_refs_rel_structure import SiteRefsRelStructure
+from .site_structure import SiteStructure
+from .site_structure_ref import SiteStructureRef
+from .site_structure_ref_structure import SiteStructureRefStructure
+from .site_structure_refs_rel_structure import SiteStructureRefsRelStructure
+from .site_structure_version_structure import SiteStructureVersionStructure
+from .site_structures_rel_structure import SiteStructuresRelStructure
 from .site_type_enumeration import SiteTypeEnumeration
 from .site_version_frame_structure import SiteVersionFrameStructure
 from .site_version_structure import SiteVersionStructure
@@ -4910,6 +7478,43 @@ from .specific_parameter_assignments_rel_structure import (
     SpecificParameterAssignmentsRelStructure,
     SpecificParameterAssignmentVersionStructure,
 )
+from .spot_affinities_rel_structure import SpotAffinitiesRelStructure
+from .spot_affinity import SpotAffinity
+from .spot_affinity_ref import SpotAffinityRef
+from .spot_affinity_ref_structure import SpotAffinityRefStructure
+from .spot_affinity_type_enumeration import SpotAffinityTypeEnumeration
+from .spot_affinity_version_structure import SpotAffinityVersionStructure
+from .spot_allocation_method_ref import SpotAllocationMethodRef
+from .spot_allocation_method_ref_structure import (
+    SpotAllocationMethodRefStructure,
+)
+from .spot_allocation_method_refs_rel_structure import (
+    SpotAllocationMethodRefsRelStructure,
+)
+from .spot_availability_status_enumeration import (
+    SpotAvailabilityStatusEnumeration,
+)
+from .spot_column import SpotColumn
+from .spot_column_ref import SpotColumnRef
+from .spot_column_ref_structure import SpotColumnRefStructure
+from .spot_column_refs_rel_structure import SpotColumnRefsRelStructure
+from .spot_column_version_structure import SpotColumnVersionStructure
+from .spot_columns_rel_structure import SpotColumnsRelStructure
+from .spot_equipment import SpotEquipment
+from .spot_equipment_dummy import SpotEquipmentDummy
+from .spot_equipment_ref import SpotEquipmentRef
+from .spot_equipment_ref_structure import SpotEquipmentRefStructure
+from .spot_equipment_version_structure import SpotEquipmentVersionStructure
+from .spot_row import SpotRow
+from .spot_row_ref import SpotRowRef
+from .spot_row_ref_structure import SpotRowRefStructure
+from .spot_row_refs_rel_structure import SpotRowRefsRelStructure
+from .spot_row_version_structure import SpotRowVersionStructure
+from .spot_rows_rel_structure import SpotRowsRelStructure
+from .spot_sensor import SpotSensor
+from .spot_sensor_ref import SpotSensorRef
+from .spot_sensor_ref_structure import SpotSensorRefStructure
+from .spot_sensor_version_structure import SpotSensorVersionStructure
 from .srs_name_1 import SrsName1
 from .srs_name_2 import SrsName2
 from .staffing import Staffing
@@ -4978,14 +7583,13 @@ from .stop_event_request_ref import StopEventRequestRef
 from .stop_event_request_ref_structure import StopEventRequestRefStructure
 from .stop_finder_request_ref import StopFinderRequestRef
 from .stop_finder_request_ref_structure import StopFinderRequestRefStructure
-from .stop_path_link_ref_structure import StopPathLinkRefStructure
 from .stop_place import StopPlace
-from .stop_place_abstract import StopPlaceAbstract
 from .stop_place_component import StopPlaceComponent
 from .stop_place_component_version_structure import (
     StopPlaceComponentVersionStructure,
 )
 from .stop_place_derived_view_structure import StopPlaceDerivedViewStructure
+from .stop_place_dummy import StopPlaceDummy
 from .stop_place_entrance import StopPlaceEntrance
 from .stop_place_entrance_ref import StopPlaceEntranceRef
 from .stop_place_entrance_ref_structure import StopPlaceEntranceRefStructure
@@ -5092,7 +7696,11 @@ from .suspending_ref_structure import SuspendingRefStructure
 from .suspending_version_structure import SuspendingVersionStructure
 from .suspension_policy_enumeration import SuspensionPolicyEnumeration
 from .system_of_units import SystemOfUnits
+from .table_type_enumeration import TableTypeEnumeration
 from .tactile_guidance_available import TactileGuidanceAvailable
+from .tactile_guiding_strip_status_enumeration import (
+    TactileGuidingStripStatusEnumeration,
+)
 from .tactile_warning_strip_enumeration import TactileWarningStripEnumeration
 from .target_element import TargetElement
 from .target_passing_time import TargetPassingTime
@@ -5112,9 +7720,9 @@ from .tariff_ref_structure import TariffRefStructure
 from .tariff_refs_rel_structure import TariffRefsRelStructure
 from .tariff_version_structure import TariffVersionStructure
 from .tariff_zone import TariffZone
-from .tariff_zone_abstract import TariffZoneAbstract
+from .tariff_zone_dummy import TariffZoneDummy
 from .tariff_zone_ref import TariffZoneRef
-from .tariff_zone_ref_abstract import TariffZoneRefAbstract
+from .tariff_zone_ref_dummy import TariffZoneRefDummy
 from .tariff_zone_ref_structure import TariffZoneRefStructure
 from .tariff_zone_refs_rel_structure import TariffZoneRefsRelStructure
 from .tariff_zone_version_structure import TariffZoneVersionStructure
@@ -5190,6 +7798,7 @@ from .terminate_subscription_response_structure import (
 from .termination_response_status_structure import (
     TerminationResponseStatusStructure,
 )
+from .text_type import TextType
 from .third_party_product import ThirdPartyProduct
 from .third_party_product_ref import ThirdPartyProductRef
 from .third_party_product_ref_structure import ThirdPartyProductRefStructure
@@ -5199,6 +7808,7 @@ from .third_party_product_refs_rel_structure import (
 from .third_party_product_version_structure import (
     ThirdPartyProductVersionStructure,
 )
+from .through_access_enumeration import ThroughAccessEnumeration
 from .ticket_type_enumeration import TicketTypeEnumeration
 from .ticket_validator_enumeration import TicketValidatorEnumeration
 from .ticket_validator_equipment import TicketValidatorEquipment
@@ -5354,7 +7964,7 @@ from .timing_patterns_in_frame_rel_structure import (
     TimingPatternsInFrameRelStructure,
 )
 from .timing_point import TimingPoint
-from .timing_point_abstract import TimingPointAbstract
+from .timing_point_dummy import TimingPointDummy
 from .timing_point_in_journey_pattern import TimingPointInJourneyPattern
 from .timing_point_in_journey_pattern_ref import TimingPointInJourneyPatternRef
 from .timing_point_in_journey_pattern_ref_structure import (
@@ -5412,6 +8022,22 @@ from .topographic_projection_version_structure import (
 from .trace import Trace
 from .trace_structure import TraceStructure
 from .traces_rel_structure import TracesRelStructure
+from .tractive_element_type import TractiveElementType
+from .tractive_element_type_ref import TractiveElementTypeRef
+from .tractive_element_type_ref_structure import (
+    TractiveElementTypeRefStructure,
+)
+from .tractive_element_type_version_structure import (
+    TractiveElementTypeVersionStructure,
+)
+from .tractive_rolling_stock_item import TractiveRollingStockItem
+from .tractive_rolling_stock_item_ref import TractiveRollingStockItemRef
+from .tractive_rolling_stock_item_ref_structure import (
+    TractiveRollingStockItemRefStructure,
+)
+from .tractive_rolling_stock_item_version_structure import (
+    TractiveRollingStockItemVersionStructure,
+)
 from .traffic_control_point import TrafficControlPoint
 from .traffic_control_point_ref import TrafficControlPointRef
 from .traffic_control_point_ref_structure import (
@@ -5423,6 +8049,22 @@ from .traffic_control_point_version_structure import (
 from .traffic_control_points_in_frame_rel_structure import (
     TrafficControlPointsInFrameRelStructure,
 )
+from .trailing_element_type import TrailingElementType
+from .trailing_element_type_ref import TrailingElementTypeRef
+from .trailing_element_type_ref_structure import (
+    TrailingElementTypeRefStructure,
+)
+from .trailing_element_type_version_structure import (
+    TrailingElementTypeVersionStructure,
+)
+from .trailing_rolling_stock_item import TrailingRollingStockItem
+from .trailing_rolling_stock_item_ref import TrailingRollingStockItemRef
+from .trailing_rolling_stock_item_ref_structure import (
+    TrailingRollingStockItemRefStructure,
+)
+from .trailing_rolling_stock_item_version_structure import (
+    TrailingRollingStockItemVersionStructure,
+)
 from .train import Train
 from .train_block import TrainBlock
 from .train_block_part import TrainBlockPart
@@ -5433,6 +8075,7 @@ from .train_block_ref import TrainBlockRef
 from .train_block_ref_structure import TrainBlockRefStructure
 from .train_block_version_structure import TrainBlockVersionStructure
 from .train_component import TrainComponent
+from .train_component_coupling_structure import TrainComponentCouplingStructure
 from .train_component_derived_view_structure import (
     TrainComponentDerivedViewStructure,
 )
@@ -5454,14 +8097,40 @@ from .train_component_label_assignments_rel_structure import (
 )
 from .train_component_ref import TrainComponentRef
 from .train_component_ref_structure import TrainComponentRefStructure
+from .train_component_stop_assignment import TrainComponentStopAssignment
+from .train_component_stop_assignment_ref import (
+    TrainComponentStopAssignmentRef,
+)
+from .train_component_stop_assignment_ref_structure import (
+    TrainComponentStopAssignmentRefStructure,
+)
+from .train_component_stop_assignment_refs_rel_structure import (
+    TrainComponentStopAssignmentRefsRelStructure,
+)
+from .train_component_stop_assignment_version_structure import (
+    TrainComponentStopAssignmentVersionStructure,
+)
+from .train_component_stop_assignments_rel_structure import (
+    TrainComponentStopAssignmentsRelStructure,
+)
 from .train_component_version_structure import TrainComponentVersionStructure
 from .train_component_view import TrainComponentView
 from .train_components_rel_structure import TrainComponentsRelStructure
+from .train_dummy import TrainDummy
 from .train_element import TrainElement
 from .train_element_ref import TrainElementRef
-from .train_element_ref_structure import TrainElementRefStructure
-from .train_element_type_enumeration import TrainElementTypeEnumeration
-from .train_element_version_structure import TrainElementVersionStructure
+from .train_element_type_dummy import TrainElementTypeDummy
+from .train_element_type_ref import TrainElementTypeRef
+from .train_element_type_ref_structure import TrainElementTypeRefStructure
+from .train_element_type_type_enumeration import (
+    TrainElementTypeTypeEnumeration,
+)
+from .train_element_type_version_structure import (
+    TrainElementTypeVersionStructure,
+)
+from .train_element_types_in_frame_rel_structure import (
+    TrainElementTypesInFrameRelStructure,
+)
 from .train_in_compound_train_ref import TrainInCompoundTrainRef
 from .train_in_compound_train_ref_structure import (
     TrainInCompoundTrainRefStructure,
@@ -5506,6 +8175,8 @@ from .transfer_constraint_type_enumeration import (
 )
 from .transfer_duration import TransferDuration
 from .transfer_duration_structure import TransferDurationStructure
+from .transfer_leg_ref import TransferLegRef
+from .transfer_leg_ref_structure import TransferLegRefStructure
 from .transfer_ref import TransferRef
 from .transfer_ref_structure import TransferRefStructure
 from .transfer_refs_rel_structure import TransferRefsRelStructure
@@ -5536,8 +8207,8 @@ from .transport_modes_rel_structure import TransportModesRelStructure
 from .transport_operators_in_frame_rel_structure import (
     TransportOperatorsInFrameRelStructure,
 )
-from .transport_organisation_1 import TransportOrganisation1
-from .transport_organisation_2 import TransportOrganisation2
+from .transport_organisation import TransportOrganisation
+from .transport_organisation_dummy import TransportOrganisationDummy
 from .transport_organisation_ref import TransportOrganisationRef
 from .transport_organisation_ref_structure import (
     TransportOrganisationRefStructure,
@@ -5551,7 +8222,7 @@ from .transport_organisation_version_structure import (
 from .transport_submode import TransportSubmode
 from .transport_submode_structure import TransportSubmodeStructure
 from .transport_type import TransportType
-from .transport_type_abstract import TransportTypeAbstract
+from .transport_type_dummy import TransportTypeDummy
 from .transport_type_ref import TransportTypeRef
 from .transport_type_ref_structure import TransportTypeRefStructure
 from .transport_type_refs_rel_structure import TransportTypeRefsRelStructure
@@ -5584,8 +8255,8 @@ from .travel_documents_in_frame_rel_structure import (
     TravelDocumentsInFrameRelStructure,
 )
 from .travel_documents_rel_structure import TravelDocumentsRelStructure
-from .travel_specification_1 import TravelSpecification1
-from .travel_specification_2 import TravelSpecification2
+from .travel_specification import TravelSpecification
+from .travel_specification_dummy import TravelSpecificationDummy
 from .travel_specification_journey_refs_rel_structure import (
     TravelSpecificationJourneyRefsRelStructure,
 )
@@ -5616,10 +8287,13 @@ from .travelator_equipment_ref_structure import TravelatorEquipmentRefStructure
 from .travelator_equipment_version_structure import (
     TravelatorEquipmentVersionStructure,
 )
+from .trip_debit import TripDebit
+from .trip_debit_ref import TripDebitRef
+from .trip_debit_ref_structure import TripDebitRefStructure
+from .trip_debit_version_structure import TripDebitVersionStructure
 from .trip_leg_ref import TripLegRef
-from .trip_leg_ref_structure import TripLegRefStructure
+from .trip_pattern_ref import TripPatternRef
 from .trip_pattern_ref_structure import TripPatternRefStructure
-from .trip_pattern_trip_ref import TripPatternTripRef
 from .trip_plan_request_ref import TripPlanRequestRef
 from .trip_plan_request_ref_structure import TripPlanRequestRefStructure
 from .trip_ref import TripRef
@@ -5699,6 +8373,26 @@ from .type_of_customer_account_refs_rel_structure import (
 from .type_of_customer_account_version_structure import (
     TypeOfCustomerAccountVersionStructure,
 )
+from .type_of_deck_entrance import TypeOfDeckEntrance
+from .type_of_deck_entrance_ref import TypeOfDeckEntranceRef
+from .type_of_deck_entrance_ref_structure import TypeOfDeckEntranceRefStructure
+from .type_of_deck_entrance_usage import TypeOfDeckEntranceUsage
+from .type_of_deck_entrance_usage_ref import TypeOfDeckEntranceUsageRef
+from .type_of_deck_entrance_usage_ref_structure import (
+    TypeOfDeckEntranceUsageRefStructure,
+)
+from .type_of_deck_entrance_usage_value_structure import (
+    TypeOfDeckEntranceUsageValueStructure,
+)
+from .type_of_deck_entrance_value_structure import (
+    TypeOfDeckEntranceValueStructure,
+)
+from .type_of_deck_space import TypeOfDeckSpace
+from .type_of_deck_space_profile_ref_structure import (
+    TypeOfDeckSpaceProfileRefStructure,
+)
+from .type_of_deck_space_ref import TypeOfDeckSpaceRef
+from .type_of_deck_space_value_structure import TypeOfDeckSpaceValueStructure
 from .type_of_delivery_variant import TypeOfDeliveryVariant
 from .type_of_delivery_variant_ref import TypeOfDeliveryVariantRef
 from .type_of_delivery_variant_ref_structure import (
@@ -5820,6 +8514,15 @@ from .type_of_link_sequence_value_structure import (
     TypeOfLinkSequenceValueStructure,
 )
 from .type_of_link_value_structure import TypeOfLinkValueStructure
+from .type_of_locatable_spot import TypeOfLocatableSpot
+from .type_of_locatable_spot_enumeration import TypeOfLocatableSpotEnumeration
+from .type_of_locatable_spot_ref import TypeOfLocatableSpotRef
+from .type_of_locatable_spot_ref_structure import (
+    TypeOfLocatableSpotRefStructure,
+)
+from .type_of_locatable_spot_value_structure import (
+    TypeOfLocatableSpotValueStructure,
+)
 from .type_of_machine_readability import TypeOfMachineReadability
 from .type_of_machine_readability_ref import TypeOfMachineReadabilityRef
 from .type_of_machine_readability_ref_structure import (
@@ -5964,6 +8667,12 @@ from .type_of_retail_device_refs_rel_structure import (
 from .type_of_retail_device_version_structure import (
     TypeOfRetailDeviceVersionStructure,
 )
+from .type_of_rolling_stock import TypeOfRollingStock
+from .type_of_rolling_stock_ref import TypeOfRollingStockRef
+from .type_of_rolling_stock_ref_structure import TypeOfRollingStockRefStructure
+from .type_of_rolling_stock_value_structure import (
+    TypeOfRollingStockValueStructure,
+)
 from .type_of_sales_offer_package import TypeOfSalesOfferPackage
 from .type_of_sales_offer_package_ref import TypeOfSalesOfferPackageRef
 from .type_of_sales_offer_package_ref_structure import (
@@ -6045,6 +8754,13 @@ from .type_of_version import TypeOfVersion
 from .type_of_version_ref import TypeOfVersionRef
 from .type_of_version_ref_structure import TypeOfVersionRefStructure
 from .type_of_version_value_structure import TypeOfVersionValueStructure
+from .type_of_wheelchair import TypeOfWheelchair
+from .type_of_wheelchair_ref import TypeOfWheelchairRef
+from .type_of_wheelchair_ref_structure import TypeOfWheelchairRefStructure
+from .type_of_wheelchair_refs_rel_structure import (
+    TypeOfWheelchairRefsRelStructure,
+)
+from .type_of_wheelchair_value_structure import TypeOfWheelchairValueStructure
 from .type_of_zone import TypeOfZone
 from .type_of_zone_ref import TypeOfZoneRef
 from .type_of_zone_ref_structure import TypeOfZoneRefStructure
@@ -6097,7 +8813,7 @@ from .types_of_travel_documents_rel_structure import (
 from .types_of_value_in_frame_rel_structure import (
     TypesOfValueInFrameRelStructure,
 )
-from .types_of_value_structure import TypesOfValueStructure
+from .types_of_value_rel_structure import TypesOfValueRelStructure
 from .uic_operating_period import UicOperatingPeriod
 from .uic_operating_period_ref import UicOperatingPeriodRef
 from .uic_operating_period_ref_structure import UicOperatingPeriodRefStructure
@@ -6127,6 +8843,10 @@ from .unknown_subscription_error import UnknownSubscriptionError
 from .unknown_subscription_error_structure import (
     UnknownSubscriptionErrorStructure,
 )
+from .unpowered_train import UnpoweredTrain
+from .unpowered_train_ref import UnpoweredTrainRef
+from .unpowered_train_ref_structure import UnpoweredTrainRefStructure
+from .unpowered_train_version_structure import UnpoweredTrainVersionStructure
 from .usage_discount_right import UsageDiscountRight
 from .usage_discount_right_enumeration import UsageDiscountRightEnumeration
 from .usage_discount_right_ref import UsageDiscountRightRef
@@ -6135,8 +8855,8 @@ from .usage_discount_right_version_structure import (
     UsageDiscountRightVersionStructure,
 )
 from .usage_end_enumeration import UsageEndEnumeration
-from .usage_parameter_1 import UsageParameter1
-from .usage_parameter_2 import UsageParameter2
+from .usage_parameter import UsageParameter
+from .usage_parameter_dummy import UsageParameterDummy
 from .usage_parameter_price import UsageParameterPrice
 from .usage_parameter_price_ref import UsageParameterPriceRef
 from .usage_parameter_price_ref_structure import (
@@ -6212,7 +8932,7 @@ from .validable_elements_in_frame_rel_structure import (
     ValidableElementsInFrameRelStructure,
 )
 from .validable_elements_rel_structure import ValidableElementsRelStructure
-from .validity_condition_abstract import ValidityConditionAbstract
+from .validity_condition_dummy import ValidityConditionDummy
 from .validity_condition_ref import ValidityConditionRef
 from .validity_condition_ref_structure import ValidityConditionRefStructure
 from .validity_condition_refs_rel_structure import (
@@ -6290,9 +9010,6 @@ from .vehicle_entrance_ref import VehicleEntranceRef
 from .vehicle_entrance_ref_structure import VehicleEntranceRefStructure
 from .vehicle_entrance_version_structure import VehicleEntranceVersionStructure
 from .vehicle_entrances_rel_structure import VehicleEntrancesRelStructure
-from .vehicle_equipmen_profiles_in_frame_rel_structure import (
-    VehicleEquipmenProfilesInFrameRelStructure,
-)
 from .vehicle_equipment_profile import VehicleEquipmentProfile
 from .vehicle_equipment_profile_member import VehicleEquipmentProfileMember
 from .vehicle_equipment_profile_member_ref import (
@@ -6320,11 +9037,14 @@ from .vehicle_equipment_profile_refs_rel_structure import (
 from .vehicle_equipment_profile_version_structure import (
     VehicleEquipmentProfileVersionStructure,
 )
+from .vehicle_equipment_profiles_in_frame_rel_structure import (
+    VehicleEquipmentProfilesInFrameRelStructure,
+)
 from .vehicle_equipment_ref import VehicleEquipmentRef
 from .vehicle_equipment_ref_structure import VehicleEquipmentRefStructure
 from .vehicle_equipments_rel_structure import VehicleEquipmentsRelStructure
 from .vehicle_journey import VehicleJourney
-from .vehicle_journey_abstract import VehicleJourneyAbstract
+from .vehicle_journey_dummy import VehicleJourneyDummy
 from .vehicle_journey_headway import VehicleJourneyHeadway
 from .vehicle_journey_headway_versioned_child_structure import (
     VehicleJourneyHeadwayVersionedChildStructure,
@@ -6348,6 +9068,22 @@ from .vehicle_journey_run_time_versioned_child_structure import (
 )
 from .vehicle_journey_run_times_rel_structure import (
     VehicleJourneyRunTimesRelStructure,
+)
+from .vehicle_journey_spot_allocation import VehicleJourneySpotAllocation
+from .vehicle_journey_spot_allocation_ref import (
+    VehicleJourneySpotAllocationRef,
+)
+from .vehicle_journey_spot_allocation_ref_structure import (
+    VehicleJourneySpotAllocationRefStructure,
+)
+from .vehicle_journey_spot_allocation_refs_rel_structure import (
+    VehicleJourneySpotAllocationRefsRelStructure,
+)
+from .vehicle_journey_spot_allocation_version_structure import (
+    VehicleJourneySpotAllocationVersionStructure,
+)
+from .vehicle_journey_spot_allocations_rel_structure import (
+    VehicleJourneySpotAllocationsRelStructure,
 )
 from .vehicle_journey_stop_assignment import VehicleJourneyStopAssignment
 from .vehicle_journey_stop_assignment_ref import (
@@ -6395,8 +9131,8 @@ from .vehicle_meeting_link_version_structure import (
 from .vehicle_meeting_links_in_frame_rel_structure import (
     VehicleMeetingLinksInFrameRelStructure,
 )
-from .vehicle_meeting_place_1 import VehicleMeetingPlace1
-from .vehicle_meeting_place_2 import VehicleMeetingPlace2
+from .vehicle_meeting_place import VehicleMeetingPlace
+from .vehicle_meeting_place_dummy import VehicleMeetingPlaceDummy
 from .vehicle_meeting_place_ref import VehicleMeetingPlaceRef
 from .vehicle_meeting_place_ref_structure import (
     VehicleMeetingPlaceRefStructure,
@@ -6408,8 +9144,10 @@ from .vehicle_meeting_places_rel_structure import (
     VehicleMeetingPlacesRelStructure,
 )
 from .vehicle_meeting_point import VehicleMeetingPoint
-from .vehicle_meeting_point_assignment_1 import VehicleMeetingPointAssignment1
-from .vehicle_meeting_point_assignment_2 import VehicleMeetingPointAssignment2
+from .vehicle_meeting_point_assignment import VehicleMeetingPointAssignment
+from .vehicle_meeting_point_assignment_dummy import (
+    VehicleMeetingPointAssignmentDummy,
+)
 from .vehicle_meeting_point_assignment_ref import (
     VehicleMeetingPointAssignmentRef,
 )
@@ -6452,7 +9190,6 @@ from .vehicle_meeting_points_rel_structure import (
     VehicleMeetingPointsRelStructure,
 )
 from .vehicle_mode import VehicleMode
-from .vehicle_mode_enumeration import VehicleModeEnumeration
 from .vehicle_model import VehicleModel
 from .vehicle_model_profile import VehicleModelProfile
 from .vehicle_model_profile_ref import VehicleModelProfileRef
@@ -6539,8 +9276,8 @@ from .vehicle_pooling_place_assignment_version_structure import (
     VehiclePoolingPlaceAssignmentVersionStructure,
 )
 from .vehicle_pooling_ref import VehiclePoolingRef
-from .vehicle_pooling_service_1 import VehiclePoolingService1
-from .vehicle_pooling_service_2 import VehiclePoolingService2
+from .vehicle_pooling_service import VehiclePoolingService
+from .vehicle_pooling_service_dummy import VehiclePoolingServiceDummy
 from .vehicle_pooling_service_ref import VehiclePoolingServiceRef
 from .vehicle_pooling_service_ref_structure import (
     VehiclePoolingServiceRefStructure,
@@ -6625,8 +9362,10 @@ from .vehicle_service_part_version_structure import (
 from .vehicle_service_parts_rel_structure import (
     VehicleServicePartsRelStructure,
 )
-from .vehicle_service_place_assignment_1 import VehicleServicePlaceAssignment1
-from .vehicle_service_place_assignment_2 import VehicleServicePlaceAssignment2
+from .vehicle_service_place_assignment import VehicleServicePlaceAssignment
+from .vehicle_service_place_assignment_dummy import (
+    VehicleServicePlaceAssignmentDummy,
+)
 from .vehicle_service_place_assignment_ref import (
     VehicleServicePlaceAssignmentRef,
 )
@@ -6694,6 +9433,7 @@ from .vehicle_sharing_service_version_structure import (
     VehicleSharingServiceVersionStructure,
 )
 from .vehicle_sharing_type_enumeration import VehicleSharingTypeEnumeration
+from .vehicle_side_enumeration import VehicleSideEnumeration
 from .vehicle_stopping_place import VehicleStoppingPlace
 from .vehicle_stopping_place_ref import VehicleStoppingPlaceRef
 from .vehicle_stopping_place_ref_structure import (
@@ -6813,6 +9553,10 @@ from .water_submode_enumeration import WaterSubmodeEnumeration
 from .week_of_month_enumeration import WeekOfMonthEnumeration
 from .wheelchair_access import WheelchairAccess
 from .wheelchair_vehicle_equipment import WheelchairVehicleEquipment
+from .wheelchair_vehicle_equipment_ref import WheelchairVehicleEquipmentRef
+from .wheelchair_vehicle_equipment_ref_structure import (
+    WheelchairVehicleEquipmentRefStructure,
+)
 from .wheelchair_vehicle_equipment_version_structure import (
     WheelchairVehicleEquipmentVersionStructure,
 )
@@ -6837,6 +9581,12 @@ from .wire_point_ref import WirePointRef
 from .wire_point_ref_structure import WirePointRefStructure
 from .zone import Zone
 from .zone_derived_view_structure import ZoneDerivedViewStructure
+from .zone_in_series import ZoneInSeries
+from .zone_in_series_ref import ZoneInSeriesRef
+from .zone_in_series_ref_structure import ZoneInSeriesRefStructure
+from .zone_in_series_versioned_child_structure import (
+    ZoneInSeriesVersionedChildStructure,
+)
 from .zone_projection import ZoneProjection
 from .zone_projection_ref import ZoneProjectionRef
 from .zone_projection_ref_structure import ZoneProjectionRefStructure
@@ -6852,6 +9602,7 @@ from .zone_use_enumeration import ZoneUseEnumeration
 from .zone_version_structure import ZoneVersionStructure
 from .zone_view import ZoneView
 from .zones_in_frame_rel_structure import ZonesInFrameRelStructure
+from .zones_in_series_rel_structure import ZonesInSeriesRelStructure
 
 __all__ = [
     "AbstractAssociationRole",
@@ -6920,6 +9671,8 @@ __all__ = [
     "AccessFacilityEnumeration",
     "AccessFacilityList",
     "AccessFeatureEnumeration",
+    "AccessLegRef",
+    "AccessLegRefStructure",
     "AccessMode",
     "AccessModeEnumeration",
     "AccessNotAllowedError",
@@ -6932,7 +9685,7 @@ __all__ = [
     "AccessRightInProductRefStructure",
     "AccessRightInProductVersionedChildStructure",
     "AccessRightParameterAssignment",
-    "AccessRightParameterAssignmentAbstract",
+    "AccessRightParameterAssignmentDummy",
     "AccessRightParameterAssignmentRefStructure",
     "AccessRightParameterAssignmentVersionStructure",
     "AccessRightParameterAssignmentsInFrameRelStructure",
@@ -7009,7 +9762,7 @@ __all__ = [
     "ActivationLinksInFrameRelStructure",
     "ActivationMeansEnumeration",
     "ActivationPoint",
-    "ActivationPointAbstract",
+    "ActivationPointDummy",
     "ActivationPointRef",
     "ActivationPointRefStructure",
     "ActivationPointVersionStructure",
@@ -7017,6 +9770,7 @@ __all__ = [
     "ActivationTypeRefsRelStructure",
     "ActualVehicleEquipment",
     "ActualVehicleEquipmentVersionStructure",
+    "ActualVehicleEquipmentsRelStructure",
     "AdditionalDriverOption",
     "AdditionalDriverOptionRef",
     "AdditionalDriverOptionRefStructure",
@@ -7032,7 +9786,7 @@ __all__ = [
     "AddressablePlaceVersionStructure",
     "AddressesInFrameRelStructure",
     "AdministrativeZone",
-    "AdministrativeZoneAbstract",
+    "AdministrativeZoneDummy",
     "AdministrativeZoneRef",
     "AdministrativeZoneRefStructure",
     "AdministrativeZoneRefsRelStructure",
@@ -7053,13 +9807,14 @@ __all__ = [
     "AllOperatorsRefStructure",
     "AllOrganisationsRef",
     "AllOrganisationsRefStructure",
+    "AllPublicTransportModesEnumeration",
     "AllPublicTransportOrganisationsRef",
     "AllPublicTransportOrganisationsRefStructure",
+    "AllRoadVehicleCategoryEnumeration",
     "AllSubmodeStructure",
     "AllTransportOrganisationsRef",
     "AllTransportOrganisationsRefStructure",
     "AllVehicleModes",
-    "AllVehicleModesOfTransportEnumeration",
     "AllowedLineDirection",
     "AllowedLineDirectionRef",
     "AllowedLineDirectionRefStructure",
@@ -7068,8 +9823,10 @@ __all__ = [
     "AllowedLineDirectionsRelStructure",
     "AllowedResourceUsageExceededError",
     "AllowedResourceUsageExceededErrorStructure",
+    "AlternativeModeLegRef",
+    "AlternativeModeLegRefStructure",
     "AlternativeModeOfOperation",
-    "AlternativeModeOfOperationAbstract",
+    "AlternativeModeOfOperationDummy",
     "AlternativeModeOfOperationRef",
     "AlternativeModeOfOperationRefStructure",
     "AlternativeModeOfOperationValueStructure",
@@ -7092,12 +9849,12 @@ __all__ = [
     "AmountOfPriceUnitProductVersionStructure",
     "AmountOfPriceUnitRefsRelStructure",
     "ArrivalStructure",
-    "Assignment1",
-    "Assignment2",
+    "Assignment",
+    "AssignmentDummy",
     "AssignmentRef",
     "AssignmentRefStructure",
-    "AssignmentVersionStructure1",
-    "AssignmentVersionStructure2",
+    "AssignmentVersionStructure",
+    "AssignmentVersionStructureDummy",
     "AssistanceAvailabilityEnumeration",
     "AssistanceBookingService",
     "AssistanceBookingServiceRef",
@@ -7143,6 +9900,11 @@ __all__ = [
     "BeaconPointVersionStructure",
     "BeaconProtocolEnumeration",
     "BeaconTypeEnumeration",
+    "BedEquipment",
+    "BedEquipmentRef",
+    "BedEquipmentRefStructure",
+    "BedEquipmentVersionStructure",
+    "BedTypeEnumeration",
     "BerthFacility",
     "BerthFacilityEnumeration",
     "BeyondDataHorizon",
@@ -7163,6 +9925,7 @@ __all__ = [
     "BlockPartsRelStructure",
     "BlockRef",
     "BlockRefStructure",
+    "BlockRefsRelStructure",
     "BlockVersionStructure",
     "BlocksInFrameRelStructure",
     "BoardingPermission",
@@ -7176,8 +9939,18 @@ __all__ = [
     "BoardingPositionsRelStructure",
     "BollardCrossingEnumeration",
     "BookingAccessEnumeration",
+    "BookingArrangement",
+    "BookingArrangementRef",
+    "BookingArrangementRefStructure",
+    "BookingArrangementVersionStructure",
+    "BookingArrangementsInFrameRelStructure",
+    "BookingArrangementsRelStructure",
     "BookingArrangementsStructure",
     "BookingChargeTypeEnumeration",
+    "BookingDebit",
+    "BookingDebitRef",
+    "BookingDebitRefStructure",
+    "BookingDebitVersionStructure",
     "BookingMethodEnumeration",
     "BookingPolicy",
     "BookingPolicyRef",
@@ -7201,7 +9974,8 @@ __all__ = [
     "BusSubmode",
     "BusSubmodeEnumeration",
     "Call",
-    "CallAbstract",
+    "CallRef",
+    "CallRefStructure",
     "CallVersionedChildStructure",
     "CallsRelStructure",
     "Cancelling",
@@ -7253,20 +10027,15 @@ __all__ = [
     "CateringServiceRefStructure",
     "CateringServiceVersionStructure",
     "Cell",
-    "CellAbstract",
+    "CellDummy",
     "CellPriceStructure",
     "CellRef",
-    "CellRefAbstract",
+    "CellRefDummy",
     "CellRefStructure",
     "CellRefsRelStructure",
     "CellVersionedChildStructure",
     "CellsRelStructure",
     "ChargingBasisEnumeration",
-    "ChargingEquipmenProfilesInFrameRelStructure",
-    "ChargingEquipmentProfile",
-    "ChargingEquipmentProfileRef",
-    "ChargingEquipmentProfileRefStructure",
-    "ChargingEquipmentProfileVersionStructure",
     "ChargingMoment",
     "ChargingMomentEnumeration",
     "ChargingMomentRef",
@@ -7327,6 +10096,9 @@ __all__ = [
     "ClassesInRepositoryRelStructure",
     "ClassificationDescriptorVersionStructure",
     "ClassificationDescriptorsRelStructure",
+    "ClimateControl",
+    "ClimateControlEnumeration",
+    "ClimateControlList",
     "ClosedTimeRangeStructure",
     "ClosedTimestampRangeStructure",
     "CoachSubmode",
@@ -7362,8 +10134,8 @@ __all__ = [
     "CommonSectionRefStructure",
     "CommonSectionVersionStructure",
     "CommonSectionsInFrameRelStructure",
-    "CommonVehicleService1",
-    "CommonVehicleService2",
+    "CommonVehicleService",
+    "CommonVehicleServiceDummy",
     "CommonVehicleServiceRef",
     "CommonVehicleServiceRefStructure",
     "CommonVehicleServiceRefsRelStructure",
@@ -7383,6 +10155,7 @@ __all__ = [
     "CompanionRelationshipEnumeration",
     "CompassBearing8Enumeration",
     "CompassBearing16Enumeration",
+    "CompatibleEquipmentRefsRelStructure",
     "ComplaintsService",
     "ComplaintsServiceRef",
     "ComplaintsServiceRefStructure",
@@ -7398,6 +10171,7 @@ __all__ = [
     "ComplexFeatureRefStructure",
     "ComplexFeatureRefsRelStructure",
     "ComplexFeatureVersionStructure",
+    "ComponentOrientationEnumeration",
     "CompositeFrame",
     "CompositeFrameRef",
     "CompositeFrameRefStructure",
@@ -7415,8 +10189,9 @@ __all__ = [
     "ConditionSummary",
     "ConditionSummaryStructure",
     "CongestionEnumeration",
-    "ConnectingJourneyDerivedViewStructure",
     "ConnectingJourneyView",
+    "ConnectingServiceJourneyDerivedViewStructure",
+    "ConnectingServiceJourneyView",
     "Connection",
     "ConnectionCertaintyEnumeration",
     "ConnectionEnd",
@@ -7439,7 +10214,14 @@ __all__ = [
     "ContainmentAggregationStructure",
     "ContainmentEnumeration",
     "ContextualisedRequestStructure",
+    "Contract",
+    "ContractRef",
+    "ContractRefRelStructure",
+    "ContractRefStructure",
     "ContractRefsRelStructure",
+    "ContractTypeEnumeration",
+    "ContractVersionStructure",
+    "ContractsInFrameRelStructure",
     "ControlCentre",
     "ControlCentreRef",
     "ControlCentreRefStructure",
@@ -7463,8 +10245,8 @@ __all__ = [
     "ControllableElementsInFrameRelStructure",
     "ControllableElementsInSequenceRelStructure",
     "ControllableElementsRelStructure",
-    "ConventionalModeOfOperation1",
-    "ConventionalModeOfOperation2",
+    "ConventionalModeOfOperation",
+    "ConventionalModeOfOperationDummy",
     "ConventionalModeOfOperationRef",
     "ConventionalModeOfOperationRefStructure",
     "ConventionalModeOfOperationValueStructure",
@@ -7485,7 +10267,6 @@ __all__ = [
     "CoupledJourneyVersionStructure",
     "CoupledJourneysInFrameRelStructure",
     "CoupledJourneysRelStructure",
-    "CouplingTypeEnumeration",
     "CourseOfJourneys",
     "CourseOfJourneysRef",
     "CourseOfJourneysRefStructure",
@@ -7528,8 +10309,8 @@ __all__ = [
     "CustomerAccountsInFrameRelStructure",
     "CustomerAccountsRelStructure",
     "CustomerEligibilitiesRelStructure",
-    "CustomerEligibility1",
-    "CustomerEligibility2",
+    "CustomerEligibility",
+    "CustomerEligibilityDummy",
     "CustomerEligibilityRef",
     "CustomerEligibilityRefStructure",
     "CustomerEligibilityRefsRelStructure",
@@ -7626,9 +10407,6 @@ __all__ = [
     "DataSupplyRequest",
     "DataSupplyRequestBodyStructure",
     "DataSupplyRequestStructure",
-    "DatedCall",
-    "DatedCallVersionedChildStructure",
-    "DatedCallsRelStructure",
     "DatedPassingTime",
     "DatedPassingTimeVersionedChildStructure",
     "DatedServiceJourney",
@@ -7645,13 +10423,13 @@ __all__ = [
     "DayEventEnumeration",
     "DayOfWeekEnumeration",
     "DayType",
-    "DayTypeAbstract",
     "DayTypeAssignment",
     "DayTypeAssignmentRef",
     "DayTypeAssignmentRefStructure",
     "DayTypeAssignmentVersionStructure",
     "DayTypeAssignmentsInFrameRelStructure",
     "DayTypeAssignmentsRelStructure",
+    "DayTypeDummy",
     "DayTypeRef",
     "DayTypeRefStructure",
     "DayTypeRefsRelStructure",
@@ -7672,6 +10450,101 @@ __all__ = [
     "DeadRunTypeEnumeration",
     "DeadRunVersionStructure",
     "DeadRunWithCallsVersionStructure",
+    "Deck",
+    "DeckComponent",
+    "DeckComponentRef",
+    "DeckComponentRefStructure",
+    "DeckComponentVersionStructure",
+    "DeckEntrance",
+    "DeckEntranceAssignment",
+    "DeckEntranceAssignmentRef",
+    "DeckEntranceAssignmentRefStructure",
+    "DeckEntranceAssignmentRefsRelStructure",
+    "DeckEntranceAssignmentVersionStructure",
+    "DeckEntranceAssignmentsRelStructure",
+    "DeckEntranceCouple",
+    "DeckEntranceCoupleRef",
+    "DeckEntranceCoupleRefStructure",
+    "DeckEntranceCoupleVersionedChildStructure",
+    "DeckEntranceCouplesRelStructure",
+    "DeckEntranceDummy",
+    "DeckEntranceRef",
+    "DeckEntranceRefStructure",
+    "DeckEntranceTypeEnumeration",
+    "DeckEntranceUsage",
+    "DeckEntranceUsageRef",
+    "DeckEntranceUsageRefStructure",
+    "DeckEntranceUsageVersionedChildStructure",
+    "DeckEntranceUsagesRelStructure",
+    "DeckEntranceVersionStructure",
+    "DeckEntrancesRelStructure",
+    "DeckLevel",
+    "DeckLevelRef",
+    "DeckLevelRefStructure",
+    "DeckLevelVersionStructure",
+    "DeckLevelsRelStructure",
+    "DeckNavigationPath",
+    "DeckNavigationPathRef",
+    "DeckNavigationPathRefStructure",
+    "DeckNavigationPathRefsRelStructure",
+    "DeckNavigationPathTypeEnumeration",
+    "DeckNavigationPathVersionStructure",
+    "DeckNavigationPathsRelStructure",
+    "DeckPathJunction",
+    "DeckPathJunctionRef",
+    "DeckPathJunctionRefStructure",
+    "DeckPathJunctionRefsRelStructure",
+    "DeckPathJunctionVersionStructure",
+    "DeckPathLink",
+    "DeckPathLinkEndStructure",
+    "DeckPathLinkRef",
+    "DeckPathLinkRefStructure",
+    "DeckPathLinkRefsRelStructure",
+    "DeckPathLinkVersionStructure",
+    "DeckPlaceInSequence",
+    "DeckPlaceInSequenceRef",
+    "DeckPlaceInSequenceRefStructure",
+    "DeckPlaceInSequenceVersionedChildStructure",
+    "DeckPlacesInSequenceRelStructure",
+    "DeckPlan",
+    "DeckPlanAssignment",
+    "DeckPlanAssignmentRef",
+    "DeckPlanAssignmentRefStructure",
+    "DeckPlanAssignmentRefsRelStructure",
+    "DeckPlanAssignmentVersionStructure",
+    "DeckPlanAssignmentsRelStructure",
+    "DeckPlanRef",
+    "DeckPlanRefStructure",
+    "DeckPlanRefsRelStructure",
+    "DeckPlanVersionStructure",
+    "DeckPlansRelStructure",
+    "DeckPointStructure",
+    "DeckRef",
+    "DeckRefStructure",
+    "DeckRefsRelStructure",
+    "DeckSpace",
+    "DeckSpaceCapacitiesRelStructure",
+    "DeckSpaceCapacity",
+    "DeckSpaceCapacityRef",
+    "DeckSpaceCapacityRefStructure",
+    "DeckSpaceCapacityVersionedChildStructure",
+    "DeckSpaceDummy",
+    "DeckSpaceRef",
+    "DeckSpaceRefStructure",
+    "DeckSpaceVersionStructure",
+    "DeckSpacesRelStructure",
+    "DeckVehicleEntrance",
+    "DeckVehicleEntranceRef",
+    "DeckVehicleEntranceRefStructure",
+    "DeckVehicleEntranceVersionStructure",
+    "DeckVersionStructure",
+    "DeckWindow",
+    "DeckWindowRef",
+    "DeckWindowRefStructure",
+    "DeckWindowTypeEnumeration",
+    "DeckWindowVersionStructure",
+    "DeckWindowsRelStructure",
+    "DecksRelStructure",
     "DefaultCodeSpace",
     "DefaultConnection",
     "DefaultConnectionEndStructure",
@@ -7763,6 +10636,7 @@ __all__ = [
     "DisplayAssignmentsRelStructure",
     "DistanceMatrixElement",
     "DistanceMatrixElementDerivedViewStructure",
+    "DistanceMatrixElementDummy",
     "DistanceMatrixElementInverseRef",
     "DistanceMatrixElementPrice",
     "DistanceMatrixElementPriceRef",
@@ -7793,6 +10667,7 @@ __all__ = [
     "DistributionChannelsInFrameRelStructure",
     "DistributionRightsEnumeration",
     "DoorHandleEnumeration",
+    "DoorTypeEnumeration",
     "DriverRef",
     "DriverRefStructure",
     "DriverScheduleFrame",
@@ -7824,6 +10699,8 @@ __all__ = [
     "DutyRefStructure",
     "DutyVersionStructure",
     "DynamicAdvertisementEnumeration",
+    "DynamicDistanceMatrixElement",
+    "DynamicDistanceMatrixElementVersionStructure",
     "DynamicStopAssignment",
     "DynamicStopAssignmentRef",
     "DynamicStopAssignmentRefStructure",
@@ -7884,10 +10761,17 @@ __all__ = [
     "EntranceEquipmentRef",
     "EntranceEquipmentRefStructure",
     "EntranceEquipmentVersionStructure",
+    "EntrancePurposeEnumeration",
     "EntranceRef",
     "EntranceRefStructure",
     "EntranceRefsRelStructure",
+    "EntranceSensor",
+    "EntranceSensorRef",
+    "EntranceSensorRefStructure",
+    "EntranceSensorVersionStructure",
+    "EntranceSettingEnumeration",
     "EntranceTurningSpacePositionEnumeration",
+    "EntranceUsageEnumeration",
     "Envelope",
     "EnvelopeType",
     "Equipment",
@@ -7961,7 +10845,7 @@ __all__ = [
     "FareContract",
     "FareContractEntriesRelStructure",
     "FareContractEntry",
-    "FareContractEntryAbstract",
+    "FareContractEntryDummy",
     "FareContractEntryRef",
     "FareContractEntryRefStructure",
     "FareContractEntryVersionStructure",
@@ -7979,6 +10863,12 @@ __all__ = [
     "FareDayTypeRef",
     "FareDayTypeRefStructure",
     "FareDayTypeVersionedStructure",
+    "FareDebit",
+    "FareDebitDummy",
+    "FareDebitRef",
+    "FareDebitRefStructure",
+    "FareDebitRefsRelStructure",
+    "FareDebitVersionStructure",
     "FareDemandFactor",
     "FareDemandFactorRef",
     "FareDemandFactorRefStructure",
@@ -8003,15 +10893,19 @@ __all__ = [
     "FarePointInPatternRefStructure",
     "FarePointInPatternVersionedChildStructure",
     "FarePointsInPatternRelStructure",
-    "FarePrice1",
-    "FarePrice2",
+    "FarePrice",
+    "FarePriceDummy",
+    "FarePriceFrame",
+    "FarePriceFrameRef",
+    "FarePriceFrameRefStructure",
+    "FarePriceFrameVersionFrameStructure",
     "FarePriceRef",
     "FarePriceRefStructure",
     "FarePriceVersionedChildStructure",
     "FarePricesInFrameRelStructure",
     "FarePricesRelStructure",
-    "FareProduct1",
-    "FareProduct2",
+    "FareProduct",
+    "FareProductDummy",
     "FareProductPrice",
     "FareProductPriceRef",
     "FareProductPriceRefStructure",
@@ -8020,6 +10914,10 @@ __all__ = [
     "FareProductRef",
     "FareProductRefStructure",
     "FareProductRefsRelStructure",
+    "FareProductSaleDebit",
+    "FareProductSaleDebitRef",
+    "FareProductSaleDebitRefStructure",
+    "FareProductSaleDebitVersionStructure",
     "FareProductVersionStructure",
     "FareProductsInFrameRelStructure",
     "FareQuotaFactor",
@@ -8066,12 +10964,12 @@ __all__ = [
     "FareStructureFactorsRelStructure",
     "FareStructureTypeEnumeration",
     "FareTable",
-    "FareTableAbstract",
     "FareTableColumn",
     "FareTableColumnRef",
     "FareTableColumnRefStructure",
     "FareTableColumnVersionedChildStructure",
     "FareTableColumnsRelStructure",
+    "FareTableDummy",
     "FareTableInContext",
     "FareTableRef",
     "FareTableRefStructure",
@@ -8158,6 +11056,7 @@ __all__ = [
     "FlexibleStopPlaceVersionStructure",
     "FlexibleStopPlacesInFrameRelStructure",
     "FlexibleStopPlacesRelStructure",
+    "FlooringStatusEnumeration",
     "FlooringTypeEnumeration",
     "FontSizeEnumeration",
     "FrameContainmentStructure",
@@ -8218,6 +11117,7 @@ __all__ = [
     "GeneralOrganisationRef",
     "GeneralOrganisationRefStructure",
     "GeneralOrganisationVersionStructure",
+    "GeneralPathJunctionRefsRelStructure",
     "GeneralSection",
     "GeneralSectionRef",
     "GeneralSectionRefStructure",
@@ -8230,11 +11130,26 @@ __all__ = [
     "GeneralVersionFrameStructure",
     "GeneralZone",
     "GeneralZoneVersionStructure",
+    "GenericNavigationPath",
+    "GenericNavigationPathRef",
+    "GenericNavigationPathRefStructure",
+    "GenericNavigationPathRefsRelStructure",
+    "GenericNavigationPathVersionStructure",
     "GenericParameterAssignment",
     "GenericParameterAssignmentInContext",
     "GenericParameterAssignmentRefStructure",
     "GenericParameterAssignmentVersionStructure",
     "GenericParameterAssignmentsRelStructure",
+    "GenericPathJunction",
+    "GenericPathJunctionRef",
+    "GenericPathJunctionRefStructure",
+    "GenericPathJunctionVersionStructure",
+    "GenericPathLink",
+    "GenericPathLinkDerivedViewStructure",
+    "GenericPathLinkRef",
+    "GenericPathLinkRefStructure",
+    "GenericPathLinkRefsRelStructure",
+    "GenericPathLinkVersionStructure",
     "GeographicalInterval",
     "GeographicalIntervalPrice",
     "GeographicalIntervalPriceRef",
@@ -8286,10 +11201,10 @@ __all__ = [
     "GroupOfDistributionChannelsVersionStructure",
     "GroupOfEntities",
     "GroupOfEntitiesInFrameRelStructure",
-    "GroupOfEntitiesRef1",
-    "GroupOfEntitiesRef2",
-    "GroupOfEntitiesRefStructure1",
-    "GroupOfEntitiesRefStructure2",
+    "GroupOfEntitiesRef",
+    "GroupOfEntitiesRefDummy",
+    "GroupOfEntitiesRefStructure",
+    "GroupOfEntitiesRefStructureDummy",
     "GroupOfEntitiesVersionStructure",
     "GroupOfLines",
     "GroupOfLinesRef",
@@ -8314,8 +11229,8 @@ __all__ = [
     "GroupOfPlacesRefStructure",
     "GroupOfPlacesVersionStructure",
     "GroupOfPoints",
-    "GroupOfPointsRef1",
-    "GroupOfPointsRef2",
+    "GroupOfPointsRef",
+    "GroupOfPointsRefDummy",
     "GroupOfPointsRefStructure",
     "GroupOfPointsRelStructure",
     "GroupOfPointsVersionStructure",
@@ -8336,10 +11251,15 @@ __all__ = [
     "GroupOfSingleJourneysRef",
     "GroupOfSingleJourneysRefStructure",
     "GroupOfSingleJourneysVersionStructure",
+    "GroupOfSites",
+    "GroupOfSitesRef",
+    "GroupOfSitesRefStructure",
+    "GroupOfSitesVersionStructure",
     "GroupOfStopPlaces",
     "GroupOfStopPlacesRef",
     "GroupOfStopPlacesRefStructure",
     "GroupOfStopPlacesStructure",
+    "GroupOfTariffZoneRefsRelStructure",
     "GroupOfTariffZones",
     "GroupOfTariffZonesRef",
     "GroupOfTariffZonesRefStructure",
@@ -8356,6 +11276,7 @@ __all__ = [
     "GroupOfTimingLinksRefStructure",
     "GroupOfTimingLinksRelStructure",
     "GroupOfcustomerPurchasePackageRefsRelStructure",
+    "GroupReservationStructure",
     "GroupSizeChangesEnumeration",
     "GroupTicket",
     "GroupTicketRef",
@@ -8372,6 +11293,7 @@ __all__ = [
     "GroupsOfSalesOfferPackagesInFrameRelStructure",
     "GroupsOfServicesInFrameRelStructure",
     "GroupsOfSingleJourneysRelStructure",
+    "GroupsOfSitesRelStructure",
     "GroupsOfStopPlacesInFrameRelStructure",
     "GroupsOfTariffZonesInFrameRelStructure",
     "GuideDogAccess",
@@ -8434,8 +11356,8 @@ __all__ = [
     "InfrastructureFrameRef",
     "InfrastructureFrameRefStructure",
     "InfrastructureJunctionsInFrameRelStructure",
-    "InfrastructureLink1",
-    "InfrastructureLink2",
+    "InfrastructureLink",
+    "InfrastructureLinkDummy",
     "InfrastructureLinkRef",
     "InfrastructureLinkRefStructure",
     "InfrastructureLinkRestriction",
@@ -8453,8 +11375,8 @@ __all__ = [
     "InstalledEquipmentRef",
     "InstalledEquipmentRefStructure",
     "InstalledEquipmentVersionStructure",
-    "Interchange1",
-    "Interchange2",
+    "Interchange",
+    "InterchangeDummy",
     "InterchangeRef",
     "InterchangeRefStructure",
     "InterchangeRule",
@@ -8483,8 +11405,7 @@ __all__ = [
     "InvalidDataReferencesError",
     "InvalidDataReferencesErrorStructure",
     "ItemRefStructure",
-    "Journey1",
-    "Journey2",
+    "Journey",
     "JourneyAccounting",
     "JourneyAccountingEnumeration",
     "JourneyAccountingRef",
@@ -8494,6 +11415,7 @@ __all__ = [
     "JourneyAccountingsRelStructure",
     "JourneyDesignator",
     "JourneyDesignatorStructure",
+    "JourneyDummy",
     "JourneyEndpointStructure",
     "JourneyFrequencyGroup",
     "JourneyFrequencyGroupRef",
@@ -8531,8 +11453,8 @@ __all__ = [
     "JourneyPartsInFrameRelStructure",
     "JourneyPartsRelStructure",
     "JourneyPattern",
-    "JourneyPatternAbstract",
     "JourneyPatternDerivedViewStructure",
+    "JourneyPatternDummy",
     "JourneyPatternHeadway",
     "JourneyPatternHeadwayRef",
     "JourneyPatternHeadwayRefStructure",
@@ -8588,11 +11510,19 @@ __all__ = [
     "LeftLuggageServiceRef",
     "LeftLuggageServiceRefStructure",
     "LeftLuggageServiceVersionStructure",
+    "LegRef",
+    "LegRefStructure",
+    "LegalStatusEnumeration",
     "Level",
     "LevelAccessIntoVehicle",
+    "LevelInStructure",
+    "LevelInStructureRef",
+    "LevelInStructureRefStructure",
+    "LevelInStructureVersionStructure",
     "LevelRef",
     "LevelRefStructure",
     "LevelVersionStructure",
+    "LevelsInStructureRelStructure",
     "LevelsRelStructure",
     "LicenceRequirementsEnumeration",
     "LiftCallEquipment",
@@ -8604,6 +11534,9 @@ __all__ = [
     "LiftEquipmentRefStructure",
     "LiftEquipmentVersionStructure",
     "LiftFreeAccess",
+    "LightingControlFacility",
+    "LightingControlFacilityEnumeration",
+    "LightingControlFacilityList",
     "LightingEnumeration",
     "LightingOnMethodEnumeration",
     "LimitationRefStructure",
@@ -8615,8 +11548,8 @@ __all__ = [
     "LimitingRuleRefStructure",
     "LimitingRuleVersionedStructure",
     "Line",
-    "LineAbstract",
     "LineDerivedViewStructure",
+    "LineDummy",
     "LineInDirectionRef",
     "LineInDirectionRefStructure",
     "LineLinkRef",
@@ -8691,6 +11624,12 @@ __all__ = [
     "LocalServicesRelStructure",
     "Locale",
     "LocaleStructure",
+    "LocatableSpot",
+    "LocatableSpotRangeRefStructure",
+    "LocatableSpotRef",
+    "LocatableSpotRefStructure",
+    "LocatableSpotRefsRelStructure",
+    "LocatableSpotVersionStructure",
     "LocationStructure1",
     "LocationStructure2",
     "LockerTypeEnumeration",
@@ -8738,6 +11677,16 @@ __all__ = [
     "LuggageServiceRef",
     "LuggageServiceRefStructure",
     "LuggageServiceVersionStructure",
+    "LuggageSpot",
+    "LuggageSpotEquipment",
+    "LuggageSpotEquipmentRef",
+    "LuggageSpotEquipmentRefStructure",
+    "LuggageSpotEquipmentVersionStructure",
+    "LuggageSpotRef",
+    "LuggageSpotRefStructure",
+    "LuggageSpotTypeEnumeration",
+    "LuggageSpotVersionStructure",
+    "LuggageSpotsRelStructure",
     "MachineReadableEnumeration",
     "ManagementAgent",
     "ManagementAgentRef",
@@ -8758,7 +11707,7 @@ __all__ = [
     "MedicalFacilityList",
     "MedicalNeedEnumeration",
     "MediumAccessDevice",
-    "MediumAccessDeviceAbstract",
+    "MediumAccessDeviceDummy",
     "MediumAccessDeviceRef",
     "MediumAccessDeviceRefStructure",
     "MediumAccessDeviceRefsRelStructure",
@@ -8806,8 +11755,7 @@ __all__ = [
     "MobilityJourneyFrameRef",
     "MobilityJourneyFrameRefStructure",
     "MobilityJourneyVersionFrameStructure",
-    "MobilityService1",
-    "MobilityService2",
+    "MobilityService",
     "MobilityServiceConstraintZone",
     "MobilityServiceConstraintZoneRef",
     "MobilityServiceConstraintZoneRefStructure",
@@ -8815,6 +11763,7 @@ __all__ = [
     "MobilityServiceConstraintZoneVersionStructure",
     "MobilityServiceConstraintZonesInFrameRelStructure",
     "MobilityServiceConstraintZonesRelStructure",
+    "MobilityServiceDummy",
     "MobilityServiceFrame",
     "MobilityServiceFrameRef",
     "MobilityServiceFrameRefStructure",
@@ -8827,8 +11776,8 @@ __all__ = [
     "ModalLinkRefByValue",
     "ModalLinkRefByValue2Structure",
     "ModalLinkRefByValueStructure",
-    "ModeOfOperation1",
-    "ModeOfOperation2",
+    "ModeOfOperation",
+    "ModeOfOperationDummy",
     "ModeOfOperationRef",
     "ModeOfOperationRefStructure",
     "ModeOfOperationValueStructure",
@@ -8868,6 +11817,672 @@ __all__ = [
     "MultiSurfaceType",
     "MultilingualString",
     "Name",
+    "NameOfClass",
+    "NameOfClassAcceptedDriverPermitRefStructureType",
+    "NameOfClassAccessEquipmentRefStructureType",
+    "NameOfClassAccessRefStructureType",
+    "NameOfClassAccessRightInProductRefStructureType",
+    "NameOfClassAccessSpaceRefStructureType",
+    "NameOfClassAccessVehicleEquipmentRefStructureType",
+    "NameOfClassAccessZoneRefStructureType",
+    "NameOfClassAccessibilityAssessmentRefStructureType",
+    "NameOfClassAccommodationRefStructureType",
+    "NameOfClassAccountableElementRefStructureType",
+    "NameOfClassActivatedEquipmentRefStructureType",
+    "NameOfClassActivationAssignmentRefStructureType",
+    "NameOfClassActivationLinkRefStructureType",
+    "NameOfClassActivationPointRefStructureType",
+    "NameOfClassAdditionalDriverOptionRefStructureType",
+    "NameOfClassAddressRefStructureType",
+    "NameOfClassAddressablePlaceRefStructureType",
+    "NameOfClassAdministrativeZoneRefStructureType",
+    "NameOfClassAllowedLineDirectionRefStructureType",
+    "NameOfClassAlternativeModeOfOperationRefStructureType",
+    "NameOfClassAlternativeNameRefStructureType",
+    "NameOfClassAlternativeTextRefStructureType",
+    "NameOfClassAmountOfPriceUnitProductRefStructureType",
+    "NameOfClassAssignmentRefStructureType",
+    "NameOfClassAssistanceBookingServiceRefStructureType",
+    "NameOfClassAssistanceServiceRefStructureType",
+    "NameOfClassAuthorityRefStructureType",
+    "NameOfClassAvailabilityConditionRefStructureType",
+    "NameOfClassBatteryEquipmentRefStructureType",
+    "NameOfClassBeaconPointRefStructureType",
+    "NameOfClassBedEquipmentRefStructureType",
+    "NameOfClassBlacklistRefStructureType",
+    "NameOfClassBlockPartRefStructureType",
+    "NameOfClassBlockRefStructureType",
+    "NameOfClassBoardingPositionRefStructureType",
+    "NameOfClassBookingArrangementRefStructureType",
+    "NameOfClassBookingDebitRefStructureType",
+    "NameOfClassBookingPolicyRefStructureType",
+    "NameOfClassBorderPointRefStructureType",
+    "NameOfClassBrandingRefStructureType",
+    "NameOfClassCallRefStructureType",
+    "NameOfClassCancellingRefStructureType",
+    "NameOfClassCappedDiscountRightRefStructureType",
+    "NameOfClassCappingRulePriceRefStructureType",
+    "NameOfClassCappingRuleRefStructureType",
+    "NameOfClassCarModelProfileRefStructureType",
+    "NameOfClassCarPoolingServiceRefStructureType",
+    "NameOfClassCateringServiceRefStructureType",
+    "NameOfClassCellRefStructureType",
+    "NameOfClassChargingMomentRefStructureType",
+    "NameOfClassChargingPolicyRefStructureType",
+    "NameOfClassChauffeuredVehicleServiceRefStructureType",
+    "NameOfClassCheckConstraintDelayRefStructureType",
+    "NameOfClassCheckConstraintRefStructureType",
+    "NameOfClassCheckConstraintThroughputRefStructureType",
+    "NameOfClassClassOfUseRefStructureType",
+    "NameOfClassCommercialProfileEligibilityRefStructureType",
+    "NameOfClassCommercialProfileRefStructureType",
+    "NameOfClassCommonSectionRefStructureType",
+    "NameOfClassCommonVehicleServiceRefStructureType",
+    "NameOfClassCommunicationServiceRefStructureType",
+    "NameOfClassCompanionProfileRefStructureType",
+    "NameOfClassComplaintsServiceRefStructureType",
+    "NameOfClassComplexFeatureProjectionRefStructureType",
+    "NameOfClassComplexFeatureRefStructureType",
+    "NameOfClassCompositeFrameRefStructureType",
+    "NameOfClassCompoundBlockRefStructureType",
+    "NameOfClassCompoundTrainRefStructureType",
+    "NameOfClassConnectionRefStructureType",
+    "NameOfClassContactRefStructureType",
+    "NameOfClassContractRefStructureType",
+    "NameOfClassControlCentreRefStructureType",
+    "NameOfClassControllableElementInSequenceRefStructureType",
+    "NameOfClassControllableElementPriceRefStructureType",
+    "NameOfClassControllableElementRefStructureType",
+    "NameOfClassCoupledJourneyRefStructureType",
+    "NameOfClassCourseOfJourneysRefStructureType",
+    "NameOfClassCrewBaseRefStructureType",
+    "NameOfClassCustomerAccountRefStructureType",
+    "NameOfClassCustomerAccountSecurityListingRefStructureType",
+    "NameOfClassCustomerAccountStatusRefStructureType",
+    "NameOfClassCustomerEligibilityRefStructureType",
+    "NameOfClassCustomerPaymentMeansRefStructureType",
+    "NameOfClassCustomerPurchasePackageElementRefStructureType",
+    "NameOfClassCustomerPurchasePackagePriceRefStructureType",
+    "NameOfClassCustomerPurchasePackageRefStructureType",
+    "NameOfClassCustomerRefStructureType",
+    "NameOfClassCustomerSecurityListingRefStructureType",
+    "NameOfClassCustomerServiceRefStructureType",
+    "NameOfClassCycleModelProfileRefStructureType",
+    "NameOfClassCycleStorageEquipmentRefStructureType",
+    "NameOfClassDataSourceRefStructureType",
+    "NameOfClassDatedSpecialServiceRefStructureType",
+    "NameOfClassDayTypeAssignmentRefStructureType",
+    "NameOfClassDayTypeRefStructureType",
+    "NameOfClassDeadRunJourneyPatternRefStructureType",
+    "NameOfClassDeadRunRefStructureType",
+    "NameOfClassDeckComponentRefStructureType",
+    "NameOfClassDeckEntranceCoupleRefStructureType",
+    "NameOfClassDeckEntranceRefStructureType",
+    "NameOfClassDeckEntranceUsageRefStructureType",
+    "NameOfClassDeckLevelRefStructureType",
+    "NameOfClassDeckNavigationPathRefStructureType",
+    "NameOfClassDeckPathLinkRefStructureType",
+    "NameOfClassDeckPlaceInSequenceRefStructureType",
+    "NameOfClassDeckPlanAssignmentRefStructureType",
+    "NameOfClassDeckPlanRefStructureType",
+    "NameOfClassDeckRefStructureType",
+    "NameOfClassDeckSpaceCapacityRefStructureType",
+    "NameOfClassDeckSpaceRefStructureType",
+    "NameOfClassDeckVehicleEntranceRefStructureType",
+    "NameOfClassDeckWindowRefStructureType",
+    "NameOfClassDefaultConnectionRefStructureType",
+    "NameOfClassDefaultDeadRunRunTimeRefStructureType",
+    "NameOfClassDefaultInterchangeRefStructureType",
+    "NameOfClassDeliveryVariantRefStructureType",
+    "NameOfClassDepartmentRefStructureType",
+    "NameOfClassDestinationDisplayRefStructureType",
+    "NameOfClassDestinationDisplayVariantRefStructureType",
+    "NameOfClassDirectionRefStructureType",
+    "NameOfClassDisplayAssignmentRefStructureType",
+    "NameOfClassDistanceMatrixElementPriceRefStructureType",
+    "NameOfClassDistanceMatrixElementRefStructureType",
+    "NameOfClassDistributionAssignmentRefStructureType",
+    "NameOfClassDriverScheduleFrameRefStructureType",
+    "NameOfClassDriverTripRefStructureType",
+    "NameOfClassDriverTripTimeRefStructureType",
+    "NameOfClassDutyPartRefStructureType",
+    "NameOfClassDutyRefStructureType",
+    "NameOfClassDynamicStopAssignmentRefStructureType",
+    "NameOfClassDynamicVehicleMeetingPointAssignmentRefStructureType",
+    "NameOfClassEligibilityChangePolicyRefStructureType",
+    "NameOfClassEmvCardRefStructureType",
+    "NameOfClassEntitlementGivenRefStructureType",
+    "NameOfClassEntitlementProductRefStructureType",
+    "NameOfClassEntitlementRequiredRefStructureType",
+    "NameOfClassEntranceEquipmentRefStructureType",
+    "NameOfClassEntranceRefStructureType",
+    "NameOfClassEntranceSensorRefStructureType",
+    "NameOfClassEquipmentPlaceRefStructureType",
+    "NameOfClassEquipmentPositionRefStructureType",
+    "NameOfClassEquipmentRefStructureType",
+    "NameOfClassEstimatedPassingTimeRefStructureType",
+    "NameOfClassExchangingRefStructureType",
+    "NameOfClassFacilityRequirementRefStructureType",
+    "NameOfClassFacilitySetRefStructureType",
+    "NameOfClassFareContractEntryRefStructureType",
+    "NameOfClassFareContractRefStructureType",
+    "NameOfClassFareContractSecurityListingRefStructureType",
+    "NameOfClassFareDayTypeRefStructureType",
+    "NameOfClassFareDebitRefStructureType",
+    "NameOfClassFareDemandFactorRefStructureType",
+    "NameOfClassFareElementInSequenceRefStructureType",
+    "NameOfClassFareFrameRefStructureType",
+    "NameOfClassFareIntervalRefStructureType",
+    "NameOfClassFarePointInPatternRefStructureType",
+    "NameOfClassFarePriceFrameRefStructureType",
+    "NameOfClassFarePriceRefStructureType",
+    "NameOfClassFareProductPriceRefStructureType",
+    "NameOfClassFareProductRefStructureType",
+    "NameOfClassFareProductSaleDebitRefStructureType",
+    "NameOfClassFareQuotaFactorRefStructureType",
+    "NameOfClassFareScheduledStopPointRefStructureType",
+    "NameOfClassFareSectionRefStructureType",
+    "NameOfClassFareStructureElementInSequenceRefStructureType",
+    "NameOfClassFareStructureElementPriceRefStructureType",
+    "NameOfClassFareStructureElementRefStructureType",
+    "NameOfClassFareStructureFactorRefStructureType",
+    "NameOfClassFareTableColumnRefStructureType",
+    "NameOfClassFareTableRefStructureType",
+    "NameOfClassFareTableRowRefStructureType",
+    "NameOfClassFareUnitRefStructureType",
+    "NameOfClassFareZoneRefStructureType",
+    "NameOfClassFleetRefStructureType",
+    "NameOfClassFlexibleAreaRefStructureType",
+    "NameOfClassFlexibleLineRefStructureType",
+    "NameOfClassFlexibleLinkPropertiesRefStructureType",
+    "NameOfClassFlexiblePointPropertiesRefStructureType",
+    "NameOfClassFlexibleQuayRefStructureType",
+    "NameOfClassFlexibleServicePropertiesRefStructureType",
+    "NameOfClassFlexibleStopPlaceRefStructureType",
+    "NameOfClassFrequencyOfUseRefStructureType",
+    "NameOfClassFulfilmentMethodPriceRefStructureType",
+    "NameOfClassFulfilmentMethodRefStructureType",
+    "NameOfClassGaragePointRefStructureType",
+    "NameOfClassGarageRefStructureType",
+    "NameOfClassGeneralFrameMemberRefStructureType",
+    "NameOfClassGeneralFrameRefStructureType",
+    "NameOfClassGeneralGroupOfEntitiesRefStructureType",
+    "NameOfClassGeneralOrganisationRefStructureType",
+    "NameOfClassGeneralSectionRefStructureType",
+    "NameOfClassGeneralSignRefStructureType",
+    "NameOfClassGenericNavigationPathRefStructureType",
+    "NameOfClassGenericPathLinkRefStructureType",
+    "NameOfClassGeographicalIntervalPriceRefStructureType",
+    "NameOfClassGeographicalIntervalRefStructureType",
+    "NameOfClassGeographicalStructureFactorRefStructureType",
+    "NameOfClassGeographicalUnitPriceRefStructureType",
+    "NameOfClassGeographicalUnitRefStructureType",
+    "NameOfClassGroupOfDistributionChannelsRefStructureType",
+    "NameOfClassGroupOfEntitiesRefStructureType",
+    "NameOfClassGroupOfLinesRefStructureType",
+    "NameOfClassGroupOfOperatorsRefStructureType",
+    "NameOfClassGroupOfPlacesRefStructureType",
+    "NameOfClassGroupOfPointsRefStructureType",
+    "NameOfClassGroupOfSalesOfferPackagesRefStructureType",
+    "NameOfClassGroupOfServicesRefStructureType",
+    "NameOfClassGroupOfSingleJourneysRefStructureType",
+    "NameOfClassGroupOfSitesRefStructureType",
+    "NameOfClassGroupOfStopPlacesRefStructureType",
+    "NameOfClassGroupOfTariffZonesRefStructureType",
+    "NameOfClassGroupOfTimebandsRefStructureType",
+    "NameOfClassGroupOfTimingLinksRefStructureType",
+    "NameOfClassGroupTicketRefStructureType",
+    "NameOfClassHailAndRideAreaRefStructureType",
+    "NameOfClassHeadingSignRefStructureType",
+    "NameOfClassHeadwayJourneyGroupRefStructureType",
+    "NameOfClassHeadwayRefStructureType",
+    "NameOfClassHelpPointEquipmentRefStructureType",
+    "NameOfClassHireServiceRefStructureType",
+    "NameOfClassIndividualPassengerInfoRefStructureType",
+    "NameOfClassIndividualTravellerRefStructureType",
+    "NameOfClassInfrastructureFrameRefStructureType",
+    "NameOfClassInfrastructureLinkRefStructureType",
+    "NameOfClassInfrastructureLinkRestrictionRefStructureType",
+    "NameOfClassInfrastructurePointRefStructureType",
+    "NameOfClassInstalledEquipmentRefStructureType",
+    "NameOfClassInterchangeRefStructureType",
+    "NameOfClassInterchangeRuleRefStructureType",
+    "NameOfClassInterchangeRuleTimingRefStructureType",
+    "NameOfClassInterchangingRefStructureType",
+    "NameOfClassJourneyAccountingRefStructureType",
+    "NameOfClassJourneyFrequencyGroupRefStructureType",
+    "NameOfClassJourneyMeetingRefStructureType",
+    "NameOfClassJourneyPartCoupleRefStructureType",
+    "NameOfClassJourneyPartRefStructureType",
+    "NameOfClassJourneyPatternLayoverRefStructureType",
+    "NameOfClassJourneyPatternRefStructureType",
+    "NameOfClassJourneyPatternRunTimeRefStructureType",
+    "NameOfClassJourneyRefStructureType",
+    "NameOfClassJourneyTimingRefStructureType",
+    "NameOfClassLayerRefStructureType",
+    "NameOfClassLeftLuggageServiceRefStructureType",
+    "NameOfClassLevelInStructureRefStructureType",
+    "NameOfClassLevelRefStructureType",
+    "NameOfClassLineNetworkRefStructureType",
+    "NameOfClassLineRefStructureType",
+    "NameOfClassLineSectionRefStructureType",
+    "NameOfClassLinkInJourneyPatternRefStructureType",
+    "NameOfClassLinkProjectionRefStructureType",
+    "NameOfClassLinkRefStructureType",
+    "NameOfClassLinkSequenceProjectionRefStructureType",
+    "NameOfClassLinkSequenceRefStructureType",
+    "NameOfClassLocalServiceRefStructureType",
+    "NameOfClassLocatableSpotRefStructureType",
+    "NameOfClassLogEntryRefStructureType",
+    "NameOfClassLogicalDisplayRefStructureType",
+    "NameOfClassLostPropertyServiceRefStructureType",
+    "NameOfClassLuggageAllowanceRefStructureType",
+    "NameOfClassLuggageServiceRefStructureType",
+    "NameOfClassLuggageSpotEquipmentRefStructureType",
+    "NameOfClassLuggageSpotRefStructureType",
+    "NameOfClassManagementAgentRefStructureType",
+    "NameOfClassMediumAccessDeviceRefStructureType",
+    "NameOfClassMediumAccessDeviceSecurityListingRefStructureType",
+    "NameOfClassMediumApplicationInstanceRefStructureType",
+    "NameOfClassMeetingPointServiceRefStructureType",
+    "NameOfClassMeetingRestrictionRefStructureType",
+    "NameOfClassMinimumStayRefStructureType",
+    "NameOfClassMobileDeviceRefStructureType",
+    "NameOfClassMobilityJourneyFrameRefStructureType",
+    "NameOfClassMobilityServiceConstraintZoneRefStructureType",
+    "NameOfClassMobilityServiceFrameRefStructureType",
+    "NameOfClassMobilityServiceRefStructureType",
+    "NameOfClassModeOfOperationRefStructureType",
+    "NameOfClassModeRestrictionAssessmentRefStructureType",
+    "NameOfClassMoneyServiceRefStructureType",
+    "NameOfClassMonitoredVehicleSharingParkingBayRefStructureType",
+    "NameOfClassMonthValidityOffsetRefStructureType",
+    "NameOfClassNetworkRefStructureType",
+    "NameOfClassNetworkRestrictionRefStructureType",
+    "NameOfClassNoticeRefStructureType",
+    "NameOfClassObservedPassingTimeRefStructureType",
+    "NameOfClassOccupancyViewRefStructureType",
+    "NameOfClassOffSitePathLinkRefStructureType",
+    "NameOfClassOffenceDebitRefStructureType",
+    "NameOfClassOfferedTravelSpecificationRefStructureType",
+    "NameOfClassOnboardSpaceRefStructureType",
+    "NameOfClassOnboardStayRefStructureType",
+    "NameOfClassOnlineServiceOperatorRefStructureType",
+    "NameOfClassOnlineServiceRefStructureType",
+    "NameOfClassOpenTransportModeRefStructureType",
+    "NameOfClassOperatingDayRefStructureType",
+    "NameOfClassOperatingDepartmentRefStructureType",
+    "NameOfClassOperatingPeriodRefStructureType",
+    "NameOfClassOperationalContextRefStructureType",
+    "NameOfClassOperatorRefStructureType",
+    "NameOfClassOrganisationPartRefStructureType",
+    "NameOfClassOrganisationRefStructureType",
+    "NameOfClassOrganisationalUnitRefStructureType",
+    "NameOfClassOtherDebitRefStructureType",
+    "NameOfClassOtherDeckEntranceRefStructureType",
+    "NameOfClassOtherDeckSpaceRefStructureType",
+    "NameOfClassOtherOrganisationRefStructureType",
+    "NameOfClassOvertakingPossibilityRefStructureType",
+    "NameOfClassParkingAreaRefStructureType",
+    "NameOfClassParkingBayRefStructureType",
+    "NameOfClassParkingBayStatusRefStructureType",
+    "NameOfClassParkingCapacityRefStructureType",
+    "NameOfClassParkingChargeBandRefStructureType",
+    "NameOfClassParkingPointRefStructureType",
+    "NameOfClassParkingPriceRefStructureType",
+    "NameOfClassParkingPropertiesRefStructureType",
+    "NameOfClassParkingRefStructureType",
+    "NameOfClassParkingTariffRefStructureType",
+    "NameOfClassPassengerAtStopTimeRefStructureType",
+    "NameOfClassPassengerBeaconEquipmentRefStructureType",
+    "NameOfClassPassengerBoardingPositionAssignmentRefStructureType",
+    "NameOfClassPassengerCapacityRefStructureType",
+    "NameOfClassPassengerCarryingRequirementRefStructureType",
+    "NameOfClassPassengerEntranceRefStructureType",
+    "NameOfClassPassengerEquipmentRefStructureType",
+    "NameOfClassPassengerInformationEquipmentRefStructureType",
+    "NameOfClassPassengerSafetyEquipmentRefStructureType",
+    "NameOfClassPassengerSpaceRefStructureType",
+    "NameOfClassPassengerSpotAllocationRefStructureType",
+    "NameOfClassPassengerSpotRefStructureType",
+    "NameOfClassPassengerStopAssignmentRefStructureType",
+    "NameOfClassPassengerVehicleCapacityRefStructureType",
+    "NameOfClassPassengerVehicleSpotRefStructureType",
+    "NameOfClassPassingTimeRefStructureType",
+    "NameOfClassPathInstructionRefStructureType",
+    "NameOfClassPathLinkInSequenceRefStructureType",
+    "NameOfClassPenaltyPolicyRefStructureType",
+    "NameOfClassPersonalModeOfOperationRefStructureType",
+    "NameOfClassPlaceEquipmentRefStructureType",
+    "NameOfClassPlaceInSequenceRefStructureType",
+    "NameOfClassPlaceRefStructureType",
+    "NameOfClassPlaceSignRefStructureType",
+    "NameOfClassPointInJourneyPatternRefStructureType",
+    "NameOfClassPointOfInterestClassificationRefStructureType",
+    "NameOfClassPointOfInterestRefStructureType",
+    "NameOfClassPointOfInterestVehicleEntranceRefStructureType",
+    "NameOfClassPointOnRouteRefStructureType",
+    "NameOfClassPointProjectionRefStructureType",
+    "NameOfClassPointRefStructureType",
+    "NameOfClassPoolOfVehiclesRefStructureType",
+    "NameOfClassPostalAddressRefStructureType",
+    "NameOfClassPoweredTrainRefStructureType",
+    "NameOfClassPreassignedFareProductRefStructureType",
+    "NameOfClassPriceGroupRefStructureType",
+    "NameOfClassPriceUnitRefStructureType",
+    "NameOfClassPriceableObjectRefStructureType",
+    "NameOfClassPricingParameterSetRefStructureType",
+    "NameOfClassPricingServiceRefStructureType",
+    "NameOfClassProjectionRefStructureType",
+    "NameOfClassPurchaseWindowRefStructureType",
+    "NameOfClassPurposeOfEquipmentProfileRefStructureType",
+    "NameOfClassPurposeOfGroupingRefStructureType",
+    "NameOfClassPurposeOfJourneyPartitionRefStructureType",
+    "NameOfClassQualityStructureFactorPriceRefStructureType",
+    "NameOfClassQualityStructureFactorRefStructureType",
+    "NameOfClassQuayRefStructureType",
+    "NameOfClassRechargingBayRefStructureType",
+    "NameOfClassRechargingEquipmentProfileRefStructureType",
+    "NameOfClassRechargingPlanRefStructureType",
+    "NameOfClassRechargingPointAssignmentRefStructureType",
+    "NameOfClassRechargingStationRefStructureType",
+    "NameOfClassRechargingStepRefStructureType",
+    "NameOfClassRefuellingEquipmentRefStructureType",
+    "NameOfClassRefundingRefStructureType",
+    "NameOfClassReliefOpportunityRefStructureType",
+    "NameOfClassReliefPointRefStructureType",
+    "NameOfClassRentalOptionRefStructureType",
+    "NameOfClassRentalPenaltyPolicyRefStructureType",
+    "NameOfClassReplacingRefStructureType",
+    "NameOfClassRequestedTravelSpecificationRefStructureType",
+    "NameOfClassResellingRefStructureType",
+    "NameOfClassReservingRefStructureType",
+    "NameOfClassResidentialQualificationEligibilityRefStructureType",
+    "NameOfClassResidentialQualificationRefStructureType",
+    "NameOfClassResourceFrameRefStructureType",
+    "NameOfClassResponsibilityRoleRefStructureType",
+    "NameOfClassResponsibilitySetRefStructureType",
+    "NameOfClassRestrictedManoeuvreRefStructureType",
+    "NameOfClassRestrictedServiceFacilitySetRefStructureType",
+    "NameOfClassRetailConsortiumRefStructureType",
+    "NameOfClassRetailDeviceRefStructureType",
+    "NameOfClassRetailDeviceSecurityListingRefStructureType",
+    "NameOfClassRetailServiceRefStructureType",
+    "NameOfClassRhythmicalJourneyGroupRefStructureType",
+    "NameOfClassRollingStockInventoryRefStructureType",
+    "NameOfClassRollingStockItemRefStructureType",
+    "NameOfClassRoughSurfaceRefStructureType",
+    "NameOfClassRoundTripRefStructureType",
+    "NameOfClassRoundingRefStructureType",
+    "NameOfClassRoundingStepRefStructureType",
+    "NameOfClassRouteInstructionRefStructureType",
+    "NameOfClassRouteLinkRefStructureType",
+    "NameOfClassRoutePointRefStructureType",
+    "NameOfClassRouteRefStructureType",
+    "NameOfClassRoutingConstraintZoneRefStructureType",
+    "NameOfClassRoutingRefStructureType",
+    "NameOfClassRubbishDisposalEquipmentRefStructureType",
+    "NameOfClassSaleDiscountRightRefStructureType",
+    "NameOfClassSalesOfferPackageElementRefStructureType",
+    "NameOfClassSalesOfferPackageEntitlementGivenRefStructureType",
+    "NameOfClassSalesOfferPackageEntitlementRequiredRefStructureType",
+    "NameOfClassSalesOfferPackagePriceRefStructureType",
+    "NameOfClassSalesOfferPackageRefStructureType",
+    "NameOfClassSalesOfferPackageSubstitutionRefStructureType",
+    "NameOfClassSalesTransactionFrameRefStructureType",
+    "NameOfClassSalesTransactionRefStructureType",
+    "NameOfClassSanitaryEquipmentRefStructureType",
+    "NameOfClassScheduledStopPointRefStructureType",
+    "NameOfClassSchematicMapRefStructureType",
+    "NameOfClassSeatEquipmentRefStructureType",
+    "NameOfClassSeatingEquipmentRefStructureType",
+    "NameOfClassSectionRefStructureType",
+    "NameOfClassSecurityListRefStructureType",
+    "NameOfClassSecurityListingRefStructureType",
+    "NameOfClassSensorEquipmentRefStructureType",
+    "NameOfClassSensorInEntranceRefStructureType",
+    "NameOfClassSensorInSpotRefStructureType",
+    "NameOfClassSeriesConstraintPriceRefStructureType",
+    "NameOfClassSeriesConstraintRefStructureType",
+    "NameOfClassServiceAccessCodeRefStructureType",
+    "NameOfClassServiceAccessRightRefStructureType",
+    "NameOfClassServiceBookingArrangementRefStructureType",
+    "NameOfClassServiceCalendarFrameRefStructureType",
+    "NameOfClassServiceCalendarRefStructureType",
+    "NameOfClassServiceExclusionRefStructureType",
+    "NameOfClassServiceFacilitySetRefStructureType",
+    "NameOfClassServiceFrameRefStructureType",
+    "NameOfClassServiceJourneyInterchangeRefStructureType",
+    "NameOfClassServiceJourneyPatternInterchangeRefStructureType",
+    "NameOfClassServiceJourneyPatternRefStructureType",
+    "NameOfClassServiceJourneyRefStructureType",
+    "NameOfClassServiceLinkRefStructureType",
+    "NameOfClassServicePatternRefStructureType",
+    "NameOfClassServiceSiteRefStructureType",
+    "NameOfClassServicedOrganisationRefStructureType",
+    "NameOfClassShelterEquipmentRefStructureType",
+    "NameOfClassSimpleFeatureRefStructureType",
+    "NameOfClassSimpleVehicleTypeRefStructureType",
+    "NameOfClassSingleJourneyPathRefStructureType",
+    "NameOfClassSingleJourneyRefStructureType",
+    "NameOfClassSiteComponentRefStructureType",
+    "NameOfClassSiteConnectionRefStructureType",
+    "NameOfClassSiteElementRefStructureType",
+    "NameOfClassSiteEquipmentRefStructureType",
+    "NameOfClassSiteFacilitySetRefStructureType",
+    "NameOfClassSiteFrameRefStructureType",
+    "NameOfClassSiteNavigationPathRefStructureType",
+    "NameOfClassSitePathLinkRefStructureType",
+    "NameOfClassSiteRefStructureType",
+    "NameOfClassSiteStructureRefStructureType",
+    "NameOfClassSmartcardRefStructureType",
+    "NameOfClassSpecialServiceRefStructureType",
+    "NameOfClassSpotAffinityRefStructureType",
+    "NameOfClassSpotColumnRefStructureType",
+    "NameOfClassSpotEquipmentRefStructureType",
+    "NameOfClassSpotRowRefStructureType",
+    "NameOfClassSpotSensorRefStructureType",
+    "NameOfClassStaircaseEquipmentRefStructureType",
+    "NameOfClassStandardFareTableRefStructureType",
+    "NameOfClassStepLimitRefStructureType",
+    "NameOfClassStopAreaRefStructureType",
+    "NameOfClassStopAssignmentRefStructureType",
+    "NameOfClassStopPlaceEntranceRefStructureType",
+    "NameOfClassStopPlaceRefStructureType",
+    "NameOfClassStopPlaceSpaceRefStructureType",
+    "NameOfClassStopPlaceVehicleEntranceRefStructureType",
+    "NameOfClassStopPointInJourneyPatternRefStructureType",
+    "NameOfClassSubmodeRefStructureType",
+    "NameOfClassSubscribingRefStructureType",
+    "NameOfClassSupplementProductRefStructureType",
+    "NameOfClassSuspendingRefStructureType",
+    "NameOfClassTargetPassingTimeRefStructureType",
+    "NameOfClassTariffRefStructureType",
+    "NameOfClassTariffZoneRefStructureType",
+    "NameOfClassTaxiParkingAreaRefStructureType",
+    "NameOfClassTaxiRankRefStructureType",
+    "NameOfClassTaxiServicePlaceAssignmentRefStructureType",
+    "NameOfClassTaxiServiceRefStructureType",
+    "NameOfClassTaxiStandRefStructureType",
+    "NameOfClassTemplateServiceJourneyRefStructureType",
+    "NameOfClassThirdPartyProductRefStructureType",
+    "NameOfClassTicketValidatorEquipmentRefStructureType",
+    "NameOfClassTicketingEquipmentRefStructureType",
+    "NameOfClassTicketingServiceRefStructureType",
+    "NameOfClassTimeDemandProfileRefStructureType",
+    "NameOfClassTimeDemandTypeAssignmentRefStructureType",
+    "NameOfClassTimeDemandTypeRefStructureType",
+    "NameOfClassTimeIntervalPriceRefStructureType",
+    "NameOfClassTimeIntervalRefStructureType",
+    "NameOfClassTimeStructureFactorRefStructureType",
+    "NameOfClassTimeUnitPriceRefStructureType",
+    "NameOfClassTimeUnitRefStructureType",
+    "NameOfClassTimebandRefStructureType",
+    "NameOfClassTimetableFrameRefStructureType",
+    "NameOfClassTimetabledPassingTimeRefStructureType",
+    "NameOfClassTimingAlgorithmTypeRefStructureType",
+    "NameOfClassTimingLinkInJourneyPatternRefStructureType",
+    "NameOfClassTimingLinkRefStructureType",
+    "NameOfClassTimingPatternRefStructureType",
+    "NameOfClassTimingPointInJourneyPatternRefStructureType",
+    "NameOfClassTimingPointRefStructureType",
+    "NameOfClassTopographicPlaceRefStructureType",
+    "NameOfClassTopographicProjectionRefStructureType",
+    "NameOfClassTractiveElementTypeRefStructureType",
+    "NameOfClassTractiveRollingStockItemRefStructureType",
+    "NameOfClassTrafficControlPointRefStructureType",
+    "NameOfClassTrailingElementTypeRefStructureType",
+    "NameOfClassTrailingRollingStockItemRefStructureType",
+    "NameOfClassTrainBlockPartRefStructureType",
+    "NameOfClassTrainBlockRefStructureType",
+    "NameOfClassTrainComponentLabelAssignmentRefStructureType",
+    "NameOfClassTrainComponentRefStructureType",
+    "NameOfClassTrainComponentStopAssignmentRefStructureType",
+    "NameOfClassTrainElementTypeRefStructureType",
+    "NameOfClassTrainInCompoundTrainRefStructureType",
+    "NameOfClassTrainNumberRefStructureType",
+    "NameOfClassTrainRefStructureType",
+    "NameOfClassTrainStopAssignmentRefStructureType",
+    "NameOfClassTransferRefStructureType",
+    "NameOfClassTransferRestrictionRefStructureType",
+    "NameOfClassTransferabilityRefStructureType",
+    "NameOfClassTransportAdministrativeZoneRefStructureType",
+    "NameOfClassTransportOrganisationRefStructureType",
+    "NameOfClassTransportTypeRefStructureType",
+    "NameOfClassTravelAgentRefStructureType",
+    "NameOfClassTravelDocumentRefStructureType",
+    "NameOfClassTravelDocumentSecurityListingRefStructureType",
+    "NameOfClassTravelSpecificationRefStructureType",
+    "NameOfClassTravelatorEquipmentRefStructureType",
+    "NameOfClassTripDebitRefStructureType",
+    "NameOfClassTrolleyStandEquipmentRefStructureType",
+    "NameOfClassTurnaroundTimeLimitTimeRefStructureType",
+    "NameOfClassTypeOfAccessRightAssignmentRefStructureType",
+    "NameOfClassTypeOfActivationRefStructureType",
+    "NameOfClassTypeOfBatteryChemistryRefStructureType",
+    "NameOfClassTypeOfCodespaceAssignmentRefStructureType",
+    "NameOfClassTypeOfConcessionRefStructureType",
+    "NameOfClassTypeOfCongestionRefStructureType",
+    "NameOfClassTypeOfCustomerAccountRefStructureType",
+    "NameOfClassTypeOfDeckEntranceRefStructureType",
+    "NameOfClassTypeOfDeckEntranceUsageRefStructureType",
+    "NameOfClassTypeOfDeliveryVariantRefStructureType",
+    "NameOfClassTypeOfDriverPermitRefStructureType",
+    "NameOfClassTypeOfEquipmentRefStructureType",
+    "NameOfClassTypeOfFacilityRefStructureType",
+    "NameOfClassTypeOfFareContractEntryRefStructureType",
+    "NameOfClassTypeOfFareContractRefStructureType",
+    "NameOfClassTypeOfFareProductRefStructureType",
+    "NameOfClassTypeOfFareStructureElementRefStructureType",
+    "NameOfClassTypeOfFareStructureFactorRefStructureType",
+    "NameOfClassTypeOfFareTableRefStructureType",
+    "NameOfClassTypeOfFeatureRefStructureType",
+    "NameOfClassTypeOfFleetRefStructureType",
+    "NameOfClassTypeOfFlexibleServiceRefStructureType",
+    "NameOfClassTypeOfFrameRefStructureType",
+    "NameOfClassTypeOfJourneyPatternRefStructureType",
+    "NameOfClassTypeOfLineRefStructureType",
+    "NameOfClassTypeOfLinkRefStructureType",
+    "NameOfClassTypeOfLinkSequenceRefStructureType",
+    "NameOfClassTypeOfLocatableSpotRefStructureType",
+    "NameOfClassTypeOfMachineReadabilityRefStructureType",
+    "NameOfClassTypeOfMediumAccessDeviceRefStructureType",
+    "NameOfClassTypeOfMobilityServiceRefStructureType",
+    "NameOfClassTypeOfModeOfOperationRefStructureType",
+    "NameOfClassTypeOfNoticeRefStructureType",
+    "NameOfClassTypeOfOperationRefStructureType",
+    "NameOfClassTypeOfOrganisationPartRefStructureType",
+    "NameOfClassTypeOfOrganisationRefStructureType",
+    "NameOfClassTypeOfParkingRefStructureType",
+    "NameOfClassTypeOfPassengerInformationEquipmentRefStructureType",
+    "NameOfClassTypeOfPaymentMethodRefStructureType",
+    "NameOfClassTypeOfPlaceRefStructureType",
+    "NameOfClassTypeOfPlugRefStructureType",
+    "NameOfClassTypeOfPointRefStructureType",
+    "NameOfClassTypeOfPricingRuleRefStructureType",
+    "NameOfClassTypeOfProductCategoryRefStructureType",
+    "NameOfClassTypeOfProjectionRefStructureType",
+    "NameOfClassTypeOfProofRefStructureType",
+    "NameOfClassTypeOfResponsibilityRoleRefStructureType",
+    "NameOfClassTypeOfRetailDeviceRefStructureType",
+    "NameOfClassTypeOfRollingStockRefStructureType",
+    "NameOfClassTypeOfSalesOfferPackageRefStructureType",
+    "NameOfClassTypeOfSecurityListRefStructureType",
+    "NameOfClassTypeOfServiceFeatureRefStructureType",
+    "NameOfClassTypeOfServiceRefStructureType",
+    "NameOfClassTypeOfTariffRefStructureType",
+    "NameOfClassTypeOfTimeDemandTypeRefStructureType",
+    "NameOfClassTypeOfTransferRefStructureType",
+    "NameOfClassTypeOfTravelDocumentRefStructureType",
+    "NameOfClassTypeOfUsageParameterRefStructureType",
+    "NameOfClassTypeOfValidityRefStructureType",
+    "NameOfClassTypeOfValueRefStructureType",
+    "NameOfClassTypeOfWheelchairRefStructureType",
+    "NameOfClassTypeOfZoneRefStructureType",
+    "NameOfClassUnpoweredTrainRefStructureType",
+    "NameOfClassUsageDiscountRightRefStructureType",
+    "NameOfClassUsageParameterPriceRefStructureType",
+    "NameOfClassUsageParameterRefStructureType",
+    "NameOfClassUsageValidityPeriodRefStructureType",
+    "NameOfClassUserProfileEligibilityRefStructureType",
+    "NameOfClassUserProfileRefStructureType",
+    "NameOfClassValidableElementPriceRefStructureType",
+    "NameOfClassValidableElementRefStructureType",
+    "NameOfClassValidityConditionRefStructureType",
+    "NameOfClassValidityRuleParameterRefStructureType",
+    "NameOfClassValidityTriggerRefStructureType",
+    "NameOfClassVehicleAccessCredentialsAssignmentRefStructureType",
+    "NameOfClassVehicleChargingEquipmentRefStructureType",
+    "NameOfClassVehicleEntranceRefStructureType",
+    "NameOfClassVehicleEquipmentProfileMemberRefStructureType",
+    "NameOfClassVehicleEquipmentProfileRefStructureType",
+    "NameOfClassVehicleEquipmentRefStructureType",
+    "NameOfClassVehicleJourneyRefStructureType",
+    "NameOfClassVehicleJourneySpotAllocationRefStructureType",
+    "NameOfClassVehicleJourneyStopAssignmentRefStructureType",
+    "NameOfClassVehicleManoeuvringRequirementRefStructureType",
+    "NameOfClassVehicleMeetingLinkRefStructureType",
+    "NameOfClassVehicleMeetingPlaceRefStructureType",
+    "NameOfClassVehicleMeetingPointAssignmentRefStructureType",
+    "NameOfClassVehicleModelProfileRefStructureType",
+    "NameOfClassVehicleModelRefStructureType",
+    "NameOfClassVehiclePoolerProfileRefStructureType",
+    "NameOfClassVehiclePoolingDriverInfoRefStructureType",
+    "NameOfClassVehiclePoolingMeetingPlaceRefStructureType",
+    "NameOfClassVehiclePoolingParkingAreaRefStructureType",
+    "NameOfClassVehiclePoolingParkingBayRefStructureType",
+    "NameOfClassVehiclePoolingPlaceAssignmentRefStructureType",
+    "NameOfClassVehiclePoolingServiceRefStructureType",
+    "NameOfClassVehiclePositionAlignmentRefStructureType",
+    "NameOfClassVehicleQuayAlignmentRefStructureType",
+    "NameOfClassVehicleRefStructureType",
+    "NameOfClassVehicleReleaseEquipmentRefStructureType",
+    "NameOfClassVehicleRentalServiceRefStructureType",
+    "NameOfClassVehicleRequirementRefStructureType",
+    "NameOfClassVehicleScheduleFrameRefStructureType",
+    "NameOfClassVehicleServicePartRefStructureType",
+    "NameOfClassVehicleServicePlaceAssignmentRefStructureType",
+    "NameOfClassVehicleServiceRefStructureType",
+    "NameOfClassVehicleSharingParkingAreaRefStructureType",
+    "NameOfClassVehicleSharingParkingBayRefStructureType",
+    "NameOfClassVehicleSharingPlaceAssignmentRefStructureType",
+    "NameOfClassVehicleSharingServiceRefStructureType",
+    "NameOfClassVehicleStoppingPlaceRefStructureType",
+    "NameOfClassVehicleStoppingPositionRefStructureType",
+    "NameOfClassVehicleTypeAtPointRefStructureType",
+    "NameOfClassVehicleTypePreferenceRefStructureType",
+    "NameOfClassVehicleTypeRefStructureType",
+    "NameOfClassVehicleTypeStopAssignmentRefStructureType",
+    "NameOfClassVehicleTypeZoneRestrictionRefStructureType",
+    "NameOfClassVersionFrameRefStructureType",
+    "NameOfClassVersionRefStructureType",
+    "NameOfClassWaitingEquipmentRefStructureType",
+    "NameOfClassWaitingRoomEquipmentRefStructureType",
+    "NameOfClassWheelchairVehicleEquipmentRefStructureType",
+    "NameOfClassWhitelistRefStructureType",
+    "NameOfClassZoneInSeriesRefStructureType",
+    "NameOfClassZoneProjectionRefStructureType",
+    "NameOfClassZoneRefStructureType",
     "NameTypeEnumeration",
     "NaturalLanguagePlaceNameStructure",
     "NaturalLanguageStringStructure",
@@ -8875,9 +12490,6 @@ __all__ = [
     "NavigationPathAssignment",
     "NavigationPathAssignmentVersionStructure",
     "NavigationPathRef",
-    "NavigationPathRefStructure",
-    "NavigationPathRefsRelStructure",
-    "NavigationPathVersionStructure",
     "NavigationPathsInFrameRelStructure",
     "NavigationPathsRelStructure",
     "NavigationTypeEnumeration",
@@ -8903,11 +12515,13 @@ __all__ = [
     "NoInfoForTopicError",
     "NoInfoForTopicErrorStructure",
     "NormalDatedVehicleJourney",
+    "NormalDatedVehicleJourneyRef",
+    "NormalDatedVehicleJourneyRefStructure",
     "NormalDatedVehicleJourneyVersionStructure",
     "Notice",
     "NoticeAssignment",
-    "NoticeAssignmentAbstract",
     "NoticeAssignmentDerivedViewStructure",
+    "NoticeAssignmentDummy",
     "NoticeAssignmentRefStructure",
     "NoticeAssignmentVersionStructure",
     "NoticeAssignmentView",
@@ -8932,6 +12546,21 @@ __all__ = [
     "ObservedPassingTimeView",
     "ObservedPassingTimeViewStructure",
     "ObservedPassingTimesRelStructure",
+    "OccupancyEnumeration",
+    "OccupancyView",
+    "OccupancyViewInFrameRelStructure",
+    "OccupancyViewRefStructure",
+    "OccupancyViewRelStructure",
+    "OccupancyViewVersionStructure",
+    "OffSitePathLink",
+    "OffSitePathLinkRef",
+    "OffSitePathLinkRefStructure",
+    "OffSitePathLinkRefsRelStructure",
+    "OffSitePathLinkVersionStructure",
+    "OffenceDebit",
+    "OffenceDebitRef",
+    "OffenceDebitRefStructure",
+    "OffenceDebitVersionStructure",
     "OfferedTravelSpecification",
     "OfferedTravelSpecificationRef",
     "OfferedTravelSpecificationRefStructure",
@@ -8939,6 +12568,10 @@ __all__ = [
     "OfferedTravelSpecificationsRelStructure",
     "OnBecomingEnumeration",
     "OnCeasingEnumeration",
+    "OnboardSpace",
+    "OnboardSpaceRef",
+    "OnboardSpaceRefStructure",
+    "OnboardSpaceVersionStructure",
     "OnboardStay",
     "OnboardStayRef",
     "OnboardStayRefStructure",
@@ -8973,9 +12606,11 @@ __all__ = [
     "OpenTransportModeRefsRelStructure",
     "OpenTransportModeValueStructure",
     "OperatingDay",
+    "OperatingDayDerivedViewStructure",
     "OperatingDayRef",
     "OperatingDayRefStructure",
     "OperatingDayVersionStructure",
+    "OperatingDayView",
     "OperatingDaysInFrameRelStructure",
     "OperatingDaysRelStructure",
     "OperatingDepartment",
@@ -8983,7 +12618,7 @@ __all__ = [
     "OperatingDepartmentRefStructure",
     "OperatingDepartmentVersionStructure",
     "OperatingPeriod",
-    "OperatingPeriodAbstract",
+    "OperatingPeriodDummy",
     "OperatingPeriodRef",
     "OperatingPeriodRefStructure",
     "OperatingPeriodVersionStructure",
@@ -9005,19 +12640,19 @@ __all__ = [
     "OperatorView",
     "OrderedVersionOfObjectRef",
     "OrderedVersionOfObjectRefStructure",
-    "Organisation1",
-    "Organisation2",
+    "Organisation",
     "OrganisationDayType",
     "OrganisationDayTypeVersionStructure",
     "OrganisationDerivedViewStructure",
+    "OrganisationDummy",
     "OrganisationPart",
-    "OrganisationPartAbstract",
+    "OrganisationPartDummy",
     "OrganisationPartRef",
     "OrganisationPartRefStructure",
     "OrganisationPartVersionStructure",
     "OrganisationPartsRelStructure",
     "OrganisationRef",
-    "OrganisationRefAbstract",
+    "OrganisationRefDummy",
     "OrganisationRefStructure",
     "OrganisationRefsRelStructure",
     "OrganisationRoleEnumeration",
@@ -9031,6 +12666,19 @@ __all__ = [
     "OrganisationalUnitVersionStructure",
     "OrganisationalUnitsRelStructure",
     "OrganisationsInFrameRelStructure",
+    "OtherDebit",
+    "OtherDebitRef",
+    "OtherDebitRefStructure",
+    "OtherDebitVersionStructure",
+    "OtherDeckEntrance",
+    "OtherDeckEntranceRef",
+    "OtherDeckEntranceRefStructure",
+    "OtherDeckEntranceVersionStructure",
+    "OtherDeckSpace",
+    "OtherDeckSpaceRef",
+    "OtherDeckSpaceRefStructure",
+    "OtherDeckSpaceVersionStructure",
+    "OtherDeckSpacesRelStructure",
     "OtherError",
     "OtherErrorStructure",
     "OtherOrganisation",
@@ -9049,18 +12697,18 @@ __all__ = [
     "ParentSectionRef",
     "Parking",
     "ParkingArea",
-    "ParkingAreaAbstract",
+    "ParkingAreaDummy",
     "ParkingAreaRef",
     "ParkingAreaRefStructure",
     "ParkingAreaRefsRelStructure",
     "ParkingAreaVersionStructure",
     "ParkingAreasRelStructure",
     "ParkingBay",
-    "ParkingBayAbstract",
     "ParkingBayCondition",
     "ParkingBayConditionRef",
     "ParkingBayConditionRefStructure",
     "ParkingBayConditionVersionStructure",
+    "ParkingBayDummy",
     "ParkingBayRef",
     "ParkingBayRefStructure",
     "ParkingBayRefsRelStructure",
@@ -9084,6 +12732,7 @@ __all__ = [
     "ParkingComponent",
     "ParkingComponentRefsRelStructure",
     "ParkingComponentVersionStructure",
+    "ParkingDummy",
     "ParkingEntranceForVehicles",
     "ParkingEntranceForVehiclesRef",
     "ParkingEntranceForVehiclesRefStructure",
@@ -9097,14 +12746,14 @@ __all__ = [
     "ParkingLayoutEnumeration",
     "ParkingLogEntriesInFrameRelStructure",
     "ParkingLogEntriesRelStructure",
-    "ParkingLogEntry",
+    "ParkingLogEntryDummy",
     "ParkingPassengerEntrance",
     "ParkingPassengerEntranceRef",
     "ParkingPassengerEntranceRefStructure",
     "ParkingPassengerEntranceVersionStructure",
     "ParkingPaymentProcessEnumeration",
     "ParkingPoint",
-    "ParkingPointAbstract",
+    "ParkingPointDummy",
     "ParkingPointRef",
     "ParkingPointRefStructure",
     "ParkingPointVersionStructure",
@@ -9140,10 +12789,21 @@ __all__ = [
     "PassageTypeEnumeration",
     "PassengerAccessibilityNeeds",
     "PassengerAccessibilityNeedsStructure",
+    "PassengerAtStopTime",
+    "PassengerAtStopTimeRef",
+    "PassengerAtStopTimeRefStructure",
+    "PassengerAtStopTimeVersionedChildStructure",
+    "PassengerAtStopTimesRelStructure",
     "PassengerBeaconEquipment",
     "PassengerBeaconEquipmentRef",
     "PassengerBeaconEquipmentRefStructure",
     "PassengerBeaconEquipmentVersionStructure",
+    "PassengerBoardingPositionAssignment",
+    "PassengerBoardingPositionAssignmentDummy",
+    "PassengerBoardingPositionAssignmentRef",
+    "PassengerBoardingPositionAssignmentRefStructure",
+    "PassengerBoardingPositionAssignmentVersionStructure",
+    "PassengerBoardingPositionAssignmentsRelStructure",
     "PassengerCapacitiesRelStructure",
     "PassengerCapacity",
     "PassengerCapacityRef",
@@ -9159,6 +12819,10 @@ __all__ = [
     "PassengerCommsFacility",
     "PassengerCommsFacilityEnumeration",
     "PassengerCommsFacilityList",
+    "PassengerEntrance",
+    "PassengerEntranceRef",
+    "PassengerEntranceRefStructure",
+    "PassengerEntranceVersionStructure",
     "PassengerEquipment",
     "PassengerEquipmentRef",
     "PassengerEquipmentRefStructure",
@@ -9182,12 +12846,38 @@ __all__ = [
     "PassengerSafetyEquipmentVersionStructure",
     "PassengerSeatRef",
     "PassengerSeatRefStructure",
+    "PassengerSpace",
+    "PassengerSpaceRef",
+    "PassengerSpaceRefStructure",
+    "PassengerSpaceTypeEnumeration",
+    "PassengerSpaceVersionStructure",
+    "PassengerSpacesRelStructure",
+    "PassengerSpot",
+    "PassengerSpotAllocation",
+    "PassengerSpotAllocationRef",
+    "PassengerSpotAllocationRefStructure",
+    "PassengerSpotAllocationRefsRelStructure",
+    "PassengerSpotAllocationVersionedChildStructure",
+    "PassengerSpotAllocationsRelStructure",
+    "PassengerSpotRef",
+    "PassengerSpotRefStructure",
+    "PassengerSpotVersionStructure",
+    "PassengerSpotsRelStructure",
     "PassengerStopAssignment",
     "PassengerStopAssignmentDerivedViewStructure",
     "PassengerStopAssignmentRef",
     "PassengerStopAssignmentRefStructure",
     "PassengerStopAssignmentVersionStructure",
     "PassengerStopAssignmentView",
+    "PassengerVehicleCapacity",
+    "PassengerVehicleCapacityRef",
+    "PassengerVehicleCapacityRefStructure",
+    "PassengerVehicleCapacityStructure",
+    "PassengerVehicleSpot",
+    "PassengerVehicleSpotRef",
+    "PassengerVehicleSpotRefStructure",
+    "PassengerVehicleSpotVersionStructure",
+    "PassengerVehicleSpotsRelStructure",
     "PassingTime",
     "PassingTimeRef",
     "PassingTimeRefStructure",
@@ -9198,14 +12888,14 @@ __all__ = [
     "PathAssignmentRefStructure",
     "PathDirectionEnumeration",
     "PathHeadingEnumeration",
+    "PathInstruction",
+    "PathInstructionRef",
+    "PathInstructionRefStructure",
+    "PathInstructionVersionedChildStructure",
+    "PathInstructionsRelStructure",
     "PathJunction",
     "PathJunctionRef",
-    "PathJunctionRefStructure",
-    "PathJunctionVersionStructure",
-    "PathJunctionsInFrameRelStructure",
-    "PathJunctionsRelStructure",
     "PathLink",
-    "PathLinkDerivedViewStructure",
     "PathLinkEndStructure",
     "PathLinkInSequence",
     "PathLinkInSequenceRef",
@@ -9214,11 +12904,8 @@ __all__ = [
     "PathLinkRef",
     "PathLinkRefByValue",
     "PathLinkRefByValueStructure",
-    "PathLinkRefStructure",
-    "PathLinkRefsRelStructure",
-    "PathLinkVersionStructure",
     "PathLinkView",
-    "PathLinksInFrameRelStructure",
+    "PathLinksInSequenceRefsRelStructure",
     "PathLinksInSequenceRelStructure",
     "PaymentByMobileStructure",
     "PaymentMethodEnumeration",
@@ -9248,7 +12935,7 @@ __all__ = [
     "PlaceLightingEquipmentRefStructure",
     "PlaceLightingVersionStructure",
     "PlaceRef",
-    "PlaceRefAbstract",
+    "PlaceRefDummy",
     "PlaceRefStructure",
     "PlaceRefsRelStructure",
     "PlaceSign",
@@ -9320,15 +13007,15 @@ __all__ = [
     "PointOnLink",
     "PointOnLinkByValueStructure",
     "PointOnLinkRef",
-    "PointOnLinkRefStructure1",
-    "PointOnLinkRefStructure2",
+    "PointOnLinkRefStructure",
+    "PointOnLinkRefStructureDummy",
     "PointOnLinkVersionedChildStructure",
     "PointOnRoute",
     "PointOnRouteRef",
     "PointOnRouteRefStructure",
     "PointOnRouteVersionedChildStructure",
     "PointOnSection",
-    "PointOnSectionAbstract",
+    "PointOnSectionDummy",
     "PointOnSectionVersionedChildStructure",
     "PointProjection",
     "PointProjectionRef",
@@ -9361,6 +13048,11 @@ __all__ = [
     "PostalAddressRef",
     "PostalAddressRefStructure",
     "PostalAddressVersionStructure",
+    "PowerCouplingTypeEnumeration",
+    "PoweredTrain",
+    "PoweredTrainRef",
+    "PoweredTrainRefStructure",
+    "PoweredTrainVersionStructure",
     "PreassignedFareProduct",
     "PreassignedFareProductEnumeration",
     "PreassignedFareProductRef",
@@ -9372,7 +13064,7 @@ __all__ = [
     "PreviousCallVersionedChildStructure",
     "PreviousCallsRelStructure",
     "PriceGroup",
-    "PriceGroupAbstract",
+    "PriceGroupDummy",
     "PriceGroupRef",
     "PriceGroupRefStructure",
     "PriceGroupVersionStructure",
@@ -9385,8 +13077,8 @@ __all__ = [
     "PriceUnitRefsRelStructure",
     "PriceUnitVersionStructure",
     "PriceUnitsRelStructure",
-    "PriceableObject1",
-    "PriceableObject2",
+    "PriceableObject",
+    "PriceableObjectDummy",
     "PriceableObjectRef",
     "PriceableObjectRefStructure",
     "PriceableObjectRefsRelStructure",
@@ -9396,7 +13088,7 @@ __all__ = [
     "PricingParameterSetRefStructure",
     "PricingParameterSetVersionedStructure",
     "PricingRule",
-    "PricingRuleAbstract",
+    "PricingRuleDummy",
     "PricingRuleRef",
     "PricingRuleRefStructure",
     "PricingRuleVersionedStructure",
@@ -9409,6 +13101,10 @@ __all__ = [
     "PrintPresentationStructure",
     "PrivateCode",
     "PrivateCodeStructure",
+    "PrivateCodes",
+    "PrivateCodesStructure",
+    "PrivateLegRef",
+    "PrivateLegRefStructure",
     "ProducerRequest",
     "ProducerRequestEndpointStructure",
     "ProducerResponse",
@@ -9426,6 +13122,11 @@ __all__ = [
     "PropertyOfDayStructure",
     "PropulsionTypeEnumeration",
     "PsychosensoryNeedEnumeration",
+    "PtConnectionLegRef",
+    "PtConnectionLegRefStructure",
+    "PtRideLegRef",
+    "PtRideLegRefStructure",
+    "PublicCodeStructure",
     "PublicUseEnumeration",
     "PublicationDelivery",
     "PublicationDeliveryStructure",
@@ -9453,7 +13154,7 @@ __all__ = [
     "PurposeOfJourneyPartitionValueStructure",
     "PurposesOfGroupingInFrameRelStructure",
     "QualityStructureFactor",
-    "QualityStructureFactorAbstract",
+    "QualityStructureFactorDummy",
     "QualityStructureFactorPrice",
     "QualityStructureFactorPriceRef",
     "QualityStructureFactorPriceRefStructure",
@@ -9464,8 +13165,8 @@ __all__ = [
     "QualityStructureFactorVersionStructure",
     "QualityStructureFactorsRelStructure",
     "Quay",
-    "QuayAbstract",
     "QuayAssignmentView",
+    "QuayDummy",
     "QuayRef",
     "QuayRefStructure",
     "QuayRefsRelStructure",
@@ -9497,6 +13198,36 @@ __all__ = [
     "RampTurningSpacePositionEnumeration",
     "ReachedFloorAnnouncementEnumeration",
     "ReasonForMeetingEnumeration",
+    "RechargingBay",
+    "RechargingBayRef",
+    "RechargingBayRefStructure",
+    "RechargingBayVersionStructure",
+    "RechargingBaysRelStructure",
+    "RechargingEquipmentProfile",
+    "RechargingEquipmentProfileRef",
+    "RechargingEquipmentProfileRefStructure",
+    "RechargingEquipmentProfileVersionStructure",
+    "RechargingPlan",
+    "RechargingPlanRef",
+    "RechargingPlanRefStructure",
+    "RechargingPlanVersionStructure",
+    "RechargingPlansRelStructure",
+    "RechargingPointAssignment",
+    "RechargingPointAssignmentRef",
+    "RechargingPointAssignmentRefStructure",
+    "RechargingPointAssignmentVersionStructure",
+    "RechargingPointAssignmentsRelStructure",
+    "RechargingProcessEnumeration",
+    "RechargingStation",
+    "RechargingStationRef",
+    "RechargingStationRefStructure",
+    "RechargingStationVersionStructure",
+    "RechargingStationsRelStructure",
+    "RechargingStep",
+    "RechargingStepRef",
+    "RechargingStepRefStructure",
+    "RechargingStepVersionStructure",
+    "RechargingStepsRelStructure",
     "ReferenceType",
     "RefuellingEquipment",
     "RefuellingEquipmentRef",
@@ -9525,7 +13256,7 @@ __all__ = [
     "ReliefOpportunityRefStructure",
     "ReliefOpportunityVersionStructure",
     "ReliefPoint",
-    "ReliefPointAbstract",
+    "ReliefPointDummy",
     "ReliefPointRef",
     "ReliefPointRefStructure",
     "ReliefPointVersionStructure",
@@ -9545,6 +13276,7 @@ __all__ = [
     "RentalPenaltyPolicyVersionStructure",
     "RepeatedTripFareRequestRef",
     "RepeatedTripFareRequestRefStructure",
+    "ReplacedJourneysRelStructure",
     "Replacing",
     "ReplacingRef",
     "ReplacingRefStructure",
@@ -9609,6 +13341,12 @@ __all__ = [
     "RestrictedManoeuvreRef",
     "RestrictedManoeuvreRefStructure",
     "RestrictedManoeuvreVersionStructure",
+    "RestrictedServiceFacilitySet",
+    "RestrictedServiceFacilitySetRef",
+    "RestrictedServiceFacilitySetRefStructure",
+    "RestrictedServiceFacilitySetVersionStructure",
+    "RestrictedServiceFacilitySetsInFrameRelStructure",
+    "RestrictedServiceFacilitySetsRelStructure",
     "RetailConsortium",
     "RetailConsortiumRef",
     "RetailConsortiumRefStructure",
@@ -9637,10 +13375,17 @@ __all__ = [
     "RetailServiceRefStructure",
     "RetailServiceVersionStructure",
     "ReversePropertyName",
+    "Review",
+    "ReviewStructure",
+    "ReviewsRelStructure",
     "RhythmicalJourneyGroup",
     "RhythmicalJourneyGroupRef",
     "RhythmicalJourneyGroupRefStructure",
     "RhythmicalJourneyGroupVersionStructure",
+    "RideLegRef",
+    "RideLegRefStructure",
+    "RidePartRef",
+    "RidePartRefStructure",
     "RoadAddress",
     "RoadAddressRef",
     "RoadAddressRefStructure",
@@ -9657,6 +13402,20 @@ __all__ = [
     "RoadPointRef",
     "RoadPointRefStructure",
     "RoadVehicleMode",
+    "RoadVehicleModeEnumeration",
+    "RollingStockInventoriesRelStructure",
+    "RollingStockInventory",
+    "RollingStockInventoryRef",
+    "RollingStockInventoryRefStructure",
+    "RollingStockInventoryRefsRelStructure",
+    "RollingStockInventoryVersionStructure",
+    "RollingStockItem",
+    "RollingStockItemDummy",
+    "RollingStockItemRef",
+    "RollingStockItemRefStructure",
+    "RollingStockItemRefsRelStructure",
+    "RollingStockItemVersionStructure",
+    "RollingStockItemsRelStructure",
     "RoughSurface",
     "RoughSurfaceRef",
     "RoughSurfaceRefStructure",
@@ -9678,8 +13437,8 @@ __all__ = [
     "RoundingVersionedStructure",
     "RoundingsRelStructure",
     "Route",
-    "RouteAbstract",
     "RouteDerivedViewStructure",
+    "RouteDummy",
     "RouteInstruction",
     "RouteInstructionRef",
     "RouteInstructionRefStructure",
@@ -9820,12 +13579,16 @@ __all__ = [
     "ScopingMethodEnumeration",
     "SeasonEnumeration",
     "SeatAllocationMethodEnumeration",
+    "SeatEquipment",
+    "SeatEquipmentRef",
+    "SeatEquipmentRefStructure",
+    "SeatEquipmentVersionStructure",
     "SeatingEquipment",
     "SeatingEquipmentRef",
     "SeatingEquipmentRefStructure",
     "SeatingEquipmentVersionStructure",
-    "Section1",
-    "Section2",
+    "Section",
+    "SectionDummy",
     "SectionInSequence",
     "SectionInSequenceVersionedChildStructure",
     "SectionRef",
@@ -9837,8 +13600,8 @@ __all__ = [
     "SecurityListRef",
     "SecurityListRefStructure",
     "SecurityListVersionStructure",
-    "SecurityListing1",
-    "SecurityListing2",
+    "SecurityListing",
+    "SecurityListingDummy",
     "SecurityListingRef",
     "SecurityListingRefStructure",
     "SecurityListingRefsRelStructure",
@@ -9848,6 +13611,22 @@ __all__ = [
     "SecuritylistRefsRelStructure",
     "SelfDriveSubmode",
     "SelfDriveSubmodeEnumeration",
+    "SensorCommunicationsEnumeration",
+    "SensorEquipment",
+    "SensorEquipmentDummy",
+    "SensorEquipmentRef",
+    "SensorEquipmentRefStructure",
+    "SensorEquipmentVersionStructure",
+    "SensorInEntrance",
+    "SensorInEntranceRef",
+    "SensorInEntranceRefStructure",
+    "SensorInEntranceVersionedChildStructure",
+    "SensorInSpot",
+    "SensorInSpotRef",
+    "SensorInSpotRefStructure",
+    "SensorInSpotVersionedChildStructure",
+    "SensorsInEntranceRelStructure",
+    "SensorsInSpotRelStructure",
     "SeriesConstraint",
     "SeriesConstraintPrice",
     "SeriesConstraintPriceRef",
@@ -9855,8 +13634,8 @@ __all__ = [
     "SeriesConstraintPriceVersionedChildStructure",
     "SeriesConstraintPricesRelStructure",
     "SeriesConstraintRef",
-    "SeriesConstraintRefStructure1",
-    "SeriesConstraintRefStructure2",
+    "SeriesConstraintRefStructure",
+    "SeriesConstraintRefStructureDummy",
     "SeriesConstraintRefsRelStructure",
     "SeriesConstraintVersionStructure",
     "SeriesConstraintsRelStructure",
@@ -9867,14 +13646,19 @@ __all__ = [
     "ServiceAccessCodeRefStructure",
     "ServiceAccessCodeRefsRelStructure",
     "ServiceAccessCodeVersionStructure",
-    "ServiceAccessRight1",
-    "ServiceAccessRight2",
+    "ServiceAccessRight",
+    "ServiceAccessRightDummy",
     "ServiceAccessRightRef",
     "ServiceAccessRightRefStructure",
     "ServiceAccessRightRefsRelStructure",
     "ServiceAccessRightVersionStructure",
     "ServiceAlterationEnumeration",
-    "ServiceBookingArrangementsStructure",
+    "ServiceBookingArrangement",
+    "ServiceBookingArrangementRef",
+    "ServiceBookingArrangementRefStructure",
+    "ServiceBookingArrangementVersionStructure",
+    "ServiceBookingArrangementsInFrameRelStructure",
+    "ServiceBookingArrangementsRelStructure",
     "ServiceCalendar",
     "ServiceCalendarFrame",
     "ServiceCalendarFrameRef",
@@ -9906,7 +13690,7 @@ __all__ = [
     "ServiceFrameRef",
     "ServiceFrameRefStructure",
     "ServiceJourney",
-    "ServiceJourneyAbstract",
+    "ServiceJourneyDummy",
     "ServiceJourneyInterchange",
     "ServiceJourneyInterchangeDerivedViewStructure",
     "ServiceJourneyInterchangeRef",
@@ -10030,13 +13814,34 @@ __all__ = [
     "SiteFrame",
     "SiteFrameRef",
     "SiteFrameRefStructure",
+    "SiteNavigationPath",
+    "SiteNavigationPathRef",
+    "SiteNavigationPathRefStructure",
+    "SiteNavigationPathRefsRelStructure",
+    "SiteNavigationPathVersionStructure",
+    "SitePathJunction",
+    "SitePathJunctionRef",
+    "SitePathJunctionRefStructure",
+    "SitePathJunctionVersionStructure",
+    "SitePathJunctionsInFrameRelStructure",
+    "SitePathJunctionsRelStructure",
     "SitePathLink",
+    "SitePathLinkEndStructure",
+    "SitePathLinkRef",
     "SitePathLinkRefStructure",
+    "SitePathLinkRefsRelStructure",
     "SitePathLinkVersionStructure",
+    "SitePathLinksInFrameRelStructure",
     "SitePathLinksRelStructure",
     "SiteRef",
     "SiteRefStructure",
     "SiteRefsRelStructure",
+    "SiteStructure",
+    "SiteStructureRef",
+    "SiteStructureRefStructure",
+    "SiteStructureRefsRelStructure",
+    "SiteStructureVersionStructure",
+    "SiteStructuresRelStructure",
     "SiteTypeEnumeration",
     "SiteVersionFrameStructure",
     "SiteVersionStructure",
@@ -10059,6 +13864,37 @@ __all__ = [
     "SpecificParameterAssignmentRefStructure",
     "SpecificParameterAssignmentVersionStructure",
     "SpecificParameterAssignmentsRelStructure",
+    "SpotAffinitiesRelStructure",
+    "SpotAffinity",
+    "SpotAffinityRef",
+    "SpotAffinityRefStructure",
+    "SpotAffinityTypeEnumeration",
+    "SpotAffinityVersionStructure",
+    "SpotAllocationMethodRef",
+    "SpotAllocationMethodRefStructure",
+    "SpotAllocationMethodRefsRelStructure",
+    "SpotAvailabilityStatusEnumeration",
+    "SpotColumn",
+    "SpotColumnRef",
+    "SpotColumnRefStructure",
+    "SpotColumnRefsRelStructure",
+    "SpotColumnVersionStructure",
+    "SpotColumnsRelStructure",
+    "SpotEquipment",
+    "SpotEquipmentDummy",
+    "SpotEquipmentRef",
+    "SpotEquipmentRefStructure",
+    "SpotEquipmentVersionStructure",
+    "SpotRow",
+    "SpotRowRef",
+    "SpotRowRefStructure",
+    "SpotRowRefsRelStructure",
+    "SpotRowVersionStructure",
+    "SpotRowsRelStructure",
+    "SpotSensor",
+    "SpotSensorRef",
+    "SpotSensorRefStructure",
+    "SpotSensorVersionStructure",
     "SrsName1",
     "SrsName2",
     "Staffing",
@@ -10111,12 +13947,11 @@ __all__ = [
     "StopEventRequestRefStructure",
     "StopFinderRequestRef",
     "StopFinderRequestRefStructure",
-    "StopPathLinkRefStructure",
     "StopPlace",
-    "StopPlaceAbstract",
     "StopPlaceComponent",
     "StopPlaceComponentVersionStructure",
     "StopPlaceDerivedViewStructure",
+    "StopPlaceDummy",
     "StopPlaceEntrance",
     "StopPlaceEntranceRef",
     "StopPlaceEntranceRefStructure",
@@ -10193,7 +14028,9 @@ __all__ = [
     "SuspendingVersionStructure",
     "SuspensionPolicyEnumeration",
     "SystemOfUnits",
+    "TableTypeEnumeration",
     "TactileGuidanceAvailable",
+    "TactileGuidingStripStatusEnumeration",
     "TactileWarningStripEnumeration",
     "TargetElement",
     "TargetPassingTime",
@@ -10211,9 +14048,9 @@ __all__ = [
     "TariffRefsRelStructure",
     "TariffVersionStructure",
     "TariffZone",
-    "TariffZoneAbstract",
+    "TariffZoneDummy",
     "TariffZoneRef",
-    "TariffZoneRefAbstract",
+    "TariffZoneRefDummy",
     "TariffZoneRefStructure",
     "TariffZoneRefsRelStructure",
     "TariffZoneVersionStructure",
@@ -10263,11 +14100,13 @@ __all__ = [
     "TerminateSubscriptionResponse",
     "TerminateSubscriptionResponseStructure",
     "TerminationResponseStatusStructure",
+    "TextType",
     "ThirdPartyProduct",
     "ThirdPartyProductRef",
     "ThirdPartyProductRefStructure",
     "ThirdPartyProductRefsRelStructure",
     "ThirdPartyProductVersionStructure",
+    "ThroughAccessEnumeration",
     "TicketTypeEnumeration",
     "TicketValidatorEnumeration",
     "TicketValidatorEquipment",
@@ -10376,7 +14215,7 @@ __all__ = [
     "TimingPatternVersionStructure",
     "TimingPatternsInFrameRelStructure",
     "TimingPoint",
-    "TimingPointAbstract",
+    "TimingPointDummy",
     "TimingPointInJourneyPattern",
     "TimingPointInJourneyPatternRef",
     "TimingPointInJourneyPatternRefStructure",
@@ -10410,11 +14249,27 @@ __all__ = [
     "Trace",
     "TraceStructure",
     "TracesRelStructure",
+    "TractiveElementType",
+    "TractiveElementTypeRef",
+    "TractiveElementTypeRefStructure",
+    "TractiveElementTypeVersionStructure",
+    "TractiveRollingStockItem",
+    "TractiveRollingStockItemRef",
+    "TractiveRollingStockItemRefStructure",
+    "TractiveRollingStockItemVersionStructure",
     "TrafficControlPoint",
     "TrafficControlPointRef",
     "TrafficControlPointRefStructure",
     "TrafficControlPointVersionStructure",
     "TrafficControlPointsInFrameRelStructure",
+    "TrailingElementType",
+    "TrailingElementTypeRef",
+    "TrailingElementTypeRefStructure",
+    "TrailingElementTypeVersionStructure",
+    "TrailingRollingStockItem",
+    "TrailingRollingStockItemRef",
+    "TrailingRollingStockItemRefStructure",
+    "TrailingRollingStockItemVersionStructure",
     "Train",
     "TrainBlock",
     "TrainBlockPart",
@@ -10425,6 +14280,7 @@ __all__ = [
     "TrainBlockRefStructure",
     "TrainBlockVersionStructure",
     "TrainComponent",
+    "TrainComponentCouplingStructure",
     "TrainComponentDerivedViewStructure",
     "TrainComponentLabelAssignment",
     "TrainComponentLabelAssignmentRef",
@@ -10434,14 +14290,24 @@ __all__ = [
     "TrainComponentLabelAssignmentsRelStructure",
     "TrainComponentRef",
     "TrainComponentRefStructure",
+    "TrainComponentStopAssignment",
+    "TrainComponentStopAssignmentRef",
+    "TrainComponentStopAssignmentRefStructure",
+    "TrainComponentStopAssignmentRefsRelStructure",
+    "TrainComponentStopAssignmentVersionStructure",
+    "TrainComponentStopAssignmentsRelStructure",
     "TrainComponentVersionStructure",
     "TrainComponentView",
     "TrainComponentsRelStructure",
+    "TrainDummy",
     "TrainElement",
     "TrainElementRef",
-    "TrainElementRefStructure",
-    "TrainElementTypeEnumeration",
-    "TrainElementVersionStructure",
+    "TrainElementTypeDummy",
+    "TrainElementTypeRef",
+    "TrainElementTypeRefStructure",
+    "TrainElementTypeTypeEnumeration",
+    "TrainElementTypeVersionStructure",
+    "TrainElementTypesInFrameRelStructure",
     "TrainInCompoundTrainRef",
     "TrainInCompoundTrainRefStructure",
     "TrainInCompoundTrainVersionedChildStructure",
@@ -10470,6 +14336,8 @@ __all__ = [
     "TransferConstraintTypeEnumeration",
     "TransferDuration",
     "TransferDurationStructure",
+    "TransferLegRef",
+    "TransferLegRefStructure",
     "TransferRef",
     "TransferRefStructure",
     "TransferRefsRelStructure",
@@ -10494,8 +14362,8 @@ __all__ = [
     "TransportModeStructure",
     "TransportModesRelStructure",
     "TransportOperatorsInFrameRelStructure",
-    "TransportOrganisation1",
-    "TransportOrganisation2",
+    "TransportOrganisation",
+    "TransportOrganisationDummy",
     "TransportOrganisationRef",
     "TransportOrganisationRefStructure",
     "TransportOrganisationRefsRelStructure",
@@ -10503,7 +14371,7 @@ __all__ = [
     "TransportSubmode",
     "TransportSubmodeStructure",
     "TransportType",
-    "TransportTypeAbstract",
+    "TransportTypeDummy",
     "TransportTypeRef",
     "TransportTypeRefStructure",
     "TransportTypeRefsRelStructure",
@@ -10526,8 +14394,8 @@ __all__ = [
     "TravelDocumentVersionStructure",
     "TravelDocumentsInFrameRelStructure",
     "TravelDocumentsRelStructure",
-    "TravelSpecification1",
-    "TravelSpecification2",
+    "TravelSpecification",
+    "TravelSpecificationDummy",
     "TravelSpecificationJourneyRefsRelStructure",
     "TravelSpecificationRef",
     "TravelSpecificationRefStructure",
@@ -10542,10 +14410,13 @@ __all__ = [
     "TravelatorEquipmentRef",
     "TravelatorEquipmentRefStructure",
     "TravelatorEquipmentVersionStructure",
+    "TripDebit",
+    "TripDebitRef",
+    "TripDebitRefStructure",
+    "TripDebitVersionStructure",
     "TripLegRef",
-    "TripLegRefStructure",
+    "TripPatternRef",
     "TripPatternRefStructure",
-    "TripPatternTripRef",
     "TripPlanRequestRef",
     "TripPlanRequestRefStructure",
     "TripRef",
@@ -10591,6 +14462,18 @@ __all__ = [
     "TypeOfCustomerAccountRefStructure",
     "TypeOfCustomerAccountRefsRelStructure",
     "TypeOfCustomerAccountVersionStructure",
+    "TypeOfDeckEntrance",
+    "TypeOfDeckEntranceRef",
+    "TypeOfDeckEntranceRefStructure",
+    "TypeOfDeckEntranceUsage",
+    "TypeOfDeckEntranceUsageRef",
+    "TypeOfDeckEntranceUsageRefStructure",
+    "TypeOfDeckEntranceUsageValueStructure",
+    "TypeOfDeckEntranceValueStructure",
+    "TypeOfDeckSpace",
+    "TypeOfDeckSpaceProfileRefStructure",
+    "TypeOfDeckSpaceRef",
+    "TypeOfDeckSpaceValueStructure",
     "TypeOfDeliveryVariant",
     "TypeOfDeliveryVariantRef",
     "TypeOfDeliveryVariantRefStructure",
@@ -10674,6 +14557,11 @@ __all__ = [
     "TypeOfLinkSequenceRefStructure",
     "TypeOfLinkSequenceValueStructure",
     "TypeOfLinkValueStructure",
+    "TypeOfLocatableSpot",
+    "TypeOfLocatableSpotEnumeration",
+    "TypeOfLocatableSpotRef",
+    "TypeOfLocatableSpotRefStructure",
+    "TypeOfLocatableSpotValueStructure",
     "TypeOfMachineReadability",
     "TypeOfMachineReadabilityRef",
     "TypeOfMachineReadabilityRefStructure",
@@ -10762,6 +14650,10 @@ __all__ = [
     "TypeOfRetailDeviceRefStructure",
     "TypeOfRetailDeviceRefsRelStructure",
     "TypeOfRetailDeviceVersionStructure",
+    "TypeOfRollingStock",
+    "TypeOfRollingStockRef",
+    "TypeOfRollingStockRefStructure",
+    "TypeOfRollingStockValueStructure",
     "TypeOfSalesOfferPackage",
     "TypeOfSalesOfferPackageRef",
     "TypeOfSalesOfferPackageRefStructure",
@@ -10815,6 +14707,11 @@ __all__ = [
     "TypeOfVersionRef",
     "TypeOfVersionRefStructure",
     "TypeOfVersionValueStructure",
+    "TypeOfWheelchair",
+    "TypeOfWheelchairRef",
+    "TypeOfWheelchairRefStructure",
+    "TypeOfWheelchairRefsRelStructure",
+    "TypeOfWheelchairValueStructure",
     "TypeOfZone",
     "TypeOfZoneRef",
     "TypeOfZoneRefStructure",
@@ -10837,7 +14734,7 @@ __all__ = [
     "TypesOfTravelDocumentInFrameRelStructure",
     "TypesOfTravelDocumentsRelStructure",
     "TypesOfValueInFrameRelStructure",
-    "TypesOfValueStructure",
+    "TypesOfValueRelStructure",
     "UicOperatingPeriod",
     "UicOperatingPeriodRef",
     "UicOperatingPeriodRefStructure",
@@ -10859,14 +14756,18 @@ __all__ = [
     "UnknownSubscriberErrorStructure",
     "UnknownSubscriptionError",
     "UnknownSubscriptionErrorStructure",
+    "UnpoweredTrain",
+    "UnpoweredTrainRef",
+    "UnpoweredTrainRefStructure",
+    "UnpoweredTrainVersionStructure",
     "UsageDiscountRight",
     "UsageDiscountRightEnumeration",
     "UsageDiscountRightRef",
     "UsageDiscountRightRefStructure",
     "UsageDiscountRightVersionStructure",
     "UsageEndEnumeration",
-    "UsageParameter1",
-    "UsageParameter2",
+    "UsageParameter",
+    "UsageParameterDummy",
     "UsageParameterPrice",
     "UsageParameterPriceRef",
     "UsageParameterPriceRefStructure",
@@ -10915,7 +14816,7 @@ __all__ = [
     "ValidableElementsInFrameRelStructure",
     "ValidableElementsRelStructure",
     "ValidityCondition",
-    "ValidityConditionAbstract",
+    "ValidityConditionDummy",
     "ValidityConditionRef",
     "ValidityConditionRefStructure",
     "ValidityConditionRefsRelStructure",
@@ -10963,7 +14864,6 @@ __all__ = [
     "VehicleEntranceRefStructure",
     "VehicleEntranceVersionStructure",
     "VehicleEntrancesRelStructure",
-    "VehicleEquipmenProfilesInFrameRelStructure",
     "VehicleEquipmentProfile",
     "VehicleEquipmentProfileMember",
     "VehicleEquipmentProfileMemberRef",
@@ -10975,11 +14875,12 @@ __all__ = [
     "VehicleEquipmentProfileRefStructure",
     "VehicleEquipmentProfileRefsRelStructure",
     "VehicleEquipmentProfileVersionStructure",
+    "VehicleEquipmentProfilesInFrameRelStructure",
     "VehicleEquipmentRef",
     "VehicleEquipmentRefStructure",
     "VehicleEquipmentsRelStructure",
     "VehicleJourney",
-    "VehicleJourneyAbstract",
+    "VehicleJourneyDummy",
     "VehicleJourneyHeadway",
     "VehicleJourneyHeadwayVersionedChildStructure",
     "VehicleJourneyHeadwaysRelStructure",
@@ -10992,6 +14893,12 @@ __all__ = [
     "VehicleJourneyRunTime",
     "VehicleJourneyRunTimeVersionedChildStructure",
     "VehicleJourneyRunTimesRelStructure",
+    "VehicleJourneySpotAllocation",
+    "VehicleJourneySpotAllocationRef",
+    "VehicleJourneySpotAllocationRefStructure",
+    "VehicleJourneySpotAllocationRefsRelStructure",
+    "VehicleJourneySpotAllocationVersionStructure",
+    "VehicleJourneySpotAllocationsRelStructure",
     "VehicleJourneyStopAssignment",
     "VehicleJourneyStopAssignmentRef",
     "VehicleJourneyStopAssignmentRefStructure",
@@ -11012,15 +14919,15 @@ __all__ = [
     "VehicleMeetingLinkRefStructure",
     "VehicleMeetingLinkVersionStructure",
     "VehicleMeetingLinksInFrameRelStructure",
-    "VehicleMeetingPlace1",
-    "VehicleMeetingPlace2",
+    "VehicleMeetingPlace",
+    "VehicleMeetingPlaceDummy",
     "VehicleMeetingPlaceRef",
     "VehicleMeetingPlaceRefStructure",
     "VehicleMeetingPlaceVersionStructure",
     "VehicleMeetingPlacesRelStructure",
     "VehicleMeetingPoint",
-    "VehicleMeetingPointAssignment1",
-    "VehicleMeetingPointAssignment2",
+    "VehicleMeetingPointAssignment",
+    "VehicleMeetingPointAssignmentDummy",
     "VehicleMeetingPointAssignmentRef",
     "VehicleMeetingPointAssignmentRefStructure",
     "VehicleMeetingPointAssignmentRefsRelStructure",
@@ -11037,7 +14944,6 @@ __all__ = [
     "VehicleMeetingPointsInSequenceRelStructure",
     "VehicleMeetingPointsRelStructure",
     "VehicleMode",
-    "VehicleModeEnumeration",
     "VehicleModel",
     "VehicleModelProfile",
     "VehicleModelProfileRef",
@@ -11080,8 +14986,8 @@ __all__ = [
     "VehiclePoolingPlaceAssignmentRefsRelStructure",
     "VehiclePoolingPlaceAssignmentVersionStructure",
     "VehiclePoolingRef",
-    "VehiclePoolingService1",
-    "VehiclePoolingService2",
+    "VehiclePoolingService",
+    "VehiclePoolingServiceDummy",
     "VehiclePoolingServiceRef",
     "VehiclePoolingServiceRefStructure",
     "VehiclePoolingServiceVersionStructure",
@@ -11128,8 +15034,8 @@ __all__ = [
     "VehicleServicePartRefStructure",
     "VehicleServicePartVersionStructure",
     "VehicleServicePartsRelStructure",
-    "VehicleServicePlaceAssignment1",
-    "VehicleServicePlaceAssignment2",
+    "VehicleServicePlaceAssignment",
+    "VehicleServicePlaceAssignmentDummy",
     "VehicleServicePlaceAssignmentRef",
     "VehicleServicePlaceAssignmentRefStructure",
     "VehicleServicePlaceAssignmentRefsRelStructure",
@@ -11161,6 +15067,7 @@ __all__ = [
     "VehicleSharingServiceRefStructure",
     "VehicleSharingServiceVersionStructure",
     "VehicleSharingTypeEnumeration",
+    "VehicleSideEnumeration",
     "VehicleStoppingPlace",
     "VehicleStoppingPlaceRef",
     "VehicleStoppingPlaceRefStructure",
@@ -11237,6 +15144,8 @@ __all__ = [
     "WeekOfMonthEnumeration",
     "WheelchairAccess",
     "WheelchairVehicleEquipment",
+    "WheelchairVehicleEquipmentRef",
+    "WheelchairVehicleEquipmentRefStructure",
     "WheelchairVehicleEquipmentVersionStructure",
     "WheelchairVehicleRef",
     "WheelchairVehicleRefStructure",
@@ -11259,6 +15168,10 @@ __all__ = [
     "WirePointRefStructure",
     "Zone",
     "ZoneDerivedViewStructure",
+    "ZoneInSeries",
+    "ZoneInSeriesRef",
+    "ZoneInSeriesRefStructure",
+    "ZoneInSeriesVersionedChildStructure",
     "ZoneProjection",
     "ZoneProjectionRef",
     "ZoneProjectionRefStructure",
@@ -11272,4 +15185,5 @@ __all__ = [
     "ZoneVersionStructure",
     "ZoneView",
     "ZonesInFrameRelStructure",
+    "ZonesInSeriesRelStructure",
 ]

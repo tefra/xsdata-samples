@@ -1,6 +1,6 @@
 from __future__ import annotations
 
-from dataclasses import dataclass
+from dataclasses import dataclass, field
 
 from .monitored_vehicle_sharing_parking_bay_version_structure import (
     MonitoredVehicleSharingParkingBayVersionStructure,
@@ -15,3 +15,9 @@ class MonitoredVehicleSharingParkingBay(
 ):
     class Meta:
         namespace = "http://www.netex.org.uk/netex"
+
+    id: str = field(
+        metadata={
+            "type": "Attribute",
+        }
+    )

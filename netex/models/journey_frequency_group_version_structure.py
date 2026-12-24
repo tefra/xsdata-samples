@@ -1,6 +1,8 @@
 from __future__ import annotations
 
+from collections.abc import Sequence
 from dataclasses import dataclass, field
+from typing import ForwardRef
 
 from xsdata.models.datatype import XmlTime
 
@@ -20,37 +22,62 @@ class JourneyFrequencyGroupVersionStructure(GroupOfEntitiesVersionStructure):
     class Meta:
         name = "JourneyFrequencyGroup_VersionStructure"
 
-    first_departure_time: XmlTime = field(
+    choice: Sequence[
+        JourneyFrequencyGroupVersionStructure.FirstDepartureTime
+        | JourneyFrequencyGroupVersionStructure.FirstDayOffset
+        | JourneyFrequencyGroupVersionStructure.LastDepartureTime
+        | JourneyFrequencyGroupVersionStructure.LastDayOffset
+        | JourneyFrequencyGroupVersionStructure.FirstArrivalTime
+        | JourneyFrequencyGroupVersionStructure.LastArrivalTime
+    ] = field(
+        default_factory=list,
         metadata={
-            "name": "FirstDepartureTime",
-            "type": "Element",
-            "namespace": "http://www.netex.org.uk/netex",
-        }
-    )
-    first_day_offset: int | None = field(
-        default=None,
-        metadata={
-            "name": "FirstDayOffset",
-            "type": "Element",
-            "namespace": "http://www.netex.org.uk/netex",
-            "empty_value": "0",
-        },
-    )
-    last_departure_time: XmlTime | None = field(
-        default=None,
-        metadata={
-            "name": "LastDepartureTime",
-            "type": "Element",
-            "namespace": "http://www.netex.org.uk/netex",
-        },
-    )
-    last_day_offset: int | None = field(
-        default=None,
-        metadata={
-            "name": "LastDayOffset",
-            "type": "Element",
-            "namespace": "http://www.netex.org.uk/netex",
-            "empty_value": "0",
+            "type": "Elements",
+            "choices": (
+                {
+                    "name": "FirstDepartureTime",
+                    "type": ForwardRef(
+                        "JourneyFrequencyGroupVersionStructure.FirstDepartureTime"
+                    ),
+                    "namespace": "http://www.netex.org.uk/netex",
+                },
+                {
+                    "name": "FirstDayOffset",
+                    "type": ForwardRef(
+                        "JourneyFrequencyGroupVersionStructure.FirstDayOffset"
+                    ),
+                    "namespace": "http://www.netex.org.uk/netex",
+                },
+                {
+                    "name": "LastDepartureTime",
+                    "type": ForwardRef(
+                        "JourneyFrequencyGroupVersionStructure.LastDepartureTime"
+                    ),
+                    "namespace": "http://www.netex.org.uk/netex",
+                },
+                {
+                    "name": "LastDayOffset",
+                    "type": ForwardRef(
+                        "JourneyFrequencyGroupVersionStructure.LastDayOffset"
+                    ),
+                    "namespace": "http://www.netex.org.uk/netex",
+                },
+                {
+                    "name": "FirstArrivalTime",
+                    "type": ForwardRef(
+                        "JourneyFrequencyGroupVersionStructure.FirstArrivalTime"
+                    ),
+                    "namespace": "http://www.netex.org.uk/netex",
+                },
+                {
+                    "name": "LastArrivalTime",
+                    "type": ForwardRef(
+                        "JourneyFrequencyGroupVersionStructure.LastArrivalTime"
+                    ),
+                    "namespace": "http://www.netex.org.uk/netex",
+                },
+            ),
+            "max_occurs": 4,
         },
     )
     time_demand_types: TimeDemandTypeRefsRelStructure | None = field(
@@ -68,3 +95,27 @@ class JourneyFrequencyGroupVersionStructure(GroupOfEntitiesVersionStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
+
+    @dataclass(kw_only=True)
+    class FirstDepartureTime:
+        value: XmlTime = field()
+
+    @dataclass(kw_only=True)
+    class FirstDayOffset:
+        value: int = field()
+
+    @dataclass(kw_only=True)
+    class LastDepartureTime:
+        value: XmlTime = field()
+
+    @dataclass(kw_only=True)
+    class LastDayOffset:
+        value: int = field()
+
+    @dataclass(kw_only=True)
+    class FirstArrivalTime:
+        value: XmlTime = field()
+
+    @dataclass(kw_only=True)
+    class LastArrivalTime:
+        value: XmlTime = field()

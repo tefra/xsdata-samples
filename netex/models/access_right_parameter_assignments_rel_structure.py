@@ -27,7 +27,7 @@ class AccessRightParameterAssignmentsRelStructure(
     class Meta:
         name = "accessRightParameterAssignments_RelStructure"
 
-    access_right_parameter_assignment: Sequence[
+    access_right_parameter_assignment_dummy: Sequence[
         CustomerPurchaseParameterAssignment
         | SpecificParameterAssignment
         | GenericParameterAssignmentInContext

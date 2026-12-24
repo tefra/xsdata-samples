@@ -1,5 +1,6 @@
 from __future__ import annotations
 
+from collections.abc import Sequence
 from dataclasses import dataclass, field
 
 from .fare_scheduled_stop_point_ref import FareScheduledStopPointRef
@@ -14,10 +15,10 @@ class ScheduledStopPointRefsRelStructure(OneToManyRelationshipStructure):
     class Meta:
         name = "scheduledStopPointRefs_RelStructure"
 
-    scheduled_stop_point_ref: (
-        FareScheduledStopPointRef | ScheduledStopPointRef | None
-    ) = field(
-        default=None,
+    scheduled_stop_point_ref: Sequence[
+        FareScheduledStopPointRef | ScheduledStopPointRef
+    ] = field(
+        default_factory=list,
         metadata={
             "type": "Elements",
             "choices": (

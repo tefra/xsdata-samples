@@ -1,6 +1,6 @@
 from __future__ import annotations
 
-from dataclasses import dataclass
+from dataclasses import dataclass, field
 
 from .timing_point_in_journey_pattern_versioned_child_structure import (
     TimingPointInJourneyPatternVersionedChildStructure,
@@ -15,3 +15,9 @@ class TimingPointInJourneyPattern(
 ):
     class Meta:
         namespace = "http://www.netex.org.uk/netex"
+
+    id: str = field(
+        metadata={
+            "type": "Attribute",
+        }
+    )

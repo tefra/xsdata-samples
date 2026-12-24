@@ -8,6 +8,7 @@ from xsdata.models.datatype import XmlDuration, XmlTime
 from .booking_access_enumeration import BookingAccessEnumeration
 from .booking_method_enumeration import BookingMethodEnumeration
 from .contact_structure import ContactStructure
+from .info_link_structure import InfoLinkStructure
 from .multilingual_string import MultilingualString
 from .purchase_moment_enumeration import PurchaseMomentEnumeration
 from .purchase_when_enumeration import PurchaseWhenEnumeration
@@ -83,7 +84,7 @@ class BookingArrangementsStructure:
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    booking_url: str | None = field(
+    booking_url: InfoLinkStructure | None = field(
         default=None,
         metadata={
             "name": "BookingUrl",

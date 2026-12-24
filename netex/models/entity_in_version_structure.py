@@ -19,6 +19,7 @@ from .modification_enumeration import ModificationEnumeration
 from .multilingual_string import MultilingualString
 from .operating_day_ref import OperatingDayRef
 from .private_code import PrivateCode
+from .private_codes import PrivateCodes
 from .properties_of_day_rel_structure import PropertiesOfDayRelStructure
 from .relative_operator_enumeration import RelativeOperatorEnumeration
 from .service_calendar_ref import ServiceCalendarRef
@@ -135,6 +136,14 @@ class DataManagedObjectStructure(EntityInVersionStructure):
         default=None,
         metadata={
             "name": "keyList",
+            "type": "Element",
+            "namespace": "http://www.netex.org.uk/netex",
+        },
+    )
+    private_codes: PrivateCodes | None = field(
+        default=None,
+        metadata={
+            "name": "privateCodes",
             "type": "Element",
             "namespace": "http://www.netex.org.uk/netex",
         },
@@ -424,6 +433,12 @@ class OperatingDay(OperatingDayVersionStructure):
     class Meta:
         namespace = "http://www.netex.org.uk/netex"
 
+    id: str = field(
+        metadata={
+            "type": "Attribute",
+        }
+    )
+
 
 @dataclass(kw_only=True)
 class ValidBetweenVersionStructure(ValidityConditionVersionStructure):
@@ -466,6 +481,11 @@ class ValidityCondition(ValidityConditionVersionStructure):
         metadata={
             "type": "Ignore",
         },
+    )
+    id: str = field(
+        metadata={
+            "type": "Attribute",
+        }
     )
 
 
@@ -707,6 +727,13 @@ class ValidBetween(ValidBetweenVersionStructure):
             "type": "Ignore",
         },
     )
+    private_codes: Any = field(
+        init=False,
+        default=None,
+        metadata={
+            "type": "Ignore",
+        },
+    )
     extensions: Any = field(
         init=False,
         default=None,
@@ -809,6 +836,11 @@ class ValidityRuleParameter(ValidityRuleParameterVersionStructure):
             "type": "Ignore",
         },
     )
+    id: str = field(
+        metadata={
+            "type": "Attribute",
+        }
+    )
 
 
 @dataclass(kw_only=True)
@@ -829,6 +861,11 @@ class ValidityTrigger(ValidityTriggerVersionStructure):
         metadata={
             "type": "Ignore",
         },
+    )
+    id: str = field(
+        metadata={
+            "type": "Attribute",
+        }
     )
 
 
@@ -880,6 +917,12 @@ class DayType(DayTypeVersionStructure):
     class Meta:
         namespace = "http://www.netex.org.uk/netex"
 
+    id: str = field(
+        metadata={
+            "type": "Attribute",
+        }
+    )
+
 
 @dataclass(kw_only=True)
 class FareDayTypeVersionedStructure(DayTypeVersionStructure):
@@ -928,6 +971,13 @@ class ValidDuring(ValidDuringVersionStructure):
             "type": "Ignore",
         },
     )
+    private_codes: Any = field(
+        init=False,
+        default=None,
+        metadata={
+            "type": "Ignore",
+        },
+    )
     extensions: Any = field(
         init=False,
         default=None,
@@ -956,6 +1006,11 @@ class ValidDuring(ValidDuringVersionStructure):
             "type": "Ignore",
         },
     )
+    id: str = field(
+        metadata={
+            "type": "Attribute",
+        }
+    )
 
 
 @dataclass(kw_only=True)
@@ -963,11 +1018,23 @@ class FareDayType(FareDayTypeVersionedStructure):
     class Meta:
         namespace = "http://www.netex.org.uk/netex"
 
+    id: str = field(
+        metadata={
+            "type": "Attribute",
+        }
+    )
+
 
 @dataclass(kw_only=True)
 class OrganisationDayType(OrganisationDayTypeVersionStructure):
     class Meta:
         namespace = "http://www.netex.org.uk/netex"
+
+    id: str = field(
+        metadata={
+            "type": "Attribute",
+        }
+    )
 
 
 @dataclass(kw_only=True)
@@ -975,7 +1042,7 @@ class DayTypesRelStructure(ContainmentAggregationStructure):
     class Meta:
         name = "dayTypes_RelStructure"
 
-    day_type_ref_or_day_type: Sequence[
+    day_type_ref_or_day_type_dummy: Sequence[
         FareDayTypeRef
         | DayTypeRef
         | FareDayType
@@ -1081,6 +1148,11 @@ class AvailabilityCondition(AvailabilityConditionVersionStructure):
         metadata={
             "type": "Ignore",
         },
+    )
+    id: str = field(
+        metadata={
+            "type": "Attribute",
+        }
     )
 
 

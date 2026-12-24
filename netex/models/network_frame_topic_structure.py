@@ -19,6 +19,7 @@ from .entity_in_version_structure import (
     ValidityTrigger,
 )
 from .fare_frame_ref import FareFrameRef
+from .fare_price_frame_ref import FarePriceFrameRef
 from .general_frame_ref import GeneralFrameRef
 from .infrastructure_frame_ref import InfrastructureFrameRef
 from .mobility_journey_frame_ref import MobilityJourneyFrameRef
@@ -95,6 +96,7 @@ class NetworkFrameTopicStructure(TopicStructure):
         MobilityJourneyFrameRef
         | MobilityServiceFrameRef
         | SalesTransactionFrameRef
+        | FarePriceFrameRef
         | FareFrameRef
         | ServiceFrameRef
         | DriverScheduleFrameRef
@@ -125,6 +127,11 @@ class NetworkFrameTopicStructure(TopicStructure):
                 {
                     "name": "SalesTransactionFrameRef",
                     "type": SalesTransactionFrameRef,
+                    "namespace": "http://www.netex.org.uk/netex",
+                },
+                {
+                    "name": "FarePriceFrameRef",
+                    "type": FarePriceFrameRef,
                     "namespace": "http://www.netex.org.uk/netex",
                 },
                 {
@@ -193,7 +200,7 @@ class NetworkFrameTopicStructure(TopicStructure):
 
     @dataclass(kw_only=True)
     class SelectionValidityConditions:
-        validity_condition: Sequence[
+        validity_condition_dummy: Sequence[
             SimpleAvailabilityCondition
             | ValidDuring
             | AvailabilityCondition

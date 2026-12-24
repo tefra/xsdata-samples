@@ -1,6 +1,6 @@
 from __future__ import annotations
 
-from dataclasses import dataclass
+from dataclasses import dataclass, field
 
 from .distance_matrix_element_price_versioned_child_structure import (
     DistanceMatrixElementPriceVersionedChildStructure,
@@ -15,3 +15,9 @@ class DistanceMatrixElementPrice(
 ):
     class Meta:
         namespace = "http://www.netex.org.uk/netex"
+
+    id: str = field(
+        metadata={
+            "type": "Attribute",
+        }
+    )

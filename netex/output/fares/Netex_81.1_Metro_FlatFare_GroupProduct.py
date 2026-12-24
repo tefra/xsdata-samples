@@ -1,7 +1,7 @@
 from decimal import Decimal
 from netex.models.access_right_in_product import AccessRightInProduct
 from netex.models.access_rights_in_product_rel_structure import AccessRightsInProductRelStructure
-from netex.models.all_vehicle_modes_of_transport_enumeration import AllVehicleModesOfTransportEnumeration
+from netex.models.all_public_transport_modes_enumeration import AllPublicTransportModesEnumeration
 from netex.models.codespace import Codespace
 from netex.models.codespace_ref_structure import CodespaceRefStructure
 from netex.models.codespaces_rel_structure import CodespacesRelStructure
@@ -13,6 +13,7 @@ from netex.models.entity_in_version_structure import ValidBetween
 from netex.models.entity_in_version_structure import ValidityConditionsRelStructure
 from netex.models.fare_frame import FareFrame
 from netex.models.fare_frame_ref import FareFrameRef
+from netex.models.fare_price_frame import FarePriceFrame
 from netex.models.fare_prices_in_frame_rel_structure import FarePricesInFrameRelStructure
 from netex.models.fare_product_ref import FareProductRef
 from netex.models.fare_products_in_frame_rel_structure import FareProductsInFrameRelStructure
@@ -31,6 +32,7 @@ from netex.models.group_ticket_ref import GroupTicketRef
 from netex.models.interchanging import Interchanging
 from netex.models.logical_operation_enumeration import LogicalOperationEnumeration
 from netex.models.multilingual_string import MultilingualString
+from netex.models.name_of_class import NameOfClass
 from netex.models.network_frame_topic_structure import NetworkFrameTopicStructure
 from netex.models.operator import Operator
 from netex.models.operator_ref import OperatorRef
@@ -67,7 +69,7 @@ from netex.models.type_of_tariff_ref import TypeOfTariffRef
 from netex.models.type_of_travel_document import TypeOfTravelDocument
 from netex.models.type_of_travel_document_ref import TypeOfTravelDocumentRef
 from netex.models.types_of_value_in_frame_rel_structure import TypesOfValueInFrameRelStructure
-from netex.models.types_of_value_structure import TypesOfValueStructure
+from netex.models.types_of_value_rel_structure import TypesOfValueRelStructure
 from netex.models.usage_parameters_rel_structure import UsageParametersRelStructure
 from netex.models.user_profile import UserProfile
 from netex.models.user_profile_ref import UserProfileRef
@@ -76,7 +78,6 @@ from netex.models.validable_element_ref import ValidableElementRef
 from netex.models.validable_elements_rel_structure import ValidableElementsRelStructure
 from netex.models.validity_parameters_rel_structure import ValidityParametersRelStructure
 from netex.models.value_set import ValueSet
-from netex.models.vehicle_mode_enumeration import VehicleModeEnumeration
 from netex.models.version_frame_defaults_structure import VersionFrameDefaultsStructure
 from netex.models.version_frame_refs_rel_structure import VersionFrameRefsRelStructure
 from xsdata.models.datatype import XmlDateTime
@@ -97,7 +98,7 @@ obj = PublicationDelivery(
             network_frame_topic=[
                 NetworkFrameTopicStructure(
                     choice=NetworkFrameTopicStructure.SelectionValidityConditions(
-                        validity_condition=[
+                        validity_condition_dummy=[
                             AvailabilityCondition(
                                 id='mybus:range',
                                 version='any',
@@ -117,7 +118,9 @@ obj = PublicationDelivery(
     ),
     publication_refresh_interval=XmlDuration("P1M"),
     description=MultilingualString(
-        value='Example  of simple point to point fares'
+        content=[
+            'Example  of simple point to point fares',
+        ]
     ),
     data_objects=DataObjectsRelStructure(
         choice=[
@@ -140,13 +143,21 @@ obj = PublicationDelivery(
                             id='mybus',
                             xmlns='mybus',
                             xmlns_url='http://www.mybuses.eu/stuff',
-                            description='My buses'
+                            description=MultilingualString(
+                                content=[
+                                    'My buses',
+                                ]
+                            )
                         ),
                         Codespace(
                             id='myfares',
                             xmlns='myfares',
-                            xmlns_url='http://www.myfares,com/fares',
-                            description='Fare data'
+                            xmlns_url='http://www.myfares.com/fares',
+                            description=MultilingualString(
+                                content=[
+                                    'Fare data',
+                                ]
+                            )
                         ),
                     ]
                 ),
@@ -177,7 +188,9 @@ obj = PublicationDelivery(
                                         id='myfares:Flat',
                                         version='1.0',
                                         name=MultilingualString(
-                                            value='Flat  tariff'
+                                            content=[
+                                                'Flat  tariff',
+                                            ]
                                         ),
                                         choice=OperatorRef(
                                             value='',
@@ -195,9 +208,8 @@ obj = PublicationDelivery(
                                                     id='myfares:Flat@access',
                                                     version='1.0',
                                                     validity_parameter_assignments_or_generic_parameter_assignment_or_generic_parameter_assignment_in_context=GenericParameterAssignment(
-                                                        id='myfares:Flat@access',
+                                                        id='myfares:Flat@access-1',
                                                         version='1.0',
-                                                        order=1,
                                                         type_of_access_right_assignment_ref=TypeOfAccessRightAssignmentRef(
                                                             value='',
                                                             version='ntx:v1.0',
@@ -207,7 +219,7 @@ obj = PublicationDelivery(
                                                         validity_parameters=ValidityParametersRelStructure(
                                                             vehicle_modes_or_transport_modes=[
                                                                 [
-                                                                    VehicleModeEnumeration.METRO,
+                                                                    AllPublicTransportModesEnumeration.METRO,
                                                                 ],
                                                             ],
                                                             choice=[
@@ -224,12 +236,13 @@ obj = PublicationDelivery(
                                                     id='myfares:Flat@eligibility',
                                                     version='1.0',
                                                     name=MultilingualString(
-                                                        value='Eligible user types'
+                                                        content=[
+                                                            'Eligible user types',
+                                                        ]
                                                     ),
                                                     validity_parameter_assignments_or_generic_parameter_assignment_or_generic_parameter_assignment_in_context=GenericParameterAssignment(
-                                                        id='myfares:Flat@eligibility',
+                                                        id='myfares:Flat@eligibility-1',
                                                         version='1.0',
-                                                        order=1,
                                                         type_of_access_right_assignment_ref=TypeOfAccessRightAssignmentRef(
                                                             value='',
                                                             version='ntx:v1.0',
@@ -242,7 +255,9 @@ obj = PublicationDelivery(
                                                                     id='myfares:adult',
                                                                     version='any',
                                                                     name=MultilingualString(
-                                                                        value='Child Fare'
+                                                                        content=[
+                                                                            'Child Fare',
+                                                                        ]
                                                                     ),
                                                                     minimum_age=17
                                                                 ),
@@ -250,7 +265,9 @@ obj = PublicationDelivery(
                                                                     id='myfares:child',
                                                                     version='any',
                                                                     name=MultilingualString(
-                                                                        value='Child Fare'
+                                                                        content=[
+                                                                            'Child Fare',
+                                                                        ]
                                                                     ),
                                                                     maximum_age=16
                                                                 ),
@@ -258,7 +275,9 @@ obj = PublicationDelivery(
                                                                     id='myfares:group',
                                                                     version='any',
                                                                     name=MultilingualString(
-                                                                        value='Group Fare - 10 or more people'
+                                                                        content=[
+                                                                            'Group Fare - 10 or more people',
+                                                                        ]
                                                                     ),
                                                                     minimum_number_of_persons=10
                                                                 ),
@@ -270,15 +289,18 @@ obj = PublicationDelivery(
                                                     id='myfares:Flat@conditions_of_travel@single',
                                                     version='1.0',
                                                     name=MultilingualString(
-                                                        value='Conditions of travel'
+                                                        content=[
+                                                            'Conditions of travel',
+                                                        ]
                                                     ),
                                                     validity_parameter_assignments_or_generic_parameter_assignment_or_generic_parameter_assignment_in_context=GenericParameterAssignment(
-                                                        id='myfares:Flat@conditions_of_travel@single',
+                                                        id='myfares:Flat@conditions_of_travel@single-1',
                                                         version='1.0',
                                                         name=MultilingualString(
-                                                            value='Conditions of travel'
+                                                            content=[
+                                                                'Conditions of travel',
+                                                            ]
                                                         ),
-                                                        order=1,
                                                         type_of_access_right_assignment_ref=TypeOfAccessRightAssignmentRef(
                                                             value='',
                                                             version='ntx:v1.0',
@@ -291,7 +313,9 @@ obj = PublicationDelivery(
                                                                     id='myfares:Flat@conditions_of_travel@single@trip',
                                                                     version='any',
                                                                     name=MultilingualString(
-                                                                        value='Single'
+                                                                        content=[
+                                                                            'Single',
+                                                                        ]
                                                                     ),
                                                                     trip_type=RoundTripTypeEnumeration.SINGLE
                                                                 ),
@@ -305,8 +329,8 @@ obj = PublicationDelivery(
                                                                     id='myfares:Flat@conditions_of_travel@single@interchanging',
                                                                     version='1.0',
                                                                     can_interchange=True,
-                                                                    from_mode=AllVehicleModesOfTransportEnumeration.METRO,
-                                                                    to_mode=AllVehicleModesOfTransportEnumeration.METRO,
+                                                                    from_mode=AllPublicTransportModesEnumeration.METRO,
+                                                                    to_mode=AllPublicTransportModesEnumeration.METRO,
                                                                     can_break_journey=False
                                                                 ),
                                                             ]
@@ -317,15 +341,18 @@ obj = PublicationDelivery(
                                                     id='myfares:Flat@conditions_of_travel@outbound',
                                                     version='1.0',
                                                     name=MultilingualString(
-                                                        value='Conditions of travel'
+                                                        content=[
+                                                            'Conditions of travel',
+                                                        ]
                                                     ),
                                                     validity_parameter_assignments_or_generic_parameter_assignment_or_generic_parameter_assignment_in_context=GenericParameterAssignment(
-                                                        id='myfares:Flat@conditions_of_travel@outbound',
+                                                        id='myfares:Flat@conditions_of_travel@outbound-1',
                                                         version='1.0',
                                                         name=MultilingualString(
-                                                            value='Conditions of travel'
+                                                            content=[
+                                                                'Conditions of travel',
+                                                            ]
                                                         ),
-                                                        order=1,
                                                         type_of_access_right_assignment_ref=TypeOfAccessRightAssignmentRef(
                                                             value='',
                                                             version='ntx:v1.0',
@@ -338,7 +365,9 @@ obj = PublicationDelivery(
                                                                     id='myfares:Flat@conditions_of_travel@outbound@trip',
                                                                     version='any',
                                                                     name=MultilingualString(
-                                                                        value='Outbound'
+                                                                        content=[
+                                                                            'Outbound',
+                                                                        ]
                                                                     ),
                                                                     trip_type=RoundTripTypeEnumeration.SINGLE
                                                                 ),
@@ -362,15 +391,18 @@ obj = PublicationDelivery(
                                                     id='myfares:Flat@conditions_of_travel@inbound',
                                                     version='1.0',
                                                     name=MultilingualString(
-                                                        value='Conditions of travel'
+                                                        content=[
+                                                            'Conditions of travel',
+                                                        ]
                                                     ),
                                                     validity_parameter_assignments_or_generic_parameter_assignment_or_generic_parameter_assignment_in_context=GenericParameterAssignment(
-                                                        id='myfares:Flat@conditions_of_travel@inbound',
+                                                        id='myfares:Flat@conditions_of_travel@inbound-1',
                                                         version='1.0',
                                                         name=MultilingualString(
-                                                            value='Conditions of travel'
+                                                            content=[
+                                                                'Conditions of travel',
+                                                            ]
                                                         ),
-                                                        order=1,
                                                         type_of_access_right_assignment_ref=TypeOfAccessRightAssignmentRef(
                                                             value='',
                                                             version='ntx:v1.0',
@@ -383,7 +415,9 @@ obj = PublicationDelivery(
                                                                     id='myfares:Flat@conditions_of_travel@inbound@trip',
                                                                     version='any',
                                                                     name=MultilingualString(
-                                                                        value='Return'
+                                                                        content=[
+                                                                            'Return',
+                                                                        ]
                                                                     ),
                                                                     trip_type=RoundTripTypeEnumeration.RETURN_ONLY
                                                                 ),
@@ -418,19 +452,21 @@ obj = PublicationDelivery(
                                 ]
                             ),
                             fare_products=FareProductsInFrameRelStructure(
-                                fare_product=[
+                                fare_product_dummy=[
                                     PreassignedFareProduct(
                                         id='myfares:Single_trip',
                                         version='1.0',
                                         name=MultilingualString(
-                                            value='Adult  Standard Flat  fare  - One way '
+                                            content=[
+                                                'Adult  Standard Flat  fare  - One way ',
+                                            ]
                                         ),
                                         type_of_fare_product_ref_or_types_of_fare_product=TypeOfFareProductRef(
                                             value='',
                                             version='ntx:v1.0',
                                             ref='ntx:trip'
                                         ),
-                                        organisation_ref_or_other_organisation_ref_or_transport_organisation_ref=OperatorRef(
+                                        organisation_ref_dummy_or_other_organisation_ref_or_transport_organisation_ref=OperatorRef(
                                             value='',
                                             version='any',
                                             ref='mybus:DTA'
@@ -441,7 +477,9 @@ obj = PublicationDelivery(
                                                     id='myfares:Single_trip@travel',
                                                     version='1.0',
                                                     name=MultilingualString(
-                                                        value='A metro Trip'
+                                                        content=[
+                                                            'A metro Trip',
+                                                        ]
                                                     ),
                                                     fare_structure_elements=FareStructureElementRefsRelStructure(
                                                         fare_structure_element_ref=[
@@ -468,14 +506,15 @@ obj = PublicationDelivery(
                                         access_rights_in_product=AccessRightsInProductRelStructure(
                                             access_right_in_product_ref_or_access_right_in_product=[
                                                 AccessRightInProduct(
-                                                    id='myfares:Single_trip@travel',
+                                                    id='myfares:Single_trip@travel-1',
                                                     version='1.0',
                                                     name=MultilingualString(
-                                                        value='First ride'
+                                                        content=[
+                                                            'First ride',
+                                                        ]
                                                     ),
                                                     is_first_in_sequence=True,
                                                     is_last_in_sequence=True,
-                                                    order=1,
                                                     validable_element_ref=ValidableElementRef(
                                                         value='',
                                                         version='1.0',
@@ -489,14 +528,16 @@ obj = PublicationDelivery(
                                         id='myfares:Return_trip',
                                         version='1.0',
                                         name=MultilingualString(
-                                            value='Adult  Standard Flat  fare  - One way '
+                                            content=[
+                                                'Adult  Standard Flat  fare  - One way ',
+                                            ]
                                         ),
                                         type_of_fare_product_ref_or_types_of_fare_product=TypeOfFareProductRef(
                                             value='',
                                             version='ntx:v1.0',
                                             ref='ntx:trip'
                                         ),
-                                        organisation_ref_or_other_organisation_ref_or_transport_organisation_ref=OperatorRef(
+                                        organisation_ref_dummy_or_other_organisation_ref_or_transport_organisation_ref=OperatorRef(
                                             value='',
                                             version='any',
                                             ref='mybus:DTA'
@@ -507,7 +548,9 @@ obj = PublicationDelivery(
                                                     id='myfares:Return_trip@travel@outbound',
                                                     version='1.0',
                                                     name=MultilingualString(
-                                                        value='Outbound  metro Trip'
+                                                        content=[
+                                                            'Outbound  metro Trip',
+                                                        ]
                                                     ),
                                                     fare_structure_elements=FareStructureElementRefsRelStructure(
                                                         fare_structure_element_ref=[
@@ -533,7 +576,9 @@ obj = PublicationDelivery(
                                                     id='myfares:Return_trip@travel@inbound',
                                                     version='1.0',
                                                     name=MultilingualString(
-                                                        value='Return metro Trip'
+                                                        content=[
+                                                            'Return metro Trip',
+                                                        ]
                                                     ),
                                                     fare_structure_elements=FareStructureElementRefsRelStructure(
                                                         fare_structure_element_ref=[
@@ -560,14 +605,15 @@ obj = PublicationDelivery(
                                         access_rights_in_product=AccessRightsInProductRelStructure(
                                             access_right_in_product_ref_or_access_right_in_product=[
                                                 AccessRightInProduct(
-                                                    id='myfares:Return_trip@travel',
+                                                    id='myfares:Return_trip@travel-1',
                                                     version='1.0',
                                                     name=MultilingualString(
-                                                        value='Outbound  trip'
+                                                        content=[
+                                                            'Outbound  trip',
+                                                        ]
                                                     ),
                                                     is_first_in_sequence=False,
                                                     is_last_in_sequence=True,
-                                                    order=1,
                                                     validable_element_ref=ValidableElementRef(
                                                         value='',
                                                         version='1.0',
@@ -575,14 +621,15 @@ obj = PublicationDelivery(
                                                     )
                                                 ),
                                                 AccessRightInProduct(
-                                                    id='myfares:Return_trip@travel',
+                                                    id='myfares:Return_trip@travel-2',
                                                     version='1.0',
                                                     name=MultilingualString(
-                                                        value='Return tripe'
+                                                        content=[
+                                                            'Return tripe',
+                                                        ]
                                                     ),
                                                     is_first_in_sequence=False,
                                                     is_last_in_sequence=True,
-                                                    order=2,
                                                     validable_element_ref=ValidableElementRef(
                                                         value='',
                                                         version='1.0',
@@ -600,14 +647,15 @@ obj = PublicationDelivery(
                                         id='myfares:Single_trip-SOP@p-ticket@individual',
                                         version='1.0',
                                         name=MultilingualString(
-                                            value='Individual Single, Paper Ticket '
+                                            content=[
+                                                'Individual Single, Paper Ticket ',
+                                            ]
                                         ),
                                         validity_parameter_assignments=GenericParameterAssignmentsRelStructure(
                                             generic_parameter_assignment_or_generic_parameter_assignment_in_context=[
                                                 GenericParameterAssignment(
-                                                    id='myfares:Single_trip-SOP@p-ticket@individual',
+                                                    id='myfares:Single_trip-SOP@p-ticket@individual-1',
                                                     version='1.0',
-                                                    order=1,
                                                     type_of_access_right_assignment_ref=TypeOfAccessRightAssignmentRef(
                                                         value='',
                                                         version='ntx:v1.0',
@@ -634,7 +682,7 @@ obj = PublicationDelivery(
                                         sales_offer_package_elements=SalesOfferPackageElementsRelStructure(
                                             sales_offer_package_element_ref_or_sales_offer_package_element=[
                                                 SalesOfferPackageElement(
-                                                    id='myfares:Single_trip-SOP@p-ticket@individual',
+                                                    id='myfares:Single_trip-SOP@p-ticket@individual-1',
                                                     version='1.0',
                                                     type_of_travel_document_ref=TypeOfTravelDocumentRef(
                                                         value='',
@@ -645,8 +693,7 @@ obj = PublicationDelivery(
                                                         value='',
                                                         version='1.0',
                                                         ref='myfares:Single_trip'
-                                                    ),
-                                                    order=1
+                                                    )
                                                 ),
                                             ]
                                         )
@@ -655,14 +702,15 @@ obj = PublicationDelivery(
                                         id='myfares:Return_trip-SOP@p-ticket@individual',
                                         version='1.0',
                                         name=MultilingualString(
-                                            value='Individual Return, Paper Ticket '
+                                            content=[
+                                                'Individual Return, Paper Ticket ',
+                                            ]
                                         ),
                                         validity_parameter_assignments=GenericParameterAssignmentsRelStructure(
                                             generic_parameter_assignment_or_generic_parameter_assignment_in_context=[
                                                 GenericParameterAssignment(
-                                                    id='myfares:Return_trip-SOP@p-ticket@individual',
+                                                    id='myfares:Return_trip-SOP@p-ticket@individual-1',
                                                     version='1.0',
-                                                    order=1,
                                                     type_of_access_right_assignment_ref=TypeOfAccessRightAssignmentRef(
                                                         value='',
                                                         version='ntx:v1.0',
@@ -689,7 +737,7 @@ obj = PublicationDelivery(
                                         sales_offer_package_elements=SalesOfferPackageElementsRelStructure(
                                             sales_offer_package_element_ref_or_sales_offer_package_element=[
                                                 SalesOfferPackageElement(
-                                                    id='myfares:Return_trip-SOP@p-ticket@individual',
+                                                    id='myfares:Return_trip-SOP@p-ticket@individual-1',
                                                     version='1.0',
                                                     type_of_travel_document_ref=TypeOfTravelDocumentRef(
                                                         value='',
@@ -700,8 +748,7 @@ obj = PublicationDelivery(
                                                         value='',
                                                         version='1.0',
                                                         ref='myfares:Return_trip'
-                                                    ),
-                                                    order=1
+                                                    )
                                                 ),
                                             ]
                                         )
@@ -710,14 +757,15 @@ obj = PublicationDelivery(
                                         id='myfares:Single_trip-SOP@p-ticket@group',
                                         version='1.0',
                                         name=MultilingualString(
-                                            value='Group Single, Paper Ticket '
+                                            content=[
+                                                'Group Single, Paper Ticket ',
+                                            ]
                                         ),
                                         validity_parameter_assignments=GenericParameterAssignmentsRelStructure(
                                             generic_parameter_assignment_or_generic_parameter_assignment_in_context=[
                                                 GenericParameterAssignment(
-                                                    id='myfares:Single_trip-SOP@p-ticket@group',
+                                                    id='myfares:Single_trip-SOP@p-ticket@group-1',
                                                     version='1.0',
-                                                    order=1,
                                                     type_of_access_right_assignment_ref=TypeOfAccessRightAssignmentRef(
                                                         value='',
                                                         version='ntx:v1.0',
@@ -739,7 +787,7 @@ obj = PublicationDelivery(
                                         sales_offer_package_elements=SalesOfferPackageElementsRelStructure(
                                             sales_offer_package_element_ref_or_sales_offer_package_element=[
                                                 SalesOfferPackageElement(
-                                                    id='myfares:Single_trip-SOP@p-tickett@group',
+                                                    id='myfares:Single_trip-SOP@p-tickett@group-1',
                                                     version='1.0',
                                                     type_of_travel_document_ref=TypeOfTravelDocumentRef(
                                                         value='',
@@ -750,8 +798,7 @@ obj = PublicationDelivery(
                                                         value='',
                                                         version='1.0',
                                                         ref='myfares:Single_trip'
-                                                    ),
-                                                    order=1
+                                                    )
                                                 ),
                                             ]
                                         )
@@ -760,14 +807,15 @@ obj = PublicationDelivery(
                                         id='myfares:Return_trip-SOP@p-ticket@group',
                                         version='1.0',
                                         name=MultilingualString(
-                                            value='Group Return , Paper Ticket '
+                                            content=[
+                                                'Group Return , Paper Ticket ',
+                                            ]
                                         ),
                                         validity_parameter_assignments=GenericParameterAssignmentsRelStructure(
                                             generic_parameter_assignment_or_generic_parameter_assignment_in_context=[
                                                 GenericParameterAssignment(
-                                                    id='myfares:Return_trip-SOP@p-ticket@group',
+                                                    id='myfares:Return_trip-SOP@p-ticket@group-1',
                                                     version='1.0',
-                                                    order=1,
                                                     type_of_access_right_assignment_ref=TypeOfAccessRightAssignmentRef(
                                                         value='',
                                                         version='ntx:v1.0',
@@ -789,7 +837,7 @@ obj = PublicationDelivery(
                                         sales_offer_package_elements=SalesOfferPackageElementsRelStructure(
                                             sales_offer_package_element_ref_or_sales_offer_package_element=[
                                                 SalesOfferPackageElement(
-                                                    id='myfares:Return_trip-SOP@p-ticket@group',
+                                                    id='myfares:Return_trip-SOP@p-ticket@group-1',
                                                     version='1.0',
                                                     type_of_travel_document_ref=TypeOfTravelDocumentRef(
                                                         value='',
@@ -800,8 +848,7 @@ obj = PublicationDelivery(
                                                         value='',
                                                         version='1.0',
                                                         ref='myfares:Return_trip'
-                                                    ),
-                                                    order=1
+                                                    )
                                                 ),
                                             ]
                                         )
@@ -809,7 +856,7 @@ obj = PublicationDelivery(
                                 ]
                             )
                         ),
-                        FareFrame(
+                        FarePriceFrame(
                             id='myfares:DTA@Flat@prices',
                             version='1.0',
                             prerequisites=VersionFrameRefsRelStructure(
@@ -825,7 +872,7 @@ obj = PublicationDelivery(
                                 id='myfares:Flat@prices',
                                 version='1.0',
                                 pricing_rules=PricingRulesRelStructure(
-                                    pricing_rule=[
+                                    pricing_rule_dummy=[
                                         DiscountingRule(
                                             id='myfares:group_discount',
                                             version='any',
@@ -840,15 +887,19 @@ obj = PublicationDelivery(
                                         id='myfares:Flat',
                                         version='1.0',
                                         name=MultilingualString(
-                                            value='Prices for Flat  Fare Products'
+                                            content=[
+                                                'Prices for Flat  Fare Products',
+                                            ]
                                         ),
                                         members=FarePricesRelStructure(
-                                            fare_price_ref_or_cell_ref_or_fare_price=[
+                                            fare_price_ref_or_cell_ref_dummy_or_fare_price_dummy=[
                                                 SalesOfferPackagePrice(
                                                     id='myfares:Single_trip-SOP@p-ticket@individual',
                                                     version='1.0',
                                                     name=MultilingualString(
-                                                        value='Return fare'
+                                                        content=[
+                                                            'Return fare',
+                                                        ]
                                                     ),
                                                     amount=Decimal('1.00'),
                                                     currency='EUR',
@@ -862,7 +913,9 @@ obj = PublicationDelivery(
                                                     id='myfares:Return_trip-SOP@p-ticket@individual',
                                                     version='1.0',
                                                     name=MultilingualString(
-                                                        value='Single fare'
+                                                        content=[
+                                                            'Single fare',
+                                                        ]
                                                     ),
                                                     amount=Decimal('1.75'),
                                                     currency='EUR',
@@ -876,14 +929,16 @@ obj = PublicationDelivery(
                                                     id='Single_trip-SOP@p-ticket@group',
                                                     version='1.0',
                                                     name=MultilingualString(
-                                                        value='Group discount - all fares'
+                                                        content=[
+                                                            'Group discount - all fares',
+                                                        ]
                                                     ),
                                                     fare_price_ref=SalesOfferPackagePriceRef(
                                                         value='',
                                                         version='1.0',
                                                         ref='myfares:Single_trip-SOP@p-ticket@individual'
                                                     ),
-                                                    discounting_rule_ref_or_pricing_rule_ref_or_pricing_rule=DiscountingRuleRef(
+                                                    discounting_rule_ref_or_pricing_rule_ref_or_pricing_rule_dummy=DiscountingRuleRef(
                                                         value='',
                                                         version='any',
                                                         ref='myfares:group_discount'
@@ -898,14 +953,16 @@ obj = PublicationDelivery(
                                                     id='Return_trip-SOP@p-ticket@group',
                                                     version='1.0',
                                                     name=MultilingualString(
-                                                        value='Group discount - all fares'
+                                                        content=[
+                                                            'Group discount - all fares',
+                                                        ]
                                                     ),
                                                     fare_price_ref=SalesOfferPackagePriceRef(
                                                         value='',
                                                         version='1.0',
                                                         ref='myfares:Return_trip-SOP@p-ticket@individual'
                                                     ),
-                                                    discounting_rule_ref_or_pricing_rule_ref_or_pricing_rule=DiscountingRuleRef(
+                                                    discounting_rule_ref_or_pricing_rule_ref_or_pricing_rule_dummy=DiscountingRuleRef(
                                                         value='',
                                                         version='any',
                                                         ref='myfares:group_discount'
@@ -926,7 +983,9 @@ obj = PublicationDelivery(
                             id='mybus:DTA@Common_Resources',
                             version='1.0',
                             name=MultilingualString(
-                                value='Common Resources'
+                                content=[
+                                    'Common Resources',
+                                ]
                             ),
                             codespaces=CodespacesRelStructure(
                                 codespace_ref_or_codespace=[
@@ -934,7 +993,11 @@ obj = PublicationDelivery(
                                         id='ntx',
                                         xmlns='ntx',
                                         xmlns_url='http://netex.org.uk/',
-                                        description='Netex built in value'
+                                        description=MultilingualString(
+                                            content=[
+                                                'Netex built in value',
+                                            ]
+                                        )
                                     ),
                                 ]
                             ),
@@ -944,227 +1007,285 @@ obj = PublicationDelivery(
                                         id='ntx:Types_of_Tariff',
                                         version='ntx:v1.0',
                                         name=MultilingualString(
-                                            value='Types of Tariff'
+                                            content=[
+                                                'Types of Tariff',
+                                            ]
                                         ),
-                                        values=TypesOfValueStructure(
+                                        values=TypesOfValueRelStructure(
                                             type_of_value_or_type_of_entity=[
                                                 TypeOfTariff(
                                                     id='ntx:Distance_kilometers',
                                                     version='ntx:v1.0',
                                                     name=MultilingualString(
-                                                        value='Kilometer Distance Kilometers'
+                                                        content=[
+                                                            'Kilometer Distance Kilometers',
+                                                        ]
                                                     )
                                                 ),
                                                 TypeOfTariff(
                                                     id='ntx:flat',
                                                     version='ntx:v1.0',
                                                     name=MultilingualString(
-                                                        value='Flat'
+                                                        content=[
+                                                            'Flat',
+                                                        ]
                                                     )
                                                 ),
                                                 TypeOfTariff(
                                                     id='ntx:point_to_point',
                                                     version='ntx:v1.0',
                                                     name=MultilingualString(
-                                                        value='Point to point'
+                                                        content=[
+                                                            'Point to point',
+                                                        ]
                                                     )
                                                 ),
                                                 TypeOfTariff(
                                                     id='ntx:zone_to_zone',
                                                     version='ntx:v1.0',
                                                     name=MultilingualString(
-                                                        value='Zone to Zone'
+                                                        content=[
+                                                            'Zone to Zone',
+                                                        ]
                                                     )
                                                 ),
                                                 TypeOfTariff(
                                                     id='ntx:zonal',
                                                     version='ntx:v1.0',
                                                     name=MultilingualString(
-                                                        value='Zonal'
+                                                        content=[
+                                                            'Zonal',
+                                                        ]
                                                     )
                                                 ),
                                                 TypeOfTariff(
                                                     id='ntx:unit_distance',
                                                     version='ntx:v1.0',
                                                     name=MultilingualString(
-                                                        value='Unit distance (count of stops, sections, zones)'
+                                                        content=[
+                                                            'Unit distance (count of stops, sections, zones)',
+                                                        ]
                                                     )
                                                 ),
                                                 TypeOfTariff(
                                                     id='ntx:section',
                                                     version='ntx:v1.0',
                                                     name=MultilingualString(
-                                                        value='Section'
+                                                        content=[
+                                                            'Section',
+                                                        ]
                                                     )
                                                 ),
                                                 TypeOfTariff(
                                                     id='ntx:banded',
                                                     version='ntx:v1.0',
                                                     name=MultilingualString(
-                                                        value='Section'
+                                                        content=[
+                                                            'Section',
+                                                        ]
                                                     )
                                                 ),
                                                 TypeOfTariff(
                                                     id='ntx:stored_value',
                                                     version='ntx:v1.0',
                                                     name=MultilingualString(
-                                                        value='Stored value'
+                                                        content=[
+                                                            'Stored value',
+                                                        ]
                                                     )
                                                 ),
                                                 TypeOfTariff(
                                                     id='ntx:discount',
                                                     version='ntx:v1.0',
                                                     name=MultilingualString(
-                                                        value='Discount value'
+                                                        content=[
+                                                            'Discount value',
+                                                        ]
                                                     )
                                                 ),
                                                 TypeOfTariff(
                                                     id='ntx:multitrip',
                                                     version='ntx:v1.0',
                                                     name=MultilingualString(
-                                                        value='Multitrip carnet'
+                                                        content=[
+                                                            'Multitrip carnet',
+                                                        ]
                                                     )
                                                 ),
                                                 TypeOfTariff(
                                                     id='ntx:identity_card',
                                                     version='ntx:v1.0',
                                                     name=MultilingualString(
-                                                        value='SIdentity'
+                                                        content=[
+                                                            'SIdentity',
+                                                        ]
                                                     )
                                                 ),
                                             ]
                                         ),
-                                        class_of_values='TypeOfTariff'
+                                        class_of_values=NameOfClass.TYPE_OF_TARIFF
                                     ),
                                     ValueSet(
                                         id='ntx:Types_of_FareProduct',
                                         version='ntx:v1.0',
                                         name=MultilingualString(
-                                            value='Types of Fare Product'
+                                            content=[
+                                                'Types of Fare Product',
+                                            ]
                                         ),
-                                        values=TypesOfValueStructure(
+                                        values=TypesOfValueRelStructure(
                                             type_of_value_or_type_of_entity=[
                                                 TypeOfFareProduct(
                                                     id='ntx:trip',
                                                     version='ntx:v1.0',
                                                     name=MultilingualString(
-                                                        value='Trip product'
+                                                        content=[
+                                                            'Trip product',
+                                                        ]
                                                     )
                                                 ),
                                                 TypeOfFareProduct(
                                                     id='ntx:multi_trip',
                                                     version='ntx:v1.0',
                                                     name=MultilingualString(
-                                                        value='Multitrip / carnet  product'
+                                                        content=[
+                                                            'Multitrip / carnet  product',
+                                                        ]
                                                     )
                                                 ),
                                                 TypeOfFareProduct(
                                                     id='ntx:period_pass',
                                                     version='ntx:v1.0',
                                                     name=MultilingualString(
-                                                        value='Peroid pass product'
+                                                        content=[
+                                                            'Peroid pass product',
+                                                        ]
                                                     )
                                                 ),
                                                 TypeOfFareProduct(
                                                     id='ntx:day_pass',
                                                     version='ntx:v1.0',
                                                     name=MultilingualString(
-                                                        value='Day pass product'
+                                                        content=[
+                                                            'Day pass product',
+                                                        ]
                                                     )
                                                 ),
                                                 TypeOfFareProduct(
                                                     id='ntx:discount_card',
                                                     version='ntx:v1.0',
                                                     name=MultilingualString(
-                                                        value='Discount  product'
+                                                        content=[
+                                                            'Discount  product',
+                                                        ]
                                                     )
                                                 ),
                                             ]
                                         ),
-                                        class_of_values='TypeOfFareProduct'
+                                        class_of_values=NameOfClass.TYPE_OF_FARE_PRODUCT
                                     ),
                                     ValueSet(
                                         id='myfares:Types_of_TravelDocument',
                                         version='any',
                                         name=MultilingualString(
-                                            value='Types of Travel document'
+                                            content=[
+                                                'Types of Travel document',
+                                            ]
                                         ),
-                                        values=TypesOfValueStructure(
+                                        values=TypesOfValueRelStructure(
                                             type_of_value_or_type_of_entity=[
                                                 TypeOfTravelDocument(
                                                     id='myfares:mobile_app',
                                                     version='any',
                                                     name=MultilingualString(
-                                                        value='Mobile Electronic'
+                                                        content=[
+                                                            'Mobile Electronic',
+                                                        ]
                                                     )
                                                 ),
                                                 TypeOfTravelDocument(
                                                     id='myfares:paper_ticket',
                                                     version='any',
                                                     name=MultilingualString(
-                                                        value='Printed ticket'
+                                                        content=[
+                                                            'Printed ticket',
+                                                        ]
                                                     )
                                                 ),
                                             ]
                                         ),
-                                        class_of_values='TypeOfTravelDocument'
+                                        class_of_values=NameOfClass.TYPE_OF_TRAVEL_DOCUMENT
                                     ),
                                     ValueSet(
                                         id='ntx:Types_of_AccessRightAssignment',
                                         version='ntx:v1.0',
                                         name=MultilingualString(
-                                            value='Types of Access Right Assignment'
+                                            content=[
+                                                'Types of Access Right Assignment',
+                                            ]
                                         ),
-                                        values=TypesOfValueStructure(
+                                        values=TypesOfValueRelStructure(
                                             type_of_value_or_type_of_entity=[
                                                 TypeOfAccessRightAssignment(
                                                     id='ntx:eligible',
                                                     version='ntx:v1.0',
                                                     name=MultilingualString(
-                                                        value='Eligible for a product or discount'
+                                                        content=[
+                                                            'Eligible for a product or discount',
+                                                        ]
                                                     )
                                                 ),
                                                 TypeOfAccessRightAssignment(
                                                     id='ntx:can_access',
                                                     version='ntx:v1.0',
                                                     name=MultilingualString(
-                                                        value='Grants access rights to use or travel on a network'
+                                                        content=[
+                                                            'Grants access rights to use or travel on a network',
+                                                        ]
                                                     )
                                                 ),
                                                 TypeOfAccessRightAssignment(
                                                     id='ntx:can_access_when',
                                                     version='ntx:v1.0',
                                                     name=MultilingualString(
-                                                        value='Grants access rights to use or travel within a given period'
+                                                        content=[
+                                                            'Grants access rights to use or travel within a given period',
+                                                        ]
                                                     )
                                                 ),
                                                 TypeOfAccessRightAssignment(
                                                     id='ntx:can_purchase_when',
                                                     version='ntx:v1.0',
                                                     name=MultilingualString(
-                                                        value='Specified conditiosn on when a product can eb purchased'
+                                                        content=[
+                                                            'Specified conditiosn on when a product can eb purchased',
+                                                        ]
                                                     )
                                                 ),
                                                 TypeOfAccessRightAssignment(
                                                     id='ntx:condition_of_use',
                                                     version='ntx:v1.0',
                                                     name=MultilingualString(
-                                                        value='Defines a condition or restriction on use'
+                                                        content=[
+                                                            'Defines a condition or restriction on use',
+                                                        ]
                                                     )
                                                 ),
                                             ]
                                         ),
-                                        class_of_values='TypeOfAccessRightAssignment'
+                                        class_of_values=NameOfClass.TYPE_OF_ACCESS_RIGHT_ASSIGNMENT
                                     ),
                                 ]
                             ),
                             organisations=OrganisationsInFrameRelStructure(
-                                organisation_or_transport_organisation=[
+                                organisation_dummy_or_transport_organisation_dummy=[
                                     Operator(
                                         id='mybus:DTA',
                                         version='any',
                                         name=MultilingualString(
-                                            value='Demo Transit Authority'
+                                            content=[
+                                                'Demo Transit Authority',
+                                            ]
                                         )
                                     ),
                                 ]

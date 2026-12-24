@@ -18,6 +18,7 @@ from netex.models.entity_in_version_structure import ValidBetween
 from netex.models.entity_in_version_structure import ValidityConditionsRelStructure
 from netex.models.fare_frame import FareFrame
 from netex.models.fare_frame_ref import FareFrameRef
+from netex.models.fare_price_frame import FarePriceFrame
 from netex.models.fare_price_versioned_child_structure import FarePriceVersionedChildStructure
 from netex.models.fare_product_ref import FareProductRef
 from netex.models.fare_products_in_frame_rel_structure import FareProductsInFrameRelStructure
@@ -42,6 +43,7 @@ from netex.models.group_ticket_ref import GroupTicketRef
 from netex.models.interchanging import Interchanging
 from netex.models.logical_operation_enumeration import LogicalOperationEnumeration
 from netex.models.multilingual_string import MultilingualString
+from netex.models.name_of_class import NameOfClass
 from netex.models.network import Network
 from netex.models.network_frame_topic_structure import NetworkFrameTopicStructure
 from netex.models.operator import Operator
@@ -87,7 +89,7 @@ from netex.models.type_of_tariff_ref import TypeOfTariffRef
 from netex.models.type_of_travel_document import TypeOfTravelDocument
 from netex.models.type_of_travel_document_ref import TypeOfTravelDocumentRef
 from netex.models.types_of_value_in_frame_rel_structure import TypesOfValueInFrameRelStructure
-from netex.models.types_of_value_structure import TypesOfValueStructure
+from netex.models.types_of_value_rel_structure import TypesOfValueRelStructure
 from netex.models.usage_parameters_rel_structure import UsageParametersRelStructure
 from netex.models.user_profile import UserProfile
 from netex.models.user_profile_ref import UserProfileRef
@@ -118,7 +120,7 @@ obj = PublicationDelivery(
             network_frame_topic=[
                 NetworkFrameTopicStructure(
                     choice=NetworkFrameTopicStructure.SelectionValidityConditions(
-                        validity_condition=[
+                        validity_condition_dummy=[
                             AvailabilityCondition(
                                 id='hde:range',
                                 version='any',
@@ -138,7 +140,9 @@ obj = PublicationDelivery(
     ),
     publication_refresh_interval=XmlDuration("P1M"),
     description=MultilingualString(
-        value='Example  of simple point to point fares'
+        content=[
+            'Example  of simple point to point fares',
+        ]
     ),
     data_objects=DataObjectsRelStructure(
         choice=[
@@ -161,7 +165,11 @@ obj = PublicationDelivery(
                             id='cdla',
                             xmlns='cdla',
                             xmlns_url='http://cdla.com/stuff',
-                            description='My fares'
+                            description=MultilingualString(
+                                content=[
+                                    'My fares',
+                                ]
+                            )
                         ),
                     ]
                 ),
@@ -177,7 +185,9 @@ obj = PublicationDelivery(
                             id='cdla:CDLA@Multiple_packages@network',
                             version='1.0',
                             name=MultilingualString(
-                                value='Farezones  for 2012 fares '
+                                content=[
+                                    'Farezones  for 2012 fares ',
+                                ]
                             ),
                             prerequisites=VersionFrameRefsRelStructure(
                                 version_frame_ref=[
@@ -197,7 +207,7 @@ obj = PublicationDelivery(
                                     ref='mybus:CDLA'
                                 ),
                                 tariff_zones=TariffZoneRefsRelStructure(
-                                    tariff_zone_ref=[
+                                    tariff_zone_ref_dummy=[
                                         TariffZoneRef(
                                             value='',
                                             version='any',
@@ -212,15 +222,17 @@ obj = PublicationDelivery(
                                 )
                             ),
                             tariff_zones=TariffZonesInFrameRelStructure(
-                                tariff_zone=[
+                                tariff_zone_dummy=[
                                     FareZone(
                                         id='cdla:Midlands_Area',
                                         version='any',
                                         name=MultilingualString(
-                                            value='Midlands Area'
+                                            content=[
+                                                'Midlands Area',
+                                            ]
                                         ),
                                         contains=TariffZoneRefsRelStructure(
-                                            tariff_zone_ref=[
+                                            tariff_zone_ref_dummy=[
                                                 TariffZoneRef(
                                                     value='',
                                                     version='any',
@@ -283,7 +295,9 @@ obj = PublicationDelivery(
                                         id='cdla:Burton_And_Swadlincote',
                                         version='any',
                                         name=MultilingualString(
-                                            value='Burton & Swadlincote'
+                                            content=[
+                                                'Burton & Swadlincote',
+                                            ]
                                         ),
                                         parent_zone_ref=ZoneRefStructure(
                                             value='',
@@ -295,7 +309,9 @@ obj = PublicationDelivery(
                                         id='cdla:Cannock',
                                         version='any',
                                         name=MultilingualString(
-                                            value='Cannock'
+                                            content=[
+                                                'Cannock',
+                                            ]
                                         ),
                                         parent_zone_ref=ZoneRefStructure(
                                             value='',
@@ -307,7 +323,9 @@ obj = PublicationDelivery(
                                         id='cdla:Coalville',
                                         version='any',
                                         name=MultilingualString(
-                                            value='Coalville'
+                                            content=[
+                                                'Coalville',
+                                            ]
                                         ),
                                         parent_zone_ref=ZoneRefStructure(
                                             value='',
@@ -319,7 +337,9 @@ obj = PublicationDelivery(
                                         id='cdla:Derby',
                                         version='any',
                                         name=MultilingualString(
-                                            value='Derby'
+                                            content=[
+                                                'Derby',
+                                            ]
                                         ),
                                         parent_zone_ref=ZoneRefStructure(
                                             value='',
@@ -331,7 +351,9 @@ obj = PublicationDelivery(
                                         id='cdla:Leicester_City_Plus',
                                         version='any',
                                         name=MultilingualString(
-                                            value='Leicester City Plus'
+                                            content=[
+                                                'Leicester City Plus',
+                                            ]
                                         ),
                                         parent_zone_ref=ZoneRefStructure(
                                             value='',
@@ -343,7 +365,9 @@ obj = PublicationDelivery(
                                         id='cdla:Midlands',
                                         version='any',
                                         name=MultilingualString(
-                                            value='Midlands'
+                                            content=[
+                                                'Midlands',
+                                            ]
                                         ),
                                         parent_zone_ref=ZoneRefStructure(
                                             value='',
@@ -355,7 +379,9 @@ obj = PublicationDelivery(
                                         id='cdla:Shrewsbury',
                                         version='any',
                                         name=MultilingualString(
-                                            value='Shrewsbury'
+                                            content=[
+                                                'Shrewsbury',
+                                            ]
                                         ),
                                         parent_zone_ref=ZoneRefStructure(
                                             value='',
@@ -367,7 +393,9 @@ obj = PublicationDelivery(
                                         id='cdla:Stafford',
                                         version='any',
                                         name=MultilingualString(
-                                            value='Stafford'
+                                            content=[
+                                                'Stafford',
+                                            ]
                                         ),
                                         parent_zone_ref=ZoneRefStructure(
                                             value='',
@@ -379,7 +407,9 @@ obj = PublicationDelivery(
                                         id='cdla:Sutton_And_Birmingham',
                                         version='any',
                                         name=MultilingualString(
-                                            value='Sutton & Birmingham'
+                                            content=[
+                                                'Sutton & Birmingham',
+                                            ]
                                         ),
                                         parent_zone_ref=ZoneRefStructure(
                                             value='',
@@ -391,7 +421,9 @@ obj = PublicationDelivery(
                                         id='cdla:Tamworth',
                                         version='any',
                                         name=MultilingualString(
-                                            value='Tamworth'
+                                            content=[
+                                                'Tamworth',
+                                            ]
                                         ),
                                         parent_zone_ref=ZoneRefStructure(
                                             value='',
@@ -403,7 +435,9 @@ obj = PublicationDelivery(
                                         id='cdla:Telford',
                                         version='any',
                                         name=MultilingualString(
-                                            value='Telford'
+                                            content=[
+                                                'Telford',
+                                            ]
                                         ),
                                         parent_zone_ref=ZoneRefStructure(
                                             value='',
@@ -415,10 +449,12 @@ obj = PublicationDelivery(
                                         id='cdla:North_East_Area',
                                         version='any',
                                         name=MultilingualString(
-                                            value='North East Area'
+                                            content=[
+                                                'North East Area',
+                                            ]
                                         ),
                                         contains=TariffZoneRefsRelStructure(
-                                            tariff_zone_ref=[
+                                            tariff_zone_ref_dummy=[
                                                 TariffZoneRef(
                                                     value='',
                                                     version='any',
@@ -481,7 +517,9 @@ obj = PublicationDelivery(
                                         id='cdla:North_East',
                                         version='any',
                                         name=MultilingualString(
-                                            value='North East Zone'
+                                            content=[
+                                                'North East Zone',
+                                            ]
                                         ),
                                         parent_zone_ref=ZoneRefStructure(
                                             value='',
@@ -493,7 +531,9 @@ obj = PublicationDelivery(
                                         id='cdla:Ashington_Triple',
                                         version='any',
                                         name=MultilingualString(
-                                            value='Ashington Triple'
+                                            content=[
+                                                'Ashington Triple',
+                                            ]
                                         ),
                                         parent_zone_ref=ZoneRefStructure(
                                             value='',
@@ -505,7 +545,9 @@ obj = PublicationDelivery(
                                         id='cdla:Bishop_Auckland',
                                         version='any',
                                         name=MultilingualString(
-                                            value='Bishop Auckland'
+                                            content=[
+                                                'Bishop Auckland',
+                                            ]
                                         ),
                                         parent_zone_ref=ZoneRefStructure(
                                             value='',
@@ -517,7 +559,9 @@ obj = PublicationDelivery(
                                         id='cdla:Blyth_Triple',
                                         version='any',
                                         name=MultilingualString(
-                                            value='Blyth Triple'
+                                            content=[
+                                                'Blyth Triple',
+                                            ]
                                         ),
                                         parent_zone_ref=ZoneRefStructure(
                                             value='',
@@ -529,7 +573,9 @@ obj = PublicationDelivery(
                                         id='cdla:Blyth_plus_Ashington_Triple',
                                         version='any',
                                         name=MultilingualString(
-                                            value='Blyth plus Ashington Triple'
+                                            content=[
+                                                'Blyth plus Ashington Triple',
+                                            ]
                                         ),
                                         parent_zone_ref=ZoneRefStructure(
                                             value='',
@@ -541,7 +587,9 @@ obj = PublicationDelivery(
                                         id='cdla:Blyth_plus_Morpeth_Triple',
                                         version='any',
                                         name=MultilingualString(
-                                            value='Blyth plus Morpeth Triple'
+                                            content=[
+                                                'Blyth plus Morpeth Triple',
+                                            ]
                                         ),
                                         parent_zone_ref=ZoneRefStructure(
                                             value='',
@@ -553,7 +601,9 @@ obj = PublicationDelivery(
                                         id='cdla:Blyth_plus_TandW_Triple',
                                         version='any',
                                         name=MultilingualString(
-                                            value='Blyth plus T & W Triple'
+                                            content=[
+                                                'Blyth plus T & W Triple',
+                                            ]
                                         ),
                                         parent_zone_ref=ZoneRefStructure(
                                             value='',
@@ -565,7 +615,9 @@ obj = PublicationDelivery(
                                         id='cdla:Brandon',
                                         version='any',
                                         name=MultilingualString(
-                                            value='Brandon'
+                                            content=[
+                                                'Brandon',
+                                            ]
                                         ),
                                         parent_zone_ref=ZoneRefStructure(
                                             value='',
@@ -577,7 +629,9 @@ obj = PublicationDelivery(
                                         id='cdla:County_Durham',
                                         version='any',
                                         name=MultilingualString(
-                                            value='County Durham'
+                                            content=[
+                                                'County Durham',
+                                            ]
                                         ),
                                         parent_zone_ref=ZoneRefStructure(
                                             value='',
@@ -589,7 +643,9 @@ obj = PublicationDelivery(
                                         id='cdla:Cramlington',
                                         version='any',
                                         name=MultilingualString(
-                                            value='Cramlington'
+                                            content=[
+                                                'Cramlington',
+                                            ]
                                         ),
                                         parent_zone_ref=ZoneRefStructure(
                                             value='',
@@ -618,7 +674,9 @@ obj = PublicationDelivery(
                                         id='cdla:Time_interval@standard',
                                         version='1.0',
                                         name=MultilingualString(
-                                            value='Time interval tariff'
+                                            content=[
+                                                'Time interval tariff',
+                                            ]
                                         ),
                                         choice=OperatorRef(
                                             value='',
@@ -636,7 +694,9 @@ obj = PublicationDelivery(
                                                     id='cdla:1day',
                                                     version='1.0',
                                                     name=MultilingualString(
-                                                        value='All Day Use on day of purchase'
+                                                        content=[
+                                                            'All Day Use on day of purchase',
+                                                        ]
                                                     ),
                                                     start_time=XmlTime(6, 0, 0, 0),
                                                     end_time=XmlTime(2, 0, 0, 0),
@@ -646,7 +706,9 @@ obj = PublicationDelivery(
                                                     id='cdla:1week',
                                                     version='1.0',
                                                     name=MultilingualString(
-                                                        value='7 Days use'
+                                                        content=[
+                                                            '7 Days use',
+                                                        ]
                                                     ),
                                                     start_time=XmlTime(6, 0, 0, 0),
                                                     end_time=XmlTime(2, 0, 0, 0),
@@ -657,7 +719,9 @@ obj = PublicationDelivery(
                                                     id='cdla:4week',
                                                     version='1.0',
                                                     name=MultilingualString(
-                                                        value='7 Days use'
+                                                        content=[
+                                                            '7 Days use',
+                                                        ]
                                                     ),
                                                     start_time=XmlTime(6, 0, 0, 0),
                                                     end_time=XmlTime(2, 0, 0, 0),
@@ -668,7 +732,9 @@ obj = PublicationDelivery(
                                                     id='cdla:1year',
                                                     version='1.0',
                                                     name=MultilingualString(
-                                                        value='7 Days use'
+                                                        content=[
+                                                            '7 Days use',
+                                                        ]
                                                     ),
                                                     start_time=XmlTime(6, 0, 0, 0),
                                                     end_time=XmlTime(2, 0, 0, 0),
@@ -855,7 +921,9 @@ obj = PublicationDelivery(
                                                     id='cdla:Time_interval@standard@eligibility',
                                                     version='1.0',
                                                     name=MultilingualString(
-                                                        value='Eligible user types'
+                                                        content=[
+                                                            'Eligible user types',
+                                                        ]
                                                     ),
                                                     validity_parameter_assignments_or_generic_parameter_assignment_or_generic_parameter_assignment_in_context=GenericParameterAssignment(
                                                         id='cdla:Time_interval@eligibility',
@@ -873,7 +941,9 @@ obj = PublicationDelivery(
                                                                     id='cdla:adult',
                                                                     version='any',
                                                                     name=MultilingualString(
-                                                                        value='Child Fare'
+                                                                        content=[
+                                                                            'Child Fare',
+                                                                        ]
                                                                     ),
                                                                     type_of_concession_ref=TypeOfConcessionRef(
                                                                         value='',
@@ -886,7 +956,9 @@ obj = PublicationDelivery(
                                                                     id='cdla:child',
                                                                     version='any',
                                                                     name=MultilingualString(
-                                                                        value='Child Fare'
+                                                                        content=[
+                                                                            'Child Fare',
+                                                                        ]
                                                                     ),
                                                                     type_of_concession_ref=TypeOfConcessionRef(
                                                                         value='',
@@ -903,13 +975,17 @@ obj = PublicationDelivery(
                                                     id='cdla:Time_interval@standard@conditions_of_travel',
                                                     version='1.0',
                                                     name=MultilingualString(
-                                                        value='Conditions of travel'
+                                                        content=[
+                                                            'Conditions of travel',
+                                                        ]
                                                     ),
                                                     validity_parameter_assignments_or_generic_parameter_assignment_or_generic_parameter_assignment_in_context=GenericParameterAssignment(
                                                         id='cdla:Time_interval@standard@conditions_of_travel',
                                                         version='1.0',
                                                         name=MultilingualString(
-                                                            value='Conditions of travel'
+                                                            content=[
+                                                                'Conditions of travel',
+                                                            ]
                                                         ),
                                                         order=1,
                                                         type_of_access_right_assignment_ref=TypeOfAccessRightAssignmentRef(
@@ -941,12 +1017,14 @@ obj = PublicationDelivery(
                                 ]
                             ),
                             fare_products=FareProductsInFrameRelStructure(
-                                fare_product=[
+                                fare_product_dummy=[
                                     PreassignedFareProduct(
                                         id='cdla:Period_pass@standard',
                                         version='1.0',
                                         name=MultilingualString(
-                                            value='Adult   Zonal  Period pass    '
+                                            content=[
+                                                'Adult   Zonal  Period pass    ',
+                                            ]
                                         ),
                                         validable_elements=ValidableElementsRelStructure(
                                             validable_element_ref_or_validable_element=[
@@ -954,7 +1032,9 @@ obj = PublicationDelivery(
                                                     id='cdla:Period_pass@standard@travel',
                                                     version='1.0',
                                                     name=MultilingualString(
-                                                        value='Single  ride'
+                                                        content=[
+                                                            'Single  ride',
+                                                        ]
                                                     ),
                                                     fare_structure_elements=FareStructureElementRefsRelStructure(
                                                         fare_structure_element_ref=[
@@ -1029,7 +1109,9 @@ obj = PublicationDelivery(
                                         id='cdla:Period_pass-SOP@mobile',
                                         version='1.0',
                                         name=MultilingualString(
-                                            value='Adult  Pass  Mobile '
+                                            content=[
+                                                'Adult  Pass  Mobile ',
+                                            ]
                                         ),
                                         distribution_assignments=DistributionAssignmentsRelStructure(
                                             distribution_assignment_ref_or_distribution_assignment=[
@@ -1074,7 +1156,9 @@ obj = PublicationDelivery(
                                         id='cdla:Period_pass-SOP@smartcard',
                                         version='1.0',
                                         name=MultilingualString(
-                                            value='Adult   Pass on smartcard  4weeks or annual   '
+                                            content=[
+                                                'Adult   Pass on smartcard  4weeks or annual   ',
+                                            ]
                                         ),
                                         validity_parameter_assignments=GenericParameterAssignmentsRelStructure(
                                             generic_parameter_assignment_or_generic_parameter_assignment_in_context=[
@@ -1189,7 +1273,9 @@ obj = PublicationDelivery(
                                         id='cdla:Time_interval@family',
                                         version='1.0',
                                         name=MultilingualString(
-                                            value='Day pass  fares - Family group ticket'
+                                            content=[
+                                                'Day pass  fares - Family group ticket',
+                                            ]
                                         ),
                                         choice=OperatorRef(
                                             value='',
@@ -1240,7 +1326,9 @@ obj = PublicationDelivery(
                                                     id='cdla:Time_interval@family@eligibility',
                                                     version='1.0',
                                                     name=MultilingualString(
-                                                        value='Eligible user types'
+                                                        content=[
+                                                            'Eligible user types',
+                                                        ]
                                                     ),
                                                     validity_parameter_assignments_or_generic_parameter_assignment_or_generic_parameter_assignment_in_context=GenericParameterAssignment(
                                                         id='cdla:Time_interval@family@eligibility',
@@ -1258,7 +1346,9 @@ obj = PublicationDelivery(
                                                                     id='cdla:family',
                                                                     version='any',
                                                                     name=MultilingualString(
-                                                                        value='Family ticket'
+                                                                        content=[
+                                                                            'Family ticket',
+                                                                        ]
                                                                     ),
                                                                     minimum_number_of_persons=2,
                                                                     maximum_number_of_persons=7,
@@ -1268,7 +1358,9 @@ obj = PublicationDelivery(
                                                                                 id='cdla:family@adult',
                                                                                 version='any',
                                                                                 name=MultilingualString(
-                                                                                    value='At least one adult'
+                                                                                    content=[
+                                                                                        'At least one adult',
+                                                                                    ]
                                                                                 ),
                                                                                 user_profile_ref=UserProfileRef(
                                                                                     value='',
@@ -1282,7 +1374,9 @@ obj = PublicationDelivery(
                                                                                 id='cdla:family@child',
                                                                                 version='any',
                                                                                 name=MultilingualString(
-                                                                                    value='Up to 5 Children'
+                                                                                    content=[
+                                                                                        'Up to 5 Children',
+                                                                                    ]
                                                                                 ),
                                                                                 user_profile_ref=UserProfileRef(
                                                                                     value='',
@@ -1305,12 +1399,14 @@ obj = PublicationDelivery(
                                 ]
                             ),
                             fare_products=FareProductsInFrameRelStructure(
-                                fare_product=[
+                                fare_product_dummy=[
                                     PreassignedFareProduct(
                                         id='cdla:Day_pass@family',
                                         version='any',
                                         name=MultilingualString(
-                                            value='Family  Day Zonal  pass'
+                                            content=[
+                                                'Family  Day Zonal  pass',
+                                            ]
                                         ),
                                         validable_elements=ValidableElementsRelStructure(
                                             validable_element_ref_or_validable_element=[
@@ -1318,7 +1414,9 @@ obj = PublicationDelivery(
                                                     id='cdla:Day_pass@standard@travel',
                                                     version='any',
                                                     name=MultilingualString(
-                                                        value='Single  ride'
+                                                        content=[
+                                                            'Single  ride',
+                                                        ]
                                                     ),
                                                     fare_structure_elements=FareStructureElementRefsRelStructure(
                                                         fare_structure_element_ref=[
@@ -1356,7 +1454,9 @@ obj = PublicationDelivery(
                                         id='cdla:Day_pass-SOP@family@mobile',
                                         version='any',
                                         name=MultilingualString(
-                                            value='Family day  Mobile '
+                                            content=[
+                                                'Family day  Mobile ',
+                                            ]
                                         ),
                                         distribution_assignments=DistributionAssignmentsRelStructure(
                                             distribution_assignment_ref_or_distribution_assignment=[
@@ -1418,7 +1518,9 @@ obj = PublicationDelivery(
                                         id='cdla:academic_year',
                                         version='1.0',
                                         name=MultilingualString(
-                                            value='Academic Year'
+                                            content=[
+                                                'Academic Year',
+                                            ]
                                         ),
                                         from_date=XmlDateTime(2011, 8, 22, 0, 0, 0, 0, 0),
                                         to_date=XmlDateTime(2011, 10, 31, 23, 59, 59, 0, 0)
@@ -1427,7 +1529,9 @@ obj = PublicationDelivery(
                                         id='cdla:academic_term@autumn',
                                         version='1.0',
                                         name=MultilingualString(
-                                            value='Autumn term'
+                                            content=[
+                                                'Autumn term',
+                                            ]
                                         ),
                                         from_date=XmlDateTime(2011, 8, 22, 0, 0, 0, 0, 0),
                                         to_date=XmlDateTime(2011, 10, 31, 23, 59, 59, 0, 0)
@@ -1436,7 +1540,9 @@ obj = PublicationDelivery(
                                         id='cdla:academic_term@spring',
                                         version='1.0',
                                         name=MultilingualString(
-                                            value='Spring  term'
+                                            content=[
+                                                'Spring  term',
+                                            ]
                                         ),
                                         from_date=XmlDateTime(2011, 12, 12, 0, 0, 0, 0, 0),
                                         to_date=XmlDateTime(2012, 2, 29, 23, 59, 59, 0, 0)
@@ -1445,7 +1551,9 @@ obj = PublicationDelivery(
                                         id='cdla:academic_term@summer',
                                         version='1.0',
                                         name=MultilingualString(
-                                            value='Summer term'
+                                            content=[
+                                                'Summer term',
+                                            ]
                                         ),
                                         from_date=XmlDateTime(2012, 3, 19, 0, 0, 0, 0, 0),
                                         to_date=XmlDateTime(2012, 5, 31, 23, 59, 59, 0, 0)
@@ -1458,7 +1566,9 @@ obj = PublicationDelivery(
                                         id='cdla:Time_interval@student',
                                         version='1.0',
                                         name=MultilingualString(
-                                            value='Student zonal pass fares'
+                                            content=[
+                                                'Student zonal pass fares',
+                                            ]
                                         ),
                                         choice=OperatorRef(
                                             value='',
@@ -1496,7 +1606,9 @@ obj = PublicationDelivery(
                                                     id='cdla:15week',
                                                     version='1.0',
                                                     name=MultilingualString(
-                                                        value='7 Days use'
+                                                        content=[
+                                                            '7 Days use',
+                                                        ]
                                                     ),
                                                     start_time=XmlTime(6, 0, 0, 0),
                                                     end_time=XmlTime(2, 0, 0, 0),
@@ -1518,7 +1630,9 @@ obj = PublicationDelivery(
                                                     ],
                                                     version='1.0',
                                                     name=MultilingualString(
-                                                        value='Academic  Term - Autumn'
+                                                        content=[
+                                                            'Academic  Term - Autumn',
+                                                        ]
                                                     )
                                                 ),
                                                 TimeInterval(
@@ -1536,7 +1650,9 @@ obj = PublicationDelivery(
                                                     ],
                                                     version='1.0',
                                                     name=MultilingualString(
-                                                        value='Academic  Term - Spring'
+                                                        content=[
+                                                            'Academic  Term - Spring',
+                                                        ]
                                                     )
                                                 ),
                                                 TimeInterval(
@@ -1554,7 +1670,9 @@ obj = PublicationDelivery(
                                                     ],
                                                     version='1.0',
                                                     name=MultilingualString(
-                                                        value='Academic  Term - Summer'
+                                                        content=[
+                                                            'Academic  Term - Summer',
+                                                        ]
                                                     )
                                                 ),
                                                 TimeInterval(
@@ -1572,18 +1690,22 @@ obj = PublicationDelivery(
                                                     ],
                                                     version='1.0',
                                                     name=MultilingualString(
-                                                        value='Academic Year'
+                                                        content=[
+                                                            'Academic Year',
+                                                        ]
                                                     )
                                                 ),
                                             ]
                                         ),
                                         quality_structure_factors=QualityStructureFactorsRelStructure(
-                                            quality_structure_factor_ref_or_quality_structure_factor=[
+                                            quality_structure_factor_ref_or_quality_structure_factor_dummy=[
                                                 QualityStructureFactor(
                                                     id='cdla:Time_interval@student@funded@80',
                                                     version='1.0',
                                                     name=MultilingualString(
-                                                        value='Funding type - 80%'
+                                                        content=[
+                                                            'Funding type - 80%',
+                                                        ]
                                                     ),
                                                     factor='80'
                                                 ),
@@ -1591,7 +1713,9 @@ obj = PublicationDelivery(
                                                     id='cdla:Time_interval@student@funded@115',
                                                     version='1.0',
                                                     name=MultilingualString(
-                                                        value='Funding type - 115 '
+                                                        content=[
+                                                            'Funding type - 115 ',
+                                                        ]
                                                     ),
                                                     factor='115'
                                                 ),
@@ -1599,7 +1723,9 @@ obj = PublicationDelivery(
                                                     id='cdla:Time_interval@student@funded@135',
                                                     version='1.0',
                                                     name=MultilingualString(
-                                                        value='Fundingtype - 135'
+                                                        content=[
+                                                            'Fundingtype - 135',
+                                                        ]
                                                     ),
                                                     factor='135'
                                                 ),
@@ -1607,14 +1733,18 @@ obj = PublicationDelivery(
                                                     id='cdla:Time_interval@student@unfunded',
                                                     version='1.0',
                                                     name=MultilingualString(
-                                                        value='Unfunded'
+                                                        content=[
+                                                            'Unfunded',
+                                                        ]
                                                     )
                                                 ),
                                                 QualityStructureFactor(
                                                     id='cdla:Time_interval@student@promo@103.5',
                                                     version='1.0',
                                                     name=MultilingualString(
-                                                        value='Promotional code - 103.5'
+                                                        content=[
+                                                            'Promotional code - 103.5',
+                                                        ]
                                                     ),
                                                     factor='103.5'
                                                 ),
@@ -1622,7 +1752,9 @@ obj = PublicationDelivery(
                                                     id='cdla:Time_interval@student@promo@198',
                                                     version='1.0',
                                                     name=MultilingualString(
-                                                        value='Promotional code - 198'
+                                                        content=[
+                                                            'Promotional code - 198',
+                                                        ]
                                                     ),
                                                     factor='198'
                                                 ),
@@ -1630,7 +1762,9 @@ obj = PublicationDelivery(
                                                     id='cdla:Time_interval@student@promo@225',
                                                     version='1.0',
                                                     name=MultilingualString(
-                                                        value='Promotional code - 225'
+                                                        content=[
+                                                            'Promotional code - 225',
+                                                        ]
                                                     ),
                                                     factor='225'
                                                 ),
@@ -1638,7 +1772,9 @@ obj = PublicationDelivery(
                                                     id='cdla:Time_interval@student@promo@288',
                                                     version='1.0',
                                                     name=MultilingualString(
-                                                        value='Promotional code - 288'
+                                                        content=[
+                                                            'Promotional code - 288',
+                                                        ]
                                                     ),
                                                     factor='288'
                                                 ),
@@ -1646,7 +1782,9 @@ obj = PublicationDelivery(
                                                     id='cdla:Time_interval@student@promo@360',
                                                     version='1.0',
                                                     name=MultilingualString(
-                                                        value='Promotional code - 360'
+                                                        content=[
+                                                            'Promotional code - 360',
+                                                        ]
                                                     ),
                                                     factor='360'
                                                 ),
@@ -1654,7 +1792,9 @@ obj = PublicationDelivery(
                                                     id='cdla:Time_interval@student@promo@648',
                                                     version='1.0',
                                                     name=MultilingualString(
-                                                        value='Promotional code - 576'
+                                                        content=[
+                                                            'Promotional code - 576',
+                                                        ]
                                                     ),
                                                     factor='576'
                                                 ),
@@ -1662,7 +1802,9 @@ obj = PublicationDelivery(
                                                     id='cdla:Time_interval@student@promo@576',
                                                     version='1.0',
                                                     name=MultilingualString(
-                                                        value='Promotional code - 648'
+                                                        content=[
+                                                            'Promotional code - 648',
+                                                        ]
                                                     ),
                                                     factor='648'
                                                 ),
@@ -1920,7 +2062,9 @@ obj = PublicationDelivery(
                                                     id='cdla:Time_interval@student@eligibility',
                                                     version='1.0',
                                                     name=MultilingualString(
-                                                        value='Eligible user types'
+                                                        content=[
+                                                            'Eligible user types',
+                                                        ]
                                                     ),
                                                     validity_parameter_assignments_or_generic_parameter_assignment_or_generic_parameter_assignment_in_context=GenericParameterAssignment(
                                                         id='cdla:Time_interval@student@eligibility',
@@ -1938,7 +2082,9 @@ obj = PublicationDelivery(
                                                                     id='cdla:student',
                                                                     version='any',
                                                                     name=MultilingualString(
-                                                                        value='student Fare'
+                                                                        content=[
+                                                                            'student Fare',
+                                                                        ]
                                                                     ),
                                                                     type_of_concession_ref=TypeOfConcessionRef(
                                                                         value='',
@@ -1954,7 +2100,9 @@ obj = PublicationDelivery(
                                                     id='cdla:Time_interval@student@funding',
                                                     version='1.0',
                                                     name=MultilingualString(
-                                                        value='Eligible user types'
+                                                        content=[
+                                                            'Eligible user types',
+                                                        ]
                                                     ),
                                                     time_interval_ref_or_time_intervals_or_time_structure_factors=TimeIntervalsRelStructure(
                                                         time_interval_ref_or_time_interval=[
@@ -1966,7 +2114,7 @@ obj = PublicationDelivery(
                                                         ]
                                                     ),
                                                     choice=QualityStructureFactorsRelStructure(
-                                                        quality_structure_factor_ref_or_quality_structure_factor=[
+                                                        quality_structure_factor_ref_or_quality_structure_factor_dummy=[
                                                             QualityStructureFactorRef(
                                                                 value='',
                                                                 version='1.0',
@@ -2005,7 +2153,9 @@ obj = PublicationDelivery(
                                                     id='cdla:Time_interval@student@promo',
                                                     version='1.0',
                                                     name=MultilingualString(
-                                                        value='Eligible user types'
+                                                        content=[
+                                                            'Eligible user types',
+                                                        ]
                                                     ),
                                                     time_interval_ref_or_time_intervals_or_time_structure_factors=TimeIntervalsRelStructure(
                                                         time_interval_ref_or_time_interval=[
@@ -2017,7 +2167,7 @@ obj = PublicationDelivery(
                                                         ]
                                                     ),
                                                     choice=QualityStructureFactorsRelStructure(
-                                                        quality_structure_factor_ref_or_quality_structure_factor=[
+                                                        quality_structure_factor_ref_or_quality_structure_factor_dummy=[
                                                             QualityStructureFactorRef(
                                                                 value='',
                                                                 version='1.0',
@@ -2048,14 +2198,16 @@ obj = PublicationDelivery(
                                 ]
                             ),
                             fare_products=FareProductsInFrameRelStructure(
-                                fare_product=[
+                                fare_product_dummy=[
                                     PreassignedFareProduct(
                                         id='cdla:Period_pass@student',
                                         version='1.0',
                                         name=MultilingualString(
-                                            value='Adult Day Zonal  fare    '
+                                            content=[
+                                                'Adult Day Zonal  fare    ',
+                                            ]
                                         ),
-                                        organisation_ref_or_other_organisation_ref_or_transport_organisation_ref=OperatorRef(
+                                        organisation_ref_dummy_or_other_organisation_ref_or_transport_organisation_ref=OperatorRef(
                                             value='',
                                             version='any',
                                             ref='mybus:CDLA'
@@ -2066,7 +2218,9 @@ obj = PublicationDelivery(
                                                     id='cdla:Period_pass@student@travel',
                                                     version='1.0',
                                                     name=MultilingualString(
-                                                        value='Single  ride'
+                                                        content=[
+                                                            'Single  ride',
+                                                        ]
                                                     ),
                                                     fare_structure_elements=FareStructureElementRefsRelStructure(
                                                         fare_structure_element_ref=[
@@ -2109,7 +2263,9 @@ obj = PublicationDelivery(
                                         id='cdla:Period_pass-SOP@student@mobile',
                                         version='1.0',
                                         name=MultilingualString(
-                                            value='Student Annual Mobile'
+                                            content=[
+                                                'Student Annual Mobile',
+                                            ]
                                         ),
                                         validity_parameter_assignments=GenericParameterAssignmentsRelStructure(
                                             generic_parameter_assignment_or_generic_parameter_assignment_in_context=[
@@ -2287,7 +2443,9 @@ obj = PublicationDelivery(
                                         id='cdla:Period_pass-SOP@student@smartcard',
                                         version='any',
                                         name=MultilingualString(
-                                            value='student 15 Weekly Card - Smartcard only'
+                                            content=[
+                                                'student 15 Weekly Card - Smartcard only',
+                                            ]
                                         ),
                                         validity_parameter_assignments=GenericParameterAssignmentsRelStructure(
                                             generic_parameter_assignment_or_generic_parameter_assignment_in_context=[
@@ -2366,7 +2524,7 @@ obj = PublicationDelivery(
                                 ]
                             )
                         ),
-                        FareFrame(
+                        FarePriceFrame(
                             id='cdla:CDLA@Multiple_packages@prices',
                             version='1.0',
                             frame_defaults=VersionFrameDefaultsStructure(
@@ -2395,7 +2553,7 @@ obj = PublicationDelivery(
                                 id='cdla:Multiple_packages:pp',
                                 version='1.0',
                                 pricing_rules=PricingRulesRelStructure(
-                                    pricing_rule=[
+                                    pricing_rule_dummy=[
                                         DiscountingRule(
                                             id='cdla:£0-Off',
                                             version='any',
@@ -2420,12 +2578,14 @@ obj = PublicationDelivery(
                                 )
                             ),
                             fare_tables=FareTablesInFrameRelStructure(
-                                fare_table=[
+                                fare_table_dummy=[
                                     FareTable(
                                         id='cdla:PriceGroup:zonal@Midlands',
                                         version='any',
                                         name=MultilingualString(
-                                            value='Prices for Zonal Fare Product  '
+                                            content=[
+                                                'Prices for Zonal Fare Product  ',
+                                            ]
                                         ),
                                         cells=CellsRelStructure(
                                             choice=[
@@ -2434,7 +2594,9 @@ obj = PublicationDelivery(
                                                     version='any',
                                                     choice=FarePriceVersionedChildStructure(
                                                         name=MultilingualString(
-                                                            value='Midlands Adult full fare day'
+                                                            content=[
+                                                                'Midlands Adult full fare day',
+                                                            ]
                                                         ),
                                                         amount=Decimal('5.20')
                                                     ),
@@ -2467,7 +2629,9 @@ obj = PublicationDelivery(
                                                     version='any',
                                                     choice=FarePriceVersionedChildStructure(
                                                         name=MultilingualString(
-                                                            value='Midlands Adult full fare day'
+                                                            content=[
+                                                                'Midlands Adult full fare day',
+                                                            ]
                                                         ),
                                                         amount=Decimal('8.00')
                                                     ),
@@ -2500,7 +2664,9 @@ obj = PublicationDelivery(
                                                     version='any',
                                                     choice=FarePriceVersionedChildStructure(
                                                         name=MultilingualString(
-                                                            value='Midlands Adult full fare weekly'
+                                                            content=[
+                                                                'Midlands Adult full fare weekly',
+                                                            ]
                                                         ),
                                                         amount=Decimal(21)
                                                     ),
@@ -2533,7 +2699,9 @@ obj = PublicationDelivery(
                                                     version='any',
                                                     choice=FarePriceVersionedChildStructure(
                                                         name=MultilingualString(
-                                                            value='Midlands Adult full fare 4 weekly'
+                                                            content=[
+                                                                'Midlands Adult full fare 4 weekly',
+                                                            ]
                                                         ),
                                                         amount=Decimal(45)
                                                     ),
@@ -2566,7 +2734,9 @@ obj = PublicationDelivery(
                                                     version='any',
                                                     choice=FarePriceVersionedChildStructure(
                                                         name=MultilingualString(
-                                                            value='Midlands Adult full fare Annual'
+                                                            content=[
+                                                                'Midlands Adult full fare Annual',
+                                                            ]
                                                         ),
                                                         amount=Decimal(45)
                                                     ),
@@ -2599,7 +2769,9 @@ obj = PublicationDelivery(
                                                     version='any',
                                                     choice=FarePriceVersionedChildStructure(
                                                         name=MultilingualString(
-                                                            value='Midlands Student fare price Autumn Terml '
+                                                            content=[
+                                                                'Midlands Student fare price Autumn Terml ',
+                                                            ]
                                                         ),
                                                         start_date=XmlDate(2011, 8, 22),
                                                         end_date=XmlDate(2012, 7, 31),
@@ -2639,7 +2811,9 @@ obj = PublicationDelivery(
                                                     version='any',
                                                     choice=FarePriceVersionedChildStructure(
                                                         name=MultilingualString(
-                                                            value='Midlands Student fare price Spring Term'
+                                                            content=[
+                                                                'Midlands Student fare price Spring Term',
+                                                            ]
                                                         ),
                                                         start_date=XmlDate(2012, 1, 2),
                                                         end_date=XmlDate(2012, 3, 30),
@@ -2679,7 +2853,9 @@ obj = PublicationDelivery(
                                                     version='any',
                                                     choice=FarePriceVersionedChildStructure(
                                                         name=MultilingualString(
-                                                            value='Midlands Student fare price Summer'
+                                                            content=[
+                                                                'Midlands Student fare price Summer',
+                                                            ]
                                                         ),
                                                         start_date=XmlDate(2012, 4, 16),
                                                         end_date=XmlDate(2012, 7, 31),
@@ -2719,7 +2895,9 @@ obj = PublicationDelivery(
                                                     version='any',
                                                     choice=FarePriceVersionedChildStructure(
                                                         name=MultilingualString(
-                                                            value='Midlands Student fare price Annual'
+                                                            content=[
+                                                                'Midlands Student fare price Annual',
+                                                            ]
                                                         ),
                                                         start_date=XmlDate(2011, 9, 1),
                                                         end_date=XmlDate(2012, 7, 31),
@@ -2759,7 +2937,9 @@ obj = PublicationDelivery(
                                                     version='any',
                                                     choice=FarePriceVersionedChildStructure(
                                                         name=MultilingualString(
-                                                            value='Burton and Swadlincote Adult full fare weekly'
+                                                            content=[
+                                                                'Burton and Swadlincote Adult full fare weekly',
+                                                            ]
                                                         ),
                                                         amount=Decimal('3.6')
                                                     ),
@@ -2792,7 +2972,9 @@ obj = PublicationDelivery(
                                                     version='any',
                                                     choice=FarePriceVersionedChildStructure(
                                                         name=MultilingualString(
-                                                            value='Burton and Swadlincote Adult full fare weekly'
+                                                            content=[
+                                                                'Burton and Swadlincote Adult full fare weekly',
+                                                            ]
                                                         ),
                                                         amount=Decimal(15)
                                                     ),
@@ -2825,7 +3007,9 @@ obj = PublicationDelivery(
                                                     version='any',
                                                     choice=FarePriceVersionedChildStructure(
                                                         name=MultilingualString(
-                                                            value='Burton and Swadlincote Adult full fare 4 weekly'
+                                                            content=[
+                                                                'Burton and Swadlincote Adult full fare 4 weekly',
+                                                            ]
                                                         ),
                                                         amount=Decimal(45)
                                                     ),
@@ -2858,7 +3042,9 @@ obj = PublicationDelivery(
                                                     version='any',
                                                     choice=FarePriceVersionedChildStructure(
                                                         name=MultilingualString(
-                                                            value='Burton and Swadlincote Adult full fare'
+                                                            content=[
+                                                                'Burton and Swadlincote Adult full fare',
+                                                            ]
                                                         ),
                                                         amount=Decimal(490)
                                                     ),
@@ -2891,7 +3077,9 @@ obj = PublicationDelivery(
                                                     version='any',
                                                     choice=FarePriceVersionedChildStructure(
                                                         name=MultilingualString(
-                                                            value='Cannock Adult full fare day'
+                                                            content=[
+                                                                'Cannock Adult full fare day',
+                                                            ]
                                                         ),
                                                         amount=Decimal('3.80')
                                                     ),
@@ -2924,7 +3112,9 @@ obj = PublicationDelivery(
                                                     version='any',
                                                     choice=FarePriceVersionedChildStructure(
                                                         name=MultilingualString(
-                                                            value='Cannock Adult full fare weekly'
+                                                            content=[
+                                                                'Cannock Adult full fare weekly',
+                                                            ]
                                                         ),
                                                         amount=Decimal(15)
                                                     ),
@@ -2957,7 +3147,9 @@ obj = PublicationDelivery(
                                                     version='any',
                                                     choice=FarePriceVersionedChildStructure(
                                                         name=MultilingualString(
-                                                            value='Cannock Adult full fare 4 weekly'
+                                                            content=[
+                                                                'Cannock Adult full fare 4 weekly',
+                                                            ]
                                                         ),
                                                         amount=Decimal(45)
                                                     ),
@@ -2990,7 +3182,9 @@ obj = PublicationDelivery(
                                                     version='any',
                                                     choice=FarePriceVersionedChildStructure(
                                                         name=MultilingualString(
-                                                            value='Cannock Adult full fare Annual'
+                                                            content=[
+                                                                'Cannock Adult full fare Annual',
+                                                            ]
                                                         ),
                                                         amount=Decimal(45)
                                                     ),
@@ -3023,7 +3217,9 @@ obj = PublicationDelivery(
                                                     version='any',
                                                     choice=FarePriceVersionedChildStructure(
                                                         name=MultilingualString(
-                                                            value='Leicester_City_Plus Adult full fare day'
+                                                            content=[
+                                                                'Leicester_City_Plus Adult full fare day',
+                                                            ]
                                                         ),
                                                         amount=Decimal('3.60')
                                                     ),
@@ -3056,7 +3252,9 @@ obj = PublicationDelivery(
                                                     version='any',
                                                     choice=FarePriceVersionedChildStructure(
                                                         name=MultilingualString(
-                                                            value='Leicester_City_Plus Adult full fare weekly'
+                                                            content=[
+                                                                'Leicester_City_Plus Adult full fare weekly',
+                                                            ]
                                                         ),
                                                         amount=Decimal(15)
                                                     ),
@@ -3089,7 +3287,9 @@ obj = PublicationDelivery(
                                                     version='any',
                                                     choice=FarePriceVersionedChildStructure(
                                                         name=MultilingualString(
-                                                            value='Leicester_City_Plus Adult full fare 4 weekly'
+                                                            content=[
+                                                                'Leicester_City_Plus Adult full fare 4 weekly',
+                                                            ]
                                                         ),
                                                         amount=Decimal(45)
                                                     ),
@@ -3122,7 +3322,9 @@ obj = PublicationDelivery(
                                                     version='any',
                                                     choice=FarePriceVersionedChildStructure(
                                                         name=MultilingualString(
-                                                            value='Leicester_City_Plus Adult full fare Annual'
+                                                            content=[
+                                                                'Leicester_City_Plus Adult full fare Annual',
+                                                            ]
                                                         ),
                                                         amount=Decimal(45)
                                                     ),
@@ -3155,7 +3357,9 @@ obj = PublicationDelivery(
                                                     version='any',
                                                     choice=FarePriceVersionedChildStructure(
                                                         name=MultilingualString(
-                                                            value='Leicester_City_Plus Student fare Annual'
+                                                            content=[
+                                                                'Leicester_City_Plus Student fare Annual',
+                                                            ]
                                                         ),
                                                         start_date=XmlDate(2011, 8, 22),
                                                         end_date=XmlDate(2012, 7, 31),
@@ -3195,12 +3399,14 @@ obj = PublicationDelivery(
                                                     version='any',
                                                     choice=FarePriceVersionedChildStructure(
                                                         name=MultilingualString(
-                                                            value='Leicester_City_Plus Student fare Annual - Promotional Price'
+                                                            content=[
+                                                                'Leicester_City_Plus Student fare Annual - Promotional Price',
+                                                            ]
                                                         ),
                                                         start_date=XmlDate(2011, 8, 22),
                                                         end_date=XmlDate(2012, 7, 31),
                                                         amount=Decimal(320),
-                                                        discounting_rule_ref_or_pricing_rule_ref_or_pricing_rule=DiscountingRule(
+                                                        discounting_rule_ref_or_pricing_rule_ref_or_pricing_rule_dummy=DiscountingRule(
                                                             id='cdla:Leicester_City_Plus@student@academic_year@Promo',
                                                             version='any',
                                                             discount_as_value=Decimal(288)
@@ -3240,7 +3446,9 @@ obj = PublicationDelivery(
                                                     version='any',
                                                     choice=FarePriceVersionedChildStructure(
                                                         name=MultilingualString(
-                                                            value='Stafford Adult full fare day'
+                                                            content=[
+                                                                'Stafford Adult full fare day',
+                                                            ]
                                                         ),
                                                         amount=Decimal('3.80')
                                                     ),
@@ -3273,7 +3481,9 @@ obj = PublicationDelivery(
                                                     version='any',
                                                     choice=FarePriceVersionedChildStructure(
                                                         name=MultilingualString(
-                                                            value='Stafford Adult full fare weekly'
+                                                            content=[
+                                                                'Stafford Adult full fare weekly',
+                                                            ]
                                                         ),
                                                         amount=Decimal(15)
                                                     ),
@@ -3306,7 +3516,9 @@ obj = PublicationDelivery(
                                                     version='any',
                                                     choice=FarePriceVersionedChildStructure(
                                                         name=MultilingualString(
-                                                            value='Stafford Adult full fare 4 weekly'
+                                                            content=[
+                                                                'Stafford Adult full fare 4 weekly',
+                                                            ]
                                                         ),
                                                         amount=Decimal(45)
                                                     ),
@@ -3339,7 +3551,9 @@ obj = PublicationDelivery(
                                                     version='any',
                                                     choice=FarePriceVersionedChildStructure(
                                                         name=MultilingualString(
-                                                            value='Stafford Adult full fare Annual'
+                                                            content=[
+                                                                'Stafford Adult full fare Annual',
+                                                            ]
                                                         ),
                                                         amount=Decimal(45)
                                                     ),
@@ -3372,7 +3586,9 @@ obj = PublicationDelivery(
                                                     version='any',
                                                     choice=FarePriceVersionedChildStructure(
                                                         name=MultilingualString(
-                                                            value='Stafford Student fare price Autumn Term  '
+                                                            content=[
+                                                                'Stafford Student fare price Autumn Term  ',
+                                                            ]
                                                         ),
                                                         start_date=XmlDate(2011, 8, 22),
                                                         end_date=XmlDate(2012, 7, 31),
@@ -3412,7 +3628,9 @@ obj = PublicationDelivery(
                                                     version='any',
                                                     choice=FarePriceVersionedChildStructure(
                                                         name=MultilingualString(
-                                                            value='Stafford Student fare price Spring Term'
+                                                            content=[
+                                                                'Stafford Student fare price Spring Term',
+                                                            ]
                                                         ),
                                                         start_date=XmlDate(2012, 1, 2),
                                                         end_date=XmlDate(2012, 3, 30),
@@ -3452,7 +3670,9 @@ obj = PublicationDelivery(
                                                     version='any',
                                                     choice=FarePriceVersionedChildStructure(
                                                         name=MultilingualString(
-                                                            value='Stafford Student fare price Summer'
+                                                            content=[
+                                                                'Stafford Student fare price Summer',
+                                                            ]
                                                         ),
                                                         start_date=XmlDate(2012, 4, 16),
                                                         end_date=XmlDate(2012, 7, 31),
@@ -3494,7 +3714,9 @@ obj = PublicationDelivery(
                                         id='cdla:PriceGroup:zonal@North_East',
                                         version='any',
                                         name=MultilingualString(
-                                            value='Prices for Zonal Fare Products North East  '
+                                            content=[
+                                                'Prices for Zonal Fare Products North East  ',
+                                            ]
                                         ),
                                         cells=CellsRelStructure(
                                             choice=[
@@ -3503,7 +3725,9 @@ obj = PublicationDelivery(
                                                     version='any',
                                                     choice=FarePriceVersionedChildStructure(
                                                         name=MultilingualString(
-                                                            value='North East All zones Triple adult   fare Day'
+                                                            content=[
+                                                                'North East All zones Triple adult   fare Day',
+                                                            ]
                                                         ),
                                                         amount=Decimal('6.00')
                                                     ),
@@ -3536,7 +3760,9 @@ obj = PublicationDelivery(
                                                     version='any',
                                                     choice=FarePriceVersionedChildStructure(
                                                         name=MultilingualString(
-                                                            value='North East All zones Triple adult   fare Weekly'
+                                                            content=[
+                                                                'North East All zones Triple adult   fare Weekly',
+                                                            ]
                                                         ),
                                                         amount=Decimal('20.70')
                                                     ),
@@ -3569,7 +3795,9 @@ obj = PublicationDelivery(
                                                     version='any',
                                                     choice=FarePriceVersionedChildStructure(
                                                         name=MultilingualString(
-                                                            value='North East Adult full fare weekly'
+                                                            content=[
+                                                                'North East Adult full fare weekly',
+                                                            ]
                                                         ),
                                                         amount=Decimal('6.5')
                                                     ),
@@ -3602,7 +3830,9 @@ obj = PublicationDelivery(
                                                     version='any',
                                                     choice=FarePriceVersionedChildStructure(
                                                         name=MultilingualString(
-                                                            value='North East Adult full fare weekly'
+                                                            content=[
+                                                                'North East Adult full fare weekly',
+                                                            ]
                                                         ),
                                                         amount=Decimal(12)
                                                     ),
@@ -3635,7 +3865,9 @@ obj = PublicationDelivery(
                                                     version='any',
                                                     choice=FarePriceVersionedChildStructure(
                                                         name=MultilingualString(
-                                                            value='North East Adult full fare weekly'
+                                                            content=[
+                                                                'North East Adult full fare weekly',
+                                                            ]
                                                         ),
                                                         amount=Decimal('21.6')
                                                     ),
@@ -3668,7 +3900,9 @@ obj = PublicationDelivery(
                                                     version='any',
                                                     choice=FarePriceVersionedChildStructure(
                                                         name=MultilingualString(
-                                                            value='North East Adult full fare 4 weekly'
+                                                            content=[
+                                                                'North East Adult full fare 4 weekly',
+                                                            ]
                                                         ),
                                                         amount=Decimal('82.8')
                                                     ),
@@ -3701,7 +3935,9 @@ obj = PublicationDelivery(
                                                     version='any',
                                                     choice=FarePriceVersionedChildStructure(
                                                         name=MultilingualString(
-                                                            value='North East Adult full fare Annual'
+                                                            content=[
+                                                                'North East Adult full fare Annual',
+                                                            ]
                                                         ),
                                                         amount=Decimal(900)
                                                     ),
@@ -3734,11 +3970,13 @@ obj = PublicationDelivery(
                                                     version='any',
                                                     choice=FarePriceVersionedChildStructure(
                                                         name=MultilingualString(
-                                                            value='North East    student   fare 15Week unfunded'
+                                                            content=[
+                                                                'North East    student   fare 15Week unfunded',
+                                                            ]
                                                         ),
                                                         start_date=XmlDate(2011, 8, 8),
                                                         amount=Decimal(250),
-                                                        discounting_rule_ref_or_pricing_rule_ref_or_pricing_rule=DiscountingRuleRef(
+                                                        discounting_rule_ref_or_pricing_rule_ref_or_pricing_rule_dummy=DiscountingRuleRef(
                                                             value='',
                                                             version='any',
                                                             ref='cdla:£0-Off'
@@ -3783,11 +4021,13 @@ obj = PublicationDelivery(
                                                     version='any',
                                                     choice=FarePriceVersionedChildStructure(
                                                         name=MultilingualString(
-                                                            value='North East    student   fare 15Week unfunded'
+                                                            content=[
+                                                                'North East    student   fare 15Week unfunded',
+                                                            ]
                                                         ),
                                                         start_date=XmlDate(2011, 8, 8),
                                                         amount=Decimal(170),
-                                                        discounting_rule_ref_or_pricing_rule_ref_or_pricing_rule=DiscountingRuleRef(
+                                                        discounting_rule_ref_or_pricing_rule_ref_or_pricing_rule_dummy=DiscountingRuleRef(
                                                             value='',
                                                             version='any',
                                                             ref='cdla:£80-Off'
@@ -3827,11 +4067,13 @@ obj = PublicationDelivery(
                                                     version='any',
                                                     choice=FarePriceVersionedChildStructure(
                                                         name=MultilingualString(
-                                                            value='North East    student   fare 15Week unfunded'
+                                                            content=[
+                                                                'North East    student   fare 15Week unfunded',
+                                                            ]
                                                         ),
                                                         start_date=XmlDate(2011, 8, 8),
                                                         amount=Decimal(135),
-                                                        discounting_rule_ref_or_pricing_rule_ref_or_pricing_rule=DiscountingRuleRef(
+                                                        discounting_rule_ref_or_pricing_rule_ref_or_pricing_rule_dummy=DiscountingRuleRef(
                                                             value='',
                                                             version='any',
                                                             ref='cdla:£115-Off'
@@ -3871,11 +4113,13 @@ obj = PublicationDelivery(
                                                     version='any',
                                                     choice=FarePriceVersionedChildStructure(
                                                         name=MultilingualString(
-                                                            value='North East    student   fare 15Week unfunded'
+                                                            content=[
+                                                                'North East    student   fare 15Week unfunded',
+                                                            ]
                                                         ),
                                                         start_date=XmlDate(2011, 8, 8),
                                                         amount=Decimal(115),
-                                                        discounting_rule_ref_or_pricing_rule_ref_or_pricing_rule=DiscountingRuleRef(
+                                                        discounting_rule_ref_or_pricing_rule_ref_or_pricing_rule_dummy=DiscountingRuleRef(
                                                             value='',
                                                             version='any',
                                                             ref='cdla:£115-Off'
@@ -3915,7 +4159,9 @@ obj = PublicationDelivery(
                                                     version='any',
                                                     choice=FarePriceVersionedChildStructure(
                                                         name=MultilingualString(
-                                                            value='North East    student   fare 15Week unfunded'
+                                                            content=[
+                                                                'North East    student   fare 15Week unfunded',
+                                                            ]
                                                         ),
                                                         start_date=XmlDate(2011, 8, 8),
                                                         amount=Decimal(50)
@@ -3954,7 +4200,9 @@ obj = PublicationDelivery(
                                                     version='any',
                                                     choice=FarePriceVersionedChildStructure(
                                                         name=MultilingualString(
-                                                            value='North East Student fare price Annual'
+                                                            content=[
+                                                                'North East Student fare price Annual',
+                                                            ]
                                                         ),
                                                         start_date=XmlDate(2011, 9, 5),
                                                         end_date=XmlDate(2012, 7, 27),
@@ -3994,7 +4242,9 @@ obj = PublicationDelivery(
                                                     version='any',
                                                     choice=FarePriceVersionedChildStructure(
                                                         name=MultilingualString(
-                                                            value='Ashington Triple  adult   fare Day'
+                                                            content=[
+                                                                'Ashington Triple  adult   fare Day',
+                                                            ]
                                                         ),
                                                         amount=Decimal('3.80')
                                                     ),
@@ -4027,7 +4277,9 @@ obj = PublicationDelivery(
                                                     version='any',
                                                     choice=FarePriceVersionedChildStructure(
                                                         name=MultilingualString(
-                                                            value='Ashington Triple  adult   fare Weekly'
+                                                            content=[
+                                                                'Ashington Triple  adult   fare Weekly',
+                                                            ]
                                                         ),
                                                         amount=Decimal('15.5')
                                                     ),
@@ -4060,7 +4312,9 @@ obj = PublicationDelivery(
                                                     version='any',
                                                     choice=FarePriceVersionedChildStructure(
                                                         name=MultilingualString(
-                                                            value='Bishop Auckland Adult full fare day'
+                                                            content=[
+                                                                'Bishop Auckland Adult full fare day',
+                                                            ]
                                                         ),
                                                         amount=Decimal('3.80')
                                                     ),
@@ -4093,7 +4347,9 @@ obj = PublicationDelivery(
                                                     version='any',
                                                     choice=FarePriceVersionedChildStructure(
                                                         name=MultilingualString(
-                                                            value='Bishop Auckland Adult full fare weekly'
+                                                            content=[
+                                                                'Bishop Auckland Adult full fare weekly',
+                                                            ]
                                                         ),
                                                         amount=Decimal(15)
                                                     ),
@@ -4126,7 +4382,9 @@ obj = PublicationDelivery(
                                                     version='any',
                                                     choice=FarePriceVersionedChildStructure(
                                                         name=MultilingualString(
-                                                            value='Bishop Auckland Adult full fare 4 weekly'
+                                                            content=[
+                                                                'Bishop Auckland Adult full fare 4 weekly',
+                                                            ]
                                                         ),
                                                         amount=Decimal('55.8')
                                                     ),
@@ -4159,7 +4417,9 @@ obj = PublicationDelivery(
                                                     version='any',
                                                     choice=FarePriceVersionedChildStructure(
                                                         name=MultilingualString(
-                                                            value='Bishop Auckland Adult full fare Annual'
+                                                            content=[
+                                                                'Bishop Auckland Adult full fare Annual',
+                                                            ]
                                                         ),
                                                         amount=Decimal(500)
                                                     ),
@@ -4192,7 +4452,9 @@ obj = PublicationDelivery(
                                                     version='any',
                                                     choice=FarePriceVersionedChildStructure(
                                                         name=MultilingualString(
-                                                            value='Blyth Triple  adult   fare Day'
+                                                            content=[
+                                                                'Blyth Triple  adult   fare Day',
+                                                            ]
                                                         ),
                                                         amount=Decimal('3.80')
                                                     ),
@@ -4225,7 +4487,9 @@ obj = PublicationDelivery(
                                                     version='any',
                                                     choice=FarePriceVersionedChildStructure(
                                                         name=MultilingualString(
-                                                            value='Blyth Triple  adult   fare Weekly'
+                                                            content=[
+                                                                'Blyth Triple  adult   fare Weekly',
+                                                            ]
                                                         ),
                                                         amount=Decimal('15.5')
                                                     ),
@@ -4258,7 +4522,9 @@ obj = PublicationDelivery(
                                                     version='any',
                                                     choice=FarePriceVersionedChildStructure(
                                                         name=MultilingualString(
-                                                            value='Blyth plus Ashington Triple  adult   fare Day'
+                                                            content=[
+                                                                'Blyth plus Ashington Triple  adult   fare Day',
+                                                            ]
                                                         ),
                                                         amount=Decimal(5)
                                                     ),
@@ -4291,7 +4557,9 @@ obj = PublicationDelivery(
                                                     version='any',
                                                     choice=FarePriceVersionedChildStructure(
                                                         name=MultilingualString(
-                                                            value='Blyth plus Ashington Triple  adult   fare Weekly'
+                                                            content=[
+                                                                'Blyth plus Ashington Triple  adult   fare Weekly',
+                                                            ]
                                                         ),
                                                         amount=Decimal('20.0')
                                                     ),
@@ -4324,11 +4592,13 @@ obj = PublicationDelivery(
                                                     version='any',
                                                     choice=FarePriceVersionedChildStructure(
                                                         name=MultilingualString(
-                                                            value='County Durham    student   fare 15Week unfunded'
+                                                            content=[
+                                                                'County Durham    student   fare 15Week unfunded',
+                                                            ]
                                                         ),
                                                         start_date=XmlDate(2011, 8, 8),
                                                         amount=Decimal(220),
-                                                        discounting_rule_ref_or_pricing_rule_ref_or_pricing_rule=DiscountingRuleRef(
+                                                        discounting_rule_ref_or_pricing_rule_ref_or_pricing_rule_dummy=DiscountingRuleRef(
                                                             value='',
                                                             version='any',
                                                             ref='cdla:£0-Off'
@@ -4368,11 +4638,13 @@ obj = PublicationDelivery(
                                                     version='any',
                                                     choice=FarePriceVersionedChildStructure(
                                                         name=MultilingualString(
-                                                            value='County Durham    student   fare 15Week unfunded'
+                                                            content=[
+                                                                'County Durham    student   fare 15Week unfunded',
+                                                            ]
                                                         ),
                                                         start_date=XmlDate(2011, 8, 8),
                                                         amount=Decimal(140),
-                                                        discounting_rule_ref_or_pricing_rule_ref_or_pricing_rule=DiscountingRuleRef(
+                                                        discounting_rule_ref_or_pricing_rule_ref_or_pricing_rule_dummy=DiscountingRuleRef(
                                                             value='',
                                                             version='any',
                                                             ref='cdla:£80-Off'
@@ -4412,11 +4684,13 @@ obj = PublicationDelivery(
                                                     version='any',
                                                     choice=FarePriceVersionedChildStructure(
                                                         name=MultilingualString(
-                                                            value='County Durham    student   fare 15Week unfunded'
+                                                            content=[
+                                                                'County Durham    student   fare 15Week unfunded',
+                                                            ]
                                                         ),
                                                         start_date=XmlDate(2011, 8, 8),
                                                         amount=Decimal(105),
-                                                        discounting_rule_ref_or_pricing_rule_ref_or_pricing_rule=DiscountingRuleRef(
+                                                        discounting_rule_ref_or_pricing_rule_ref_or_pricing_rule_dummy=DiscountingRuleRef(
                                                             value='',
                                                             version='any',
                                                             ref='cdla:£115-Off'
@@ -4456,11 +4730,13 @@ obj = PublicationDelivery(
                                                     version='any',
                                                     choice=FarePriceVersionedChildStructure(
                                                         name=MultilingualString(
-                                                            value='County Durham    student   fare 15Week unfunded'
+                                                            content=[
+                                                                'County Durham    student   fare 15Week unfunded',
+                                                            ]
                                                         ),
                                                         start_date=XmlDate(2011, 8, 8),
                                                         amount=Decimal(85),
-                                                        discounting_rule_ref_or_pricing_rule_ref_or_pricing_rule=DiscountingRuleRef(
+                                                        discounting_rule_ref_or_pricing_rule_ref_or_pricing_rule_dummy=DiscountingRuleRef(
                                                             value='',
                                                             version='any',
                                                             ref='cdla:£135-Off'
@@ -4500,7 +4776,9 @@ obj = PublicationDelivery(
                                                     version='any',
                                                     choice=FarePriceVersionedChildStructure(
                                                         name=MultilingualString(
-                                                            value='County Durham    student   fare 15Week unfunded'
+                                                            content=[
+                                                                'County Durham    student   fare 15Week unfunded',
+                                                            ]
                                                         ),
                                                         start_date=XmlDate(2011, 8, 8),
                                                         amount=Decimal(35)
@@ -4539,7 +4817,9 @@ obj = PublicationDelivery(
                                                     version='any',
                                                     choice=FarePriceVersionedChildStructure(
                                                         name=MultilingualString(
-                                                            value='County Durham    student   fare 15Week unfunded'
+                                                            content=[
+                                                                'County Durham    student   fare 15Week unfunded',
+                                                            ]
                                                         ),
                                                         start_date=XmlDate(2011, 9, 5),
                                                         end_date=XmlDate(2012, 7, 27),
@@ -4589,7 +4869,11 @@ obj = PublicationDelivery(
                                         id='ntx',
                                         xmlns='ntx',
                                         xmlns_url='http://netex.org.uk/',
-                                        description='Netex built in value'
+                                        description=MultilingualString(
+                                            content=[
+                                                'Netex built in value',
+                                            ]
+                                        )
                                     ),
                                 ]
                             ),
@@ -4599,260 +4883,326 @@ obj = PublicationDelivery(
                                         id='cdla:Types_of_Concession',
                                         version='any',
                                         name=MultilingualString(
-                                            value='Types of concession'
+                                            content=[
+                                                'Types of concession',
+                                            ]
                                         ),
-                                        values=TypesOfValueStructure(
+                                        values=TypesOfValueRelStructure(
                                             type_of_value_or_type_of_entity=[
                                                 TypeOfConcession(
                                                     id='cdla:adult',
                                                     version='any',
                                                     name=MultilingualString(
-                                                        value='Adult'
+                                                        content=[
+                                                            'Adult',
+                                                        ]
                                                     )
                                                 ),
                                                 TypeOfConcession(
                                                     id='cdla:child',
                                                     version='any',
                                                     name=MultilingualString(
-                                                        value='Child'
+                                                        content=[
+                                                            'Child',
+                                                        ]
                                                     )
                                                 ),
                                                 TypeOfConcession(
                                                     id='cdla:student',
                                                     version='any',
                                                     name=MultilingualString(
-                                                        value='Student'
+                                                        content=[
+                                                            'Student',
+                                                        ]
                                                     )
                                                 ),
                                             ]
                                         ),
-                                        class_of_values='TypeOfConcession'
+                                        class_of_values=NameOfClass.TYPE_OF_CONCESSION
                                     ),
                                     ValueSet(
                                         id='ntx:Types_of_Tariff',
                                         version='ntx:v1.0',
                                         name=MultilingualString(
-                                            value='Types of Tariff'
+                                            content=[
+                                                'Types of Tariff',
+                                            ]
                                         ),
-                                        values=TypesOfValueStructure(
+                                        values=TypesOfValueRelStructure(
                                             type_of_value_or_type_of_entity=[
                                                 TypeOfTariff(
                                                     id='ntx:Distance_kilometers',
                                                     version='ntx:v1.0',
                                                     name=MultilingualString(
-                                                        value='Kilometer Distance Kilometers'
+                                                        content=[
+                                                            'Kilometer Distance Kilometers',
+                                                        ]
                                                     )
                                                 ),
                                                 TypeOfTariff(
                                                     id='ntx:flat',
                                                     version='ntx:v1.0',
                                                     name=MultilingualString(
-                                                        value='Flat'
+                                                        content=[
+                                                            'Flat',
+                                                        ]
                                                     )
                                                 ),
                                                 TypeOfTariff(
                                                     id='ntx:point_to_point',
                                                     version='ntx:v1.0',
                                                     name=MultilingualString(
-                                                        value='Point to point'
+                                                        content=[
+                                                            'Point to point',
+                                                        ]
                                                     )
                                                 ),
                                                 TypeOfTariff(
                                                     id='ntx:zone_to_zone',
                                                     version='ntx:v1.0',
                                                     name=MultilingualString(
-                                                        value='Zone to Zone'
+                                                        content=[
+                                                            'Zone to Zone',
+                                                        ]
                                                     )
                                                 ),
                                                 TypeOfTariff(
                                                     id='ntx:zonal',
                                                     version='ntx:v1.0',
                                                     name=MultilingualString(
-                                                        value='Zonal'
+                                                        content=[
+                                                            'Zonal',
+                                                        ]
                                                     )
                                                 ),
                                                 TypeOfTariff(
                                                     id='ntx:unit_distance',
                                                     version='ntx:v1.0',
                                                     name=MultilingualString(
-                                                        value='Unit distance (count of stops, sections, zones)'
+                                                        content=[
+                                                            'Unit distance (count of stops, sections, zones)',
+                                                        ]
                                                     )
                                                 ),
                                                 TypeOfTariff(
                                                     id='ntx:section',
                                                     version='ntx:v1.0',
                                                     name=MultilingualString(
-                                                        value='Section'
+                                                        content=[
+                                                            'Section',
+                                                        ]
                                                     )
                                                 ),
                                                 TypeOfTariff(
                                                     id='ntx:banded',
                                                     version='ntx:v1.0',
                                                     name=MultilingualString(
-                                                        value='Section'
+                                                        content=[
+                                                            'Section',
+                                                        ]
                                                     )
                                                 ),
                                                 TypeOfTariff(
                                                     id='ntx:stored_value',
                                                     version='ntx:v1.0',
                                                     name=MultilingualString(
-                                                        value='Stored value'
+                                                        content=[
+                                                            'Stored value',
+                                                        ]
                                                     )
                                                 ),
                                                 TypeOfTariff(
                                                     id='ntx:discount',
                                                     version='ntx:v1.0',
                                                     name=MultilingualString(
-                                                        value='Discount value'
+                                                        content=[
+                                                            'Discount value',
+                                                        ]
                                                     )
                                                 ),
                                                 TypeOfTariff(
                                                     id='ntx:multitrip',
                                                     version='ntx:v1.0',
                                                     name=MultilingualString(
-                                                        value='Multitrip carnet'
+                                                        content=[
+                                                            'Multitrip carnet',
+                                                        ]
                                                     )
                                                 ),
                                                 TypeOfTariff(
                                                     id='ntx:identity_card',
                                                     version='ntx:v1.0',
                                                     name=MultilingualString(
-                                                        value='SIdentity'
+                                                        content=[
+                                                            'SIdentity',
+                                                        ]
                                                     )
                                                 ),
                                             ]
                                         ),
-                                        class_of_values='TypeOfTariff'
+                                        class_of_values=NameOfClass.TYPE_OF_TARIFF
                                     ),
                                     ValueSet(
                                         id='ntx:Types_of_FareProduct',
                                         version='ntx:v1.0',
                                         name=MultilingualString(
-                                            value='Types of Fare Product'
+                                            content=[
+                                                'Types of Fare Product',
+                                            ]
                                         ),
-                                        values=TypesOfValueStructure(
+                                        values=TypesOfValueRelStructure(
                                             type_of_value_or_type_of_entity=[
                                                 TypeOfFareProduct(
                                                     id='ntx:trip',
                                                     version='ntx:v1.0',
                                                     name=MultilingualString(
-                                                        value='Trip product'
+                                                        content=[
+                                                            'Trip product',
+                                                        ]
                                                     )
                                                 ),
                                                 TypeOfFareProduct(
                                                     id='ntx:multi_trip',
                                                     version='ntx:v1.0',
                                                     name=MultilingualString(
-                                                        value='Multitrip / carnet  product'
+                                                        content=[
+                                                            'Multitrip / carnet  product',
+                                                        ]
                                                     )
                                                 ),
                                                 TypeOfFareProduct(
                                                     id='ntx:period_pass',
                                                     version='ntx:v1.0',
                                                     name=MultilingualString(
-                                                        value='Peroid pass product'
+                                                        content=[
+                                                            'Peroid pass product',
+                                                        ]
                                                     )
                                                 ),
                                                 TypeOfFareProduct(
                                                     id='ntx:day_pass',
                                                     version='ntx:v1.0',
                                                     name=MultilingualString(
-                                                        value='Day pass product'
+                                                        content=[
+                                                            'Day pass product',
+                                                        ]
                                                     )
                                                 ),
                                                 TypeOfFareProduct(
                                                     id='ntx:discount_card',
                                                     version='ntx:v1.0',
                                                     name=MultilingualString(
-                                                        value='Discount  product'
+                                                        content=[
+                                                            'Discount  product',
+                                                        ]
                                                     )
                                                 ),
                                             ]
                                         ),
-                                        class_of_values='TypeOfFareProduct'
+                                        class_of_values=NameOfClass.TYPE_OF_FARE_PRODUCT
                                     ),
                                     ValueSet(
                                         id='cdla:Types_of_TravelDocument',
                                         version='any',
                                         name=MultilingualString(
-                                            value='Types of Travel document'
+                                            content=[
+                                                'Types of Travel document',
+                                            ]
                                         ),
-                                        values=TypesOfValueStructure(
+                                        values=TypesOfValueRelStructure(
                                             type_of_value_or_type_of_entity=[
                                                 TypeOfTravelDocument(
                                                     id='cdla:mobile_app',
                                                     version='any',
                                                     name=MultilingualString(
-                                                        value='Mobile Electronic'
+                                                        content=[
+                                                            'Mobile Electronic',
+                                                        ]
                                                     )
                                                 ),
                                                 TypeOfTravelDocument(
                                                     id='cdla:card',
                                                     version='any',
                                                     name=MultilingualString(
-                                                        value='Travel Card'
+                                                        content=[
+                                                            'Travel Card',
+                                                        ]
                                                     )
                                                 ),
                                             ]
                                         ),
-                                        class_of_values='TypeOfTravelDocument'
+                                        class_of_values=NameOfClass.TYPE_OF_TRAVEL_DOCUMENT
                                     ),
                                     ValueSet(
                                         id='ntx:Types_of_AccessRightAssignment',
                                         version='ntx:v1.0',
                                         name=MultilingualString(
-                                            value='Types of Access Right Assignment'
+                                            content=[
+                                                'Types of Access Right Assignment',
+                                            ]
                                         ),
-                                        values=TypesOfValueStructure(
+                                        values=TypesOfValueRelStructure(
                                             type_of_value_or_type_of_entity=[
                                                 TypeOfAccessRightAssignment(
                                                     id='ntx:eligible',
                                                     version='ntx:v1.0',
                                                     name=MultilingualString(
-                                                        value='Eligible for a product or discount'
+                                                        content=[
+                                                            'Eligible for a product or discount',
+                                                        ]
                                                     )
                                                 ),
                                                 TypeOfAccessRightAssignment(
                                                     id='ntx:can_access',
                                                     version='ntx:v1.0',
                                                     name=MultilingualString(
-                                                        value='Grants access rights to use or travel on a network'
+                                                        content=[
+                                                            'Grants access rights to use or travel on a network',
+                                                        ]
                                                     )
                                                 ),
                                                 TypeOfAccessRightAssignment(
                                                     id='ntx:can_access_when',
                                                     version='ntx:v1.0',
                                                     name=MultilingualString(
-                                                        value='Grants access rights to use or travel within a given period'
+                                                        content=[
+                                                            'Grants access rights to use or travel within a given period',
+                                                        ]
                                                     )
                                                 ),
                                                 TypeOfAccessRightAssignment(
                                                     id='ntx:can_purchase_when',
                                                     version='ntx:v1.0',
                                                     name=MultilingualString(
-                                                        value='Specified conditiosn on when a product can be purchased'
+                                                        content=[
+                                                            'Specified conditiosn on when a product can be purchased',
+                                                        ]
                                                     )
                                                 ),
                                                 TypeOfAccessRightAssignment(
                                                     id='ntx:condition_of_use',
                                                     version='ntx:v1.0',
                                                     name=MultilingualString(
-                                                        value='Defines a condition or restriction on use'
+                                                        content=[
+                                                            'Defines a condition or restriction on use',
+                                                        ]
                                                     )
                                                 ),
                                             ]
                                         ),
-                                        class_of_values='TypeOfAccessRightAssignment'
+                                        class_of_values=NameOfClass.TYPE_OF_ACCESS_RIGHT_ASSIGNMENT
                                     ),
                                 ]
                             ),
                             organisations=OrganisationsInFrameRelStructure(
-                                organisation_or_transport_organisation=[
+                                organisation_dummy_or_transport_organisation_dummy=[
                                     Operator(
                                         id='mybus:CDLA',
                                         version='any',
                                         name=MultilingualString(
-                                            value='Northern area operator'
+                                            content=[
+                                                'Northern area operator',
+                                            ]
                                         )
                                     ),
                                 ]

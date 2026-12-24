@@ -6,8 +6,8 @@ from dataclasses import dataclass, field
 from .access_spaces_rel_structure import AccessSpacesRelStructure
 from .accesses_rel_structure import AccessesRelStructure
 from .air_submode import AirSubmode
-from .all_vehicle_modes_of_transport_enumeration import (
-    AllVehicleModesOfTransportEnumeration,
+from .all_public_transport_modes_enumeration import (
+    AllPublicTransportModesEnumeration,
 )
 from .bus_submode import BusSubmode
 from .coach_submode import CoachSubmode
@@ -18,11 +18,12 @@ from .interchange_weighting_enumeration import InterchangeWeightingEnumeration
 from .limited_use_type_enumeration import LimitedUseTypeEnumeration
 from .metro_submode import MetroSubmode
 from .navigation_paths_rel_structure import NavigationPathsRelStructure
-from .path_junctions_rel_structure import PathJunctionsRelStructure
 from .personal_mode_of_operation_ref import PersonalModeOfOperationRef
+from .public_code_structure import PublicCodeStructure
 from .quays_rel_structure import QuaysRelStructure
 from .rail_submode import RailSubmode
 from .scheduled_mode_of_operation_ref import ScheduledModeOfOperationRef
+from .site_path_junctions_rel_structure import SitePathJunctionsRelStructure
 from .site_path_links_rel_structure import SitePathLinksRelStructure
 from .site_version_structure import SiteVersionStructure
 from .snow_and_ice_submode import SnowAndIceSubmode
@@ -34,7 +35,6 @@ from .topographic_place_refs_rel_structure import (
     TopographicPlaceRefsRelStructure,
 )
 from .tram_submode import TramSubmode
-from .vehicle_mode_enumeration import VehicleModeEnumeration
 from .vehicle_pooling_ref import VehiclePoolingRef
 from .vehicle_rental_ref import VehicleRentalRef
 from .vehicle_sharing_ref import VehicleSharingRef
@@ -51,7 +51,7 @@ class StopPlaceVersionStructure(SiteVersionStructure):
     class Meta:
         name = "StopPlace_VersionStructure"
 
-    public_code: str | None = field(
+    public_code: PublicCodeStructure | None = field(
         default=None,
         metadata={
             "name": "PublicCode",
@@ -59,7 +59,7 @@ class StopPlaceVersionStructure(SiteVersionStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    transport_mode: AllVehicleModesOfTransportEnumeration | None = field(
+    transport_mode: AllPublicTransportModesEnumeration | None = field(
         default=None,
         metadata={
             "name": "TransportMode",
@@ -183,14 +183,16 @@ class StopPlaceVersionStructure(SiteVersionStructure):
             ),
         },
     )
-    other_transport_modes: Sequence[VehicleModeEnumeration] = field(
-        default_factory=list,
-        metadata={
-            "name": "OtherTransportModes",
-            "type": "Element",
-            "namespace": "http://www.netex.org.uk/netex",
-            "tokens": True,
-        },
+    other_transport_modes: Sequence[AllPublicTransportModesEnumeration] = (
+        field(
+            default_factory=list,
+            metadata={
+                "name": "OtherTransportModes",
+                "type": "Element",
+                "namespace": "http://www.netex.org.uk/netex",
+                "tokens": True,
+            },
+        )
     )
     tariff_zones: TariffZoneRefsRelStructure | None = field(
         default=None,
@@ -288,7 +290,7 @@ class StopPlaceVersionStructure(SiteVersionStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    path_junctions: PathJunctionsRelStructure | None = field(
+    path_junctions: SitePathJunctionsRelStructure | None = field(
         default=None,
         metadata={
             "name": "pathJunctions",

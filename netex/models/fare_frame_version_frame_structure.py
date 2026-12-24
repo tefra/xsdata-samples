@@ -5,8 +5,8 @@ from dataclasses import dataclass, field
 from .access_right_parameter_assignments_in_frame_rel_structure import (
     AccessRightParameterAssignmentsInFrameRelStructure,
 )
-from .all_vehicle_modes_of_transport_enumeration import (
-    AllVehicleModesOfTransportEnumeration,
+from .all_public_transport_modes_enumeration import (
+    AllPublicTransportModesEnumeration,
 )
 from .authority_ref import AuthorityRef
 from .border_points_in_frame_rel_structure import (
@@ -105,7 +105,7 @@ class FareFrameVersionFrameStructure(CommonVersionFrameStructure):
     class Meta:
         name = "FareFrame_VersionFrameStructure"
 
-    mode: AllVehicleModesOfTransportEnumeration | None = field(
+    mode: AllPublicTransportModesEnumeration | None = field(
         default=None,
         metadata={
             "name": "Mode",

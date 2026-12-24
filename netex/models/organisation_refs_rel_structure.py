@@ -23,7 +23,7 @@ class OrganisationRefsRelStructure(OneToManyRelationshipStructure):
     class Meta:
         name = "organisationRefs_RelStructure"
 
-    organisation_ref_or_other_organisation_ref_or_transport_organisation_ref: Sequence[
+    organisation_ref_dummy_or_other_organisation_ref_or_transport_organisation_ref: Sequence[
         RetailConsortiumRef
         | OnlineServiceOperatorRef
         | GeneralOrganisationRef

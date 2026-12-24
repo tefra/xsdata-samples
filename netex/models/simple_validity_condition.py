@@ -48,6 +48,13 @@ class SimpleValidityCondition(ValidBetweenVersionStructure):
             "type": "Ignore",
         },
     )
+    private_codes: Any = field(
+        init=False,
+        default=None,
+        metadata={
+            "type": "Ignore",
+        },
+    )
     extensions: Any = field(
         init=False,
         default=None,
@@ -75,4 +82,9 @@ class SimpleValidityCondition(ValidBetweenVersionStructure):
         metadata={
             "type": "Ignore",
         },
+    )
+    id: str = field(
+        metadata={
+            "type": "Attribute",
+        }
     )

@@ -1,6 +1,6 @@
 from __future__ import annotations
 
-from dataclasses import dataclass
+from dataclasses import dataclass, field
 
 from .customer_purchase_package_price_versioned_child_structure import (
     CustomerPurchasePackagePriceVersionedChildStructure,
@@ -15,3 +15,9 @@ class CustomerPurchasePackagePrice(
 ):
     class Meta:
         namespace = "http://www.netex.org.uk/netex"
+
+    id: str = field(
+        metadata={
+            "type": "Attribute",
+        }
+    )

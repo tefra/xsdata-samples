@@ -3,6 +3,8 @@ from __future__ import annotations
 from collections.abc import Sequence
 from dataclasses import dataclass, field
 
+from .administrative_zone_ref_structure import AdministrativeZoneRefStructure
+from .contract_ref_rel_structure import ContractRefRelStructure
 from .data_role_type_enumeration import DataRoleTypeEnumeration
 from .entity_in_version_structure import VersionedChildStructure
 from .multilingual_string import MultilingualString
@@ -12,7 +14,6 @@ from .responsibility_role_ref import ResponsibilityRoleRef
 from .responsibility_set_ref import ResponsibilitySetRef
 from .stakeholder_role_type_enumeration import StakeholderRoleTypeEnumeration
 from .type_of_responsibility_role_ref import TypeOfResponsibilityRoleRef
-from .version_of_object_ref_structure import VersionOfObjectRefStructure
 
 __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
@@ -94,10 +95,18 @@ class ResponsibilityRoleAssignmentVersionedChildStructure(
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    responsible_area_ref: VersionOfObjectRefStructure | None = field(
+    responsible_area_ref: AdministrativeZoneRefStructure | None = field(
         default=None,
         metadata={
             "name": "ResponsibleAreaRef",
+            "type": "Element",
+            "namespace": "http://www.netex.org.uk/netex",
+        },
+    )
+    associated_contract: ContractRefRelStructure | None = field(
+        default=None,
+        metadata={
+            "name": "AssociatedContract",
             "type": "Element",
             "namespace": "http://www.netex.org.uk/netex",
         },

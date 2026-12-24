@@ -4,7 +4,7 @@ from dataclasses import dataclass, field
 
 from .link_ref_structure import LinkRefStructure
 from .point_on_link_by_value_structure import PointOnLinkByValueStructure
-from .point_on_link_ref_structure_1 import PointOnLinkRefStructure1
+from .point_on_link_ref_structure import PointOnLinkRefStructure
 from .projection_version_structure import ProjectionVersionStructure
 
 __NAMESPACE__ = "http://www.netex.org.uk/netex"
@@ -32,7 +32,7 @@ class LinkProjectionVersionStructure(ProjectionVersionStructure):
         },
     )
     start_point_on_link_ref_or_start_point_on_link_by_value: (
-        PointOnLinkRefStructure1 | PointOnLinkByValueStructure | None
+        PointOnLinkRefStructure | PointOnLinkByValueStructure | None
     ) = field(
         default=None,
         metadata={
@@ -40,7 +40,7 @@ class LinkProjectionVersionStructure(ProjectionVersionStructure):
             "choices": (
                 {
                     "name": "StartPointOnLinkRef",
-                    "type": PointOnLinkRefStructure1,
+                    "type": PointOnLinkRefStructure,
                     "namespace": "http://www.netex.org.uk/netex",
                 },
                 {
@@ -52,7 +52,7 @@ class LinkProjectionVersionStructure(ProjectionVersionStructure):
         },
     )
     end_point_on_link_ref_or_end_point_on_link_by_value: (
-        PointOnLinkRefStructure1 | PointOnLinkByValueStructure | None
+        PointOnLinkRefStructure | PointOnLinkByValueStructure | None
     ) = field(
         default=None,
         metadata={
@@ -60,7 +60,7 @@ class LinkProjectionVersionStructure(ProjectionVersionStructure):
             "choices": (
                 {
                     "name": "EndPointOnLinkRef",
-                    "type": PointOnLinkRefStructure1,
+                    "type": PointOnLinkRefStructure,
                     "namespace": "http://www.netex.org.uk/netex",
                 },
                 {

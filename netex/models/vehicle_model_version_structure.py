@@ -1,15 +1,19 @@
 from __future__ import annotations
 
 from dataclasses import dataclass, field
+from decimal import Decimal
 
 from .car_model_profile_ref import CarModelProfileRef
 from .compound_train_ref import CompoundTrainRef
+from .contact_structure import ContactStructure
 from .cycle_model_profile_ref import CycleModelProfileRef
 from .entity_in_version_structure import DataManagedObjectStructure
 from .multilingual_string import MultilingualString
+from .powered_train_ref import PoweredTrainRef
 from .simple_vehicle_type_ref import SimpleVehicleTypeRef
 from .train_ref import TrainRef
 from .transport_type_ref import TransportTypeRef
+from .unpowered_train_ref import UnpoweredTrainRef
 from .vehicle_equipment_profile_refs_rel_structure import (
     VehicleEquipmentProfileRefsRelStructure,
 )
@@ -47,9 +51,11 @@ class VehicleModelVersionStructure(DataManagedObjectStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    transport_type_ref_or_vehicle_type_ref: (
+    transport_type_ref_or_vehicle_type_ref_or_train_ref: (
         SimpleVehicleTypeRef
         | CompoundTrainRef
+        | UnpoweredTrainRef
+        | PoweredTrainRef
         | TrainRef
         | VehicleTypeRef
         | TransportTypeRef
@@ -70,6 +76,16 @@ class VehicleModelVersionStructure(DataManagedObjectStructure):
                     "namespace": "http://www.netex.org.uk/netex",
                 },
                 {
+                    "name": "UnpoweredTrainRef",
+                    "type": UnpoweredTrainRef,
+                    "namespace": "http://www.netex.org.uk/netex",
+                },
+                {
+                    "name": "PoweredTrainRef",
+                    "type": PoweredTrainRef,
+                    "namespace": "http://www.netex.org.uk/netex",
+                },
+                {
                     "name": "TrainRef",
                     "type": TrainRef,
                     "namespace": "http://www.netex.org.uk/netex",
@@ -85,6 +101,22 @@ class VehicleModelVersionStructure(DataManagedObjectStructure):
                     "namespace": "http://www.netex.org.uk/netex",
                 },
             ),
+        },
+    )
+    range: Decimal | None = field(
+        default=None,
+        metadata={
+            "name": "Range",
+            "type": "Element",
+            "namespace": "http://www.netex.org.uk/netex",
+        },
+    )
+    full_charge: Decimal | None = field(
+        default=None,
+        metadata={
+            "name": "FullCharge",
+            "type": "Element",
+            "namespace": "http://www.netex.org.uk/netex",
         },
     )
     equipment_profiles: VehicleEquipmentProfileRefsRelStructure | None = field(
@@ -113,5 +145,13 @@ class VehicleModelVersionStructure(DataManagedObjectStructure):
                     "namespace": "http://www.netex.org.uk/netex",
                 },
             ),
+        },
+    )
+    customer_service_contact_details: ContactStructure | None = field(
+        default=None,
+        metadata={
+            "name": "CustomerServiceContactDetails",
+            "type": "Element",
+            "namespace": "http://www.netex.org.uk/netex",
         },
     )

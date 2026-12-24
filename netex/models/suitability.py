@@ -29,3 +29,8 @@ class Suitability(SuitabilityVersionedChildStructure):
             "type": "Ignore",
         },
     )
+    id: str = field(
+        metadata={
+            "type": "Attribute",
+        }
+    )

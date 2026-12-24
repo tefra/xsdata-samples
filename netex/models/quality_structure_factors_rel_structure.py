@@ -23,7 +23,7 @@ class QualityStructureFactorsRelStructure(
     class Meta:
         name = "qualityStructureFactors_RelStructure"
 
-    quality_structure_factor_ref_or_quality_structure_factor: Sequence[
+    quality_structure_factor_ref_or_quality_structure_factor_dummy: Sequence[
         FareQuotaFactorRef
         | FareDemandFactorRef
         | QualityStructureFactorRef

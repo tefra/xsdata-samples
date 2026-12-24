@@ -2,7 +2,7 @@ from __future__ import annotations
 
 from dataclasses import dataclass, field
 
-from .assignment_version_structure_1 import AssignmentVersionStructure1
+from .assignment_version_structure import AssignmentVersionStructure
 from .dead_run_ref import DeadRunRef
 from .multilingual_string import MultilingualString
 from .train_component_ref import TrainComponentRef
@@ -13,7 +13,7 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class TrainComponentLabelAssignmentVersionStructure(
-    AssignmentVersionStructure1
+    AssignmentVersionStructure
 ):
     class Meta:
         name = "TrainComponentLabelAssignment_VersionStructure"

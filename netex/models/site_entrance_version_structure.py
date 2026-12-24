@@ -4,7 +4,9 @@ from dataclasses import dataclass, field
 from decimal import Decimal
 
 from .entrance_enumeration import EntranceEnumeration
+from .entrance_purpose_enumeration import EntrancePurposeEnumeration
 from .multilingual_string import MultilingualString
+from .public_code_structure import PublicCodeStructure
 from .site_component_version_structure import SiteComponentVersionStructure
 
 __NAMESPACE__ = "http://www.netex.org.uk/netex"
@@ -15,7 +17,7 @@ class SiteEntranceVersionStructure(SiteComponentVersionStructure):
     class Meta:
         name = "SiteEntrance_VersionStructure"
 
-    public_code: str | None = field(
+    public_code: PublicCodeStructure | None = field(
         default=None,
         metadata={
             "name": "PublicCode",
@@ -35,6 +37,14 @@ class SiteEntranceVersionStructure(SiteComponentVersionStructure):
         default=None,
         metadata={
             "name": "EntranceType",
+            "type": "Element",
+            "namespace": "http://www.netex.org.uk/netex",
+        },
+    )
+    entrance_purpose: EntrancePurposeEnumeration | None = field(
+        default=None,
+        metadata={
+            "name": "EntrancePurpose",
             "type": "Element",
             "namespace": "http://www.netex.org.uk/netex",
         },

@@ -20,7 +20,7 @@ class FareProductsInFrameRelStructure(FrameContainmentStructure):
     class Meta:
         name = "fareProductsInFrame_RelStructure"
 
-    fare_product: Sequence[
+    fare_product_dummy: Sequence[
         SupplementProduct
         | PreassignedFareProduct
         | AmountOfPriceUnitProduct

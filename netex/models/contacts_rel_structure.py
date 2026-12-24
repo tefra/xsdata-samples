@@ -1,5 +1,6 @@
 from __future__ import annotations
 
+from collections.abc import Sequence
 from dataclasses import dataclass, field
 
 from .contact import Contact
@@ -13,10 +14,12 @@ class ContactsRelStructure(ContainmentAggregationStructure):
     class Meta:
         name = "contacts_RelStructure"
 
-    contact: Contact = field(
+    contact: Sequence[Contact] = field(
+        default_factory=list,
         metadata={
             "name": "Contact",
             "type": "Element",
             "namespace": "http://www.netex.org.uk/netex",
-        }
+            "min_occurs": 1,
+        },
     )

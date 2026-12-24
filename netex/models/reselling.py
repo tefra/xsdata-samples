@@ -1,6 +1,6 @@
 from __future__ import annotations
 
-from dataclasses import dataclass
+from dataclasses import dataclass, field
 
 from .reselling_version_structure import ResellingVersionStructure
 
@@ -11,3 +11,9 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 class Reselling(ResellingVersionStructure):
     class Meta:
         namespace = "http://www.netex.org.uk/netex"
+
+    id: str = field(
+        metadata={
+            "type": "Attribute",
+        }
+    )

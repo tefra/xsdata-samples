@@ -2,35 +2,54 @@ from __future__ import annotations
 
 from dataclasses import dataclass, field
 
-from .entrance_ref_structure import EntranceRefStructure
-from .level_ref_structure import LevelRefStructure
+from .deck_path_junction_ref import DeckPathJunctionRef
+from .generic_path_junction_ref import GenericPathJunctionRef
+from .path_junction_ref import PathJunctionRef
 from .place_ref_structure import PlaceRefStructure
+from .site_path_junction_ref import SitePathJunctionRef
 
 __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 
 @dataclass(kw_only=True)
 class PathLinkEndStructure:
-    place_ref: PlaceRefStructure = field(
-        metadata={
-            "name": "PlaceRef",
-            "type": "Element",
-            "namespace": "http://www.netex.org.uk/netex",
-        }
-    )
-    level_ref: LevelRefStructure | None = field(
+    choice: (
+        PlaceRefStructure
+        | DeckPathJunctionRef
+        | PathJunctionRef
+        | SitePathJunctionRef
+        | GenericPathJunctionRef
+        | None
+    ) = field(
         default=None,
         metadata={
-            "name": "LevelRef",
-            "type": "Element",
-            "namespace": "http://www.netex.org.uk/netex",
-        },
-    )
-    entrance_ref: EntranceRefStructure | None = field(
-        default=None,
-        metadata={
-            "name": "EntranceRef",
-            "type": "Element",
-            "namespace": "http://www.netex.org.uk/netex",
+            "type": "Elements",
+            "choices": (
+                {
+                    "name": "PlaceRef",
+                    "type": PlaceRefStructure,
+                    "namespace": "http://www.netex.org.uk/netex",
+                },
+                {
+                    "name": "DeckPathJunctionRef",
+                    "type": DeckPathJunctionRef,
+                    "namespace": "http://www.netex.org.uk/netex",
+                },
+                {
+                    "name": "PathJunctionRef",
+                    "type": PathJunctionRef,
+                    "namespace": "http://www.netex.org.uk/netex",
+                },
+                {
+                    "name": "SitePathJunctionRef",
+                    "type": SitePathJunctionRef,
+                    "namespace": "http://www.netex.org.uk/netex",
+                },
+                {
+                    "name": "GenericPathJunctionRef",
+                    "type": GenericPathJunctionRef,
+                    "namespace": "http://www.netex.org.uk/netex",
+                },
+            ),
         },
     )

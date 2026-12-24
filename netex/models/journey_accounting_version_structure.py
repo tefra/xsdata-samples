@@ -6,7 +6,7 @@ from decimal import Decimal
 
 from xsdata.models.datatype import XmlDuration
 
-from .assignment_version_structure_1 import AssignmentVersionStructure1
+from .assignment_version_structure import AssignmentVersionStructure
 from .authority_ref import AuthorityRef
 from .general_organisation_ref import GeneralOrganisationRef
 from .journey_accounting_enumeration import JourneyAccountingEnumeration
@@ -25,7 +25,7 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 
 @dataclass(kw_only=True)
-class JourneyAccountingVersionStructure(AssignmentVersionStructure1):
+class JourneyAccountingVersionStructure(AssignmentVersionStructure):
     class Meta:
         name = "JourneyAccounting_VersionStructure"
 
@@ -37,7 +37,7 @@ class JourneyAccountingVersionStructure(AssignmentVersionStructure1):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    organisation_ref_or_other_organisation_ref_or_transport_organisation_ref: (
+    organisation_ref_dummy_or_other_organisation_ref_or_transport_organisation_ref: (
         RetailConsortiumRef
         | OnlineServiceOperatorRef
         | GeneralOrganisationRef

@@ -14,9 +14,6 @@
       </codespaces>
       <frames>
         <ResourceFrame id="bar:foo" version="001">
-          <versions>
-            <Version id="bar:foo" version="001"/>
-          </versions>
           <organisations>
             <Operator id="bar:foo" version="001"/>
             <Authority id="bar:foo2" version="001"/>
@@ -43,7 +40,7 @@
                 <ValidBetween id="bar:foo2" version="001"/>
               </validityConditions>
               <alternativeTexts>
-                <AlternativeText id="bar:foo" version="001" attributeName="Name" order="1">
+                <AlternativeText id="bar:foo" version="001" attributeName="Name-1">
                   <Text>Fum</Text>
                 </AlternativeText>
               </alternativeTexts>
@@ -55,7 +52,7 @@
               </keyList>
               <Extensions/>
               <alternativeNames>
-                <AlternativeName id="bar:foo" version="001" order="1">
+                <AlternativeName id="bar:foo-1" version="001">
                   <Name>Foo</Name>
                 </AlternativeName>
               </alternativeNames>
@@ -94,7 +91,7 @@
                 <FacilityRequirement id="bar:foo" version="001"/>
               </satisfiesFacilityRequirements>
               <components>
-                <TrainComponent id="bar:foo" version="001" order="1">
+                <TrainComponent id="bar:foo-1" version="001">
                   <TrainElement id="bar:foo" version="001">
                     <capacities>
                       <PassengerCapacity id="bar:foo" version="001"/>
@@ -118,6 +115,13 @@
           <vehicleEquipmentProfiles>
             <VehicleEquipmentProfile id="bar:foo" version="001"/>
           </vehicleEquipmentProfiles>
+          <vehicleModelProfiles>
+            <CarModelProfile id="bar:foo" version="001"/>
+            <CycleModelProfile id="bar:foo" version="001"/>
+          </vehicleModelProfiles>
+          <vehicles>
+            <Vehicle id="bar:foo10" version="001"/>
+          </vehicles>
           <schematicMaps>
             <SchematicMap id="bar:foo" version="001">
               <members>
@@ -126,8 +130,7 @@
             </SchematicMap>
           </schematicMaps>
           <groupsOfEntities>
-            <Zone id="bar:foo6" version="001"/>
-            <Entrance id="bar:foo6" version="001"/>
+            <Zone id="bar:foo10" version="001"/>
           </groupsOfEntities>
           <zones>
             <GeneralZone id="bar:foo3" version="001">
@@ -150,6 +153,12 @@
           <whitelists>
             <Whitelist id="bar:foo" version="001"/>
           </whitelists>
+          <bookingArrangements>
+            <BookingArrangement id="bar:foo" version="001"/>
+          </bookingArrangements>
+          <serviceBookingArrangements>
+            <ServiceBookingArrangement id="bar:foo" version="001"/>
+          </serviceBookingArrangements>
         </ResourceFrame>
         <InfrastructureFrame id="bar:foo" version="001">
           <Name>My Network  (V1) </Name>
@@ -200,6 +209,9 @@
           <stopPlaces>
             <StopPlace id="bar:foo2" version="001">
               <Name>ZONE</Name>
+              <entrances>
+                <StopPlaceEntrance id="bar:foo6" version="001"/>
+              </entrances>
               <equipmentPlaces>
                 <EquipmentPlace id="bar:foo2-x" version="001">
                   <Name>ZONE</Name>
@@ -207,7 +219,7 @@
                     <HeadingSign id="bar:foo2" version="001">
                       <PlaceName>SIGN</PlaceName>
                     </HeadingSign>
-                    <PlaceLighting id="bar:foo2" version="001"/>
+                    <PlaceLighting id="bar:foo2" version="002"/>
                   </placeEquipments>
                 </EquipmentPlace>
               </equipmentPlaces>
@@ -268,7 +280,7 @@
             <TariffZone id="bar:foo9" version="001">
               <Name>ZONE</Name>
             </TariffZone>
-            <FareZone id="bar:foo10" version="001">
+            <FareZone id="bar:foo11" version="001">
               <Name>ZONE</Name>
             </FareZone>
           </tariffZones>
@@ -277,6 +289,11 @@
               <Description>FACILITY SET</Description>
             </SiteFacilitySet>
           </siteFacilitySets>
+          <rechargingPointAssignments>
+            <RechargingPointAssignment id="bar:foo" version="001">
+              <Description>RECHARGIG POINT ASSIGNMENT</Description>
+            </RechargingPointAssignment>
+          </rechargingPointAssignments>
         </SiteFrame>
         <ServiceFrame id="bar:foo" version="001">
           <Name>FRAME </Name>
@@ -307,10 +324,10 @@
             <ServicePattern id="bar:foo" version="001">
               <Name>JOURNEY PATTERN</Name>
               <pointsInSequence>
-                <StopPointInJourneyPattern id="bar:foo" version="001" order="1">
+                <StopPointInJourneyPattern id="bar:foo-1" version="001">
                   <ScheduledStopPointRef version="001" ref="bar:foo5"/>
                 </StopPointInJourneyPattern>
-                <StopPointInJourneyPattern id="bar:foo" version="001" order="2">
+                <StopPointInJourneyPattern id="bar:foo-2" version="001">
                   <ScheduledStopPointRef version="001" ref="bar:foo5"/>
                 </StopPointInJourneyPattern>
               </pointsInSequence>
@@ -324,10 +341,10 @@
             <JourneyPattern id="bar:foo2" version="001">
               <Name>JOURNEY PATTERN</Name>
               <pointsInSequence>
-                <TimingPointInJourneyPattern id="bar:foo2" version="001" order="1">
+                <TimingPointInJourneyPattern id="bar:foo2-1" version="001">
                   <ScheduledStopPointRef version="001" ref="bar:foo5"/>
                 </TimingPointInJourneyPattern>
-                <TimingPointInJourneyPattern id="bar:foo2" version="001" order="2">
+                <TimingPointInJourneyPattern id="bar:foo2-2" version="001">
                   <ScheduledStopPointRef version="001" ref="bar:foo5"/>
                 </TimingPointInJourneyPattern>
               </pointsInSequence>
@@ -351,6 +368,9 @@
             </SpecialService>
             <DatedServiceJourney id="bar:foo4" version="001">
               <Name>JOURNEY</Name>
+              <OperatingDayView>
+                <CalendarDate>2024-11-30</CalendarDate>
+              </OperatingDayView>
             </DatedServiceJourney>
             <DeadRun id="bar:foo5" version="001">
               <Name>JOURNEY</Name>

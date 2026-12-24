@@ -4,12 +4,14 @@ from dataclasses import dataclass, field
 
 from xsdata.models.datatype import XmlDateTime
 
+from .name_of_class import NameOfClass
+
 __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 
 @dataclass(kw_only=True)
 class LinkRefByValueStructure:
-    name_of_class: str | None = field(
+    name_of_class: NameOfClass | None = field(
         default=None,
         metadata={
             "name": "nameOfClass",
@@ -46,7 +48,7 @@ class LinkRefByValueStructure:
             "type": "Attribute",
         }
     )
-    name_of_point_ref_class: str | None = field(
+    name_of_point_ref_class: NameOfClass | None = field(
         default=None,
         metadata={
             "name": "nameOfPointRefClass",

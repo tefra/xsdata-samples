@@ -9,13 +9,11 @@ from netex.models.customer import Customer
 from netex.models.customer_account import CustomerAccount
 from netex.models.customer_account_ref import CustomerAccountRef
 from netex.models.customer_accounts_rel_structure import CustomerAccountsRelStructure
-from netex.models.customer_purchase_package import CustomerPurchasePackage
 from netex.models.customer_purchase_package_element import CustomerPurchasePackageElement
 from netex.models.customer_purchase_package_element_access import CustomerPurchasePackageElementAccess
 from netex.models.customer_purchase_package_element_accesses_rel_structure import CustomerPurchasePackageElementAccessesRelStructure
 from netex.models.customer_purchase_package_elements_rel_structure import CustomerPurchasePackageElementsRelStructure
 from netex.models.customer_purchase_package_status_enumeration import CustomerPurchasePackageStatusEnumeration
-from netex.models.customer_purchase_packages_rel_structure import CustomerPurchasePackagesRelStructure
 from netex.models.customer_purchase_parameter_assignment import CustomerPurchaseParameterAssignment
 from netex.models.customer_purchase_parameter_assignments_rel_structure import CustomerPurchaseParameterAssignmentsRelStructure
 from netex.models.customer_ref import CustomerRef
@@ -36,7 +34,10 @@ from netex.models.entity_in_version_structure import TimebandsRelStructure
 from netex.models.entity_in_version_structure import ValidBetween
 from netex.models.entity_in_version_structure import ValidityConditionsRelStructure
 from netex.models.fare_contract import FareContract
+from netex.models.fare_contract_entries_rel_structure import CustomerPurchasePackage
+from netex.models.fare_contract_entries_rel_structure import CustomerPurchasePackagesRelStructure
 from netex.models.fare_contract_entries_rel_structure import FareContractEntriesRelStructure
+from netex.models.fare_contract_entries_rel_structure import SalesTransaction
 from netex.models.fare_contracts_rel_structure import FareContractsRelStructure
 from netex.models.fare_demand_factor import FareDemandFactor
 from netex.models.fare_demand_factor_ref import FareDemandFactorRef
@@ -83,7 +84,6 @@ from netex.models.sales_offer_package_element import SalesOfferPackageElement
 from netex.models.sales_offer_package_elements_rel_structure import SalesOfferPackageElementsRelStructure
 from netex.models.sales_offer_package_ref import SalesOfferPackageRef
 from netex.models.sales_offer_packages_in_frame_rel_structure import SalesOfferPackagesInFrameRelStructure
-from netex.models.sales_transaction import SalesTransaction
 from netex.models.sales_transaction_frame import SalesTransactionFrame
 from netex.models.sales_transaction_ref import SalesTransactionRef
 from netex.models.service_calendar_frame import ServiceCalendarFrame
@@ -98,7 +98,7 @@ from netex.models.time_interval import TimeInterval
 from netex.models.time_interval_ref import TimeIntervalRef
 from netex.models.time_intervals_rel_structure import TimeIntervalsRelStructure
 from netex.models.transferability import Transferability
-from netex.models.travel_specification_1 import TravelSpecification1
+from netex.models.travel_specification import TravelSpecification
 from netex.models.travel_specifications_rel_structure import TravelSpecificationsRelStructure
 from netex.models.type_of_access_right_assignment_ref import TypeOfAccessRightAssignmentRef
 from netex.models.type_of_fare_structure_element_ref import TypeOfFareStructureElementRef
@@ -127,7 +127,9 @@ obj = PublicationDelivery(
     ),
     publication_refresh_interval=XmlDuration("P1M"),
     description=MultilingualString(
-        value='Example of simple zonal pass fares.'
+        content=[
+            'Example of simple zonal pass fares.',
+        ]
     ),
     data_objects=DataObjectsRelStructure(
         choice=[
@@ -166,12 +168,14 @@ obj = PublicationDelivery(
                                             ]
                                         ),
                                         quality_structure_factors=QualityStructureFactorsRelStructure(
-                                            quality_structure_factor_ref_or_quality_structure_factor=[
+                                            quality_structure_factor_ref_or_quality_structure_factor_dummy=[
                                                 QualityStructureFactor(
                                                     id='ENT:school_carnet@380',
                                                     version='1',
                                                     name=MultilingualString(
-                                                        value='380 activations'
+                                                        content=[
+                                                            '380 activations',
+                                                        ]
                                                     ),
                                                     factor='activation',
                                                     value='380'
@@ -185,7 +189,7 @@ obj = PublicationDelivery(
                                                                     id='ENT:school_carnet@school_day@morning',
                                                                     version='1',
                                                                     day_types=DayTypesRelStructure(
-                                                                        day_type_ref_or_day_type=[
+                                                                        day_type_ref_or_day_type_dummy=[
                                                                             DayTypeRef(
                                                                                 value='',
                                                                                 ref='ENT:school_day'
@@ -219,7 +223,7 @@ obj = PublicationDelivery(
                                                                     id='ENT:school_carnet@school_day@afternoon',
                                                                     version='1',
                                                                     day_types=DayTypesRelStructure(
-                                                                        day_type_ref_or_day_type=[
+                                                                        day_type_ref_or_day_type_dummy=[
                                                                             DayTypeRef(
                                                                                 value='',
                                                                                 ref='ENT:school_day'
@@ -252,7 +256,9 @@ obj = PublicationDelivery(
                                                     id='ENT:school_carnet@access_zones',
                                                     version='1',
                                                     name=MultilingualString(
-                                                        value='Available zones'
+                                                        content=[
+                                                            'Available zones',
+                                                        ]
                                                     ),
                                                     type_of_fare_structure_element_ref=TypeOfFareStructureElementRef(
                                                         value='',
@@ -284,7 +290,9 @@ obj = PublicationDelivery(
                                                     id='ENT:school_carnet@access_when@morning',
                                                     version='1',
                                                     name=MultilingualString(
-                                                        value='Access time restrictions'
+                                                        content=[
+                                                            'Access time restrictions',
+                                                        ]
                                                     ),
                                                     type_of_fare_structure_element_ref=TypeOfFareStructureElementRef(
                                                         value='',
@@ -301,7 +309,9 @@ obj = PublicationDelivery(
                                                     id='ENT:school_carnet@access_when@afternoon',
                                                     version='1',
                                                     name=MultilingualString(
-                                                        value='Access time restrictions'
+                                                        content=[
+                                                            'Access time restrictions',
+                                                        ]
                                                     ),
                                                     type_of_fare_structure_element_ref=TypeOfFareStructureElementRef(
                                                         value='',
@@ -318,7 +328,9 @@ obj = PublicationDelivery(
                                                     id='ENT:school_carnet@eligibility',
                                                     version='1',
                                                     name=MultilingualString(
-                                                        value='Eligible user types'
+                                                        content=[
+                                                            'Eligible user types',
+                                                        ]
                                                     ),
                                                     type_of_fare_structure_element_ref=TypeOfFareStructureElementRef(
                                                         value='',
@@ -341,8 +353,10 @@ obj = PublicationDelivery(
                                                                     id='ENT:school_carnet@Pupil',
                                                                     version='1',
                                                                     name=MultilingualString(
-                                                                        value='Pupil',
-                                                                        lang='no'
+                                                                        lang='no',
+                                                                        content=[
+                                                                            'Pupil',
+                                                                        ]
                                                                     ),
                                                                     proof_required=[
                                                                         ProofOfIdentityEnumeration.IDENTITY_DOCUMENT,
@@ -356,7 +370,9 @@ obj = PublicationDelivery(
                                                     id='ENT:school_carnet@usage_limit',
                                                     version='1',
                                                     name=MultilingualString(
-                                                        value='Usage limit  restrictions'
+                                                        content=[
+                                                            'Usage limit  restrictions',
+                                                        ]
                                                     ),
                                                     type_of_fare_structure_element_ref=TypeOfFareStructureElementRef(
                                                         value='',
@@ -373,7 +389,9 @@ obj = PublicationDelivery(
                                                     id='ENT:school_carnet@durations',
                                                     version='1',
                                                     name=MultilingualString(
-                                                        value='Available durations NOTE WE DONT REALLY NEED THIS FOR A CARNET - WOULD NEED IT FOR A PASS  '
+                                                        content=[
+                                                            'Available durations NOTE WE DONT REALLY NEED THIS FOR A CARNET - WOULD NEED IT FOR A PASS  ',
+                                                        ]
                                                     ),
                                                     type_of_fare_structure_element_ref=TypeOfFareStructureElementRef(
                                                         value='',
@@ -394,7 +412,9 @@ obj = PublicationDelivery(
                                                     id='ENT:school_carnet@conditions_of_travel@carnet',
                                                     version='1',
                                                     name=MultilingualString(
-                                                        value='Conditions of travel - overall carnet'
+                                                        content=[
+                                                            'Conditions of travel - overall carnet',
+                                                        ]
                                                     ),
                                                     validity_parameter_assignments_or_generic_parameter_assignment_or_generic_parameter_assignment_in_context=GenericParameterAssignment(
                                                         id='ENT:school_carnet@conditions_of_travel',
@@ -412,7 +432,9 @@ obj = PublicationDelivery(
                                                                     id='ENT:school_carnet@carnet_validity',
                                                                     version='1',
                                                                     name=MultilingualString(
-                                                                        value='Valid from start of school year'
+                                                                        content=[
+                                                                            'Valid from start of school year',
+                                                                        ]
                                                                     ),
                                                                     usage_trigger=UsageTriggerEnumeration.START_OF_PERIOD,
                                                                     usage_end=UsageEndEnumeration.PRODUCT_EXPIRY
@@ -421,7 +443,9 @@ obj = PublicationDelivery(
                                                                     id='ENT:school_carnet@ransferability',
                                                                     version='1',
                                                                     name=MultilingualString(
-                                                                        value='Carnet is not transferable'
+                                                                        content=[
+                                                                            'Carnet is not transferable',
+                                                                        ]
                                                                     ),
                                                                     can_transfer=False
                                                                 ),
@@ -443,7 +467,9 @@ obj = PublicationDelivery(
                                                     id='ENT:school_carnet@conditions_of_travel@trip',
                                                     version='1',
                                                     name=MultilingualString(
-                                                        value='Conditions of travel - overall carnet'
+                                                        content=[
+                                                            'Conditions of travel - overall carnet',
+                                                        ]
                                                     ),
                                                     validity_parameter_assignments_or_generic_parameter_assignment_or_generic_parameter_assignment_in_context=GenericParameterAssignment(
                                                         id='ENT:school_carnet@conditions_of_travel@trip',
@@ -461,7 +487,9 @@ obj = PublicationDelivery(
                                                                     id='ENT:school_carnet@trip@validity',
                                                                     version='1',
                                                                     name=MultilingualString(
-                                                                        value='Trip is valid for 70 minutes'
+                                                                        content=[
+                                                                            'Trip is valid for 70 minutes',
+                                                                        ]
                                                                     ),
                                                                     usage_trigger=UsageTriggerEnumeration.ACTIVATION,
                                                                     usage_end=UsageEndEnumeration.STANDARD_DURATION,
@@ -471,7 +499,9 @@ obj = PublicationDelivery(
                                                                     id='ENT:school_carnet@trip@ransferability',
                                                                     version='1',
                                                                     name=MultilingualString(
-                                                                        value='Ticket is not transferable'
+                                                                        content=[
+                                                                            'Ticket is not transferable',
+                                                                        ]
                                                                     ),
                                                                     can_transfer=False
                                                                 ),
@@ -493,7 +523,9 @@ obj = PublicationDelivery(
                                                     id='ENT:school_carnet@conditions_of_sale',
                                                     version='1',
                                                     name=MultilingualString(
-                                                        value='Conditions of sale - overall carnet'
+                                                        content=[
+                                                            'Conditions of sale - overall carnet',
+                                                        ]
                                                     ),
                                                     validity_parameter_assignments_or_generic_parameter_assignment_or_generic_parameter_assignment_in_context=GenericParameterAssignment(
                                                         id='ENT:school_carnet@conditions_of_sale',
@@ -511,7 +543,9 @@ obj = PublicationDelivery(
                                                                     id='ENT:school_carnet@validity',
                                                                     version='1',
                                                                     name=MultilingualString(
-                                                                        value='Carnet is valid till end of year'
+                                                                        content=[
+                                                                            'Carnet is valid till end of year',
+                                                                        ]
                                                                     ),
                                                                     usage_trigger=UsageTriggerEnumeration.START_OF_PERIOD,
                                                                     usage_end=UsageEndEnumeration.PRODUCT_EXPIRY
@@ -520,7 +554,9 @@ obj = PublicationDelivery(
                                                                     id='ENT:school_carnet@purchase_window',
                                                                     version='1',
                                                                     name=MultilingualString(
-                                                                        value='Must be bought  at least one day beforehand'
+                                                                        content=[
+                                                                            'Must be bought  at least one day beforehand',
+                                                                        ]
                                                                     ),
                                                                     purchase_action=PurchaseActionEnumeration.PURCHASE,
                                                                     minimum_period_before_departure=XmlDuration("P1D"),
@@ -532,7 +568,9 @@ obj = PublicationDelivery(
                                                                     id='ENT:school_carnet@refunding',
                                                                     version='1',
                                                                     name=MultilingualString(
-                                                                        value='Refund allowed for certain reasons'
+                                                                        content=[
+                                                                            'Refund allowed for certain reasons',
+                                                                        ]
                                                                     ),
                                                                     allowed=ResellTypeEnumeration.PARTIAL,
                                                                     only_at_certain_distribution_points=True,
@@ -551,7 +589,9 @@ obj = PublicationDelivery(
                                                                     id='ENT:school_carnet@replacing',
                                                                     version='1',
                                                                     name=MultilingualString(
-                                                                        value='Replacement allowed for a fee'
+                                                                        content=[
+                                                                            'Replacement allowed for a fee',
+                                                                        ]
                                                                     ),
                                                                     allowed=ResellTypeEnumeration.PARTIAL,
                                                                     has_fee=True
@@ -566,16 +606,18 @@ obj = PublicationDelivery(
                                 ]
                             ),
                             fare_products=FareProductsInFrameRelStructure(
-                                fare_product=[
+                                fare_product_dummy=[
                                     AmountOfPriceUnitProduct(
                                         id='ENT:school_carnet',
                                         version='1',
                                         name=MultilingualString(
-                                            value='School transport with limited number of rides',
-                                            lang='no'
+                                            lang='no',
+                                            content=[
+                                                'School transport with limited number of rides',
+                                            ]
                                         ),
                                         charging_moment_type=ChargingMomentEnumeration.BEFORE_TRAVEL,
-                                        organisation_ref_or_other_organisation_ref_or_transport_organisation_ref=OperatorRef(
+                                        organisation_ref_dummy_or_other_organisation_ref_or_transport_organisation_ref=OperatorRef(
                                             value='',
                                             ref='ENT:bergen_muni',
                                             version_ref='1.0'
@@ -596,7 +638,9 @@ obj = PublicationDelivery(
                                                     id='ENT:school_carnet@morning_trip',
                                                     version='1',
                                                     name=MultilingualString(
-                                                        value='Enkelttur Entur'
+                                                        content=[
+                                                            'Enkelttur Entur',
+                                                        ]
                                                     ),
                                                     fare_structure_elements=FareStructureElementRefsRelStructure(
                                                         fare_structure_element_ref=[
@@ -637,7 +681,9 @@ obj = PublicationDelivery(
                                                     id='ENT:school_carnet@afternoon_trip',
                                                     version='1',
                                                     name=MultilingualString(
-                                                        value='Enkelttur Entur'
+                                                        content=[
+                                                            'Enkelttur Entur',
+                                                        ]
                                                     ),
                                                     fare_structure_elements=FareStructureElementRefsRelStructure(
                                                         fare_structure_element_ref=[
@@ -712,8 +758,10 @@ obj = PublicationDelivery(
                                         id='ENT:school_carnet',
                                         version='1',
                                         name=MultilingualString(
-                                            value='School transport Municipality X',
-                                            lang='no'
+                                            lang='no',
+                                            content=[
+                                                'School transport Municipality X',
+                                            ]
                                         ),
                                         sales_offer_package_elements=SalesOfferPackageElementsRelStructure(
                                             sales_offer_package_element_ref_or_sales_offer_package_element=[
@@ -721,8 +769,10 @@ obj = PublicationDelivery(
                                                     id='ENT:school_carnet',
                                                     version='1',
                                                     name=MultilingualString(
-                                                        value='School transport Municipality X',
-                                                        lang='no'
+                                                        lang='no',
+                                                        content=[
+                                                            'School transport Municipality X',
+                                                        ]
                                                     ),
                                                     type_of_travel_document_ref=TypeOfTravelDocumentRef(
                                                         value='',
@@ -746,10 +796,12 @@ obj = PublicationDelivery(
                             id='ENT:Bergen2020',
                             version='1',
                             name=MultilingualString(
-                                value='SchoolYear calendar'
+                                content=[
+                                    'SchoolYear calendar',
+                                ]
                             ),
                             day_types=DayTypesInFrameRelStructure(
-                                day_type=[
+                                day_type_dummy=[
                                     FareDayType(
                                         id='ENT:school_day',
                                         version='1',
@@ -815,7 +867,9 @@ obj = PublicationDelivery(
                                                     id='ENX:1234-T',
                                                     version='1',
                                                     name=MultilingualString(
-                                                        value='School Travel Travel'
+                                                        content=[
+                                                            'School Travel Travel',
+                                                        ]
                                                     )
                                                 ),
                                             ]
@@ -826,7 +880,9 @@ obj = PublicationDelivery(
                                                     id='ENX:1234@school_card',
                                                     version='1',
                                                     name=MultilingualString(
-                                                        value='Skolekort Municipality X'
+                                                        content=[
+                                                            'Skolekort Municipality X',
+                                                        ]
                                                     ),
                                                     start_date=XmlDateTime(2020, 9, 6, 1, 7, 0),
                                                     end_date=XmlDateTime(2021, 9, 7, 1, 7, 0),
@@ -836,18 +892,22 @@ obj = PublicationDelivery(
                                                                 id='ENX:5781234501',
                                                                 version='1',
                                                                 name=MultilingualString(
-                                                                    value='Kjøp Skoleskyss'
+                                                                    content=[
+                                                                        'Kjøp Skoleskyss',
+                                                                    ]
                                                                 ),
                                                                 description=MultilingualString(
-                                                                    value='Initial purchase of carnet'
+                                                                    content=[
+                                                                        'Initial purchase of carnet',
+                                                                    ]
                                                                 ),
                                                                 date=XmlDateTime(2020, 9, 6, 1, 7, 0),
                                                                 amount=Decimal(10000),
                                                                 currency='NOK',
                                                                 payment_method=PaymentMethodEnumeration.DEBIT_CARD,
                                                                 travel_specifications=TravelSpecificationsRelStructure(
-                                                                    travel_specification_ref_or_travel_specification=[
-                                                                        TravelSpecification1(
+                                                                    travel_specification_ref_or_travel_specification_dummy=[
+                                                                        TravelSpecification(
                                                                             id='ENT:5781234501',
                                                                             version='1',
                                                                             units=Decimal(380),
@@ -896,8 +956,8 @@ obj = PublicationDelivery(
                                                                             ),
                                                                             customer_purchase_package_status=CustomerPurchasePackageStatusEnumeration.PARTIALLY_USED,
                                                                             travel_specifications=TravelSpecificationsRelStructure(
-                                                                                travel_specification_ref_or_travel_specification=[
-                                                                                    TravelSpecification1(
+                                                                                travel_specification_ref_or_travel_specification_dummy=[
+                                                                                    TravelSpecification(
                                                                                         id='ENX:1234@school_transport',
                                                                                         version='1',
                                                                                         units=Decimal(380),

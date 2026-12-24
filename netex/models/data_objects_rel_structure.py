@@ -5,6 +5,7 @@ from dataclasses import dataclass, field
 
 from .driver_schedule_frame import DriverScheduleFrame
 from .fare_frame import FareFrame
+from .fare_price_frame import FarePriceFrame
 from .general_version_frame_structure import (
     CompositeFrame,
     GeneralFrame,
@@ -33,6 +34,7 @@ class DataObjectsRelStructure:
         | MobilityJourneyFrame
         | MobilityServiceFrame
         | SalesTransactionFrame
+        | FarePriceFrame
         | FareFrame
         | DriverScheduleFrame
         | VehicleScheduleFrame
@@ -66,6 +68,11 @@ class DataObjectsRelStructure:
                 {
                     "name": "SalesTransactionFrame",
                     "type": SalesTransactionFrame,
+                    "namespace": "http://www.netex.org.uk/netex",
+                },
+                {
+                    "name": "FarePriceFrame",
+                    "type": FarePriceFrame,
                     "namespace": "http://www.netex.org.uk/netex",
                 },
                 {

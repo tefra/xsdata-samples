@@ -9,6 +9,7 @@ from netex.models.entity_in_version_structure import ValidityRuleParameter
 from netex.models.entity_in_version_structure import ValidityRuleParameterVersionStructure
 from netex.models.entity_in_version_structure import ValidityTrigger
 from netex.models.multilingual_string import MultilingualString
+from netex.models.name_of_class import NameOfClass
 from netex.models.participant_ref import ParticipantRef
 from netex.models.properties_of_day_rel_structure import PropertiesOfDayRelStructure
 from netex.models.property_of_day import PropertyOfDay
@@ -48,13 +49,21 @@ obj = PublicationDelivery(
                             id='abc',
                             xmlns='abc',
                             xmlns_url='http://www.mybuses.eu/stuff',
-                            description='My buses'
+                            description=MultilingualString(
+                                content=[
+                                    'My buses',
+                                ]
+                            )
                         ),
                         Codespace(
                             id='hde',
                             xmlns='hde',
                             xmlns_url='http://www.halt.de/',
-                            description='Stop data  data'
+                            description=MultilingualString(
+                                content=[
+                                    'Stop data  data',
+                                ]
+                            )
                         ),
                     ]
                 ),
@@ -70,11 +79,13 @@ obj = PublicationDelivery(
                             id='hde:VC_ntwkf003_002_icy',
                             version='any',
                             description=MultilingualString(
-                                value='Use when Icy'
+                                content=[
+                                    'Use when Icy',
+                                ]
                             ),
                             conditioned_object_ref=VersionOfObjectRefStructure(
                                 value='',
-                                name_of_ref_class='TimetableFrame',
+                                name_of_ref_class=NameOfClass.TIMETABLE_FRAME,
                                 ref='abc:Tf01'
                             ),
                             with_condition_ref=ValidityConditionRefStructure(
@@ -84,7 +95,6 @@ obj = PublicationDelivery(
                             ),
                             rule_object_ref=VersionOfObjectRefStructure(
                                 value='EXTERNAL',
-                                name_of_ref_class='Weather',
                                 ref='Myobj:Cur001'
                             ),
                             choice=[
@@ -101,11 +111,13 @@ obj = PublicationDelivery(
                             id='hde:VC_ntwkf003_002_winter',
                             version='any',
                             description=MultilingualString(
-                                value='Use when Winter'
+                                content=[
+                                    'Use when Winter',
+                                ]
                             ),
                             conditioned_object_ref=VersionOfObjectRefStructure(
                                 value='',
-                                name_of_ref_class='TimetableFrame',
+                                name_of_ref_class=NameOfClass.TIMETABLE_FRAME,
                                 ref='abc:Tf01'
                             ),
                             with_condition_ref=ValidityConditionRefStructure(
@@ -115,7 +127,7 @@ obj = PublicationDelivery(
                             ),
                             rule_object_ref=VersionOfObjectRefStructure(
                                 value='',
-                                name_of_ref_class='DayType',
+                                name_of_ref_class=NameOfClass.DAY_TYPE,
                                 version='1',
                                 ref='Myobj:DT001'
                             ),
@@ -127,11 +139,13 @@ obj = PublicationDelivery(
                             id='hde:rp_02_long',
                             version='any',
                             description=MultilingualString(
-                                value='If run time is greater than five minuets'
+                                content=[
+                                    'If run time is greater than five minuets',
+                                ]
                             ),
                             conditioned_object_ref=VersionOfObjectRefStructure(
                                 value='',
-                                name_of_ref_class='TimetableFrame',
+                                name_of_ref_class=NameOfClass.TIMETABLE_FRAME,
                                 ref='abc:Tf01'
                             ),
                             with_condition_ref=ValidityConditionRefStructure(
@@ -141,7 +155,7 @@ obj = PublicationDelivery(
                             ),
                             rule_object_ref=VersionOfObjectRefStructure(
                                 value='',
-                                name_of_ref_class='JourneyPatternRunTime',
+                                name_of_ref_class=NameOfClass.JOURNEY_PATTERN_RUN_TIME,
                                 ref='JourneyPatternRunTime:JPRT_1234234'
                             ),
                             choice=[
@@ -158,29 +172,35 @@ obj = PublicationDelivery(
                             id='hde:vt_01',
                             version='any',
                             description=MultilingualString(
-                                value='Special event day'
+                                content=[
+                                    'Special event day',
+                                ]
                             ),
                             conditioned_object_ref=VersionOfObjectRefStructure(
                                 value='',
-                                name_of_ref_class='TimetableFrame',
+                                name_of_ref_class=NameOfClass.TIMETABLE_FRAME,
                                 ref='abc:Tf01'
                             )
                         ),
                     ]
                 ),
                 day_types=DayTypesInFrameRelStructure(
-                    day_type=[
+                    day_type_dummy=[
                         DayType(
                             id='Myobj:DT001',
                             version='any',
                             name=MultilingualString(
-                                value='Winter '
+                                content=[
+                                    'Winter ',
+                                ]
                             ),
                             properties=PropertiesOfDayRelStructure(
                                 property_of_day=[
                                     PropertyOfDay(
                                         name=MultilingualString(
-                                            value='Winter '
+                                            content=[
+                                                'Winter ',
+                                            ]
                                         ),
                                         seasons=[
                                             SeasonEnumeration.WINTER,

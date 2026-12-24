@@ -4,7 +4,9 @@ from collections.abc import Sequence
 from dataclasses import dataclass, field
 from decimal import Decimal
 
-from .all_modes_enumeration import AllModesEnumeration
+from .all_public_transport_modes_enumeration import (
+    AllPublicTransportModesEnumeration,
+)
 from .passenger_equipment_version_structure import (
     PassengerEquipmentVersionStructure,
 )
@@ -23,7 +25,7 @@ class TicketingEquipmentVersionStructure(PassengerEquipmentVersionStructure):
     class Meta:
         name = "TicketingEquipment_VersionStructure"
 
-    vehicle_modes: Sequence[AllModesEnumeration] = field(
+    vehicle_modes: Sequence[AllPublicTransportModesEnumeration] = field(
         default_factory=list,
         metadata={
             "name": "VehicleModes",

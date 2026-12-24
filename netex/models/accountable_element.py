@@ -27,3 +27,8 @@ class AccountableElement(AccountableElementStructure):
             "type": "Ignore",
         },
     )
+    id: str = field(
+        metadata={
+            "type": "Attribute",
+        }
+    )

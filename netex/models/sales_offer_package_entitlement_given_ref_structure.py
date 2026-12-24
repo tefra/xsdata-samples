@@ -1,7 +1,10 @@
 from __future__ import annotations
 
-from dataclasses import dataclass
+from dataclasses import dataclass, field
 
+from .name_of_class_sales_offer_package_entitlement_given_ref_structure_type import (
+    NameOfClassSalesOfferPackageEntitlementGivenRefStructureType,
+)
 from .usage_parameter_ref_structure import UsageParameterRefStructure
 
 __NAMESPACE__ = "http://www.netex.org.uk/netex"
@@ -11,4 +14,10 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 class SalesOfferPackageEntitlementGivenRefStructure(
     UsageParameterRefStructure
 ):
-    pass
+    name_of_ref_class: NameOfClassSalesOfferPackageEntitlementGivenRefStructureType = field(
+        default=NameOfClassSalesOfferPackageEntitlementGivenRefStructureType.SALES_OFFER_PACKAGE_ENTITLEMENT_GIVEN,
+        metadata={
+            "name": "nameOfRefClass",
+            "type": "Attribute",
+        },
+    )

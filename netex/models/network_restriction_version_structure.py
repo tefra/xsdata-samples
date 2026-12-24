@@ -2,13 +2,13 @@ from __future__ import annotations
 
 from dataclasses import dataclass, field
 
-from .assignment_version_structure_1 import AssignmentVersionStructure1
+from .assignment_version_structure import AssignmentVersionStructure
 
 __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 
 @dataclass(kw_only=True)
-class NetworkRestrictionVersionStructure(AssignmentVersionStructure1):
+class NetworkRestrictionVersionStructure(AssignmentVersionStructure):
     class Meta:
         name = "NetworkRestriction_VersionStructure"
 

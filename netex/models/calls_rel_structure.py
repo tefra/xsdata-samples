@@ -4,7 +4,6 @@ from collections.abc import Sequence
 from dataclasses import dataclass, field
 
 from .call import Call
-from .dated_call import DatedCall
 from .strict_containment_aggregation_structure import (
     StrictContainmentAggregationStructure,
 )
@@ -17,21 +16,12 @@ class CallsRelStructure(StrictContainmentAggregationStructure):
     class Meta:
         name = "calls_RelStructure"
 
-    call: Sequence[DatedCall | Call] = field(
+    call: Sequence[Call] = field(
         default_factory=list,
         metadata={
-            "type": "Elements",
-            "choices": (
-                {
-                    "name": "DatedCall",
-                    "type": DatedCall,
-                    "namespace": "http://www.netex.org.uk/netex",
-                },
-                {
-                    "name": "Call",
-                    "type": Call,
-                    "namespace": "http://www.netex.org.uk/netex",
-                },
-            ),
+            "name": "Call",
+            "type": "Element",
+            "namespace": "http://www.netex.org.uk/netex",
+            "min_occurs": 2,
         },
     )

@@ -9,6 +9,7 @@ from .parking_ref import ParkingRef
 from .point_of_interest_ref import PointOfInterestRef
 from .postal_address_ref import PostalAddressRef
 from .quay_ref import QuayRef
+from .recharging_station_ref import RechargingStationRef
 from .road_address_ref import RoadAddressRef
 from .scheduled_stop_point_view import ScheduledStopPointView
 from .service_site_ref import ServiceSiteRef
@@ -33,11 +34,12 @@ class TravelSpecificationSummaryEndpointStructure:
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    stop_place_ref_or_site_ref: (
-        TaxiRankRef
-        | StopPlaceRef
+    parking_ref_or_site_ref_or_stop_place_ref: (
+        RechargingStationRef
         | ParkingRef
         | PointOfInterestRef
+        | TaxiRankRef
+        | StopPlaceRef
         | ServiceSiteRef
         | SiteRef
         | None
@@ -47,13 +49,8 @@ class TravelSpecificationSummaryEndpointStructure:
             "type": "Elements",
             "choices": (
                 {
-                    "name": "TaxiRankRef",
-                    "type": TaxiRankRef,
-                    "namespace": "http://www.netex.org.uk/netex",
-                },
-                {
-                    "name": "StopPlaceRef",
-                    "type": StopPlaceRef,
+                    "name": "RechargingStationRef",
+                    "type": RechargingStationRef,
                     "namespace": "http://www.netex.org.uk/netex",
                 },
                 {
@@ -64,6 +61,16 @@ class TravelSpecificationSummaryEndpointStructure:
                 {
                     "name": "PointOfInterestRef",
                     "type": PointOfInterestRef,
+                    "namespace": "http://www.netex.org.uk/netex",
+                },
+                {
+                    "name": "TaxiRankRef",
+                    "type": TaxiRankRef,
+                    "namespace": "http://www.netex.org.uk/netex",
+                },
+                {
+                    "name": "StopPlaceRef",
+                    "type": StopPlaceRef,
                     "namespace": "http://www.netex.org.uk/netex",
                 },
                 {

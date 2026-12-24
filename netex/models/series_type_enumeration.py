@@ -11,3 +11,4 @@ class SeriesTypeEnumeration(StrEnum):
     BORDER_TO_DESTINATION = "borderToDestination"
     BORDER = "border"
     TRANSIT = "transit"
+    ZONE_TO_ZONE = "zoneToZone"

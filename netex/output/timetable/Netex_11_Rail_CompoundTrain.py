@@ -5,7 +5,7 @@ from netex.models.accommodation_facility import AccommodationFacility
 from netex.models.accommodation_facility_enumeration import AccommodationFacilityEnumeration
 from netex.models.accommodation_facility_list import AccommodationFacilityList
 from netex.models.accommodations_rel_structure import AccommodationsRelStructure
-from netex.models.all_vehicle_modes_of_transport_enumeration import AllVehicleModesOfTransportEnumeration
+from netex.models.all_public_transport_modes_enumeration import AllPublicTransportModesEnumeration
 from netex.models.arrival_structure import ArrivalStructure
 from netex.models.assistance_facility_enumeration import AssistanceFacilityEnumeration
 from netex.models.assistance_facility_list import AssistanceFacilityList
@@ -42,7 +42,7 @@ from netex.models.departure_structure import DepartureStructure
 from netex.models.destination_display import DestinationDisplay
 from netex.models.destination_display_ref import DestinationDisplayRef
 from netex.models.destination_displays_in_frame_rel_structure import DestinationDisplaysInFrameRelStructure
-from netex.models.direction_type_enumeration import DirectionTypeEnumeration
+from netex.models.direction_type import DirectionType
 from netex.models.entity_in_version_structure import AvailabilityCondition
 from netex.models.entity_in_version_structure import DayType
 from netex.models.entity_in_version_structure import DayTypesRelStructure
@@ -55,6 +55,7 @@ from netex.models.general_version_frame_structure import FramesRelStructure
 from netex.models.holiday_type_enumeration import HolidayTypeEnumeration
 from netex.models.journey_meeting import JourneyMeeting
 from netex.models.journey_meeting_ref import JourneyMeetingRef
+from netex.models.journey_meeting_version_structure import JourneyMeetingVersionStructure
 from netex.models.journey_meeting_view import JourneyMeetingView
 from netex.models.journey_meeting_views_rel_structure import JourneyMeetingViewsRelStructure
 from netex.models.journey_meetings_in_frame_rel_structure import JourneyMeetingsInFrameRelStructure
@@ -92,6 +93,7 @@ from netex.models.point_ref_structure import PointRefStructure
 from netex.models.points_in_journey_pattern_rel_structure import PointsInJourneyPatternRelStructure
 from netex.models.properties_of_day_rel_structure import PropertiesOfDayRelStructure
 from netex.models.property_of_day import PropertyOfDay
+from netex.models.public_code_structure import PublicCodeStructure
 from netex.models.publication_delivery import PublicationDelivery
 from netex.models.publication_request_structure import PublicationRequestStructure
 from netex.models.purpose_of_journey_partition_ref import PurposeOfJourneyPartitionRef
@@ -137,7 +139,7 @@ from netex.models.train_block_ref import TrainBlockRef
 from netex.models.train_component import TrainComponent
 from netex.models.train_components_rel_structure import TrainComponentsRelStructure
 from netex.models.train_element import TrainElement
-from netex.models.train_element_type_enumeration import TrainElementTypeEnumeration
+from netex.models.train_element_type_type_enumeration import TrainElementTypeTypeEnumeration
 from netex.models.train_in_compound_train_versioned_child_structure import TrainInCompoundTrainVersionedChildStructure
 from netex.models.train_number import TrainNumber
 from netex.models.train_number_ref import TrainNumberRef
@@ -151,7 +153,6 @@ from netex.models.transfers_in_frame_rel_structure import TransfersInFrameRelStr
 from netex.models.vehicle_journey_ref import VehicleJourneyRef
 from netex.models.vehicle_journey_ref_structure import VehicleJourneyRefStructure
 from netex.models.vehicle_journey_refs_rel_structure import VehicleJourneyRefsRelStructure
-from netex.models.vehicle_mode_enumeration import VehicleModeEnumeration
 from netex.models.vehicle_schedule_frame import VehicleScheduleFrame
 from netex.models.vehicle_types_in_frame_rel_structure import VehicleTypesInFrameRelStructure
 from netex.models.version_frame_defaults_structure import VersionFrameDefaultsStructure
@@ -175,7 +176,7 @@ obj = PublicationDelivery(
             network_frame_topic=[
                 NetworkFrameTopicStructure(
                     choice=NetworkFrameTopicStructure.SelectionValidityConditions(
-                        validity_condition=[
+                        validity_condition_dummy=[
                             AvailabilityCondition(
                                 id='bbd:TIM_23_O',
                                 version='any',
@@ -195,7 +196,9 @@ obj = PublicationDelivery(
     ),
     publication_refresh_interval=XmlDuration("P1M"),
     description=MultilingualString(
-        value='Example  of simple timetable frame with two journeys and service calendar'
+        content=[
+            'Example  of simple timetable frame with two journeys and service calendar',
+        ]
     ),
     data_objects=DataObjectsRelStructure(
         choice=[
@@ -208,12 +211,14 @@ obj = PublicationDelivery(
                                 id='bbd:Cnd001',
                                 version='any',
                                 description=MultilingualString(
-                                    value='Sept  to March'
+                                    content=[
+                                        'Sept  to March',
+                                    ]
                                 ),
                                 from_date=XmlDateTime(2010, 11, 1, 0, 0, 0, 0, 0),
                                 to_date=XmlDateTime(2011, 3, 31, 0, 0, 0, 0, 0),
                                 day_types=DayTypesRelStructure(
-                                    day_type_ref_or_day_type=[
+                                    day_type_ref_or_day_type_dummy=[
                                         DayTypeRef(
                                             value='',
                                             version='any',
@@ -237,13 +242,21 @@ obj = PublicationDelivery(
                             id='ops',
                             xmlns='ops',
                             xmlns_url='http://www.erail.eu/ops',
-                            description='Operations buses'
+                            description=MultilingualString(
+                                content=[
+                                    'Operations buses',
+                                ]
+                            )
                         ),
                         Codespace(
                             id='bbd',
                             xmlns='bbd',
                             xmlns_url='http://www.borninabahn.de/',
-                            description='Train  data'
+                            description=MultilingualString(
+                                content=[
+                                    'Train  data',
+                                ]
+                            )
                         ),
                     ]
                 ),
@@ -259,10 +272,12 @@ obj = PublicationDelivery(
                             id='bbd:TIM_23_O',
                             version='any',
                             name=MultilingualString(
-                                value='Winter timetable for route 23 Outbound'
+                                content=[
+                                    'Winter timetable for route 23 Outbound',
+                                ]
                             ),
                             vehicle_modes=[
-                                VehicleModeEnumeration.RAIL,
+                                AllPublicTransportModesEnumeration.RAIL,
                             ],
                             vehicle_journeys=JourneysInFrameRelStructure(
                                 choice=[
@@ -270,7 +285,9 @@ obj = PublicationDelivery(
                                         id='bbd:sj_447',
                                         version='any',
                                         description=MultilingualString(
-                                            value='447 Amsterdam to Warsaw'
+                                            content=[
+                                                '447 Amsterdam to Warsaw',
+                                            ]
                                         ),
                                         departure_time=XmlTime(9, 0, 0, 0, 0),
                                         journey_pattern_ref=ServiceJourneyPatternRef(
@@ -278,7 +295,7 @@ obj = PublicationDelivery(
                                             version='any',
                                             ref='bbd:JP_447_amsterdam_warsaw'
                                         ),
-                                        vehicle_type_ref=TrainRef(
+                                        vehicle_type_ref_or_train_ref=TrainRef(
                                             value='',
                                             version='any',
                                             ref='bbd:trn_447'
@@ -289,11 +306,15 @@ obj = PublicationDelivery(
                                             ref='ops:blk_447_amsterdam-warsaw'
                                         ),
                                         choice=LineView(
-                                            public_code='447',
-                                            name=MultilingualString(
-                                                value='Amsterdam to Warsaw Express'
+                                            public_code=PublicCodeStructure(
+                                                value='447'
                                             ),
-                                            transport_mode=AllVehicleModesOfTransportEnumeration.RAIL
+                                            name=MultilingualString(
+                                                content=[
+                                                    'Amsterdam to Warsaw Express',
+                                                ]
+                                            ),
+                                            transport_mode=AllPublicTransportModesEnumeration.RAIL
                                         ),
                                         journey_pattern_view=JourneyPatternView(
                                             route_ref_or_route_view=RouteRef(
@@ -301,7 +322,9 @@ obj = PublicationDelivery(
                                                 version='any',
                                                 ref='myrail:RT_447'
                                             ),
-                                            direction_type=DirectionTypeEnumeration.OUTBOUND,
+                                            direction_type=DirectionType(
+
+                                            ),
                                             destination_display_ref_or_destination_display_view=DestinationDisplayRef(
                                                 value='',
                                                 version='any',
@@ -314,7 +337,9 @@ obj = PublicationDelivery(
                                                     id='bbd:jpt_447_01',
                                                     version='any',
                                                     description=MultilingualString(
-                                                        value='Amsterdam to Hannover'
+                                                        content=[
+                                                            'Amsterdam to Hannover',
+                                                        ]
                                                     ),
                                                     parent_journey_ref=VehicleJourneyRefStructure(
                                                         value='',
@@ -363,7 +388,9 @@ obj = PublicationDelivery(
                                                     id='bbd:jpt_447_02',
                                                     version='any',
                                                     description=MultilingualString(
-                                                        value='Hannover to Berlin'
+                                                        content=[
+                                                            'Hannover to Berlin',
+                                                        ]
                                                     ),
                                                     parent_journey_ref=VehicleJourneyRefStructure(
                                                         value='',
@@ -412,7 +439,9 @@ obj = PublicationDelivery(
                                                     id='bbd:jpt_447_03',
                                                     version='any',
                                                     description=MultilingualString(
-                                                        value='Berlin to Warsaw'
+                                                        content=[
+                                                            'Berlin to Warsaw',
+                                                        ]
                                                     ),
                                                     parent_journey_ref=VehicleJourneyRefStructure(
                                                         value='',
@@ -479,7 +508,9 @@ obj = PublicationDelivery(
                                                                         ref='bbd:jm_457_joinTo_447_dep_amsterdam'
                                                                     ),
                                                                     description=MultilingualString(
-                                                                        value='Join with 457  '
+                                                                        content=[
+                                                                            'Join with 457  ',
+                                                                        ]
                                                                     ),
                                                                     earliest_time=XmlTime(9, 0, 0, 0, 0),
                                                                     reason=ReasonForMeetingEnumeration.JOINING
@@ -491,7 +522,9 @@ obj = PublicationDelivery(
                                                                         ref='bbd:jm_40447_joinTo_477_dep_amsterdam'
                                                                     ),
                                                                     description=MultilingualString(
-                                                                        value='Join with 40447'
+                                                                        content=[
+                                                                            'Join with 40447',
+                                                                        ]
                                                                     ),
                                                                     earliest_time=XmlTime(9, 0, 0, 0, 0),
                                                                     reason=ReasonForMeetingEnumeration.JOINING
@@ -510,7 +543,9 @@ obj = PublicationDelivery(
                                                                 ref='uic:nl_amsterdam_1'
                                                             ),
                                                             quay_name=MultilingualString(
-                                                                value='Platform 1'
+                                                                content=[
+                                                                    'Platform 1',
+                                                                ]
                                                             )
                                                         )
                                                     ),
@@ -540,7 +575,9 @@ obj = PublicationDelivery(
                                                                         ref='bbd:jm_40447_splitFrom_447_arr_hannover'
                                                                     ),
                                                                     description=MultilingualString(
-                                                                        value='Connection to Copenhagen '
+                                                                        content=[
+                                                                            'Connection to Copenhagen ',
+                                                                        ]
                                                                     ),
                                                                     earliest_time=XmlTime(15, 30, 0, 0, 0),
                                                                     latest_time=XmlTime(15, 40, 0, 0, 0),
@@ -573,9 +610,11 @@ obj = PublicationDelivery(
                                                                     ),
                                                                     flexible_line_ref_or_line_ref_or_connecting_line_view=LineDerivedViewStructure(
                                                                         name=MultilingualString(
-                                                                            value='40447'
+                                                                            content=[
+                                                                                '40447',
+                                                                            ]
                                                                         ),
-                                                                        transport_mode=AllVehicleModesOfTransportEnumeration.RAIL
+                                                                        transport_mode=AllPublicTransportModesEnumeration.RAIL
                                                                     )
                                                                 ),
                                                             ]
@@ -592,7 +631,9 @@ obj = PublicationDelivery(
                                                                 ref='uic:de_hannover_5'
                                                             ),
                                                             quay_name=MultilingualString(
-                                                                value='Platform 5'
+                                                                content=[
+                                                                    'Platform 5',
+                                                                ]
                                                             )
                                                         )
                                                     ),
@@ -622,7 +663,9 @@ obj = PublicationDelivery(
                                                                         ref='bbd:jm_457_splitFrom_447_arr_berlin'
                                                                     ),
                                                                     description=MultilingualString(
-                                                                        value='Connection at Berlin to Prague '
+                                                                        content=[
+                                                                            'Connection at Berlin to Prague ',
+                                                                        ]
                                                                     ),
                                                                     earliest_time=XmlTime(14, 40, 0, 0, 0),
                                                                     latest_time=XmlTime(14, 50, 0, 0, 0),
@@ -655,9 +698,11 @@ obj = PublicationDelivery(
                                                                     ),
                                                                     flexible_line_ref_or_line_ref_or_connecting_line_view=LineDerivedViewStructure(
                                                                         name=MultilingualString(
-                                                                            value='457'
+                                                                            content=[
+                                                                                '457',
+                                                                            ]
                                                                         ),
-                                                                        transport_mode=AllVehicleModesOfTransportEnumeration.RAIL
+                                                                        transport_mode=AllPublicTransportModesEnumeration.RAIL
                                                                     ),
                                                                     stay_seated=True,
                                                                     planned=True,
@@ -682,7 +727,9 @@ obj = PublicationDelivery(
                                                                 ref='uic:de_berlin_3'
                                                             ),
                                                             quay_name=MultilingualString(
-                                                                value='Platform 3'
+                                                                content=[
+                                                                    'Platform 3',
+                                                                ]
                                                             )
                                                         )
                                                     ),
@@ -710,7 +757,9 @@ obj = PublicationDelivery(
                                                                 ref='uic:pl_warsaw_8'
                                                             ),
                                                             quay_name=MultilingualString(
-                                                                value='Platform 8'
+                                                                content=[
+                                                                    'Platform 8',
+                                                                ]
                                                             )
                                                         )
                                                     ),
@@ -722,7 +771,7 @@ obj = PublicationDelivery(
                                             ]
                                         ),
                                         facilities=ServiceFacilitySetsRelStructure(
-                                            service_facility_set_ref_or_service_facility_set=[
+                                            restricted_service_facility_set_ref_or_service_facility_set_ref_or_service_facility_set=[
                                                 ServiceFacilitySetRef(
                                                     value='',
                                                     version='any',
@@ -740,7 +789,9 @@ obj = PublicationDelivery(
                                         id='bbd:sj_40447',
                                         version='any',
                                         description=MultilingualString(
-                                            value='40447 Amsterdam to Copenhagen'
+                                            content=[
+                                                '40447 Amsterdam to Copenhagen',
+                                            ]
                                         ),
                                         departure_time=XmlTime(9, 0, 0, 0, 0),
                                         journey_pattern_ref=ServiceJourneyPatternRef(
@@ -748,7 +799,7 @@ obj = PublicationDelivery(
                                             version='any',
                                             ref='bbd:JP_40447_amsterdam-copenhagen'
                                         ),
-                                        vehicle_type_ref=TrainRef(
+                                        vehicle_type_ref_or_train_ref=TrainRef(
                                             value='',
                                             version='any',
                                             ref='bbd:trn_40447'
@@ -759,8 +810,10 @@ obj = PublicationDelivery(
                                             ref='ops:blk_40447_amsterdam-copenhagen'
                                         ),
                                         choice=LineView(
-                                            public_code='40447',
-                                            transport_mode=AllVehicleModesOfTransportEnumeration.RAIL
+                                            public_code=PublicCodeStructure(
+                                                value='40447'
+                                            ),
+                                            transport_mode=AllPublicTransportModesEnumeration.RAIL
                                         ),
                                         journey_pattern_view=JourneyPatternView(
                                             route_ref_or_route_view=RouteRef(
@@ -768,7 +821,9 @@ obj = PublicationDelivery(
                                                 version='any',
                                                 ref='myrail:RT_40447'
                                             ),
-                                            direction_type=DirectionTypeEnumeration.OUTBOUND,
+                                            direction_type=DirectionType(
+
+                                            ),
                                             destination_display_ref_or_destination_display_view=DestinationDisplayRef(
                                                 value='',
                                                 version='any',
@@ -781,7 +836,9 @@ obj = PublicationDelivery(
                                                     id='bbd:jpt_40447_01',
                                                     version='any',
                                                     description=MultilingualString(
-                                                        value='Amsterdam to Hannover'
+                                                        content=[
+                                                            'Amsterdam to Hannover',
+                                                        ]
                                                     ),
                                                     parent_journey_ref=VehicleJourneyRefStructure(
                                                         value='',
@@ -829,7 +886,9 @@ obj = PublicationDelivery(
                                                     id='bbd:jpt_40447_02',
                                                     version='any',
                                                     description=MultilingualString(
-                                                        value='Hannover to Copenhagen'
+                                                        content=[
+                                                            'Hannover to Copenhagen',
+                                                        ]
                                                     ),
                                                     parent_journey_ref=VehicleJourneyRefStructure(
                                                         value='',
@@ -895,7 +954,9 @@ obj = PublicationDelivery(
                                                                         ref='bbd:jm_40447_joinTo_477_dep_amsterdam'
                                                                     ),
                                                                     description=MultilingualString(
-                                                                        value='Start at Amsterdam (train couples)'
+                                                                        content=[
+                                                                            'Start at Amsterdam (train couples)',
+                                                                        ]
                                                                     ),
                                                                     earliest_time=XmlTime(9, 0, 0, 0, 0),
                                                                     reason=ReasonForMeetingEnumeration.JOINING,
@@ -918,7 +979,9 @@ obj = PublicationDelivery(
                                                                 ref='uic:nl_amsterdam_1'
                                                             ),
                                                             quay_name=MultilingualString(
-                                                                value='Platform 1'
+                                                                content=[
+                                                                    'Platform 1',
+                                                                ]
                                                             )
                                                         )
                                                     ),
@@ -948,7 +1011,9 @@ obj = PublicationDelivery(
                                                                         ref='bbd:jm_40447_splitFrom_447_arr_hannover'
                                                                     ),
                                                                     description=MultilingualString(
-                                                                        value='Split connection at Hannover to Copenhagen '
+                                                                        content=[
+                                                                            'Split connection at Hannover to Copenhagen ',
+                                                                        ]
                                                                     ),
                                                                     earliest_time=XmlTime(15, 20, 0, 0, 0),
                                                                     reason=ReasonForMeetingEnumeration.SPLITTING,
@@ -980,9 +1045,11 @@ obj = PublicationDelivery(
                                                                     ),
                                                                     flexible_line_ref_or_line_ref_or_connecting_line_view=LineDerivedViewStructure(
                                                                         name=MultilingualString(
-                                                                            value='40447'
+                                                                            content=[
+                                                                                '40447',
+                                                                            ]
                                                                         ),
-                                                                        transport_mode=AllVehicleModesOfTransportEnumeration.RAIL
+                                                                        transport_mode=AllPublicTransportModesEnumeration.RAIL
                                                                     ),
                                                                     stay_seated=True,
                                                                     planned=True,
@@ -1007,7 +1074,9 @@ obj = PublicationDelivery(
                                                                 ref='uic:de_hannover_5'
                                                             ),
                                                             quay_name=MultilingualString(
-                                                                value='Platform 5'
+                                                                content=[
+                                                                    'Platform 5',
+                                                                ]
                                                             )
                                                         )
                                                     ),
@@ -1035,7 +1104,9 @@ obj = PublicationDelivery(
                                                                 ref='uic:dk_copenhagen_1'
                                                             ),
                                                             quay_name=MultilingualString(
-                                                                value='Platform 1'
+                                                                content=[
+                                                                    'Platform 1',
+                                                                ]
                                                             )
                                                         )
                                                     ),
@@ -1047,7 +1118,7 @@ obj = PublicationDelivery(
                                             ]
                                         ),
                                         facilities=ServiceFacilitySetsRelStructure(
-                                            service_facility_set_ref_or_service_facility_set=[
+                                            restricted_service_facility_set_ref_or_service_facility_set_ref_or_service_facility_set=[
                                                 ServiceFacilitySetRef(
                                                     value='',
                                                     version='any',
@@ -1065,7 +1136,9 @@ obj = PublicationDelivery(
                                         id='bbd:sj_457',
                                         version='any',
                                         description=MultilingualString(
-                                            value='457 Amsterdam to Prague'
+                                            content=[
+                                                '457 Amsterdam to Prague',
+                                            ]
                                         ),
                                         departure_time=XmlTime(9, 0, 0, 0, 0),
                                         journey_pattern_ref=ServiceJourneyPatternRef(
@@ -1073,7 +1146,7 @@ obj = PublicationDelivery(
                                             version='any',
                                             ref='bbd:JP_457_amsterdam-prague'
                                         ),
-                                        vehicle_type_ref=TrainRef(
+                                        vehicle_type_ref_or_train_ref=TrainRef(
                                             value='',
                                             version='any',
                                             ref='bbd:trn_457'
@@ -1084,8 +1157,10 @@ obj = PublicationDelivery(
                                             ref='ops:blk_40447_amsterdam-copenhagen'
                                         ),
                                         choice=LineView(
-                                            public_code='457',
-                                            transport_mode=AllVehicleModesOfTransportEnumeration.RAIL
+                                            public_code=PublicCodeStructure(
+                                                value='457'
+                                            ),
+                                            transport_mode=AllPublicTransportModesEnumeration.RAIL
                                         ),
                                         journey_pattern_view=JourneyPatternView(
                                             route_ref_or_route_view=RouteRef(
@@ -1093,7 +1168,9 @@ obj = PublicationDelivery(
                                                 version='any',
                                                 ref='myrail:RT_457'
                                             ),
-                                            direction_type=DirectionTypeEnumeration.OUTBOUND,
+                                            direction_type=DirectionType(
+
+                                            ),
                                             destination_display_ref_or_destination_display_view=DestinationDisplayRef(
                                                 value='',
                                                 version='any',
@@ -1106,7 +1183,9 @@ obj = PublicationDelivery(
                                                     id='bbd:jpt_457_01',
                                                     version='any',
                                                     description=MultilingualString(
-                                                        value='Amsterdam to Hannover'
+                                                        content=[
+                                                            'Amsterdam to Hannover',
+                                                        ]
                                                     ),
                                                     parent_journey_ref=VehicleJourneyRefStructure(
                                                         value='',
@@ -1154,7 +1233,9 @@ obj = PublicationDelivery(
                                                     id='bbd:jpt_457_02',
                                                     version='any',
                                                     description=MultilingualString(
-                                                        value='Hannover to Berlin'
+                                                        content=[
+                                                            'Hannover to Berlin',
+                                                        ]
                                                     ),
                                                     parent_journey_ref=VehicleJourneyRefStructure(
                                                         value='',
@@ -1202,7 +1283,9 @@ obj = PublicationDelivery(
                                                     id='bbd:jpt_457_03',
                                                     version='any',
                                                     description=MultilingualString(
-                                                        value='Berlin to Prague'
+                                                        content=[
+                                                            'Berlin to Prague',
+                                                        ]
                                                     ),
                                                     parent_journey_ref=VehicleJourneyRefStructure(
                                                         value='',
@@ -1273,7 +1356,9 @@ obj = PublicationDelivery(
                                                                         ref='bbd:jm_457_joinTo_447_dep_amsterdam'
                                                                     ),
                                                                     description=MultilingualString(
-                                                                        value='Start at Amsterdam (train couples)'
+                                                                        content=[
+                                                                            'Start at Amsterdam (train couples)',
+                                                                        ]
                                                                     ),
                                                                     earliest_time=XmlTime(9, 0, 0, 0, 0),
                                                                     reason=ReasonForMeetingEnumeration.JOINING,
@@ -1296,7 +1381,9 @@ obj = PublicationDelivery(
                                                                 ref='uic:nl_amsterdam_1'
                                                             ),
                                                             quay_name=MultilingualString(
-                                                                value='Platform 1'
+                                                                content=[
+                                                                    'Platform 1',
+                                                                ]
                                                             )
                                                         )
                                                     ),
@@ -1326,7 +1413,9 @@ obj = PublicationDelivery(
                                                                         ref='bbd:jm_40447_splitFrom_447_arr_hannover'
                                                                     ),
                                                                     description=MultilingualString(
-                                                                        value='Connection at Hannover to Copenhagen '
+                                                                        content=[
+                                                                            'Connection at Hannover to Copenhagen ',
+                                                                        ]
                                                                     ),
                                                                     earliest_time=XmlTime(15, 20, 0, 0, 0),
                                                                     reason=ReasonForMeetingEnumeration.SPLITTING,
@@ -1358,9 +1447,11 @@ obj = PublicationDelivery(
                                                                     ),
                                                                     flexible_line_ref_or_line_ref_or_connecting_line_view=LineDerivedViewStructure(
                                                                         name=MultilingualString(
-                                                                            value='40447'
+                                                                            content=[
+                                                                                '40447',
+                                                                            ]
                                                                         ),
-                                                                        transport_mode=AllVehicleModesOfTransportEnumeration.RAIL
+                                                                        transport_mode=AllPublicTransportModesEnumeration.RAIL
                                                                     ),
                                                                     stay_seated=True,
                                                                     planned=True,
@@ -1385,7 +1476,9 @@ obj = PublicationDelivery(
                                                                 ref='uic:de_hannover_5'
                                                             ),
                                                             quay_name=MultilingualString(
-                                                                value='Platform 5'
+                                                                content=[
+                                                                    'Platform 5',
+                                                                ]
                                                             )
                                                         )
                                                     ),
@@ -1415,7 +1508,9 @@ obj = PublicationDelivery(
                                                                         ref='bbd:jm_457_splitFrom_447_arr_berlin'
                                                                     ),
                                                                     description=MultilingualString(
-                                                                        value='Connection at Berlin to Warsaw on 447 (train splits)'
+                                                                        content=[
+                                                                            'Connection at Berlin to Warsaw on 447 (train splits)',
+                                                                        ]
                                                                     ),
                                                                     earliest_time=XmlTime(14, 40, 0, 0, 0),
                                                                     latest_time=XmlTime(14, 50, 0, 0, 0),
@@ -1441,9 +1536,11 @@ obj = PublicationDelivery(
                                                                     ),
                                                                     flexible_line_ref_or_line_ref_or_connecting_line_view=LineDerivedViewStructure(
                                                                         name=MultilingualString(
-                                                                            value='447'
+                                                                            content=[
+                                                                                '447',
+                                                                            ]
                                                                         ),
-                                                                        transport_mode=AllVehicleModesOfTransportEnumeration.RAIL
+                                                                        transport_mode=AllPublicTransportModesEnumeration.RAIL
                                                                     ),
                                                                     stay_seated=True,
                                                                     planned=True,
@@ -1470,7 +1567,9 @@ obj = PublicationDelivery(
                                                                         ref='bbd:jm_60457_joinTo_457_dep_berlin'
                                                                     ),
                                                                     description=MultilingualString(
-                                                                        value='Joining at Berlin with    60457 to Prague '
+                                                                        content=[
+                                                                            'Joining at Berlin with    60457 to Prague ',
+                                                                        ]
                                                                     ),
                                                                     earliest_time=XmlTime(15, 20, 0, 0, 0),
                                                                     reason=ReasonForMeetingEnumeration.JOINING,
@@ -1495,9 +1594,11 @@ obj = PublicationDelivery(
                                                                     ),
                                                                     flexible_line_ref_or_line_ref_or_connecting_line_view=LineDerivedViewStructure(
                                                                         name=MultilingualString(
-                                                                            value='60457'
+                                                                            content=[
+                                                                                '60457',
+                                                                            ]
                                                                         ),
-                                                                        transport_mode=AllVehicleModesOfTransportEnumeration.RAIL
+                                                                        transport_mode=AllPublicTransportModesEnumeration.RAIL
                                                                     ),
                                                                     stay_seated=True,
                                                                     planned=True,
@@ -1515,7 +1616,9 @@ obj = PublicationDelivery(
                                                                 ref='uic:de_berlin_3'
                                                             ),
                                                             quay_name=MultilingualString(
-                                                                value='Platform 3'
+                                                                content=[
+                                                                    'Platform 3',
+                                                                ]
                                                             )
                                                         )
                                                     ),
@@ -1545,7 +1648,9 @@ obj = PublicationDelivery(
                                                                         ref='bbd:jm_60457_splitFrom_457_arr_prague'
                                                                     ),
                                                                     description=MultilingualString(
-                                                                        value='Splitting at Prague of    60457 from 457   '
+                                                                        content=[
+                                                                            'Splitting at Prague of    60457 from 457   ',
+                                                                        ]
                                                                     ),
                                                                     earliest_time=XmlTime(20, 0, 0, 0, 0),
                                                                     reason=ReasonForMeetingEnumeration.SPLITTING,
@@ -1565,9 +1670,11 @@ obj = PublicationDelivery(
                                                                     ),
                                                                     flexible_line_ref_or_line_ref_or_connecting_line_view=LineDerivedViewStructure(
                                                                         name=MultilingualString(
-                                                                            value='60457'
+                                                                            content=[
+                                                                                '60457',
+                                                                            ]
                                                                         ),
-                                                                        transport_mode=AllVehicleModesOfTransportEnumeration.RAIL
+                                                                        transport_mode=AllPublicTransportModesEnumeration.RAIL
                                                                     ),
                                                                     stay_seated=True,
                                                                     planned=True,
@@ -1585,7 +1692,9 @@ obj = PublicationDelivery(
                                                                 ref='uic:cz_prague_2'
                                                             ),
                                                             quay_name=MultilingualString(
-                                                                value='Platform 2'
+                                                                content=[
+                                                                    'Platform 2',
+                                                                ]
                                                             )
                                                         )
                                                     ),
@@ -1597,7 +1706,7 @@ obj = PublicationDelivery(
                                             ]
                                         ),
                                         facilities=ServiceFacilitySetsRelStructure(
-                                            service_facility_set_ref_or_service_facility_set=[
+                                            restricted_service_facility_set_ref_or_service_facility_set_ref_or_service_facility_set=[
                                                 ServiceFacilitySetRef(
                                                     value='',
                                                     version='any',
@@ -1619,7 +1728,9 @@ obj = PublicationDelivery(
                                         id='bbd:sj_60457',
                                         version='any',
                                         description=MultilingualString(
-                                            value='60457 Berlin to Prague'
+                                            content=[
+                                                '60457 Berlin to Prague',
+                                            ]
                                         ),
                                         departure_time=XmlTime(15, 0, 0, 0, 0),
                                         journey_pattern_ref=ServiceJourneyPatternRef(
@@ -1627,7 +1738,7 @@ obj = PublicationDelivery(
                                             version='any',
                                             ref='bbd:JP_457_amsterdam-prague'
                                         ),
-                                        vehicle_type_ref=TrainRef(
+                                        vehicle_type_ref_or_train_ref=TrainRef(
                                             value='',
                                             version='any',
                                             ref='bbd:trn_457'
@@ -1638,8 +1749,10 @@ obj = PublicationDelivery(
                                             ref='ops:blk_457_amsterdam-prague'
                                         ),
                                         choice=LineView(
-                                            public_code='457',
-                                            transport_mode=AllVehicleModesOfTransportEnumeration.RAIL
+                                            public_code=PublicCodeStructure(
+                                                value='457'
+                                            ),
+                                            transport_mode=AllPublicTransportModesEnumeration.RAIL
                                         ),
                                         journey_pattern_view=JourneyPatternView(
                                             route_ref_or_route_view=RouteRef(
@@ -1647,7 +1760,9 @@ obj = PublicationDelivery(
                                                 version='any',
                                                 ref='myrail:RT_60457'
                                             ),
-                                            direction_type=DirectionTypeEnumeration.OUTBOUND,
+                                            direction_type=DirectionType(
+
+                                            ),
                                             destination_display_ref_or_destination_display_view=DestinationDisplayRef(
                                                 value='',
                                                 version='any',
@@ -1660,7 +1775,9 @@ obj = PublicationDelivery(
                                                     id='bbd:jpt_60457_01',
                                                     version='any',
                                                     description=MultilingualString(
-                                                        value='Berlin to Prague'
+                                                        content=[
+                                                            'Berlin to Prague',
+                                                        ]
                                                     ),
                                                     parent_journey_ref=VehicleJourneyRefStructure(
                                                         value='',
@@ -1732,7 +1849,9 @@ obj = PublicationDelivery(
                                                                         ref='bbd:jm_60457_joinTo_457_dep_berlin'
                                                                     ),
                                                                     description=MultilingualString(
-                                                                        value='Joining at Berlin with    60457 to Prague '
+                                                                        content=[
+                                                                            'Joining at Berlin with    60457 to Prague ',
+                                                                        ]
                                                                     ),
                                                                     earliest_time=XmlTime(15, 20, 0, 0, 0),
                                                                     reason=ReasonForMeetingEnumeration.JOINING,
@@ -1757,9 +1876,11 @@ obj = PublicationDelivery(
                                                                     ),
                                                                     flexible_line_ref_or_line_ref_or_connecting_line_view=LineDerivedViewStructure(
                                                                         name=MultilingualString(
-                                                                            value='60457'
+                                                                            content=[
+                                                                                '60457',
+                                                                            ]
                                                                         ),
-                                                                        transport_mode=AllVehicleModesOfTransportEnumeration.RAIL
+                                                                        transport_mode=AllPublicTransportModesEnumeration.RAIL
                                                                     ),
                                                                     stay_seated=True,
                                                                     planned=True,
@@ -1777,7 +1898,9 @@ obj = PublicationDelivery(
                                                                 ref='uic:de_berlin_3'
                                                             ),
                                                             quay_name=MultilingualString(
-                                                                value='Platform 3'
+                                                                content=[
+                                                                    'Platform 3',
+                                                                ]
                                                             )
                                                         )
                                                     ),
@@ -1807,7 +1930,9 @@ obj = PublicationDelivery(
                                                                         ref='bbd:jm_60457_splitFrom_457_arr_prague'
                                                                     ),
                                                                     description=MultilingualString(
-                                                                        value='Splitting at Prague of    60457 from 457   '
+                                                                        content=[
+                                                                            'Splitting at Prague of    60457 from 457   ',
+                                                                        ]
                                                                     ),
                                                                     earliest_time=XmlTime(20, 0, 0, 0, 0),
                                                                     reason=ReasonForMeetingEnumeration.SPLITTING,
@@ -1827,9 +1952,11 @@ obj = PublicationDelivery(
                                                                     ),
                                                                     flexible_line_ref_or_line_ref_or_connecting_line_view=LineDerivedViewStructure(
                                                                         name=MultilingualString(
-                                                                            value='60457'
+                                                                            content=[
+                                                                                '60457',
+                                                                            ]
                                                                         ),
-                                                                        transport_mode=AllVehicleModesOfTransportEnumeration.RAIL
+                                                                        transport_mode=AllPublicTransportModesEnumeration.RAIL
                                                                     ),
                                                                     stay_seated=True,
                                                                     planned=True,
@@ -1847,7 +1974,9 @@ obj = PublicationDelivery(
                                                                 ref='uic:cz_prague_2'
                                                             ),
                                                             quay_name=MultilingualString(
-                                                                value='Platform 2'
+                                                                content=[
+                                                                    'Platform 2',
+                                                                ]
                                                             )
                                                         )
                                                     ),
@@ -1859,12 +1988,14 @@ obj = PublicationDelivery(
                                             ]
                                         ),
                                         facilities=ServiceFacilitySetsRelStructure(
-                                            service_facility_set_ref_or_service_facility_set=[
+                                            restricted_service_facility_set_ref_or_service_facility_set_ref_or_service_facility_set=[
                                                 ServiceFacilitySet(
                                                     id='bbd:svcfc_60457',
                                                     version='any',
                                                     description=MultilingualString(
-                                                        value='Second  class facilities only'
+                                                        content=[
+                                                            'Second  class facilities only',
+                                                        ]
                                                     ),
                                                     catering_facility_list=CateringFacilityList(
                                                         value=[
@@ -1888,7 +2019,9 @@ obj = PublicationDelivery(
                                         id='bbd:tn_447',
                                         version='any',
                                         description=MultilingualString(
-                                            value='Amsterdam - Warsaw'
+                                            content=[
+                                                'Amsterdam - Warsaw',
+                                            ]
                                         ),
                                         for_advertisement='447',
                                         for_production='447'
@@ -1897,7 +2030,9 @@ obj = PublicationDelivery(
                                         id='bbd:tn_40447',
                                         version='any',
                                         description=MultilingualString(
-                                            value='Hannover - Copenhagen'
+                                            content=[
+                                                'Hannover - Copenhagen',
+                                            ]
                                         ),
                                         for_advertisement='40447',
                                         for_production='40447'
@@ -1906,7 +2041,9 @@ obj = PublicationDelivery(
                                         id='bbd:tn_457',
                                         version='any',
                                         description=MultilingualString(
-                                            value='Berlin - Prague'
+                                            content=[
+                                                'Berlin - Prague',
+                                            ]
                                         ),
                                         for_advertisement='457',
                                         for_production='457'
@@ -1935,8 +2072,8 @@ obj = PublicationDelivery(
                                             version='any',
                                             ref='bbd:jpt_447_01'
                                         ),
-                                        journey_parts=JourneyPartRefsRelStructure(
-                                            journey_part_ref=[
+                                        journey_parts=JourneyPartsRelStructure(
+                                            journey_part_ref_or_journey_part=[
                                                 JourneyPartRef(
                                                     value='',
                                                     version='any',
@@ -1965,7 +2102,9 @@ obj = PublicationDelivery(
                                         id='bbd:jpc_02_hannover-berlin',
                                         version='any',
                                         description=MultilingualString(
-                                            value='Hannover to Berlin'
+                                            content=[
+                                                'Hannover to Berlin',
+                                            ]
                                         ),
                                         start_time=XmlTime(12, 5, 0, 0, 0),
                                         end_time=XmlTime(15, 0, 0, 0, 0),
@@ -1984,8 +2123,8 @@ obj = PublicationDelivery(
                                             version='any',
                                             ref='bbd:jpt_447_02'
                                         ),
-                                        journey_parts=JourneyPartRefsRelStructure(
-                                            journey_part_ref=[
+                                        journey_parts=JourneyPartsRelStructure(
+                                            journey_part_ref_or_journey_part=[
                                                 JourneyPartRef(
                                                     value='',
                                                     version='any',
@@ -2009,7 +2148,9 @@ obj = PublicationDelivery(
                                         id='bbd:jpc_03_berlin-prague',
                                         version='any',
                                         description=MultilingualString(
-                                            value='Berlin to Prague'
+                                            content=[
+                                                'Berlin to Prague',
+                                            ]
                                         ),
                                         start_time=XmlTime(15, 10, 0, 0, 0),
                                         end_time=XmlTime(19, 0, 0, 0, 0),
@@ -2028,8 +2169,8 @@ obj = PublicationDelivery(
                                             version='any',
                                             ref='bbd:jpt_457_03'
                                         ),
-                                        journey_parts=JourneyPartRefsRelStructure(
-                                            journey_part_ref=[
+                                        journey_parts=JourneyPartsRelStructure(
+                                            journey_part_ref_or_journey_part=[
                                                 JourneyPartRef(
                                                     value='',
                                                     version='any',
@@ -2057,7 +2198,9 @@ obj = PublicationDelivery(
                                         id='bbd:CoupledJourney:cj_447_01',
                                         version='any',
                                         description=MultilingualString(
-                                            value='Amsterdamn to hannover'
+                                            content=[
+                                                'Amsterdamn to hannover',
+                                            ]
                                         ),
                                         train_block_ref=TrainBlockRef(
                                             value='',
@@ -2088,7 +2231,9 @@ obj = PublicationDelivery(
                                         id='bbd:CoupledJourney:cj_447_02',
                                         version='any',
                                         description=MultilingualString(
-                                            value='Hannover - Berlin'
+                                            content=[
+                                                'Hannover - Berlin',
+                                            ]
                                         ),
                                         train_block_ref=TrainBlockRef(
                                             value='',
@@ -2114,7 +2259,9 @@ obj = PublicationDelivery(
                                         id='bbd:CoupledJourney:sj_457_03',
                                         version='any',
                                         description=MultilingualString(
-                                            value='Berlin  - Prague'
+                                            content=[
+                                                'Berlin  - Prague',
+                                            ]
                                         ),
                                         train_block_ref=TrainBlockRef(
                                             value='',
@@ -2144,7 +2291,9 @@ obj = PublicationDelivery(
                                         id='bbd:svcfc_general',
                                         version='any',
                                         description=MultilingualString(
-                                            value='General facilities'
+                                            content=[
+                                                'General facilities',
+                                            ]
                                         ),
                                         assistance_facility_list=AssistanceFacilityList(
                                             value=[
@@ -2233,7 +2382,9 @@ obj = PublicationDelivery(
                                         id='bbd:svcfc_first',
                                         version='any',
                                         description=MultilingualString(
-                                            value='First class facilities'
+                                            content=[
+                                                'First class facilities',
+                                            ]
                                         ),
                                         catering_facility_list=CateringFacilityList(
                                             value=[
@@ -2368,18 +2519,22 @@ obj = PublicationDelivery(
                                             version='any',
                                             ref='uic:nl_amsterdam'
                                         ),
-                                        from_journey_ref=VehicleJourneyRefStructure(
-                                            value='',
-                                            version='any',
-                                            ref='bbd:sj_457'
-                                        ),
-                                        to_journey_ref=VehicleJourneyRefStructure(
-                                            value='',
-                                            version='any',
-                                            ref='bbd:sj_447'
-                                        ),
+                                        choice=[
+                                            JourneyMeetingVersionStructure.FromJourneyRef(
+                                                value='',
+                                                version='any',
+                                                ref='bbd:sj_457'
+                                            ),
+                                            JourneyMeetingVersionStructure.ToJourneyRef(
+                                                value='',
+                                                version='any',
+                                                ref='bbd:sj_447'
+                                            ),
+                                        ],
                                         description=MultilingualString(
-                                            value='Join 457 to 447 at Amsterdam'
+                                            content=[
+                                                'Join 457 to 447 at Amsterdam',
+                                            ]
                                         ),
                                         earliest_time=XmlTime(9, 0, 0, 0, 0),
                                         reason=ReasonForMeetingEnumeration.JOINING
@@ -2392,18 +2547,22 @@ obj = PublicationDelivery(
                                             version='any',
                                             ref='uic:nl_amsterdam'
                                         ),
-                                        from_journey_ref=VehicleJourneyRefStructure(
-                                            value='',
-                                            version='any',
-                                            ref='bbd:sj_40447'
-                                        ),
-                                        to_journey_ref=VehicleJourneyRefStructure(
-                                            value='',
-                                            version='any',
-                                            ref='bbd:sj_447'
-                                        ),
+                                        choice=[
+                                            JourneyMeetingVersionStructure.FromJourneyRef(
+                                                value='',
+                                                version='any',
+                                                ref='bbd:sj_40447'
+                                            ),
+                                            JourneyMeetingVersionStructure.ToJourneyRef(
+                                                value='',
+                                                version='any',
+                                                ref='bbd:sj_447'
+                                            ),
+                                        ],
                                         description=MultilingualString(
-                                            value='Join 40447 to 447 at Amsterdam'
+                                            content=[
+                                                'Join 40447 to 447 at Amsterdam',
+                                            ]
                                         ),
                                         earliest_time=XmlTime(9, 0, 0, 0, 0),
                                         reason=ReasonForMeetingEnumeration.JOINING
@@ -2416,18 +2575,22 @@ obj = PublicationDelivery(
                                             version='any',
                                             ref='uic:de_hannover'
                                         ),
-                                        from_journey_ref=VehicleJourneyRefStructure(
-                                            value='',
-                                            version='any',
-                                            ref='bbd:sj_40447'
-                                        ),
-                                        to_journey_ref=VehicleJourneyRefStructure(
-                                            value='',
-                                            version='any',
-                                            ref='bbd:sj_447'
-                                        ),
+                                        choice=[
+                                            JourneyMeetingVersionStructure.FromJourneyRef(
+                                                value='',
+                                                version='any',
+                                                ref='bbd:sj_40447'
+                                            ),
+                                            JourneyMeetingVersionStructure.ToJourneyRef(
+                                                value='',
+                                                version='any',
+                                                ref='bbd:sj_447'
+                                            ),
+                                        ],
                                         description=MultilingualString(
-                                            value='Split  40447 from 447 at Hannover'
+                                            content=[
+                                                'Split  40447 from 447 at Hannover',
+                                            ]
                                         ),
                                         earliest_time=XmlTime(12, 0, 0, 0, 0),
                                         reason=ReasonForMeetingEnumeration.JOINING
@@ -2440,18 +2603,22 @@ obj = PublicationDelivery(
                                             version='any',
                                             ref='uic:de_berlin'
                                         ),
-                                        from_journey_ref=VehicleJourneyRefStructure(
-                                            value='',
-                                            version='any',
-                                            ref='bbd:sj_457'
-                                        ),
-                                        to_journey_ref=VehicleJourneyRefStructure(
-                                            value='',
-                                            version='any',
-                                            ref='bbd:sj_447'
-                                        ),
+                                        choice=[
+                                            JourneyMeetingVersionStructure.FromJourneyRef(
+                                                value='',
+                                                version='any',
+                                                ref='bbd:sj_457'
+                                            ),
+                                            JourneyMeetingVersionStructure.ToJourneyRef(
+                                                value='',
+                                                version='any',
+                                                ref='bbd:sj_447'
+                                            ),
+                                        ],
                                         description=MultilingualString(
-                                            value='Split  457 from 447 at Hannover'
+                                            content=[
+                                                'Split  457 from 447 at Hannover',
+                                            ]
                                         ),
                                         earliest_time=XmlTime(15, 0, 0, 0, 0),
                                         reason=ReasonForMeetingEnumeration.JOINING
@@ -2464,18 +2631,22 @@ obj = PublicationDelivery(
                                             version='any',
                                             ref='uic:de_berlin'
                                         ),
-                                        from_journey_ref=VehicleJourneyRefStructure(
-                                            value='',
-                                            version='any',
-                                            ref='bbd:sj_60457'
-                                        ),
-                                        to_journey_ref=VehicleJourneyRefStructure(
-                                            value='',
-                                            version='any',
-                                            ref='bbd:sj_457'
-                                        ),
+                                        choice=[
+                                            JourneyMeetingVersionStructure.FromJourneyRef(
+                                                value='',
+                                                version='any',
+                                                ref='bbd:sj_60457'
+                                            ),
+                                            JourneyMeetingVersionStructure.ToJourneyRef(
+                                                value='',
+                                                version='any',
+                                                ref='bbd:sj_457'
+                                            ),
+                                        ],
                                         description=MultilingualString(
-                                            value='Join 60457 to 457 at Berlin'
+                                            content=[
+                                                'Join 60457 to 457 at Berlin',
+                                            ]
                                         ),
                                         earliest_time=XmlTime(15, 10, 0, 0, 0),
                                         reason=ReasonForMeetingEnumeration.JOINING
@@ -2488,31 +2659,37 @@ obj = PublicationDelivery(
                                             version='any',
                                             ref='uic:cz_prague'
                                         ),
-                                        from_journey_ref=VehicleJourneyRefStructure(
-                                            value='',
-                                            version='any',
-                                            ref='bbd:sj_60457'
-                                        ),
-                                        to_journey_ref=VehicleJourneyRefStructure(
-                                            value='',
-                                            version='any',
-                                            ref='bbd:sj_457'
-                                        ),
+                                        choice=[
+                                            JourneyMeetingVersionStructure.FromJourneyRef(
+                                                value='',
+                                                version='any',
+                                                ref='bbd:sj_60457'
+                                            ),
+                                            JourneyMeetingVersionStructure.ToJourneyRef(
+                                                value='',
+                                                version='any',
+                                                ref='bbd:sj_457'
+                                            ),
+                                        ],
                                         earliest_time=XmlTime(20, 10, 0, 0, 0),
                                         reason=ReasonForMeetingEnumeration.SPLITTING
                                     ),
                                 ]
                             ),
                             vehicle_types=VehicleTypesInFrameRelStructure(
-                                choice=[
+                                transport_type_dummy_or_train_dummy=[
                                     CompoundTrain(
                                         id='bbd:ctrn_XX-447',
                                         version='any',
                                         name=MultilingualString(
-                                            value='447 + 457 + 40447 Amsterdam - Hannover'
+                                            content=[
+                                                '447 + 457 + 40447 Amsterdam - Hannover',
+                                            ]
                                         ),
                                         description=MultilingualString(
-                                            value='E - 2 2 2 2 2 2 R 1 1 -    2  2  2  2  2  -   2  2  2  1 1 - E'
+                                            content=[
+                                                'E - 2 2 2 2 2 2 R 1 1 -    2  2  2  2  2  -   2  2  2  1 1 - E',
+                                            ]
                                         ),
                                         self_propelled=True,
                                         components=TrainsInCompoundTrainRelStructure(
@@ -2520,39 +2697,45 @@ obj = PublicationDelivery(
                                                 TrainInCompoundTrainVersionedChildStructure(
                                                     id='bbd:trninctrn_XX-447_40447',
                                                     version='any',
-                                                    train_ref_or_train=TrainRef(
+                                                    choice=TrainRef(
                                                         value='',
                                                         version='any',
                                                         ref='bbd:trn_40447'
                                                     ),
                                                     label=MultilingualString(
-                                                        value='40447'
+                                                        content=[
+                                                            '40447',
+                                                        ]
                                                     ),
                                                     order=1
                                                 ),
                                                 TrainInCompoundTrainVersionedChildStructure(
                                                     id='bbd:trninctrn_XX-447_457',
                                                     version='any',
-                                                    train_ref_or_train=TrainRef(
+                                                    choice=TrainRef(
                                                         value='',
                                                         version='any',
                                                         ref='bbd:trn_457'
                                                     ),
                                                     label=MultilingualString(
-                                                        value='457'
+                                                        content=[
+                                                            '457',
+                                                        ]
                                                     ),
                                                     order=2
                                                 ),
                                                 TrainInCompoundTrainVersionedChildStructure(
                                                     id='bbd:trninctrn_XX-447_447',
                                                     version='any',
-                                                    train_ref_or_train=TrainRef(
+                                                    choice=TrainRef(
                                                         value='',
                                                         version='any',
                                                         ref='bbd:trn_447'
                                                     ),
                                                     label=MultilingualString(
-                                                        value='447'
+                                                        content=[
+                                                            '447',
+                                                        ]
                                                     ),
                                                     order=3
                                                 ),
@@ -2563,10 +2746,14 @@ obj = PublicationDelivery(
                                         id='bbd:ctrn_YY-447',
                                         version='any',
                                         name=MultilingualString(
-                                            value='447 + 457  Hannover - Berlin'
+                                            content=[
+                                                '447 + 457  Hannover - Berlin',
+                                            ]
                                         ),
                                         description=MultilingualString(
-                                            value='E- 2 2 2 2 2 2 R 1 1 -    2  2  2  2 2 -  E'
+                                            content=[
+                                                'E- 2 2 2 2 2 2 R 1 1 -    2  2  2  2 2 -  E',
+                                            ]
                                         ),
                                         self_propelled=True,
                                         components=TrainsInCompoundTrainRelStructure(
@@ -2574,26 +2761,30 @@ obj = PublicationDelivery(
                                                 TrainInCompoundTrainVersionedChildStructure(
                                                     id='bbd:trninctrn_YY-447_457',
                                                     version='any',
-                                                    train_ref_or_train=TrainRef(
+                                                    choice=TrainRef(
                                                         value='',
                                                         version='any',
                                                         ref='bbd:trn_457'
                                                     ),
                                                     label=MultilingualString(
-                                                        value='457'
+                                                        content=[
+                                                            '457',
+                                                        ]
                                                     ),
                                                     order=1
                                                 ),
                                                 TrainInCompoundTrainVersionedChildStructure(
                                                     id='bbd:trninctrn_YY-447_447',
                                                     version='any',
-                                                    train_ref_or_train=TrainRef(
+                                                    choice=TrainRef(
                                                         value='',
                                                         version='any',
                                                         ref='bbd:trn_447'
                                                     ),
                                                     label=MultilingualString(
-                                                        value='447'
+                                                        content=[
+                                                            '447',
+                                                        ]
                                                     ),
                                                     order=2
                                                 ),
@@ -2604,10 +2795,14 @@ obj = PublicationDelivery(
                                         id='bbd:ctrn_ZZ-457',
                                         version='any',
                                         name=MultilingualString(
-                                            value='457 + 60457  Berlin - Prague'
+                                            content=[
+                                                '457 + 60457  Berlin - Prague',
+                                            ]
                                         ),
                                         description=MultilingualString(
-                                            value='2  2  2  2 2  -   R  2   2   2   2  - E'
+                                            content=[
+                                                '2  2  2  2 2  -   R  2   2   2   2  - E',
+                                            ]
                                         ),
                                         self_propelled=True,
                                         components=TrainsInCompoundTrainRelStructure(
@@ -2615,26 +2810,30 @@ obj = PublicationDelivery(
                                                 TrainInCompoundTrainVersionedChildStructure(
                                                     id='bbd:trninctrn_ZZ-457_60457',
                                                     version='any',
-                                                    train_ref_or_train=TrainRef(
+                                                    choice=TrainRef(
                                                         value='',
                                                         version='any',
                                                         ref='bbd:trn_60457'
                                                     ),
                                                     label=MultilingualString(
-                                                        value='60457'
+                                                        content=[
+                                                            '60457',
+                                                        ]
                                                     ),
                                                     order=1
                                                 ),
                                                 TrainInCompoundTrainVersionedChildStructure(
                                                     id='bbd:trninctrn_ZZ-457_457',
                                                     version='any',
-                                                    train_ref_or_train=TrainRef(
+                                                    choice=TrainRef(
                                                         value='',
                                                         version='any',
                                                         ref='bbd:trn_457'
                                                     ),
                                                     label=MultilingualString(
-                                                        value='447'
+                                                        content=[
+                                                            '447',
+                                                        ]
                                                     ),
                                                     order=2
                                                 ),
@@ -2645,14 +2844,18 @@ obj = PublicationDelivery(
                                         id='bbd:trn_40447',
                                         version='any',
                                         name=MultilingualString(
-                                            value='40447 Hanover - Copenhagen'
+                                            content=[
+                                                '40447 Hanover - Copenhagen',
+                                            ]
                                         ),
                                         description=MultilingualString(
-                                            value='2  2  2 1 1 E'
+                                            content=[
+                                                '2  2  2 1 1 E',
+                                            ]
                                         ),
                                         self_propelled=True,
                                         facilities=ServiceFacilitySetsRelStructure(
-                                            service_facility_set_ref_or_service_facility_set=[
+                                            restricted_service_facility_set_ref_or_service_facility_set_ref_or_service_facility_set=[
                                                 ServiceFacilitySetRef(
                                                     value='',
                                                     version='any',
@@ -2671,18 +2874,22 @@ obj = PublicationDelivery(
                                                     id='bbd:trncmp_40447_01',
                                                     version='any',
                                                     label=MultilingualString(
-                                                        value='Engine '
+                                                        content=[
+                                                            'Engine ',
+                                                        ]
                                                     ),
                                                     description=MultilingualString(
-                                                        value='Engine'
+                                                        content=[
+                                                            'Engine',
+                                                        ]
                                                     ),
-                                                    train_element_ref_or_train_element=TrainElement(
+                                                    choice=TrainElement(
                                                         id='bbd:trne_40447_01',
                                                         version='any',
                                                         name=MultilingualString(
-                                                            value=''
+
                                                         ),
-                                                        train_element_type=TrainElementTypeEnumeration.ENGINE
+                                                        train_element_type=TrainElementTypeTypeEnumeration.ENGINE
                                                     ),
                                                     order=1
                                                 ),
@@ -2690,18 +2897,22 @@ obj = PublicationDelivery(
                                                     id='bbd:trncmp_40447_02',
                                                     version='any',
                                                     label=MultilingualString(
-                                                        value='Carriage A'
+                                                        content=[
+                                                            'Carriage A',
+                                                        ]
                                                     ),
                                                     description=MultilingualString(
-                                                        value='Front Carriage 1st Class'
+                                                        content=[
+                                                            'Front Carriage 1st Class',
+                                                        ]
                                                     ),
-                                                    train_element_ref_or_train_element=TrainElement(
+                                                    choice=TrainElement(
                                                         id='bbd:trne_40447_02',
                                                         version='any',
                                                         name=MultilingualString(
-                                                            value=''
+
                                                         ),
-                                                        train_element_type=TrainElementTypeEnumeration.CARRIAGE,
+                                                        train_element_type=TrainElementTypeTypeEnumeration.CARRIAGE,
                                                         fare_classes=FareClasses(
                                                             value=[
                                                                 FareClassEnumeration.FIRST_CLASS,
@@ -2714,18 +2925,22 @@ obj = PublicationDelivery(
                                                     id='bbd:trncmp_40447_03',
                                                     version='any',
                                                     label=MultilingualString(
-                                                        value='Carriage B'
+                                                        content=[
+                                                            'Carriage B',
+                                                        ]
                                                     ),
                                                     description=MultilingualString(
-                                                        value='2nd Carriage 1st CLass'
+                                                        content=[
+                                                            '2nd Carriage 1st CLass',
+                                                        ]
                                                     ),
-                                                    train_element_ref_or_train_element=TrainElement(
+                                                    choice=TrainElement(
                                                         id='bbd:trne_40447_03',
                                                         version='any',
                                                         name=MultilingualString(
-                                                            value=''
+
                                                         ),
-                                                        train_element_type=TrainElementTypeEnumeration.CARRIAGE,
+                                                        train_element_type=TrainElementTypeTypeEnumeration.CARRIAGE,
                                                         fare_classes=FareClasses(
                                                             value=[
                                                                 FareClassEnumeration.FIRST_CLASS,
@@ -2738,18 +2953,22 @@ obj = PublicationDelivery(
                                                     id='bbd:trncmp_40447_04',
                                                     version='any',
                                                     label=MultilingualString(
-                                                        value='Carriage B'
+                                                        content=[
+                                                            'Carriage B',
+                                                        ]
                                                     ),
                                                     description=MultilingualString(
-                                                        value='3rd Carriage'
+                                                        content=[
+                                                            '3rd Carriage',
+                                                        ]
                                                     ),
-                                                    train_element_ref_or_train_element=TrainElement(
+                                                    choice=TrainElement(
                                                         id='bbd:trne_40447_04',
                                                         version='any',
                                                         name=MultilingualString(
-                                                            value=''
+
                                                         ),
-                                                        train_element_type=TrainElementTypeEnumeration.CARRIAGE,
+                                                        train_element_type=TrainElementTypeTypeEnumeration.CARRIAGE,
                                                         fare_classes=FareClasses(
                                                             value=[
                                                                 FareClassEnumeration.FIRST_CLASS,
@@ -2762,18 +2981,22 @@ obj = PublicationDelivery(
                                                     id='bbd:trncmp_40447_05',
                                                     version='any',
                                                     label=MultilingualString(
-                                                        value='Carriage D'
+                                                        content=[
+                                                            'Carriage D',
+                                                        ]
                                                     ),
                                                     description=MultilingualString(
-                                                        value='4th Carriage'
+                                                        content=[
+                                                            '4th Carriage',
+                                                        ]
                                                     ),
-                                                    train_element_ref_or_train_element=TrainElement(
+                                                    choice=TrainElement(
                                                         id='bbd:trne_40447_05',
                                                         version='any',
                                                         name=MultilingualString(
-                                                            value=''
+
                                                         ),
-                                                        train_element_type=TrainElementTypeEnumeration.CARRIAGE,
+                                                        train_element_type=TrainElementTypeTypeEnumeration.CARRIAGE,
                                                         fare_classes=FareClasses(
                                                             value=[
                                                                 FareClassEnumeration.STANDARD_CLASS,
@@ -2786,18 +3009,22 @@ obj = PublicationDelivery(
                                                     id='bbd:trncmp_40447_06',
                                                     version='any',
                                                     label=MultilingualString(
-                                                        value='Carriage E'
+                                                        content=[
+                                                            'Carriage E',
+                                                        ]
                                                     ),
                                                     description=MultilingualString(
-                                                        value='5th Carriage'
+                                                        content=[
+                                                            '5th Carriage',
+                                                        ]
                                                     ),
-                                                    train_element_ref_or_train_element=TrainElement(
+                                                    choice=TrainElement(
                                                         id='bbd:trne_40447_06',
                                                         version='any',
                                                         name=MultilingualString(
-                                                            value=''
+
                                                         ),
-                                                        train_element_type=TrainElementTypeEnumeration.CARRIAGE,
+                                                        train_element_type=TrainElementTypeTypeEnumeration.CARRIAGE,
                                                         fare_classes=FareClasses(
                                                             value=[
                                                                 FareClassEnumeration.STANDARD_CLASS,
@@ -2813,14 +3040,18 @@ obj = PublicationDelivery(
                                         id='bbd:trn_447',
                                         version='any',
                                         name=MultilingualString(
-                                            value='447 Amsterdam - Warsaw '
+                                            content=[
+                                                '447 Amsterdam - Warsaw ',
+                                            ]
                                         ),
                                         description=MultilingualString(
-                                            value='E 2 2 2 2 2 2 R 1 1   X'
+                                            content=[
+                                                'E 2 2 2 2 2 2 R 1 1   X',
+                                            ]
                                         ),
                                         self_propelled=True,
                                         facilities=ServiceFacilitySetsRelStructure(
-                                            service_facility_set_ref_or_service_facility_set=[
+                                            restricted_service_facility_set_ref_or_service_facility_set_ref_or_service_facility_set=[
                                                 ServiceFacilitySetRef(
                                                     value='',
                                                     version='any',
@@ -2839,18 +3070,22 @@ obj = PublicationDelivery(
                                                     id='bbd:trncmp_447_01',
                                                     version='any',
                                                     label=MultilingualString(
-                                                        value='Carriage K'
+                                                        content=[
+                                                            'Carriage K',
+                                                        ]
                                                     ),
                                                     description=MultilingualString(
-                                                        value='Front Carriage 1st Class'
+                                                        content=[
+                                                            'Front Carriage 1st Class',
+                                                        ]
                                                     ),
-                                                    train_element_ref_or_train_element=TrainElement(
+                                                    choice=TrainElement(
                                                         id='bbd:trne_447_01',
                                                         version='any',
                                                         name=MultilingualString(
-                                                            value=''
+
                                                         ),
-                                                        train_element_type=TrainElementTypeEnumeration.CARRIAGE,
+                                                        train_element_type=TrainElementTypeTypeEnumeration.CARRIAGE,
                                                         fare_classes=FareClasses(
                                                             value=[
                                                                 FareClassEnumeration.FIRST_CLASS,
@@ -2863,18 +3098,22 @@ obj = PublicationDelivery(
                                                     id='bbd:trncmp_447_02',
                                                     version='any',
                                                     label=MultilingualString(
-                                                        value='Carriage L'
+                                                        content=[
+                                                            'Carriage L',
+                                                        ]
                                                     ),
                                                     description=MultilingualString(
-                                                        value='2nd Carriage 1st CLass'
+                                                        content=[
+                                                            '2nd Carriage 1st CLass',
+                                                        ]
                                                     ),
-                                                    train_element_ref_or_train_element=TrainElement(
+                                                    choice=TrainElement(
                                                         id='bbd:trne_447_02',
                                                         version='any',
                                                         name=MultilingualString(
-                                                            value=''
+
                                                         ),
-                                                        train_element_type=TrainElementTypeEnumeration.CARRIAGE,
+                                                        train_element_type=TrainElementTypeTypeEnumeration.CARRIAGE,
                                                         fare_classes=FareClasses(
                                                             value=[
                                                                 FareClassEnumeration.FIRST_CLASS,
@@ -2887,18 +3126,22 @@ obj = PublicationDelivery(
                                                     id='bbd:trncmp_447_03',
                                                     version='any',
                                                     label=MultilingualString(
-                                                        value='Carriage M'
+                                                        content=[
+                                                            'Carriage M',
+                                                        ]
                                                     ),
                                                     description=MultilingualString(
-                                                        value='3rd Carriage'
+                                                        content=[
+                                                            '3rd Carriage',
+                                                        ]
                                                     ),
-                                                    train_element_ref_or_train_element=TrainElement(
+                                                    choice=TrainElement(
                                                         id='bbd:trne_447_03',
                                                         version='any',
                                                         name=MultilingualString(
-                                                            value=''
+
                                                         ),
-                                                        train_element_type=TrainElementTypeEnumeration.RESTAURANT_CARRIAGE,
+                                                        train_element_type=TrainElementTypeTypeEnumeration.RESTAURANT_CARRIAGE,
                                                         fare_classes=FareClasses(
                                                             value=[
                                                                 FareClassEnumeration.STANDARD_CLASS,
@@ -2911,18 +3154,22 @@ obj = PublicationDelivery(
                                                     id='bbd:trncmp_447_04',
                                                     version='any',
                                                     label=MultilingualString(
-                                                        value='Carriage N'
+                                                        content=[
+                                                            'Carriage N',
+                                                        ]
                                                     ),
                                                     description=MultilingualString(
-                                                        value='4th Carriage'
+                                                        content=[
+                                                            '4th Carriage',
+                                                        ]
                                                     ),
-                                                    train_element_ref_or_train_element=TrainElement(
+                                                    choice=TrainElement(
                                                         id='bbd:trne_447_04',
                                                         version='any',
                                                         name=MultilingualString(
-                                                            value=''
+
                                                         ),
-                                                        train_element_type=TrainElementTypeEnumeration.CARRIAGE,
+                                                        train_element_type=TrainElementTypeTypeEnumeration.CARRIAGE,
                                                         fare_classes=FareClasses(
                                                             value=[
                                                                 FareClassEnumeration.STANDARD_CLASS,
@@ -2935,18 +3182,22 @@ obj = PublicationDelivery(
                                                     id='bbd:trncmp_447_05',
                                                     version='any',
                                                     label=MultilingualString(
-                                                        value='Carriage O'
+                                                        content=[
+                                                            'Carriage O',
+                                                        ]
                                                     ),
                                                     description=MultilingualString(
-                                                        value='5th Carriage'
+                                                        content=[
+                                                            '5th Carriage',
+                                                        ]
                                                     ),
-                                                    train_element_ref_or_train_element=TrainElement(
+                                                    choice=TrainElement(
                                                         id='bbd:trne_447_05',
                                                         version='any',
                                                         name=MultilingualString(
-                                                            value=''
+
                                                         ),
-                                                        train_element_type=TrainElementTypeEnumeration.CARRIAGE,
+                                                        train_element_type=TrainElementTypeTypeEnumeration.CARRIAGE,
                                                         fare_classes=FareClasses(
                                                             value=[
                                                                 FareClassEnumeration.STANDARD_CLASS,
@@ -2959,18 +3210,22 @@ obj = PublicationDelivery(
                                                     id='bbd:trncmp_447_06',
                                                     version='any',
                                                     label=MultilingualString(
-                                                        value='Carriage P'
+                                                        content=[
+                                                            'Carriage P',
+                                                        ]
                                                     ),
                                                     description=MultilingualString(
-                                                        value='6th Carriage'
+                                                        content=[
+                                                            '6th Carriage',
+                                                        ]
                                                     ),
-                                                    train_element_ref_or_train_element=TrainElement(
+                                                    choice=TrainElement(
                                                         id='bbd:trne_447_06',
                                                         version='any',
                                                         name=MultilingualString(
-                                                            value=''
+
                                                         ),
-                                                        train_element_type=TrainElementTypeEnumeration.CARRIAGE,
+                                                        train_element_type=TrainElementTypeTypeEnumeration.CARRIAGE,
                                                         fare_classes=FareClasses(
                                                             value=[
                                                                 FareClassEnumeration.STANDARD_CLASS,
@@ -2983,18 +3238,22 @@ obj = PublicationDelivery(
                                                     id='bbd:trncmp_447_07',
                                                     version='any',
                                                     label=MultilingualString(
-                                                        value='Carriage Q'
+                                                        content=[
+                                                            'Carriage Q',
+                                                        ]
                                                     ),
                                                     description=MultilingualString(
-                                                        value='7th Carriage'
+                                                        content=[
+                                                            '7th Carriage',
+                                                        ]
                                                     ),
-                                                    train_element_ref_or_train_element=TrainElement(
+                                                    choice=TrainElement(
                                                         id='bbd:trne_447_07',
                                                         version='any',
                                                         name=MultilingualString(
-                                                            value=''
+
                                                         ),
-                                                        train_element_type=TrainElementTypeEnumeration.CARRIAGE,
+                                                        train_element_type=TrainElementTypeTypeEnumeration.CARRIAGE,
                                                         fare_classes=FareClasses(
                                                             value=[
                                                                 FareClassEnumeration.STANDARD_CLASS,
@@ -3007,18 +3266,22 @@ obj = PublicationDelivery(
                                                     id='bbd:trncmp_447_08',
                                                     version='any',
                                                     label=MultilingualString(
-                                                        value='Carriage R'
+                                                        content=[
+                                                            'Carriage R',
+                                                        ]
                                                     ),
                                                     description=MultilingualString(
-                                                        value='8th Carriage'
+                                                        content=[
+                                                            '8th Carriage',
+                                                        ]
                                                     ),
-                                                    train_element_ref_or_train_element=TrainElement(
+                                                    choice=TrainElement(
                                                         id='bbd:trne_447_08',
                                                         version='any',
                                                         name=MultilingualString(
-                                                            value=''
+
                                                         ),
-                                                        train_element_type=TrainElementTypeEnumeration.CARRIAGE,
+                                                        train_element_type=TrainElementTypeTypeEnumeration.CARRIAGE,
                                                         fare_classes=FareClasses(
                                                             value=[
                                                                 FareClassEnumeration.STANDARD_CLASS,
@@ -3031,18 +3294,20 @@ obj = PublicationDelivery(
                                                     id='bbd:trncmp_447_09',
                                                     version='any',
                                                     label=MultilingualString(
-                                                        value=''
+
                                                     ),
                                                     description=MultilingualString(
-                                                        value='Engine'
+                                                        content=[
+                                                            'Engine',
+                                                        ]
                                                     ),
-                                                    train_element_ref_or_train_element=TrainElement(
+                                                    choice=TrainElement(
                                                         id='bbd:trne_447_09',
                                                         version='any',
                                                         name=MultilingualString(
-                                                            value=''
+
                                                         ),
-                                                        train_element_type=TrainElementTypeEnumeration.ENGINE
+                                                        train_element_type=TrainElementTypeTypeEnumeration.ENGINE
                                                     ),
                                                     order=1
                                                 ),
@@ -3053,14 +3318,18 @@ obj = PublicationDelivery(
                                         id='bbd:trn_457',
                                         version='any',
                                         name=MultilingualString(
-                                            value='457  Amsterdam - Prague '
+                                            content=[
+                                                '457  Amsterdam - Prague ',
+                                            ]
                                         ),
                                         description=MultilingualString(
-                                            value='-   2  2  2  2 2  -    '
+                                            content=[
+                                                '-   2  2  2  2 2  -    ',
+                                            ]
                                         ),
                                         self_propelled=False,
                                         facilities=ServiceFacilitySetsRelStructure(
-                                            service_facility_set_ref_or_service_facility_set=[
+                                            restricted_service_facility_set_ref_or_service_facility_set_ref_or_service_facility_set=[
                                                 ServiceFacilitySetRef(
                                                     value='',
                                                     version='any',
@@ -3074,18 +3343,22 @@ obj = PublicationDelivery(
                                                     id='bbd:trncmp_457_01',
                                                     version='any',
                                                     label=MultilingualString(
-                                                        value='Carriage F'
+                                                        content=[
+                                                            'Carriage F',
+                                                        ]
                                                     ),
                                                     description=MultilingualString(
-                                                        value='Front Carriage '
+                                                        content=[
+                                                            'Front Carriage ',
+                                                        ]
                                                     ),
-                                                    train_element_ref_or_train_element=TrainElement(
+                                                    choice=TrainElement(
                                                         id='bbd:trne_457_01',
                                                         version='any',
                                                         name=MultilingualString(
-                                                            value=''
+
                                                         ),
-                                                        train_element_type=TrainElementTypeEnumeration.CARRIAGE,
+                                                        train_element_type=TrainElementTypeTypeEnumeration.CARRIAGE,
                                                         fare_classes=FareClasses(
                                                             value=[
                                                                 FareClassEnumeration.SECOND_CLASS,
@@ -3098,18 +3371,22 @@ obj = PublicationDelivery(
                                                     id='bbd:trncmp_457_02',
                                                     version='any',
                                                     label=MultilingualString(
-                                                        value='Carriage G'
+                                                        content=[
+                                                            'Carriage G',
+                                                        ]
                                                     ),
                                                     description=MultilingualString(
-                                                        value='2nd Carriage  '
+                                                        content=[
+                                                            '2nd Carriage  ',
+                                                        ]
                                                     ),
-                                                    train_element_ref_or_train_element=TrainElement(
+                                                    choice=TrainElement(
                                                         id='bbd:trne_457_02',
                                                         version='any',
                                                         name=MultilingualString(
-                                                            value=''
+
                                                         ),
-                                                        train_element_type=TrainElementTypeEnumeration.CARRIAGE,
+                                                        train_element_type=TrainElementTypeTypeEnumeration.CARRIAGE,
                                                         fare_classes=FareClasses(
                                                             value=[
                                                                 FareClassEnumeration.SECOND_CLASS,
@@ -3122,18 +3399,22 @@ obj = PublicationDelivery(
                                                     id='bbd:trncmp_457_03',
                                                     version='any',
                                                     label=MultilingualString(
-                                                        value='Carriage H'
+                                                        content=[
+                                                            'Carriage H',
+                                                        ]
                                                     ),
                                                     description=MultilingualString(
-                                                        value='3rd Carriage'
+                                                        content=[
+                                                            '3rd Carriage',
+                                                        ]
                                                     ),
-                                                    train_element_ref_or_train_element=TrainElement(
+                                                    choice=TrainElement(
                                                         id='bbd:trne_457_03',
                                                         version='any',
                                                         name=MultilingualString(
-                                                            value=''
+
                                                         ),
-                                                        train_element_type=TrainElementTypeEnumeration.CARRIAGE,
+                                                        train_element_type=TrainElementTypeTypeEnumeration.CARRIAGE,
                                                         fare_classes=FareClasses(
                                                             value=[
                                                                 FareClassEnumeration.FIRST_CLASS,
@@ -3146,18 +3427,22 @@ obj = PublicationDelivery(
                                                     id='bbd:trncmp_457_04',
                                                     version='any',
                                                     label=MultilingualString(
-                                                        value='Carriage I'
+                                                        content=[
+                                                            'Carriage I',
+                                                        ]
                                                     ),
                                                     description=MultilingualString(
-                                                        value='4th Carriage'
+                                                        content=[
+                                                            '4th Carriage',
+                                                        ]
                                                     ),
-                                                    train_element_ref_or_train_element=TrainElement(
+                                                    choice=TrainElement(
                                                         id='bbd:trne_457_04',
                                                         version='any',
                                                         name=MultilingualString(
-                                                            value=''
+
                                                         ),
-                                                        train_element_type=TrainElementTypeEnumeration.RESTAURANT_CARRIAGE,
+                                                        train_element_type=TrainElementTypeTypeEnumeration.RESTAURANT_CARRIAGE,
                                                         fare_classes=FareClasses(
                                                             value=[
                                                                 FareClassEnumeration.STANDARD_CLASS,
@@ -3170,18 +3455,22 @@ obj = PublicationDelivery(
                                                     id='bbd:trncmp_457_05',
                                                     version='any',
                                                     label=MultilingualString(
-                                                        value='Carriage J'
+                                                        content=[
+                                                            'Carriage J',
+                                                        ]
                                                     ),
                                                     description=MultilingualString(
-                                                        value='5th Carriage'
+                                                        content=[
+                                                            '5th Carriage',
+                                                        ]
                                                     ),
-                                                    train_element_ref_or_train_element=TrainElement(
+                                                    choice=TrainElement(
                                                         id='bbd:trne_457_05',
                                                         version='any',
                                                         name=MultilingualString(
-                                                            value=''
+
                                                         ),
-                                                        train_element_type=TrainElementTypeEnumeration.RESTAURANT_CARRIAGE,
+                                                        train_element_type=TrainElementTypeTypeEnumeration.RESTAURANT_CARRIAGE,
                                                         fare_classes=FareClasses(
                                                             value=[
                                                                 FareClassEnumeration.STANDARD_CLASS,
@@ -3197,14 +3486,18 @@ obj = PublicationDelivery(
                                         id='bbd:trn_60457',
                                         version='any',
                                         name=MultilingualString(
-                                            value='60457  Berlin - Prague '
+                                            content=[
+                                                '60457  Berlin - Prague ',
+                                            ]
                                         ),
                                         description=MultilingualString(
-                                            value='-  R  2   2   2   2  - E'
+                                            content=[
+                                                '-  R  2   2   2   2  - E',
+                                            ]
                                         ),
                                         self_propelled=False,
                                         facilities=ServiceFacilitySetsRelStructure(
-                                            service_facility_set_ref_or_service_facility_set=[
+                                            restricted_service_facility_set_ref_or_service_facility_set_ref_or_service_facility_set=[
                                                 ServiceFacilitySetRef(
                                                     value='',
                                                     version='any',
@@ -3218,18 +3511,20 @@ obj = PublicationDelivery(
                                                     id='bbd:trncmp_60457_01',
                                                     version='any',
                                                     label=MultilingualString(
-                                                        value=''
+
                                                     ),
                                                     description=MultilingualString(
-                                                        value='Engine'
+                                                        content=[
+                                                            'Engine',
+                                                        ]
                                                     ),
-                                                    train_element_ref_or_train_element=TrainElement(
+                                                    choice=TrainElement(
                                                         id='bbd:trne_60457_01',
                                                         version='any',
                                                         name=MultilingualString(
-                                                            value=''
+
                                                         ),
-                                                        train_element_type=TrainElementTypeEnumeration.ENGINE
+                                                        train_element_type=TrainElementTypeTypeEnumeration.ENGINE
                                                     ),
                                                     order=1
                                                 ),
@@ -3237,18 +3532,22 @@ obj = PublicationDelivery(
                                                     id='bbd:trncmp_60457_02',
                                                     version='any',
                                                     label=MultilingualString(
-                                                        value='Carriage AA'
+                                                        content=[
+                                                            'Carriage AA',
+                                                        ]
                                                     ),
                                                     description=MultilingualString(
-                                                        value='Front Carriage '
+                                                        content=[
+                                                            'Front Carriage ',
+                                                        ]
                                                     ),
-                                                    train_element_ref_or_train_element=TrainElement(
+                                                    choice=TrainElement(
                                                         id='bbd:trne_60457_02',
                                                         version='any',
                                                         name=MultilingualString(
-                                                            value=''
+
                                                         ),
-                                                        train_element_type=TrainElementTypeEnumeration.CARRIAGE,
+                                                        train_element_type=TrainElementTypeTypeEnumeration.CARRIAGE,
                                                         fare_classes=FareClasses(
                                                             value=[
                                                                 FareClassEnumeration.SECOND_CLASS,
@@ -3261,18 +3560,22 @@ obj = PublicationDelivery(
                                                     id='bbd:trncmp_60457_03',
                                                     version='any',
                                                     label=MultilingualString(
-                                                        value='Carriage BB'
+                                                        content=[
+                                                            'Carriage BB',
+                                                        ]
                                                     ),
                                                     description=MultilingualString(
-                                                        value='2nd Carriage  '
+                                                        content=[
+                                                            '2nd Carriage  ',
+                                                        ]
                                                     ),
-                                                    train_element_ref_or_train_element=TrainElement(
+                                                    choice=TrainElement(
                                                         id='bbd:trne_60457_03',
                                                         version='any',
                                                         name=MultilingualString(
-                                                            value=''
+
                                                         ),
-                                                        train_element_type=TrainElementTypeEnumeration.CARRIAGE,
+                                                        train_element_type=TrainElementTypeTypeEnumeration.CARRIAGE,
                                                         fare_classes=FareClasses(
                                                             value=[
                                                                 FareClassEnumeration.SECOND_CLASS,
@@ -3285,18 +3588,22 @@ obj = PublicationDelivery(
                                                     id='bbd:trncmp_60457_04',
                                                     version='any',
                                                     label=MultilingualString(
-                                                        value='Carriage CC'
+                                                        content=[
+                                                            'Carriage CC',
+                                                        ]
                                                     ),
                                                     description=MultilingualString(
-                                                        value='3rd Carriage'
+                                                        content=[
+                                                            '3rd Carriage',
+                                                        ]
                                                     ),
-                                                    train_element_ref_or_train_element=TrainElement(
+                                                    choice=TrainElement(
                                                         id='bbd:trne_60457_04',
                                                         version='any',
                                                         name=MultilingualString(
-                                                            value=''
+
                                                         ),
-                                                        train_element_type=TrainElementTypeEnumeration.CARRIAGE,
+                                                        train_element_type=TrainElementTypeTypeEnumeration.CARRIAGE,
                                                         fare_classes=FareClasses(
                                                             value=[
                                                                 FareClassEnumeration.SECOND_CLASS,
@@ -3309,18 +3616,22 @@ obj = PublicationDelivery(
                                                     id='bbd:trncmp_60457_05',
                                                     version='any',
                                                     label=MultilingualString(
-                                                        value='Carriage DD'
+                                                        content=[
+                                                            'Carriage DD',
+                                                        ]
                                                     ),
                                                     description=MultilingualString(
-                                                        value='4th Carriage'
+                                                        content=[
+                                                            '4th Carriage',
+                                                        ]
                                                     ),
-                                                    train_element_ref_or_train_element=TrainElement(
+                                                    choice=TrainElement(
                                                         id='bbd:trne_60457_05',
                                                         version='any',
                                                         name=MultilingualString(
-                                                            value=''
+
                                                         ),
-                                                        train_element_type=TrainElementTypeEnumeration.CARRIAGE,
+                                                        train_element_type=TrainElementTypeTypeEnumeration.CARRIAGE,
                                                         fare_classes=FareClasses(
                                                             value=[
                                                                 FareClassEnumeration.SECOND_CLASS,
@@ -3333,18 +3644,22 @@ obj = PublicationDelivery(
                                                     id='bbd:trncmp_60457_06',
                                                     version='any',
                                                     label=MultilingualString(
-                                                        value='Carriage EE'
+                                                        content=[
+                                                            'Carriage EE',
+                                                        ]
                                                     ),
                                                     description=MultilingualString(
-                                                        value='5th Carriage'
+                                                        content=[
+                                                            '5th Carriage',
+                                                        ]
                                                     ),
-                                                    train_element_ref_or_train_element=TrainElement(
+                                                    choice=TrainElement(
                                                         id='bbd:trne_60457_06',
                                                         version='any',
                                                         name=MultilingualString(
-                                                            value=''
+
                                                         ),
-                                                        train_element_type=TrainElementTypeEnumeration.CARRIAGE,
+                                                        train_element_type=TrainElementTypeTypeEnumeration.CARRIAGE,
                                                         fare_classes=FareClasses(
                                                             value=[
                                                                 FareClassEnumeration.SECOND_CLASS,
@@ -3363,7 +3678,9 @@ obj = PublicationDelivery(
                             id='ops:VSF_23_O',
                             version='any',
                             name=MultilingualString(
-                                value='BLOCKS Winter timetable for Asmterdam Example'
+                                content=[
+                                    'BLOCKS Winter timetable for Asmterdam Example',
+                                ]
                             ),
                             blocks=BlocksInFrameRelStructure(
                                 block_or_compound_block_or_train_block=[
@@ -3371,11 +3688,13 @@ obj = PublicationDelivery(
                                         id='ops:blk_447_amsterdam-warsaw',
                                         version='any',
                                         description=MultilingualString(
-                                            value='Amsterdam - Hannover - Berrlin  Warsaw'
+                                            content=[
+                                                'Amsterdam - Hannover - Berrlin  Warsaw',
+                                            ]
                                         ),
                                         preparation_duration=XmlDuration("PT10M"),
                                         finishing_duration=XmlDuration("PT10H"),
-                                        vehicle_type_ref=TrainRef(
+                                        vehicle_type_ref_or_train_ref=TrainRef(
                                             value='',
                                             version='any',
                                             ref='bbd:trn_447'
@@ -3394,9 +3713,11 @@ obj = PublicationDelivery(
                                                     id='ops:blkpt_447_01_amsterdam-hannover',
                                                     version='any',
                                                     description=MultilingualString(
-                                                        value='Amsterdam to Hannover (447+ 457 +40447)'
+                                                        content=[
+                                                            'Amsterdam to Hannover (447+ 457 +40447)',
+                                                        ]
                                                     ),
-                                                    vehicle_type_ref=CompoundTrainRef(
+                                                    vehicle_type_ref_or_train_ref=CompoundTrainRef(
                                                         value='',
                                                         version='any',
                                                         ref='bbd:ctrn_XX-447'
@@ -3412,9 +3733,11 @@ obj = PublicationDelivery(
                                                     id='ops:blkpt_447_02_hannover-berlin',
                                                     version='any',
                                                     description=MultilingualString(
-                                                        value='Hannover to Berlin (447+ 457)'
+                                                        content=[
+                                                            'Hannover to Berlin (447+ 457)',
+                                                        ]
                                                     ),
-                                                    vehicle_type_ref=CompoundTrainRef(
+                                                    vehicle_type_ref_or_train_ref=CompoundTrainRef(
                                                         value='',
                                                         version='any',
                                                         ref='bbd:ctrn_YY-447'
@@ -3430,9 +3753,11 @@ obj = PublicationDelivery(
                                                     id='ops:blkpt_447_03_berlin-warsaw',
                                                     version='any',
                                                     description=MultilingualString(
-                                                        value='Berlin to Warsaw (447)'
+                                                        content=[
+                                                            'Berlin to Warsaw (447)',
+                                                        ]
                                                     ),
-                                                    vehicle_type_ref=TrainRef(
+                                                    vehicle_type_ref_or_train_ref=TrainRef(
                                                         value='',
                                                         version='any',
                                                         ref='bbd:trn_447'
@@ -3455,11 +3780,13 @@ obj = PublicationDelivery(
                                         id='ops:blk_40447_amsterdam-copenhagen',
                                         version='any',
                                         description=MultilingualString(
-                                            value='Amsterdam to  Copenhagen (40447)'
+                                            content=[
+                                                'Amsterdam to  Copenhagen (40447)',
+                                            ]
                                         ),
                                         preparation_duration=XmlDuration("PT10M"),
                                         finishing_duration=XmlDuration("PT7H"),
-                                        vehicle_type_ref=TrainRef(
+                                        vehicle_type_ref_or_train_ref=TrainRef(
                                             value='',
                                             version='any',
                                             ref='bbd:trn_40447'
@@ -3483,9 +3810,11 @@ obj = PublicationDelivery(
                                                     id='ops:blkpt_40447_02_hannover-copenhagen',
                                                     version='any',
                                                     description=MultilingualString(
-                                                        value='Hannover to  Copenhagen'
+                                                        content=[
+                                                            'Hannover to  Copenhagen',
+                                                        ]
                                                     ),
-                                                    vehicle_type_ref=TrainRef(
+                                                    vehicle_type_ref_or_train_ref=TrainRef(
                                                         value='',
                                                         version='any',
                                                         ref='bbd:trn_40447'
@@ -3508,11 +3837,13 @@ obj = PublicationDelivery(
                                         id='ops:blk_457_amsterdam-prague',
                                         version='any',
                                         description=MultilingualString(
-                                            value='Amsterdam to Prague'
+                                            content=[
+                                                'Amsterdam to Prague',
+                                            ]
                                         ),
                                         preparation_duration=XmlDuration("PT10M"),
                                         finishing_duration=XmlDuration("PT10H"),
-                                        vehicle_type_ref=TrainRef(
+                                        vehicle_type_ref_or_train_ref=TrainRef(
                                             value='',
                                             version='any',
                                             ref='bbd:trn_457'
@@ -3541,9 +3872,11 @@ obj = PublicationDelivery(
                                                     id='ops:blkpt_457_03_berlin-prague',
                                                     version='any',
                                                     description=MultilingualString(
-                                                        value='Berlin to Prague'
+                                                        content=[
+                                                            'Berlin to Prague',
+                                                        ]
                                                     ),
-                                                    vehicle_type_ref=CompoundTrainRef(
+                                                    vehicle_type_ref_or_train_ref=CompoundTrainRef(
                                                         value='',
                                                         version='any',
                                                         ref='bbd:ctrn_ZZ-457'
@@ -3557,9 +3890,11 @@ obj = PublicationDelivery(
                                         id='bbd:XX-447_amsterdam-hannover',
                                         version='any',
                                         description=MultilingualString(
-                                            value='Amsterdam to Hannover'
+                                            content=[
+                                                'Amsterdam to Hannover',
+                                            ]
                                         ),
-                                        vehicle_type_ref=CompoundTrainRef(
+                                        vehicle_type_ref_or_train_ref=CompoundTrainRef(
                                             value='',
                                             version='any',
                                             ref='bbd:ctrn_XX-447'
@@ -3578,9 +3913,11 @@ obj = PublicationDelivery(
                                         id='bbd:YY-447_hannover-berlin',
                                         version='any',
                                         description=MultilingualString(
-                                            value='Hannover to Berlin'
+                                            content=[
+                                                'Hannover to Berlin',
+                                            ]
                                         ),
-                                        vehicle_type_ref=CompoundTrainRef(
+                                        vehicle_type_ref_or_train_ref=CompoundTrainRef(
                                             value='',
                                             version='any',
                                             ref='bbd:ctrn_YY-447'
@@ -3599,9 +3936,11 @@ obj = PublicationDelivery(
                                         id='bbd:cmpblk_ZZ-457_berlin-prague',
                                         version='any',
                                         description=MultilingualString(
-                                            value='Berlin to Prague'
+                                            content=[
+                                                'Berlin to Prague',
+                                            ]
                                         ),
-                                        vehicle_type_ref=CompoundTrainRef(
+                                        vehicle_type_ref_or_train_ref=CompoundTrainRef(
                                             value='',
                                             version='any',
                                             ref='bbd:ctrn_ZZ-457'
@@ -3623,86 +3962,116 @@ obj = PublicationDelivery(
                             id='myrail:svf_12',
                             version='any',
                             name=MultilingualString(
-                                value='Stops for Winter timetable for Splitting timnetable  Amsterdamn to Warsaw  '
+                                content=[
+                                    'Stops for Winter timetable for Splitting timnetable  Amsterdamn to Warsaw  ',
+                                ]
                             ),
                             routes=RoutesInFrameRelStructure(
-                                route=[
+                                route_dummy=[
                                     Route(
                                         id='myrail:RT_447',
                                         version='any',
                                         name=MultilingualString(
-                                            value='amsterdam-warsaw'
+                                            content=[
+                                                'amsterdam-warsaw',
+                                            ]
                                         ),
                                         short_name=MultilingualString(
-                                            value='Route 447'
+                                            content=[
+                                                'Route 447',
+                                            ]
                                         )
                                     ),
                                     Route(
                                         id='myrail:RT_40447',
                                         version='any',
                                         name=MultilingualString(
-                                            value='amsterdam-copenhagen'
+                                            content=[
+                                                'amsterdam-copenhagen',
+                                            ]
                                         ),
                                         short_name=MultilingualString(
-                                            value='Route 40447'
+                                            content=[
+                                                'Route 40447',
+                                            ]
                                         )
                                     ),
                                     Route(
                                         id='myrail:RT_457',
                                         version='any',
                                         name=MultilingualString(
-                                            value='amsterdam-prague'
+                                            content=[
+                                                'amsterdam-prague',
+                                            ]
                                         ),
                                         short_name=MultilingualString(
-                                            value='Route 457'
+                                            content=[
+                                                'Route 457',
+                                            ]
                                         )
                                     ),
                                     Route(
                                         id='myrail:RT_60457',
                                         version='any',
                                         name=MultilingualString(
-                                            value='berlin-prague'
+                                            content=[
+                                                'berlin-prague',
+                                            ]
                                         ),
                                         short_name=MultilingualString(
-                                            value='Route 60457'
+                                            content=[
+                                                'Route 60457',
+                                            ]
                                         )
                                     ),
                                 ]
                             ),
                             lines=LinesInFrameRelStructure(
-                                line=[
+                                line_dummy=[
                                     Line(
                                         id='myrail:LN_nl_amsterdam-cz_prague',
                                         version='any',
                                         name=MultilingualString(
-                                            value='LN_amsterdam-cz_prague'
+                                            content=[
+                                                'LN_amsterdam-cz_prague',
+                                            ]
                                         ),
                                         short_name=MultilingualString(
-                                            value='Line 24'
+                                            content=[
+                                                'Line 24',
+                                            ]
                                         ),
-                                        transport_mode=AllVehicleModesOfTransportEnumeration.RAIL
+                                        transport_mode=AllPublicTransportModesEnumeration.RAIL
                                     ),
                                     Line(
                                         id='myrail:LN_nl_amsterdam-pl_warsaw',
                                         version='any',
                                         name=MultilingualString(
-                                            value='LN_amsterdam-pl_warsaw'
+                                            content=[
+                                                'LN_amsterdam-pl_warsaw',
+                                            ]
                                         ),
                                         short_name=MultilingualString(
-                                            value='Line 25'
+                                            content=[
+                                                'Line 25',
+                                            ]
                                         ),
-                                        transport_mode=AllVehicleModesOfTransportEnumeration.RAIL
+                                        transport_mode=AllPublicTransportModesEnumeration.RAIL
                                     ),
                                     Line(
                                         id='myrail:LN_nl_amsterdam-dk_copenhagen',
                                         version='any',
                                         name=MultilingualString(
-                                            value='LN_amsterdam-pl_warsaw'
+                                            content=[
+                                                'LN_amsterdam-pl_warsaw',
+                                            ]
                                         ),
                                         short_name=MultilingualString(
-                                            value='Line 31'
+                                            content=[
+                                                'Line 31',
+                                            ]
                                         ),
-                                        transport_mode=AllVehicleModesOfTransportEnumeration.RAIL
+                                        transport_mode=AllPublicTransportModesEnumeration.RAIL
                                     ),
                                 ]
                             ),
@@ -3712,52 +4081,72 @@ obj = PublicationDelivery(
                                         id='bbd:DST_berlin',
                                         version='any',
                                         name=MultilingualString(
-                                            value='Berlin  Hochbahnhof',
-                                            lang='de'
+                                            lang='de',
+                                            content=[
+                                                'Berlin  Hochbahnhof',
+                                            ]
                                         ),
                                         short_name=MultilingualString(
-                                            value='Berlin HBF'
+                                            content=[
+                                                'Berlin HBF',
+                                            ]
                                         )
                                     ),
                                     DestinationDisplay(
                                         id='bbd:DST_copenhagen',
                                         version='any',
                                         name=MultilingualString(
-                                            value='Copenhagen Main Station'
+                                            content=[
+                                                'Copenhagen Main Station',
+                                            ]
                                         ),
                                         short_name=MultilingualString(
-                                            value='Hannover HBF'
+                                            content=[
+                                                'Hannover HBF',
+                                            ]
                                         )
                                     ),
                                     DestinationDisplay(
                                         id='bbd:DST_hannover',
                                         version='any',
                                         name=MultilingualString(
-                                            value='Hannover  Hochbahnhof',
-                                            lang='de'
+                                            lang='de',
+                                            content=[
+                                                'Hannover  Hochbahnhof',
+                                            ]
                                         ),
                                         short_name=MultilingualString(
-                                            value='Hannover HBF'
+                                            content=[
+                                                'Hannover HBF',
+                                            ]
                                         )
                                     ),
                                     DestinationDisplay(
                                         id='bbd:DST_prague',
                                         version='any',
                                         name=MultilingualString(
-                                            value='Prague'
+                                            content=[
+                                                'Prague',
+                                            ]
                                         ),
                                         short_name=MultilingualString(
-                                            value='Prague'
+                                            content=[
+                                                'Prague',
+                                            ]
                                         )
                                     ),
                                     DestinationDisplay(
                                         id='bbd:DST_warsaw',
                                         version='any',
                                         name=MultilingualString(
-                                            value='Warsaw'
+                                            content=[
+                                                'Warsaw',
+                                            ]
                                         ),
                                         short_name=MultilingualString(
-                                            value='Warsaw'
+                                            content=[
+                                                'Warsaw',
+                                            ]
                                         )
                                     ),
                                 ]
@@ -3768,60 +4157,72 @@ obj = PublicationDelivery(
                                         id='uic:nl_amsterdam',
                                         version='any',
                                         name=MultilingualString(
-                                            value='Amsterdamn'
+                                            content=[
+                                                'Amsterdamn',
+                                            ]
                                         ),
                                         vehicle_modes=[
-                                            VehicleModeEnumeration.RAIL,
+                                            AllPublicTransportModesEnumeration.RAIL,
                                         ]
                                     ),
                                     ScheduledStopPoint(
                                         id='uic:de_hannover',
                                         version='any',
                                         name=MultilingualString(
-                                            value='Hannover'
+                                            content=[
+                                                'Hannover',
+                                            ]
                                         ),
                                         vehicle_modes=[
-                                            VehicleModeEnumeration.RAIL,
+                                            AllPublicTransportModesEnumeration.RAIL,
                                         ]
                                     ),
                                     ScheduledStopPoint(
                                         id='uic:de_berlin',
                                         version='any',
                                         name=MultilingualString(
-                                            value='Berlin'
+                                            content=[
+                                                'Berlin',
+                                            ]
                                         ),
                                         vehicle_modes=[
-                                            VehicleModeEnumeration.RAIL,
+                                            AllPublicTransportModesEnumeration.RAIL,
                                         ]
                                     ),
                                     ScheduledStopPoint(
                                         id='uic:cz_prague',
                                         version='any',
                                         name=MultilingualString(
-                                            value='Prague HBF'
+                                            content=[
+                                                'Prague HBF',
+                                            ]
                                         ),
                                         vehicle_modes=[
-                                            VehicleModeEnumeration.RAIL,
+                                            AllPublicTransportModesEnumeration.RAIL,
                                         ]
                                     ),
                                     ScheduledStopPoint(
                                         id='uic:dk_copenhagen',
                                         version='any',
                                         name=MultilingualString(
-                                            value='Copenhagen HBF'
+                                            content=[
+                                                'Copenhagen HBF',
+                                            ]
                                         ),
                                         vehicle_modes=[
-                                            VehicleModeEnumeration.RAIL,
+                                            AllPublicTransportModesEnumeration.RAIL,
                                         ]
                                     ),
                                     ScheduledStopPoint(
                                         id='uic:pl_warsaw',
                                         version='any',
                                         name=MultilingualString(
-                                            value='Berlin'
+                                            content=[
+                                                'Berlin',
+                                            ]
                                         ),
                                         vehicle_modes=[
-                                            VehicleModeEnumeration.RAIL,
+                                            AllPublicTransportModesEnumeration.RAIL,
                                         ]
                                     ),
                                 ]
@@ -3832,41 +4233,53 @@ obj = PublicationDelivery(
                                         id='uic:cx_de_hannover_01',
                                         version='any',
                                         name=MultilingualString(
-                                            value='Connection at Hannover for berlin'
+                                            content=[
+                                                'Connection at Hannover for berlin',
+                                            ]
                                         )
                                     ),
                                     Connection(
                                         id='uic:cx_de_hannover_02',
                                         version='any',
                                         name=MultilingualString(
-                                            value='Connection at Hannover for Copenhagen'
+                                            content=[
+                                                'Connection at Hannover for Copenhagen',
+                                            ]
                                         )
                                     ),
                                     Connection(
                                         id='uic:cx_de_berlin_01',
                                         version='any',
                                         name=MultilingualString(
-                                            value='Connection at Berlin for Warsaw'
+                                            content=[
+                                                'Connection at Berlin for Warsaw',
+                                            ]
                                         )
                                     ),
                                     Connection(
                                         id='uic:cx_de_berlin_02',
                                         version='any',
                                         name=MultilingualString(
-                                            value='Connection at Berlin for Prague'
+                                            content=[
+                                                'Connection at Berlin for Prague',
+                                            ]
                                         )
                                     ),
                                 ]
                             ),
                             journey_patterns=JourneyPatternsInFrameRelStructure(
-                                journey_pattern=[
+                                journey_pattern_dummy=[
                                     ServiceJourneyPattern(
                                         id='bbd:JP_447_amsterdam_warsaw',
                                         version='any',
                                         name=MultilingualString(
-                                            value='Amsterdam  to Warsaw'
+                                            content=[
+                                                'Amsterdam  to Warsaw',
+                                            ]
                                         ),
-                                        direction_type=DirectionTypeEnumeration.OUTBOUND,
+                                        direction_type=DirectionType(
+
+                                        ),
                                         points_in_sequence=PointsInJourneyPatternRelStructure(
                                             point_in_journey_pattern_or_stop_point_in_journey_pattern_or_timing_point_in_journey_pattern=[
                                                 StopPointInJourneyPattern(
@@ -3916,9 +4329,13 @@ obj = PublicationDelivery(
                                         id='bbd:JP_40447_amsterdam-copenhagen',
                                         version='any',
                                         name=MultilingualString(
-                                            value='Amsterdamn to Copenhagen'
+                                            content=[
+                                                'Amsterdamn to Copenhagen',
+                                            ]
                                         ),
-                                        direction_type=DirectionTypeEnumeration.OUTBOUND,
+                                        direction_type=DirectionType(
+
+                                        ),
                                         points_in_sequence=PointsInJourneyPatternRelStructure(
                                             point_in_journey_pattern_or_stop_point_in_journey_pattern_or_timing_point_in_journey_pattern=[
                                                 StopPointInJourneyPattern(
@@ -3958,9 +4375,13 @@ obj = PublicationDelivery(
                                         id='bbd:JP_457_amsterdam-prague',
                                         version='any',
                                         name=MultilingualString(
-                                            value='Amsterdam to prague'
+                                            content=[
+                                                'Amsterdam to prague',
+                                            ]
                                         ),
-                                        direction_type=DirectionTypeEnumeration.OUTBOUND,
+                                        direction_type=DirectionType(
+
+                                        ),
                                         points_in_sequence=PointsInJourneyPatternRelStructure(
                                             point_in_journey_pattern_or_stop_point_in_journey_pattern_or_timing_point_in_journey_pattern=[
                                                 StopPointInJourneyPattern(
@@ -4010,9 +4431,13 @@ obj = PublicationDelivery(
                                         id='bbd:JP_60457_berlin-prague',
                                         version='any',
                                         name=MultilingualString(
-                                            value='Berlin to Prague'
+                                            content=[
+                                                'Berlin to Prague',
+                                            ]
                                         ),
-                                        direction_type=DirectionTypeEnumeration.OUTBOUND,
+                                        direction_type=DirectionType(
+
+                                        ),
                                         points_in_sequence=PointsInJourneyPatternRelStructure(
                                             point_in_journey_pattern_or_stop_point_in_journey_pattern_or_timing_point_in_journey_pattern=[
                                                 StopPointInJourneyPattern(
@@ -4045,7 +4470,9 @@ obj = PublicationDelivery(
                             id='mybus:svf_12',
                             version='any',
                             name=MultilingualString(
-                                value='Stop Places for Winter timetable for route 24 '
+                                content=[
+                                    'Stop Places for Winter timetable for route 24 ',
+                                ]
                             ),
                             stop_places=StopPlacesInFrameRelStructure(
                                 stop_place=[
@@ -4053,7 +4480,9 @@ obj = PublicationDelivery(
                                         id='uic:nl_amsterdam',
                                         version='any',
                                         name=MultilingualString(
-                                            value='Amsterdam'
+                                            content=[
+                                                'Amsterdam',
+                                            ]
                                         ),
                                         quays=QuaysRelStructure(
                                             taxi_stand_ref_or_quay_ref_or_quay=[
@@ -4061,7 +4490,9 @@ obj = PublicationDelivery(
                                                     id='uic:nl_amsterdam_1',
                                                     version='any',
                                                     name=MultilingualString(
-                                                        value='Platform 1'
+                                                        content=[
+                                                            'Platform 1',
+                                                        ]
                                                     )
                                                 ),
                                             ]
@@ -4071,30 +4502,38 @@ obj = PublicationDelivery(
                                         id='uic:de_berlin',
                                         version='any',
                                         name=MultilingualString(
-                                            value='Berlin HBF'
+                                            content=[
+                                                'Berlin HBF',
+                                            ]
                                         ),
-                                        transport_mode=AllVehicleModesOfTransportEnumeration.RAIL,
+                                        transport_mode=AllPublicTransportModesEnumeration.RAIL,
                                         quays=QuaysRelStructure(
                                             taxi_stand_ref_or_quay_ref_or_quay=[
                                                 Quay(
                                                     id='uic:de_berlin_1',
                                                     version='any',
                                                     name=MultilingualString(
-                                                        value='Platform 1'
+                                                        content=[
+                                                            'Platform 1',
+                                                        ]
                                                     )
                                                 ),
                                                 Quay(
                                                     id='uic:de_berlin_2',
                                                     version='any',
                                                     name=MultilingualString(
-                                                        value='Platform 2'
+                                                        content=[
+                                                            'Platform 2',
+                                                        ]
                                                     )
                                                 ),
                                                 Quay(
                                                     id='uic:de_berlin_3',
                                                     version='any',
                                                     name=MultilingualString(
-                                                        value='Platform 3'
+                                                        content=[
+                                                            'Platform 3',
+                                                        ]
                                                     )
                                                 ),
                                             ]
@@ -4104,16 +4543,20 @@ obj = PublicationDelivery(
                                         id='uic:dk_copenhagen',
                                         version='any',
                                         name=MultilingualString(
-                                            value='Copenhagen HBF'
+                                            content=[
+                                                'Copenhagen HBF',
+                                            ]
                                         ),
-                                        transport_mode=AllVehicleModesOfTransportEnumeration.RAIL,
+                                        transport_mode=AllPublicTransportModesEnumeration.RAIL,
                                         quays=QuaysRelStructure(
                                             taxi_stand_ref_or_quay_ref_or_quay=[
                                                 Quay(
                                                     id='uic:dk_copenhagen_1',
                                                     version='any',
                                                     name=MultilingualString(
-                                                        value='Platform 1'
+                                                        content=[
+                                                            'Platform 1',
+                                                        ]
                                                     )
                                                 ),
                                             ]
@@ -4123,16 +4566,20 @@ obj = PublicationDelivery(
                                         id='uic:de_hannover',
                                         version='any',
                                         name=MultilingualString(
-                                            value='Hannover HBF'
+                                            content=[
+                                                'Hannover HBF',
+                                            ]
                                         ),
-                                        transport_mode=AllVehicleModesOfTransportEnumeration.RAIL,
+                                        transport_mode=AllPublicTransportModesEnumeration.RAIL,
                                         quays=QuaysRelStructure(
                                             taxi_stand_ref_or_quay_ref_or_quay=[
                                                 Quay(
                                                     id='uic:de_hannover_5',
                                                     version='any',
                                                     name=MultilingualString(
-                                                        value='Platform 5'
+                                                        content=[
+                                                            'Platform 5',
+                                                        ]
                                                     )
                                                 ),
                                             ]
@@ -4142,23 +4589,29 @@ obj = PublicationDelivery(
                                         id='uic:cz_prague',
                                         version='any',
                                         name=MultilingualString(
-                                            value='Warsaw HBF'
+                                            content=[
+                                                'Warsaw HBF',
+                                            ]
                                         ),
-                                        transport_mode=AllVehicleModesOfTransportEnumeration.RAIL,
+                                        transport_mode=AllPublicTransportModesEnumeration.RAIL,
                                         quays=QuaysRelStructure(
                                             taxi_stand_ref_or_quay_ref_or_quay=[
                                                 Quay(
                                                     id='uic:cz_prague_1',
                                                     version='any',
                                                     name=MultilingualString(
-                                                        value='Platform 1'
+                                                        content=[
+                                                            'Platform 1',
+                                                        ]
                                                     )
                                                 ),
                                                 Quay(
                                                     id='uic:cz_prague_2',
                                                     version='any',
                                                     name=MultilingualString(
-                                                        value='Platform 2'
+                                                        content=[
+                                                            'Platform 2',
+                                                        ]
                                                     )
                                                 ),
                                             ]
@@ -4168,23 +4621,29 @@ obj = PublicationDelivery(
                                         id='uic:pl_warsaw',
                                         version='any',
                                         name=MultilingualString(
-                                            value='Warsaw HBF'
+                                            content=[
+                                                'Warsaw HBF',
+                                            ]
                                         ),
-                                        transport_mode=AllVehicleModesOfTransportEnumeration.RAIL,
+                                        transport_mode=AllPublicTransportModesEnumeration.RAIL,
                                         quays=QuaysRelStructure(
                                             taxi_stand_ref_or_quay_ref_or_quay=[
                                                 Quay(
                                                     id='uic:pl_warsaw_7',
                                                     version='any',
                                                     name=MultilingualString(
-                                                        value='Platform 1'
+                                                        content=[
+                                                            'Platform 1',
+                                                        ]
                                                     )
                                                 ),
                                                 Quay(
                                                     id='uic:pl_warsaw_8',
                                                     version='any',
                                                     name=MultilingualString(
-                                                        value='Platform 1'
+                                                        content=[
+                                                            'Platform 1',
+                                                        ]
                                                     )
                                                 ),
                                             ]
@@ -4197,7 +4656,9 @@ obj = PublicationDelivery(
                             id='bbd:CAL_01',
                             version='any',
                             name=MultilingualString(
-                                value='Service Calendar Nov 2010 '
+                                content=[
+                                    'Service Calendar Nov 2010 ',
+                                ]
                             ),
                             service_calendar=ServiceCalendar(
                                 id='bbd:SC_01',
@@ -4206,12 +4667,14 @@ obj = PublicationDelivery(
                                 to_date=XmlDate(2010, 11, 14)
                             ),
                             day_types=DayTypesInFrameRelStructure(
-                                day_type=[
+                                day_type_dummy=[
                                     DayType(
                                         id='bbd:DT_01-MF-NH',
                                         version='any',
                                         name=MultilingualString(
-                                            value='Weekdays unless a holiday'
+                                            content=[
+                                                'Weekdays unless a holiday',
+                                            ]
                                         ),
                                         properties=PropertiesOfDayRelStructure(
                                             property_of_day=[
@@ -4234,7 +4697,9 @@ obj = PublicationDelivery(
                                         id='bbd:DT_03-WE-NH',
                                         version='any',
                                         name=MultilingualString(
-                                            value='Weekends unless a holiday'
+                                            content=[
+                                                'Weekends unless a holiday',
+                                            ]
                                         ),
                                         properties=PropertiesOfDayRelStructure(
                                             property_of_day=[

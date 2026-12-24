@@ -5,6 +5,7 @@ from dataclasses import dataclass, field
 from xsdata.models.datatype import XmlDuration, XmlTime
 
 from .headway_interval_structure import HeadwayIntervalStructure
+from .occupancy_view_rel_structure import OccupancyViewRelStructure
 from .passing_time_versioned_child_structure import (
     PassingTimeVersionedChildStructure,
 )
@@ -101,5 +102,12 @@ class TimetabledPassingTimeVersionedChildStructure(
             "type": "Element",
             "namespace": "http://www.netex.org.uk/netex",
             "empty_value": "0",
+        },
+    )
+    occupancies: OccupancyViewRelStructure | None = field(
+        default=None,
+        metadata={
+            "type": "Element",
+            "namespace": "http://www.netex.org.uk/netex",
         },
     )

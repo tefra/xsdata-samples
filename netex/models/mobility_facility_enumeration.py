@@ -12,6 +12,7 @@ class MobilityFacilityEnumeration(StrEnum):
     SUITABLE_FOR_PUSHCHAIRS = "suitableForPushchairs"
     SUITABLE_FOR_WHEELCHAIRS = "suitableForWheelchairs"
     SUITABLE_FOR_HEAVILIY_DISABLED = "suitableForHeaviliyDisabled"
+    SUITABLE_FOR_HEAVILY_DISABLED = "suitableForHeavilyDisabled"
     BOARDING_ASSISTANCE = "boardingAssistance"
     ONBOARD_ASSISTANCE = "onboardAssistance"
     UNACCOMPANIED_MINOR_ASSISTANCE = "unaccompaniedMinorAssistance"

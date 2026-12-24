@@ -8,10 +8,14 @@ from netex.models.authority import Authority
 from netex.models.beacon_point import BeaconPoint
 from netex.models.blacklist import Blacklist
 from netex.models.blacklists_in_frame_rel_structure import BlacklistsInFrameRelStructure
+from netex.models.booking_arrangement import BookingArrangement
+from netex.models.booking_arrangements_in_frame_rel_structure import BookingArrangementsInFrameRelStructure
+from netex.models.car_model_profile import CarModelProfile
 from netex.models.codespace import Codespace
 from netex.models.codespaces_rel_structure import CodespacesRelStructure
 from netex.models.compound_train import CompoundTrain
 from netex.models.control_centre import ControlCentre
+from netex.models.cycle_model_profile import CycleModelProfile
 from netex.models.data_objects_rel_structure import DataObjectsRelStructure
 from netex.models.dated_service_journey import DatedServiceJourney
 from netex.models.dead_run import DeadRun
@@ -28,7 +32,6 @@ from netex.models.entity_in_version_structure import ValidDuring
 from netex.models.entity_in_version_structure import ValidityCondition
 from netex.models.entity_in_version_structure import ValidityConditionsRelStructure
 from netex.models.entity_in_version_structure import ValidityTrigger
-from netex.models.entrance import Entrance
 from netex.models.equipment_place import EquipmentPlace
 from netex.models.equipment_places_rel_structure import EquipmentPlacesRelStructure
 from netex.models.equipments_rel_structure import EquipmentsRelStructure
@@ -61,6 +64,7 @@ from netex.models.line import Line
 from netex.models.lines_in_frame_rel_structure import LinesInFrameRelStructure
 from netex.models.management_agent import ManagementAgent
 from netex.models.multilingual_string import MultilingualString
+from netex.models.operating_day_view import OperatingDayView
 from netex.models.operating_department import OperatingDepartment
 from netex.models.operational_context import OperationalContext
 from netex.models.operational_contexts_in_frame_rel_structure import OperationalContextsInFrameRelStructure
@@ -102,6 +106,8 @@ from netex.models.quays_rel_structure import QuaysRelStructure
 from netex.models.railway_element import RailwayElement
 from netex.models.railway_junction import RailwayJunction
 from netex.models.railway_point_ref_structure import RailwayPointRefStructure
+from netex.models.recharging_point_assignment import RechargingPointAssignment
+from netex.models.recharging_point_assignments_rel_structure import RechargingPointAssignmentsRelStructure
 from netex.models.resource_frame import ResourceFrame
 from netex.models.responsibility_role_assignment import ResponsibilityRoleAssignment
 from netex.models.responsibility_role_assignments_rel_structure import ResponsibilityRoleAssignmentsRelStructure
@@ -119,6 +125,8 @@ from netex.models.schematic_map_member_versioned_child_structure import Schemati
 from netex.models.schematic_map_members_rel_structure import SchematicMapMembersRelStructure
 from netex.models.schematic_maps_in_frame_rel_structure import SchematicMapsInFrameRelStructure
 from netex.models.sections_in_sequence_rel_structure import JourneyPattern
+from netex.models.service_booking_arrangement import ServiceBookingArrangement
+from netex.models.service_booking_arrangements_in_frame_rel_structure import ServiceBookingArrangementsInFrameRelStructure
 from netex.models.service_facility_set import ServiceFacilitySet
 from netex.models.service_facility_sets_in_frame_rel_structure import ServiceFacilitySetsInFrameRelStructure
 from netex.models.service_facility_sets_rel_structure import ServiceFacilitySetsRelStructure
@@ -137,6 +145,7 @@ from netex.models.special_service import SpecialService
 from netex.models.stop_area import StopArea
 from netex.models.stop_areas_in_frame_rel_structure import StopAreasInFrameRelStructure
 from netex.models.stop_place import StopPlace
+from netex.models.stop_place_entrance import StopPlaceEntrance
 from netex.models.stop_places_in_frame_rel_structure import StopPlacesInFrameRelStructure
 from netex.models.stop_point_in_journey_pattern import StopPointInJourneyPattern
 from netex.models.stop_points_in_journey_pattern_rel_structure import StopPointsInJourneyPatternRelStructure
@@ -156,14 +165,15 @@ from netex.models.transport_organisation_refs_rel_structure import TransportOrga
 from netex.models.travel_agent import TravelAgent
 from netex.models.type_of_equipment import TypeOfEquipment
 from netex.models.types_of_equipment_rel_structure import TypesOfEquipmentRelStructure
-from netex.models.vehicle_equipmen_profiles_in_frame_rel_structure import VehicleEquipmenProfilesInFrameRelStructure
+from netex.models.vehicle import Vehicle
 from netex.models.vehicle_equipment_profile import VehicleEquipmentProfile
+from netex.models.vehicle_equipment_profiles_in_frame_rel_structure import VehicleEquipmentProfilesInFrameRelStructure
 from netex.models.vehicle_journey import VehicleJourney
 from netex.models.vehicle_model import VehicleModel
+from netex.models.vehicle_model_profiles_in_frame_rel_structure import VehicleModelProfilesInFrameRelStructure
 from netex.models.vehicle_models_in_frame_rel_structure import VehicleModelsInFrameRelStructure
 from netex.models.vehicle_types_in_frame_rel_structure import VehicleTypesInFrameRelStructure
-from netex.models.version import Version
-from netex.models.versions_rel_structure import VersionsRelStructure
+from netex.models.vehicles_in_frame_rel_structure import VehiclesInFrameRelStructure
 from netex.models.whitelist import Whitelist
 from netex.models.whitelists_in_frame_rel_structure import WhitelistsInFrameRelStructure
 from netex.models.wire_element import WireElement
@@ -187,7 +197,9 @@ obj = PublicationDelivery(
     ),
     publication_refresh_interval=XmlDuration("P7D"),
     description=MultilingualString(
-        value='Netex basic Uniquness check '
+        content=[
+            'Netex basic Uniquness check ',
+        ]
     ),
     data_objects=DataObjectsRelStructure(
         choice=[
@@ -208,16 +220,8 @@ obj = PublicationDelivery(
                         ResourceFrame(
                             id='bar:foo',
                             version='001',
-                            versions=VersionsRelStructure(
-                                version_ref_or_version=[
-                                    Version(
-                                        id='bar:foo',
-                                        version='001'
-                                    ),
-                                ]
-                            ),
                             organisations=OrganisationsInFrameRelStructure(
-                                organisation_or_transport_organisation=[
+                                organisation_dummy_or_transport_organisation_dummy=[
                                     Operator(
                                         id='bar:foo',
                                         version='001'
@@ -290,10 +294,11 @@ obj = PublicationDelivery(
                                                     id='bar:foo',
                                                     version='001',
                                                     text=MultilingualString(
-                                                        value='Fum'
+                                                        content=[
+                                                            'Fum',
+                                                        ]
                                                     ),
-                                                    attribute_name='Name',
-                                                    order=1
+                                                    attribute_name='Name-1'
                                                 ),
                                             ]
                                         ),
@@ -313,17 +318,18 @@ obj = PublicationDelivery(
                                         alternative_names=AlternativeNamesRelStructure(
                                             alternative_name=[
                                                 AlternativeName(
-                                                    id='bar:foo',
+                                                    id='bar:foo-1',
                                                     version='001',
                                                     name=MultilingualString(
-                                                        value='Foo'
-                                                    ),
-                                                    order=1
+                                                        content=[
+                                                            'Foo',
+                                                        ]
+                                                    )
                                                 ),
                                             ]
                                         ),
                                         parts=OrganisationPartsRelStructure(
-                                            organisation_part_ref_or_organisation_part=[
+                                            organisation_part_ref_or_organisation_part_dummy=[
                                                 OrganisationPart(
                                                     id='bar:foo',
                                                     version='001',
@@ -395,7 +401,7 @@ obj = PublicationDelivery(
                                 ]
                             ),
                             vehicle_types=VehicleTypesInFrameRelStructure(
-                                choice=[
+                                transport_type_dummy_or_train_dummy=[
                                     Train(
                                         id='bar:foo',
                                         version='001',
@@ -410,13 +416,13 @@ obj = PublicationDelivery(
                                         components=TrainComponentsRelStructure(
                                             train_component_ref_or_train_component=[
                                                 TrainComponent(
-                                                    id='bar:foo',
+                                                    id='bar:foo-1',
                                                     version='001',
-                                                    train_element_ref_or_train_element=TrainElement(
+                                                    choice=TrainElement(
                                                         id='bar:foo',
                                                         version='001',
                                                         capacities=PassengerCapacitiesRelStructure(
-                                                            passenger_capacity_ref_or_passenger_capacity=[
+                                                            passenger_capacity_ref_or_passenger_capacity_or_passenger_vehicle_capacity=[
                                                                 PassengerCapacity(
                                                                     id='bar:foo',
                                                                     version='001'
@@ -424,7 +430,7 @@ obj = PublicationDelivery(
                                                             ]
                                                         ),
                                                         facilities=ServiceFacilitySetsRelStructure(
-                                                            service_facility_set_ref_or_service_facility_set=[
+                                                            restricted_service_facility_set_ref_or_service_facility_set_ref_or_service_facility_set=[
                                                                 ServiceFacilitySet(
                                                                     id='bar:foo',
                                                                     version='001',
@@ -439,8 +445,7 @@ obj = PublicationDelivery(
                                                                 ),
                                                             ]
                                                         )
-                                                    ),
-                                                    order=1
+                                                    )
                                                 ),
                                             ]
                                         )
@@ -459,10 +464,30 @@ obj = PublicationDelivery(
                                     ),
                                 ]
                             ),
-                            vehicle_equipment_profiles=VehicleEquipmenProfilesInFrameRelStructure(
-                                vehicle_equipment_profile_or_charging_equipment_profile=[
+                            vehicle_equipment_profiles=VehicleEquipmentProfilesInFrameRelStructure(
+                                vehicle_equipment_profile_or_recharging_equipment_profile=[
                                     VehicleEquipmentProfile(
                                         id='bar:foo',
+                                        version='001'
+                                    ),
+                                ]
+                            ),
+                            vehicle_model_profiles=VehicleModelProfilesInFrameRelStructure(
+                                car_model_profile_or_cycle_model_profile=[
+                                    CarModelProfile(
+                                        id='bar:foo',
+                                        version='001'
+                                    ),
+                                    CycleModelProfile(
+                                        id='bar:foo',
+                                        version='001'
+                                    ),
+                                ]
+                            ),
+                            vehicles=VehiclesInFrameRelStructure(
+                                vehicle=[
+                                    Vehicle(
+                                        id='bar:foo10',
                                         version='001'
                                     ),
                                 ]
@@ -486,11 +511,7 @@ obj = PublicationDelivery(
                             groups_of_entities=GroupOfEntitiesInFrameRelStructure(
                                 choice=[
                                     Zone(
-                                        id='bar:foo6',
-                                        version='001'
-                                    ),
-                                    Entrance(
-                                        id='bar:foo6',
+                                        id='bar:foo10',
                                         version='001'
                                     ),
                                 ]
@@ -549,13 +570,31 @@ obj = PublicationDelivery(
                                         version='001'
                                     ),
                                 ]
+                            ),
+                            booking_arrangements=BookingArrangementsInFrameRelStructure(
+                                booking_arrangement=[
+                                    BookingArrangement(
+                                        id='bar:foo',
+                                        version='001'
+                                    ),
+                                ]
+                            ),
+                            service_booking_arrangements=ServiceBookingArrangementsInFrameRelStructure(
+                                service_booking_arrangement=[
+                                    ServiceBookingArrangement(
+                                        id='bar:foo',
+                                        version='001'
+                                    ),
+                                ]
                             )
                         ),
                         InfrastructureFrame(
                             id='bar:foo',
                             version='001',
                             name=MultilingualString(
-                                value='My Network  (V1) '
+                                content=[
+                                    'My Network  (V1) ',
+                                ]
                             ),
                             junctions=InfrastructureJunctionsInFrameRelStructure(
                                 railway_junction_or_road_junction_or_wire_junction=[
@@ -563,21 +602,27 @@ obj = PublicationDelivery(
                                         id='bar:foo',
                                         version='001',
                                         name=MultilingualString(
-                                            value='POINT'
+                                            content=[
+                                                'POINT',
+                                            ]
                                         )
                                     ),
                                     RailwayJunction(
                                         id='bar:foo1',
                                         version='001',
                                         name=MultilingualString(
-                                            value='POINT'
+                                            content=[
+                                                'POINT',
+                                            ]
                                         )
                                     ),
                                     RoadJunction(
                                         id='bar:foo2',
                                         version='001',
                                         name=MultilingualString(
-                                            value='POINT'
+                                            content=[
+                                                'POINT',
+                                            ]
                                         )
                                     ),
                                 ]
@@ -588,7 +633,9 @@ obj = PublicationDelivery(
                                         id='bar:foo',
                                         version='001',
                                         name=MultilingualString(
-                                            value='LINK'
+                                            content=[
+                                                'LINK',
+                                            ]
                                         ),
                                         from_point_ref=WirePointRefStructure(
                                             value='',
@@ -605,7 +652,9 @@ obj = PublicationDelivery(
                                         id='bar:foo1',
                                         version='001',
                                         name=MultilingualString(
-                                            value='LINK'
+                                            content=[
+                                                'LINK',
+                                            ]
                                         ),
                                         from_point_ref=RailwayPointRefStructure(
                                             value='',
@@ -622,7 +671,9 @@ obj = PublicationDelivery(
                                         id='bar:foo2',
                                         version='001',
                                         name=MultilingualString(
-                                            value='LINK'
+                                            content=[
+                                                'LINK',
+                                            ]
                                         ),
                                         from_point_ref=RoadPointRefStructure(
                                             value='',
@@ -638,7 +689,7 @@ obj = PublicationDelivery(
                                 ]
                             ),
                             activation_points=ActivationPointsInFrameRelStructure(
-                                activation_point=[
+                                activation_point_dummy=[
                                     ActivationPoint(
                                         id='bar:foo3',
                                         version='001'
@@ -660,7 +711,9 @@ obj = PublicationDelivery(
                                         version='001',
                                         descriptor=TopographicPlaceDescriptorVersionedChildStructure(
                                             name=MultilingualString(
-                                                value='ZONE'
+                                                content=[
+                                                    'ZONE',
+                                                ]
                                             )
                                         )
                                     ),
@@ -680,7 +733,17 @@ obj = PublicationDelivery(
                                         id='bar:foo2',
                                         version='001',
                                         name=MultilingualString(
-                                            value='ZONE'
+                                            content=[
+                                                'ZONE',
+                                            ]
+                                        ),
+                                        entrances=SiteEntrancesRelStructure(
+                                            parking_entrance_ref_or_entrance_ref_or_entrance=[
+                                                StopPlaceEntrance(
+                                                    id='bar:foo6',
+                                                    version='001'
+                                                ),
+                                            ]
                                         ),
                                         equipment_places=EquipmentPlacesRelStructure(
                                             equipment_place_ref_or_equipment_place=[
@@ -688,7 +751,9 @@ obj = PublicationDelivery(
                                                     id='bar:foo2-x',
                                                     version='001',
                                                     name=MultilingualString(
-                                                        value='ZONE'
+                                                        content=[
+                                                            'ZONE',
+                                                        ]
                                                     ),
                                                     place_equipments=EquipmentsRelStructure(
                                                         choice=[
@@ -696,12 +761,14 @@ obj = PublicationDelivery(
                                                                 id='bar:foo2',
                                                                 version='001',
                                                                 place_name=MultilingualString(
-                                                                    value='SIGN'
+                                                                    content=[
+                                                                        'SIGN',
+                                                                    ]
                                                                 )
                                                             ),
                                                             PlaceLighting(
                                                                 id='bar:foo2',
-                                                                version='001'
+                                                                version='002'
                                                             ),
                                                         ]
                                                     )
@@ -714,7 +781,9 @@ obj = PublicationDelivery(
                                                     id='bar:foo2-a',
                                                     version='001',
                                                     name=MultilingualString(
-                                                        value='ZONE'
+                                                        content=[
+                                                            'ZONE',
+                                                        ]
                                                     )
                                                 ),
                                             ]
@@ -724,7 +793,9 @@ obj = PublicationDelivery(
                                         id='bar:foo2-bis',
                                         version='001',
                                         name=MultilingualString(
-                                            value='ZONE'
+                                            content=[
+                                                'ZONE',
+                                            ]
                                         )
                                     ),
                                 ]
@@ -735,7 +806,9 @@ obj = PublicationDelivery(
                                         id='bar:foo3',
                                         version='001',
                                         name=MultilingualString(
-                                            value='ZONE'
+                                            content=[
+                                                'ZONE',
+                                            ]
                                         )
                                     ),
                                 ]
@@ -746,21 +819,25 @@ obj = PublicationDelivery(
                                         id='bar:foo4',
                                         version='001',
                                         name=MultilingualString(
-                                            value='ZONE'
+                                            content=[
+                                                'ZONE',
+                                            ]
                                         )
                                     ),
                                 ]
                             ),
                             parkings=ParkingsInFrameRelStructure(
-                                parking=[
+                                parking_dummy=[
                                     Parking(
                                         id='bar:foo5',
                                         version='001',
                                         name=MultilingualString(
-                                            value='ZONE'
+                                            content=[
+                                                'ZONE',
+                                            ]
                                         ),
                                         entrances=SiteEntrancesRelStructure(
-                                            entrance_ref_or_parking_entrance_ref_or_entrance=[
+                                            parking_entrance_ref_or_entrance_ref_or_entrance=[
                                                 ParkingPassengerEntrance(
                                                     id='bar:foo5-a',
                                                     version='001'
@@ -788,20 +865,24 @@ obj = PublicationDelivery(
                                             ]
                                         ),
                                         parking_areas=ParkingAreasRelStructure(
-                                            parking_area_ref_or_parking_area=[
+                                            parking_area_ref_or_parking_area_dummy=[
                                                 ParkingArea(
                                                     id='bar:foo7',
                                                     version='001',
                                                     name=MultilingualString(
-                                                        value='ZONE'
+                                                        content=[
+                                                            'ZONE',
+                                                        ]
                                                     ),
                                                     bays=ParkingBaysRelStructure(
-                                                        parking_bay_ref_or_vehicle_sharing_parking_bay_ref_or_parking_bay=[
+                                                        parking_bay_ref_or_vehicle_sharing_parking_bay_ref_or_parking_bay_dummy=[
                                                             ParkingBay(
                                                                 id='bar:foo8',
                                                                 version='001',
                                                                 name=MultilingualString(
-                                                                    value='ZONE'
+                                                                    content=[
+                                                                        'ZONE',
+                                                                    ]
                                                                 )
                                                             ),
                                                         ]
@@ -833,19 +914,23 @@ obj = PublicationDelivery(
                                 ]
                             ),
                             tariff_zones=TariffZonesInFrameRelStructure(
-                                tariff_zone=[
+                                tariff_zone_dummy=[
                                     TariffZone(
                                         id='bar:foo9',
                                         version='001',
                                         name=MultilingualString(
-                                            value='ZONE'
+                                            content=[
+                                                'ZONE',
+                                            ]
                                         )
                                     ),
                                     FareZone(
-                                        id='bar:foo10',
+                                        id='bar:foo11',
                                         version='001',
                                         name=MultilingualString(
-                                            value='ZONE'
+                                            content=[
+                                                'ZONE',
+                                            ]
                                         )
                                     ),
                                 ]
@@ -856,7 +941,22 @@ obj = PublicationDelivery(
                                         id='bar:foo',
                                         version='001',
                                         description=MultilingualString(
-                                            value='FACILITY SET'
+                                            content=[
+                                                'FACILITY SET',
+                                            ]
+                                        )
+                                    ),
+                                ]
+                            ),
+                            recharging_point_assignments=RechargingPointAssignmentsRelStructure(
+                                recharging_point_assignment=[
+                                    RechargingPointAssignment(
+                                        id='bar:foo',
+                                        version='001',
+                                        description=MultilingualString(
+                                            content=[
+                                                'RECHARGIG POINT ASSIGNMENT',
+                                            ]
                                         )
                                     ),
                                 ]
@@ -866,22 +966,28 @@ obj = PublicationDelivery(
                             id='bar:foo',
                             version='001',
                             name=MultilingualString(
-                                value='FRAME '
+                                content=[
+                                    'FRAME ',
+                                ]
                             ),
                             lines=LinesInFrameRelStructure(
-                                line=[
+                                line_dummy=[
                                     Line(
                                         id='bar:foo',
                                         version='001',
                                         name=MultilingualString(
-                                            value='LINE'
+                                            content=[
+                                                'LINE',
+                                            ]
                                         )
                                     ),
                                     FlexibleLine(
                                         id='bar:foo1',
                                         version='001',
                                         name=MultilingualString(
-                                            value='LINE'
+                                            content=[
+                                                'LINE',
+                                            ]
                                         )
                                     ),
                                 ]
@@ -900,7 +1006,9 @@ obj = PublicationDelivery(
                                         id='bar:foo5',
                                         version='001',
                                         name=MultilingualString(
-                                            value='POINT'
+                                            content=[
+                                                'POINT',
+                                            ]
                                         )
                                     ),
                                 ]
@@ -911,7 +1019,9 @@ obj = PublicationDelivery(
                                         id='bar:foo3',
                                         version='001',
                                         name=MultilingualString(
-                                            value='LINK'
+                                            content=[
+                                                'LINK',
+                                            ]
                                         ),
                                         from_point_ref=ScheduledStopPointRefStructure(
                                             value='',
@@ -927,19 +1037,20 @@ obj = PublicationDelivery(
                                 ]
                             ),
                             service_patterns=ServicePatternsInFrameRelStructure(
-                                service_pattern=[
+                                service_pattern_or_journey_pattern_view=[
                                     ServicePattern(
                                         id='bar:foo',
                                         version='001',
                                         name=MultilingualString(
-                                            value='JOURNEY PATTERN'
+                                            content=[
+                                                'JOURNEY PATTERN',
+                                            ]
                                         ),
                                         points_in_sequence=StopPointsInJourneyPatternRelStructure(
                                             stop_point_in_journey_pattern=[
                                                 StopPointInJourneyPattern(
-                                                    id='bar:foo',
+                                                    id='bar:foo-1',
                                                     version='001',
-                                                    order=1,
                                                     scheduled_stop_point_ref=ScheduledStopPointRef(
                                                         value='',
                                                         version='001',
@@ -947,9 +1058,8 @@ obj = PublicationDelivery(
                                                     )
                                                 ),
                                                 StopPointInJourneyPattern(
-                                                    id='bar:foo',
+                                                    id='bar:foo-2',
                                                     version='001',
-                                                    order=2,
                                                     scheduled_stop_point_ref=ScheduledStopPointRef(
                                                         value='',
                                                         version='001',
@@ -974,19 +1084,20 @@ obj = PublicationDelivery(
                                 ]
                             ),
                             journey_patterns=JourneyPatternsInFrameRelStructure(
-                                journey_pattern=[
+                                journey_pattern_dummy=[
                                     JourneyPattern(
                                         id='bar:foo2',
                                         version='001',
                                         name=MultilingualString(
-                                            value='JOURNEY PATTERN'
+                                            content=[
+                                                'JOURNEY PATTERN',
+                                            ]
                                         ),
                                         points_in_sequence=PointsInJourneyPatternRelStructure(
                                             point_in_journey_pattern_or_stop_point_in_journey_pattern_or_timing_point_in_journey_pattern=[
                                                 TimingPointInJourneyPattern(
-                                                    id='bar:foo2',
+                                                    id='bar:foo2-1',
                                                     version='001',
-                                                    order=1,
                                                     choice_1=ScheduledStopPointRef(
                                                         value='',
                                                         version='001',
@@ -994,9 +1105,8 @@ obj = PublicationDelivery(
                                                     )
                                                 ),
                                                 TimingPointInJourneyPattern(
-                                                    id='bar:foo2',
+                                                    id='bar:foo2-2',
                                                     version='001',
-                                                    order=2,
                                                     choice_1=ScheduledStopPointRef(
                                                         value='',
                                                         version='001',
@@ -1013,7 +1123,9 @@ obj = PublicationDelivery(
                             id='bar:foo',
                             version='001',
                             name=MultilingualString(
-                                value='FRAME '
+                                content=[
+                                    'FRAME ',
+                                ]
                             ),
                             vehicle_journeys=JourneysInFrameRelStructure(
                                 choice=[
@@ -1021,42 +1133,57 @@ obj = PublicationDelivery(
                                         id='bar:foo',
                                         version='001',
                                         name=MultilingualString(
-                                            value='JOURNEY'
+                                            content=[
+                                                'JOURNEY',
+                                            ]
                                         )
                                     ),
                                     ServiceJourney(
                                         id='bar:foo1',
                                         version='001',
                                         name=MultilingualString(
-                                            value='JOURNEY'
+                                            content=[
+                                                'JOURNEY',
+                                            ]
                                         )
                                     ),
                                     TemplateServiceJourney(
                                         id='bar:foo2',
                                         version='001',
                                         name=MultilingualString(
-                                            value='JOURNEY'
+                                            content=[
+                                                'JOURNEY',
+                                            ]
                                         )
                                     ),
                                     SpecialService(
                                         id='bar:foo3',
                                         version='001',
                                         name=MultilingualString(
-                                            value='JOURNEY'
+                                            content=[
+                                                'JOURNEY',
+                                            ]
                                         )
                                     ),
                                     DatedServiceJourney(
                                         id='bar:foo4',
                                         version='001',
                                         name=MultilingualString(
-                                            value='JOURNEY'
+                                            content=[
+                                                'JOURNEY',
+                                            ]
+                                        ),
+                                        operating_day_ref_or_operating_day_view=OperatingDayView(
+                                            calendar_date=XmlDate(2024, 11, 30)
                                         )
                                     ),
                                     DeadRun(
                                         id='bar:foo5',
                                         version='001',
                                         name=MultilingualString(
-                                            value='JOURNEY'
+                                            content=[
+                                                'JOURNEY',
+                                            ]
                                         )
                                     ),
                                 ]
@@ -1067,7 +1194,9 @@ obj = PublicationDelivery(
                                         id='bar:foo2',
                                         version='001',
                                         description=MultilingualString(
-                                            value='FACILITY SET'
+                                            content=[
+                                                'FACILITY SET',
+                                            ]
                                         )
                                     ),
                                 ]

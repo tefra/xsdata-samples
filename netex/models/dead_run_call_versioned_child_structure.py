@@ -1,9 +1,11 @@
 from __future__ import annotations
 
+from collections.abc import Sequence
 from dataclasses import dataclass, field
 
 from .activation_point_ref import ActivationPointRef
 from .beacon_point_ref import BeaconPointRef
+from .booking_arrangements_rel_structure import BookingArrangementsRelStructure
 from .booking_arrangements_structure import BookingArrangementsStructure
 from .border_point_ref import BorderPointRef
 from .dead_run_call_part_structure import DeadRunCallPartStructure
@@ -258,6 +260,26 @@ class DeadRunCallVersionedChildStructure(VersionedChildStructure):
             "empty_value": "noneRequired",
         },
     )
+    boarding_request_method: Sequence[RequestMethodTypeEnumeration] = field(
+        default_factory=list,
+        metadata={
+            "name": "BoardingRequestMethod",
+            "type": "Element",
+            "namespace": "http://www.netex.org.uk/netex",
+            "empty_value": "noneRequired",
+            "tokens": True,
+        },
+    )
+    alighting_request_method: Sequence[RequestMethodTypeEnumeration] = field(
+        default_factory=list,
+        metadata={
+            "name": "AlightingRequestMethod",
+            "type": "Element",
+            "namespace": "http://www.netex.org.uk/netex",
+            "empty_value": "noneRequired",
+            "tokens": True,
+        },
+    )
     stop_use: StopUseEnumeration | None = field(
         default=None,
         metadata={
@@ -266,12 +288,24 @@ class DeadRunCallVersionedChildStructure(VersionedChildStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    booking_arrangements: BookingArrangementsStructure | None = field(
+    booking_arrangements_or_booking_arrangements: (
+        BookingArrangementsRelStructure | BookingArrangementsStructure | None
+    ) = field(
         default=None,
         metadata={
-            "name": "BookingArrangements",
-            "type": "Element",
-            "namespace": "http://www.netex.org.uk/netex",
+            "type": "Elements",
+            "choices": (
+                {
+                    "name": "bookingArrangements",
+                    "type": BookingArrangementsRelStructure,
+                    "namespace": "http://www.netex.org.uk/netex",
+                },
+                {
+                    "name": "BookingArrangements",
+                    "type": BookingArrangementsStructure,
+                    "namespace": "http://www.netex.org.uk/netex",
+                },
+            ),
         },
     )
     print: bool | None = field(

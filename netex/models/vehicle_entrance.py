@@ -20,3 +20,8 @@ class VehicleEntrance(VehicleEntranceVersionStructure):
             "type": "Ignore",
         },
     )
+    id: str = field(
+        metadata={
+            "type": "Attribute",
+        }
+    )

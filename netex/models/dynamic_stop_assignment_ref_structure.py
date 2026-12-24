@@ -1,14 +1,25 @@
 from __future__ import annotations
 
-from dataclasses import dataclass
+from dataclasses import dataclass, field
 
-from .passenger_stop_assignment_ref_structure import (
-    PassengerStopAssignmentRefStructure,
+from .name_of_class_dynamic_stop_assignment_ref_structure_type import (
+    NameOfClassDynamicStopAssignmentRefStructureType,
+)
+from .vehicle_journey_stop_assignment_ref_structure import (
+    VehicleJourneyStopAssignmentRefStructure,
 )
 
 __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 
 @dataclass(kw_only=True)
-class DynamicStopAssignmentRefStructure(PassengerStopAssignmentRefStructure):
-    pass
+class DynamicStopAssignmentRefStructure(
+    VehicleJourneyStopAssignmentRefStructure
+):
+    name_of_ref_class: NameOfClassDynamicStopAssignmentRefStructureType = field(
+        default=NameOfClassDynamicStopAssignmentRefStructureType.DYNAMIC_STOP_ASSIGNMENT,
+        metadata={
+            "name": "nameOfRefClass",
+            "type": "Attribute",
+        },
+    )

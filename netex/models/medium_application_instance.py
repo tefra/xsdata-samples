@@ -1,6 +1,6 @@
 from __future__ import annotations
 
-from dataclasses import dataclass
+from dataclasses import dataclass, field
 
 from .medium_application_instance_versioned_child_structure import (
     MediumApplicationInstanceVersionedChildStructure,
@@ -15,3 +15,9 @@ class MediumApplicationInstance(
 ):
     class Meta:
         namespace = "http://www.netex.org.uk/netex"
+
+    id: str = field(
+        metadata={
+            "type": "Attribute",
+        }
+    )

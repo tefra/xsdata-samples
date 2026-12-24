@@ -2,8 +2,8 @@ from __future__ import annotations
 
 from dataclasses import dataclass, field
 
-from .all_vehicle_modes_of_transport_enumeration import (
-    AllVehicleModesOfTransportEnumeration,
+from .all_public_transport_modes_enumeration import (
+    AllPublicTransportModesEnumeration,
 )
 from .derived_view_structure import DerivedViewStructure
 from .direction_view import DirectionView
@@ -30,7 +30,7 @@ class RouteDerivedViewStructure(DerivedViewStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    vehicle_mode: AllVehicleModesOfTransportEnumeration | None = field(
+    vehicle_mode: AllPublicTransportModesEnumeration | None = field(
         default=None,
         metadata={
             "name": "VehicleMode",

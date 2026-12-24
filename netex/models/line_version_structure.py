@@ -3,14 +3,16 @@ from __future__ import annotations
 from collections.abc import Sequence
 from dataclasses import dataclass, field
 
+from .access_mode_enumeration import AccessModeEnumeration
 from .accessibility_assessment import AccessibilityAssessment
-from .all_vehicle_modes_of_transport_enumeration import (
-    AllVehicleModesOfTransportEnumeration,
+from .all_public_transport_modes_enumeration import (
+    AllPublicTransportModesEnumeration,
 )
 from .allowed_line_directions_rel_structure import (
     AllowedLineDirectionsRelStructure,
 )
 from .authority_ref import AuthorityRef
+from .booking_arrangements_rel_structure import BookingArrangementsRelStructure
 from .contact_structure import ContactStructure
 from .entity_in_version_structure import DataManagedObjectStructure
 from .external_object_ref_structure import ExternalObjectRefStructure
@@ -26,8 +28,12 @@ from .payment_method_enumeration import PaymentMethodEnumeration
 from .presentation_structure import PresentationStructure
 from .print_presentation_structure import PrintPresentationStructure
 from .private_code import PrivateCode
+from .public_code_structure import PublicCodeStructure
 from .purchase_moment_enumeration import PurchaseMomentEnumeration
 from .route_refs_rel_structure import RouteRefsRelStructure
+from .service_facility_sets_rel_structure import (
+    ServiceFacilitySetsRelStructure,
+)
 from .transport_organisation_refs_rel_structure import (
     TransportOrganisationRefsRelStructure,
 )
@@ -38,6 +44,7 @@ from .type_of_payment_method_value_structure import (
 )
 from .type_of_product_category_ref import TypeOfProductCategoryRef
 from .type_of_service_ref import TypeOfServiceRef
+from .user_type_enumeration import UserTypeEnumeration
 
 __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
@@ -70,7 +77,7 @@ class LineVersionStructure(DataManagedObjectStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    transport_mode: AllVehicleModesOfTransportEnumeration | None = field(
+    transport_mode: AllPublicTransportModesEnumeration | None = field(
         default=None,
         metadata={
             "name": "TransportMode",
@@ -94,7 +101,7 @@ class LineVersionStructure(DataManagedObjectStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    public_code: str | None = field(
+    public_code: PublicCodeStructure | None = field(
         default=None,
         metadata={
             "name": "PublicCode",
@@ -198,6 +205,33 @@ class LineVersionStructure(DataManagedObjectStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
+    access_modes: Sequence[AccessModeEnumeration] = field(
+        default_factory=list,
+        metadata={
+            "name": "AccessModes",
+            "type": "Element",
+            "namespace": "http://www.netex.org.uk/netex",
+            "tokens": True,
+        },
+    )
+    restricted_line: bool | None = field(
+        default=None,
+        metadata={
+            "name": "RestrictedLine",
+            "type": "Element",
+            "namespace": "http://www.netex.org.uk/netex",
+            "empty_value": "false",
+        },
+    )
+    user_types: Sequence[UserTypeEnumeration] = field(
+        default_factory=list,
+        metadata={
+            "name": "UserTypes",
+            "type": "Element",
+            "namespace": "http://www.netex.org.uk/netex",
+            "tokens": True,
+        },
+    )
     monitored: bool | None = field(
         default=None,
         metadata={
@@ -295,6 +329,13 @@ class LineVersionStructure(DataManagedObjectStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
+    facilities: ServiceFacilitySetsRelStructure | None = field(
+        default=None,
+        metadata={
+            "type": "Element",
+            "namespace": "http://www.netex.org.uk/netex",
+        },
+    )
     notice_assignments: NoticeAssignmentsRelStructure | None = field(
         default=None,
         metadata={
@@ -307,6 +348,14 @@ class LineVersionStructure(DataManagedObjectStructure):
         default=None,
         metadata={
             "name": "documentLinks",
+            "type": "Element",
+            "namespace": "http://www.netex.org.uk/netex",
+        },
+    )
+    booking_arrangements: BookingArrangementsRelStructure | None = field(
+        default=None,
+        metadata={
+            "name": "bookingArrangements",
             "type": "Element",
             "namespace": "http://www.netex.org.uk/netex",
         },

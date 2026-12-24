@@ -6,6 +6,7 @@ from dataclasses import dataclass, field
 from .one_to_many_relationship_structure import OneToManyRelationshipStructure
 from .parking_ref import ParkingRef
 from .point_of_interest_ref import PointOfInterestRef
+from .recharging_station_ref import RechargingStationRef
 from .service_site_ref import ServiceSiteRef
 from .site_ref import SiteRef
 from .stop_place_ref import StopPlaceRef
@@ -19,11 +20,12 @@ class SiteRefsRelStructure(OneToManyRelationshipStructure):
     class Meta:
         name = "siteRefs_RelStructure"
 
-    stop_place_ref_or_site_ref: Sequence[
-        TaxiRankRef
-        | StopPlaceRef
+    parking_ref_or_site_ref_or_stop_place_ref: Sequence[
+        RechargingStationRef
         | ParkingRef
         | PointOfInterestRef
+        | TaxiRankRef
+        | StopPlaceRef
         | ServiceSiteRef
         | SiteRef
     ] = field(
@@ -32,13 +34,8 @@ class SiteRefsRelStructure(OneToManyRelationshipStructure):
             "type": "Elements",
             "choices": (
                 {
-                    "name": "TaxiRankRef",
-                    "type": TaxiRankRef,
-                    "namespace": "http://www.netex.org.uk/netex",
-                },
-                {
-                    "name": "StopPlaceRef",
-                    "type": StopPlaceRef,
+                    "name": "RechargingStationRef",
+                    "type": RechargingStationRef,
                     "namespace": "http://www.netex.org.uk/netex",
                 },
                 {
@@ -49,6 +46,16 @@ class SiteRefsRelStructure(OneToManyRelationshipStructure):
                 {
                     "name": "PointOfInterestRef",
                     "type": PointOfInterestRef,
+                    "namespace": "http://www.netex.org.uk/netex",
+                },
+                {
+                    "name": "TaxiRankRef",
+                    "type": TaxiRankRef,
+                    "namespace": "http://www.netex.org.uk/netex",
+                },
+                {
+                    "name": "StopPlaceRef",
+                    "type": StopPlaceRef,
                     "namespace": "http://www.netex.org.uk/netex",
                 },
                 {

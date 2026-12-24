@@ -15,6 +15,7 @@ from .parking_component_refs_rel_structure import (
     ParkingComponentRefsRelStructure,
 )
 from .parking_ref import ParkingRef
+from .recharging_station_ref import RechargingStationRef
 from .taxi_service_ref import TaxiServiceRef
 from .vehicle_refs_rel_structure import VehicleRefsRelStructure
 from .vehicle_rental_service_ref import VehicleRentalServiceRef
@@ -84,12 +85,22 @@ class PoolOfVehiclesVersionStructure(GroupOfEntitiesVersionStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    parking_ref: ParkingRef | None = field(
+    parking_ref: RechargingStationRef | ParkingRef | None = field(
         default=None,
         metadata={
-            "name": "ParkingRef",
-            "type": "Element",
-            "namespace": "http://www.netex.org.uk/netex",
+            "type": "Elements",
+            "choices": (
+                {
+                    "name": "RechargingStationRef",
+                    "type": RechargingStationRef,
+                    "namespace": "http://www.netex.org.uk/netex",
+                },
+                {
+                    "name": "ParkingRef",
+                    "type": ParkingRef,
+                    "namespace": "http://www.netex.org.uk/netex",
+                },
+            ),
         },
     )
     parking_components: ParkingComponentRefsRelStructure | None = field(

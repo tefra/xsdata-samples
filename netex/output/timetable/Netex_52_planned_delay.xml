@@ -1,0 +1,204 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<PublicationDelivery xmlns="http://www.netex.org.uk/netex" xmlns:siri="http://www.siri.org.uk/siri" xmlns:gml="http://www.opengis.net/gml/3.2" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <PublicationTimestamp>2010-12-17T09:30:47</PublicationTimestamp>
+  <ParticipantRef>SYS001</ParticipantRef>
+  <PublicationRefreshInterval>P1M</PublicationRefreshInterval>
+  <Description> An example that contains a service journey, that is delayed during some days.</Description>
+  <dataObjects>
+    <CompositeFrame id="ch:cf" version="1.0">
+      <codespaces>
+        <Codespace id="mybus">
+          <Xmlns>mybus</Xmlns>
+          <XmlnsUrl>http://www.mybuses.eu/stuff</XmlnsUrl>
+          <Description>My buses</Description>
+        </Codespace>
+      </codespaces>
+      <FrameDefaults>
+        <DefaultCodespaceRef ref="mybus"/>
+      </FrameDefaults>
+      <frames>
+        <ServiceFrame id="ch:serviceframe" version="1.0">
+          <Name>Stops for Winter timetable for route 24 </Name>
+          <lines>
+            <Line id="mybus:LN_24" version="any">
+              <Name>Line 24 Alpha to Charley</Name>
+              <ShortName>Line 24</ShortName>
+              <TransportMode>bus</TransportMode>
+              <PublicCode>24</PublicCode>
+              <OperatorRef version="1.0" ref="ch:1:Operator:1"/>
+            </Line>
+          </lines>
+          <scheduledStopPoints>
+            <ScheduledStopPoint id="mybus:SSP_001" version="any">
+              <Name>Alpha &amp; Castle</Name>
+              <Location>
+                <Longitude>53.0000</Longitude>
+                <Latitude>0.1000</Latitude>
+              </Location>
+              <TimingPointStatus>timingPoint</TimingPointStatus>
+              <ShortName>Alpha</ShortName>
+              <PublicCode>ALPH</PublicCode>
+              <StopType>onstreetBus</StopType>
+              <VehicleModes>bus</VehicleModes>
+            </ScheduledStopPoint>
+            <ScheduledStopPoint id="mybus:SSP_077" version="any">
+              <Name>Charley Crescent</Name>
+              <Location>
+                <Longitude>53.3000</Longitude>
+                <Latitude>0.3000</Latitude>
+              </Location>
+              <TimingPointStatus>timingPoint</TimingPointStatus>
+              <ShortName>Charley</ShortName>
+              <PublicCode>CHAS</PublicCode>
+              <StopType>onstreetBus</StopType>
+              <VehicleModes>bus</VehicleModes>
+            </ScheduledStopPoint>
+          </scheduledStopPoints>
+          <notices>
+            <Notice id="delay_notice" version="any">
+              <Text>During July the bus is delayed by 5 minutes due to construction work.</Text>
+            </Notice>
+          </notices>
+        </ServiceFrame>
+        <TimetableFrame id="ch:tf" version="1.0">
+          <validityConditions>
+            <AvailabilityCondition id="all_year_no_longer_available" version="any">
+              <Description>regular run</Description>
+              <FromDate>2025-01-01T00:00:00</FromDate>
+              <ToDate>2025-12-31T23:59:59</ToDate>
+              <IsAvailable>false</IsAvailable>
+            </AvailabilityCondition>
+            <AvailabilityCondition id="only_july" version="any">
+              <Description>regular run</Description>
+              <FromDate>2025-07-01T00:00:00</FromDate>
+              <ToDate>2025-07-31T23:59:59</ToDate>
+            </AvailabilityCondition>
+            <AvailabilityCondition id="after_july" version="any">
+              <Description>regular run</Description>
+              <FromDate>2025-08-01T00:00:00</FromDate>
+              <ToDate>2025-12-31T23:59:59</ToDate>
+            </AvailabilityCondition>
+            <AvailabilityCondition id="before_july" version="any">
+              <Description>regular run</Description>
+              <FromDate>2025-01-01T00:00:00</FromDate>
+              <ToDate>2025-06-30T23:59:59</ToDate>
+            </AvailabilityCondition>
+          </validityConditions>
+          <vehicleJourneys>
+            <ServiceJourney id="444" version="any">
+              <validityConditions>
+                <AvailabilityConditionRef version="any" ref="all_year_no_longer_available"/>
+              </validityConditions>
+              <Description>The original journey replaced by 444-1 and 444-2</Description>
+              <ServiceAlteration>replaced</ServiceAlteration>
+              <DepartureTime>14:20:00</DepartureTime>
+              <LineRef version="any" ref="mybus:LN_24"/>
+              <calls>
+                <Call id="hde:sj_24o_01_001" version="any" order="1">
+                  <ScheduledStopPointRef version="any" ref="mybus:SSP_001"/>
+                  <Arrival>
+                    <ForAlighting>false</ForAlighting>
+                  </Arrival>
+                  <Departure>
+                    <Time>14:20:00</Time>
+                  </Departure>
+                </Call>
+                <Call id="hde:sj_24o_01_003" version="any" order="2">
+                  <ScheduledStopPointRef version="any" ref="mybus:SSP_077"/>
+                  <Arrival>
+                    <Time>15:10:00</Time>
+                  </Arrival>
+                  <Departure>
+                    <ForBoarding>false</ForBoarding>
+                  </Departure>
+                </Call>
+              </calls>
+            </ServiceJourney>
+            <ServiceJourney id="444-1" version="any" derivedFromVersionRef="any" derivedFromObjectRef="444">
+              <validityConditions>
+                <AvailabilityConditionRef version="any" ref="before_july"/>
+                <AvailabilityConditionRef version="any" ref="after_july"/>
+              </validityConditions>
+              <Description>The replacement that is still the same</Description>
+              <ServiceAlteration>planned</ServiceAlteration>
+              <DepartureTime>14:20:00</DepartureTime>
+              <LineRef version="any" ref="mybus:LN_24"/>
+              <calls>
+                <Call id="hde:sj_24o_01_001-1" version="any" order="1">
+                  <ScheduledStopPointRef version="any" ref="mybus:SSP_001"/>
+                  <Arrival>
+                    <ForAlighting>false</ForAlighting>
+                  </Arrival>
+                  <Departure>
+                    <Time>14:20:00</Time>
+                  </Departure>
+                </Call>
+                <Call id="hde:sj_24o_01_003-1" version="any" order="2">
+                  <ScheduledStopPointRef version="any" ref="mybus:SSP_077"/>
+                  <Arrival>
+                    <Time>15:10:00</Time>
+                  </Arrival>
+                  <Departure>
+                    <ForBoarding>false</ForBoarding>
+                  </Departure>
+                </Call>
+              </calls>
+            </ServiceJourney>
+            <ServiceJourney id="444-2" version="any" derivedFromVersionRef="any" derivedFromObjectRef="444">
+              <validityConditions>
+                <AvailabilityConditionRef version="any" ref="only_july"/>
+              </validityConditions>
+              <Description>The delayed part in July</Description>
+              <noticeAssignments>
+                <NoticeAssignment id="na:1" version="any" order="1">
+                  <NoticeRef version="any" ref="delay_notice"/>
+                </NoticeAssignment>
+              </noticeAssignments>
+              <ServiceAlteration>planned</ServiceAlteration>
+              <DepartureTime>14:25:00</DepartureTime>
+              <LineRef version="any" ref="mybus:LN_24"/>
+              <calls>
+                <Call id="hde:sj_24o_01_001-2" version="any" order="1">
+                  <ScheduledStopPointRef version="any" ref="mybus:SSP_001"/>
+                  <Arrival>
+                    <ForAlighting>false</ForAlighting>
+                  </Arrival>
+                  <Departure>
+                    <Time>14:25:00</Time>
+                  </Departure>
+                </Call>
+                <Call id="hde:sj_24o_01_003-2" version="any" order="2">
+                  <ScheduledStopPointRef version="any" ref="mybus:SSP_077"/>
+                  <Arrival>
+                    <Time>15:15:00</Time>
+                  </Arrival>
+                  <Departure>
+                    <ForBoarding>false</ForBoarding>
+                  </Departure>
+                </Call>
+              </calls>
+            </ServiceJourney>
+          </vehicleJourneys>
+        </TimetableFrame>
+        <ServiceCalendarFrame id="ch:scf" version="1.0">
+          <ServiceCalendar id="hde:Calendar@2010" version="any">
+            <FromDate>2025-01-01</FromDate>
+            <ToDate>2025-12-31</ToDate>
+          </ServiceCalendar>
+        </ServiceCalendarFrame>
+        <ResourceFrame id="ch:rf" version="1.0">
+          <organisations>
+            <Operator id="ch:1:Operator:1" version="1.0">
+              <Name>The operator</Name>
+              <Locale>
+                <DefaultLanguage>fr</DefaultLanguage>
+              </Locale>
+              <OrganisationType>operator</OrganisationType>
+            </Operator>
+          </organisations>
+        </ResourceFrame>
+      </frames>
+    </CompositeFrame>
+  </dataObjects>
+</PublicationDelivery>
+

@@ -4,8 +4,8 @@ from collections.abc import Sequence
 from dataclasses import dataclass, field
 
 from .air_submode import AirSubmode
-from .all_vehicle_modes_of_transport_enumeration import (
-    AllVehicleModesOfTransportEnumeration,
+from .all_public_transport_modes_enumeration import (
+    AllPublicTransportModesEnumeration,
 )
 from .bus_submode import BusSubmode
 from .coach_submode import CoachSubmode
@@ -20,7 +20,6 @@ from .snow_and_ice_submode import SnowAndIceSubmode
 from .tariff_zone_refs_rel_structure import TariffZoneRefsRelStructure
 from .telecabin_submode import TelecabinSubmode
 from .tram_submode import TramSubmode
-from .vehicle_mode_enumeration import VehicleModeEnumeration
 from .vehicle_pooling_ref import VehiclePoolingRef
 from .vehicle_rental_ref import VehicleRentalRef
 from .vehicle_sharing_ref import VehicleSharingRef
@@ -34,7 +33,7 @@ class StopPlaceEntranceVersionStructure(SiteEntranceVersionStructure):
     class Meta:
         name = "StopPlaceEntrance_VersionStructure"
 
-    transport_mode: AllVehicleModesOfTransportEnumeration | None = field(
+    transport_mode: AllPublicTransportModesEnumeration | None = field(
         default=None,
         metadata={
             "name": "TransportMode",
@@ -158,14 +157,16 @@ class StopPlaceEntranceVersionStructure(SiteEntranceVersionStructure):
             ),
         },
     )
-    other_transport_modes: Sequence[VehicleModeEnumeration] = field(
-        default_factory=list,
-        metadata={
-            "name": "OtherTransportModes",
-            "type": "Element",
-            "namespace": "http://www.netex.org.uk/netex",
-            "tokens": True,
-        },
+    other_transport_modes: Sequence[AllPublicTransportModesEnumeration] = (
+        field(
+            default_factory=list,
+            metadata={
+                "name": "OtherTransportModes",
+                "type": "Element",
+                "namespace": "http://www.netex.org.uk/netex",
+                "tokens": True,
+            },
+        )
     )
     tariff_zones: TariffZoneRefsRelStructure | None = field(
         default=None,

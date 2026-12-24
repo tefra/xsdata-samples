@@ -9,6 +9,7 @@ from .beacon_point import BeaconPoint
 from .beacon_point_ref import BeaconPointRef
 from .border_point import BorderPoint
 from .border_point_ref import BorderPointRef
+from .deck_path_junction import DeckPathJunction
 from .entity_in_version_structure import VersionedChildStructure
 from .fare_scheduled_stop_point import FareScheduledStopPoint
 from .fare_scheduled_stop_point_ref import FareScheduledStopPointRef
@@ -31,6 +32,7 @@ from .route_point import RoutePoint
 from .route_point_ref import RoutePointRef
 from .scheduled_stop_point import ScheduledStopPoint
 from .scheduled_stop_point_ref import ScheduledStopPointRef
+from .site_path_junction import SitePathJunction
 from .timing_point import TimingPoint
 from .timing_point_ref import TimingPointRef
 from .traffic_control_point import TrafficControlPoint
@@ -93,7 +95,6 @@ class PointOnLinkVersionedChildStructure(VersionedChildStructure):
         | BorderPoint
         | FareScheduledStopPoint
         | ScheduledStopPoint
-        | PathJunction
         | RoutePoint
         | ParkingPoint
         | GaragePoint
@@ -105,6 +106,9 @@ class PointOnLinkVersionedChildStructure(VersionedChildStructure):
         | TrafficControlPoint
         | BeaconPoint
         | ActivationPoint
+        | DeckPathJunction
+        | PathJunction
+        | SitePathJunction
         | Point2
         | None
     ) = field(
@@ -213,11 +217,6 @@ class PointOnLinkVersionedChildStructure(VersionedChildStructure):
                     "namespace": "http://www.netex.org.uk/netex",
                 },
                 {
-                    "name": "PathJunction",
-                    "type": PathJunction,
-                    "namespace": "http://www.netex.org.uk/netex",
-                },
-                {
                     "name": "RoutePoint",
                     "type": RoutePoint,
                     "namespace": "http://www.netex.org.uk/netex",
@@ -270,6 +269,21 @@ class PointOnLinkVersionedChildStructure(VersionedChildStructure):
                 {
                     "name": "ActivationPoint",
                     "type": ActivationPoint,
+                    "namespace": "http://www.netex.org.uk/netex",
+                },
+                {
+                    "name": "DeckPathJunction",
+                    "type": DeckPathJunction,
+                    "namespace": "http://www.netex.org.uk/netex",
+                },
+                {
+                    "name": "PathJunction",
+                    "type": PathJunction,
+                    "namespace": "http://www.netex.org.uk/netex",
+                },
+                {
+                    "name": "SitePathJunction",
+                    "type": SitePathJunction,
                     "namespace": "http://www.netex.org.uk/netex",
                 },
                 {

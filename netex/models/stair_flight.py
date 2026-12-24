@@ -29,3 +29,8 @@ class StairFlight(StairFlightVersionedChildStructure):
             "type": "Ignore",
         },
     )
+    id: str = field(
+        metadata={
+            "type": "Attribute",
+        }
+    )

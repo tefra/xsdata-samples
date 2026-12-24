@@ -8,6 +8,7 @@ from .monitored_vehicle_sharing_parking_bay_ref import (
     MonitoredVehicleSharingParkingBayRef,
 )
 from .parking_bay_ref import ParkingBayRef
+from .recharging_bay_ref import RechargingBayRef
 from .taxi_service_ref import TaxiServiceRef
 from .vehicle_pooling_meeting_place_ref import VehiclePoolingMeetingPlaceRef
 from .vehicle_pooling_parking_area_ref import VehiclePoolingParkingAreaRef
@@ -79,6 +80,7 @@ class VehiclePoolingPlaceAssignmentVersionStructure(
         VehiclePoolingParkingBayRef
         | MonitoredVehicleSharingParkingBayRef
         | VehicleSharingParkingBayRef
+        | RechargingBayRef
         | ParkingBayRef
         | None
     ) = field(
@@ -99,6 +101,11 @@ class VehiclePoolingPlaceAssignmentVersionStructure(
                 {
                     "name": "VehicleSharingParkingBayRef",
                     "type": VehicleSharingParkingBayRef,
+                    "namespace": "http://www.netex.org.uk/netex",
+                },
+                {
+                    "name": "RechargingBayRef",
+                    "type": RechargingBayRef,
                     "namespace": "http://www.netex.org.uk/netex",
                 },
                 {

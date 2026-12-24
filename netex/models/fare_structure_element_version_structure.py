@@ -30,6 +30,7 @@ from .group_of_distance_matrix_elements import GroupOfDistanceMatrixElements
 from .group_of_distance_matrix_elements_ref import (
     GroupOfDistanceMatrixElementsRef,
 )
+from .name_of_class import NameOfClass
 from .priceable_object_version_structure import PriceableObjectVersionStructure
 from .quality_structure_factor_ref import QualityStructureFactorRef
 from .quality_structure_factors_rel_structure import (
@@ -238,7 +239,7 @@ class FareStructureElementVersionStructure(PriceableObjectVersionStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    name_of_class_of_unit: str | None = field(
+    name_of_class_of_unit: NameOfClass | None = field(
         default=None,
         metadata={
             "name": "nameOfClassOfUnit",

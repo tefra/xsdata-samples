@@ -4,7 +4,7 @@ from netex.models.access_space_ref import AccessSpaceRef
 from netex.models.access_space_type_enumeration import AccessSpaceTypeEnumeration
 from netex.models.access_spaces_rel_structure import AccessSpacesRelStructure
 from netex.models.all_modes_enumeration import AllModesEnumeration
-from netex.models.all_vehicle_modes_of_transport_enumeration import AllVehicleModesOfTransportEnumeration
+from netex.models.all_public_transport_modes_enumeration import AllPublicTransportModesEnumeration
 from netex.models.codespace import Codespace
 from netex.models.codespace_ref_structure import CodespaceRefStructure
 from netex.models.codespaces_rel_structure import CodespacesRelStructure
@@ -18,6 +18,7 @@ from netex.models.destination_display_ref import DestinationDisplayRef
 from netex.models.destination_displays_in_frame_rel_structure import DestinationDisplaysInFrameRelStructure
 from netex.models.direction import Direction
 from netex.models.direction_ref import DirectionRef
+from netex.models.direction_type import DirectionType
 from netex.models.direction_type_enumeration import DirectionTypeEnumeration
 from netex.models.directions_in_frame_rel_structure import DirectionsInFrameRelStructure
 from netex.models.display_assignment import DisplayAssignment
@@ -42,7 +43,7 @@ from netex.models.passenger_information_equipments_in_frame_rel_structure import
 from netex.models.passenger_stop_assignment import PassengerStopAssignment
 from netex.models.points_in_journey_pattern_rel_structure import PointsInJourneyPatternRelStructure
 from netex.models.pos import Pos
-from netex.models.private_code_structure import PrivateCodeStructure
+from netex.models.public_code_structure import PublicCodeStructure
 from netex.models.publication_delivery import PublicationDelivery
 from netex.models.publication_request_structure import PublicationRequestStructure
 from netex.models.quay import Quay
@@ -74,10 +75,9 @@ from netex.models.transfers_in_frame_rel_structure import TransfersInFrameRelStr
 from netex.models.type_of_passenger_information_equipment import TypeOfPassengerInformationEquipment
 from netex.models.type_of_passenger_information_equipment_ref import TypeOfPassengerInformationEquipmentRef
 from netex.models.types_of_value_in_frame_rel_structure import TypesOfValueInFrameRelStructure
-from netex.models.types_of_value_structure import TypesOfValueStructure
+from netex.models.types_of_value_rel_structure import TypesOfValueRelStructure
 from netex.models.value_set import ValueSet
 from netex.models.vehicle_mode import VehicleMode
-from netex.models.vehicle_mode_enumeration import VehicleModeEnumeration
 from netex.models.version_frame_defaults_structure import VersionFrameDefaultsStructure
 from xsdata.models.datatype import XmlDateTime
 from xsdata.models.datatype import XmlDuration
@@ -97,7 +97,7 @@ obj = PublicationDelivery(
             network_frame_topic=[
                 NetworkFrameTopicStructure(
                     choice=NetworkFrameTopicStructure.SelectionValidityConditions(
-                        validity_condition=[
+                        validity_condition_dummy=[
                             AvailabilityCondition(
                                 id='hde:CAL_02',
                                 version='any',
@@ -117,7 +117,9 @@ obj = PublicationDelivery(
     ),
     publication_refresh_interval=XmlDuration("P1M"),
     description=MultilingualString(
-        value='Example  of simple timetable frame with two journeys and service calendar'
+        content=[
+            'Example  of simple timetable frame with two journeys and service calendar',
+        ]
     ),
     data_objects=DataObjectsRelStructure(
         choice=[
@@ -130,19 +132,31 @@ obj = PublicationDelivery(
                             id='mybus',
                             xmlns='mybus',
                             xmlns_url='http://www.mybuses.eu/stuff',
-                            description='My buses'
+                            description=MultilingualString(
+                                content=[
+                                    'My buses',
+                                ]
+                            )
                         ),
                         Codespace(
                             id='hde',
                             xmlns='hde',
                             xmlns_url='http://www.halt.de/',
-                            description='Stop data  data'
+                            description=MultilingualString(
+                                content=[
+                                    'Stop data  data',
+                                ]
+                            )
                         ),
                         Codespace(
                             id='myrail',
                             xmlns='myrail',
                             xmlns_url='http://www.myrail.eu/stuff',
-                            description='My rail data'
+                            description=MultilingualString(
+                                content=[
+                                    'My rail data',
+                                ]
+                            )
                         ),
                     ]
                 ),
@@ -158,7 +172,9 @@ obj = PublicationDelivery(
                             id='mybus:svf_12',
                             version='any',
                             name=MultilingualString(
-                                value='Logical Display assignments for Bravo '
+                                content=[
+                                    'Logical Display assignments for Bravo ',
+                                ]
                             ),
                             directions=DirectionsInFrameRelStructure(
                                 direction=[
@@ -166,69 +182,95 @@ obj = PublicationDelivery(
                                         id='mybus:DR_Westbound',
                                         version='any',
                                         name=MultilingualString(
-                                            value='Westbound'
+                                            content=[
+                                                'Westbound',
+                                            ]
                                         )
                                     ),
                                     Direction(
                                         id='mybus:DR_Eastbound',
                                         version='any',
                                         name=MultilingualString(
-                                            value='Eastbound'
+                                            content=[
+                                                'Eastbound',
+                                            ]
                                         )
                                     ),
                                     Direction(
                                         id='mybus:DR_Southbound',
                                         version='any',
                                         name=MultilingualString(
-                                            value='Southbound'
+                                            content=[
+                                                'Southbound',
+                                            ]
                                         )
                                     ),
                                     Direction(
                                         id='mybus:DR_Northbound',
                                         version='any',
                                         name=MultilingualString(
-                                            value='Northbound'
+                                            content=[
+                                                'Northbound',
+                                            ]
                                         )
                                     ),
                                 ]
                             ),
                             lines=LinesInFrameRelStructure(
-                                line=[
+                                line_dummy=[
                                     Line(
                                         id='mybus:LN_24',
                                         version='any',
                                         name=MultilingualString(
-                                            value='Line 24 Alpha to Charley Green'
+                                            content=[
+                                                'Line 24 Alpha to Charley Green',
+                                            ]
                                         ),
                                         short_name=MultilingualString(
-                                            value='Line 24'
+                                            content=[
+                                                'Line 24',
+                                            ]
                                         ),
-                                        transport_mode=AllVehicleModesOfTransportEnumeration.TRAM,
-                                        public_code='24'
+                                        transport_mode=AllPublicTransportModesEnumeration.TRAM,
+                                        public_code=PublicCodeStructure(
+                                            value='24'
+                                        )
                                     ),
                                     Line(
                                         id='mybus:LN_46',
                                         version='any',
                                         name=MultilingualString(
-                                            value='Line 46 Foxtrot to Tango'
+                                            content=[
+                                                'Line 46 Foxtrot to Tango',
+                                            ]
                                         ),
                                         short_name=MultilingualString(
-                                            value='Line 46'
+                                            content=[
+                                                'Line 46',
+                                            ]
                                         ),
-                                        transport_mode=AllVehicleModesOfTransportEnumeration.BUS,
-                                        public_code='46'
+                                        transport_mode=AllPublicTransportModesEnumeration.BUS,
+                                        public_code=PublicCodeStructure(
+                                            value='46'
+                                        )
                                     ),
                                     Line(
                                         id='mybus:LN_68',
                                         version='any',
                                         name=MultilingualString(
-                                            value='Line 68 Bravo to Kilo'
+                                            content=[
+                                                'Line 68 Bravo to Kilo',
+                                            ]
                                         ),
                                         short_name=MultilingualString(
-                                            value='Line 68'
+                                            content=[
+                                                'Line 68',
+                                            ]
                                         ),
-                                        transport_mode=AllVehicleModesOfTransportEnumeration.BUS,
-                                        public_code='46'
+                                        transport_mode=AllPublicTransportModesEnumeration.BUS,
+                                        public_code=PublicCodeStructure(
+                                            value='46'
+                                        )
                                     ),
                                 ]
                             ),
@@ -238,60 +280,84 @@ obj = PublicationDelivery(
                                         id='mybus:DST_Alpha',
                                         version='any',
                                         name=MultilingualString(
-                                            value='Alpha Avenue'
+                                            content=[
+                                                'Alpha Avenue',
+                                            ]
                                         ),
                                         short_name=MultilingualString(
-                                            value='Alpha Av'
+                                            content=[
+                                                'Alpha Av',
+                                            ]
                                         )
                                     ),
                                     DestinationDisplay(
                                         id='mybus:DST_Bravo',
                                         version='any',
                                         name=MultilingualString(
-                                            value='Bravo Arch'
+                                            content=[
+                                                'Bravo Arch',
+                                            ]
                                         ),
                                         short_name=MultilingualString(
-                                            value='Bravo'
+                                            content=[
+                                                'Bravo',
+                                            ]
                                         )
                                     ),
                                     DestinationDisplay(
                                         id='mybus:DST_Charley',
                                         version='any',
                                         name=MultilingualString(
-                                            value='Charley Green'
+                                            content=[
+                                                'Charley Green',
+                                            ]
                                         ),
                                         short_name=MultilingualString(
-                                            value='Charley G'
+                                            content=[
+                                                'Charley G',
+                                            ]
                                         )
                                     ),
                                     DestinationDisplay(
                                         id='mybus:DST_Foxtrot',
                                         version='any',
                                         name=MultilingualString(
-                                            value='Foxtrot Avenue'
+                                            content=[
+                                                'Foxtrot Avenue',
+                                            ]
                                         ),
                                         short_name=MultilingualString(
-                                            value='Foxtrot '
+                                            content=[
+                                                'Foxtrot ',
+                                            ]
                                         )
                                     ),
                                     DestinationDisplay(
                                         id='mybus:DST_Kilo',
                                         version='any',
                                         name=MultilingualString(
-                                            value='Kilo Street'
+                                            content=[
+                                                'Kilo Street',
+                                            ]
                                         ),
                                         short_name=MultilingualString(
-                                            value='Kilo '
+                                            content=[
+                                                'Kilo ',
+                                            ]
                                         )
                                     ),
                                     DestinationDisplay(
                                         id='mybus:DST_Tango',
                                         version='any',
                                         name=MultilingualString(
-                                            value='Tango Green'
+                                            content=[
+                                                'Tango Green',
+                                            ]
                                         ),
                                         short_name=MultilingualString(
-                                            value='Tango G'
+                                            content=[
+                                                'Tango G',
+                                            ]
                                         )
                                     ),
                                 ]
@@ -302,114 +368,136 @@ obj = PublicationDelivery(
                                         id='mybus:SSP_001',
                                         version='any',
                                         name=MultilingualString(
-                                            value='Alpha & Castle'
+                                            content=[
+                                                'Alpha & Castle',
+                                            ]
                                         ),
                                         location=LocationStructure2(
                                             longitude=Decimal('53.0000'),
                                             latitude=Decimal('0.1000')
                                         ),
                                         short_name=MultilingualString(
-                                            value='Alpha'
+                                            content=[
+                                                'Alpha',
+                                            ]
                                         ),
-                                        public_code=PrivateCodeStructure(
+                                        public_code=PublicCodeStructure(
                                             value='ALPH'
                                         ),
                                         stop_type=StopTypeEnumeration.ONSTREET_TRAM,
                                         vehicle_modes=[
-                                            VehicleModeEnumeration.TRAM,
+                                            AllPublicTransportModesEnumeration.TRAM,
                                         ]
                                     ),
                                     ScheduledStopPoint(
                                         id='mybus:SSP_002',
                                         version='any',
                                         name=MultilingualString(
-                                            value='Bravo Arch ( Tram)'
+                                            content=[
+                                                'Bravo Arch ( Tram)',
+                                            ]
                                         ),
                                         location=LocationStructure2(
                                             longitude=Decimal('53.2000'),
                                             latitude=Decimal('0.2000')
                                         ),
                                         short_name=MultilingualString(
-                                            value='Bravo Arch'
+                                            content=[
+                                                'Bravo Arch',
+                                            ]
                                         ),
-                                        public_code=PrivateCodeStructure(
+                                        public_code=PublicCodeStructure(
                                             value='BRAV'
                                         ),
                                         stop_type=StopTypeEnumeration.ONSTREET_TRAM,
                                         vehicle_modes=[
-                                            VehicleModeEnumeration.BUS,
-                                            VehicleModeEnumeration.TRAM,
+                                            AllPublicTransportModesEnumeration.BUS,
+                                            AllPublicTransportModesEnumeration.TRAM,
                                         ]
                                     ),
                                     ScheduledStopPoint(
                                         id='mybus:SSP_077',
                                         version='any',
                                         name=MultilingualString(
-                                            value='Charley Green'
+                                            content=[
+                                                'Charley Green',
+                                            ]
                                         ),
                                         location=LocationStructure2(
                                             longitude=Decimal('53.3000'),
                                             latitude=Decimal('0.3000')
                                         ),
                                         short_name=MultilingualString(
-                                            value='Charley'
+                                            content=[
+                                                'Charley',
+                                            ]
                                         ),
-                                        public_code=PrivateCodeStructure(
+                                        public_code=PublicCodeStructure(
                                             value='CHAS'
                                         ),
                                         stop_type=StopTypeEnumeration.ONSTREET_TRAM,
                                         vehicle_modes=[
-                                            VehicleModeEnumeration.TRAM,
+                                            AllPublicTransportModesEnumeration.TRAM,
                                         ]
                                     ),
                                     ScheduledStopPoint(
                                         id='mybus:SSP_031',
                                         version='any',
                                         name=MultilingualString(
-                                            value='Foxtrot Lane'
+                                            content=[
+                                                'Foxtrot Lane',
+                                            ]
                                         ),
                                         location=LocationStructure2(
                                             longitude=Decimal('53.34000'),
                                             latitude=Decimal('0.34000')
                                         ),
                                         short_name=MultilingualString(
-                                            value='Foxtrot Lane'
+                                            content=[
+                                                'Foxtrot Lane',
+                                            ]
                                         ),
-                                        public_code=PrivateCodeStructure(
+                                        public_code=PublicCodeStructure(
                                             value='Foxtrot'
                                         ),
                                         stop_type=StopTypeEnumeration.ONSTREET_BUS,
                                         vehicle_modes=[
-                                            VehicleModeEnumeration.BUS,
-                                            VehicleModeEnumeration.TRAM,
+                                            AllPublicTransportModesEnumeration.BUS,
+                                            AllPublicTransportModesEnumeration.TRAM,
                                         ]
                                     ),
                                     ScheduledStopPoint(
                                         id='mybus:SSP_032',
                                         version='any',
                                         name=MultilingualString(
-                                            value='Bravo Arch Bus'
+                                            content=[
+                                                'Bravo Arch Bus',
+                                            ]
                                         ),
                                         location=LocationStructure2(
                                             longitude=Decimal('53.2000'),
                                             latitude=Decimal('0.2000')
                                         ),
                                         short_name=MultilingualString(
-                                            value='Bravo Arch'
+                                            content=[
+                                                'Bravo Arch',
+                                            ]
                                         ),
-                                        public_code=PrivateCodeStructure(
+                                        public_code=PublicCodeStructure(
                                             value='BRAV'
                                         ),
                                         stop_type=StopTypeEnumeration.ONSTREET_BUS,
                                         vehicle_modes=[
-                                            VehicleModeEnumeration.BUS,
+                                            AllPublicTransportModesEnumeration.BUS,
                                         ]
                                     ),
                                     ScheduledStopPoint(
                                         id='mybus:SSP_033',
                                         version='any',
                                         name=MultilingualString(
-                                            value='Tango Lane'
+                                            content=[
+                                                'Tango Lane',
+                                            ]
                                         ),
                                         location=LocationStructure2(
                                             longitude=Decimal('53.34000'),
@@ -417,63 +505,75 @@ obj = PublicationDelivery(
                                         ),
                                         timing_point_status=TimingPointStatusEnumeration.TIMING_POINT,
                                         short_name=MultilingualString(
-                                            value='Tango Lane'
+                                            content=[
+                                                'Tango Lane',
+                                            ]
                                         ),
-                                        public_code=PrivateCodeStructure(
+                                        public_code=PublicCodeStructure(
                                             value='Tango'
                                         ),
                                         stop_type=StopTypeEnumeration.ONSTREET_BUS,
                                         vehicle_modes=[
-                                            VehicleModeEnumeration.BUS,
+                                            AllPublicTransportModesEnumeration.BUS,
                                         ]
                                     ),
                                     ScheduledStopPoint(
                                         id='mybus:SSP_035',
                                         version='any',
                                         name=MultilingualString(
-                                            value='Juliet Park'
+                                            content=[
+                                                'Juliet Park',
+                                            ]
                                         ),
                                         location=LocationStructure2(
                                             longitude=Decimal('53.35000'),
                                             latitude=Decimal('0.34000')
                                         ),
                                         short_name=MultilingualString(
-                                            value='Juliet Lane'
+                                            content=[
+                                                'Juliet Lane',
+                                            ]
                                         ),
-                                        public_code=PrivateCodeStructure(
+                                        public_code=PublicCodeStructure(
                                             value='Juliet'
                                         ),
                                         stop_type=StopTypeEnumeration.ONSTREET_BUS,
                                         vehicle_modes=[
-                                            VehicleModeEnumeration.BUS,
+                                            AllPublicTransportModesEnumeration.BUS,
                                         ]
                                     ),
                                     ScheduledStopPoint(
                                         id='mybus:SSP_036',
                                         version='any',
                                         name=MultilingualString(
-                                            value='Kilo Street'
+                                            content=[
+                                                'Kilo Street',
+                                            ]
                                         ),
                                         location=LocationStructure2(
                                             longitude=Decimal('53.34000'),
                                             latitude=Decimal('0.34000')
                                         ),
                                         short_name=MultilingualString(
-                                            value='Kilo  Lane'
+                                            content=[
+                                                'Kilo  Lane',
+                                            ]
                                         ),
-                                        public_code=PrivateCodeStructure(
+                                        public_code=PublicCodeStructure(
                                             value='Kilo '
                                         ),
                                         stop_type=StopTypeEnumeration.ONSTREET_BUS,
                                         vehicle_modes=[
-                                            VehicleModeEnumeration.BUS,
+                                            AllPublicTransportModesEnumeration.BUS,
                                         ]
                                     ),
                                     ScheduledStopPoint(
                                         id='myrail:SSP_042',
                                         version='any',
                                         name=MultilingualString(
-                                            value='Bravo Arch (Rail)'
+                                            content=[
+                                                'Bravo Arch (Rail)',
+                                            ]
                                         ),
                                         location=LocationStructure2(
                                             longitude=Decimal('53.2000'),
@@ -481,14 +581,16 @@ obj = PublicationDelivery(
                                         ),
                                         timing_point_status=TimingPointStatusEnumeration.TIMING_POINT,
                                         short_name=MultilingualString(
-                                            value='Bravo Arch'
+                                            content=[
+                                                'Bravo Arch',
+                                            ]
                                         ),
-                                        public_code=PrivateCodeStructure(
+                                        public_code=PublicCodeStructure(
                                             value='BRAV'
                                         ),
                                         stop_type=StopTypeEnumeration.RAIL_STATION,
                                         vehicle_modes=[
-                                            VehicleModeEnumeration.RAIL,
+                                            AllPublicTransportModesEnumeration.RAIL,
                                         ]
                                     ),
                                 ]
@@ -499,7 +601,9 @@ obj = PublicationDelivery(
                                         id='mybus:CX_SSP_002_to_SSP_032',
                                         version='any',
                                         name=MultilingualString(
-                                            value='Bravo Arch : Tram / Bus  Connection  '
+                                            content=[
+                                                'Bravo Arch : Tram / Bus  Connection  ',
+                                            ]
                                         ),
                                         both_ways=True,
                                         from_value=ConnectionEndStructure(
@@ -523,7 +627,9 @@ obj = PublicationDelivery(
                                         id='mybus:CX_SSP_002_to_SSP_042',
                                         version='any',
                                         name=MultilingualString(
-                                            value='Bravo Arch : Tram / Rail  Connection  '
+                                            content=[
+                                                'Bravo Arch : Tram / Rail  Connection  ',
+                                            ]
                                         ),
                                         both_ways=True,
                                         from_value=ConnectionEndStructure(
@@ -547,7 +653,9 @@ obj = PublicationDelivery(
                                         id='mybus:CX_SSP_042_to_SSP_032',
                                         version='any',
                                         name=MultilingualString(
-                                            value='Bravo Arch : Rail / bus  Connection  '
+                                            content=[
+                                                'Bravo Arch : Rail / bus  Connection  ',
+                                            ]
                                         ),
                                         both_ways=True,
                                         from_value=ConnectionEndStructure(
@@ -570,15 +678,16 @@ obj = PublicationDelivery(
                                 ]
                             ),
                             stop_assignments=StopAssignmentsInFrameRelStructure(
-                                stop_assignment=[
+                                stop_assignment_or_passenger_boarding_position_assignment_dummy=[
                                     PassengerStopAssignment(
-                                        id='hde:psa_SSP_002_to_SP002B',
+                                        id='hde:psa_SSP_002_to_SP002B-1',
                                         version='any',
                                         description=MultilingualString(
-                                            value='Assigns   Bravo tram  to physical stop - ',
-                                            lang='en'
+                                            lang='en',
+                                            content=[
+                                                'Assigns   Bravo tram  to physical stop - ',
+                                            ]
                                         ),
-                                        order=1,
                                         fare_scheduled_stop_point_ref_or_scheduled_stop_point_ref_or_scheduled_stop_point=ScheduledStopPointRef(
                                             value='',
                                             version='any',
@@ -591,13 +700,14 @@ obj = PublicationDelivery(
                                         )
                                     ),
                                     PassengerStopAssignment(
-                                        id='hde:psa_SSP_032_to_SP002B',
+                                        id='hde:psa_SSP_032_to_SP002B-1',
                                         version='any',
                                         description=MultilingualString(
-                                            value='Assigns  Bravo bus to physical stop ',
-                                            lang='en'
+                                            lang='en',
+                                            content=[
+                                                'Assigns  Bravo bus to physical stop ',
+                                            ]
                                         ),
-                                        order=1,
                                         fare_scheduled_stop_point_ref_or_scheduled_stop_point_ref_or_scheduled_stop_point=ScheduledStopPointRef(
                                             value='',
                                             version='any',
@@ -610,13 +720,14 @@ obj = PublicationDelivery(
                                         )
                                     ),
                                     PassengerStopAssignment(
-                                        id='hde:psa_SSP_042_to_SP002B',
+                                        id='hde:psa_SSP_042_to_SP002B-1',
                                         version='any',
                                         description=MultilingualString(
-                                            value='Assigns  Bravo  rail to physical stop ',
-                                            lang='en'
+                                            lang='en',
+                                            content=[
+                                                'Assigns  Bravo  rail to physical stop ',
+                                            ]
                                         ),
-                                        order=1,
                                         fare_scheduled_stop_point_ref_or_scheduled_stop_point_ref_or_scheduled_stop_point=ScheduledStopPointRef(
                                             value='',
                                             version='any',
@@ -631,18 +742,22 @@ obj = PublicationDelivery(
                                 ]
                             ),
                             journey_patterns=JourneyPatternsInFrameRelStructure(
-                                journey_pattern=[
+                                journey_pattern_dummy=[
                                     ServiceJourneyPattern(
                                         id='hde:jp_24o',
                                         version='any',
                                         name=MultilingualString(
-                                            value='Alpha to Charley Green'
+                                            content=[
+                                                'Alpha to Charley Green',
+                                            ]
                                         ),
                                         route_ref_or_route_view=RouteRef(
                                             value='EXTERNAL',
                                             ref='mybus:RT_24o'
                                         ),
-                                        direction_type=DirectionTypeEnumeration.OUTBOUND,
+                                        direction_type=DirectionType(
+
+                                        ),
                                         direction_ref_or_direction_view=DirectionRef(
                                             value='',
                                             version='any',
@@ -656,9 +771,8 @@ obj = PublicationDelivery(
                                         points_in_sequence=PointsInJourneyPatternRelStructure(
                                             point_in_journey_pattern_or_stop_point_in_journey_pattern_or_timing_point_in_journey_pattern=[
                                                 StopPointInJourneyPattern(
-                                                    id='hde:pijp_24o_01',
+                                                    id='hde:pijp_24o_01-1',
                                                     version='any',
-                                                    order=1,
                                                     scheduled_stop_point_ref=ScheduledStopPointRef(
                                                         value='',
                                                         version='any',
@@ -666,9 +780,8 @@ obj = PublicationDelivery(
                                                     )
                                                 ),
                                                 StopPointInJourneyPattern(
-                                                    id='hde:pijp_24o_02',
+                                                    id='hde:pijp_24o_02-2',
                                                     version='any',
-                                                    order=2,
                                                     scheduled_stop_point_ref=ScheduledStopPointRef(
                                                         value='',
                                                         version='any',
@@ -676,9 +789,8 @@ obj = PublicationDelivery(
                                                     )
                                                 ),
                                                 StopPointInJourneyPattern(
-                                                    id='hde:pijp_24o_03',
+                                                    id='hde:pijp_24o_03-3',
                                                     version='any',
-                                                    order=3,
                                                     scheduled_stop_point_ref=ScheduledStopPointRef(
                                                         value='',
                                                         version='any',
@@ -692,13 +804,17 @@ obj = PublicationDelivery(
                                         id='hde:jp_24i',
                                         version='any',
                                         name=MultilingualString(
-                                            value='Charley Green to Alpha'
+                                            content=[
+                                                'Charley Green to Alpha',
+                                            ]
                                         ),
                                         route_ref_or_route_view=RouteRef(
                                             value='EXTERNAL',
                                             ref='mybus:RT_24i'
                                         ),
-                                        direction_type=DirectionTypeEnumeration.INBOUND,
+                                        direction_type=DirectionType(
+                                            value=DirectionTypeEnumeration.INBOUND
+                                        ),
                                         direction_ref_or_direction_view=DirectionRef(
                                             value='',
                                             version='any',
@@ -712,9 +828,8 @@ obj = PublicationDelivery(
                                         points_in_sequence=PointsInJourneyPatternRelStructure(
                                             point_in_journey_pattern_or_stop_point_in_journey_pattern_or_timing_point_in_journey_pattern=[
                                                 StopPointInJourneyPattern(
-                                                    id='hde:jp_24i_01',
+                                                    id='hde:jp_24i_01-1',
                                                     version='any',
-                                                    order=1,
                                                     scheduled_stop_point_ref=ScheduledStopPointRef(
                                                         value='',
                                                         version='any',
@@ -722,9 +837,8 @@ obj = PublicationDelivery(
                                                     )
                                                 ),
                                                 StopPointInJourneyPattern(
-                                                    id='hde:jp_24i_02',
+                                                    id='hde:jp_24i_02-2',
                                                     version='any',
-                                                    order=2,
                                                     scheduled_stop_point_ref=ScheduledStopPointRef(
                                                         value='',
                                                         version='any',
@@ -732,9 +846,8 @@ obj = PublicationDelivery(
                                                     )
                                                 ),
                                                 StopPointInJourneyPattern(
-                                                    id='hde:jp_24i_03',
+                                                    id='hde:jp_24i_03-3',
                                                     version='any',
-                                                    order=3,
                                                     scheduled_stop_point_ref=ScheduledStopPointRef(
                                                         value='',
                                                         version='any',
@@ -748,13 +861,17 @@ obj = PublicationDelivery(
                                         id='hde:jp_46o',
                                         version='any',
                                         name=MultilingualString(
-                                            value='Foxtrot to  Tango   '
+                                            content=[
+                                                'Foxtrot to  Tango   ',
+                                            ]
                                         ),
                                         route_ref_or_route_view=RouteRef(
                                             value='EXTERNAL',
                                             ref='mybus:RT_46o'
                                         ),
-                                        direction_type=DirectionTypeEnumeration.OUTBOUND,
+                                        direction_type=DirectionType(
+
+                                        ),
                                         direction_ref_or_direction_view=DirectionRef(
                                             value='',
                                             version='any',
@@ -768,9 +885,8 @@ obj = PublicationDelivery(
                                         points_in_sequence=PointsInJourneyPatternRelStructure(
                                             point_in_journey_pattern_or_stop_point_in_journey_pattern_or_timing_point_in_journey_pattern=[
                                                 StopPointInJourneyPattern(
-                                                    id='hde:pijp_46o_01',
+                                                    id='hde:pijp_46o_01-1',
                                                     version='any',
-                                                    order=1,
                                                     scheduled_stop_point_ref=ScheduledStopPointRef(
                                                         value='',
                                                         version='any',
@@ -778,9 +894,8 @@ obj = PublicationDelivery(
                                                     )
                                                 ),
                                                 StopPointInJourneyPattern(
-                                                    id='hde:pijp_46o_02',
+                                                    id='hde:pijp_46o_02-2',
                                                     version='any',
-                                                    order=2,
                                                     scheduled_stop_point_ref=ScheduledStopPointRef(
                                                         value='',
                                                         version='any',
@@ -788,9 +903,8 @@ obj = PublicationDelivery(
                                                     )
                                                 ),
                                                 StopPointInJourneyPattern(
-                                                    id='hde:pijp_46o_03',
+                                                    id='hde:pijp_46o_03-3',
                                                     version='any',
-                                                    order=3,
                                                     scheduled_stop_point_ref=ScheduledStopPointRef(
                                                         value='',
                                                         version='any',
@@ -804,13 +918,17 @@ obj = PublicationDelivery(
                                         id='hde:jp_46i',
                                         version='any',
                                         name=MultilingualString(
-                                            value='Tango  to  Foxtrot   '
+                                            content=[
+                                                'Tango  to  Foxtrot   ',
+                                            ]
                                         ),
                                         route_ref_or_route_view=RouteRef(
                                             value='EXTERNAL',
                                             ref='mybus:RT_46i'
                                         ),
-                                        direction_type=DirectionTypeEnumeration.OUTBOUND,
+                                        direction_type=DirectionType(
+
+                                        ),
                                         direction_ref_or_direction_view=DirectionRef(
                                             value='',
                                             version='any',
@@ -824,9 +942,8 @@ obj = PublicationDelivery(
                                         points_in_sequence=PointsInJourneyPatternRelStructure(
                                             point_in_journey_pattern_or_stop_point_in_journey_pattern_or_timing_point_in_journey_pattern=[
                                                 StopPointInJourneyPattern(
-                                                    id='hde:pijp_46i_01',
+                                                    id='hde:pijp_46i_01-1',
                                                     version='any',
-                                                    order=1,
                                                     scheduled_stop_point_ref=ScheduledStopPointRef(
                                                         value='',
                                                         version='any',
@@ -834,9 +951,8 @@ obj = PublicationDelivery(
                                                     )
                                                 ),
                                                 StopPointInJourneyPattern(
-                                                    id='hde:pijp_46i_02',
+                                                    id='hde:pijp_46i_02-2',
                                                     version='any',
-                                                    order=2,
                                                     scheduled_stop_point_ref=ScheduledStopPointRef(
                                                         value='',
                                                         version='any',
@@ -844,9 +960,8 @@ obj = PublicationDelivery(
                                                     )
                                                 ),
                                                 StopPointInJourneyPattern(
-                                                    id='hde:pijp_46i_03',
+                                                    id='hde:pijp_46i_03-3',
                                                     version='any',
-                                                    order=3,
                                                     scheduled_stop_point_ref=ScheduledStopPointRef(
                                                         value='',
                                                         version='any',
@@ -860,13 +975,17 @@ obj = PublicationDelivery(
                                         id='hde:jp_68o',
                                         version='any',
                                         name=MultilingualString(
-                                            value='Bravo to  Kilo   '
+                                            content=[
+                                                'Bravo to  Kilo   ',
+                                            ]
                                         ),
                                         route_ref_or_route_view=RouteRef(
                                             value='EXTERNAL',
                                             ref='mybus:RT_68o'
                                         ),
-                                        direction_type=DirectionTypeEnumeration.OUTBOUND,
+                                        direction_type=DirectionType(
+
+                                        ),
                                         direction_ref_or_direction_view=DirectionRef(
                                             value='',
                                             version='any',
@@ -880,9 +999,8 @@ obj = PublicationDelivery(
                                         points_in_sequence=PointsInJourneyPatternRelStructure(
                                             point_in_journey_pattern_or_stop_point_in_journey_pattern_or_timing_point_in_journey_pattern=[
                                                 StopPointInJourneyPattern(
-                                                    id='hde:pijp_68o_01',
+                                                    id='hde:pijp_68o_01-1',
                                                     version='any',
-                                                    order=1,
                                                     scheduled_stop_point_ref=ScheduledStopPointRef(
                                                         value='',
                                                         version='any',
@@ -890,9 +1008,8 @@ obj = PublicationDelivery(
                                                     )
                                                 ),
                                                 StopPointInJourneyPattern(
-                                                    id='hde:pijp_68o_02',
+                                                    id='hde:pijp_68o_02-2',
                                                     version='any',
-                                                    order=2,
                                                     scheduled_stop_point_ref=ScheduledStopPointRef(
                                                         value='',
                                                         version='any',
@@ -900,9 +1017,8 @@ obj = PublicationDelivery(
                                                     )
                                                 ),
                                                 StopPointInJourneyPattern(
-                                                    id='hde:pijp_68o_03',
+                                                    id='hde:pijp_68o_03-3',
                                                     version='any',
-                                                    order=3,
                                                     scheduled_stop_point_ref=ScheduledStopPointRef(
                                                         value='',
                                                         version='any',
@@ -916,13 +1032,17 @@ obj = PublicationDelivery(
                                         id='hde:jp_68i',
                                         version='any',
                                         name=MultilingualString(
-                                            value='Kilo to  Bravo   '
+                                            content=[
+                                                'Kilo to  Bravo   ',
+                                            ]
                                         ),
                                         route_ref_or_route_view=RouteRef(
                                             value='EXTERNAL',
                                             ref='mybus:RT_68i'
                                         ),
-                                        direction_type=DirectionTypeEnumeration.OUTBOUND,
+                                        direction_type=DirectionType(
+
+                                        ),
                                         direction_ref_or_direction_view=DirectionRef(
                                             value='',
                                             version='any',
@@ -936,9 +1056,8 @@ obj = PublicationDelivery(
                                         points_in_sequence=PointsInJourneyPatternRelStructure(
                                             point_in_journey_pattern_or_stop_point_in_journey_pattern_or_timing_point_in_journey_pattern=[
                                                 StopPointInJourneyPattern(
-                                                    id='hde:pijp_68i_01',
+                                                    id='hde:pijp_68i_01-1',
                                                     version='any',
-                                                    order=1,
                                                     scheduled_stop_point_ref=ScheduledStopPointRef(
                                                         value='',
                                                         version='any',
@@ -946,9 +1065,8 @@ obj = PublicationDelivery(
                                                     )
                                                 ),
                                                 StopPointInJourneyPattern(
-                                                    id='hde:pijp_68i_02',
+                                                    id='hde:pijp_68i_02-2',
                                                     version='any',
-                                                    order=2,
                                                     scheduled_stop_point_ref=ScheduledStopPointRef(
                                                         value='',
                                                         version='any',
@@ -956,9 +1074,8 @@ obj = PublicationDelivery(
                                                     )
                                                 ),
                                                 StopPointInJourneyPattern(
-                                                    id='hde:pijp_68i_03',
+                                                    id='hde:pijp_68i_03-3',
                                                     version='any',
-                                                    order=3,
                                                     scheduled_stop_point_ref=ScheduledStopPointRef(
                                                         value='',
                                                         version='any',
@@ -976,17 +1093,20 @@ obj = PublicationDelivery(
                                         id='mybus:LD001_TramBus_Q1_EastboundSouthbound',
                                         version='any',
                                         description=MultilingualString(
-                                            value='Departures Display for use on  Bravo Bus/Tram Quay 1 Outbound'
+                                            content=[
+                                                'Departures Display for use on  Bravo Bus/Tram Quay 1 Outbound',
+                                            ]
                                         ),
                                         display_assignments=DisplayAssignmentsRelStructure(
                                             display_assignment_ref_or_display_assignment=[
                                                 DisplayAssignment(
-                                                    id='mybus:LD001_TramBus_Q1_EastboundSouthbound',
+                                                    id='mybus:LD001_TramBus_Q1_EastboundSouthbound-1',
                                                     version='any',
                                                     name=MultilingualString(
-                                                        value='Assign  ScheduledStopPoint 002 (Bravo) route 24 Eastbound Departures to Display LD001 '
+                                                        content=[
+                                                            'Assign  ScheduledStopPoint 002 (Bravo) route 24 Eastbound Departures to Display LD001 ',
+                                                        ]
                                                     ),
-                                                    order=1,
                                                     scheduled_stop_point_ref=ScheduledStopPointRef(
                                                         value='',
                                                         version='any',
@@ -1002,12 +1122,13 @@ obj = PublicationDelivery(
                                                     display_priority=1
                                                 ),
                                                 DisplayAssignment(
-                                                    id='mybus:LD001_TramBus_Q1_EastboundSouthbound',
+                                                    id='mybus:LD001_TramBus_Q1_EastboundSouthbound-2',
                                                     version='any',
                                                     name=MultilingualString(
-                                                        value='Assign ScheduledStopPoint 032 (Bravo) route 46 Southbound Departures to Display LD001  '
+                                                        content=[
+                                                            'Assign ScheduledStopPoint 032 (Bravo) route 46 Southbound Departures to Display LD001  ',
+                                                        ]
                                                     ),
-                                                    order=2,
                                                     scheduled_stop_point_ref=ScheduledStopPointRef(
                                                         value='',
                                                         version='any',
@@ -1023,12 +1144,13 @@ obj = PublicationDelivery(
                                                     display_priority=1
                                                 ),
                                                 DisplayAssignment(
-                                                    id='mybus:LD001_TramBus_Q1_EastboundSouthbound',
+                                                    id='mybus:LD001_TramBus_Q1_EastboundSouthbound-3',
                                                     version='any',
                                                     name=MultilingualString(
-                                                        value='Assign   ScheduledStopPoint 032 (Bravo)  route 68 Eastbound Departures to Display LD001  '
+                                                        content=[
+                                                            'Assign   ScheduledStopPoint 032 (Bravo)  route 68 Eastbound Departures to Display LD001  ',
+                                                        ]
                                                     ),
-                                                    order=3,
                                                     scheduled_stop_point_ref=ScheduledStopPointRef(
                                                         value='',
                                                         version='any',
@@ -1050,17 +1172,20 @@ obj = PublicationDelivery(
                                         id='mybus:LD002_TramBus_Q2_WestboundNorthbound',
                                         version='any',
                                         description=MultilingualString(
-                                            value='Departures Display for use on  Bravo Bus/Tram Quay 2'
+                                            content=[
+                                                'Departures Display for use on  Bravo Bus/Tram Quay 2',
+                                            ]
                                         ),
                                         display_assignments=DisplayAssignmentsRelStructure(
                                             display_assignment_ref_or_display_assignment=[
                                                 DisplayAssignment(
-                                                    id='mybus:LD002_TramBus_Q2_WestboundNorthbound',
+                                                    id='mybus:LD002_TramBus_Q2_WestboundNorthbound-1',
                                                     version='any',
                                                     name=MultilingualString(
-                                                        value='Assign ScheduledStopPoint 002 (Bravo)  LINE 24 Westbound Departures to Display LD002 '
+                                                        content=[
+                                                            'Assign ScheduledStopPoint 002 (Bravo)  LINE 24 Westbound Departures to Display LD002 ',
+                                                        ]
                                                     ),
-                                                    order=1,
                                                     scheduled_stop_point_ref=ScheduledStopPointRef(
                                                         value='',
                                                         version='any',
@@ -1076,12 +1201,13 @@ obj = PublicationDelivery(
                                                     display_priority=1
                                                 ),
                                                 DisplayAssignment(
-                                                    id='mybus:LD002_TramBus_Q2_WestboundNorthbound',
+                                                    id='mybus:LD002_TramBus_Q2_WestboundNorthbound-2',
                                                     version='any',
                                                     name=MultilingualString(
-                                                        value='Assign ScheduledStopPoint 0032  (Bravo)  LINE 46 Northbound Departures to Display LD002 '
+                                                        content=[
+                                                            'Assign ScheduledStopPoint 0032  (Bravo)  LINE 46 Northbound Departures to Display LD002 ',
+                                                        ]
                                                     ),
-                                                    order=2,
                                                     scheduled_stop_point_ref=ScheduledStopPointRef(
                                                         value='',
                                                         version='any',
@@ -1097,12 +1223,13 @@ obj = PublicationDelivery(
                                                     display_priority=2
                                                 ),
                                                 DisplayAssignment(
-                                                    id='mybus:LD002_TramBus_Q2_WestboundNorthbound',
+                                                    id='mybus:LD002_TramBus_Q2_WestboundNorthbound-3',
                                                     version='any',
                                                     name=MultilingualString(
-                                                        value='Assign ScheduledStopPoint 0032  (Bravo)  LINE 68  Northbound  Departuresto Display LD002 - Arrivals'
+                                                        content=[
+                                                            'Assign ScheduledStopPoint 0032  (Bravo)  LINE 68  Northbound  Departuresto Display LD002 - Arrivals',
+                                                        ]
                                                     ),
-                                                    order=3,
                                                     scheduled_stop_point_ref=ScheduledStopPointRef(
                                                         value='',
                                                         version='any',
@@ -1124,58 +1251,63 @@ obj = PublicationDelivery(
                                         id='mybus:LD010_TicketHall_arrivals',
                                         version='any',
                                         name=MultilingualString(
-                                            value='All Arrivals Display for use in Rail Ticket Hall'
+                                            content=[
+                                                'All Arrivals Display for use in Rail Ticket Hall',
+                                            ]
                                         ),
                                         display_assignments=DisplayAssignmentsRelStructure(
                                             display_assignment_ref_or_display_assignment=[
                                                 DisplayAssignment(
-                                                    id='mybus:LD010_TicketHall_arrivals',
+                                                    id='mybus:LD010_TicketHall_arrivals-1',
                                                     version='any',
                                                     name=MultilingualString(
-                                                        value='Assign ScheduledStopPoint 002 tram arrivals  all routes for Bravo to Display LD010 '
+                                                        content=[
+                                                            'Assign ScheduledStopPoint 002 tram arrivals  all routes for Bravo to Display LD010 ',
+                                                        ]
                                                     ),
-                                                    order=1,
                                                     scheduled_stop_point_ref=ScheduledStopPointRef(
                                                         value='',
                                                         version='any',
                                                         ref='mybus:SSP_002'
                                                     ),
                                                     vehicle_mode=VehicleMode(
-                                                        value=AllModesEnumeration.TRAM
+                                                        value=AllPublicTransportModesEnumeration.TRAM
                                                     ),
                                                     display_priority=1
                                                 ),
                                                 DisplayAssignment(
-                                                    id='mybus:LD010_TicketHall_arrivals',
+                                                    id='mybus:LD010_TicketHall_arrivals-2',
                                                     version='any',
                                                     name=MultilingualString(
-                                                        value='Assign ScheduledStopPoint 032 bus arivals  all  routes for Bravo to Display LD010  '
+                                                        content=[
+                                                            'Assign ScheduledStopPoint 032 bus arivals  all  routes for Bravo to Display LD010  ',
+                                                        ]
                                                     ),
-                                                    order=2,
                                                     scheduled_stop_point_ref=ScheduledStopPointRef(
                                                         value='',
                                                         version='any',
                                                         ref='mybus:SSP_032'
                                                     ),
                                                     vehicle_mode=VehicleMode(
-                                                        value=AllModesEnumeration.BUS
+                                                        value=AllPublicTransportModesEnumeration.BUS
                                                     ),
                                                     display_assignment_type=DisplayAssignmentTypeEnumeration.ARRIVALS
                                                 ),
                                                 DisplayAssignment(
-                                                    id='mybus:LD010_TicketHall_arrivals',
+                                                    id='mybus:LD010_TicketHall_arrivals-3',
                                                     version='any',
                                                     name=MultilingualString(
-                                                        value='Assign ScheduledStopPoint 042 rail  arrivals all routes for Bravo to Display LD010  '
+                                                        content=[
+                                                            'Assign ScheduledStopPoint 042 rail  arrivals all routes for Bravo to Display LD010  ',
+                                                        ]
                                                     ),
-                                                    order=3,
                                                     scheduled_stop_point_ref=ScheduledStopPointRef(
                                                         value='',
                                                         version='any',
                                                         ref='mybus:SSP_032'
                                                     ),
                                                     vehicle_mode=VehicleMode(
-                                                        value=AllModesEnumeration.RAIL
+                                                        value=AllPublicTransportModesEnumeration.RAIL
                                                     ),
                                                     display_assignment_type=DisplayAssignmentTypeEnumeration.ARRIVALS
                                                 ),
@@ -1186,17 +1318,20 @@ obj = PublicationDelivery(
                                         id='mybus:LD011_TicketHall_departures',
                                         version='any',
                                         description=MultilingualString(
-                                            value='Departures Display in Ticket Hall'
+                                            content=[
+                                                'Departures Display in Ticket Hall',
+                                            ]
                                         ),
                                         display_assignments=DisplayAssignmentsRelStructure(
                                             display_assignment_ref_or_display_assignment=[
                                                 DisplayAssignment(
-                                                    id='mybus:LD011_TicketHall_departures',
+                                                    id='mybus:LD011_TicketHall_departures-1',
                                                     version='any',
                                                     name=MultilingualString(
-                                                        value='Assign ScheduledStopPoint 002 tram all routes for Bravo to Display LD011 '
+                                                        content=[
+                                                            'Assign ScheduledStopPoint 002 tram all routes for Bravo to Display LD011 ',
+                                                        ]
                                                     ),
-                                                    order=1,
                                                     scheduled_stop_point_ref=ScheduledStopPointRef(
                                                         value='',
                                                         version='any',
@@ -1205,12 +1340,13 @@ obj = PublicationDelivery(
                                                     display_assignment_type=DisplayAssignmentTypeEnumeration.DEPARTURES
                                                 ),
                                                 DisplayAssignment(
-                                                    id='mybus:LD011_TicketHall_departures',
+                                                    id='mybus:LD011_TicketHall_departures-2',
                                                     version='any',
                                                     name=MultilingualString(
-                                                        value='Assign ScheduledStopPoint 032 bus all routes for Bravo to Display LD011 '
+                                                        content=[
+                                                            'Assign ScheduledStopPoint 032 bus all routes for Bravo to Display LD011 ',
+                                                        ]
                                                     ),
-                                                    order=2,
                                                     scheduled_stop_point_ref=ScheduledStopPointRef(
                                                         value='',
                                                         version='any',
@@ -1219,12 +1355,13 @@ obj = PublicationDelivery(
                                                     display_assignment_type=DisplayAssignmentTypeEnumeration.DEPARTURES
                                                 ),
                                                 DisplayAssignment(
-                                                    id='mybus:LD011_TicketHall_departures',
+                                                    id='mybus:LD011_TicketHall_departures-3',
                                                     version='any',
                                                     name=MultilingualString(
-                                                        value='Assign ScheduledStopPoint 042 rail all routes for Bravo to Display LD011 '
+                                                        content=[
+                                                            'Assign ScheduledStopPoint 042 rail all routes for Bravo to Display LD011 ',
+                                                        ]
                                                     ),
-                                                    order=3,
                                                     scheduled_stop_point_ref=ScheduledStopPointRef(
                                                         value='',
                                                         version='any',
@@ -1239,24 +1376,27 @@ obj = PublicationDelivery(
                                         id='mybus:LD003_Rail_Q1_all',
                                         version='any',
                                         name=MultilingualString(
-                                            value='Arrivals and Departures Display for use on  on rail Platform 3'
+                                            content=[
+                                                'Arrivals and Departures Display for use on  on rail Platform 3',
+                                            ]
                                         ),
                                         display_assignments=DisplayAssignmentsRelStructure(
                                             display_assignment_ref_or_display_assignment=[
                                                 DisplayAssignment(
-                                                    id='mybus:LD003_Rail_Q1_all',
+                                                    id='mybus:LD003_Rail_Q1_all-1',
                                                     version='any',
                                                     name=MultilingualString(
-                                                        value='Assign ScheduledStopPoint 042 rail  all routes for Bravo   '
+                                                        content=[
+                                                            'Assign ScheduledStopPoint 042 rail  all routes for Bravo   ',
+                                                        ]
                                                     ),
-                                                    order=1,
                                                     scheduled_stop_point_ref=ScheduledStopPointRef(
                                                         value='',
                                                         version='any',
                                                         ref='myrail:SSP_042'
                                                     ),
                                                     vehicle_mode=VehicleMode(
-                                                        value=AllModesEnumeration.RAIL
+                                                        value=AllPublicTransportModesEnumeration.RAIL
                                                     ),
                                                     display_assignment_type=DisplayAssignmentTypeEnumeration.ALL
                                                 ),
@@ -1271,7 +1411,9 @@ obj = PublicationDelivery(
                                         id='mybus:pif_SP002B_TramBus_Q1',
                                         version='any',
                                         name=MultilingualString(
-                                            value='Display on Bravo Tram bus    departures  Platform 1 '
+                                            content=[
+                                                'Display on Bravo Tram bus    departures  Platform 1 ',
+                                            ]
                                         ),
                                         logical_display_ref=LogicalDisplayRef(
                                             value='',
@@ -1298,7 +1440,9 @@ obj = PublicationDelivery(
                                         id='mybus:pif_SP002B_TramBus_Q2',
                                         version='any',
                                         name=MultilingualString(
-                                            value='Display on Bravo   Tram bus     departures  Platform 2 '
+                                            content=[
+                                                'Display on Bravo   Tram bus     departures  Platform 2 ',
+                                            ]
                                         ),
                                         logical_display_ref=LogicalDisplayRef(
                                             value='',
@@ -1325,7 +1469,9 @@ obj = PublicationDelivery(
                                         id='mybus:pif_SP002B_TicketHall_arrivals',
                                         version='any',
                                         name=MultilingualString(
-                                            value='Display of all Arrivals all modes in Bravo  Ticket  Hall'
+                                            content=[
+                                                'Display of all Arrivals all modes in Bravo  Ticket  Hall',
+                                            ]
                                         ),
                                         logical_display_ref=LogicalDisplayRef(
                                             value='',
@@ -1352,7 +1498,9 @@ obj = PublicationDelivery(
                                         id='mybus:pif_SP002B_TicketHall_departures',
                                         version='any',
                                         name=MultilingualString(
-                                            value='Display of all Departures all modes  in Bravo  Ticket  Hall'
+                                            content=[
+                                                'Display of all Departures all modes  in Bravo  Ticket  Hall',
+                                            ]
                                         ),
                                         logical_display_ref=LogicalDisplayRef(
                                             value='',
@@ -1379,7 +1527,9 @@ obj = PublicationDelivery(
                                         id='mybus:pif_SP002B_Rail_01',
                                         version='any',
                                         name=MultilingualString(
-                                            value='Display 1 on Bravo Rail Rail Platform 3'
+                                            content=[
+                                                'Display 1 on Bravo Rail Rail Platform 3',
+                                            ]
                                         ),
                                         logical_display_ref=LogicalDisplayRef(
                                             value='',
@@ -1406,7 +1556,9 @@ obj = PublicationDelivery(
                                         id='mybus:pif_SP002B_Rail_02',
                                         version='any',
                                         name=MultilingualString(
-                                            value='Display 2 on Bravo Rail Rail Platform 3'
+                                            content=[
+                                                'Display 2 on Bravo Rail Rail Platform 3',
+                                            ]
                                         ),
                                         logical_display_ref=LogicalDisplayRef(
                                             value='',
@@ -1451,10 +1603,14 @@ obj = PublicationDelivery(
                                         id='mybus:SP001A',
                                         version='any',
                                         name=MultilingualString(
-                                            value='Alpha   Castle'
+                                            content=[
+                                                'Alpha   Castle',
+                                            ]
                                         ),
                                         short_name=MultilingualString(
-                                            value='Alpha Place A '
+                                            content=[
+                                                'Alpha Place A ',
+                                            ]
                                         ),
                                         centroid=SimplePointVersionStructure(
                                             location=LocationStructure2(
@@ -1467,7 +1623,7 @@ obj = PublicationDelivery(
                                                 )
                                             )
                                         ),
-                                        transport_mode=AllVehicleModesOfTransportEnumeration.BUS,
+                                        transport_mode=AllPublicTransportModesEnumeration.BUS,
                                         stop_place_type=StopTypeEnumeration.ONSTREET_TRAM,
                                         quays=QuaysRelStructure(
                                             taxi_stand_ref_or_quay_ref_or_quay=[
@@ -1476,10 +1632,14 @@ obj = PublicationDelivery(
                                                     created=XmlDateTime(2010, 4, 17, 9, 30, 47, 0, 0),
                                                     version='any',
                                                     name=MultilingualString(
-                                                        value='PlaceA'
+                                                        content=[
+                                                            'PlaceA',
+                                                        ]
                                                     ),
                                                     description=MultilingualString(
-                                                        value='Stop A is termiuis serves both directions'
+                                                        content=[
+                                                            'Stop A is termiuis serves both directions',
+                                                        ]
                                                     ),
                                                     centroid=SimplePointVersionStructure(
                                                         location=LocationStructure2(
@@ -1489,9 +1649,13 @@ obj = PublicationDelivery(
                                                     ),
                                                     covered=CoveredEnumeration.INDOORS,
                                                     label=MultilingualString(
-                                                        value='Stop A'
+                                                        content=[
+                                                            'Stop A',
+                                                        ]
                                                     ),
-                                                    public_code='1-3454 ',
+                                                    public_code=PublicCodeStructure(
+                                                        value='1-3454 '
+                                                    ),
                                                     compass_octant=CompassBearing8Enumeration.S,
                                                     quay_type=QuayTypeEnumeration.TRAM_STOP
                                                 ),
@@ -1502,10 +1666,14 @@ obj = PublicationDelivery(
                                         id='mybus:SP002B',
                                         version='any',
                                         name=MultilingualString(
-                                            value='Bravo Road (SW19)'
+                                            content=[
+                                                'Bravo Road (SW19)',
+                                            ]
                                         ),
                                         short_name=MultilingualString(
-                                            value='Bravo'
+                                            content=[
+                                                'Bravo',
+                                            ]
                                         ),
                                         centroid=SimplePointVersionStructure(
                                             location=LocationStructure2(
@@ -1522,7 +1690,9 @@ obj = PublicationDelivery(
                                             id='mybus:RAd_SP002B_01',
                                             version='any',
                                             road_name=MultilingualString(
-                                                value='Bravo Road'
+                                                content=[
+                                                    'Bravo Road',
+                                                ]
                                             )
                                         ),
                                         stop_place_type=StopTypeEnumeration.TRAM_STATION,
@@ -1532,10 +1702,14 @@ obj = PublicationDelivery(
                                                     id='mybus:Q_SP002B_1',
                                                     version='any',
                                                     name=MultilingualString(
-                                                        value='Bravo, Northbound'
+                                                        content=[
+                                                            'Bravo, Northbound',
+                                                        ]
                                                     ),
                                                     description=MultilingualString(
-                                                        value='Stop Ba  is paired with Stop Bb  '
+                                                        content=[
+                                                            'Stop Ba  is paired with Stop Bb  ',
+                                                        ]
                                                     ),
                                                     centroid=SimplePointVersionStructure(
                                                         location=LocationStructure2(
@@ -1545,7 +1719,9 @@ obj = PublicationDelivery(
                                                     ),
                                                     covered=CoveredEnumeration.OUTDOORS,
                                                     label=MultilingualString(
-                                                        value='Stop B1'
+                                                        content=[
+                                                            'Stop B1',
+                                                        ]
                                                     ),
                                                     compass_octant=CompassBearing8Enumeration.S,
                                                     quay_type=QuayTypeEnumeration.TRAM_PLATFORM
@@ -1554,10 +1730,14 @@ obj = PublicationDelivery(
                                                     id='mybus:Q_SP002B_2',
                                                     version='any',
                                                     name=MultilingualString(
-                                                        value='Bravo SOuthbound'
+                                                        content=[
+                                                            'Bravo SOuthbound',
+                                                        ]
                                                     ),
                                                     description=MultilingualString(
-                                                        value='Stop Ba  is paired with Stop Bb  '
+                                                        content=[
+                                                            'Stop Ba  is paired with Stop Bb  ',
+                                                        ]
                                                     ),
                                                     centroid=SimplePointVersionStructure(
                                                         location=LocationStructure2(
@@ -1567,9 +1747,13 @@ obj = PublicationDelivery(
                                                     ),
                                                     covered=CoveredEnumeration.OUTDOORS,
                                                     label=MultilingualString(
-                                                        value='Stop B2'
+                                                        content=[
+                                                            'Stop B2',
+                                                        ]
                                                     ),
-                                                    public_code='1-3457 ',
+                                                    public_code=PublicCodeStructure(
+                                                        value='1-3457 '
+                                                    ),
                                                     compass_octant=CompassBearing8Enumeration.N,
                                                     quay_type=QuayTypeEnumeration.TRAM_PLATFORM
                                                 ),
@@ -1577,7 +1761,9 @@ obj = PublicationDelivery(
                                                     id='mybus:Q_SP002B_3',
                                                     version='any',
                                                     name=MultilingualString(
-                                                        value='Bravo Rail Platform 1'
+                                                        content=[
+                                                            'Bravo Rail Platform 1',
+                                                        ]
                                                     ),
                                                     centroid=SimplePointVersionStructure(
                                                         location=LocationStructure2(
@@ -1587,7 +1773,9 @@ obj = PublicationDelivery(
                                                     ),
                                                     covered=CoveredEnumeration.INDOORS,
                                                     label=MultilingualString(
-                                                        value='Platform 1'
+                                                        content=[
+                                                            'Platform 1',
+                                                        ]
                                                     ),
                                                     compass_octant=CompassBearing8Enumeration.N,
                                                     quay_type=QuayTypeEnumeration.RAIL_PLATFORM
@@ -1600,10 +1788,14 @@ obj = PublicationDelivery(
                                                     id='mybus:as_SP002B_01',
                                                     version='any',
                                                     name=MultilingualString(
-                                                        value='Bravo Ticket Hall '
+                                                        content=[
+                                                            'Bravo Ticket Hall ',
+                                                        ]
                                                     ),
                                                     description=MultilingualString(
-                                                        value='Ticket Hall at Bravo'
+                                                        content=[
+                                                            'Ticket Hall at Bravo',
+                                                        ]
                                                     ),
                                                     covered=CoveredEnumeration.INDOORS,
                                                     access_space_type=AccessSpaceTypeEnumeration.BOOKING_HALL
@@ -1615,10 +1807,14 @@ obj = PublicationDelivery(
                                         id='mybus:SP003C',
                                         version='any',
                                         name=MultilingualString(
-                                            value='Stop Place C'
+                                            content=[
+                                                'Stop Place C',
+                                            ]
                                         ),
                                         short_name=MultilingualString(
-                                            value='Place C'
+                                            content=[
+                                                'Place C',
+                                            ]
                                         ),
                                         centroid=SimplePointVersionStructure(
                                             location=LocationStructure2(
@@ -1635,10 +1831,12 @@ obj = PublicationDelivery(
                                             id='mybus:RAd_SP003C_01',
                                             version='any',
                                             road_name=MultilingualString(
-                                                value='Foo Road'
+                                                content=[
+                                                    'Foo Road',
+                                                ]
                                             )
                                         ),
-                                        transport_mode=AllVehicleModesOfTransportEnumeration.BUS,
+                                        transport_mode=AllPublicTransportModesEnumeration.BUS,
                                         stop_place_type=StopTypeEnumeration.ONSTREET_TRAM,
                                         quays=QuaysRelStructure(
                                             taxi_stand_ref_or_quay_ref_or_quay=[
@@ -1647,10 +1845,14 @@ obj = PublicationDelivery(
                                                     created=XmlDateTime(2010, 4, 17, 9, 30, 47, 0, 0),
                                                     version='any',
                                                     name=MultilingualString(
-                                                        value='Place C'
+                                                        content=[
+                                                            'Place C',
+                                                        ]
                                                     ),
                                                     description=MultilingualString(
-                                                        value='StopCa  is paired with Stop Cb  '
+                                                        content=[
+                                                            'StopCa  is paired with Stop Cb  ',
+                                                        ]
                                                     ),
                                                     centroid=SimplePointVersionStructure(
                                                         location=LocationStructure2(
@@ -1660,9 +1862,13 @@ obj = PublicationDelivery(
                                                     ),
                                                     covered=CoveredEnumeration.OUTDOORS,
                                                     label=MultilingualString(
-                                                        value='Stop Ca'
+                                                        content=[
+                                                            'Stop Ca',
+                                                        ]
                                                     ),
-                                                    public_code='1-3454 ',
+                                                    public_code=PublicCodeStructure(
+                                                        value='1-3454 '
+                                                    ),
                                                     compass_octant=CompassBearing8Enumeration.NE,
                                                     quay_type=QuayTypeEnumeration.TRAM_STOP
                                                 ),
@@ -1671,10 +1877,14 @@ obj = PublicationDelivery(
                                                     created=XmlDateTime(2010, 4, 17, 9, 30, 47, 0, 0),
                                                     version='any',
                                                     name=MultilingualString(
-                                                        value='Place C'
+                                                        content=[
+                                                            'Place C',
+                                                        ]
                                                     ),
                                                     description=MultilingualString(
-                                                        value='Stop Cb  is paired with Stop Ca '
+                                                        content=[
+                                                            'Stop Cb  is paired with Stop Ca ',
+                                                        ]
                                                     ),
                                                     centroid=SimplePointVersionStructure(
                                                         location=LocationStructure2(
@@ -1684,9 +1894,13 @@ obj = PublicationDelivery(
                                                     ),
                                                     covered=CoveredEnumeration.OUTDOORS,
                                                     label=MultilingualString(
-                                                        value='Stop Cb'
+                                                        content=[
+                                                            'Stop Cb',
+                                                        ]
                                                     ),
-                                                    public_code='1-3455 ',
+                                                    public_code=PublicCodeStructure(
+                                                        value='1-3455 '
+                                                    ),
                                                     compass_octant=CompassBearing8Enumeration.SE,
                                                     quay_type=QuayTypeEnumeration.TRAM_STOP
                                                 ),
@@ -1705,22 +1919,28 @@ obj = PublicationDelivery(
                                         id='napt:PassengerInformationEquipmentTypes',
                                         version='any',
                                         name=MultilingualString(
-                                            value='PASSENGER INFORMATION EQUIPMENT  Types'
+                                            content=[
+                                                'PASSENGER INFORMATION EQUIPMENT  Types',
+                                            ]
                                         ),
-                                        values=TypesOfValueStructure(
+                                        values=TypesOfValueRelStructure(
                                             type_of_value_or_type_of_entity=[
                                                 TypeOfPassengerInformationEquipment(
                                                     id='mybus:PlatDisp',
                                                     version='any',
                                                     name=MultilingualString(
-                                                        value='ON Platforom Small display '
+                                                        content=[
+                                                            'ON Platforom Small display ',
+                                                        ]
                                                     )
                                                 ),
                                                 TypeOfPassengerInformationEquipment(
                                                     id='mybus:LargeBoard',
                                                     version='any',
                                                     name=MultilingualString(
-                                                        value='Large Display '
+                                                        content=[
+                                                            'Large Display ',
+                                                        ]
                                                     )
                                                 ),
                                             ]

@@ -17,6 +17,7 @@ from .journey_meeting_ref import JourneyMeetingRef
 from .line_derived_view_structure import LineDerivedViewStructure
 from .line_ref import LineRef
 from .multilingual_string import MultilingualString
+from .normal_dated_vehicle_journey_ref import NormalDatedVehicleJourneyRef
 from .reason_for_meeting_enumeration import ReasonForMeetingEnumeration
 from .scheduled_stop_point_ref_structure import ScheduledStopPointRefStructure
 from .service_journey_ref import ServiceJourneyRef
@@ -126,6 +127,7 @@ class JourneyMeetingDerivedViewStructure(DerivedViewStructure):
     )
     choice: (
         SingleJourneyRef
+        | NormalDatedVehicleJourneyRef
         | DatedVehicleJourneyRef
         | DatedSpecialServiceRef
         | SpecialServiceRef
@@ -143,6 +145,11 @@ class JourneyMeetingDerivedViewStructure(DerivedViewStructure):
                 {
                     "name": "SingleJourneyRef",
                     "type": SingleJourneyRef,
+                    "namespace": "http://www.netex.org.uk/netex",
+                },
+                {
+                    "name": "NormalDatedVehicleJourneyRef",
+                    "type": NormalDatedVehicleJourneyRef,
                     "namespace": "http://www.netex.org.uk/netex",
                 },
                 {

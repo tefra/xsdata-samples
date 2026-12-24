@@ -38,7 +38,9 @@ obj = PublicationDelivery(
     ),
     publication_refresh_interval=XmlDuration("P1M"),
     description=MultilingualString(
-        value='Encoding of calendar example'
+        content=[
+            'Encoding of calendar example',
+        ]
     ),
     data_objects=DataObjectsRelStructure(
         choice=[
@@ -46,7 +48,9 @@ obj = PublicationDelivery(
                 id='ust:Otober2019_Week2',
                 version='any',
                 name=MultilingualString(
-                    value='Calender Example for Netex   GD'
+                    content=[
+                        'Calender Example for Netex   GD',
+                    ]
                 ),
                 codespaces=CodespacesRelStructure(
                     codespace_ref_or_codespace=[
@@ -54,7 +58,11 @@ obj = PublicationDelivery(
                             id='ust',
                             xmlns='ust',
                             xmlns_url='http://www.estp-es.eu/stuff',
-                            description='Day typess'
+                            description=MultilingualString(
+                                content=[
+                                    'Day typess',
+                                ]
+                            )
                         ),
                     ]
                 ),
@@ -71,12 +79,14 @@ obj = PublicationDelivery(
                     to_date=XmlDate(2010, 10, 17)
                 ),
                 day_types=DayTypesInFrameRelStructure(
-                    day_type=[
+                    day_type_dummy=[
                         DayType(
                             id='ust:DT_01',
                             version='any',
                             name=MultilingualString(
-                                value='Monday to Friday'
+                                content=[
+                                    'Monday to Friday',
+                                ]
                             ),
                             properties=PropertiesOfDayRelStructure(
                                 property_of_day=[
@@ -96,7 +106,9 @@ obj = PublicationDelivery(
                             id='ust:DT_02',
                             version='any',
                             name=MultilingualString(
-                                value='Saturday & Sunday'
+                                content=[
+                                    'Saturday & Sunday',
+                                ]
                             ),
                             properties=PropertiesOfDayRelStructure(
                                 property_of_day=[
@@ -113,7 +125,9 @@ obj = PublicationDelivery(
                             id='ust:DT_11',
                             version='any',
                             name=MultilingualString(
-                                value='Monday to Thursday'
+                                content=[
+                                    'Monday to Thursday',
+                                ]
                             ),
                             properties=PropertiesOfDayRelStructure(
                                 property_of_day=[
@@ -132,7 +146,9 @@ obj = PublicationDelivery(
                             id='ust:DT_12',
                             version='any',
                             name=MultilingualString(
-                                value='Friday A'
+                                content=[
+                                    'Friday A',
+                                ]
                             ),
                             properties=PropertiesOfDayRelStructure(
                                 property_of_day=[
@@ -148,7 +164,9 @@ obj = PublicationDelivery(
                             id='ust:DT_13',
                             version='any',
                             name=MultilingualString(
-                                value='Saturday A'
+                                content=[
+                                    'Saturday A',
+                                ]
                             ),
                             properties=PropertiesOfDayRelStructure(
                                 property_of_day=[
@@ -164,7 +182,9 @@ obj = PublicationDelivery(
                             id='ust:DT_14',
                             version='any',
                             name=MultilingualString(
-                                value='Sunday A'
+                                content=[
+                                    'Sunday A',
+                                ]
                             ),
                             properties=PropertiesOfDayRelStructure(
                                 property_of_day=[
@@ -180,7 +200,9 @@ obj = PublicationDelivery(
                             id='ust:DT_21',
                             version='any',
                             name=MultilingualString(
-                                value='Monday to Saturday '
+                                content=[
+                                    'Monday to Saturday ',
+                                ]
                             ),
                             properties=PropertiesOfDayRelStructure(
                                 property_of_day=[
@@ -201,7 +223,9 @@ obj = PublicationDelivery(
                             id='ust:DT_22',
                             version='any',
                             name=MultilingualString(
-                                value='Sunday B'
+                                content=[
+                                    'Sunday B',
+                                ]
                             ),
                             properties=PropertiesOfDayRelStructure(
                                 property_of_day=[
@@ -217,7 +241,9 @@ obj = PublicationDelivery(
                             id='ust:DT_31',
                             version='any',
                             name=MultilingualString(
-                                value='Monday & Tuesday'
+                                content=[
+                                    'Monday & Tuesday',
+                                ]
                             ),
                             properties=PropertiesOfDayRelStructure(
                                 property_of_day=[
@@ -234,7 +260,9 @@ obj = PublicationDelivery(
                             id='ust:DT_32',
                             version='any',
                             name=MultilingualString(
-                                value='Wednesday & Thursday'
+                                content=[
+                                    'Wednesday & Thursday',
+                                ]
                             ),
                             properties=PropertiesOfDayRelStructure(
                                 property_of_day=[
@@ -251,7 +279,9 @@ obj = PublicationDelivery(
                             id='ust:DT_33',
                             version='any',
                             name=MultilingualString(
-                                value='Friday B'
+                                content=[
+                                    'Friday B',
+                                ]
                             ),
                             properties=PropertiesOfDayRelStructure(
                                 property_of_day=[
@@ -272,7 +302,9 @@ obj = PublicationDelivery(
                             version='any',
                             calendar_date=XmlDate(2010, 10, 4),
                             name=MultilingualString(
-                                value='Monday Schoolday'
+                                content=[
+                                    'Monday Schoolday',
+                                ]
                             )
                         ),
                         OperatingDay(
@@ -280,7 +312,9 @@ obj = PublicationDelivery(
                             version='any',
                             calendar_date=XmlDate(2010, 10, 5),
                             name=MultilingualString(
-                                value='Tuesday Schoolday'
+                                content=[
+                                    'Tuesday Schoolday',
+                                ]
                             )
                         ),
                         OperatingDay(
@@ -288,7 +322,9 @@ obj = PublicationDelivery(
                             version='any',
                             calendar_date=XmlDate(2010, 10, 6),
                             name=MultilingualString(
-                                value='Wednesday Schoolday'
+                                content=[
+                                    'Wednesday Schoolday',
+                                ]
                             )
                         ),
                         OperatingDay(
@@ -296,7 +332,9 @@ obj = PublicationDelivery(
                             version='any',
                             calendar_date=XmlDate(2010, 10, 7),
                             name=MultilingualString(
-                                value='Thursday Schoolday'
+                                content=[
+                                    'Thursday Schoolday',
+                                ]
                             )
                         ),
                         OperatingDay(
@@ -304,7 +342,9 @@ obj = PublicationDelivery(
                             version='any',
                             calendar_date=XmlDate(2010, 10, 8),
                             name=MultilingualString(
-                                value='Frida  Schoolday'
+                                content=[
+                                    'Frida  Schoolday',
+                                ]
                             )
                         ),
                         OperatingDay(
@@ -312,7 +352,9 @@ obj = PublicationDelivery(
                             version='any',
                             calendar_date=XmlDate(2010, 10, 9),
                             name=MultilingualString(
-                                value='Saturday'
+                                content=[
+                                    'Saturday',
+                                ]
                             )
                         ),
                         OperatingDay(
@@ -320,7 +362,9 @@ obj = PublicationDelivery(
                             version='any',
                             calendar_date=XmlDate(2010, 10, 10),
                             name=MultilingualString(
-                                value='Sunday'
+                                content=[
+                                    'Sunday',
+                                ]
                             )
                         ),
                         OperatingDay(
@@ -328,7 +372,9 @@ obj = PublicationDelivery(
                             version='any',
                             calendar_date=XmlDate(2010, 10, 11),
                             name=MultilingualString(
-                                value='Monday Non Schoolday'
+                                content=[
+                                    'Monday Non Schoolday',
+                                ]
                             )
                         ),
                         OperatingDay(
@@ -336,7 +382,9 @@ obj = PublicationDelivery(
                             version='any',
                             calendar_date=XmlDate(2010, 10, 12),
                             name=MultilingualString(
-                                value='Tuesday Non  Schoolday'
+                                content=[
+                                    'Tuesday Non  Schoolday',
+                                ]
                             )
                         ),
                         OperatingDay(
@@ -344,7 +392,9 @@ obj = PublicationDelivery(
                             version='any',
                             calendar_date=XmlDate(2010, 10, 13),
                             name=MultilingualString(
-                                value='Wednesday Non  Schoolday'
+                                content=[
+                                    'Wednesday Non  Schoolday',
+                                ]
                             )
                         ),
                         OperatingDay(
@@ -352,7 +402,9 @@ obj = PublicationDelivery(
                             version='any',
                             calendar_date=XmlDate(2010, 10, 14),
                             name=MultilingualString(
-                                value='Thursday Non  Schoolday'
+                                content=[
+                                    'Thursday Non  Schoolday',
+                                ]
                             )
                         ),
                         OperatingDay(
@@ -360,7 +412,9 @@ obj = PublicationDelivery(
                             version='any',
                             calendar_date=XmlDate(2010, 10, 15),
                             name=MultilingualString(
-                                value='Friday Non  Schoolday'
+                                content=[
+                                    'Friday Non  Schoolday',
+                                ]
                             )
                         ),
                         OperatingDay(
@@ -368,7 +422,9 @@ obj = PublicationDelivery(
                             version='any',
                             calendar_date=XmlDate(2010, 10, 16),
                             name=MultilingualString(
-                                value='Saturday'
+                                content=[
+                                    'Saturday',
+                                ]
                             )
                         ),
                         OperatingDay(
@@ -376,7 +432,9 @@ obj = PublicationDelivery(
                             version='any',
                             calendar_date=XmlDate(2010, 10, 17),
                             name=MultilingualString(
-                                value='Sunday'
+                                content=[
+                                    'Sunday',
+                                ]
                             )
                         ),
                     ]

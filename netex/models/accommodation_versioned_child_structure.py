@@ -12,6 +12,9 @@ from .gender_limitation import GenderLimitation
 from .multilingual_string import MultilingualString
 from .nuisance_facility_list import NuisanceFacilityList
 from .passenger_comms_facility_list import PassengerCommsFacilityList
+from .restricted_service_facility_set_ref import (
+    RestrictedServiceFacilitySetRef,
+)
 from .sanitary_facility_enumeration import SanitaryFacilityEnumeration
 from .service_facility_set_ref import ServiceFacilitySetRef
 
@@ -31,12 +34,24 @@ class AccommodationVersionedChildStructure(VersionedChildStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    service_facility_set_ref: ServiceFacilitySetRef | None = field(
+    service_facility_set_ref: (
+        RestrictedServiceFacilitySetRef | ServiceFacilitySetRef | None
+    ) = field(
         default=None,
         metadata={
-            "name": "ServiceFacilitySetRef",
-            "type": "Element",
-            "namespace": "http://www.netex.org.uk/netex",
+            "type": "Elements",
+            "choices": (
+                {
+                    "name": "RestrictedServiceFacilitySetRef",
+                    "type": RestrictedServiceFacilitySetRef,
+                    "namespace": "http://www.netex.org.uk/netex",
+                },
+                {
+                    "name": "ServiceFacilitySetRef",
+                    "type": ServiceFacilitySetRef,
+                    "namespace": "http://www.netex.org.uk/netex",
+                },
+            ),
         },
     )
     fare_class: FareClass | None = field(

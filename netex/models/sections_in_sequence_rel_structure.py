@@ -5,6 +5,7 @@ from dataclasses import dataclass, field
 from decimal import Decimal
 
 from .authority_ref import AuthorityRef
+from .booking_arrangements_rel_structure import BookingArrangementsRelStructure
 from .common_section_point_members_rel_structure import (
     CommonSectionPointMembersRelStructure,
 )
@@ -13,7 +14,7 @@ from .dead_run_journey_pattern_ref import DeadRunJourneyPatternRef
 from .destination_display_ref import DestinationDisplayRef
 from .destination_display_view import DestinationDisplayView
 from .direction_ref import DirectionRef
-from .direction_type_enumeration import DirectionTypeEnumeration
+from .direction_type import DirectionType
 from .direction_view import DirectionView
 from .entity_in_version_structure import DataManagedObjectStructure
 from .fare_point_in_pattern_ref_structure import FarePointInPatternRefStructure
@@ -45,6 +46,7 @@ from .links_in_journey_pattern_rel_structure import (
 )
 from .links_on_section_rel_structure import LinksOnSectionRelStructure
 from .multilingual_string import MultilingualString
+from .name_of_class import NameOfClass
 from .notice_assignments_rel_structure import NoticeAssignmentsRelStructure
 from .operational_context_ref import OperationalContextRef
 from .operator_ref import OperatorRef
@@ -183,7 +185,7 @@ class JourneyPatternVersionStructure(LinkSequenceVersionStructure):
             ),
         },
     )
-    direction_type: DirectionTypeEnumeration | None = field(
+    direction_type: DirectionType | None = field(
         default=None,
         metadata={
             "name": "DirectionType",
@@ -251,6 +253,14 @@ class JourneyPatternVersionStructure(LinkSequenceVersionStructure):
         default=None,
         metadata={
             "name": "TimingPatternRef",
+            "type": "Element",
+            "namespace": "http://www.netex.org.uk/netex",
+        },
+    )
+    booking_arrangements: BookingArrangementsRelStructure | None = field(
+        default=None,
+        metadata={
+            "name": "bookingArrangements",
             "type": "Element",
             "namespace": "http://www.netex.org.uk/netex",
         },
@@ -332,7 +342,7 @@ class SectionVersionStructure(LinkSequenceVersionStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    name_of_link_class: str | None = field(
+    name_of_link_class: NameOfClass | None = field(
         default=None,
         metadata={
             "name": "nameOfLinkClass",
@@ -397,6 +407,12 @@ class GeneralSectionVersionStructure(SectionVersionStructure):
 class JourneyPattern(JourneyPatternVersionStructure):
     class Meta:
         namespace = "http://www.netex.org.uk/netex"
+
+    id: str = field(
+        metadata={
+            "type": "Attribute",
+        }
+    )
 
 
 @dataclass(kw_only=True)
@@ -500,6 +516,12 @@ class CommonSection(CommonSectionVersionStructure):
     class Meta:
         namespace = "http://www.netex.org.uk/netex"
 
+    id: str = field(
+        metadata={
+            "type": "Attribute",
+        }
+    )
+
 
 @dataclass(kw_only=True)
 class FareSectionVersionStructure(GeneralSectionVersionStructure):
@@ -569,17 +591,35 @@ class GeneralSection(GeneralSectionVersionStructure):
     class Meta:
         namespace = "http://www.netex.org.uk/netex"
 
+    id: str = field(
+        metadata={
+            "type": "Attribute",
+        }
+    )
+
 
 @dataclass(kw_only=True)
 class LineSection(LineSectionVersionStructure):
     class Meta:
         namespace = "http://www.netex.org.uk/netex"
 
+    id: str = field(
+        metadata={
+            "type": "Attribute",
+        }
+    )
+
 
 @dataclass(kw_only=True)
 class FareSection(FareSectionVersionStructure):
     class Meta:
         namespace = "http://www.netex.org.uk/netex"
+
+    id: str = field(
+        metadata={
+            "type": "Attribute",
+        }
+    )
 
 
 @dataclass(kw_only=True)
@@ -589,7 +629,7 @@ class SectionInSequenceVersionedChildStructure(
     class Meta:
         name = "SectionInSequence_VersionedChildStructure"
 
-    section_ref_or_general_section_ref_or_section: (
+    section_ref_or_general_section_ref_or_section_dummy: (
         ParentCommonSectionRef
         | CommonSectionRef
         | LineSectionRef

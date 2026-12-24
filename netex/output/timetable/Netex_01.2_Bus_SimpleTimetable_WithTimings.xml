@@ -451,13 +451,13 @@ The Calendar is shown coded as
           <timingLinks>
             <TimingLink id="mybus:SSP_001_to_SSP_077" version="any">
               <Name>Overall timing Alpha  to  Charley reen</Name>
-              <FromPointRef version="any" ref="mybus:SSP_001" xsi:type="ScheduledStopPointRefStructure"/>
-              <ToPointRef version="any" ref="mybus:SSP_077" xsi:type="ScheduledStopPointRefStructure"/>
+              <FromPointRef nameOfRefClass="ScheduledStopPoint" version="any" ref="mybus:SSP_001"/>
+              <ToPointRef nameOfRefClass="ScheduledStopPoint" version="any" ref="mybus:SSP_077"/>
             </TimingLink>
             <TimingLink id="mybus:SSP_001_to_SSP_001_t1" version="any">
               <Name>After Alpha   t1</Name>
-              <FromPointRef version="any" ref="mybus:SSP_001" xsi:type="ScheduledStopPointRefStructure"/>
-              <ToPointRef version="any" ref="mybus:SSP_001_t1"/>
+              <FromPointRef nameOfRefClass="ScheduledStopPoint" version="any" ref="mybus:SSP_001"/>
+              <ToPointRef nameOfRefClass="ScheduledStopPoint" version="any" ref="mybus:SSP_001_t1"/>
             </TimingLink>
             <TimingLink id="mybus:SSP_001_t1_to_SSP_001_t2" version="any">
               <Name>After Alpha   t1 to After Alpha  t2</Name>
@@ -467,17 +467,17 @@ The Calendar is shown coded as
             <TimingLink id="mybus:SSP_001_t2_to_SSP_002" version="any">
               <Name>After Alpha  t2 to Bravo</Name>
               <FromPointRef version="any" ref="mybus:SSP_001_t2"/>
-              <ToPointRef version="any" ref="mybus:SSP_002" xsi:type="ScheduledStopPointRefStructure"/>
+              <ToPointRef nameOfRefClass="ScheduledStopPoint" version="any" ref="mybus:SSP_002"/>
             </TimingLink>
             <TimingLink id="mybus:SSP_002_to_SSP_002_t3" version="any">
               <Name>Bravo to After Bravo t1</Name>
-              <FromPointRef version="any" ref="mybus:SSP_002" xsi:type="ScheduledStopPointRefStructure"/>
+              <FromPointRef nameOfRefClass="ScheduledStopPoint" version="any" ref="mybus:SSP_002"/>
               <ToPointRef version="any" ref="mybus:SSP_002_t3"/>
             </TimingLink>
             <TimingLink id="mybus:SSP_002_t3_to_SSP_077" version="any">
               <Name>After Bravo t1 to Charley</Name>
               <FromPointRef version="any" ref="mybus:SSP_002_t3"/>
-              <ToPointRef version="any" ref="mybus:SSP_077" xsi:type="ScheduledStopPointRefStructure"/>
+              <ToPointRef nameOfRefClass="ScheduledStopPoint" version="any" ref="mybus:SSP_077"/>
             </TimingLink>
           </timingLinks>
           <timingPatterns>
@@ -487,7 +487,7 @@ The Calendar is shown coded as
               <DirectionType>outbound</DirectionType>
               <pointsInSequence>
                 <TimingPointInJourneyPattern id="hde:tpijp_24o_01" version="any" order="1">
-                  <TimingPointRef version="any" ref="mybus:SSP_001" xsi:type="ScheduledStopPointRefStructure"/>
+                  <TimingPointRef nameOfRefClass="ScheduledStopPoint" version="any" ref="mybus:SSP_001"/>
                   <OnwardTimingLinkRef version="any" ref="mybus:SSP_001_to_SSP_001_t1"/>
                 </TimingPointInJourneyPattern>
                 <TimingPointInJourneyPattern id="hde:tpijp_24o_02" version="any" order="2">
@@ -689,12 +689,14 @@ The Calendar is shown coded as
               <journeyAccountings>
                 <JourneyAccounting id="mytim:ac02" version="any" order="1">
                   <AuthorityRef ref="txc:xshire" versionRef="EXTERNAL"/>
+                  <SupplyContractRef version="1.0" ref="acs:bus_services"/>
                   <AccountingType>subsidy</AccountingType>
                   <Partial>false</Partial>
                   <Distance>20</Distance>
                 </JourneyAccounting>
                 <JourneyAccounting id="mytim:ac03" version="any" order="2">
                   <AuthorityRef ref="txc:xshire" versionRef="EXTERNAL"/>
+                  <SupplyContractRef version="1.0" ref="acs:bus_services"/>
                   <AccountingType>contract</AccountingType>
                   <Partial>false</Partial>
                   <Distance>20</Distance>
@@ -715,7 +717,7 @@ The Calendar is shown coded as
               </dayTypes>
               <ServicePatternRef version="any" ref="hde:svp_24o"/>
               <TimeDemandTypeRef version="any" ref="mybus:tdt_01"/>
-              <BlockRef ref="mybus:BLK_24o5">EXTERNAL</BlockRef>
+              <BlockRef ref="mybus:BLK_24o5" versionRef="EXTERNAL"/>
               <LineRef version="any" ref="mybus:LN_24"/>
               <JourneyPatternView>
                 <RouteRef version="any" ref="mybus:RT_24o"/>
@@ -808,7 +810,7 @@ The Calendar is shown coded as
               </dayTypes>
               <ServicePatternRef version="any" ref="hde:svp_24o"/>
               <TimeDemandTypeRef version="any" ref="mybus:tdt_01"/>
-              <BlockRef ref="mybus:BLK_24o8">EXTERNAL</BlockRef>
+              <BlockRef ref="mybus:BLK_24o8" versionRef="EXTERNAL"/>
               <LineRef version="any" ref="mybus:LN_24"/>
               <JourneyPatternView>
                 <RouteRef version="any" ref="mybus:RT_24o"/>
@@ -902,7 +904,7 @@ The Calendar is shown coded as
           </vehicleJourneys>
           <serviceFacilitySets>
             <ServiceFacilitySet id="hde:sfs_24o_01" version="any">
-              <ProvidedByRef ref="xyz:4567">EXTERNAL</ProvidedByRef>
+              <ProvidedByRef ref="xyz:4567" versionRef="EXTERNAL"/>
               <AssistanceFacilityList>boardingAssistance conductor wheelchairAssistance</AssistanceFacilityList>
               <FareClasses>standardClass</FareClasses>
               <MobilityFacilityList>stepFreeAccess suitableForWheelchairs</MobilityFacilityList>
@@ -1209,6 +1211,16 @@ The Calendar is shown coded as
           <FrameDefaults>
             <DefaultCodespaceRef ref="acs"/>
           </FrameDefaults>
+          <contracts>
+            <Contract id="acs:bus_services" version="1.0">
+              <contractees>
+                <AuthorityRef version="1.0" ref="acs:Transport_Sigma"/>
+              </contractees>
+              <contractors>
+                <OrganisationRef version="1.0" ref="acs:ACS"/>
+              </contractors>
+            </Contract>
+          </contracts>
           <organisations>
             <Operator id="acs:ACS" version="1.0">
               <Name>Autocars superbe</Name>
@@ -1219,7 +1231,12 @@ The Calendar is shown coded as
                 <Phone>+33-1-675-9876</Phone>
                 <Url>http://autocarssuperbe.fr</Url>
               </ContactDetails>
+              <OrganisationType>operator</OrganisationType>
             </Operator>
+            <Authority id="acs:Transport_Sigma" version="1.0">
+              <Name>Sigma transport authority</Name>
+              <OrganisationType>authority</OrganisationType>
+            </Authority>
           </organisations>
         </ResourceFrame>
       </frames>

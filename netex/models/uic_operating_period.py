@@ -29,3 +29,8 @@ class UicOperatingPeriod(UicOperatingPeriodVersionStructure):
             "type": "Ignore",
         },
     )
+    id: str = field(
+        metadata={
+            "type": "Attribute",
+        }
+    )

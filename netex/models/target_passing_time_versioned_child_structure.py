@@ -28,7 +28,7 @@ class TargetPassingTimeVersionedChildStructure(
         | TargetPassingTimeVersionedChildStructure.DepartureDayOffset
         | XmlDuration
         | TargetPassingTimeVersionedChildStructure.AimedNonstopPassingTime
-        | TargetPassingTimeVersionedChildStructure.PassingDayOffset
+        | TargetPassingTimeVersionedChildStructure.PassingTimeDayOffset
     ] = field(
         default_factory=list,
         metadata={
@@ -75,9 +75,9 @@ class TargetPassingTimeVersionedChildStructure(
                     "namespace": "http://www.netex.org.uk/netex",
                 },
                 {
-                    "name": "PassingDayOffset",
+                    "name": "PassingTimeDayOffset",
                     "type": ForwardRef(
-                        "TargetPassingTimeVersionedChildStructure.PassingDayOffset"
+                        "TargetPassingTimeVersionedChildStructure.PassingTimeDayOffset"
                     ),
                     "namespace": "http://www.netex.org.uk/netex",
                 },
@@ -115,5 +115,5 @@ class TargetPassingTimeVersionedChildStructure(
         value: XmlTime = field()
 
     @dataclass(kw_only=True)
-    class PassingDayOffset:
+    class PassingTimeDayOffset:
         value: int = field()

@@ -118,3 +118,9 @@ class ViaVersionedChildStructure(VersionedChildStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
+    order: int | None = field(
+        default=None,
+        metadata={
+            "type": "Attribute",
+        },
+    )

@@ -1,6 +1,6 @@
 from __future__ import annotations
 
-from dataclasses import dataclass
+from dataclasses import dataclass, field
 
 from .responsibility_role_assignment_versioned_child_structure import (
     ResponsibilityRoleAssignmentVersionedChildStructure,
@@ -15,3 +15,9 @@ class ResponsibilityRoleAssignment(
 ):
     class Meta:
         namespace = "http://www.netex.org.uk/netex"
+
+    id: str = field(
+        metadata={
+            "type": "Attribute",
+        }
+    )

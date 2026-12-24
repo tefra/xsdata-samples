@@ -18,7 +18,7 @@ class CustomerEligibilitiesRelStructure(ContainmentAggregationStructure):
     class Meta:
         name = "customerEligibilities_RelStructure"
 
-    customer_eligibility: Sequence[
+    customer_eligibility_dummy: Sequence[
         ResidentialQualificationEligibility
         | CommercialProfileEligibility
         | UserProfileEligibility

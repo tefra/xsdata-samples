@@ -6,6 +6,9 @@ from decimal import Decimal
 from .actual_vehicle_equipment_version_structure import (
     ActualVehicleEquipmentVersionStructure,
 )
+from .type_of_wheelchair_refs_rel_structure import (
+    TypeOfWheelchairRefsRelStructure,
+)
 
 __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
@@ -69,6 +72,14 @@ class WheelchairVehicleEquipmentVersionStructure(
         default=None,
         metadata={
             "name": "CompanionSeat",
+            "type": "Element",
+            "namespace": "http://www.netex.org.uk/netex",
+        },
+    )
+    suitable_for: TypeOfWheelchairRefsRelStructure | None = field(
+        default=None,
+        metadata={
+            "name": "suitableFor",
             "type": "Element",
             "namespace": "http://www.netex.org.uk/netex",
         },

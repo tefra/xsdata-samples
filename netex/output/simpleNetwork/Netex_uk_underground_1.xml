@@ -90,10 +90,10 @@
             <ValueSet id="napt:Stop_types" version="any">
               <Name>UK NaPTAN Stop Types</Name>
               <values>
-                <TypeOfPoint id="napt:Type_of_point@TMU" version="any">
-                  <Name>Tram or Metro  stop</Name>
+                <TypeOfPoint id="napt:Type_of_point@TMU" version="any" nameOfClassifiedEntityClass="ScheduledStopPoint">
+                  <Name>Tram or Metro stop</Name>
                 </TypeOfPoint>
-                <TypeOfPoint id="napt:Type_of_point@RSE" version="any">
+                <TypeOfPoint id="napt:Type_of_point@RSE" version="any" nameOfClassifiedEntityClass="ScheduledStopPoint">
                   <Name>Rail Station Entrance</Name>
                 </TypeOfPoint>
               </values>
@@ -199,11 +199,13 @@
           </directions>
           <lines>
             <Line id="lul:BAK" created="2011-01-17T09:30:47Z" changed="2011-02-08T09:30:47Z" version="002">
+              <privateCodes>
+                <PrivateCode>B</PrivateCode>
+              </privateCodes>
               <Name>Bakerloo Line</Name>
               <ShortName>BaKerloo</ShortName>
               <TransportMode>metro</TransportMode>
               <PublicCode>BAK</PublicCode>
-              <PrivateCode>B</PrivateCode>
               <Presentation>
                 <ColourName>brown</ColourName>
               </Presentation>
@@ -223,11 +225,13 @@
               </allowedDirections>
             </Line>
             <Line id="lul:CEN" created="2011-01-17T09:30:47Z" changed="2011-02-08T09:30:47Z" version="002">
+              <privateCodes>
+                <PrivateCode>C</PrivateCode>
+              </privateCodes>
               <Name>CEN tral Line</Name>
               <ShortName>CEN tral </ShortName>
               <TransportMode>metro</TransportMode>
               <PublicCode>CEN</PublicCode>
-              <PrivateCode>C</PrivateCode>
               <Presentation>
                 <ColourName>red</ColourName>
               </Presentation>
@@ -241,11 +245,13 @@
               </allowedDirections>
             </Line>
             <Line id="lul:CIR" created="2011-01-17T09:30:47Z" changed="2011-02-08T09:30:47Z" version="002">
+              <privateCodes>
+                <PrivateCode>R</PrivateCode>
+              </privateCodes>
               <Name>Circle Line</Name>
               <ShortName>Circle</ShortName>
               <TransportMode>metro</TransportMode>
               <PublicCode>CIR</PublicCode>
-              <PrivateCode>R</PrivateCode>
               <Presentation>
                 <ColourName>yellow</ColourName>
               </Presentation>
@@ -259,11 +265,13 @@
               </allowedDirections>
             </Line>
             <Line id="lul:TRM" created="2011-01-17T09:30:47Z" changed="2011-02-08T09:30:47Z" version="002">
+              <privateCodes>
+                <PrivateCode>T</PrivateCode>
+              </privateCodes>
               <Name>Croydon DLR</Name>
               <ShortName>DLR </ShortName>
               <TransportMode>tram</TransportMode>
               <PublicCode>TRM</PublicCode>
-              <PrivateCode>T</PrivateCode>
               <Presentation>
                 <ColourName>green</ColourName>
               </Presentation>
@@ -283,11 +291,13 @@
               </allowedDirections>
             </Line>
             <Line id="lul:DIS" created="2011-01-17T09:30:47Z" changed="2011-02-08T09:30:47Z" version="002">
+              <privateCodes>
+                <PrivateCode>D</PrivateCode>
+              </privateCodes>
               <Name>District Line</Name>
               <ShortName>District </ShortName>
               <TransportMode>metro</TransportMode>
               <PublicCode>DIS</PublicCode>
-              <PrivateCode>D</PrivateCode>
               <Presentation>
                 <ColourName>green</ColourName>
               </Presentation>
@@ -301,11 +311,13 @@
               </allowedDirections>
             </Line>
             <Line id="lul:JUB" created="2011-01-17T09:30:47Z" changed="2011-02-08T09:30:47Z" version="002">
+              <privateCodes>
+                <PrivateCode>J</PrivateCode>
+              </privateCodes>
               <Name>Jubilee Line</Name>
               <ShortName>Jubilee </ShortName>
               <TransportMode>metro</TransportMode>
               <PublicCode>JUB</PublicCode>
-              <PrivateCode>J</PrivateCode>
               <Presentation>
                 <ColourName>silver</ColourName>
               </Presentation>
@@ -325,11 +337,13 @@
               </allowedDirections>
             </Line>
             <Line id="lul:DLR" created="2011-01-17T09:30:47Z" changed="2011-02-08T09:30:47Z" version="002">
+              <privateCodes>
+                <PrivateCode>L</PrivateCode>
+              </privateCodes>
               <Name>Docklands light railway</Name>
               <ShortName>DLR</ShortName>
               <TransportMode>metro</TransportMode>
               <PublicCode>DLR</PublicCode>
-              <PrivateCode>L</PrivateCode>
               <Presentation>
                 <ColourName>lightGreen</ColourName>
               </Presentation>
@@ -349,11 +363,13 @@
               </allowedDirections>
             </Line>
             <Line id="lul:HAM" created="2011-01-17T09:30:47Z" changed="2011-02-08T09:30:47Z" version="002">
+              <privateCodes>
+                <PrivateCode>H</PrivateCode>
+              </privateCodes>
               <Name>Hammersmith  &amp;  City Line</Name>
               <ShortName>Hammersmith  &amp; City</ShortName>
               <TransportMode>metro</TransportMode>
               <PublicCode>HAM</PublicCode>
-              <PrivateCode>H</PrivateCode>
               <Presentation>
                 <ColourName>pink</ColourName>
               </Presentation>
@@ -367,11 +383,13 @@
               </allowedDirections>
             </Line>
             <Line id="lul:MET" created="2011-01-17T09:30:47Z" changed="2011-02-08T09:30:47Z" version="002">
+              <privateCodes>
+                <PrivateCode>M</PrivateCode>
+              </privateCodes>
               <Name>Metropolitan Line</Name>
               <ShortName>Metropolitan </ShortName>
               <TransportMode>metro</TransportMode>
               <PublicCode>MET</PublicCode>
-              <PrivateCode>M</PrivateCode>
               <Presentation>
                 <ColourName>maroon</ColourName>
               </Presentation>
@@ -391,11 +409,13 @@
               </allowedDirections>
             </Line>
             <Line id="lul:NTN" created="2011-01-17T09:30:47Z" changed="2011-02-08T09:30:47Z" version="002">
+              <privateCodes>
+                <PrivateCode>N</PrivateCode>
+              </privateCodes>
               <Name>Northern Line</Name>
               <ShortName>Northern</ShortName>
               <TransportMode>metro</TransportMode>
               <PublicCode>NTN</PublicCode>
-              <PrivateCode>N</PrivateCode>
               <Presentation>
                 <ColourName>black</ColourName>
               </Presentation>
@@ -409,11 +429,13 @@
               </allowedDirections>
             </Line>
             <Line id="lul:OVR" created="2011-01-17T09:30:47Z" changed="2011-02-08T09:30:47Z" version="002">
+              <privateCodes>
+                <PrivateCode>O</PrivateCode>
+              </privateCodes>
               <Name>London Overground</Name>
               <ShortName>Overground </ShortName>
               <TransportMode>rail</TransportMode>
               <PublicCode>OVR</PublicCode>
-              <PrivateCode>O</PrivateCode>
               <Presentation>
                 <ColourName>orange</ColourName>
               </Presentation>
@@ -427,11 +449,13 @@
               </allowedDirections>
             </Line>
             <Line id="lul:PIC" created="2011-01-17T09:30:47Z" changed="2011-02-08T09:30:47Z" version="002">
+              <privateCodes>
+                <PrivateCode>P</PrivateCode>
+              </privateCodes>
               <Name>Piccadilly Line</Name>
               <ShortName>Piccadilly</ShortName>
               <TransportMode>metro</TransportMode>
               <PublicCode>PIC</PublicCode>
-              <PrivateCode>P</PrivateCode>
               <Presentation>
                 <ColourName>darkblue</ColourName>
               </Presentation>
@@ -445,11 +469,13 @@
               </allowedDirections>
             </Line>
             <Line id="lul:VIC" created="2011-01-17T09:30:47Z" changed="2011-02-08T09:30:47Z" version="002">
+              <privateCodes>
+                <PrivateCode>V</PrivateCode>
+              </privateCodes>
               <Name>VictoriaLine</Name>
               <ShortName>Victoria</ShortName>
               <TransportMode>metro</TransportMode>
               <PublicCode>VIC</PublicCode>
-              <PrivateCode>V</PrivateCode>
               <Presentation>
                 <ColourName>lightblue</ColourName>
               </Presentation>
@@ -463,11 +489,13 @@
               </allowedDirections>
             </Line>
             <Line id="lul:WAC" created="2011-01-17T09:30:47Z" changed="2011-02-08T09:30:47Z" version="002">
+              <privateCodes>
+                <PrivateCode>W</PrivateCode>
+              </privateCodes>
               <Name>Waterloo &amp; City Line</Name>
               <ShortName>Waterloo &amp; City </ShortName>
               <TransportMode>metro</TransportMode>
               <PublicCode>WAC</PublicCode>
-              <PrivateCode>W</PrivateCode>
               <Presentation>
                 <ColourName>turquoise</ColourName>
               </Presentation>
@@ -13332,100 +13360,100 @@
               <sections>
                 <LineSection id="lul:RS_01NTN_H_1" version="any">
                   <pointsOnSection>
-                    <PointOnLineSection id="lul:RL_RS_01NTN_H_1_0">
+                    <PointOnLineSection id="lul:RL_RS_01NTN_H_1_0" version="any">
                       <ScheduledStopPointRef ref="naptStop:9400ZZLUMDN2"/>
                     </PointOnLineSection>
-                    <PointOnLineSection id="lul:RL_RS_01NTN_H_1_1">
+                    <PointOnLineSection id="lul:RL_RS_01NTN_H_1_1" version="any">
                       <ScheduledStopPointRef ref="naptStop:9400ZZLUSWN1"/>
                     </PointOnLineSection>
-                    <PointOnLineSection id="lul:RL_RS_01NTN_H_1_2">
+                    <PointOnLineSection id="lul:RL_RS_01NTN_H_1_2" version="any">
                       <ScheduledStopPointRef ref="naptStop:9400ZZLUCSD1"/>
                     </PointOnLineSection>
-                    <PointOnLineSection id="lul:RL_RS_01NTN_H_1_3">
+                    <PointOnLineSection id="lul:RL_RS_01NTN_H_1_3" version="any">
                       <ScheduledStopPointRef ref="naptStop:9400ZZLUTBY1"/>
                     </PointOnLineSection>
-                    <PointOnLineSection id="lul:RL_RS_01NTN_H_1_4">
+                    <PointOnLineSection id="lul:RL_RS_01NTN_H_1_4" version="any">
                       <ScheduledStopPointRef ref="naptStop:9400ZZLUTBC1"/>
                     </PointOnLineSection>
-                    <PointOnLineSection id="lul:RL_RS_01NTN_H_1_5">
+                    <PointOnLineSection id="lul:RL_RS_01NTN_H_1_5" version="any">
                       <ScheduledStopPointRef ref="naptStop:9400ZZLUBLM1"/>
                     </PointOnLineSection>
-                    <PointOnLineSection id="lul:RL_RS_01NTN_H_1_6">
+                    <PointOnLineSection id="lul:RL_RS_01NTN_H_1_6" version="any">
                       <ScheduledStopPointRef ref="naptStop:9400ZZLUCPS1"/>
                     </PointOnLineSection>
-                    <PointOnLineSection id="lul:RL_RS_01NTN_H_1_7">
+                    <PointOnLineSection id="lul:RL_RS_01NTN_H_1_7" version="any">
                       <ScheduledStopPointRef ref="naptStop:9400ZZLUCPC1"/>
                     </PointOnLineSection>
-                    <PointOnLineSection id="lul:RL_RS_01NTN_H_1_8">
+                    <PointOnLineSection id="lul:RL_RS_01NTN_H_1_8" version="any">
                       <ScheduledStopPointRef ref="naptStop:9400ZZLUCPN1"/>
                     </PointOnLineSection>
-                    <PointOnLineSection id="lul:RL_RS_01NTN_H_1_9">
+                    <PointOnLineSection id="lul:RL_RS_01NTN_H_1_9" version="any">
                       <ScheduledStopPointRef ref="naptStop:9400ZZLUSKW1"/>
                     </PointOnLineSection>
-                    <PointOnLineSection id="lul:RL_RS_01NTN_H_1_10">
+                    <PointOnLineSection id="lul:RL_RS_01NTN_H_1_10" version="any">
                       <ScheduledStopPointRef ref="naptStop:9400ZZLUOVL1"/>
                     </PointOnLineSection>
-                    <PointOnLineSection id="lul:RL_RS_01NTN_H_1_11">
+                    <PointOnLineSection id="lul:RL_RS_01NTN_H_1_11" version="any">
                       <ScheduledStopPointRef ref="naptStop:9400ZZLUKNG1"/>
                     </PointOnLineSection>
-                    <PointOnLineSection id="lul:RL_RS_01NTN_H_1_12">
+                    <PointOnLineSection id="lul:RL_RS_01NTN_H_1_12" version="any">
                       <ScheduledStopPointRef ref="naptStop:9400ZZLUWLO3"/>
                     </PointOnLineSection>
                     <PointOnLineSection id="lul:RL_RS_01NTN_H_1_13">
                       <ScheduledStopPointRef ref="naptStop:9400ZZLUEMB5"/>
                     </PointOnLineSection>
-                    <PointOnLineSection id="lul:RL_RS_01NTN_H_1_14">
+                    <PointOnLineSection id="lul:RL_RS_01NTN_H_1_14" version="any">
                       <ScheduledStopPointRef ref="naptStop:9400ZZLUCHX4"/>
                     </PointOnLineSection>
-                    <PointOnLineSection id="lul:RL_RS_01NTN_H_1_15">
+                    <PointOnLineSection id="lul:RL_RS_01NTN_H_1_15" version="any">
                       <ScheduledStopPointRef ref="naptStop:9400ZZLULSQ1"/>
                     </PointOnLineSection>
-                    <PointOnLineSection id="lul:RL_RS_01NTN_H_1_16">
+                    <PointOnLineSection id="lul:RL_RS_01NTN_H_1_16" version="any">
                       <ScheduledStopPointRef ref="naptStop:9400ZZLUTCR2"/>
                     </PointOnLineSection>
-                    <PointOnLineSection id="lul:RL_RS_01NTN_H_1_17">
+                    <PointOnLineSection id="lul:RL_RS_01NTN_H_1_17" version="any">
                       <ScheduledStopPointRef ref="naptStop:9400ZZLUGDG1"/>
                     </PointOnLineSection>
-                    <PointOnLineSection id="lul:RL_RS_01NTN_H_1_18">
+                    <PointOnLineSection id="lul:RL_RS_01NTN_H_1_18" version="any">
                       <ScheduledStopPointRef ref="naptStop:9400ZZLUWRR1"/>
                     </PointOnLineSection>
-                    <PointOnLineSection id="lul:RL_RS_01NTN_H_1_19">
+                    <PointOnLineSection id="lul:RL_RS_01NTN_H_1_19" version="any">
                       <ScheduledStopPointRef ref="naptStop:9400ZZLUEUS4"/>
                     </PointOnLineSection>
-                    <PointOnLineSection id="lul:RL_RS_01NTN_H_1_20">
+                    <PointOnLineSection id="lul:RL_RS_01NTN_H_1_20" version="any">
                       <ScheduledStopPointRef ref="naptStop:9400ZZLUMTC1"/>
                     </PointOnLineSection>
-                    <PointOnLineSection id="lul:RL_RS_01NTN_H_1_21">
+                    <PointOnLineSection id="lul:RL_RS_01NTN_H_1_21" version="any">
                       <ScheduledStopPointRef ref="naptStop:9400ZZLUCTN1"/>
                     </PointOnLineSection>
-                    <PointOnLineSection id="lul:RL_RS_01NTN_H_1_22">
+                    <PointOnLineSection id="lul:RL_RS_01NTN_H_1_22" version="any">
                       <ScheduledStopPointRef ref="naptStop:9400ZZLUKSH1"/>
                     </PointOnLineSection>
-                    <PointOnLineSection id="lul:RL_RS_01NTN_H_1_23">
+                    <PointOnLineSection id="lul:RL_RS_01NTN_H_1_23" version="any">
                       <ScheduledStopPointRef ref="naptStop:9400ZZLUTFP1"/>
                     </PointOnLineSection>
-                    <PointOnLineSection id="lul:RL_RS_01NTN_H_1_24">
+                    <PointOnLineSection id="lul:RL_RS_01NTN_H_1_24" version="any">
                       <ScheduledStopPointRef ref="naptStop:9400ZZLUACY1"/>
                     </PointOnLineSection>
-                    <PointOnLineSection id="lul:RL_RS_01NTN_H_1_25">
+                    <PointOnLineSection id="lul:RL_RS_01NTN_H_1_25" version="any">
                       <ScheduledStopPointRef ref="naptStop:9400ZZLUHGT1"/>
                     </PointOnLineSection>
-                    <PointOnLineSection id="lul:RL_RS_01NTN_H_1_26">
+                    <PointOnLineSection id="lul:RL_RS_01NTN_H_1_26" version="any">
                       <ScheduledStopPointRef ref="naptStop:9400ZZLUEFY1"/>
                     </PointOnLineSection>
-                    <PointOnLineSection id="lul:RL_RS_01NTN_H_1_27">
+                    <PointOnLineSection id="lul:RL_RS_01NTN_H_1_27" version="any">
                       <ScheduledStopPointRef ref="naptStop:9400ZZLUFYC1"/>
                     </PointOnLineSection>
-                    <PointOnLineSection id="lul:RL_RS_01NTN_H_1_28">
+                    <PointOnLineSection id="lul:RL_RS_01NTN_H_1_28" version="any">
                       <ScheduledStopPointRef ref="naptStop:9400ZZLUWFN1"/>
                     </PointOnLineSection>
-                    <PointOnLineSection id="lul:RL_RS_01NTN_H_1_29">
+                    <PointOnLineSection id="lul:RL_RS_01NTN_H_1_29" version="any">
                       <ScheduledStopPointRef ref="naptStop:9400ZZLUWOP1"/>
                     </PointOnLineSection>
-                    <PointOnLineSection id="lul:RL_RS_01NTN_H_1_30">
+                    <PointOnLineSection id="lul:RL_RS_01NTN_H_1_30" version="any">
                       <ScheduledStopPointRef ref="naptStop:9400ZZLUTAW1"/>
                     </PointOnLineSection>
-                    <PointOnLineSection id="lul:RL_RS_01NTN_H_1_31">
+                    <PointOnLineSection id="lul:RL_RS_01NTN_H_1_31" version="any">
                       <ScheduledStopPointRef ref="naptStop:9400ZZLUHBT1"/>
                     </PointOnLineSection>
                   </pointsOnSection>

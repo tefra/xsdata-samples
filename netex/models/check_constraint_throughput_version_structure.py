@@ -4,14 +4,14 @@ from dataclasses import dataclass, field
 
 from xsdata.models.datatype import XmlDuration
 
-from .assignment_version_structure_1 import AssignmentVersionStructure1
+from .assignment_version_structure import AssignmentVersionStructure
 from .check_constraint_ref import CheckConstraintRef
 
 __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 
 @dataclass(kw_only=True)
-class CheckConstraintThroughputVersionStructure(AssignmentVersionStructure1):
+class CheckConstraintThroughputVersionStructure(AssignmentVersionStructure):
     class Meta:
         name = "CheckConstraintThroughput_VersionStructure"
 

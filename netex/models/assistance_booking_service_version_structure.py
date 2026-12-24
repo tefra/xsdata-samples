@@ -6,6 +6,7 @@ from .assistance_availability_enumeration import (
     AssistanceAvailabilityEnumeration,
 )
 from .authority_ref import AuthorityRef
+from .booking_arrangements_rel_structure import BookingArrangementsRelStructure
 from .booking_arrangements_structure import BookingArrangementsStructure
 from .contact_structure import ContactStructure
 from .flexible_line_ref import FlexibleLineRef
@@ -55,12 +56,24 @@ class AssistanceBookingServiceVersionStructure(LocalServiceVersionStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    booking_arrangements: BookingArrangementsStructure | None = field(
+    booking_arrangements_or_booking_arrangements: (
+        BookingArrangementsRelStructure | BookingArrangementsStructure | None
+    ) = field(
         default=None,
         metadata={
-            "name": "BookingArrangements",
-            "type": "Element",
-            "namespace": "http://www.netex.org.uk/netex",
+            "type": "Elements",
+            "choices": (
+                {
+                    "name": "bookingArrangements",
+                    "type": BookingArrangementsRelStructure,
+                    "namespace": "http://www.netex.org.uk/netex",
+                },
+                {
+                    "name": "BookingArrangements",
+                    "type": BookingArrangementsStructure,
+                    "namespace": "http://www.netex.org.uk/netex",
+                },
+            ),
         },
     )
     vehicle_mode: VehicleMode | None = field(

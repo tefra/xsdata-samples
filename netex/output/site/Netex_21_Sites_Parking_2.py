@@ -71,6 +71,7 @@ from netex.models.limitation_status_enumeration import LimitationStatusEnumerati
 from netex.models.linear_ring import LinearRing
 from netex.models.location_structure_2 import LocationStructure2
 from netex.models.multilingual_string import MultilingualString
+from netex.models.name_of_class import NameOfClass
 from netex.models.parking import Parking
 from netex.models.parking_area import ParkingArea
 from netex.models.parking_areas_rel_structure import ParkingAreasRelStructure
@@ -82,10 +83,10 @@ from netex.models.parking_capacity_ref import ParkingCapacityRef
 from netex.models.parking_charge_bands_rel_structure import ParkingChargeBandsRelStructure
 from netex.models.parking_entrance_for_vehicles import ParkingEntranceForVehicles
 from netex.models.parking_entrance_for_vehicles_ref import ParkingEntranceForVehiclesRef
-from netex.models.parking_entrance_ref import ParkingEntranceRef
 from netex.models.parking_entrances_for_vehicles_rel_structure import ParkingEntrancesForVehiclesRelStructure
 from netex.models.parking_layout_enumeration import ParkingLayoutEnumeration
 from netex.models.parking_passenger_entrance import ParkingPassengerEntrance
+from netex.models.parking_passenger_entrance_ref import ParkingPassengerEntranceRef
 from netex.models.parking_payment_process_enumeration import ParkingPaymentProcessEnumeration
 from netex.models.parking_properties import ParkingProperties
 from netex.models.parking_properties_ref_structure import ParkingPropertiesRefStructure
@@ -116,6 +117,7 @@ from netex.models.pricing_parameter_set import PricingParameterSet
 from netex.models.pricing_rules_rel_structure import PricingRulesRelStructure
 from netex.models.properties_of_day_rel_structure import PropertiesOfDayRelStructure
 from netex.models.property_of_day import PropertyOfDay
+from netex.models.public_code_structure import PublicCodeStructure
 from netex.models.public_use_enumeration import PublicUseEnumeration
 from netex.models.publication_delivery import PublicationDelivery
 from netex.models.publication_request_structure import PublicationRequestStructure
@@ -144,7 +146,7 @@ from netex.models.transfer_duration_structure import TransferDurationStructure
 from netex.models.type_of_pricing_rule import TypeOfPricingRule
 from netex.models.type_of_pricing_rule_ref import TypeOfPricingRuleRef
 from netex.models.types_of_value_in_frame_rel_structure import TypesOfValueInFrameRelStructure
-from netex.models.types_of_value_structure import TypesOfValueStructure
+from netex.models.types_of_value_rel_structure import TypesOfValueRelStructure
 from netex.models.validity_trigger_ref import ValidityTriggerRef
 from netex.models.value_set import ValueSet
 from netex.models.version_frame_defaults_structure import VersionFrameDefaultsStructure
@@ -191,12 +193,14 @@ obj = PublicationDelivery(
                                 id='mypark:PP01@Opening_Hours',
                                 version='any',
                                 day_types=DayTypesRelStructure(
-                                    day_type_ref_or_day_type=[
+                                    day_type_ref_or_day_type_dummy=[
                                         DayType(
                                             id='mypark:EveryDay',
                                             version='any',
                                             name=MultilingualString(
-                                                value='Every day'
+                                                content=[
+                                                    'Every day',
+                                                ]
                                             ),
                                             properties=PropertiesOfDayRelStructure(
                                                 property_of_day=[
@@ -231,12 +235,14 @@ obj = PublicationDelivery(
                                 id='mypark:PP01@Exit_Hours',
                                 version='any',
                                 day_types=DayTypesRelStructure(
-                                    day_type_ref_or_day_type=[
+                                    day_type_ref_or_day_type_dummy=[
                                         DayType(
                                             id='mypark:24_Hours_every_day',
                                             version='any',
                                             name=MultilingualString(
-                                                value='Every day'
+                                                content=[
+                                                    'Every day',
+                                                ]
                                             ),
                                             properties=PropertiesOfDayRelStructure(
                                                 property_of_day=[
@@ -265,13 +271,21 @@ obj = PublicationDelivery(
                             id='mypark_data',
                             xmlns='mypark',
                             xmlns_url='http://www.pkgdata.co.uk/data',
-                            description='Other interchange DATA SOURCE '
+                            description=MultilingualString(
+                                content=[
+                                    'Other interchange DATA SOURCE ',
+                                ]
+                            )
                         ),
                         Codespace(
                             id='nptgLocality_data',
                             xmlns='nptgLocality',
                             xmlns_url='http://www.nptg.co.uk/data',
-                            description='NPTG gazetteer  DATA SOURCE '
+                            description=MultilingualString(
+                                content=[
+                                    'NPTG gazetteer  DATA SOURCE ',
+                                ]
+                            )
                         ),
                     ]
                 ),
@@ -287,18 +301,22 @@ obj = PublicationDelivery(
                             id='nptgLocality:TP_0032A',
                             version='any',
                             name=MultilingualString(
-                                value='Barcester Town'
+                                content=[
+                                    'Barcester Town',
+                                ]
                             ),
                             descriptor=TopographicPlaceDescriptorVersionedChildStructure(
                                 name=MultilingualString(
-                                    value='Barcester'
+                                    content=[
+                                        'Barcester',
+                                    ]
                                 )
                             )
                         ),
                     ]
                 ),
                 parkings=ParkingsInFrameRelStructure(
-                    parking=[
+                    parking_dummy=[
                         Parking(
                             id='mypark:PP01',
                             validity_conditions_or_valid_between=[
@@ -315,13 +333,19 @@ obj = PublicationDelivery(
                             data_source_ref_attribute='parkopedia',
                             version='any',
                             name=MultilingualString(
-                                value='Barcester  CIty centre  Car Park'
+                                content=[
+                                    'Barcester  CIty centre  Car Park',
+                                ]
                             ),
                             short_name=MultilingualString(
-                                value='CIty Car Park'
+                                content=[
+                                    'CIty Car Park',
+                                ]
                             ),
                             description=MultilingualString(
-                                value='Mult storey next to Sainsbury . Three storeys 220 public and 30 disabled places '
+                                content=[
+                                    'Mult storey next to Sainsbury . Three storeys 220 public and 30 disabled places ',
+                                ]
                             ),
                             centroid=SimplePointVersionStructure(
                                 id='xyz',
@@ -426,10 +450,14 @@ obj = PublicationDelivery(
                                 ),
                                 house_number='27',
                                 street=MultilingualString(
-                                    value='High Street'
+                                    content=[
+                                        'High Street',
+                                    ]
                                 ),
                                 town=MultilingualString(
-                                    value='Barcester'
+                                    content=[
+                                        'Barcester',
+                                    ]
                                 ),
                                 post_code='BXC 24P'
                             ),
@@ -439,6 +467,8 @@ obj = PublicationDelivery(
                                 mobility_impaired_access=LimitationStatusEnumeration.PARTIAL,
                                 limitations=AccessibilityLimitationsRelStructure(
                                     accessibility_limitation=AccessibilityLimitation(
+                                        id='mypark:PP01',
+                                        version='any',
                                         wheelchair_access=WheelchairAccess(
                                             value=LimitationStatusEnumeration.TRUE
                                         ),
@@ -464,10 +494,14 @@ obj = PublicationDelivery(
                                 AccessModeEnumeration.FOOT,
                             ],
                             cross_road=MultilingualString(
-                                value=' High Street'
+                                content=[
+                                    ' High Street',
+                                ]
                             ),
                             landmark=MultilingualString(
-                                value="Sainsbury's"
+                                content=[
+                                    "Sainsbury's",
+                                ]
                             ),
                             public_use=PublicUseEnumeration.ALL,
                             covered=CoveredEnumeration.INDOORS,
@@ -512,27 +546,36 @@ obj = PublicationDelivery(
                                         id='mypark:PP01@Level@01',
                                         version='any',
                                         name=MultilingualString(
-                                            value='Street Level'
-                                        )
+                                            content=[
+                                                'Street Level',
+                                            ]
+                                        ),
+                                        relative_level_order=0
                                     ),
                                     Level(
                                         id='mypark:PP01@Level@02',
                                         version='any',
                                         name=MultilingualString(
-                                            value='Level 1'
-                                        )
+                                            content=[
+                                                'Level 1',
+                                            ]
+                                        ),
+                                        relative_level_order=1
                                     ),
                                     Level(
                                         id='mypark:PP01@Level@03',
                                         version='any',
                                         name=MultilingualString(
-                                            value='Level 3 (Walkway to STore)'
-                                        )
+                                            content=[
+                                                'Level 3 (Walkway to STore)',
+                                            ]
+                                        ),
+                                        relative_level_order=3
                                     ),
                                 ]
                             ),
                             entrances=SiteEntrancesRelStructure(
-                                entrance_ref_or_parking_entrance_ref_or_entrance=[
+                                parking_entrance_ref_or_entrance_ref_or_entrance=[
                                     ParkingPassengerEntrance(
                                         id='mypark:PP01@EP01',
                                         validity_conditions_or_valid_between=[
@@ -548,11 +591,15 @@ obj = PublicationDelivery(
                                         ],
                                         version='any',
                                         name=MultilingualString(
-                                            value='Main Entrance from street'
+                                            content=[
+                                                'Main Entrance from street',
+                                            ]
                                         ),
                                         description=MultilingualString(
-                                            value='External Entrance Street level from High Street ',
-                                            lang='en'
+                                            lang='en',
+                                            content=[
+                                                'External Entrance Street level from High Street ',
+                                            ]
                                         ),
                                         parent_zone_ref=ZoneRefStructure(
                                             value='',
@@ -584,7 +631,9 @@ obj = PublicationDelivery(
                                             ]
                                         ),
                                         label=MultilingualString(
-                                            value='Eingang'
+                                            content=[
+                                                'Eingang',
+                                            ]
                                         ),
                                         entrance_type=EntranceEnumeration.OPEN_DOOR,
                                         is_external=True,
@@ -608,11 +657,15 @@ obj = PublicationDelivery(
                                         ],
                                         version='any',
                                         name=MultilingualString(
-                                            value='Walkway  Entrance from store'
+                                            content=[
+                                                'Walkway  Entrance from store',
+                                            ]
                                         ),
                                         description=MultilingualString(
-                                            value='External Entrance Walkway to store.',
-                                            lang='en'
+                                            lang='en',
+                                            content=[
+                                                'External Entrance Walkway to store.',
+                                            ]
                                         ),
                                         parent_zone_ref=ZoneRefStructure(
                                             value='',
@@ -637,7 +690,9 @@ obj = PublicationDelivery(
                                             ]
                                         ),
                                         label=MultilingualString(
-                                            value='Eingang'
+                                            content=[
+                                                'Eingang',
+                                            ]
                                         ),
                                         entrance_type=EntranceEnumeration.AUTOMATIC_DOOR,
                                         is_external=True,
@@ -661,7 +716,9 @@ obj = PublicationDelivery(
                                         ],
                                         version='any',
                                         name=MultilingualString(
-                                            value='Main Vehicle Entrance from street'
+                                            content=[
+                                                'Main Vehicle Entrance from street',
+                                            ]
                                         ),
                                         parent_zone_ref=ZoneRefStructure(
                                             value='',
@@ -679,7 +736,9 @@ obj = PublicationDelivery(
                                                     id='mypark:PP01@EV11@Entrance',
                                                     version='any',
                                                     name=MultilingualString(
-                                                        value='Access Queue'
+                                                        content=[
+                                                            'Access Queue',
+                                                        ]
                                                     ),
                                                     check_direction=CheckDirectionEnumeration.FORWARDS,
                                                     check_process=CheckProcessTypeEnumeration.INGRESS,
@@ -702,7 +761,9 @@ obj = PublicationDelivery(
                                                                 ],
                                                                 version='any',
                                                                 name=MultilingualString(
-                                                                    value='pek delay'
+                                                                    content=[
+                                                                        'pek delay',
+                                                                    ]
                                                                 ),
                                                                 check_constraint_ref=CheckConstraintRef(
                                                                     value='',
@@ -727,7 +788,9 @@ obj = PublicationDelivery(
                                                                 ],
                                                                 version='any',
                                                                 name=MultilingualString(
-                                                                    value='Off peak delay'
+                                                                    content=[
+                                                                        'Off peak delay',
+                                                                    ]
                                                                 ),
                                                                 check_constraint_ref=CheckConstraintRef(
                                                                     value='',
@@ -771,7 +834,9 @@ obj = PublicationDelivery(
                                             ]
                                         ),
                                         label=MultilingualString(
-                                            value='Eingang'
+                                            content=[
+                                                'Eingang',
+                                            ]
                                         ),
                                         entrance_type=EntranceEnumeration.GATE,
                                         is_external=True,
@@ -795,7 +860,9 @@ obj = PublicationDelivery(
                                         ],
                                         version='any',
                                         name=MultilingualString(
-                                            value='Main Vehicle Exit to street'
+                                            content=[
+                                                'Main Vehicle Exit to street',
+                                            ]
                                         ),
                                         parent_zone_ref=ZoneRefStructure(
                                             value='',
@@ -813,7 +880,9 @@ obj = PublicationDelivery(
                                                     id='mypark:PP01@EV12@Exit',
                                                     version='any',
                                                     name=MultilingualString(
-                                                        value='Access Queue'
+                                                        content=[
+                                                            'Access Queue',
+                                                        ]
                                                     ),
                                                     check_direction=CheckDirectionEnumeration.FORWARDS,
                                                     check_process=CheckProcessTypeEnumeration.INGRESS,
@@ -836,7 +905,9 @@ obj = PublicationDelivery(
                                                                 ],
                                                                 version='any',
                                                                 name=MultilingualString(
-                                                                    value='pek delay'
+                                                                    content=[
+                                                                        'pek delay',
+                                                                    ]
                                                                 ),
                                                                 check_constraint_ref=CheckConstraintRef(
                                                                     value='',
@@ -860,7 +931,9 @@ obj = PublicationDelivery(
                                                                 ],
                                                                 version='any',
                                                                 name=MultilingualString(
-                                                                    value='Off peak delay'
+                                                                    content=[
+                                                                        'Off peak delay',
+                                                                    ]
                                                                 ),
                                                                 check_constraint_ref=CheckConstraintRef(
                                                                     value='',
@@ -904,7 +977,9 @@ obj = PublicationDelivery(
                                             ]
                                         ),
                                         label=MultilingualString(
-                                            value='Exit'
+                                            content=[
+                                                'Exit',
+                                            ]
                                         ),
                                         entrance_type=EntranceEnumeration.GATE,
                                         is_external=True,
@@ -917,7 +992,9 @@ obj = PublicationDelivery(
                                         id='mypark:PP01@EV01+02',
                                         version='any',
                                         name=MultilingualString(
-                                            value='Entrance from level 1 to level 2'
+                                            content=[
+                                                'Entrance from level 1 to level 2',
+                                            ]
                                         ),
                                         parent_zone_ref=ZoneRefStructure(
                                             value='',
@@ -925,7 +1002,9 @@ obj = PublicationDelivery(
                                             ref='mypark:PP01'
                                         ),
                                         label=MultilingualString(
-                                            value='Up To Level 1'
+                                            content=[
+                                                'Up To Level 1',
+                                            ]
                                         ),
                                         is_external=False,
                                         is_entry=True,
@@ -937,7 +1016,9 @@ obj = PublicationDelivery(
                                         id='mypark:PP01@EV02+03',
                                         version='any',
                                         name=MultilingualString(
-                                            value='Entrance from level 2 to level 3'
+                                            content=[
+                                                'Entrance from level 2 to level 3',
+                                            ]
                                         ),
                                         parent_zone_ref=ZoneRefStructure(
                                             value='',
@@ -945,7 +1026,9 @@ obj = PublicationDelivery(
                                             ref='mypark:PP01'
                                         ),
                                         label=MultilingualString(
-                                            value='Up To Level 2 '
+                                            content=[
+                                                'Up To Level 2 ',
+                                            ]
                                         ),
                                         is_external=False,
                                         is_entry=True,
@@ -957,7 +1040,9 @@ obj = PublicationDelivery(
                                         id='mypark:PP01@EV02+01',
                                         version='any',
                                         name=MultilingualString(
-                                            value='Entrance Dwon from level 2 to level 1'
+                                            content=[
+                                                'Entrance Dwon from level 2 to level 1',
+                                            ]
                                         ),
                                         parent_zone_ref=ZoneRefStructure(
                                             value='',
@@ -965,7 +1050,9 @@ obj = PublicationDelivery(
                                             ref='mypark:PP01'
                                         ),
                                         label=MultilingualString(
-                                            value='Down  To Level 1'
+                                            content=[
+                                                'Down  To Level 1',
+                                            ]
                                         ),
                                         is_external=False,
                                         is_entry=False,
@@ -977,7 +1064,9 @@ obj = PublicationDelivery(
                                         id='mypark:PP01@EV03+02',
                                         version='any',
                                         name=MultilingualString(
-                                            value='Entrance  Down from level 3 to level 2'
+                                            content=[
+                                                'Entrance  Down from level 3 to level 2',
+                                            ]
                                         ),
                                         parent_zone_ref=ZoneRefStructure(
                                             value='',
@@ -985,7 +1074,9 @@ obj = PublicationDelivery(
                                             ref='mypark:PP01'
                                         ),
                                         label=MultilingualString(
-                                            value='Down  To Level 2 '
+                                            content=[
+                                                'Down  To Level 2 ',
+                                            ]
                                         ),
                                         is_external=False,
                                         is_entry=False,
@@ -1001,7 +1092,9 @@ obj = PublicationDelivery(
                                         id='mypark:PP01@QP01',
                                         version='any',
                                         name=MultilingualString(
-                                            value='Location of Ticket Machines'
+                                            content=[
+                                                'Location of Ticket Machines',
+                                            ]
                                         ),
                                         equipment_positions=EquipmentPositionsRelStructure(
                                             equipment_position=[
@@ -1014,7 +1107,9 @@ obj = PublicationDelivery(
                                                         ref='mypark:PP01@Q01'
                                                     ),
                                                     description=MultilingualString(
-                                                        value='location of ticket machines '
+                                                        content=[
+                                                            'location of ticket machines ',
+                                                        ]
                                                     ),
                                                     location=LocationStructure2(
                                                         longitude=Decimal('1.00'),
@@ -1047,7 +1142,9 @@ obj = PublicationDelivery(
                                         id='mypark:PP01@S01',
                                         version='any',
                                         description=MultilingualString(
-                                            value='Walk to Station'
+                                            content=[
+                                                'Walk to Station',
+                                            ]
                                         ),
                                         transfer_duration=TransferDurationStructure(
                                             default_duration=XmlDuration("PT10M"),
@@ -1073,7 +1170,9 @@ obj = PublicationDelivery(
                                     ),
                                 ]
                             ),
-                            public_code='CP1',
+                            public_code=PublicCodeStructure(
+                                value='CP1'
+                            ),
                             parking_type=ParkingTypeEnumeration.SHOPPING_CENTRE_PARKING,
                             parking_layout=ParkingLayoutEnumeration.MULTISTOREY,
                             number_of_parking_levels=3,
@@ -1151,15 +1250,19 @@ obj = PublicationDelivery(
                                 ]
                             ),
                             parking_areas=ParkingAreasRelStructure(
-                                parking_area_ref_or_parking_area=[
+                                parking_area_ref_or_parking_area_dummy=[
                                     ParkingArea(
                                         id='mypark:PP01@A01',
                                         version='any',
                                         name=MultilingualString(
-                                            value='Barcester CIty Centre  Car Park - Street Level'
+                                            content=[
+                                                'Barcester CIty Centre  Car Park - Street Level',
+                                            ]
                                         ),
                                         short_name=MultilingualString(
-                                            value='Street Level'
+                                            content=[
+                                                'Street Level',
+                                            ]
                                         ),
                                         site_ref=SiteRefStructure(
                                             value='',
@@ -1170,7 +1273,9 @@ obj = PublicationDelivery(
                                             ref='mypark:PP01@Level@01'
                                         ),
                                         label=MultilingualString(
-                                            value='S1'
+                                            content=[
+                                                'S1',
+                                            ]
                                         ),
                                         maximum_length=Decimal(8),
                                         maximum_width=Decimal(3),
@@ -1212,8 +1317,8 @@ obj = PublicationDelivery(
                                             )
                                         ),
                                         entrances=EntranceRefsRelStructure(
-                                            entrance_ref_or_parking_entrance_ref=[
-                                                ParkingEntranceRef(
+                                            parking_entrance_ref_or_entrance_ref=[
+                                                ParkingPassengerEntranceRef(
                                                     value='',
                                                     version='any',
                                                     ref='mypark:PP01@EP01'
@@ -1245,10 +1350,14 @@ obj = PublicationDelivery(
                                         id='mypark:PP01@A02',
                                         version='any',
                                         name=MultilingualString(
-                                            value='Barcester City Centret Car Park - Mezzanine  Level'
+                                            content=[
+                                                'Barcester City Centret Car Park - Mezzanine  Level',
+                                            ]
                                         ),
                                         short_name=MultilingualString(
-                                            value='Mezzanine'
+                                            content=[
+                                                'Mezzanine',
+                                            ]
                                         ),
                                         site_ref=SiteRefStructure(
                                             value='',
@@ -1259,7 +1368,9 @@ obj = PublicationDelivery(
                                             ref='mypark:PP01@Level@012'
                                         ),
                                         label=MultilingualString(
-                                            value='Parking 1'
+                                            content=[
+                                                'Parking 1',
+                                            ]
                                         ),
                                         maximum_length=Decimal(8),
                                         maximum_width=Decimal(3),
@@ -1290,7 +1401,7 @@ obj = PublicationDelivery(
                                             )
                                         ),
                                         entrances=EntranceRefsRelStructure(
-                                            entrance_ref_or_parking_entrance_ref=[
+                                            parking_entrance_ref_or_entrance_ref=[
                                                 ParkingEntranceForVehiclesRef(
                                                     value='',
                                                     version='any',
@@ -1318,10 +1429,14 @@ obj = PublicationDelivery(
                                         id='mypark:PP01@A03',
                                         version='any',
                                         name=MultilingualString(
-                                            value='Barchester City Centret Car Park - Store  Level'
+                                            content=[
+                                                'Barchester City Centret Car Park - Store  Level',
+                                            ]
                                         ),
                                         short_name=MultilingualString(
-                                            value='Parking 2'
+                                            content=[
+                                                'Parking 2',
+                                            ]
                                         ),
                                         site_ref=SiteRefStructure(
                                             value='',
@@ -1332,7 +1447,9 @@ obj = PublicationDelivery(
                                             ref='mypark:PP01@Level@03'
                                         ),
                                         label=MultilingualString(
-                                            value='Parking 2'
+                                            content=[
+                                                'Parking 2',
+                                            ]
                                         ),
                                         maximum_length=Decimal(8),
                                         maximum_width=Decimal(3),
@@ -1374,11 +1491,11 @@ obj = PublicationDelivery(
                                             )
                                         ),
                                         entrances=EntranceRefsRelStructure(
-                                            entrance_ref_or_parking_entrance_ref=[
-                                                ParkingEntranceRef(
+                                            parking_entrance_ref_or_entrance_ref=[
+                                                ParkingPassengerEntranceRef(
                                                     value='',
                                                     version='any',
-                                                    ref='mypark:PP01@EP02 '
+                                                    ref='mypark:PP01@EP02'
                                                 ),
                                                 ParkingEntranceForVehiclesRef(
                                                     value='',
@@ -1439,18 +1556,24 @@ obj = PublicationDelivery(
                                             id='mypark:Parking_Charge_Hours',
                                             version='any',
                                             name=MultilingualString(
-                                                value='Charged Parking times'
+                                                content=[
+                                                    'Charged Parking times',
+                                                ]
                                             ),
                                             description=MultilingualString(
-                                                value='Modnay to friday not PublicHolidays'
+                                                content=[
+                                                    'Modnay to friday not PublicHolidays',
+                                                ]
                                             ),
                                             day_types=DayTypesRelStructure(
-                                                day_type_ref_or_day_type=[
+                                                day_type_ref_or_day_type_dummy=[
                                                     DayType(
                                                         id='mypark:WorkingDay',
                                                         version='any',
                                                         name=MultilingualString(
-                                                            value='Working day'
+                                                            content=[
+                                                                'Working day',
+                                                            ]
                                                         ),
                                                         properties=PropertiesOfDayRelStructure(
                                                             property_of_day=[
@@ -1494,13 +1617,19 @@ obj = PublicationDelivery(
                             data_source_ref_attribute='parkopedia',
                             version='any',
                             name=MultilingualString(
-                                value='Barcester  High street Parking '
+                                content=[
+                                    'Barcester  High street Parking ',
+                                ]
                             ),
                             short_name=MultilingualString(
-                                value='CIty Car Park'
+                                content=[
+                                    'CIty Car Park',
+                                ]
                             ),
                             description=MultilingualString(
-                                value='On street parking metered 8.30 to 6 pm Mondat to Friday  '
+                                content=[
+                                    'On street parking metered 8.30 to 6 pm Mondat to Friday  ',
+                                ]
                             ),
                             url='http://www.barpccyparkingregs.co.uk',
                             accessibility_assessment=AccessibilityAssessment(
@@ -1526,7 +1655,9 @@ obj = PublicationDelivery(
                                         id='mypark:PS22@QP01',
                                         version='any',
                                         name=MultilingualString(
-                                            value='Location of Ticket Machines'
+                                            content=[
+                                                'Location of Ticket Machines',
+                                            ]
                                         ),
                                         equipment_positions=EquipmentPositionsRelStructure(
                                             equipment_position=[
@@ -1539,7 +1670,9 @@ obj = PublicationDelivery(
                                                         ref='mypark:PS22@QP01@L01'
                                                     ),
                                                     description=MultilingualString(
-                                                        value='location of ticket machines '
+                                                        content=[
+                                                            'location of ticket machines ',
+                                                        ]
                                                     ),
                                                     location=LocationStructure2(
                                                         longitude=Decimal('1.01'),
@@ -1572,7 +1705,9 @@ obj = PublicationDelivery(
                                         id='mypark:PS22@S01',
                                         version='any',
                                         description=MultilingualString(
-                                            value='Walk to Station'
+                                            content=[
+                                                'Walk to Station',
+                                            ]
                                         ),
                                         transfer_duration=TransferDurationStructure(
                                             default_duration=XmlDuration("PT15M"),
@@ -1673,15 +1808,19 @@ obj = PublicationDelivery(
                                 ]
                             ),
                             parking_areas=ParkingAreasRelStructure(
-                                parking_area_ref_or_parking_area=[
+                                parking_area_ref_or_parking_area_dummy=[
                                     ParkingArea(
                                         id='mypark:PS22@01',
                                         version='any',
                                         name=MultilingualString(
-                                            value='Street Level'
+                                            content=[
+                                                'Street Level',
+                                            ]
                                         ),
                                         short_name=MultilingualString(
-                                            value='S1'
+                                            content=[
+                                                'S1',
+                                            ]
                                         ),
                                         site_ref=SiteRefStructure(
                                             value='',
@@ -1724,13 +1863,19 @@ obj = PublicationDelivery(
                             data_source_ref_attribute='parkopedia',
                             version='any',
                             name=MultilingualString(
-                                value='Barcester  Town Hall disabled bays  street Parking '
+                                content=[
+                                    'Barcester  Town Hall disabled bays  street Parking ',
+                                ]
                             ),
                             short_name=MultilingualString(
-                                value='CIty Car Park'
+                                content=[
+                                    'CIty Car Park',
+                                ]
                             ),
                             description=MultilingualString(
-                                value='On street parking  Blued badge '
+                                content=[
+                                    'On street parking  Blued badge ',
+                                ]
                             ),
                             url='http://www.bartwonhallparking.co.uk',
                             accessibility_assessment=AccessibilityAssessment(
@@ -1789,15 +1934,19 @@ obj = PublicationDelivery(
                                 ]
                             ),
                             parking_areas=ParkingAreasRelStructure(
-                                parking_area_ref_or_parking_area=[
+                                parking_area_ref_or_parking_area_dummy=[
                                     ParkingArea(
                                         id='mypark:PB44@A01',
                                         version='any',
                                         name=MultilingualString(
-                                            value='Disabled Bays'
+                                            content=[
+                                                'Disabled Bays',
+                                            ]
                                         ),
                                         short_name=MultilingualString(
-                                            value='S1'
+                                            content=[
+                                                'S1',
+                                            ]
                                         ),
                                         maximum_length=Decimal(8),
                                         maximum_width=Decimal(3),
@@ -1837,12 +1986,14 @@ obj = PublicationDelivery(
                                             )
                                         ),
                                         bays=ParkingBaysRelStructure(
-                                            parking_bay_ref_or_vehicle_sharing_parking_bay_ref_or_parking_bay=[
+                                            parking_bay_ref_or_vehicle_sharing_parking_bay_ref_or_parking_bay_dummy=[
                                                 ParkingBay(
                                                     id='mypark:PB44@A01@B001',
                                                     version='any',
                                                     name=MultilingualString(
-                                                        value='Disabled Bay 1'
+                                                        content=[
+                                                            'Disabled Bay 1',
+                                                        ]
                                                     ),
                                                     centroid=SimplePointVersionStructure(
                                                         location=LocationStructure2(
@@ -1946,7 +2097,9 @@ obj = PublicationDelivery(
                                                         id='mypark:PB44@A01@B001@address',
                                                         version='any',
                                                         road_name=MultilingualString(
-                                                            value='Twon Square'
+                                                            content=[
+                                                                'Twon Square',
+                                                            ]
                                                         ),
                                                         bearing_compass=CompassBearing16Enumeration.N,
                                                         odd_number_range=RoadNumberRangeStructure(
@@ -1980,7 +2133,9 @@ obj = PublicationDelivery(
                                                     id='mypark:PB44@A01@B002',
                                                     version='any',
                                                     name=MultilingualString(
-                                                        value='Disabled Bay 2'
+                                                        content=[
+                                                            'Disabled Bay 2',
+                                                        ]
                                                     ),
                                                     centroid=SimplePointVersionStructure(
                                                         location=LocationStructure2(
@@ -2084,7 +2239,9 @@ obj = PublicationDelivery(
                                                         id='mypark:PB44@A01@B002@address',
                                                         version='any',
                                                         road_name=MultilingualString(
-                                                            value='Twon Square'
+                                                            content=[
+                                                                'Twon Square',
+                                                            ]
                                                         ),
                                                         bearing_compass=CompassBearing16Enumeration.N,
                                                         odd_number_range=RoadNumberRangeStructure(
@@ -2118,7 +2275,9 @@ obj = PublicationDelivery(
                                                     id='mypark:PB44@A01@B003',
                                                     version='any',
                                                     name=MultilingualString(
-                                                        value='Disabled Bay 3'
+                                                        content=[
+                                                            'Disabled Bay 3',
+                                                        ]
                                                     ),
                                                     centroid=SimplePointVersionStructure(
                                                         location=LocationStructure2(
@@ -2222,7 +2381,9 @@ obj = PublicationDelivery(
                                                         id='mypark:PB44@A01@B003@addresss',
                                                         version='any',
                                                         road_name=MultilingualString(
-                                                            value='Twon Square'
+                                                            content=[
+                                                                'Twon Square',
+                                                            ]
                                                         ),
                                                         bearing_compass=CompassBearing16Enumeration.N,
                                                         odd_number_range=RoadNumberRangeStructure(
@@ -2267,10 +2428,12 @@ obj = PublicationDelivery(
                                             id='mypark:PNR01',
                                             version='any',
                                             name=MultilingualString(
-                                                value='open everyday dawn to dusk'
+                                                content=[
+                                                    'open everyday dawn to dusk',
+                                                ]
                                             ),
                                             day_types=DayTypesRelStructure(
-                                                day_type_ref_or_day_type=[
+                                                day_type_ref_or_day_type_dummy=[
                                                     DayType(
                                                         id='mypark:PNR01',
                                                         version='any',
@@ -2305,13 +2468,19 @@ obj = PublicationDelivery(
                             data_source_ref_attribute='parkopedia',
                             version='any',
                             name=MultilingualString(
-                                value='Barcester  PARK AND RIDE A'
+                                content=[
+                                    'Barcester  PARK AND RIDE A',
+                                ]
                             ),
                             short_name=MultilingualString(
-                                value='BARCEST P&R A'
+                                content=[
+                                    'BARCEST P&R A',
+                                ]
                             ),
                             description=MultilingualString(
-                                value='PARK and ride outsde town  '
+                                content=[
+                                    'PARK and ride outsde town  ',
+                                ]
                             ),
                             centroid=SimplePointVersionStructure(
                                 id='xyz',
@@ -2426,12 +2595,14 @@ obj = PublicationDelivery(
                             ),
                             at_centre=False,
                             entrances=SiteEntrancesRelStructure(
-                                entrance_ref_or_parking_entrance_ref_or_entrance=[
+                                parking_entrance_ref_or_entrance_ref_or_entrance=[
                                     ParkingEntranceForVehicles(
                                         id='mypark:PNR01@EV01',
                                         version='any',
                                         name=MultilingualString(
-                                            value='Main Vehicle Entrance from street'
+                                            content=[
+                                                'Main Vehicle Entrance from street',
+                                            ]
                                         ),
                                         parent_zone_ref=ZoneRefStructure(
                                             value='',
@@ -2439,7 +2610,9 @@ obj = PublicationDelivery(
                                             ref='mypark:PNR01'
                                         ),
                                         label=MultilingualString(
-                                            value='IN'
+                                            content=[
+                                                'IN',
+                                            ]
                                         ),
                                         entrance_type=EntranceEnumeration.OPENING,
                                         is_external=True,
@@ -2456,7 +2629,9 @@ obj = PublicationDelivery(
                                         id='mypark:PNR01@Q01',
                                         version='any',
                                         name=MultilingualString(
-                                            value='Location of Ticket Machines'
+                                            content=[
+                                                'Location of Ticket Machines',
+                                            ]
                                         ),
                                         equipment_positions=EquipmentPositionsRelStructure(
                                             equipment_position=[
@@ -2469,7 +2644,9 @@ obj = PublicationDelivery(
                                                         ref='mypark:PNR01@Q01@ticketing'
                                                     ),
                                                     description=MultilingualString(
-                                                        value='location of ticket machines '
+                                                        content=[
+                                                            'location of ticket machines ',
+                                                        ]
                                                     ),
                                                     location=LocationStructure2(
                                                         longitude=Decimal('1.00'),
@@ -2502,7 +2679,9 @@ obj = PublicationDelivery(
                                         id='mypark:PNR01@S01',
                                         version='any',
                                         description=MultilingualString(
-                                            value='Bus  to Station'
+                                            content=[
+                                                'Bus  to Station',
+                                            ]
                                         ),
                                         transfer_duration=TransferDurationStructure(
                                             default_duration=XmlDuration("PT10M"),
@@ -2600,7 +2779,9 @@ obj = PublicationDelivery(
                 id='mypark:FF01',
                 version='any',
                 name=MultilingualString(
-                    value='Parking Tariffs'
+                    content=[
+                        'Parking Tariffs',
+                    ]
                 ),
                 frame_defaults=VersionFrameDefaultsStructure(
                     default_currency='GBP'
@@ -2609,12 +2790,14 @@ obj = PublicationDelivery(
                     id='mypark:FF01',
                     version='any',
                     pricing_rules=PricingRulesRelStructure(
-                        pricing_rule=[
+                        pricing_rule_dummy=[
                             DiscountingRule(
                                 id='mypark:Vat',
                                 version='any',
                                 name=MultilingualString(
-                                    value='VAT Tax rate'
+                                    content=[
+                                        'VAT Tax rate',
+                                    ]
                                 ),
                                 type_of_pricing_rule_ref=TypeOfPricingRuleRef(
                                     value='',
@@ -2632,7 +2815,9 @@ obj = PublicationDelivery(
                             id='mypark:PP01',
                             version='any',
                             description=MultilingualString(
-                                value='Tariffs for central car park'
+                                content=[
+                                    'Tariffs for central car park',
+                                ]
                             ),
                             parking_stay_type=ParkingStayEnumeration.MID_TERM,
                             parking_vehicle_types=[
@@ -2655,12 +2840,12 @@ obj = PublicationDelivery(
                                         parking_vehicle_type=ParkingVehicleEnumeration.ALL,
                                         maximum_stay=XmlDuration("PT15M"),
                                         prices=FarePricesRelStructure(
-                                            fare_price_ref_or_cell_ref_or_fare_price=[
+                                            fare_price_ref_or_cell_ref_dummy_or_fare_price_dummy=[
                                                 ParkingPrice(
                                                     id='mypark:PP01@15M',
                                                     version='any',
                                                     amount=Decimal('0.25'),
-                                                    discounting_rule_ref_or_pricing_rule_ref_or_pricing_rule=DiscountingRuleRef(
+                                                    discounting_rule_ref_or_pricing_rule_ref_or_pricing_rule_dummy=DiscountingRuleRef(
                                                         value='',
                                                         version='any',
                                                         ref='mypark:Vat'
@@ -2675,12 +2860,12 @@ obj = PublicationDelivery(
                                         parking_vehicle_type=ParkingVehicleEnumeration.ALL,
                                         maximum_stay=XmlDuration("PT30M"),
                                         prices=FarePricesRelStructure(
-                                            fare_price_ref_or_cell_ref_or_fare_price=[
+                                            fare_price_ref_or_cell_ref_dummy_or_fare_price_dummy=[
                                                 ParkingPrice(
                                                     id='mypark:PP01@30M',
                                                     version='any',
                                                     amount=Decimal('1.00'),
-                                                    discounting_rule_ref_or_pricing_rule_ref_or_pricing_rule=DiscountingRuleRef(
+                                                    discounting_rule_ref_or_pricing_rule_ref_or_pricing_rule_dummy=DiscountingRuleRef(
                                                         value='',
                                                         version='any',
                                                         ref='mypark:Vat'
@@ -2695,12 +2880,12 @@ obj = PublicationDelivery(
                                         parking_vehicle_type=ParkingVehicleEnumeration.ALL,
                                         maximum_stay=XmlDuration("PT1H"),
                                         prices=FarePricesRelStructure(
-                                            fare_price_ref_or_cell_ref_or_fare_price=[
+                                            fare_price_ref_or_cell_ref_dummy_or_fare_price_dummy=[
                                                 ParkingPrice(
                                                     id='mypark:PP01@1H',
                                                     version='any',
                                                     amount=Decimal('1.00'),
-                                                    discounting_rule_ref_or_pricing_rule_ref_or_pricing_rule=DiscountingRuleRef(
+                                                    discounting_rule_ref_or_pricing_rule_ref_or_pricing_rule_dummy=DiscountingRuleRef(
                                                         value='',
                                                         version='any',
                                                         ref='mypark:Vat'
@@ -2715,12 +2900,12 @@ obj = PublicationDelivery(
                                         parking_vehicle_type=ParkingVehicleEnumeration.ALL,
                                         maximum_stay=XmlDuration("PT2H"),
                                         prices=FarePricesRelStructure(
-                                            fare_price_ref_or_cell_ref_or_fare_price=[
+                                            fare_price_ref_or_cell_ref_dummy_or_fare_price_dummy=[
                                                 ParkingPrice(
                                                     id='mypark:PP01@2H',
                                                     version='any',
                                                     amount=Decimal('2.00'),
-                                                    discounting_rule_ref_or_pricing_rule_ref_or_pricing_rule=DiscountingRuleRef(
+                                                    discounting_rule_ref_or_pricing_rule_ref_or_pricing_rule_dummy=DiscountingRuleRef(
                                                         value='',
                                                         version='any',
                                                         ref='mypark:Vat'
@@ -2735,12 +2920,12 @@ obj = PublicationDelivery(
                                         parking_vehicle_type=ParkingVehicleEnumeration.ALL,
                                         maximum_stay=XmlDuration("PT4H"),
                                         prices=FarePricesRelStructure(
-                                            fare_price_ref_or_cell_ref_or_fare_price=[
+                                            fare_price_ref_or_cell_ref_dummy_or_fare_price_dummy=[
                                                 ParkingPrice(
                                                     id='mypark:PP01@4H',
                                                     version='any',
                                                     amount=Decimal('3.00'),
-                                                    discounting_rule_ref_or_pricing_rule_ref_or_pricing_rule=DiscountingRuleRef(
+                                                    discounting_rule_ref_or_pricing_rule_ref_or_pricing_rule_dummy=DiscountingRuleRef(
                                                         value='',
                                                         version='any',
                                                         ref='mypark:Vat'
@@ -2755,12 +2940,12 @@ obj = PublicationDelivery(
                                         parking_vehicle_type=ParkingVehicleEnumeration.ALL,
                                         maximum_stay=XmlDuration("PT6H"),
                                         prices=FarePricesRelStructure(
-                                            fare_price_ref_or_cell_ref_or_fare_price=[
+                                            fare_price_ref_or_cell_ref_dummy_or_fare_price_dummy=[
                                                 ParkingPrice(
                                                     id='mypark:PP01@6H',
                                                     version='any',
                                                     amount=Decimal('4.00'),
-                                                    discounting_rule_ref_or_pricing_rule_ref_or_pricing_rule=DiscountingRuleRef(
+                                                    discounting_rule_ref_or_pricing_rule_ref_or_pricing_rule_dummy=DiscountingRuleRef(
                                                         value='',
                                                         version='any',
                                                         ref='mypark:Vat'
@@ -2775,12 +2960,12 @@ obj = PublicationDelivery(
                                         parking_vehicle_type=ParkingVehicleEnumeration.ALL,
                                         maximum_stay=XmlDuration("PT12H"),
                                         prices=FarePricesRelStructure(
-                                            fare_price_ref_or_cell_ref_or_fare_price=[
+                                            fare_price_ref_or_cell_ref_dummy_or_fare_price_dummy=[
                                                 ParkingPrice(
                                                     id='mypark:PP01@12H',
                                                     version='any',
                                                     amount=Decimal('10.00'),
-                                                    discounting_rule_ref_or_pricing_rule_ref_or_pricing_rule=DiscountingRuleRef(
+                                                    discounting_rule_ref_or_pricing_rule_ref_or_pricing_rule_dummy=DiscountingRuleRef(
                                                         value='',
                                                         version='any',
                                                         ref='mypark:Vat'
@@ -2795,12 +2980,12 @@ obj = PublicationDelivery(
                                         parking_vehicle_type=ParkingVehicleEnumeration.ALL,
                                         maximum_stay=XmlDuration("PT24H"),
                                         prices=FarePricesRelStructure(
-                                            fare_price_ref_or_cell_ref_or_fare_price=[
+                                            fare_price_ref_or_cell_ref_dummy_or_fare_price_dummy=[
                                                 ParkingPrice(
                                                     id='mypark:PP01@24H',
                                                     version='any',
                                                     amount=Decimal('18.00'),
-                                                    discounting_rule_ref_or_pricing_rule_ref_or_pricing_rule=DiscountingRuleRef(
+                                                    discounting_rule_ref_or_pricing_rule_ref_or_pricing_rule_dummy=DiscountingRuleRef(
                                                         value='',
                                                         version='any',
                                                         ref='mypark:Vat'
@@ -2815,12 +3000,12 @@ obj = PublicationDelivery(
                                         parking_vehicle_type=ParkingVehicleEnumeration.ALL,
                                         maximum_stay=XmlDuration("PT2H"),
                                         prices=FarePricesRelStructure(
-                                            fare_price_ref_or_cell_ref_or_fare_price=[
+                                            fare_price_ref_or_cell_ref_dummy_or_fare_price_dummy=[
                                                 ParkingPrice(
                                                     id='mypark:PP01@48H',
                                                     version='any',
                                                     amount=Decimal('24.00'),
-                                                    discounting_rule_ref_or_pricing_rule_ref_or_pricing_rule=DiscountingRuleRef(
+                                                    discounting_rule_ref_or_pricing_rule_ref_or_pricing_rule_dummy=DiscountingRuleRef(
                                                         value='',
                                                         version='any',
                                                         ref='mypark:Vat'
@@ -2836,7 +3021,9 @@ obj = PublicationDelivery(
                             id='mypark:PS22@other',
                             version='any',
                             description=MultilingualString(
-                                value='Tariffs for on PARK AND RIDE Parking  Working dates'
+                                content=[
+                                    'Tariffs for on PARK AND RIDE Parking  Working dates',
+                                ]
                             ),
                             parking_user_type=ParkingUserEnumeration.OTHER,
                             parking_stay_type=ParkingStayEnumeration.SHORT_STAY,
@@ -2858,17 +3045,19 @@ obj = PublicationDelivery(
                                         id='mypark:PS22@15M_working',
                                         version='any',
                                         description=MultilingualString(
-                                            value='25P an hour'
+                                            content=[
+                                                '25P an hour',
+                                            ]
                                         ),
                                         parking_vehicle_type=ParkingVehicleEnumeration.ALL,
                                         maximum_stay=XmlDuration("PT15M"),
                                         prices=FarePricesRelStructure(
-                                            fare_price_ref_or_cell_ref_or_fare_price=[
+                                            fare_price_ref_or_cell_ref_dummy_or_fare_price_dummy=[
                                                 ParkingPrice(
                                                     id='mypark:PS22@15M_working',
                                                     version='any',
                                                     amount=Decimal('0.25'),
-                                                    discounting_rule_ref_or_pricing_rule_ref_or_pricing_rule=DiscountingRuleRef(
+                                                    discounting_rule_ref_or_pricing_rule_ref_or_pricing_rule_dummy=DiscountingRuleRef(
                                                         value='',
                                                         version='any',
                                                         ref='mypark:Vat'
@@ -2884,7 +3073,9 @@ obj = PublicationDelivery(
                             id='mypark:PS22@disabled',
                             version='any',
                             description=MultilingualString(
-                                value='Tariffs for on street Parking  Disabled'
+                                content=[
+                                    'Tariffs for on street Parking  Disabled',
+                                ]
                             ),
                             parking_user_type=ParkingUserEnumeration.REGISTERED_DISABLED,
                             parking_stay_type=ParkingStayEnumeration.SHORT_STAY,
@@ -2897,12 +3088,14 @@ obj = PublicationDelivery(
                                         id='mypark:PS22@15M_other',
                                         version='any',
                                         description=MultilingualString(
-                                            value='free'
+                                            content=[
+                                                'free',
+                                            ]
                                         ),
                                         parking_vehicle_type=ParkingVehicleEnumeration.ALL,
                                         maximum_stay=XmlDuration("PT15M"),
                                         prices=FarePricesRelStructure(
-                                            fare_price_ref_or_cell_ref_or_fare_price=[
+                                            fare_price_ref_or_cell_ref_dummy_or_fare_price_dummy=[
                                                 ParkingPrice(
                                                     id='mypark:PS22@15M_other',
                                                     version='any',
@@ -2918,7 +3111,9 @@ obj = PublicationDelivery(
                             id='mypark:PNR01',
                             version='any',
                             description=MultilingualString(
-                                value='Tariffs for on street Parking  Disabled'
+                                content=[
+                                    'Tariffs for on street Parking  Disabled',
+                                ]
                             ),
                             parking_user_type=ParkingUserEnumeration.ALL,
                             parking_stay_type=ParkingStayEnumeration.SHORT_STAY,
@@ -2931,17 +3126,19 @@ obj = PublicationDelivery(
                                         id='mypark:PNR01@60M',
                                         version='any',
                                         description=MultilingualString(
-                                            value='10p an hour '
+                                            content=[
+                                                '10p an hour ',
+                                            ]
                                         ),
                                         parking_vehicle_type=ParkingVehicleEnumeration.ALL,
                                         maximum_stay=XmlDuration("PT1H"),
                                         prices=FarePricesRelStructure(
-                                            fare_price_ref_or_cell_ref_or_fare_price=[
+                                            fare_price_ref_or_cell_ref_dummy_or_fare_price_dummy=[
                                                 ParkingPrice(
                                                     id='mypark:PNR01@60M',
                                                     version='any',
                                                     amount=Decimal('0.10'),
-                                                    discounting_rule_ref_or_pricing_rule_ref_or_pricing_rule=DiscountingRuleRef(
+                                                    discounting_rule_ref_or_pricing_rule_ref_or_pricing_rule_dummy=DiscountingRuleRef(
                                                         value='',
                                                         version='any',
                                                         ref='mypark:Vat'
@@ -2965,15 +3162,19 @@ obj = PublicationDelivery(
                             id='mypark:Types_off_VAT_Categopry',
                             version='any',
                             name=MultilingualString(
-                                value='Types of Tariff'
+                                content=[
+                                    'Types of Tariff',
+                                ]
                             ),
-                            values=TypesOfValueStructure(
+                            values=TypesOfValueRelStructure(
                                 type_of_value_or_type_of_entity=[
                                     TypeOfPricingRule(
                                         id='mypark:vat@transportation',
                                         version='any',
                                         name=MultilingualString(
-                                            value='Transportation'
+                                            content=[
+                                                'Transportation',
+                                            ]
                                         ),
                                         tax_category=TaxCategoryEnumeration.TRANSPORTATION
                                     ),
@@ -2981,13 +3182,15 @@ obj = PublicationDelivery(
                                         id='mypark:vat@parking',
                                         version='any',
                                         name=MultilingualString(
-                                            value='Parking'
+                                            content=[
+                                                'Parking',
+                                            ]
                                         ),
                                         tax_category=TaxCategoryEnumeration.PARKING
                                     ),
                                 ]
                             ),
-                            class_of_values='TypeOfPricingRule'
+                            class_of_values=NameOfClass.TYPE_OF_PRICING_RULE
                         ),
                     ]
                 )

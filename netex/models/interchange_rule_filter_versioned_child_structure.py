@@ -5,8 +5,8 @@ from dataclasses import dataclass, field
 
 from xsdata.models.datatype import XmlDuration
 
-from .all_vehicle_modes_of_transport_enumeration import (
-    AllVehicleModesOfTransportEnumeration,
+from .all_public_transport_modes_enumeration import (
+    AllPublicTransportModesEnumeration,
 )
 from .empty_type_2 import EmptyType2
 from .entity_in_version_structure import VersionedChildStructure
@@ -182,7 +182,7 @@ class InterchangeRuleFilterVersionedChildStructure(VersionedChildStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    transport_mode: AllVehicleModesOfTransportEnumeration | None = field(
+    transport_mode: AllPublicTransportModesEnumeration | None = field(
         default=None,
         metadata={
             "name": "TransportMode",

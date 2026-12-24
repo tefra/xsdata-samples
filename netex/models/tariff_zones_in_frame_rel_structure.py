@@ -15,7 +15,7 @@ class TariffZonesInFrameRelStructure(ContainmentAggregationStructure):
     class Meta:
         name = "tariffZonesInFrame_RelStructure"
 
-    tariff_zone: Sequence[FareZone | TariffZone] = field(
+    tariff_zone_dummy: Sequence[FareZone | TariffZone] = field(
         default_factory=list,
         metadata={
             "type": "Elements",

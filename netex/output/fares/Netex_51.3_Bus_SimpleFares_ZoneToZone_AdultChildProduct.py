@@ -1,6 +1,7 @@
 from decimal import Decimal
 from netex.models.access_right_in_product import AccessRightInProduct
 from netex.models.access_rights_in_product_rel_structure import AccessRightsInProductRelStructure
+from netex.models.all_public_transport_modes_enumeration import AllPublicTransportModesEnumeration
 from netex.models.codespace import Codespace
 from netex.models.codespace_ref_structure import CodespaceRefStructure
 from netex.models.codespaces_rel_structure import CodespacesRelStructure
@@ -44,6 +45,7 @@ from netex.models.lines_in_frame_rel_structure import LinesInFrameRelStructure
 from netex.models.location_structure_2 import LocationStructure2
 from netex.models.logical_operation_enumeration import LogicalOperationEnumeration
 from netex.models.multilingual_string import MultilingualString
+from netex.models.name_of_class import NameOfClass
 from netex.models.network import Network
 from netex.models.network_frame_topic_structure import NetworkFrameTopicStructure
 from netex.models.network_ref import NetworkRef
@@ -64,7 +66,7 @@ from netex.models.priceable_object_version_structure import PriceGroup
 from netex.models.priceable_object_version_structure import PriceGroupsRelStructure
 from netex.models.pricing_parameter_set import PricingParameterSet
 from netex.models.pricing_rules_rel_structure import PricingRulesRelStructure
-from netex.models.private_code_structure import PrivateCodeStructure
+from netex.models.public_code_structure import PublicCodeStructure
 from netex.models.publication_delivery import PublicationDelivery
 from netex.models.publication_request_structure import PublicationRequestStructure
 from netex.models.resource_frame import ResourceFrame
@@ -96,7 +98,7 @@ from netex.models.type_of_concession import TypeOfConcession
 from netex.models.type_of_concession_ref import TypeOfConcessionRef
 from netex.models.type_of_travel_document_ref import TypeOfTravelDocumentRef
 from netex.models.types_of_value_in_frame_rel_structure import TypesOfValueInFrameRelStructure
-from netex.models.types_of_value_structure import TypesOfValueStructure
+from netex.models.types_of_value_rel_structure import TypesOfValueRelStructure
 from netex.models.usage_parameter_price import UsageParameterPrice
 from netex.models.usage_parameters_rel_structure import UsageParametersRelStructure
 from netex.models.used_in_refs_rel_structure import UsedInRefsRelStructure
@@ -107,7 +109,6 @@ from netex.models.validable_element_ref import ValidableElementRef
 from netex.models.validable_elements_rel_structure import ValidableElementsRelStructure
 from netex.models.validity_parameters_rel_structure import ValidityParametersRelStructure
 from netex.models.value_set import ValueSet
-from netex.models.vehicle_mode_enumeration import VehicleModeEnumeration
 from netex.models.version_frame_defaults_structure import VersionFrameDefaultsStructure
 from xsdata.models.datatype import XmlDateTime
 from xsdata.models.datatype import XmlDuration
@@ -127,7 +128,7 @@ obj = PublicationDelivery(
             network_frame_topic=[
                 NetworkFrameTopicStructure(
                     choice=NetworkFrameTopicStructure.SelectionValidityConditions(
-                        validity_condition=[
+                        validity_condition_dummy=[
                             AvailabilityCondition(
                                 id='hde:range',
                                 version='any',
@@ -147,7 +148,9 @@ obj = PublicationDelivery(
     ),
     publication_refresh_interval=XmlDuration("P1M"),
     description=MultilingualString(
-        value='Example  of simple point to point fares'
+        content=[
+            'Example  of simple point to point fares',
+        ]
     ),
     data_objects=DataObjectsRelStructure(
         choice=[
@@ -170,13 +173,21 @@ obj = PublicationDelivery(
                             id='mybus',
                             xmlns='mybus',
                             xmlns_url='http://www.mybuses.eu/stuff',
-                            description='My buses'
+                            description=MultilingualString(
+                                content=[
+                                    'My buses',
+                                ]
+                            )
                         ),
                         Codespace(
                             id='myfares',
                             xmlns='myfares',
-                            xmlns_url='http://www.myfares,com/fares',
-                            description='Fare data'
+                            xmlns_url='http://www.myfares.com/fares',
+                            description=MultilingualString(
+                                content=[
+                                    'Fare data',
+                                ]
+                            )
                         ),
                     ]
                 ),
@@ -192,7 +203,9 @@ obj = PublicationDelivery(
                             id='mybus:DTA@z2Z@network',
                             version='1',
                             name=MultilingualString(
-                                value='Stops for Winter timetable for Network'
+                                content=[
+                                    'Stops for Winter timetable for Network',
+                                ]
                             ),
                             network=Network(
                                 id='mybus:DTA',
@@ -220,7 +233,7 @@ obj = PublicationDelivery(
                                     ]
                                 ),
                                 tariff_zones=TariffZoneRefsRelStructure(
-                                    tariff_zone_ref=[
+                                    tariff_zone_ref_dummy=[
                                         TariffZoneRef(
                                             value='',
                                             version='any',
@@ -240,19 +253,23 @@ obj = PublicationDelivery(
                                 )
                             ),
                             lines=LinesInFrameRelStructure(
-                                line=[
+                                line_dummy=[
                                     Line(
                                         id='mybus:Line_24',
                                         version='any',
                                         name=MultilingualString(
-                                            value='Line  24'
+                                            content=[
+                                                'Line  24',
+                                            ]
                                         )
                                     ),
                                     Line(
                                         id='mybus:Line_48',
                                         version='any',
                                         name=MultilingualString(
-                                            value='Line  48'
+                                            content=[
+                                                'Line  48',
+                                            ]
                                         )
                                     ),
                                 ]
@@ -263,7 +280,9 @@ obj = PublicationDelivery(
                                         id='mybus:SSP_001',
                                         version='any',
                                         name=MultilingualString(
-                                            value='Alpha & Castle'
+                                            content=[
+                                                'Alpha & Castle',
+                                            ]
                                         ),
                                         location=LocationStructure2(
                                             longitude=Decimal('53.0000'),
@@ -271,7 +290,7 @@ obj = PublicationDelivery(
                                         ),
                                         timing_point_status=TimingPointStatusEnumeration.TIMING_POINT,
                                         tariff_zones=TariffZoneRefsRelStructure(
-                                            tariff_zone_ref=[
+                                            tariff_zone_ref_dummy=[
                                                 TariffZoneRef(
                                                     value='',
                                                     version='any',
@@ -280,21 +299,25 @@ obj = PublicationDelivery(
                                             ]
                                         ),
                                         short_name=MultilingualString(
-                                            value='Alpha'
+                                            content=[
+                                                'Alpha',
+                                            ]
                                         ),
-                                        public_code=PrivateCodeStructure(
+                                        public_code=PublicCodeStructure(
                                             value='EANDC'
                                         ),
                                         stop_type=StopTypeEnumeration.ONSTREET_BUS,
                                         vehicle_modes=[
-                                            VehicleModeEnumeration.BUS,
+                                            AllPublicTransportModesEnumeration.BUS,
                                         ]
                                     ),
                                     ScheduledStopPoint(
                                         id='mybus:SSP_002',
                                         version='any',
                                         name=MultilingualString(
-                                            value='Bravo'
+                                            content=[
+                                                'Bravo',
+                                            ]
                                         ),
                                         location=LocationStructure2(
                                             longitude=Decimal('53.2000'),
@@ -302,7 +325,7 @@ obj = PublicationDelivery(
                                         ),
                                         timing_point_status=TimingPointStatusEnumeration.TIMING_POINT,
                                         tariff_zones=TariffZoneRefsRelStructure(
-                                            tariff_zone_ref=[
+                                            tariff_zone_ref_dummy=[
                                                 TariffZoneRef(
                                                     value='',
                                                     version='any',
@@ -311,21 +334,25 @@ obj = PublicationDelivery(
                                             ]
                                         ),
                                         short_name=MultilingualString(
-                                            value='Bravo'
+                                            content=[
+                                                'Bravo',
+                                            ]
                                         ),
-                                        public_code=PrivateCodeStructure(
+                                        public_code=PublicCodeStructure(
                                             value='MARCH'
                                         ),
                                         stop_type=StopTypeEnumeration.ONSTREET_BUS,
                                         vehicle_modes=[
-                                            VehicleModeEnumeration.BUS,
+                                            AllPublicTransportModesEnumeration.BUS,
                                         ]
                                     ),
                                     ScheduledStopPoint(
                                         id='mybus:SSP_077',
                                         version='any',
                                         name=MultilingualString(
-                                            value='Charley'
+                                            content=[
+                                                'Charley',
+                                            ]
                                         ),
                                         location=LocationStructure2(
                                             longitude=Decimal('53.3000'),
@@ -333,7 +360,7 @@ obj = PublicationDelivery(
                                         ),
                                         timing_point_status=TimingPointStatusEnumeration.TIMING_POINT,
                                         tariff_zones=TariffZoneRefsRelStructure(
-                                            tariff_zone_ref=[
+                                            tariff_zone_ref_dummy=[
                                                 TariffZoneRef(
                                                     value='',
                                                     version='any',
@@ -342,21 +369,25 @@ obj = PublicationDelivery(
                                             ]
                                         ),
                                         short_name=MultilingualString(
-                                            value='Charley'
+                                            content=[
+                                                'Charley',
+                                            ]
                                         ),
-                                        public_code=PrivateCodeStructure(
+                                        public_code=PublicCodeStructure(
                                             value='KENG'
                                         ),
                                         stop_type=StopTypeEnumeration.ONSTREET_BUS,
                                         vehicle_modes=[
-                                            VehicleModeEnumeration.BUS,
+                                            AllPublicTransportModesEnumeration.BUS,
                                         ]
                                     ),
                                     ScheduledStopPoint(
                                         id='mybus:SSP_021',
                                         version='any',
                                         name=MultilingualString(
-                                            value='Romeo'
+                                            content=[
+                                                'Romeo',
+                                            ]
                                         ),
                                         location=LocationStructure2(
                                             longitude=Decimal('53.34000'),
@@ -364,7 +395,7 @@ obj = PublicationDelivery(
                                         ),
                                         timing_point_status=TimingPointStatusEnumeration.TIMING_POINT,
                                         tariff_zones=TariffZoneRefsRelStructure(
-                                            tariff_zone_ref=[
+                                            tariff_zone_ref_dummy=[
                                                 TariffZoneRef(
                                                     value='',
                                                     version='any',
@@ -373,21 +404,25 @@ obj = PublicationDelivery(
                                             ]
                                         ),
                                         short_name=MultilingualString(
-                                            value='Romeo'
+                                            content=[
+                                                'Romeo',
+                                            ]
                                         ),
-                                        public_code=PrivateCodeStructure(
+                                        public_code=PublicCodeStructure(
                                             value='ROM'
                                         ),
                                         stop_type=StopTypeEnumeration.ONSTREET_BUS,
                                         vehicle_modes=[
-                                            VehicleModeEnumeration.BUS,
+                                            AllPublicTransportModesEnumeration.BUS,
                                         ]
                                     ),
                                     ScheduledStopPoint(
                                         id='mybus:SSP_022',
                                         version='any',
                                         name=MultilingualString(
-                                            value='Quebec Street'
+                                            content=[
+                                                'Quebec Street',
+                                            ]
                                         ),
                                         location=LocationStructure2(
                                             longitude=Decimal('53.34000'),
@@ -395,7 +430,7 @@ obj = PublicationDelivery(
                                         ),
                                         timing_point_status=TimingPointStatusEnumeration.TIMING_POINT,
                                         tariff_zones=TariffZoneRefsRelStructure(
-                                            tariff_zone_ref=[
+                                            tariff_zone_ref_dummy=[
                                                 TariffZoneRef(
                                                     value='',
                                                     version='any',
@@ -404,39 +439,47 @@ obj = PublicationDelivery(
                                             ]
                                         ),
                                         short_name=MultilingualString(
-                                            value='Quebec'
+                                            content=[
+                                                'Quebec',
+                                            ]
                                         ),
-                                        public_code=PrivateCodeStructure(
+                                        public_code=PublicCodeStructure(
                                             value='QBC'
                                         ),
                                         stop_type=StopTypeEnumeration.ONSTREET_BUS,
                                         vehicle_modes=[
-                                            VehicleModeEnumeration.BUS,
+                                            AllPublicTransportModesEnumeration.BUS,
                                         ]
                                     ),
                                 ]
                             ),
                             tariff_zones=TariffZonesInFrameRelStructure(
-                                tariff_zone=[
+                                tariff_zone_dummy=[
                                     TariffZone(
                                         id='myfares:1',
                                         version='any',
                                         name=MultilingualString(
-                                            value='Zone 1'
+                                            content=[
+                                                'Zone 1',
+                                            ]
                                         )
                                     ),
                                     TariffZone(
                                         id='myfares:2',
                                         version='any',
                                         name=MultilingualString(
-                                            value='Zone 2'
+                                            content=[
+                                                'Zone 2',
+                                            ]
                                         )
                                     ),
                                     TariffZone(
                                         id='myfares:3',
                                         version='any',
                                         name=MultilingualString(
-                                            value='Zone 3'
+                                            content=[
+                                                'Zone 3',
+                                            ]
                                         )
                                     ),
                                 ]
@@ -452,7 +495,7 @@ obj = PublicationDelivery(
                                 id='myfares:myfares',
                                 version='1.0',
                                 pricing_rules=PricingRulesRelStructure(
-                                    pricing_rule=[
+                                    pricing_rule_dummy=[
                                         DiscountingRule(
                                             id='myfares:0%',
                                             version='any',
@@ -472,7 +515,9 @@ obj = PublicationDelivery(
                                         id='myfares:Tz2z',
                                         version='1.0',
                                         name=MultilingualString(
-                                            value='Zone tozone tariff'
+                                            content=[
+                                                'Zone tozone tariff',
+                                            ]
                                         ),
                                         choice=OperatorRef(
                                             value='',
@@ -543,7 +588,9 @@ obj = PublicationDelivery(
                                                     id='myfares:Tz2z@eligibility',
                                                     version='1.0',
                                                     name=MultilingualString(
-                                                        value='Eligible user types'
+                                                        content=[
+                                                            'Eligible user types',
+                                                        ]
                                                     ),
                                                     validity_parameter_assignments_or_generic_parameter_assignment_or_generic_parameter_assignment_in_context=GenericParameterAssignment(
                                                         id='myfares:Tz2z@eligibility',
@@ -561,7 +608,9 @@ obj = PublicationDelivery(
                                                                     id='myfares:adult',
                                                                     version='any',
                                                                     name=MultilingualString(
-                                                                        value='Child Fare'
+                                                                        content=[
+                                                                            'Child Fare',
+                                                                        ]
                                                                     ),
                                                                     type_of_concession_ref=TypeOfConcessionRef(
                                                                         value='',
@@ -574,7 +623,9 @@ obj = PublicationDelivery(
                                                                     id='myfares:child',
                                                                     version='any',
                                                                     name=MultilingualString(
-                                                                        value='Child Fare'
+                                                                        content=[
+                                                                            'Child Fare',
+                                                                        ]
                                                                     ),
                                                                     type_of_concession_ref=TypeOfConcessionRef(
                                                                         value='',
@@ -591,13 +642,17 @@ obj = PublicationDelivery(
                                                     id='myfares:Tz2z@conditions_of_travel',
                                                     version='1.0',
                                                     name=MultilingualString(
-                                                        value='eligible user types'
+                                                        content=[
+                                                            'eligible user types',
+                                                        ]
                                                     ),
                                                     validity_parameter_assignments_or_generic_parameter_assignment_or_generic_parameter_assignment_in_context=GenericParameterAssignment(
                                                         id='myfares:Tz2z@conditions_of_travel',
                                                         version='1.0',
                                                         name=MultilingualString(
-                                                            value='Conditions of travel'
+                                                            content=[
+                                                                'Conditions of travel',
+                                                            ]
                                                         ),
                                                         order=1,
                                                         type_of_access_right_assignment_ref=TypeOfAccessRightAssignmentRef(
@@ -612,7 +667,9 @@ obj = PublicationDelivery(
                                                                     id='myfares:Tz2z@conditions_of_travel@trip',
                                                                     version='1.0',
                                                                     name=MultilingualString(
-                                                                        value='Single Trip'
+                                                                        content=[
+                                                                            'Single Trip',
+                                                                        ]
                                                                     ),
                                                                     trip_type=RoundTripTypeEnumeration.SINGLE
                                                                 ),
@@ -620,7 +677,9 @@ obj = PublicationDelivery(
                                                                     id='myfares:Tz2z@conditions_of_travel@frequency',
                                                                     version='1.0',
                                                                     name=MultilingualString(
-                                                                        value='One trip no transfers'
+                                                                        content=[
+                                                                            'One trip no transfers',
+                                                                        ]
                                                                     ),
                                                                     frequency_of_use_type=FrequencyOfUseTypeEnumeration.SINGLE,
                                                                     maximal_frequency=1
@@ -642,7 +701,9 @@ obj = PublicationDelivery(
                                                     id='myfares:Z1+Z1',
                                                     version='any',
                                                     name=MultilingualString(
-                                                        value='Zone 1  to  Zone 1'
+                                                        content=[
+                                                            'Zone 1  to  Zone 1',
+                                                        ]
                                                     ),
                                                     choice=TariffZoneRefStructure(
                                                         value='',
@@ -659,7 +720,9 @@ obj = PublicationDelivery(
                                                     id='myfares:Z1+Z2',
                                                     version='any',
                                                     name=MultilingualString(
-                                                        value='Zone 1  to  Zone 2'
+                                                        content=[
+                                                            'Zone 1  to  Zone 2',
+                                                        ]
                                                     ),
                                                     choice=TariffZoneRefStructure(
                                                         value='',
@@ -676,7 +739,9 @@ obj = PublicationDelivery(
                                                     id='myfares:Z1+Z3',
                                                     version='any',
                                                     name=MultilingualString(
-                                                        value='Zone 1  to  Zone 3'
+                                                        content=[
+                                                            'Zone 1  to  Zone 3',
+                                                        ]
                                                     ),
                                                     choice=TariffZoneRefStructure(
                                                         value='',
@@ -693,7 +758,9 @@ obj = PublicationDelivery(
                                                     id='myfares:Z2+Z2',
                                                     version='any',
                                                     name=MultilingualString(
-                                                        value='Zone 2  to  Zone 2'
+                                                        content=[
+                                                            'Zone 2  to  Zone 2',
+                                                        ]
                                                     ),
                                                     choice=TariffZoneRefStructure(
                                                         value='',
@@ -710,7 +777,9 @@ obj = PublicationDelivery(
                                                     id='myfares:Z2+Z3',
                                                     version='any',
                                                     name=MultilingualString(
-                                                        value='Zone 2  to  Zone 3'
+                                                        content=[
+                                                            'Zone 2  to  Zone 3',
+                                                        ]
                                                     ),
                                                     choice=TariffZoneRefStructure(
                                                         value='',
@@ -727,7 +796,9 @@ obj = PublicationDelivery(
                                                     id='myfares:Z3+Z3',
                                                     version='any',
                                                     name=MultilingualString(
-                                                        value='Zone 3  to  Zone 3'
+                                                        content=[
+                                                            'Zone 3  to  Zone 3',
+                                                        ]
                                                     ),
                                                     choice=TariffZoneRefStructure(
                                                         value='',
@@ -752,7 +823,7 @@ obj = PublicationDelivery(
                                             ]
                                         ),
                                         fare_tables=FareTablesRelStructure(
-                                            fare_table_ref_or_fare_table=[
+                                            fare_table_ref_or_fare_table_dummy=[
                                                 FareTableRef(
                                                     value='',
                                                     version='1.0',
@@ -764,14 +835,16 @@ obj = PublicationDelivery(
                                 ]
                             ),
                             fare_products=FareProductsInFrameRelStructure(
-                                fare_product=[
+                                fare_product_dummy=[
                                     PreassignedFareProduct(
                                         id='myfares:SingleTrip',
                                         version='1.0',
                                         name=MultilingualString(
-                                            value='Adult Zone to zone  Trip   '
+                                            content=[
+                                                'Adult Zone to zone  Trip   ',
+                                            ]
                                         ),
-                                        organisation_ref_or_other_organisation_ref_or_transport_organisation_ref=OperatorRef(
+                                        organisation_ref_dummy_or_other_organisation_ref_or_transport_organisation_ref=OperatorRef(
                                             value='',
                                             version='any',
                                             ref='mybus:DTA'
@@ -782,7 +855,9 @@ obj = PublicationDelivery(
                                                     id='myfares:SingleTrip@travel',
                                                     version='1.0',
                                                     name=MultilingualString(
-                                                        value='Single  ride'
+                                                        content=[
+                                                            'Single  ride',
+                                                        ]
                                                     ),
                                                     fare_structure_elements=FareStructureElementRefsRelStructure(
                                                         fare_structure_element_ref=[
@@ -812,7 +887,9 @@ obj = PublicationDelivery(
                                                     id='myfares:SingleTrip',
                                                     version='any',
                                                     name=MultilingualString(
-                                                        value='First ride'
+                                                        content=[
+                                                            'First ride',
+                                                        ]
                                                     ),
                                                     is_first_in_sequence=True,
                                                     is_last_in_sequence=True,
@@ -834,7 +911,7 @@ obj = PublicationDelivery(
                                         id='myfares:SingleTrip-SOP@p-ticket',
                                         version='1.0',
                                         name=MultilingualString(
-                                            value=''
+
                                         ),
                                         distribution_assignments=DistributionAssignmentsRelStructure(
                                             distribution_assignment_ref_or_distribution_assignment=[
@@ -842,10 +919,14 @@ obj = PublicationDelivery(
                                                     id='myfares:SingleTrip-SOP@p-ticket@onBoard',
                                                     version='1.0',
                                                     name=MultilingualString(
-                                                        value='Onboard'
+                                                        content=[
+                                                            'Onboard',
+                                                        ]
                                                     ),
                                                     description=MultilingualString(
-                                                        value='Pay for ticket onboard'
+                                                        content=[
+                                                            'Pay for ticket onboard',
+                                                        ]
                                                     ),
                                                     order=2,
                                                     all_distribution_channels_ref_or_group_of_distribution_channels_ref_or_distribution_channel_ref=DistributionChannelRef(
@@ -900,7 +981,7 @@ obj = PublicationDelivery(
                                 id='myfares:DTA@rules',
                                 version='1.0',
                                 pricing_rules=PricingRulesRelStructure(
-                                    pricing_rule=[
+                                    pricing_rule_dummy=[
                                         DiscountingRule(
                                             id='myfares:0%',
                                             version='1.0',
@@ -920,14 +1001,16 @@ obj = PublicationDelivery(
                                         id='myfares:DTA@discounts',
                                         version='1.0',
                                         members=FarePricesRelStructure(
-                                            fare_price_ref_or_cell_ref_or_fare_price=[
+                                            fare_price_ref_or_cell_ref_dummy_or_fare_price_dummy=[
                                                 UsageParameterPrice(
                                                     id='myfares:adult',
                                                     version='1.0',
                                                     name=MultilingualString(
-                                                        value='Adult price'
+                                                        content=[
+                                                            'Adult price',
+                                                        ]
                                                     ),
-                                                    discounting_rule_ref_or_pricing_rule_ref_or_pricing_rule=DiscountingRuleRef(
+                                                    discounting_rule_ref_or_pricing_rule_ref_or_pricing_rule_dummy=DiscountingRuleRef(
                                                         value='',
                                                         version='1.0',
                                                         ref='myfares:0%'
@@ -942,9 +1025,11 @@ obj = PublicationDelivery(
                                                     id='myfares:child',
                                                     version='1.0',
                                                     name=MultilingualString(
-                                                        value='Child discount - all fares'
+                                                        content=[
+                                                            'Child discount - all fares',
+                                                        ]
                                                     ),
-                                                    discounting_rule_ref_or_pricing_rule_ref_or_pricing_rule=DiscountingRuleRef(
+                                                    discounting_rule_ref_or_pricing_rule_ref_or_pricing_rule_dummy=DiscountingRuleRef(
                                                         value='',
                                                         version='1.0',
                                                         ref='myfares:50%'
@@ -961,12 +1046,14 @@ obj = PublicationDelivery(
                                 ]
                             ),
                             fare_tables=FareTablesInFrameRelStructure(
-                                fare_table=[
+                                fare_table_dummy=[
                                     FareTable(
                                         id='myfares:DTA',
                                         version='1.0',
                                         name=MultilingualString(
-                                            value='Prices for Zonal Trip Product  '
+                                            content=[
+                                                'Prices for Zonal Trip Product  ',
+                                            ]
                                         ),
                                         prices_for=PriceableObjectRefsRelStructure(
                                             choice=[
@@ -997,7 +1084,9 @@ obj = PublicationDelivery(
                                                     id='myfares:Tz2z@Z1+Z1',
                                                     version='1.0',
                                                     name=MultilingualString(
-                                                        value='Zone 1  to  Zone 1'
+                                                        content=[
+                                                            'Zone 1  to  Zone 1',
+                                                        ]
                                                     ),
                                                     amount=Decimal('0.50'),
                                                     distance_matrix_element_ref_or_group_of_distance_matrix_elements_ref=DistanceMatrixElementRef(
@@ -1010,7 +1099,9 @@ obj = PublicationDelivery(
                                                     id='myfares:Tz2z@Z1+Z2',
                                                     version='1.0',
                                                     name=MultilingualString(
-                                                        value='Zone 1  to  Zone 2'
+                                                        content=[
+                                                            'Zone 1  to  Zone 2',
+                                                        ]
                                                     ),
                                                     amount=Decimal('1.00'),
                                                     distance_matrix_element_ref_or_group_of_distance_matrix_elements_ref=DistanceMatrixElementRef(
@@ -1023,7 +1114,9 @@ obj = PublicationDelivery(
                                                     id='myfares:Tz2z@Z1+Z3',
                                                     version='1.0',
                                                     name=MultilingualString(
-                                                        value='Zone 1  to  Zone 3'
+                                                        content=[
+                                                            'Zone 1  to  Zone 3',
+                                                        ]
                                                     ),
                                                     amount=Decimal('3.00'),
                                                     distance_matrix_element_ref_or_group_of_distance_matrix_elements_ref=DistanceMatrixElementRef(
@@ -1036,7 +1129,9 @@ obj = PublicationDelivery(
                                                     id='myfares:Tz2z@Z2+Z2',
                                                     version='1.0',
                                                     name=MultilingualString(
-                                                        value='Zone 2  to  Zone 3'
+                                                        content=[
+                                                            'Zone 2  to  Zone 3',
+                                                        ]
                                                     ),
                                                     amount=Decimal('0.50'),
                                                     distance_matrix_element_ref_or_group_of_distance_matrix_elements_ref=DistanceMatrixElementRef(
@@ -1049,7 +1144,9 @@ obj = PublicationDelivery(
                                                     id='myfares:Tz2z@Z2+Z3',
                                                     version='1.0',
                                                     name=MultilingualString(
-                                                        value='Zone 2  to  Zone 3'
+                                                        content=[
+                                                            'Zone 2  to  Zone 3',
+                                                        ]
                                                     ),
                                                     amount=Decimal('2.00'),
                                                     distance_matrix_element_ref_or_group_of_distance_matrix_elements_ref=DistanceMatrixElementRef(
@@ -1062,7 +1159,9 @@ obj = PublicationDelivery(
                                                     id='myfares:Tz2z@Z3+Z3',
                                                     version='1.0',
                                                     name=MultilingualString(
-                                                        value='Zone 2  to  Zone 3'
+                                                        content=[
+                                                            'Zone 2  to  Zone 3',
+                                                        ]
                                                     ),
                                                     amount=Decimal('0.75'),
                                                     distance_matrix_element_ref_or_group_of_distance_matrix_elements_ref=DistanceMatrixElementRef(
@@ -1081,7 +1180,9 @@ obj = PublicationDelivery(
                             id='myfares:DTA@Common Resources',
                             version='any',
                             name=MultilingualString(
-                                value='Common resources'
+                                content=[
+                                    'Common resources',
+                                ]
                             ),
                             codespaces=CodespacesRelStructure(
                                 codespace_ref_or_codespace=[
@@ -1089,7 +1190,11 @@ obj = PublicationDelivery(
                                         id='ntx',
                                         xmlns='ntx',
                                         xmlns_url='http://www.netex.org.uk',
-                                        description='Netex profile'
+                                        description=MultilingualString(
+                                            content=[
+                                                'Netex profile',
+                                            ]
+                                        )
                                     ),
                                 ]
                             ),
@@ -1099,70 +1204,86 @@ obj = PublicationDelivery(
                                         id='myfares:Types_of_Concession',
                                         version='any',
                                         name=MultilingualString(
-                                            value='Types of concession'
+                                            content=[
+                                                'Types of concession',
+                                            ]
                                         ),
-                                        values=TypesOfValueStructure(
+                                        values=TypesOfValueRelStructure(
                                             type_of_value_or_type_of_entity=[
                                                 TypeOfConcession(
                                                     id='myfares:adult',
                                                     version='any',
                                                     name=MultilingualString(
-                                                        value='Adult'
+                                                        content=[
+                                                            'Adult',
+                                                        ]
                                                     )
                                                 ),
                                                 TypeOfConcession(
                                                     id='myfares:child',
                                                     version='any',
                                                     name=MultilingualString(
-                                                        value='Student'
+                                                        content=[
+                                                            'Student',
+                                                        ]
                                                     )
                                                 ),
                                             ]
                                         ),
-                                        class_of_values='TypeOfConcession'
+                                        class_of_values=NameOfClass.TYPE_OF_CONCESSION
                                     ),
                                     ValueSet(
                                         id='ntx:Types_of_AccessRightAssignment',
                                         version='ntx:v1.0',
                                         name=MultilingualString(
-                                            value='Types of Access Right Assignment'
+                                            content=[
+                                                'Types of Access Right Assignment',
+                                            ]
                                         ),
-                                        values=TypesOfValueStructure(
+                                        values=TypesOfValueRelStructure(
                                             type_of_value_or_type_of_entity=[
                                                 TypeOfAccessRightAssignment(
                                                     id='ntx:eligible',
                                                     version='ntx:v1.0',
                                                     name=MultilingualString(
-                                                        value='Eligible for a product or discount'
+                                                        content=[
+                                                            'Eligible for a product or discount',
+                                                        ]
                                                     )
                                                 ),
                                                 TypeOfAccessRightAssignment(
                                                     id='ntx:can_access',
                                                     version='ntx:v1.0',
                                                     name=MultilingualString(
-                                                        value='Grants access rights to use or travel on'
+                                                        content=[
+                                                            'Grants access rights to use or travel on',
+                                                        ]
                                                     )
                                                 ),
                                                 TypeOfAccessRightAssignment(
                                                     id='ntx:condition_of_use',
                                                     version='ntx:v1.0',
                                                     name=MultilingualString(
-                                                        value='Defines a condition or restriction on use'
+                                                        content=[
+                                                            'Defines a condition or restriction on use',
+                                                        ]
                                                     )
                                                 ),
                                             ]
                                         ),
-                                        class_of_values='TypeOfAccessRightAssignment'
+                                        class_of_values=NameOfClass.TYPE_OF_ACCESS_RIGHT_ASSIGNMENT
                                     ),
                                 ]
                             ),
                             organisations=OrganisationsInFrameRelStructure(
-                                organisation_or_transport_organisation=[
+                                organisation_dummy_or_transport_organisation_dummy=[
                                     Operator(
                                         id='mybus:DTA',
                                         version='any',
                                         name=MultilingualString(
-                                            value='Demo Transit Authority'
+                                            content=[
+                                                'Demo Transit Authority',
+                                            ]
                                         )
                                     ),
                                 ]

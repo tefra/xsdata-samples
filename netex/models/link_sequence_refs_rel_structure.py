@@ -7,9 +7,12 @@ from .dated_special_service_ref import DatedSpecialServiceRef
 from .dated_vehicle_journey_ref import DatedVehicleJourneyRef
 from .dead_run_journey_pattern_ref import DeadRunJourneyPatternRef
 from .dead_run_ref import DeadRunRef
+from .deck_navigation_path_ref import DeckNavigationPathRef
+from .generic_navigation_path_ref import GenericNavigationPathRef
 from .journey_pattern_ref import JourneyPatternRef
 from .link_sequence_ref import LinkSequenceRef
 from .navigation_path_ref import NavigationPathRef
+from .normal_dated_vehicle_journey_ref import NormalDatedVehicleJourneyRef
 from .one_to_many_relationship_structure import OneToManyRelationshipStructure
 from .route_ref import RouteRef
 from .service_journey_pattern_ref import ServiceJourneyPatternRef
@@ -17,10 +20,11 @@ from .service_journey_ref import ServiceJourneyRef
 from .service_pattern_ref import ServicePatternRef
 from .single_journey_path_ref import SingleJourneyPathRef
 from .single_journey_ref import SingleJourneyRef
+from .site_navigation_path_ref import SiteNavigationPathRef
 from .special_service_ref import SpecialServiceRef
 from .template_service_journey_ref import TemplateServiceJourneyRef
 from .timing_pattern_ref import TimingPatternRef
-from .trip_pattern_trip_ref import TripPatternTripRef
+from .trip_pattern_ref import TripPatternRef
 from .trip_ref import TripRef
 from .vehicle_journey_ref import VehicleJourneyRef
 
@@ -34,9 +38,10 @@ class LinkSequenceRefsRelStructure(OneToManyRelationshipStructure):
 
     choice: Sequence[
         TripRef
-        | TripPatternTripRef
+        | TripPatternRef
         | SingleJourneyPathRef
         | SingleJourneyRef
+        | NormalDatedVehicleJourneyRef
         | DatedVehicleJourneyRef
         | DatedSpecialServiceRef
         | SpecialServiceRef
@@ -49,8 +54,11 @@ class LinkSequenceRefsRelStructure(OneToManyRelationshipStructure):
         | DeadRunJourneyPatternRef
         | JourneyPatternRef
         | TimingPatternRef
-        | NavigationPathRef
         | RouteRef
+        | DeckNavigationPathRef
+        | NavigationPathRef
+        | SiteNavigationPathRef
+        | GenericNavigationPathRef
         | LinkSequenceRef
     ] = field(
         default_factory=list,
@@ -63,8 +71,8 @@ class LinkSequenceRefsRelStructure(OneToManyRelationshipStructure):
                     "namespace": "http://www.netex.org.uk/netex",
                 },
                 {
-                    "name": "TripPatternTripRef",
-                    "type": TripPatternTripRef,
+                    "name": "TripPatternRef",
+                    "type": TripPatternRef,
                     "namespace": "http://www.netex.org.uk/netex",
                 },
                 {
@@ -75,6 +83,11 @@ class LinkSequenceRefsRelStructure(OneToManyRelationshipStructure):
                 {
                     "name": "SingleJourneyRef",
                     "type": SingleJourneyRef,
+                    "namespace": "http://www.netex.org.uk/netex",
+                },
+                {
+                    "name": "NormalDatedVehicleJourneyRef",
+                    "type": NormalDatedVehicleJourneyRef,
                     "namespace": "http://www.netex.org.uk/netex",
                 },
                 {
@@ -138,13 +151,28 @@ class LinkSequenceRefsRelStructure(OneToManyRelationshipStructure):
                     "namespace": "http://www.netex.org.uk/netex",
                 },
                 {
+                    "name": "RouteRef",
+                    "type": RouteRef,
+                    "namespace": "http://www.netex.org.uk/netex",
+                },
+                {
+                    "name": "DeckNavigationPathRef",
+                    "type": DeckNavigationPathRef,
+                    "namespace": "http://www.netex.org.uk/netex",
+                },
+                {
                     "name": "NavigationPathRef",
                     "type": NavigationPathRef,
                     "namespace": "http://www.netex.org.uk/netex",
                 },
                 {
-                    "name": "RouteRef",
-                    "type": RouteRef,
+                    "name": "SiteNavigationPathRef",
+                    "type": SiteNavigationPathRef,
+                    "namespace": "http://www.netex.org.uk/netex",
+                },
+                {
+                    "name": "GenericNavigationPathRef",
+                    "type": GenericNavigationPathRef,
                     "namespace": "http://www.netex.org.uk/netex",
                 },
                 {

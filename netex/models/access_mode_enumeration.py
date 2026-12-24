@@ -16,3 +16,5 @@ class AccessModeEnumeration(StrEnum):
     SKATE = "skate"
     MOTORCYCLE = "motorcycle"
     SCOOTER = "scooter"
+    WHEELCHAIR = "wheelchair"
+    ANIMAL_RIDE = "animalRide"

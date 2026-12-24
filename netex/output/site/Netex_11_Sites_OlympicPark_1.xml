@@ -141,52 +141,52 @@
             </Timeband>
           </timebands>
           <dayTypeAssignments>
-            <DayTypeAssignment id="oda:DTA_2012-07-27" version="any" order="1">
+            <DayTypeAssignment id="oda:DTA_2012-07-27-1" version="any">
               <Description>Friday 2012-07-27 Opening</Description>
               <Date>2012-07-27</Date>
               <DayTypeRef version="any" ref="oda:DT01_Very_Busy"/>
             </DayTypeAssignment>
-            <DayTypeAssignment id="oda:DTA_2012-07-28" version="any" order="1">
+            <DayTypeAssignment id="oda:DTA_2012-07-28-1" version="any">
               <Description>Saturday 2012-07-28</Description>
               <Date>2012-07-28</Date>
               <DayTypeRef version="any" ref="oda:DT01_Very_Busy"/>
             </DayTypeAssignment>
-            <DayTypeAssignment id="oda:DTA_2012-07-29" version="any" order="1">
+            <DayTypeAssignment id="oda:DTA_2012-07-29-1" version="any">
               <Description>Sunday 2012-07-29</Description>
               <Date>2012-07-29</Date>
               <DayTypeRef version="any" ref="oda:DT01_Very_Busy"/>
             </DayTypeAssignment>
-            <DayTypeAssignment id="oda:DTA_2012-07-30" version="any" order="1">
+            <DayTypeAssignment id="oda:DTA_2012-07-30-1" version="any">
               <Description>Monday 2012-07-30</Description>
               <Date>2012-07-30</Date>
               <DayTypeRef version="any" ref="oda:DT02_Busy"/>
             </DayTypeAssignment>
-            <DayTypeAssignment id="oda:DTA_2012-07-31" version="any" order="1">
+            <DayTypeAssignment id="oda:DTA_2012-07-31-1" version="any">
               <Description>Tuesday 2012-07-31</Description>
               <Date>2012-07-31</Date>
               <DayTypeRef version="any" ref="oda:DT03_Normal"/>
             </DayTypeAssignment>
-            <DayTypeAssignment id="oda:DTA_2012-08-01" version="any" order="1">
+            <DayTypeAssignment id="oda:DTA_2012-08-01-1" version="any">
               <Description>Wednesday 2012-08-01</Description>
               <Date>2012-08-01</Date>
               <DayTypeRef version="any" ref="oda:DT03_Normal"/>
             </DayTypeAssignment>
-            <DayTypeAssignment id="oda:DTA_2012-08-02" version="any" order="1">
+            <DayTypeAssignment id="oda:DTA_2012-08-02-1" version="any">
               <Description>Thusday 2012-08-02</Description>
               <Date>2012-08-02</Date>
               <DayTypeRef version="any" ref="oda:DT02_Busy"/>
             </DayTypeAssignment>
-            <DayTypeAssignment id="oda:DTA_2012-08-03" version="any" order="1">
+            <DayTypeAssignment id="oda:DTA_2012-08-03-1" version="any">
               <Description>Friday 2012-08-03</Description>
               <Date>2012-08-03</Date>
               <DayTypeRef version="any" ref="oda:DT02_Busy"/>
             </DayTypeAssignment>
-            <DayTypeAssignment id="oda:DTA_2012-08-04" version="any" order="1">
+            <DayTypeAssignment id="oda:DTA_2012-08-04-1" version="any">
               <Description>Saturday2012-08-04</Description>
               <Date>2012-08-04</Date>
               <DayTypeRef version="any" ref="oda:DT02_Busy"/>
             </DayTypeAssignment>
-            <DayTypeAssignment id="oda:DTA_2012-08-05" version="any" order="1">
+            <DayTypeAssignment id="oda:DTA_2012-08-05-1" version="any">
               <Description>Sunday 2012-08-05</Description>
               <Date>2012-08-05</Date>
               <DayTypeRef version="any" ref="oda:DT02_Busy"/>
@@ -331,6 +331,28 @@
               <CountryRef ref="gb">ENG</CountryRef>
             </TopographicPlace>
           </topographicPlaces>
+          <groupsOfSites>
+            <GroupOfSites id="Olympic_park" version="any">
+              <Name>Sites in Olympic Park</Name>
+              <members>
+                <StopPlaceRef version="any" ref="naptStop:910GSTRFD"/>
+                <StopPlaceRef version="any" ref="naptStop:940GZZLUSTD"/>
+                <StopPlaceRef version="any" ref="naptStop:940GZZCRSTD"/>
+                <StopPlaceRef version="any" ref="naptStop:940GZZLUWHM"/>
+                <PointOfInterestRef version="any" ref="naptPoi:8100OPK_V1_STDM"/>
+                <PointOfInterestRef version="any" ref="naptPoi:8100OPK_V2_HOCK"/>
+                <PointOfInterestRef version="any" ref="naptPoi:8100OPK_V3_HAND"/>
+                <PointOfInterestRef version="any" ref="naptPoi:8100OPK_V4_AQUA"/>
+                <PointOfInterestRef version="any" ref="naptPoi:8100OPK_V5_WPOL"/>
+                <PointOfInterestRef version="any" ref="naptPoi:8100OPK_V6_BKTB"/>
+                <PointOfInterestRef version="any" ref="naptPoi:8100OPK_V7_VELO"/>
+                <PointOfInterestRef version="any" ref="naptPoi:8100OPK_V8_BMXT"/>
+                <PointOfInterestRef version="any" ref="naptPoi:8100OPK_V9_EMAN"/>
+                <PointOfInterestRef version="any" ref="naptPoi:8100OPK_V10_PRSC"/>
+                <PointOfInterestRef version="any" ref="naptPoi:8100OPK_V11_WARM"/>
+              </members>
+            </GroupOfSites>
+          </groupsOfSites>
           <stopPlaces>
             <StopPlace id="naptStop:910GSTRFD" dataSourceRef="NaPTAN" created="2006-09-11T15:42:00" changed="2009-02-26T15:47:00" version="any" responsibilitySetRef="napt:RS_110">
               <Name>Stratford Rail Station</Name>
@@ -346,7 +368,7 @@
               <AccessibilityAssessment id="naptStop:910GSTRFD" version="any">
                 <MobilityImpairedAccess>true</MobilityImpairedAccess>
                 <limitations>
-                  <AccessibilityLimitation dataSourceRef="XtraAccessibilityData" created="2010-05-17T09:30:47Z" changed="2010-05-17T09:30:47Z">
+                  <AccessibilityLimitation id="naptStop:910GSTRFD" dataSourceRef="XtraAccessibilityData" created="2010-05-17T09:30:47Z" changed="2010-05-17T09:30:47Z" version="any">
                     <WheelchairAccess>true</WheelchairAccess>
                     <StepFreeAccess>true</StepFreeAccess>
                     <EscalatorFreeAccess>true</EscalatorFreeAccess>
@@ -384,7 +406,7 @@
                   <AccessibilityAssessment id="naptStop:910GSTRFD_to_8100OPK-E1-acc_01" dataSourceRef="XtraAccessibilityData" version="any">
                     <MobilityImpairedAccess>true</MobilityImpairedAccess>
                     <limitations>
-                      <AccessibilityLimitation>
+                      <AccessibilityLimitation id="naptStop:910GSTRFD_to_8100OPK-E1-acc_01" version="any">
                         <WheelchairAccess>true</WheelchairAccess>
                         <StepFreeAccess>true</StepFreeAccess>
                         <EscalatorFreeAccess>true</EscalatorFreeAccess>
@@ -413,7 +435,7 @@
                   <AccessibilityAssessment id="tbd:8100OPK-E1_to_910GSTRFD-acc_01" dataSourceRef="ukds:XtraAccessibilityData" version="any">
                     <MobilityImpairedAccess>true</MobilityImpairedAccess>
                     <limitations>
-                      <AccessibilityLimitation>
+                      <AccessibilityLimitation id="tbd:8100OPK-E1_to_910GSTRFD-acc_01" version="any">
                         <WheelchairAccess>true</WheelchairAccess>
                         <StepFreeAccess>true</StepFreeAccess>
                         <EscalatorFreeAccess>true</EscalatorFreeAccess>
@@ -447,7 +469,7 @@
               <AccessibilityAssessment id="naptStop:940GZZLUSTD" version="any">
                 <MobilityImpairedAccess>true</MobilityImpairedAccess>
                 <limitations>
-                  <AccessibilityLimitation dataSourceRef="XtraAccessibilityData" created="2010-05-17T09:30:47Z" changed="2010-05-17T09:30:47Z">
+                  <AccessibilityLimitation id="naptStop:940GZZLUSTD" dataSourceRef="XtraAccessibilityData" created="2010-05-17T09:30:47Z" changed="2010-05-17T09:30:47Z" version="any">
                     <WheelchairAccess>true</WheelchairAccess>
                     <StepFreeAccess>true</StepFreeAccess>
                     <EscalatorFreeAccess>true</EscalatorFreeAccess>
@@ -477,7 +499,7 @@
                   <AccessibilityAssessment id="naptStop:940GZZLUSTD_to_8100OPK-E1-acc_01" dataSourceRef="XtraAccessibilityData" version="any">
                     <MobilityImpairedAccess>true</MobilityImpairedAccess>
                     <limitations>
-                      <AccessibilityLimitation>
+                      <AccessibilityLimitation id="naptStop:940GZZLUSTD_to_8100OPK-E1-acc_01" version="any">
                         <WheelchairAccess>true</WheelchairAccess>
                         <StepFreeAccess>true</StepFreeAccess>
                         <EscalatorFreeAccess>true</EscalatorFreeAccess>
@@ -506,7 +528,7 @@
                   <AccessibilityAssessment id="tbd:8100OPK-E1_to_GZZLUSTD_ac1" dataSourceRef="XtraAccessibilityData" version="any">
                     <MobilityImpairedAccess>true</MobilityImpairedAccess>
                     <limitations>
-                      <AccessibilityLimitation>
+                      <AccessibilityLimitation id="tbd:8100OPK-E1_to_GZZLUSTD_ac1" version="any">
                         <WheelchairAccess>true</WheelchairAccess>
                         <StepFreeAccess>true</StepFreeAccess>
                         <EscalatorFreeAccess>true</EscalatorFreeAccess>
@@ -526,9 +548,11 @@
               </navigationPaths>
             </StopPlace>
             <StopPlace id="naptStop:940GZZCRSTD" created="2006-09-11T15:42:00" changed="2009-02-26T15:47:00" modification="revise" version="any" responsibilitySetRef="napt:RS_147">
+              <privateCodes>
+                <PrivateCode>20026</PrivateCode>
+              </privateCodes>
               <Name>Stratford DLRStation </Name>
               <ShortName>Stratford DLR</ShortName>
-              <PrivateCode>20026</PrivateCode>
               <types>
                 <TypeOfZoneRef version="any" ref="napt:type_of_zone@GTMU"/>
               </types>
@@ -541,7 +565,7 @@
               <AccessibilityAssessment id="naptStop:940GZZCRSTD" version="any">
                 <MobilityImpairedAccess>true</MobilityImpairedAccess>
                 <limitations>
-                  <AccessibilityLimitation dataSourceRef="XtraAccessibilityData" created="2010-05-17T09:30:47Z" changed="2010-05-17T09:30:47Z">
+                  <AccessibilityLimitation id="naptStop:940GZZCRSTD" dataSourceRef="XtraAccessibilityData" created="2010-05-17T09:30:47Z" changed="2010-05-17T09:30:47Z" version="any">
                     <WheelchairAccess>true</WheelchairAccess>
                     <StepFreeAccess>true</StepFreeAccess>
                     <EscalatorFreeAccess>true</EscalatorFreeAccess>
@@ -570,7 +594,7 @@
                   <AccessibilityAssessment id="naptStop:940GZZCRSTD_to_8100OPK-E1-acc_01" dataSourceRef="XtraAccessibilityData" version="any">
                     <MobilityImpairedAccess>true</MobilityImpairedAccess>
                     <limitations>
-                      <AccessibilityLimitation>
+                      <AccessibilityLimitation id="naptStop:940GZZCRSTD_to_8100OPK-E1-acc_01" version="any">
                         <WheelchairAccess>true</WheelchairAccess>
                         <StepFreeAccess>true</StepFreeAccess>
                         <EscalatorFreeAccess>true</EscalatorFreeAccess>
@@ -599,7 +623,7 @@
                   <AccessibilityAssessment id="tbd:8100OPK-E1_to_940GZZCRSTD-acc_01" dataSourceRef="XtraAccessibilityData" version="any">
                     <MobilityImpairedAccess>true</MobilityImpairedAccess>
                     <limitations>
-                      <AccessibilityLimitation>
+                      <AccessibilityLimitation id="tbd:8100OPK-E1_to_940GZZCRSTD-acc_01" version="any">
                         <WheelchairAccess>true</WheelchairAccess>
                         <StepFreeAccess>true</StepFreeAccess>
                         <EscalatorFreeAccess>true</EscalatorFreeAccess>
@@ -633,7 +657,7 @@
               <AccessibilityAssessment id="naptStop:940GZZLUWHM" version="any">
                 <MobilityImpairedAccess>true</MobilityImpairedAccess>
                 <limitations>
-                  <AccessibilityLimitation dataSourceRef="XtraAccessibilityData" created="2010-05-17T09:30:47Z" changed="2010-05-17T09:30:47Z">
+                  <AccessibilityLimitation id="naptStop:940GZZLUWHM" dataSourceRef="XtraAccessibilityData" created="2010-05-17T09:30:47Z" changed="2010-05-17T09:30:47Z" version="any">
                     <WheelchairAccess>true</WheelchairAccess>
                     <StepFreeAccess>true</StepFreeAccess>
                     <EscalatorFreeAccess>true</EscalatorFreeAccess>
@@ -668,7 +692,7 @@
                   <AccessibilityAssessment id="naptStop:940GZZLUWHM_to_8100OPK-E1-acc_01" dataSourceRef="XtraAccessibilityData" version="any">
                     <MobilityImpairedAccess>true</MobilityImpairedAccess>
                     <limitations>
-                      <AccessibilityLimitation>
+                      <AccessibilityLimitation id="naptStop:940GZZLUWHM_to_8100OPK-E1-acc_01" version="any">
                         <WheelchairAccess>true</WheelchairAccess>
                         <StepFreeAccess>true</StepFreeAccess>
                         <EscalatorFreeAccess>true</EscalatorFreeAccess>
@@ -697,7 +721,7 @@
                   <AccessibilityAssessment id="tbd:8100OPK-E1_to_940GZZLUWHM-acc_01" dataSourceRef="XtraAccessibilityData" version="any">
                     <MobilityImpairedAccess>true</MobilityImpairedAccess>
                     <limitations>
-                      <AccessibilityLimitation>
+                      <AccessibilityLimitation id="tbd:8100OPK-E1_to_940GZZLUWHM-acc_01" version="any">
                         <WheelchairAccess>true</WheelchairAccess>
                         <StepFreeAccess>true</StepFreeAccess>
                         <EscalatorFreeAccess>true</EscalatorFreeAccess>
@@ -739,7 +763,7 @@
               <AccessibilityAssessment id="naptPoi:8100OPK_ACID_21" version="any">
                 <MobilityImpairedAccess>true</MobilityImpairedAccess>
                 <limitations>
-                  <AccessibilityLimitation>
+                  <AccessibilityLimitation id="naptPoi:8100OPK_ACID_21" version="any">
                     <WheelchairAccess>true</WheelchairAccess>
                     <StepFreeAccess>true</StepFreeAccess>
                     <EscalatorFreeAccess>true</EscalatorFreeAccess>
@@ -749,7 +773,7 @@
               </AccessibilityAssessment>
               <AccessModes>foot</AccessModes>
               <alternativeNames>
-                <AlternativeName id="naptPoi:8100OPK_01" order="1">
+                <AlternativeName id="naptPoi:8100OPK_01-1">
                   <NameType>translation</NameType>
                   <TypeOfName>Title</TypeOfName>
                   <Name lang="fr">Parc Olympic</Name>
@@ -774,6 +798,7 @@
                   <Name>Ground</Name>
                   <ShortName>Ground</ShortName>
                   <PublicCode>G</PublicCode>
+                  <RelativeLevelOrder>0</RelativeLevelOrder>
                 </Level>
               </levels>
               <entrances>
@@ -797,7 +822,7 @@
                   <AccessibilityAssessment id="naptPoi:8100OPK_E1_ACAS1" version="any">
                     <MobilityImpairedAccess>false</MobilityImpairedAccess>
                     <limitations>
-                      <AccessibilityLimitation>
+                      <AccessibilityLimitation id="naptPoi:8100OPK_E1_ACAS1" version="any">
                         <WheelchairAccess>true</WheelchairAccess>
                         <StepFreeAccess>true</StepFreeAccess>
                         <EscalatorFreeAccess>true</EscalatorFreeAccess>
@@ -810,14 +835,14 @@
                   <SiteRef version="any" ref="naptPoi:8100OPK" xsi:type="PointOfInterestRefStructure"/>
                   <LevelRef version="any" ref="naptPoi:8100OPK_Lvl_01"/>
                   <checkConstraints>
-                    <CheckConstraint id="naptPoi:8100OPK_E1_C1" version="any" order="1">
+                    <CheckConstraint id="naptPoi:8100OPK_E1_C1-1" version="any">
                       <Name>Entrance to Security gate - incoming</Name>
                       <CheckDirection>forwards</CheckDirection>
                       <CheckProcess>securityCheck</CheckProcess>
                       <AccessFeatureType>confinedSpace</AccessFeatureType>
                       <Congestion>queue</Congestion>
                       <delays>
-                        <CheckConstraintDelay id="naptPoi:8100OPK_E1_C1_Del_VB_i" version="any" order="1">
+                        <CheckConstraintDelay id="naptPoi:8100OPK_E1_C1_Del_VB_i-1" version="any">
                           <validityConditions>
                             <AvailabilityConditionRef version="any" ref="oda:Avl_Very_Busy_ingress"/>
                           </validityConditions>
@@ -825,7 +850,7 @@
                           <AverageDelay>PT30M</AverageDelay>
                           <MaximumLikelyDelay>PT60M</MaximumLikelyDelay>
                         </CheckConstraintDelay>
-                        <CheckConstraintDelay id="naptPoi:8100OPK_E1_C1_Del_VB_d" version="any" order="2">
+                        <CheckConstraintDelay id="naptPoi:8100OPK_E1_C1_Del_VB_d-2" version="any">
                           <validityConditions>
                             <AvailabilityConditionRef version="any" ref="oda:Avl_Very_Busy_during"/>
                           </validityConditions>
@@ -833,7 +858,7 @@
                           <AverageDelay>PT15M</AverageDelay>
                           <MaximumLikelyDelay>PT30M</MaximumLikelyDelay>
                         </CheckConstraintDelay>
-                        <CheckConstraintDelay id="naptPoi:8100OPK_E1_C1_Del_VB_o" version="any" order="99">
+                        <CheckConstraintDelay id="naptPoi:8100OPK_E1_C1_Del_VB_o-99" version="any">
                           <validityConditions>
                             <AvailabilityConditionRef version="any" ref="oda:Avl_Very_Busy_other"/>
                           </validityConditions>
@@ -841,7 +866,7 @@
                           <AverageDelay>PT3M</AverageDelay>
                           <MaximumLikelyDelay>PT6M</MaximumLikelyDelay>
                         </CheckConstraintDelay>
-                        <CheckConstraintDelay id="naptPoi:8100OPK_E1_C1_Del_B_i" version="any" order="1">
+                        <CheckConstraintDelay id="naptPoi:8100OPK_E1_C1_Del_B_i-1" version="any">
                           <validityConditions>
                             <AvailabilityConditionRef version="any" ref="oda:Avl_Busy_ingress"/>
                           </validityConditions>
@@ -849,7 +874,7 @@
                           <AverageDelay>PT25M</AverageDelay>
                           <MaximumLikelyDelay>PT50M</MaximumLikelyDelay>
                         </CheckConstraintDelay>
-                        <CheckConstraintDelay id="naptPoi:8100OPK_E1_C1_Del_B_d" version="any" order="2">
+                        <CheckConstraintDelay id="naptPoi:8100OPK_E1_C1_Del_B_d-2" version="any">
                           <validityConditions>
                             <AvailabilityConditionRef version="any" ref="oda:Avl_Busy_during"/>
                           </validityConditions>
@@ -857,7 +882,7 @@
                           <AverageDelay>PT15M</AverageDelay>
                           <MaximumLikelyDelay>PT30M</MaximumLikelyDelay>
                         </CheckConstraintDelay>
-                        <CheckConstraintDelay id="naptPoi:8100OPK_E1_C1_Del_B_o" version="any" order="99">
+                        <CheckConstraintDelay id="naptPoi:8100OPK_E1_C1_Del_B_o-99" version="any">
                           <validityConditions>
                             <AvailabilityConditionRef version="any" ref="oda:Avl_Busy_other"/>
                           </validityConditions>
@@ -865,7 +890,7 @@
                           <AverageDelay>PT3M</AverageDelay>
                           <MaximumLikelyDelay>PT6M</MaximumLikelyDelay>
                         </CheckConstraintDelay>
-                        <CheckConstraintDelay id="naptPoi:8100OPK_E1_C1_Del_N_d" version="any" order="2">
+                        <CheckConstraintDelay id="naptPoi:8100OPK_E1_C1_Del_N_d-2" version="any">
                           <validityConditions>
                             <AvailabilityConditionRef version="any" ref="oda:Avl_Normal_during"/>
                           </validityConditions>
@@ -873,7 +898,7 @@
                           <AverageDelay>PT10M</AverageDelay>
                           <MaximumLikelyDelay>PT20M</MaximumLikelyDelay>
                         </CheckConstraintDelay>
-                        <CheckConstraintDelay id="naptPoi:8100OPK_E1_C1_Del_N_o" version="any" order="99">
+                        <CheckConstraintDelay id="naptPoi:8100OPK_E1_C1_Del_N_o-99" version="any">
                           <validityConditions>
                             <AvailabilityConditionRef version="any" ref="oda:Avl_Normal_other"/>
                           </validityConditions>
@@ -883,14 +908,14 @@
                         </CheckConstraintDelay>
                       </delays>
                     </CheckConstraint>
-                    <CheckConstraint id="naptPoi:8100OPK_E1_C2" version="any" order="1">
+                    <CheckConstraint id="naptPoi:8100OPK_E1_C2-1" version="any">
                       <Name>Entrance to Security gate - Going Out</Name>
                       <CheckDirection>backwards</CheckDirection>
                       <CheckProcess>egress</CheckProcess>
                       <AccessFeatureType>confinedSpace</AccessFeatureType>
                       <Congestion>queue</Congestion>
                       <delays>
-                        <CheckConstraintDelay id="naptPoi:8100OPK_E1_C2_Del_VB_d" version="any" order="2">
+                        <CheckConstraintDelay id="naptPoi:8100OPK_E1_C2_Del_VB_d-2" version="any">
                           <validityConditions>
                             <AvailabilityConditionRef version="any" ref="oda:Avl_Very_Busy_during"/>
                           </validityConditions>
@@ -898,7 +923,7 @@
                           <AverageDelay>PT15M</AverageDelay>
                           <MaximumLikelyDelay>PT30M</MaximumLikelyDelay>
                         </CheckConstraintDelay>
-                        <CheckConstraintDelay id="naptPoi:8100OPK_E1_C2_Del_VB_e" version="any" order="3">
+                        <CheckConstraintDelay id="naptPoi:8100OPK_E1_C2_Del_VB_e-3" version="any">
                           <validityConditions>
                             <AvailabilityConditionRef version="any" ref="oda:Avl_Very_Busy_egress"/>
                           </validityConditions>
@@ -906,7 +931,7 @@
                           <AverageDelay>PT20M</AverageDelay>
                           <MaximumLikelyDelay>PT30M</MaximumLikelyDelay>
                         </CheckConstraintDelay>
-                        <CheckConstraintDelay id="naptPoi:8100OPK_E1_C2_Del_VB_o" version="any" order="99">
+                        <CheckConstraintDelay id="naptPoi:8100OPK_E1_C2_Del_VB_o-99" version="any">
                           <validityConditions>
                             <AvailabilityConditionRef version="any" ref="oda:Avl_Very_Busy_other"/>
                           </validityConditions>
@@ -914,7 +939,7 @@
                           <AverageDelay>PT3M</AverageDelay>
                           <MaximumLikelyDelay>PT6M</MaximumLikelyDelay>
                         </CheckConstraintDelay>
-                        <CheckConstraintDelay id="naptPoi:8100OPK_E1_C2_Del_B_d" version="any" order="2">
+                        <CheckConstraintDelay id="naptPoi:8100OPK_E1_C2_Del_B_d-2" version="any">
                           <validityConditions>
                             <AvailabilityConditionRef version="any" ref="oda:Avl_Busy_during"/>
                           </validityConditions>
@@ -922,7 +947,7 @@
                           <AverageDelay>PT15M</AverageDelay>
                           <MaximumLikelyDelay>PT30M</MaximumLikelyDelay>
                         </CheckConstraintDelay>
-                        <CheckConstraintDelay id="naptPoi:8100OPK_E1_C2_Del_B_e" version="any" order="3">
+                        <CheckConstraintDelay id="naptPoi:8100OPK_E1_C2_Del_B_e-3" version="any">
                           <validityConditions>
                             <AvailabilityConditionRef version="any" ref="oda:Avl_Busy_egress"/>
                           </validityConditions>
@@ -930,7 +955,7 @@
                           <AverageDelay>PT15M</AverageDelay>
                           <MaximumLikelyDelay>PT25M</MaximumLikelyDelay>
                         </CheckConstraintDelay>
-                        <CheckConstraintDelay id="naptPoi:8100OPK_E1_C2_Del_B_o" version="any" order="99">
+                        <CheckConstraintDelay id="naptPoi:8100OPK_E1_C2_Del_B_o-99" version="any">
                           <validityConditions>
                             <AvailabilityConditionRef version="any" ref="oda:Avl_Busy_other"/>
                           </validityConditions>
@@ -938,7 +963,7 @@
                           <AverageDelay>PT3M</AverageDelay>
                           <MaximumLikelyDelay>PT6M</MaximumLikelyDelay>
                         </CheckConstraintDelay>
-                        <CheckConstraintDelay id="naptPoi:8100OPK_E1_C2_Del_N_d" version="any" order="2">
+                        <CheckConstraintDelay id="naptPoi:8100OPK_E1_C2_Del_N_d-2" version="any">
                           <validityConditions>
                             <AvailabilityConditionRef version="any" ref="oda:Avl_Normal_during"/>
                           </validityConditions>
@@ -946,7 +971,7 @@
                           <AverageDelay>PT10M</AverageDelay>
                           <MaximumLikelyDelay>PT20M</MaximumLikelyDelay>
                         </CheckConstraintDelay>
-                        <CheckConstraintDelay id="naptPoi:8100OPK_E1_C2_Del_N_e" version="any" order="3">
+                        <CheckConstraintDelay id="naptPoi:8100OPK_E1_C2_Del_N_e-3" version="any">
                           <validityConditions>
                             <AvailabilityConditionRef version="any" ref="oda:Avl_Normal_egress"/>
                           </validityConditions>
@@ -954,7 +979,7 @@
                           <AverageDelay>PT12M</AverageDelay>
                           <MaximumLikelyDelay>PT20M</MaximumLikelyDelay>
                         </CheckConstraintDelay>
-                        <CheckConstraintDelay id="naptPoi:8100OPK_E1_C2_Del_N_o" version="any" order="99">
+                        <CheckConstraintDelay id="naptPoi:8100OPK_E1_C2_Del_N_o-99" version="any">
                           <validityConditions>
                             <AvailabilityConditionRef version="any" ref="oda:Avl_Normal_other"/>
                           </validityConditions>
@@ -989,7 +1014,7 @@
                   <AccessibilityAssessment id="naptPoi:8100OPK_E1acc_ACAS1" version="any">
                     <MobilityImpairedAccess>true</MobilityImpairedAccess>
                     <limitations>
-                      <AccessibilityLimitation>
+                      <AccessibilityLimitation id="naptPoi:8100OPK_E1acc_ACAS1" version="any">
                         <WheelchairAccess>true</WheelchairAccess>
                         <StepFreeAccess>true</StepFreeAccess>
                         <EscalatorFreeAccess>true</EscalatorFreeAccess>
@@ -1002,14 +1027,14 @@
                   <SiteRef version="any" ref="naptPoi:8100OPK" xsi:type="PointOfInterestRefStructure"/>
                   <LevelRef version="any" ref="naptPoi:8100OPK_Lvl_01"/>
                   <checkConstraints>
-                    <CheckConstraint id="naptPoi:8100OPK_E1acc_C1" version="any" order="1">
+                    <CheckConstraint id="naptPoi:8100OPK_E1acc_C1-1" version="any">
                       <Name>Entrance to Security gate - incoming</Name>
                       <CheckDirection>forwards</CheckDirection>
                       <CheckProcess>securityCheck</CheckProcess>
                       <AccessFeatureType>confinedSpace</AccessFeatureType>
                       <Congestion>queue</Congestion>
                       <delays>
-                        <CheckConstraintDelay id="naptPoi:8100OPK_E1acc_C1_Del_VB_i" version="any" order="1">
+                        <CheckConstraintDelay id="naptPoi:8100OPK_E1acc_C1_Del_VB_i-1" version="any">
                           <validityConditions>
                             <AvailabilityConditionRef version="any" ref="oda:Avl_Very_Busy_ingress"/>
                           </validityConditions>
@@ -1017,7 +1042,7 @@
                           <AverageDelay>PT30M</AverageDelay>
                           <MaximumLikelyDelay>PT60M</MaximumLikelyDelay>
                         </CheckConstraintDelay>
-                        <CheckConstraintDelay id="naptPoi:8100OPK_E1acc_C1_Del_VB_d" version="any" order="2">
+                        <CheckConstraintDelay id="naptPoi:8100OPK_E1acc_C1_Del_VB_d-2" version="any">
                           <validityConditions>
                             <AvailabilityConditionRef version="any" ref="oda:Avl_Very_Busy_during"/>
                           </validityConditions>
@@ -1025,7 +1050,7 @@
                           <AverageDelay>PT15M</AverageDelay>
                           <MaximumLikelyDelay>PT30M</MaximumLikelyDelay>
                         </CheckConstraintDelay>
-                        <CheckConstraintDelay id="naptPoi:8100OPK_E1acc_C1_Del_VB_o" version="any" order="99">
+                        <CheckConstraintDelay id="naptPoi:8100OPK_E1acc_C1_Del_VB_o-99" version="any">
                           <validityConditions>
                             <AvailabilityConditionRef version="any" ref="oda:Avl_Very_Busy_other"/>
                           </validityConditions>
@@ -1033,7 +1058,7 @@
                           <AverageDelay>PT3M</AverageDelay>
                           <MaximumLikelyDelay>PT6M</MaximumLikelyDelay>
                         </CheckConstraintDelay>
-                        <CheckConstraintDelay id="naptPoi:8100OPK_E1acc_C1_Del_B_i" version="any" order="1">
+                        <CheckConstraintDelay id="naptPoi:8100OPK_E1acc_C1_Del_B_i-1" version="any">
                           <validityConditions>
                             <AvailabilityConditionRef version="any" ref="oda:Avl_Busy_ingress"/>
                           </validityConditions>
@@ -1041,7 +1066,7 @@
                           <AverageDelay>PT25M</AverageDelay>
                           <MaximumLikelyDelay>PT50M</MaximumLikelyDelay>
                         </CheckConstraintDelay>
-                        <CheckConstraintDelay id="naptPoi:8100OPK_E1acc_C1_Del_B_d" version="any" order="2">
+                        <CheckConstraintDelay id="naptPoi:8100OPK_E1acc_C1_Del_B_d-2" version="any">
                           <validityConditions>
                             <AvailabilityConditionRef version="any" ref="oda:Avl_Busy_during"/>
                           </validityConditions>
@@ -1049,7 +1074,7 @@
                           <AverageDelay>PT15M</AverageDelay>
                           <MaximumLikelyDelay>PT30M</MaximumLikelyDelay>
                         </CheckConstraintDelay>
-                        <CheckConstraintDelay id="naptPoi:8100OPK_E1acc_C1_Del_B_o" version="any" order="99">
+                        <CheckConstraintDelay id="naptPoi:8100OPK_E1acc_C1_Del_B_o-99" version="any">
                           <validityConditions>
                             <AvailabilityConditionRef version="any" ref="oda:Avl_Busy_other"/>
                           </validityConditions>
@@ -1057,7 +1082,7 @@
                           <AverageDelay>PT3M</AverageDelay>
                           <MaximumLikelyDelay>PT6M</MaximumLikelyDelay>
                         </CheckConstraintDelay>
-                        <CheckConstraintDelay id="naptPoi:8100OPK_E1acc_C1_Del_N_d" version="any" order="2">
+                        <CheckConstraintDelay id="naptPoi:8100OPK_E1acc_C1_Del_N_d-2" version="any">
                           <validityConditions>
                             <AvailabilityConditionRef version="any" ref="oda:Avl_Normal_during"/>
                           </validityConditions>
@@ -1065,7 +1090,7 @@
                           <AverageDelay>PT10M</AverageDelay>
                           <MaximumLikelyDelay>PT20M</MaximumLikelyDelay>
                         </CheckConstraintDelay>
-                        <CheckConstraintDelay id="naptPoi:8100OPK_E1acc_C1_Del_N_o" version="any" order="99">
+                        <CheckConstraintDelay id="naptPoi:8100OPK_E1acc_C1_Del_N_o-99" version="any">
                           <validityConditions>
                             <AvailabilityConditionRef version="any" ref="oda:Avl_Normal_other"/>
                           </validityConditions>
@@ -1075,14 +1100,14 @@
                         </CheckConstraintDelay>
                       </delays>
                     </CheckConstraint>
-                    <CheckConstraint id="naptPoi:8100OPK_E1acc_C2" version="any" order="1">
+                    <CheckConstraint id="naptPoi:8100OPK_E1acc_C2-1" version="any">
                       <Name>Entrance to Security gate - Going Out</Name>
                       <CheckDirection>backwards</CheckDirection>
                       <CheckProcess>egress</CheckProcess>
                       <AccessFeatureType>confinedSpace</AccessFeatureType>
                       <Congestion>queue</Congestion>
                       <delays>
-                        <CheckConstraintDelay id="naptPoi:8100OPK_E1acc_C2_Del_VB_d" version="any" order="2">
+                        <CheckConstraintDelay id="naptPoi:8100OPK_E1acc_C2_Del_VB_d-2" version="any">
                           <validityConditions>
                             <AvailabilityConditionRef version="any" ref="oda:Avl_Very_Busy_during"/>
                           </validityConditions>
@@ -1090,7 +1115,7 @@
                           <AverageDelay>PT15M</AverageDelay>
                           <MaximumLikelyDelay>PT30M</MaximumLikelyDelay>
                         </CheckConstraintDelay>
-                        <CheckConstraintDelay id="naptPoi:8100OPK_E1acc_C2_Del_VB_e" version="any" order="3">
+                        <CheckConstraintDelay id="naptPoi:8100OPK_E1acc_C2_Del_VB_e-3" version="any">
                           <validityConditions>
                             <AvailabilityConditionRef version="any" ref="oda:Avl_Very_Busy_egress"/>
                           </validityConditions>
@@ -1098,7 +1123,7 @@
                           <AverageDelay>PT20M</AverageDelay>
                           <MaximumLikelyDelay>PT30M</MaximumLikelyDelay>
                         </CheckConstraintDelay>
-                        <CheckConstraintDelay id="naptPoi:8100OPK_E1acc_C2_Del_VB_o" version="any" order="99">
+                        <CheckConstraintDelay id="naptPoi:8100OPK_E1acc_C2_Del_VB_o-99" version="any">
                           <validityConditions>
                             <AvailabilityConditionRef version="any" ref="oda:Avl_Very_Busy_other"/>
                           </validityConditions>
@@ -1106,7 +1131,7 @@
                           <AverageDelay>PT3M</AverageDelay>
                           <MaximumLikelyDelay>PT6M</MaximumLikelyDelay>
                         </CheckConstraintDelay>
-                        <CheckConstraintDelay id="naptPoi:8100OPK_E1acc_C2_Del_B_d" version="any" order="2">
+                        <CheckConstraintDelay id="naptPoi:8100OPK_E1acc_C2_Del_B_d-2" version="any">
                           <validityConditions>
                             <AvailabilityConditionRef version="any" ref="oda:Avl_Busy_during"/>
                           </validityConditions>
@@ -1114,7 +1139,7 @@
                           <AverageDelay>PT15M</AverageDelay>
                           <MaximumLikelyDelay>PT30M</MaximumLikelyDelay>
                         </CheckConstraintDelay>
-                        <CheckConstraintDelay id="naptPoi:8100OPK_E1acc_C2_Del_B_e" version="any" order="3">
+                        <CheckConstraintDelay id="naptPoi:8100OPK_E1acc_C2_Del_B_e-3" version="any">
                           <validityConditions>
                             <AvailabilityConditionRef version="any" ref="oda:Avl_Busy_egress"/>
                           </validityConditions>
@@ -1122,7 +1147,7 @@
                           <AverageDelay>PT15M</AverageDelay>
                           <MaximumLikelyDelay>PT25M</MaximumLikelyDelay>
                         </CheckConstraintDelay>
-                        <CheckConstraintDelay id="naptPoi:8100OPK_E1acc_C2_Del_B_o" version="any" order="99">
+                        <CheckConstraintDelay id="naptPoi:8100OPK_E1acc_C2_Del_B_o-99" version="any">
                           <validityConditions>
                             <AvailabilityConditionRef version="any" ref="oda:Avl_Busy_other"/>
                           </validityConditions>
@@ -1130,7 +1155,7 @@
                           <AverageDelay>PT3M</AverageDelay>
                           <MaximumLikelyDelay>PT6M</MaximumLikelyDelay>
                         </CheckConstraintDelay>
-                        <CheckConstraintDelay id="naptPoi:8100OPK_E1acc_C2_Del_N_d" version="any" order="2">
+                        <CheckConstraintDelay id="naptPoi:8100OPK_E1acc_C2_Del_N_d-2" version="any">
                           <validityConditions>
                             <AvailabilityConditionRef version="any" ref="oda:Avl_Normal_during"/>
                           </validityConditions>
@@ -1138,7 +1163,7 @@
                           <AverageDelay>PT10M</AverageDelay>
                           <MaximumLikelyDelay>PT20M</MaximumLikelyDelay>
                         </CheckConstraintDelay>
-                        <CheckConstraintDelay id="naptPoi:8100OPK_E1acc_C2_Del_N_e" version="any" order="3">
+                        <CheckConstraintDelay id="naptPoi:8100OPK_E1acc_C2_Del_N_e-3" version="any">
                           <validityConditions>
                             <AvailabilityConditionRef version="any" ref="oda:Avl_Normal_egress"/>
                           </validityConditions>
@@ -1146,7 +1171,7 @@
                           <AverageDelay>PT12M</AverageDelay>
                           <MaximumLikelyDelay>PT20M</MaximumLikelyDelay>
                         </CheckConstraintDelay>
-                        <CheckConstraintDelay id="naptPoi:8100OPK_E1acc_C2_Del_N_o" version="any" order="99">
+                        <CheckConstraintDelay id="naptPoi:8100OPK_E1acc_C2_Del_N_o-99" version="any">
                           <validityConditions>
                             <AvailabilityConditionRef version="any" ref="oda:Avl_Normal_other"/>
                           </validityConditions>
@@ -1187,7 +1212,7 @@
                   <AccessibilityAssessment id="naptPoi:8100OPK_E2_ACAS1" version="any">
                     <MobilityImpairedAccess>true</MobilityImpairedAccess>
                     <limitations>
-                      <AccessibilityLimitation>
+                      <AccessibilityLimitation id="naptPoi:8100OPK_E2_ACAS1" version="any">
                         <WheelchairAccess>true</WheelchairAccess>
                         <StepFreeAccess>true</StepFreeAccess>
                         <EscalatorFreeAccess>true</EscalatorFreeAccess>
@@ -1200,14 +1225,14 @@
                   <SiteRef version="any" ref="naptPoi:8100OPK" xsi:type="PointOfInterestRefStructure"/>
                   <LevelRef version="any" ref="naptPoi:8100OPK_Lvl_01"/>
                   <checkConstraints>
-                    <CheckConstraint id="naptPoi:8100OPK_E2_C1" version="any" order="1">
+                    <CheckConstraint id="naptPoi:8100OPK_E2_C1-1" version="any">
                       <Name>Entrance to Security gate - incoming</Name>
                       <CheckDirection>forwards</CheckDirection>
                       <CheckProcess>securityCheck</CheckProcess>
                       <AccessFeatureType>confinedSpace</AccessFeatureType>
                       <Congestion>queue</Congestion>
                       <delays>
-                        <CheckConstraintDelay id="naptPoi:8100OPK_E2_C1_Del_VB_i" version="any" order="1">
+                        <CheckConstraintDelay id="naptPoi:8100OPK_E2_C1_Del_VB_i-1" version="any">
                           <validityConditions>
                             <AvailabilityConditionRef version="any" ref="oda:Avl_Very_Busy_ingress"/>
                           </validityConditions>
@@ -1215,7 +1240,7 @@
                           <AverageDelay>PT30M</AverageDelay>
                           <MaximumLikelyDelay>PT60M</MaximumLikelyDelay>
                         </CheckConstraintDelay>
-                        <CheckConstraintDelay id="naptPoi:8100OPK_E2_C1_Del_VB_d" version="any" order="2">
+                        <CheckConstraintDelay id="naptPoi:8100OPK_E2_C1_Del_VB_d-2" version="any">
                           <validityConditions>
                             <AvailabilityConditionRef version="any" ref="oda:Avl_Very_Busy_during"/>
                           </validityConditions>
@@ -1223,7 +1248,7 @@
                           <AverageDelay>PT15M</AverageDelay>
                           <MaximumLikelyDelay>PT30M</MaximumLikelyDelay>
                         </CheckConstraintDelay>
-                        <CheckConstraintDelay id="naptPoi:8100OPK_E2_C1_Del_VB_o" version="any" order="99">
+                        <CheckConstraintDelay id="naptPoi:8100OPK_E2_C1_Del_VB_o-99" version="any">
                           <validityConditions>
                             <AvailabilityConditionRef version="any" ref="oda:Avl_Very_Busy_other"/>
                           </validityConditions>
@@ -1231,7 +1256,7 @@
                           <AverageDelay>PT3M</AverageDelay>
                           <MaximumLikelyDelay>PT6M</MaximumLikelyDelay>
                         </CheckConstraintDelay>
-                        <CheckConstraintDelay id="naptPoi:8100OPK_E2_C1_Del_B_i" version="any" order="1">
+                        <CheckConstraintDelay id="naptPoi:8100OPK_E2_C1_Del_B_i-1" version="any">
                           <validityConditions>
                             <AvailabilityConditionRef version="any" ref="oda:Avl_Busy_ingress"/>
                           </validityConditions>
@@ -1239,7 +1264,7 @@
                           <AverageDelay>PT25M</AverageDelay>
                           <MaximumLikelyDelay>PT50M</MaximumLikelyDelay>
                         </CheckConstraintDelay>
-                        <CheckConstraintDelay id="naptPoi:8100OPK_E2_C1_Del_B_d" version="any" order="2">
+                        <CheckConstraintDelay id="naptPoi:8100OPK_E2_C1_Del_B_d-2" version="any">
                           <validityConditions>
                             <AvailabilityConditionRef version="any" ref="oda:Avl_Busy_during"/>
                           </validityConditions>
@@ -1247,7 +1272,7 @@
                           <AverageDelay>PT15M</AverageDelay>
                           <MaximumLikelyDelay>PT30M</MaximumLikelyDelay>
                         </CheckConstraintDelay>
-                        <CheckConstraintDelay id="naptPoi:8100OPK_E2_C1_Del_B_o" version="any" order="99">
+                        <CheckConstraintDelay id="naptPoi:8100OPK_E2_C1_Del_B_o-99" version="any">
                           <validityConditions>
                             <AvailabilityConditionRef version="any" ref="oda:Avl_Busy_other"/>
                           </validityConditions>
@@ -1255,7 +1280,7 @@
                           <AverageDelay>PT3M</AverageDelay>
                           <MaximumLikelyDelay>PT6M</MaximumLikelyDelay>
                         </CheckConstraintDelay>
-                        <CheckConstraintDelay id="naptPoi:8100OPK_E2_C1_Del_N_i" version="any" order="1">
+                        <CheckConstraintDelay id="naptPoi:8100OPK_E2_C1_Del_N_i-1" version="any">
                           <validityConditions>
                             <AvailabilityConditionRef version="any" ref="oda:Avl_Normal_ingress"/>
                           </validityConditions>
@@ -1263,7 +1288,7 @@
                           <AverageDelay>PT20M</AverageDelay>
                           <MaximumLikelyDelay>PT40M</MaximumLikelyDelay>
                         </CheckConstraintDelay>
-                        <CheckConstraintDelay id="naptPoi:8100OPK_E2_C1_Del_N_d" version="any" order="2">
+                        <CheckConstraintDelay id="naptPoi:8100OPK_E2_C1_Del_N_d-2" version="any">
                           <validityConditions>
                             <AvailabilityConditionRef version="any" ref="oda:Avl_Normal_during"/>
                           </validityConditions>
@@ -1271,7 +1296,7 @@
                           <AverageDelay>PT10M</AverageDelay>
                           <MaximumLikelyDelay>PT20M</MaximumLikelyDelay>
                         </CheckConstraintDelay>
-                        <CheckConstraintDelay id="naptPoi:8100OPK_E2_C1_Del_N_o" version="any" order="99">
+                        <CheckConstraintDelay id="naptPoi:8100OPK_E2_C1_Del_N_o-99" version="any">
                           <validityConditions>
                             <AvailabilityConditionRef version="any" ref="oda:Avl_Normal_other"/>
                           </validityConditions>
@@ -1281,14 +1306,14 @@
                         </CheckConstraintDelay>
                       </delays>
                     </CheckConstraint>
-                    <CheckConstraint id="naptPoi:8100OPK_E2_C2" version="any" order="1">
+                    <CheckConstraint id="naptPoi:8100OPK_E2_C2-1" version="any">
                       <Name>Entrance to Security gate - Going Out</Name>
                       <CheckDirection>backwards</CheckDirection>
                       <CheckProcess>egress</CheckProcess>
                       <AccessFeatureType>confinedSpace</AccessFeatureType>
                       <Congestion>queue</Congestion>
                       <delays>
-                        <CheckConstraintDelay id="naptPoi:8100OPK_E2_C2_Del_VB_d" version="any" order="2">
+                        <CheckConstraintDelay id="naptPoi:8100OPK_E2_C2_Del_VB_d-2" version="any">
                           <validityConditions>
                             <AvailabilityConditionRef version="any" ref="oda:Avl_Very_Busy_during"/>
                           </validityConditions>
@@ -1296,7 +1321,7 @@
                           <AverageDelay>PT15M</AverageDelay>
                           <MaximumLikelyDelay>PT30M</MaximumLikelyDelay>
                         </CheckConstraintDelay>
-                        <CheckConstraintDelay id="naptPoi:8100OPK_E2_C2_Del_VB_e" version="any" order="3">
+                        <CheckConstraintDelay id="naptPoi:8100OPK_E2_C2_Del_VB_e-3" version="any">
                           <validityConditions>
                             <AvailabilityConditionRef version="any" ref="oda:Avl_Very_Busy_egress"/>
                           </validityConditions>
@@ -1304,7 +1329,7 @@
                           <AverageDelay>PT20M</AverageDelay>
                           <MaximumLikelyDelay>PT30M</MaximumLikelyDelay>
                         </CheckConstraintDelay>
-                        <CheckConstraintDelay id="naptPoi:8100OPK_E2_C2_Del_VB_o" version="any" order="99">
+                        <CheckConstraintDelay id="naptPoi:8100OPK_E2_C2_Del_VB_o-99" version="any">
                           <validityConditions>
                             <AvailabilityConditionRef version="any" ref="oda:Avl_Very_Busy_other"/>
                           </validityConditions>
@@ -1312,7 +1337,7 @@
                           <AverageDelay>PT3M</AverageDelay>
                           <MaximumLikelyDelay>PT6M</MaximumLikelyDelay>
                         </CheckConstraintDelay>
-                        <CheckConstraintDelay id="naptPoi:8100OPK_E2_C2_Del_B_d" version="any" order="2">
+                        <CheckConstraintDelay id="naptPoi:8100OPK_E2_C2_Del_B_d-2" version="any">
                           <validityConditions>
                             <AvailabilityConditionRef version="any" ref="oda:Avl_Busy_during"/>
                           </validityConditions>
@@ -1320,7 +1345,7 @@
                           <AverageDelay>PT15M</AverageDelay>
                           <MaximumLikelyDelay>PT30M</MaximumLikelyDelay>
                         </CheckConstraintDelay>
-                        <CheckConstraintDelay id="naptPoi:8100OPK_E2_C2_Del_B_e" version="any" order="3">
+                        <CheckConstraintDelay id="naptPoi:8100OPK_E2_C2_Del_B_e-3" version="any">
                           <validityConditions>
                             <AvailabilityConditionRef version="any" ref="oda:Avl_Busy_egress"/>
                           </validityConditions>
@@ -1328,7 +1353,7 @@
                           <AverageDelay>PT15M</AverageDelay>
                           <MaximumLikelyDelay>PT25M</MaximumLikelyDelay>
                         </CheckConstraintDelay>
-                        <CheckConstraintDelay id="naptPoi:8100OPK_E2_C2_Del_B_o" version="any" order="99">
+                        <CheckConstraintDelay id="naptPoi:8100OPK_E2_C2_Del_B_o-99" version="any">
                           <validityConditions>
                             <AvailabilityConditionRef version="any" ref="oda:Avl_Busy_other"/>
                           </validityConditions>
@@ -1336,7 +1361,7 @@
                           <AverageDelay>PT3M</AverageDelay>
                           <MaximumLikelyDelay>PT6M</MaximumLikelyDelay>
                         </CheckConstraintDelay>
-                        <CheckConstraintDelay id="naptPoi:8100OPK_E2_C2_Del_N_d" version="any" order="2">
+                        <CheckConstraintDelay id="naptPoi:8100OPK_E2_C2_Del_N_d-2" version="any">
                           <validityConditions>
                             <AvailabilityConditionRef version="any" ref="oda:Avl_Normal_during"/>
                           </validityConditions>
@@ -1344,7 +1369,7 @@
                           <AverageDelay>PT10M</AverageDelay>
                           <MaximumLikelyDelay>PT20M</MaximumLikelyDelay>
                         </CheckConstraintDelay>
-                        <CheckConstraintDelay id="naptPoi:8100OPK_E2_C2_Del_N_e" version="any" order="3">
+                        <CheckConstraintDelay id="naptPoi:8100OPK_E2_C2_Del_N_e-3" version="any">
                           <validityConditions>
                             <AvailabilityConditionRef version="any" ref="oda:Avl_Normal_egress"/>
                           </validityConditions>
@@ -1352,7 +1377,7 @@
                           <AverageDelay>PT12M</AverageDelay>
                           <MaximumLikelyDelay>PT20M</MaximumLikelyDelay>
                         </CheckConstraintDelay>
-                        <CheckConstraintDelay id="naptPoi:8100OPK_E2_C2_Del_N_o" version="any" order="99">
+                        <CheckConstraintDelay id="naptPoi:8100OPK_E2_C2_Del_N_o-99" version="any">
                           <validityConditions>
                             <AvailabilityConditionRef version="any" ref="oda:Avl_Normal_other"/>
                           </validityConditions>
@@ -1393,7 +1418,7 @@
                   <AccessibilityAssessment id="naptPoi:8100OPK_E3_ACAS1" version="any">
                     <MobilityImpairedAccess>true</MobilityImpairedAccess>
                     <limitations>
-                      <AccessibilityLimitation>
+                      <AccessibilityLimitation id="naptPoi:8100OPK_E3_ACAS1" version="any">
                         <WheelchairAccess>true</WheelchairAccess>
                         <StepFreeAccess>true</StepFreeAccess>
                         <EscalatorFreeAccess>true</EscalatorFreeAccess>
@@ -1406,14 +1431,14 @@
                   <SiteRef version="any" ref="naptPoi:8100OPK" xsi:type="PointOfInterestRefStructure"/>
                   <LevelRef version="any" ref="naptPoi:8100OPK_Lvl_01"/>
                   <checkConstraints>
-                    <CheckConstraint id="naptPoi:8100OPK_E3_C1" version="any" order="1">
+                    <CheckConstraint id="naptPoi:8100OPK_E3_C1-1" version="any">
                       <Name>Entrance to Security gate - incoming</Name>
                       <CheckDirection>forwards</CheckDirection>
                       <CheckProcess>securityCheck</CheckProcess>
                       <AccessFeatureType>confinedSpace</AccessFeatureType>
                       <Congestion>queue</Congestion>
                       <delays>
-                        <CheckConstraintDelay id="naptPoi:8100OPK_E3_C1_Del_VB_i" version="any" order="1">
+                        <CheckConstraintDelay id="naptPoi:8100OPK_E3_C1_Del_VB_i-1" version="any">
                           <validityConditions>
                             <AvailabilityConditionRef version="any" ref="oda:Avl_Very_Busy_ingress"/>
                           </validityConditions>
@@ -1421,7 +1446,7 @@
                           <AverageDelay>PT30M</AverageDelay>
                           <MaximumLikelyDelay>PT60M</MaximumLikelyDelay>
                         </CheckConstraintDelay>
-                        <CheckConstraintDelay id="naptPoi:8100OPK_E3_C1_Del_VB_d" version="any" order="2">
+                        <CheckConstraintDelay id="naptPoi:8100OPK_E3_C1_Del_VB_d-2" version="any">
                           <validityConditions>
                             <AvailabilityConditionRef version="any" ref="oda:Avl_Very_Busy_during"/>
                           </validityConditions>
@@ -1429,7 +1454,7 @@
                           <AverageDelay>PT15M</AverageDelay>
                           <MaximumLikelyDelay>PT30M</MaximumLikelyDelay>
                         </CheckConstraintDelay>
-                        <CheckConstraintDelay id="naptPoi:8100OPK_E3_C1_Del_VB_o" version="any" order="99">
+                        <CheckConstraintDelay id="naptPoi:8100OPK_E3_C1_Del_VB_o-99" version="any">
                           <validityConditions>
                             <AvailabilityConditionRef version="any" ref="oda:Avl_Very_Busy_other"/>
                           </validityConditions>
@@ -1437,7 +1462,7 @@
                           <AverageDelay>PT3M</AverageDelay>
                           <MaximumLikelyDelay>PT6M</MaximumLikelyDelay>
                         </CheckConstraintDelay>
-                        <CheckConstraintDelay id="naptPoi:8100OPK_E3_C1_Del_B_i" version="any" order="1">
+                        <CheckConstraintDelay id="naptPoi:8100OPK_E3_C1_Del_B_i-1" version="any">
                           <validityConditions>
                             <AvailabilityConditionRef version="any" ref="oda:Avl_Busy_ingress"/>
                           </validityConditions>
@@ -1445,7 +1470,7 @@
                           <AverageDelay>PT25M</AverageDelay>
                           <MaximumLikelyDelay>PT50M</MaximumLikelyDelay>
                         </CheckConstraintDelay>
-                        <CheckConstraintDelay id="naptPoi:8100OPK_E3_C1_Del_B_d" version="any" order="2">
+                        <CheckConstraintDelay id="naptPoi:8100OPK_E3_C1_Del_B_d-2" version="any">
                           <validityConditions>
                             <AvailabilityConditionRef version="any" ref="oda:Avl_Busy_during"/>
                           </validityConditions>
@@ -1453,7 +1478,7 @@
                           <AverageDelay>PT15M</AverageDelay>
                           <MaximumLikelyDelay>PT30M</MaximumLikelyDelay>
                         </CheckConstraintDelay>
-                        <CheckConstraintDelay id="naptPoi:8100OPK_E3_C1_Del_B_o" version="any" order="99">
+                        <CheckConstraintDelay id="naptPoi:8100OPK_E3_C1_Del_B_o-99" version="any">
                           <validityConditions>
                             <AvailabilityConditionRef version="any" ref="oda:Avl_Busy_other"/>
                           </validityConditions>
@@ -1461,7 +1486,7 @@
                           <AverageDelay>PT3M</AverageDelay>
                           <MaximumLikelyDelay>PT6M</MaximumLikelyDelay>
                         </CheckConstraintDelay>
-                        <CheckConstraintDelay id="naptPoi:8100OPK_E3_C1_Del_N_i" version="any" order="1">
+                        <CheckConstraintDelay id="naptPoi:8100OPK_E3_C1_Del_N_i-1" version="any">
                           <validityConditions>
                             <AvailabilityConditionRef version="any" ref="oda:Avl_Normal_ingress"/>
                           </validityConditions>
@@ -1469,7 +1494,7 @@
                           <AverageDelay>PT20M</AverageDelay>
                           <MaximumLikelyDelay>PT40M</MaximumLikelyDelay>
                         </CheckConstraintDelay>
-                        <CheckConstraintDelay id="naptPoi:8100OPK_E3_C1_Del_N_d" version="any" order="2">
+                        <CheckConstraintDelay id="naptPoi:8100OPK_E3_C1_Del_N_d-2" version="any">
                           <validityConditions>
                             <AvailabilityConditionRef version="any" ref="oda:Avl_Normal_during"/>
                           </validityConditions>
@@ -1477,7 +1502,7 @@
                           <AverageDelay>PT10M</AverageDelay>
                           <MaximumLikelyDelay>PT20M</MaximumLikelyDelay>
                         </CheckConstraintDelay>
-                        <CheckConstraintDelay id="naptPoi:8100OPK_E3_C1_Del_N_o" version="any" order="99">
+                        <CheckConstraintDelay id="naptPoi:8100OPK_E3_C1_Del_N_o-99" version="any">
                           <validityConditions>
                             <AvailabilityConditionRef version="any" ref="oda:Avl_Normal_other"/>
                           </validityConditions>
@@ -1487,14 +1512,14 @@
                         </CheckConstraintDelay>
                       </delays>
                     </CheckConstraint>
-                    <CheckConstraint id="naptPoi:8100OPK_E3_C2" version="any" order="1">
+                    <CheckConstraint id="naptPoi:8100OPK_E3_C2-1" version="any">
                       <Name>Entrance to Security gate - Going Out</Name>
                       <CheckDirection>backwards</CheckDirection>
                       <CheckProcess>egress</CheckProcess>
                       <AccessFeatureType>confinedSpace</AccessFeatureType>
                       <Congestion>queue</Congestion>
                       <delays>
-                        <CheckConstraintDelay id="naptPoi:8100OPK_E3_C2_Del_VB_d" version="any" order="2">
+                        <CheckConstraintDelay id="naptPoi:8100OPK_E3_C2_Del_VB_d-2" version="any">
                           <validityConditions>
                             <AvailabilityConditionRef version="any" ref="oda:Avl_Very_Busy_during"/>
                           </validityConditions>
@@ -1502,7 +1527,7 @@
                           <AverageDelay>PT15M</AverageDelay>
                           <MaximumLikelyDelay>PT30M</MaximumLikelyDelay>
                         </CheckConstraintDelay>
-                        <CheckConstraintDelay id="naptPoi:8100OPK_E3_C2_Del_VB_e" version="any" order="3">
+                        <CheckConstraintDelay id="naptPoi:8100OPK_E3_C2_Del_VB_e-3" version="any">
                           <validityConditions>
                             <AvailabilityConditionRef version="any" ref="oda:Avl_Very_Busy_egress"/>
                           </validityConditions>
@@ -1510,7 +1535,7 @@
                           <AverageDelay>PT20M</AverageDelay>
                           <MaximumLikelyDelay>PT30M</MaximumLikelyDelay>
                         </CheckConstraintDelay>
-                        <CheckConstraintDelay id="naptPoi:8100OPK_E3_C2_Del_VB_o" version="any" order="99">
+                        <CheckConstraintDelay id="naptPoi:8100OPK_E3_C2_Del_VB_o-99" version="any">
                           <validityConditions>
                             <AvailabilityConditionRef version="any" ref="oda:Avl_Very_Busy_other"/>
                           </validityConditions>
@@ -1518,7 +1543,7 @@
                           <AverageDelay>PT3M</AverageDelay>
                           <MaximumLikelyDelay>PT6M</MaximumLikelyDelay>
                         </CheckConstraintDelay>
-                        <CheckConstraintDelay id="naptPoi:8100OPK_E3_C2_Del_B_d" version="any" order="2">
+                        <CheckConstraintDelay id="naptPoi:8100OPK_E3_C2_Del_B_d-2" version="any">
                           <validityConditions>
                             <AvailabilityConditionRef version="any" ref="oda:Avl_Busy_during"/>
                           </validityConditions>
@@ -1526,7 +1551,7 @@
                           <AverageDelay>PT15M</AverageDelay>
                           <MaximumLikelyDelay>PT30M</MaximumLikelyDelay>
                         </CheckConstraintDelay>
-                        <CheckConstraintDelay id="naptPoi:8100OPK_E3_C2_Del_B_e" version="any" order="3">
+                        <CheckConstraintDelay id="naptPoi:8100OPK_E3_C2_Del_B_e-3" version="any">
                           <validityConditions>
                             <AvailabilityConditionRef version="any" ref="oda:Avl_Busy_egress"/>
                           </validityConditions>
@@ -1534,7 +1559,7 @@
                           <AverageDelay>PT15M</AverageDelay>
                           <MaximumLikelyDelay>PT25M</MaximumLikelyDelay>
                         </CheckConstraintDelay>
-                        <CheckConstraintDelay id="naptPoi:8100OPK_E3_C2_Del_B_o" version="any" order="99">
+                        <CheckConstraintDelay id="naptPoi:8100OPK_E3_C2_Del_B_o-99" version="any">
                           <validityConditions>
                             <AvailabilityConditionRef version="any" ref="oda:Avl_Busy_other"/>
                           </validityConditions>
@@ -1542,7 +1567,7 @@
                           <AverageDelay>PT3M</AverageDelay>
                           <MaximumLikelyDelay>PT6M</MaximumLikelyDelay>
                         </CheckConstraintDelay>
-                        <CheckConstraintDelay id="naptPoi:8100OPK_E3_C2_Del_N_d" version="any" order="2">
+                        <CheckConstraintDelay id="naptPoi:8100OPK_E3_C2_Del_N_d-2" version="any">
                           <validityConditions>
                             <AvailabilityConditionRef version="any" ref="oda:Avl_Normal_during"/>
                           </validityConditions>
@@ -1550,7 +1575,7 @@
                           <AverageDelay>PT10M</AverageDelay>
                           <MaximumLikelyDelay>PT20M</MaximumLikelyDelay>
                         </CheckConstraintDelay>
-                        <CheckConstraintDelay id="naptPoi:8100OPK_E3_C2_Del_N_e" version="any" order="3">
+                        <CheckConstraintDelay id="naptPoi:8100OPK_E3_C2_Del_N_e-3" version="any">
                           <validityConditions>
                             <AvailabilityConditionRef version="any" ref="oda:Avl_Normal_egress"/>
                           </validityConditions>
@@ -1558,7 +1583,7 @@
                           <AverageDelay>PT12M</AverageDelay>
                           <MaximumLikelyDelay>PT20M</MaximumLikelyDelay>
                         </CheckConstraintDelay>
-                        <CheckConstraintDelay id="naptPoi:8100OPK_E3_C2_Del_N_o" version="any" order="99">
+                        <CheckConstraintDelay id="naptPoi:8100OPK_E3_C2_Del_N_o-99" version="any">
                           <validityConditions>
                             <AvailabilityConditionRef version="any" ref="oda:Avl_Normal_other"/>
                           </validityConditions>
@@ -1599,7 +1624,7 @@
                   <AccessibilityAssessment id="naptPoi:8100OPK_E4_ACAS1" version="any">
                     <MobilityImpairedAccess>true</MobilityImpairedAccess>
                     <limitations>
-                      <AccessibilityLimitation>
+                      <AccessibilityLimitation id="naptPoi:8100OPK_E4_ACAS1" version="any">
                         <WheelchairAccess>true</WheelchairAccess>
                         <StepFreeAccess>true</StepFreeAccess>
                         <EscalatorFreeAccess>true</EscalatorFreeAccess>
@@ -1612,14 +1637,14 @@
                   <SiteRef version="any" ref="naptPoi:8100OPK" xsi:type="PointOfInterestRefStructure"/>
                   <LevelRef version="any" ref="naptPoi:8100OPK_Lvl_01"/>
                   <checkConstraints>
-                    <CheckConstraint id="naptPoi:8100OPK_E4_C1" version="any" order="1">
+                    <CheckConstraint id="naptPoi:8100OPK_E4_C1-1" version="any">
                       <Name>Entrance to Security gate - incoming</Name>
                       <CheckDirection>forwards</CheckDirection>
                       <CheckProcess>securityCheck</CheckProcess>
                       <AccessFeatureType>confinedSpace</AccessFeatureType>
                       <Congestion>queue</Congestion>
                       <delays>
-                        <CheckConstraintDelay id="naptPoi:8100OPK_E4_C1_Del_VB_i" version="any" order="1">
+                        <CheckConstraintDelay id="naptPoi:8100OPK_E4_C1_Del_VB_i-1" version="any">
                           <validityConditions>
                             <AvailabilityConditionRef version="any" ref="oda:Avl_Very_Busy_ingress"/>
                           </validityConditions>
@@ -1627,7 +1652,7 @@
                           <AverageDelay>PT30M</AverageDelay>
                           <MaximumLikelyDelay>PT60M</MaximumLikelyDelay>
                         </CheckConstraintDelay>
-                        <CheckConstraintDelay id="naptPoi:8100OPK_E4_C1_Del_VB_d" version="any" order="2">
+                        <CheckConstraintDelay id="naptPoi:8100OPK_E4_C1_Del_VB_d-2" version="any">
                           <validityConditions>
                             <AvailabilityConditionRef version="any" ref="oda:Avl_Very_Busy_during"/>
                           </validityConditions>
@@ -1635,7 +1660,7 @@
                           <AverageDelay>PT15M</AverageDelay>
                           <MaximumLikelyDelay>PT30M</MaximumLikelyDelay>
                         </CheckConstraintDelay>
-                        <CheckConstraintDelay id="naptPoi:8100OPK_E4_C1_Del_VB_o" version="any" order="99">
+                        <CheckConstraintDelay id="naptPoi:8100OPK_E4_C1_Del_VB_o-99" version="any">
                           <validityConditions>
                             <AvailabilityConditionRef version="any" ref="oda:Avl_Very_Busy_other"/>
                           </validityConditions>
@@ -1643,7 +1668,7 @@
                           <AverageDelay>PT3M</AverageDelay>
                           <MaximumLikelyDelay>PT6M</MaximumLikelyDelay>
                         </CheckConstraintDelay>
-                        <CheckConstraintDelay id="naptPoi:8100OPK_E4_C1_Del_B_i" version="any" order="1">
+                        <CheckConstraintDelay id="naptPoi:8100OPK_E4_C1_Del_B_i-1" version="any">
                           <validityConditions>
                             <AvailabilityConditionRef version="any" ref="oda:Avl_Busy_ingress"/>
                           </validityConditions>
@@ -1651,7 +1676,7 @@
                           <AverageDelay>PT25M</AverageDelay>
                           <MaximumLikelyDelay>PT50M</MaximumLikelyDelay>
                         </CheckConstraintDelay>
-                        <CheckConstraintDelay id="naptPoi:8100OPK_E4_C1_Del_B_d" version="any" order="2">
+                        <CheckConstraintDelay id="naptPoi:8100OPK_E4_C1_Del_B_d-2" version="any">
                           <validityConditions>
                             <AvailabilityConditionRef version="any" ref="oda:Avl_Busy_during"/>
                           </validityConditions>
@@ -1659,7 +1684,7 @@
                           <AverageDelay>PT15M</AverageDelay>
                           <MaximumLikelyDelay>PT30M</MaximumLikelyDelay>
                         </CheckConstraintDelay>
-                        <CheckConstraintDelay id="naptPoi:8100OPK_E4_C1_Del_B_o" version="any" order="99">
+                        <CheckConstraintDelay id="naptPoi:8100OPK_E4_C1_Del_B_o-99" version="any">
                           <validityConditions>
                             <AvailabilityConditionRef version="any" ref="oda:Avl_Busy_other"/>
                           </validityConditions>
@@ -1667,7 +1692,7 @@
                           <AverageDelay>PT3M</AverageDelay>
                           <MaximumLikelyDelay>PT6M</MaximumLikelyDelay>
                         </CheckConstraintDelay>
-                        <CheckConstraintDelay id="naptPoi:8100OPK_E4_C1_Del_N_i" version="any" order="1">
+                        <CheckConstraintDelay id="naptPoi:8100OPK_E4_C1_Del_N_i-1" version="any">
                           <validityConditions>
                             <AvailabilityConditionRef version="any" ref="oda:Avl_Normal_ingress"/>
                           </validityConditions>
@@ -1675,7 +1700,7 @@
                           <AverageDelay>PT20M</AverageDelay>
                           <MaximumLikelyDelay>PT40M</MaximumLikelyDelay>
                         </CheckConstraintDelay>
-                        <CheckConstraintDelay id="naptPoi:8100OPK_E4_C1_Del_N_d" version="any" order="2">
+                        <CheckConstraintDelay id="naptPoi:8100OPK_E4_C1_Del_N_d-2" version="any">
                           <validityConditions>
                             <AvailabilityConditionRef version="any" ref="oda:Avl_Normal_during"/>
                           </validityConditions>
@@ -1683,7 +1708,7 @@
                           <AverageDelay>PT10M</AverageDelay>
                           <MaximumLikelyDelay>PT20M</MaximumLikelyDelay>
                         </CheckConstraintDelay>
-                        <CheckConstraintDelay id="naptPoi:8100OPK_E4_C1_Del_N_o" version="any" order="99">
+                        <CheckConstraintDelay id="naptPoi:8100OPK_E4_C1_Del_N_o-99" version="any">
                           <validityConditions>
                             <AvailabilityConditionRef version="any" ref="oda:Avl_Normal_other"/>
                           </validityConditions>
@@ -1693,14 +1718,14 @@
                         </CheckConstraintDelay>
                       </delays>
                     </CheckConstraint>
-                    <CheckConstraint id="naptPoi:8100OPK_E4_C2" version="any" order="1">
+                    <CheckConstraint id="naptPoi:8100OPK_E4_C2-1" version="any">
                       <Name>Entrance to Security gate - Going Out</Name>
                       <CheckDirection>backwards</CheckDirection>
                       <CheckProcess>egress</CheckProcess>
                       <AccessFeatureType>confinedSpace</AccessFeatureType>
                       <Congestion>queue</Congestion>
                       <delays>
-                        <CheckConstraintDelay id="naptPoi:8100OPK_E4_C2_Del_VB_d" version="any" order="2">
+                        <CheckConstraintDelay id="naptPoi:8100OPK_E4_C2_Del_VB_d-2" version="any">
                           <validityConditions>
                             <AvailabilityConditionRef version="any" ref="oda:Avl_Very_Busy_during"/>
                           </validityConditions>
@@ -1708,7 +1733,7 @@
                           <AverageDelay>PT15M</AverageDelay>
                           <MaximumLikelyDelay>PT30M</MaximumLikelyDelay>
                         </CheckConstraintDelay>
-                        <CheckConstraintDelay id="naptPoi:8100OPK_E4_C2_Del_VB_e" version="any" order="3">
+                        <CheckConstraintDelay id="naptPoi:8100OPK_E4_C2_Del_VB_e-3" version="any">
                           <validityConditions>
                             <AvailabilityConditionRef version="any" ref="oda:Avl_Very_Busy_egress"/>
                           </validityConditions>
@@ -1716,7 +1741,7 @@
                           <AverageDelay>PT20M</AverageDelay>
                           <MaximumLikelyDelay>PT30M</MaximumLikelyDelay>
                         </CheckConstraintDelay>
-                        <CheckConstraintDelay id="naptPoi:8100OPK_E4_C2_Del_VB_o" version="any" order="99">
+                        <CheckConstraintDelay id="naptPoi:8100OPK_E4_C2_Del_VB_o-99" version="any">
                           <validityConditions>
                             <AvailabilityConditionRef version="any" ref="oda:Avl_Very_Busy_other"/>
                           </validityConditions>
@@ -1724,7 +1749,7 @@
                           <AverageDelay>PT3M</AverageDelay>
                           <MaximumLikelyDelay>PT6M</MaximumLikelyDelay>
                         </CheckConstraintDelay>
-                        <CheckConstraintDelay id="naptPoi:8100OPK_E4_C2_Del_B_d" version="any" order="2">
+                        <CheckConstraintDelay id="naptPoi:8100OPK_E4_C2_Del_B_d-2" version="any">
                           <validityConditions>
                             <AvailabilityConditionRef version="any" ref="oda:Avl_Busy_during"/>
                           </validityConditions>
@@ -1732,7 +1757,7 @@
                           <AverageDelay>PT15M</AverageDelay>
                           <MaximumLikelyDelay>PT30M</MaximumLikelyDelay>
                         </CheckConstraintDelay>
-                        <CheckConstraintDelay id="naptPoi:8100OPK_E4_C2_Del_B_e" version="any" order="3">
+                        <CheckConstraintDelay id="naptPoi:8100OPK_E4_C2_Del_B_e-3" version="any">
                           <validityConditions>
                             <AvailabilityConditionRef version="any" ref="oda:Avl_Busy_egress"/>
                           </validityConditions>
@@ -1740,7 +1765,7 @@
                           <AverageDelay>PT15M</AverageDelay>
                           <MaximumLikelyDelay>PT25M</MaximumLikelyDelay>
                         </CheckConstraintDelay>
-                        <CheckConstraintDelay id="naptPoi:8100OPK_E4_C2_Del_B_o" version="any" order="99">
+                        <CheckConstraintDelay id="naptPoi:8100OPK_E4_C2_Del_B_o-99" version="any">
                           <validityConditions>
                             <AvailabilityConditionRef version="any" ref="oda:Avl_Busy_other"/>
                           </validityConditions>
@@ -1748,7 +1773,7 @@
                           <AverageDelay>PT3M</AverageDelay>
                           <MaximumLikelyDelay>PT6M</MaximumLikelyDelay>
                         </CheckConstraintDelay>
-                        <CheckConstraintDelay id="naptPoi:8100OPK_E5_C2_Del_B_d" version="any" order="2">
+                        <CheckConstraintDelay id="naptPoi:8100OPK_E5_C2_Del_B_d-2" version="any">
                           <validityConditions>
                             <AvailabilityConditionRef version="any" ref="oda:Avl_Normal_during"/>
                           </validityConditions>
@@ -1756,7 +1781,7 @@
                           <AverageDelay>PT10M</AverageDelay>
                           <MaximumLikelyDelay>PT20M</MaximumLikelyDelay>
                         </CheckConstraintDelay>
-                        <CheckConstraintDelay id="naptPoi:8100OPK_E5_C2_Del_B_e" version="any" order="3">
+                        <CheckConstraintDelay id="naptPoi:8100OPK_E5_C2_Del_B_e-3" version="any">
                           <validityConditions>
                             <AvailabilityConditionRef version="any" ref="oda:Avl_Normal_egress"/>
                           </validityConditions>
@@ -1764,7 +1789,7 @@
                           <AverageDelay>PT12M</AverageDelay>
                           <MaximumLikelyDelay>PT20M</MaximumLikelyDelay>
                         </CheckConstraintDelay>
-                        <CheckConstraintDelay id="naptPoi:8100OPK_E5_C2_Del_B_o" version="any" order="99">
+                        <CheckConstraintDelay id="naptPoi:8100OPK_E5_C2_Del_B_o-99" version="any">
                           <validityConditions>
                             <AvailabilityConditionRef version="any" ref="oda:Avl_Normal_other"/>
                           </validityConditions>
@@ -1805,7 +1830,7 @@
                   <AccessibilityAssessment id="naptPoi:8100OPK_E5_ACAS1" version="any">
                     <MobilityImpairedAccess>true</MobilityImpairedAccess>
                     <limitations>
-                      <AccessibilityLimitation>
+                      <AccessibilityLimitation id="naptPoi:8100OPK_E5_ACAS1" version="any">
                         <WheelchairAccess>true</WheelchairAccess>
                         <StepFreeAccess>true</StepFreeAccess>
                         <EscalatorFreeAccess>true</EscalatorFreeAccess>
@@ -1818,14 +1843,14 @@
                   <SiteRef version="any" ref="naptPoi:8100OPK" xsi:type="PointOfInterestRefStructure"/>
                   <LevelRef version="any" ref="naptPoi:8100OPK_Lvl_01"/>
                   <checkConstraints>
-                    <CheckConstraint id="naptPoi:8100OPK_E5_C1" version="any" order="1">
+                    <CheckConstraint id="naptPoi:8100OPK_E5_C1-1" version="any">
                       <Name>Entrance to Security gate - incoming</Name>
                       <CheckDirection>forwards</CheckDirection>
                       <CheckProcess>securityCheck</CheckProcess>
                       <AccessFeatureType>confinedSpace</AccessFeatureType>
                       <Congestion>queue</Congestion>
                       <delays>
-                        <CheckConstraintDelay id="naptPoi:8100OPK_E5_C1_Del_VB_i" version="any" order="1">
+                        <CheckConstraintDelay id="naptPoi:8100OPK_E5_C1_Del_VB_i-1" version="any">
                           <validityConditions>
                             <AvailabilityConditionRef version="any" ref="oda:Avl_Very_Busy_ingress"/>
                           </validityConditions>
@@ -1833,7 +1858,7 @@
                           <AverageDelay>PT10M</AverageDelay>
                           <MaximumLikelyDelay>PT10M</MaximumLikelyDelay>
                         </CheckConstraintDelay>
-                        <CheckConstraintDelay id="naptPoi:8100OPK_E5_C1_Del_VB_o" version="any" order="99">
+                        <CheckConstraintDelay id="naptPoi:8100OPK_E5_C1_Del_VB_o-99" version="any">
                           <validityConditions>
                             <AvailabilityConditionRef version="any" ref="oda:Avl_Very_Busy_other"/>
                           </validityConditions>
@@ -1841,7 +1866,7 @@
                           <AverageDelay>PT3M</AverageDelay>
                           <MaximumLikelyDelay>PT6M</MaximumLikelyDelay>
                         </CheckConstraintDelay>
-                        <CheckConstraintDelay id="naptPoi:8100OPK_E5_C1_Del_N_o" version="any" order="99">
+                        <CheckConstraintDelay id="naptPoi:8100OPK_E5_C1_Del_N_o-99" version="any">
                           <validityConditions>
                             <AvailabilityConditionRef version="any" ref="oda:Avl_Normal_other"/>
                           </validityConditions>
@@ -1851,14 +1876,14 @@
                         </CheckConstraintDelay>
                       </delays>
                     </CheckConstraint>
-                    <CheckConstraint id="naptPoi:8100OPK_E5_C2" version="any" order="1">
+                    <CheckConstraint id="naptPoi:8100OPK_E5_C2-1" version="any">
                       <Name>Entrance to Security gate - Going Out</Name>
                       <CheckDirection>backwards</CheckDirection>
                       <CheckProcess>egress</CheckProcess>
                       <AccessFeatureType>confinedSpace</AccessFeatureType>
                       <Congestion>queue</Congestion>
                       <delays>
-                        <CheckConstraintDelay id="naptPoi:8100OPK_E5_C2_Del_N_o" version="any" order="99">
+                        <CheckConstraintDelay id="naptPoi:8100OPK_E5_C2_Del_N_o-99" version="any">
                           <validityConditions>
                             <AvailabilityConditionRef version="any" ref="oda:Avl_Normal_other"/>
                           </validityConditions>
@@ -1935,7 +1960,7 @@
                   <AccessibilityAssessment id="naptPoi:8100OPK_fully_accessible" version="any">
                     <MobilityImpairedAccess>true</MobilityImpairedAccess>
                     <limitations>
-                      <AccessibilityLimitation>
+                      <AccessibilityLimitation id="naptPoi:8100OPK_fully_accessible" version="any">
                         <WheelchairAccess>true</WheelchairAccess>
                         <StepFreeAccess>true</StepFreeAccess>
                         <EscalatorFreeAccess>true</EscalatorFreeAccess>
@@ -3001,7 +3026,7 @@
                   <AccessibilityAssessment id="naptPoi:8100OPK_N3.1i_OPK-E1_to_V1" version="any">
                     <MobilityImpairedAccess>true</MobilityImpairedAccess>
                     <limitations>
-                      <AccessibilityLimitation>
+                      <AccessibilityLimitation id="naptPoi:8100OPK_N3.1i_OPK-E1_to_V1" version="any">
                         <WheelchairAccess>true</WheelchairAccess>
                         <StepFreeAccess>true</StepFreeAccess>
                         <EscalatorFreeAccess>true</EscalatorFreeAccess>
@@ -3040,7 +3065,7 @@
                   <AccessibilityAssessment id="naptPoi:8100OPK_N3.2i_OPK-E1_to_V2-E1_ac1" version="any">
                     <MobilityImpairedAccess>true</MobilityImpairedAccess>
                     <limitations>
-                      <AccessibilityLimitation>
+                      <AccessibilityLimitation id="naptPoi:8100OPK_N3.2i_OPK-E1_to_V2-E1_ac1" version="any">
                         <WheelchairAccess>true</WheelchairAccess>
                         <StepFreeAccess>true</StepFreeAccess>
                         <EscalatorFreeAccess>true</EscalatorFreeAccess>
@@ -3079,7 +3104,7 @@
                   <AccessibilityAssessment id="naptPoi:8100OPK_N3.3i_OPK-E1_to_V3-E1" version="any">
                     <MobilityImpairedAccess>true</MobilityImpairedAccess>
                     <limitations>
-                      <AccessibilityLimitation>
+                      <AccessibilityLimitation id="naptPoi:8100OPK_N3.3i_OPK-E1_to_V3-E1" version="any">
                         <WheelchairAccess>true</WheelchairAccess>
                         <StepFreeAccess>true</StepFreeAccess>
                         <EscalatorFreeAccess>true</EscalatorFreeAccess>
@@ -3118,7 +3143,7 @@
                   <AccessibilityAssessment id="naptPoi:8100OPK_N3.4i_OPK-E1_to_V4-E1_ac1" version="any">
                     <MobilityImpairedAccess>true</MobilityImpairedAccess>
                     <limitations>
-                      <AccessibilityLimitation>
+                      <AccessibilityLimitation id="naptPoi:8100OPK_N3.4i_OPK-E1_to_V4-E1_ac1" version="any">
                         <WheelchairAccess>true</WheelchairAccess>
                         <StepFreeAccess>true</StepFreeAccess>
                         <EscalatorFreeAccess>true</EscalatorFreeAccess>
@@ -3157,7 +3182,7 @@
                   <AccessibilityAssessment id="naptPoi:8100OPK_N3.5i_OPK-E1_to_V5-E1_ac1" version="any">
                     <MobilityImpairedAccess>true</MobilityImpairedAccess>
                     <limitations>
-                      <AccessibilityLimitation>
+                      <AccessibilityLimitation id="naptPoi:8100OPK_N3.5i_OPK-E1_to_V5-E1_ac1" version="any">
                         <WheelchairAccess>true</WheelchairAccess>
                         <StepFreeAccess>true</StepFreeAccess>
                         <EscalatorFreeAccess>true</EscalatorFreeAccess>
@@ -3196,7 +3221,7 @@
                   <AccessibilityAssessment id="naptPoi:8100OPK_N3.6i_OPK-E1_to_V6-E1_ac1" version="any">
                     <MobilityImpairedAccess>true</MobilityImpairedAccess>
                     <limitations>
-                      <AccessibilityLimitation>
+                      <AccessibilityLimitation id="naptPoi:8100OPK_N3.6i_OPK-E1_to_V6-E1_ac1" version="any">
                         <WheelchairAccess>true</WheelchairAccess>
                         <StepFreeAccess>true</StepFreeAccess>
                         <EscalatorFreeAccess>true</EscalatorFreeAccess>
@@ -3235,7 +3260,7 @@
                   <AccessibilityAssessment id="naptPoi:8100OPK_N3.7i_OPK-E1_to_V7-E1_ac1" version="any">
                     <MobilityImpairedAccess>true</MobilityImpairedAccess>
                     <limitations>
-                      <AccessibilityLimitation>
+                      <AccessibilityLimitation id="naptPoi:8100OPK_N3.7i_OPK-E1_to_V7-E1_ac1" version="any">
                         <WheelchairAccess>true</WheelchairAccess>
                         <StepFreeAccess>true</StepFreeAccess>
                         <EscalatorFreeAccess>true</EscalatorFreeAccess>
@@ -3274,7 +3299,7 @@
                   <AccessibilityAssessment id="naptPoi:8100OPK_N3.8i_OPK-E1_to_V8-E1_ac1" version="any">
                     <MobilityImpairedAccess>true</MobilityImpairedAccess>
                     <limitations>
-                      <AccessibilityLimitation>
+                      <AccessibilityLimitation id="naptPoi:8100OPK_N3.8i_OPK-E1_to_V8-E1_ac1" version="any">
                         <WheelchairAccess>true</WheelchairAccess>
                         <StepFreeAccess>true</StepFreeAccess>
                         <EscalatorFreeAccess>true</EscalatorFreeAccess>
@@ -3299,63 +3324,63 @@
                   <Gated>gatedArea</Gated>
                   <NavigationType>streetToSpace</NavigationType>
                   <pathLinksInSequence>
-                    <PathLinkInSequence id="naptPoi:8100OPK_N1_l01" version="any" order="1">
+                    <PathLinkInSequence id="naptPoi:8100OPK_N1_l01-1" version="any">
                       <Description>Entrance to aquatics vicinity</Description>
                       <PathLinkRef version="any" ref="naptPoi:8100OPK_E1_to_pj1"/>
                       <Reverse>false</Reverse>
                       <Heading>forward</Heading>
                       <Transition>level</Transition>
                     </PathLinkInSequence>
-                    <PathLinkInSequence id="naptPoi:8100OPK_N1_l02" version="any" order="2">
+                    <PathLinkInSequence id="naptPoi:8100OPK_N1_l02-2" version="any">
                       <Description>quatics vicinity to bridge 4</Description>
                       <PathLinkRef version="any" ref="naptPoi:8100OPK_pj11_to_SPC_4"/>
                       <Reverse>false</Reverse>
                       <Heading>forward</Heading>
                       <Transition>level</Transition>
                     </PathLinkInSequence>
-                    <PathLinkInSequence id="naptPoi:8100OPK_N1_l03" version="any" order="3">
+                    <PathLinkInSequence id="naptPoi:8100OPK_N1_l03-3" version="any">
                       <Description>from bridge 4 to Stadium vicinity </Description>
                       <PathLinkRef version="any" ref="naptPoi:8100OPK_SPC_4_to_pj3"/>
                       <Reverse>false</Reverse>
                       <Heading>right</Heading>
                       <Transition>level</Transition>
                     </PathLinkInSequence>
-                    <PathLinkInSequence id="naptPoi:8100OPK_N1_l04" version="any" order="4">
+                    <PathLinkInSequence id="naptPoi:8100OPK_N1_l04-4" version="any">
                       <Description>Stadium vicinity to Stadium vicinity </Description>
                       <PathLinkRef version="any" ref="naptPoi:8100OPK_pj3_to_pj5"/>
                       <Reverse>false</Reverse>
                       <Heading>forward</Heading>
                       <Transition>level</Transition>
                     </PathLinkInSequence>
-                    <PathLinkInSequence id="naptPoi:8100OPK_N1_l05" version="any" order="5">
+                    <PathLinkInSequence id="naptPoi:8100OPK_N1_l05-5" version="any">
                       <Description>Stadium vicinity to handball arvicinity ea</Description>
                       <PathLinkRef version="any" ref="naptPoi:8100OPK_pj5_to_pj10"/>
                       <Reverse>false</Reverse>
                       <Heading>forward</Heading>
                       <Transition>level</Transition>
                     </PathLinkInSequence>
-                    <PathLinkInSequence id="naptPoi:8100OPK_N1_l06" version="any" order="6">
+                    <PathLinkInSequence id="naptPoi:8100OPK_N1_l06-6" version="any">
                       <Description>Handball vicinity to haHockey  arvicinity ea</Description>
                       <PathLinkRef version="any" ref="naptPoi:8100OPK_pj10_to_pj8"/>
                       <Reverse>true</Reverse>
                       <Heading>forward</Heading>
                       <Transition>level</Transition>
                     </PathLinkInSequence>
-                    <PathLinkInSequence id="naptPoi:8100OPK_N1_l07" version="any" order="7">
+                    <PathLinkInSequence id="naptPoi:8100OPK_N1_l07-7" version="any">
                       <Description>hockey vicinity to bridge 2</Description>
                       <PathLinkRef version="any" ref="naptPoi:8100OPK_pj10_to_SPC_4"/>
                       <Reverse>false</Reverse>
                       <Heading>right</Heading>
                       <Transition>level</Transition>
                     </PathLinkInSequence>
-                    <PathLinkInSequence id="naptPoi:8100OPK_N1_l08" version="any" order="8">
+                    <PathLinkInSequence id="naptPoi:8100OPK_N1_l08-8" version="any">
                       <Description>bridge2  to velo vicinity </Description>
                       <PathLinkRef version="any" ref="naptPoi:8100OPK_pj11_to_SPC_4"/>
                       <Reverse>false</Reverse>
                       <Heading>forward</Heading>
                       <Transition>level</Transition>
                     </PathLinkInSequence>
-                    <PathLinkInSequence id="naptPoi:8100OPK_N1_l09" version="any" order="9">
+                    <PathLinkInSequence id="naptPoi:8100OPK_N1_l09-9" version="any">
                       <Description>to BMX</Description>
                       <PathLinkRef version="any" ref="naptPoi:8100OPK_pj11_to_V8-E1"/>
                       <Reverse>true</Reverse>
@@ -3378,7 +3403,7 @@
                   <AccessibilityAssessment id="naptPoi:8100OPK_N3.9i_OPK-E1_to_V9-E1_ac1" version="any">
                     <MobilityImpairedAccess>true</MobilityImpairedAccess>
                     <limitations>
-                      <AccessibilityLimitation>
+                      <AccessibilityLimitation id="naptPoi:8100OPK_N3.9i_OPK-E1_to_V9-E1_ac1" version="any">
                         <WheelchairAccess>true</WheelchairAccess>
                         <StepFreeAccess>true</StepFreeAccess>
                         <EscalatorFreeAccess>true</EscalatorFreeAccess>
@@ -3417,7 +3442,7 @@
                   <AccessibilityAssessment id="naptPoi:8100OPK_N3.10i_OPK-E1_to_V10-E1_ac1" version="any">
                     <MobilityImpairedAccess>true</MobilityImpairedAccess>
                     <limitations>
-                      <AccessibilityLimitation>
+                      <AccessibilityLimitation id="naptPoi:8100OPK_N3.10i_OPK-E1_to_V10-E1_ac1" version="any">
                         <WheelchairAccess>true</WheelchairAccess>
                         <StepFreeAccess>true</StepFreeAccess>
                         <EscalatorFreeAccess>true</EscalatorFreeAccess>
@@ -3455,7 +3480,7 @@
                   <AccessibilityAssessment id="naptPoi:8100OPK_N3.11i_OPK-E1_to_V11-E1_ac1" version="any">
                     <MobilityImpairedAccess>true</MobilityImpairedAccess>
                     <limitations>
-                      <AccessibilityLimitation>
+                      <AccessibilityLimitation id="naptPoi:8100OPK_N3.11i_OPK-E1_to_V11-E1_ac1" version="any">
                         <WheelchairAccess>true</WheelchairAccess>
                         <StepFreeAccess>true</StepFreeAccess>
                         <EscalatorFreeAccess>true</EscalatorFreeAccess>
@@ -3493,7 +3518,7 @@
                   <AccessibilityAssessment id="naptPoi:8100OPK_N3.1o_OPK-E1_to_V1_ac1" version="any">
                     <MobilityImpairedAccess>true</MobilityImpairedAccess>
                     <limitations>
-                      <AccessibilityLimitation>
+                      <AccessibilityLimitation id="naptPoi:8100OPK_N3.1o_OPK-E1_to_V1_ac1" version="any">
                         <WheelchairAccess>true</WheelchairAccess>
                         <StepFreeAccess>true</StepFreeAccess>
                         <EscalatorFreeAccess>true</EscalatorFreeAccess>
@@ -3532,7 +3557,7 @@
                   <AccessibilityAssessment id="naptPoi:8100OPK_N3.2o_OPK-E1_to_V2-E1" version="any">
                     <MobilityImpairedAccess>true</MobilityImpairedAccess>
                     <limitations>
-                      <AccessibilityLimitation>
+                      <AccessibilityLimitation id="naptPoi:8100OPK_N3.2o_OPK-E1_to_V2-E1" version="any">
                         <WheelchairAccess>true</WheelchairAccess>
                         <StepFreeAccess>true</StepFreeAccess>
                         <EscalatorFreeAccess>true</EscalatorFreeAccess>
@@ -3571,7 +3596,7 @@
                   <AccessibilityAssessment id="naptPoi:8100OPK_N3.3o_OPK-E1_to_V3-E1_ac1" version="any">
                     <MobilityImpairedAccess>true</MobilityImpairedAccess>
                     <limitations>
-                      <AccessibilityLimitation>
+                      <AccessibilityLimitation id="naptPoi:8100OPK_N3.3o_OPK-E1_to_V3-E1_ac1" version="any">
                         <WheelchairAccess>true</WheelchairAccess>
                         <StepFreeAccess>true</StepFreeAccess>
                         <EscalatorFreeAccess>true</EscalatorFreeAccess>
@@ -3610,7 +3635,7 @@
                   <AccessibilityAssessment id="naptPoi:8100OPK_N3.4o_OPK-E1_to_V4-E1_ac1" version="any">
                     <MobilityImpairedAccess>true</MobilityImpairedAccess>
                     <limitations>
-                      <AccessibilityLimitation>
+                      <AccessibilityLimitation id="naptPoi:8100OPK_N3.4o_OPK-E1_to_V4-E1_ac1" version="any">
                         <WheelchairAccess>true</WheelchairAccess>
                         <StepFreeAccess>true</StepFreeAccess>
                         <EscalatorFreeAccess>true</EscalatorFreeAccess>
@@ -3649,7 +3674,7 @@
                   <AccessibilityAssessment id="naptPoi:8100OPK_N3.5o_OPK-E1_to_V5-E1_ac1" version="any">
                     <MobilityImpairedAccess>true</MobilityImpairedAccess>
                     <limitations>
-                      <AccessibilityLimitation>
+                      <AccessibilityLimitation id="naptPoi:8100OPK_N3.5o_OPK-E1_to_V5-E1_ac1" version="any">
                         <WheelchairAccess>true</WheelchairAccess>
                         <StepFreeAccess>true</StepFreeAccess>
                         <EscalatorFreeAccess>true</EscalatorFreeAccess>
@@ -3688,7 +3713,7 @@
                   <AccessibilityAssessment id="naptPoi:8100OPK_N3.6o_OPK-E1_to_V6-E1_ac1" version="any">
                     <MobilityImpairedAccess>true</MobilityImpairedAccess>
                     <limitations>
-                      <AccessibilityLimitation>
+                      <AccessibilityLimitation id="naptPoi:8100OPK_N3.6o_OPK-E1_to_V6-E1_ac1" version="any">
                         <WheelchairAccess>true</WheelchairAccess>
                         <StepFreeAccess>true</StepFreeAccess>
                         <EscalatorFreeAccess>true</EscalatorFreeAccess>
@@ -3727,7 +3752,7 @@
                   <AccessibilityAssessment id="naptPoi:8100OPK_N3.7o_OPK-E1_to_V7-E1" version="any">
                     <MobilityImpairedAccess>true</MobilityImpairedAccess>
                     <limitations>
-                      <AccessibilityLimitation>
+                      <AccessibilityLimitation id="naptPoi:8100OPK_N3.7o_OPK-E1_to_V7-E1" version="any">
                         <WheelchairAccess>true</WheelchairAccess>
                         <StepFreeAccess>true</StepFreeAccess>
                         <EscalatorFreeAccess>true</EscalatorFreeAccess>
@@ -3766,7 +3791,7 @@
                   <AccessibilityAssessment id="naptPoi:8100OPK_N3.8o_V8-E1_to_OPK-E1_ac1" version="any">
                     <MobilityImpairedAccess>false</MobilityImpairedAccess>
                     <limitations>
-                      <AccessibilityLimitation>
+                      <AccessibilityLimitation id="naptPoi:8100OPK_N3.8o_V8-E1_to_OPK-E1_ac1" version="any">
                         <WheelchairAccess>false</WheelchairAccess>
                         <StepFreeAccess>false</StepFreeAccess>
                         <EscalatorFreeAccess>true</EscalatorFreeAccess>
@@ -3796,63 +3821,63 @@
                   <Gated>gatedArea</Gated>
                   <NavigationType>spaceToStreet</NavigationType>
                   <pathLinksInSequence>
-                    <PathLinkInSequence id="naptPoi:8100OPK_N2_l01" version="any" order="1">
+                    <PathLinkInSequence id="naptPoi:8100OPK_N2_l01-1" version="any">
                       <Description>to BMX</Description>
                       <PathLinkRef version="any" ref="naptPoi:8100OPK_pj11_to_V8-E1"/>
                       <Reverse>false</Reverse>
                       <Heading>forward</Heading>
                       <Transition>level</Transition>
                     </PathLinkInSequence>
-                    <PathLinkInSequence id="naptPoi:8100OPK_N2_l02" version="any" order="2">
+                    <PathLinkInSequence id="naptPoi:8100OPK_N2_l02-2" version="any">
                       <Description>bridge2  to velo vicinity </Description>
                       <PathLinkRef version="any" ref="naptPoi:8100OPK_pj11_to_SPC_4"/>
                       <Reverse>true</Reverse>
                       <Heading>forward</Heading>
                       <Transition>level</Transition>
                     </PathLinkInSequence>
-                    <PathLinkInSequence id="naptPoi:8100OPK_N2_l03" version="any" order="3">
+                    <PathLinkInSequence id="naptPoi:8100OPK_N2_l03-3" version="any">
                       <Description>hockey vicinity to bridge 2</Description>
                       <PathLinkRef version="any" ref="naptPoi:8100OPK_pj10_to_SPC_4"/>
                       <Reverse>true</Reverse>
                       <Heading>forward</Heading>
                       <Transition>level</Transition>
                     </PathLinkInSequence>
-                    <PathLinkInSequence id="naptPoi:8100OPK_N2_l04" version="any" order="4">
+                    <PathLinkInSequence id="naptPoi:8100OPK_N2_l04-4" version="any">
                       <Description>Handball vicinity to haHockey  arvicinity ea</Description>
                       <PathLinkRef version="any" ref="naptPoi:8100OPK_pj10_to_pj8"/>
                       <Reverse>true</Reverse>
                       <Heading>left</Heading>
                       <Transition>level</Transition>
                     </PathLinkInSequence>
-                    <PathLinkInSequence id="naptPoi:8100OPK_N2_l05" version="any" order="5">
+                    <PathLinkInSequence id="naptPoi:8100OPK_N2_l05-5" version="any">
                       <Description>Stadium vicinity to handball  vicinity ea</Description>
                       <PathLinkRef version="any" ref="naptPoi:8100OPK_pj5_to_pj10"/>
                       <Reverse>false</Reverse>
                       <Heading>forward</Heading>
                       <Transition>level</Transition>
                     </PathLinkInSequence>
-                    <PathLinkInSequence id="naptPoi:8100OPK_N2_l06" version="any" order="6">
+                    <PathLinkInSequence id="naptPoi:8100OPK_N2_l06-6" version="any">
                       <Description>Stadium vicinity to Stadium vicinity </Description>
                       <PathLinkRef version="any" ref="naptPoi:8100OPK_pj3_to_pj5"/>
                       <Reverse>false</Reverse>
                       <Heading>forward</Heading>
                       <Transition>level</Transition>
                     </PathLinkInSequence>
-                    <PathLinkInSequence id="naptPoi:8100OPK_N2_l07" version="any" order="7">
+                    <PathLinkInSequence id="naptPoi:8100OPK_N2_l07-7" version="any">
                       <Description>from bridge 4 to Stadium vicinity </Description>
                       <PathLinkRef version="any" ref="naptPoi:8100OPK_SPC_4_to_pj3"/>
                       <Reverse>false</Reverse>
                       <Heading>left</Heading>
                       <Transition>level</Transition>
                     </PathLinkInSequence>
-                    <PathLinkInSequence id="naptPoi:8100OPK_N2_l08" version="any" order="8">
+                    <PathLinkInSequence id="naptPoi:8100OPK_N2_l08-8" version="any">
                       <Description>quatics vicinity to bridge 4</Description>
                       <PathLinkRef version="any" ref="naptPoi:8100OPK_pj11_to_SPC_4"/>
                       <Reverse>false</Reverse>
                       <Heading>forward</Heading>
                       <Transition>level</Transition>
                     </PathLinkInSequence>
-                    <PathLinkInSequence id="naptPoi:8100OPK_N2_l09" version="any" order="9">
+                    <PathLinkInSequence id="naptPoi:8100OPK_N2_l09-9" version="any">
                       <Description>Entrance to aquatics vicinity</Description>
                       <PathLinkRef version="any" ref="naptPoi:8100OPK_E1_to_pj1"/>
                       <Reverse>false</Reverse>
@@ -3875,7 +3900,7 @@
                   <AccessibilityAssessment id="naptPoi:8100OPK_N3.9o_OPK-E1_to_V9-E1_ac1" version="any">
                     <MobilityImpairedAccess>true</MobilityImpairedAccess>
                     <limitations>
-                      <AccessibilityLimitation>
+                      <AccessibilityLimitation id="naptPoi:8100OPK_N3.9o_OPK-E1_to_V9-E1_ac1" version="any">
                         <WheelchairAccess>true</WheelchairAccess>
                         <StepFreeAccess>true</StepFreeAccess>
                         <EscalatorFreeAccess>true</EscalatorFreeAccess>
@@ -3914,7 +3939,7 @@
                   <AccessibilityAssessment id="naptPoi:8100OPK_N3.10o_OPK-E1_to_V10-E1_ac1" version="any">
                     <MobilityImpairedAccess>true</MobilityImpairedAccess>
                     <limitations>
-                      <AccessibilityLimitation>
+                      <AccessibilityLimitation id="naptPoi:8100OPK_N3.10o_OPK-E1_to_V10-E1_ac1" version="any">
                         <WheelchairAccess>true</WheelchairAccess>
                         <StepFreeAccess>true</StepFreeAccess>
                         <EscalatorFreeAccess>true</EscalatorFreeAccess>
@@ -3952,7 +3977,7 @@
                   <AccessibilityAssessment id="naptPoi:8100OPK_N3.11o_OPK-E1_to_V11-E1_ac1" version="any">
                     <MobilityImpairedAccess>true</MobilityImpairedAccess>
                     <limitations>
-                      <AccessibilityLimitation>
+                      <AccessibilityLimitation id="naptPoi:8100OPK_N3.11o_OPK-E1_to_V11-E1_ac1" version="any">
                         <WheelchairAccess>true</WheelchairAccess>
                         <StepFreeAccess>true</StepFreeAccess>
                         <EscalatorFreeAccess>true</EscalatorFreeAccess>
@@ -3991,7 +4016,7 @@
               <Image>http://www.2012Londonolympics.org/park.gif.gif</Image>
               <AccessModes>foot</AccessModes>
               <alternativeNames>
-                <AlternativeName id="naptPoi:8100OPK_V1_STDM" order="1">
+                <AlternativeName id="naptPoi:8100OPK_V1_STDM-1">
                   <NameType>translation</NameType>
                   <TypeOfName>Title</TypeOfName>
                   <Name lang="fr">Stade Olympic</Name>
@@ -4003,6 +4028,52 @@
               <Lighting>wellLit</Lighting>
               <PersonCapacity>80000</PersonCapacity>
               <ParentSiteRef version="any" ref="naptPoi:8100OPK"/>
+              <levels>
+                <Level id="naptPoi:8100OPK_V1_STDM-L1" version="any">
+                  <Name>Level 1</Name>
+                  <PublicUse>true</PublicUse>
+                </Level>
+                <Level id="naptPoi:8100OPK_V1_STDM-L2" version="any">
+                  <Name>Level 2</Name>
+                  <PublicUse>true</PublicUse>
+                </Level>
+                <Level id="naptPoi:8100OPK_V1_STDM-L3" version="any">
+                  <Name>Level 3</Name>
+                  <PublicUse>true</PublicUse>
+                </Level>
+              </levels>
+              <siteStructures>
+                <SiteStructure id="naptPoi:8100OPK_V1_STDM-S1" version="any">
+                  <Name>East Access Block</Name>
+                  <levelsInStructure>
+                    <LevelInStructure id="naptPoi:8100OPK_V1_STDM-S1-1" version="any">
+                      <FloorLabel>1</FloorLabel>
+                      <LevelRef ref="naptPoi:8100OPK_V1_STDM-L1"/>
+                    </LevelInStructure>
+                    <LevelInStructure id="naptPoi:8100OPK_V1_STDM-S1-2" version="any">
+                      <FloorLabel>2</FloorLabel>
+                      <LevelRef ref="naptPoi:8100OPK_V1_STDM-L1"/>
+                    </LevelInStructure>
+                    <LevelInStructure id="naptPoi:8100OPK_V1_STDM-S1-3" version="any">
+                      <FloorLabel>3</FloorLabel>
+                      <LevelRef ref="naptPoi:8100OPK_V1_STDM-L1"/>
+                    </LevelInStructure>
+                  </levelsInStructure>
+                </SiteStructure>
+                <SiteStructure id="naptPoi:8100OPK_V1_STDM-S2" version="any">
+                  <Name>West  Access Block</Name>
+                  <levelsInStructure>
+                    <LevelInStructure id="naptPoi:8100OPK_V1_STDM-S2-1" version="any">
+                      <FloorLabel>1</FloorLabel>
+                      <LevelRef ref="naptPoi:8100OPK_V1_STDM-L1"/>
+                    </LevelInStructure>
+                    <LevelInStructure id="naptPoi:8100OPK_V1_STDM-S2-2" version="any">
+                      <FloorLabel>2</FloorLabel>
+                      <LevelRef ref="naptPoi:8100OPK_V1_STDM-L1"/>
+                    </LevelInStructure>
+                  </levelsInStructure>
+                </SiteStructure>
+              </siteStructures>
             </PointOfInterest>
             <PointOfInterest id="naptPoi:8100OPK_V2_HOCK" version="any">
               <Name>Hockey Centre</Name>
@@ -4016,7 +4087,7 @@
               <Image>http://www.2012Londonolympics.org/park.gif.gif</Image>
               <AccessModes>foot</AccessModes>
               <alternativeNames>
-                <AlternativeName id="naptPoi:8100OPK_V2_HOCK" order="1">
+                <AlternativeName id="naptPoi:8100OPK_V2_HOCK-1">
                   <NameType>translation</NameType>
                   <TypeOfName>Title</TypeOfName>
                   <Name lang="fr">Centre de Hockey</Name>
@@ -4063,7 +4134,7 @@
               <Image>http://www.2012Londonolympics.org/park.gif.gif</Image>
               <AccessModes>foot</AccessModes>
               <alternativeNames>
-                <AlternativeName id="naptPoi:8100OPK_V3_HAND" order="1">
+                <AlternativeName id="naptPoi:8100OPK_V3_HAND-1">
                   <NameType>translation</NameType>
                   <TypeOfName>Title</TypeOfName>
                   <Name lang="fr">Centre de Handball</Name>
@@ -4100,7 +4171,7 @@
               <Image>http://www.2012Londonolympics.org/park.gif.gif</Image>
               <AccessModes>foot</AccessModes>
               <alternativeNames>
-                <AlternativeName id="naptPoi:8100OPK_V4_AQUA" order="1">
+                <AlternativeName id="naptPoi:8100OPK_V4_AQUA-1">
                   <NameType>translation</NameType>
                   <TypeOfName>Title</TypeOfName>
                   <Name lang="fr">Centre Aquatique</Name>
@@ -4216,7 +4287,7 @@
               <Image>http://www.2012Londonolympics.org/park.gif.gif</Image>
               <AccessModes>foot</AccessModes>
               <alternativeNames>
-                <AlternativeName id="naptPoi:8100OPK_V7_VELO" order="1">
+                <AlternativeName id="naptPoi:8100OPK_V7_VELO-1">
                   <NameType>translation</NameType>
                   <TypeOfName>Title</TypeOfName>
                   <Name lang="fr">Vewlodrome</Name>
@@ -4253,7 +4324,7 @@
               <Image>http://www.2012Londonolympics.org/park.gif.gif</Image>
               <AccessModes>foot</AccessModes>
               <alternativeNames>
-                <AlternativeName id="naptPoi:8100OPK_V8_BMXT" order="1">
+                <AlternativeName id="naptPoi:8100OPK_V8_BMXT-1">
                   <NameType>translation</NameType>
                   <TypeOfName>Title</TypeOfName>
                   <Name lang="fr">Circuit BMX</Name>
@@ -4272,14 +4343,14 @@
                     <TypeOfZoneRef version="any" ref="napt:type_of_zone@PIE"/>
                   </types>
                   <checkConstraints>
-                    <CheckConstraint id="naptPoi:8100OPK_V8_BMXT_E1_C1" version="any" order="1">
+                    <CheckConstraint id="naptPoi:8100OPK_V8_BMXT_E1_C1-1" version="any">
                       <Name>Entrance to BMX gate - incoming</Name>
                       <CheckDirection>forwards</CheckDirection>
                       <CheckProcess>ingress</CheckProcess>
                       <AccessFeatureType>confinedSpace</AccessFeatureType>
                       <Congestion>queue</Congestion>
                       <delays>
-                        <CheckConstraintDelay id="naptPoi:8100OPK_V8_BMXT_E1_C1_Del_VB_i" version="any" order="1">
+                        <CheckConstraintDelay id="naptPoi:8100OPK_V8_BMXT_E1_C1_Del_VB_i-1" version="any">
                           <validityConditions>
                             <AvailabilityConditionRef version="any" ref="oda:Avl_Very_Busy_ingress"/>
                           </validityConditions>
@@ -4287,7 +4358,7 @@
                           <AverageDelay>PT15M</AverageDelay>
                           <MaximumLikelyDelay>PT25M</MaximumLikelyDelay>
                         </CheckConstraintDelay>
-                        <CheckConstraintDelay id="naptPoi:8100OPK_V8_BMXT_E1_C1_Del_VB_o" version="any" order="99">
+                        <CheckConstraintDelay id="naptPoi:8100OPK_V8_BMXT_E1_C1_Del_VB_o-99" version="any">
                           <validityConditions>
                             <AvailabilityConditionRef version="any" ref="oda:Avl_Very_Busy_other"/>
                           </validityConditions>
@@ -4295,7 +4366,7 @@
                           <AverageDelay>PT3M</AverageDelay>
                           <MaximumLikelyDelay>PT6M</MaximumLikelyDelay>
                         </CheckConstraintDelay>
-                        <CheckConstraintDelay id="naptPoi:8100OPK_V8_BMXT_E1_C1_Del_B_i" version="any" order="1">
+                        <CheckConstraintDelay id="naptPoi:8100OPK_V8_BMXT_E1_C1_Del_B_i-1" version="any">
                           <validityConditions>
                             <AvailabilityConditionRef version="any" ref="oda:Avl_Busy_ingress"/>
                           </validityConditions>
@@ -4303,7 +4374,7 @@
                           <AverageDelay>PT10M</AverageDelay>
                           <MaximumLikelyDelay>PT20M</MaximumLikelyDelay>
                         </CheckConstraintDelay>
-                        <CheckConstraintDelay id="naptPoi:8100OPK_V8_BMXT_E1_C1_Del_B_o" version="any" order="99">
+                        <CheckConstraintDelay id="naptPoi:8100OPK_V8_BMXT_E1_C1_Del_B_o-99" version="any">
                           <validityConditions>
                             <AvailabilityConditionRef version="any" ref="oda:Avl_Busy_other"/>
                           </validityConditions>
@@ -4311,7 +4382,7 @@
                           <AverageDelay>PT3M</AverageDelay>
                           <MaximumLikelyDelay>PT6M</MaximumLikelyDelay>
                         </CheckConstraintDelay>
-                        <CheckConstraintDelay id="naptPoi:8100OPK_V8_BMXT_E1_C1_Del_N_i" version="any" order="1">
+                        <CheckConstraintDelay id="naptPoi:8100OPK_V8_BMXT_E1_C1_Del_N_i-1" version="any">
                           <validityConditions>
                             <AvailabilityConditionRef version="any" ref="oda:Avl_Normal_ingress"/>
                           </validityConditions>
@@ -4319,7 +4390,7 @@
                           <AverageDelay>PT3M</AverageDelay>
                           <MaximumLikelyDelay>PT6M</MaximumLikelyDelay>
                         </CheckConstraintDelay>
-                        <CheckConstraintDelay id="naptPoi:8100OPK_V8_BMXT_E1_C1_Del_N_o" version="any" order="99">
+                        <CheckConstraintDelay id="naptPoi:8100OPK_V8_BMXT_E1_C1_Del_N_o-99" version="any">
                           <validityConditions>
                             <AvailabilityConditionRef version="any" ref="oda:Avl_Normal_other"/>
                           </validityConditions>
@@ -4329,14 +4400,14 @@
                         </CheckConstraintDelay>
                       </delays>
                     </CheckConstraint>
-                    <CheckConstraint id="naptPoi:8100OPK_V8_BMXT_E1_C2" version="any" order="1">
+                    <CheckConstraint id="naptPoi:8100OPK_V8_BMXT_E1_C2-1" version="any">
                       <Name>Entrance to Security gate - Going Out</Name>
                       <CheckDirection>backwards</CheckDirection>
                       <CheckProcess>egress</CheckProcess>
                       <AccessFeatureType>confinedSpace</AccessFeatureType>
                       <Congestion>queue</Congestion>
                       <delays>
-                        <CheckConstraintDelay id="naptPoi:8100OPK_V8_BMXT_E1_C2_Del_VB_e" version="any" order="3">
+                        <CheckConstraintDelay id="naptPoi:8100OPK_V8_BMXT_E1_C2_Del_VB_e-3" version="any">
                           <validityConditions>
                             <AvailabilityConditionRef version="any" ref="oda:Avl_Very_Busy_egress"/>
                           </validityConditions>
@@ -4344,7 +4415,7 @@
                           <AverageDelay>PT10M</AverageDelay>
                           <MaximumLikelyDelay>PT20M</MaximumLikelyDelay>
                         </CheckConstraintDelay>
-                        <CheckConstraintDelay id="naptPoi:8100OPK_V8_BMXT_E1_C2_Del_VB_o" version="any" order="99">
+                        <CheckConstraintDelay id="naptPoi:8100OPK_V8_BMXT_E1_C2_Del_VB_o-99" version="any">
                           <validityConditions>
                             <AvailabilityConditionRef version="any" ref="oda:Avl_Very_Busy_other"/>
                           </validityConditions>
@@ -4352,7 +4423,7 @@
                           <AverageDelay>PT3M</AverageDelay>
                           <MaximumLikelyDelay>PT6M</MaximumLikelyDelay>
                         </CheckConstraintDelay>
-                        <CheckConstraintDelay id="naptPoi:8100OPK_V8_BMXT_E1_C2_Del_B_e" version="any" order="3">
+                        <CheckConstraintDelay id="naptPoi:8100OPK_V8_BMXT_E1_C2_Del_B_e-3" version="any">
                           <validityConditions>
                             <AvailabilityConditionRef version="any" ref="oda:Avl_Busy_egress"/>
                           </validityConditions>
@@ -4360,7 +4431,7 @@
                           <AverageDelay>PT10M</AverageDelay>
                           <MaximumLikelyDelay>PT20M</MaximumLikelyDelay>
                         </CheckConstraintDelay>
-                        <CheckConstraintDelay id="naptPoi:8100OPK_V8_BMXT_E1_C2_Del_B_o" version="any" order="99">
+                        <CheckConstraintDelay id="naptPoi:8100OPK_V8_BMXT_E1_C2_Del_B_o-99" version="any">
                           <validityConditions>
                             <AvailabilityConditionRef version="any" ref="oda:Avl_Busy_other"/>
                           </validityConditions>
@@ -4368,7 +4439,7 @@
                           <AverageDelay>PT3M</AverageDelay>
                           <MaximumLikelyDelay>PT6M</MaximumLikelyDelay>
                         </CheckConstraintDelay>
-                        <CheckConstraintDelay id="naptPoi:8100OPK_V8_BMXT_E1_C2_Del_N_e" version="any" order="3">
+                        <CheckConstraintDelay id="naptPoi:8100OPK_V8_BMXT_E1_C2_Del_N_e-3" version="any">
                           <validityConditions>
                             <AvailabilityConditionRef version="any" ref="oda:Avl_Normal_egress"/>
                           </validityConditions>
@@ -4376,7 +4447,7 @@
                           <AverageDelay>PT3M</AverageDelay>
                           <MaximumLikelyDelay>PT6M</MaximumLikelyDelay>
                         </CheckConstraintDelay>
-                        <CheckConstraintDelay id="naptPoi:8100OPK_V8_BMXT_E1_C2_Del_N_o" version="any" order="99">
+                        <CheckConstraintDelay id="naptPoi:8100OPK_V8_BMXT_E1_C2_Del_N_o-99" version="any">
                           <validityConditions>
                             <AvailabilityConditionRef version="any" ref="oda:Avl_Normal_other"/>
                           </validityConditions>
@@ -4507,6 +4578,22 @@
               <ParentSiteRef version="any" ref="naptPoi:8100OPK"/>
             </PointOfInterest>
           </pointsOfInterest>
+          <tariffZones>
+            <TariffZone id="Zone3" version="any">
+              <ShortName>Zone3</ShortName>
+            </TariffZone>
+            <TariffZone id="Zone4" version="any">
+              <ShortName>Zone4</ShortName>
+            </TariffZone>
+          </tariffZones>
+          <groupsOfTariffZones>
+            <GroupOfTariffZones id="lul_zones" version="any">
+              <members>
+                <TariffZoneRef version="any" ref="Zone3"/>
+                <TariffZoneRef version="any" ref="Zone4"/>
+              </members>
+            </GroupOfTariffZones>
+          </groupsOfTariffZones>
         </SiteFrame>
         <ResourceFrame id="nptg:Types" created="2011-02-23T10:00:00Z" version="001">
           <Name>NaPTAN Types</Name>

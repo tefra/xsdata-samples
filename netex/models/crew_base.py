@@ -1,6 +1,6 @@
 from __future__ import annotations
 
-from dataclasses import dataclass
+from dataclasses import dataclass, field
 
 from .crew_base_version_structure import CrewBaseVersionStructure
 
@@ -11,3 +11,9 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 class CrewBase(CrewBaseVersionStructure):
     class Meta:
         namespace = "http://www.netex.org.uk/netex"
+
+    id: str = field(
+        metadata={
+            "type": "Attribute",
+        }
+    )

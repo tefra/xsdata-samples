@@ -1,5 +1,5 @@
 from decimal import Decimal
-from netex.models.all_vehicle_modes_of_transport_enumeration import AllVehicleModesOfTransportEnumeration
+from netex.models.all_public_transport_modes_enumeration import AllPublicTransportModesEnumeration
 from netex.models.booking_access_enumeration import BookingAccessEnumeration
 from netex.models.bus_submode import BusSubmode
 from netex.models.bus_submode_enumeration import BusSubmodeEnumeration
@@ -22,6 +22,7 @@ from netex.models.flexible_area import FlexibleArea
 from netex.models.flexible_line import FlexibleLine
 from netex.models.flexible_line_ref import FlexibleLineRef
 from netex.models.flexible_line_type_enumeration import FlexibleLineTypeEnumeration
+from netex.models.flexible_line_version_structure import FlexibleLineVersionStructure
 from netex.models.flexible_stop_place import FlexibleStopPlace
 from netex.models.flexible_stop_place_version_structure import FlexibleStopPlaceVersionStructure
 from netex.models.flexible_stop_places_in_frame_rel_structure import FlexibleStopPlacesInFrameRelStructure
@@ -40,6 +41,7 @@ from netex.models.polygon import Polygon
 from netex.models.pos import Pos
 from netex.models.properties_of_day_rel_structure import PropertiesOfDayRelStructure
 from netex.models.property_of_day import PropertyOfDay
+from netex.models.public_code_structure import PublicCodeStructure
 from netex.models.publication_delivery import PublicationDelivery
 from netex.models.publication_request_structure import PublicationRequestStructure
 from netex.models.service_calendar import ServiceCalendar
@@ -50,7 +52,6 @@ from netex.models.site_frame import SiteFrame
 from netex.models.timetable_frame import TimetableFrame
 from netex.models.timetable_frame_ref import TimetableFrameRef
 from netex.models.transport_submode import TransportSubmode
-from netex.models.vehicle_mode_enumeration import VehicleModeEnumeration
 from netex.models.version_frame_defaults_structure import VersionFrameDefaultsStructure
 from xsdata.models.datatype import XmlDate
 from xsdata.models.datatype import XmlDateTime
@@ -72,7 +73,7 @@ obj = PublicationDelivery(
             network_frame_topic=[
                 NetworkFrameTopicStructure(
                     choice=NetworkFrameTopicStructure.SelectionValidityConditions(
-                        validity_condition=[
+                        validity_condition_dummy=[
                             AvailabilityCondition(
                                 id='hde:CAL_02',
                                 version='any',
@@ -92,7 +93,9 @@ obj = PublicationDelivery(
     ),
     publication_refresh_interval=XmlDuration("P1M"),
     description=MultilingualString(
-        value='Example  of simple flexible timetable  , zones only  \n\t\n1. OVERVIEW\n============\n\n   The servIce has two zones     Sigma   and  Tau\n \n\t SIgma has a single area,  Tau is made up of  two areas \n\t \n\tThere are on demand services between specified start and end time\n\t\n\t   9 to 5 Monday to Friday.\n\t   Booking starts 8 to 12: 1 to 4:30\n \t\t\t\t\t\t\t\t\t\t\n day\n\n==================================\n2. DETAILS\n\n  FLEXIBLE LINE  mybus:FL_24\n\t\thas booking  and references two  two flexible stop places \n\nFLEXIBLE STOP PLACES defines the geometry of the XOnes\n\t    A)    FLEXIBLE STOP PLAcE:  mybus:fsp_Sigma   \n\t\t\t\t\t with a single FLEXIBLE STOP AREA:fsp_Sigma:  \t\t\t\t\t\t \n\t\tB)   FLEXIBLE STOP PLAcE: mybus:fsp_Tau\t\t\t\t\t \n\t\t\t\t with a two FLEXIBLE STOP AREAs     \t\n\t\t\t\t\t :mybus:fa_Tau_01\n\t\t\t \t :mybus:fa_Tau_02\n \n A SERVICE CALENDAR FRAME is used to contain the DAY TYPEs etc \n\n This has FLEXIBLE BOOKING TIMES with avalabiliuty conbditiosn for the booking and service \n   \nA COMPOSITE FRAME is used to group the component FRAMEs\n  \n\t\tA SITE   FRAME is used to contain the FLEXIBLE STOP PLACEs , etc\n\t\tA SERVICE  FRAME is used to contain the     LINEs, etc\n\t\tA TIMETABLE FRAME is used to define the Servce AVAILABILITY and the  the Booking times     \n\t\t\t\nThe Calendar is shown coded as\n      Compact : OPERATING DAYs are assumed for each calendar date within the period of the calendar \n\t\n\t'
+        content=[
+            'Example  of simple flexible timetable  , zones only  \n\t\n1. OVERVIEW\n============\n\n   The servIce has two zones     Sigma   and  Tau\n \n\t SIgma has a single area,  Tau is made up of  two areas \n\t \n\tThere are on demand services between specified start and end time\n\t\n\t   9 to 5 Monday to Friday.\n\t   Booking starts 8 to 12: 1 to 4:30\n \t\t\t\t\t\t\t\t\t\t\n day\n\n==================================\n2. DETAILS\n\n  FLEXIBLE LINE  mybus:FL_24\n\t\thas booking  and references two  two flexible stop places \n\nFLEXIBLE STOP PLACES defines the geometry of the XOnes\n\t    A)    FLEXIBLE STOP PLAcE:  mybus:fsp_Sigma   \n\t\t\t\t\t with a single FLEXIBLE STOP AREA:fsp_Sigma:  \t\t\t\t\t\t \n\t\tB)   FLEXIBLE STOP PLAcE: mybus:fsp_Tau\t\t\t\t\t \n\t\t\t\t with a two FLEXIBLE STOP AREAs     \t\n\t\t\t\t\t :mybus:fa_Tau_01\n\t\t\t \t :mybus:fa_Tau_02\n \n A SERVICE CALENDAR FRAME is used to contain the DAY TYPEs etc \n\n This has FLEXIBLE BOOKING TIMES with avalabiliuty conbditiosn for the booking and service \n   \nA COMPOSITE FRAME is used to group the component FRAMEs\n  \n\t\tA SITE   FRAME is used to contain the FLEXIBLE STOP PLACEs , etc\n\t\tA SERVICE  FRAME is used to contain the     LINEs, etc\n\t\tA TIMETABLE FRAME is used to define the Servce AVAILABILITY and the  the Booking times     \n\t\t\t\nThe Calendar is shown coded as\n      Compact : OPERATING DAYs are assumed for each calendar date within the period of the calendar \n\t\n\t',
+        ]
     ),
     data_objects=DataObjectsRelStructure(
         choice=[
@@ -105,13 +108,21 @@ obj = PublicationDelivery(
                             id='mybus',
                             xmlns='mybus',
                             xmlns_url='http://www.mybuses.eu/stuff',
-                            description='My buses'
+                            description=MultilingualString(
+                                content=[
+                                    'My buses',
+                                ]
+                            )
                         ),
                         Codespace(
                             id='hde',
                             xmlns='hde',
                             xmlns_url='http://www.halt.de/',
-                            description='Stop data  data'
+                            description=MultilingualString(
+                                content=[
+                                    'Stop data  data',
+                                ]
+                            )
                         ),
                     ]
                 ),
@@ -127,7 +138,9 @@ obj = PublicationDelivery(
                             id='mybus:svf_24',
                             version='1',
                             name=MultilingualString(
-                                value='Geometry of Zones  for Winter timetable for Flexible Route 24 '
+                                content=[
+                                    'Geometry of Zones  for Winter timetable for Flexible Route 24 ',
+                                ]
                             ),
                             flexible_stop_places=FlexibleStopPlacesInFrameRelStructure(
                                 flexible_stop_place=[
@@ -135,13 +148,19 @@ obj = PublicationDelivery(
                                         id='mybus:fsp_Sigma',
                                         version='any',
                                         name=MultilingualString(
-                                            value='Flexible Zone Sigma'
+                                            content=[
+                                                'Flexible Zone Sigma',
+                                            ]
                                         ),
                                         short_name=MultilingualString(
-                                            value='Sigma'
+                                            content=[
+                                                'Sigma',
+                                            ]
                                         ),
                                         description=MultilingualString(
-                                            value='Area around Alphavilee'
+                                            content=[
+                                                'Area around Alphavilee',
+                                            ]
                                         ),
                                         centroid=SimplePointVersionStructure(
                                             location=LocationStructure2(
@@ -159,10 +178,14 @@ obj = PublicationDelivery(
                                                     id='mybus:fa_Sigma',
                                                     version='any',
                                                     name=MultilingualString(
-                                                        value='ZONE Sigma  Area - corresponds to whole of Zone S'
+                                                        content=[
+                                                            'ZONE Sigma  Area - corresponds to whole of Zone S',
+                                                        ]
                                                     ),
                                                     short_name=MultilingualString(
-                                                        value='Sigma'
+                                                        content=[
+                                                            'Sigma',
+                                                        ]
                                                     ),
                                                     centroid=SimplePointVersionStructure(
                                                         location=LocationStructure2(
@@ -208,7 +231,7 @@ obj = PublicationDelivery(
                                                             )
                                                         )
                                                     ),
-                                                    transport_mode=AllVehicleModesOfTransportEnumeration.BUS,
+                                                    transport_mode=AllPublicTransportModesEnumeration.BUS,
                                                     boarding_use=True,
                                                     alighting_use=True
                                                 ),
@@ -228,13 +251,19 @@ obj = PublicationDelivery(
                                         id='mybus:fsp_Tau',
                                         version='any',
                                         name=MultilingualString(
-                                            value='Flexible Zone Tau'
+                                            content=[
+                                                'Flexible Zone Tau',
+                                            ]
                                         ),
                                         short_name=MultilingualString(
-                                            value='Tau'
+                                            content=[
+                                                'Tau',
+                                            ]
                                         ),
                                         description=MultilingualString(
-                                            value='Area around Beta ville'
+                                            content=[
+                                                'Area around Beta ville',
+                                            ]
                                         ),
                                         centroid=SimplePointVersionStructure(
                                             location=LocationStructure2(
@@ -248,10 +277,14 @@ obj = PublicationDelivery(
                                                     id='mybus:fa_Tau_01',
                                                     version='any',
                                                     name=MultilingualString(
-                                                        value='ZONE Tau    Area 1 -   '
+                                                        content=[
+                                                            'ZONE Tau    Area 1 -   ',
+                                                        ]
                                                     ),
                                                     short_name=MultilingualString(
-                                                        value='Sigma 1'
+                                                        content=[
+                                                            'Sigma 1',
+                                                        ]
                                                     ),
                                                     centroid=SimplePointVersionStructure(
                                                         location=LocationStructure2(
@@ -298,7 +331,7 @@ obj = PublicationDelivery(
                                                             )
                                                         )
                                                     ),
-                                                    transport_mode=AllVehicleModesOfTransportEnumeration.BUS,
+                                                    transport_mode=AllPublicTransportModesEnumeration.BUS,
                                                     boarding_use=True,
                                                     alighting_use=True
                                                 ),
@@ -306,10 +339,14 @@ obj = PublicationDelivery(
                                                     id='mybus:fa_Tau_02',
                                                     version='any',
                                                     name=MultilingualString(
-                                                        value='ZONE Tau    Area 2 -   '
+                                                        content=[
+                                                            'ZONE Tau    Area 2 -   ',
+                                                        ]
                                                     ),
                                                     short_name=MultilingualString(
-                                                        value='Sigma 2'
+                                                        content=[
+                                                            'Sigma 2',
+                                                        ]
                                                     ),
                                                     centroid=SimplePointVersionStructure(
                                                         location=LocationStructure2(
@@ -361,7 +398,7 @@ obj = PublicationDelivery(
                                                             )
                                                         )
                                                     ),
-                                                    transport_mode=AllVehicleModesOfTransportEnumeration.BUS,
+                                                    transport_mode=AllPublicTransportModesEnumeration.BUS,
                                                     boarding_use=True,
                                                     alighting_use=True
                                                 ),
@@ -384,30 +421,42 @@ obj = PublicationDelivery(
                             id='mybus:svf_24',
                             version='1',
                             name=MultilingualString(
-                                value='Lines for Winter timetable for route 24 '
+                                content=[
+                                    'Lines for Winter timetable for route 24 ',
+                                ]
                             ),
                             lines=LinesInFrameRelStructure(
-                                line=[
+                                line_dummy=[
                                     FlexibleLine(
                                         id='mybus:FL_24',
                                         version='any',
                                         name=MultilingualString(
-                                            value='Line 24 Sigma  to Tau FLEXIBLE SERVICE '
+                                            content=[
+                                                'Line 24 Sigma  to Tau FLEXIBLE SERVICE ',
+                                            ]
                                         ),
                                         short_name=MultilingualString(
-                                            value='Line 24'
+                                            content=[
+                                                'Line 24',
+                                            ]
                                         ),
-                                        transport_mode=AllVehicleModesOfTransportEnumeration.BUS,
+                                        transport_mode=AllPublicTransportModesEnumeration.BUS,
                                         transport_submode=TransportSubmode(
                                             choice=BusSubmode(
                                                 value=BusSubmodeEnumeration.DEMAND_AND_RESPONSE_BUS
                                             )
                                         ),
-                                        public_code='24',
+                                        public_code=PublicCodeStructure(
+                                            value='24'
+                                        ),
                                         flexible_line_type=FlexibleLineTypeEnumeration.FLEXIBLE_AREAS_ONLY,
-                                        booking_access=BookingAccessEnumeration.PUBLIC,
-                                        latest_booking_time=XmlTime(16, 30, 0, 0),
-                                        minimum_booking_period=XmlDuration("PT30M")
+                                        choice=[
+                                            BookingAccessEnumeration.PUBLIC,
+                                            XmlTime(16, 30, 0, 0),
+                                            FlexibleLineVersionStructure.MinimumBookingPeriod(
+                                                value=XmlDuration("PT30M")
+                                            ),
+                                        ]
                                     ),
                                 ]
                             )
@@ -421,11 +470,13 @@ obj = PublicationDelivery(
                                             id='hde:AC_runs_02',
                                             version='any',
                                             description=MultilingualString(
-                                                value='Operating  times for DRT service 24'
+                                                content=[
+                                                    'Operating  times for DRT service 24',
+                                                ]
                                             ),
                                             is_available=True,
                                             day_types=DayTypesRelStructure(
-                                                day_type_ref_or_day_type=[
+                                                day_type_ref_or_day_type_dummy=[
                                                     DayTypeRef(
                                                         value='',
                                                         version='any',
@@ -451,10 +502,12 @@ obj = PublicationDelivery(
                             ],
                             version='1',
                             name=MultilingualString(
-                                value='TimetableNov to Jan 2011   '
+                                content=[
+                                    'TimetableNov to Jan 2011   ',
+                                ]
                             ),
                             vehicle_modes=[
-                                VehicleModeEnumeration.BUS,
+                                AllPublicTransportModesEnumeration.BUS,
                             ],
                             line_view=LineView(
                                 line_ref=FlexibleLineRef(
@@ -469,11 +522,13 @@ obj = PublicationDelivery(
                                         id='hde:AC_booking_01',
                                         version='any',
                                         description=MultilingualString(
-                                            value='Booking times for service'
+                                            content=[
+                                                'Booking times for service',
+                                            ]
                                         ),
                                         is_available=True,
                                         day_types=DayTypesRelStructure(
-                                            day_type_ref_or_day_type=[
+                                            day_type_ref_or_day_type_dummy=[
                                                 DayTypeRef(
                                                     value='',
                                                     version='any',
@@ -509,7 +564,9 @@ obj = PublicationDelivery(
                             id='hde:CAL_02',
                             version='1',
                             name=MultilingualString(
-                                value='Service Calendar Nov to Jan 2011   '
+                                content=[
+                                    'Service Calendar Nov to Jan 2011   ',
+                                ]
                             ),
                             service_calendar=ServiceCalendar(
                                 id='hde:CAL_02',
@@ -518,12 +575,14 @@ obj = PublicationDelivery(
                                 to_date=XmlDate(2011, 1, 14)
                             ),
                             day_types=DayTypesInFrameRelStructure(
-                                day_type=[
+                                day_type_dummy=[
                                     DayType(
                                         id='hde:DT_01-MF-NotHoliday',
                                         version='any',
                                         name=MultilingualString(
-                                            value='Weekdays unless a holiday'
+                                            content=[
+                                                'Weekdays unless a holiday',
+                                            ]
                                         ),
                                         properties=PropertiesOfDayRelStructure(
                                             property_of_day=[

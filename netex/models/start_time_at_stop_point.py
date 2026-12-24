@@ -29,3 +29,8 @@ class StartTimeAtStopPoint(StartTimeAtStopPointVersionedChildStructure):
             "type": "Ignore",
         },
     )
+    id: str = field(
+        metadata={
+            "type": "Attribute",
+        }
+    )

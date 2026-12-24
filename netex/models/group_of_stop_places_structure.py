@@ -3,8 +3,8 @@ from __future__ import annotations
 from dataclasses import dataclass, field
 
 from .air_submode import AirSubmode
-from .all_vehicle_modes_of_transport_enumeration import (
-    AllVehicleModesOfTransportEnumeration,
+from .all_public_transport_modes_enumeration import (
+    AllPublicTransportModesEnumeration,
 )
 from .alternative_names_rel_structure import AlternativeNamesRelStructure
 from .bus_submode import BusSubmode
@@ -15,6 +15,7 @@ from .group_of_entities_version_structure import (
 )
 from .metro_submode import MetroSubmode
 from .polygon import Polygon
+from .public_code_structure import PublicCodeStructure
 from .rail_submode import RailSubmode
 from .simple_point_version_structure import SimplePointVersionStructure
 from .snow_and_ice_submode import SnowAndIceSubmode
@@ -28,7 +29,7 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class GroupOfStopPlacesStructure(GroupOfEntitiesVersionStructure):
-    public_code: str | None = field(
+    public_code: PublicCodeStructure | None = field(
         default=None,
         metadata={
             "name": "PublicCode",
@@ -67,7 +68,7 @@ class GroupOfStopPlacesStructure(GroupOfEntitiesVersionStructure):
             "namespace": "http://www.opengis.net/gml/3.2",
         },
     )
-    transport_mode: AllVehicleModesOfTransportEnumeration | None = field(
+    transport_mode: AllPublicTransportModesEnumeration | None = field(
         default=None,
         metadata={
             "name": "TransportMode",

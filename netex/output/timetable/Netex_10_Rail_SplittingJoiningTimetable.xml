@@ -53,6 +53,14 @@
           <vehicleJourneys>
             <ServiceJourney id="bbd:sj_447" version="any">
               <Description>447 Amsterdam to Warsaw</Description>
+              <occupancies>
+                <OccupancyView id="occ22" version="any">
+                  <TrainRef version="any" ref="bbd:trn_447"/>
+                  <TrailingElementTypeRef version="any" ref="bbd:trne_447_02"/>
+                  <FareClass>businessClass</FareClass>
+                  <OccupancyPercentage>20</OccupancyPercentage>
+                </OccupancyView>
+              </occupancies>
               <DepartureTime>09:00:00Z</DepartureTime>
               <ServiceJourneyPatternRef version="any" ref="bbd:JP_447_amsterdam_warsaw"/>
               <TrainRef version="any" ref="bbd:trn_447"/>
@@ -80,6 +88,11 @@
                   <StartTime>09:00:00Z</StartTime>
                   <EndTime>12:00:00Z</EndTime>
                   <PurposeOfJourneyPartitionRef ref="bbd:coupling">coupling</PurposeOfJourneyPartitionRef>
+                  <occupancies>
+                    <OccupancyView id="bbd:occ:1" version="any">
+                      <OccupancyLevel>fewSeatsAvailable</OccupancyLevel>
+                    </OccupancyView>
+                  </occupancies>
                 </JourneyPart>
                 <JourneyPart id="bbd:jpt_447_02" version="any">
                   <Description>Hannover to Berlin</Description>

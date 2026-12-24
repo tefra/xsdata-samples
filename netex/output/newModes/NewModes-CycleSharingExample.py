@@ -1,19 +1,17 @@
 from decimal import Decimal
-from netex.models.accepted_driver_permit import AcceptedDriverPermit
+from netex.models.accepted_driver_permits_rel_structure import AcceptedDriverPermit
 from netex.models.accepted_driver_permits_rel_structure import AcceptedDriverPermitsRelStructure
 from netex.models.access_right_in_product import AccessRightInProduct
 from netex.models.access_rights_in_product_rel_structure import AccessRightsInProductRelStructure
 from netex.models.account_status_type_enumeration import AccountStatusTypeEnumeration
 from netex.models.activation_means_enumeration import ActivationMeansEnumeration
 from netex.models.all_modes_enumeration import AllModesEnumeration
-from netex.models.all_vehicle_modes_of_transport_enumeration import AllVehicleModesOfTransportEnumeration
+from netex.models.all_public_transport_modes_enumeration import AllPublicTransportModesEnumeration
 from netex.models.battery_equipment import BatteryEquipment
 from netex.models.branding import Branding
 from netex.models.branding_ref import BrandingRef
 from netex.models.car_service_facility_enumeration import CarServiceFacilityEnumeration
 from netex.models.car_service_facility_list import CarServiceFacilityList
-from netex.models.charging_equipment_profile import ChargingEquipmentProfile
-from netex.models.charging_equipment_profile_ref import ChargingEquipmentProfileRef
 from netex.models.charging_moment_enumeration import ChargingMomentEnumeration
 from netex.models.charging_policy import ChargingPolicy
 from netex.models.charging_policy_ref import ChargingPolicyRef
@@ -29,7 +27,6 @@ from netex.models.contact_ref import ContactRef
 from netex.models.contact_structure import ContactStructure
 from netex.models.contact_type_enumeration import ContactTypeEnumeration
 from netex.models.contacts_rel_structure import ContactsRelStructure
-from netex.models.coupling_type_enumeration import CouplingTypeEnumeration
 from netex.models.covered_enumeration import CoveredEnumeration
 from netex.models.current_type_enumeration import CurrentTypeEnumeration
 from netex.models.customer import Customer
@@ -39,7 +36,6 @@ from netex.models.customer_accounts_rel_structure import CustomerAccountsRelStru
 from netex.models.customer_payment_means import CustomerPaymentMeans
 from netex.models.customer_payment_means_ref import CustomerPaymentMeansRef
 from netex.models.customer_payment_means_rel_structure import CustomerPaymentMeansRelStructure
-from netex.models.customer_purchase_package import CustomerPurchasePackage
 from netex.models.customer_purchase_package_element import CustomerPurchasePackageElement
 from netex.models.customer_purchase_package_element_access import CustomerPurchasePackageElementAccess
 from netex.models.customer_purchase_package_element_accesses_rel_structure import CustomerPurchasePackageElementAccessesRelStructure
@@ -49,7 +45,6 @@ from netex.models.customer_purchase_package_prices_rel_structure import Customer
 from netex.models.customer_purchase_package_ref import CustomerPurchasePackageRef
 from netex.models.customer_purchase_package_refs_rel_structure import CustomerPurchasePackageRefsRelStructure
 from netex.models.customer_purchase_packages_in_frame_rel_structure import CustomerPurchasePackagesInFrameRelStructure
-from netex.models.customer_purchase_packages_rel_structure import CustomerPurchasePackagesRelStructure
 from netex.models.customer_purchase_parameter_assignment import CustomerPurchaseParameterAssignment
 from netex.models.customer_purchase_parameter_assignments_rel_structure import CustomerPurchaseParameterAssignmentsRelStructure
 from netex.models.customer_ref import CustomerRef
@@ -89,7 +84,10 @@ from netex.models.equipment_places_rel_structure import EquipmentPlacesRelStruct
 from netex.models.equipments_rel_structure import EquipmentsRelStructure
 from netex.models.exterior import Exterior
 from netex.models.fare_contract import FareContract
+from netex.models.fare_contract_entries_rel_structure import CustomerPurchasePackage
+from netex.models.fare_contract_entries_rel_structure import CustomerPurchasePackagesRelStructure
 from netex.models.fare_contract_entries_rel_structure import FareContractEntriesRelStructure
+from netex.models.fare_contract_entries_rel_structure import SalesTransaction
 from netex.models.fare_contracts_in_frame_rel_structure import FareContractsInFrameRelStructure
 from netex.models.fare_contracts_rel_structure import FareContractsRelStructure
 from netex.models.fare_frame import FareFrame
@@ -151,6 +149,7 @@ from netex.models.modes_of_operation_rel_structure import ModesOfOperationRelStr
 from netex.models.monitored_vehicle_sharing_parking_bay import MonitoredVehicleSharingParkingBay
 from netex.models.monitored_vehicle_sharing_parking_bay_ref import MonitoredVehicleSharingParkingBayRef
 from netex.models.multilingual_string import MultilingualString
+from netex.models.name_of_class import NameOfClass
 from netex.models.network_filter_by_value_structure import NetworkFilterByValueStructure
 from netex.models.network_frame_topic_structure import NetworkFrameTopicStructure
 from netex.models.object_filter_by_value_structure import ObjectFilterByValueStructure
@@ -193,6 +192,7 @@ from netex.models.polygon import Polygon
 from netex.models.pool_of_vehicles import PoolOfVehicles
 from netex.models.pool_of_vehicles_rel_structure import PoolOfVehiclesRelStructure
 from netex.models.pos import Pos
+from netex.models.power_coupling_type_enumeration import PowerCouplingTypeEnumeration
 from netex.models.preassigned_fare_product import PreassignedFareProduct
 from netex.models.preassigned_fare_product_enumeration import PreassignedFareProductEnumeration
 from netex.models.preassigned_fare_product_ref import PreassignedFareProductRef
@@ -206,12 +206,14 @@ from netex.models.pricing_parameter_set import PricingParameterSet
 from netex.models.pricing_rule import PricingRule
 from netex.models.pricing_rule_ref import PricingRuleRef
 from netex.models.pricing_rules_rel_structure import PricingRulesRelStructure
-from netex.models.private_code_structure import PrivateCodeStructure
 from netex.models.properties_of_day_rel_structure import PropertiesOfDayRelStructure
 from netex.models.property_of_day import PropertyOfDay
 from netex.models.propulsion_type_enumeration import PropulsionTypeEnumeration
+from netex.models.public_code_structure import PublicCodeStructure
 from netex.models.publication_delivery import PublicationDelivery
 from netex.models.publication_request_structure import PublicationRequestStructure
+from netex.models.recharging_equipment_profile import RechargingEquipmentProfile
+from netex.models.recharging_equipment_profile_ref import RechargingEquipmentProfileRef
 from netex.models.refuelling_equipment import RefuellingEquipment
 from netex.models.related_organisation import RelatedOrganisation
 from netex.models.related_organisations_rel_structure import RelatedOrganisationsRelStructure
@@ -233,7 +235,6 @@ from netex.models.sales_offer_package_element_ref import SalesOfferPackageElemen
 from netex.models.sales_offer_package_elements_rel_structure import SalesOfferPackageElementsRelStructure
 from netex.models.sales_offer_package_ref import SalesOfferPackageRef
 from netex.models.sales_offer_packages_in_frame_rel_structure import SalesOfferPackagesInFrameRelStructure
-from netex.models.sales_transaction import SalesTransaction
 from netex.models.sales_transaction_frame import SalesTransactionFrame
 from netex.models.sales_transaction_ref import SalesTransactionRef
 from netex.models.sales_transaction_refs_rel_structure import SalesTransactionRefsRelStructure
@@ -287,7 +288,6 @@ from netex.models.topographic_places_in_frame_rel_structure import TopographicPl
 from netex.models.transferability import Transferability
 from netex.models.transport_organisation_version_structure import TransportOrganisationVersionStructure
 from netex.models.transport_type_refs_rel_structure import TransportTypeRefsRelStructure
-from netex.models.transport_type_version_structure import TransportTypeVersionStructure
 from netex.models.transport_zone_use_enumeration import TransportZoneUseEnumeration
 from netex.models.travel_document import TravelDocument
 from netex.models.travel_documents_rel_structure import TravelDocumentsRelStructure
@@ -307,7 +307,7 @@ from netex.models.type_of_travel_document_ref import TypeOfTravelDocumentRef
 from netex.models.type_of_travel_document_refs_rel_structure import TypeOfTravelDocumentRefsRelStructure
 from netex.models.types_of_travel_document_in_frame_rel_structure import TypesOfTravelDocumentInFrameRelStructure
 from netex.models.types_of_value_in_frame_rel_structure import TypesOfValueInFrameRelStructure
-from netex.models.types_of_value_structure import TypesOfValueStructure
+from netex.models.types_of_value_rel_structure import TypesOfValueRelStructure
 from netex.models.usage_end_enumeration import UsageEndEnumeration
 from netex.models.usage_parameter_price import UsageParameterPrice
 from netex.models.usage_parameter_refs_rel_structure import UsageParameterRefsRelStructure
@@ -329,11 +329,11 @@ from netex.models.vehicle import Vehicle
 from netex.models.vehicle_access_credential_assignments_rel_structure import VehicleAccessCredentialAssignmentsRelStructure
 from netex.models.vehicle_access_credentials_assignment import VehicleAccessCredentialsAssignment
 from netex.models.vehicle_access_credentials_assignment_ref import VehicleAccessCredentialsAssignmentRef
-from netex.models.vehicle_equipmen_profiles_in_frame_rel_structure import VehicleEquipmenProfilesInFrameRelStructure
 from netex.models.vehicle_equipment_profile import VehicleEquipmentProfile
 from netex.models.vehicle_equipment_profile_member import VehicleEquipmentProfileMember
 from netex.models.vehicle_equipment_profile_members_rel_structure import VehicleEquipmentProfileMembersRelStructure
 from netex.models.vehicle_equipment_profile_refs_rel_structure import VehicleEquipmentProfileRefsRelStructure
+from netex.models.vehicle_equipment_profiles_in_frame_rel_structure import VehicleEquipmentProfilesInFrameRelStructure
 from netex.models.vehicle_model import VehicleModel
 from netex.models.vehicle_model_profiles_in_frame_rel_structure import VehicleModelProfilesInFrameRelStructure
 from netex.models.vehicle_model_ref import VehicleModelRef
@@ -373,13 +373,15 @@ obj = PublicationDelivery(
             value='SYS002'
         ),
         description=MultilingualString(
-            value='Request for Metrobike 1 tariff'
+            content=[
+                'Request for Metrobike 1 tariff',
+            ]
         ),
         topics=PublicationRequestStructure.Topics(
             network_frame_topic=[
                 NetworkFrameTopicStructure(
                     choice=NetworkFrameTopicStructure.SelectionValidityConditions(
-                        validity_condition=[
+                        validity_condition_dummy=[
                             AvailabilityCondition(
                                 id='r1',
                                 version='any',
@@ -415,7 +417,9 @@ obj = PublicationDelivery(
     ),
     publication_refresh_interval=XmlDuration("P1M"),
     description=MultilingualString(
-        value='Example of Cycle Sharing schem with prices'
+        content=[
+            'Example of Cycle Sharing schem with prices',
+        ]
     ),
     data_objects=DataObjectsRelStructure(
         choice=[
@@ -431,10 +435,14 @@ obj = PublicationDelivery(
                 version='1.0',
                 responsibility_set_ref_attribute='mb:tariffs',
                 name=MultilingualString(
-                    value='Cycle Sharing Example'
+                    content=[
+                        'Cycle Sharing Example',
+                    ]
                 ),
                 description=MultilingualString(
-                    value='This is an example showing how one might encode a cycle sharings scheme " Metrobike" in NeTEx. It includes some prices.'
+                    content=[
+                        'This is an example showing how one might encode a cycle sharings scheme " Metrobike" in NeTEx. It includes some prices.',
+                    ]
                 ),
                 codespaces=CodespacesRelStructure(
                     codespace_ref_or_codespace=[
@@ -463,7 +471,9 @@ obj = PublicationDelivery(
                             version='1.0',
                             responsibility_set_ref_attribute='mb:network_data',
                             name=MultilingualString(
-                                value='Metrobike Operator specific common resources'
+                                content=[
+                                    'Metrobike Operator specific common resources',
+                                ]
                             ),
                             codespaces=CodespacesRelStructure(
                                 codespace_ref_or_codespace=[
@@ -471,7 +481,11 @@ obj = PublicationDelivery(
                                         id='mb_data',
                                         xmlns='mb',
                                         xmlns_url='http://www.metrobike.eu/',
-                                        description='Metrobike data'
+                                        description=MultilingualString(
+                                            content=[
+                                                'Metrobike data',
+                                            ]
+                                        )
                                     ),
                                 ]
                             ),
@@ -490,7 +504,9 @@ obj = PublicationDelivery(
                                         id='mb:tariffs',
                                         version='any',
                                         name=MultilingualString(
-                                            value='Operator Tariffs'
+                                            content=[
+                                                'Operator Tariffs',
+                                            ]
                                         ),
                                         roles=ResponsibilityRoleAssignmentsRelStructure(
                                             responsibility_role_assignment=[
@@ -516,7 +532,9 @@ obj = PublicationDelivery(
                                         id='mb:network_data',
                                         version='any',
                                         name=MultilingualString(
-                                            value='Operator data'
+                                            content=[
+                                                'Operator data',
+                                            ]
                                         ),
                                         roles=ResponsibilityRoleAssignmentsRelStructure(
                                             responsibility_role_assignment=[
@@ -546,103 +564,127 @@ obj = PublicationDelivery(
                                         id='AllBranding',
                                         version='any',
                                         name=MultilingualString(
-                                            value='Velo sailor'
+                                            content=[
+                                                'Velo sailor',
+                                            ]
                                         ),
-                                        values=TypesOfValueStructure(
+                                        values=TypesOfValueRelStructure(
                                             type_of_value_or_type_of_entity=[
                                                 Branding(
                                                     id='myBrand',
                                                     version='any',
                                                     name=MultilingualString(
-                                                        value='Metrobike'
+                                                        content=[
+                                                            'Metrobike',
+                                                        ]
                                                     ),
                                                     url='https://www.metrobike.eu/static/images/colorways/metrobike/logo.png'
                                                 ),
                                             ]
                                         ),
-                                        class_of_values='Branding'
+                                        class_of_values=NameOfClass.BRANDING
                                     ),
                                     ValueSet(
                                         id='BikeEquip',
                                         version='any',
                                         name=MultilingualString(
-                                            value='Bike equipment'
+                                            content=[
+                                                'Bike equipment',
+                                            ]
                                         ),
-                                        values=TypesOfValueStructure(
+                                        values=TypesOfValueRelStructure(
                                             type_of_value_or_type_of_entity=[
                                                 TypeOfEquipment(
                                                     id='battery',
                                                     version='any',
                                                     name=MultilingualString(
-                                                        value='Battery'
+                                                        content=[
+                                                            'Battery',
+                                                        ]
                                                     )
                                                 ),
                                                 TypeOfEquipment(
                                                     id='charger',
                                                     version='any',
                                                     name=MultilingualString(
-                                                        value='Charger'
+                                                        content=[
+                                                            'Charger',
+                                                        ]
                                                     )
                                                 ),
                                             ]
                                         ),
-                                        class_of_values='TypeOfEquipment'
+                                        class_of_values=NameOfClass.TYPE_OF_EQUIPMENT
                                     ),
                                     ValueSet(
                                         id='DriverPermits',
                                         version='any',
                                         name=MultilingualString(
-                                            value='Driving licence types'
+                                            content=[
+                                                'Driving licence types',
+                                            ]
                                         ),
-                                        values=TypesOfValueStructure(
+                                        values=TypesOfValueRelStructure(
                                             type_of_value_or_type_of_entity=[
                                                 TypeOfDriverPermit(
                                                     id='ecycle_permit',
                                                     version='any',
                                                     name=MultilingualString(
-                                                        value='ecycle'
+                                                        content=[
+                                                            'ecycle',
+                                                        ]
                                                     )
                                                 ),
                                                 TypeOfDriverPermit(
                                                     id='car_permit',
                                                     version='any',
                                                     name=MultilingualString(
-                                                        value='car'
+                                                        content=[
+                                                            'car',
+                                                        ]
                                                     )
                                                 ),
                                             ]
                                         ),
-                                        class_of_values='TypeOfDriverPermit'
+                                        class_of_values=NameOfClass.TYPE_OF_DRIVER_PERMIT
                                     ),
                                 ]
                             ),
                             contacts=ContactsRelStructure(
-                                contact=Contact(
-                                    id='mbike',
-                                    version='any',
-                                    contact_details=ContactDetailsStructure(
-                                        email='info@metrobike.eu',
-                                        phone='+32 1293 449191'
+                                contact=[
+                                    Contact(
+                                        id='mbike',
+                                        version='any',
+                                        contact_details=ContactDetailsStructure(
+                                            email='info@metrobike.eu',
+                                            phone='+32 1293 449191'
+                                        ),
+                                        contact_type=ContactTypeEnumeration.INFORMATION
                                     ),
-                                    contact_type=ContactTypeEnumeration.INFORMATION
-                                )
+                                ]
                             ),
                             organisations=OrganisationsInFrameRelStructure(
-                                organisation_or_transport_organisation=[
+                                organisation_dummy_or_transport_organisation_dummy=[
                                     Operator(
                                         id='noc:MBIKE',
                                         version='any',
-                                        public_code=PrivateCodeStructure(
+                                        public_code=PublicCodeStructure(
                                             value='MBK'
                                         ),
                                         name=MultilingualString(
-                                            value='Metrobike'
+                                            content=[
+                                                'Metrobike',
+                                            ]
                                         ),
                                         short_name=MultilingualString(
-                                            value='Metrobike'
+                                            content=[
+                                                'Metrobike',
+                                            ]
                                         ),
                                         trading_name=MultilingualString(
-                                            value='Metrobike SA'
+                                            content=[
+                                                'Metrobike SA',
+                                            ]
                                         ),
                                         contact_details=ContactStructure(
                                             contact_ref=ContactRef(
@@ -659,7 +701,7 @@ obj = PublicationDelivery(
                                                 RelatedOrganisation(
                                                     id='noc:MBIKE',
                                                     version='any',
-                                                    organisation_ref_or_other_organisation_ref_or_transport_organisation_ref=OnlineServiceOperatorRef(
+                                                    organisation_ref_dummy_or_other_organisation_ref_or_transport_organisation_ref=OnlineServiceOperatorRef(
                                                         value='',
                                                         version='any',
                                                         ref='floggit'
@@ -670,10 +712,14 @@ obj = PublicationDelivery(
                                         ),
                                         address=TransportOrganisationVersionStructure.Address(
                                             street=MultilingualString(
-                                                value='Alpha1'
+                                                content=[
+                                                    'Alpha1',
+                                                ]
                                             ),
                                             town=MultilingualString(
-                                                value='Metropolis'
+                                                content=[
+                                                    'Metropolis',
+                                                ]
                                             ),
                                             post_code='RH10 9UA',
                                             postal_region='Metroland'
@@ -692,10 +738,14 @@ obj = PublicationDelivery(
                                         id='floggit',
                                         version='any',
                                         name=MultilingualString(
-                                            value='Online transport services'
+                                            content=[
+                                                'Online transport services',
+                                            ]
                                         ),
                                         trading_name=MultilingualString(
-                                            value='Web Floggers SA'
+                                            content=[
+                                                'Web Floggers SA',
+                                            ]
                                         ),
                                         contact_details=ContactStructure(
                                             email='barrowboy@floggit.com'
@@ -705,10 +755,14 @@ obj = PublicationDelivery(
                                         ],
                                         address=OnlineServiceOperatorVersionStructure.Address(
                                             street=MultilingualString(
-                                                value='Rue des Postes.'
+                                                content=[
+                                                    'Rue des Postes.',
+                                                ]
                                             ),
                                             town=MultilingualString(
-                                                value='Betaville'
+                                                content=[
+                                                    'Betaville',
+                                                ]
                                             ),
                                             postal_region='Metroland'
                                         )
@@ -716,15 +770,19 @@ obj = PublicationDelivery(
                                 ]
                             ),
                             modes_of_operation=ModesOfOperationRelStructure(
-                                mode_of_operation_or_alternative_mode_of_operation_or_conventional_mode_of_operation=[
+                                mode_of_operation_dummy_or_alternative_mode_of_operation_dummy_or_conventional_mode_of_operation_dummy=[
                                     VehicleSharing(
                                         id='cycle_share',
                                         version='any',
                                         name=MultilingualString(
-                                            value='Cycle Hire'
+                                            content=[
+                                                'Cycle Hire',
+                                            ]
                                         ),
                                         description=MultilingualString(
-                                            value='Cycles available from fixed stations charge per hour'
+                                            content=[
+                                                'Cycles available from fixed stations charge per hour',
+                                            ]
                                         ),
                                         submodes=SubmodesRelStructure(
                                             submode=[
@@ -743,20 +801,24 @@ obj = PublicationDelivery(
                                 ]
                             ),
                             vehicle_types=VehicleTypesInFrameRelStructure(
-                                choice=[
+                                transport_type_dummy_or_train_dummy=[
                                     SimpleVehicleType(
                                         id='pedal_cycle',
                                         version='any',
                                         name=MultilingualString(
-                                            value='Pedal cycle'
+                                            content=[
+                                                'Pedal cycle',
+                                            ]
                                         ),
                                         reversing_direction=False,
                                         self_propelled=False,
-                                        propulsion_type=PropulsionTypeEnumeration.HUMAN,
-                                        fuel_type_or_type_of_fuel=TransportTypeVersionStructure.FuelType(
-                                            value=FuelTypeEnumeration.NONE
-                                        ),
-                                        transport_mode=AllVehicleModesOfTransportEnumeration.SELF_DRIVE,
+                                        propulsion_types=[
+                                            PropulsionTypeEnumeration.HUMAN,
+                                        ],
+                                        fuel_types=[
+                                            FuelTypeEnumeration.NONE,
+                                        ],
+                                        transport_mode=AllPublicTransportModesEnumeration.SELF_DRIVE,
                                         passenger_capacity=PassengerCapacityStructure(
                                             id='pedal_cycle',
                                             version='any',
@@ -773,16 +835,20 @@ obj = PublicationDelivery(
                                         id='electric_cycle',
                                         version='any',
                                         name=MultilingualString(
-                                            value='Electric cycle'
+                                            content=[
+                                                'Electric cycle',
+                                            ]
                                         ),
                                         reversing_direction=False,
                                         self_propelled=True,
-                                        propulsion_type=PropulsionTypeEnumeration.ELECTRIC_ASSIST,
-                                        fuel_type_or_type_of_fuel=TransportTypeVersionStructure.FuelType(
-                                            value=FuelTypeEnumeration.BATTERY
-                                        ),
+                                        propulsion_types=[
+                                            PropulsionTypeEnumeration.ELECTRIC_ASSIST,
+                                        ],
+                                        fuel_types=[
+                                            FuelTypeEnumeration.BATTERY,
+                                        ],
                                         maximum_range=Decimal(15),
-                                        transport_mode=AllVehicleModesOfTransportEnumeration.SELF_DRIVE,
+                                        transport_mode=AllPublicTransportModesEnumeration.SELF_DRIVE,
                                         passenger_capacity=PassengerCapacityStructure(
                                             id='electric_cycle',
                                             version='any',
@@ -825,9 +891,11 @@ obj = PublicationDelivery(
                                         id='penny_farthing',
                                         version='any',
                                         name=MultilingualString(
-                                            value='Old Model Bike'
+                                            content=[
+                                                'Old Model Bike',
+                                            ]
                                         ),
-                                        transport_type_ref_or_vehicle_type_ref=SimpleVehicleTypeRef(
+                                        transport_type_ref_or_vehicle_type_ref_or_train_ref=SimpleVehicleTypeRef(
                                             value='',
                                             version='any',
                                             ref='pedal_cycle'
@@ -842,9 +910,11 @@ obj = PublicationDelivery(
                                         id='boneShaker',
                                         version='any',
                                         name=MultilingualString(
-                                            value='New Model Bike'
+                                            content=[
+                                                'New Model Bike',
+                                            ]
                                         ),
-                                        transport_type_ref_or_vehicle_type_ref=SimpleVehicleTypeRef(
+                                        transport_type_ref_or_vehicle_type_ref_or_train_ref=SimpleVehicleTypeRef(
                                             value='',
                                             version='any',
                                             ref='pedal_cycle'
@@ -859,16 +929,18 @@ obj = PublicationDelivery(
                                         id='electric_boneshaker',
                                         version='any',
                                         name=MultilingualString(
-                                            value='New Model Bike v2'
+                                            content=[
+                                                'New Model Bike v2',
+                                            ]
                                         ),
-                                        transport_type_ref_or_vehicle_type_ref=SimpleVehicleTypeRef(
+                                        transport_type_ref_or_vehicle_type_ref_or_train_ref=SimpleVehicleTypeRef(
                                             value='',
                                             version='any',
                                             ref='electric_cycle'
                                         ),
                                         equipment_profiles=VehicleEquipmentProfileRefsRelStructure(
                                             vehicle_equipment_profile_ref=[
-                                                ChargingEquipmentProfileRef(
+                                                RechargingEquipmentProfileRef(
                                                     value='',
                                                     version='any',
                                                     ref='ebike_charging'
@@ -883,8 +955,8 @@ obj = PublicationDelivery(
                                     ),
                                 ]
                             ),
-                            vehicle_equipment_profiles=VehicleEquipmenProfilesInFrameRelStructure(
-                                vehicle_equipment_profile_or_charging_equipment_profile=[
+                            vehicle_equipment_profiles=VehicleEquipmentProfilesInFrameRelStructure(
+                                vehicle_equipment_profile_or_recharging_equipment_profile=[
                                     VehicleEquipmentProfile(
                                         id='ebike',
                                         version='any',
@@ -895,7 +967,9 @@ obj = PublicationDelivery(
                                                     id='ebike@battery',
                                                     version='any',
                                                     name=MultilingualString(
-                                                        value='Batteries'
+                                                        content=[
+                                                            'Batteries',
+                                                        ]
                                                     ),
                                                     minimum_units=2,
                                                     type_of_equipment_ref=TypeOfEquipmentRef(
@@ -908,7 +982,9 @@ obj = PublicationDelivery(
                                                     id='ebike@charger',
                                                     version='any',
                                                     name=MultilingualString(
-                                                        value='Charger'
+                                                        content=[
+                                                            'Charger',
+                                                        ]
                                                     ),
                                                     minimum_units=1,
                                                     type_of_equipment_ref=TypeOfEquipmentRef(
@@ -920,10 +996,10 @@ obj = PublicationDelivery(
                                             ]
                                         )
                                     ),
-                                    ChargingEquipmentProfile(
+                                    RechargingEquipmentProfile(
                                         id='ebike_charging',
                                         version='any',
-                                        coupling_type=CouplingTypeEnumeration.PLUG,
+                                        power_coupling_type=PowerCouplingTypeEnumeration.PLUG,
                                         plug_type=PlugTypeEnumeration.TYPE2,
                                         current_type=CurrentTypeEnumeration.VALUE_1_PHASE_AC,
                                         maximum_charging_power=Decimal(240),
@@ -975,7 +1051,9 @@ obj = PublicationDelivery(
                             version='1.0',
                             responsibility_set_ref_attribute='mb:network_data',
                             name=MultilingualString(
-                                value='Network data used by Metrobike 1'
+                                content=[
+                                    'Network data used by Metrobike 1',
+                                ]
                             ),
                             prerequisites=VersionFrameRefsRelStructure(
                                 version_frame_ref=[
@@ -1007,20 +1085,24 @@ obj = PublicationDelivery(
                                         ),
                                         descriptor=TopographicPlaceDescriptorVersionedChildStructure(
                                             name=MultilingualString(
-                                                value='Alphaville'
+                                                content=[
+                                                    'Alphaville',
+                                                ]
                                             )
                                         )
                                     ),
                                 ]
                             ),
                             parkings=ParkingsInFrameRelStructure(
-                                parking=[
+                                parking_dummy=[
                                     Parking(
                                         id='bike_station_alpha',
                                         version='any',
                                         name=MultilingualString(
-                                            value='Bike Station Alpha',
-                                            lang='en'
+                                            lang='en',
+                                            content=[
+                                                'Bike Station Alpha',
+                                            ]
                                         ),
                                         info_links=InfoLinksRelStructure(
                                             info_link=[
@@ -1048,10 +1130,14 @@ obj = PublicationDelivery(
                                             ]
                                         ),
                                         cross_road=MultilingualString(
-                                            value='Main Street'
+                                            content=[
+                                                'Main Street',
+                                            ]
                                         ),
                                         landmark=MultilingualString(
-                                            value='Main Railway Station'
+                                            content=[
+                                                'Main Railway Station',
+                                            ]
                                         ),
                                         covered=CoveredEnumeration.COVERED,
                                         gated=GatedEnumeration.OPEN_AREA,
@@ -1097,7 +1183,7 @@ obj = PublicationDelivery(
                                             ParkingVehicleEnumeration.PEDAL_CYCLE,
                                         ],
                                         vehicle_types=TransportTypeRefsRelStructure(
-                                            transport_type_ref_or_vehicle_type_ref=[
+                                            transport_type_ref_or_vehicle_type_ref_or_train_ref=[
                                                 SimpleVehicleTypeRef(
                                                     value='',
                                                     version='any',
@@ -1106,7 +1192,7 @@ obj = PublicationDelivery(
                                             ]
                                         ),
                                         parking_areas=ParkingAreasRelStructure(
-                                            parking_area_ref_or_parking_area=[
+                                            parking_area_ref_or_parking_area_dummy=[
                                                 VehicleSharingParkingArea(
                                                     id='bike_station_alpha_A1',
                                                     version='any',
@@ -1114,53 +1200,55 @@ obj = PublicationDelivery(
                                                         equipment_place_ref_or_equipment_place=[
                                                             EquipmentPlace(
                                                                 id='bike_station_alpha_A1@rack',
-                                                                version='any'
-                                                            ),
-                                                        ]
-                                                    ),
-                                                    place_equipments=PlaceEquipmentsRelStructure(
-                                                        choice=[
-                                                            VehicleReleaseEquipment(
-                                                                id='bike_station_alpha_A1@rack',
                                                                 version='any',
-                                                                local_control=True,
-                                                                locking_mechanism=LockingMechanismEnumeration.DOCK
-                                                            ),
-                                                            CycleStorageEquipment(
-                                                                id='bike_station_alpha_A1@rack',
-                                                                version='any',
-                                                                number_of_spaces=10,
-                                                                cycle_storage_type=CycleStorageEnumeration.DOCKS
-                                                            ),
-                                                            TicketingEquipment(
-                                                                id='bike_station_alpha',
-                                                                version='any',
-                                                                name=MultilingualString(
-                                                                    value='Ticket Machine s at Bike Station Alpha'
-                                                                ),
-                                                                ticket_machines=True,
-                                                                number_of_machines=2,
-                                                                ticketing_facility_list=TicketingFacilityList(
-                                                                    value=[
-                                                                        TicketingFacilityEnumeration.TICKET_MACHINES,
+                                                                place_equipments=EquipmentsRelStructure(
+                                                                    choice=[
+                                                                        VehicleReleaseEquipment(
+                                                                            id='bike_station_alpha_A1@rack_1',
+                                                                            version='any',
+                                                                            local_control=True,
+                                                                            locking_mechanism=LockingMechanismEnumeration.DOCK
+                                                                        ),
+                                                                        CycleStorageEquipment(
+                                                                            id='bike_station_alpha_A1@rack_2',
+                                                                            version='any',
+                                                                            number_of_spaces=10,
+                                                                            cycle_storage_type=CycleStorageEnumeration.DOCKS
+                                                                        ),
+                                                                        TicketingEquipment(
+                                                                            id='bike_station_alpha',
+                                                                            version='any',
+                                                                            name=MultilingualString(
+                                                                                content=[
+                                                                                    'Ticket Machine s at Bike Station Alpha',
+                                                                                ]
+                                                                            ),
+                                                                            ticket_machines=True,
+                                                                            number_of_machines=2,
+                                                                            ticketing_facility_list=TicketingFacilityList(
+                                                                                value=[
+                                                                                    TicketingFacilityEnumeration.TICKET_MACHINES,
+                                                                                ]
+                                                                            ),
+                                                                            payment_methods=[
+                                                                                PaymentMethodEnumeration.DEBIT_CARD,
+                                                                                PaymentMethodEnumeration.CREDIT_CARD,
+                                                                                PaymentMethodEnumeration.CONTACTLESS_PAYMENT_CARD,
+                                                                                PaymentMethodEnumeration.EPAY_DEVICE,
+                                                                                PaymentMethodEnumeration.EPAY_ACCOUNT,
+                                                                            ],
+                                                                            ticket_types_available=[
+                                                                                TicketTypeEnumeration.STANDARD,
+                                                                            ]
+                                                                        ),
                                                                     ]
-                                                                ),
-                                                                payment_methods=[
-                                                                    PaymentMethodEnumeration.DEBIT_CARD,
-                                                                    PaymentMethodEnumeration.CREDIT_CARD,
-                                                                    PaymentMethodEnumeration.CONTACTLESS_PAYMENT_CARD,
-                                                                    PaymentMethodEnumeration.EPAY_DEVICE,
-                                                                    PaymentMethodEnumeration.EPAY_ACCOUNT,
-                                                                ],
-                                                                ticket_types_available=[
-                                                                    TicketTypeEnumeration.STANDARD,
-                                                                ]
+                                                                )
                                                             ),
                                                         ]
                                                     ),
                                                     total_capacity=10,
                                                     bays=ParkingBaysRelStructure(
-                                                        parking_bay_ref_or_vehicle_sharing_parking_bay_ref_or_parking_bay=[
+                                                        parking_bay_ref_or_vehicle_sharing_parking_bay_ref_or_parking_bay_dummy=[
                                                             MonitoredVehicleSharingParkingBay(
                                                                 id='bike_station_alpha_A1@01',
                                                                 version='any',
@@ -1215,12 +1303,14 @@ obj = PublicationDelivery(
                                                                         RefuellingEquipment(
                                                                             id='bike_station_alpha_A1@09',
                                                                             version='any',
-                                                                            fuel_type=FuelTypeEnumeration.ELECTRICITY
+                                                                            fuel_types=[
+                                                                                FuelTypeEnumeration.ELECTRICITY,
+                                                                            ]
                                                                         ),
                                                                     ]
                                                                 ),
                                                                 parking_vehicle_type=ParkingVehicleEnumeration.PEDAL_CYCLE,
-                                                                transport_type_ref_or_vehicle_type_ref=SimpleVehicleTypeRef(
+                                                                transport_type_ref_or_vehicle_type_ref_or_train_ref=SimpleVehicleTypeRef(
                                                                     value='',
                                                                     version='any',
                                                                     ref='electric_cycle'
@@ -1249,12 +1339,14 @@ obj = PublicationDelivery(
                                                                         RefuellingEquipment(
                                                                             id='bike_station_alpha_A1@10',
                                                                             version='any',
-                                                                            fuel_type=FuelTypeEnumeration.ELECTRICITY
+                                                                            fuel_types=[
+                                                                                FuelTypeEnumeration.ELECTRICITY,
+                                                                            ]
                                                                         ),
                                                                     ]
                                                                 ),
                                                                 parking_vehicle_type=ParkingVehicleEnumeration.PEDAL_CYCLE,
-                                                                transport_type_ref_or_vehicle_type_ref=SimpleVehicleTypeRef(
+                                                                transport_type_ref_or_vehicle_type_ref_or_train_ref=SimpleVehicleTypeRef(
                                                                     value='',
                                                                     version='any',
                                                                     ref='electric_cycle'
@@ -1271,14 +1363,20 @@ obj = PublicationDelivery(
                                         id='bike_station_beta',
                                         version='any',
                                         name=MultilingualString(
-                                            value='Bike Station Beta',
-                                            lang='en'
+                                            lang='en',
+                                            content=[
+                                                'Bike Station Beta',
+                                            ]
                                         ),
                                         cross_road=MultilingualString(
-                                            value='Main Street'
+                                            content=[
+                                                'Main Street',
+                                            ]
                                         ),
                                         landmark=MultilingualString(
-                                            value='Town Hall'
+                                            content=[
+                                                'Town Hall',
+                                            ]
                                         ),
                                         covered=CoveredEnumeration.OUTDOORS,
                                         facilities=SiteFacilitySetsRelStructure(
@@ -1317,7 +1415,7 @@ obj = PublicationDelivery(
                                             ParkingVehicleEnumeration.PEDAL_CYCLE,
                                         ],
                                         vehicle_types=TransportTypeRefsRelStructure(
-                                            transport_type_ref_or_vehicle_type_ref=[
+                                            transport_type_ref_or_vehicle_type_ref_or_train_ref=[
                                                 SimpleVehicleTypeRef(
                                                     value='',
                                                     version='any',
@@ -1343,7 +1441,7 @@ obj = PublicationDelivery(
                                             ]
                                         ),
                                         parking_areas=ParkingAreasRelStructure(
-                                            parking_area_ref_or_parking_area=[
+                                            parking_area_ref_or_parking_area_dummy=[
                                                 VehicleSharingParkingArea(
                                                     id='bike_station_beta_B1',
                                                     version='any',
@@ -1358,16 +1456,18 @@ obj = PublicationDelivery(
                                                     place_equipments=PlaceEquipmentsRelStructure(
                                                         choice=[
                                                             CycleStorageEquipment(
-                                                                id='bike_station_beta_B1@rack',
+                                                                id='bike_station_beta_B1@rack_2',
                                                                 version='any',
                                                                 number_of_spaces=10,
                                                                 cycle_storage_type=CycleStorageEnumeration.DOCKS
                                                             ),
                                                             TicketingEquipment(
-                                                                id='bike_station_beta_B1@rack',
+                                                                id='bike_station_beta_B1@rack_ticketing',
                                                                 version='any',
                                                                 name=MultilingualString(
-                                                                    value='Ticket Machine at Bike Station Beta'
+                                                                    content=[
+                                                                        'Ticket Machine at Bike Station Beta',
+                                                                    ]
                                                                 ),
                                                                 ticket_machines=True,
                                                                 number_of_machines=1,
@@ -1389,7 +1489,7 @@ obj = PublicationDelivery(
                                                     ),
                                                     total_capacity=5,
                                                     bays=ParkingBaysRelStructure(
-                                                        parking_bay_ref_or_vehicle_sharing_parking_bay_ref_or_parking_bay=[
+                                                        parking_bay_ref_or_vehicle_sharing_parking_bay_ref_or_parking_bay_dummy=[
                                                             MonitoredVehicleSharingParkingBay(
                                                                 id='bike_station_beta_B1@01',
                                                                 version='any',
@@ -1411,20 +1511,22 @@ obj = PublicationDelivery(
                                                                 place_equipments=PlaceEquipmentsRelStructure(
                                                                     choice=[
                                                                         VehicleReleaseEquipment(
-                                                                            id='bike_station_beta_B1@04',
+                                                                            id='bike_station_beta_B1@04_release',
                                                                             version='any',
                                                                             local_control=True,
                                                                             locking_mechanism=LockingMechanismEnumeration.DOCK
                                                                         ),
                                                                         RefuellingEquipment(
-                                                                            id='bike_station_beta_B1@04',
+                                                                            id='bike_station_beta_B1@04_charge',
                                                                             version='any',
-                                                                            fuel_type=FuelTypeEnumeration.ELECTRICITY
+                                                                            fuel_types=[
+                                                                                FuelTypeEnumeration.ELECTRICITY,
+                                                                            ]
                                                                         ),
                                                                     ]
                                                                 ),
                                                                 parking_vehicle_type=ParkingVehicleEnumeration.PEDAL_CYCLE,
-                                                                transport_type_ref_or_vehicle_type_ref=SimpleVehicleTypeRef(
+                                                                transport_type_ref_or_vehicle_type_ref_or_train_ref=SimpleVehicleTypeRef(
                                                                     value='',
                                                                     version='any',
                                                                     ref='electric_cycle'
@@ -1437,20 +1539,22 @@ obj = PublicationDelivery(
                                                                 place_equipments=PlaceEquipmentsRelStructure(
                                                                     choice=[
                                                                         VehicleReleaseEquipment(
-                                                                            id='bike_station_beta_B1@05',
+                                                                            id='bike_station_beta_B1@05_rack',
                                                                             version='any',
                                                                             local_control=True,
                                                                             locking_mechanism=LockingMechanismEnumeration.DOCK
                                                                         ),
                                                                         RefuellingEquipment(
-                                                                            id='bike_station_beta_B1@05',
+                                                                            id='bike_station_beta_B1@05_charge',
                                                                             version='any',
-                                                                            fuel_type=FuelTypeEnumeration.ELECTRICITY
+                                                                            fuel_types=[
+                                                                                FuelTypeEnumeration.ELECTRICITY,
+                                                                            ]
                                                                         ),
                                                                     ]
                                                                 ),
                                                                 parking_vehicle_type=ParkingVehicleEnumeration.PEDAL_CYCLE,
-                                                                transport_type_ref_or_vehicle_type_ref=SimpleVehicleTypeRef(
+                                                                transport_type_ref_or_vehicle_type_ref_or_train_ref=SimpleVehicleTypeRef(
                                                                     value='',
                                                                     version='any',
                                                                     ref='electric_cycle'
@@ -1467,14 +1571,20 @@ obj = PublicationDelivery(
                                         id='bike_station_omega',
                                         version='any',
                                         name=MultilingualString(
-                                            value='Virtual bike station',
-                                            lang='en'
+                                            lang='en',
+                                            content=[
+                                                'Virtual bike station',
+                                            ]
                                         ),
                                         cross_road=MultilingualString(
-                                            value='Union Street'
+                                            content=[
+                                                'Union Street',
+                                            ]
                                         ),
                                         landmark=MultilingualString(
-                                            value='University'
+                                            content=[
+                                                'University',
+                                            ]
                                         ),
                                         covered=CoveredEnumeration.OUTDOORS,
                                         facilities=SiteFacilitySetsRelStructure(
@@ -1522,13 +1632,15 @@ obj = PublicationDelivery(
                                 ]
                             ),
                             tariff_zones=TariffZonesInFrameRelStructure(
-                                tariff_zone=[
+                                tariff_zone_dummy=[
                                     TariffZone(
                                         id='all_metropolis',
                                         version='any',
                                         name=MultilingualString(
-                                            value='All Metropolis',
-                                            lang='en'
+                                            lang='en',
+                                            content=[
+                                                'All Metropolis',
+                                            ]
                                         )
                                     ),
                                 ]
@@ -1539,18 +1651,22 @@ obj = PublicationDelivery(
                             version='1.0',
                             responsibility_set_ref_attribute='mb:network_data',
                             name=MultilingualString(
-                                value='Day Type devinitions'
+                                content=[
+                                    'Day Type devinitions',
+                                ]
                             ),
                             service_calendar=ServiceCalendar(
                                 id='cycle_sharing_example',
                                 version='any',
                                 day_types=DayTypesRelStructure(
-                                    day_type_ref_or_day_type=[
+                                    day_type_ref_or_day_type_dummy=[
                                         DayType(
                                             id='working_day',
                                             version='any',
                                             name=MultilingualString(
-                                                value='Working Day'
+                                                content=[
+                                                    'Working Day',
+                                                ]
                                             ),
                                             properties=PropertiesOfDayRelStructure(
                                                 property_of_day=[
@@ -1593,10 +1709,12 @@ obj = PublicationDelivery(
                                         id='metrobike_fleet',
                                         version='any',
                                         name=MultilingualString(
-                                            value='The metrobike fleet'
+                                            content=[
+                                                'The metrobike fleet',
+                                            ]
                                         ),
                                         members=VehiclesRelStructure(
-                                            vehicle_ref_or_vehicle=[
+                                            choice=[
                                                 Vehicle(
                                                     id='P01',
                                                     version='any',
@@ -1605,7 +1723,7 @@ obj = PublicationDelivery(
                                                         version='any',
                                                         ref='noc:MBIKE'
                                                     ),
-                                                    transport_type_ref_or_vehicle_type_ref=SimpleVehicleTypeRef(
+                                                    transport_type_ref_or_vehicle_type_ref_or_train_ref=SimpleVehicleTypeRef(
                                                         value='',
                                                         version='any',
                                                         ref='pedal_cycle'
@@ -1636,7 +1754,7 @@ obj = PublicationDelivery(
                                                         version='any',
                                                         ref='noc:MBIKE'
                                                     ),
-                                                    transport_type_ref_or_vehicle_type_ref=SimpleVehicleTypeRef(
+                                                    transport_type_ref_or_vehicle_type_ref_or_train_ref=SimpleVehicleTypeRef(
                                                         value='',
                                                         version='any',
                                                         ref='pedal_cycle'
@@ -1667,7 +1785,7 @@ obj = PublicationDelivery(
                                                         version='any',
                                                         ref='noc:MBIKE'
                                                     ),
-                                                    transport_type_ref_or_vehicle_type_ref=SimpleVehicleTypeRef(
+                                                    transport_type_ref_or_vehicle_type_ref_or_train_ref=SimpleVehicleTypeRef(
                                                         value='',
                                                         version='any',
                                                         ref='pedal_cycle'
@@ -1698,7 +1816,7 @@ obj = PublicationDelivery(
                                                         version='any',
                                                         ref='noc:MBIKE'
                                                     ),
-                                                    transport_type_ref_or_vehicle_type_ref=SimpleVehicleTypeRef(
+                                                    transport_type_ref_or_vehicle_type_ref_or_train_ref=SimpleVehicleTypeRef(
                                                         value='',
                                                         version='any',
                                                         ref='pedal_cycle'
@@ -1717,7 +1835,7 @@ obj = PublicationDelivery(
                                                         version='any',
                                                         ref='noc:MBIKE'
                                                     ),
-                                                    transport_type_ref_or_vehicle_type_ref=SimpleVehicleTypeRef(
+                                                    transport_type_ref_or_vehicle_type_ref_or_train_ref=SimpleVehicleTypeRef(
                                                         value='',
                                                         version='any',
                                                         ref='pedal_cycle'
@@ -1736,7 +1854,7 @@ obj = PublicationDelivery(
                                                         version='any',
                                                         ref='noc:MBIKE'
                                                     ),
-                                                    transport_type_ref_or_vehicle_type_ref=SimpleVehicleTypeRef(
+                                                    transport_type_ref_or_vehicle_type_ref_or_train_ref=SimpleVehicleTypeRef(
                                                         value='',
                                                         version='any',
                                                         ref='pedal_cycle'
@@ -1755,7 +1873,7 @@ obj = PublicationDelivery(
                                                         version='any',
                                                         ref='noc:MBIKE'
                                                     ),
-                                                    transport_type_ref_or_vehicle_type_ref=SimpleVehicleTypeRef(
+                                                    transport_type_ref_or_vehicle_type_ref_or_train_ref=SimpleVehicleTypeRef(
                                                         value='',
                                                         version='any',
                                                         ref='pedal_cycle'
@@ -1774,7 +1892,7 @@ obj = PublicationDelivery(
                                                         version='any',
                                                         ref='noc:MBIKE'
                                                     ),
-                                                    transport_type_ref_or_vehicle_type_ref=SimpleVehicleTypeRef(
+                                                    transport_type_ref_or_vehicle_type_ref_or_train_ref=SimpleVehicleTypeRef(
                                                         value='',
                                                         version='any',
                                                         ref='pedal_cycle'
@@ -1793,7 +1911,7 @@ obj = PublicationDelivery(
                                                         version='any',
                                                         ref='noc:MBIKE'
                                                     ),
-                                                    transport_type_ref_or_vehicle_type_ref=SimpleVehicleTypeRef(
+                                                    transport_type_ref_or_vehicle_type_ref_or_train_ref=SimpleVehicleTypeRef(
                                                         value='',
                                                         version='any',
                                                         ref='pedal_cycle'
@@ -1812,7 +1930,7 @@ obj = PublicationDelivery(
                                                         version='any',
                                                         ref='noc:MBIKE'
                                                     ),
-                                                    transport_type_ref_or_vehicle_type_ref=SimpleVehicleTypeRef(
+                                                    transport_type_ref_or_vehicle_type_ref_or_train_ref=SimpleVehicleTypeRef(
                                                         value='',
                                                         version='any',
                                                         ref='electric_cycle'
@@ -1857,7 +1975,7 @@ obj = PublicationDelivery(
                                                         version='any',
                                                         ref='noc:MBIKE'
                                                     ),
-                                                    transport_type_ref_or_vehicle_type_ref=SimpleVehicleTypeRef(
+                                                    transport_type_ref_or_vehicle_type_ref_or_train_ref=SimpleVehicleTypeRef(
                                                         value='',
                                                         version='any',
                                                         ref='electric_cycle'
@@ -1902,7 +2020,7 @@ obj = PublicationDelivery(
                                                         version='any',
                                                         ref='noc:MBIKE'
                                                     ),
-                                                    transport_type_ref_or_vehicle_type_ref=SimpleVehicleTypeRef(
+                                                    transport_type_ref_or_vehicle_type_ref_or_train_ref=SimpleVehicleTypeRef(
                                                         value='',
                                                         version='any',
                                                         ref='electric_cycle'
@@ -1950,7 +2068,9 @@ obj = PublicationDelivery(
                                         id='metrobike_pool_1',
                                         version='any',
                                         name=MultilingualString(
-                                            value='Restricted Pool -zone'
+                                            content=[
+                                                'Restricted Pool -zone',
+                                            ]
                                         ),
                                         mobility_service_ref_or_common_vehicle_service_ref_or_vehicle_pooling_service_ref=VehicleSharingServiceRef(
                                             value='',
@@ -1963,7 +2083,7 @@ obj = PublicationDelivery(
                                             ref='bring_back_to_zone'
                                         ),
                                         vehicles=VehicleRefsRelStructure(
-                                            vehicle_ref=[
+                                            rolling_stock_item_ref_or_vehicle_ref=[
                                                 VehicleRef(
                                                     value='',
                                                     version='any',
@@ -1986,7 +2106,9 @@ obj = PublicationDelivery(
                                         id='metrobike_pool_2',
                                         version='any',
                                         name=MultilingualString(
-                                            value='Restricted Pool - parking'
+                                            content=[
+                                                'Restricted Pool - parking',
+                                            ]
                                         ),
                                         mobility_service_ref_or_common_vehicle_service_ref_or_vehicle_pooling_service_ref=VehicleSharingServiceRef(
                                             value='',
@@ -2008,7 +2130,7 @@ obj = PublicationDelivery(
                                             ]
                                         ),
                                         vehicles=VehicleRefsRelStructure(
-                                            vehicle_ref=[
+                                            rolling_stock_item_ref_or_vehicle_ref=[
                                                 VehicleRef(
                                                     value='',
                                                     version='any',
@@ -2025,7 +2147,7 @@ obj = PublicationDelivery(
                                 ]
                             ),
                             mobility_services=MobilityServicesRelStructure(
-                                mobility_service_or_common_vehicle_service_or_vehicle_pooling_service=[
+                                mobility_service_dummy_or_common_vehicle_service_dummy_or_vehicle_pooling_service_dummy=[
                                     VehicleSharingService(
                                         id='metrobike',
                                         version='any',
@@ -2035,7 +2157,9 @@ obj = PublicationDelivery(
                                             ref='myBrand'
                                         ),
                                         name=MultilingualString(
-                                            value='Metro Bike Cycle share scheme'
+                                            content=[
+                                                'Metro Bike Cycle share scheme',
+                                            ]
                                         ),
                                         info_links=InfoLinksRelStructure(
                                             info_link=[
@@ -2075,7 +2199,7 @@ obj = PublicationDelivery(
                                                 ),
                                             ]
                                         ),
-                                        organisation_ref_or_other_organisation_ref_or_transport_organisation_ref=OperatorRef(
+                                        organisation_ref_dummy_or_other_organisation_ref_or_transport_organisation_ref=OperatorRef(
                                             value='',
                                             version='any',
                                             ref='noc:MBIKE'
@@ -2117,9 +2241,11 @@ obj = PublicationDelivery(
                                         id='metrobike_online',
                                         version='any',
                                         name=MultilingualString(
-                                            value='Online registration for metrobike'
+                                            content=[
+                                                'Online registration for metrobike',
+                                            ]
                                         ),
-                                        organisation_ref_or_other_organisation_ref_or_transport_organisation_ref=OnlineServiceOperatorRef(
+                                        organisation_ref_dummy_or_other_organisation_ref_or_transport_organisation_ref=OnlineServiceOperatorRef(
                                             value='',
                                             version='any',
                                             ref='floggit'
@@ -2139,9 +2265,8 @@ obj = PublicationDelivery(
                             vehicle_meeting_place_assignments=VehicleServicePlaceAssignmentsRelStructure(
                                 vehicle_sharing_place_assignment_or_vehicle_pooling_place_assignment_or_taxi_service_place_assignment=[
                                     VehicleSharingPlaceAssignment(
-                                        id='metrobik@bike_station_alpha_A1@rack',
+                                        id='metrobike@bike_station_alpha_A1@rack-1',
                                         version='any',
-                                        order=1,
                                         common_vehicle_service_ref_or_vehicle_pooling_service_ref=VehicleSharingServiceRef(
                                             value='',
                                             version='any',
@@ -2154,9 +2279,8 @@ obj = PublicationDelivery(
                                         )
                                     ),
                                     VehicleSharingPlaceAssignment(
-                                        id='bike_station_beta',
+                                        id='bike_station_beta-1',
                                         version='any',
-                                        order=1,
                                         common_vehicle_service_ref_or_vehicle_pooling_service_ref=VehicleSharingServiceRef(
                                             value='',
                                             version='any',
@@ -2181,7 +2305,7 @@ obj = PublicationDelivery(
                                                         id='peak_hours',
                                                         version='any',
                                                         day_types=DayTypesRelStructure(
-                                                            day_type_ref_or_day_type=[
+                                                            day_type_ref_or_day_type_dummy=[
                                                                 DayTypeRef(
                                                                     value='',
                                                                     ref='working_day'
@@ -2214,7 +2338,9 @@ obj = PublicationDelivery(
                                         ],
                                         version='any',
                                         name=MultilingualString(
-                                            value='Use of zone in peak hours'
+                                            content=[
+                                                'Use of zone in peak hours',
+                                            ]
                                         ),
                                         polygon_or_multi_surface=Polygon(
                                             id='PB44_A01_B001',
@@ -2269,7 +2395,7 @@ obj = PublicationDelivery(
                                                     id='no_cycling_peak_hours',
                                                     version='any',
                                                     zone_use=TransportZoneUseEnumeration.FORBIDDEN_ZONE,
-                                                    transport_type_ref_or_vehicle_type_ref=SimpleVehicleTypeRef(
+                                                    transport_type_ref_or_vehicle_type_ref_or_train_ref=SimpleVehicleTypeRef(
                                                         value='',
                                                         version='any',
                                                         ref='pedal_cycle'
@@ -2282,7 +2408,9 @@ obj = PublicationDelivery(
                                         id='general_uses',
                                         version='any',
                                         name=MultilingualString(
-                                            value='Normal Use of zone'
+                                            content=[
+                                                'Normal Use of zone',
+                                            ]
                                         ),
                                         mobility_service_ref_or_common_vehicle_service_ref_or_vehicle_pooling_service_ref=VehicleSharingServiceRef(
                                             value='',
@@ -2295,7 +2423,7 @@ obj = PublicationDelivery(
                                                     id='general_use',
                                                     version='any',
                                                     zone_use=TransportZoneUseEnumeration.ALL_USES_ALLOWED,
-                                                    transport_type_ref_or_vehicle_type_ref=SimpleVehicleTypeRef(
+                                                    transport_type_ref_or_vehicle_type_ref_or_train_ref=SimpleVehicleTypeRef(
                                                         value='',
                                                         version='any',
                                                         ref='pedal_cycle'
@@ -2308,7 +2436,9 @@ obj = PublicationDelivery(
                                         id='bring_back_to_zone',
                                         version='any',
                                         name=MultilingualString(
-                                            value='Must bring back to same zone'
+                                            content=[
+                                                'Must bring back to same zone',
+                                            ]
                                         ),
                                         mobility_service_ref_or_common_vehicle_service_ref_or_vehicle_pooling_service_ref=VehicleSharingServiceRef(
                                             value='',
@@ -2334,7 +2464,9 @@ obj = PublicationDelivery(
                             version='1.0',
                             responsibility_set_ref_attribute='mb:tariffs',
                             name=MultilingualString(
-                                value='Metrobike single session '
+                                content=[
+                                    'Metrobike single session ',
+                                ]
                             ),
                             prerequisites=VersionFrameRefsRelStructure(
                                 version_frame_ref=[
@@ -2356,7 +2488,9 @@ obj = PublicationDelivery(
                                         id='metrobike@single_session',
                                         version='any',
                                         name=MultilingualString(
-                                            value='Metrobike 1 - Tariff'
+                                            content=[
+                                                'Metrobike 1 - Tariff',
+                                            ]
                                         ),
                                         document_links=InfoLinksRelStructure(
                                             info_link=[
@@ -2390,7 +2524,9 @@ obj = PublicationDelivery(
                                                     id='metrobike@M0+M45',
                                                     version='any',
                                                     name=MultilingualString(
-                                                        value='First 45 minutes'
+                                                        content=[
+                                                            'First 45 minutes',
+                                                        ]
                                                     ),
                                                     duration=XmlDuration("PT45M")
                                                 ),
@@ -2398,7 +2534,9 @@ obj = PublicationDelivery(
                                                     id='metrobike@M45+M90',
                                                     version='any',
                                                     name=MultilingualString(
-                                                        value='45 - 90 minutes'
+                                                        content=[
+                                                            '45 - 90 minutes',
+                                                        ]
                                                     ),
                                                     duration=XmlDuration("PT45M")
                                                 ),
@@ -2406,7 +2544,9 @@ obj = PublicationDelivery(
                                                     id='metrobike@M90-eachM60',
                                                     version='any',
                                                     name=MultilingualString(
-                                                        value='90 - 600 minutes, per hour'
+                                                        content=[
+                                                            '90 - 600 minutes, per hour',
+                                                        ]
                                                     ),
                                                     duration=XmlDuration("PT60M")
                                                 ),
@@ -2414,7 +2554,9 @@ obj = PublicationDelivery(
                                                     id='metrobike@M600+',
                                                     version='any',
                                                     name=MultilingualString(
-                                                        value='More than 5 hours 600 minutes'
+                                                        content=[
+                                                            'More than 5 hours 600 minutes',
+                                                        ]
                                                     ),
                                                     duration=XmlDuration("P1D")
                                                 ),
@@ -2426,16 +2568,17 @@ obj = PublicationDelivery(
                                                     id='metrobike@single_session@access',
                                                     version='any',
                                                     name=MultilingualString(
-                                                        value='Anywhere in Zone'
+                                                        content=[
+                                                            'Anywhere in Zone',
+                                                        ]
                                                     ),
                                                     type_of_fare_structure_element_ref=TypeOfFareStructureElementRef(
                                                         value='',
                                                         ref='fxc:access'
                                                     ),
                                                     validity_parameter_assignments_or_generic_parameter_assignment_or_generic_parameter_assignment_in_context=GenericParameterAssignment(
-                                                        id='metrobike@single_session@access',
+                                                        id='metrobike@single_session@access-01',
                                                         version='any',
-                                                        order=1,
                                                         type_of_access_right_assignment_ref=TypeOfAccessRightAssignmentRef(
                                                             value='',
                                                             ref='fxc:can_access',
@@ -2464,7 +2607,9 @@ obj = PublicationDelivery(
                                                     id='metrobike@single_session@durations',
                                                     version='any',
                                                     name=MultilingualString(
-                                                        value='Any where in Zone'
+                                                        content=[
+                                                            'Any where in Zone',
+                                                        ]
                                                     ),
                                                     type_of_fare_structure_element_ref=TypeOfFareStructureElementRef(
                                                         value='',
@@ -2473,16 +2618,14 @@ obj = PublicationDelivery(
                                                     fare_structure_elements_in_sequence=FareStructureElementsInSequenceRelStructure(
                                                         fare_structure_element_in_sequence_or_controllable_element_in_sequence=[
                                                             FareStructureElementInSequence(
-                                                                id='metrobike@single_session@durations',
+                                                                id='metrobike@single_session@durations-1',
                                                                 version='any',
                                                                 is_first_in_sequence=True,
                                                                 minimum_access=1,
                                                                 maximum_access=1,
-                                                                order=1,
                                                                 validity_parameter_assignments_or_generic_parameter_assignment_or_generic_parameter_assignment_in_context=GenericParameterAssignment(
-                                                                    id='metrobike@single_session@durations@M0+M45',
+                                                                    id='metrobike@single_session@durations@M0+M45-01',
                                                                     version='any',
-                                                                    order=1,
                                                                     type_of_access_right_assignment_ref=TypeOfAccessRightAssignmentRef(
                                                                         value='',
                                                                         ref='fxc:can_access_during',
@@ -2496,15 +2639,13 @@ obj = PublicationDelivery(
                                                                 )
                                                             ),
                                                             FareStructureElementInSequence(
-                                                                id='metrobike@single_session@durations',
+                                                                id='metrobike@single_session@durations-2',
                                                                 version='any',
                                                                 minimum_access=0,
                                                                 maximum_access=1,
-                                                                order=2,
                                                                 validity_parameter_assignments_or_generic_parameter_assignment_or_generic_parameter_assignment_in_context=GenericParameterAssignment(
-                                                                    id='metrobike@single_session@durations@M45+M90',
+                                                                    id='metrobike@single_session@durations@M45+M90-01',
                                                                     version='any',
-                                                                    order=1,
                                                                     type_of_access_right_assignment_ref=TypeOfAccessRightAssignmentRef(
                                                                         value='',
                                                                         ref='fxc:can_access_during',
@@ -2518,15 +2659,13 @@ obj = PublicationDelivery(
                                                                 )
                                                             ),
                                                             FareStructureElementInSequence(
-                                                                id='metrobike@single_session@durations',
+                                                                id='metrobike@single_session@durations-3',
                                                                 version='any',
                                                                 minimum_access=0,
                                                                 maximum_access=4,
-                                                                order=3,
                                                                 validity_parameter_assignments_or_generic_parameter_assignment_or_generic_parameter_assignment_in_context=GenericParameterAssignment(
-                                                                    id='metrobike@single_session@durations@M90-eachM60',
+                                                                    id='metrobike@single_session@durations@M90-eachM60-01',
                                                                     version='any',
-                                                                    order=1,
                                                                     type_of_access_right_assignment_ref=TypeOfAccessRightAssignmentRef(
                                                                         value='',
                                                                         ref='fxc:can_access_during',
@@ -2540,16 +2679,14 @@ obj = PublicationDelivery(
                                                                 )
                                                             ),
                                                             FareStructureElementInSequence(
-                                                                id='metrobike@single_session@durations@M600+',
+                                                                id='metrobike@single_session@durations@M600+-4',
                                                                 version='any',
                                                                 is_last_in_sequence=True,
                                                                 minimum_access=0,
                                                                 maximum_access=1,
-                                                                order=4,
                                                                 validity_parameter_assignments_or_generic_parameter_assignment_or_generic_parameter_assignment_in_context=GenericParameterAssignment(
-                                                                    id='metrobike@single_session@durations',
+                                                                    id='metrobike@single_session@durations-01',
                                                                     version='any',
-                                                                    order=1,
                                                                     type_of_access_right_assignment_ref=TypeOfAccessRightAssignmentRef(
                                                                         value='',
                                                                         ref='fxc:can_access_during',
@@ -2569,7 +2706,9 @@ obj = PublicationDelivery(
                                                     id='metrobike@single_session@eligibility',
                                                     version='any',
                                                     name=MultilingualString(
-                                                        value='Eligible user types'
+                                                        content=[
+                                                            'Eligible user types',
+                                                        ]
                                                     ),
                                                     type_of_fare_structure_element_ref=TypeOfFareStructureElementRef(
                                                         value='',
@@ -2577,9 +2716,8 @@ obj = PublicationDelivery(
                                                         version_ref='EXTERNAL'
                                                     ),
                                                     validity_parameter_assignments_or_generic_parameter_assignment_or_generic_parameter_assignment_in_context=GenericParameterAssignment(
-                                                        id='metrobike@single_session@eligibility',
+                                                        id='metrobike@single_session@eligibility-1',
                                                         version='any',
-                                                        order=1,
                                                         type_of_access_right_assignment_ref=TypeOfAccessRightAssignmentRef(
                                                             value='',
                                                             ref='fxc:eligible',
@@ -2591,7 +2729,9 @@ obj = PublicationDelivery(
                                                                     id='notATot',
                                                                     version='any',
                                                                     name=MultilingualString(
-                                                                        value='Anyone over 14'
+                                                                        content=[
+                                                                            'Anyone over 14',
+                                                                        ]
                                                                     ),
                                                                     user_type=UserTypeEnumeration.ANYONE,
                                                                     minimum_age=14
@@ -2604,7 +2744,9 @@ obj = PublicationDelivery(
                                                     id='metrobike@single_session@conditions_of_travel',
                                                     version='any',
                                                     name=MultilingualString(
-                                                        value='Conditions on travel'
+                                                        content=[
+                                                            'Conditions on travel',
+                                                        ]
                                                     ),
                                                     type_of_fare_structure_element_ref=TypeOfFareStructureElementRef(
                                                         value='',
@@ -2612,12 +2754,13 @@ obj = PublicationDelivery(
                                                         version_ref='EXTERNAL'
                                                     ),
                                                     validity_parameter_assignments_or_generic_parameter_assignment_or_generic_parameter_assignment_in_context=GenericParameterAssignment(
-                                                        id='metrobike@single_session@conditions_of_travel',
+                                                        id='metrobike@single_session@conditions_of_travel-1',
                                                         version='any',
                                                         name=MultilingualString(
-                                                            value='Conditions of travel'
+                                                            content=[
+                                                                'Conditions of travel',
+                                                            ]
                                                         ),
-                                                        order=1,
                                                         type_of_access_right_assignment_ref=TypeOfAccessRightAssignmentRef(
                                                             value='',
                                                             ref='fxc:condition_of_use',
@@ -2632,14 +2775,18 @@ obj = PublicationDelivery(
                                                                     validity_period_type=UsageValidityTypeEnumeration.SINGLE_TRIP,
                                                                     usage_trigger=UsageTriggerEnumeration.ACTIVATION,
                                                                     usage_end=UsageEndEnumeration.END_OF_TRIP,
-                                                                    activation_means=ActivationMeansEnumeration.ACCESS_CODE,
+                                                                    activation_means=[
+                                                                        ActivationMeansEnumeration.ACCESS_CODE,
+                                                                    ],
                                                                     usage_start_constraint_type=UsageStartConstraintTypeEnumeration.VARIABLE
                                                                 ),
                                                                 FrequencyOfUse(
                                                                     id='metrobike@single_session@frequency',
                                                                     version='any',
                                                                     name=MultilingualString(
-                                                                        value='One trip no transfers'
+                                                                        content=[
+                                                                            'One trip no transfers',
+                                                                        ]
                                                                     ),
                                                                     frequency_of_use_type=FrequencyOfUseTypeEnumeration.SINGLE,
                                                                     maximal_frequency=1
@@ -2648,7 +2795,9 @@ obj = PublicationDelivery(
                                                                     id='metrobike@single_session@transferability',
                                                                     version='any',
                                                                     name=MultilingualString(
-                                                                        value='Is Transferable to one user at a time - NB Transferee must also be eligible'
+                                                                        content=[
+                                                                            'Is Transferable to one user at a time - NB Transferee must also be eligible',
+                                                                        ]
                                                                     ),
                                                                     can_transfer=True,
                                                                     shared_usage=SharedUsageEnumeration.SINGLE_USER
@@ -2661,7 +2810,9 @@ obj = PublicationDelivery(
                                                     id='metrobike@single_session@conditions_of_sale',
                                                     version='any',
                                                     name=MultilingualString(
-                                                        value='Conditions of sale'
+                                                        content=[
+                                                            'Conditions of sale',
+                                                        ]
                                                     ),
                                                     type_of_fare_structure_element_ref=TypeOfFareStructureElementRef(
                                                         value='',
@@ -2669,12 +2820,13 @@ obj = PublicationDelivery(
                                                         version_ref='EXTERNAL'
                                                     ),
                                                     validity_parameter_assignments_or_generic_parameter_assignment_or_generic_parameter_assignment_in_context=GenericParameterAssignment(
-                                                        id='metrobike@single_session@conditions_of_sale',
+                                                        id='metrobike@single_session@conditions_of_sale-1',
                                                         version='any',
                                                         name=MultilingualString(
-                                                            value='Conditions of sale'
+                                                            content=[
+                                                                'Conditions of sale',
+                                                            ]
                                                         ),
-                                                        order=1,
                                                         type_of_access_right_assignment_ref=TypeOfAccessRightAssignmentRef(
                                                             value='',
                                                             ref='fxc:condition_of_sale',
@@ -2687,7 +2839,9 @@ obj = PublicationDelivery(
                                                                     id='metrobike@single_session@charging_policy@Deposit',
                                                                     version='any',
                                                                     name=MultilingualString(
-                                                                        value='Deposit'
+                                                                        content=[
+                                                                            'Deposit',
+                                                                        ]
                                                                     ),
                                                                     deposit_policy=DepositPolicyEnumeration.DEPOSIT_BLOCKED
                                                                 ),
@@ -2695,7 +2849,9 @@ obj = PublicationDelivery(
                                                                     id='metrobike@single_session@hire_penalty@late_return',
                                                                     version='any',
                                                                     name=MultilingualString(
-                                                                        value='Charge for late return'
+                                                                        content=[
+                                                                            'Charge for late return',
+                                                                        ]
                                                                     ),
                                                                     rental_penalty_policy_type=RentalPenaltyPolicyTypeEnumeration.LATE_VEHICLE_RETURN
                                                                 ),
@@ -2703,7 +2859,9 @@ obj = PublicationDelivery(
                                                                     id='metrobike@single_session@hire_penalty@zone_transgression',
                                                                     version='any',
                                                                     name=MultilingualString(
-                                                                        value='Charge for taking out of zone'
+                                                                        content=[
+                                                                            'Charge for taking out of zone',
+                                                                        ]
                                                                     ),
                                                                     rental_penalty_policy_type=RentalPenaltyPolicyTypeEnumeration.ZONE_TRANSGRESSION
                                                                 ),
@@ -2711,7 +2869,9 @@ obj = PublicationDelivery(
                                                                     id='metrobike@single_session@hire_penalty@lost_vehicle',
                                                                     version='any',
                                                                     name=MultilingualString(
-                                                                        value='Charge for no return'
+                                                                        content=[
+                                                                            'Charge for no return',
+                                                                        ]
                                                                     ),
                                                                     rental_penalty_policy_type=RentalPenaltyPolicyTypeEnumeration.NO_VEHICLE_RETURN
                                                                 ),
@@ -2725,7 +2885,7 @@ obj = PublicationDelivery(
                                 ]
                             ),
                             fare_products=FareProductsInFrameRelStructure(
-                                fare_product=[
+                                fare_product_dummy=[
                                     SaleDiscountRight(
                                         id='metrobike_online@membership',
                                         version='any',
@@ -2735,9 +2895,11 @@ obj = PublicationDelivery(
                                             ref='myBrand'
                                         ),
                                         name=MultilingualString(
-                                            value='Registered member of Metrobike online'
+                                            content=[
+                                                'Registered member of Metrobike online',
+                                            ]
                                         ),
-                                        organisation_ref_or_other_organisation_ref_or_transport_organisation_ref=OnlineServiceOperatorRef(
+                                        organisation_ref_dummy_or_other_organisation_ref_or_transport_organisation_ref=OnlineServiceOperatorRef(
                                             value='',
                                             version='any',
                                             ref='floggit'
@@ -2747,7 +2909,9 @@ obj = PublicationDelivery(
                                         id='metrobike@single_session',
                                         version='any',
                                         name=MultilingualString(
-                                            value='One off trip'
+                                            content=[
+                                                'One off trip',
+                                            ]
                                         ),
                                         info_links=InfoLinksRelStructure(
                                             info_link=[
@@ -2782,7 +2946,7 @@ obj = PublicationDelivery(
                                             ]
                                         ),
                                         charging_moment_type=ChargingMomentEnumeration.BEFORE_TRAVEL_THEN_ADJUST_AT_END_OF_TRAVEL,
-                                        organisation_ref_or_other_organisation_ref_or_transport_organisation_ref=OperatorRef(
+                                        organisation_ref_dummy_or_other_organisation_ref_or_transport_organisation_ref=OperatorRef(
                                             value='',
                                             version='any',
                                             ref='noc:MBIKE'
@@ -2802,7 +2966,9 @@ obj = PublicationDelivery(
                                                     id='metrobike@single_session@travel',
                                                     version='any',
                                                     name=MultilingualString(
-                                                        value='Single ride'
+                                                        content=[
+                                                            'Single ride',
+                                                        ]
                                                     ),
                                                     fare_structure_elements=FareStructureElementRefsRelStructure(
                                                         fare_structure_element_ref=[
@@ -2839,9 +3005,8 @@ obj = PublicationDelivery(
                                         access_rights_in_product=AccessRightsInProductRelStructure(
                                             access_right_in_product_ref_or_access_right_in_product=[
                                                 AccessRightInProduct(
-                                                    id='metrobike@single_session',
+                                                    id='metrobike@single_session-1',
                                                     version='any',
-                                                    order=1,
                                                     validable_element_ref=ValidableElementRef(
                                                         value='',
                                                         version='any',
@@ -2860,10 +3025,12 @@ obj = PublicationDelivery(
                                         id='ticket_machine',
                                         version='any',
                                         name=MultilingualString(
-                                            value='On street ticket machine'
+                                            content=[
+                                                'On street ticket machine',
+                                            ]
                                         ),
                                         distribution_channel_type=DistributionChannelTypeEnumeration.AT_STOP,
-                                        organisation_ref_or_other_organisation_ref_or_transport_organisation_ref=OperatorRef(
+                                        organisation_ref_dummy_or_other_organisation_ref_or_transport_organisation_ref=OperatorRef(
                                             value='',
                                             version='any',
                                             ref='noc:MBIKE'
@@ -2882,10 +3049,12 @@ obj = PublicationDelivery(
                                         id='mobile_application',
                                         version='any',
                                         name=MultilingualString(
-                                            value='Mobile application'
+                                            content=[
+                                                'Mobile application',
+                                            ]
                                         ),
                                         distribution_channel_type=DistributionChannelTypeEnumeration.MOBILE_DEVICE,
-                                        organisation_ref_or_other_organisation_ref_or_transport_organisation_ref=OnlineServiceOperatorRef(
+                                        organisation_ref_dummy_or_other_organisation_ref_or_transport_organisation_ref=OnlineServiceOperatorRef(
                                             value='',
                                             version='any',
                                             ref='floggit'
@@ -2902,10 +3071,12 @@ obj = PublicationDelivery(
                                         id='online',
                                         version='any',
                                         name=MultilingualString(
-                                            value='internet web acces'
+                                            content=[
+                                                'internet web acces',
+                                            ]
                                         ),
                                         distribution_channel_type=DistributionChannelTypeEnumeration.ONLINE,
-                                        organisation_ref_or_other_organisation_ref_or_transport_organisation_ref=OnlineServiceOperatorRef(
+                                        organisation_ref_dummy_or_other_organisation_ref_or_transport_organisation_ref=OnlineServiceOperatorRef(
                                             value='',
                                             version='any',
                                             ref='floggit'
@@ -2928,7 +3099,9 @@ obj = PublicationDelivery(
                                         id='collect_from_machine',
                                         version='any',
                                         name=MultilingualString(
-                                            value='Collect from machine'
+                                            content=[
+                                                'Collect from machine',
+                                            ]
                                         ),
                                         fulfilment_method_type=FulfilmentMethodTypeEnumeration.TICKET_MACHINE,
                                         types_of_travel_document=TypeOfTravelDocumentRefsRelStructure(
@@ -2945,7 +3118,9 @@ obj = PublicationDelivery(
                                         id='mobile_device',
                                         version='any',
                                         name=MultilingualString(
-                                            value='Collect from machine'
+                                            content=[
+                                                'Collect from machine',
+                                            ]
                                         ),
                                         fulfilment_method_type=FulfilmentMethodTypeEnumeration.MOBILE_APP,
                                         types_of_travel_document=TypeOfTravelDocumentRefsRelStructure(
@@ -2966,7 +3141,9 @@ obj = PublicationDelivery(
                                         id='printed_ticket',
                                         version='any',
                                         name=MultilingualString(
-                                            value='Printed ticket with access code'
+                                            content=[
+                                                'Printed ticket with access code',
+                                            ]
                                         ),
                                         media_type=MediaTypeEnumeration.PAPER_TICKET,
                                         machine_readable=[
@@ -2977,7 +3154,9 @@ obj = PublicationDelivery(
                                         id='mobile_application_data',
                                         version='any',
                                         name=MultilingualString(
-                                            value='Mobile app with access code'
+                                            content=[
+                                                'Mobile app with access code',
+                                            ]
                                         ),
                                         media_type=MediaTypeEnumeration.MOBILE_APP,
                                         machine_readable=[
@@ -2997,7 +3176,9 @@ obj = PublicationDelivery(
                                             ref='myBrand'
                                         ),
                                         name=MultilingualString(
-                                            value='Metrobike membership'
+                                            content=[
+                                                'Metrobike membership',
+                                            ]
                                         ),
                                         sales_offer_package_elements=SalesOfferPackageElementsRelStructure(
                                             sales_offer_package_element_ref_or_sales_offer_package_element=[
@@ -3013,8 +3194,7 @@ obj = PublicationDelivery(
                                                         value='',
                                                         version='any',
                                                         ref='metrobike_online@membership'
-                                                    ),
-                                                    order=1
+                                                    )
                                                 ),
                                             ]
                                         )
@@ -3028,17 +3208,20 @@ obj = PublicationDelivery(
                                             ref='myBrand'
                                         ),
                                         name=MultilingualString(
-                                            value='Metrobike one-session purchase from ticket machine'
+                                            content=[
+                                                'Metrobike one-session purchase from ticket machine',
+                                            ]
                                         ),
                                         distribution_assignments=DistributionAssignmentsRelStructure(
                                             distribution_assignment_ref_or_distribution_assignment=[
                                                 DistributionAssignment(
-                                                    id='metrobike@single_session-SOP@p-ticket@onStreet',
+                                                    id='metrobike@single_session-SOP@p-ticket@onStreet-1',
                                                     version='any',
                                                     name=MultilingualString(
-                                                        value='On street ticket machine'
+                                                        content=[
+                                                            'On street ticket machine',
+                                                        ]
                                                     ),
-                                                    order=1,
                                                     all_distribution_channels_ref_or_group_of_distribution_channels_ref_or_distribution_channel_ref=DistributionChannelRef(
                                                         value='',
                                                         version='any',
@@ -3078,8 +3261,7 @@ obj = PublicationDelivery(
                                                         value='',
                                                         version='any',
                                                         ref='metrobike@single_session'
-                                                    ),
-                                                    order=1
+                                                    )
                                                 ),
                                             ]
                                         )
@@ -3093,7 +3275,9 @@ obj = PublicationDelivery(
                                             ref='myBrand'
                                         ),
                                         name=MultilingualString(
-                                            value='Metrobike one off Mobile app purchase'
+                                            content=[
+                                                'Metrobike one off Mobile app purchase',
+                                            ]
                                         ),
                                         condition_summary=ConditionSummary(
                                             requires_account=True
@@ -3101,12 +3285,13 @@ obj = PublicationDelivery(
                                         validity_parameter_assignments=GenericParameterAssignmentsRelStructure(
                                             generic_parameter_assignment_or_generic_parameter_assignment_in_context=[
                                                 GenericParameterAssignment(
-                                                    id='metrobike@single_session-SOP@mobileApp',
+                                                    id='metrobike@single_session-SOP@mobileApp-1',
                                                     version='any',
                                                     name=MultilingualString(
-                                                        value='Must be Registered member of floggit'
+                                                        content=[
+                                                            'Must be Registered member of floggit',
+                                                        ]
                                                     ),
-                                                    order=1,
                                                     limitations=UsageParametersRelStructure(
                                                         choice=[
                                                             EntitlementRequired(
@@ -3138,12 +3323,13 @@ obj = PublicationDelivery(
                                         distribution_assignments=DistributionAssignmentsRelStructure(
                                             distribution_assignment_ref_or_distribution_assignment=[
                                                 DistributionAssignment(
-                                                    id='metrobike@single_session-SOP@mobileApp',
+                                                    id='metrobike@single_session-SOP@mobileApp-1',
                                                     version='any',
                                                     name=MultilingualString(
-                                                        value='By Mobile app'
+                                                        content=[
+                                                            'By Mobile app',
+                                                        ]
                                                     ),
-                                                    order=1,
                                                     all_distribution_channels_ref_or_group_of_distribution_channels_ref_or_distribution_channel_ref=DistributionChannelRef(
                                                         value='',
                                                         version='any',
@@ -3178,8 +3364,7 @@ obj = PublicationDelivery(
                                                         value='',
                                                         version='any',
                                                         ref='metrobike@single_session'
-                                                    ),
-                                                    order=1
+                                                    )
                                                 ),
                                             ]
                                         )
@@ -3193,7 +3378,9 @@ obj = PublicationDelivery(
                             version='1.0',
                             responsibility_set_ref_attribute='mb:tariffs',
                             name=MultilingualString(
-                                value='Metrobike day Pass1'
+                                content=[
+                                    'Metrobike day Pass1',
+                                ]
                             ),
                             prerequisites=VersionFrameRefsRelStructure(
                                 version_frame_ref=[
@@ -3215,7 +3402,9 @@ obj = PublicationDelivery(
                                         id='metrobike@day_pass',
                                         version='any',
                                         name=MultilingualString(
-                                            value='Metrobike Day Pass - Tariff'
+                                            content=[
+                                                'Metrobike Day Pass - Tariff',
+                                            ]
                                         ),
                                         document_links=InfoLinksRelStructure(
                                             info_link=[
@@ -3249,7 +3438,9 @@ obj = PublicationDelivery(
                                                     id='metrobike@1D',
                                                     version='any',
                                                     name=MultilingualString(
-                                                        value='Metrobike Day Pass'
+                                                        content=[
+                                                            'Metrobike Day Pass',
+                                                        ]
                                                     ),
                                                     minimum_duration=XmlDuration("P1D")
                                                 ),
@@ -3261,16 +3452,17 @@ obj = PublicationDelivery(
                                                     id='metrobike@day_pass@access',
                                                     version='any',
                                                     name=MultilingualString(
-                                                        value='Any where in Zone'
+                                                        content=[
+                                                            'Any where in Zone',
+                                                        ]
                                                     ),
                                                     type_of_fare_structure_element_ref=TypeOfFareStructureElementRef(
                                                         value='',
                                                         ref='fxc:access'
                                                     ),
                                                     validity_parameter_assignments_or_generic_parameter_assignment_or_generic_parameter_assignment_in_context=GenericParameterAssignment(
-                                                        id='metrobike@day_pass@@access',
+                                                        id='metrobike@day_pass@@access-01',
                                                         version='any',
-                                                        order=1,
                                                         type_of_access_right_assignment_ref=TypeOfAccessRightAssignmentRef(
                                                             value='',
                                                             ref='fxc:can_access',
@@ -3299,7 +3491,9 @@ obj = PublicationDelivery(
                                                     id='metrobike@day_pass@durations',
                                                     version='any',
                                                     name=MultilingualString(
-                                                        value='Access up to end of fare day'
+                                                        content=[
+                                                            'Access up to end of fare day',
+                                                        ]
                                                     ),
                                                     type_of_fare_structure_element_ref=TypeOfFareStructureElementRef(
                                                         value='',
@@ -3315,7 +3509,9 @@ obj = PublicationDelivery(
                                                     id='metrobike@day_pass@eligibility',
                                                     version='any',
                                                     name=MultilingualString(
-                                                        value='Eligible user types'
+                                                        content=[
+                                                            'Eligible user types',
+                                                        ]
                                                     ),
                                                     type_of_fare_structure_element_ref=TypeOfFareStructureElementRef(
                                                         value='',
@@ -3323,9 +3519,8 @@ obj = PublicationDelivery(
                                                         version_ref='EXTERNAL'
                                                     ),
                                                     validity_parameter_assignments_or_generic_parameter_assignment_or_generic_parameter_assignment_in_context=GenericParameterAssignment(
-                                                        id='metrobike@day_pass@eligibility',
+                                                        id='metrobike@day_pass@eligibility-1',
                                                         version='any',
-                                                        order=1,
                                                         type_of_access_right_assignment_ref=TypeOfAccessRightAssignmentRef(
                                                             value='',
                                                             ref='fxc:eligible',
@@ -3351,7 +3546,9 @@ obj = PublicationDelivery(
                                                     id='metrobike@day_pass@conditions_of_travel',
                                                     version='any',
                                                     name=MultilingualString(
-                                                        value='COnditions on travel'
+                                                        content=[
+                                                            'COnditions on travel',
+                                                        ]
                                                     ),
                                                     type_of_fare_structure_element_ref=TypeOfFareStructureElementRef(
                                                         value='',
@@ -3359,12 +3556,13 @@ obj = PublicationDelivery(
                                                         version_ref='EXTERNAL'
                                                     ),
                                                     validity_parameter_assignments_or_generic_parameter_assignment_or_generic_parameter_assignment_in_context=GenericParameterAssignment(
-                                                        id='metrobike@day_pass@conditions_of_travel',
+                                                        id='metrobike@day_pass@conditions_of_travel-1',
                                                         version='any',
                                                         name=MultilingualString(
-                                                            value='Conditions of travel'
+                                                            content=[
+                                                                'Conditions of travel',
+                                                            ]
                                                         ),
-                                                        order=1,
                                                         type_of_access_right_assignment_ref=TypeOfAccessRightAssignmentRef(
                                                             value='',
                                                             ref='fxc:condition_of_use',
@@ -3377,12 +3575,16 @@ obj = PublicationDelivery(
                                                                     id='metrobike@day_pass@usagValidity',
                                                                     version='any',
                                                                     name=MultilingualString(
-                                                                        value='Valid till end of fare day.'
+                                                                        content=[
+                                                                            'Valid till end of fare day.',
+                                                                        ]
                                                                     ),
                                                                     validity_period_type=UsageValidityTypeEnumeration.DAY_PASS,
                                                                     usage_trigger=UsageTriggerEnumeration.PURCHASE,
                                                                     usage_end=UsageEndEnumeration.END_OF_FARE_DAY,
-                                                                    activation_means=ActivationMeansEnumeration.USE_OF_MOBILE_DEVICE,
+                                                                    activation_means=[
+                                                                        ActivationMeansEnumeration.USE_OF_MOBILE_DEVICE,
+                                                                    ],
                                                                     usage_start_constraint_type=UsageStartConstraintTypeEnumeration.VARIABLE
                                                                 ),
                                                                 FrequencyOfUse(
@@ -3394,7 +3596,9 @@ obj = PublicationDelivery(
                                                                     id='metrobike@day_pass@transferability',
                                                                     version='any',
                                                                     name=MultilingualString(
-                                                                        value='Is Transferable - Transferee must be eligible'
+                                                                        content=[
+                                                                            'Is Transferable - Transferee must be eligible',
+                                                                        ]
                                                                     ),
                                                                     can_transfer=True,
                                                                     shared_usage=SharedUsageEnumeration.SINGLE_USER
@@ -3409,15 +3613,17 @@ obj = PublicationDelivery(
                                 ]
                             ),
                             fare_products=FareProductsInFrameRelStructure(
-                                fare_product=[
+                                fare_product_dummy=[
                                     PreassignedFareProduct(
                                         id='metrobike@day_pass',
                                         version='any',
                                         name=MultilingualString(
-                                            value='Metrobike day pass'
+                                            content=[
+                                                'Metrobike day pass',
+                                            ]
                                         ),
                                         charging_moment_type=ChargingMomentEnumeration.BEFORE_TRAVEL,
-                                        organisation_ref_or_other_organisation_ref_or_transport_organisation_ref=OperatorRef(
+                                        organisation_ref_dummy_or_other_organisation_ref_or_transport_organisation_ref=OperatorRef(
                                             value='',
                                             version='any',
                                             ref='noc:MBIKE'
@@ -3437,7 +3643,9 @@ obj = PublicationDelivery(
                                                     id='metrobike@day_pass@travel',
                                                     version='any',
                                                     name=MultilingualString(
-                                                        value='Single ride'
+                                                        content=[
+                                                            'Single ride',
+                                                        ]
                                                     ),
                                                     fare_structure_elements=FareStructureElementRefsRelStructure(
                                                         fare_structure_element_ref=[
@@ -3474,9 +3682,8 @@ obj = PublicationDelivery(
                                         access_rights_in_product=AccessRightsInProductRelStructure(
                                             access_right_in_product_ref_or_access_right_in_product=[
                                                 AccessRightInProduct(
-                                                    id='metrobike@day_pass',
+                                                    id='metrobike@day_pass-1',
                                                     version='any',
-                                                    order=1,
                                                     validable_element_ref=ValidableElementRef(
                                                         value='',
                                                         version='any',
@@ -3500,7 +3707,9 @@ obj = PublicationDelivery(
                                             ref='myBrand'
                                         ),
                                         name=MultilingualString(
-                                            value='Metrobike day pass Mobile (app purchase only)'
+                                            content=[
+                                                'Metrobike day pass Mobile (app purchase only)',
+                                            ]
                                         ),
                                         condition_summary=ConditionSummary(
                                             requires_account=True
@@ -3508,12 +3717,13 @@ obj = PublicationDelivery(
                                         validity_parameter_assignments=GenericParameterAssignmentsRelStructure(
                                             generic_parameter_assignment_or_generic_parameter_assignment_in_context=[
                                                 GenericParameterAssignment(
-                                                    id='metrobike@day_pass-SOP@mobileApp',
+                                                    id='metrobike@day_pass-SOP@mobileApp-1',
                                                     version='any',
                                                     name=MultilingualString(
-                                                        value='Registered member of floggit '
+                                                        content=[
+                                                            'Registered member of floggit ',
+                                                        ]
                                                     ),
-                                                    order=1,
                                                     limitations=UsageParametersRelStructure(
                                                         choice=[
                                                             EntitlementRequired(
@@ -3545,12 +3755,13 @@ obj = PublicationDelivery(
                                         distribution_assignments=DistributionAssignmentsRelStructure(
                                             distribution_assignment_ref_or_distribution_assignment=[
                                                 DistributionAssignment(
-                                                    id='metrobike@day_pass-SOP@mobileApp',
+                                                    id='metrobike@day_pass-SOP@mobileApp-1',
                                                     version='any',
                                                     name=MultilingualString(
-                                                        value='By Mobile app'
+                                                        content=[
+                                                            'By Mobile app',
+                                                        ]
                                                     ),
-                                                    order=1,
                                                     all_distribution_channels_ref_or_group_of_distribution_channels_ref_or_distribution_channel_ref=DistributionChannelRef(
                                                         value='',
                                                         version='any',
@@ -3585,8 +3796,7 @@ obj = PublicationDelivery(
                                                         value='',
                                                         version='any',
                                                         ref='metrobike@day_pass'
-                                                    ),
-                                                    order=1
+                                                    )
                                                 ),
                                             ]
                                         )
@@ -3615,33 +3825,39 @@ obj = PublicationDelivery(
                                 id='mb:cycle_sharing_example_Prices',
                                 version='any',
                                 pricing_rules=PricingRulesRelStructure(
-                                    pricing_rule=[
+                                    pricing_rule_dummy=[
                                         PricingRule(
                                             id='cumulative_total',
                                             version='any',
                                             name=MultilingualString(
-                                                value='Excess charge is sum of additional '
+                                                content=[
+                                                    'Excess charge is sum of additional ',
+                                                ]
                                             )
                                         ),
                                         PricingRule(
                                             id='per_hour',
                                             version='any',
                                             name=MultilingualString(
-                                                value='Multiply by number of hours'
+                                                content=[
+                                                    'Multiply by number of hours',
+                                                ]
                                             )
                                         ),
                                     ]
                                 )
                             ),
                             fare_tables=FareTablesInFrameRelStructure(
-                                fare_table=[
+                                fare_table_dummy=[
                                     FareTable(
                                         id='metrobike',
                                         version='any',
                                         name=MultilingualString(
-                                            value='Metrobike prices'
+                                            content=[
+                                                'Metrobike prices',
+                                            ]
                                         ),
-                                        organisation_ref_or_other_organisation_ref_or_transport_organisation_ref=OperatorRef(
+                                        organisation_ref_dummy_or_other_organisation_ref_or_transport_organisation_ref=OperatorRef(
                                             value='',
                                             version='any',
                                             ref='noc:MBIKE'
@@ -3668,12 +3884,14 @@ obj = PublicationDelivery(
                                             )
                                         ),
                                         includes=FareTablesRelStructure(
-                                            fare_table_ref_or_fare_table=[
+                                            fare_table_ref_or_fare_table_dummy=[
                                                 FareTable(
                                                     id='metrobike@single_session',
                                                     version='any',
                                                     name=MultilingualString(
-                                                        value='Metrobike one off use prices'
+                                                        content=[
+                                                            'Metrobike one off use prices',
+                                                        ]
                                                     ),
                                                     prices_for=PriceableObjectRefsRelStructure(
                                                         choice=[
@@ -3699,17 +3917,19 @@ obj = PublicationDelivery(
                                                         ]
                                                     ),
                                                     includes=FareTablesRelStructure(
-                                                        fare_table_ref_or_fare_table=[
+                                                        fare_table_ref_or_fare_table_dummy=[
                                                             FareTable(
                                                                 id='metrobike@single_session@rental',
                                                                 version='any',
                                                                 prices=FarePricesRelStructure(
-                                                                    fare_price_ref_or_cell_ref_or_fare_price=[
+                                                                    fare_price_ref_or_cell_ref_dummy_or_fare_price_dummy=[
                                                                         UsageParameterPrice(
                                                                             id='metrobike@single_session@charging_policy@Deposit',
                                                                             version='any',
                                                                             name=MultilingualString(
-                                                                                value='Deposit - blocked'
+                                                                                content=[
+                                                                                    'Deposit - blocked',
+                                                                                ]
                                                                             ),
                                                                             amount=Decimal('300.00'),
                                                                             choice=ChargingPolicyRef(
@@ -3722,7 +3942,9 @@ obj = PublicationDelivery(
                                                                             id='metrobike@single_session@charging_policy@Deposit_Refund',
                                                                             version='any',
                                                                             name=MultilingualString(
-                                                                                value='Deposit - unblocked'
+                                                                                content=[
+                                                                                    'Deposit - unblocked',
+                                                                                ]
                                                                             ),
                                                                             amount=Decimal('-300.00'),
                                                                             choice=ChargingPolicyRef(
@@ -3735,7 +3957,9 @@ obj = PublicationDelivery(
                                                                             id='metrobike@M0+M45',
                                                                             version='any',
                                                                             name=MultilingualString(
-                                                                                value='First 45 minutes'
+                                                                                content=[
+                                                                                    'First 45 minutes',
+                                                                                ]
                                                                             ),
                                                                             amount=Decimal('2.10'),
                                                                             units=Decimal(45),
@@ -3749,7 +3973,9 @@ obj = PublicationDelivery(
                                                                             id='metrobike@M45+M90',
                                                                             version='any',
                                                                             name=MultilingualString(
-                                                                                value='45 to 90 minutes extra charge'
+                                                                                content=[
+                                                                                    '45 to 90 minutes extra charge',
+                                                                                ]
                                                                             ),
                                                                             amount=Decimal('3.00'),
                                                                             units=Decimal(45),
@@ -3763,7 +3989,9 @@ obj = PublicationDelivery(
                                                                             id='metrobike@M90-eachM60',
                                                                             version='any',
                                                                             name=MultilingualString(
-                                                                                value='90 to 600 minutes, charge per hour e'
+                                                                                content=[
+                                                                                    '90 to 600 minutes, charge per hour e',
+                                                                                ]
                                                                             ),
                                                                             amount=Decimal('4.00'),
                                                                             units=Decimal(60),
@@ -3777,7 +4005,9 @@ obj = PublicationDelivery(
                                                                             id='metrobike@M600+',
                                                                             version='any',
                                                                             name=MultilingualString(
-                                                                                value='Over 600 minutes'
+                                                                                content=[
+                                                                                    'Over 600 minutes',
+                                                                                ]
                                                                             ),
                                                                             amount=Decimal('40.00'),
                                                                             units=Decimal(600),
@@ -3794,7 +4024,9 @@ obj = PublicationDelivery(
                                                                 id='metrobike@hire_penalty',
                                                                 version='any',
                                                                 name=MultilingualString(
-                                                                    value='Metrobike penalty fees'
+                                                                    content=[
+                                                                        'Metrobike penalty fees',
+                                                                    ]
                                                                 ),
                                                                 limitations=UsageParameterRefsRelStructure(
                                                                     choice=[
@@ -3806,12 +4038,14 @@ obj = PublicationDelivery(
                                                                     ]
                                                                 ),
                                                                 prices=FarePricesRelStructure(
-                                                                    fare_price_ref_or_cell_ref_or_fare_price=[
+                                                                    fare_price_ref_or_cell_ref_dummy_or_fare_price_dummy=[
                                                                         UsageParameterPrice(
                                                                             id='metrobike@single_session@hire_penalty@late_return',
                                                                             version='any',
                                                                             name=MultilingualString(
-                                                                                value='Late return'
+                                                                                content=[
+                                                                                    'Late return',
+                                                                                ]
                                                                             ),
                                                                             amount=Decimal('100.00'),
                                                                             choice=RentalPenaltyPolicyRef(
@@ -3824,7 +4058,9 @@ obj = PublicationDelivery(
                                                                             id='metrobike@single_session@hire_penalty@lost_vehicle',
                                                                             version='any',
                                                                             name=MultilingualString(
-                                                                                value='Late retrun'
+                                                                                content=[
+                                                                                    'Late retrun',
+                                                                                ]
                                                                             ),
                                                                             amount=Decimal('900.00'),
                                                                             choice=RentalPenaltyPolicyRef(
@@ -3843,7 +4079,9 @@ obj = PublicationDelivery(
                                                     id='metrobike@day_pass',
                                                     version='any',
                                                     name=MultilingualString(
-                                                        value='Metrobike day pass prices'
+                                                        content=[
+                                                            'Metrobike day pass prices',
+                                                        ]
                                                     ),
                                                     prices_for=PriceableObjectRefsRelStructure(
                                                         choice=[
@@ -3864,12 +4102,14 @@ obj = PublicationDelivery(
                                                         ]
                                                     ),
                                                     includes=FareTablesRelStructure(
-                                                        fare_table_ref_or_fare_table=[
+                                                        fare_table_ref_or_fare_table_dummy=[
                                                             FareTable(
                                                                 id='metrobike@day_pass@rental',
                                                                 version='any',
                                                                 name=MultilingualString(
-                                                                    value='Metrobike Day PAss fees'
+                                                                    content=[
+                                                                        'Metrobike Day PAss fees',
+                                                                    ]
                                                                 ),
                                                                 limitations=UsageParameterRefsRelStructure(
                                                                     choice=[
@@ -3881,12 +4121,14 @@ obj = PublicationDelivery(
                                                                     ]
                                                                 ),
                                                                 prices=FarePricesRelStructure(
-                                                                    fare_price_ref_or_cell_ref_or_fare_price=[
+                                                                    fare_price_ref_or_cell_ref_dummy_or_fare_price_dummy=[
                                                                         TimeIntervalPrice(
                                                                             id='metrobike@1D',
                                                                             version='any',
                                                                             name=MultilingualString(
-                                                                                value='day pass'
+                                                                                content=[
+                                                                                    'day pass',
+                                                                                ]
                                                                             ),
                                                                             amount=Decimal('12.00'),
                                                                             time_interval_ref=TimeIntervalRef(
@@ -3916,7 +4158,9 @@ obj = PublicationDelivery(
                 version='1.0',
                 responsibility_set_ref_attribute='mb:transaction_data',
                 name=MultilingualString(
-                    value='Sample Transactions for Metrobike trips '
+                    content=[
+                        'Sample Transactions for Metrobike trips ',
+                    ]
                 ),
                 prerequisites=VersionFrameRefsRelStructure(
                     version_frame_ref=[
@@ -3937,13 +4181,12 @@ obj = PublicationDelivery(
                                     VehicleAccessCredentialsAssignment(
                                         id='mbt:Anon001@trans069@purchase_single_session@one_time',
                                         version='any',
-                                        order=1,
                                         common_vehicle_service_ref_or_vehicle_pooling_service_ref=VehicleSharingServiceRef(
                                             value='',
                                             version='any',
                                             ref='metrobike'
                                         ),
-                                        vehicle_ref=VehicleRef(
+                                        rolling_stock_item_ref_or_vehicle_ref=VehicleRef(
                                             value='',
                                             version='any',
                                             ref='C01'
@@ -3957,7 +4200,6 @@ obj = PublicationDelivery(
                                     VehicleAccessCredentialsAssignment(
                                         id='mbt:Cust444@trans005@purchase_day_pass',
                                         version='any',
-                                        order=1,
                                         common_vehicle_service_ref_or_vehicle_pooling_service_ref=VehicleSharingServiceRef(
                                             value='',
                                             version='any',
@@ -3977,12 +4219,14 @@ obj = PublicationDelivery(
                                 ]
                             ),
                             parking_log_entries=ParkingLogEntriesInFrameRelStructure(
-                                parking_log_entry=[
+                                parking_log_entry_dummy=[
                                     RentalAvailability(
                                         id='bike_station_alpha@2020-10-08T11:07:00',
                                         version='any',
                                         name=MultilingualString(
-                                            value='Before Checkout '
+                                            content=[
+                                                'Before Checkout ',
+                                            ]
                                         ),
                                         date=XmlDateTime(2020, 10, 8, 11, 6, 55),
                                         parking_ref=ParkingRef(
@@ -4112,7 +4356,9 @@ obj = PublicationDelivery(
                                         id='bike_station_alpha@2020-10-08T11:07:20',
                                         version='any',
                                         name=MultilingualString(
-                                            value='After Checkout '
+                                            content=[
+                                                'After Checkout ',
+                                            ]
                                         ),
                                         date=XmlDateTime(2020, 10, 8, 11, 7, 20),
                                         parking_ref=ParkingRef(
@@ -4143,7 +4389,9 @@ obj = PublicationDelivery(
                                         id='bike_station_beta@2020-10-08T13:10:00',
                                         version='any',
                                         name=MultilingualString(
-                                            value='Before Return'
+                                            content=[
+                                                'Before Return',
+                                            ]
                                         ),
                                         date=XmlDateTime(2020, 10, 8, 13, 10, 0),
                                         parking_ref=ParkingRef(
@@ -4216,7 +4464,9 @@ obj = PublicationDelivery(
                                         id='bike_station_beta@2020-10-08T13:10:05',
                                         version='any',
                                         name=MultilingualString(
-                                            value='After Return'
+                                            content=[
+                                                'After Return',
+                                            ]
                                         ),
                                         date=XmlDateTime(2020, 10, 8, 13, 10, 5),
                                         parking_ref=ParkingRef(
@@ -4234,7 +4484,9 @@ obj = PublicationDelivery(
                                         id='bike_station_beta_B1@04@2020-10-08T13:10:05',
                                         version='any',
                                         name=MultilingualString(
-                                            value='After Return'
+                                            content=[
+                                                'After Return',
+                                            ]
                                         ),
                                         date=XmlDateTime(2020, 10, 8, 13, 10, 5),
                                         parking_bay_ref_or_vehicle_sharing_parking_bay_ref=MonitoredVehicleSharingParkingBayRef(
@@ -4251,7 +4503,9 @@ obj = PublicationDelivery(
                             id='mbt:sample_transactions',
                             version='1.2',
                             name=MultilingualString(
-                                value='Metrobike Sample Transactions'
+                                content=[
+                                    'Metrobike Sample Transactions',
+                                ]
                             ),
                             codespaces=CodespacesRelStructure(
                                 codespace_ref_or_codespace=[
@@ -4263,7 +4517,11 @@ obj = PublicationDelivery(
                                         id='mb_transactions',
                                         xmlns='mbt',
                                         xmlns_url='http://www.metrobike.eu/transactions',
-                                        description='Operator transaction data'
+                                        description=MultilingualString(
+                                            content=[
+                                                'Operator transaction data',
+                                            ]
+                                        )
                                     ),
                                 ]
                             ),
@@ -4291,7 +4549,9 @@ obj = PublicationDelivery(
                                                     created=XmlDateTime(2020, 2, 28, 13, 0, 0),
                                                     version='any',
                                                     name=MultilingualString(
-                                                        value='hotrider'
+                                                        content=[
+                                                            'hotrider',
+                                                        ]
                                                     ),
                                                     start_date=XmlDateTime(2020, 2, 28, 13, 0, 0),
                                                     customer_account_status_type=AccountStatusTypeEnumeration.ACTIVE,
@@ -4315,7 +4575,9 @@ obj = PublicationDelivery(
                                                                 id='mbt:Cust444@AC7651@p1',
                                                                 version='any',
                                                                 name=MultilingualString(
-                                                                    value='B.Johnson Visa Card'
+                                                                    content=[
+                                                                        'B.Johnson Visa Card',
+                                                                    ]
                                                                 ),
                                                                 medium_access_device_ref=EmvCardRef(
                                                                     value='',
@@ -4327,7 +4589,9 @@ obj = PublicationDelivery(
                                                                 id='mbt:Cust444@AC7651@p2',
                                                                 version='any',
                                                                 name=MultilingualString(
-                                                                    value='B.Johnson mobile device'
+                                                                    content=[
+                                                                        'B.Johnson mobile device',
+                                                                    ]
                                                                 ),
                                                                 medium_access_device_ref=MobileDeviceRef(
                                                                     value='',
@@ -4363,7 +4627,9 @@ obj = PublicationDelivery(
                                                                 id='mbt:Cust444@contract001@t001@join_as_member',
                                                                 version='any',
                                                                 name=MultilingualString(
-                                                                    value='Join As Member'
+                                                                    content=[
+                                                                        'Join As Member',
+                                                                    ]
                                                                 ),
                                                                 date=XmlDateTime(2020, 2, 28, 13, 0, 0),
                                                                 type_of_fare_contract_entry_ref=TypeOfFareContractEntryRef(
@@ -4373,7 +4639,7 @@ obj = PublicationDelivery(
                                                                 ),
                                                                 amount=Decimal(0),
                                                                 travel_specifications=TravelSpecificationsRelStructure(
-                                                                    travel_specification_ref_or_travel_specification=[
+                                                                    travel_specification_ref_or_travel_specification_dummy=[
                                                                         OfferedTravelSpecification(
                                                                             id='mbt:Cust444@contract001@t001@join_as_member',
                                                                             version='any',
@@ -4391,26 +4657,31 @@ obj = PublicationDelivery(
                                                                                     value='',
                                                                                     version='any',
                                                                                     ref='noc:MBIKE'
-                                                                                ),
-                                                                                choice=VehicleSharingServiceRef(
-                                                                                    value='',
-                                                                                    version='any',
-                                                                                    ref='metrobike'
                                                                                 )
                                                                             ),
                                                                             specific_parameter_assignments=SpecificParameterAssignmentsRelStructure(
                                                                                 specific_parameter_assignment=[
                                                                                     SpecificParameterAssignment(
-                                                                                        id='mbt:Cust444@contract001@t001@purchase_member',
+                                                                                        id='mbt:Cust444@contract001@t001@purchase_member-1',
                                                                                         version='any',
                                                                                         name=MultilingualString(
-                                                                                            value='Join as member'
+                                                                                            content=[
+                                                                                                'Join as member',
+                                                                                            ]
                                                                                         ),
-                                                                                        order=1,
                                                                                         preassigned_fare_product_ref_or_fare_product_ref_or_sale_discount_right_ref=SaleDiscountRightRef(
                                                                                             value='',
                                                                                             version='any',
                                                                                             ref='metrobike_online@membership'
+                                                                                        ),
+                                                                                        validity_parameters=ValidityParametersRelStructure(
+                                                                                            choice_2=[
+                                                                                                VehicleSharingServiceRef(
+                                                                                                    value='',
+                                                                                                    version='any',
+                                                                                                    ref='metrobike'
+                                                                                                ),
+                                                                                            ]
                                                                                         )
                                                                                     ),
                                                                                 ]
@@ -4432,7 +4703,9 @@ obj = PublicationDelivery(
                                                                 id='mbt:Cust444@trans005@purchase_day_pass',
                                                                 version='any',
                                                                 name=MultilingualString(
-                                                                    value='Buy Dap PAss'
+                                                                    content=[
+                                                                        'Buy Dap PAss',
+                                                                    ]
                                                                 ),
                                                                 date=XmlDateTime(2020, 10, 8, 11, 7, 0),
                                                                 type_of_fare_contract_entry_ref=TypeOfFareContractEntryRef(
@@ -4443,7 +4716,7 @@ obj = PublicationDelivery(
                                                                 amount=Decimal('12.00'),
                                                                 payment_method=PaymentMethodEnumeration.CREDIT_CARD,
                                                                 travel_specifications=TravelSpecificationsRelStructure(
-                                                                    travel_specification_ref_or_travel_specification=[
+                                                                    travel_specification_ref_or_travel_specification_dummy=[
                                                                         OfferedTravelSpecification(
                                                                             id='mbt:Cust444@trans005@purchase_day_pass',
                                                                             version='any',
@@ -4453,7 +4726,7 @@ obj = PublicationDelivery(
                                                                                 version='any',
                                                                                 ref='mbt:Cust444@trans005@purchase_day_pass'
                                                                             ),
-                                                                            fare_price_ref_or_cell_ref=TimeIntervalPriceRef(
+                                                                            fare_price_ref_or_cell_ref_dummy=TimeIntervalPriceRef(
                                                                                 value='',
                                                                                 version='any',
                                                                                 ref='metrobike@1D'
@@ -4462,22 +4735,18 @@ obj = PublicationDelivery(
                                                                             start_of_validity=XmlDateTime(2020, 10, 8, 11, 7, 0),
                                                                             travel_specification_summary_view=TravelSpecificationSummaryView(
                                                                                 start=XmlDateTime(2020, 10, 8, 11, 7, 0),
-                                                                                duration=XmlDuration("P1D"),
-                                                                                choice=VehicleSharingServiceRef(
-                                                                                    value='',
-                                                                                    version='any',
-                                                                                    ref='metrobike'
-                                                                                )
+                                                                                duration=XmlDuration("P1D")
                                                                             ),
                                                                             specific_parameter_assignments=SpecificParameterAssignmentsRelStructure(
                                                                                 specific_parameter_assignment=[
                                                                                     SpecificParameterAssignment(
-                                                                                        id='mbt:Cust444@trans005@purchase_day_pass',
+                                                                                        id='mbt:Cust444@trans005@purchase_day_pass-1',
                                                                                         version='any',
                                                                                         name=MultilingualString(
-                                                                                            value='Single ride'
+                                                                                            content=[
+                                                                                                'Single ride',
+                                                                                            ]
                                                                                         ),
-                                                                                        order=1,
                                                                                         validable_element_ref=ValidableElementRef(
                                                                                             value='',
                                                                                             version='any',
@@ -4519,6 +4788,11 @@ obj = PublicationDelivery(
                                                                                                 ),
                                                                                             ],
                                                                                             choice_2=[
+                                                                                                VehicleSharingServiceRef(
+                                                                                                    value='',
+                                                                                                    version='any',
+                                                                                                    ref='metrobike'
+                                                                                                ),
                                                                                                 VehicleSharingServiceRef(
                                                                                                     value='',
                                                                                                     version='any',
@@ -4601,7 +4875,9 @@ obj = PublicationDelivery(
                                                     id='mbt:Anon001@trans069@purchase_single_session@checkout',
                                                     version='any',
                                                     name=MultilingualString(
-                                                        value='Buy Single ticket Adult'
+                                                        content=[
+                                                            'Buy Single ticket Adult',
+                                                        ]
                                                     ),
                                                     date=XmlDateTime(2020, 12, 8, 12, 1, 0),
                                                     type_of_fare_contract_entry_ref=TypeOfFareContractEntryRef(
@@ -4612,7 +4888,7 @@ obj = PublicationDelivery(
                                                     amount=Decimal('2.10'),
                                                     payment_method=PaymentMethodEnumeration.CASH,
                                                     travel_specifications=TravelSpecificationsRelStructure(
-                                                        travel_specification_ref_or_travel_specification=[
+                                                        travel_specification_ref_or_travel_specification_dummy=[
                                                             OfferedTravelSpecification(
                                                                 id='mbt:Anon001@trans069@purchase_single_session@checkout',
                                                                 version='any',
@@ -4622,7 +4898,7 @@ obj = PublicationDelivery(
                                                                     version='any',
                                                                     ref='mbt:Anon001@trans069@purchase_single_session@checkout'
                                                                 ),
-                                                                fare_price_ref_or_cell_ref=TimeIntervalPriceRef(
+                                                                fare_price_ref_or_cell_ref_dummy=TimeIntervalPriceRef(
                                                                     value='',
                                                                     version='any',
                                                                     ref='metrobike@M0+M45'
@@ -4631,7 +4907,7 @@ obj = PublicationDelivery(
                                                                 start_of_validity=XmlDateTime(2020, 12, 8, 12, 1, 0),
                                                                 travel_specification_summary_view=TravelSpecificationSummaryView(
                                                                     origin=TravelSpecificationSummaryEndpointStructure(
-                                                                        stop_place_ref_or_site_ref=ParkingRef(
+                                                                        parking_ref_or_site_ref_or_stop_place_ref=ParkingRef(
                                                                             value='',
                                                                             version='any',
                                                                             ref='bike_station_alpha'
@@ -4648,22 +4924,18 @@ obj = PublicationDelivery(
                                                                         value='',
                                                                         version='any',
                                                                         ref='notATot'
-                                                                    ),
-                                                                    choice=VehicleSharingServiceRef(
-                                                                        value='',
-                                                                        version='any',
-                                                                        ref='metrobike'
                                                                     )
                                                                 ),
                                                                 specific_parameter_assignments=SpecificParameterAssignmentsRelStructure(
                                                                     specific_parameter_assignment=[
                                                                         SpecificParameterAssignment(
-                                                                            id='mbt:Anon001@trans069@purchase_single_session@checkout',
+                                                                            id='mbt:Anon001@trans069@purchase_single_session@checkout-1',
                                                                             version='any',
                                                                             name=MultilingualString(
-                                                                                value='One off cycle hire'
+                                                                                content=[
+                                                                                    'One off cycle hire',
+                                                                                ]
                                                                             ),
-                                                                            order=1,
                                                                             validable_element_ref=ValidableElementRef(
                                                                                 value='',
                                                                                 version='any',
@@ -4732,7 +5004,7 @@ obj = PublicationDelivery(
                                                                                         ref='bike_station_alpha_A1@10'
                                                                                     ),
                                                                                 ],
-                                                                                transport_type_ref_or_vehicle_type_ref=[
+                                                                                transport_type_ref_or_vehicle_type_ref_or_train_ref=[
                                                                                     SimpleVehicleTypeRef(
                                                                                         value='',
                                                                                         version='any',
@@ -4759,8 +5031,13 @@ obj = PublicationDelivery(
                                                                                         version='any',
                                                                                         ref='metrobike'
                                                                                     ),
+                                                                                    VehicleSharingServiceRef(
+                                                                                        value='',
+                                                                                        version='any',
+                                                                                        ref='metrobike'
+                                                                                    ),
                                                                                 ],
-                                                                                vehicle_ref=[
+                                                                                rolling_stock_item_ref_or_vehicle_ref=[
                                                                                     VehicleRef(
                                                                                         value='',
                                                                                         version='any',
@@ -4838,7 +5115,9 @@ obj = PublicationDelivery(
                                                     id='mbt:Anon001@trans069@purchase_single_session@return',
                                                     version='any',
                                                     name=MultilingualString(
-                                                        value='Return and pay additional charge'
+                                                        content=[
+                                                            'Return and pay additional charge',
+                                                        ]
                                                     ),
                                                     date=XmlDateTime(2020, 12, 8, 14, 47, 0),
                                                     type_of_fare_contract_entry_ref=TypeOfFareContractEntryRef(
@@ -4848,7 +5127,7 @@ obj = PublicationDelivery(
                                                     ),
                                                     payment_method=PaymentMethodEnumeration.CASH,
                                                     travel_specifications=TravelSpecificationsRelStructure(
-                                                        travel_specification_ref_or_travel_specification=[
+                                                        travel_specification_ref_or_travel_specification_dummy=[
                                                             OfferedTravelSpecification(
                                                                 id='mbt:Anon001@trans069@purchase_single_session@return',
                                                                 version='any',
@@ -4875,10 +5154,11 @@ obj = PublicationDelivery(
                                                                                 ref='cumulative_total'
                                                                             ),
                                                                             narrative=MultilingualString(
-                                                                                value='46 minutes to 90 minutes'
+                                                                                content=[
+                                                                                    '46 minutes to 90 minutes',
+                                                                                ]
                                                                             ),
-                                                                            id='mbt:Anon001@trans069@purchase_single_session@return',
-                                                                            order=1
+                                                                            id='mbt:Anon001@trans069@purchase_single_session@return-1'
                                                                         ),
                                                                         PriceRuleStepResultStructure(
                                                                             fare_price_ref=TimeIntervalPriceRef(
@@ -4895,17 +5175,18 @@ obj = PublicationDelivery(
                                                                                 ref='per_hour'
                                                                             ),
                                                                             narrative=MultilingualString(
-                                                                                value='91 minutes to 600 minutes'
+                                                                                content=[
+                                                                                    '91 minutes to 600 minutes',
+                                                                                ]
                                                                             ),
-                                                                            id='mbt:Anon001@trans069@purchase_single_session@return',
-                                                                            order=2
+                                                                            id='mbt:Anon001@trans069@purchase_single_session@return-2'
                                                                         ),
                                                                     ]
                                                                 ),
                                                                 end_of_validity=XmlDateTime(2020, 10, 8, 13, 10, 0),
                                                                 travel_specification_summary_view=TravelSpecificationSummaryView(
                                                                     destination=TravelSpecificationSummaryEndpointStructure(
-                                                                        stop_place_ref_or_site_ref=ParkingRef(
+                                                                        parking_ref_or_site_ref_or_stop_place_ref=ParkingRef(
                                                                             value='',
                                                                             version='any',
                                                                             ref='bike_station_beta'
@@ -4922,22 +5203,18 @@ obj = PublicationDelivery(
                                                                         value='',
                                                                         version='any',
                                                                         ref='notATot'
-                                                                    ),
-                                                                    choice=VehicleSharingServiceRef(
-                                                                        value='',
-                                                                        version='any',
-                                                                        ref='metrobike'
                                                                     )
                                                                 ),
                                                                 specific_parameter_assignments=SpecificParameterAssignmentsRelStructure(
                                                                     specific_parameter_assignment=[
                                                                         SpecificParameterAssignment(
-                                                                            id='mbt:Anon001@trans069@purchase_single_session@return',
+                                                                            id='mbt:Anon001@trans069@purchase_single_session@return-1',
                                                                             version='any',
                                                                             name=MultilingualString(
-                                                                                value='One off cycle hire - return'
+                                                                                content=[
+                                                                                    'One off cycle hire - return',
+                                                                                ]
                                                                             ),
-                                                                            order=1,
                                                                             validable_element_ref=ValidableElementRef(
                                                                                 value='',
                                                                                 version='any',
@@ -4992,7 +5269,7 @@ obj = PublicationDelivery(
                                                                                         ref='bike_station_beta_B1@04'
                                                                                     ),
                                                                                 ],
-                                                                                transport_type_ref_or_vehicle_type_ref=[
+                                                                                transport_type_ref_or_vehicle_type_ref_or_train_ref=[
                                                                                     SimpleVehicleTypeRef(
                                                                                         value='',
                                                                                         version='any',
@@ -5019,8 +5296,13 @@ obj = PublicationDelivery(
                                                                                         version='any',
                                                                                         ref='metrobike'
                                                                                     ),
+                                                                                    VehicleSharingServiceRef(
+                                                                                        value='',
+                                                                                        version='any',
+                                                                                        ref='metrobike'
+                                                                                    ),
                                                                                 ],
-                                                                                vehicle_ref=[
+                                                                                rolling_stock_item_ref_or_vehicle_ref=[
                                                                                     VehicleRef(
                                                                                         value='',
                                                                                         version='any',
@@ -5074,7 +5356,9 @@ obj = PublicationDelivery(
                                         created=XmlDateTime(2020, 2, 28, 13, 0, 0),
                                         version='any',
                                         name=MultilingualString(
-                                            value='Membership'
+                                            content=[
+                                                'Membership',
+                                            ]
                                         ),
                                         customer_ref=CustomerRef(
                                             value='',
@@ -5089,15 +5373,14 @@ obj = PublicationDelivery(
                                         customer_purchase_package_elements=CustomerPurchasePackageElementsRelStructure(
                                             customer_purchase_package_element=[
                                                 CustomerPurchasePackageElement(
-                                                    id='mbt:Good@Cust444@001',
+                                                    id='mbt:Good@Cust444@001-1',
                                                     created=XmlDateTime(2020, 2, 28, 13, 0, 0),
                                                     version='any',
                                                     sales_offer_package_element_ref=SalesOfferPackageElementRef(
                                                         value='',
                                                         version='any',
                                                         ref='metrobike_online@membership-SOP@mobile_app'
-                                                    ),
-                                                    order=1
+                                                    )
                                                 ),
                                             ]
                                         ),
@@ -5129,7 +5412,9 @@ obj = PublicationDelivery(
                                         changed=XmlDateTime(2020, 10, 8, 18, 35, 0),
                                         version='any',
                                         name=MultilingualString(
-                                            value='Day Pass'
+                                            content=[
+                                                'Day Pass',
+                                            ]
                                         ),
                                         customer_ref=CustomerRef(
                                             value='',
@@ -5144,7 +5429,7 @@ obj = PublicationDelivery(
                                         customer_purchase_package_elements=CustomerPurchasePackageElementsRelStructure(
                                             customer_purchase_package_element=[
                                                 CustomerPurchasePackageElement(
-                                                    id='mbt:Good@Cust444@005',
+                                                    id='mbt:Good@Cust444@005-1',
                                                     created=XmlDateTime(2020, 10, 8, 11, 7, 0),
                                                     version='any',
                                                     sales_offer_package_element_ref=SalesOfferPackageElementRef(
@@ -5177,9 +5462,8 @@ obj = PublicationDelivery(
                                                     validity_parameter_assignments=CustomerPurchaseParameterAssignmentsRelStructure(
                                                         customer_purchase_parameter_assignment=[
                                                             CustomerPurchaseParameterAssignment(
-                                                                id='mbt:Good@Cust444@005',
+                                                                id='mbt:Good@Cust444@005-1',
                                                                 version='any',
-                                                                order=1,
                                                                 validity_parameters=ValidityParametersRelStructure(
                                                                     mode_of_operation_ref_or_alternative_mode_of_operation_ref_or_conventional_mode_of_operation_ref=[
                                                                         VehicleSharingRef(
@@ -5226,8 +5510,7 @@ obj = PublicationDelivery(
                                                                 )
                                                             ),
                                                         ]
-                                                    ),
-                                                    order=1
+                                                    )
                                                 ),
                                             ]
                                         ),
@@ -5276,7 +5559,7 @@ obj = PublicationDelivery(
                                                     vehicle_access_credentials_assignment_ref=VehicleAccessCredentialsAssignmentRef(
                                                         value='',
                                                         version='any',
-                                                        ref='mbt:Cust444@trans005@purchase_day_pase'
+                                                        ref='mbt:Cust444@trans005@purchase_day_pass'
                                                     )
                                                 ),
                                             ]
@@ -5304,7 +5587,9 @@ obj = PublicationDelivery(
                                         changed=XmlDateTime(2020, 12, 8, 14, 47, 0),
                                         version='any',
                                         name=MultilingualString(
-                                            value='Single session cycle use'
+                                            content=[
+                                                'Single session cycle use',
+                                            ]
                                         ),
                                         customer_ref=CustomerRef(
                                             value='',
@@ -5314,7 +5599,7 @@ obj = PublicationDelivery(
                                         customer_purchase_package_elements=CustomerPurchasePackageElementsRelStructure(
                                             customer_purchase_package_element=[
                                                 CustomerPurchasePackageElement(
-                                                    id='mbt:Anon001@027',
+                                                    id='mbt:Anon001@027-1',
                                                     created=XmlDateTime(2020, 12, 8, 12, 1, 0),
                                                     version='any',
                                                     sales_offer_package_element_ref=SalesOfferPackageElementRef(
@@ -5336,9 +5621,10 @@ obj = PublicationDelivery(
                                                                             created=XmlDateTime(2020, 12, 8, 12, 1, 0),
                                                                             version='any',
                                                                             name=MultilingualString(
-                                                                                value='Checkout from station alpha_a1_001'
+                                                                                content=[
+                                                                                    'Checkout from station alpha_a1_001',
+                                                                                ]
                                                                             ),
-                                                                            order=1,
                                                                             validity_parameters=ValidityParametersRelStructure(
                                                                                 choice_1=[
                                                                                     MonitoredVehicleSharingParkingBayRef(
@@ -5364,9 +5650,10 @@ obj = PublicationDelivery(
                                                                             created=XmlDateTime(2020, 12, 8, 14, 47, 0),
                                                                             version='any',
                                                                             name=MultilingualString(
-                                                                                value='Check back in to station beta_b1_004'
+                                                                                content=[
+                                                                                    'Check back in to station beta_b1_004',
+                                                                                ]
                                                                             ),
-                                                                            order=1,
                                                                             validity_parameters=ValidityParametersRelStructure(
                                                                                 choice_1=[
                                                                                     MonitoredVehicleSharingParkingBayRef(
@@ -5385,9 +5672,8 @@ obj = PublicationDelivery(
                                                     validity_parameter_assignments=CustomerPurchaseParameterAssignmentsRelStructure(
                                                         customer_purchase_parameter_assignment=[
                                                             CustomerPurchaseParameterAssignment(
-                                                                id='mbt:Anon001@027',
+                                                                id='mbt:Anon001@027-1',
                                                                 version='any',
-                                                                order=1,
                                                                 validity_parameters=ValidityParametersRelStructure(
                                                                     mode_of_operation_ref_or_alternative_mode_of_operation_ref_or_conventional_mode_of_operation_ref=[
                                                                         VehicleSharingRef(
@@ -5434,8 +5720,7 @@ obj = PublicationDelivery(
                                                                 )
                                                             ),
                                                         ]
-                                                    ),
-                                                    order=1
+                                                    )
                                                 ),
                                             ]
                                         ),
@@ -5460,7 +5745,9 @@ obj = PublicationDelivery(
                                                     created=XmlDateTime(2020, 12, 8, 12, 1, 0),
                                                     version='any',
                                                     name=MultilingualString(
-                                                        value='Intial prepayment'
+                                                        content=[
+                                                            'Intial prepayment',
+                                                        ]
                                                     ),
                                                     amount=Decimal('2.10'),
                                                     customer_purchase_package_ref_or_customer_purchase_package_element_ref=CustomerPurchasePackageRef(
@@ -5474,7 +5761,9 @@ obj = PublicationDelivery(
                                                     created=XmlDateTime(2020, 12, 8, 14, 47, 0),
                                                     version='any',
                                                     name=MultilingualString(
-                                                        value='Additional charge 3 + 4'
+                                                        content=[
+                                                            'Additional charge 3 + 4',
+                                                        ]
                                                     ),
                                                     amount=Decimal('7.00'),
                                                     customer_purchase_package_ref_or_customer_purchase_package_element_ref=CustomerPurchasePackageRef(

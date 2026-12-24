@@ -18,26 +18,28 @@ class DayTypesInFrameRelStructure(ContainmentAggregationStructure):
     class Meta:
         name = "dayTypesInFrame_RelStructure"
 
-    day_type: Sequence[FareDayType | OrganisationDayType | DayType] = field(
-        default_factory=list,
-        metadata={
-            "type": "Elements",
-            "choices": (
-                {
-                    "name": "FareDayType",
-                    "type": FareDayType,
-                    "namespace": "http://www.netex.org.uk/netex",
-                },
-                {
-                    "name": "OrganisationDayType",
-                    "type": OrganisationDayType,
-                    "namespace": "http://www.netex.org.uk/netex",
-                },
-                {
-                    "name": "DayType",
-                    "type": DayType,
-                    "namespace": "http://www.netex.org.uk/netex",
-                },
-            ),
-        },
+    day_type_dummy: Sequence[FareDayType | OrganisationDayType | DayType] = (
+        field(
+            default_factory=list,
+            metadata={
+                "type": "Elements",
+                "choices": (
+                    {
+                        "name": "FareDayType",
+                        "type": FareDayType,
+                        "namespace": "http://www.netex.org.uk/netex",
+                    },
+                    {
+                        "name": "OrganisationDayType",
+                        "type": OrganisationDayType,
+                        "namespace": "http://www.netex.org.uk/netex",
+                    },
+                    {
+                        "name": "DayType",
+                        "type": DayType,
+                        "namespace": "http://www.netex.org.uk/netex",
+                    },
+                ),
+            },
+        )
     )

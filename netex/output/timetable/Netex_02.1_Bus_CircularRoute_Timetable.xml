@@ -561,27 +561,27 @@
                 </VehicleJourneyRunTime>
               </runTimes>
               <passingTimes>
-                <TimetabledPassingTime id="mybus:tpt_42c@A+E@01@Alpha1" version="any">
+                <TimetabledPassingTime id="mybus:tpt_42c@A+E@01@01-Alpha1" version="any">
                   <StopPointInJourneyPatternRef version="any" ref="hde:spijp_42c@A+E@01"/>
                   <DepartureTime>14:30:00Z</DepartureTime>
                 </TimetabledPassingTime>
-                <TimetabledPassingTime id="mybus:tpt_42c@A+E@01@Bravo1" version="any">
+                <TimetabledPassingTime id="mybus:tpt_42c@A+E@01@02-Bravo1" version="any">
                   <StopPointInJourneyPatternRef version="any" ref="hde:spijp_42c@A+E@02"/>
                   <DepartureTime>14:40:00Z</DepartureTime>
                 </TimetabledPassingTime>
-                <TimetabledPassingTime id="mybus:tpt_42c@A+E@01@Charley1" version="any">
+                <TimetabledPassingTime id="mybus:tpt_42c@A+E@01@03-Charley1" version="any">
                   <StopPointInJourneyPatternRef version="any" ref="hde:spijp_42c@A+E@03"/>
                   <DepartureTime>15:00:00Z</DepartureTime>
                 </TimetabledPassingTime>
-                <TimetabledPassingTime id="mybus:tpt_42c@A+E@01@Delta1" version="any">
+                <TimetabledPassingTime id="mybus:tpt_42c@A+E@01@04-Delta1" version="any">
                   <StopPointInJourneyPatternRef version="any" ref="hde:spijp_42c@A+E@04"/>
                   <DepartureTime>15:15:00Z</DepartureTime>
                 </TimetabledPassingTime>
-                <TimetabledPassingTime id="mybus:tpt_42c@A+E@01@Echo1" version="any">
+                <TimetabledPassingTime id="mybus:tpt_42c@A+E@01@05-Echo1" version="any">
                   <StopPointInJourneyPatternRef version="any" ref="hde:spijp_42c@A+E@05"/>
                   <DepartureTime>15:30:00Z</DepartureTime>
                 </TimetabledPassingTime>
-                <TimetabledPassingTime id="mybus:tpt_42c@A+E@01@Alpha2" version="any">
+                <TimetabledPassingTime id="mybus:tpt_42c@A+E@01@06-Alpha2" version="any">
                   <StopPointInJourneyPatternRef version="any" ref="hde:spijp_42c@A+E@06"/>
                   <ArrivalTime>15:45:00Z</ArrivalTime>
                 </TimetabledPassingTime>
@@ -589,6 +589,7 @@
               <calls>
                 <Call id="hde:sj_42c@A+E@01@Alpha1" version="any" order="1">
                   <VisitNumber>1</VisitNumber>
+                  <ScheduledStopPointRef version="any" ref="mybus:Alpha"/>
                   <Arrival>
                     <ForAlighting>false</ForAlighting>
                   </Arrival>
@@ -687,27 +688,27 @@
                 </VehicleJourneyRunTime>
               </runTimes>
               <passingTimes>
-                <TimetabledPassingTime id="mybus:tpt_42c@A+E@02@Alpha1" version="any">
+                <TimetabledPassingTime id="mybus:tpt_42c@A+E@02@01-Alpha1" version="any">
                   <StopPointInJourneyPatternRef version="any" ref="hde:spijp_42c@A+E@01"/>
                   <DepartureTime>15:45:00Z</DepartureTime>
                 </TimetabledPassingTime>
-                <TimetabledPassingTime id="mybus:tpt_42c@A+E@02@Bravo1" version="any">
+                <TimetabledPassingTime id="mybus:tpt_42c@A+E@02@02-Bravo1" version="any">
                   <StopPointInJourneyPatternRef version="any" ref="hde:spijp_42c@A+E@02"/>
                   <DepartureTime>16:00:00Z</DepartureTime>
                 </TimetabledPassingTime>
-                <TimetabledPassingTime id="mybus:tpt_42c@A+E@02@Charley1" version="any">
+                <TimetabledPassingTime id="mybus:tpt_42c@A+E@02@03-Charley1" version="any">
                   <StopPointInJourneyPatternRef version="any" ref="hde:spijp_42c@A+E@03"/>
                   <DepartureTime>16:15:00Z</DepartureTime>
                 </TimetabledPassingTime>
-                <TimetabledPassingTime id="mybus:tpt_42c@A+E@02@Delta1" version="any">
+                <TimetabledPassingTime id="mybus:tpt_42c@A+E@02@04-Delta1" version="any">
                   <StopPointInJourneyPatternRef version="any" ref="hde:spijp_42c@A+E@04"/>
                   <DepartureTime>16:30:00Z</DepartureTime>
                 </TimetabledPassingTime>
-                <TimetabledPassingTime id="mybus:tpt_42c@A+E@02@Echo1" version="any">
+                <TimetabledPassingTime id="mybus:tpt_42c@A+E@02@05-Echo1" version="any">
                   <StopPointInJourneyPatternRef version="any" ref="hde:spijp_42c@A+E@05"/>
                   <DepartureTime>16:45:00Z</DepartureTime>
                 </TimetabledPassingTime>
-                <TimetabledPassingTime id="mybus:tpt_42c@A+E@02@Alpha2" version="any">
+                <TimetabledPassingTime id="mybus:tpt_42c@A+E@02@06-Alpha2" version="any">
                   <StopPointInJourneyPatternRef version="any" ref="hde:spijp_42c@A+E@06"/>
                   <ArrivalTime>17:00:00Z</ArrivalTime>
                 </TimetabledPassingTime>
@@ -812,27 +813,27 @@
                 </VehicleJourneyRunTime>
               </runTimes>
               <passingTimes>
-                <TimetabledPassingTime id="mybus:tpt_42a@E+A@03@Echo1" version="any">
+                <TimetabledPassingTime id="hde:sj_42a@E+A@03@01-Echo1" version="any">
                   <StopPointInJourneyPatternRef version="any" ref="hde:spijp_42a@E+A@01"/>
                   <DepartureTime>14:30:00Z</DepartureTime>
                 </TimetabledPassingTime>
-                <TimetabledPassingTime id="mybus:tpt_42a@E+A@03@Delta1" version="any">
+                <TimetabledPassingTime id="hde:sj_42a@E+A@03@02-Delta1" version="any">
                   <StopPointInJourneyPatternRef version="any" ref="hde:spijp_42a@E+A@02"/>
                   <DepartureTime>14:45:00Z</DepartureTime>
                 </TimetabledPassingTime>
-                <TimetabledPassingTime id="mybus:tpt_42a@E+A@03@Charley1" version="any">
+                <TimetabledPassingTime id="hde:sj_42a@E+A@03@03-Charley1" version="any">
                   <StopPointInJourneyPatternRef version="any" ref="hde:spijp_42a@E+A@03"/>
                   <DepartureTime>15:00:00Z</DepartureTime>
                 </TimetabledPassingTime>
-                <TimetabledPassingTime id="mybus:tpt_42a@E+A@03@Bravo1" version="any">
+                <TimetabledPassingTime id="hde:sj_42a@E+A@03@04-Bravo1" version="any">
                   <StopPointInJourneyPatternRef version="any" ref="hde:spijp_42a@E+A@04"/>
                   <DepartureTime>15:15:00Z</DepartureTime>
                 </TimetabledPassingTime>
-                <TimetabledPassingTime id="mybus:tpt_42a@E+A@03@Alpha2" version="any">
+                <TimetabledPassingTime id="hde:sj_42a@E+A@03@05-Alpha2" version="any">
                   <StopPointInJourneyPatternRef version="any" ref="hde:spijp_42a@E+A@05"/>
                   <DepartureTime>15:30:00Z</DepartureTime>
                 </TimetabledPassingTime>
-                <TimetabledPassingTime id="mybus:tpt_42a@E+A@03@Echo1" version="any">
+                <TimetabledPassingTime id="hde:sj_42a@E+A@03@06-Echo1" version="any">
                   <StopPointInJourneyPatternRef version="any" ref="hde:spijp_42a@E+A@06"/>
                   <ArrivalTime>15:45:00Z</ArrivalTime>
                 </TimetabledPassingTime>
@@ -938,27 +939,27 @@
                 </VehicleJourneyRunTime>
               </runTimes>
               <passingTimes>
-                <TimetabledPassingTime id="mybus:tpt_42a@E+A@04_Echo1" version="any">
+                <TimetabledPassingTime id="hde:sj_42a@E+A@04_01-Echo1" version="any">
                   <StopPointInJourneyPatternRef version="any" ref="hde:spijp_42a@E+A@01"/>
                   <DepartureTime>15:45:00Z</DepartureTime>
                 </TimetabledPassingTime>
-                <TimetabledPassingTime id="mybus:tpt_42a@E+A@04_Delta1" version="any">
+                <TimetabledPassingTime id="hde:sj_42a@E+A@04_02=Delta1" version="any">
                   <StopPointInJourneyPatternRef version="any" ref="hde:spijp_42a@E+A@02"/>
                   <DepartureTime>16:00:00Z</DepartureTime>
                 </TimetabledPassingTime>
-                <TimetabledPassingTime id="mybus:tpt_42a@E+A@04_Charley1" version="any">
+                <TimetabledPassingTime id="hde:sj_42a@E+A@04_03-Charley1" version="any">
                   <StopPointInJourneyPatternRef version="any" ref="hde:spijp_42a@E+A@03"/>
                   <DepartureTime>16:15:00Z</DepartureTime>
                 </TimetabledPassingTime>
-                <TimetabledPassingTime id="mybus:tpt_42a@E+A@04_Bravo1" version="any">
+                <TimetabledPassingTime id="hde:sj_42a@E+A@04_04-Bravo1" version="any">
                   <StopPointInJourneyPatternRef version="any" ref="hde:spijp_42a@E+A@04"/>
                   <DepartureTime>16:30:00Z</DepartureTime>
                 </TimetabledPassingTime>
-                <TimetabledPassingTime id="mybus:tpt_42a@E+A@04_Alpha2" version="any">
+                <TimetabledPassingTime id="hde:sj_42a@E+A@04_05-Alpha2" version="any">
                   <StopPointInJourneyPatternRef version="any" ref="hde:spijp_42a@E+A@05"/>
                   <DepartureTime>16:45:00Z</DepartureTime>
                 </TimetabledPassingTime>
-                <TimetabledPassingTime id="mybus:tpt_42a@E+A@04_Echo1" version="any">
+                <TimetabledPassingTime id="hde:sj_42a@E+A@04_06-Echo1" version="any">
                   <StopPointInJourneyPatternRef version="any" ref="hde:spijp_42a@E+A@06"/>
                   <ArrivalTime>17:00:00Z</ArrivalTime>
                 </TimetabledPassingTime>

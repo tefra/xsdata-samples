@@ -31,3 +31,8 @@ class FareStructureElementPrice(
             "type": "Ignore",
         },
     )
+    id: str = field(
+        metadata={
+            "type": "Attribute",
+        }
+    )

@@ -7,6 +7,7 @@ from .dated_vehicle_journey_ref import DatedVehicleJourneyRef
 from .dead_run_ref import DeadRunRef
 from .entity_in_version_structure import VersionedChildStructure
 from .fare_point_in_pattern_ref import FarePointInPatternRef
+from .normal_dated_vehicle_journey_ref import NormalDatedVehicleJourneyRef
 from .point_in_journey_pattern_ref import PointInJourneyPatternRef
 from .point_in_single_journey_path_ref import PointInSingleJourneyPathRef
 from .service_journey_ref import ServiceJourneyRef
@@ -27,6 +28,7 @@ class PassingTimeVersionedChildStructure(VersionedChildStructure):
 
     choice: (
         SingleJourneyRef
+        | NormalDatedVehicleJourneyRef
         | DatedVehicleJourneyRef
         | DatedSpecialServiceRef
         | SpecialServiceRef
@@ -43,6 +45,11 @@ class PassingTimeVersionedChildStructure(VersionedChildStructure):
                 {
                     "name": "SingleJourneyRef",
                     "type": SingleJourneyRef,
+                    "namespace": "http://www.netex.org.uk/netex",
+                },
+                {
+                    "name": "NormalDatedVehicleJourneyRef",
+                    "type": NormalDatedVehicleJourneyRef,
                     "namespace": "http://www.netex.org.uk/netex",
                 },
                 {

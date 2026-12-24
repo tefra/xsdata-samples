@@ -5,8 +5,13 @@ from dataclasses import dataclass, field
 from .compound_train_ref import CompoundTrainRef
 from .entity_in_version_structure import VersionedChildStructure
 from .multilingual_string import MultilingualString
+from .powered_train import PoweredTrain
+from .powered_train_ref import PoweredTrainRef
 from .train import Train
+from .train_element_type_dummy import TrainElementTypeDummy
 from .train_ref import TrainRef
+from .unpowered_train import UnpoweredTrain
+from .unpowered_train_ref import UnpoweredTrainRef
 from .vehicle_orientation_enumeration import VehicleOrientationEnumeration
 
 __NAMESPACE__ = "http://www.netex.org.uk/netex"
@@ -33,19 +38,53 @@ class TrainInCompoundTrainVersionedChildStructure(VersionedChildStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    train_ref_or_train: TrainRef | Train | None = field(
+    choice: (
+        UnpoweredTrainRef
+        | PoweredTrainRef
+        | TrainRef
+        | UnpoweredTrain
+        | PoweredTrain
+        | Train
+        | TrainElementTypeDummy
+        | None
+    ) = field(
         default=None,
         metadata={
             "type": "Elements",
             "choices": (
+                {
+                    "name": "UnpoweredTrainRef",
+                    "type": UnpoweredTrainRef,
+                    "namespace": "http://www.netex.org.uk/netex",
+                },
+                {
+                    "name": "PoweredTrainRef",
+                    "type": PoweredTrainRef,
+                    "namespace": "http://www.netex.org.uk/netex",
+                },
                 {
                     "name": "TrainRef",
                     "type": TrainRef,
                     "namespace": "http://www.netex.org.uk/netex",
                 },
                 {
+                    "name": "UnpoweredTrain",
+                    "type": UnpoweredTrain,
+                    "namespace": "http://www.netex.org.uk/netex",
+                },
+                {
+                    "name": "PoweredTrain",
+                    "type": PoweredTrain,
+                    "namespace": "http://www.netex.org.uk/netex",
+                },
+                {
                     "name": "Train",
                     "type": Train,
+                    "namespace": "http://www.netex.org.uk/netex",
+                },
+                {
+                    "name": "TrainElementType_Dummy",
+                    "type": TrainElementTypeDummy,
                     "namespace": "http://www.netex.org.uk/netex",
                 },
             ),

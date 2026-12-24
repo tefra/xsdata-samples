@@ -29,3 +29,8 @@ class EstimatedPassingTime(EstimatedPassingTimeVersionedChildStructure):
             "type": "Ignore",
         },
     )
+    id: str = field(
+        metadata={
+            "type": "Attribute",
+        }
+    )

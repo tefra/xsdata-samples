@@ -2,8 +2,8 @@ from __future__ import annotations
 
 from dataclasses import dataclass, field
 
-from .all_vehicle_modes_of_transport_enumeration import (
-    AllVehicleModesOfTransportEnumeration,
+from .all_public_transport_modes_enumeration import (
+    AllPublicTransportModesEnumeration,
 )
 from .control_centre_ref import ControlCentreRef
 from .department_ref import DepartmentRef
@@ -80,7 +80,7 @@ class OperationalContextVersionStructure(DataManagedObjectStructure):
             ),
         },
     )
-    vehicle_mode: AllVehicleModesOfTransportEnumeration | None = field(
+    vehicle_mode: AllPublicTransportModesEnumeration | None = field(
         default=None,
         metadata={
             "name": "VehicleMode",

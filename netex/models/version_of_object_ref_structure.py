@@ -5,6 +5,7 @@ from dataclasses import dataclass, field
 from xsdata.models.datatype import XmlDateTime
 
 from .modification_enumeration import ModificationEnumeration
+from .name_of_class import NameOfClass
 
 __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
@@ -12,7 +13,7 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 @dataclass(kw_only=True)
 class VersionOfObjectRefStructure:
     value: str = field()
-    name_of_ref_class: str | None = field(
+    name_of_ref_class: NameOfClass | None = field(
         default=None,
         metadata={
             "name": "nameOfRefClass",
@@ -52,6 +53,12 @@ class VersionOfObjectRefStructure:
         default=None,
         metadata={
             "name": "versionRef",
+            "type": "Attribute",
+        },
+    )
+    uri: str | None = field(
+        default=None,
+        metadata={
             "type": "Attribute",
         },
     )

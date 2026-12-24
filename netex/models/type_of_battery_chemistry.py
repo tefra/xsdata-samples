@@ -14,11 +14,8 @@ class TypeOfBatteryChemistry(TypeOfBatteryChemistryValueStructure):
     class Meta:
         namespace = "http://www.netex.org.uk/netex"
 
-    name_of_classified_entity_class: str = field(
-        init=False,
-        default="BatteryChemistry",
+    id: str = field(
         metadata={
-            "name": "nameOfClassifiedEntityClass",
             "type": "Attribute",
-        },
+        }
     )

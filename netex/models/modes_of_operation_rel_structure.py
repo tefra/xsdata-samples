@@ -20,7 +20,7 @@ class ModesOfOperationRelStructure(ContainmentAggregationStructure):
     class Meta:
         name = "modesOfOperationRelStructure"
 
-    mode_of_operation_or_alternative_mode_of_operation_or_conventional_mode_of_operation: Sequence[
+    mode_of_operation_dummy_or_alternative_mode_of_operation_dummy_or_conventional_mode_of_operation_dummy: Sequence[
         PersonalModeOfOperation
         | AlternativeModeOfOperation
         | VehiclePooling

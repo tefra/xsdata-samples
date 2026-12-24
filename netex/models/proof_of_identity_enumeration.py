@@ -16,6 +16,7 @@ class ProofOfIdentityEnumeration(StrEnum):
     MEDICAL_DOCUMENT = "medicalDocument"
     STUDENT_CARD = "studentCard"
     LETTER_WITH_ADDRESS = "letterWIthAddress"
+    LETTER_WITH_ADDRESS_1 = "letterWithAddress"
     MOBILE_DEVICE = "mobileDevice"
     EMAIL_ACCOUNT = "emailAccount"
     MEASUREMENT = "measurement"

@@ -2,7 +2,7 @@ from __future__ import annotations
 
 from dataclasses import dataclass, field
 
-from .assignment_version_structure_1 import AssignmentVersionStructure1
+from .assignment_version_structure import AssignmentVersionStructure
 from .fare_scheduled_stop_point_ref import FareScheduledStopPointRef
 from .private_code import PrivateCode
 from .scheduled_stop_point import ScheduledStopPoint
@@ -12,7 +12,7 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 
 @dataclass(kw_only=True)
-class StopAssignmentVersionStructure(AssignmentVersionStructure1):
+class StopAssignmentVersionStructure(AssignmentVersionStructure):
     class Meta:
         name = "StopAssignment_VersionStructure"
 
@@ -68,5 +68,41 @@ class StopAssignmentVersionStructure(AssignmentVersionStructure1):
                     "namespace": "http://www.netex.org.uk/netex",
                 },
             ),
+        },
+    )
+    arrives_forwards: bool | None = field(
+        default=None,
+        metadata={
+            "name": "ArrivesForwards",
+            "type": "Element",
+            "namespace": "http://www.netex.org.uk/netex",
+            "empty_value": "true",
+        },
+    )
+    departs_forwards: bool | None = field(
+        default=None,
+        metadata={
+            "name": "DepartsForwards",
+            "type": "Element",
+            "namespace": "http://www.netex.org.uk/netex",
+            "empty_value": "true",
+        },
+    )
+    arrives_from_left: bool | None = field(
+        default=None,
+        metadata={
+            "name": "ArrivesFromLeft",
+            "type": "Element",
+            "namespace": "http://www.netex.org.uk/netex",
+            "empty_value": "true",
+        },
+    )
+    departs_to_right: bool | None = field(
+        default=None,
+        metadata={
+            "name": "DepartsToRight",
+            "type": "Element",
+            "namespace": "http://www.netex.org.uk/netex",
+            "empty_value": "true",
         },
     )

@@ -17,4 +17,5 @@ class PurchaseMomentEnumeration(StrEnum):
     ON_CHECK_IN = "onCheckIn"
     ON_CHECK_OUT = "onCheckOut"
     SUBSCRIPTION_ONLY = "subscriptionOnly"
+    NO_TICKET_REQUIRED = "noTicketRequired"
     OTHER = "other"

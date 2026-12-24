@@ -12,9 +12,11 @@ from .entity_in_version_structure import DataManagedObjectStructure
 from .journey_refs_rel_structure import JourneyRefsRelStructure
 from .multilingual_string import MultilingualString
 from .point_ref_structure import PointRefStructure
+from .powered_train_ref import PoweredTrainRef
 from .private_code import PrivateCode
 from .relief_opportunities_rel_structure import ReliefOpportunitiesRelStructure
 from .train_ref import TrainRef
+from .unpowered_train_ref import UnpoweredTrainRef
 from .vehicle_service_part_ref import VehicleServicePartRef
 from .vehicle_type_ref import VehicleTypeRef
 
@@ -114,30 +116,45 @@ class BlockVersionStructure(DataManagedObjectStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    vehicle_type_ref: CompoundTrainRef | TrainRef | VehicleTypeRef | None = (
-        field(
-            default=None,
-            metadata={
-                "type": "Elements",
-                "choices": (
-                    {
-                        "name": "CompoundTrainRef",
-                        "type": CompoundTrainRef,
-                        "namespace": "http://www.netex.org.uk/netex",
-                    },
-                    {
-                        "name": "TrainRef",
-                        "type": TrainRef,
-                        "namespace": "http://www.netex.org.uk/netex",
-                    },
-                    {
-                        "name": "VehicleTypeRef",
-                        "type": VehicleTypeRef,
-                        "namespace": "http://www.netex.org.uk/netex",
-                    },
-                ),
-            },
-        )
+    vehicle_type_ref_or_train_ref: (
+        CompoundTrainRef
+        | UnpoweredTrainRef
+        | PoweredTrainRef
+        | TrainRef
+        | VehicleTypeRef
+        | None
+    ) = field(
+        default=None,
+        metadata={
+            "type": "Elements",
+            "choices": (
+                {
+                    "name": "CompoundTrainRef",
+                    "type": CompoundTrainRef,
+                    "namespace": "http://www.netex.org.uk/netex",
+                },
+                {
+                    "name": "UnpoweredTrainRef",
+                    "type": UnpoweredTrainRef,
+                    "namespace": "http://www.netex.org.uk/netex",
+                },
+                {
+                    "name": "PoweredTrainRef",
+                    "type": PoweredTrainRef,
+                    "namespace": "http://www.netex.org.uk/netex",
+                },
+                {
+                    "name": "TrainRef",
+                    "type": TrainRef,
+                    "namespace": "http://www.netex.org.uk/netex",
+                },
+                {
+                    "name": "VehicleTypeRef",
+                    "type": VehicleTypeRef,
+                    "namespace": "http://www.netex.org.uk/netex",
+                },
+            ),
+        },
     )
     start_point_ref: PointRefStructure | None = field(
         default=None,

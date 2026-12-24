@@ -4,7 +4,7 @@ from netex.models.access_rights_in_product_rel_structure import AccessRightsInPr
 from netex.models.account_status_type_enumeration import AccountStatusTypeEnumeration
 from netex.models.activation_means_enumeration import ActivationMeansEnumeration
 from netex.models.all_modes_enumeration import AllModesEnumeration
-from netex.models.all_vehicle_modes_of_transport_enumeration import AllVehicleModesOfTransportEnumeration
+from netex.models.all_public_transport_modes_enumeration import AllPublicTransportModesEnumeration
 from netex.models.branding import Branding
 from netex.models.branding_ref import BrandingRef
 from netex.models.car_model_profile import CarModelProfile
@@ -33,7 +33,6 @@ from netex.models.customer_accounts_rel_structure import CustomerAccountsRelStru
 from netex.models.customer_payment_means import CustomerPaymentMeans
 from netex.models.customer_payment_means_ref import CustomerPaymentMeansRef
 from netex.models.customer_payment_means_rel_structure import CustomerPaymentMeansRelStructure
-from netex.models.customer_purchase_package import CustomerPurchasePackage
 from netex.models.customer_purchase_package_element import CustomerPurchasePackageElement
 from netex.models.customer_purchase_package_element_access import CustomerPurchasePackageElementAccess
 from netex.models.customer_purchase_package_element_accesses_rel_structure import CustomerPurchasePackageElementAccessesRelStructure
@@ -43,7 +42,6 @@ from netex.models.customer_purchase_package_prices_rel_structure import Customer
 from netex.models.customer_purchase_package_ref import CustomerPurchasePackageRef
 from netex.models.customer_purchase_package_refs_rel_structure import CustomerPurchasePackageRefsRelStructure
 from netex.models.customer_purchase_packages_in_frame_rel_structure import CustomerPurchasePackagesInFrameRelStructure
-from netex.models.customer_purchase_packages_rel_structure import CustomerPurchasePackagesRelStructure
 from netex.models.customer_purchase_parameter_assignment import CustomerPurchaseParameterAssignment
 from netex.models.customer_purchase_parameter_assignments_rel_structure import CustomerPurchaseParameterAssignmentsRelStructure
 from netex.models.customer_ref import CustomerRef
@@ -75,7 +73,10 @@ from netex.models.entity_in_version_structure import DayTypesRelStructure
 from netex.models.entity_in_version_structure import ValidBetween
 from netex.models.equipments_rel_structure import EquipmentsRelStructure
 from netex.models.fare_contract import FareContract
+from netex.models.fare_contract_entries_rel_structure import CustomerPurchasePackage
+from netex.models.fare_contract_entries_rel_structure import CustomerPurchasePackagesRelStructure
 from netex.models.fare_contract_entries_rel_structure import FareContractEntriesRelStructure
+from netex.models.fare_contract_entries_rel_structure import SalesTransaction
 from netex.models.fare_contracts_rel_structure import FareContractsRelStructure
 from netex.models.fare_frame import FareFrame
 from netex.models.fare_frame_ref import FareFrameRef
@@ -128,6 +129,7 @@ from netex.models.modes_of_operation_rel_structure import ModesOfOperationRelStr
 from netex.models.monitored_vehicle_sharing_parking_bay import MonitoredVehicleSharingParkingBay
 from netex.models.monitored_vehicle_sharing_parking_bay_ref import MonitoredVehicleSharingParkingBayRef
 from netex.models.multilingual_string import MultilingualString
+from netex.models.name_of_class import NameOfClass
 from netex.models.network_filter_by_value_structure import NetworkFilterByValueStructure
 from netex.models.network_frame_topic_structure import NetworkFrameTopicStructure
 from netex.models.object_filter_by_value_structure import ObjectFilterByValueStructure
@@ -179,6 +181,7 @@ from netex.models.private_code_structure import PrivateCodeStructure
 from netex.models.properties_of_day_rel_structure import PropertiesOfDayRelStructure
 from netex.models.property_of_day import PropertyOfDay
 from netex.models.propulsion_type_enumeration import PropulsionTypeEnumeration
+from netex.models.public_code_structure import PublicCodeStructure
 from netex.models.publication_delivery import PublicationDelivery
 from netex.models.publication_request_structure import PublicationRequestStructure
 from netex.models.refunding import Refunding
@@ -205,7 +208,6 @@ from netex.models.sales_offer_package_price import SalesOfferPackagePrice
 from netex.models.sales_offer_package_price_ref import SalesOfferPackagePriceRef
 from netex.models.sales_offer_package_ref import SalesOfferPackageRef
 from netex.models.sales_offer_packages_in_frame_rel_structure import SalesOfferPackagesInFrameRelStructure
-from netex.models.sales_transaction import SalesTransaction
 from netex.models.sales_transaction_frame import SalesTransactionFrame
 from netex.models.sales_transaction_ref import SalesTransactionRef
 from netex.models.same_user_enumeration import SameUserEnumeration
@@ -251,7 +253,6 @@ from netex.models.transferability import Transferability
 from netex.models.transmission_enumeration import TransmissionEnumeration
 from netex.models.transport_organisation_version_structure import TransportOrganisationVersionStructure
 from netex.models.transport_type_refs_rel_structure import TransportTypeRefsRelStructure
-from netex.models.transport_type_version_structure import TransportTypeVersionStructure
 from netex.models.travel_document import TravelDocument
 from netex.models.travel_documents_rel_structure import TravelDocumentsRelStructure
 from netex.models.travel_specification_summary_view import TravelSpecificationSummaryView
@@ -267,7 +268,7 @@ from netex.models.type_of_travel_document_refs_rel_structure import TypeOfTravel
 from netex.models.types_of_proof_refs_rel_structure import TypesOfProofRefsRelStructure
 from netex.models.types_of_travel_document_in_frame_rel_structure import TypesOfTravelDocumentInFrameRelStructure
 from netex.models.types_of_value_in_frame_rel_structure import TypesOfValueInFrameRelStructure
-from netex.models.types_of_value_structure import TypesOfValueStructure
+from netex.models.types_of_value_rel_structure import TypesOfValueRelStructure
 from netex.models.usage_end_enumeration import UsageEndEnumeration
 from netex.models.usage_parameter_price import UsageParameterPrice
 from netex.models.usage_parameter_refs_rel_structure import UsageParameterRefsRelStructure
@@ -322,13 +323,15 @@ obj = PublicationDelivery(
             value='SYS002'
         ),
         description=MultilingualString(
-            value='Request for Carclub tariff'
+            content=[
+                'Request for Carclub tariff',
+            ]
         ),
         topics=PublicationRequestStructure.Topics(
             network_frame_topic=[
                 NetworkFrameTopicStructure(
                     choice=NetworkFrameTopicStructure.SelectionValidityConditions(
-                        validity_condition=[
+                        validity_condition_dummy=[
                             AvailabilityCondition(
                                 id='r1',
                                 version='any',
@@ -364,7 +367,9 @@ obj = PublicationDelivery(
     ),
     publication_refresh_interval=XmlDuration("P1M"),
     description=MultilingualString(
-        value='Example of Car Club   with prices'
+        content=[
+            'Example of Car Club   with prices',
+        ]
     ),
     data_objects=DataObjectsRelStructure(
         choice=[
@@ -380,10 +385,14 @@ obj = PublicationDelivery(
                 version='1.0',
                 responsibility_set_ref_attribute='mc:tariffs',
                 name=MultilingualString(
-                    value='Car Club  Example'
+                    content=[
+                        'Car Club  Example',
+                    ]
                 ),
                 description=MultilingualString(
-                    value='This is an example showing how one might encode   a Car Club scheme "My Car"  in NeTEx.  It includes some  prices.'
+                    content=[
+                        'This is an example showing how one might encode   a Car Club scheme "My Car"  in NeTEx.  It includes some  prices.',
+                    ]
                 ),
                 codespaces=CodespacesRelStructure(
                     codespace_ref_or_codespace=[
@@ -412,7 +421,9 @@ obj = PublicationDelivery(
                             version='1.0',
                             responsibility_set_ref_attribute='mc:network_data',
                             name=MultilingualString(
-                                value='Operator specific  common resources'
+                                content=[
+                                    'Operator specific  common resources',
+                                ]
                             ),
                             codespaces=CodespacesRelStructure(
                                 codespace_ref_or_codespace=[
@@ -420,7 +431,11 @@ obj = PublicationDelivery(
                                         id='mc_data',
                                         xmlns='mc',
                                         xmlns_url='http://www.mycar.com',
-                                        description='Mycar data'
+                                        description=MultilingualString(
+                                            content=[
+                                                'Mycar data',
+                                            ]
+                                        )
                                     ),
                                 ]
                             ),
@@ -439,7 +454,9 @@ obj = PublicationDelivery(
                                         id='mc:tariffs',
                                         version='any',
                                         name=MultilingualString(
-                                            value='Operator Tariffs'
+                                            content=[
+                                                'Operator Tariffs',
+                                            ]
                                         ),
                                         roles=ResponsibilityRoleAssignmentsRelStructure(
                                             responsibility_role_assignment=[
@@ -465,7 +482,9 @@ obj = PublicationDelivery(
                                         id='mc:network_data',
                                         version='any',
                                         name=MultilingualString(
-                                            value='Operator data'
+                                            content=[
+                                                'Operator data',
+                                            ]
                                         ),
                                         roles=ResponsibilityRoleAssignmentsRelStructure(
                                             responsibility_role_assignment=[
@@ -495,51 +514,70 @@ obj = PublicationDelivery(
                                         id='AllBranding',
                                         version='any',
                                         name=MultilingualString(
-                                            value='MyCar'
+                                            content=[
+                                                'MyCar',
+                                            ]
                                         ),
-                                        values=TypesOfValueStructure(
+                                        values=TypesOfValueRelStructure(
                                             type_of_value_or_type_of_entity=[
                                                 Branding(
                                                     id='myBrand',
                                                     version='any',
                                                     name=MultilingualString(
-                                                        value='My Car'
+                                                        content=[
+                                                            'My Car',
+                                                        ]
                                                     ),
                                                     url='https://www.mycar.com/static/images/colorways/myc/logo.png'
                                                 ),
                                             ]
                                         ),
-                                        class_of_values='Branding'
+                                        class_of_values=NameOfClass.BRANDING
                                     ),
                                 ]
                             ),
                             contacts=ContactsRelStructure(
-                                contact=Contact(
-                                    id='MCR',
-                                    version='any',
-                                    contact_details=ContactDetailsStructure(
-                                        email='info@mycar.com',
-                                        phone='+32 1293 449191'
+                                contact=[
+                                    Contact(
+                                        id='MCR',
+                                        version='any',
+                                        contact_details=ContactDetailsStructure(
+                                            email='info@mycar.com',
+                                            phone='+32 1293 449191'
+                                        ),
+                                        contact_type=ContactTypeEnumeration.INFORMATION
                                     ),
-                                    contact_type=ContactTypeEnumeration.INFORMATION
-                                )
+                                    Contact(
+                                        id='contact1',
+                                        version='any',
+                                        contact_details=ContactDetailsStructure(
+                                            phone='+41 1 800 80 80'
+                                        )
+                                    ),
+                                ]
                             ),
                             organisations=OrganisationsInFrameRelStructure(
-                                organisation_or_transport_organisation=[
+                                organisation_dummy_or_transport_organisation_dummy=[
                                     Operator(
                                         id='coc:MCR',
                                         version='any',
-                                        public_code=PrivateCodeStructure(
+                                        public_code=PublicCodeStructure(
                                             value='MBK'
                                         ),
                                         name=MultilingualString(
-                                            value='My Car'
+                                            content=[
+                                                'My Car',
+                                            ]
                                         ),
                                         short_name=MultilingualString(
-                                            value='My Car'
+                                            content=[
+                                                'My Car',
+                                            ]
                                         ),
                                         trading_name=MultilingualString(
-                                            value='My Car Gmbh'
+                                            content=[
+                                                'My Car Gmbh',
+                                            ]
                                         ),
                                         contact_details=ContactStructure(
                                             contact_ref=ContactRef(
@@ -556,7 +594,7 @@ obj = PublicationDelivery(
                                                 RelatedOrganisation(
                                                     id='coc:MCR',
                                                     version='any',
-                                                    organisation_ref_or_other_organisation_ref_or_transport_organisation_ref=OnlineServiceOperatorRef(
+                                                    organisation_ref_dummy_or_other_organisation_ref_or_transport_organisation_ref=OnlineServiceOperatorRef(
                                                         value='',
                                                         version='any',
                                                         ref='floggit'
@@ -567,10 +605,14 @@ obj = PublicationDelivery(
                                         ),
                                         address=TransportOrganisationVersionStructure.Address(
                                             street=MultilingualString(
-                                                value='Alpha1'
+                                                content=[
+                                                    'Alpha1',
+                                                ]
                                             ),
                                             town=MultilingualString(
-                                                value='Metropolis'
+                                                content=[
+                                                    'Metropolis',
+                                                ]
                                             ),
                                             post_code='RH10 9UA',
                                             postal_region='Metroland'
@@ -589,10 +631,14 @@ obj = PublicationDelivery(
                                         id='floggit',
                                         version='any',
                                         name=MultilingualString(
-                                            value='Online transport services'
+                                            content=[
+                                                'Online transport services',
+                                            ]
                                         ),
                                         trading_name=MultilingualString(
-                                            value='Web Floggers SA'
+                                            content=[
+                                                'Web Floggers SA',
+                                            ]
                                         ),
                                         contact_details=ContactStructure(
                                             email='barrowboy@floggit.com'
@@ -602,10 +648,14 @@ obj = PublicationDelivery(
                                         ],
                                         address=OnlineServiceOperatorVersionStructure.Address(
                                             street=MultilingualString(
-                                                value='Rue des Postes.'
+                                                content=[
+                                                    'Rue des Postes.',
+                                                ]
                                             ),
                                             town=MultilingualString(
-                                                value='Betaville'
+                                                content=[
+                                                    'Betaville',
+                                                ]
                                             ),
                                             postal_region='Metroland'
                                         )
@@ -613,15 +663,19 @@ obj = PublicationDelivery(
                                 ]
                             ),
                             modes_of_operation=ModesOfOperationRelStructure(
-                                mode_of_operation_or_alternative_mode_of_operation_or_conventional_mode_of_operation=[
+                                mode_of_operation_dummy_or_alternative_mode_of_operation_dummy_or_conventional_mode_of_operation_dummy=[
                                     VehicleSharing(
                                         id='car_club',
                                         version='any',
                                         name=MultilingualString(
-                                            value='Car Club'
+                                            content=[
+                                                'Car Club',
+                                            ]
                                         ),
                                         description=MultilingualString(
-                                            value='Cars available from fixed stations charge per period'
+                                            content=[
+                                                'Cars available from fixed stations charge per period',
+                                            ]
                                         ),
                                         submodes=SubmodesRelStructure(
                                             submode=[
@@ -640,20 +694,24 @@ obj = PublicationDelivery(
                                 ]
                             ),
                             vehicle_types=VehicleTypesInFrameRelStructure(
-                                choice=[
+                                transport_type_dummy_or_train_dummy=[
                                     SimpleVehicleType(
                                         id='small_car',
                                         version='any',
                                         name=MultilingualString(
-                                            value='Small car'
+                                            content=[
+                                                'Small car',
+                                            ]
                                         ),
                                         reversing_direction=False,
                                         self_propelled=True,
-                                        propulsion_type=PropulsionTypeEnumeration.ELECTRIC,
-                                        fuel_type_or_type_of_fuel=TransportTypeVersionStructure.FuelType(
-                                            value=FuelTypeEnumeration.BATTERY
-                                        ),
-                                        transport_mode=AllVehicleModesOfTransportEnumeration.SELF_DRIVE,
+                                        propulsion_types=[
+                                            PropulsionTypeEnumeration.ELECTRIC,
+                                        ],
+                                        fuel_types=[
+                                            FuelTypeEnumeration.BATTERY,
+                                        ],
+                                        transport_mode=AllPublicTransportModesEnumeration.SELF_DRIVE,
                                         passenger_capacity=PassengerCapacityStructure(
                                             id='car_club',
                                             version='any',
@@ -674,9 +732,11 @@ obj = PublicationDelivery(
                                         id='mini_whiz',
                                         version='any',
                                         name=MultilingualString(
-                                            value='Model A'
+                                            content=[
+                                                'Model A',
+                                            ]
                                         ),
-                                        transport_type_ref_or_vehicle_type_ref=SimpleVehicleTypeRef(
+                                        transport_type_ref_or_vehicle_type_ref_or_train_ref=SimpleVehicleTypeRef(
                                             value='',
                                             version='any',
                                             ref='small_car'
@@ -713,7 +773,9 @@ obj = PublicationDelivery(
                             version='1.0',
                             responsibility_set_ref_attribute='mc:network_data',
                             name=MultilingualString(
-                                value='Network data used by My Car 1'
+                                content=[
+                                    'Network data used by My Car 1',
+                                ]
                             ),
                             prerequisites=VersionFrameRefsRelStructure(
                                 version_frame_ref=[
@@ -745,20 +807,24 @@ obj = PublicationDelivery(
                                         ),
                                         descriptor=TopographicPlaceDescriptorVersionedChildStructure(
                                             name=MultilingualString(
-                                                value='Alphaville'
+                                                content=[
+                                                    'Alphaville',
+                                                ]
                                             )
                                         )
                                     ),
                                 ]
                             ),
                             parkings=ParkingsInFrameRelStructure(
-                                parking=[
+                                parking_dummy=[
                                     Parking(
                                         id='car_station_alpha',
                                         version='any',
                                         name=MultilingualString(
-                                            value='Car Station Alpha',
-                                            lang='en'
+                                            lang='en',
+                                            content=[
+                                                'Car Station Alpha',
+                                            ]
                                         ),
                                         info_links=InfoLinksRelStructure(
                                             info_link=[
@@ -786,10 +852,14 @@ obj = PublicationDelivery(
                                             ]
                                         ),
                                         cross_road=MultilingualString(
-                                            value='Main Street'
+                                            content=[
+                                                'Main Street',
+                                            ]
                                         ),
                                         landmark=MultilingualString(
-                                            value='Main Railway Station'
+                                            content=[
+                                                'Main Railway Station',
+                                            ]
                                         ),
                                         covered=CoveredEnumeration.OUTDOORS,
                                         gated=GatedEnumeration.OPEN_AREA,
@@ -809,7 +879,7 @@ obj = PublicationDelivery(
                                             ParkingVehicleEnumeration.CAR,
                                         ],
                                         vehicle_types=TransportTypeRefsRelStructure(
-                                            transport_type_ref_or_vehicle_type_ref=[
+                                            transport_type_ref_or_vehicle_type_ref_or_train_ref=[
                                                 SimpleVehicleTypeRef(
                                                     value='',
                                                     version='any',
@@ -835,18 +905,18 @@ obj = PublicationDelivery(
                                             ]
                                         ),
                                         parking_areas=ParkingAreasRelStructure(
-                                            parking_area_ref_or_parking_area=[
+                                            parking_area_ref_or_parking_area_dummy=[
                                                 VehicleSharingParkingArea(
                                                     id='car_station_alpha_A1',
                                                     version='any',
                                                     total_capacity=2,
                                                     bays=ParkingBaysRelStructure(
-                                                        parking_bay_ref_or_vehicle_sharing_parking_bay_ref_or_parking_bay=[
+                                                        parking_bay_ref_or_vehicle_sharing_parking_bay_ref_or_parking_bay_dummy=[
                                                             MonitoredVehicleSharingParkingBay(
                                                                 id='car_station_alpha_A1@01',
                                                                 version='any',
                                                                 parking_vehicle_type=ParkingVehicleEnumeration.CAR,
-                                                                transport_type_ref_or_vehicle_type_ref=SimpleVehicleTypeRef(
+                                                                transport_type_ref_or_vehicle_type_ref_or_train_ref=SimpleVehicleTypeRef(
                                                                     value='',
                                                                     version='any',
                                                                     ref='small_car'
@@ -857,7 +927,7 @@ obj = PublicationDelivery(
                                                                 id='car_station_alpha_A1@02',
                                                                 version='any',
                                                                 parking_vehicle_type=ParkingVehicleEnumeration.CAR,
-                                                                transport_type_ref_or_vehicle_type_ref=SimpleVehicleTypeRef(
+                                                                transport_type_ref_or_vehicle_type_ref_or_train_ref=SimpleVehicleTypeRef(
                                                                     value='',
                                                                     version='any',
                                                                     ref='small_car'
@@ -874,14 +944,20 @@ obj = PublicationDelivery(
                                         id='car_station_beta',
                                         version='any',
                                         name=MultilingualString(
-                                            value='Car Station Beta',
-                                            lang='en'
+                                            lang='en',
+                                            content=[
+                                                'Car Station Beta',
+                                            ]
                                         ),
                                         cross_road=MultilingualString(
-                                            value='Main Street'
+                                            content=[
+                                                'Main Street',
+                                            ]
                                         ),
                                         landmark=MultilingualString(
-                                            value='Town Hall'
+                                            content=[
+                                                'Town Hall',
+                                            ]
                                         ),
                                         covered=CoveredEnumeration.OUTDOORS,
                                         topographic_place_ref_or_topographic_place_view=TopographicPlaceRef(
@@ -899,7 +975,7 @@ obj = PublicationDelivery(
                                             ParkingVehicleEnumeration.CAR,
                                         ],
                                         vehicle_types=TransportTypeRefsRelStructure(
-                                            transport_type_ref_or_vehicle_type_ref=[
+                                            transport_type_ref_or_vehicle_type_ref_or_train_ref=[
                                                 SimpleVehicleTypeRef(
                                                     value='',
                                                     version='any',
@@ -925,18 +1001,18 @@ obj = PublicationDelivery(
                                             ]
                                         ),
                                         parking_areas=ParkingAreasRelStructure(
-                                            parking_area_ref_or_parking_area=[
+                                            parking_area_ref_or_parking_area_dummy=[
                                                 VehicleSharingParkingArea(
                                                     id='car_station_beta_B1',
                                                     version='any',
                                                     total_capacity=2,
                                                     bays=ParkingBaysRelStructure(
-                                                        parking_bay_ref_or_vehicle_sharing_parking_bay_ref_or_parking_bay=[
+                                                        parking_bay_ref_or_vehicle_sharing_parking_bay_ref_or_parking_bay_dummy=[
                                                             MonitoredVehicleSharingParkingBay(
                                                                 id='car_station_beta_B1@01',
                                                                 version='any',
                                                                 parking_vehicle_type=ParkingVehicleEnumeration.CAR,
-                                                                transport_type_ref_or_vehicle_type_ref=SimpleVehicleTypeRef(
+                                                                transport_type_ref_or_vehicle_type_ref_or_train_ref=SimpleVehicleTypeRef(
                                                                     value='',
                                                                     version='any',
                                                                     ref='small_car'
@@ -947,7 +1023,7 @@ obj = PublicationDelivery(
                                                                 id='car_station_beta_B1@02',
                                                                 version='any',
                                                                 parking_vehicle_type=ParkingVehicleEnumeration.CAR,
-                                                                transport_type_ref_or_vehicle_type_ref=SimpleVehicleTypeRef(
+                                                                transport_type_ref_or_vehicle_type_ref_or_train_ref=SimpleVehicleTypeRef(
                                                                     value='',
                                                                     version='any',
                                                                     ref='small_car'
@@ -963,13 +1039,15 @@ obj = PublicationDelivery(
                                 ]
                             ),
                             tariff_zones=TariffZonesInFrameRelStructure(
-                                tariff_zone=[
+                                tariff_zone_dummy=[
                                     TariffZone(
                                         id='AllMetropolis',
                                         version='any',
                                         name=MultilingualString(
-                                            value='All Metropolis',
-                                            lang='en'
+                                            lang='en',
+                                            content=[
+                                                'All Metropolis',
+                                            ]
                                         )
                                     ),
                                 ]
@@ -980,18 +1058,22 @@ obj = PublicationDelivery(
                             version='1.0',
                             responsibility_set_ref_attribute='mc:network_data',
                             name=MultilingualString(
-                                value='Day Type devinitions'
+                                content=[
+                                    'Day Type devinitions',
+                                ]
                             ),
                             service_calendar=ServiceCalendar(
                                 id='car_club_example',
                                 version='any',
                                 day_types=DayTypesRelStructure(
-                                    day_type_ref_or_day_type=[
+                                    day_type_ref_or_day_type_dummy=[
                                         DayType(
                                             id='working_day',
                                             version='any',
                                             name=MultilingualString(
-                                                value='Working Day'
+                                                content=[
+                                                    'Working Day',
+                                                ]
                                             ),
                                             properties=PropertiesOfDayRelStructure(
                                                 property_of_day=[
@@ -1010,7 +1092,9 @@ obj = PublicationDelivery(
                                             id='non_working_day',
                                             version='any',
                                             name=MultilingualString(
-                                                value='Working Day'
+                                                content=[
+                                                    'Working Day',
+                                                ]
                                             ),
                                             properties=PropertiesOfDayRelStructure(
                                                 property_of_day=[
@@ -1062,10 +1146,12 @@ obj = PublicationDelivery(
                                         id='mycar_fleet',
                                         version='any',
                                         name=MultilingualString(
-                                            value='The My Car fleet'
+                                            content=[
+                                                'The My Car fleet',
+                                            ]
                                         ),
                                         members=VehiclesRelStructure(
-                                            vehicle_ref_or_vehicle=[
+                                            choice=[
                                                 Vehicle(
                                                     id='car_01',
                                                     version='any',
@@ -1074,7 +1160,12 @@ obj = PublicationDelivery(
                                                         version='any',
                                                         ref='coc:MCR'
                                                     ),
-                                                    transport_type_ref_or_vehicle_type_ref=SimpleVehicleTypeRef(
+                                                    contact_ref=ContactRef(
+                                                        value='',
+                                                        version='any',
+                                                        ref='contact1'
+                                                    ),
+                                                    transport_type_ref_or_vehicle_type_ref_or_train_ref=SimpleVehicleTypeRef(
                                                         value='',
                                                         version='any',
                                                         ref='small_car'
@@ -1110,7 +1201,7 @@ obj = PublicationDelivery(
                                                         version='any',
                                                         ref='coc:MCR'
                                                     ),
-                                                    transport_type_ref_or_vehicle_type_ref=SimpleVehicleTypeRef(
+                                                    transport_type_ref_or_vehicle_type_ref_or_train_ref=SimpleVehicleTypeRef(
                                                         value='',
                                                         version='any',
                                                         ref='small_car'
@@ -1144,7 +1235,7 @@ obj = PublicationDelivery(
                                 ]
                             ),
                             mobility_services=MobilityServicesRelStructure(
-                                mobility_service_or_common_vehicle_service_or_vehicle_pooling_service=[
+                                mobility_service_dummy_or_common_vehicle_service_dummy_or_vehicle_pooling_service_dummy=[
                                     VehicleSharingService(
                                         id='my_car_club',
                                         version='any',
@@ -1154,7 +1245,9 @@ obj = PublicationDelivery(
                                             ref='myBrand'
                                         ),
                                         name=MultilingualString(
-                                            value='My Car Club'
+                                            content=[
+                                                'My Car Club',
+                                            ]
                                         ),
                                         info_links=InfoLinksRelStructure(
                                             info_link=[
@@ -1194,7 +1287,7 @@ obj = PublicationDelivery(
                                                 ),
                                             ]
                                         ),
-                                        organisation_ref_or_other_organisation_ref_or_transport_organisation_ref=OperatorRef(
+                                        organisation_ref_dummy_or_other_organisation_ref_or_transport_organisation_ref=OperatorRef(
                                             value='',
                                             version='any',
                                             ref='coc:MCR'
@@ -1235,9 +1328,11 @@ obj = PublicationDelivery(
                                         id='mycar_online',
                                         version='any',
                                         name=MultilingualString(
-                                            value='Online registration for My Car'
+                                            content=[
+                                                'Online registration for My Car',
+                                            ]
                                         ),
-                                        organisation_ref_or_other_organisation_ref_or_transport_organisation_ref=OnlineServiceOperatorRef(
+                                        organisation_ref_dummy_or_other_organisation_ref_or_transport_organisation_ref=OnlineServiceOperatorRef(
                                             value='',
                                             version='any',
                                             ref='floggit'
@@ -1257,9 +1352,8 @@ obj = PublicationDelivery(
                             vehicle_meeting_place_assignments=VehicleServicePlaceAssignmentsRelStructure(
                                 vehicle_sharing_place_assignment_or_vehicle_pooling_place_assignment_or_taxi_service_place_assignment=[
                                     VehicleSharingPlaceAssignment(
-                                        id='metrobik@car_station_alpha_A1',
+                                        id='metrobik@car_station_alpha_A1-1',
                                         version='any',
-                                        order=1,
                                         common_vehicle_service_ref_or_vehicle_pooling_service_ref=VehicleSharingServiceRef(
                                             value='',
                                             version='any',
@@ -1272,9 +1366,8 @@ obj = PublicationDelivery(
                                         )
                                     ),
                                     VehicleSharingPlaceAssignment(
-                                        id='car_station_beta',
+                                        id='car_station_beta-1',
                                         version='any',
-                                        order=1,
                                         common_vehicle_service_ref_or_vehicle_pooling_service_ref=VehicleSharingServiceRef(
                                             value='',
                                             version='any',
@@ -1295,7 +1388,9 @@ obj = PublicationDelivery(
                             version='1.0',
                             responsibility_set_ref_attribute='mc:tariffs',
                             name=MultilingualString(
-                                value='My Car single session '
+                                content=[
+                                    'My Car single session ',
+                                ]
                             ),
                             prerequisites=VersionFrameRefsRelStructure(
                                 version_frame_ref=[
@@ -1317,7 +1412,9 @@ obj = PublicationDelivery(
                                         id='my_car@membership',
                                         version='any',
                                         name=MultilingualString(
-                                            value='My Car Club Membership - Tariff'
+                                            content=[
+                                                'My Car Club Membership - Tariff',
+                                            ]
                                         ),
                                         document_links=InfoLinksRelStructure(
                                             info_link=[
@@ -1345,7 +1442,9 @@ obj = PublicationDelivery(
                                                     id='my_car@1-year',
                                                     version='any',
                                                     name=MultilingualString(
-                                                        value='One Year'
+                                                        content=[
+                                                            'One Year',
+                                                        ]
                                                     ),
                                                     duration=XmlDuration("P1Y")
                                                 ),
@@ -1357,7 +1456,9 @@ obj = PublicationDelivery(
                                                     id='my_car@membership@access',
                                                     version='any',
                                                     name=MultilingualString(
-                                                        value='Access rights'
+                                                        content=[
+                                                            'Access rights',
+                                                        ]
                                                     ),
                                                     type_of_fare_structure_element_ref=TypeOfFareStructureElementRef(
                                                         value='',
@@ -1365,9 +1466,8 @@ obj = PublicationDelivery(
                                                         version_ref='EXTERNAL'
                                                     ),
                                                     validity_parameter_assignments_or_generic_parameter_assignment_or_generic_parameter_assignment_in_context=GenericParameterAssignment(
-                                                        id='my_car@membership@access',
+                                                        id='my_car@membership@access-1',
                                                         version='any',
-                                                        order=1,
                                                         type_of_access_right_assignment_ref=TypeOfAccessRightAssignmentRef(
                                                             value='',
                                                             ref='fxc:condition_of_use',
@@ -1397,7 +1497,9 @@ obj = PublicationDelivery(
                                                     id='my_car@membership@durations',
                                                     version='any',
                                                     name=MultilingualString(
-                                                        value='Any where in Zone'
+                                                        content=[
+                                                            'Any where in Zone',
+                                                        ]
                                                     ),
                                                     type_of_fare_structure_element_ref=TypeOfFareStructureElementRef(
                                                         value='',
@@ -1417,7 +1519,9 @@ obj = PublicationDelivery(
                                                     id='my_car@membership@eligibility',
                                                     version='any',
                                                     name=MultilingualString(
-                                                        value='Eligible user types'
+                                                        content=[
+                                                            'Eligible user types',
+                                                        ]
                                                     ),
                                                     type_of_fare_structure_element_ref=TypeOfFareStructureElementRef(
                                                         value='',
@@ -1425,9 +1529,8 @@ obj = PublicationDelivery(
                                                         version_ref='EXTERNAL'
                                                     ),
                                                     validity_parameter_assignments_or_generic_parameter_assignment_or_generic_parameter_assignment_in_context=GenericParameterAssignment(
-                                                        id='my_car@membership@eligibility',
+                                                        id='my_car@membership@eligibility-1',
                                                         version='any',
-                                                        order=1,
                                                         type_of_access_right_assignment_ref=TypeOfAccessRightAssignmentRef(
                                                             value='',
                                                             ref='fxc:eligible',
@@ -1439,11 +1542,13 @@ obj = PublicationDelivery(
                                                                     id='adult_driver',
                                                                     version='any',
                                                                     name=MultilingualString(
-                                                                        value='Qualified driver'
+                                                                        content=[
+                                                                            'Qualified driver',
+                                                                        ]
                                                                     ),
                                                                     user_type=UserTypeEnumeration.ADULT,
                                                                     minimum_age=18,
-                                                                    types_of_proof_required_ref=TypesOfProofRefsRelStructure(
+                                                                    types_of_proof_accepted_ref=TypesOfProofRefsRelStructure(
                                                                         type_of_proof_ref=[
                                                                             TypeOfProofRef(
                                                                                 value='',
@@ -1461,7 +1566,9 @@ obj = PublicationDelivery(
                                                     id='my_car@membership@conditions_of_travel',
                                                     version='any',
                                                     name=MultilingualString(
-                                                        value='Conditions on travel'
+                                                        content=[
+                                                            'Conditions on travel',
+                                                        ]
                                                     ),
                                                     type_of_fare_structure_element_ref=TypeOfFareStructureElementRef(
                                                         value='',
@@ -1469,12 +1576,13 @@ obj = PublicationDelivery(
                                                         version_ref='EXTERNAL'
                                                     ),
                                                     validity_parameter_assignments_or_generic_parameter_assignment_or_generic_parameter_assignment_in_context=GenericParameterAssignment(
-                                                        id='my_car@membership@conditions_of_travel',
+                                                        id='my_car@membership@conditions_of_travel-1',
                                                         version='any',
                                                         name=MultilingualString(
-                                                            value='Conditions of travel'
+                                                            content=[
+                                                                'Conditions of travel',
+                                                            ]
                                                         ),
-                                                        order=1,
                                                         type_of_access_right_assignment_ref=TypeOfAccessRightAssignmentRef(
                                                             value='',
                                                             ref='fxc:condition_of_use',
@@ -1487,7 +1595,9 @@ obj = PublicationDelivery(
                                                                     id='my_car@membership@transferability',
                                                                     version='any',
                                                                     name=MultilingualString(
-                                                                        value='Not Transferable  '
+                                                                        content=[
+                                                                            'Not Transferable  ',
+                                                                        ]
                                                                     ),
                                                                     can_transfer=False
                                                                 ),
@@ -1499,7 +1609,9 @@ obj = PublicationDelivery(
                                                     id='my_car@membership@conditions_of_sale',
                                                     version='any',
                                                     name=MultilingualString(
-                                                        value='Conditions of sale'
+                                                        content=[
+                                                            'Conditions of sale',
+                                                        ]
                                                     ),
                                                     type_of_fare_structure_element_ref=TypeOfFareStructureElementRef(
                                                         value='',
@@ -1507,12 +1619,13 @@ obj = PublicationDelivery(
                                                         version_ref='EXTERNAL'
                                                     ),
                                                     validity_parameter_assignments_or_generic_parameter_assignment_or_generic_parameter_assignment_in_context=GenericParameterAssignment(
-                                                        id='my_car@membership@conditions_of_sale',
+                                                        id='my_car@membership@conditions_of_sale-1',
                                                         version='any',
                                                         name=MultilingualString(
-                                                            value='Conditions of sale'
+                                                            content=[
+                                                                'Conditions of sale',
+                                                            ]
                                                         ),
-                                                        order=1,
                                                         type_of_access_right_assignment_ref=TypeOfAccessRightAssignmentRef(
                                                             value='',
                                                             ref='fxc:condition_of_sale',
@@ -1537,7 +1650,9 @@ obj = PublicationDelivery(
                                         id='my_car@single_session',
                                         version='any',
                                         name=MultilingualString(
-                                            value='My Car 1 - Tariff'
+                                            content=[
+                                                'My Car 1 - Tariff',
+                                            ]
                                         ),
                                         document_links=InfoLinksRelStructure(
                                             info_link=[
@@ -1571,7 +1686,9 @@ obj = PublicationDelivery(
                                                     id='my_car@2-hours',
                                                     version='any',
                                                     name=MultilingualString(
-                                                        value='First 2hours'
+                                                        content=[
+                                                            'First 2hours',
+                                                        ]
                                                     ),
                                                     duration=XmlDuration("PT2H")
                                                 ),
@@ -1579,7 +1696,9 @@ obj = PublicationDelivery(
                                                     id='my_car@12-hours',
                                                     version='any',
                                                     name=MultilingualString(
-                                                        value='Half day'
+                                                        content=[
+                                                            'Half day',
+                                                        ]
                                                     ),
                                                     duration=XmlDuration("PT12H")
                                                 ),
@@ -1587,7 +1706,9 @@ obj = PublicationDelivery(
                                                     id='my_car@1-day',
                                                     version='any',
                                                     name=MultilingualString(
-                                                        value='1 dayr'
+                                                        content=[
+                                                            '1 dayr',
+                                                        ]
                                                     ),
                                                     duration=XmlDuration("P1D")
                                                 ),
@@ -1599,16 +1720,17 @@ obj = PublicationDelivery(
                                                     id='my_car@single_session@access',
                                                     version='any',
                                                     name=MultilingualString(
-                                                        value='Anywhere in Zone'
+                                                        content=[
+                                                            'Anywhere in Zone',
+                                                        ]
                                                     ),
                                                     type_of_fare_structure_element_ref=TypeOfFareStructureElementRef(
                                                         value='',
                                                         ref='fxc:access'
                                                     ),
                                                     validity_parameter_assignments_or_generic_parameter_assignment_or_generic_parameter_assignment_in_context=GenericParameterAssignment(
-                                                        id='my_car@single_session@access',
+                                                        id='my_car@single_session@access-01',
                                                         version='any',
-                                                        order=1,
                                                         type_of_access_right_assignment_ref=TypeOfAccessRightAssignmentRef(
                                                             value='',
                                                             ref='fxc:can_access',
@@ -1637,7 +1759,9 @@ obj = PublicationDelivery(
                                                     id='my_car@single_session@durations',
                                                     version='any',
                                                     name=MultilingualString(
-                                                        value='Any where in Zone'
+                                                        content=[
+                                                            'Any where in Zone',
+                                                        ]
                                                     ),
                                                     type_of_fare_structure_element_ref=TypeOfFareStructureElementRef(
                                                         value='',
@@ -1667,7 +1791,9 @@ obj = PublicationDelivery(
                                                     id='my_car@single_session@eligibility',
                                                     version='any',
                                                     name=MultilingualString(
-                                                        value='Eligible user types'
+                                                        content=[
+                                                            'Eligible user types',
+                                                        ]
                                                     ),
                                                     type_of_fare_structure_element_ref=TypeOfFareStructureElementRef(
                                                         value='',
@@ -1675,9 +1801,8 @@ obj = PublicationDelivery(
                                                         version_ref='EXTERNAL'
                                                     ),
                                                     validity_parameter_assignments_or_generic_parameter_assignment_or_generic_parameter_assignment_in_context=GenericParameterAssignment(
-                                                        id='my_car@single_session@eligibility',
+                                                        id='my_car@single_session@eligibility-1',
                                                         version='any',
-                                                        order=1,
                                                         type_of_access_right_assignment_ref=TypeOfAccessRightAssignmentRef(
                                                             value='',
                                                             ref='fxc:eligible',
@@ -1698,7 +1823,9 @@ obj = PublicationDelivery(
                                                     id='my_car@single_session@conditions_of_travel',
                                                     version='any',
                                                     name=MultilingualString(
-                                                        value='Conditions on travel'
+                                                        content=[
+                                                            'Conditions on travel',
+                                                        ]
                                                     ),
                                                     type_of_fare_structure_element_ref=TypeOfFareStructureElementRef(
                                                         value='',
@@ -1706,12 +1833,13 @@ obj = PublicationDelivery(
                                                         version_ref='EXTERNAL'
                                                     ),
                                                     validity_parameter_assignments_or_generic_parameter_assignment_or_generic_parameter_assignment_in_context=GenericParameterAssignment(
-                                                        id='my_car@single_session@conditions_of_travel',
+                                                        id='my_car@single_session@conditions_of_travel-1',
                                                         version='any',
                                                         name=MultilingualString(
-                                                            value='Conditions of travel'
+                                                            content=[
+                                                                'Conditions of travel',
+                                                            ]
                                                         ),
-                                                        order=1,
                                                         type_of_access_right_assignment_ref=TypeOfAccessRightAssignmentRef(
                                                             value='',
                                                             ref='fxc:condition_of_use',
@@ -1726,13 +1854,17 @@ obj = PublicationDelivery(
                                                                     validity_period_type=UsageValidityTypeEnumeration.SINGLE_TRIP,
                                                                     usage_trigger=UsageTriggerEnumeration.ACTIVATION,
                                                                     usage_end=UsageEndEnumeration.PRODUCT_EXPIRY,
-                                                                    activation_means=ActivationMeansEnumeration.ACCESS_CODE
+                                                                    activation_means=[
+                                                                        ActivationMeansEnumeration.ACCESS_CODE,
+                                                                    ]
                                                                 ),
                                                                 FrequencyOfUse(
                                                                     id='my_car@single_session@frequency',
                                                                     version='any',
                                                                     name=MultilingualString(
-                                                                        value='One trip  '
+                                                                        content=[
+                                                                            'One trip  ',
+                                                                        ]
                                                                     ),
                                                                     frequency_of_use_type=FrequencyOfUseTypeEnumeration.SINGLE,
                                                                     maximal_frequency=1
@@ -1741,7 +1873,9 @@ obj = PublicationDelivery(
                                                                     id='my_car@single_session@transferability',
                                                                     version='any',
                                                                     name=MultilingualString(
-                                                                        value='Is Transferable - Transferee bust be eligible'
+                                                                        content=[
+                                                                            'Is Transferable - Transferee bust be eligible',
+                                                                        ]
                                                                     ),
                                                                     can_transfer=False,
                                                                     shared_usage=SharedUsageEnumeration.SINGLE_USER
@@ -1754,7 +1888,9 @@ obj = PublicationDelivery(
                                                     id='my_car@single_session@conditions_of_sale',
                                                     version='any',
                                                     name=MultilingualString(
-                                                        value='Conditions of sale'
+                                                        content=[
+                                                            'Conditions of sale',
+                                                        ]
                                                     ),
                                                     type_of_fare_structure_element_ref=TypeOfFareStructureElementRef(
                                                         value='',
@@ -1762,12 +1898,13 @@ obj = PublicationDelivery(
                                                         version_ref='EXTERNAL'
                                                     ),
                                                     validity_parameter_assignments_or_generic_parameter_assignment_or_generic_parameter_assignment_in_context=GenericParameterAssignment(
-                                                        id='my_car@single_session@conditions_of_sale',
+                                                        id='my_car@single_session@conditions_of_sale-1',
                                                         version='any',
                                                         name=MultilingualString(
-                                                            value='Conditions of sale'
+                                                            content=[
+                                                                'Conditions of sale',
+                                                            ]
                                                         ),
-                                                        order=1,
                                                         type_of_access_right_assignment_ref=TypeOfAccessRightAssignmentRef(
                                                             value='',
                                                             ref='fxc:condition_of_sale',
@@ -1780,7 +1917,9 @@ obj = PublicationDelivery(
                                                                     id='my_car@single_session@charging_policy@Deposit',
                                                                     version='any',
                                                                     name=MultilingualString(
-                                                                        value='Deposit'
+                                                                        content=[
+                                                                            'Deposit',
+                                                                        ]
                                                                     ),
                                                                     deposit_policy=DepositPolicyEnumeration.DEPOSIT_BLOCKED
                                                                 ),
@@ -1788,7 +1927,9 @@ obj = PublicationDelivery(
                                                                     id='my_car@single_session@hire_penalty@late_return',
                                                                     version='any',
                                                                     name=MultilingualString(
-                                                                        value='Charge for late return'
+                                                                        content=[
+                                                                            'Charge for late return',
+                                                                        ]
                                                                     ),
                                                                     rental_penalty_policy_type=RentalPenaltyPolicyTypeEnumeration.LATE_VEHICLE_RETURN
                                                                 ),
@@ -1807,7 +1948,7 @@ obj = PublicationDelivery(
                                 ]
                             ),
                             fare_products=FareProductsInFrameRelStructure(
-                                fare_product=[
+                                fare_product_dummy=[
                                     SaleDiscountRight(
                                         id='mycar_online@membership',
                                         version='any',
@@ -1817,9 +1958,11 @@ obj = PublicationDelivery(
                                             ref='myBrand'
                                         ),
                                         name=MultilingualString(
-                                            value='1 years membership of My Car online'
+                                            content=[
+                                                '1 years membership of My Car online',
+                                            ]
                                         ),
-                                        organisation_ref_or_other_organisation_ref_or_transport_organisation_ref=OnlineServiceOperatorRef(
+                                        organisation_ref_dummy_or_other_organisation_ref_or_transport_organisation_ref=OnlineServiceOperatorRef(
                                             value='',
                                             version='any',
                                             ref='floggit'
@@ -1830,7 +1973,9 @@ obj = PublicationDelivery(
                                                     id='my_car@membership@travel',
                                                     version='any',
                                                     name=MultilingualString(
-                                                        value='Single  ride'
+                                                        content=[
+                                                            'Single  ride',
+                                                        ]
                                                     ),
                                                     fare_structure_elements=FareStructureElementRefsRelStructure(
                                                         fare_structure_element_ref=[
@@ -1869,7 +2014,9 @@ obj = PublicationDelivery(
                                         id='my_car@single_session',
                                         version='any',
                                         name=MultilingualString(
-                                            value='One off care hire session'
+                                            content=[
+                                                'One off care hire session',
+                                            ]
                                         ),
                                         info_links=InfoLinksRelStructure(
                                             info_link=[
@@ -1904,7 +2051,7 @@ obj = PublicationDelivery(
                                             ]
                                         ),
                                         charging_moment_type=ChargingMomentEnumeration.BEFORE_TRAVEL_THEN_ADJUST_AT_END_OF_TRAVEL,
-                                        organisation_ref_or_other_organisation_ref_or_transport_organisation_ref=OperatorRef(
+                                        organisation_ref_dummy_or_other_organisation_ref_or_transport_organisation_ref=OperatorRef(
                                             value='',
                                             version='any',
                                             ref='coc:MCR'
@@ -1923,7 +2070,9 @@ obj = PublicationDelivery(
                                                     id='my_car@single_session@travel',
                                                     version='any',
                                                     name=MultilingualString(
-                                                        value='Single  ride'
+                                                        content=[
+                                                            'Single  ride',
+                                                        ]
                                                     ),
                                                     fare_structure_elements=FareStructureElementRefsRelStructure(
                                                         fare_structure_element_ref=[
@@ -1960,9 +2109,8 @@ obj = PublicationDelivery(
                                         access_rights_in_product=AccessRightsInProductRelStructure(
                                             access_right_in_product_ref_or_access_right_in_product=[
                                                 AccessRightInProduct(
-                                                    id='my_car@single_session',
+                                                    id='my_car@single_session-1',
                                                     version='any',
-                                                    order=1,
                                                     validable_element_ref=ValidableElementRef(
                                                         value='',
                                                         version='any',
@@ -1981,10 +2129,12 @@ obj = PublicationDelivery(
                                         id='mobile_application',
                                         version='any',
                                         name=MultilingualString(
-                                            value='Mobile application'
+                                            content=[
+                                                'Mobile application',
+                                            ]
                                         ),
                                         distribution_channel_type=DistributionChannelTypeEnumeration.MOBILE_DEVICE,
-                                        organisation_ref_or_other_organisation_ref_or_transport_organisation_ref=OnlineServiceOperatorRef(
+                                        organisation_ref_dummy_or_other_organisation_ref_or_transport_organisation_ref=OnlineServiceOperatorRef(
                                             value='',
                                             version='any',
                                             ref='floggit'
@@ -2001,10 +2151,12 @@ obj = PublicationDelivery(
                                         id='online',
                                         version='any',
                                         name=MultilingualString(
-                                            value='internet web acces'
+                                            content=[
+                                                'internet web acces',
+                                            ]
                                         ),
                                         distribution_channel_type=DistributionChannelTypeEnumeration.ONLINE,
-                                        organisation_ref_or_other_organisation_ref_or_transport_organisation_ref=OnlineServiceOperatorRef(
+                                        organisation_ref_dummy_or_other_organisation_ref_or_transport_organisation_ref=OnlineServiceOperatorRef(
                                             value='',
                                             version='any',
                                             ref='floggit'
@@ -2027,7 +2179,9 @@ obj = PublicationDelivery(
                                         id='mobile_device',
                                         version='any',
                                         name=MultilingualString(
-                                            value='Collect from machine'
+                                            content=[
+                                                'Collect from machine',
+                                            ]
                                         ),
                                         fulfilment_method_type=FulfilmentMethodTypeEnumeration.MOBILE_APP,
                                         types_of_travel_document=TypeOfTravelDocumentRefsRelStructure(
@@ -2048,7 +2202,9 @@ obj = PublicationDelivery(
                                         id='mobile_application_data',
                                         version='any',
                                         name=MultilingualString(
-                                            value='Mobile app with access code'
+                                            content=[
+                                                'Mobile app with access code',
+                                            ]
                                         ),
                                         media_type=MediaTypeEnumeration.MOBILE_APP,
                                         machine_readable=[
@@ -2068,7 +2224,9 @@ obj = PublicationDelivery(
                                             ref='myBrand'
                                         ),
                                         name=MultilingualString(
-                                            value='My Car club membership'
+                                            content=[
+                                                'My Car club membership',
+                                            ]
                                         ),
                                         sales_offer_package_elements=SalesOfferPackageElementsRelStructure(
                                             sales_offer_package_element_ref_or_sales_offer_package_element=[
@@ -2084,8 +2242,7 @@ obj = PublicationDelivery(
                                                         value='',
                                                         version='any',
                                                         ref='mycar_online@membership'
-                                                    ),
-                                                    order=1
+                                                    )
                                                 ),
                                             ]
                                         )
@@ -2099,7 +2256,9 @@ obj = PublicationDelivery(
                                             ref='myBrand'
                                         ),
                                         name=MultilingualString(
-                                            value='My Car one off Mobile app purchase'
+                                            content=[
+                                                'My Car one off Mobile app purchase',
+                                            ]
                                         ),
                                         condition_summary=ConditionSummary(
                                             requires_account=True
@@ -2107,12 +2266,13 @@ obj = PublicationDelivery(
                                         validity_parameter_assignments=GenericParameterAssignmentsRelStructure(
                                             generic_parameter_assignment_or_generic_parameter_assignment_in_context=[
                                                 GenericParameterAssignment(
-                                                    id='my_car@single_session-SOP@mobileApp',
+                                                    id='my_car@single_session-SOP@mobileApp-1',
                                                     version='any',
                                                     name=MultilingualString(
-                                                        value='Must be Registered member of floggit'
+                                                        content=[
+                                                            'Must be Registered member of floggit',
+                                                        ]
                                                     ),
-                                                    order=1,
                                                     limitations=UsageParametersRelStructure(
                                                         choice=[
                                                             EntitlementRequired(
@@ -2144,12 +2304,13 @@ obj = PublicationDelivery(
                                         distribution_assignments=DistributionAssignmentsRelStructure(
                                             distribution_assignment_ref_or_distribution_assignment=[
                                                 DistributionAssignment(
-                                                    id='my_car@single_session-SOP@mobileApp',
+                                                    id='my_car@single_session-SOP@mobileApp-1',
                                                     version='any',
                                                     name=MultilingualString(
-                                                        value='By Mobile app'
+                                                        content=[
+                                                            'By Mobile app',
+                                                        ]
                                                     ),
-                                                    order=1,
                                                     all_distribution_channels_ref_or_group_of_distribution_channels_ref_or_distribution_channel_ref=DistributionChannelRef(
                                                         value='',
                                                         version='any',
@@ -2184,8 +2345,7 @@ obj = PublicationDelivery(
                                                         value='',
                                                         version='any',
                                                         ref='my_car@single_session'
-                                                    ),
-                                                    order=1
+                                                    )
                                                 ),
                                             ]
                                         )
@@ -2214,12 +2374,14 @@ obj = PublicationDelivery(
                                 id='mc:car_club_example_Prices',
                                 version='any',
                                 pricing_rules=PricingRulesRelStructure(
-                                    pricing_rule=[
+                                    pricing_rule_dummy=[
                                         DiscountingRule(
                                             id='vat',
                                             version='any',
                                             name=MultilingualString(
-                                                value='Vat '
+                                                content=[
+                                                    'Vat ',
+                                                ]
                                             ),
                                             method_name='tax',
                                             discount_as_percentage=Decimal(-15)
@@ -2228,14 +2390,16 @@ obj = PublicationDelivery(
                                 )
                             ),
                             fare_tables=FareTablesInFrameRelStructure(
-                                fare_table=[
+                                fare_table_dummy=[
                                     FareTable(
                                         id='my_car_club',
                                         version='any',
                                         name=MultilingualString(
-                                            value='My Car  prices'
+                                            content=[
+                                                'My Car  prices',
+                                            ]
                                         ),
-                                        organisation_ref_or_other_organisation_ref_or_transport_organisation_ref=OperatorRef(
+                                        organisation_ref_dummy_or_other_organisation_ref_or_transport_organisation_ref=OperatorRef(
                                             value='',
                                             version='any',
                                             ref='coc:MCR'
@@ -2262,12 +2426,14 @@ obj = PublicationDelivery(
                                             )
                                         ),
                                         includes=FareTablesRelStructure(
-                                            fare_table_ref_or_fare_table=[
+                                            fare_table_ref_or_fare_table_dummy=[
                                                 FareTable(
                                                     id='my_car@single_session',
                                                     version='any',
                                                     name=MultilingualString(
-                                                        value='My Car one off use prices'
+                                                        content=[
+                                                            'My Car one off use prices',
+                                                        ]
                                                     ),
                                                     prices_for=PriceableObjectRefsRelStructure(
                                                         choice=[
@@ -2288,17 +2454,19 @@ obj = PublicationDelivery(
                                                         ]
                                                     ),
                                                     includes=FareTablesRelStructure(
-                                                        fare_table_ref_or_fare_table=[
+                                                        fare_table_ref_or_fare_table_dummy=[
                                                             FareTable(
                                                                 id='my_car@single_session@rental',
                                                                 version='any',
                                                                 prices=FarePricesRelStructure(
-                                                                    fare_price_ref_or_cell_ref_or_fare_price=[
+                                                                    fare_price_ref_or_cell_ref_dummy_or_fare_price_dummy=[
                                                                         SalesOfferPackagePrice(
                                                                             id='mycar_online@membership-SOP@mobile_app',
                                                                             version='any',
                                                                             name=MultilingualString(
-                                                                                value='Membership 1 year'
+                                                                                content=[
+                                                                                    'Membership 1 year',
+                                                                                ]
                                                                             ),
                                                                             amount=Decimal('30.00'),
                                                                             sales_offer_package_ref_or_sales_offer_package_element_ref=SalesOfferPackageRef(
@@ -2311,7 +2479,9 @@ obj = PublicationDelivery(
                                                                             id='my_car@single_session@charging_policy@Deposit',
                                                                             version='any',
                                                                             name=MultilingualString(
-                                                                                value='Deposit - blocked'
+                                                                                content=[
+                                                                                    'Deposit - blocked',
+                                                                                ]
                                                                             ),
                                                                             amount=Decimal('300.00'),
                                                                             choice=ChargingPolicyRef(
@@ -2324,7 +2494,9 @@ obj = PublicationDelivery(
                                                                             id='my_car@single_session@charging_policy@Deposit_Refund',
                                                                             version='any',
                                                                             name=MultilingualString(
-                                                                                value='Deposit - unblocked'
+                                                                                content=[
+                                                                                    'Deposit - unblocked',
+                                                                                ]
                                                                             ),
                                                                             amount=Decimal('-300.00'),
                                                                             choice=ChargingPolicyRef(
@@ -2370,7 +2542,9 @@ obj = PublicationDelivery(
                                                                 id='my_car@hire_penalty',
                                                                 version='any',
                                                                 name=MultilingualString(
-                                                                    value='My Car penalty fees'
+                                                                    content=[
+                                                                        'My Car penalty fees',
+                                                                    ]
                                                                 ),
                                                                 limitations=UsageParameterRefsRelStructure(
                                                                     choice=[
@@ -2382,12 +2556,14 @@ obj = PublicationDelivery(
                                                                     ]
                                                                 ),
                                                                 prices=FarePricesRelStructure(
-                                                                    fare_price_ref_or_cell_ref_or_fare_price=[
+                                                                    fare_price_ref_or_cell_ref_dummy_or_fare_price_dummy=[
                                                                         UsageParameterPrice(
                                                                             id='my_car@single_session@hire_penalty@late_return',
                                                                             version='any',
                                                                             name=MultilingualString(
-                                                                                value='Late return'
+                                                                                content=[
+                                                                                    'Late return',
+                                                                                ]
                                                                             ),
                                                                             amount=Decimal('100.00'),
                                                                             choice=RentalPenaltyPolicyRef(
@@ -2417,7 +2593,9 @@ obj = PublicationDelivery(
                 version='1.0',
                 responsibility_set_ref_attribute='mc:transaction_data',
                 name=MultilingualString(
-                    value='Sample Transactions for My Car trips '
+                    content=[
+                        'Sample Transactions for My Car trips ',
+                    ]
                 ),
                 prerequisites=VersionFrameRefsRelStructure(
                     version_frame_ref=[
@@ -2438,7 +2616,6 @@ obj = PublicationDelivery(
                                     VehicleAccessCredentialsAssignment(
                                         id='mct:Cust444@trans005@purchase_single_session',
                                         version='any',
-                                        order=1,
                                         common_vehicle_service_ref_or_vehicle_pooling_service_ref=VehicleSharingServiceRef(
                                             value='',
                                             version='any',
@@ -2458,12 +2635,14 @@ obj = PublicationDelivery(
                                 ]
                             ),
                             parking_log_entries=ParkingLogEntriesInFrameRelStructure(
-                                parking_log_entry=[
+                                parking_log_entry_dummy=[
                                     RentalAvailability(
                                         id='car_station_alpha@2021-10-08T11:15:00',
                                         version='any',
                                         name=MultilingualString(
-                                            value='Before Checkout '
+                                            content=[
+                                                'Before Checkout ',
+                                            ]
                                         ),
                                         date=XmlDateTime(2021, 10, 8, 11, 6, 55),
                                         parking_ref=ParkingRef(
@@ -2505,7 +2684,9 @@ obj = PublicationDelivery(
                                         id='car_station_alpha@2021-10-08T11:07:20',
                                         version='any',
                                         name=MultilingualString(
-                                            value='After Checkout '
+                                            content=[
+                                                'After Checkout ',
+                                            ]
                                         ),
                                         date=XmlDateTime(2021, 10, 8, 11, 7, 20),
                                         parking_ref=ParkingRef(
@@ -2534,7 +2715,9 @@ obj = PublicationDelivery(
                                         id='car_station_alpha_A1@20@21-10-08T23:10:00',
                                         version='any',
                                         name=MultilingualString(
-                                            value='After Return'
+                                            content=[
+                                                'After Return',
+                                            ]
                                         ),
                                         date=XmlDateTime(2021, 10, 8, 23, 10, 0),
                                         parking_ref=ParkingRef(
@@ -2552,7 +2735,9 @@ obj = PublicationDelivery(
                                         id='car_station_alpha_A1@01@2021-10-08T23:10:00',
                                         version='any',
                                         name=MultilingualString(
-                                            value='After Return'
+                                            content=[
+                                                'After Return',
+                                            ]
                                         ),
                                         date=XmlDateTime(2021, 10, 8, 23, 10, 0),
                                         parking_bay_ref_or_vehicle_sharing_parking_bay_ref=MonitoredVehicleSharingParkingBayRef(
@@ -2569,7 +2754,9 @@ obj = PublicationDelivery(
                             id='mct:sample_transactions',
                             version='1.2',
                             name=MultilingualString(
-                                value='My Car Sample Transactions'
+                                content=[
+                                    'My Car Sample Transactions',
+                                ]
                             ),
                             codespaces=CodespacesRelStructure(
                                 codespace_ref_or_codespace=[
@@ -2581,7 +2768,11 @@ obj = PublicationDelivery(
                                         id='mc_transactions',
                                         xmlns='mct',
                                         xmlns_url='http://www.mycar.com/transactions',
-                                        description='Operator transaction data'
+                                        description=MultilingualString(
+                                            content=[
+                                                'Operator transaction data',
+                                            ]
+                                        )
                                     ),
                                 ]
                             ),
@@ -2607,7 +2798,9 @@ obj = PublicationDelivery(
                                                     id='mct:Cust444@AC7651',
                                                     version='any',
                                                     name=MultilingualString(
-                                                        value='Bojo'
+                                                        content=[
+                                                            'Bojo',
+                                                        ]
                                                     ),
                                                     start_date=XmlDateTime(2021, 2, 28, 13, 0, 0),
                                                     customer_account_status_type=AccountStatusTypeEnumeration.ACTIVE,
@@ -2631,7 +2824,9 @@ obj = PublicationDelivery(
                                                                 id='mct:Cust444@AC7651@p1',
                                                                 version='any',
                                                                 name=MultilingualString(
-                                                                    value='B.Johnson Visa Card'
+                                                                    content=[
+                                                                        'B.Johnson Visa Card',
+                                                                    ]
                                                                 ),
                                                                 medium_access_device_ref=EmvCardRef(
                                                                     value='',
@@ -2643,7 +2838,9 @@ obj = PublicationDelivery(
                                                                 id='mct:Cust444@AC7651@p2',
                                                                 version='any',
                                                                 name=MultilingualString(
-                                                                    value='B.Johnson mobile device'
+                                                                    content=[
+                                                                        'B.Johnson mobile device',
+                                                                    ]
                                                                 ),
                                                                 medium_access_device_ref=MobileDeviceRef(
                                                                     value='',
@@ -2679,7 +2876,9 @@ obj = PublicationDelivery(
                                                                 id='mct:Cust444@contract001@t001@join_as_member',
                                                                 version='any',
                                                                 name=MultilingualString(
-                                                                    value='Join As Member'
+                                                                    content=[
+                                                                        'Join As Member',
+                                                                    ]
                                                                 ),
                                                                 date=XmlDateTime(2021, 2, 28, 13, 0, 0),
                                                                 type_of_fare_contract_entry_ref=TypeOfFareContractEntryRef(
@@ -2689,12 +2888,14 @@ obj = PublicationDelivery(
                                                                 ),
                                                                 amount=Decimal('30.00'),
                                                                 travel_specifications=TravelSpecificationsRelStructure(
-                                                                    travel_specification_ref_or_travel_specification=[
+                                                                    travel_specification_ref_or_travel_specification_dummy=[
                                                                         OfferedTravelSpecification(
                                                                             id='mct:Cust444@contract001@t001@join_as_member',
                                                                             version='any',
                                                                             name=MultilingualString(
-                                                                                value='1 year membership'
+                                                                                content=[
+                                                                                    '1 year membership',
+                                                                                ]
                                                                             ),
                                                                             date=XmlDateTime(2021, 2, 28, 13, 0, 0),
                                                                             sales_transaction_ref=SalesTransactionRef(
@@ -2702,7 +2903,7 @@ obj = PublicationDelivery(
                                                                                 version='any',
                                                                                 ref='mct:Cust444@contract001@t001@join_as_member'
                                                                             ),
-                                                                            fare_price_ref_or_cell_ref=SalesOfferPackagePriceRef(
+                                                                            fare_price_ref_or_cell_ref_dummy=SalesOfferPackagePriceRef(
                                                                                 value='',
                                                                                 version='any',
                                                                                 ref='mycar_online@membership-SOP@mobile_app'
@@ -2724,10 +2925,11 @@ obj = PublicationDelivery(
                                                                                             ref='vat'
                                                                                         ),
                                                                                         narrative=MultilingualString(
-                                                                                            value='Add 15% VAT'
+                                                                                            content=[
+                                                                                                'Add 15% VAT',
+                                                                                            ]
                                                                                         ),
-                                                                                        id='mct:Cust444@contract001@t001@join_as_member@tax',
-                                                                                        order=1
+                                                                                        id='mct:Cust444@contract001@t001@join_as_member@tax-1'
                                                                                     ),
                                                                                 ]
                                                                             ),
@@ -2739,26 +2941,31 @@ obj = PublicationDelivery(
                                                                                     value='',
                                                                                     version='any',
                                                                                     ref='coc:MCR'
-                                                                                ),
-                                                                                choice=VehicleSharingServiceRef(
-                                                                                    value='',
-                                                                                    version='any',
-                                                                                    ref='my_car_club'
                                                                                 )
                                                                             ),
                                                                             specific_parameter_assignments=SpecificParameterAssignmentsRelStructure(
                                                                                 specific_parameter_assignment=[
                                                                                     SpecificParameterAssignment(
-                                                                                        id='mct:Cust444@contract001@t001@purchase_member',
+                                                                                        id='mct:Cust444@contract001@t001@purchase_member-1',
                                                                                         version='any',
                                                                                         name=MultilingualString(
-                                                                                            value='Join as member'
+                                                                                            content=[
+                                                                                                'Join as member',
+                                                                                            ]
                                                                                         ),
-                                                                                        order=1,
                                                                                         sales_offer_package_ref=SalesOfferPackageRef(
                                                                                             value='',
                                                                                             version='any',
                                                                                             ref='mycar_online@membership-SOP@mobile_app'
+                                                                                        ),
+                                                                                        validity_parameters=ValidityParametersRelStructure(
+                                                                                            choice_2=[
+                                                                                                VehicleSharingServiceRef(
+                                                                                                    value='',
+                                                                                                    version='any',
+                                                                                                    ref='my_car_club'
+                                                                                                ),
+                                                                                            ]
                                                                                         ),
                                                                                         time_interval_ref_or_parking_charge_band_ref_or_time_structure_factor_ref=TimeIntervalRef(
                                                                                             value='',
@@ -2804,7 +3011,9 @@ obj = PublicationDelivery(
                                                                 id='mct:Cust444@trans005@purchase_single_session',
                                                                 version='any',
                                                                 name=MultilingualString(
-                                                                    value='Book and pay for  1-day use of a car'
+                                                                    content=[
+                                                                        'Book and pay for  1-day use of a car',
+                                                                    ]
                                                                 ),
                                                                 date=XmlDateTime(2021, 10, 1, 10, 10, 0),
                                                                 is_valid=True,
@@ -2830,10 +3039,11 @@ obj = PublicationDelivery(
                                                                                 ref='vat'
                                                                             ),
                                                                             narrative=MultilingualString(
-                                                                                value='Add 15% VAT'
+                                                                                content=[
+                                                                                    'Add 15% VAT',
+                                                                                ]
                                                                             ),
-                                                                            id='mct:Cust444@trans005@purchase_single_session@tax',
-                                                                            order=1
+                                                                            id='mct:Cust444@trans005@purchase_single_session@tax-1'
                                                                         ),
                                                                     ]
                                                                 ),
@@ -2842,7 +3052,7 @@ obj = PublicationDelivery(
                                                                     value='1231 0000 0000 0000 0000'
                                                                 ),
                                                                 travel_specifications=TravelSpecificationsRelStructure(
-                                                                    travel_specification_ref_or_travel_specification=[
+                                                                    travel_specification_ref_or_travel_specification_dummy=[
                                                                         OfferedTravelSpecification(
                                                                             id='mct:Cust444@trans005@purchase_single_session',
                                                                             version='any',
@@ -2852,7 +3062,7 @@ obj = PublicationDelivery(
                                                                                 version='any',
                                                                                 ref='mct:Cust444@trans005@purchase_single_session'
                                                                             ),
-                                                                            fare_price_ref_or_cell_ref=TimeIntervalPriceRef(
+                                                                            fare_price_ref_or_cell_ref_dummy=TimeIntervalPriceRef(
                                                                                 value='',
                                                                                 version='any',
                                                                                 ref='my_car@1-day'
@@ -2862,22 +3072,18 @@ obj = PublicationDelivery(
                                                                             travel_specification_summary_view=TravelSpecificationSummaryView(
                                                                                 start=XmlDateTime(2021, 10, 8, 11, 15, 0),
                                                                                 end=XmlDateTime(2021, 10, 9, 11, 14, 59),
-                                                                                duration=XmlDuration("P1D"),
-                                                                                choice=VehicleSharingServiceRef(
-                                                                                    value='',
-                                                                                    version='any',
-                                                                                    ref='my_car_club'
-                                                                                )
+                                                                                duration=XmlDuration("P1D")
                                                                             ),
                                                                             specific_parameter_assignments=SpecificParameterAssignmentsRelStructure(
                                                                                 specific_parameter_assignment=[
                                                                                     SpecificParameterAssignment(
-                                                                                        id='mct:Cust444@trans005@purchase_single_session',
+                                                                                        id='mct:Cust444@trans005@purchase_single_session-1',
                                                                                         version='any',
                                                                                         name=MultilingualString(
-                                                                                            value='Single session'
+                                                                                            content=[
+                                                                                                'Single session',
+                                                                                            ]
                                                                                         ),
-                                                                                        order=1,
                                                                                         validable_element_ref=ValidableElementRef(
                                                                                             value='',
                                                                                             version='any',
@@ -2944,7 +3150,7 @@ obj = PublicationDelivery(
                                                                                                     ref='my_car_club'
                                                                                                 ),
                                                                                             ],
-                                                                                            vehicle_ref=[
+                                                                                            rolling_stock_item_ref_or_vehicle_ref=[
                                                                                                 VehicleRef(
                                                                                                     value='',
                                                                                                     version='any',
@@ -3024,7 +3230,9 @@ obj = PublicationDelivery(
                                         created=XmlDateTime(2021, 2, 28, 13, 0, 0),
                                         version='any',
                                         name=MultilingualString(
-                                            value='Membership'
+                                            content=[
+                                                'Membership',
+                                            ]
                                         ),
                                         customer_ref=CustomerRef(
                                             value='',
@@ -3039,15 +3247,14 @@ obj = PublicationDelivery(
                                         customer_purchase_package_elements=CustomerPurchasePackageElementsRelStructure(
                                             customer_purchase_package_element=[
                                                 CustomerPurchasePackageElement(
-                                                    id='mct:Good@Cust444@001',
+                                                    id='mct:Good@Cust444@001-1',
                                                     created=XmlDateTime(2021, 2, 28, 13, 0, 0),
                                                     version='any',
                                                     sales_offer_package_element_ref=SalesOfferPackageElementRef(
                                                         value='',
                                                         version='any',
                                                         ref='mycar_online@membership-SOP@mobile_app'
-                                                    ),
-                                                    order=1
+                                                    )
                                                 ),
                                             ]
                                         ),
@@ -3079,10 +3286,11 @@ obj = PublicationDelivery(
                                                                     ref='vat'
                                                                 ),
                                                                 narrative=MultilingualString(
-                                                                    value='Add 15% VAT'
+                                                                    content=[
+                                                                        'Add 15% VAT',
+                                                                    ]
                                                                 ),
-                                                                id='mct:Good@Cust444@001@tax',
-                                                                order=1
+                                                                id='mct:Good@Cust444@001@tax-1'
                                                             ),
                                                         ]
                                                     ),
@@ -3117,7 +3325,9 @@ obj = PublicationDelivery(
                                         changed=XmlDateTime(2021, 10, 8, 23, 10, 0),
                                         version='any',
                                         name=MultilingualString(
-                                            value='Day Hire on  2021-10-08  at 11:15:00 '
+                                            content=[
+                                                'Day Hire on  2021-10-08  at 11:15:00 ',
+                                            ]
                                         ),
                                         customer_ref=CustomerRef(
                                             value='',
@@ -3132,7 +3342,7 @@ obj = PublicationDelivery(
                                         customer_purchase_package_elements=CustomerPurchasePackageElementsRelStructure(
                                             customer_purchase_package_element=[
                                                 CustomerPurchasePackageElement(
-                                                    id='mct:Good@Cust444@005',
+                                                    id='mct:Good@Cust444@005-1',
                                                     created=XmlDateTime(2021, 10, 1, 10, 10, 0),
                                                     version='any',
                                                     sales_offer_package_element_ref=SalesOfferPackageElementRef(
@@ -3168,9 +3378,8 @@ obj = PublicationDelivery(
                                                     validity_parameter_assignments=CustomerPurchaseParameterAssignmentsRelStructure(
                                                         customer_purchase_parameter_assignment=[
                                                             CustomerPurchaseParameterAssignment(
-                                                                id='mct:Good@Cust444@005',
+                                                                id='mct:Good@Cust444@005-1',
                                                                 version='any',
-                                                                order=1,
                                                                 validity_parameters=ValidityParametersRelStructure(
                                                                     mode_of_operation_ref_or_alternative_mode_of_operation_ref_or_conventional_mode_of_operation_ref=[
                                                                         VehicleSharingRef(
@@ -3221,8 +3430,7 @@ obj = PublicationDelivery(
                                                                 )
                                                             ),
                                                         ]
-                                                    ),
-                                                    order=1
+                                                    )
                                                 ),
                                             ]
                                         ),
@@ -3254,10 +3462,11 @@ obj = PublicationDelivery(
                                                                     ref='vat'
                                                                 ),
                                                                 narrative=MultilingualString(
-                                                                    value='Add 15% VAT'
+                                                                    content=[
+                                                                        'Add 15% VAT',
+                                                                    ]
                                                                 ),
-                                                                id='mct:Good@Cust444@005@tax',
-                                                                order=1
+                                                                id='mct:Good@Cust444@005@tax-1'
                                                             ),
                                                         ]
                                                     ),
@@ -3295,7 +3504,7 @@ obj = PublicationDelivery(
                                                     vehicle_access_credentials_assignment_ref=VehicleAccessCredentialsAssignmentRef(
                                                         value='',
                                                         version='any',
-                                                        ref='mct:Cust444@trans005@purchase_day_pase'
+                                                        ref='mct:Cust444@trans005@purchase_single_session'
                                                     )
                                                 ),
                                             ]

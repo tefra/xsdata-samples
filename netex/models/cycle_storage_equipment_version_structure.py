@@ -2,6 +2,7 @@ from __future__ import annotations
 
 from dataclasses import dataclass, field
 
+from .covered_enumeration import CoveredEnumeration
 from .cycle_storage_enumeration import CycleStorageEnumeration
 from .place_equipment_version_structure import PlaceEquipmentVersionStructure
 
@@ -37,7 +38,7 @@ class CycleStorageEquipmentVersionStructure(PlaceEquipmentVersionStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    covered: bool | None = field(
+    covered: CoveredEnumeration | None = field(
         default=None,
         metadata={
             "name": "Covered",

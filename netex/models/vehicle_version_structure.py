@@ -7,15 +7,21 @@ from xsdata.models.datatype import XmlDate
 from .authority_ref import AuthorityRef
 from .car_model_profile_ref import CarModelProfileRef
 from .compound_train_ref import CompoundTrainRef
+from .contact_ref import ContactRef
 from .cycle_model_profile_ref import CycleModelProfileRef
 from .entity_in_version_structure import DataManagedObjectStructure
 from .equipments_rel_structure import EquipmentsRelStructure
 from .multilingual_string import MultilingualString
 from .operator_ref import OperatorRef
+from .powered_train_ref import PoweredTrainRef
 from .private_code import PrivateCode
 from .simple_vehicle_type_ref import SimpleVehicleTypeRef
 from .train_ref import TrainRef
 from .transport_type_ref import TransportTypeRef
+from .unpowered_train_ref import UnpoweredTrainRef
+from .vehicle_equipment_profile_refs_rel_structure import (
+    VehicleEquipmentProfileRefsRelStructure,
+)
 from .vehicle_model_ref import VehicleModelRef
 from .vehicle_type_ref import VehicleTypeRef
 
@@ -47,6 +53,22 @@ class VehicleVersionStructure(DataManagedObjectStructure):
         default=None,
         metadata={
             "name": "Description",
+            "type": "Element",
+            "namespace": "http://www.netex.org.uk/netex",
+        },
+    )
+    build_date: XmlDate | None = field(
+        default=None,
+        metadata={
+            "name": "BuildDate",
+            "type": "Element",
+            "namespace": "http://www.netex.org.uk/netex",
+        },
+    )
+    chassis_number: str | None = field(
+        default=None,
+        metadata={
+            "name": "ChassisNumber",
             "type": "Element",
             "namespace": "http://www.netex.org.uk/netex",
         },
@@ -101,9 +123,19 @@ class VehicleVersionStructure(DataManagedObjectStructure):
             ),
         },
     )
-    transport_type_ref_or_vehicle_type_ref: (
+    contact_ref: ContactRef | None = field(
+        default=None,
+        metadata={
+            "name": "ContactRef",
+            "type": "Element",
+            "namespace": "http://www.netex.org.uk/netex",
+        },
+    )
+    transport_type_ref_or_vehicle_type_ref_or_train_ref: (
         SimpleVehicleTypeRef
         | CompoundTrainRef
+        | UnpoweredTrainRef
+        | PoweredTrainRef
         | TrainRef
         | VehicleTypeRef
         | TransportTypeRef
@@ -121,6 +153,16 @@ class VehicleVersionStructure(DataManagedObjectStructure):
                 {
                     "name": "CompoundTrainRef",
                     "type": CompoundTrainRef,
+                    "namespace": "http://www.netex.org.uk/netex",
+                },
+                {
+                    "name": "UnpoweredTrainRef",
+                    "type": UnpoweredTrainRef,
+                    "namespace": "http://www.netex.org.uk/netex",
+                },
+                {
+                    "name": "PoweredTrainRef",
+                    "type": PoweredTrainRef,
                     "namespace": "http://www.netex.org.uk/netex",
                 },
                 {
@@ -149,6 +191,14 @@ class VehicleVersionStructure(DataManagedObjectStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
+    equipment_profiles: VehicleEquipmentProfileRefsRelStructure | None = field(
+        default=None,
+        metadata={
+            "name": "equipmentProfiles",
+            "type": "Element",
+            "namespace": "http://www.netex.org.uk/netex",
+        },
+    )
     vehicle_model_profile_ref: (
         CycleModelProfileRef | CarModelProfileRef | None
     ) = field(
@@ -173,6 +223,14 @@ class VehicleVersionStructure(DataManagedObjectStructure):
         default=None,
         metadata={
             "name": "actualVehicleEquipments",
+            "type": "Element",
+            "namespace": "http://www.netex.org.uk/netex",
+        },
+    )
+    monitored: bool | None = field(
+        default=None,
+        metadata={
+            "name": "Monitored",
             "type": "Element",
             "namespace": "http://www.netex.org.uk/netex",
         },

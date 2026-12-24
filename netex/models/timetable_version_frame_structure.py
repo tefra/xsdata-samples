@@ -4,6 +4,9 @@ from collections.abc import Sequence
 from dataclasses import dataclass, field
 
 from .accessibility_assessment import AccessibilityAssessment
+from .all_public_transport_modes_enumeration import (
+    AllPublicTransportModesEnumeration,
+)
 from .common_version_frame_structure import CommonVersionFrameStructure
 from .compound_train_ref import CompoundTrainRef
 from .contained_availability_conditions_rel_structure import (
@@ -11,6 +14,9 @@ from .contained_availability_conditions_rel_structure import (
 )
 from .coupled_journeys_in_frame_rel_structure import (
     CoupledJourneysInFrameRelStructure,
+)
+from .deck_plan_assignments_rel_structure import (
+    DeckPlanAssignmentsRelStructure,
 )
 from .default_interchanges_in_frame_rel_structure import (
     DefaultInterchangesInFrameRelStructure,
@@ -50,7 +56,14 @@ from .notice_assignments_in_frame_rel_structure import (
     NoticeAssignmentsInFrameRelStructure,
 )
 from .notices_in_frame_rel_structure import NoticesInFrameRelStructure
+from .occupancy_view_in_frame_rel_structure import (
+    OccupancyViewInFrameRelStructure,
+)
 from .operator_view import OperatorView
+from .powered_train_ref import PoweredTrainRef
+from .restricted_service_facility_sets_in_frame_rel_structure import (
+    RestrictedServiceFacilitySetsInFrameRelStructure,
+)
 from .service_calendar_frame_ref import ServiceCalendarFrameRef
 from .service_facility_sets_in_frame_rel_structure import (
     ServiceFacilitySetsInFrameRelStructure,
@@ -70,10 +83,10 @@ from .transport_type_ref import TransportTypeRef
 from .types_of_service_in_frame_rel_structure import (
     TypesOfServiceInFrameRelStructure,
 )
+from .unpowered_train_ref import UnpoweredTrainRef
 from .vehicle_journey_stop_assignments_in_frame_rel_structure import (
     VehicleJourneyStopAssignmentsInFrameRelStructure,
 )
-from .vehicle_mode_enumeration import VehicleModeEnumeration
 from .vehicle_type_ref import VehicleTypeRef
 from .vehicle_types_in_frame_rel_structure import (
     VehicleTypesInFrameRelStructure,
@@ -87,7 +100,7 @@ class TimetableVersionFrameStructure(CommonVersionFrameStructure):
     class Meta:
         name = "Timetable_VersionFrameStructure"
 
-    vehicle_modes: Sequence[VehicleModeEnumeration] = field(
+    vehicle_modes: Sequence[AllPublicTransportModesEnumeration] = field(
         default_factory=list,
         metadata={
             "name": "VehicleModes",
@@ -145,7 +158,7 @@ class TimetableVersionFrameStructure(CommonVersionFrameStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    default_mode: VehicleModeEnumeration | None = field(
+    default_mode: AllPublicTransportModesEnumeration | None = field(
         default=None,
         metadata={
             "name": "DefaultMode",
@@ -177,9 +190,11 @@ class TimetableVersionFrameStructure(CommonVersionFrameStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    transport_type_ref_or_vehicle_type_ref: (
+    transport_type_ref_or_vehicle_type_ref_or_train_ref: (
         SimpleVehicleTypeRef
         | CompoundTrainRef
+        | UnpoweredTrainRef
+        | PoweredTrainRef
         | TrainRef
         | VehicleTypeRef
         | TransportTypeRef
@@ -197,6 +212,16 @@ class TimetableVersionFrameStructure(CommonVersionFrameStructure):
                 {
                     "name": "CompoundTrainRef",
                     "type": CompoundTrainRef,
+                    "namespace": "http://www.netex.org.uk/netex",
+                },
+                {
+                    "name": "UnpoweredTrainRef",
+                    "type": UnpoweredTrainRef,
+                    "namespace": "http://www.netex.org.uk/netex",
+                },
+                {
+                    "name": "PoweredTrainRef",
+                    "type": PoweredTrainRef,
                     "namespace": "http://www.netex.org.uk/netex",
                 },
                 {
@@ -301,6 +326,24 @@ class TimetableVersionFrameStructure(CommonVersionFrameStructure):
             },
         )
     )
+    restricted_service_facility_sets: (
+        RestrictedServiceFacilitySetsInFrameRelStructure | None
+    ) = field(
+        default=None,
+        metadata={
+            "name": "restrictedServiceFacilitySets",
+            "type": "Element",
+            "namespace": "http://www.netex.org.uk/netex",
+        },
+    )
+    deck_plan_assignments: DeckPlanAssignmentsRelStructure | None = field(
+        default=None,
+        metadata={
+            "name": "deckPlanAssignments",
+            "type": "Element",
+            "namespace": "http://www.netex.org.uk/netex",
+        },
+    )
     types_of_service: TypesOfServiceInFrameRelStructure | None = field(
         default=None,
         metadata={
@@ -392,6 +435,13 @@ class TimetableVersionFrameStructure(CommonVersionFrameStructure):
         default=None,
         metadata={
             "name": "journeyAccountings",
+            "type": "Element",
+            "namespace": "http://www.netex.org.uk/netex",
+        },
+    )
+    occupancies: OccupancyViewInFrameRelStructure | None = field(
+        default=None,
+        metadata={
             "type": "Element",
             "namespace": "http://www.netex.org.uk/netex",
         },

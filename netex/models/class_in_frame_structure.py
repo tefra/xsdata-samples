@@ -7,6 +7,7 @@ from .class_attribute_in_frame import ClassAttributeInFrame
 from .class_ref_type_enumeration import ClassRefTypeEnumeration
 from .class_relationship_in_frame import ClassRelationshipInFrame
 from .mandatory_enumeration import MandatoryEnumeration
+from .name_of_class import NameOfClass
 from .type_of_frame_ref import TypeOfFrameRef
 
 __NAMESPACE__ = "http://www.netex.org.uk/netex"
@@ -54,7 +55,7 @@ class ClassInFrameStructure:
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    name_of_class: str | None = field(
+    name_of_class: NameOfClass | None = field(
         default=None,
         metadata={
             "name": "nameOfClass",

@@ -34,7 +34,7 @@
         </Codespace>
         <Codespace id="myfares">
           <Xmlns>myfares</Xmlns>
-          <XmlnsUrl>http://www.myfares,com/fares</XmlnsUrl>
+          <XmlnsUrl>http://www.myfares.com/fares</XmlnsUrl>
           <Description>Fare data</Description>
         </Codespace>
       </codespaces>
@@ -158,33 +158,33 @@
             <ServiceFrameRef version="1.0" ref="mybus:DTA@Fare_Stage@network"/>
           </prerequisites>
           <seriesConstraints>
-            <SeriesConstraint id="myfares:Line_5" version="1.0" order="1">
+            <SeriesConstraint id="myfares:Line_5-1" version="1.0">
               <Name>Line 1 normal service: fare stages </Name>
               <farePointsInPattern>
-                <FarePointInPattern id="myfares:Line_5" version="1.0" order="1">
+                <FarePointInPattern id="myfares:Line_5-1" version="1.0">
                   <ScheduledStopPointRef version="any" ref="mybus:SSP_001">Alpha</ScheduledStopPointRef>
                 </FarePointInPattern>
-                <FarePointInPattern id="myfares:Line_5" version="1.0" order="2">
+                <FarePointInPattern id="myfares:Line_5-2" version="1.0">
                   <ScheduledStopPointRef version="any" ref="mybus:SSP_002">Bravo</ScheduledStopPointRef>
                 </FarePointInPattern>
-                <FarePointInPattern id="myfares:Line_5" version="1.0" order="3">
+                <FarePointInPattern id="myfares:Line_5-3" version="1.0">
                   <ScheduledStopPointRef version="any" ref="mybus:SSP_077">Charley</ScheduledStopPointRef>
                   <PresentationPosition>required</PresentationPosition>
                 </FarePointInPattern>
-                <FarePointInPattern id="myfares:Line_5" version="1.0" order="4">
+                <FarePointInPattern id="myfares:Line_5-4" version="1.0">
                   <ScheduledStopPointRef version="any" ref="mybus:SSP_078">Delta</ScheduledStopPointRef>
                 </FarePointInPattern>
-                <FarePointInPattern id="myfares:Line_5" version="1.0" order="5">
+                <FarePointInPattern id="myfares:Line_5-5" version="1.0">
                   <ScheduledStopPointRef version="any" ref="mybus:SSP_101">Echo</ScheduledStopPointRef>
                 </FarePointInPattern>
-                <FarePointInPattern id="myfares:Line_5" version="1.0" order="6">
+                <FarePointInPattern id="myfares:Line_5-6" version="1.0">
                   <ScheduledStopPointRef version="any" ref="mybus:SSP_102">Foxtrot</ScheduledStopPointRef>
                   <PresentationPosition>required</PresentationPosition>
                 </FarePointInPattern>
-                <FarePointInPattern id="myfares:Line_5" version="1.0" order="7">
+                <FarePointInPattern id="myfares:Line_5-7" version="1.0">
                   <ScheduledStopPointRef version="any" ref="mybus:SSP_103">Golf</ScheduledStopPointRef>
                 </FarePointInPattern>
-                <FarePointInPattern id="myfares:Line_5" version="1.0" order="8">
+                <FarePointInPattern id="myfares:Line_5-8" version="1.0">
                   <ScheduledStopPointRef version="any" ref="mybus:SSP_104">Hotel</ScheduledStopPointRef>
                 </FarePointInPattern>
               </farePointsInPattern>
@@ -229,18 +229,18 @@
               </geographicalIntervals>
               <fareStructureElements>
                 <FareStructureElement id="myfares:Stage@access" version="1.0">
-                  <GenericParameterAssignment id="myfares:Tz2z@access" version="1.0" order="1">
+                  <GenericParameterAssignment id="myfares:Tz2z@access-1" version="1.0">
                     <TypeOfAccessRightAssignmentRef version="ntx:v1.0" ref="ntx:can_access"/>
                     <ValidityParameterGroupingType>XOR</ValidityParameterGroupingType>
                     <validityParameters>
                       <LineRef version="1.0" ref="mybus:line_5"/>
-                      <SeriesConstraintRef version="1.0" ref="myfares:Line_5" order="1"/>
+                      <SeriesConstraintRef version="1.0" ref="myfares:Line_5-1"/>
                     </validityParameters>
                   </GenericParameterAssignment>
                 </FareStructureElement>
                 <FareStructureElement id="myfares:Stage@conditions_of_travel" version="1.0">
                   <Name>eligible user types</Name>
-                  <GenericParameterAssignment id="myfares:Stage@conditions_of_travel" version="1.0" order="1">
+                  <GenericParameterAssignment id="myfares:Stage@conditions_of_travel-1" version="1.0">
                     <Name>Conditions of travel</Name>
                     <TypeOfAccessRightAssignmentRef version="ntx:v1.0" ref="ntx:condition_of_use"/>
                     <LimitationGroupingType>AND</LimitationGroupingType>
@@ -278,7 +278,7 @@
                 </ValidableElement>
               </validableElements>
               <accessRightsInProduct>
-                <AccessRightInProduct id="myfares:Single_trip@travel" version="1.0" order="1">
+                <AccessRightInProduct id="myfares:Single_trip@travel-1" version="1.0">
                   <Name>First ride</Name>
                   <ValidableElementRef version="1.0" ref="myfares:Single_trip@travel"/>
                 </AccessRightInProduct>

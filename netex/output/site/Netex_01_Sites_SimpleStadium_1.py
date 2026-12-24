@@ -54,9 +54,6 @@ from netex.models.navigation_type_enumeration import NavigationTypeEnumeration
 from netex.models.participant_ref import ParticipantRef
 from netex.models.path_direction_enumeration import PathDirectionEnumeration
 from netex.models.path_heading_enumeration import PathHeadingEnumeration
-from netex.models.path_junction import PathJunction
-from netex.models.path_junctions_rel_structure import PathJunctionsRelStructure
-from netex.models.path_link_end_structure import PathLinkEndStructure
 from netex.models.path_link_in_sequence import PathLinkInSequence
 from netex.models.path_link_ref import PathLinkRef
 from netex.models.path_links_in_sequence_rel_structure import PathLinksInSequenceRelStructure
@@ -75,14 +72,18 @@ from netex.models.point_of_interest_space_ref_structure import PointOfInterestSp
 from netex.models.point_of_interest_spaces_rel_structure import PointOfInterestSpacesRelStructure
 from netex.models.points_of_interest_in_frame_rel_structure import PointsOfInterestInFrameRelStructure
 from netex.models.postal_address import PostalAddress
+from netex.models.public_code_structure import PublicCodeStructure
 from netex.models.public_use_enumeration import PublicUseEnumeration
 from netex.models.publication_delivery import PublicationDelivery
 from netex.models.publication_request_structure import PublicationRequestStructure
 from netex.models.simple_point_version_structure import SimplePointVersionStructure
 from netex.models.site_entrances_rel_structure import SiteEntrancesRelStructure
 from netex.models.site_frame import SiteFrame
+from netex.models.site_path_junction import SitePathJunction
+from netex.models.site_path_junctions_rel_structure import SitePathJunctionsRelStructure
 from netex.models.site_path_link import SitePathLink
-from netex.models.site_path_link_ref_structure import SitePathLinkRefStructure
+from netex.models.site_path_link_end_structure import SitePathLinkEndStructure
+from netex.models.site_path_link_ref import SitePathLinkRef
 from netex.models.site_path_links_rel_structure import SitePathLinksRelStructure
 from netex.models.step_free_access import StepFreeAccess
 from netex.models.stop_place_ref_structure import StopPlaceRefStructure
@@ -102,7 +103,6 @@ from netex.models.type_of_equipment_ref import TypeOfEquipmentRef
 from netex.models.version_frame_defaults_structure import VersionFrameDefaultsStructure
 from netex.models.wheelchair_access import WheelchairAccess
 from netex.models.zone_ref_structure import ZoneRefStructure
-from xsdata.formats.dataclass.models.generics import DerivedElement
 from xsdata.models.datatype import XmlDateTime
 from xsdata.models.datatype import XmlDuration
 
@@ -142,25 +142,41 @@ obj = PublicationDelivery(
                             id='naptStop_data',
                             xmlns='naptStop',
                             xmlns_url='http://www.naptan.org.uk/naptan',
-                            description='UK NaPTAN Stop Place codes'
+                            description=MultilingualString(
+                                content=[
+                                    'UK NaPTAN Stop Place codes',
+                                ]
+                            )
                         ),
                         Codespace(
                             id='nptg_metadata',
                             xmlns='nptg',
                             xmlns_url='http://www.naptan.org.uk/naptan',
-                            description='NPTG  metadta &  Admin codes '
+                            description=MultilingualString(
+                                content=[
+                                    'NPTG  metadta &  Admin codes ',
+                                ]
+                            )
                         ),
                         Codespace(
                             id='nptgLocality_data',
                             xmlns='nptgLocality',
                             xmlns_url='http://www.nptg.org.uk/loclaities',
-                            description='NPTG TopographicPlace &  Admin codes '
+                            description=MultilingualString(
+                                content=[
+                                    'NPTG TopographicPlace &  Admin codes ',
+                                ]
+                            )
                         ),
                         Codespace(
                             id='tbd',
                             xmlns='tbd',
                             xmlns_url='http://www.intdata.co.uk/data',
-                            description='Other interchange DATA SOURCE '
+                            description=MultilingualString(
+                                content=[
+                                    'Other interchange DATA SOURCE ',
+                                ]
+                            )
                         ),
                     ]
                 ),
@@ -177,11 +193,15 @@ obj = PublicationDelivery(
                             version='any',
                             responsibility_set_ref_attribute='nptg:GZ_01',
                             name=MultilingualString(
-                                value='Frampton'
+                                content=[
+                                    'Frampton',
+                                ]
                             ),
                             descriptor=TopographicPlaceDescriptorVersionedChildStructure(
                                 name=MultilingualString(
-                                    value='Frampton'
+                                    content=[
+                                        'Frampton',
+                                    ]
                                 )
                             )
                         ),
@@ -194,13 +214,19 @@ obj = PublicationDelivery(
                             version='any',
                             responsibility_set_ref_attribute='tbd:LRS_01',
                             name=MultilingualString(
-                                value='Frampton Football Stadium'
+                                content=[
+                                    'Frampton Football Stadium',
+                                ]
                             ),
                             short_name=MultilingualString(
-                                value='Frampton FC'
+                                content=[
+                                    'Frampton FC',
+                                ]
                             ),
                             description=MultilingualString(
-                                value='Frampton FC Football Stadium'
+                                content=[
+                                    'Frampton FC Football Stadium',
+                                ]
                             ),
                             centroid=SimplePointVersionStructure(
                                 location=LocationStructure2(
@@ -214,13 +240,19 @@ obj = PublicationDelivery(
                                 id='tbd:POI_23@address',
                                 version='any',
                                 building_name=MultilingualString(
-                                    value='The Stadium'
+                                    content=[
+                                        'The Stadium',
+                                    ]
                                 ),
                                 address_line1=MultilingualString(
-                                    value='23 Foo St'
+                                    content=[
+                                        '23 Foo St',
+                                    ]
                                 ),
                                 town=MultilingualString(
-                                    value='Frampton'
+                                    content=[
+                                        'Frampton',
+                                    ]
                                 ),
                                 post_code='FGR 1JS'
                             ),
@@ -250,7 +282,9 @@ obj = PublicationDelivery(
                                 AccessModeEnumeration.FOOT,
                             ],
                             cross_road=MultilingualString(
-                                value='Foo St'
+                                content=[
+                                    'Foo St',
+                                ]
                             ),
                             public_use=PublicUseEnumeration.ALL,
                             covered=CoveredEnumeration.INDOORS,
@@ -269,36 +303,54 @@ obj = PublicationDelivery(
                                         id='tbd:POI_23_Lvl_01_lower',
                                         version='any',
                                         name=MultilingualString(
-                                            value='Ground'
+                                            content=[
+                                                'Ground',
+                                            ]
                                         ),
                                         short_name=MultilingualString(
-                                            value='Ground'
+                                            content=[
+                                                'Ground',
+                                            ]
                                         ),
-                                        public_code='G'
+                                        public_code=PublicCodeStructure(
+                                            value='G'
+                                        ),
+                                        relative_level_order=1
                                     ),
                                     Level(
                                         id='tbd:POI_23_Lvl_02_upper',
                                         version='any',
                                         name=MultilingualString(
-                                            value='Upper Terrace'
+                                            content=[
+                                                'Upper Terrace',
+                                            ]
                                         ),
                                         short_name=MultilingualString(
-                                            value='Upper'
+                                            content=[
+                                                'Upper',
+                                            ]
                                         ),
-                                        public_code='T1'
+                                        public_code=PublicCodeStructure(
+                                            value='T1'
+                                        ),
+                                        relative_level_order=2
                                     ),
                                 ]
                             ),
                             entrances=SiteEntrancesRelStructure(
-                                entrance_ref_or_parking_entrance_ref_or_entrance=[
+                                parking_entrance_ref_or_entrance_ref_or_entrance=[
                                     PointOfInterestEntrance(
                                         id='tbd:POI_23_A1-E1',
                                         version='any',
                                         name=MultilingualString(
-                                            value='Foo St Entrance A'
+                                            content=[
+                                                'Foo St Entrance A',
+                                            ]
                                         ),
                                         description=MultilingualString(
-                                            value='Entrance A '
+                                            content=[
+                                                'Entrance A ',
+                                            ]
                                         ),
                                         centroid=SimplePointVersionStructure(
                                             location=LocationStructure2(
@@ -385,10 +437,14 @@ obj = PublicationDelivery(
                                                     id='tbd:POI_23_A1-E1_Eq1plcs',
                                                     version='any',
                                                     name=MultilingualString(
-                                                        value='Validator locator'
+                                                        content=[
+                                                            'Validator locator',
+                                                        ]
                                                     ),
                                                     description=MultilingualString(
-                                                        value='normalizedString'
+                                                        content=[
+                                                            'normalizedString',
+                                                        ]
                                                     ),
                                                     equipment_positions=EquipmentPositionsRelStructure(
                                                         equipment_position=[
@@ -417,7 +473,9 @@ obj = PublicationDelivery(
                                                                 id='tbd:POI_23_A1-E1_Eq2@validator',
                                                                 version='any',
                                                                 name=MultilingualString(
-                                                                    value='Ticket validator'
+                                                                    content=[
+                                                                        'Ticket validator',
+                                                                    ]
                                                                 ),
                                                                 type_of_equipment_ref=TypeOfEquipmentRef(
                                                                     value='validator',
@@ -438,7 +496,9 @@ obj = PublicationDelivery(
                                                     id='tbd:POI_23_A1-E1_Eq2@entrance',
                                                     version='any',
                                                     name=MultilingualString(
-                                                        value='gates'
+                                                        content=[
+                                                            'gates',
+                                                        ]
                                                     ),
                                                     direction_of_use=DirectionOfUseEnumeration.BOTH,
                                                     number_of_gates=10
@@ -446,7 +506,9 @@ obj = PublicationDelivery(
                                             ]
                                         ),
                                         label=MultilingualString(
-                                            value='A'
+                                            content=[
+                                                'A',
+                                            ]
                                         ),
                                         entrance_type=EntranceEnumeration.SWING_DOOR,
                                         is_external=True,
@@ -459,10 +521,14 @@ obj = PublicationDelivery(
                                         id='tbd:POI_23_B1-E1',
                                         version='any',
                                         name=MultilingualString(
-                                            value='Foo St Entrance B'
+                                            content=[
+                                                'Foo St Entrance B',
+                                            ]
                                         ),
                                         description=MultilingualString(
-                                            value='Entrance B'
+                                            content=[
+                                                'Entrance B',
+                                            ]
                                         ),
                                         centroid=SimplePointVersionStructure(
                                             location=LocationStructure2(
@@ -549,10 +615,14 @@ obj = PublicationDelivery(
                                                     id='tbd:POI_23_A1-E1_Eq1plcsVLD',
                                                     version='any',
                                                     name=MultilingualString(
-                                                        value='Validator locator'
+                                                        content=[
+                                                            'Validator locator',
+                                                        ]
                                                     ),
                                                     description=MultilingualString(
-                                                        value='normalizedString'
+                                                        content=[
+                                                            'normalizedString',
+                                                        ]
                                                     ),
                                                     equipment_positions=EquipmentPositionsRelStructure(
                                                         equipment_position=[
@@ -581,7 +651,9 @@ obj = PublicationDelivery(
                                                                 id='tbd:POI_23_A1-E1_Eq1',
                                                                 version='any',
                                                                 name=MultilingualString(
-                                                                    value='Ticket validator'
+                                                                    content=[
+                                                                        'Ticket validator',
+                                                                    ]
                                                                 ),
                                                                 type_of_equipment_ref=TypeOfEquipmentRef(
                                                                     value='validator',
@@ -602,7 +674,9 @@ obj = PublicationDelivery(
                                                     id='tbd:POI_23_A1-E1_Eq2b',
                                                     version='any',
                                                     name=MultilingualString(
-                                                        value='gates'
+                                                        content=[
+                                                            'gates',
+                                                        ]
                                                     ),
                                                     direction_of_use=DirectionOfUseEnumeration.BOTH,
                                                     number_of_gates=10
@@ -615,13 +689,17 @@ obj = PublicationDelivery(
                                                     id='tbd:POI_23_A1-E1_Eq3',
                                                     version='any',
                                                     name=MultilingualString(
-                                                        value='Assistance available'
+                                                        content=[
+                                                            'Assistance available',
+                                                        ]
                                                     )
                                                 ),
                                             ]
                                         ),
                                         label=MultilingualString(
-                                            value='A'
+                                            content=[
+                                                'A',
+                                            ]
                                         ),
                                         entrance_type=EntranceEnumeration.SWING_DOOR,
                                         is_external=True,
@@ -646,7 +724,9 @@ obj = PublicationDelivery(
                                         id='tbd:POI_23_A1',
                                         version='any',
                                         name=MultilingualString(
-                                            value='Main concourse for Gate A'
+                                            content=[
+                                                'Main concourse for Gate A',
+                                            ]
                                         ),
                                         centroid=SimplePointVersionStructure(
                                             location=LocationStructure2(
@@ -702,7 +782,9 @@ obj = PublicationDelivery(
                                         id='tbd:POI_23_A2',
                                         version='any',
                                         name=MultilingualString(
-                                            value='Lower Terrace A '
+                                            content=[
+                                                'Lower Terrace A ',
+                                            ]
                                         ),
                                         centroid=SimplePointVersionStructure(
                                             location=LocationStructure2(
@@ -758,7 +840,9 @@ obj = PublicationDelivery(
                                         id='tbd:POI_23_A3',
                                         version='any',
                                         name=MultilingualString(
-                                            value='Upper Terrace A '
+                                            content=[
+                                                'Upper Terrace A ',
+                                            ]
                                         ),
                                         centroid=SimplePointVersionStructure(
                                             location=LocationStructure2(
@@ -814,7 +898,9 @@ obj = PublicationDelivery(
                                         id='tbd:POI_23_B1',
                                         version='any',
                                         name=MultilingualString(
-                                            value='Main concourse for Gate B'
+                                            content=[
+                                                'Main concourse for Gate B',
+                                            ]
                                         ),
                                         centroid=SimplePointVersionStructure(
                                             location=LocationStructure2(
@@ -870,7 +956,9 @@ obj = PublicationDelivery(
                                         id='tbd:POI_23_B2',
                                         version='any',
                                         name=MultilingualString(
-                                            value='Main concourse for Gate B'
+                                            content=[
+                                                'Main concourse for Gate B',
+                                            ]
                                         ),
                                         centroid=SimplePointVersionStructure(
                                             location=LocationStructure2(
@@ -926,7 +1014,9 @@ obj = PublicationDelivery(
                                         id='tbd:POI_23_B3',
                                         version='any',
                                         name=MultilingualString(
-                                            value='Lower Terrace B'
+                                            content=[
+                                                'Lower Terrace B',
+                                            ]
                                         ),
                                         centroid=SimplePointVersionStructure(
                                             location=LocationStructure2(
@@ -979,16 +1069,18 @@ obj = PublicationDelivery(
                                 ]
                             ),
                             path_links=SitePathLinksRelStructure(
-                                path_link_ref_or_site_path_link=[
+                                site_path_link_ref_or_site_path_link=[
                                     SitePathLink(
                                         id='tbd:POI_23_pl_A1-E1_to_A1-J1',
                                         version='any',
                                         name=MultilingualString(
-                                            value='From entrance A to main concourse J1'
+                                            content=[
+                                                'From entrance A to main concourse J1',
+                                            ]
                                         ),
                                         distance=Decimal(20),
-                                        from_value=PathLinkEndStructure(
-                                            place_ref=PointOfInterestRefStructure(
+                                        from_value=SitePathLinkEndStructure(
+                                            choice=PointOfInterestRefStructure(
                                                 value='',
                                                 version='any',
                                                 ref='tbd:POI_23'
@@ -998,14 +1090,16 @@ obj = PublicationDelivery(
                                                 version='any',
                                                 ref='tbd:POI_23_Lvl_01_lower'
                                             ),
-                                            entrance_ref=EntranceRefStructure(
-                                                value='',
-                                                version='any',
-                                                ref='tbd:POI_23_A1-E1'
-                                            )
+                                            entrance_ref=[
+                                                EntranceRefStructure(
+                                                    value='',
+                                                    version='any',
+                                                    ref='tbd:POI_23_A1-E1'
+                                                ),
+                                            ]
                                         ),
-                                        to=PathLinkEndStructure(
-                                            place_ref=PlaceRefStructure(
+                                        to=SitePathLinkEndStructure(
+                                            choice=PlaceRefStructure(
                                                 value='',
                                                 version='any',
                                                 ref='tbd:POI_23_A1-J1'
@@ -1041,7 +1135,9 @@ obj = PublicationDelivery(
                                         public_use=PublicUseEnumeration.ALL,
                                         covered=CoveredEnumeration.INDOORS,
                                         towards=MultilingualString(
-                                            value='Lower terrace'
+                                            content=[
+                                                'Lower terrace',
+                                            ]
                                         ),
                                         number_of_steps=1,
                                         allowed_use=PathDirectionEnumeration.TWO_WAY,
@@ -1067,11 +1163,13 @@ obj = PublicationDelivery(
                                         id='tbd:POI_23_pl_A1-J1_to_A2',
                                         version='any',
                                         name=MultilingualString(
-                                            value='from concourse J1 to lower terrace '
+                                            content=[
+                                                'from concourse J1 to lower terrace ',
+                                            ]
                                         ),
                                         distance=Decimal(20),
-                                        from_value=PathLinkEndStructure(
-                                            place_ref=PlaceRefStructure(
+                                        from_value=SitePathLinkEndStructure(
+                                            choice=PlaceRefStructure(
                                                 value='',
                                                 version='any',
                                                 ref='tbd:POI_23_A1-J1'
@@ -1082,8 +1180,8 @@ obj = PublicationDelivery(
                                                 ref='tbd:POI_23_Lvl_01_lower'
                                             )
                                         ),
-                                        to=PathLinkEndStructure(
-                                            place_ref=PointOfInterestSpaceRefStructure(
+                                        to=SitePathLinkEndStructure(
+                                            choice=PointOfInterestSpaceRefStructure(
                                                 value='',
                                                 version='any',
                                                 ref='tbd:POI_23_A2'
@@ -1119,7 +1217,9 @@ obj = PublicationDelivery(
                                         public_use=PublicUseEnumeration.ALL,
                                         covered=CoveredEnumeration.INDOORS,
                                         towards=MultilingualString(
-                                            value='along'
+                                            content=[
+                                                'along',
+                                            ]
                                         ),
                                         number_of_steps=1,
                                         allowed_use=PathDirectionEnumeration.TWO_WAY,
@@ -1145,11 +1245,13 @@ obj = PublicationDelivery(
                                         id='tbd:POI_23_pl_A1-J1_to_A3',
                                         version='any',
                                         name=MultilingualString(
-                                            value='from entrance concourse J1 to upper terrace A'
+                                            content=[
+                                                'from entrance concourse J1 to upper terrace A',
+                                            ]
                                         ),
                                         distance=Decimal(20),
-                                        from_value=PathLinkEndStructure(
-                                            place_ref=PlaceRefStructure(
+                                        from_value=SitePathLinkEndStructure(
+                                            choice=PlaceRefStructure(
                                                 value='',
                                                 version='any',
                                                 ref='tbd:POI_23_A1-J1'
@@ -1160,8 +1262,8 @@ obj = PublicationDelivery(
                                                 ref='tbd:POI_23_Lvl_01_lower'
                                             )
                                         ),
-                                        to=PathLinkEndStructure(
-                                            place_ref=PointOfInterestSpaceRefStructure(
+                                        to=SitePathLinkEndStructure(
+                                            choice=PointOfInterestSpaceRefStructure(
                                                 value='',
                                                 version='any',
                                                 ref='tbd:POI_23_A3'
@@ -1197,7 +1299,9 @@ obj = PublicationDelivery(
                                         public_use=PublicUseEnumeration.ALL,
                                         covered=CoveredEnumeration.INDOORS,
                                         towards=MultilingualString(
-                                            value='Terrace '
+                                            content=[
+                                                'Terrace ',
+                                            ]
                                         ),
                                         number_of_steps=20,
                                         allowed_use=PathDirectionEnumeration.TWO_WAY,
@@ -1217,11 +1321,13 @@ obj = PublicationDelivery(
                                         id='tbd:POI_23_pl_B1-E1_to_B1-J1',
                                         version='any',
                                         name=MultilingualString(
-                                            value='From entrance A to main concourse J1'
+                                            content=[
+                                                'From entrance A to main concourse J1',
+                                            ]
                                         ),
                                         distance=Decimal(20),
-                                        from_value=PathLinkEndStructure(
-                                            place_ref=PointOfInterestRefStructure(
+                                        from_value=SitePathLinkEndStructure(
+                                            choice=PointOfInterestRefStructure(
                                                 value='',
                                                 version='any',
                                                 ref='tbd:POI_23'
@@ -1231,14 +1337,16 @@ obj = PublicationDelivery(
                                                 version='any',
                                                 ref='tbd:POI_23_Lvl_01_lower'
                                             ),
-                                            entrance_ref=EntranceRefStructure(
-                                                value='',
-                                                version='any',
-                                                ref='tbd:POI_23_B1-E1'
-                                            )
+                                            entrance_ref=[
+                                                EntranceRefStructure(
+                                                    value='',
+                                                    version='any',
+                                                    ref='tbd:POI_23_B1-E1'
+                                                ),
+                                            ]
                                         ),
-                                        to=PathLinkEndStructure(
-                                            place_ref=PlaceRefStructure(
+                                        to=SitePathLinkEndStructure(
+                                            choice=PlaceRefStructure(
                                                 value='',
                                                 version='any',
                                                 ref='tbd:POI_23_B1-J1'
@@ -1274,7 +1382,9 @@ obj = PublicationDelivery(
                                         public_use=PublicUseEnumeration.ALL,
                                         covered=CoveredEnumeration.INDOORS,
                                         towards=MultilingualString(
-                                            value='Lower terrace'
+                                            content=[
+                                                'Lower terrace',
+                                            ]
                                         ),
                                         number_of_steps=1,
                                         allowed_use=PathDirectionEnumeration.TWO_WAY,
@@ -1300,11 +1410,13 @@ obj = PublicationDelivery(
                                         id='tbd:POI_23_pl_B1-J1_to_B2',
                                         version='any',
                                         name=MultilingualString(
-                                            value='from concourse J1 to lower terrace '
+                                            content=[
+                                                'from concourse J1 to lower terrace ',
+                                            ]
                                         ),
                                         distance=Decimal(20),
-                                        from_value=PathLinkEndStructure(
-                                            place_ref=PlaceRefStructure(
+                                        from_value=SitePathLinkEndStructure(
+                                            choice=PlaceRefStructure(
                                                 value='',
                                                 version='any',
                                                 ref='tbd:POI_23_B1-J1'
@@ -1315,8 +1427,8 @@ obj = PublicationDelivery(
                                                 ref='tbd:POI_23_Lvl_01_lower'
                                             )
                                         ),
-                                        to=PathLinkEndStructure(
-                                            place_ref=PointOfInterestSpaceRefStructure(
+                                        to=SitePathLinkEndStructure(
+                                            choice=PointOfInterestSpaceRefStructure(
                                                 value='',
                                                 version='any',
                                                 ref='tbd:POI_23_B2'
@@ -1352,7 +1464,9 @@ obj = PublicationDelivery(
                                         public_use=PublicUseEnumeration.ALL,
                                         covered=CoveredEnumeration.INDOORS,
                                         towards=MultilingualString(
-                                            value='along'
+                                            content=[
+                                                'along',
+                                            ]
                                         ),
                                         number_of_steps=1,
                                         allowed_use=PathDirectionEnumeration.TWO_WAY,
@@ -1378,11 +1492,13 @@ obj = PublicationDelivery(
                                         id='tbd:POI_23_pl_B1-J1_to_B3',
                                         version='any',
                                         name=MultilingualString(
-                                            value='from entrance concourse J1 to upper terrace A'
+                                            content=[
+                                                'from entrance concourse J1 to upper terrace A',
+                                            ]
                                         ),
                                         distance=Decimal(20),
-                                        from_value=PathLinkEndStructure(
-                                            place_ref=PlaceRefStructure(
+                                        from_value=SitePathLinkEndStructure(
+                                            choice=PlaceRefStructure(
                                                 value='',
                                                 version='any',
                                                 ref='tbd:POI_23_B1-J1'
@@ -1393,8 +1509,8 @@ obj = PublicationDelivery(
                                                 ref='tbd:POI_23_Lvl_01_lower'
                                             )
                                         ),
-                                        to=PathLinkEndStructure(
-                                            place_ref=PointOfInterestSpaceRefStructure(
+                                        to=SitePathLinkEndStructure(
+                                            choice=PointOfInterestSpaceRefStructure(
                                                 value='',
                                                 version='any',
                                                 ref='tbd:POI_23_B3'
@@ -1430,7 +1546,9 @@ obj = PublicationDelivery(
                                         public_use=PublicUseEnumeration.ALL,
                                         covered=CoveredEnumeration.INDOORS,
                                         towards=MultilingualString(
-                                            value='Terrace '
+                                            content=[
+                                                'Terrace ',
+                                            ]
                                         ),
                                         number_of_steps=20,
                                         allowed_use=PathDirectionEnumeration.TWO_WAY,
@@ -1448,13 +1566,15 @@ obj = PublicationDelivery(
                                     ),
                                 ]
                             ),
-                            path_junctions=PathJunctionsRelStructure(
-                                path_junction_ref_or_path_junction=[
-                                    PathJunction(
+                            path_junctions=SitePathJunctionsRelStructure(
+                                choice=[
+                                    SitePathJunction(
                                         id='tbd:POI_23_A1-J1',
                                         version='any',
                                         name=MultilingualString(
-                                            value='Branch in Entrance Hall A'
+                                            content=[
+                                                'Branch in Entrance Hall A',
+                                            ]
                                         ),
                                         parent_zone_ref=ZoneRefStructure(
                                             value='',
@@ -1462,11 +1582,13 @@ obj = PublicationDelivery(
                                             ref='tbd:POI_23_A1'
                                         )
                                     ),
-                                    PathJunction(
+                                    SitePathJunction(
                                         id='tbd:POI_23_B1-J1',
                                         version='any',
                                         name=MultilingualString(
-                                            value='Branch in Entrance Hall B'
+                                            content=[
+                                                'Branch in Entrance Hall B',
+                                            ]
                                         ),
                                         parent_zone_ref=ZoneRefStructure(
                                             value='',
@@ -1482,7 +1604,9 @@ obj = PublicationDelivery(
                                         id='tbd:Access:POI_23_N1',
                                         version='any',
                                         name=MultilingualString(
-                                            value='Access to stadium from Framton metro'
+                                            content=[
+                                                'Access to stadium from Framton metro',
+                                            ]
                                         ),
                                         distance=Decimal('0.0'),
                                         transfer_duration=TransferDurationStructure(
@@ -1515,7 +1639,9 @@ obj = PublicationDelivery(
                                         id='tbd:POI_23_N1_A1-E1_to_A2',
                                         version='any',
                                         name=MultilingualString(
-                                            value='From entrance A to lower terrace A2'
+                                            content=[
+                                                'From entrance A to lower terrace A2',
+                                            ]
                                         ),
                                         accessibility_assessment=AccessibilityAssessment(
                                             id='tbd:POI_23_N1_A1-E1_to_A2',
@@ -1566,7 +1692,9 @@ obj = PublicationDelivery(
                                                     id='tbd:POI_23_N1_A1-E1_to_A2_p01',
                                                     version='any',
                                                     description=MultilingualString(
-                                                        value='Entrance A'
+                                                        content=[
+                                                            'Entrance A',
+                                                        ]
                                                     ),
                                                     order=1,
                                                     place_ref=PointOfInterestEntranceRefStructure(
@@ -1579,13 +1707,13 @@ obj = PublicationDelivery(
                                                             PathLinkInSequence(
                                                                 id='tbd:PLIS_POI_23_A1-E1_to_A1_01',
                                                                 version='any',
-                                                                description=[
-                                                                    MultilingualString(
-                                                                        value='Entrance A'
-                                                                    ),
-                                                                ],
+                                                                description=MultilingualString(
+                                                                    content=[
+                                                                        'Entrance A',
+                                                                    ]
+                                                                ),
                                                                 order=1,
-                                                                path_link_ref=PathLinkRef(
+                                                                generic_path_link_ref=PathLinkRef(
                                                                     value='',
                                                                     version='any',
                                                                     ref='tbd:POI_23_pl_A1-E1_to_A1-J1'
@@ -1601,7 +1729,9 @@ obj = PublicationDelivery(
                                                     id='tbd:POI_23_N1_A1-E1_to_A2_p02',
                                                     version='any',
                                                     description=MultilingualString(
-                                                        value='Branch {pomit in  concours A'
+                                                        content=[
+                                                            'Branch {pomit in  concours A',
+                                                        ]
                                                     ),
                                                     order=2,
                                                     place_ref=PlaceRefStructure(
@@ -1614,13 +1744,13 @@ obj = PublicationDelivery(
                                                             PathLinkInSequence(
                                                                 id='tbd:PLIS_POI_23_A1-E1_to_A1_02',
                                                                 version='any',
-                                                                description=[
-                                                                    MultilingualString(
-                                                                        value='normalizedString'
-                                                                    ),
-                                                                ],
+                                                                description=MultilingualString(
+                                                                    content=[
+                                                                        'normalizedString',
+                                                                    ]
+                                                                ),
                                                                 order=1,
-                                                                path_link_ref=PathLinkRef(
+                                                                generic_path_link_ref=PathLinkRef(
                                                                     value='',
                                                                     version='any',
                                                                     ref='tbd:POI_23_pl_A1-J1_to_A2'
@@ -1636,7 +1766,9 @@ obj = PublicationDelivery(
                                                     id='tbd:POI_23_N1_A1-E1_to_A2_p03',
                                                     version='any',
                                                     description=MultilingualString(
-                                                        value='lower terrace'
+                                                        content=[
+                                                            'lower terrace',
+                                                        ]
                                                     ),
                                                     order=3,
                                                     place_ref=PointOfInterestSpaceRefStructure(
@@ -1652,13 +1784,13 @@ obj = PublicationDelivery(
                                                 PathLinkInSequence(
                                                     id='tbd:POI_23_N1_A1-E1_to_A2_l01',
                                                     version='any',
-                                                    description=[
-                                                        MultilingualString(
-                                                            value='Link 1'
-                                                        ),
-                                                    ],
+                                                    description=MultilingualString(
+                                                        content=[
+                                                            'Link 1',
+                                                        ]
+                                                    ),
                                                     order=1,
-                                                    path_link_ref=PathLinkRef(
+                                                    generic_path_link_ref=PathLinkRef(
                                                         value='',
                                                         version='any',
                                                         ref='tbd:POI_23_pl_A1-E1_to_A1-J1'
@@ -1670,13 +1802,13 @@ obj = PublicationDelivery(
                                                 PathLinkInSequence(
                                                     id='tbd:POI_23_N1_A1-E1_to_A2_l02',
                                                     version='any',
-                                                    description=[
-                                                        MultilingualString(
-                                                            value='Link 1'
-                                                        ),
-                                                    ],
+                                                    description=MultilingualString(
+                                                        content=[
+                                                            'Link 1',
+                                                        ]
+                                                    ),
                                                     order=2,
-                                                    path_link_ref=PathLinkRef(
+                                                    generic_path_link_ref=PathLinkRef(
                                                         value='',
                                                         version='any',
                                                         ref='tbd:POI_23_pl_A1-J1_to_A2'
@@ -1692,7 +1824,9 @@ obj = PublicationDelivery(
                                         id='tbd:POI_23_N2_A1-E1_to_A3',
                                         version='any',
                                         name=MultilingualString(
-                                            value='From entrance A to upper terrace'
+                                            content=[
+                                                'From entrance A to upper terrace',
+                                            ]
                                         ),
                                         accessibility_assessment=AccessibilityAssessment(
                                             id='tbd:POI_23_N2_A1-E1_to_A3',
@@ -1747,7 +1881,9 @@ obj = PublicationDelivery(
                                                     id='tbd:POI_23_N2_A1-E1_to_A3_p01',
                                                     version='any',
                                                     description=MultilingualString(
-                                                        value='entrance A'
+                                                        content=[
+                                                            'entrance A',
+                                                        ]
                                                     ),
                                                     order=1,
                                                     place_ref=PlaceRefStructure(
@@ -1760,20 +1896,16 @@ obj = PublicationDelivery(
                                                             PathLinkInSequence(
                                                                 id='tbd:POI_23_N2_A1-E1_to_A3_p01_01',
                                                                 version='any',
-                                                                description=[
-                                                                    MultilingualString(
-                                                                        value='Entrance A'
-                                                                    ),
-                                                                ],
+                                                                description=MultilingualString(
+                                                                    content=[
+                                                                        'Entrance A',
+                                                                    ]
+                                                                ),
                                                                 order=1,
-                                                                path_link_ref=DerivedElement(
-                                                                    qname='{http://www.netex.org.uk/netex}PathLinkRef',
-                                                                    value=SitePathLinkRefStructure(
-                                                                        value='',
-                                                                        version='any',
-                                                                        ref='tbd:POI_23_pl_A1-E1_to_A1-J1'
-                                                                    ),
-                                                                    type='{http://www.netex.org.uk/netex}SitePathLinkRefStructure'
+                                                                generic_path_link_ref=SitePathLinkRef(
+                                                                    value='',
+                                                                    version='any',
+                                                                    ref='tbd:POI_23_pl_A1-E1_to_A1-J1'
                                                                 ),
                                                                 reverse=True,
                                                                 heading=PathHeadingEnumeration.FORWARD,
@@ -1786,7 +1918,9 @@ obj = PublicationDelivery(
                                                     id='tbd:POI_23_N2_A1-E1_to_A3_p02',
                                                     version='any',
                                                     description=MultilingualString(
-                                                        value='entrance concours A'
+                                                        content=[
+                                                            'entrance concours A',
+                                                        ]
                                                     ),
                                                     order=2,
                                                     place_ref=PointOfInterestSpaceRefStructure(
@@ -1799,13 +1933,13 @@ obj = PublicationDelivery(
                                                             PathLinkInSequence(
                                                                 id='tbd:POI_23_N2_A1-E1_to_A3_p02_01',
                                                                 version='any',
-                                                                description=[
-                                                                    MultilingualString(
-                                                                        value='normalizedString'
-                                                                    ),
-                                                                ],
+                                                                description=MultilingualString(
+                                                                    content=[
+                                                                        'normalizedString',
+                                                                    ]
+                                                                ),
                                                                 order=1,
-                                                                path_link_ref=PathLinkRef(
+                                                                generic_path_link_ref=PathLinkRef(
                                                                     value='',
                                                                     version='any',
                                                                     ref='tbd:POI_23_pl_A1-J1_to_A3'
@@ -1821,7 +1955,9 @@ obj = PublicationDelivery(
                                                     id='tbd:POI_23_N2_A1-E1_to_A3_p03',
                                                     version='any',
                                                     description=MultilingualString(
-                                                        value='upperterrace'
+                                                        content=[
+                                                            'upperterrace',
+                                                        ]
                                                     ),
                                                     order=3,
                                                     place_ref=PointOfInterestSpaceRefStructure(
@@ -1837,13 +1973,13 @@ obj = PublicationDelivery(
                                                 PathLinkInSequence(
                                                     id='tbd:POI_23_N2_A1-E1_to_A3_l01',
                                                     version='any',
-                                                    description=[
-                                                        MultilingualString(
-                                                            value='Link 1 into concourse'
-                                                        ),
-                                                    ],
+                                                    description=MultilingualString(
+                                                        content=[
+                                                            'Link 1 into concourse',
+                                                        ]
+                                                    ),
                                                     order=1,
-                                                    path_link_ref=PathLinkRef(
+                                                    generic_path_link_ref=PathLinkRef(
                                                         value='',
                                                         version='any',
                                                         ref='tbd:POI_23_pl_A1-E1_to_A1-J1'
@@ -1855,13 +1991,13 @@ obj = PublicationDelivery(
                                                 PathLinkInSequence(
                                                     id='tbd:POI_23_N2_A1-E1_to_A3_l02',
                                                     version='any',
-                                                    description=[
-                                                        MultilingualString(
-                                                            value='Link 2 up stairs'
-                                                        ),
-                                                    ],
+                                                    description=MultilingualString(
+                                                        content=[
+                                                            'Link 2 up stairs',
+                                                        ]
+                                                    ),
                                                     order=2,
-                                                    path_link_ref=PathLinkRef(
+                                                    generic_path_link_ref=PathLinkRef(
                                                         value='',
                                                         version='any',
                                                         ref='tbd:POI_23_pl_A1-J1_to_A3'
@@ -1877,7 +2013,9 @@ obj = PublicationDelivery(
                                         id='tbd:POI_23_N1_B1-E1_to_B2',
                                         version='any',
                                         name=MultilingualString(
-                                            value='From entrance A to lower terrace B2'
+                                            content=[
+                                                'From entrance A to lower terrace B2',
+                                            ]
                                         ),
                                         accessibility_assessment=AccessibilityAssessment(
                                             id='tbd:POI_23_N1_B1-E1_to_B2',
@@ -1928,7 +2066,9 @@ obj = PublicationDelivery(
                                                     id='tbd:POI_23_N1_B1-E1_to_B2_p01',
                                                     version='any',
                                                     description=MultilingualString(
-                                                        value='Entrance A'
+                                                        content=[
+                                                            'Entrance A',
+                                                        ]
                                                     ),
                                                     order=1,
                                                     place_ref=PointOfInterestEntranceRefStructure(
@@ -1941,13 +2081,13 @@ obj = PublicationDelivery(
                                                             PathLinkInSequence(
                                                                 id='tbd:PLIS_POI_23_B1-E1_to_B1_01',
                                                                 version='any',
-                                                                description=[
-                                                                    MultilingualString(
-                                                                        value='Entrance A'
-                                                                    ),
-                                                                ],
+                                                                description=MultilingualString(
+                                                                    content=[
+                                                                        'Entrance A',
+                                                                    ]
+                                                                ),
                                                                 order=1,
-                                                                path_link_ref=PathLinkRef(
+                                                                generic_path_link_ref=PathLinkRef(
                                                                     value='',
                                                                     version='any',
                                                                     ref='tbd:POI_23_pl_B1-E1_to_B1-J1'
@@ -1963,7 +2103,9 @@ obj = PublicationDelivery(
                                                     id='tbd:POI_23_N1_B1-E1_to_B2_p02',
                                                     version='any',
                                                     description=MultilingualString(
-                                                        value='Branch {pomit in  concours A'
+                                                        content=[
+                                                            'Branch {pomit in  concours A',
+                                                        ]
                                                     ),
                                                     order=2,
                                                     place_ref=PlaceRefStructure(
@@ -1976,13 +2118,13 @@ obj = PublicationDelivery(
                                                             PathLinkInSequence(
                                                                 id='tbd:PLIS_POI_23_B1-E1_to_B1_02',
                                                                 version='any',
-                                                                description=[
-                                                                    MultilingualString(
-                                                                        value='normalizedString'
-                                                                    ),
-                                                                ],
+                                                                description=MultilingualString(
+                                                                    content=[
+                                                                        'normalizedString',
+                                                                    ]
+                                                                ),
                                                                 order=1,
-                                                                path_link_ref=PathLinkRef(
+                                                                generic_path_link_ref=PathLinkRef(
                                                                     value='',
                                                                     version='any',
                                                                     ref='tbd:POI_23_pl_B1-J1_to_B2'
@@ -1998,7 +2140,9 @@ obj = PublicationDelivery(
                                                     id='tbd:POI_23_N1_B1-E1_to_B2_p03',
                                                     version='any',
                                                     description=MultilingualString(
-                                                        value='lower terrace'
+                                                        content=[
+                                                            'lower terrace',
+                                                        ]
                                                     ),
                                                     order=3,
                                                     place_ref=PointOfInterestSpaceRefStructure(
@@ -2014,13 +2158,13 @@ obj = PublicationDelivery(
                                                 PathLinkInSequence(
                                                     id='tbd:POI_23_N1_B1-E1_to_B2_l01',
                                                     version='any',
-                                                    description=[
-                                                        MultilingualString(
-                                                            value='Link 1'
-                                                        ),
-                                                    ],
+                                                    description=MultilingualString(
+                                                        content=[
+                                                            'Link 1',
+                                                        ]
+                                                    ),
                                                     order=1,
-                                                    path_link_ref=PathLinkRef(
+                                                    generic_path_link_ref=PathLinkRef(
                                                         value='',
                                                         version='any',
                                                         ref='tbd:POI_23_pl_B1-E1_to_B1-J1'
@@ -2032,13 +2176,13 @@ obj = PublicationDelivery(
                                                 PathLinkInSequence(
                                                     id='tbd:POI_23_N1_B1-E1_to_B2_l02',
                                                     version='any',
-                                                    description=[
-                                                        MultilingualString(
-                                                            value='Link 1'
-                                                        ),
-                                                    ],
+                                                    description=MultilingualString(
+                                                        content=[
+                                                            'Link 1',
+                                                        ]
+                                                    ),
                                                     order=2,
-                                                    path_link_ref=PathLinkRef(
+                                                    generic_path_link_ref=PathLinkRef(
                                                         value='',
                                                         version='any',
                                                         ref='tbd:POI_23_pl_B1-J1_to_B2'
@@ -2054,7 +2198,9 @@ obj = PublicationDelivery(
                                         id='tbd:POI_23_N2_B1-E1_to_B3',
                                         version='any',
                                         name=MultilingualString(
-                                            value='From entrance A to upper terrace'
+                                            content=[
+                                                'From entrance A to upper terrace',
+                                            ]
                                         ),
                                         accessibility_assessment=AccessibilityAssessment(
                                             id='tbd:POI_23_N2_B1-E1_to_B3',
@@ -2109,7 +2255,9 @@ obj = PublicationDelivery(
                                                     id='tbd:POI_23_N2_B1-E1_to_B3_p01',
                                                     version='any',
                                                     description=MultilingualString(
-                                                        value='entrance A'
+                                                        content=[
+                                                            'entrance A',
+                                                        ]
                                                     ),
                                                     order=1,
                                                     place_ref=PointOfInterestEntranceRefStructure(
@@ -2122,20 +2270,16 @@ obj = PublicationDelivery(
                                                             PathLinkInSequence(
                                                                 id='tbd:POI_23_N2_B1-E1_to_B3_p01_01',
                                                                 version='any',
-                                                                description=[
-                                                                    MultilingualString(
-                                                                        value='Entrance A'
-                                                                    ),
-                                                                ],
+                                                                description=MultilingualString(
+                                                                    content=[
+                                                                        'Entrance A',
+                                                                    ]
+                                                                ),
                                                                 order=1,
-                                                                path_link_ref=DerivedElement(
-                                                                    qname='{http://www.netex.org.uk/netex}PathLinkRef',
-                                                                    value=SitePathLinkRefStructure(
-                                                                        value='',
-                                                                        version='any',
-                                                                        ref='tbd:POI_23_pl_B1-E1_to_B1-J1'
-                                                                    ),
-                                                                    type='{http://www.netex.org.uk/netex}SitePathLinkRefStructure'
+                                                                generic_path_link_ref=SitePathLinkRef(
+                                                                    value='',
+                                                                    version='any',
+                                                                    ref='tbd:POI_23_pl_B1-E1_to_B1-J1'
                                                                 ),
                                                                 reverse=True,
                                                                 heading=PathHeadingEnumeration.FORWARD,
@@ -2148,7 +2292,9 @@ obj = PublicationDelivery(
                                                     id='tbd:POI_23_N2_B1-E1_to_B3_p02',
                                                     version='any',
                                                     description=MultilingualString(
-                                                        value='entrance concours A'
+                                                        content=[
+                                                            'entrance concours A',
+                                                        ]
                                                     ),
                                                     order=2,
                                                     place_ref=PointOfInterestSpaceRefStructure(
@@ -2161,13 +2307,13 @@ obj = PublicationDelivery(
                                                             PathLinkInSequence(
                                                                 id='tbd:POI_23_N2_B1-E1_to_B3_p02_01',
                                                                 version='any',
-                                                                description=[
-                                                                    MultilingualString(
-                                                                        value='normalizedString'
-                                                                    ),
-                                                                ],
+                                                                description=MultilingualString(
+                                                                    content=[
+                                                                        'normalizedString',
+                                                                    ]
+                                                                ),
                                                                 order=1,
-                                                                path_link_ref=PathLinkRef(
+                                                                generic_path_link_ref=PathLinkRef(
                                                                     value='',
                                                                     version='any',
                                                                     ref='tbd:POI_23_pl_B1-J1_to_B3'
@@ -2183,7 +2329,9 @@ obj = PublicationDelivery(
                                                     id='tbd:POI_23_N2_B1-E1_to_B3_p03',
                                                     version='any',
                                                     description=MultilingualString(
-                                                        value='upperterrace'
+                                                        content=[
+                                                            'upperterrace',
+                                                        ]
                                                     ),
                                                     order=3,
                                                     place_ref=PointOfInterestSpaceRefStructure(
@@ -2199,13 +2347,13 @@ obj = PublicationDelivery(
                                                 PathLinkInSequence(
                                                     id='tbd:POI_23_N2_B1-E1_to_B3_l01',
                                                     version='any',
-                                                    description=[
-                                                        MultilingualString(
-                                                            value='Link 1 into concourse'
-                                                        ),
-                                                    ],
+                                                    description=MultilingualString(
+                                                        content=[
+                                                            'Link 1 into concourse',
+                                                        ]
+                                                    ),
                                                     order=1,
-                                                    path_link_ref=PathLinkRef(
+                                                    generic_path_link_ref=PathLinkRef(
                                                         value='',
                                                         version='any',
                                                         ref='tbd:POI_23_pl_B1-E1_to_B1-J1'
@@ -2217,13 +2365,13 @@ obj = PublicationDelivery(
                                                 PathLinkInSequence(
                                                     id='tbd:POI_23_N2_B1-E1_to_B3_l02',
                                                     version='any',
-                                                    description=[
-                                                        MultilingualString(
-                                                            value='Link 2 up stairs'
-                                                        ),
-                                                    ],
+                                                    description=MultilingualString(
+                                                        content=[
+                                                            'Link 2 up stairs',
+                                                        ]
+                                                    ),
                                                     order=2,
-                                                    path_link_ref=PathLinkRef(
+                                                    generic_path_link_ref=PathLinkRef(
                                                         value='',
                                                         version='any',
                                                         ref='tbd:POI_23_pl_B1-J1_to_B3'

@@ -5,7 +5,9 @@ from dataclasses import dataclass, field
 from typing import ForwardRef
 
 from .administrative_zone_ref import AdministrativeZoneRef
-from .all_modes_enumeration import AllModesEnumeration
+from .all_public_transport_modes_enumeration import (
+    AllPublicTransportModesEnumeration,
+)
 from .authority_ref import AuthorityRef
 from .codespace_assignments_rel_structure import (
     CodespaceAssignmentsRelStructure,
@@ -17,7 +19,7 @@ from .online_service_operator_ref import OnlineServiceOperatorRef
 from .operator_ref import OperatorRef
 from .organisation_ref import OrganisationRef
 from .other_organisation_ref import OtherOrganisationRef
-from .private_code_structure import PrivateCodeStructure
+from .public_code_structure import PublicCodeStructure
 from .responsibility_sets_rel_structure import ResponsibilitySetsRelStructure
 from .retail_consortium_ref import RetailConsortiumRef
 from .serviced_organisation_ref import ServicedOrganisationRef
@@ -66,7 +68,7 @@ class AdministrativeZoneVersionStructure(ZoneVersionStructure):
     class Meta:
         name = "AdministrativeZone_VersionStructure"
 
-    public_code: PrivateCodeStructure | None = field(
+    public_code: PublicCodeStructure | None = field(
         default=None,
         metadata={
             "name": "PublicCode",
@@ -74,7 +76,7 @@ class AdministrativeZoneVersionStructure(ZoneVersionStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    organisation_ref_or_other_organisation_ref_or_transport_organisation_ref: (
+    organisation_ref_dummy_or_other_organisation_ref_or_transport_organisation_ref: (
         RetailConsortiumRef
         | OnlineServiceOperatorRef
         | GeneralOrganisationRef
@@ -173,6 +175,12 @@ class AdministrativeZone(AdministrativeZoneVersionStructure):
     class Meta:
         namespace = "http://www.netex.org.uk/netex"
 
+    id: str = field(
+        metadata={
+            "type": "Attribute",
+        }
+    )
+
 
 @dataclass(kw_only=True)
 class TransportAdministrativeZoneVersionStructure(
@@ -181,7 +189,7 @@ class TransportAdministrativeZoneVersionStructure(
     class Meta:
         name = "TransportAdministrativeZone_VersionStructure"
 
-    vehicle_modes: Sequence[AllModesEnumeration] = field(
+    vehicle_modes: Sequence[AllPublicTransportModesEnumeration] = field(
         default_factory=list,
         metadata={
             "name": "VehicleModes",
@@ -197,3 +205,9 @@ class TransportAdministrativeZoneVersionStructure(
 class TransportAdministrativeZone(TransportAdministrativeZoneVersionStructure):
     class Meta:
         namespace = "http://www.netex.org.uk/netex"
+
+    id: str = field(
+        metadata={
+            "type": "Attribute",
+        }
+    )

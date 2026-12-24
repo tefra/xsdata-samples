@@ -37,8 +37,6 @@ from netex.models.navigation_paths_rel_structure import NavigationPathsRelStruct
 from netex.models.participant_ref import ParticipantRef
 from netex.models.path_heading_enumeration import PathHeadingEnumeration
 from netex.models.path_junction import PathJunction
-from netex.models.path_junctions_rel_structure import PathJunctionsRelStructure
-from netex.models.path_link_end_structure import PathLinkEndStructure
 from netex.models.path_link_in_sequence import PathLinkInSequence
 from netex.models.path_links_in_sequence_rel_structure import PathLinksInSequenceRelStructure
 from netex.models.place_ref_structure import PlaceRefStructure
@@ -54,6 +52,7 @@ from netex.models.pos import Pos
 from netex.models.postal_address import PostalAddress
 from netex.models.properties_of_day_rel_structure import PropertiesOfDayRelStructure
 from netex.models.property_of_day import PropertyOfDay
+from netex.models.public_code_structure import PublicCodeStructure
 from netex.models.public_use_enumeration import PublicUseEnumeration
 from netex.models.publication_delivery import PublicationDelivery
 from netex.models.publication_request_structure import PublicationRequestStructure
@@ -63,8 +62,10 @@ from netex.models.service_calendar_frame import ServiceCalendarFrame
 from netex.models.simple_point_version_structure import SimplePointVersionStructure
 from netex.models.site_entrances_rel_structure import SiteEntrancesRelStructure
 from netex.models.site_frame import SiteFrame
+from netex.models.site_path_junctions_rel_structure import SitePathJunctionsRelStructure
 from netex.models.site_path_link import SitePathLink
-from netex.models.site_path_link_ref_structure import SitePathLinkRefStructure
+from netex.models.site_path_link_end_structure import SitePathLinkEndStructure
+from netex.models.site_path_link_ref import SitePathLinkRef
 from netex.models.site_path_links_rel_structure import SitePathLinksRelStructure
 from netex.models.timeband import Timeband
 from netex.models.timeband_ref import TimebandRef
@@ -76,7 +77,7 @@ from netex.models.type_of_zone import TypeOfZone
 from netex.models.type_of_zone_ref import TypeOfZoneRef
 from netex.models.type_of_zone_refs_rel_structure import TypeOfZoneRefsRelStructure
 from netex.models.types_of_value_in_frame_rel_structure import TypesOfValueInFrameRelStructure
-from netex.models.types_of_value_structure import TypesOfValueStructure
+from netex.models.types_of_value_rel_structure import TypesOfValueRelStructure
 from netex.models.value_set import ValueSet
 from netex.models.version_frame_defaults_structure import VersionFrameDefaultsStructure
 from netex.models.zone_ref_structure import ZoneRefStructure
@@ -122,25 +123,41 @@ obj = PublicationDelivery(
                             id='naptPoi_data',
                             xmlns='naptPoi',
                             xmlns_url='http://www.naptan.org.uk/naptan',
-                            description='UK NaPTAN SPOI datas'
+                            description=MultilingualString(
+                                content=[
+                                    'UK NaPTAN SPOI datas',
+                                ]
+                            )
                         ),
                         Codespace(
                             id='napt_metadata',
                             xmlns='napt',
                             xmlns_url='http://www.naptan.org.uk/naptan',
-                            description='UK NaPTAN Stop Place codes'
+                            description=MultilingualString(
+                                content=[
+                                    'UK NaPTAN Stop Place codes',
+                                ]
+                            )
                         ),
                         Codespace(
                             id='tbd',
                             xmlns='tbd',
                             xmlns_url='http://www.intdata.co.uk/data',
-                            description='Other interchange DATA SOURCE '
+                            description=MultilingualString(
+                                content=[
+                                    'Other interchange DATA SOURCE ',
+                                ]
+                            )
                         ),
                         Codespace(
                             id='oda',
                             xmlns='iso3166-2',
                             xmlns_url='http://www.oda.org.uk/data/',
-                            description='data from Olympica Developmnet Authority'
+                            description=MultilingualString(
+                                content=[
+                                    'data from Olympica Developmnet Authority',
+                                ]
+                            )
                         ),
                     ]
                 ),
@@ -157,7 +174,9 @@ obj = PublicationDelivery(
                             created=XmlDateTime(2011, 2, 23, 10, 0, 0, 0, 0),
                             version='001',
                             name=MultilingualString(
-                                value='NaPTAN Types'
+                                content=[
+                                    'NaPTAN Types',
+                                ]
                             ),
                             types_of_value=TypesOfValueInFrameRelStructure(
                                 choice=[
@@ -165,22 +184,28 @@ obj = PublicationDelivery(
                                         id='napt:Stop_types',
                                         version='any',
                                         name=MultilingualString(
-                                            value='UK NaPTAN Zone  Types'
+                                            content=[
+                                                'UK NaPTAN Zone  Types',
+                                            ]
                                         ),
-                                        values=TypesOfValueStructure(
+                                        values=TypesOfValueRelStructure(
                                             type_of_value_or_type_of_entity=[
                                                 TypeOfZone(
                                                     id='napt:type_of_zone@PIE',
                                                     version='any',
                                                     name=MultilingualString(
-                                                        value='Point of Interest Entrance'
+                                                        content=[
+                                                            'Point of Interest Entrance',
+                                                        ]
                                                     )
                                                 ),
                                                 TypeOfZone(
                                                     id='napt:type_of_zone@POI',
                                                     version='any',
                                                     name=MultilingualString(
-                                                        value='Point of Interest'
+                                                        content=[
+                                                            'Point of Interest',
+                                                        ]
                                                     )
                                                 ),
                                             ]
@@ -190,22 +215,28 @@ obj = PublicationDelivery(
                                         id='napt:Bus_Stop_types',
                                         version='any',
                                         name=MultilingualString(
-                                            value='NAPTAN Type of Place'
+                                            content=[
+                                                'NAPTAN Type of Place',
+                                            ]
                                         ),
-                                        values=TypesOfValueStructure(
+                                        values=TypesOfValueRelStructure(
                                             type_of_value_or_type_of_entity=[
                                                 TypeOfPlace(
                                                     id='napt:type_of_place@Park',
                                                     version='any',
                                                     name=MultilingualString(
-                                                        value='Park'
+                                                        content=[
+                                                            'Park',
+                                                        ]
                                                     )
                                                 ),
                                                 TypeOfPlace(
                                                     id='napt:type_of_place@Venue',
                                                     version='any',
                                                     name=MultilingualString(
-                                                        value='Park'
+                                                        content=[
+                                                            'Park',
+                                                        ]
                                                     )
                                                 ),
                                             ]
@@ -218,7 +249,9 @@ obj = PublicationDelivery(
                             id='oda:CAL_01',
                             version='any',
                             name=MultilingualString(
-                                value='Olympic Park2 2012  '
+                                content=[
+                                    'Olympic Park2 2012  ',
+                                ]
                             ),
                             service_calendar=ServiceCalendar(
                                 id='oda:SC_01',
@@ -227,12 +260,14 @@ obj = PublicationDelivery(
                                 to_date=XmlDate(2012, 8, 7)
                             ),
                             day_types=DayTypesInFrameRelStructure(
-                                day_type=[
+                                day_type_dummy=[
                                     DayType(
                                         id='oda:DT01_Very_Busy',
                                         version='any',
                                         name=MultilingualString(
-                                            value='Busy Day'
+                                            content=[
+                                                'Busy Day',
+                                            ]
                                         ),
                                         properties=PropertiesOfDayRelStructure(
                                             property_of_day=[
@@ -265,7 +300,9 @@ obj = PublicationDelivery(
                                         id='oda:DT02_Busy',
                                         version='any',
                                         name=MultilingualString(
-                                            value='Busy Day'
+                                            content=[
+                                                'Busy Day',
+                                            ]
                                         ),
                                         properties=PropertiesOfDayRelStructure(
                                             property_of_day=[
@@ -298,7 +335,9 @@ obj = PublicationDelivery(
                                         id='oda:DT03_Normal',
                                         version='any',
                                         name=MultilingualString(
-                                            value='Busy Day'
+                                            content=[
+                                                'Busy Day',
+                                            ]
                                         ),
                                         properties=PropertiesOfDayRelStructure(
                                             property_of_day=[
@@ -331,7 +370,9 @@ obj = PublicationDelivery(
                                         id='oda:DT04_QUIET',
                                         version='any',
                                         name=MultilingualString(
-                                            value='Quiet Day'
+                                            content=[
+                                                'Quiet Day',
+                                            ]
                                         ),
                                         properties=PropertiesOfDayRelStructure(
                                             property_of_day=[
@@ -396,7 +437,9 @@ obj = PublicationDelivery(
                                         id='oda:DayAsgn_2012-07-27',
                                         version='any',
                                         description=MultilingualString(
-                                            value='Friday 2012-07-27 Opening'
+                                            content=[
+                                                'Friday 2012-07-27 Opening',
+                                            ]
                                         ),
                                         order=1,
                                         choice=XmlDate(2012, 7, 27),
@@ -410,7 +453,9 @@ obj = PublicationDelivery(
                                         id='oda:DayAsgn_2012-07-28',
                                         version='any',
                                         description=MultilingualString(
-                                            value='Saturday 2012-07-28'
+                                            content=[
+                                                'Saturday 2012-07-28',
+                                            ]
                                         ),
                                         order=1,
                                         choice=XmlDate(2012, 7, 28),
@@ -424,7 +469,9 @@ obj = PublicationDelivery(
                                         id='oda:DayAsgn_2012-07-29',
                                         version='any',
                                         description=MultilingualString(
-                                            value='Sunday 2012-07-29'
+                                            content=[
+                                                'Sunday 2012-07-29',
+                                            ]
                                         ),
                                         order=1,
                                         choice=XmlDate(2012, 7, 29),
@@ -438,7 +485,9 @@ obj = PublicationDelivery(
                                         id='oda:DayAsgn_2012-07-30',
                                         version='any',
                                         description=MultilingualString(
-                                            value='Monday 2012-07-30'
+                                            content=[
+                                                'Monday 2012-07-30',
+                                            ]
                                         ),
                                         order=1,
                                         choice=XmlDate(2012, 7, 30),
@@ -452,7 +501,9 @@ obj = PublicationDelivery(
                                         id='oda:DayAsgn_2012-07-31',
                                         version='any',
                                         description=MultilingualString(
-                                            value='Tuesday 2012-07-31'
+                                            content=[
+                                                'Tuesday 2012-07-31',
+                                            ]
                                         ),
                                         order=1,
                                         choice=XmlDate(2012, 7, 31),
@@ -466,7 +517,9 @@ obj = PublicationDelivery(
                                         id='oda:DayAsgn_2012-08-01',
                                         version='any',
                                         description=MultilingualString(
-                                            value='Wednesday 2012-08-01'
+                                            content=[
+                                                'Wednesday 2012-08-01',
+                                            ]
                                         ),
                                         order=1,
                                         choice=XmlDate(2012, 8, 1),
@@ -480,7 +533,9 @@ obj = PublicationDelivery(
                                         id='oda:DayAsgn_2012-08-02',
                                         version='any',
                                         description=MultilingualString(
-                                            value='Thusday 2012-08-02'
+                                            content=[
+                                                'Thusday 2012-08-02',
+                                            ]
                                         ),
                                         order=1,
                                         choice=XmlDate(2012, 8, 2),
@@ -494,7 +549,9 @@ obj = PublicationDelivery(
                                         id='oda:DayAsgn_2012-08-03',
                                         version='any',
                                         description=MultilingualString(
-                                            value='Friday 2012-08-03'
+                                            content=[
+                                                'Friday 2012-08-03',
+                                            ]
                                         ),
                                         order=1,
                                         choice=XmlDate(2012, 8, 3),
@@ -508,7 +565,9 @@ obj = PublicationDelivery(
                                         id='oda:DayAsgn_2012-08-04',
                                         version='any',
                                         description=MultilingualString(
-                                            value='Saturday2012-08-04'
+                                            content=[
+                                                'Saturday2012-08-04',
+                                            ]
                                         ),
                                         order=1,
                                         choice=XmlDate(2012, 8, 4),
@@ -522,7 +581,9 @@ obj = PublicationDelivery(
                                         id='oda:DayAsgn_2012-08-05',
                                         version='any',
                                         description=MultilingualString(
-                                            value='Sunday 2012-08-05'
+                                            content=[
+                                                'Sunday 2012-08-05',
+                                            ]
                                         ),
                                         order=1,
                                         choice=XmlDate(2012, 8, 5),
@@ -539,7 +600,9 @@ obj = PublicationDelivery(
                             id='oda:OPK_fr002',
                             version='any',
                             name=MultilingualString(
-                                value='Olympic Park - Simple'
+                                content=[
+                                    'Olympic Park - Simple',
+                                ]
                             ),
                             content_validity_conditions=ValidityConditionsRelStructure(
                                 choice=[
@@ -547,7 +610,7 @@ obj = PublicationDelivery(
                                         id='oda:Avl_Very_Busy_ingress',
                                         version='any',
                                         day_types=DayTypesRelStructure(
-                                            day_type_ref_or_day_type=[
+                                            day_type_ref_or_day_type_dummy=[
                                                 DayTypeRef(
                                                     value='',
                                                     version='any',
@@ -569,7 +632,7 @@ obj = PublicationDelivery(
                                         id='oda:Avl_Very_Busy_during',
                                         version='any',
                                         day_types=DayTypesRelStructure(
-                                            day_type_ref_or_day_type=[
+                                            day_type_ref_or_day_type_dummy=[
                                                 DayTypeRef(
                                                     value='',
                                                     version='any',
@@ -591,7 +654,7 @@ obj = PublicationDelivery(
                                         id='oda:Avl_Very_Busy_egress',
                                         version='any',
                                         day_types=DayTypesRelStructure(
-                                            day_type_ref_or_day_type=[
+                                            day_type_ref_or_day_type_dummy=[
                                                 DayTypeRef(
                                                     value='',
                                                     version='any',
@@ -613,7 +676,7 @@ obj = PublicationDelivery(
                                         id='oda:Avl_Very_Busy_other',
                                         version='any',
                                         day_types=DayTypesRelStructure(
-                                            day_type_ref_or_day_type=[
+                                            day_type_ref_or_day_type_dummy=[
                                                 DayTypeRef(
                                                     value='',
                                                     version='any',
@@ -626,7 +689,7 @@ obj = PublicationDelivery(
                                         id='oda:Avl_Busy_ingress',
                                         version='any',
                                         day_types=DayTypesRelStructure(
-                                            day_type_ref_or_day_type=[
+                                            day_type_ref_or_day_type_dummy=[
                                                 DayTypeRef(
                                                     value='',
                                                     version='any',
@@ -648,7 +711,7 @@ obj = PublicationDelivery(
                                         id='oda:Avl_Busy_during',
                                         version='any',
                                         day_types=DayTypesRelStructure(
-                                            day_type_ref_or_day_type=[
+                                            day_type_ref_or_day_type_dummy=[
                                                 DayTypeRef(
                                                     value='',
                                                     version='any',
@@ -670,7 +733,7 @@ obj = PublicationDelivery(
                                         id='oda:Avl_Busy_egress',
                                         version='any',
                                         day_types=DayTypesRelStructure(
-                                            day_type_ref_or_day_type=[
+                                            day_type_ref_or_day_type_dummy=[
                                                 DayTypeRef(
                                                     value='',
                                                     version='any',
@@ -692,7 +755,7 @@ obj = PublicationDelivery(
                                         id='oda:Avl_Busy_other',
                                         version='any',
                                         day_types=DayTypesRelStructure(
-                                            day_type_ref_or_day_type=[
+                                            day_type_ref_or_day_type_dummy=[
                                                 DayTypeRef(
                                                     value='',
                                                     version='any',
@@ -705,7 +768,7 @@ obj = PublicationDelivery(
                                         id='oda:Avl_Normal_ingress',
                                         version='any',
                                         day_types=DayTypesRelStructure(
-                                            day_type_ref_or_day_type=[
+                                            day_type_ref_or_day_type_dummy=[
                                                 DayTypeRef(
                                                     value='',
                                                     version='any',
@@ -727,7 +790,7 @@ obj = PublicationDelivery(
                                         id='oda:Avl_Normal_during',
                                         version='any',
                                         day_types=DayTypesRelStructure(
-                                            day_type_ref_or_day_type=[
+                                            day_type_ref_or_day_type_dummy=[
                                                 DayTypeRef(
                                                     value='',
                                                     version='any',
@@ -749,7 +812,7 @@ obj = PublicationDelivery(
                                         id='oda:Avl_Normal_egress',
                                         version='any',
                                         day_types=DayTypesRelStructure(
-                                            day_type_ref_or_day_type=[
+                                            day_type_ref_or_day_type_dummy=[
                                                 DayTypeRef(
                                                     value='',
                                                     version='any',
@@ -771,7 +834,7 @@ obj = PublicationDelivery(
                                         id='oda:Avl_Normal_other',
                                         version='any',
                                         day_types=DayTypesRelStructure(
-                                            day_type_ref_or_day_type=[
+                                            day_type_ref_or_day_type_dummy=[
                                                 DayTypeRef(
                                                     value='',
                                                     version='any',
@@ -788,10 +851,14 @@ obj = PublicationDelivery(
                                         id='naptPoi:8100OPK',
                                         version='any',
                                         name=MultilingualString(
-                                            value='London 2012 Olympic Park'
+                                            content=[
+                                                'London 2012 Olympic Park',
+                                            ]
                                         ),
                                         description=MultilingualString(
-                                            value='Queen Elizabeth II Olympic Park'
+                                            content=[
+                                                'Queen Elizabeth II Olympic Park',
+                                            ]
                                         ),
                                         types=TypeOfZoneRefsRelStructure(
                                             type_of_zone_ref=[
@@ -815,19 +882,26 @@ obj = PublicationDelivery(
                                                     created=XmlDateTime(2010, 4, 17, 9, 30, 47, 0, 0),
                                                     version='any',
                                                     name=MultilingualString(
-                                                        value='Ground '
+                                                        content=[
+                                                            'Ground ',
+                                                        ]
                                                     ),
-                                                    public_code='A'
+                                                    public_code=PublicCodeStructure(
+                                                        value='A'
+                                                    ),
+                                                    relative_level_order=1
                                                 ),
                                             ]
                                         ),
                                         entrances=SiteEntrancesRelStructure(
-                                            entrance_ref_or_parking_entrance_ref_or_entrance=[
+                                            parking_entrance_ref_or_entrance_ref_or_entrance=[
                                                 PointOfInterestEntrance(
                                                     id='naptPoi:8100OPK_E1',
                                                     version='any',
                                                     name=MultilingualString(
-                                                        value='2012 Olympic Park Stratford Entrance'
+                                                        content=[
+                                                            '2012 Olympic Park Stratford Entrance',
+                                                        ]
                                                     ),
                                                     types=TypeOfZoneRefsRelStructure(
                                                         type_of_zone_ref=[
@@ -853,13 +927,19 @@ obj = PublicationDelivery(
                                                         id='naptPoi:8100OPK_E1_addr1',
                                                         version='any',
                                                         building_name=MultilingualString(
-                                                            value='Olympic Park Entrance'
+                                                            content=[
+                                                                'Olympic Park Entrance',
+                                                            ]
                                                         ),
                                                         address_line1=MultilingualString(
-                                                            value='Station Street  '
+                                                            content=[
+                                                                'Station Street  ',
+                                                            ]
                                                         ),
                                                         town=MultilingualString(
-                                                            value='Stratford'
+                                                            content=[
+                                                                'Stratford',
+                                                            ]
                                                         ),
                                                         post_code='E15'
                                                     ),
@@ -879,7 +959,9 @@ obj = PublicationDelivery(
                                                                 id='naptPoi:8100OPK_E1_C1',
                                                                 version='any',
                                                                 name=MultilingualString(
-                                                                    value='Entrance to Security gate - incoming'
+                                                                    content=[
+                                                                        'Entrance to Security gate - incoming',
+                                                                    ]
                                                                 ),
                                                                 order=1,
                                                                 check_direction=CheckDirectionEnumeration.FORWARDS,
@@ -1065,7 +1147,9 @@ obj = PublicationDelivery(
                                                                 id='naptPoi:8100OPK_E1_C2',
                                                                 version='any',
                                                                 name=MultilingualString(
-                                                                    value='Entrance to Security gate - Going Out'
+                                                                    content=[
+                                                                        'Entrance to Security gate - Going Out',
+                                                                    ]
                                                                 ),
                                                                 order=1,
                                                                 check_direction=CheckDirectionEnumeration.BACKWARDS,
@@ -1255,7 +1339,9 @@ obj = PublicationDelivery(
                                                     id='naptPoi:8100OPK_E2',
                                                     version='any',
                                                     name=MultilingualString(
-                                                        value='2012 Olympic Park North Entrance'
+                                                        content=[
+                                                            '2012 Olympic Park North Entrance',
+                                                        ]
                                                     ),
                                                     types=TypeOfZoneRefsRelStructure(
                                                         type_of_zone_ref=[
@@ -1281,13 +1367,19 @@ obj = PublicationDelivery(
                                                         id='naptPoi:8100OPK_E2_addr1',
                                                         version='any',
                                                         building_name=MultilingualString(
-                                                            value='North Entrance'
+                                                            content=[
+                                                                'North Entrance',
+                                                            ]
                                                         ),
                                                         address_line1=MultilingualString(
-                                                            value='Temple Mill Lane'
+                                                            content=[
+                                                                'Temple Mill Lane',
+                                                            ]
                                                         ),
                                                         town=MultilingualString(
-                                                            value='Stratford'
+                                                            content=[
+                                                                'Stratford',
+                                                            ]
                                                         ),
                                                         post_code='E15'
                                                     ),
@@ -1307,7 +1399,9 @@ obj = PublicationDelivery(
                                                                 id='naptPoi:8100OPK_E2_C1',
                                                                 version='any',
                                                                 name=MultilingualString(
-                                                                    value='Entrance to Security gate - incoming'
+                                                                    content=[
+                                                                        'Entrance to Security gate - incoming',
+                                                                    ]
                                                                 ),
                                                                 order=1,
                                                                 check_direction=CheckDirectionEnumeration.FORWARDS,
@@ -1493,7 +1587,9 @@ obj = PublicationDelivery(
                                                                 id='naptPoi:8100OPK_E2_C2',
                                                                 version='any',
                                                                 name=MultilingualString(
-                                                                    value='Entrance to Security gate - Going Out'
+                                                                    content=[
+                                                                        'Entrance to Security gate - Going Out',
+                                                                    ]
                                                                 ),
                                                                 order=1,
                                                                 check_direction=CheckDirectionEnumeration.BACKWARDS,
@@ -1683,7 +1779,9 @@ obj = PublicationDelivery(
                                                     id='naptPoi:8100OPK_E3',
                                                     version='any',
                                                     name=MultilingualString(
-                                                        value='2012 Olympic Park South Entrance'
+                                                        content=[
+                                                            '2012 Olympic Park South Entrance',
+                                                        ]
                                                     ),
                                                     types=TypeOfZoneRefsRelStructure(
                                                         type_of_zone_ref=[
@@ -1709,13 +1807,19 @@ obj = PublicationDelivery(
                                                         id='naptPoi:8100OPK_E3_Addr1',
                                                         version='any',
                                                         building_name=MultilingualString(
-                                                            value='South Entrance'
+                                                            content=[
+                                                                'South Entrance',
+                                                            ]
                                                         ),
                                                         address_line1=MultilingualString(
-                                                            value='Burford Road'
+                                                            content=[
+                                                                'Burford Road',
+                                                            ]
                                                         ),
                                                         town=MultilingualString(
-                                                            value='Stratford'
+                                                            content=[
+                                                                'Stratford',
+                                                            ]
                                                         ),
                                                         post_code='E15'
                                                     ),
@@ -1735,7 +1839,9 @@ obj = PublicationDelivery(
                                                                 id='naptPoi:8100OPK_E3_C1',
                                                                 version='any',
                                                                 name=MultilingualString(
-                                                                    value='Entrance to Security gate - incoming'
+                                                                    content=[
+                                                                        'Entrance to Security gate - incoming',
+                                                                    ]
                                                                 ),
                                                                 order=1,
                                                                 check_direction=CheckDirectionEnumeration.FORWARDS,
@@ -1921,7 +2027,9 @@ obj = PublicationDelivery(
                                                                 id='naptPoi:8100OPK_E3_C2',
                                                                 version='any',
                                                                 name=MultilingualString(
-                                                                    value='Entrance to Security gate - Going Out'
+                                                                    content=[
+                                                                        'Entrance to Security gate - Going Out',
+                                                                    ]
                                                                 ),
                                                                 order=1,
                                                                 check_direction=CheckDirectionEnumeration.BACKWARDS,
@@ -2111,7 +2219,9 @@ obj = PublicationDelivery(
                                                     id='naptPoi:8100OPK_E4',
                                                     version='any',
                                                     name=MultilingualString(
-                                                        value='2012 Olympic Park East Entrance'
+                                                        content=[
+                                                            '2012 Olympic Park East Entrance',
+                                                        ]
                                                     ),
                                                     types=TypeOfZoneRefsRelStructure(
                                                         type_of_zone_ref=[
@@ -2137,13 +2247,19 @@ obj = PublicationDelivery(
                                                         id='naptPoi:8100OPK_E4_addr1',
                                                         version='any',
                                                         building_name=MultilingualString(
-                                                            value='Park West Entrance'
+                                                            content=[
+                                                                'Park West Entrance',
+                                                            ]
                                                         ),
                                                         address_line1=MultilingualString(
-                                                            value='Warton Road'
+                                                            content=[
+                                                                'Warton Road',
+                                                            ]
                                                         ),
                                                         town=MultilingualString(
-                                                            value='Stratford'
+                                                            content=[
+                                                                'Stratford',
+                                                            ]
                                                         ),
                                                         post_code='E15'
                                                     ),
@@ -2163,7 +2279,9 @@ obj = PublicationDelivery(
                                                                 id='naptPoi:8100OPK_E4_C1',
                                                                 version='any',
                                                                 name=MultilingualString(
-                                                                    value='Entrance to Security gate - incoming'
+                                                                    content=[
+                                                                        'Entrance to Security gate - incoming',
+                                                                    ]
                                                                 ),
                                                                 order=1,
                                                                 check_direction=CheckDirectionEnumeration.FORWARDS,
@@ -2349,7 +2467,9 @@ obj = PublicationDelivery(
                                                                 id='naptPoi:8100OPK_E4_C2',
                                                                 version='any',
                                                                 name=MultilingualString(
-                                                                    value='Entrance to Security gate - Going Out'
+                                                                    content=[
+                                                                        'Entrance to Security gate - Going Out',
+                                                                    ]
                                                                 ),
                                                                 order=1,
                                                                 check_direction=CheckDirectionEnumeration.BACKWARDS,
@@ -2543,69 +2663,89 @@ obj = PublicationDelivery(
                                                     id='naptPoi:8100OPK_SPC_1',
                                                     version='any',
                                                     name=MultilingualString(
-                                                        value='Bridge between Velodrome etc, and Hockey Centre etc'
+                                                        content=[
+                                                            'Bridge between Velodrome etc, and Hockey Centre etc',
+                                                        ]
                                                     )
                                                 ),
                                                 PointOfInterestSpace(
                                                     id='naptPoi:8100OPK_SPC_2',
                                                     version='any',
                                                     name=MultilingualString(
-                                                        value='Bridge between Basketball  etc, and Handball Arana etc'
+                                                        content=[
+                                                            'Bridge between Basketball  etc, and Handball Arana etc',
+                                                        ]
                                                     )
                                                 ),
                                                 PointOfInterestSpace(
                                                     id='naptPoi:8100OPK_SPC_3',
                                                     version='any',
                                                     name=MultilingualString(
-                                                        value='Bridge between Waterpolo  etc, and Stadium  Centre etc'
+                                                        content=[
+                                                            'Bridge between Waterpolo  etc, and Stadium  Centre etc',
+                                                        ]
                                                     )
                                                 ),
                                                 PointOfInterestSpace(
                                                     id='naptPoi:8100OPK_SPC_4',
                                                     version='any',
                                                     name=MultilingualString(
-                                                        value='Bridge between Velodrome etc, and Hockey Centre etc'
+                                                        content=[
+                                                            'Bridge between Velodrome etc, and Hockey Centre etc',
+                                                        ]
                                                     )
                                                 ),
                                                 PointOfInterestSpace(
                                                     id='naptPoi:8100OPK_SPC_5',
                                                     version='any',
                                                     name=MultilingualString(
-                                                        value='Bridge between Aquatics  etc, and Stadium etc'
+                                                        content=[
+                                                            'Bridge between Aquatics  etc, and Stadium etc',
+                                                        ]
                                                     )
                                                 ),
                                                 PointOfInterestSpace(
                                                     id='naptPoi:8100OPK_SPC_6',
                                                     version='any',
                                                     name=MultilingualString(
-                                                        value='Bridge between Northen Entrance etc, and Velodrome  Centre etc'
+                                                        content=[
+                                                            'Bridge between Northen Entrance etc, and Velodrome  Centre etc',
+                                                        ]
                                                     )
                                                 ),
                                             ]
                                         ),
                                         path_links=SitePathLinksRelStructure(
-                                            path_link_ref_or_site_path_link=[
+                                            site_path_link_ref_or_site_path_link=[
                                                 SitePathLink(
                                                     id='naptPoi:8100OPK_E1_to_pj1',
                                                     version='any',
                                                     name=MultilingualString(
-                                                        value='from stratford entrance to pj1'
+                                                        content=[
+                                                            'from stratford entrance to pj1',
+                                                        ]
                                                     ),
                                                     distance=Decimal(20),
-                                                    from_value=PathLinkEndStructure(
-                                                        place_ref=PointOfInterestRefStructure(
+                                                    from_value=SitePathLinkEndStructure(
+                                                        choice=PointOfInterestRefStructure(
                                                             value='',
                                                             version='any',
                                                             ref='naptPoi:8100OPK'
                                                         ),
-                                                        entrance_ref=PointOfInterestEntranceRefStructure(
-                                                            value='',
-                                                            version='any',
-                                                            ref='naptPoi:8100OPK_E1'
-                                                        )
+                                                        entrance_ref=[
+                                                            DerivedElement(
+                                                                qname='{http://www.netex.org.uk/netex}EntranceRef',
+                                                                value=PointOfInterestEntranceRefStructure(
+                                                                    value='',
+                                                                    version='any',
+                                                                    ref='naptPoi:8100OPK_E1'
+                                                                ),
+                                                                type='{http://www.netex.org.uk/netex}PointOfInterestEntranceRefStructure'
+                                                            ),
+                                                        ]
                                                     ),
-                                                    to=PathLinkEndStructure(
-                                                        place_ref=PlaceRefStructure(
+                                                    to=SitePathLinkEndStructure(
+                                                        choice=PlaceRefStructure(
                                                             value='',
                                                             version='any',
                                                             ref='naptPoi:8100OPK_pj1'
@@ -2625,18 +2765,20 @@ obj = PublicationDelivery(
                                                     id='naptPoi:8100OPK_pj11_to_SPC_4',
                                                     version='any',
                                                     name=MultilingualString(
-                                                        value='from pJ  to Bridge 4'
+                                                        content=[
+                                                            'from pJ  to Bridge 4',
+                                                        ]
                                                     ),
                                                     distance=Decimal(20),
-                                                    from_value=PathLinkEndStructure(
-                                                        place_ref=PlaceRefStructure(
+                                                    from_value=SitePathLinkEndStructure(
+                                                        choice=PlaceRefStructure(
                                                             value='',
                                                             version='any',
                                                             ref='naptPoi:8100OPK_pj1'
                                                         )
                                                     ),
-                                                    to=PathLinkEndStructure(
-                                                        place_ref=PointOfInterestSpaceRefStructure(
+                                                    to=SitePathLinkEndStructure(
+                                                        choice=PointOfInterestSpaceRefStructure(
                                                             value='',
                                                             version='any',
                                                             ref='naptPoi:8100OPK_SPC_4'
@@ -2656,27 +2798,35 @@ obj = PublicationDelivery(
                                                     id='naptPoi:8100OPK_pj1_to_V5-E1',
                                                     version='any',
                                                     name=MultilingualString(
-                                                        value='from pj1  to Aquatics E1'
+                                                        content=[
+                                                            'from pj1  to Aquatics E1',
+                                                        ]
                                                     ),
                                                     distance=Decimal(20),
-                                                    from_value=PathLinkEndStructure(
-                                                        place_ref=PlaceRefStructure(
+                                                    from_value=SitePathLinkEndStructure(
+                                                        choice=PlaceRefStructure(
                                                             value='',
                                                             version='any',
                                                             ref='naptPoi:8100OPK_pj1'
                                                         )
                                                     ),
-                                                    to=PathLinkEndStructure(
-                                                        place_ref=PointOfInterestRefStructure(
+                                                    to=SitePathLinkEndStructure(
+                                                        choice=PointOfInterestRefStructure(
                                                             value='',
                                                             version='any',
                                                             ref='naptPoi:8100OPK_V4_AQUA'
                                                         ),
-                                                        entrance_ref=PointOfInterestEntranceRefStructure(
-                                                            value='',
-                                                            version='any',
-                                                            ref='naptPoi:8100OPK_V4_AQUA_E1'
-                                                        )
+                                                        entrance_ref=[
+                                                            DerivedElement(
+                                                                qname='{http://www.netex.org.uk/netex}EntranceRef',
+                                                                value=PointOfInterestEntranceRefStructure(
+                                                                    value='',
+                                                                    version='any',
+                                                                    ref='naptPoi:8100OPK_V4_AQUA_E1'
+                                                                ),
+                                                                type='{http://www.netex.org.uk/netex}PointOfInterestEntranceRefStructure'
+                                                            ),
+                                                        ]
                                                     ),
                                                     transfer_duration=TransferDurationStructure(
                                                         default_duration=XmlDuration("PT1M"),
@@ -2692,27 +2842,35 @@ obj = PublicationDelivery(
                                                     id='naptPoi:8100OPK_pj1_to_V4-E2',
                                                     version='any',
                                                     name=MultilingualString(
-                                                        value='from pj1 to WaterPolo  E2'
+                                                        content=[
+                                                            'from pj1 to WaterPolo  E2',
+                                                        ]
                                                     ),
                                                     distance=Decimal(20),
-                                                    from_value=PathLinkEndStructure(
-                                                        place_ref=PlaceRefStructure(
+                                                    from_value=SitePathLinkEndStructure(
+                                                        choice=PlaceRefStructure(
                                                             value='',
                                                             version='any',
                                                             ref='naptPoi:8100OPK_pj1'
                                                         )
                                                     ),
-                                                    to=PathLinkEndStructure(
-                                                        place_ref=PointOfInterestRefStructure(
+                                                    to=SitePathLinkEndStructure(
+                                                        choice=PointOfInterestRefStructure(
                                                             value='',
                                                             version='any',
                                                             ref='naptPoi:8100OPK_V5_WPOL'
                                                         ),
-                                                        entrance_ref=PointOfInterestEntranceRefStructure(
-                                                            value='',
-                                                            version='any',
-                                                            ref='naptPoi:8100OPK_V5_WPOL_E2'
-                                                        )
+                                                        entrance_ref=[
+                                                            DerivedElement(
+                                                                qname='{http://www.netex.org.uk/netex}EntranceRef',
+                                                                value=PointOfInterestEntranceRefStructure(
+                                                                    value='',
+                                                                    version='any',
+                                                                    ref='naptPoi:8100OPK_V5_WPOL_E2'
+                                                                ),
+                                                                type='{http://www.netex.org.uk/netex}PointOfInterestEntranceRefStructure'
+                                                            ),
+                                                        ]
                                                     ),
                                                     transfer_duration=TransferDurationStructure(
                                                         default_duration=XmlDuration("PT1M"),
@@ -2728,27 +2886,35 @@ obj = PublicationDelivery(
                                                     id='naptPoi:8100OPK_SPC_3_to_V5-E1',
                                                     version='any',
                                                     name=MultilingualString(
-                                                        value='from Bridge3 to WaterPolo E1'
+                                                        content=[
+                                                            'from Bridge3 to WaterPolo E1',
+                                                        ]
                                                     ),
                                                     distance=Decimal(20),
-                                                    from_value=PathLinkEndStructure(
-                                                        place_ref=PointOfInterestSpaceRefStructure(
+                                                    from_value=SitePathLinkEndStructure(
+                                                        choice=PointOfInterestSpaceRefStructure(
                                                             value='',
                                                             version='any',
                                                             ref='naptPoi:8100OPK_SPC_3'
                                                         )
                                                     ),
-                                                    to=PathLinkEndStructure(
-                                                        place_ref=PointOfInterestRefStructure(
+                                                    to=SitePathLinkEndStructure(
+                                                        choice=PointOfInterestRefStructure(
                                                             value='',
                                                             version='any',
                                                             ref='naptPoi:8100OPK_V5_WPOL'
                                                         ),
-                                                        entrance_ref=PointOfInterestEntranceRefStructure(
-                                                            value='',
-                                                            version='any',
-                                                            ref='naptPoi:8100OPK_V5_WPOL_E1'
-                                                        )
+                                                        entrance_ref=[
+                                                            DerivedElement(
+                                                                qname='{http://www.netex.org.uk/netex}EntranceRef',
+                                                                value=PointOfInterestEntranceRefStructure(
+                                                                    value='',
+                                                                    version='any',
+                                                                    ref='naptPoi:8100OPK_V5_WPOL_E1'
+                                                                ),
+                                                                type='{http://www.netex.org.uk/netex}PointOfInterestEntranceRefStructure'
+                                                            ),
+                                                        ]
                                                     ),
                                                     transfer_duration=TransferDurationStructure(
                                                         default_duration=XmlDuration("PT1M"),
@@ -2764,27 +2930,35 @@ obj = PublicationDelivery(
                                                     id='naptPoi:8100OPK_SPC_4_to_V5-E2',
                                                     version='any',
                                                     name=MultilingualString(
-                                                        value='from Bridge5 to Aquatics E2'
+                                                        content=[
+                                                            'from Bridge5 to Aquatics E2',
+                                                        ]
                                                     ),
                                                     distance=Decimal(20),
-                                                    from_value=PathLinkEndStructure(
-                                                        place_ref=PointOfInterestSpaceRefStructure(
+                                                    from_value=SitePathLinkEndStructure(
+                                                        choice=PointOfInterestSpaceRefStructure(
                                                             value='',
                                                             version='any',
                                                             ref='naptPoi:8100OPK_SPC_5'
                                                         )
                                                     ),
-                                                    to=PathLinkEndStructure(
-                                                        place_ref=PointOfInterestRefStructure(
+                                                    to=SitePathLinkEndStructure(
+                                                        choice=PointOfInterestRefStructure(
                                                             value='',
                                                             version='any',
                                                             ref='naptPoi:8100OPK_V4_AQUA'
                                                         ),
-                                                        entrance_ref=PointOfInterestEntranceRefStructure(
-                                                            value='',
-                                                            version='any',
-                                                            ref='naptPoi:8100OPK_V4_AQUA_E2'
-                                                        )
+                                                        entrance_ref=[
+                                                            DerivedElement(
+                                                                qname='{http://www.netex.org.uk/netex}EntranceRef',
+                                                                value=PointOfInterestEntranceRefStructure(
+                                                                    value='',
+                                                                    version='any',
+                                                                    ref='naptPoi:8100OPK_V4_AQUA_E2'
+                                                                ),
+                                                                type='{http://www.netex.org.uk/netex}PointOfInterestEntranceRefStructure'
+                                                            ),
+                                                        ]
                                                     ),
                                                     transfer_duration=TransferDurationStructure(
                                                         default_duration=XmlDuration("PT1M"),
@@ -2800,23 +2974,31 @@ obj = PublicationDelivery(
                                                     id='naptPoi:8100OPK_E2_to_pj12',
                                                     version='any',
                                                     name=MultilingualString(
-                                                        value='from Northern entrance to pj12'
+                                                        content=[
+                                                            'from Northern entrance to pj12',
+                                                        ]
                                                     ),
                                                     distance=Decimal(20),
-                                                    from_value=PathLinkEndStructure(
-                                                        place_ref=PointOfInterestRefStructure(
+                                                    from_value=SitePathLinkEndStructure(
+                                                        choice=PointOfInterestRefStructure(
                                                             value='',
                                                             version='any',
                                                             ref='naptPoi:8100OPK'
                                                         ),
-                                                        entrance_ref=PointOfInterestEntranceRefStructure(
-                                                            value='',
-                                                            version='any',
-                                                            ref='naptPoi:8100OPK_E2'
-                                                        )
+                                                        entrance_ref=[
+                                                            DerivedElement(
+                                                                qname='{http://www.netex.org.uk/netex}EntranceRef',
+                                                                value=PointOfInterestEntranceRefStructure(
+                                                                    value='',
+                                                                    version='any',
+                                                                    ref='naptPoi:8100OPK_E2'
+                                                                ),
+                                                                type='{http://www.netex.org.uk/netex}PointOfInterestEntranceRefStructure'
+                                                            ),
+                                                        ]
                                                     ),
-                                                    to=PathLinkEndStructure(
-                                                        place_ref=PlaceRefStructure(
+                                                    to=SitePathLinkEndStructure(
+                                                        choice=PlaceRefStructure(
                                                             value='',
                                                             version='any',
                                                             ref='naptPoi:8100OPK_pj12'
@@ -2836,18 +3018,20 @@ obj = PublicationDelivery(
                                                     id='naptPoi:8100OPK_pj12_to_SPC_6',
                                                     version='any',
                                                     name=MultilingualString(
-                                                        value='from pJ12  to Bridge 6'
+                                                        content=[
+                                                            'from pJ12  to Bridge 6',
+                                                        ]
                                                     ),
                                                     distance=Decimal(20),
-                                                    from_value=PathLinkEndStructure(
-                                                        place_ref=PlaceRefStructure(
+                                                    from_value=SitePathLinkEndStructure(
+                                                        choice=PlaceRefStructure(
                                                             value='',
                                                             version='any',
                                                             ref='naptPoi:8100OPK_pj12'
                                                         )
                                                     ),
-                                                    to=PathLinkEndStructure(
-                                                        place_ref=PointOfInterestSpaceRefStructure(
+                                                    to=SitePathLinkEndStructure(
+                                                        choice=PointOfInterestSpaceRefStructure(
                                                             value='',
                                                             version='any',
                                                             ref='naptPoi:8100OPK_SPC_6'
@@ -2867,27 +3051,35 @@ obj = PublicationDelivery(
                                                     id='naptPoi:8100OPK_pj12_to_V9-E1',
                                                     version='any',
                                                     name=MultilingualString(
-                                                        value='from pj12  to Eton Manor E1'
+                                                        content=[
+                                                            'from pj12  to Eton Manor E1',
+                                                        ]
                                                     ),
                                                     distance=Decimal(20),
-                                                    from_value=PathLinkEndStructure(
-                                                        place_ref=PlaceRefStructure(
+                                                    from_value=SitePathLinkEndStructure(
+                                                        choice=PlaceRefStructure(
                                                             value='',
                                                             version='any',
                                                             ref='naptPoi:8100OPK_pj12'
                                                         )
                                                     ),
-                                                    to=PathLinkEndStructure(
-                                                        place_ref=PointOfInterestRefStructure(
+                                                    to=SitePathLinkEndStructure(
+                                                        choice=PointOfInterestRefStructure(
                                                             value='',
                                                             version='any',
                                                             ref='naptPoi:8100OPK_V9_EMAN'
                                                         ),
-                                                        entrance_ref=PointOfInterestEntranceRefStructure(
-                                                            value='',
-                                                            version='any',
-                                                            ref='naptPoi:8100OPK_V9_EMAN_E1'
-                                                        )
+                                                        entrance_ref=[
+                                                            DerivedElement(
+                                                                qname='{http://www.netex.org.uk/netex}EntranceRef',
+                                                                value=PointOfInterestEntranceRefStructure(
+                                                                    value='',
+                                                                    version='any',
+                                                                    ref='naptPoi:8100OPK_V9_EMAN_E1'
+                                                                ),
+                                                                type='{http://www.netex.org.uk/netex}PointOfInterestEntranceRefStructure'
+                                                            ),
+                                                        ]
                                                     ),
                                                     transfer_duration=TransferDurationStructure(
                                                         default_duration=XmlDuration("PT1M"),
@@ -2903,23 +3095,31 @@ obj = PublicationDelivery(
                                                     id='naptPoi:8100OPK_E4_to_pj13',
                                                     version='any',
                                                     name=MultilingualString(
-                                                        value='from Eastern entrance to pj13'
+                                                        content=[
+                                                            'from Eastern entrance to pj13',
+                                                        ]
                                                     ),
                                                     distance=Decimal(20),
-                                                    from_value=PathLinkEndStructure(
-                                                        place_ref=PointOfInterestRefStructure(
+                                                    from_value=SitePathLinkEndStructure(
+                                                        choice=PointOfInterestRefStructure(
                                                             value='',
                                                             version='any',
                                                             ref='naptPoi:8100OPK'
                                                         ),
-                                                        entrance_ref=PointOfInterestEntranceRefStructure(
-                                                            value='',
-                                                            version='any',
-                                                            ref='naptPoi:8100OPK_E4'
-                                                        )
+                                                        entrance_ref=[
+                                                            DerivedElement(
+                                                                qname='{http://www.netex.org.uk/netex}EntranceRef',
+                                                                value=PointOfInterestEntranceRefStructure(
+                                                                    value='',
+                                                                    version='any',
+                                                                    ref='naptPoi:8100OPK_E4'
+                                                                ),
+                                                                type='{http://www.netex.org.uk/netex}PointOfInterestEntranceRefStructure'
+                                                            ),
+                                                        ]
                                                     ),
-                                                    to=PathLinkEndStructure(
-                                                        place_ref=PlaceRefStructure(
+                                                    to=SitePathLinkEndStructure(
+                                                        choice=PlaceRefStructure(
                                                             value='',
                                                             version='any',
                                                             ref='naptPoi:8100OPK_pj13'
@@ -2939,27 +3139,35 @@ obj = PublicationDelivery(
                                                     id='naptPoi:8100OPK_pj13_to_E3',
                                                     version='any',
                                                     name=MultilingualString(
-                                                        value='from pJ12  to Southern Entrance6'
+                                                        content=[
+                                                            'from pJ12  to Southern Entrance6',
+                                                        ]
                                                     ),
                                                     distance=Decimal(20),
-                                                    from_value=PathLinkEndStructure(
-                                                        place_ref=PlaceRefStructure(
+                                                    from_value=SitePathLinkEndStructure(
+                                                        choice=PlaceRefStructure(
                                                             value='',
                                                             version='any',
                                                             ref='naptPoi:8100OPK_pj12'
                                                         )
                                                     ),
-                                                    to=PathLinkEndStructure(
-                                                        place_ref=PointOfInterestRefStructure(
+                                                    to=SitePathLinkEndStructure(
+                                                        choice=PointOfInterestRefStructure(
                                                             value='',
                                                             version='any',
                                                             ref='naptPoi:8100OPK'
                                                         ),
-                                                        entrance_ref=PointOfInterestEntranceRefStructure(
-                                                            value='',
-                                                            version='any',
-                                                            ref='naptPoi:8100OPK_E3'
-                                                        )
+                                                        entrance_ref=[
+                                                            DerivedElement(
+                                                                qname='{http://www.netex.org.uk/netex}EntranceRef',
+                                                                value=PointOfInterestEntranceRefStructure(
+                                                                    value='',
+                                                                    version='any',
+                                                                    ref='naptPoi:8100OPK_E3'
+                                                                ),
+                                                                type='{http://www.netex.org.uk/netex}PointOfInterestEntranceRefStructure'
+                                                            ),
+                                                        ]
                                                     ),
                                                     transfer_duration=TransferDurationStructure(
                                                         default_duration=XmlDuration("PT1M"),
@@ -2975,18 +3183,20 @@ obj = PublicationDelivery(
                                                     id='naptPoi:8100OPK_pj13_to_V11',
                                                     version='any',
                                                     name=MultilingualString(
-                                                        value='from pj12  to Warm up'
+                                                        content=[
+                                                            'from pj12  to Warm up',
+                                                        ]
                                                     ),
                                                     distance=Decimal(20),
-                                                    from_value=PathLinkEndStructure(
-                                                        place_ref=PlaceRefStructure(
+                                                    from_value=SitePathLinkEndStructure(
+                                                        choice=PlaceRefStructure(
                                                             value='',
                                                             version='any',
                                                             ref='naptPoi:8100OPK_pj12'
                                                         )
                                                     ),
-                                                    to=PathLinkEndStructure(
-                                                        place_ref=PointOfInterestRefStructure(
+                                                    to=SitePathLinkEndStructure(
+                                                        choice=PointOfInterestRefStructure(
                                                             value='',
                                                             version='any',
                                                             ref='naptPoi:8100OPK_V11_WARM'
@@ -3006,18 +3216,20 @@ obj = PublicationDelivery(
                                                     id='naptPoi:8100OPK_SPC_6_to_pj11',
                                                     version='any',
                                                     name=MultilingualString(
-                                                        value='from Bridge6 to pj11 '
+                                                        content=[
+                                                            'from Bridge6 to pj11 ',
+                                                        ]
                                                     ),
                                                     distance=Decimal(20),
-                                                    from_value=PathLinkEndStructure(
-                                                        place_ref=PointOfInterestSpaceRefStructure(
+                                                    from_value=SitePathLinkEndStructure(
+                                                        choice=PointOfInterestSpaceRefStructure(
                                                             value='',
                                                             version='any',
                                                             ref='naptPoi:8100OPK_SPC_6'
                                                         )
                                                     ),
-                                                    to=PathLinkEndStructure(
-                                                        place_ref=PlaceRefStructure(
+                                                    to=SitePathLinkEndStructure(
+                                                        choice=PlaceRefStructure(
                                                             value='',
                                                             version='any',
                                                             ref='naptPoi:8100OPK_pj11'
@@ -3037,18 +3249,20 @@ obj = PublicationDelivery(
                                                     id='naptPoi:8100OPK_pj11_to_SPC_1',
                                                     version='any',
                                                     name=MultilingualString(
-                                                        value='from pJ11  to Bridge 1'
+                                                        content=[
+                                                            'from pJ11  to Bridge 1',
+                                                        ]
                                                     ),
                                                     distance=Decimal(20),
-                                                    from_value=PathLinkEndStructure(
-                                                        place_ref=PlaceRefStructure(
+                                                    from_value=SitePathLinkEndStructure(
+                                                        choice=PlaceRefStructure(
                                                             value='',
                                                             version='any',
                                                             ref='naptPoi:8100OPK_pj11'
                                                         )
                                                     ),
-                                                    to=PathLinkEndStructure(
-                                                        place_ref=PointOfInterestSpaceRefStructure(
+                                                    to=SitePathLinkEndStructure(
+                                                        choice=PointOfInterestSpaceRefStructure(
                                                             value='',
                                                             version='any',
                                                             ref='naptPoi:8100OPK_SPC_1'
@@ -3068,27 +3282,35 @@ obj = PublicationDelivery(
                                                     id='naptPoi:8100OPK_pj11_to_V7-E1',
                                                     version='any',
                                                     name=MultilingualString(
-                                                        value='from pj11  to Velodrome'
+                                                        content=[
+                                                            'from pj11  to Velodrome',
+                                                        ]
                                                     ),
                                                     distance=Decimal(20),
-                                                    from_value=PathLinkEndStructure(
-                                                        place_ref=PlaceRefStructure(
+                                                    from_value=SitePathLinkEndStructure(
+                                                        choice=PlaceRefStructure(
                                                             value='',
                                                             version='any',
                                                             ref='naptPoi:8100OPK_pj11'
                                                         )
                                                     ),
-                                                    to=PathLinkEndStructure(
-                                                        place_ref=PointOfInterestRefStructure(
+                                                    to=SitePathLinkEndStructure(
+                                                        choice=PointOfInterestRefStructure(
                                                             value='',
                                                             version='any',
                                                             ref='naptPoi:8100OPK_V7_VELO'
                                                         ),
-                                                        entrance_ref=PointOfInterestEntranceRefStructure(
-                                                            value='',
-                                                            version='any',
-                                                            ref='naptPoi:8100OPK_V7_VELO_E1'
-                                                        )
+                                                        entrance_ref=[
+                                                            DerivedElement(
+                                                                qname='{http://www.netex.org.uk/netex}EntranceRef',
+                                                                value=PointOfInterestEntranceRefStructure(
+                                                                    value='',
+                                                                    version='any',
+                                                                    ref='naptPoi:8100OPK_V7_VELO_E1'
+                                                                ),
+                                                                type='{http://www.netex.org.uk/netex}PointOfInterestEntranceRefStructure'
+                                                            ),
+                                                        ]
                                                     ),
                                                     transfer_duration=TransferDurationStructure(
                                                         default_duration=XmlDuration("PT1M"),
@@ -3104,27 +3326,35 @@ obj = PublicationDelivery(
                                                     id='naptPoi:8100OPK_pj11_to_V8-E1',
                                                     version='any',
                                                     name=MultilingualString(
-                                                        value='from pj11  to BMX'
+                                                        content=[
+                                                            'from pj11  to BMX',
+                                                        ]
                                                     ),
                                                     distance=Decimal(20),
-                                                    from_value=PathLinkEndStructure(
-                                                        place_ref=PlaceRefStructure(
+                                                    from_value=SitePathLinkEndStructure(
+                                                        choice=PlaceRefStructure(
                                                             value='',
                                                             version='any',
                                                             ref='naptPoi:8100OPK_pj11'
                                                         )
                                                     ),
-                                                    to=PathLinkEndStructure(
-                                                        place_ref=PointOfInterestRefStructure(
+                                                    to=SitePathLinkEndStructure(
+                                                        choice=PointOfInterestRefStructure(
                                                             value='',
                                                             version='any',
                                                             ref='naptPoi:8100OPK_V8_BMXT'
                                                         ),
-                                                        entrance_ref=PointOfInterestEntranceRefStructure(
-                                                            value='',
-                                                            version='any',
-                                                            ref='naptPoi:8100OPK_V8_BMXT_E1'
-                                                        )
+                                                        entrance_ref=[
+                                                            DerivedElement(
+                                                                qname='{http://www.netex.org.uk/netex}EntranceRef',
+                                                                value=PointOfInterestEntranceRefStructure(
+                                                                    value='',
+                                                                    version='any',
+                                                                    ref='naptPoi:8100OPK_V8_BMXT_E1'
+                                                                ),
+                                                                type='{http://www.netex.org.uk/netex}PointOfInterestEntranceRefStructure'
+                                                            ),
+                                                        ]
                                                     ),
                                                     transfer_duration=TransferDurationStructure(
                                                         default_duration=XmlDuration("PT1M"),
@@ -3140,27 +3370,35 @@ obj = PublicationDelivery(
                                                     id='naptPoi:8100OPK_pj11_to_V6-E1',
                                                     version='any',
                                                     name=MultilingualString(
-                                                        value='from pj11  to Basketball'
+                                                        content=[
+                                                            'from pj11  to Basketball',
+                                                        ]
                                                     ),
                                                     distance=Decimal(20),
-                                                    from_value=PathLinkEndStructure(
-                                                        place_ref=PlaceRefStructure(
+                                                    from_value=SitePathLinkEndStructure(
+                                                        choice=PlaceRefStructure(
                                                             value='',
                                                             version='any',
                                                             ref='naptPoi:8100OPK_pj11'
                                                         )
                                                     ),
-                                                    to=PathLinkEndStructure(
-                                                        place_ref=PointOfInterestRefStructure(
+                                                    to=SitePathLinkEndStructure(
+                                                        choice=PointOfInterestRefStructure(
                                                             value='',
                                                             version='any',
                                                             ref='naptPoi:8100OPK_V6_BKTB'
                                                         ),
-                                                        entrance_ref=PointOfInterestEntranceRefStructure(
-                                                            value='',
-                                                            version='any',
-                                                            ref='naptPoi:8100OPK_V6_BKTB_E1'
-                                                        )
+                                                        entrance_ref=[
+                                                            DerivedElement(
+                                                                qname='{http://www.netex.org.uk/netex}EntranceRef',
+                                                                value=PointOfInterestEntranceRefStructure(
+                                                                    value='',
+                                                                    version='any',
+                                                                    ref='naptPoi:8100OPK_V6_BKTB_E1'
+                                                                ),
+                                                                type='{http://www.netex.org.uk/netex}PointOfInterestEntranceRefStructure'
+                                                            ),
+                                                        ]
                                                     ),
                                                     transfer_duration=TransferDurationStructure(
                                                         default_duration=XmlDuration("PT1M"),
@@ -3176,18 +3414,20 @@ obj = PublicationDelivery(
                                                     id='naptPoi:8100OPK_pj11_to_pj9',
                                                     version='any',
                                                     name=MultilingualString(
-                                                        value='from pj11  to pj9'
+                                                        content=[
+                                                            'from pj11  to pj9',
+                                                        ]
                                                     ),
                                                     distance=Decimal(20),
-                                                    from_value=PathLinkEndStructure(
-                                                        place_ref=PlaceRefStructure(
+                                                    from_value=SitePathLinkEndStructure(
+                                                        choice=PlaceRefStructure(
                                                             value='',
                                                             version='any',
                                                             ref='naptPoi:8100OPK_pj11'
                                                         )
                                                     ),
-                                                    to=PathLinkEndStructure(
-                                                        place_ref=PlaceRefStructure(
+                                                    to=SitePathLinkEndStructure(
+                                                        choice=PlaceRefStructure(
                                                             value='',
                                                             version='any',
                                                             ref='naptPoi:8100OPK_pj9'
@@ -3207,27 +3447,35 @@ obj = PublicationDelivery(
                                                     id='naptPoi:8100OPK_pj9_to_V6-E1',
                                                     version='any',
                                                     name=MultilingualString(
-                                                        value='from p9  to Basketball'
+                                                        content=[
+                                                            'from p9  to Basketball',
+                                                        ]
                                                     ),
                                                     distance=Decimal(20),
-                                                    from_value=PathLinkEndStructure(
-                                                        place_ref=PlaceRefStructure(
+                                                    from_value=SitePathLinkEndStructure(
+                                                        choice=PlaceRefStructure(
                                                             value='',
                                                             version='any',
                                                             ref='naptPoi:8100OPK_pj9'
                                                         )
                                                     ),
-                                                    to=PathLinkEndStructure(
-                                                        place_ref=PointOfInterestRefStructure(
+                                                    to=SitePathLinkEndStructure(
+                                                        choice=PointOfInterestRefStructure(
                                                             value='',
                                                             version='any',
                                                             ref='naptPoi:8100OPK_V6_BKTB'
                                                         ),
-                                                        entrance_ref=PointOfInterestEntranceRefStructure(
-                                                            value='',
-                                                            version='any',
-                                                            ref='naptPoi:8100OPK_V6_BKTB_E1'
-                                                        )
+                                                        entrance_ref=[
+                                                            DerivedElement(
+                                                                qname='{http://www.netex.org.uk/netex}EntranceRef',
+                                                                value=PointOfInterestEntranceRefStructure(
+                                                                    value='',
+                                                                    version='any',
+                                                                    ref='naptPoi:8100OPK_V6_BKTB_E1'
+                                                                ),
+                                                                type='{http://www.netex.org.uk/netex}PointOfInterestEntranceRefStructure'
+                                                            ),
+                                                        ]
                                                     ),
                                                     transfer_duration=TransferDurationStructure(
                                                         default_duration=XmlDuration("PT1M"),
@@ -3243,18 +3491,20 @@ obj = PublicationDelivery(
                                                     id='naptPoi:8100OPK_pj9_to_SPC_2',
                                                     version='any',
                                                     name=MultilingualString(
-                                                        value='from pJ9  to Bridge 2'
+                                                        content=[
+                                                            'from pJ9  to Bridge 2',
+                                                        ]
                                                     ),
                                                     distance=Decimal(20),
-                                                    from_value=PathLinkEndStructure(
-                                                        place_ref=PlaceRefStructure(
+                                                    from_value=SitePathLinkEndStructure(
+                                                        choice=PlaceRefStructure(
                                                             value='',
                                                             version='any',
                                                             ref='naptPoi:8100OPK_pj9'
                                                         )
                                                     ),
-                                                    to=PathLinkEndStructure(
-                                                        place_ref=PointOfInterestSpaceRefStructure(
+                                                    to=SitePathLinkEndStructure(
+                                                        choice=PointOfInterestSpaceRefStructure(
                                                             value='',
                                                             version='any',
                                                             ref='naptPoi:8100OPK_SPC_2'
@@ -3274,18 +3524,20 @@ obj = PublicationDelivery(
                                                     id='naptPoi:8100OPK_SPC_1_to_pj10',
                                                     version='any',
                                                     name=MultilingualString(
-                                                        value='from Bridge1 to pj10 '
+                                                        content=[
+                                                            'from Bridge1 to pj10 ',
+                                                        ]
                                                     ),
                                                     distance=Decimal(20),
-                                                    from_value=PathLinkEndStructure(
-                                                        place_ref=PointOfInterestSpaceRefStructure(
+                                                    from_value=SitePathLinkEndStructure(
+                                                        choice=PointOfInterestSpaceRefStructure(
                                                             value='',
                                                             version='any',
                                                             ref='naptPoi:8100OPK_SPC_1'
                                                         )
                                                     ),
-                                                    to=PathLinkEndStructure(
-                                                        place_ref=PlaceRefStructure(
+                                                    to=SitePathLinkEndStructure(
+                                                        choice=PlaceRefStructure(
                                                             value='',
                                                             version='any',
                                                             ref='naptPoi:8100OPK_pj10'
@@ -3305,18 +3557,20 @@ obj = PublicationDelivery(
                                                     id='naptPoi:8100OPK_SPC_2_to_pj8',
                                                     version='any',
                                                     name=MultilingualString(
-                                                        value='from Bridge2 to pj8 '
+                                                        content=[
+                                                            'from Bridge2 to pj8 ',
+                                                        ]
                                                     ),
                                                     distance=Decimal(20),
-                                                    from_value=PathLinkEndStructure(
-                                                        place_ref=PointOfInterestSpaceRefStructure(
+                                                    from_value=SitePathLinkEndStructure(
+                                                        choice=PointOfInterestSpaceRefStructure(
                                                             value='',
                                                             version='any',
                                                             ref='naptPoi:8100OPK_SPC_2'
                                                         )
                                                     ),
-                                                    to=PathLinkEndStructure(
-                                                        place_ref=PlaceRefStructure(
+                                                    to=SitePathLinkEndStructure(
+                                                        choice=PlaceRefStructure(
                                                             value='',
                                                             version='any',
                                                             ref='naptPoi:8100OPK_pj8'
@@ -3336,18 +3590,20 @@ obj = PublicationDelivery(
                                                     id='naptPoi:8100OPK_pj10_to_pj8',
                                                     version='any',
                                                     name=MultilingualString(
-                                                        value='from pj10 to pj8'
+                                                        content=[
+                                                            'from pj10 to pj8',
+                                                        ]
                                                     ),
                                                     distance=Decimal(20),
-                                                    from_value=PathLinkEndStructure(
-                                                        place_ref=PlaceRefStructure(
+                                                    from_value=SitePathLinkEndStructure(
+                                                        choice=PlaceRefStructure(
                                                             value='',
                                                             version='any',
                                                             ref='naptPoi:8100OPK_pj10'
                                                         )
                                                     ),
-                                                    to=PathLinkEndStructure(
-                                                        place_ref=PlaceRefStructure(
+                                                    to=SitePathLinkEndStructure(
+                                                        choice=PlaceRefStructure(
                                                             value='',
                                                             version='any',
                                                             ref='naptPoi:8100OPK_pj8'
@@ -3367,18 +3623,20 @@ obj = PublicationDelivery(
                                                     id='naptPoi:8100OPK_pj10_to_SPC_4',
                                                     version='any',
                                                     name=MultilingualString(
-                                                        value='from pj10 to SPC4'
+                                                        content=[
+                                                            'from pj10 to SPC4',
+                                                        ]
                                                     ),
                                                     distance=Decimal(20),
-                                                    from_value=PathLinkEndStructure(
-                                                        place_ref=PlaceRefStructure(
+                                                    from_value=SitePathLinkEndStructure(
+                                                        choice=PlaceRefStructure(
                                                             value='',
                                                             version='any',
                                                             ref='naptPoi:8100OPK_pj10'
                                                         )
                                                     ),
-                                                    to=PathLinkEndStructure(
-                                                        place_ref=PointOfInterestSpaceRefStructure(
+                                                    to=SitePathLinkEndStructure(
+                                                        choice=PointOfInterestSpaceRefStructure(
                                                             value='',
                                                             version='any',
                                                             ref='naptPoi:8100OPK_SPC_4'
@@ -3398,18 +3656,20 @@ obj = PublicationDelivery(
                                                     id='naptPoi:8100OPK_pj8_to_pj6',
                                                     version='any',
                                                     name=MultilingualString(
-                                                        value='from pj8  to pj6'
+                                                        content=[
+                                                            'from pj8  to pj6',
+                                                        ]
                                                     ),
                                                     distance=Decimal(20),
-                                                    from_value=PathLinkEndStructure(
-                                                        place_ref=PlaceRefStructure(
+                                                    from_value=SitePathLinkEndStructure(
+                                                        choice=PlaceRefStructure(
                                                             value='',
                                                             version='any',
                                                             ref='naptPoi:8100OPK_pj8'
                                                         )
                                                     ),
-                                                    to=PathLinkEndStructure(
-                                                        place_ref=PlaceRefStructure(
+                                                    to=SitePathLinkEndStructure(
+                                                        choice=PlaceRefStructure(
                                                             value='',
                                                             version='any',
                                                             ref='naptPoi:8100OPK_pj6'
@@ -3429,18 +3689,20 @@ obj = PublicationDelivery(
                                                     id='naptPoi:8100OPK_pj8_to_pj7',
                                                     version='any',
                                                     name=MultilingualString(
-                                                        value='from pj8  to pj7'
+                                                        content=[
+                                                            'from pj8  to pj7',
+                                                        ]
                                                     ),
                                                     distance=Decimal(20),
-                                                    from_value=PathLinkEndStructure(
-                                                        place_ref=PlaceRefStructure(
+                                                    from_value=SitePathLinkEndStructure(
+                                                        choice=PlaceRefStructure(
                                                             value='',
                                                             version='any',
                                                             ref='naptPoi:8100OPK_pj8'
                                                         )
                                                     ),
-                                                    to=PathLinkEndStructure(
-                                                        place_ref=PlaceRefStructure(
+                                                    to=SitePathLinkEndStructure(
+                                                        choice=PlaceRefStructure(
                                                             value='',
                                                             version='any',
                                                             ref='naptPoi:8100OPK_pj7'
@@ -3460,27 +3722,35 @@ obj = PublicationDelivery(
                                                     id='naptPoi:8100OPK_pj8_to_V2-E1',
                                                     version='any',
                                                     name=MultilingualString(
-                                                        value='from pj8  to Handball'
+                                                        content=[
+                                                            'from pj8  to Handball',
+                                                        ]
                                                     ),
                                                     distance=Decimal(20),
-                                                    from_value=PathLinkEndStructure(
-                                                        place_ref=PlaceRefStructure(
+                                                    from_value=SitePathLinkEndStructure(
+                                                        choice=PlaceRefStructure(
                                                             value='',
                                                             version='any',
                                                             ref='naptPoi:8100OPK_pj8'
                                                         )
                                                     ),
-                                                    to=PathLinkEndStructure(
-                                                        place_ref=PointOfInterestRefStructure(
+                                                    to=SitePathLinkEndStructure(
+                                                        choice=PointOfInterestRefStructure(
                                                             value='',
                                                             version='any',
                                                             ref='naptPoi:8100OPK_V3_HAND'
                                                         ),
-                                                        entrance_ref=PointOfInterestEntranceRefStructure(
-                                                            value='',
-                                                            version='any',
-                                                            ref='naptPoi:8100OPK_V3_HAND_E1'
-                                                        )
+                                                        entrance_ref=[
+                                                            DerivedElement(
+                                                                qname='{http://www.netex.org.uk/netex}EntranceRef',
+                                                                value=PointOfInterestEntranceRefStructure(
+                                                                    value='',
+                                                                    version='any',
+                                                                    ref='naptPoi:8100OPK_V3_HAND_E1'
+                                                                ),
+                                                                type='{http://www.netex.org.uk/netex}PointOfInterestEntranceRefStructure'
+                                                            ),
+                                                        ]
                                                     ),
                                                     transfer_duration=TransferDurationStructure(
                                                         default_duration=XmlDuration("PT1M"),
@@ -3496,27 +3766,35 @@ obj = PublicationDelivery(
                                                     id='naptPoi:8100OPK_pj10_to_V3-E1',
                                                     version='any',
                                                     name=MultilingualString(
-                                                        value='from pj10  to Hockey 1 E1'
+                                                        content=[
+                                                            'from pj10  to Hockey 1 E1',
+                                                        ]
                                                     ),
                                                     distance=Decimal(20),
-                                                    from_value=PathLinkEndStructure(
-                                                        place_ref=PlaceRefStructure(
+                                                    from_value=SitePathLinkEndStructure(
+                                                        choice=PlaceRefStructure(
                                                             value='',
                                                             version='any',
                                                             ref='naptPoi:8100OPK_pj10'
                                                         )
                                                     ),
-                                                    to=PathLinkEndStructure(
-                                                        place_ref=PointOfInterestRefStructure(
+                                                    to=SitePathLinkEndStructure(
+                                                        choice=PointOfInterestRefStructure(
                                                             value='',
                                                             version='any',
                                                             ref='naptPoi:8100OPK_V2_HOCK'
                                                         ),
-                                                        entrance_ref=PointOfInterestEntranceRefStructure(
-                                                            value='',
-                                                            version='any',
-                                                            ref='naptPoi:8100OPK_V2_HOCK_E1'
-                                                        )
+                                                        entrance_ref=[
+                                                            DerivedElement(
+                                                                qname='{http://www.netex.org.uk/netex}EntranceRef',
+                                                                value=PointOfInterestEntranceRefStructure(
+                                                                    value='',
+                                                                    version='any',
+                                                                    ref='naptPoi:8100OPK_V2_HOCK_E1'
+                                                                ),
+                                                                type='{http://www.netex.org.uk/netex}PointOfInterestEntranceRefStructure'
+                                                            ),
+                                                        ]
                                                     ),
                                                     transfer_duration=TransferDurationStructure(
                                                         default_duration=XmlDuration("PT1M"),
@@ -3532,27 +3810,35 @@ obj = PublicationDelivery(
                                                     id='naptPoi:8100OPK_pj10_to_V3-E2',
                                                     version='any',
                                                     name=MultilingualString(
-                                                        value='from pj10  to Hockey 1 E2'
+                                                        content=[
+                                                            'from pj10  to Hockey 1 E2',
+                                                        ]
                                                     ),
                                                     distance=Decimal(20),
-                                                    from_value=PathLinkEndStructure(
-                                                        place_ref=PlaceRefStructure(
+                                                    from_value=SitePathLinkEndStructure(
+                                                        choice=PlaceRefStructure(
                                                             value='',
                                                             version='any',
                                                             ref='naptPoi:8100OPK_pj10'
                                                         )
                                                     ),
-                                                    to=PathLinkEndStructure(
-                                                        place_ref=PointOfInterestRefStructure(
+                                                    to=SitePathLinkEndStructure(
+                                                        choice=PointOfInterestRefStructure(
                                                             value='',
                                                             version='any',
                                                             ref='naptPoi:8100OPK_V2_HOCK'
                                                         ),
-                                                        entrance_ref=PointOfInterestEntranceRefStructure(
-                                                            value='',
-                                                            version='any',
-                                                            ref='naptPoi:8100OPK_V2_HOCK_E2'
-                                                        )
+                                                        entrance_ref=[
+                                                            DerivedElement(
+                                                                qname='{http://www.netex.org.uk/netex}EntranceRef',
+                                                                value=PointOfInterestEntranceRefStructure(
+                                                                    value='',
+                                                                    version='any',
+                                                                    ref='naptPoi:8100OPK_V2_HOCK_E2'
+                                                                ),
+                                                                type='{http://www.netex.org.uk/netex}PointOfInterestEntranceRefStructure'
+                                                            ),
+                                                        ]
                                                     ),
                                                     transfer_duration=TransferDurationStructure(
                                                         default_duration=XmlDuration("PT1M"),
@@ -3568,23 +3854,31 @@ obj = PublicationDelivery(
                                                     id='naptPoi:8100OPK_E3_to_pj2',
                                                     version='any',
                                                     name=MultilingualString(
-                                                        value='from Southern entrance to pj2'
+                                                        content=[
+                                                            'from Southern entrance to pj2',
+                                                        ]
                                                     ),
                                                     distance=Decimal(20),
-                                                    from_value=PathLinkEndStructure(
-                                                        place_ref=PointOfInterestRefStructure(
+                                                    from_value=SitePathLinkEndStructure(
+                                                        choice=PointOfInterestRefStructure(
                                                             value='',
                                                             version='any',
                                                             ref='naptPoi:8100OPK'
                                                         ),
-                                                        entrance_ref=PointOfInterestEntranceRefStructure(
-                                                            value='',
-                                                            version='any',
-                                                            ref='naptPoi:8100OPK_E3'
-                                                        )
+                                                        entrance_ref=[
+                                                            DerivedElement(
+                                                                qname='{http://www.netex.org.uk/netex}EntranceRef',
+                                                                value=PointOfInterestEntranceRefStructure(
+                                                                    value='',
+                                                                    version='any',
+                                                                    ref='naptPoi:8100OPK_E3'
+                                                                ),
+                                                                type='{http://www.netex.org.uk/netex}PointOfInterestEntranceRefStructure'
+                                                            ),
+                                                        ]
                                                     ),
-                                                    to=PathLinkEndStructure(
-                                                        place_ref=PlaceRefStructure(
+                                                    to=SitePathLinkEndStructure(
+                                                        choice=PlaceRefStructure(
                                                             value='',
                                                             version='any',
                                                             ref='naptPoi:8100OPK_pj2'
@@ -3604,18 +3898,20 @@ obj = PublicationDelivery(
                                                     id='naptPoi:8100OPK_SPC5_to_pj2',
                                                     version='any',
                                                     name=MultilingualString(
-                                                        value='from Bridge5 to pj2'
+                                                        content=[
+                                                            'from Bridge5 to pj2',
+                                                        ]
                                                     ),
                                                     distance=Decimal(20),
-                                                    from_value=PathLinkEndStructure(
-                                                        place_ref=PointOfInterestSpaceRefStructure(
+                                                    from_value=SitePathLinkEndStructure(
+                                                        choice=PointOfInterestSpaceRefStructure(
                                                             value='',
                                                             version='any',
                                                             ref='naptPoi:8100OPK_SPC_5'
                                                         )
                                                     ),
-                                                    to=PathLinkEndStructure(
-                                                        place_ref=PlaceRefStructure(
+                                                    to=SitePathLinkEndStructure(
+                                                        choice=PlaceRefStructure(
                                                             value='',
                                                             version='any',
                                                             ref='naptPoi:8100OPK_pj2'
@@ -3635,18 +3931,20 @@ obj = PublicationDelivery(
                                                     id='naptPoi:8100OPK_pj2_to_pj3',
                                                     version='any',
                                                     name=MultilingualString(
-                                                        value='from pj2  to pj3'
+                                                        content=[
+                                                            'from pj2  to pj3',
+                                                        ]
                                                     ),
                                                     distance=Decimal(20),
-                                                    from_value=PathLinkEndStructure(
-                                                        place_ref=PlaceRefStructure(
+                                                    from_value=SitePathLinkEndStructure(
+                                                        choice=PlaceRefStructure(
                                                             value='',
                                                             version='any',
                                                             ref='naptPoi:8100OPK_pj2'
                                                         )
                                                     ),
-                                                    to=PathLinkEndStructure(
-                                                        place_ref=PlaceRefStructure(
+                                                    to=SitePathLinkEndStructure(
+                                                        choice=PlaceRefStructure(
                                                             value='',
                                                             version='any',
                                                             ref='naptPoi:8100OPK_pj3'
@@ -3666,18 +3964,20 @@ obj = PublicationDelivery(
                                                     id='naptPoi:8100OPK_pj3_to_pj5',
                                                     version='any',
                                                     name=MultilingualString(
-                                                        value='from pj3  to pj5'
+                                                        content=[
+                                                            'from pj3  to pj5',
+                                                        ]
                                                     ),
                                                     distance=Decimal(20),
-                                                    from_value=PathLinkEndStructure(
-                                                        place_ref=PlaceRefStructure(
+                                                    from_value=SitePathLinkEndStructure(
+                                                        choice=PlaceRefStructure(
                                                             value='',
                                                             version='any',
                                                             ref='naptPoi:8100OPK_pj3'
                                                         )
                                                     ),
-                                                    to=PathLinkEndStructure(
-                                                        place_ref=PlaceRefStructure(
+                                                    to=SitePathLinkEndStructure(
+                                                        choice=PlaceRefStructure(
                                                             value='',
                                                             version='any',
                                                             ref='naptPoi:8100OPK_pj5'
@@ -3697,18 +3997,20 @@ obj = PublicationDelivery(
                                                     id='naptPoi:8100OPK_pj2_to_pj4',
                                                     version='any',
                                                     name=MultilingualString(
-                                                        value='from pj2  to pj4'
+                                                        content=[
+                                                            'from pj2  to pj4',
+                                                        ]
                                                     ),
                                                     distance=Decimal(20),
-                                                    from_value=PathLinkEndStructure(
-                                                        place_ref=PlaceRefStructure(
+                                                    from_value=SitePathLinkEndStructure(
+                                                        choice=PlaceRefStructure(
                                                             value='',
                                                             version='any',
                                                             ref='naptPoi:8100OPK_pj2'
                                                         )
                                                     ),
-                                                    to=PathLinkEndStructure(
-                                                        place_ref=PlaceRefStructure(
+                                                    to=SitePathLinkEndStructure(
+                                                        choice=PlaceRefStructure(
                                                             value='',
                                                             version='any',
                                                             ref='naptPoi:8100OPK_pj4'
@@ -3728,18 +4030,20 @@ obj = PublicationDelivery(
                                                     id='naptPoi:8100OPK_SPC_4_to_pj3',
                                                     version='any',
                                                     name=MultilingualString(
-                                                        value='from Bridge4 to pj3'
+                                                        content=[
+                                                            'from Bridge4 to pj3',
+                                                        ]
                                                     ),
                                                     distance=Decimal(20),
-                                                    from_value=PathLinkEndStructure(
-                                                        place_ref=PointOfInterestSpaceRefStructure(
+                                                    from_value=SitePathLinkEndStructure(
+                                                        choice=PointOfInterestSpaceRefStructure(
                                                             value='',
                                                             version='any',
                                                             ref='naptPoi:8100OPK_SPC_4'
                                                         )
                                                     ),
-                                                    to=PathLinkEndStructure(
-                                                        place_ref=PlaceRefStructure(
+                                                    to=SitePathLinkEndStructure(
+                                                        choice=PlaceRefStructure(
                                                             value='',
                                                             version='any',
                                                             ref='naptPoi:8100OPK_pj3'
@@ -3759,18 +4063,20 @@ obj = PublicationDelivery(
                                                     id='naptPoi:8100OPK_SPC_3_to_pj5',
                                                     version='any',
                                                     name=MultilingualString(
-                                                        value='from Bridge3to pj5'
+                                                        content=[
+                                                            'from Bridge3to pj5',
+                                                        ]
                                                     ),
                                                     distance=Decimal(20),
-                                                    from_value=PathLinkEndStructure(
-                                                        place_ref=PointOfInterestSpaceRefStructure(
+                                                    from_value=SitePathLinkEndStructure(
+                                                        choice=PointOfInterestSpaceRefStructure(
                                                             value='',
                                                             version='any',
                                                             ref='naptPoi:8100OPK_SPC_3'
                                                         )
                                                     ),
-                                                    to=PathLinkEndStructure(
-                                                        place_ref=PlaceRefStructure(
+                                                    to=SitePathLinkEndStructure(
+                                                        choice=PlaceRefStructure(
                                                             value='',
                                                             version='any',
                                                             ref='naptPoi:8100OPK_pj5'
@@ -3790,18 +4096,20 @@ obj = PublicationDelivery(
                                                     id='naptPoi:8100OPK_pj4_to_V1',
                                                     version='any',
                                                     name=MultilingualString(
-                                                        value='from pj4   to Stadium'
+                                                        content=[
+                                                            'from pj4   to Stadium',
+                                                        ]
                                                     ),
                                                     distance=Decimal(20),
-                                                    from_value=PathLinkEndStructure(
-                                                        place_ref=PlaceRefStructure(
+                                                    from_value=SitePathLinkEndStructure(
+                                                        choice=PlaceRefStructure(
                                                             value='',
                                                             version='any',
                                                             ref='naptPoi:8100OPK_pj4'
                                                         )
                                                     ),
-                                                    to=PathLinkEndStructure(
-                                                        place_ref=PointOfInterestRefStructure(
+                                                    to=SitePathLinkEndStructure(
+                                                        choice=PointOfInterestRefStructure(
                                                             value='',
                                                             version='any',
                                                             ref='naptPoi:8100OPK_V1_STDM'
@@ -3821,18 +4129,20 @@ obj = PublicationDelivery(
                                                     id='naptPoi:8100OPK_pj6_to_V1',
                                                     version='any',
                                                     name=MultilingualString(
-                                                        value='from pj6   to Stadium'
+                                                        content=[
+                                                            'from pj6   to Stadium',
+                                                        ]
                                                     ),
                                                     distance=Decimal(20),
-                                                    from_value=PathLinkEndStructure(
-                                                        place_ref=PlaceRefStructure(
+                                                    from_value=SitePathLinkEndStructure(
+                                                        choice=PlaceRefStructure(
                                                             value='',
                                                             version='any',
                                                             ref='naptPoi:8100OPK_pj6'
                                                         )
                                                     ),
-                                                    to=PathLinkEndStructure(
-                                                        place_ref=PointOfInterestRefStructure(
+                                                    to=SitePathLinkEndStructure(
+                                                        choice=PointOfInterestRefStructure(
                                                             value='',
                                                             version='any',
                                                             ref='naptPoi:8100OPK_V1_STDM'
@@ -3852,18 +4162,20 @@ obj = PublicationDelivery(
                                                     id='naptPoi:8100OPK_pj7_to_V1',
                                                     version='any',
                                                     name=MultilingualString(
-                                                        value='from pj7   to Stadium'
+                                                        content=[
+                                                            'from pj7   to Stadium',
+                                                        ]
                                                     ),
                                                     distance=Decimal(20),
-                                                    from_value=PathLinkEndStructure(
-                                                        place_ref=PlaceRefStructure(
+                                                    from_value=SitePathLinkEndStructure(
+                                                        choice=PlaceRefStructure(
                                                             value='',
                                                             version='any',
                                                             ref='naptPoi:8100OPK_pj7'
                                                         )
                                                     ),
-                                                    to=PathLinkEndStructure(
-                                                        place_ref=PointOfInterestRefStructure(
+                                                    to=SitePathLinkEndStructure(
+                                                        choice=PointOfInterestRefStructure(
                                                             value='',
                                                             version='any',
                                                             ref='naptPoi:8100OPK_V1_STDM'
@@ -3883,18 +4195,20 @@ obj = PublicationDelivery(
                                                     id='naptPoi:8100OPK_pj5_to_pj4',
                                                     version='any',
                                                     name=MultilingualString(
-                                                        value='from pj5 to p4'
+                                                        content=[
+                                                            'from pj5 to p4',
+                                                        ]
                                                     ),
                                                     distance=Decimal(20),
-                                                    from_value=PathLinkEndStructure(
-                                                        place_ref=PlaceRefStructure(
+                                                    from_value=SitePathLinkEndStructure(
+                                                        choice=PlaceRefStructure(
                                                             value='',
                                                             version='any',
                                                             ref='naptPoi:8100OPK_pj5'
                                                         )
                                                     ),
-                                                    to=PathLinkEndStructure(
-                                                        place_ref=PlaceRefStructure(
+                                                    to=SitePathLinkEndStructure(
+                                                        choice=PlaceRefStructure(
                                                             value='',
                                                             version='any',
                                                             ref='naptPoi:8100OPK_pj4'
@@ -3914,18 +4228,20 @@ obj = PublicationDelivery(
                                                     id='naptPoi:8100OPK_pj5_to_pj8',
                                                     version='any',
                                                     name=MultilingualString(
-                                                        value='from pj5 to p8'
+                                                        content=[
+                                                            'from pj5 to p8',
+                                                        ]
                                                     ),
                                                     distance=Decimal(20),
-                                                    from_value=PathLinkEndStructure(
-                                                        place_ref=PlaceRefStructure(
+                                                    from_value=SitePathLinkEndStructure(
+                                                        choice=PlaceRefStructure(
                                                             value='',
                                                             version='any',
                                                             ref='naptPoi:8100OPK_pj5'
                                                         )
                                                     ),
-                                                    to=PathLinkEndStructure(
-                                                        place_ref=PlaceRefStructure(
+                                                    to=SitePathLinkEndStructure(
+                                                        choice=PlaceRefStructure(
                                                             value='',
                                                             version='any',
                                                             ref='naptPoi:8100OPK_pj8'
@@ -3945,18 +4261,20 @@ obj = PublicationDelivery(
                                                     id='naptPoi:8100OPK_pj4_to_pj6',
                                                     version='any',
                                                     name=MultilingualString(
-                                                        value='from pj4  to pj6'
+                                                        content=[
+                                                            'from pj4  to pj6',
+                                                        ]
                                                     ),
                                                     distance=Decimal(20),
-                                                    from_value=PathLinkEndStructure(
-                                                        place_ref=PlaceRefStructure(
+                                                    from_value=SitePathLinkEndStructure(
+                                                        choice=PlaceRefStructure(
                                                             value='',
                                                             version='any',
                                                             ref='naptPoi:8100OPK_pj4'
                                                         )
                                                     ),
-                                                    to=PathLinkEndStructure(
-                                                        place_ref=PlaceRefStructure(
+                                                    to=SitePathLinkEndStructure(
+                                                        choice=PlaceRefStructure(
                                                             value='',
                                                             version='any',
                                                             ref='naptPoi:8100OPK_pj6'
@@ -3976,18 +4294,20 @@ obj = PublicationDelivery(
                                                     id='naptPoi:8100OPK_p5_to_pj6',
                                                     version='any',
                                                     name=MultilingualString(
-                                                        value='from pj5  to pj6'
+                                                        content=[
+                                                            'from pj5  to pj6',
+                                                        ]
                                                     ),
                                                     distance=Decimal(20),
-                                                    from_value=PathLinkEndStructure(
-                                                        place_ref=PlaceRefStructure(
+                                                    from_value=SitePathLinkEndStructure(
+                                                        choice=PlaceRefStructure(
                                                             value='',
                                                             version='any',
                                                             ref='naptPoi:8100OPK_pj5'
                                                         )
                                                     ),
-                                                    to=PathLinkEndStructure(
-                                                        place_ref=PlaceRefStructure(
+                                                    to=SitePathLinkEndStructure(
+                                                        choice=PlaceRefStructure(
                                                             value='',
                                                             version='any',
                                                             ref='naptPoi:8100OPK_pj6'
@@ -4007,18 +4327,20 @@ obj = PublicationDelivery(
                                                     id='naptPoi:8100OPK_p5_to_pj8',
                                                     version='any',
                                                     name=MultilingualString(
-                                                        value='from pj5  to pj8'
+                                                        content=[
+                                                            'from pj5  to pj8',
+                                                        ]
                                                     ),
                                                     distance=Decimal(20),
-                                                    from_value=PathLinkEndStructure(
-                                                        place_ref=PlaceRefStructure(
+                                                    from_value=SitePathLinkEndStructure(
+                                                        choice=PlaceRefStructure(
                                                             value='',
                                                             version='any',
                                                             ref='naptPoi:8100OPK_pj5'
                                                         )
                                                     ),
-                                                    to=PathLinkEndStructure(
-                                                        place_ref=PlaceRefStructure(
+                                                    to=SitePathLinkEndStructure(
+                                                        choice=PlaceRefStructure(
                                                             value='',
                                                             version='any',
                                                             ref='naptPoi:8100OPK_pj8'
@@ -4036,13 +4358,15 @@ obj = PublicationDelivery(
                                                 ),
                                             ]
                                         ),
-                                        path_junctions=PathJunctionsRelStructure(
-                                            path_junction_ref_or_path_junction=[
+                                        path_junctions=SitePathJunctionsRelStructure(
+                                            choice=[
                                                 PathJunction(
                                                     id='naptPoi:8100OPK_pj1',
                                                     version='any',
                                                     name=MultilingualString(
-                                                        value='Between aquatics centres and sotratfor entrance'
+                                                        content=[
+                                                            'Between aquatics centres and sotratfor entrance',
+                                                        ]
                                                     ),
                                                     location=LocationStructure2(
                                                         longitude=Decimal(-180),
@@ -4053,7 +4377,9 @@ obj = PublicationDelivery(
                                                     id='naptPoi:8100OPK_pj2',
                                                     version='any',
                                                     name=MultilingualString(
-                                                        value='Near s jouth entrance centres'
+                                                        content=[
+                                                            'Near s jouth entrance centres',
+                                                        ]
                                                     ),
                                                     location=LocationStructure2(
                                                         longitude=Decimal(-180),
@@ -4064,7 +4390,9 @@ obj = PublicationDelivery(
                                                     id='naptPoi:8100OPK_pj3',
                                                     version='any',
                                                     name=MultilingualString(
-                                                        value='Between south entrance and PJ3, PJ4 and Bridge4 '
+                                                        content=[
+                                                            'Between south entrance and PJ3, PJ4 and Bridge4 ',
+                                                        ]
                                                     ),
                                                     location=LocationStructure2(
                                                         longitude=Decimal(-180),
@@ -4075,7 +4403,9 @@ obj = PublicationDelivery(
                                                     id='naptPoi:8100OPK_pj4',
                                                     version='any',
                                                     name=MultilingualString(
-                                                        value='Between pj2  and stadium3'
+                                                        content=[
+                                                            'Between pj2  and stadium3',
+                                                        ]
                                                     ),
                                                     location=LocationStructure2(
                                                         longitude=Decimal(-180),
@@ -4086,7 +4416,9 @@ obj = PublicationDelivery(
                                                     id='naptPoi:8100OPK_pj5',
                                                     version='any',
                                                     name=MultilingualString(
-                                                        value='Between pridgeS 3 and pj3, pj4, pj6, pj8'
+                                                        content=[
+                                                            'Between pridgeS 3 and pj3, pj4, pj6, pj8',
+                                                        ]
                                                     ),
                                                     location=LocationStructure2(
                                                         longitude=Decimal(-180),
@@ -4097,7 +4429,9 @@ obj = PublicationDelivery(
                                                     id='naptPoi:8100OPK_pj6',
                                                     version='any',
                                                     name=MultilingualString(
-                                                        value='Between stadium  and pj3, pj4, pj7, pj8'
+                                                        content=[
+                                                            'Between stadium  and pj3, pj4, pj7, pj8',
+                                                        ]
                                                     ),
                                                     location=LocationStructure2(
                                                         longitude=Decimal(-180),
@@ -4108,7 +4442,9 @@ obj = PublicationDelivery(
                                                     id='naptPoi:8100OPK_pj7',
                                                     version='any',
                                                     name=MultilingualString(
-                                                        value='Between stadium  and pj8'
+                                                        content=[
+                                                            'Between stadium  and pj8',
+                                                        ]
                                                     ),
                                                     location=LocationStructure2(
                                                         longitude=Decimal(-180),
@@ -4119,7 +4455,9 @@ obj = PublicationDelivery(
                                                     id='naptPoi:8100OPK_pj8',
                                                     version='any',
                                                     name=MultilingualString(
-                                                        value='Between bridge 2 and pj5, pj6, pj7, pj10 '
+                                                        content=[
+                                                            'Between bridge 2 and pj5, pj6, pj7, pj10 ',
+                                                        ]
                                                     ),
                                                     location=LocationStructure2(
                                                         longitude=Decimal(-180),
@@ -4130,7 +4468,9 @@ obj = PublicationDelivery(
                                                     id='naptPoi:8100OPK_pj9',
                                                     version='any',
                                                     name=MultilingualString(
-                                                        value='Between bridge 2 and pj1 and bascketball arean'
+                                                        content=[
+                                                            'Between bridge 2 and pj1 and bascketball arean',
+                                                        ]
                                                     ),
                                                     location=LocationStructure2(
                                                         longitude=Decimal(-180),
@@ -4141,7 +4481,9 @@ obj = PublicationDelivery(
                                                     id='naptPoi:8100OPK_pj10',
                                                     version='any',
                                                     name=MultilingualString(
-                                                        value='Between bridge 1 and pj8 and hockey arean'
+                                                        content=[
+                                                            'Between bridge 1 and pj8 and hockey arean',
+                                                        ]
                                                     ),
                                                     location=LocationStructure2(
                                                         longitude=Decimal(-180),
@@ -4152,7 +4494,9 @@ obj = PublicationDelivery(
                                                     id='naptPoi:8100OPK_pj11',
                                                     version='any',
                                                     name=MultilingualString(
-                                                        value='Between bridge 1 and pj9and basketball area, velodrom, bmxn'
+                                                        content=[
+                                                            'Between bridge 1 and pj9and basketball area, velodrom, bmxn',
+                                                        ]
                                                     ),
                                                     location=LocationStructure2(
                                                         longitude=Decimal(-180),
@@ -4163,7 +4507,9 @@ obj = PublicationDelivery(
                                                     id='naptPoi:8100OPK_pj12',
                                                     version='any',
                                                     name=MultilingualString(
-                                                        value='Between bridge 1 and North entrance'
+                                                        content=[
+                                                            'Between bridge 1 and North entrance',
+                                                        ]
                                                     ),
                                                     location=LocationStructure2(
                                                         longitude=Decimal(-180),
@@ -4174,7 +4520,9 @@ obj = PublicationDelivery(
                                                     id='naptPoi:8100OPK_pj13',
                                                     version='any',
                                                     name=MultilingualString(
-                                                        value='Between southern entrance 1 and eastern entrance'
+                                                        content=[
+                                                            'Between southern entrance 1 and eastern entrance',
+                                                        ]
                                                     ),
                                                     location=LocationStructure2(
                                                         longitude=Decimal(-180),
@@ -4189,23 +4537,31 @@ obj = PublicationDelivery(
                                                     id='naptPoi:8100OPK_N3.1i_OPK-E1_to_V1',
                                                     version='any',
                                                     name=MultilingualString(
-                                                        value='From Stratford  entrance E3 to Olympic Stadium'
+                                                        content=[
+                                                            'From Stratford  entrance E3 to Olympic Stadium',
+                                                        ]
                                                     ),
                                                     distance=Decimal(500),
-                                                    from_value=PathLinkEndStructure(
-                                                        place_ref=PointOfInterestRefStructure(
+                                                    from_value=SitePathLinkEndStructure(
+                                                        choice=PointOfInterestRefStructure(
                                                             value='',
                                                             version='any',
                                                             ref='naptPoi:8100OPK'
                                                         ),
-                                                        entrance_ref=PointOfInterestEntranceRefStructure(
-                                                            value='',
-                                                            version='any',
-                                                            ref='naptPoi:8100OPK_E1'
-                                                        )
+                                                        entrance_ref=[
+                                                            DerivedElement(
+                                                                qname='{http://www.netex.org.uk/netex}EntranceRef',
+                                                                value=PointOfInterestEntranceRefStructure(
+                                                                    value='',
+                                                                    version='any',
+                                                                    ref='naptPoi:8100OPK_E1'
+                                                                ),
+                                                                type='{http://www.netex.org.uk/netex}PointOfInterestEntranceRefStructure'
+                                                            ),
+                                                        ]
                                                     ),
-                                                    to=PathLinkEndStructure(
-                                                        place_ref=PointOfInterestRefStructure(
+                                                    to=SitePathLinkEndStructure(
+                                                        choice=PointOfInterestRefStructure(
                                                             value='',
                                                             version='any',
                                                             ref='naptPoi:8100OPK_V1_STDM'
@@ -4221,32 +4577,46 @@ obj = PublicationDelivery(
                                                     id='naptPoi:8100OPK_N3.2i_OPK-E1_to_V2-E1',
                                                     version='any',
                                                     name=MultilingualString(
-                                                        value='From Stratford  entrance E3 to Handball Arena'
+                                                        content=[
+                                                            'From Stratford  entrance E3 to Handball Arena',
+                                                        ]
                                                     ),
                                                     distance=Decimal(1000),
-                                                    from_value=PathLinkEndStructure(
-                                                        place_ref=PointOfInterestRefStructure(
+                                                    from_value=SitePathLinkEndStructure(
+                                                        choice=PointOfInterestRefStructure(
                                                             value='',
                                                             version='any',
                                                             ref='naptPoi:8100OPK'
                                                         ),
-                                                        entrance_ref=PointOfInterestEntranceRefStructure(
-                                                            value='',
-                                                            version='any',
-                                                            ref='naptPoi:8100OPK_E1'
-                                                        )
+                                                        entrance_ref=[
+                                                            DerivedElement(
+                                                                qname='{http://www.netex.org.uk/netex}EntranceRef',
+                                                                value=PointOfInterestEntranceRefStructure(
+                                                                    value='',
+                                                                    version='any',
+                                                                    ref='naptPoi:8100OPK_E1'
+                                                                ),
+                                                                type='{http://www.netex.org.uk/netex}PointOfInterestEntranceRefStructure'
+                                                            ),
+                                                        ]
                                                     ),
-                                                    to=PathLinkEndStructure(
-                                                        place_ref=PointOfInterestRefStructure(
+                                                    to=SitePathLinkEndStructure(
+                                                        choice=PointOfInterestRefStructure(
                                                             value='',
                                                             version='any',
                                                             ref='naptPoi:8100OPK_V3_HAND'
                                                         ),
-                                                        entrance_ref=PointOfInterestEntranceRefStructure(
-                                                            value='',
-                                                            version='any',
-                                                            ref='naptPoi:8100OPK_V3_HAND_E1'
-                                                        )
+                                                        entrance_ref=[
+                                                            DerivedElement(
+                                                                qname='{http://www.netex.org.uk/netex}EntranceRef',
+                                                                value=PointOfInterestEntranceRefStructure(
+                                                                    value='',
+                                                                    version='any',
+                                                                    ref='naptPoi:8100OPK_V3_HAND_E1'
+                                                                ),
+                                                                type='{http://www.netex.org.uk/netex}PointOfInterestEntranceRefStructure'
+                                                            ),
+                                                        ]
                                                     ),
                                                     transfer_duration=TransferDurationStructure(
                                                         default_duration=XmlDuration("PT15M"),
@@ -4258,32 +4628,46 @@ obj = PublicationDelivery(
                                                     id='naptPoi:8100OPK_N3.3i_OPK-E1_to_V3-E1',
                                                     version='any',
                                                     name=MultilingualString(
-                                                        value='From Stratford  entrance E3 to Hockey Centre '
+                                                        content=[
+                                                            'From Stratford  entrance E3 to Hockey Centre ',
+                                                        ]
                                                     ),
                                                     distance=Decimal(1500),
-                                                    from_value=PathLinkEndStructure(
-                                                        place_ref=PointOfInterestRefStructure(
+                                                    from_value=SitePathLinkEndStructure(
+                                                        choice=PointOfInterestRefStructure(
                                                             value='',
                                                             version='any',
                                                             ref='naptPoi:8100OPK'
                                                         ),
-                                                        entrance_ref=PointOfInterestEntranceRefStructure(
-                                                            value='',
-                                                            version='any',
-                                                            ref='naptPoi:8100OPK_E1'
-                                                        )
+                                                        entrance_ref=[
+                                                            DerivedElement(
+                                                                qname='{http://www.netex.org.uk/netex}EntranceRef',
+                                                                value=PointOfInterestEntranceRefStructure(
+                                                                    value='',
+                                                                    version='any',
+                                                                    ref='naptPoi:8100OPK_E1'
+                                                                ),
+                                                                type='{http://www.netex.org.uk/netex}PointOfInterestEntranceRefStructure'
+                                                            ),
+                                                        ]
                                                     ),
-                                                    to=PathLinkEndStructure(
-                                                        place_ref=PointOfInterestRefStructure(
+                                                    to=SitePathLinkEndStructure(
+                                                        choice=PointOfInterestRefStructure(
                                                             value='',
                                                             version='any',
                                                             ref='naptPoi:8100OPK_V2_HOCK'
                                                         ),
-                                                        entrance_ref=PointOfInterestEntranceRefStructure(
-                                                            value='',
-                                                            version='any',
-                                                            ref='naptPoi:8100OPK_V2_HOCK_E1'
-                                                        )
+                                                        entrance_ref=[
+                                                            DerivedElement(
+                                                                qname='{http://www.netex.org.uk/netex}EntranceRef',
+                                                                value=PointOfInterestEntranceRefStructure(
+                                                                    value='',
+                                                                    version='any',
+                                                                    ref='naptPoi:8100OPK_V2_HOCK_E1'
+                                                                ),
+                                                                type='{http://www.netex.org.uk/netex}PointOfInterestEntranceRefStructure'
+                                                            ),
+                                                        ]
                                                     ),
                                                     transfer_duration=TransferDurationStructure(
                                                         default_duration=XmlDuration("PT20M"),
@@ -4295,32 +4679,46 @@ obj = PublicationDelivery(
                                                     id='naptPoi:8100OPK_N3.4i_OPK-E1_to_V4-E1',
                                                     version='any',
                                                     name=MultilingualString(
-                                                        value='From Stratford  entrance E3 to Aquatics Centre '
+                                                        content=[
+                                                            'From Stratford  entrance E3 to Aquatics Centre ',
+                                                        ]
                                                     ),
                                                     distance=Decimal(100),
-                                                    from_value=PathLinkEndStructure(
-                                                        place_ref=PointOfInterestRefStructure(
+                                                    from_value=SitePathLinkEndStructure(
+                                                        choice=PointOfInterestRefStructure(
                                                             value='',
                                                             version='any',
                                                             ref='naptPoi:8100OPK'
                                                         ),
-                                                        entrance_ref=PointOfInterestEntranceRefStructure(
-                                                            value='',
-                                                            version='any',
-                                                            ref='naptPoi:8100OPK_E1'
-                                                        )
+                                                        entrance_ref=[
+                                                            DerivedElement(
+                                                                qname='{http://www.netex.org.uk/netex}EntranceRef',
+                                                                value=PointOfInterestEntranceRefStructure(
+                                                                    value='',
+                                                                    version='any',
+                                                                    ref='naptPoi:8100OPK_E1'
+                                                                ),
+                                                                type='{http://www.netex.org.uk/netex}PointOfInterestEntranceRefStructure'
+                                                            ),
+                                                        ]
                                                     ),
-                                                    to=PathLinkEndStructure(
-                                                        place_ref=PointOfInterestRefStructure(
+                                                    to=SitePathLinkEndStructure(
+                                                        choice=PointOfInterestRefStructure(
                                                             value='',
                                                             version='any',
                                                             ref='naptPoi:8100OPK_V4_AQUA'
                                                         ),
-                                                        entrance_ref=PointOfInterestEntranceRefStructure(
-                                                            value='',
-                                                            version='any',
-                                                            ref='naptPoi:8100OPK_V4_AQUA_E1'
-                                                        )
+                                                        entrance_ref=[
+                                                            DerivedElement(
+                                                                qname='{http://www.netex.org.uk/netex}EntranceRef',
+                                                                value=PointOfInterestEntranceRefStructure(
+                                                                    value='',
+                                                                    version='any',
+                                                                    ref='naptPoi:8100OPK_V4_AQUA_E1'
+                                                                ),
+                                                                type='{http://www.netex.org.uk/netex}PointOfInterestEntranceRefStructure'
+                                                            ),
+                                                        ]
                                                     ),
                                                     transfer_duration=TransferDurationStructure(
                                                         default_duration=XmlDuration("PT8M"),
@@ -4332,32 +4730,46 @@ obj = PublicationDelivery(
                                                     id='naptPoi:8100OPK_N3.5i_OPK-E1_to_V5-E1',
                                                     version='any',
                                                     name=MultilingualString(
-                                                        value='From Stratford  entrance E3 to Water Polo Arena '
+                                                        content=[
+                                                            'From Stratford  entrance E3 to Water Polo Arena ',
+                                                        ]
                                                     ),
                                                     distance=Decimal(100),
-                                                    from_value=PathLinkEndStructure(
-                                                        place_ref=PointOfInterestRefStructure(
+                                                    from_value=SitePathLinkEndStructure(
+                                                        choice=PointOfInterestRefStructure(
                                                             value='',
                                                             version='any',
                                                             ref='naptPoi:8100OPK'
                                                         ),
-                                                        entrance_ref=PointOfInterestEntranceRefStructure(
-                                                            value='',
-                                                            version='any',
-                                                            ref='naptPoi:8100OPK_E1'
-                                                        )
+                                                        entrance_ref=[
+                                                            DerivedElement(
+                                                                qname='{http://www.netex.org.uk/netex}EntranceRef',
+                                                                value=PointOfInterestEntranceRefStructure(
+                                                                    value='',
+                                                                    version='any',
+                                                                    ref='naptPoi:8100OPK_E1'
+                                                                ),
+                                                                type='{http://www.netex.org.uk/netex}PointOfInterestEntranceRefStructure'
+                                                            ),
+                                                        ]
                                                     ),
-                                                    to=PathLinkEndStructure(
-                                                        place_ref=PointOfInterestRefStructure(
+                                                    to=SitePathLinkEndStructure(
+                                                        choice=PointOfInterestRefStructure(
                                                             value='',
                                                             version='any',
                                                             ref='naptPoi:8100OPK_V5_WPOL'
                                                         ),
-                                                        entrance_ref=PointOfInterestEntranceRefStructure(
-                                                            value='',
-                                                            version='any',
-                                                            ref='naptPoi:8100OPK_V5_WPOL_E2'
-                                                        )
+                                                        entrance_ref=[
+                                                            DerivedElement(
+                                                                qname='{http://www.netex.org.uk/netex}EntranceRef',
+                                                                value=PointOfInterestEntranceRefStructure(
+                                                                    value='',
+                                                                    version='any',
+                                                                    ref='naptPoi:8100OPK_V5_WPOL_E2'
+                                                                ),
+                                                                type='{http://www.netex.org.uk/netex}PointOfInterestEntranceRefStructure'
+                                                            ),
+                                                        ]
                                                     ),
                                                     transfer_duration=TransferDurationStructure(
                                                         default_duration=XmlDuration("PT8M"),
@@ -4369,32 +4781,46 @@ obj = PublicationDelivery(
                                                     id='naptPoi:8100OPK_N3.6i_OPK-E1_to_V6-E1',
                                                     version='any',
                                                     name=MultilingualString(
-                                                        value='From Stratford  entrance E3 to Velodrome'
+                                                        content=[
+                                                            'From Stratford  entrance E3 to Velodrome',
+                                                        ]
                                                     ),
                                                     distance=Decimal(1750),
-                                                    from_value=PathLinkEndStructure(
-                                                        place_ref=PointOfInterestRefStructure(
+                                                    from_value=SitePathLinkEndStructure(
+                                                        choice=PointOfInterestRefStructure(
                                                             value='',
                                                             version='any',
                                                             ref='naptPoi:8100OPK'
                                                         ),
-                                                        entrance_ref=PointOfInterestEntranceRefStructure(
-                                                            value='',
-                                                            version='any',
-                                                            ref='naptPoi:8100OPK_E1'
-                                                        )
+                                                        entrance_ref=[
+                                                            DerivedElement(
+                                                                qname='{http://www.netex.org.uk/netex}EntranceRef',
+                                                                value=PointOfInterestEntranceRefStructure(
+                                                                    value='',
+                                                                    version='any',
+                                                                    ref='naptPoi:8100OPK_E1'
+                                                                ),
+                                                                type='{http://www.netex.org.uk/netex}PointOfInterestEntranceRefStructure'
+                                                            ),
+                                                        ]
                                                     ),
-                                                    to=PathLinkEndStructure(
-                                                        place_ref=PointOfInterestRefStructure(
+                                                    to=SitePathLinkEndStructure(
+                                                        choice=PointOfInterestRefStructure(
                                                             value='',
                                                             version='any',
                                                             ref='naptPoi:8100OPK_V6_BKTB'
                                                         ),
-                                                        entrance_ref=PointOfInterestEntranceRefStructure(
-                                                            value='',
-                                                            version='any',
-                                                            ref='naptPoi:8100OPK_V6_BKTB_E1'
-                                                        )
+                                                        entrance_ref=[
+                                                            DerivedElement(
+                                                                qname='{http://www.netex.org.uk/netex}EntranceRef',
+                                                                value=PointOfInterestEntranceRefStructure(
+                                                                    value='',
+                                                                    version='any',
+                                                                    ref='naptPoi:8100OPK_V6_BKTB_E1'
+                                                                ),
+                                                                type='{http://www.netex.org.uk/netex}PointOfInterestEntranceRefStructure'
+                                                            ),
+                                                        ]
                                                     ),
                                                     transfer_duration=TransferDurationStructure(
                                                         default_duration=XmlDuration("PT20M"),
@@ -4406,32 +4832,46 @@ obj = PublicationDelivery(
                                                     id='naptPoi:8100OPK_N3.7i_OPK-E1_to_V7-E1',
                                                     version='any',
                                                     name=MultilingualString(
-                                                        value='From Stratford  entrance E3 to Basketball'
+                                                        content=[
+                                                            'From Stratford  entrance E3 to Basketball',
+                                                        ]
                                                     ),
                                                     distance=Decimal(1750),
-                                                    from_value=PathLinkEndStructure(
-                                                        place_ref=PointOfInterestRefStructure(
+                                                    from_value=SitePathLinkEndStructure(
+                                                        choice=PointOfInterestRefStructure(
                                                             value='',
                                                             version='any',
                                                             ref='naptPoi:8100OPK'
                                                         ),
-                                                        entrance_ref=PointOfInterestEntranceRefStructure(
-                                                            value='',
-                                                            version='any',
-                                                            ref='naptPoi:8100OPK_E1'
-                                                        )
+                                                        entrance_ref=[
+                                                            DerivedElement(
+                                                                qname='{http://www.netex.org.uk/netex}EntranceRef',
+                                                                value=PointOfInterestEntranceRefStructure(
+                                                                    value='',
+                                                                    version='any',
+                                                                    ref='naptPoi:8100OPK_E1'
+                                                                ),
+                                                                type='{http://www.netex.org.uk/netex}PointOfInterestEntranceRefStructure'
+                                                            ),
+                                                        ]
                                                     ),
-                                                    to=PathLinkEndStructure(
-                                                        place_ref=PointOfInterestRefStructure(
+                                                    to=SitePathLinkEndStructure(
+                                                        choice=PointOfInterestRefStructure(
                                                             value='',
                                                             version='any',
                                                             ref='naptPoi:8100OPK_V7_VELO'
                                                         ),
-                                                        entrance_ref=PointOfInterestEntranceRefStructure(
-                                                            value='',
-                                                            version='any',
-                                                            ref='naptPoi:8100OPK_V7_VELO_E1'
-                                                        )
+                                                        entrance_ref=[
+                                                            DerivedElement(
+                                                                qname='{http://www.netex.org.uk/netex}EntranceRef',
+                                                                value=PointOfInterestEntranceRefStructure(
+                                                                    value='',
+                                                                    version='any',
+                                                                    ref='naptPoi:8100OPK_V7_VELO_E1'
+                                                                ),
+                                                                type='{http://www.netex.org.uk/netex}PointOfInterestEntranceRefStructure'
+                                                            ),
+                                                        ]
                                                     ),
                                                     transfer_duration=TransferDurationStructure(
                                                         default_duration=XmlDuration("PT20M"),
@@ -4443,32 +4883,46 @@ obj = PublicationDelivery(
                                                     id='naptPoi:8100OPK_N3.8i_OPK-E1_to_V8-E1',
                                                     version='any',
                                                     name=MultilingualString(
-                                                        value='FromStratford  entrance E3 to BMX Track'
+                                                        content=[
+                                                            'FromStratford  entrance E3 to BMX Track',
+                                                        ]
                                                     ),
                                                     distance=Decimal(1850),
-                                                    from_value=PathLinkEndStructure(
-                                                        place_ref=PointOfInterestRefStructure(
+                                                    from_value=SitePathLinkEndStructure(
+                                                        choice=PointOfInterestRefStructure(
                                                             value='',
                                                             version='any',
                                                             ref='naptPoi:8100OPK'
                                                         ),
-                                                        entrance_ref=PointOfInterestEntranceRefStructure(
-                                                            value='',
-                                                            version='any',
-                                                            ref='naptPoi:8100OPK_E1'
-                                                        )
+                                                        entrance_ref=[
+                                                            DerivedElement(
+                                                                qname='{http://www.netex.org.uk/netex}EntranceRef',
+                                                                value=PointOfInterestEntranceRefStructure(
+                                                                    value='',
+                                                                    version='any',
+                                                                    ref='naptPoi:8100OPK_E1'
+                                                                ),
+                                                                type='{http://www.netex.org.uk/netex}PointOfInterestEntranceRefStructure'
+                                                            ),
+                                                        ]
                                                     ),
-                                                    to=PathLinkEndStructure(
-                                                        place_ref=PointOfInterestRefStructure(
+                                                    to=SitePathLinkEndStructure(
+                                                        choice=PointOfInterestRefStructure(
                                                             value='',
                                                             version='any',
                                                             ref='naptPoi:8100OPK_V8_BMXT'
                                                         ),
-                                                        entrance_ref=PointOfInterestEntranceRefStructure(
-                                                            value='',
-                                                            version='any',
-                                                            ref='naptPoi:8100OPK_V8_BMXT_E1'
-                                                        )
+                                                        entrance_ref=[
+                                                            DerivedElement(
+                                                                qname='{http://www.netex.org.uk/netex}EntranceRef',
+                                                                value=PointOfInterestEntranceRefStructure(
+                                                                    value='',
+                                                                    version='any',
+                                                                    ref='naptPoi:8100OPK_V8_BMXT_E1'
+                                                                ),
+                                                                type='{http://www.netex.org.uk/netex}PointOfInterestEntranceRefStructure'
+                                                            ),
+                                                        ]
                                                     ),
                                                     transfer_duration=TransferDurationStructure(
                                                         default_duration=XmlDuration("PT20M"),
@@ -4480,20 +4934,16 @@ obj = PublicationDelivery(
                                                             PathLinkInSequence(
                                                                 id='naptPoi:8100OPK_N1_l01',
                                                                 version='any',
-                                                                description=[
-                                                                    MultilingualString(
-                                                                        value='Entrance to aquatics vicinity'
-                                                                    ),
-                                                                ],
+                                                                description=MultilingualString(
+                                                                    content=[
+                                                                        'Entrance to aquatics vicinity',
+                                                                    ]
+                                                                ),
                                                                 order=1,
-                                                                path_link_ref=DerivedElement(
-                                                                    qname='{http://www.netex.org.uk/netex}PathLinkRef',
-                                                                    value=SitePathLinkRefStructure(
-                                                                        value='',
-                                                                        version='any',
-                                                                        ref='naptPoi:8100OPK_E1_to_pj1'
-                                                                    ),
-                                                                    type='{http://www.netex.org.uk/netex}SitePathLinkRefStructure'
+                                                                generic_path_link_ref=SitePathLinkRef(
+                                                                    value='',
+                                                                    version='any',
+                                                                    ref='naptPoi:8100OPK_E1_to_pj1'
                                                                 ),
                                                                 reverse=False,
                                                                 heading=PathHeadingEnumeration.FORWARD,
@@ -4502,19 +4952,16 @@ obj = PublicationDelivery(
                                                             PathLinkInSequence(
                                                                 id='naptPoi:8100OPK_N1_l02',
                                                                 version='any',
-                                                                description=[
-                                                                    MultilingualString(
-                                                                        value='quatics vicinity to bridge 4'
-                                                                    ),
-                                                                ],
+                                                                description=MultilingualString(
+                                                                    content=[
+                                                                        'quatics vicinity to bridge 4',
+                                                                    ]
+                                                                ),
                                                                 order=2,
-                                                                path_link_ref=DerivedElement(
-                                                                    qname='{http://www.netex.org.uk/netex}PathLinkRef',
-                                                                    value=SitePathLinkRefStructure(
-                                                                        value='',
-                                                                        ref='naptPoi:8100OPK_pj11_to_SPC_4'
-                                                                    ),
-                                                                    type='{http://www.netex.org.uk/netex}SitePathLinkRefStructure'
+                                                                generic_path_link_ref=SitePathLinkRef(
+                                                                    value='',
+                                                                    version='any',
+                                                                    ref='naptPoi:8100OPK_pj11_to_SPC_4'
                                                                 ),
                                                                 reverse=False,
                                                                 heading=PathHeadingEnumeration.FORWARD,
@@ -4523,20 +4970,16 @@ obj = PublicationDelivery(
                                                             PathLinkInSequence(
                                                                 id='naptPoi:8100OPK_N1_l03',
                                                                 version='any',
-                                                                description=[
-                                                                    MultilingualString(
-                                                                        value='from bridge 4 to Stadium vicinity '
-                                                                    ),
-                                                                ],
+                                                                description=MultilingualString(
+                                                                    content=[
+                                                                        'from bridge 4 to Stadium vicinity ',
+                                                                    ]
+                                                                ),
                                                                 order=3,
-                                                                path_link_ref=DerivedElement(
-                                                                    qname='{http://www.netex.org.uk/netex}PathLinkRef',
-                                                                    value=SitePathLinkRefStructure(
-                                                                        value='',
-                                                                        version='any',
-                                                                        ref='naptPoi:8100OPK_SPC_4_to_pj3'
-                                                                    ),
-                                                                    type='{http://www.netex.org.uk/netex}SitePathLinkRefStructure'
+                                                                generic_path_link_ref=SitePathLinkRef(
+                                                                    value='',
+                                                                    version='any',
+                                                                    ref='naptPoi:8100OPK_SPC_4_to_pj3'
                                                                 ),
                                                                 reverse=False,
                                                                 heading=PathHeadingEnumeration.RIGHT,
@@ -4545,20 +4988,16 @@ obj = PublicationDelivery(
                                                             PathLinkInSequence(
                                                                 id='naptPoi:8100OPK_N1_l04',
                                                                 version='any',
-                                                                description=[
-                                                                    MultilingualString(
-                                                                        value='Stadium vicinity to Stadium vicinity '
-                                                                    ),
-                                                                ],
+                                                                description=MultilingualString(
+                                                                    content=[
+                                                                        'Stadium vicinity to Stadium vicinity ',
+                                                                    ]
+                                                                ),
                                                                 order=4,
-                                                                path_link_ref=DerivedElement(
-                                                                    qname='{http://www.netex.org.uk/netex}PathLinkRef',
-                                                                    value=SitePathLinkRefStructure(
-                                                                        value='',
-                                                                        version='any',
-                                                                        ref='naptPoi:8100OPK_pj3_to_pj5'
-                                                                    ),
-                                                                    type='{http://www.netex.org.uk/netex}SitePathLinkRefStructure'
+                                                                generic_path_link_ref=SitePathLinkRef(
+                                                                    value='',
+                                                                    version='any',
+                                                                    ref='naptPoi:8100OPK_pj3_to_pj5'
                                                                 ),
                                                                 reverse=False,
                                                                 heading=PathHeadingEnumeration.FORWARD,
@@ -4567,20 +5006,16 @@ obj = PublicationDelivery(
                                                             PathLinkInSequence(
                                                                 id='naptPoi:8100OPK_N1_l05',
                                                                 version='any',
-                                                                description=[
-                                                                    MultilingualString(
-                                                                        value='Stadium vicinity to handball  area  vicinity ea'
-                                                                    ),
-                                                                ],
+                                                                description=MultilingualString(
+                                                                    content=[
+                                                                        'Stadium vicinity to handball  area  vicinity ea',
+                                                                    ]
+                                                                ),
                                                                 order=5,
-                                                                path_link_ref=DerivedElement(
-                                                                    qname='{http://www.netex.org.uk/netex}PathLinkRef',
-                                                                    value=SitePathLinkRefStructure(
-                                                                        value='',
-                                                                        version='any',
-                                                                        ref='naptPoi:8100OPK_pj5_to_pj8'
-                                                                    ),
-                                                                    type='{http://www.netex.org.uk/netex}SitePathLinkRefStructure'
+                                                                generic_path_link_ref=SitePathLinkRef(
+                                                                    value='',
+                                                                    version='any',
+                                                                    ref='naptPoi:8100OPK_pj5_to_pj8'
                                                                 ),
                                                                 reverse=False,
                                                                 heading=PathHeadingEnumeration.FORWARD,
@@ -4589,20 +5024,16 @@ obj = PublicationDelivery(
                                                             PathLinkInSequence(
                                                                 id='naptPoi:8100OPK_N1_l06',
                                                                 version='any',
-                                                                description=[
-                                                                    MultilingualString(
-                                                                        value='Handball vicinity to haHockey  arvicinity ea'
-                                                                    ),
-                                                                ],
+                                                                description=MultilingualString(
+                                                                    content=[
+                                                                        'Handball vicinity to haHockey  arvicinity ea',
+                                                                    ]
+                                                                ),
                                                                 order=6,
-                                                                path_link_ref=DerivedElement(
-                                                                    qname='{http://www.netex.org.uk/netex}PathLinkRef',
-                                                                    value=SitePathLinkRefStructure(
-                                                                        value='',
-                                                                        version='any',
-                                                                        ref='naptPoi:8100OPK_pj10_to_pj8'
-                                                                    ),
-                                                                    type='{http://www.netex.org.uk/netex}SitePathLinkRefStructure'
+                                                                generic_path_link_ref=SitePathLinkRef(
+                                                                    value='',
+                                                                    version='any',
+                                                                    ref='naptPoi:8100OPK_pj10_to_pj8'
                                                                 ),
                                                                 reverse=True,
                                                                 heading=PathHeadingEnumeration.FORWARD,
@@ -4611,20 +5042,16 @@ obj = PublicationDelivery(
                                                             PathLinkInSequence(
                                                                 id='naptPoi:8100OPK_N1_l07',
                                                                 version='any',
-                                                                description=[
-                                                                    MultilingualString(
-                                                                        value='hockey vicinity to bridge 2'
-                                                                    ),
-                                                                ],
+                                                                description=MultilingualString(
+                                                                    content=[
+                                                                        'hockey vicinity to bridge 2',
+                                                                    ]
+                                                                ),
                                                                 order=7,
-                                                                path_link_ref=DerivedElement(
-                                                                    qname='{http://www.netex.org.uk/netex}PathLinkRef',
-                                                                    value=SitePathLinkRefStructure(
-                                                                        value='',
-                                                                        version='any',
-                                                                        ref='naptPoi:8100OPK_pj10_to_SPC_4'
-                                                                    ),
-                                                                    type='{http://www.netex.org.uk/netex}SitePathLinkRefStructure'
+                                                                generic_path_link_ref=SitePathLinkRef(
+                                                                    value='',
+                                                                    version='any',
+                                                                    ref='naptPoi:8100OPK_pj10_to_SPC_4'
                                                                 ),
                                                                 reverse=False,
                                                                 heading=PathHeadingEnumeration.RIGHT,
@@ -4633,20 +5060,16 @@ obj = PublicationDelivery(
                                                             PathLinkInSequence(
                                                                 id='naptPoi:8100OPK_N1_l08',
                                                                 version='any',
-                                                                description=[
-                                                                    MultilingualString(
-                                                                        value='bridge2  to velo vicinity '
-                                                                    ),
-                                                                ],
+                                                                description=MultilingualString(
+                                                                    content=[
+                                                                        'bridge2  to velo vicinity ',
+                                                                    ]
+                                                                ),
                                                                 order=8,
-                                                                path_link_ref=DerivedElement(
-                                                                    qname='{http://www.netex.org.uk/netex}PathLinkRef',
-                                                                    value=SitePathLinkRefStructure(
-                                                                        value='',
-                                                                        version='any',
-                                                                        ref='naptPoi:8100OPK_pj11_to_SPC_4'
-                                                                    ),
-                                                                    type='{http://www.netex.org.uk/netex}SitePathLinkRefStructure'
+                                                                generic_path_link_ref=SitePathLinkRef(
+                                                                    value='',
+                                                                    version='any',
+                                                                    ref='naptPoi:8100OPK_pj11_to_SPC_4'
                                                                 ),
                                                                 reverse=False,
                                                                 heading=PathHeadingEnumeration.FORWARD,
@@ -4655,20 +5078,16 @@ obj = PublicationDelivery(
                                                             PathLinkInSequence(
                                                                 id='naptPoi:8100OPK_N1_l09',
                                                                 version='any',
-                                                                description=[
-                                                                    MultilingualString(
-                                                                        value='to BMX'
-                                                                    ),
-                                                                ],
+                                                                description=MultilingualString(
+                                                                    content=[
+                                                                        'to BMX',
+                                                                    ]
+                                                                ),
                                                                 order=9,
-                                                                path_link_ref=DerivedElement(
-                                                                    qname='{http://www.netex.org.uk/netex}PathLinkRef',
-                                                                    value=SitePathLinkRefStructure(
-                                                                        value='',
-                                                                        version='any',
-                                                                        ref='naptPoi:8100OPK_pj11_to_V8-E1'
-                                                                    ),
-                                                                    type='{http://www.netex.org.uk/netex}SitePathLinkRefStructure'
+                                                                generic_path_link_ref=SitePathLinkRef(
+                                                                    value='',
+                                                                    version='any',
+                                                                    ref='naptPoi:8100OPK_pj11_to_V8-E1'
                                                                 ),
                                                                 reverse=True,
                                                                 heading=PathHeadingEnumeration.FORWARD,
@@ -4681,32 +5100,46 @@ obj = PublicationDelivery(
                                                     id='naptPoi:8100OPK_N3.9i_OPK-E1_to_V9-E1',
                                                     version='any',
                                                     name=MultilingualString(
-                                                        value='From Stratford  entrance E3 to Eton Manor'
+                                                        content=[
+                                                            'From Stratford  entrance E3 to Eton Manor',
+                                                        ]
                                                     ),
                                                     distance=Decimal(2000),
-                                                    from_value=PathLinkEndStructure(
-                                                        place_ref=PointOfInterestRefStructure(
+                                                    from_value=SitePathLinkEndStructure(
+                                                        choice=PointOfInterestRefStructure(
                                                             value='',
                                                             version='any',
                                                             ref='naptPoi:8100OPK'
                                                         ),
-                                                        entrance_ref=PointOfInterestEntranceRefStructure(
-                                                            value='',
-                                                            version='any',
-                                                            ref='naptPoi:8100OPK_E1'
-                                                        )
+                                                        entrance_ref=[
+                                                            DerivedElement(
+                                                                qname='{http://www.netex.org.uk/netex}EntranceRef',
+                                                                value=PointOfInterestEntranceRefStructure(
+                                                                    value='',
+                                                                    version='any',
+                                                                    ref='naptPoi:8100OPK_E1'
+                                                                ),
+                                                                type='{http://www.netex.org.uk/netex}PointOfInterestEntranceRefStructure'
+                                                            ),
+                                                        ]
                                                     ),
-                                                    to=PathLinkEndStructure(
-                                                        place_ref=PointOfInterestRefStructure(
+                                                    to=SitePathLinkEndStructure(
+                                                        choice=PointOfInterestRefStructure(
                                                             value='',
                                                             version='any',
                                                             ref='naptPoi:8100OPK_V9_EMAN'
                                                         ),
-                                                        entrance_ref=PointOfInterestEntranceRefStructure(
-                                                            value='',
-                                                            version='any',
-                                                            ref='naptPoi:8100OPK_V9_EMAN_E1'
-                                                        )
+                                                        entrance_ref=[
+                                                            DerivedElement(
+                                                                qname='{http://www.netex.org.uk/netex}EntranceRef',
+                                                                value=PointOfInterestEntranceRefStructure(
+                                                                    value='',
+                                                                    version='any',
+                                                                    ref='naptPoi:8100OPK_V9_EMAN_E1'
+                                                                ),
+                                                                type='{http://www.netex.org.uk/netex}PointOfInterestEntranceRefStructure'
+                                                            ),
+                                                        ]
                                                     ),
                                                     transfer_duration=TransferDurationStructure(
                                                         default_duration=XmlDuration("PT20M"),
@@ -4718,32 +5151,46 @@ obj = PublicationDelivery(
                                                     id='naptPoi:8100OPK_N3.10i_OPK-E1_to_V10-E1',
                                                     version='any',
                                                     name=MultilingualString(
-                                                        value='From Stratford  entrance E3 to Press Centre'
+                                                        content=[
+                                                            'From Stratford  entrance E3 to Press Centre',
+                                                        ]
                                                     ),
                                                     distance=Decimal(1700),
-                                                    from_value=PathLinkEndStructure(
-                                                        place_ref=PointOfInterestRefStructure(
+                                                    from_value=SitePathLinkEndStructure(
+                                                        choice=PointOfInterestRefStructure(
                                                             value='',
                                                             version='any',
                                                             ref='naptPoi:8100OPK'
                                                         ),
-                                                        entrance_ref=PointOfInterestEntranceRefStructure(
-                                                            value='',
-                                                            version='any',
-                                                            ref='naptPoi:8100OPK_E1'
-                                                        )
+                                                        entrance_ref=[
+                                                            DerivedElement(
+                                                                qname='{http://www.netex.org.uk/netex}EntranceRef',
+                                                                value=PointOfInterestEntranceRefStructure(
+                                                                    value='',
+                                                                    version='any',
+                                                                    ref='naptPoi:8100OPK_E1'
+                                                                ),
+                                                                type='{http://www.netex.org.uk/netex}PointOfInterestEntranceRefStructure'
+                                                            ),
+                                                        ]
                                                     ),
-                                                    to=PathLinkEndStructure(
-                                                        place_ref=PointOfInterestRefStructure(
+                                                    to=SitePathLinkEndStructure(
+                                                        choice=PointOfInterestRefStructure(
                                                             value='',
                                                             version='any',
                                                             ref='naptPoi:8100OPK_V10_PRSC'
                                                         ),
-                                                        entrance_ref=PointOfInterestEntranceRefStructure(
-                                                            value='',
-                                                            version='any',
-                                                            ref='naptPoi:8100OPK_V10_PRSC_E1'
-                                                        )
+                                                        entrance_ref=[
+                                                            DerivedElement(
+                                                                qname='{http://www.netex.org.uk/netex}EntranceRef',
+                                                                value=PointOfInterestEntranceRefStructure(
+                                                                    value='',
+                                                                    version='any',
+                                                                    ref='naptPoi:8100OPK_V10_PRSC_E1'
+                                                                ),
+                                                                type='{http://www.netex.org.uk/netex}PointOfInterestEntranceRefStructure'
+                                                            ),
+                                                        ]
                                                     ),
                                                     transfer_duration=TransferDurationStructure(
                                                         default_duration=XmlDuration("PT20M"),
@@ -4755,23 +5202,31 @@ obj = PublicationDelivery(
                                                     id='naptPoi:8100OPK_N3.11i_OPK-E1_to_V11-E1',
                                                     version='any',
                                                     name=MultilingualString(
-                                                        value='From Stratford  entrance E3 to Warm Um area'
+                                                        content=[
+                                                            'From Stratford  entrance E3 to Warm Um area',
+                                                        ]
                                                     ),
                                                     distance=Decimal(1200),
-                                                    from_value=PathLinkEndStructure(
-                                                        place_ref=PointOfInterestRefStructure(
+                                                    from_value=SitePathLinkEndStructure(
+                                                        choice=PointOfInterestRefStructure(
                                                             value='',
                                                             version='any',
                                                             ref='naptPoi:8100OPK'
                                                         ),
-                                                        entrance_ref=PointOfInterestEntranceRefStructure(
-                                                            value='',
-                                                            version='any',
-                                                            ref='naptPoi:8100OPK_E1'
-                                                        )
+                                                        entrance_ref=[
+                                                            DerivedElement(
+                                                                qname='{http://www.netex.org.uk/netex}EntranceRef',
+                                                                value=PointOfInterestEntranceRefStructure(
+                                                                    value='',
+                                                                    version='any',
+                                                                    ref='naptPoi:8100OPK_E1'
+                                                                ),
+                                                                type='{http://www.netex.org.uk/netex}PointOfInterestEntranceRefStructure'
+                                                            ),
+                                                        ]
                                                     ),
-                                                    to=PathLinkEndStructure(
-                                                        place_ref=PointOfInterestRefStructure(
+                                                    to=SitePathLinkEndStructure(
+                                                        choice=PointOfInterestRefStructure(
                                                             value='',
                                                             version='any',
                                                             ref='naptPoi:8100OPK_V11_WARM'
@@ -4787,27 +5242,35 @@ obj = PublicationDelivery(
                                                     id='naptPoi:8100OPK_N3.1o_OPK-E1_to_V1',
                                                     version='any',
                                                     name=MultilingualString(
-                                                        value='From Olympic Stadium to Stratford  entrance E3  '
+                                                        content=[
+                                                            'From Olympic Stadium to Stratford  entrance E3  ',
+                                                        ]
                                                     ),
                                                     distance=Decimal(500),
-                                                    from_value=PathLinkEndStructure(
-                                                        place_ref=PointOfInterestRefStructure(
+                                                    from_value=SitePathLinkEndStructure(
+                                                        choice=PointOfInterestRefStructure(
                                                             value='',
                                                             version='any',
                                                             ref='naptPoi:8100OPK_V1_STDM'
                                                         )
                                                     ),
-                                                    to=PathLinkEndStructure(
-                                                        place_ref=PointOfInterestRefStructure(
+                                                    to=SitePathLinkEndStructure(
+                                                        choice=PointOfInterestRefStructure(
                                                             value='',
                                                             version='any',
                                                             ref='naptPoi:8100OPK'
                                                         ),
-                                                        entrance_ref=PointOfInterestEntranceRefStructure(
-                                                            value='',
-                                                            version='any',
-                                                            ref='naptPoi:8100OPK_E1'
-                                                        )
+                                                        entrance_ref=[
+                                                            DerivedElement(
+                                                                qname='{http://www.netex.org.uk/netex}EntranceRef',
+                                                                value=PointOfInterestEntranceRefStructure(
+                                                                    value='',
+                                                                    version='any',
+                                                                    ref='naptPoi:8100OPK_E1'
+                                                                ),
+                                                                type='{http://www.netex.org.uk/netex}PointOfInterestEntranceRefStructure'
+                                                            ),
+                                                        ]
                                                     ),
                                                     transfer_duration=TransferDurationStructure(
                                                         default_duration=XmlDuration("PT10M"),
@@ -4819,32 +5282,46 @@ obj = PublicationDelivery(
                                                     id='naptPoi:8100OPK_N3.2o_OPK-E1_to_V2-E1',
                                                     version='any',
                                                     name=MultilingualString(
-                                                        value='From Handball Arena to Stratford  entrance E3 '
+                                                        content=[
+                                                            'From Handball Arena to Stratford  entrance E3 ',
+                                                        ]
                                                     ),
                                                     distance=Decimal(1000),
-                                                    from_value=PathLinkEndStructure(
-                                                        place_ref=PointOfInterestRefStructure(
+                                                    from_value=SitePathLinkEndStructure(
+                                                        choice=PointOfInterestRefStructure(
                                                             value='',
                                                             version='any',
                                                             ref='naptPoi:8100OPK_V3_HAND'
                                                         ),
-                                                        entrance_ref=PointOfInterestEntranceRefStructure(
-                                                            value='',
-                                                            version='any',
-                                                            ref='naptPoi:8100OPK_V3_HAND_E1'
-                                                        )
+                                                        entrance_ref=[
+                                                            DerivedElement(
+                                                                qname='{http://www.netex.org.uk/netex}EntranceRef',
+                                                                value=PointOfInterestEntranceRefStructure(
+                                                                    value='',
+                                                                    version='any',
+                                                                    ref='naptPoi:8100OPK_V3_HAND_E1'
+                                                                ),
+                                                                type='{http://www.netex.org.uk/netex}PointOfInterestEntranceRefStructure'
+                                                            ),
+                                                        ]
                                                     ),
-                                                    to=PathLinkEndStructure(
-                                                        place_ref=PointOfInterestRefStructure(
+                                                    to=SitePathLinkEndStructure(
+                                                        choice=PointOfInterestRefStructure(
                                                             value='',
                                                             version='any',
                                                             ref='naptPoi:8100OPK'
                                                         ),
-                                                        entrance_ref=PointOfInterestEntranceRefStructure(
-                                                            value='',
-                                                            version='any',
-                                                            ref='naptPoi:8100OPK_E1'
-                                                        )
+                                                        entrance_ref=[
+                                                            DerivedElement(
+                                                                qname='{http://www.netex.org.uk/netex}EntranceRef',
+                                                                value=PointOfInterestEntranceRefStructure(
+                                                                    value='',
+                                                                    version='any',
+                                                                    ref='naptPoi:8100OPK_E1'
+                                                                ),
+                                                                type='{http://www.netex.org.uk/netex}PointOfInterestEntranceRefStructure'
+                                                            ),
+                                                        ]
                                                     ),
                                                     transfer_duration=TransferDurationStructure(
                                                         default_duration=XmlDuration("PT15M"),
@@ -4856,32 +5333,46 @@ obj = PublicationDelivery(
                                                     id='naptPoi:8100OPK_N3.3o_OPK-E1_to_V3-E1',
                                                     version='any',
                                                     name=MultilingualString(
-                                                        value='From Hockey Centre to Stratford  entrance E3 '
+                                                        content=[
+                                                            'From Hockey Centre to Stratford  entrance E3 ',
+                                                        ]
                                                     ),
                                                     distance=Decimal(1500),
-                                                    from_value=PathLinkEndStructure(
-                                                        place_ref=PointOfInterestRefStructure(
+                                                    from_value=SitePathLinkEndStructure(
+                                                        choice=PointOfInterestRefStructure(
                                                             value='',
                                                             version='any',
                                                             ref='naptPoi:8100OPK_V2_HOCK'
                                                         ),
-                                                        entrance_ref=PointOfInterestEntranceRefStructure(
-                                                            value='',
-                                                            version='any',
-                                                            ref='naptPoi:8100OPK_V2_HOCK_E1'
-                                                        )
+                                                        entrance_ref=[
+                                                            DerivedElement(
+                                                                qname='{http://www.netex.org.uk/netex}EntranceRef',
+                                                                value=PointOfInterestEntranceRefStructure(
+                                                                    value='',
+                                                                    version='any',
+                                                                    ref='naptPoi:8100OPK_V2_HOCK_E1'
+                                                                ),
+                                                                type='{http://www.netex.org.uk/netex}PointOfInterestEntranceRefStructure'
+                                                            ),
+                                                        ]
                                                     ),
-                                                    to=PathLinkEndStructure(
-                                                        place_ref=PointOfInterestRefStructure(
+                                                    to=SitePathLinkEndStructure(
+                                                        choice=PointOfInterestRefStructure(
                                                             value='',
                                                             version='any',
                                                             ref='naptPoi:8100OPK'
                                                         ),
-                                                        entrance_ref=PointOfInterestEntranceRefStructure(
-                                                            value='',
-                                                            version='any',
-                                                            ref='naptPoi:8100OPK_E1'
-                                                        )
+                                                        entrance_ref=[
+                                                            DerivedElement(
+                                                                qname='{http://www.netex.org.uk/netex}EntranceRef',
+                                                                value=PointOfInterestEntranceRefStructure(
+                                                                    value='',
+                                                                    version='any',
+                                                                    ref='naptPoi:8100OPK_E1'
+                                                                ),
+                                                                type='{http://www.netex.org.uk/netex}PointOfInterestEntranceRefStructure'
+                                                            ),
+                                                        ]
                                                     ),
                                                     transfer_duration=TransferDurationStructure(
                                                         default_duration=XmlDuration("PT20M"),
@@ -4893,32 +5384,46 @@ obj = PublicationDelivery(
                                                     id='naptPoi:8100OPK_N3.4o_OPK-E1_to_V4-E1',
                                                     version='any',
                                                     name=MultilingualString(
-                                                        value='From Aquatics Centre to Stratford  entrance E3 '
+                                                        content=[
+                                                            'From Aquatics Centre to Stratford  entrance E3 ',
+                                                        ]
                                                     ),
                                                     distance=Decimal(100),
-                                                    from_value=PathLinkEndStructure(
-                                                        place_ref=PointOfInterestRefStructure(
+                                                    from_value=SitePathLinkEndStructure(
+                                                        choice=PointOfInterestRefStructure(
                                                             value='',
                                                             version='any',
                                                             ref='naptPoi:8100OPK_V4_AQUA'
                                                         ),
-                                                        entrance_ref=PointOfInterestEntranceRefStructure(
-                                                            value='',
-                                                            version='any',
-                                                            ref='naptPoi:8100OPK_V4_AQUA_E1'
-                                                        )
+                                                        entrance_ref=[
+                                                            DerivedElement(
+                                                                qname='{http://www.netex.org.uk/netex}EntranceRef',
+                                                                value=PointOfInterestEntranceRefStructure(
+                                                                    value='',
+                                                                    version='any',
+                                                                    ref='naptPoi:8100OPK_V4_AQUA_E1'
+                                                                ),
+                                                                type='{http://www.netex.org.uk/netex}PointOfInterestEntranceRefStructure'
+                                                            ),
+                                                        ]
                                                     ),
-                                                    to=PathLinkEndStructure(
-                                                        place_ref=PointOfInterestRefStructure(
+                                                    to=SitePathLinkEndStructure(
+                                                        choice=PointOfInterestRefStructure(
                                                             value='',
                                                             version='any',
                                                             ref='naptPoi:8100OPK'
                                                         ),
-                                                        entrance_ref=PointOfInterestEntranceRefStructure(
-                                                            value='',
-                                                            version='any',
-                                                            ref='naptPoi:8100OPK_E1'
-                                                        )
+                                                        entrance_ref=[
+                                                            DerivedElement(
+                                                                qname='{http://www.netex.org.uk/netex}EntranceRef',
+                                                                value=PointOfInterestEntranceRefStructure(
+                                                                    value='',
+                                                                    version='any',
+                                                                    ref='naptPoi:8100OPK_E1'
+                                                                ),
+                                                                type='{http://www.netex.org.uk/netex}PointOfInterestEntranceRefStructure'
+                                                            ),
+                                                        ]
                                                     ),
                                                     transfer_duration=TransferDurationStructure(
                                                         default_duration=XmlDuration("PT8M"),
@@ -4930,32 +5435,46 @@ obj = PublicationDelivery(
                                                     id='naptPoi:8100OPK_N3.5o_OPK-E1_to_V5-E1',
                                                     version='any',
                                                     name=MultilingualString(
-                                                        value='From Water Polo to Stratford  entrance E3 Arena '
+                                                        content=[
+                                                            'From Water Polo to Stratford  entrance E3 Arena ',
+                                                        ]
                                                     ),
                                                     distance=Decimal(100),
-                                                    from_value=PathLinkEndStructure(
-                                                        place_ref=PointOfInterestRefStructure(
+                                                    from_value=SitePathLinkEndStructure(
+                                                        choice=PointOfInterestRefStructure(
                                                             value='',
                                                             version='any',
                                                             ref='naptPoi:8100OPK_V5_WPOL'
                                                         ),
-                                                        entrance_ref=PointOfInterestEntranceRefStructure(
-                                                            value='',
-                                                            version='any',
-                                                            ref='naptPoi:8100OPK_V5_WPOL_E2'
-                                                        )
+                                                        entrance_ref=[
+                                                            DerivedElement(
+                                                                qname='{http://www.netex.org.uk/netex}EntranceRef',
+                                                                value=PointOfInterestEntranceRefStructure(
+                                                                    value='',
+                                                                    version='any',
+                                                                    ref='naptPoi:8100OPK_V5_WPOL_E2'
+                                                                ),
+                                                                type='{http://www.netex.org.uk/netex}PointOfInterestEntranceRefStructure'
+                                                            ),
+                                                        ]
                                                     ),
-                                                    to=PathLinkEndStructure(
-                                                        place_ref=PointOfInterestRefStructure(
+                                                    to=SitePathLinkEndStructure(
+                                                        choice=PointOfInterestRefStructure(
                                                             value='',
                                                             version='any',
                                                             ref='naptPoi:8100OPK'
                                                         ),
-                                                        entrance_ref=PointOfInterestEntranceRefStructure(
-                                                            value='',
-                                                            version='any',
-                                                            ref='naptPoi:8100OPK_E1'
-                                                        )
+                                                        entrance_ref=[
+                                                            DerivedElement(
+                                                                qname='{http://www.netex.org.uk/netex}EntranceRef',
+                                                                value=PointOfInterestEntranceRefStructure(
+                                                                    value='',
+                                                                    version='any',
+                                                                    ref='naptPoi:8100OPK_E1'
+                                                                ),
+                                                                type='{http://www.netex.org.uk/netex}PointOfInterestEntranceRefStructure'
+                                                            ),
+                                                        ]
                                                     ),
                                                     transfer_duration=TransferDurationStructure(
                                                         default_duration=XmlDuration("PT8M"),
@@ -4967,32 +5486,46 @@ obj = PublicationDelivery(
                                                     id='naptPoi:8100OPK_N3.6o_OPK-E1_to_V6-E1',
                                                     version='any',
                                                     name=MultilingualString(
-                                                        value='From   Velodrome to Stratford  entrance E3 '
+                                                        content=[
+                                                            'From   Velodrome to Stratford  entrance E3 ',
+                                                        ]
                                                     ),
                                                     distance=Decimal(1750),
-                                                    from_value=PathLinkEndStructure(
-                                                        place_ref=PointOfInterestRefStructure(
+                                                    from_value=SitePathLinkEndStructure(
+                                                        choice=PointOfInterestRefStructure(
                                                             value='',
                                                             version='any',
                                                             ref='naptPoi:8100OPK_V6_BKTB'
                                                         ),
-                                                        entrance_ref=PointOfInterestEntranceRefStructure(
-                                                            value='',
-                                                            version='any',
-                                                            ref='naptPoi:8100OPK_V6_BKTB_E1'
-                                                        )
+                                                        entrance_ref=[
+                                                            DerivedElement(
+                                                                qname='{http://www.netex.org.uk/netex}EntranceRef',
+                                                                value=PointOfInterestEntranceRefStructure(
+                                                                    value='',
+                                                                    version='any',
+                                                                    ref='naptPoi:8100OPK_V6_BKTB_E1'
+                                                                ),
+                                                                type='{http://www.netex.org.uk/netex}PointOfInterestEntranceRefStructure'
+                                                            ),
+                                                        ]
                                                     ),
-                                                    to=PathLinkEndStructure(
-                                                        place_ref=PointOfInterestRefStructure(
+                                                    to=SitePathLinkEndStructure(
+                                                        choice=PointOfInterestRefStructure(
                                                             value='',
                                                             version='any',
                                                             ref='naptPoi:8100OPK'
                                                         ),
-                                                        entrance_ref=PointOfInterestEntranceRefStructure(
-                                                            value='',
-                                                            version='any',
-                                                            ref='naptPoi:8100OPK_E1'
-                                                        )
+                                                        entrance_ref=[
+                                                            DerivedElement(
+                                                                qname='{http://www.netex.org.uk/netex}EntranceRef',
+                                                                value=PointOfInterestEntranceRefStructure(
+                                                                    value='',
+                                                                    version='any',
+                                                                    ref='naptPoi:8100OPK_E1'
+                                                                ),
+                                                                type='{http://www.netex.org.uk/netex}PointOfInterestEntranceRefStructure'
+                                                            ),
+                                                        ]
                                                     ),
                                                     transfer_duration=TransferDurationStructure(
                                                         default_duration=XmlDuration("PT20M"),
@@ -5004,32 +5537,46 @@ obj = PublicationDelivery(
                                                     id='naptPoi:8100OPK_N3.7o_OPK-E1_to_V7-E1',
                                                     version='any',
                                                     name=MultilingualString(
-                                                        value='From Basketball to Stratford  entrance E3 '
+                                                        content=[
+                                                            'From Basketball to Stratford  entrance E3 ',
+                                                        ]
                                                     ),
                                                     distance=Decimal(1750),
-                                                    from_value=PathLinkEndStructure(
-                                                        place_ref=PointOfInterestRefStructure(
+                                                    from_value=SitePathLinkEndStructure(
+                                                        choice=PointOfInterestRefStructure(
                                                             value='',
                                                             version='any',
                                                             ref='naptPoi:8100OPK_V7_VELO'
                                                         ),
-                                                        entrance_ref=PointOfInterestEntranceRefStructure(
-                                                            value='',
-                                                            version='any',
-                                                            ref='naptPoi:8100OPK_V7_VELO_E1'
-                                                        )
+                                                        entrance_ref=[
+                                                            DerivedElement(
+                                                                qname='{http://www.netex.org.uk/netex}EntranceRef',
+                                                                value=PointOfInterestEntranceRefStructure(
+                                                                    value='',
+                                                                    version='any',
+                                                                    ref='naptPoi:8100OPK_V7_VELO_E1'
+                                                                ),
+                                                                type='{http://www.netex.org.uk/netex}PointOfInterestEntranceRefStructure'
+                                                            ),
+                                                        ]
                                                     ),
-                                                    to=PathLinkEndStructure(
-                                                        place_ref=PointOfInterestRefStructure(
+                                                    to=SitePathLinkEndStructure(
+                                                        choice=PointOfInterestRefStructure(
                                                             value='',
                                                             version='any',
                                                             ref='naptPoi:8100OPK'
                                                         ),
-                                                        entrance_ref=PointOfInterestEntranceRefStructure(
-                                                            value='',
-                                                            version='any',
-                                                            ref='naptPoi:8100OPK_E1'
-                                                        )
+                                                        entrance_ref=[
+                                                            DerivedElement(
+                                                                qname='{http://www.netex.org.uk/netex}EntranceRef',
+                                                                value=PointOfInterestEntranceRefStructure(
+                                                                    value='',
+                                                                    version='any',
+                                                                    ref='naptPoi:8100OPK_E1'
+                                                                ),
+                                                                type='{http://www.netex.org.uk/netex}PointOfInterestEntranceRefStructure'
+                                                            ),
+                                                        ]
                                                     ),
                                                     transfer_duration=TransferDurationStructure(
                                                         default_duration=XmlDuration("PT20M"),
@@ -5041,32 +5588,46 @@ obj = PublicationDelivery(
                                                     id='naptPoi:8100OPK_N3.8o_V8-E1_to_OPK-E1',
                                                     version='any',
                                                     name=MultilingualString(
-                                                        value='From BMX Track to Stratford Entrance  E3  '
+                                                        content=[
+                                                            'From BMX Track to Stratford Entrance  E3  ',
+                                                        ]
                                                     ),
                                                     distance=Decimal(1850),
-                                                    from_value=PathLinkEndStructure(
-                                                        place_ref=PointOfInterestRefStructure(
+                                                    from_value=SitePathLinkEndStructure(
+                                                        choice=PointOfInterestRefStructure(
                                                             value='',
                                                             version='any',
                                                             ref='naptPoi:8100OPK_V8_BMXT'
                                                         ),
-                                                        entrance_ref=PointOfInterestEntranceRefStructure(
-                                                            value='',
-                                                            version='any',
-                                                            ref='naptPoi:8100OPK_V8_BMXT_E1'
-                                                        )
+                                                        entrance_ref=[
+                                                            DerivedElement(
+                                                                qname='{http://www.netex.org.uk/netex}EntranceRef',
+                                                                value=PointOfInterestEntranceRefStructure(
+                                                                    value='',
+                                                                    version='any',
+                                                                    ref='naptPoi:8100OPK_V8_BMXT_E1'
+                                                                ),
+                                                                type='{http://www.netex.org.uk/netex}PointOfInterestEntranceRefStructure'
+                                                            ),
+                                                        ]
                                                     ),
-                                                    to=PathLinkEndStructure(
-                                                        place_ref=PointOfInterestRefStructure(
+                                                    to=SitePathLinkEndStructure(
+                                                        choice=PointOfInterestRefStructure(
                                                             value='',
                                                             version='any',
                                                             ref='naptPoi:8100OPK'
                                                         ),
-                                                        entrance_ref=PointOfInterestEntranceRefStructure(
-                                                            value='',
-                                                            version='any',
-                                                            ref='naptPoi:8100OPK_E1'
-                                                        )
+                                                        entrance_ref=[
+                                                            DerivedElement(
+                                                                qname='{http://www.netex.org.uk/netex}EntranceRef',
+                                                                value=PointOfInterestEntranceRefStructure(
+                                                                    value='',
+                                                                    version='any',
+                                                                    ref='naptPoi:8100OPK_E1'
+                                                                ),
+                                                                type='{http://www.netex.org.uk/netex}PointOfInterestEntranceRefStructure'
+                                                            ),
+                                                        ]
                                                     ),
                                                     transfer_duration=TransferDurationStructure(
                                                         default_duration=XmlDuration("PT20M"),
@@ -5078,20 +5639,16 @@ obj = PublicationDelivery(
                                                             PathLinkInSequence(
                                                                 id='naptPoi:8100OPK_N2_l01',
                                                                 version='any',
-                                                                description=[
-                                                                    MultilingualString(
-                                                                        value='to BMX'
-                                                                    ),
-                                                                ],
+                                                                description=MultilingualString(
+                                                                    content=[
+                                                                        'to BMX',
+                                                                    ]
+                                                                ),
                                                                 order=1,
-                                                                path_link_ref=DerivedElement(
-                                                                    qname='{http://www.netex.org.uk/netex}PathLinkRef',
-                                                                    value=SitePathLinkRefStructure(
-                                                                        value='',
-                                                                        version='any',
-                                                                        ref='naptPoi:8100OPK_pj11_to_V8-E1'
-                                                                    ),
-                                                                    type='{http://www.netex.org.uk/netex}SitePathLinkRefStructure'
+                                                                generic_path_link_ref=SitePathLinkRef(
+                                                                    value='',
+                                                                    version='any',
+                                                                    ref='naptPoi:8100OPK_pj11_to_V8-E1'
                                                                 ),
                                                                 reverse=False,
                                                                 heading=PathHeadingEnumeration.FORWARD,
@@ -5100,20 +5657,16 @@ obj = PublicationDelivery(
                                                             PathLinkInSequence(
                                                                 id='naptPoi:8100OPK_N2_l02',
                                                                 version='any',
-                                                                description=[
-                                                                    MultilingualString(
-                                                                        value='bridge2  to velo vicinity '
-                                                                    ),
-                                                                ],
+                                                                description=MultilingualString(
+                                                                    content=[
+                                                                        'bridge2  to velo vicinity ',
+                                                                    ]
+                                                                ),
                                                                 order=2,
-                                                                path_link_ref=DerivedElement(
-                                                                    qname='{http://www.netex.org.uk/netex}PathLinkRef',
-                                                                    value=SitePathLinkRefStructure(
-                                                                        value='',
-                                                                        version='any',
-                                                                        ref='naptPoi:8100OPK_pj11_to_SPC_4'
-                                                                    ),
-                                                                    type='{http://www.netex.org.uk/netex}SitePathLinkRefStructure'
+                                                                generic_path_link_ref=SitePathLinkRef(
+                                                                    value='',
+                                                                    version='any',
+                                                                    ref='naptPoi:8100OPK_pj11_to_SPC_4'
                                                                 ),
                                                                 reverse=True,
                                                                 heading=PathHeadingEnumeration.FORWARD,
@@ -5122,20 +5675,16 @@ obj = PublicationDelivery(
                                                             PathLinkInSequence(
                                                                 id='naptPoi:8100OPK_N2_l03',
                                                                 version='any',
-                                                                description=[
-                                                                    MultilingualString(
-                                                                        value='hockey vicinity to bridge 2'
-                                                                    ),
-                                                                ],
+                                                                description=MultilingualString(
+                                                                    content=[
+                                                                        'hockey vicinity to bridge 2',
+                                                                    ]
+                                                                ),
                                                                 order=3,
-                                                                path_link_ref=DerivedElement(
-                                                                    qname='{http://www.netex.org.uk/netex}PathLinkRef',
-                                                                    value=SitePathLinkRefStructure(
-                                                                        value='',
-                                                                        version='any',
-                                                                        ref='naptPoi:8100OPK_pj10_to_SPC_4'
-                                                                    ),
-                                                                    type='{http://www.netex.org.uk/netex}SitePathLinkRefStructure'
+                                                                generic_path_link_ref=SitePathLinkRef(
+                                                                    value='',
+                                                                    version='any',
+                                                                    ref='naptPoi:8100OPK_pj10_to_SPC_4'
                                                                 ),
                                                                 reverse=True,
                                                                 heading=PathHeadingEnumeration.FORWARD,
@@ -5144,20 +5693,16 @@ obj = PublicationDelivery(
                                                             PathLinkInSequence(
                                                                 id='naptPoi:8100OPK_N2_l04',
                                                                 version='any',
-                                                                description=[
-                                                                    MultilingualString(
-                                                                        value='Handball vicinity to haHockey  arvicinity ea'
-                                                                    ),
-                                                                ],
+                                                                description=MultilingualString(
+                                                                    content=[
+                                                                        'Handball vicinity to haHockey  arvicinity ea',
+                                                                    ]
+                                                                ),
                                                                 order=4,
-                                                                path_link_ref=DerivedElement(
-                                                                    qname='{http://www.netex.org.uk/netex}PathLinkRef',
-                                                                    value=SitePathLinkRefStructure(
-                                                                        value='',
-                                                                        version='any',
-                                                                        ref='naptPoi:8100OPK_pj10_to_pj8'
-                                                                    ),
-                                                                    type='{http://www.netex.org.uk/netex}SitePathLinkRefStructure'
+                                                                generic_path_link_ref=SitePathLinkRef(
+                                                                    value='',
+                                                                    version='any',
+                                                                    ref='naptPoi:8100OPK_pj10_to_pj8'
                                                                 ),
                                                                 reverse=True,
                                                                 heading=PathHeadingEnumeration.LEFT,
@@ -5166,20 +5711,16 @@ obj = PublicationDelivery(
                                                             PathLinkInSequence(
                                                                 id='naptPoi:8100OPK_N2_l05',
                                                                 version='any',
-                                                                description=[
-                                                                    MultilingualString(
-                                                                        value='Stadium vicinity to handball arvicinity ea'
-                                                                    ),
-                                                                ],
+                                                                description=MultilingualString(
+                                                                    content=[
+                                                                        'Stadium vicinity to handball arvicinity ea',
+                                                                    ]
+                                                                ),
                                                                 order=5,
-                                                                path_link_ref=DerivedElement(
-                                                                    qname='{http://www.netex.org.uk/netex}PathLinkRef',
-                                                                    value=SitePathLinkRefStructure(
-                                                                        value='',
-                                                                        version='any',
-                                                                        ref='naptPoi:8100OPK_pj5_to_pj8'
-                                                                    ),
-                                                                    type='{http://www.netex.org.uk/netex}SitePathLinkRefStructure'
+                                                                generic_path_link_ref=SitePathLinkRef(
+                                                                    value='',
+                                                                    version='any',
+                                                                    ref='naptPoi:8100OPK_pj5_to_pj8'
                                                                 ),
                                                                 reverse=False,
                                                                 heading=PathHeadingEnumeration.FORWARD,
@@ -5188,20 +5729,16 @@ obj = PublicationDelivery(
                                                             PathLinkInSequence(
                                                                 id='naptPoi:8100OPK_N2_l06',
                                                                 version='any',
-                                                                description=[
-                                                                    MultilingualString(
-                                                                        value='Stadium vicinity to Stadium vicinity '
-                                                                    ),
-                                                                ],
+                                                                description=MultilingualString(
+                                                                    content=[
+                                                                        'Stadium vicinity to Stadium vicinity ',
+                                                                    ]
+                                                                ),
                                                                 order=6,
-                                                                path_link_ref=DerivedElement(
-                                                                    qname='{http://www.netex.org.uk/netex}PathLinkRef',
-                                                                    value=SitePathLinkRefStructure(
-                                                                        value='',
-                                                                        version='any',
-                                                                        ref='naptPoi:8100OPK_pj3_to_pj5'
-                                                                    ),
-                                                                    type='{http://www.netex.org.uk/netex}SitePathLinkRefStructure'
+                                                                generic_path_link_ref=SitePathLinkRef(
+                                                                    value='',
+                                                                    version='any',
+                                                                    ref='naptPoi:8100OPK_pj3_to_pj5'
                                                                 ),
                                                                 reverse=False,
                                                                 heading=PathHeadingEnumeration.FORWARD,
@@ -5210,20 +5747,16 @@ obj = PublicationDelivery(
                                                             PathLinkInSequence(
                                                                 id='naptPoi:8100OPK_N2_l07',
                                                                 version='any',
-                                                                description=[
-                                                                    MultilingualString(
-                                                                        value='from bridge 4 to Stadium vicinity '
-                                                                    ),
-                                                                ],
+                                                                description=MultilingualString(
+                                                                    content=[
+                                                                        'from bridge 4 to Stadium vicinity ',
+                                                                    ]
+                                                                ),
                                                                 order=7,
-                                                                path_link_ref=DerivedElement(
-                                                                    qname='{http://www.netex.org.uk/netex}PathLinkRef',
-                                                                    value=SitePathLinkRefStructure(
-                                                                        value='',
-                                                                        version='any',
-                                                                        ref='naptPoi:8100OPK_SPC_4_to_pj3'
-                                                                    ),
-                                                                    type='{http://www.netex.org.uk/netex}SitePathLinkRefStructure'
+                                                                generic_path_link_ref=SitePathLinkRef(
+                                                                    value='',
+                                                                    version='any',
+                                                                    ref='naptPoi:8100OPK_SPC_4_to_pj3'
                                                                 ),
                                                                 reverse=False,
                                                                 heading=PathHeadingEnumeration.LEFT,
@@ -5232,20 +5765,16 @@ obj = PublicationDelivery(
                                                             PathLinkInSequence(
                                                                 id='naptPoi:8100OPK_N2_l08',
                                                                 version='any',
-                                                                description=[
-                                                                    MultilingualString(
-                                                                        value='quatics vicinity to bridge 4'
-                                                                    ),
-                                                                ],
+                                                                description=MultilingualString(
+                                                                    content=[
+                                                                        'quatics vicinity to bridge 4',
+                                                                    ]
+                                                                ),
                                                                 order=8,
-                                                                path_link_ref=DerivedElement(
-                                                                    qname='{http://www.netex.org.uk/netex}PathLinkRef',
-                                                                    value=SitePathLinkRefStructure(
-                                                                        value='',
-                                                                        version='any',
-                                                                        ref='naptPoi:8100OPK_pj11_to_SPC_4'
-                                                                    ),
-                                                                    type='{http://www.netex.org.uk/netex}SitePathLinkRefStructure'
+                                                                generic_path_link_ref=SitePathLinkRef(
+                                                                    value='',
+                                                                    version='any',
+                                                                    ref='naptPoi:8100OPK_pj11_to_SPC_4'
                                                                 ),
                                                                 reverse=False,
                                                                 heading=PathHeadingEnumeration.FORWARD,
@@ -5254,20 +5783,16 @@ obj = PublicationDelivery(
                                                             PathLinkInSequence(
                                                                 id='naptPoi:8100OPK_N2_l09',
                                                                 version='any',
-                                                                description=[
-                                                                    MultilingualString(
-                                                                        value='Entrance to aquatics vicinity'
-                                                                    ),
-                                                                ],
+                                                                description=MultilingualString(
+                                                                    content=[
+                                                                        'Entrance to aquatics vicinity',
+                                                                    ]
+                                                                ),
                                                                 order=9,
-                                                                path_link_ref=DerivedElement(
-                                                                    qname='{http://www.netex.org.uk/netex}PathLinkRef',
-                                                                    value=SitePathLinkRefStructure(
-                                                                        value='',
-                                                                        version='any',
-                                                                        ref='naptPoi:8100OPK_E1_to_pj1'
-                                                                    ),
-                                                                    type='{http://www.netex.org.uk/netex}SitePathLinkRefStructure'
+                                                                generic_path_link_ref=SitePathLinkRef(
+                                                                    value='',
+                                                                    version='any',
+                                                                    ref='naptPoi:8100OPK_E1_to_pj1'
                                                                 ),
                                                                 reverse=False,
                                                                 heading=PathHeadingEnumeration.FORWARD,
@@ -5280,32 +5805,46 @@ obj = PublicationDelivery(
                                                     id='naptPoi:8100OPK_N3.9o_OPK-E1_to_V9-E1',
                                                     version='any',
                                                     name=MultilingualString(
-                                                        value='From Eton Manor to Stratford entrance E3 '
+                                                        content=[
+                                                            'From Eton Manor to Stratford entrance E3 ',
+                                                        ]
                                                     ),
                                                     distance=Decimal(2000),
-                                                    from_value=PathLinkEndStructure(
-                                                        place_ref=PointOfInterestRefStructure(
+                                                    from_value=SitePathLinkEndStructure(
+                                                        choice=PointOfInterestRefStructure(
                                                             value='',
                                                             version='any',
                                                             ref='naptPoi:8100OPK_V9_EMAN'
                                                         ),
-                                                        entrance_ref=PointOfInterestEntranceRefStructure(
-                                                            value='',
-                                                            version='any',
-                                                            ref='naptPoi:8100OPK_V9_EMAN_E1'
-                                                        )
+                                                        entrance_ref=[
+                                                            DerivedElement(
+                                                                qname='{http://www.netex.org.uk/netex}EntranceRef',
+                                                                value=PointOfInterestEntranceRefStructure(
+                                                                    value='',
+                                                                    version='any',
+                                                                    ref='naptPoi:8100OPK_V9_EMAN_E1'
+                                                                ),
+                                                                type='{http://www.netex.org.uk/netex}PointOfInterestEntranceRefStructure'
+                                                            ),
+                                                        ]
                                                     ),
-                                                    to=PathLinkEndStructure(
-                                                        place_ref=PointOfInterestRefStructure(
+                                                    to=SitePathLinkEndStructure(
+                                                        choice=PointOfInterestRefStructure(
                                                             value='',
                                                             version='any',
                                                             ref='naptPoi:8100OPK'
                                                         ),
-                                                        entrance_ref=PointOfInterestEntranceRefStructure(
-                                                            value='',
-                                                            version='any',
-                                                            ref='naptPoi:8100OPK_E1'
-                                                        )
+                                                        entrance_ref=[
+                                                            DerivedElement(
+                                                                qname='{http://www.netex.org.uk/netex}EntranceRef',
+                                                                value=PointOfInterestEntranceRefStructure(
+                                                                    value='',
+                                                                    version='any',
+                                                                    ref='naptPoi:8100OPK_E1'
+                                                                ),
+                                                                type='{http://www.netex.org.uk/netex}PointOfInterestEntranceRefStructure'
+                                                            ),
+                                                        ]
                                                     ),
                                                     transfer_duration=TransferDurationStructure(
                                                         default_duration=XmlDuration("PT20M"),
@@ -5317,32 +5856,46 @@ obj = PublicationDelivery(
                                                     id='naptPoi:8100OPK_N3.10o_OPK-E1_to_V10-E1',
                                                     version='any',
                                                     name=MultilingualString(
-                                                        value='From Press Centre to Stratford  entrance E3 '
+                                                        content=[
+                                                            'From Press Centre to Stratford  entrance E3 ',
+                                                        ]
                                                     ),
                                                     distance=Decimal(1700),
-                                                    from_value=PathLinkEndStructure(
-                                                        place_ref=PointOfInterestRefStructure(
+                                                    from_value=SitePathLinkEndStructure(
+                                                        choice=PointOfInterestRefStructure(
                                                             value='',
                                                             version='any',
                                                             ref='naptPoi:8100OPK_V10_PRSC'
                                                         ),
-                                                        entrance_ref=PointOfInterestEntranceRefStructure(
-                                                            value='',
-                                                            version='any',
-                                                            ref='naptPoi:8100OPK_V10_PRSC_E1'
-                                                        )
+                                                        entrance_ref=[
+                                                            DerivedElement(
+                                                                qname='{http://www.netex.org.uk/netex}EntranceRef',
+                                                                value=PointOfInterestEntranceRefStructure(
+                                                                    value='',
+                                                                    version='any',
+                                                                    ref='naptPoi:8100OPK_V10_PRSC_E1'
+                                                                ),
+                                                                type='{http://www.netex.org.uk/netex}PointOfInterestEntranceRefStructure'
+                                                            ),
+                                                        ]
                                                     ),
-                                                    to=PathLinkEndStructure(
-                                                        place_ref=PointOfInterestRefStructure(
+                                                    to=SitePathLinkEndStructure(
+                                                        choice=PointOfInterestRefStructure(
                                                             value='',
                                                             version='any',
                                                             ref='naptPoi:8100OPK'
                                                         ),
-                                                        entrance_ref=PointOfInterestEntranceRefStructure(
-                                                            value='',
-                                                            version='any',
-                                                            ref='naptPoi:8100OPK_E1'
-                                                        )
+                                                        entrance_ref=[
+                                                            DerivedElement(
+                                                                qname='{http://www.netex.org.uk/netex}EntranceRef',
+                                                                value=PointOfInterestEntranceRefStructure(
+                                                                    value='',
+                                                                    version='any',
+                                                                    ref='naptPoi:8100OPK_E1'
+                                                                ),
+                                                                type='{http://www.netex.org.uk/netex}PointOfInterestEntranceRefStructure'
+                                                            ),
+                                                        ]
                                                     ),
                                                     transfer_duration=TransferDurationStructure(
                                                         default_duration=XmlDuration("PT20M"),
@@ -5354,27 +5907,35 @@ obj = PublicationDelivery(
                                                     id='naptPoi:8100OPK_N3.11o_OPK-E1_to_V11-E1',
                                                     version='any',
                                                     name=MultilingualString(
-                                                        value='From  Warm Um area to Stratford  entrance E3 '
+                                                        content=[
+                                                            'From  Warm Um area to Stratford  entrance E3 ',
+                                                        ]
                                                     ),
                                                     distance=Decimal(1200),
-                                                    from_value=PathLinkEndStructure(
-                                                        place_ref=PointOfInterestRefStructure(
+                                                    from_value=SitePathLinkEndStructure(
+                                                        choice=PointOfInterestRefStructure(
                                                             value='',
                                                             version='any',
                                                             ref='naptPoi:8100OPK_V11_WARM'
                                                         )
                                                     ),
-                                                    to=PathLinkEndStructure(
-                                                        place_ref=PointOfInterestRefStructure(
+                                                    to=SitePathLinkEndStructure(
+                                                        choice=PointOfInterestRefStructure(
                                                             value='',
                                                             version='any',
                                                             ref='naptPoi:8100OPK'
                                                         ),
-                                                        entrance_ref=PointOfInterestEntranceRefStructure(
-                                                            value='',
-                                                            version='any',
-                                                            ref='naptPoi:8100OPK_E1'
-                                                        )
+                                                        entrance_ref=[
+                                                            DerivedElement(
+                                                                qname='{http://www.netex.org.uk/netex}EntranceRef',
+                                                                value=PointOfInterestEntranceRefStructure(
+                                                                    value='',
+                                                                    version='any',
+                                                                    ref='naptPoi:8100OPK_E1'
+                                                                ),
+                                                                type='{http://www.netex.org.uk/netex}PointOfInterestEntranceRefStructure'
+                                                            ),
+                                                        ]
                                                     ),
                                                     transfer_duration=TransferDurationStructure(
                                                         default_duration=XmlDuration("PT30M"),
@@ -5389,7 +5950,9 @@ obj = PublicationDelivery(
                                         id='naptPoi:8100OPK_V1_STDM',
                                         version='any',
                                         name=MultilingualString(
-                                            value='2012 Olympic Stadium'
+                                            content=[
+                                                '2012 Olympic Stadium',
+                                            ]
                                         ),
                                         types=TypeOfZoneRefsRelStructure(
                                             type_of_zone_ref=[
@@ -5410,7 +5973,9 @@ obj = PublicationDelivery(
                                         id='naptPoi:8100OPK_V2_HOCK',
                                         version='any',
                                         name=MultilingualString(
-                                            value='Hockey Centre'
+                                            content=[
+                                                'Hockey Centre',
+                                            ]
                                         ),
                                         types=TypeOfZoneRefsRelStructure(
                                             type_of_zone_ref=[
@@ -5427,12 +5992,14 @@ obj = PublicationDelivery(
                                             ref='naptPoi:8100OPK'
                                         ),
                                         entrances=SiteEntrancesRelStructure(
-                                            entrance_ref_or_parking_entrance_ref_or_entrance=[
+                                            parking_entrance_ref_or_entrance_ref_or_entrance=[
                                                 PointOfInterestEntrance(
                                                     id='naptPoi:8100OPK_V2_HOCK_E1',
                                                     version='any',
                                                     name=MultilingualString(
-                                                        value='Hockey Centre Entrance 1'
+                                                        content=[
+                                                            'Hockey Centre Entrance 1',
+                                                        ]
                                                     ),
                                                     types=TypeOfZoneRefsRelStructure(
                                                         type_of_zone_ref=[
@@ -5449,7 +6016,9 @@ obj = PublicationDelivery(
                                                     id='naptPoi:8100OPK_V2_HOCK_E2',
                                                     version='any',
                                                     name=MultilingualString(
-                                                        value='Hockey Centre Entrance 2'
+                                                        content=[
+                                                            'Hockey Centre Entrance 2',
+                                                        ]
                                                     ),
                                                     types=TypeOfZoneRefsRelStructure(
                                                         type_of_zone_ref=[
@@ -5469,7 +6038,9 @@ obj = PublicationDelivery(
                                         id='naptPoi:8100OPK_V3_HAND',
                                         version='any',
                                         name=MultilingualString(
-                                            value='Handball Arena'
+                                            content=[
+                                                'Handball Arena',
+                                            ]
                                         ),
                                         types=TypeOfZoneRefsRelStructure(
                                             type_of_zone_ref=[
@@ -5486,12 +6057,14 @@ obj = PublicationDelivery(
                                             ref='naptPoi:8100OPK'
                                         ),
                                         entrances=SiteEntrancesRelStructure(
-                                            entrance_ref_or_parking_entrance_ref_or_entrance=[
+                                            parking_entrance_ref_or_entrance_ref_or_entrance=[
                                                 PointOfInterestEntrance(
                                                     id='naptPoi:8100OPK_V3_HAND_E1',
                                                     version='any',
                                                     name=MultilingualString(
-                                                        value='Handball Arena Entrance 1'
+                                                        content=[
+                                                            'Handball Arena Entrance 1',
+                                                        ]
                                                     ),
                                                     types=TypeOfZoneRefsRelStructure(
                                                         type_of_zone_ref=[
@@ -5514,7 +6087,9 @@ obj = PublicationDelivery(
                                         id='naptPoi:8100OPK_V4_AQUA',
                                         version='any',
                                         name=MultilingualString(
-                                            value='Aquatics Centre'
+                                            content=[
+                                                'Aquatics Centre',
+                                            ]
                                         ),
                                         types=TypeOfZoneRefsRelStructure(
                                             type_of_zone_ref=[
@@ -5531,12 +6106,14 @@ obj = PublicationDelivery(
                                             ref='naptPoi:8100OPK'
                                         ),
                                         entrances=SiteEntrancesRelStructure(
-                                            entrance_ref_or_parking_entrance_ref_or_entrance=[
+                                            parking_entrance_ref_or_entrance_ref_or_entrance=[
                                                 PointOfInterestEntrance(
                                                     id='naptPoi:8100OPK_V4_AQUA_E1',
                                                     version='any',
                                                     name=MultilingualString(
-                                                        value='Aquatics Centre Entrance 1'
+                                                        content=[
+                                                            'Aquatics Centre Entrance 1',
+                                                        ]
                                                     ),
                                                     types=TypeOfZoneRefsRelStructure(
                                                         type_of_zone_ref=[
@@ -5553,7 +6130,9 @@ obj = PublicationDelivery(
                                                     id='naptPoi:8100OPK_V4_AQUA_E2',
                                                     version='any',
                                                     name=MultilingualString(
-                                                        value='Aquatics Centre Entrance 2'
+                                                        content=[
+                                                            'Aquatics Centre Entrance 2',
+                                                        ]
                                                     ),
                                                     types=TypeOfZoneRefsRelStructure(
                                                         type_of_zone_ref=[
@@ -5573,7 +6152,9 @@ obj = PublicationDelivery(
                                         id='naptPoi:8100OPK_V5_WPOL',
                                         version='any',
                                         name=MultilingualString(
-                                            value='Water Polo Arena'
+                                            content=[
+                                                'Water Polo Arena',
+                                            ]
                                         ),
                                         types=TypeOfZoneRefsRelStructure(
                                             type_of_zone_ref=[
@@ -5590,12 +6171,14 @@ obj = PublicationDelivery(
                                             ref='naptPoi:8100OPK'
                                         ),
                                         entrances=SiteEntrancesRelStructure(
-                                            entrance_ref_or_parking_entrance_ref_or_entrance=[
+                                            parking_entrance_ref_or_entrance_ref_or_entrance=[
                                                 PointOfInterestEntrance(
                                                     id='naptPoi:8100OPK_V5_WPOL_E1',
                                                     version='any',
                                                     name=MultilingualString(
-                                                        value='Water Polo Arena Entrance 1'
+                                                        content=[
+                                                            'Water Polo Arena Entrance 1',
+                                                        ]
                                                     ),
                                                     types=TypeOfZoneRefsRelStructure(
                                                         type_of_zone_ref=[
@@ -5612,7 +6195,9 @@ obj = PublicationDelivery(
                                                     id='naptPoi:8100OPK_V5_WPOL_E2',
                                                     version='any',
                                                     name=MultilingualString(
-                                                        value='Water Polo Arena Entrance 2'
+                                                        content=[
+                                                            'Water Polo Arena Entrance 2',
+                                                        ]
                                                     ),
                                                     types=TypeOfZoneRefsRelStructure(
                                                         type_of_zone_ref=[
@@ -5632,7 +6217,9 @@ obj = PublicationDelivery(
                                         id='naptPoi:8100OPK_V6_BKTB',
                                         version='any',
                                         name=MultilingualString(
-                                            value='Basketball Arena'
+                                            content=[
+                                                'Basketball Arena',
+                                            ]
                                         ),
                                         types=TypeOfZoneRefsRelStructure(
                                             type_of_zone_ref=[
@@ -5649,12 +6236,14 @@ obj = PublicationDelivery(
                                             ref='naptPoi:8100OPK'
                                         ),
                                         entrances=SiteEntrancesRelStructure(
-                                            entrance_ref_or_parking_entrance_ref_or_entrance=[
+                                            parking_entrance_ref_or_entrance_ref_or_entrance=[
                                                 PointOfInterestEntrance(
                                                     id='naptPoi:8100OPK_V6_BKTB_E1',
                                                     version='any',
                                                     name=MultilingualString(
-                                                        value='Basketball A rena Entrance 1'
+                                                        content=[
+                                                            'Basketball A rena Entrance 1',
+                                                        ]
                                                     ),
                                                     types=TypeOfZoneRefsRelStructure(
                                                         type_of_zone_ref=[
@@ -5674,7 +6263,9 @@ obj = PublicationDelivery(
                                         id='naptPoi:8100OPK_V7_VELO',
                                         version='any',
                                         name=MultilingualString(
-                                            value='Velodrome'
+                                            content=[
+                                                'Velodrome',
+                                            ]
                                         ),
                                         types=TypeOfZoneRefsRelStructure(
                                             type_of_zone_ref=[
@@ -5691,12 +6282,14 @@ obj = PublicationDelivery(
                                             ref='naptPoi:8100OPK'
                                         ),
                                         entrances=SiteEntrancesRelStructure(
-                                            entrance_ref_or_parking_entrance_ref_or_entrance=[
+                                            parking_entrance_ref_or_entrance_ref_or_entrance=[
                                                 PointOfInterestEntrance(
                                                     id='naptPoi:8100OPK_V7_VELO_E1',
                                                     version='any',
                                                     name=MultilingualString(
-                                                        value='Velodrome Entrance 1'
+                                                        content=[
+                                                            'Velodrome Entrance 1',
+                                                        ]
                                                     ),
                                                     types=TypeOfZoneRefsRelStructure(
                                                         type_of_zone_ref=[
@@ -5719,7 +6312,9 @@ obj = PublicationDelivery(
                                         id='naptPoi:8100OPK_V8_BMXT',
                                         version='any',
                                         name=MultilingualString(
-                                            value='BMX Track'
+                                            content=[
+                                                'BMX Track',
+                                            ]
                                         ),
                                         types=TypeOfZoneRefsRelStructure(
                                             type_of_zone_ref=[
@@ -5736,12 +6331,14 @@ obj = PublicationDelivery(
                                             ref='naptPoi:8100OPK'
                                         ),
                                         entrances=SiteEntrancesRelStructure(
-                                            entrance_ref_or_parking_entrance_ref_or_entrance=[
+                                            parking_entrance_ref_or_entrance_ref_or_entrance=[
                                                 PointOfInterestEntrance(
                                                     id='naptPoi:8100OPK_V8_BMXT_E1',
                                                     version='any',
                                                     name=MultilingualString(
-                                                        value='BMX Track Entrance 1'
+                                                        content=[
+                                                            'BMX Track Entrance 1',
+                                                        ]
                                                     ),
                                                     types=TypeOfZoneRefsRelStructure(
                                                         type_of_zone_ref=[
@@ -5758,7 +6355,9 @@ obj = PublicationDelivery(
                                                                 id='naptPoi:8100OPK_V8_BMXT_E1_C1',
                                                                 version='any',
                                                                 name=MultilingualString(
-                                                                    value='Entrance to BMX gate - incoming'
+                                                                    content=[
+                                                                        'Entrance to BMX gate - incoming',
+                                                                    ]
                                                                 ),
                                                                 order=1,
                                                                 check_direction=CheckDirectionEnumeration.FORWARDS,
@@ -5888,7 +6487,9 @@ obj = PublicationDelivery(
                                                                 id='naptPoi:8100OPK_V8_BMXT_E1_C2',
                                                                 version='any',
                                                                 name=MultilingualString(
-                                                                    value='Entrance to Security gate - Going Out'
+                                                                    content=[
+                                                                        'Entrance to Security gate - Going Out',
+                                                                    ]
                                                                 ),
                                                                 order=1,
                                                                 check_direction=CheckDirectionEnumeration.BACKWARDS,
@@ -6025,7 +6626,9 @@ obj = PublicationDelivery(
                                         id='naptPoi:8100OPK_V9_EMAN',
                                         version='any',
                                         name=MultilingualString(
-                                            value='Eton Manor'
+                                            content=[
+                                                'Eton Manor',
+                                            ]
                                         ),
                                         types=TypeOfZoneRefsRelStructure(
                                             type_of_zone_ref=[
@@ -6042,12 +6645,14 @@ obj = PublicationDelivery(
                                             ref='naptPoi:8100OPK'
                                         ),
                                         entrances=SiteEntrancesRelStructure(
-                                            entrance_ref_or_parking_entrance_ref_or_entrance=[
+                                            parking_entrance_ref_or_entrance_ref_or_entrance=[
                                                 PointOfInterestEntrance(
                                                     id='naptPoi:8100OPK_V9_EMAN_E1',
                                                     version='any',
                                                     name=MultilingualString(
-                                                        value='Eton MANor Entrance 1'
+                                                        content=[
+                                                            'Eton MANor Entrance 1',
+                                                        ]
                                                     ),
                                                     types=TypeOfZoneRefsRelStructure(
                                                         type_of_zone_ref=[
@@ -6067,7 +6672,9 @@ obj = PublicationDelivery(
                                         id='naptPoi:8100OPK_V10_PRSC',
                                         version='any',
                                         name=MultilingualString(
-                                            value='Media Centre'
+                                            content=[
+                                                'Media Centre',
+                                            ]
                                         ),
                                         types=TypeOfZoneRefsRelStructure(
                                             type_of_zone_ref=[
@@ -6084,12 +6691,14 @@ obj = PublicationDelivery(
                                             ref='naptPoi:8100OPK'
                                         ),
                                         entrances=SiteEntrancesRelStructure(
-                                            entrance_ref_or_parking_entrance_ref_or_entrance=[
+                                            parking_entrance_ref_or_entrance_ref_or_entrance=[
                                                 PointOfInterestEntrance(
                                                     id='naptPoi:8100OPK_V10_PRSC_E1',
                                                     version='any',
                                                     name=MultilingualString(
-                                                        value='Media Centre Entrance 1'
+                                                        content=[
+                                                            'Media Centre Entrance 1',
+                                                        ]
                                                     ),
                                                     types=TypeOfZoneRefsRelStructure(
                                                         type_of_zone_ref=[
@@ -6110,7 +6719,9 @@ obj = PublicationDelivery(
                                                     id='naptPoi:8100OPK_V10_PRSC_S1',
                                                     version='any',
                                                     name=MultilingualString(
-                                                        value='Press Centre'
+                                                        content=[
+                                                            'Press Centre',
+                                                        ]
                                                     ),
                                                     centroid=SimplePointVersionStructure(
                                                         location=LocationStructure2(
@@ -6143,7 +6754,9 @@ obj = PublicationDelivery(
                                                     id='naptPoi:8100OPK_V10_PRSC_S2',
                                                     version='any',
                                                     name=MultilingualString(
-                                                        value='Brodcasting Centre'
+                                                        content=[
+                                                            'Brodcasting Centre',
+                                                        ]
                                                     ),
                                                     centroid=SimplePointVersionStructure(
                                                         location=LocationStructure2(
@@ -6179,7 +6792,9 @@ obj = PublicationDelivery(
                                         id='naptPoi:8100OPK_V11_WARM',
                                         version='any',
                                         name=MultilingualString(
-                                            value='Warm up Area'
+                                            content=[
+                                                'Warm up Area',
+                                            ]
                                         ),
                                         types=TypeOfZoneRefsRelStructure(
                                             type_of_zone_ref=[

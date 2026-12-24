@@ -4,6 +4,8 @@ from collections.abc import Sequence
 from dataclasses import dataclass, field
 
 from .containment_aggregation_structure import ContainmentAggregationStructure
+from .tractive_rolling_stock_item_ref import TractiveRollingStockItemRef
+from .trailing_rolling_stock_item_ref import TrailingRollingStockItemRef
 from .vehicle import Vehicle
 from .vehicle_ref import VehicleRef
 
@@ -15,11 +17,26 @@ class VehiclesRelStructure(ContainmentAggregationStructure):
     class Meta:
         name = "vehicles_RelStructure"
 
-    vehicle_ref_or_vehicle: Sequence[VehicleRef | Vehicle] = field(
+    choice: Sequence[
+        TrailingRollingStockItemRef
+        | TractiveRollingStockItemRef
+        | VehicleRef
+        | Vehicle
+    ] = field(
         default_factory=list,
         metadata={
             "type": "Elements",
             "choices": (
+                {
+                    "name": "TrailingRollingStockItemRef",
+                    "type": TrailingRollingStockItemRef,
+                    "namespace": "http://www.netex.org.uk/netex",
+                },
+                {
+                    "name": "TractiveRollingStockItemRef",
+                    "type": TractiveRollingStockItemRef,
+                    "namespace": "http://www.netex.org.uk/netex",
+                },
                 {
                     "name": "VehicleRef",
                     "type": VehicleRef,

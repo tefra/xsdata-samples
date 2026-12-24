@@ -16,7 +16,7 @@ class JourneyPatternsInFrameRelStructure(ContainmentAggregationStructure):
     class Meta:
         name = "journeyPatternsInFrame_RelStructure"
 
-    journey_pattern: Sequence[
+    journey_pattern_dummy: Sequence[
         ServiceJourneyPattern | DeadRunJourneyPattern | JourneyPattern
     ] = field(
         default_factory=list,

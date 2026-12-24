@@ -5,6 +5,7 @@ from dataclasses import dataclass, field
 
 from .containment_aggregation_structure import ContainmentAggregationStructure
 from .parking import Parking
+from .recharging_station import RechargingStation
 
 __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
@@ -14,12 +15,21 @@ class ParkingsInFrameRelStructure(ContainmentAggregationStructure):
     class Meta:
         name = "parkingsInFrame_RelStructure"
 
-    parking: Sequence[Parking] = field(
+    parking_dummy: Sequence[RechargingStation | Parking] = field(
         default_factory=list,
         metadata={
-            "name": "Parking",
-            "type": "Element",
-            "namespace": "http://www.netex.org.uk/netex",
-            "min_occurs": 1,
+            "type": "Elements",
+            "choices": (
+                {
+                    "name": "RechargingStation",
+                    "type": RechargingStation,
+                    "namespace": "http://www.netex.org.uk/netex",
+                },
+                {
+                    "name": "Parking",
+                    "type": Parking,
+                    "namespace": "http://www.netex.org.uk/netex",
+                },
+            ),
         },
     )

@@ -76,6 +76,14 @@ class SimpleVehicleTypeVersionStructure(TransportTypeVersionStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
+    number_of_wheels: int | None = field(
+        default=None,
+        metadata={
+            "name": "NumberOfWheels",
+            "type": "Element",
+            "namespace": "http://www.netex.org.uk/netex",
+        },
+    )
     minimum_age: int | None = field(
         default=None,
         metadata={

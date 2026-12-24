@@ -15,11 +15,13 @@ from netex.models.general_version_frame_structure import GeneralFrameMembersRelS
 from netex.models.holiday_type_enumeration import HolidayTypeEnumeration
 from netex.models.modification_enumeration import ModificationEnumeration
 from netex.models.multilingual_string import MultilingualString
+from netex.models.name_of_class import NameOfClass
 from netex.models.network_filter_by_value_structure import NetworkFilterByValueStructure
 from netex.models.network_frame_topic_structure import NetworkFrameTopicStructure
 from netex.models.object_filter_by_value_structure import ObjectFilterByValueStructure
 from netex.models.participant_ref import ParticipantRef
 from netex.models.private_code import PrivateCode
+from netex.models.private_codes import PrivateCodes
 from netex.models.properties_of_day_rel_structure import PropertiesOfDayRelStructure
 from netex.models.property_of_day import PropertyOfDay
 from netex.models.publication_delivery import PublicationDelivery
@@ -99,7 +101,9 @@ obj = PublicationDelivery(
     ),
     publication_refresh_interval=XmlDuration("P1Y2M3DT10H30M0S"),
     description=MultilingualString(
-        value='Example of simple network, explicit request '
+        content=[
+            'Example of simple network, explicit request ',
+        ]
     ),
     data_objects=DataObjectsRelStructure(
         choice=[
@@ -112,7 +116,11 @@ obj = PublicationDelivery(
                             id='mybus',
                             xmlns='mybus',
                             xmlns_url='http://www.mybuses.eu/stuff',
-                            description='My buses'
+                            description=MultilingualString(
+                                content=[
+                                    'My buses',
+                                ]
+                            )
                         ),
                     ]
                 ),
@@ -125,7 +133,7 @@ obj = PublicationDelivery(
                 members=GeneralFrameMembersRelStructure(
                     choice=[
                         EntityEntity(
-                            name_of_class_attribute='ScheduledStopPoint',
+                            name_of_class_attribute=NameOfClass.SCHEDULED_STOP_POINT,
                             id='mybus:SSP0001A',
                             versions=EntitiesInVersionRelStructure(
                                 choice=[
@@ -135,10 +143,14 @@ obj = PublicationDelivery(
                                         version='001',
                                         responsibility_set_ref_attribute='mybus:RS_10',
                                         name=MultilingualString(
-                                            value='Haltstelle A'
+                                            content=[
+                                                'Haltstelle A',
+                                            ]
                                         ),
                                         description=MultilingualString(
-                                            value='Version one of stop A'
+                                            content=[
+                                                'Version one of stop A',
+                                            ]
                                         )
                                     ),
                                     ScheduledStopPoint(
@@ -148,15 +160,23 @@ obj = PublicationDelivery(
                                         modification=ModificationEnumeration.REVISE,
                                         version='002',
                                         derived_from_version_ref_attribute='001',
+                                        private_codes=PrivateCodes(
+                                            private_code=[
+                                                PrivateCode(
+                                                    value='mycodeA'
+                                                ),
+                                            ]
+                                        ),
                                         responsibility_set_ref_attribute='mybus:RS_10',
                                         name=MultilingualString(
-                                            value='Haltstelle A - Museum'
+                                            content=[
+                                                'Haltstelle A - Museum',
+                                            ]
                                         ),
                                         description=MultilingualString(
-                                            value='Version two of stop A. Name is Changed and code addded'
-                                        ),
-                                        private_code=PrivateCode(
-                                            value='mycodeA'
+                                            content=[
+                                                'Version two of stop A. Name is Changed and code addded',
+                                            ]
                                         )
                                     ),
                                 ]
@@ -164,7 +184,7 @@ obj = PublicationDelivery(
                             created=XmlDateTime(2010, 5, 17, 9, 30, 47, 0, 0)
                         ),
                         EntityEntity(
-                            name_of_class_attribute='ScheduledStopPoint',
+                            name_of_class_attribute=NameOfClass.SCHEDULED_STOP_POINT,
                             id='mybus:SSP0002B',
                             versions=EntitiesInVersionRelStructure(
                                 choice=[
@@ -174,10 +194,14 @@ obj = PublicationDelivery(
                                         version='001',
                                         responsibility_set_ref_attribute='mybus:RS_10',
                                         name=MultilingualString(
-                                            value='Haltstelle B'
+                                            content=[
+                                                'Haltstelle B',
+                                            ]
                                         ),
                                         description=MultilingualString(
-                                            value='Version one of stop B'
+                                            content=[
+                                                'Version one of stop B',
+                                            ]
                                         )
                                     ),
                                     ScheduledStopPoint(
@@ -186,15 +210,23 @@ obj = PublicationDelivery(
                                         changed=XmlDateTime(2010, 6, 18, 9, 30, 47, 0, 0),
                                         modification=ModificationEnumeration.REVISE,
                                         version='002',
+                                        private_codes=PrivateCodes(
+                                            private_code=[
+                                                PrivateCode(
+                                                    value='mycodeB'
+                                                ),
+                                            ]
+                                        ),
                                         responsibility_set_ref_attribute='mybus:RS_10',
                                         name=MultilingualString(
-                                            value='Haltstelle B'
+                                            content=[
+                                                'Haltstelle B',
+                                            ]
                                         ),
                                         description=MultilingualString(
-                                            value='Version two of stop B'
-                                        ),
-                                        private_code=PrivateCode(
-                                            value='mycodeB'
+                                            content=[
+                                                'Version two of stop B',
+                                            ]
                                         )
                                     ),
                                     ScheduledStopPoint(
@@ -203,10 +235,14 @@ obj = PublicationDelivery(
                                         version='001',
                                         responsibility_set_ref_attribute='mybus:RS_10',
                                         name=MultilingualString(
-                                            value='Haltstelle C'
+                                            content=[
+                                                'Haltstelle C',
+                                            ]
                                         ),
                                         description=MultilingualString(
-                                            value='Version one of stop C'
+                                            content=[
+                                                'Version one of stop C',
+                                            ]
                                         )
                                     ),
                                 ]
@@ -214,7 +250,7 @@ obj = PublicationDelivery(
                             created=XmlDateTime(2010, 5, 17, 9, 30, 47, 0, 0)
                         ),
                         EntityEntity(
-                            name_of_class_attribute='ServiceLink',
+                            name_of_class_attribute=NameOfClass.SERVICE_LINK,
                             id='mybu:SL_AtoB01',
                             versions=EntitiesInVersionRelStructure(
                                 choice=[
@@ -224,7 +260,9 @@ obj = PublicationDelivery(
                                         version='001',
                                         responsibility_set_ref_attribute='mybus:RS_10',
                                         name=MultilingualString(
-                                            value='Version one of Link from A to B'
+                                            content=[
+                                                'Version one of Link from A to B',
+                                            ]
                                         ),
                                         distance=Decimal('1.01'),
                                         from_point_ref=ScheduledStopPointRefStructure(
@@ -246,7 +284,9 @@ obj = PublicationDelivery(
                                         version='002',
                                         responsibility_set_ref_attribute='mybus:RS_10',
                                         name=MultilingualString(
-                                            value='Version one of Link from A to B'
+                                            content=[
+                                                'Version one of Link from A to B',
+                                            ]
                                         ),
                                         distance=Decimal('1.12'),
                                         from_point_ref=ScheduledStopPointRefStructure(
@@ -265,7 +305,7 @@ obj = PublicationDelivery(
                             created=XmlDateTime(2010, 5, 19, 10, 30, 47, 0, 0)
                         ),
                         EntityEntity(
-                            name_of_class_attribute='ServiceLink',
+                            name_of_class_attribute=NameOfClass.SERVICE_LINK,
                             id='mybu:SL_BtoC01',
                             versions=EntitiesInVersionRelStructure(
                                 choice=[
@@ -275,7 +315,9 @@ obj = PublicationDelivery(
                                         version='001',
                                         responsibility_set_ref_attribute='mybus:RS_10',
                                         name=MultilingualString(
-                                            value='Version one of Link from B to C'
+                                            content=[
+                                                'Version one of Link from B to C',
+                                            ]
                                         ),
                                         from_point_ref=ScheduledStopPointRefStructure(
                                             value='',
@@ -293,7 +335,7 @@ obj = PublicationDelivery(
                             created=XmlDateTime(2010, 5, 21, 10, 30, 51, 0, 0)
                         ),
                         EntityEntity(
-                            name_of_class_attribute='ServiceLink',
+                            name_of_class_attribute=NameOfClass.SERVICE_LINK,
                             id='mybu:SL_BtoA01',
                             versions=EntitiesInVersionRelStructure(
                                 choice=[
@@ -305,7 +347,9 @@ obj = PublicationDelivery(
                                         version='002',
                                         responsibility_set_ref_attribute='mybus:RS_10',
                                         name=MultilingualString(
-                                            value='Version two - deleteing  Link from B to A'
+                                            content=[
+                                                'Version two - deleteing  Link from B to A',
+                                            ]
                                         ),
                                         from_point_ref=ScheduledStopPointRefStructure(
                                             value='',
@@ -324,7 +368,7 @@ obj = PublicationDelivery(
                             changed=XmlDateTime(2010, 5, 21, 10, 30, 51, 0, 0)
                         ),
                         EntityEntity(
-                            name_of_class_attribute='ServicePattern',
+                            name_of_class_attribute=NameOfClass.SERVICE_PATTERN,
                             id='mybus:SP_001',
                             versions=EntitiesInVersionRelStructure(
                                 choice=[
@@ -333,7 +377,9 @@ obj = PublicationDelivery(
                                         created=XmlDateTime(2010, 5, 21, 10, 30, 51, 0, 0),
                                         version='001',
                                         name=MultilingualString(
-                                            value='From A to C, version 1'
+                                            content=[
+                                                'From A to C, version 1',
+                                            ]
                                         ),
                                         points_in_sequence=StopPointsInJourneyPatternRelStructure(
                                             stop_point_in_journey_pattern=[
@@ -376,7 +422,9 @@ obj = PublicationDelivery(
                                         changed=XmlDateTime(2010, 5, 22, 10, 30, 51, 0, 0),
                                         version='002',
                                         name=MultilingualString(
-                                            value='From A to D, version 2'
+                                            content=[
+                                                'From A to D, version 2',
+                                            ]
                                         ),
                                         points_in_sequence=StopPointsInJourneyPatternRelStructure(
                                             stop_point_in_journey_pattern=[
@@ -427,14 +475,16 @@ obj = PublicationDelivery(
                 id='mybus:SCF1',
                 version='any',
                 day_types=DayTypesInFrameRelStructure(
-                    day_type=[
+                    day_type_dummy=[
                         DayType(
                             id='mybus:DT001_MF',
                             created=XmlDateTime(2010, 5, 18, 10, 30, 47, 0, 0),
                             version='001',
                             responsibility_set_ref_attribute='mybus:RS_10',
                             name=MultilingualString(
-                                value='Monday to Friday'
+                                content=[
+                                    'Monday to Friday',
+                                ]
                             ),
                             properties=PropertiesOfDayRelStructure(
                                 property_of_day=[

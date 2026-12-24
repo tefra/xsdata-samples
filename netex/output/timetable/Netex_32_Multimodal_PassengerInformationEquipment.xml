@@ -245,17 +245,17 @@
             </Connection>
           </connections>
           <stopAssignments>
-            <PassengerStopAssignment id="hde:psa_SSP_002_to_SP002B" version="any" order="1">
+            <PassengerStopAssignment id="hde:psa_SSP_002_to_SP002B-1" version="any">
               <Description lang="en">Assigns   Bravo tram  to physical stop - </Description>
               <ScheduledStopPointRef version="any" ref="mybus:SSP_002"/>
               <StopPlaceRef version="any" ref="mybus:SP002B"/>
             </PassengerStopAssignment>
-            <PassengerStopAssignment id="hde:psa_SSP_032_to_SP002B" version="any" order="1">
+            <PassengerStopAssignment id="hde:psa_SSP_032_to_SP002B-1" version="any">
               <Description lang="en">Assigns  Bravo bus to physical stop </Description>
               <ScheduledStopPointRef version="any" ref="mybus:SSP_032"/>
               <StopPlaceRef version="any" ref="mybus:SP002B"/>
             </PassengerStopAssignment>
-            <PassengerStopAssignment id="hde:psa_SSP_042_to_SP002B" version="any" order="1">
+            <PassengerStopAssignment id="hde:psa_SSP_042_to_SP002B-1" version="any">
               <Description lang="en">Assigns  Bravo  rail to physical stop </Description>
               <ScheduledStopPointRef version="any" ref="myrail:SSP_042"/>
               <StopPlaceRef version="any" ref="mybus:SP002B"/>
@@ -269,13 +269,13 @@
               <DirectionRef version="any" ref="mybus:DR_Westbound"/>
               <DestinationDisplayRef version="any" ref="mybus:DST_Charley"/>
               <pointsInSequence>
-                <StopPointInJourneyPattern id="hde:pijp_24o_01" version="any" order="1">
+                <StopPointInJourneyPattern id="hde:pijp_24o_01-1" version="any">
                   <ScheduledStopPointRef version="any" ref="mybus:SSP_001"/>
                 </StopPointInJourneyPattern>
-                <StopPointInJourneyPattern id="hde:pijp_24o_02" version="any" order="2">
+                <StopPointInJourneyPattern id="hde:pijp_24o_02-2" version="any">
                   <ScheduledStopPointRef version="any" ref="mybus:SSP_002"/>
                 </StopPointInJourneyPattern>
-                <StopPointInJourneyPattern id="hde:pijp_24o_03" version="any" order="3">
+                <StopPointInJourneyPattern id="hde:pijp_24o_03-3" version="any">
                   <ScheduledStopPointRef version="any" ref="mybus:SSP_077"/>
                 </StopPointInJourneyPattern>
               </pointsInSequence>
@@ -287,13 +287,13 @@
               <DirectionRef version="any" ref="mybus:DR_Eastbound"/>
               <DestinationDisplayRef version="any" ref="mybus:DST_Alpha"/>
               <pointsInSequence>
-                <StopPointInJourneyPattern id="hde:jp_24i_01" version="any" order="1">
+                <StopPointInJourneyPattern id="hde:jp_24i_01-1" version="any">
                   <ScheduledStopPointRef version="any" ref="mybus:SSP_077"/>
                 </StopPointInJourneyPattern>
-                <StopPointInJourneyPattern id="hde:jp_24i_02" version="any" order="2">
+                <StopPointInJourneyPattern id="hde:jp_24i_02-2" version="any">
                   <ScheduledStopPointRef version="any" ref="mybus:SSP_002"/>
                 </StopPointInJourneyPattern>
-                <StopPointInJourneyPattern id="hde:jp_24i_03" version="any" order="3">
+                <StopPointInJourneyPattern id="hde:jp_24i_03-3" version="any">
                   <ScheduledStopPointRef version="any" ref="mybus:SSP_001"/>
                 </StopPointInJourneyPattern>
               </pointsInSequence>
@@ -305,13 +305,13 @@
               <DirectionRef version="any" ref="mybus:DR_Southbound"/>
               <DestinationDisplayRef version="any" ref="mybus:DST_Tango"/>
               <pointsInSequence>
-                <StopPointInJourneyPattern id="hde:pijp_46o_01" version="any" order="1">
+                <StopPointInJourneyPattern id="hde:pijp_46o_01-1" version="any">
                   <ScheduledStopPointRef version="any" ref="mybus:SSP_031"/>
                 </StopPointInJourneyPattern>
-                <StopPointInJourneyPattern id="hde:pijp_46o_02" version="any" order="2">
+                <StopPointInJourneyPattern id="hde:pijp_46o_02-2" version="any">
                   <ScheduledStopPointRef version="any" ref="mybus:SSP_032"/>
                 </StopPointInJourneyPattern>
-                <StopPointInJourneyPattern id="hde:pijp_46o_03" version="any" order="3">
+                <StopPointInJourneyPattern id="hde:pijp_46o_03-3" version="any">
                   <ScheduledStopPointRef version="any" ref="mybus:SSP_033"/>
                 </StopPointInJourneyPattern>
               </pointsInSequence>
@@ -323,13 +323,13 @@
               <DirectionRef version="any" ref="mybus:DR_Northbound"/>
               <DestinationDisplayRef version="any" ref="mybus:DST_Foxtrot"/>
               <pointsInSequence>
-                <StopPointInJourneyPattern id="hde:pijp_46i_01" version="any" order="1">
+                <StopPointInJourneyPattern id="hde:pijp_46i_01-1" version="any">
                   <ScheduledStopPointRef version="any" ref="mybus:SSP_033"/>
                 </StopPointInJourneyPattern>
-                <StopPointInJourneyPattern id="hde:pijp_46i_02" version="any" order="2">
+                <StopPointInJourneyPattern id="hde:pijp_46i_02-2" version="any">
                   <ScheduledStopPointRef version="any" ref="mybus:SSP_032"/>
                 </StopPointInJourneyPattern>
-                <StopPointInJourneyPattern id="hde:pijp_46i_03" version="any" order="3">
+                <StopPointInJourneyPattern id="hde:pijp_46i_03-3" version="any">
                   <ScheduledStopPointRef version="any" ref="mybus:SSP_031"/>
                 </StopPointInJourneyPattern>
               </pointsInSequence>
@@ -341,13 +341,13 @@
               <DirectionRef version="any" ref="mybus:DR_Southbound"/>
               <DestinationDisplayRef version="any" ref="mybus:DST_Tango"/>
               <pointsInSequence>
-                <StopPointInJourneyPattern id="hde:pijp_68o_01" version="any" order="1">
+                <StopPointInJourneyPattern id="hde:pijp_68o_01-1" version="any">
                   <ScheduledStopPointRef version="any" ref="mybus:SSP_032"/>
                 </StopPointInJourneyPattern>
-                <StopPointInJourneyPattern id="hde:pijp_68o_02" version="any" order="2">
+                <StopPointInJourneyPattern id="hde:pijp_68o_02-2" version="any">
                   <ScheduledStopPointRef version="any" ref="mybus:SSP_035"/>
                 </StopPointInJourneyPattern>
-                <StopPointInJourneyPattern id="hde:pijp_68o_03" version="any" order="3">
+                <StopPointInJourneyPattern id="hde:pijp_68o_03-3" version="any">
                   <ScheduledStopPointRef version="any" ref="mybus:SSP_036"/>
                 </StopPointInJourneyPattern>
               </pointsInSequence>
@@ -359,13 +359,13 @@
               <DirectionRef version="any" ref="mybus:DR_Northbound"/>
               <DestinationDisplayRef version="any" ref="mybus:DST_Foxtrot"/>
               <pointsInSequence>
-                <StopPointInJourneyPattern id="hde:pijp_68i_01" version="any" order="1">
+                <StopPointInJourneyPattern id="hde:pijp_68i_01-1" version="any">
                   <ScheduledStopPointRef version="any" ref="mybus:SSP_036"/>
                 </StopPointInJourneyPattern>
-                <StopPointInJourneyPattern id="hde:pijp_68i_02" version="any" order="2">
+                <StopPointInJourneyPattern id="hde:pijp_68i_02-2" version="any">
                   <ScheduledStopPointRef version="any" ref="mybus:SSP_035"/>
                 </StopPointInJourneyPattern>
-                <StopPointInJourneyPattern id="hde:pijp_68i_03" version="any" order="3">
+                <StopPointInJourneyPattern id="hde:pijp_68i_03-3" version="any">
                   <ScheduledStopPointRef version="any" ref="mybus:SSP_032"/>
                 </StopPointInJourneyPattern>
               </pointsInSequence>
@@ -375,7 +375,7 @@
             <LogicalDisplay id="mybus:LD001_TramBus_Q1_EastboundSouthbound" version="any">
               <Description>Departures Display for use on  Bravo Bus/Tram Quay 1 Outbound</Description>
               <displayAssignments>
-                <DisplayAssignment id="mybus:LD001_TramBus_Q1_EastboundSouthbound" version="any" order="1">
+                <DisplayAssignment id="mybus:LD001_TramBus_Q1_EastboundSouthbound-1" version="any">
                   <Name>Assign  ScheduledStopPoint 002 (Bravo) route 24 Eastbound Departures to Display LD001 </Name>
                   <ScheduledStopPointRef version="any" ref="mybus:SSP_002"/>
                   <ServiceJourneyPatternRef version="any" ref="hde:jp_24o"/>
@@ -383,7 +383,7 @@
                   <NumberOfJourneysToShow>2</NumberOfJourneysToShow>
                   <DisplayPriority>1</DisplayPriority>
                 </DisplayAssignment>
-                <DisplayAssignment id="mybus:LD001_TramBus_Q1_EastboundSouthbound" version="any" order="2">
+                <DisplayAssignment id="mybus:LD001_TramBus_Q1_EastboundSouthbound-2" version="any">
                   <Name>Assign ScheduledStopPoint 032 (Bravo) route 46 Southbound Departures to Display LD001  </Name>
                   <ScheduledStopPointRef version="any" ref="mybus:SSP_032"/>
                   <ServiceJourneyPatternRef version="any" ref="hde:jp_46o"/>
@@ -391,7 +391,7 @@
                   <NumberOfJourneysToShow>2</NumberOfJourneysToShow>
                   <DisplayPriority>1</DisplayPriority>
                 </DisplayAssignment>
-                <DisplayAssignment id="mybus:LD001_TramBus_Q1_EastboundSouthbound" version="any" order="3">
+                <DisplayAssignment id="mybus:LD001_TramBus_Q1_EastboundSouthbound-3" version="any">
                   <Name>Assign   ScheduledStopPoint 032 (Bravo)  route 68 Eastbound Departures to Display LD001  </Name>
                   <ScheduledStopPointRef version="any" ref="mybus:SSP_032"/>
                   <ServiceJourneyPatternRef version="any" ref="hde:jp_68o"/>
@@ -404,7 +404,7 @@
             <LogicalDisplay id="mybus:LD002_TramBus_Q2_WestboundNorthbound" version="any">
               <Description>Departures Display for use on  Bravo Bus/Tram Quay 2</Description>
               <displayAssignments>
-                <DisplayAssignment id="mybus:LD002_TramBus_Q2_WestboundNorthbound" version="any" order="1">
+                <DisplayAssignment id="mybus:LD002_TramBus_Q2_WestboundNorthbound-1" version="any">
                   <Name>Assign ScheduledStopPoint 002 (Bravo)  LINE 24 Westbound Departures to Display LD002 </Name>
                   <ScheduledStopPointRef version="any" ref="mybus:SSP_002"/>
                   <ServiceJourneyPatternRef version="any" ref="hde:jp_24i"/>
@@ -412,7 +412,7 @@
                   <NumberOfJourneysToShow>2</NumberOfJourneysToShow>
                   <DisplayPriority>1</DisplayPriority>
                 </DisplayAssignment>
-                <DisplayAssignment id="mybus:LD002_TramBus_Q2_WestboundNorthbound" version="any" order="2">
+                <DisplayAssignment id="mybus:LD002_TramBus_Q2_WestboundNorthbound-2" version="any">
                   <Name>Assign ScheduledStopPoint 0032  (Bravo)  LINE 46 Northbound Departures to Display LD002 </Name>
                   <ScheduledStopPointRef version="any" ref="mybus:SSP_032"/>
                   <ServiceJourneyPatternRef version="any" ref="hde:jp_46i"/>
@@ -420,7 +420,7 @@
                   <NumberOfJourneysToShow>2</NumberOfJourneysToShow>
                   <DisplayPriority>2</DisplayPriority>
                 </DisplayAssignment>
-                <DisplayAssignment id="mybus:LD002_TramBus_Q2_WestboundNorthbound" version="any" order="3">
+                <DisplayAssignment id="mybus:LD002_TramBus_Q2_WestboundNorthbound-3" version="any">
                   <Name>Assign ScheduledStopPoint 0032  (Bravo)  LINE 68  Northbound  Departuresto Display LD002 - Arrivals</Name>
                   <ScheduledStopPointRef version="any" ref="mybus:SSP_032"/>
                   <ServiceJourneyPatternRef version="any" ref="hde:jp_68i"/>
@@ -433,19 +433,19 @@
             <LogicalDisplay id="mybus:LD010_TicketHall_arrivals" version="any">
               <Name>All Arrivals Display for use in Rail Ticket Hall</Name>
               <displayAssignments>
-                <DisplayAssignment id="mybus:LD010_TicketHall_arrivals" version="any" order="1">
+                <DisplayAssignment id="mybus:LD010_TicketHall_arrivals-1" version="any">
                   <Name>Assign ScheduledStopPoint 002 tram arrivals  all routes for Bravo to Display LD010 </Name>
                   <ScheduledStopPointRef version="any" ref="mybus:SSP_002"/>
                   <VehicleMode>tram</VehicleMode>
                   <DisplayPriority>1</DisplayPriority>
                 </DisplayAssignment>
-                <DisplayAssignment id="mybus:LD010_TicketHall_arrivals" version="any" order="2">
+                <DisplayAssignment id="mybus:LD010_TicketHall_arrivals-2" version="any">
                   <Name>Assign ScheduledStopPoint 032 bus arivals  all  routes for Bravo to Display LD010  </Name>
                   <ScheduledStopPointRef version="any" ref="mybus:SSP_032"/>
                   <VehicleMode>bus</VehicleMode>
                   <DisplayAssignmentType>arrivals</DisplayAssignmentType>
                 </DisplayAssignment>
-                <DisplayAssignment id="mybus:LD010_TicketHall_arrivals" version="any" order="3">
+                <DisplayAssignment id="mybus:LD010_TicketHall_arrivals-3" version="any">
                   <Name>Assign ScheduledStopPoint 042 rail  arrivals all routes for Bravo to Display LD010  </Name>
                   <ScheduledStopPointRef version="any" ref="mybus:SSP_032"/>
                   <VehicleMode>rail</VehicleMode>
@@ -456,17 +456,17 @@
             <LogicalDisplay id="mybus:LD011_TicketHall_departures" version="any">
               <Description>Departures Display in Ticket Hall</Description>
               <displayAssignments>
-                <DisplayAssignment id="mybus:LD011_TicketHall_departures" version="any" order="1">
+                <DisplayAssignment id="mybus:LD011_TicketHall_departures-1" version="any">
                   <Name>Assign ScheduledStopPoint 002 tram all routes for Bravo to Display LD011 </Name>
                   <ScheduledStopPointRef version="any" ref="mybus:SSP_002"/>
                   <DisplayAssignmentType>departures</DisplayAssignmentType>
                 </DisplayAssignment>
-                <DisplayAssignment id="mybus:LD011_TicketHall_departures" version="any" order="2">
+                <DisplayAssignment id="mybus:LD011_TicketHall_departures-2" version="any">
                   <Name>Assign ScheduledStopPoint 032 bus all routes for Bravo to Display LD011 </Name>
                   <ScheduledStopPointRef version="any" ref="mybus:SSP_032"/>
                   <DisplayAssignmentType>departures</DisplayAssignmentType>
                 </DisplayAssignment>
-                <DisplayAssignment id="mybus:LD011_TicketHall_departures" version="any" order="3">
+                <DisplayAssignment id="mybus:LD011_TicketHall_departures-3" version="any">
                   <Name>Assign ScheduledStopPoint 042 rail all routes for Bravo to Display LD011 </Name>
                   <ScheduledStopPointRef version="any" ref="myrail:SSP_042"/>
                   <DisplayAssignmentType>departures</DisplayAssignmentType>
@@ -476,7 +476,7 @@
             <LogicalDisplay id="mybus:LD003_Rail_Q1_all" version="any">
               <Name>Arrivals and Departures Display for use on  on rail Platform 3</Name>
               <displayAssignments>
-                <DisplayAssignment id="mybus:LD003_Rail_Q1_all" version="any" order="1">
+                <DisplayAssignment id="mybus:LD003_Rail_Q1_all-1" version="any">
                   <Name>Assign ScheduledStopPoint 042 rail  all routes for Bravo   </Name>
                   <ScheduledStopPointRef version="any" ref="myrail:SSP_042"/>
                   <VehicleMode>rail</VehicleMode>

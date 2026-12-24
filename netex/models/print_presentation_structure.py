@@ -33,14 +33,12 @@ class PrintPresentationStructure:
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    background_colour: bytes | None = field(
+    background_colour: str | None = field(
         default=None,
         metadata={
             "name": "BackgroundColour",
             "type": "Element",
             "namespace": "http://www.netex.org.uk/netex",
-            "max_length": 6,
-            "format": "base16",
         },
     )
     background_colour_name: str | None = field(

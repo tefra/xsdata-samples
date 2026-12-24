@@ -5,13 +5,15 @@ from dataclasses import dataclass, field
 from xsdata.models.datatype import XmlDuration
 
 from .connecting_journey_view import ConnectingJourneyView
+from .connecting_service_journey_view import ConnectingServiceJourneyView
 from .connection_certainty_enumeration import ConnectionCertaintyEnumeration
 from .derived_view_structure import DerivedViewStructure
+from .journey_ref_structure import JourneyRefStructure
 from .line_derived_view_structure import LineDerivedViewStructure
 from .multilingual_string import MultilingualString
 from .notice_assignments_rel_structure import NoticeAssignmentsRelStructure
 from .service_journey_interchange_ref import ServiceJourneyInterchangeRef
-from .vehicle_journey_ref_structure import VehicleJourneyRefStructure
+from .service_journey_ref_structure import ServiceJourneyRefStructure
 
 __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
@@ -109,8 +111,12 @@ class ServiceJourneyInterchangeDerivedViewStructure(DerivedViewStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    connecting_journey_ref_or_connecting_journey_view: (
-        VehicleJourneyRefStructure | ConnectingJourneyView | None
+    choice: (
+        JourneyRefStructure
+        | ConnectingJourneyView
+        | ServiceJourneyRefStructure
+        | ConnectingServiceJourneyView
+        | None
     ) = field(
         default=None,
         metadata={
@@ -118,12 +124,22 @@ class ServiceJourneyInterchangeDerivedViewStructure(DerivedViewStructure):
             "choices": (
                 {
                     "name": "ConnectingJourneyRef",
-                    "type": VehicleJourneyRefStructure,
+                    "type": JourneyRefStructure,
                     "namespace": "http://www.netex.org.uk/netex",
                 },
                 {
                     "name": "ConnectingJourneyView",
                     "type": ConnectingJourneyView,
+                    "namespace": "http://www.netex.org.uk/netex",
+                },
+                {
+                    "name": "ConnectingServiceJourneyRef",
+                    "type": ServiceJourneyRefStructure,
+                    "namespace": "http://www.netex.org.uk/netex",
+                },
+                {
+                    "name": "ConnectingServiceJourneyView",
+                    "type": ConnectingServiceJourneyView,
                     "namespace": "http://www.netex.org.uk/netex",
                 },
             ),

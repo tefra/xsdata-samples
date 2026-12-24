@@ -17,7 +17,7 @@ class PricingRulesRelStructure(FrameContainmentStructure):
     class Meta:
         name = "pricingRules_RelStructure"
 
-    pricing_rule: Sequence[
+    pricing_rule_dummy: Sequence[
         LimitingRuleInContext | LimitingRule | DiscountingRule | PricingRule
     ] = field(
         default_factory=list,

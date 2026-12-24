@@ -11,7 +11,7 @@ from netex.models.accessibility_assessment_ref import AccessibilityAssessmentRef
 from netex.models.accessibility_limitation import AccessibilityLimitation
 from netex.models.accessibility_limitations_rel_structure import AccessibilityLimitationsRelStructure
 from netex.models.all_modes_enumeration import AllModesEnumeration
-from netex.models.all_vehicle_modes_of_transport_enumeration import AllVehicleModesOfTransportEnumeration
+from netex.models.all_public_transport_modes_enumeration import AllPublicTransportModesEnumeration
 from netex.models.alternative_name import AlternativeName
 from netex.models.alternative_names_rel_structure import AlternativeNamesRelStructure
 from netex.models.assistance_service import AssistanceService
@@ -50,9 +50,15 @@ from netex.models.explicit_equipments_rel_structure import ExplicitEquipmentsRel
 from netex.models.gated_enumeration import GatedEnumeration
 from netex.models.general_version_frame_structure import CompositeFrame
 from netex.models.general_version_frame_structure import FramesRelStructure
+from netex.models.group_of_sites import GroupOfSites
+from netex.models.group_of_tariff_zones import GroupOfTariffZones
+from netex.models.groups_of_sites_rel_structure import GroupsOfSitesRelStructure
+from netex.models.groups_of_tariff_zones_in_frame_rel_structure import GroupsOfTariffZonesInFrameRelStructure
 from netex.models.iana_country_tld_enumeration import IanaCountryTldEnumeration
 from netex.models.level import Level
+from netex.models.level_in_structure import LevelInStructure
 from netex.models.level_ref import LevelRef
+from netex.models.levels_in_structure_rel_structure import LevelsInStructureRelStructure
 from netex.models.levels_rel_structure import LevelsRelStructure
 from netex.models.lift_free_access import LiftFreeAccess
 from netex.models.lighting_enumeration import LightingEnumeration
@@ -73,8 +79,6 @@ from netex.models.passage_type_enumeration import PassageTypeEnumeration
 from netex.models.path_direction_enumeration import PathDirectionEnumeration
 from netex.models.path_heading_enumeration import PathHeadingEnumeration
 from netex.models.path_junction import PathJunction
-from netex.models.path_junctions_rel_structure import PathJunctionsRelStructure
-from netex.models.path_link_end_structure import PathLinkEndStructure
 from netex.models.path_link_in_sequence import PathLinkInSequence
 from netex.models.path_link_ref import PathLinkRef
 from netex.models.path_links_in_sequence_rel_structure import PathLinksInSequenceRelStructure
@@ -84,6 +88,7 @@ from netex.models.point_of_interest_classification_ref import PointOfInterestCla
 from netex.models.point_of_interest_classifications_views_rel_structure import PointOfInterestClassificationsViewsRelStructure
 from netex.models.point_of_interest_entrance import PointOfInterestEntrance
 from netex.models.point_of_interest_entrance_ref_structure import PointOfInterestEntranceRefStructure
+from netex.models.point_of_interest_ref import PointOfInterestRef
 from netex.models.point_of_interest_ref_structure import PointOfInterestRefStructure
 from netex.models.point_of_interest_space import PointOfInterestSpace
 from netex.models.point_of_interest_space_ref_structure import PointOfInterestSpaceRefStructure
@@ -92,8 +97,10 @@ from netex.models.points_of_interest_in_frame_rel_structure import PointsOfInter
 from netex.models.pos import Pos
 from netex.models.postal_address import PostalAddress
 from netex.models.private_code import PrivateCode
+from netex.models.private_codes import PrivateCodes
 from netex.models.properties_of_day_rel_structure import PropertiesOfDayRelStructure
 from netex.models.property_of_day import PropertyOfDay
+from netex.models.public_code_structure import PublicCodeStructure
 from netex.models.public_use_enumeration import PublicUseEnumeration
 from netex.models.publication_delivery import PublicationDelivery
 from netex.models.publication_request_structure import PublicationRequestStructure
@@ -104,14 +111,24 @@ from netex.models.service_calendar_frame import ServiceCalendarFrame
 from netex.models.simple_point_version_structure import SimplePointVersionStructure
 from netex.models.site_entrances_rel_structure import SiteEntrancesRelStructure
 from netex.models.site_frame import SiteFrame
+from netex.models.site_path_junctions_rel_structure import SitePathJunctionsRelStructure
 from netex.models.site_path_link import SitePathLink
+from netex.models.site_path_link_end_structure import SitePathLinkEndStructure
 from netex.models.site_path_links_rel_structure import SitePathLinksRelStructure
 from netex.models.site_ref_structure import SiteRefStructure
+from netex.models.site_refs_rel_structure import SiteRefsRelStructure
+from netex.models.site_structure import SiteStructure
+from netex.models.site_structures_rel_structure import SiteStructuresRelStructure
 from netex.models.step_free_access import StepFreeAccess
 from netex.models.stop_place import StopPlace
+from netex.models.stop_place_ref import StopPlaceRef
 from netex.models.stop_place_ref_structure import StopPlaceRefStructure
 from netex.models.stop_places_in_frame_rel_structure import StopPlacesInFrameRelStructure
 from netex.models.stop_type_enumeration import StopTypeEnumeration
+from netex.models.tariff_zone import TariffZone
+from netex.models.tariff_zone_ref import TariffZoneRef
+from netex.models.tariff_zone_refs_rel_structure import TariffZoneRefsRelStructure
+from netex.models.tariff_zones_in_frame_rel_structure import TariffZonesInFrameRelStructure
 from netex.models.timeband import Timeband
 from netex.models.timeband_ref import TimebandRef
 from netex.models.timebands_in_frame_rel_structure import TimebandsInFrameRelStructure
@@ -130,9 +147,8 @@ from netex.models.type_of_zone import TypeOfZone
 from netex.models.type_of_zone_ref import TypeOfZoneRef
 from netex.models.type_of_zone_refs_rel_structure import TypeOfZoneRefsRelStructure
 from netex.models.types_of_value_in_frame_rel_structure import TypesOfValueInFrameRelStructure
-from netex.models.types_of_value_structure import TypesOfValueStructure
+from netex.models.types_of_value_rel_structure import TypesOfValueRelStructure
 from netex.models.value_set import ValueSet
-from netex.models.vehicle_mode_enumeration import VehicleModeEnumeration
 from netex.models.version_frame_defaults_structure import VersionFrameDefaultsStructure
 from netex.models.visual_signs_available import VisualSignsAvailable
 from netex.models.wheelchair_access import WheelchairAccess
@@ -172,7 +188,9 @@ obj = PublicationDelivery(
     ),
     publication_refresh_interval=XmlDuration("P3M"),
     description=MultilingualString(
-        value='Olympic Park - Complex site Example '
+        content=[
+            'Olympic Park - Complex site Example ',
+        ]
     ),
     data_objects=DataObjectsRelStructure(
         choice=[
@@ -197,37 +215,61 @@ obj = PublicationDelivery(
                             id='napt_metadata',
                             xmlns='napt',
                             xmlns_url='http://www.naptan.org.uk/naptan',
-                            description='UK NaPTAN Stop Place codes'
+                            description=MultilingualString(
+                                content=[
+                                    'UK NaPTAN Stop Place codes',
+                                ]
+                            )
                         ),
                         Codespace(
                             id='napt_data',
                             xmlns='naptStop',
                             xmlns_url='http://www.naptan.org.uk/naptan',
-                            description='UK NaPTAN Stop Place codes'
+                            description=MultilingualString(
+                                content=[
+                                    'UK NaPTAN Stop Place codes',
+                                ]
+                            )
                         ),
                         Codespace(
                             id='nptg_metadata',
                             xmlns='nptg',
                             xmlns_url='http://www.nptg.org.uk/nptg',
-                            description='NPTG TopographicPlace &  Admin codes '
+                            description=MultilingualString(
+                                content=[
+                                    'NPTG TopographicPlace &  Admin codes ',
+                                ]
+                            )
                         ),
                         Codespace(
                             id='nptgLocality_data',
                             xmlns='nptgLocality',
                             xmlns_url='http://www.nptg.org.uk/localities',
-                            description='NPTG TopographicPlace &  Admin codes '
+                            description=MultilingualString(
+                                content=[
+                                    'NPTG TopographicPlace &  Admin codes ',
+                                ]
+                            )
                         ),
                         Codespace(
                             id='tbd',
                             xmlns='tbd',
                             xmlns_url='http://www.intdata.co.uk/data',
-                            description='Other interchange DATA SOURCE '
+                            description=MultilingualString(
+                                content=[
+                                    'Other interchange DATA SOURCE ',
+                                ]
+                            )
                         ),
                         Codespace(
                             id='oda',
                             xmlns='iso3166-2',
                             xmlns_url='http://www.oda.org.uk/data/',
-                            description='data from Olympica Developmnet Authority'
+                            description=MultilingualString(
+                                content=[
+                                    'data from Olympica Developmnet Authority',
+                                ]
+                            )
                         ),
                     ]
                 ),
@@ -255,7 +297,9 @@ obj = PublicationDelivery(
                             id='oda:CAL_01',
                             version='any',
                             name=MultilingualString(
-                                value='Olympic Park2 2012  '
+                                content=[
+                                    'Olympic Park2 2012  ',
+                                ]
                             ),
                             service_calendar=ServiceCalendar(
                                 id='oda:CAL_01',
@@ -264,12 +308,14 @@ obj = PublicationDelivery(
                                 to_date=XmlDate(2012, 8, 7)
                             ),
                             day_types=DayTypesInFrameRelStructure(
-                                day_type=[
+                                day_type_dummy=[
                                     DayType(
                                         id='oda:DT01_Very_Busy',
                                         version='any',
                                         name=MultilingualString(
-                                            value='Busy Day'
+                                            content=[
+                                                'Busy Day',
+                                            ]
                                         ),
                                         properties=PropertiesOfDayRelStructure(
                                             property_of_day=[
@@ -302,7 +348,9 @@ obj = PublicationDelivery(
                                         id='oda:DT02_Busy',
                                         version='any',
                                         name=MultilingualString(
-                                            value='Busy Day'
+                                            content=[
+                                                'Busy Day',
+                                            ]
                                         ),
                                         properties=PropertiesOfDayRelStructure(
                                             property_of_day=[
@@ -335,7 +383,9 @@ obj = PublicationDelivery(
                                         id='oda:DT03_Normal',
                                         version='any',
                                         name=MultilingualString(
-                                            value='Busy Day'
+                                            content=[
+                                                'Busy Day',
+                                            ]
                                         ),
                                         properties=PropertiesOfDayRelStructure(
                                             property_of_day=[
@@ -368,7 +418,9 @@ obj = PublicationDelivery(
                                         id='oda:DT04_QUIET',
                                         version='any',
                                         name=MultilingualString(
-                                            value='Quiet Day'
+                                            content=[
+                                                'Quiet Day',
+                                            ]
                                         ),
                                         properties=PropertiesOfDayRelStructure(
                                             property_of_day=[
@@ -430,12 +482,13 @@ obj = PublicationDelivery(
                             day_type_assignments=DayTypeAssignmentsInFrameRelStructure(
                                 day_type_assignment=[
                                     DayTypeAssignment(
-                                        id='oda:DTA_2012-07-27',
+                                        id='oda:DTA_2012-07-27-1',
                                         version='any',
                                         description=MultilingualString(
-                                            value='Friday 2012-07-27 Opening'
+                                            content=[
+                                                'Friday 2012-07-27 Opening',
+                                            ]
                                         ),
-                                        order=1,
                                         choice=XmlDate(2012, 7, 27),
                                         day_type_ref=DayTypeRef(
                                             value='',
@@ -444,12 +497,13 @@ obj = PublicationDelivery(
                                         )
                                     ),
                                     DayTypeAssignment(
-                                        id='oda:DTA_2012-07-28',
+                                        id='oda:DTA_2012-07-28-1',
                                         version='any',
                                         description=MultilingualString(
-                                            value='Saturday 2012-07-28'
+                                            content=[
+                                                'Saturday 2012-07-28',
+                                            ]
                                         ),
-                                        order=1,
                                         choice=XmlDate(2012, 7, 28),
                                         day_type_ref=DayTypeRef(
                                             value='',
@@ -458,12 +512,13 @@ obj = PublicationDelivery(
                                         )
                                     ),
                                     DayTypeAssignment(
-                                        id='oda:DTA_2012-07-29',
+                                        id='oda:DTA_2012-07-29-1',
                                         version='any',
                                         description=MultilingualString(
-                                            value='Sunday 2012-07-29'
+                                            content=[
+                                                'Sunday 2012-07-29',
+                                            ]
                                         ),
-                                        order=1,
                                         choice=XmlDate(2012, 7, 29),
                                         day_type_ref=DayTypeRef(
                                             value='',
@@ -472,12 +527,13 @@ obj = PublicationDelivery(
                                         )
                                     ),
                                     DayTypeAssignment(
-                                        id='oda:DTA_2012-07-30',
+                                        id='oda:DTA_2012-07-30-1',
                                         version='any',
                                         description=MultilingualString(
-                                            value='Monday 2012-07-30'
+                                            content=[
+                                                'Monday 2012-07-30',
+                                            ]
                                         ),
-                                        order=1,
                                         choice=XmlDate(2012, 7, 30),
                                         day_type_ref=DayTypeRef(
                                             value='',
@@ -486,12 +542,13 @@ obj = PublicationDelivery(
                                         )
                                     ),
                                     DayTypeAssignment(
-                                        id='oda:DTA_2012-07-31',
+                                        id='oda:DTA_2012-07-31-1',
                                         version='any',
                                         description=MultilingualString(
-                                            value='Tuesday 2012-07-31'
+                                            content=[
+                                                'Tuesday 2012-07-31',
+                                            ]
                                         ),
-                                        order=1,
                                         choice=XmlDate(2012, 7, 31),
                                         day_type_ref=DayTypeRef(
                                             value='',
@@ -500,12 +557,13 @@ obj = PublicationDelivery(
                                         )
                                     ),
                                     DayTypeAssignment(
-                                        id='oda:DTA_2012-08-01',
+                                        id='oda:DTA_2012-08-01-1',
                                         version='any',
                                         description=MultilingualString(
-                                            value='Wednesday 2012-08-01'
+                                            content=[
+                                                'Wednesday 2012-08-01',
+                                            ]
                                         ),
-                                        order=1,
                                         choice=XmlDate(2012, 8, 1),
                                         day_type_ref=DayTypeRef(
                                             value='',
@@ -514,12 +572,13 @@ obj = PublicationDelivery(
                                         )
                                     ),
                                     DayTypeAssignment(
-                                        id='oda:DTA_2012-08-02',
+                                        id='oda:DTA_2012-08-02-1',
                                         version='any',
                                         description=MultilingualString(
-                                            value='Thusday 2012-08-02'
+                                            content=[
+                                                'Thusday 2012-08-02',
+                                            ]
                                         ),
-                                        order=1,
                                         choice=XmlDate(2012, 8, 2),
                                         day_type_ref=DayTypeRef(
                                             value='',
@@ -528,12 +587,13 @@ obj = PublicationDelivery(
                                         )
                                     ),
                                     DayTypeAssignment(
-                                        id='oda:DTA_2012-08-03',
+                                        id='oda:DTA_2012-08-03-1',
                                         version='any',
                                         description=MultilingualString(
-                                            value='Friday 2012-08-03'
+                                            content=[
+                                                'Friday 2012-08-03',
+                                            ]
                                         ),
-                                        order=1,
                                         choice=XmlDate(2012, 8, 3),
                                         day_type_ref=DayTypeRef(
                                             value='',
@@ -542,12 +602,13 @@ obj = PublicationDelivery(
                                         )
                                     ),
                                     DayTypeAssignment(
-                                        id='oda:DTA_2012-08-04',
+                                        id='oda:DTA_2012-08-04-1',
                                         version='any',
                                         description=MultilingualString(
-                                            value='Saturday2012-08-04'
+                                            content=[
+                                                'Saturday2012-08-04',
+                                            ]
                                         ),
-                                        order=1,
                                         choice=XmlDate(2012, 8, 4),
                                         day_type_ref=DayTypeRef(
                                             value='',
@@ -556,12 +617,13 @@ obj = PublicationDelivery(
                                         )
                                     ),
                                     DayTypeAssignment(
-                                        id='oda:DTA_2012-08-05',
+                                        id='oda:DTA_2012-08-05-1',
                                         version='any',
                                         description=MultilingualString(
-                                            value='Sunday 2012-08-05'
+                                            content=[
+                                                'Sunday 2012-08-05',
+                                            ]
                                         ),
-                                        order=1,
                                         choice=XmlDate(2012, 8, 5),
                                         day_type_ref=DayTypeRef(
                                             value='',
@@ -589,7 +651,9 @@ obj = PublicationDelivery(
                             version='any',
                             responsibility_set_ref_attribute='noptis:9010001000000000',
                             name=MultilingualString(
-                                value='Olympic Park Frame'
+                                content=[
+                                    'Olympic Park Frame',
+                                ]
                             ),
                             content_validity_conditions=ValidityConditionsRelStructure(
                                 choice=[
@@ -597,7 +661,7 @@ obj = PublicationDelivery(
                                         id='oda:Avl_Very_Busy_ingress',
                                         version='any',
                                         day_types=DayTypesRelStructure(
-                                            day_type_ref_or_day_type=[
+                                            day_type_ref_or_day_type_dummy=[
                                                 DayTypeRef(
                                                     value='',
                                                     version='any',
@@ -619,7 +683,7 @@ obj = PublicationDelivery(
                                         id='oda:Avl_Very_Busy_during',
                                         version='any',
                                         day_types=DayTypesRelStructure(
-                                            day_type_ref_or_day_type=[
+                                            day_type_ref_or_day_type_dummy=[
                                                 DayTypeRef(
                                                     value='',
                                                     version='any',
@@ -641,7 +705,7 @@ obj = PublicationDelivery(
                                         id='oda:Avl_Very_Busy_egress',
                                         version='any',
                                         day_types=DayTypesRelStructure(
-                                            day_type_ref_or_day_type=[
+                                            day_type_ref_or_day_type_dummy=[
                                                 DayTypeRef(
                                                     value='',
                                                     version='any',
@@ -663,7 +727,7 @@ obj = PublicationDelivery(
                                         id='oda:Avl_Very_Busy_other',
                                         version='any',
                                         day_types=DayTypesRelStructure(
-                                            day_type_ref_or_day_type=[
+                                            day_type_ref_or_day_type_dummy=[
                                                 DayTypeRef(
                                                     value='',
                                                     version='any',
@@ -676,7 +740,7 @@ obj = PublicationDelivery(
                                         id='oda:Avl_Busy_ingress',
                                         version='any',
                                         day_types=DayTypesRelStructure(
-                                            day_type_ref_or_day_type=[
+                                            day_type_ref_or_day_type_dummy=[
                                                 DayTypeRef(
                                                     value='',
                                                     version='any',
@@ -698,7 +762,7 @@ obj = PublicationDelivery(
                                         id='oda:Avl_Busy_during',
                                         version='any',
                                         day_types=DayTypesRelStructure(
-                                            day_type_ref_or_day_type=[
+                                            day_type_ref_or_day_type_dummy=[
                                                 DayTypeRef(
                                                     value='',
                                                     version='any',
@@ -720,7 +784,7 @@ obj = PublicationDelivery(
                                         id='oda:Avl_Busy_egress',
                                         version='any',
                                         day_types=DayTypesRelStructure(
-                                            day_type_ref_or_day_type=[
+                                            day_type_ref_or_day_type_dummy=[
                                                 DayTypeRef(
                                                     value='',
                                                     version='any',
@@ -742,7 +806,7 @@ obj = PublicationDelivery(
                                         id='oda:Avl_Busy_other',
                                         version='any',
                                         day_types=DayTypesRelStructure(
-                                            day_type_ref_or_day_type=[
+                                            day_type_ref_or_day_type_dummy=[
                                                 DayTypeRef(
                                                     value='',
                                                     version='any',
@@ -755,7 +819,7 @@ obj = PublicationDelivery(
                                         id='oda:Avl_Normal_ingress',
                                         version='any',
                                         day_types=DayTypesRelStructure(
-                                            day_type_ref_or_day_type=[
+                                            day_type_ref_or_day_type_dummy=[
                                                 DayTypeRef(
                                                     value='',
                                                     version='any',
@@ -777,7 +841,7 @@ obj = PublicationDelivery(
                                         id='oda:Avl_Normal_during',
                                         version='any',
                                         day_types=DayTypesRelStructure(
-                                            day_type_ref_or_day_type=[
+                                            day_type_ref_or_day_type_dummy=[
                                                 DayTypeRef(
                                                     value='',
                                                     version='any',
@@ -799,7 +863,7 @@ obj = PublicationDelivery(
                                         id='oda:Avl_Normal_egress',
                                         version='any',
                                         day_types=DayTypesRelStructure(
-                                            day_type_ref_or_day_type=[
+                                            day_type_ref_or_day_type_dummy=[
                                                 DayTypeRef(
                                                     value='',
                                                     version='any',
@@ -821,7 +885,7 @@ obj = PublicationDelivery(
                                         id='oda:Avl_Normal_other',
                                         version='any',
                                         day_types=DayTypesRelStructure(
-                                            day_type_ref_or_day_type=[
+                                            day_type_ref_or_day_type_dummy=[
                                                 DayTypeRef(
                                                     value='',
                                                     version='any',
@@ -842,7 +906,9 @@ obj = PublicationDelivery(
                                         version='any',
                                         responsibility_set_ref_attribute='napt:RS_nptg',
                                         name=MultilingualString(
-                                            value='Stratford'
+                                            content=[
+                                                'Stratford',
+                                            ]
                                         ),
                                         parent_zone_ref=ZoneRefStructure(
                                             value='',
@@ -850,12 +916,16 @@ obj = PublicationDelivery(
                                         ),
                                         descriptor=TopographicPlaceDescriptorVersionedChildStructure(
                                             name=MultilingualString(
-                                                value='Stratford'
+                                                content=[
+                                                    'Stratford',
+                                                ]
                                             ),
                                             qualify=TopographicPlaceDescriptorVersionedChildStructure.Qualify(
                                                 qualifier_name=MultilingualString(
-                                                    value='London',
-                                                    lang='en'
+                                                    lang='en',
+                                                    content=[
+                                                        'London',
+                                                    ]
                                                 ),
                                                 topographic_place_ref=TopographicPlaceRef(
                                                     value='',
@@ -877,8 +947,10 @@ obj = PublicationDelivery(
                                         version='any',
                                         responsibility_set_ref_attribute='napt:RS_nptg',
                                         name=MultilingualString(
-                                            value='West Ham',
-                                            lang='en'
+                                            lang='en',
+                                            content=[
+                                                'West Ham',
+                                            ]
                                         ),
                                         parent_zone_ref=ZoneRefStructure(
                                             value='',
@@ -886,13 +958,17 @@ obj = PublicationDelivery(
                                         ),
                                         descriptor=TopographicPlaceDescriptorVersionedChildStructure(
                                             name=MultilingualString(
-                                                value='West Ham',
-                                                lang='en'
+                                                lang='en',
+                                                content=[
+                                                    'West Ham',
+                                                ]
                                             ),
                                             qualify=TopographicPlaceDescriptorVersionedChildStructure.Qualify(
                                                 qualifier_name=MultilingualString(
-                                                    value='London',
-                                                    lang='en'
+                                                    lang='en',
+                                                    content=[
+                                                        'London',
+                                                    ]
                                                 ),
                                                 topographic_place_ref=TopographicPlaceRef(
                                                     value='',
@@ -910,7 +986,9 @@ obj = PublicationDelivery(
                                         version='any',
                                         responsibility_set_ref_attribute='napt:RS_nptg',
                                         name=MultilingualString(
-                                            value='Greater London'
+                                            content=[
+                                                'Greater London',
+                                            ]
                                         ),
                                         parent_zone_ref=ZoneRefStructure(
                                             value='',
@@ -919,13 +997,17 @@ obj = PublicationDelivery(
                                         iso_code='',
                                         descriptor=TopographicPlaceDescriptorVersionedChildStructure(
                                             name=MultilingualString(
-                                                value='London',
-                                                lang='en'
+                                                lang='en',
+                                                content=[
+                                                    'London',
+                                                ]
                                             ),
                                             qualify=TopographicPlaceDescriptorVersionedChildStructure.Qualify(
                                                 qualifier_name=MultilingualString(
-                                                    value='England',
-                                                    lang='en'
+                                                    lang='en',
+                                                    content=[
+                                                        'England',
+                                                    ]
                                                 ),
                                                 topographic_place_ref=TopographicPlaceRef(
                                                     value='',
@@ -941,6 +1023,98 @@ obj = PublicationDelivery(
                                     ),
                                 ]
                             ),
+                            groups_of_sites=GroupsOfSitesRelStructure(
+                                group_of_sites=[
+                                    GroupOfSites(
+                                        id='Olympic_park',
+                                        version='any',
+                                        name=MultilingualString(
+                                            content=[
+                                                'Sites in Olympic Park',
+                                            ]
+                                        ),
+                                        members=SiteRefsRelStructure(
+                                            parking_ref_or_site_ref_or_stop_place_ref=[
+                                                StopPlaceRef(
+                                                    value='',
+                                                    version='any',
+                                                    ref='naptStop:910GSTRFD'
+                                                ),
+                                                StopPlaceRef(
+                                                    value='',
+                                                    version='any',
+                                                    ref='naptStop:940GZZLUSTD'
+                                                ),
+                                                StopPlaceRef(
+                                                    value='',
+                                                    version='any',
+                                                    ref='naptStop:940GZZCRSTD'
+                                                ),
+                                                StopPlaceRef(
+                                                    value='',
+                                                    version='any',
+                                                    ref='naptStop:940GZZLUWHM'
+                                                ),
+                                                PointOfInterestRef(
+                                                    value='',
+                                                    version='any',
+                                                    ref='naptPoi:8100OPK_V1_STDM'
+                                                ),
+                                                PointOfInterestRef(
+                                                    value='',
+                                                    version='any',
+                                                    ref='naptPoi:8100OPK_V2_HOCK'
+                                                ),
+                                                PointOfInterestRef(
+                                                    value='',
+                                                    version='any',
+                                                    ref='naptPoi:8100OPK_V3_HAND'
+                                                ),
+                                                PointOfInterestRef(
+                                                    value='',
+                                                    version='any',
+                                                    ref='naptPoi:8100OPK_V4_AQUA'
+                                                ),
+                                                PointOfInterestRef(
+                                                    value='',
+                                                    version='any',
+                                                    ref='naptPoi:8100OPK_V5_WPOL'
+                                                ),
+                                                PointOfInterestRef(
+                                                    value='',
+                                                    version='any',
+                                                    ref='naptPoi:8100OPK_V6_BKTB'
+                                                ),
+                                                PointOfInterestRef(
+                                                    value='',
+                                                    version='any',
+                                                    ref='naptPoi:8100OPK_V7_VELO'
+                                                ),
+                                                PointOfInterestRef(
+                                                    value='',
+                                                    version='any',
+                                                    ref='naptPoi:8100OPK_V8_BMXT'
+                                                ),
+                                                PointOfInterestRef(
+                                                    value='',
+                                                    version='any',
+                                                    ref='naptPoi:8100OPK_V9_EMAN'
+                                                ),
+                                                PointOfInterestRef(
+                                                    value='',
+                                                    version='any',
+                                                    ref='naptPoi:8100OPK_V10_PRSC'
+                                                ),
+                                                PointOfInterestRef(
+                                                    value='',
+                                                    version='any',
+                                                    ref='naptPoi:8100OPK_V11_WARM'
+                                                ),
+                                            ]
+                                        )
+                                    ),
+                                ]
+                            ),
                             stop_places=StopPlacesInFrameRelStructure(
                                 stop_place=[
                                     StopPlace(
@@ -951,10 +1125,14 @@ obj = PublicationDelivery(
                                         version='any',
                                         responsibility_set_ref_attribute='napt:RS_110',
                                         name=MultilingualString(
-                                            value='Stratford Rail Station'
+                                            content=[
+                                                'Stratford Rail Station',
+                                            ]
                                         ),
                                         short_name=MultilingualString(
-                                            value='Stratford Rail Station'
+                                            content=[
+                                                'Stratford Rail Station',
+                                            ]
                                         ),
                                         types=TypeOfZoneRefsRelStructure(
                                             type_of_zone_ref=[
@@ -982,9 +1160,11 @@ obj = PublicationDelivery(
                                             mobility_impaired_access=LimitationStatusEnumeration.TRUE,
                                             limitations=AccessibilityLimitationsRelStructure(
                                                 accessibility_limitation=AccessibilityLimitation(
+                                                    id='naptStop:910GSTRFD',
                                                     data_source_ref_attribute='XtraAccessibilityData',
                                                     created=XmlDateTime(2010, 5, 17, 9, 30, 47, 0, 0),
                                                     changed=XmlDateTime(2010, 5, 17, 9, 30, 47, 0, 0),
+                                                    version='any',
                                                     wheelchair_access=WheelchairAccess(
                                                         value=LimitationStatusEnumeration.TRUE
                                                     ),
@@ -1016,10 +1196,12 @@ obj = PublicationDelivery(
                                                 ref='nptgLocality:E0034695'
                                             )
                                         ),
-                                        public_code='STD',
-                                        transport_mode=AllVehicleModesOfTransportEnumeration.RAIL,
+                                        public_code=PublicCodeStructure(
+                                            value='STD'
+                                        ),
+                                        transport_mode=AllPublicTransportModesEnumeration.RAIL,
                                         other_transport_modes=[
-                                            VehicleModeEnumeration.METRO,
+                                            AllPublicTransportModesEnumeration.METRO,
                                         ],
                                         stop_place_type=StopTypeEnumeration.RAIL_STATION,
                                         unlocalised_equipments=ExplicitEquipmentsRelStructure(
@@ -1043,26 +1225,30 @@ obj = PublicationDelivery(
                                                     version='any',
                                                     responsibility_set_ref_attribute='tbd:RS_123',
                                                     name=MultilingualString(
-                                                        value='Stratford Rail Station to Park Stratford Entrance '
+                                                        content=[
+                                                            'Stratford Rail Station to Park Stratford Entrance ',
+                                                        ]
                                                     ),
-                                                    from_value=PathLinkEndStructure(
-                                                        place_ref=StopPlaceRefStructure(
+                                                    from_value=SitePathLinkEndStructure(
+                                                        choice=StopPlaceRefStructure(
                                                             value='',
                                                             version='any',
                                                             ref='naptStop:910GSTRFD'
                                                         )
                                                     ),
-                                                    to=PathLinkEndStructure(
-                                                        place_ref=PointOfInterestRefStructure(
+                                                    to=SitePathLinkEndStructure(
+                                                        choice=PointOfInterestRefStructure(
                                                             value='',
                                                             version='any',
                                                             ref='naptPoi:8100OPK'
                                                         ),
-                                                        entrance_ref=EntranceRefStructure(
-                                                            value='',
-                                                            version='any',
-                                                            ref='naptPoi:8100OPK_E1'
-                                                        )
+                                                        entrance_ref=[
+                                                            EntranceRefStructure(
+                                                                value='',
+                                                                version='any',
+                                                                ref='naptPoi:8100OPK_E1'
+                                                            ),
+                                                        ]
                                                     ),
                                                     accessibility_assessment=AccessibilityAssessment(
                                                         id='naptStop:910GSTRFD_to_8100OPK-E1-acc_01',
@@ -1071,6 +1257,8 @@ obj = PublicationDelivery(
                                                         mobility_impaired_access=LimitationStatusEnumeration.TRUE,
                                                         limitations=AccessibilityLimitationsRelStructure(
                                                             accessibility_limitation=AccessibilityLimitation(
+                                                                id='naptStop:910GSTRFD_to_8100OPK-E1-acc_01',
+                                                                version='any',
                                                                 wheelchair_access=WheelchairAccess(
                                                                     value=LimitationStatusEnumeration.TRUE
                                                                 ),
@@ -1105,22 +1293,26 @@ obj = PublicationDelivery(
                                                     version='any',
                                                     responsibility_set_ref_attribute='tbd:RS_123',
                                                     name=MultilingualString(
-                                                        value='Park Stratford Entrance E1 to Stratford Rail Station'
+                                                        content=[
+                                                            'Park Stratford Entrance E1 to Stratford Rail Station',
+                                                        ]
                                                     ),
-                                                    from_value=PathLinkEndStructure(
-                                                        place_ref=PointOfInterestRefStructure(
+                                                    from_value=SitePathLinkEndStructure(
+                                                        choice=PointOfInterestRefStructure(
                                                             value='',
                                                             version='any',
                                                             ref='naptPoi:8100OPK'
                                                         ),
-                                                        entrance_ref=EntranceRefStructure(
-                                                            value='',
-                                                            version='any',
-                                                            ref='naptPoi:8100OPK_E1'
-                                                        )
+                                                        entrance_ref=[
+                                                            EntranceRefStructure(
+                                                                value='',
+                                                                version='any',
+                                                                ref='naptPoi:8100OPK_E1'
+                                                            ),
+                                                        ]
                                                     ),
-                                                    to=PathLinkEndStructure(
-                                                        place_ref=StopPlaceRefStructure(
+                                                    to=SitePathLinkEndStructure(
+                                                        choice=StopPlaceRefStructure(
                                                             value='',
                                                             version='any',
                                                             ref='naptStop:910GSTRFD'
@@ -1133,6 +1325,8 @@ obj = PublicationDelivery(
                                                         mobility_impaired_access=LimitationStatusEnumeration.TRUE,
                                                         limitations=AccessibilityLimitationsRelStructure(
                                                             accessibility_limitation=AccessibilityLimitation(
+                                                                id='tbd:8100OPK-E1_to_910GSTRFD-acc_01',
+                                                                version='any',
                                                                 wheelchair_access=WheelchairAccess(
                                                                     value=LimitationStatusEnumeration.TRUE
                                                                 ),
@@ -1172,10 +1366,14 @@ obj = PublicationDelivery(
                                         version='any',
                                         responsibility_set_ref_attribute='napt:RS_147',
                                         name=MultilingualString(
-                                            value='Stratford Underground Station '
+                                            content=[
+                                                'Stratford Underground Station ',
+                                            ]
                                         ),
                                         short_name=MultilingualString(
-                                            value='Stratford'
+                                            content=[
+                                                'Stratford',
+                                            ]
                                         ),
                                         types=TypeOfZoneRefsRelStructure(
                                             type_of_zone_ref=[
@@ -1198,9 +1396,11 @@ obj = PublicationDelivery(
                                             mobility_impaired_access=LimitationStatusEnumeration.TRUE,
                                             limitations=AccessibilityLimitationsRelStructure(
                                                 accessibility_limitation=AccessibilityLimitation(
+                                                    id='naptStop:940GZZLUSTD',
                                                     data_source_ref_attribute='XtraAccessibilityData',
                                                     created=XmlDateTime(2010, 5, 17, 9, 30, 47, 0, 0),
                                                     changed=XmlDateTime(2010, 5, 17, 9, 30, 47, 0, 0),
+                                                    version='any',
                                                     wheelchair_access=WheelchairAccess(
                                                         value=LimitationStatusEnumeration.TRUE
                                                     ),
@@ -1236,7 +1436,7 @@ obj = PublicationDelivery(
                                             version='any',
                                             ref='naptStop:910GSTRFD'
                                         ),
-                                        transport_mode=AllVehicleModesOfTransportEnumeration.METRO,
+                                        transport_mode=AllPublicTransportModesEnumeration.METRO,
                                         stop_place_type=StopTypeEnumeration.METRO_STATION,
                                         navigation_paths=NavigationPathsRelStructure(
                                             navigation_path_ref_or_navigation_path=[
@@ -1246,26 +1446,30 @@ obj = PublicationDelivery(
                                                     version='any',
                                                     responsibility_set_ref_attribute='tbd:RS_123',
                                                     name=MultilingualString(
-                                                        value='Stratford Underground Station to Park Stratford Entrance '
+                                                        content=[
+                                                            'Stratford Underground Station to Park Stratford Entrance ',
+                                                        ]
                                                     ),
-                                                    from_value=PathLinkEndStructure(
-                                                        place_ref=StopPlaceRefStructure(
+                                                    from_value=SitePathLinkEndStructure(
+                                                        choice=StopPlaceRefStructure(
                                                             value='',
                                                             version='any',
                                                             ref='naptStop:940GZZLUSTD'
                                                         )
                                                     ),
-                                                    to=PathLinkEndStructure(
-                                                        place_ref=PointOfInterestRefStructure(
+                                                    to=SitePathLinkEndStructure(
+                                                        choice=PointOfInterestRefStructure(
                                                             value='',
                                                             version='any',
                                                             ref='naptPoi:8100OPK'
                                                         ),
-                                                        entrance_ref=EntranceRefStructure(
-                                                            value='',
-                                                            version='any',
-                                                            ref='naptPoi:8100OPK_E1'
-                                                        )
+                                                        entrance_ref=[
+                                                            EntranceRefStructure(
+                                                                value='',
+                                                                version='any',
+                                                                ref='naptPoi:8100OPK_E1'
+                                                            ),
+                                                        ]
                                                     ),
                                                     accessibility_assessment=AccessibilityAssessment(
                                                         id='naptStop:940GZZLUSTD_to_8100OPK-E1-acc_01',
@@ -1274,6 +1478,8 @@ obj = PublicationDelivery(
                                                         mobility_impaired_access=LimitationStatusEnumeration.TRUE,
                                                         limitations=AccessibilityLimitationsRelStructure(
                                                             accessibility_limitation=AccessibilityLimitation(
+                                                                id='naptStop:940GZZLUSTD_to_8100OPK-E1-acc_01',
+                                                                version='any',
                                                                 wheelchair_access=WheelchairAccess(
                                                                     value=LimitationStatusEnumeration.TRUE
                                                                 ),
@@ -1308,22 +1514,26 @@ obj = PublicationDelivery(
                                                     version='any',
                                                     responsibility_set_ref_attribute='tbd:RS_123',
                                                     name=MultilingualString(
-                                                        value='Park Stratford Entrance  to Stratford UndergroundStation'
+                                                        content=[
+                                                            'Park Stratford Entrance  to Stratford UndergroundStation',
+                                                        ]
                                                     ),
-                                                    from_value=PathLinkEndStructure(
-                                                        place_ref=PointOfInterestRefStructure(
+                                                    from_value=SitePathLinkEndStructure(
+                                                        choice=PointOfInterestRefStructure(
                                                             value='',
                                                             version='any',
                                                             ref='naptPoi:8100OPK'
                                                         ),
-                                                        entrance_ref=EntranceRefStructure(
-                                                            value='',
-                                                            version='any',
-                                                            ref='naptPoi:8100OPK_E1'
-                                                        )
+                                                        entrance_ref=[
+                                                            EntranceRefStructure(
+                                                                value='',
+                                                                version='any',
+                                                                ref='naptPoi:8100OPK_E1'
+                                                            ),
+                                                        ]
                                                     ),
-                                                    to=PathLinkEndStructure(
-                                                        place_ref=StopPlaceRefStructure(
+                                                    to=SitePathLinkEndStructure(
+                                                        choice=StopPlaceRefStructure(
                                                             value='',
                                                             version='any',
                                                             ref='naptStop:940GZZLUSTD'
@@ -1336,6 +1546,8 @@ obj = PublicationDelivery(
                                                         mobility_impaired_access=LimitationStatusEnumeration.TRUE,
                                                         limitations=AccessibilityLimitationsRelStructure(
                                                             accessibility_limitation=AccessibilityLimitation(
+                                                                id='tbd:8100OPK-E1_to_GZZLUSTD_ac1',
+                                                                version='any',
                                                                 wheelchair_access=WheelchairAccess(
                                                                     value=LimitationStatusEnumeration.TRUE
                                                                 ),
@@ -1373,15 +1585,23 @@ obj = PublicationDelivery(
                                         changed=XmlDateTime(2009, 2, 26, 15, 47, 0),
                                         modification=ModificationEnumeration.REVISE,
                                         version='any',
+                                        private_codes=PrivateCodes(
+                                            private_code=[
+                                                PrivateCode(
+                                                    value='20026'
+                                                ),
+                                            ]
+                                        ),
                                         responsibility_set_ref_attribute='napt:RS_147',
                                         name=MultilingualString(
-                                            value='Stratford DLRStation '
+                                            content=[
+                                                'Stratford DLRStation ',
+                                            ]
                                         ),
                                         short_name=MultilingualString(
-                                            value='Stratford DLR'
-                                        ),
-                                        private_code=PrivateCode(
-                                            value='20026'
+                                            content=[
+                                                'Stratford DLR',
+                                            ]
                                         ),
                                         types=TypeOfZoneRefsRelStructure(
                                             type_of_zone_ref=[
@@ -1404,9 +1624,11 @@ obj = PublicationDelivery(
                                             mobility_impaired_access=LimitationStatusEnumeration.TRUE,
                                             limitations=AccessibilityLimitationsRelStructure(
                                                 accessibility_limitation=AccessibilityLimitation(
+                                                    id='naptStop:940GZZCRSTD',
                                                     data_source_ref_attribute='XtraAccessibilityData',
                                                     created=XmlDateTime(2010, 5, 17, 9, 30, 47, 0, 0),
                                                     changed=XmlDateTime(2010, 5, 17, 9, 30, 47, 0, 0),
+                                                    version='any',
                                                     wheelchair_access=WheelchairAccess(
                                                         value=LimitationStatusEnumeration.TRUE
                                                     ),
@@ -1439,7 +1661,7 @@ obj = PublicationDelivery(
                                             version='any',
                                             ref='naptStop:910GSTRFD'
                                         ),
-                                        transport_mode=AllVehicleModesOfTransportEnumeration.METRO,
+                                        transport_mode=AllPublicTransportModesEnumeration.METRO,
                                         stop_place_type=StopTypeEnumeration.METRO_STATION,
                                         navigation_paths=NavigationPathsRelStructure(
                                             navigation_path_ref_or_navigation_path=[
@@ -1449,26 +1671,30 @@ obj = PublicationDelivery(
                                                     version='any',
                                                     responsibility_set_ref_attribute='tbd:RS_123',
                                                     name=MultilingualString(
-                                                        value='Stratford DLR Station to Park Stratford Entrance '
+                                                        content=[
+                                                            'Stratford DLR Station to Park Stratford Entrance ',
+                                                        ]
                                                     ),
-                                                    from_value=PathLinkEndStructure(
-                                                        place_ref=PlaceRefStructure(
+                                                    from_value=SitePathLinkEndStructure(
+                                                        choice=PlaceRefStructure(
                                                             value='',
                                                             version='any',
                                                             ref='naptStop:940GZZCRSTD'
                                                         )
                                                     ),
-                                                    to=PathLinkEndStructure(
-                                                        place_ref=PlaceRefStructure(
+                                                    to=SitePathLinkEndStructure(
+                                                        choice=PlaceRefStructure(
                                                             value='',
                                                             version='any',
                                                             ref='naptPoi:8100OPK'
                                                         ),
-                                                        entrance_ref=EntranceRefStructure(
-                                                            value='',
-                                                            version='any',
-                                                            ref='naptPoi:8100OPK_E1'
-                                                        )
+                                                        entrance_ref=[
+                                                            EntranceRefStructure(
+                                                                value='',
+                                                                version='any',
+                                                                ref='naptPoi:8100OPK_E1'
+                                                            ),
+                                                        ]
                                                     ),
                                                     accessibility_assessment=AccessibilityAssessment(
                                                         id='naptStop:940GZZCRSTD_to_8100OPK-E1-acc_01',
@@ -1477,6 +1703,8 @@ obj = PublicationDelivery(
                                                         mobility_impaired_access=LimitationStatusEnumeration.TRUE,
                                                         limitations=AccessibilityLimitationsRelStructure(
                                                             accessibility_limitation=AccessibilityLimitation(
+                                                                id='naptStop:940GZZCRSTD_to_8100OPK-E1-acc_01',
+                                                                version='any',
                                                                 wheelchair_access=WheelchairAccess(
                                                                     value=LimitationStatusEnumeration.TRUE
                                                                 ),
@@ -1511,22 +1739,26 @@ obj = PublicationDelivery(
                                                     version='any',
                                                     responsibility_set_ref_attribute='tbd:RS_123',
                                                     name=MultilingualString(
-                                                        value='Park Stratford Entrance  to Stratford DLR Station'
+                                                        content=[
+                                                            'Park Stratford Entrance  to Stratford DLR Station',
+                                                        ]
                                                     ),
-                                                    from_value=PathLinkEndStructure(
-                                                        place_ref=PointOfInterestRefStructure(
+                                                    from_value=SitePathLinkEndStructure(
+                                                        choice=PointOfInterestRefStructure(
                                                             value='',
                                                             version='any',
                                                             ref='naptPoi:8100OPK'
                                                         ),
-                                                        entrance_ref=EntranceRefStructure(
-                                                            value='',
-                                                            version='any',
-                                                            ref='naptPoi:8100OPK_E3'
-                                                        )
+                                                        entrance_ref=[
+                                                            EntranceRefStructure(
+                                                                value='',
+                                                                version='any',
+                                                                ref='naptPoi:8100OPK_E3'
+                                                            ),
+                                                        ]
                                                     ),
-                                                    to=PathLinkEndStructure(
-                                                        place_ref=PlaceRefStructure(
+                                                    to=SitePathLinkEndStructure(
+                                                        choice=PlaceRefStructure(
                                                             value='',
                                                             version='any',
                                                             ref='naptStop:940GZZCRSTD'
@@ -1539,6 +1771,8 @@ obj = PublicationDelivery(
                                                         mobility_impaired_access=LimitationStatusEnumeration.TRUE,
                                                         limitations=AccessibilityLimitationsRelStructure(
                                                             accessibility_limitation=AccessibilityLimitation(
+                                                                id='tbd:8100OPK-E1_to_940GZZCRSTD-acc_01',
+                                                                version='any',
                                                                 wheelchair_access=WheelchairAccess(
                                                                     value=LimitationStatusEnumeration.TRUE
                                                                 ),
@@ -1578,10 +1812,14 @@ obj = PublicationDelivery(
                                         version='any',
                                         responsibility_set_ref_attribute='napt:RS_147',
                                         name=MultilingualString(
-                                            value='West Ham Underground Station '
+                                            content=[
+                                                'West Ham Underground Station ',
+                                            ]
                                         ),
                                         short_name=MultilingualString(
-                                            value='West Ham'
+                                            content=[
+                                                'West Ham',
+                                            ]
                                         ),
                                         types=TypeOfZoneRefsRelStructure(
                                             type_of_zone_ref=[
@@ -1604,9 +1842,11 @@ obj = PublicationDelivery(
                                             mobility_impaired_access=LimitationStatusEnumeration.TRUE,
                                             limitations=AccessibilityLimitationsRelStructure(
                                                 accessibility_limitation=AccessibilityLimitation(
+                                                    id='naptStop:940GZZLUWHM',
                                                     data_source_ref_attribute='XtraAccessibilityData',
                                                     created=XmlDateTime(2010, 5, 17, 9, 30, 47, 0, 0),
                                                     changed=XmlDateTime(2010, 5, 17, 9, 30, 47, 0, 0),
+                                                    version='any',
                                                     wheelchair_access=WheelchairAccess(
                                                         value=LimitationStatusEnumeration.TRUE
                                                     ),
@@ -1637,7 +1877,7 @@ obj = PublicationDelivery(
                                                 ref='nptgLocality:E0034695'
                                             )
                                         ),
-                                        transport_mode=AllVehicleModesOfTransportEnumeration.METRO,
+                                        transport_mode=AllPublicTransportModesEnumeration.METRO,
                                         stop_place_type=StopTypeEnumeration.METRO_STATION,
                                         unlocalised_equipments=ExplicitEquipmentsRelStructure(
                                             choice=[
@@ -1660,26 +1900,30 @@ obj = PublicationDelivery(
                                                     version='any',
                                                     responsibility_set_ref_attribute='tbd:RS_123',
                                                     name=MultilingualString(
-                                                        value='West Ham Station to Park South Entrance '
+                                                        content=[
+                                                            'West Ham Station to Park South Entrance ',
+                                                        ]
                                                     ),
-                                                    from_value=PathLinkEndStructure(
-                                                        place_ref=PlaceRefStructure(
+                                                    from_value=SitePathLinkEndStructure(
+                                                        choice=PlaceRefStructure(
                                                             value='',
                                                             version='any',
                                                             ref='naptStop:940GZZLUWHM'
                                                         )
                                                     ),
-                                                    to=PathLinkEndStructure(
-                                                        place_ref=PlaceRefStructure(
+                                                    to=SitePathLinkEndStructure(
+                                                        choice=PlaceRefStructure(
                                                             value='',
                                                             version='any',
                                                             ref='naptPoi:8100OPK'
                                                         ),
-                                                        entrance_ref=EntranceRefStructure(
-                                                            value='',
-                                                            version='any',
-                                                            ref='naptPoi:8100OPK_E3'
-                                                        )
+                                                        entrance_ref=[
+                                                            EntranceRefStructure(
+                                                                value='',
+                                                                version='any',
+                                                                ref='naptPoi:8100OPK_E3'
+                                                            ),
+                                                        ]
                                                     ),
                                                     accessibility_assessment=AccessibilityAssessment(
                                                         id='naptStop:940GZZLUWHM_to_8100OPK-E1-acc_01',
@@ -1688,6 +1932,8 @@ obj = PublicationDelivery(
                                                         mobility_impaired_access=LimitationStatusEnumeration.TRUE,
                                                         limitations=AccessibilityLimitationsRelStructure(
                                                             accessibility_limitation=AccessibilityLimitation(
+                                                                id='naptStop:940GZZLUWHM_to_8100OPK-E1-acc_01',
+                                                                version='any',
                                                                 wheelchair_access=WheelchairAccess(
                                                                     value=LimitationStatusEnumeration.TRUE
                                                                 ),
@@ -1722,22 +1968,26 @@ obj = PublicationDelivery(
                                                     version='any',
                                                     responsibility_set_ref_attribute='tbd:RS_123',
                                                     name=MultilingualString(
-                                                        value='Park South Entrance  to West Ham'
+                                                        content=[
+                                                            'Park South Entrance  to West Ham',
+                                                        ]
                                                     ),
-                                                    from_value=PathLinkEndStructure(
-                                                        place_ref=PlaceRefStructure(
+                                                    from_value=SitePathLinkEndStructure(
+                                                        choice=PlaceRefStructure(
                                                             value='',
                                                             version='any',
                                                             ref='naptPoi:8100OPK'
                                                         ),
-                                                        entrance_ref=EntranceRefStructure(
-                                                            value='',
-                                                            version='any',
-                                                            ref='naptPoi:8100OPK_E3'
-                                                        )
+                                                        entrance_ref=[
+                                                            EntranceRefStructure(
+                                                                value='',
+                                                                version='any',
+                                                                ref='naptPoi:8100OPK_E3'
+                                                            ),
+                                                        ]
                                                     ),
-                                                    to=PathLinkEndStructure(
-                                                        place_ref=PlaceRefStructure(
+                                                    to=SitePathLinkEndStructure(
+                                                        choice=PlaceRefStructure(
                                                             value='',
                                                             version='any',
                                                             ref='naptStop:940GZZLUWHM'
@@ -1750,6 +2000,8 @@ obj = PublicationDelivery(
                                                         mobility_impaired_access=LimitationStatusEnumeration.TRUE,
                                                         limitations=AccessibilityLimitationsRelStructure(
                                                             accessibility_limitation=AccessibilityLimitation(
+                                                                id='tbd:8100OPK-E1_to_940GZZLUWHM-acc_01',
+                                                                version='any',
                                                                 wheelchair_access=WheelchairAccess(
                                                                     value=LimitationStatusEnumeration.TRUE
                                                                 ),
@@ -1790,13 +2042,19 @@ obj = PublicationDelivery(
                                         version='any',
                                         responsibility_set_ref_attribute='oda:RS_01',
                                         name=MultilingualString(
-                                            value='London 2012 Olympic Park'
+                                            content=[
+                                                'London 2012 Olympic Park',
+                                            ]
                                         ),
                                         short_name=MultilingualString(
-                                            value='Olympic Park'
+                                            content=[
+                                                'Olympic Park',
+                                            ]
                                         ),
                                         description=MultilingualString(
-                                            value='Queen Elizabeth II Olympic Park'
+                                            content=[
+                                                'Queen Elizabeth II Olympic Park',
+                                            ]
                                         ),
                                         types=TypeOfZoneRefsRelStructure(
                                             type_of_zone_ref=[
@@ -1830,6 +2088,8 @@ obj = PublicationDelivery(
                                             mobility_impaired_access=LimitationStatusEnumeration.TRUE,
                                             limitations=AccessibilityLimitationsRelStructure(
                                                 accessibility_limitation=AccessibilityLimitation(
+                                                    id='naptPoi:8100OPK_ACID_21',
+                                                    version='any',
                                                     wheelchair_access=WheelchairAccess(
                                                         value=LimitationStatusEnumeration.TRUE
                                                     ),
@@ -1851,14 +2111,15 @@ obj = PublicationDelivery(
                                         alternative_names=AlternativeNamesRelStructure(
                                             alternative_name=[
                                                 AlternativeName(
-                                                    id='naptPoi:8100OPK_01',
+                                                    id='naptPoi:8100OPK_01-1',
                                                     name_type=NameTypeEnumeration.TRANSLATION,
                                                     type_of_name='Title',
                                                     name=MultilingualString(
-                                                        value='Parc Olympic',
-                                                        lang='fr'
-                                                    ),
-                                                    order=1
+                                                        lang='fr',
+                                                        content=[
+                                                            'Parc Olympic',
+                                                        ]
+                                                    )
                                                 ),
                                             ]
                                         ),
@@ -1873,7 +2134,9 @@ obj = PublicationDelivery(
                                                 ref='nptgLocality:N0060321'
                                             ),
                                             short_name=MultilingualString(
-                                                value='Stratford'
+                                                content=[
+                                                    'Stratford',
+                                                ]
                                             )
                                         ),
                                         locale=Locale(
@@ -1887,25 +2150,36 @@ obj = PublicationDelivery(
                                                     id='naptPoi:8100OPK_Lvl_01',
                                                     version='any',
                                                     name=MultilingualString(
-                                                        value='Ground'
+                                                        content=[
+                                                            'Ground',
+                                                        ]
                                                     ),
                                                     short_name=MultilingualString(
-                                                        value='Ground'
+                                                        content=[
+                                                            'Ground',
+                                                        ]
                                                     ),
-                                                    public_code='G'
+                                                    public_code=PublicCodeStructure(
+                                                        value='G'
+                                                    ),
+                                                    relative_level_order=0
                                                 ),
                                             ]
                                         ),
                                         entrances=SiteEntrancesRelStructure(
-                                            entrance_ref_or_parking_entrance_ref_or_entrance=[
+                                            parking_entrance_ref_or_entrance_ref_or_entrance=[
                                                 PointOfInterestEntrance(
                                                     id='naptPoi:8100OPK_E1',
                                                     version='any',
                                                     name=MultilingualString(
-                                                        value='2012 Olympic Park Stratford Entrance'
+                                                        content=[
+                                                            '2012 Olympic Park Stratford Entrance',
+                                                        ]
                                                     ),
                                                     description=MultilingualString(
-                                                        value='Stratford Entrance'
+                                                        content=[
+                                                            'Stratford Entrance',
+                                                        ]
                                                     ),
                                                     types=TypeOfZoneRefsRelStructure(
                                                         type_of_zone_ref=[
@@ -1931,13 +2205,19 @@ obj = PublicationDelivery(
                                                         id='naptPoi:8100OPK_E1_addr1',
                                                         version='any',
                                                         building_name=MultilingualString(
-                                                            value='Olympic Park Entrance'
+                                                            content=[
+                                                                'Olympic Park Entrance',
+                                                            ]
                                                         ),
                                                         address_line1=MultilingualString(
-                                                            value='Station Street  '
+                                                            content=[
+                                                                'Station Street  ',
+                                                            ]
                                                         ),
                                                         town=MultilingualString(
-                                                            value='Stratford'
+                                                            content=[
+                                                                'Stratford',
+                                                            ]
                                                         ),
                                                         post_code='E15'
                                                     ),
@@ -1947,6 +2227,8 @@ obj = PublicationDelivery(
                                                         mobility_impaired_access=LimitationStatusEnumeration.FALSE,
                                                         limitations=AccessibilityLimitationsRelStructure(
                                                             accessibility_limitation=AccessibilityLimitation(
+                                                                id='naptPoi:8100OPK_E1_ACAS1',
+                                                                version='any',
                                                                 wheelchair_access=WheelchairAccess(
                                                                     value=LimitationStatusEnumeration.TRUE
                                                                 ),
@@ -1979,12 +2261,13 @@ obj = PublicationDelivery(
                                                     check_constraints=CheckConstraintsRelStructure(
                                                         check_constraint_ref_or_check_constraint=[
                                                             CheckConstraint(
-                                                                id='naptPoi:8100OPK_E1_C1',
+                                                                id='naptPoi:8100OPK_E1_C1-1',
                                                                 version='any',
                                                                 name=MultilingualString(
-                                                                    value='Entrance to Security gate - incoming'
+                                                                    content=[
+                                                                        'Entrance to Security gate - incoming',
+                                                                    ]
                                                                 ),
-                                                                order=1,
                                                                 check_direction=CheckDirectionEnumeration.FORWARDS,
                                                                 check_process=CheckProcessTypeEnumeration.SECURITY_CHECK,
                                                                 access_feature_type=AccessFeatureEnumeration.CONFINED_SPACE,
@@ -1992,7 +2275,7 @@ obj = PublicationDelivery(
                                                                 delays=CheckConstraintDelaysRelStructure(
                                                                     check_constraint_delay_ref_or_check_constraint_delay=[
                                                                         CheckConstraintDelay(
-                                                                            id='naptPoi:8100OPK_E1_C1_Del_VB_i',
+                                                                            id='naptPoi:8100OPK_E1_C1_Del_VB_i-1',
                                                                             validity_conditions_or_valid_between=[
                                                                                 ValidityConditionsRelStructure(
                                                                                     choice=[
@@ -2005,13 +2288,12 @@ obj = PublicationDelivery(
                                                                                 ),
                                                                             ],
                                                                             version='any',
-                                                                            order=1,
                                                                             minimum_likely_delay=XmlDuration("PT20M"),
                                                                             average_delay=XmlDuration("PT30M"),
                                                                             maximum_likely_delay=XmlDuration("PT60M")
                                                                         ),
                                                                         CheckConstraintDelay(
-                                                                            id='naptPoi:8100OPK_E1_C1_Del_VB_d',
+                                                                            id='naptPoi:8100OPK_E1_C1_Del_VB_d-2',
                                                                             validity_conditions_or_valid_between=[
                                                                                 ValidityConditionsRelStructure(
                                                                                     choice=[
@@ -2024,13 +2306,12 @@ obj = PublicationDelivery(
                                                                                 ),
                                                                             ],
                                                                             version='any',
-                                                                            order=2,
                                                                             minimum_likely_delay=XmlDuration("PT8M"),
                                                                             average_delay=XmlDuration("PT15M"),
                                                                             maximum_likely_delay=XmlDuration("PT30M")
                                                                         ),
                                                                         CheckConstraintDelay(
-                                                                            id='naptPoi:8100OPK_E1_C1_Del_VB_o',
+                                                                            id='naptPoi:8100OPK_E1_C1_Del_VB_o-99',
                                                                             validity_conditions_or_valid_between=[
                                                                                 ValidityConditionsRelStructure(
                                                                                     choice=[
@@ -2043,13 +2324,12 @@ obj = PublicationDelivery(
                                                                                 ),
                                                                             ],
                                                                             version='any',
-                                                                            order=99,
                                                                             minimum_likely_delay=XmlDuration("PT3M"),
                                                                             average_delay=XmlDuration("PT3M"),
                                                                             maximum_likely_delay=XmlDuration("PT6M")
                                                                         ),
                                                                         CheckConstraintDelay(
-                                                                            id='naptPoi:8100OPK_E1_C1_Del_B_i',
+                                                                            id='naptPoi:8100OPK_E1_C1_Del_B_i-1',
                                                                             validity_conditions_or_valid_between=[
                                                                                 ValidityConditionsRelStructure(
                                                                                     choice=[
@@ -2062,13 +2342,12 @@ obj = PublicationDelivery(
                                                                                 ),
                                                                             ],
                                                                             version='any',
-                                                                            order=1,
                                                                             minimum_likely_delay=XmlDuration("PT25M"),
                                                                             average_delay=XmlDuration("PT25M"),
                                                                             maximum_likely_delay=XmlDuration("PT50M")
                                                                         ),
                                                                         CheckConstraintDelay(
-                                                                            id='naptPoi:8100OPK_E1_C1_Del_B_d',
+                                                                            id='naptPoi:8100OPK_E1_C1_Del_B_d-2',
                                                                             validity_conditions_or_valid_between=[
                                                                                 ValidityConditionsRelStructure(
                                                                                     choice=[
@@ -2081,13 +2360,12 @@ obj = PublicationDelivery(
                                                                                 ),
                                                                             ],
                                                                             version='any',
-                                                                            order=2,
                                                                             minimum_likely_delay=XmlDuration("PT6M"),
                                                                             average_delay=XmlDuration("PT15M"),
                                                                             maximum_likely_delay=XmlDuration("PT30M")
                                                                         ),
                                                                         CheckConstraintDelay(
-                                                                            id='naptPoi:8100OPK_E1_C1_Del_B_o',
+                                                                            id='naptPoi:8100OPK_E1_C1_Del_B_o-99',
                                                                             validity_conditions_or_valid_between=[
                                                                                 ValidityConditionsRelStructure(
                                                                                     choice=[
@@ -2100,13 +2378,12 @@ obj = PublicationDelivery(
                                                                                 ),
                                                                             ],
                                                                             version='any',
-                                                                            order=99,
                                                                             minimum_likely_delay=XmlDuration("PT3M"),
                                                                             average_delay=XmlDuration("PT3M"),
                                                                             maximum_likely_delay=XmlDuration("PT6M")
                                                                         ),
                                                                         CheckConstraintDelay(
-                                                                            id='naptPoi:8100OPK_E1_C1_Del_N_d',
+                                                                            id='naptPoi:8100OPK_E1_C1_Del_N_d-2',
                                                                             validity_conditions_or_valid_between=[
                                                                                 ValidityConditionsRelStructure(
                                                                                     choice=[
@@ -2119,13 +2396,12 @@ obj = PublicationDelivery(
                                                                                 ),
                                                                             ],
                                                                             version='any',
-                                                                            order=2,
                                                                             minimum_likely_delay=XmlDuration("PT4M"),
                                                                             average_delay=XmlDuration("PT10M"),
                                                                             maximum_likely_delay=XmlDuration("PT20M")
                                                                         ),
                                                                         CheckConstraintDelay(
-                                                                            id='naptPoi:8100OPK_E1_C1_Del_N_o',
+                                                                            id='naptPoi:8100OPK_E1_C1_Del_N_o-99',
                                                                             validity_conditions_or_valid_between=[
                                                                                 ValidityConditionsRelStructure(
                                                                                     choice=[
@@ -2138,7 +2414,6 @@ obj = PublicationDelivery(
                                                                                 ),
                                                                             ],
                                                                             version='any',
-                                                                            order=99,
                                                                             minimum_likely_delay=XmlDuration("PT3M"),
                                                                             average_delay=XmlDuration("PT3M"),
                                                                             maximum_likely_delay=XmlDuration("PT6M")
@@ -2147,12 +2422,13 @@ obj = PublicationDelivery(
                                                                 )
                                                             ),
                                                             CheckConstraint(
-                                                                id='naptPoi:8100OPK_E1_C2',
+                                                                id='naptPoi:8100OPK_E1_C2-1',
                                                                 version='any',
                                                                 name=MultilingualString(
-                                                                    value='Entrance to Security gate - Going Out'
+                                                                    content=[
+                                                                        'Entrance to Security gate - Going Out',
+                                                                    ]
                                                                 ),
-                                                                order=1,
                                                                 check_direction=CheckDirectionEnumeration.BACKWARDS,
                                                                 check_process=CheckProcessTypeEnumeration.EGRESS,
                                                                 access_feature_type=AccessFeatureEnumeration.CONFINED_SPACE,
@@ -2160,7 +2436,7 @@ obj = PublicationDelivery(
                                                                 delays=CheckConstraintDelaysRelStructure(
                                                                     check_constraint_delay_ref_or_check_constraint_delay=[
                                                                         CheckConstraintDelay(
-                                                                            id='naptPoi:8100OPK_E1_C2_Del_VB_d',
+                                                                            id='naptPoi:8100OPK_E1_C2_Del_VB_d-2',
                                                                             validity_conditions_or_valid_between=[
                                                                                 ValidityConditionsRelStructure(
                                                                                     choice=[
@@ -2173,13 +2449,12 @@ obj = PublicationDelivery(
                                                                                 ),
                                                                             ],
                                                                             version='any',
-                                                                            order=2,
                                                                             minimum_likely_delay=XmlDuration("PT8M"),
                                                                             average_delay=XmlDuration("PT15M"),
                                                                             maximum_likely_delay=XmlDuration("PT30M")
                                                                         ),
                                                                         CheckConstraintDelay(
-                                                                            id='naptPoi:8100OPK_E1_C2_Del_VB_e',
+                                                                            id='naptPoi:8100OPK_E1_C2_Del_VB_e-3',
                                                                             validity_conditions_or_valid_between=[
                                                                                 ValidityConditionsRelStructure(
                                                                                     choice=[
@@ -2192,13 +2467,12 @@ obj = PublicationDelivery(
                                                                                 ),
                                                                             ],
                                                                             version='any',
-                                                                            order=3,
                                                                             minimum_likely_delay=XmlDuration("PT10M"),
                                                                             average_delay=XmlDuration("PT20M"),
                                                                             maximum_likely_delay=XmlDuration("PT30M")
                                                                         ),
                                                                         CheckConstraintDelay(
-                                                                            id='naptPoi:8100OPK_E1_C2_Del_VB_o',
+                                                                            id='naptPoi:8100OPK_E1_C2_Del_VB_o-99',
                                                                             validity_conditions_or_valid_between=[
                                                                                 ValidityConditionsRelStructure(
                                                                                     choice=[
@@ -2211,13 +2485,12 @@ obj = PublicationDelivery(
                                                                                 ),
                                                                             ],
                                                                             version='any',
-                                                                            order=99,
                                                                             minimum_likely_delay=XmlDuration("PT3M"),
                                                                             average_delay=XmlDuration("PT3M"),
                                                                             maximum_likely_delay=XmlDuration("PT6M")
                                                                         ),
                                                                         CheckConstraintDelay(
-                                                                            id='naptPoi:8100OPK_E1_C2_Del_B_d',
+                                                                            id='naptPoi:8100OPK_E1_C2_Del_B_d-2',
                                                                             validity_conditions_or_valid_between=[
                                                                                 ValidityConditionsRelStructure(
                                                                                     choice=[
@@ -2230,13 +2503,12 @@ obj = PublicationDelivery(
                                                                                 ),
                                                                             ],
                                                                             version='any',
-                                                                            order=2,
                                                                             minimum_likely_delay=XmlDuration("PT6M"),
                                                                             average_delay=XmlDuration("PT15M"),
                                                                             maximum_likely_delay=XmlDuration("PT30M")
                                                                         ),
                                                                         CheckConstraintDelay(
-                                                                            id='naptPoi:8100OPK_E1_C2_Del_B_e',
+                                                                            id='naptPoi:8100OPK_E1_C2_Del_B_e-3',
                                                                             validity_conditions_or_valid_between=[
                                                                                 ValidityConditionsRelStructure(
                                                                                     choice=[
@@ -2249,13 +2521,12 @@ obj = PublicationDelivery(
                                                                                 ),
                                                                             ],
                                                                             version='any',
-                                                                            order=3,
                                                                             minimum_likely_delay=XmlDuration("PT8M"),
                                                                             average_delay=XmlDuration("PT15M"),
                                                                             maximum_likely_delay=XmlDuration("PT25M")
                                                                         ),
                                                                         CheckConstraintDelay(
-                                                                            id='naptPoi:8100OPK_E1_C2_Del_B_o',
+                                                                            id='naptPoi:8100OPK_E1_C2_Del_B_o-99',
                                                                             validity_conditions_or_valid_between=[
                                                                                 ValidityConditionsRelStructure(
                                                                                     choice=[
@@ -2268,13 +2539,12 @@ obj = PublicationDelivery(
                                                                                 ),
                                                                             ],
                                                                             version='any',
-                                                                            order=99,
                                                                             minimum_likely_delay=XmlDuration("PT3M"),
                                                                             average_delay=XmlDuration("PT3M"),
                                                                             maximum_likely_delay=XmlDuration("PT6M")
                                                                         ),
                                                                         CheckConstraintDelay(
-                                                                            id='naptPoi:8100OPK_E1_C2_Del_N_d',
+                                                                            id='naptPoi:8100OPK_E1_C2_Del_N_d-2',
                                                                             validity_conditions_or_valid_between=[
                                                                                 ValidityConditionsRelStructure(
                                                                                     choice=[
@@ -2287,13 +2557,12 @@ obj = PublicationDelivery(
                                                                                 ),
                                                                             ],
                                                                             version='any',
-                                                                            order=2,
                                                                             minimum_likely_delay=XmlDuration("PT4M"),
                                                                             average_delay=XmlDuration("PT10M"),
                                                                             maximum_likely_delay=XmlDuration("PT20M")
                                                                         ),
                                                                         CheckConstraintDelay(
-                                                                            id='naptPoi:8100OPK_E1_C2_Del_N_e',
+                                                                            id='naptPoi:8100OPK_E1_C2_Del_N_e-3',
                                                                             validity_conditions_or_valid_between=[
                                                                                 ValidityConditionsRelStructure(
                                                                                     choice=[
@@ -2306,13 +2575,12 @@ obj = PublicationDelivery(
                                                                                 ),
                                                                             ],
                                                                             version='any',
-                                                                            order=3,
                                                                             minimum_likely_delay=XmlDuration("PT6M"),
                                                                             average_delay=XmlDuration("PT12M"),
                                                                             maximum_likely_delay=XmlDuration("PT20M")
                                                                         ),
                                                                         CheckConstraintDelay(
-                                                                            id='naptPoi:8100OPK_E1_C2_Del_N_o',
+                                                                            id='naptPoi:8100OPK_E1_C2_Del_N_o-99',
                                                                             validity_conditions_or_valid_between=[
                                                                                 ValidityConditionsRelStructure(
                                                                                     choice=[
@@ -2325,7 +2593,6 @@ obj = PublicationDelivery(
                                                                                 ),
                                                                             ],
                                                                             version='any',
-                                                                            order=99,
                                                                             minimum_likely_delay=XmlDuration("PT3M"),
                                                                             average_delay=XmlDuration("PT3M"),
                                                                             maximum_likely_delay=XmlDuration("PT6M")
@@ -2341,7 +2608,9 @@ obj = PublicationDelivery(
                                                                 id='naptPoi:8100OPK_E1_Eq3',
                                                                 version='any',
                                                                 name=MultilingualString(
-                                                                    value='Assistance available'
+                                                                    content=[
+                                                                        'Assistance available',
+                                                                    ]
                                                                 )
                                                             ),
                                                         ]
@@ -2355,10 +2624,14 @@ obj = PublicationDelivery(
                                                     id='naptPoi:8100OPK_E1acc',
                                                     version='any',
                                                     name=MultilingualString(
-                                                        value='2012 Olympic Park Stratford Disabled user Entrance'
+                                                        content=[
+                                                            '2012 Olympic Park Stratford Disabled user Entrance',
+                                                        ]
                                                     ),
                                                     description=MultilingualString(
-                                                        value='Stratford Disabled USEr ENtrance  Entrance'
+                                                        content=[
+                                                            'Stratford Disabled USEr ENtrance  Entrance',
+                                                        ]
                                                     ),
                                                     types=TypeOfZoneRefsRelStructure(
                                                         type_of_zone_ref=[
@@ -2386,6 +2659,8 @@ obj = PublicationDelivery(
                                                         mobility_impaired_access=LimitationStatusEnumeration.TRUE,
                                                         limitations=AccessibilityLimitationsRelStructure(
                                                             accessibility_limitation=AccessibilityLimitation(
+                                                                id='naptPoi:8100OPK_E1acc_ACAS1',
+                                                                version='any',
                                                                 wheelchair_access=WheelchairAccess(
                                                                     value=LimitationStatusEnumeration.TRUE
                                                                 ),
@@ -2418,12 +2693,13 @@ obj = PublicationDelivery(
                                                     check_constraints=CheckConstraintsRelStructure(
                                                         check_constraint_ref_or_check_constraint=[
                                                             CheckConstraint(
-                                                                id='naptPoi:8100OPK_E1acc_C1',
+                                                                id='naptPoi:8100OPK_E1acc_C1-1',
                                                                 version='any',
                                                                 name=MultilingualString(
-                                                                    value='Entrance to Security gate - incoming'
+                                                                    content=[
+                                                                        'Entrance to Security gate - incoming',
+                                                                    ]
                                                                 ),
-                                                                order=1,
                                                                 check_direction=CheckDirectionEnumeration.FORWARDS,
                                                                 check_process=CheckProcessTypeEnumeration.SECURITY_CHECK,
                                                                 access_feature_type=AccessFeatureEnumeration.CONFINED_SPACE,
@@ -2431,7 +2707,7 @@ obj = PublicationDelivery(
                                                                 delays=CheckConstraintDelaysRelStructure(
                                                                     check_constraint_delay_ref_or_check_constraint_delay=[
                                                                         CheckConstraintDelay(
-                                                                            id='naptPoi:8100OPK_E1acc_C1_Del_VB_i',
+                                                                            id='naptPoi:8100OPK_E1acc_C1_Del_VB_i-1',
                                                                             validity_conditions_or_valid_between=[
                                                                                 ValidityConditionsRelStructure(
                                                                                     choice=[
@@ -2444,13 +2720,12 @@ obj = PublicationDelivery(
                                                                                 ),
                                                                             ],
                                                                             version='any',
-                                                                            order=1,
                                                                             minimum_likely_delay=XmlDuration("PT20M"),
                                                                             average_delay=XmlDuration("PT30M"),
                                                                             maximum_likely_delay=XmlDuration("PT60M")
                                                                         ),
                                                                         CheckConstraintDelay(
-                                                                            id='naptPoi:8100OPK_E1acc_C1_Del_VB_d',
+                                                                            id='naptPoi:8100OPK_E1acc_C1_Del_VB_d-2',
                                                                             validity_conditions_or_valid_between=[
                                                                                 ValidityConditionsRelStructure(
                                                                                     choice=[
@@ -2463,13 +2738,12 @@ obj = PublicationDelivery(
                                                                                 ),
                                                                             ],
                                                                             version='any',
-                                                                            order=2,
                                                                             minimum_likely_delay=XmlDuration("PT8M"),
                                                                             average_delay=XmlDuration("PT15M"),
                                                                             maximum_likely_delay=XmlDuration("PT30M")
                                                                         ),
                                                                         CheckConstraintDelay(
-                                                                            id='naptPoi:8100OPK_E1acc_C1_Del_VB_o',
+                                                                            id='naptPoi:8100OPK_E1acc_C1_Del_VB_o-99',
                                                                             validity_conditions_or_valid_between=[
                                                                                 ValidityConditionsRelStructure(
                                                                                     choice=[
@@ -2482,13 +2756,12 @@ obj = PublicationDelivery(
                                                                                 ),
                                                                             ],
                                                                             version='any',
-                                                                            order=99,
                                                                             minimum_likely_delay=XmlDuration("PT3M"),
                                                                             average_delay=XmlDuration("PT3M"),
                                                                             maximum_likely_delay=XmlDuration("PT6M")
                                                                         ),
                                                                         CheckConstraintDelay(
-                                                                            id='naptPoi:8100OPK_E1acc_C1_Del_B_i',
+                                                                            id='naptPoi:8100OPK_E1acc_C1_Del_B_i-1',
                                                                             validity_conditions_or_valid_between=[
                                                                                 ValidityConditionsRelStructure(
                                                                                     choice=[
@@ -2501,13 +2774,12 @@ obj = PublicationDelivery(
                                                                                 ),
                                                                             ],
                                                                             version='any',
-                                                                            order=1,
                                                                             minimum_likely_delay=XmlDuration("PT25M"),
                                                                             average_delay=XmlDuration("PT25M"),
                                                                             maximum_likely_delay=XmlDuration("PT50M")
                                                                         ),
                                                                         CheckConstraintDelay(
-                                                                            id='naptPoi:8100OPK_E1acc_C1_Del_B_d',
+                                                                            id='naptPoi:8100OPK_E1acc_C1_Del_B_d-2',
                                                                             validity_conditions_or_valid_between=[
                                                                                 ValidityConditionsRelStructure(
                                                                                     choice=[
@@ -2520,13 +2792,12 @@ obj = PublicationDelivery(
                                                                                 ),
                                                                             ],
                                                                             version='any',
-                                                                            order=2,
                                                                             minimum_likely_delay=XmlDuration("PT6M"),
                                                                             average_delay=XmlDuration("PT15M"),
                                                                             maximum_likely_delay=XmlDuration("PT30M")
                                                                         ),
                                                                         CheckConstraintDelay(
-                                                                            id='naptPoi:8100OPK_E1acc_C1_Del_B_o',
+                                                                            id='naptPoi:8100OPK_E1acc_C1_Del_B_o-99',
                                                                             validity_conditions_or_valid_between=[
                                                                                 ValidityConditionsRelStructure(
                                                                                     choice=[
@@ -2539,13 +2810,12 @@ obj = PublicationDelivery(
                                                                                 ),
                                                                             ],
                                                                             version='any',
-                                                                            order=99,
                                                                             minimum_likely_delay=XmlDuration("PT3M"),
                                                                             average_delay=XmlDuration("PT3M"),
                                                                             maximum_likely_delay=XmlDuration("PT6M")
                                                                         ),
                                                                         CheckConstraintDelay(
-                                                                            id='naptPoi:8100OPK_E1acc_C1_Del_N_d',
+                                                                            id='naptPoi:8100OPK_E1acc_C1_Del_N_d-2',
                                                                             validity_conditions_or_valid_between=[
                                                                                 ValidityConditionsRelStructure(
                                                                                     choice=[
@@ -2558,13 +2828,12 @@ obj = PublicationDelivery(
                                                                                 ),
                                                                             ],
                                                                             version='any',
-                                                                            order=2,
                                                                             minimum_likely_delay=XmlDuration("PT4M"),
                                                                             average_delay=XmlDuration("PT10M"),
                                                                             maximum_likely_delay=XmlDuration("PT20M")
                                                                         ),
                                                                         CheckConstraintDelay(
-                                                                            id='naptPoi:8100OPK_E1acc_C1_Del_N_o',
+                                                                            id='naptPoi:8100OPK_E1acc_C1_Del_N_o-99',
                                                                             validity_conditions_or_valid_between=[
                                                                                 ValidityConditionsRelStructure(
                                                                                     choice=[
@@ -2577,7 +2846,6 @@ obj = PublicationDelivery(
                                                                                 ),
                                                                             ],
                                                                             version='any',
-                                                                            order=99,
                                                                             minimum_likely_delay=XmlDuration("PT3M"),
                                                                             average_delay=XmlDuration("PT3M"),
                                                                             maximum_likely_delay=XmlDuration("PT6M")
@@ -2586,12 +2854,13 @@ obj = PublicationDelivery(
                                                                 )
                                                             ),
                                                             CheckConstraint(
-                                                                id='naptPoi:8100OPK_E1acc_C2',
+                                                                id='naptPoi:8100OPK_E1acc_C2-1',
                                                                 version='any',
                                                                 name=MultilingualString(
-                                                                    value='Entrance to Security gate - Going Out'
+                                                                    content=[
+                                                                        'Entrance to Security gate - Going Out',
+                                                                    ]
                                                                 ),
-                                                                order=1,
                                                                 check_direction=CheckDirectionEnumeration.BACKWARDS,
                                                                 check_process=CheckProcessTypeEnumeration.EGRESS,
                                                                 access_feature_type=AccessFeatureEnumeration.CONFINED_SPACE,
@@ -2599,7 +2868,7 @@ obj = PublicationDelivery(
                                                                 delays=CheckConstraintDelaysRelStructure(
                                                                     check_constraint_delay_ref_or_check_constraint_delay=[
                                                                         CheckConstraintDelay(
-                                                                            id='naptPoi:8100OPK_E1acc_C2_Del_VB_d',
+                                                                            id='naptPoi:8100OPK_E1acc_C2_Del_VB_d-2',
                                                                             validity_conditions_or_valid_between=[
                                                                                 ValidityConditionsRelStructure(
                                                                                     choice=[
@@ -2612,13 +2881,12 @@ obj = PublicationDelivery(
                                                                                 ),
                                                                             ],
                                                                             version='any',
-                                                                            order=2,
                                                                             minimum_likely_delay=XmlDuration("PT8M"),
                                                                             average_delay=XmlDuration("PT15M"),
                                                                             maximum_likely_delay=XmlDuration("PT30M")
                                                                         ),
                                                                         CheckConstraintDelay(
-                                                                            id='naptPoi:8100OPK_E1acc_C2_Del_VB_e',
+                                                                            id='naptPoi:8100OPK_E1acc_C2_Del_VB_e-3',
                                                                             validity_conditions_or_valid_between=[
                                                                                 ValidityConditionsRelStructure(
                                                                                     choice=[
@@ -2631,13 +2899,12 @@ obj = PublicationDelivery(
                                                                                 ),
                                                                             ],
                                                                             version='any',
-                                                                            order=3,
                                                                             minimum_likely_delay=XmlDuration("PT10M"),
                                                                             average_delay=XmlDuration("PT20M"),
                                                                             maximum_likely_delay=XmlDuration("PT30M")
                                                                         ),
                                                                         CheckConstraintDelay(
-                                                                            id='naptPoi:8100OPK_E1acc_C2_Del_VB_o',
+                                                                            id='naptPoi:8100OPK_E1acc_C2_Del_VB_o-99',
                                                                             validity_conditions_or_valid_between=[
                                                                                 ValidityConditionsRelStructure(
                                                                                     choice=[
@@ -2650,13 +2917,12 @@ obj = PublicationDelivery(
                                                                                 ),
                                                                             ],
                                                                             version='any',
-                                                                            order=99,
                                                                             minimum_likely_delay=XmlDuration("PT3M"),
                                                                             average_delay=XmlDuration("PT3M"),
                                                                             maximum_likely_delay=XmlDuration("PT6M")
                                                                         ),
                                                                         CheckConstraintDelay(
-                                                                            id='naptPoi:8100OPK_E1acc_C2_Del_B_d',
+                                                                            id='naptPoi:8100OPK_E1acc_C2_Del_B_d-2',
                                                                             validity_conditions_or_valid_between=[
                                                                                 ValidityConditionsRelStructure(
                                                                                     choice=[
@@ -2669,13 +2935,12 @@ obj = PublicationDelivery(
                                                                                 ),
                                                                             ],
                                                                             version='any',
-                                                                            order=2,
                                                                             minimum_likely_delay=XmlDuration("PT6M"),
                                                                             average_delay=XmlDuration("PT15M"),
                                                                             maximum_likely_delay=XmlDuration("PT30M")
                                                                         ),
                                                                         CheckConstraintDelay(
-                                                                            id='naptPoi:8100OPK_E1acc_C2_Del_B_e',
+                                                                            id='naptPoi:8100OPK_E1acc_C2_Del_B_e-3',
                                                                             validity_conditions_or_valid_between=[
                                                                                 ValidityConditionsRelStructure(
                                                                                     choice=[
@@ -2688,13 +2953,12 @@ obj = PublicationDelivery(
                                                                                 ),
                                                                             ],
                                                                             version='any',
-                                                                            order=3,
                                                                             minimum_likely_delay=XmlDuration("PT8M"),
                                                                             average_delay=XmlDuration("PT15M"),
                                                                             maximum_likely_delay=XmlDuration("PT25M")
                                                                         ),
                                                                         CheckConstraintDelay(
-                                                                            id='naptPoi:8100OPK_E1acc_C2_Del_B_o',
+                                                                            id='naptPoi:8100OPK_E1acc_C2_Del_B_o-99',
                                                                             validity_conditions_or_valid_between=[
                                                                                 ValidityConditionsRelStructure(
                                                                                     choice=[
@@ -2707,13 +2971,12 @@ obj = PublicationDelivery(
                                                                                 ),
                                                                             ],
                                                                             version='any',
-                                                                            order=99,
                                                                             minimum_likely_delay=XmlDuration("PT3M"),
                                                                             average_delay=XmlDuration("PT3M"),
                                                                             maximum_likely_delay=XmlDuration("PT6M")
                                                                         ),
                                                                         CheckConstraintDelay(
-                                                                            id='naptPoi:8100OPK_E1acc_C2_Del_N_d',
+                                                                            id='naptPoi:8100OPK_E1acc_C2_Del_N_d-2',
                                                                             validity_conditions_or_valid_between=[
                                                                                 ValidityConditionsRelStructure(
                                                                                     choice=[
@@ -2726,13 +2989,12 @@ obj = PublicationDelivery(
                                                                                 ),
                                                                             ],
                                                                             version='any',
-                                                                            order=2,
                                                                             minimum_likely_delay=XmlDuration("PT4M"),
                                                                             average_delay=XmlDuration("PT10M"),
                                                                             maximum_likely_delay=XmlDuration("PT20M")
                                                                         ),
                                                                         CheckConstraintDelay(
-                                                                            id='naptPoi:8100OPK_E1acc_C2_Del_N_e',
+                                                                            id='naptPoi:8100OPK_E1acc_C2_Del_N_e-3',
                                                                             validity_conditions_or_valid_between=[
                                                                                 ValidityConditionsRelStructure(
                                                                                     choice=[
@@ -2745,13 +3007,12 @@ obj = PublicationDelivery(
                                                                                 ),
                                                                             ],
                                                                             version='any',
-                                                                            order=3,
                                                                             minimum_likely_delay=XmlDuration("PT6M"),
                                                                             average_delay=XmlDuration("PT12M"),
                                                                             maximum_likely_delay=XmlDuration("PT20M")
                                                                         ),
                                                                         CheckConstraintDelay(
-                                                                            id='naptPoi:8100OPK_E1acc_C2_Del_N_o',
+                                                                            id='naptPoi:8100OPK_E1acc_C2_Del_N_o-99',
                                                                             validity_conditions_or_valid_between=[
                                                                                 ValidityConditionsRelStructure(
                                                                                     choice=[
@@ -2764,7 +3025,6 @@ obj = PublicationDelivery(
                                                                                 ),
                                                                             ],
                                                                             version='any',
-                                                                            order=99,
                                                                             minimum_likely_delay=XmlDuration("PT3M"),
                                                                             average_delay=XmlDuration("PT3M"),
                                                                             maximum_likely_delay=XmlDuration("PT6M")
@@ -2780,7 +3040,9 @@ obj = PublicationDelivery(
                                                                 id='naptPoi:8100OPK_E1_AS1',
                                                                 version='any',
                                                                 name=MultilingualString(
-                                                                    value='Assistance available'
+                                                                    content=[
+                                                                        'Assistance available',
+                                                                    ]
                                                                 )
                                                             ),
                                                         ]
@@ -2794,10 +3056,14 @@ obj = PublicationDelivery(
                                                     id='naptPoi:8100OPK_E2',
                                                     version='any',
                                                     name=MultilingualString(
-                                                        value='2012 Olympic Park North Entrance'
+                                                        content=[
+                                                            '2012 Olympic Park North Entrance',
+                                                        ]
                                                     ),
                                                     description=MultilingualString(
-                                                        value='Entrance from North car park'
+                                                        content=[
+                                                            'Entrance from North car park',
+                                                        ]
                                                     ),
                                                     types=TypeOfZoneRefsRelStructure(
                                                         type_of_zone_ref=[
@@ -2823,13 +3089,19 @@ obj = PublicationDelivery(
                                                         id='naptPoi:8100OPK_E2_addr1',
                                                         version='any',
                                                         building_name=MultilingualString(
-                                                            value='North Entrance'
+                                                            content=[
+                                                                'North Entrance',
+                                                            ]
                                                         ),
                                                         address_line1=MultilingualString(
-                                                            value='Temple Mill Lane'
+                                                            content=[
+                                                                'Temple Mill Lane',
+                                                            ]
                                                         ),
                                                         town=MultilingualString(
-                                                            value='Stratford'
+                                                            content=[
+                                                                'Stratford',
+                                                            ]
                                                         ),
                                                         post_code='E15'
                                                     ),
@@ -2839,6 +3111,8 @@ obj = PublicationDelivery(
                                                         mobility_impaired_access=LimitationStatusEnumeration.TRUE,
                                                         limitations=AccessibilityLimitationsRelStructure(
                                                             accessibility_limitation=AccessibilityLimitation(
+                                                                id='naptPoi:8100OPK_E2_ACAS1',
+                                                                version='any',
                                                                 wheelchair_access=WheelchairAccess(
                                                                     value=LimitationStatusEnumeration.TRUE
                                                                 ),
@@ -2871,12 +3145,13 @@ obj = PublicationDelivery(
                                                     check_constraints=CheckConstraintsRelStructure(
                                                         check_constraint_ref_or_check_constraint=[
                                                             CheckConstraint(
-                                                                id='naptPoi:8100OPK_E2_C1',
+                                                                id='naptPoi:8100OPK_E2_C1-1',
                                                                 version='any',
                                                                 name=MultilingualString(
-                                                                    value='Entrance to Security gate - incoming'
+                                                                    content=[
+                                                                        'Entrance to Security gate - incoming',
+                                                                    ]
                                                                 ),
-                                                                order=1,
                                                                 check_direction=CheckDirectionEnumeration.FORWARDS,
                                                                 check_process=CheckProcessTypeEnumeration.SECURITY_CHECK,
                                                                 access_feature_type=AccessFeatureEnumeration.CONFINED_SPACE,
@@ -2884,7 +3159,7 @@ obj = PublicationDelivery(
                                                                 delays=CheckConstraintDelaysRelStructure(
                                                                     check_constraint_delay_ref_or_check_constraint_delay=[
                                                                         CheckConstraintDelay(
-                                                                            id='naptPoi:8100OPK_E2_C1_Del_VB_i',
+                                                                            id='naptPoi:8100OPK_E2_C1_Del_VB_i-1',
                                                                             validity_conditions_or_valid_between=[
                                                                                 ValidityConditionsRelStructure(
                                                                                     choice=[
@@ -2897,13 +3172,12 @@ obj = PublicationDelivery(
                                                                                 ),
                                                                             ],
                                                                             version='any',
-                                                                            order=1,
                                                                             minimum_likely_delay=XmlDuration("PT20M"),
                                                                             average_delay=XmlDuration("PT30M"),
                                                                             maximum_likely_delay=XmlDuration("PT60M")
                                                                         ),
                                                                         CheckConstraintDelay(
-                                                                            id='naptPoi:8100OPK_E2_C1_Del_VB_d',
+                                                                            id='naptPoi:8100OPK_E2_C1_Del_VB_d-2',
                                                                             validity_conditions_or_valid_between=[
                                                                                 ValidityConditionsRelStructure(
                                                                                     choice=[
@@ -2916,13 +3190,12 @@ obj = PublicationDelivery(
                                                                                 ),
                                                                             ],
                                                                             version='any',
-                                                                            order=2,
                                                                             minimum_likely_delay=XmlDuration("PT8M"),
                                                                             average_delay=XmlDuration("PT15M"),
                                                                             maximum_likely_delay=XmlDuration("PT30M")
                                                                         ),
                                                                         CheckConstraintDelay(
-                                                                            id='naptPoi:8100OPK_E2_C1_Del_VB_o',
+                                                                            id='naptPoi:8100OPK_E2_C1_Del_VB_o-99',
                                                                             validity_conditions_or_valid_between=[
                                                                                 ValidityConditionsRelStructure(
                                                                                     choice=[
@@ -2935,13 +3208,12 @@ obj = PublicationDelivery(
                                                                                 ),
                                                                             ],
                                                                             version='any',
-                                                                            order=99,
                                                                             minimum_likely_delay=XmlDuration("PT3M"),
                                                                             average_delay=XmlDuration("PT3M"),
                                                                             maximum_likely_delay=XmlDuration("PT6M")
                                                                         ),
                                                                         CheckConstraintDelay(
-                                                                            id='naptPoi:8100OPK_E2_C1_Del_B_i',
+                                                                            id='naptPoi:8100OPK_E2_C1_Del_B_i-1',
                                                                             validity_conditions_or_valid_between=[
                                                                                 ValidityConditionsRelStructure(
                                                                                     choice=[
@@ -2954,13 +3226,12 @@ obj = PublicationDelivery(
                                                                                 ),
                                                                             ],
                                                                             version='any',
-                                                                            order=1,
                                                                             minimum_likely_delay=XmlDuration("PT25M"),
                                                                             average_delay=XmlDuration("PT25M"),
                                                                             maximum_likely_delay=XmlDuration("PT50M")
                                                                         ),
                                                                         CheckConstraintDelay(
-                                                                            id='naptPoi:8100OPK_E2_C1_Del_B_d',
+                                                                            id='naptPoi:8100OPK_E2_C1_Del_B_d-2',
                                                                             validity_conditions_or_valid_between=[
                                                                                 ValidityConditionsRelStructure(
                                                                                     choice=[
@@ -2973,13 +3244,12 @@ obj = PublicationDelivery(
                                                                                 ),
                                                                             ],
                                                                             version='any',
-                                                                            order=2,
                                                                             minimum_likely_delay=XmlDuration("PT6M"),
                                                                             average_delay=XmlDuration("PT15M"),
                                                                             maximum_likely_delay=XmlDuration("PT30M")
                                                                         ),
                                                                         CheckConstraintDelay(
-                                                                            id='naptPoi:8100OPK_E2_C1_Del_B_o',
+                                                                            id='naptPoi:8100OPK_E2_C1_Del_B_o-99',
                                                                             validity_conditions_or_valid_between=[
                                                                                 ValidityConditionsRelStructure(
                                                                                     choice=[
@@ -2992,13 +3262,12 @@ obj = PublicationDelivery(
                                                                                 ),
                                                                             ],
                                                                             version='any',
-                                                                            order=99,
                                                                             minimum_likely_delay=XmlDuration("PT3M"),
                                                                             average_delay=XmlDuration("PT3M"),
                                                                             maximum_likely_delay=XmlDuration("PT6M")
                                                                         ),
                                                                         CheckConstraintDelay(
-                                                                            id='naptPoi:8100OPK_E2_C1_Del_N_i',
+                                                                            id='naptPoi:8100OPK_E2_C1_Del_N_i-1',
                                                                             validity_conditions_or_valid_between=[
                                                                                 ValidityConditionsRelStructure(
                                                                                     choice=[
@@ -3011,13 +3280,12 @@ obj = PublicationDelivery(
                                                                                 ),
                                                                             ],
                                                                             version='any',
-                                                                            order=1,
                                                                             minimum_likely_delay=XmlDuration("PT10M"),
                                                                             average_delay=XmlDuration("PT20M"),
                                                                             maximum_likely_delay=XmlDuration("PT40M")
                                                                         ),
                                                                         CheckConstraintDelay(
-                                                                            id='naptPoi:8100OPK_E2_C1_Del_N_d',
+                                                                            id='naptPoi:8100OPK_E2_C1_Del_N_d-2',
                                                                             validity_conditions_or_valid_between=[
                                                                                 ValidityConditionsRelStructure(
                                                                                     choice=[
@@ -3030,13 +3298,12 @@ obj = PublicationDelivery(
                                                                                 ),
                                                                             ],
                                                                             version='any',
-                                                                            order=2,
                                                                             minimum_likely_delay=XmlDuration("PT4M"),
                                                                             average_delay=XmlDuration("PT10M"),
                                                                             maximum_likely_delay=XmlDuration("PT20M")
                                                                         ),
                                                                         CheckConstraintDelay(
-                                                                            id='naptPoi:8100OPK_E2_C1_Del_N_o',
+                                                                            id='naptPoi:8100OPK_E2_C1_Del_N_o-99',
                                                                             validity_conditions_or_valid_between=[
                                                                                 ValidityConditionsRelStructure(
                                                                                     choice=[
@@ -3049,7 +3316,6 @@ obj = PublicationDelivery(
                                                                                 ),
                                                                             ],
                                                                             version='any',
-                                                                            order=99,
                                                                             minimum_likely_delay=XmlDuration("PT3M"),
                                                                             average_delay=XmlDuration("PT3M"),
                                                                             maximum_likely_delay=XmlDuration("PT6M")
@@ -3058,12 +3324,13 @@ obj = PublicationDelivery(
                                                                 )
                                                             ),
                                                             CheckConstraint(
-                                                                id='naptPoi:8100OPK_E2_C2',
+                                                                id='naptPoi:8100OPK_E2_C2-1',
                                                                 version='any',
                                                                 name=MultilingualString(
-                                                                    value='Entrance to Security gate - Going Out'
+                                                                    content=[
+                                                                        'Entrance to Security gate - Going Out',
+                                                                    ]
                                                                 ),
-                                                                order=1,
                                                                 check_direction=CheckDirectionEnumeration.BACKWARDS,
                                                                 check_process=CheckProcessTypeEnumeration.EGRESS,
                                                                 access_feature_type=AccessFeatureEnumeration.CONFINED_SPACE,
@@ -3071,7 +3338,7 @@ obj = PublicationDelivery(
                                                                 delays=CheckConstraintDelaysRelStructure(
                                                                     check_constraint_delay_ref_or_check_constraint_delay=[
                                                                         CheckConstraintDelay(
-                                                                            id='naptPoi:8100OPK_E2_C2_Del_VB_d',
+                                                                            id='naptPoi:8100OPK_E2_C2_Del_VB_d-2',
                                                                             validity_conditions_or_valid_between=[
                                                                                 ValidityConditionsRelStructure(
                                                                                     choice=[
@@ -3084,13 +3351,12 @@ obj = PublicationDelivery(
                                                                                 ),
                                                                             ],
                                                                             version='any',
-                                                                            order=2,
                                                                             minimum_likely_delay=XmlDuration("PT8M"),
                                                                             average_delay=XmlDuration("PT15M"),
                                                                             maximum_likely_delay=XmlDuration("PT30M")
                                                                         ),
                                                                         CheckConstraintDelay(
-                                                                            id='naptPoi:8100OPK_E2_C2_Del_VB_e',
+                                                                            id='naptPoi:8100OPK_E2_C2_Del_VB_e-3',
                                                                             validity_conditions_or_valid_between=[
                                                                                 ValidityConditionsRelStructure(
                                                                                     choice=[
@@ -3103,13 +3369,12 @@ obj = PublicationDelivery(
                                                                                 ),
                                                                             ],
                                                                             version='any',
-                                                                            order=3,
                                                                             minimum_likely_delay=XmlDuration("PT10M"),
                                                                             average_delay=XmlDuration("PT20M"),
                                                                             maximum_likely_delay=XmlDuration("PT30M")
                                                                         ),
                                                                         CheckConstraintDelay(
-                                                                            id='naptPoi:8100OPK_E2_C2_Del_VB_o',
+                                                                            id='naptPoi:8100OPK_E2_C2_Del_VB_o-99',
                                                                             validity_conditions_or_valid_between=[
                                                                                 ValidityConditionsRelStructure(
                                                                                     choice=[
@@ -3122,13 +3387,12 @@ obj = PublicationDelivery(
                                                                                 ),
                                                                             ],
                                                                             version='any',
-                                                                            order=99,
                                                                             minimum_likely_delay=XmlDuration("PT3M"),
                                                                             average_delay=XmlDuration("PT3M"),
                                                                             maximum_likely_delay=XmlDuration("PT6M")
                                                                         ),
                                                                         CheckConstraintDelay(
-                                                                            id='naptPoi:8100OPK_E2_C2_Del_B_d',
+                                                                            id='naptPoi:8100OPK_E2_C2_Del_B_d-2',
                                                                             validity_conditions_or_valid_between=[
                                                                                 ValidityConditionsRelStructure(
                                                                                     choice=[
@@ -3141,13 +3405,12 @@ obj = PublicationDelivery(
                                                                                 ),
                                                                             ],
                                                                             version='any',
-                                                                            order=2,
                                                                             minimum_likely_delay=XmlDuration("PT6M"),
                                                                             average_delay=XmlDuration("PT15M"),
                                                                             maximum_likely_delay=XmlDuration("PT30M")
                                                                         ),
                                                                         CheckConstraintDelay(
-                                                                            id='naptPoi:8100OPK_E2_C2_Del_B_e',
+                                                                            id='naptPoi:8100OPK_E2_C2_Del_B_e-3',
                                                                             validity_conditions_or_valid_between=[
                                                                                 ValidityConditionsRelStructure(
                                                                                     choice=[
@@ -3160,13 +3423,12 @@ obj = PublicationDelivery(
                                                                                 ),
                                                                             ],
                                                                             version='any',
-                                                                            order=3,
                                                                             minimum_likely_delay=XmlDuration("PT8M"),
                                                                             average_delay=XmlDuration("PT15M"),
                                                                             maximum_likely_delay=XmlDuration("PT25M")
                                                                         ),
                                                                         CheckConstraintDelay(
-                                                                            id='naptPoi:8100OPK_E2_C2_Del_B_o',
+                                                                            id='naptPoi:8100OPK_E2_C2_Del_B_o-99',
                                                                             validity_conditions_or_valid_between=[
                                                                                 ValidityConditionsRelStructure(
                                                                                     choice=[
@@ -3179,13 +3441,12 @@ obj = PublicationDelivery(
                                                                                 ),
                                                                             ],
                                                                             version='any',
-                                                                            order=99,
                                                                             minimum_likely_delay=XmlDuration("PT3M"),
                                                                             average_delay=XmlDuration("PT3M"),
                                                                             maximum_likely_delay=XmlDuration("PT6M")
                                                                         ),
                                                                         CheckConstraintDelay(
-                                                                            id='naptPoi:8100OPK_E2_C2_Del_N_d',
+                                                                            id='naptPoi:8100OPK_E2_C2_Del_N_d-2',
                                                                             validity_conditions_or_valid_between=[
                                                                                 ValidityConditionsRelStructure(
                                                                                     choice=[
@@ -3198,13 +3459,12 @@ obj = PublicationDelivery(
                                                                                 ),
                                                                             ],
                                                                             version='any',
-                                                                            order=2,
                                                                             minimum_likely_delay=XmlDuration("PT4M"),
                                                                             average_delay=XmlDuration("PT10M"),
                                                                             maximum_likely_delay=XmlDuration("PT20M")
                                                                         ),
                                                                         CheckConstraintDelay(
-                                                                            id='naptPoi:8100OPK_E2_C2_Del_N_e',
+                                                                            id='naptPoi:8100OPK_E2_C2_Del_N_e-3',
                                                                             validity_conditions_or_valid_between=[
                                                                                 ValidityConditionsRelStructure(
                                                                                     choice=[
@@ -3217,13 +3477,12 @@ obj = PublicationDelivery(
                                                                                 ),
                                                                             ],
                                                                             version='any',
-                                                                            order=3,
                                                                             minimum_likely_delay=XmlDuration("PT6M"),
                                                                             average_delay=XmlDuration("PT12M"),
                                                                             maximum_likely_delay=XmlDuration("PT20M")
                                                                         ),
                                                                         CheckConstraintDelay(
-                                                                            id='naptPoi:8100OPK_E2_C2_Del_N_o',
+                                                                            id='naptPoi:8100OPK_E2_C2_Del_N_o-99',
                                                                             validity_conditions_or_valid_between=[
                                                                                 ValidityConditionsRelStructure(
                                                                                     choice=[
@@ -3236,7 +3495,6 @@ obj = PublicationDelivery(
                                                                                 ),
                                                                             ],
                                                                             version='any',
-                                                                            order=99,
                                                                             minimum_likely_delay=XmlDuration("PT3M"),
                                                                             average_delay=XmlDuration("PT3M"),
                                                                             maximum_likely_delay=XmlDuration("PT6M")
@@ -3252,7 +3510,9 @@ obj = PublicationDelivery(
                                                                 id='naptPoi:8100OPK_A1_E2_Eq3',
                                                                 version='any',
                                                                 name=MultilingualString(
-                                                                    value='Assistance available'
+                                                                    content=[
+                                                                        'Assistance available',
+                                                                    ]
                                                                 )
                                                             ),
                                                         ]
@@ -3266,10 +3526,14 @@ obj = PublicationDelivery(
                                                     id='naptPoi:8100OPK_E3',
                                                     version='any',
                                                     name=MultilingualString(
-                                                        value='2012 Olympic Park South Entrance'
+                                                        content=[
+                                                            '2012 Olympic Park South Entrance',
+                                                        ]
                                                     ),
                                                     description=MultilingualString(
-                                                        value='Entrance from Southcar park'
+                                                        content=[
+                                                            'Entrance from Southcar park',
+                                                        ]
                                                     ),
                                                     types=TypeOfZoneRefsRelStructure(
                                                         type_of_zone_ref=[
@@ -3295,13 +3559,19 @@ obj = PublicationDelivery(
                                                         id='naptPoi:8100OPK_E3_Addr1',
                                                         version='any',
                                                         building_name=MultilingualString(
-                                                            value='South Entrance'
+                                                            content=[
+                                                                'South Entrance',
+                                                            ]
                                                         ),
                                                         address_line1=MultilingualString(
-                                                            value='Burford Road'
+                                                            content=[
+                                                                'Burford Road',
+                                                            ]
                                                         ),
                                                         town=MultilingualString(
-                                                            value='Stratford'
+                                                            content=[
+                                                                'Stratford',
+                                                            ]
                                                         ),
                                                         post_code='E15'
                                                     ),
@@ -3311,6 +3581,8 @@ obj = PublicationDelivery(
                                                         mobility_impaired_access=LimitationStatusEnumeration.TRUE,
                                                         limitations=AccessibilityLimitationsRelStructure(
                                                             accessibility_limitation=AccessibilityLimitation(
+                                                                id='naptPoi:8100OPK_E3_ACAS1',
+                                                                version='any',
                                                                 wheelchair_access=WheelchairAccess(
                                                                     value=LimitationStatusEnumeration.TRUE
                                                                 ),
@@ -3343,12 +3615,13 @@ obj = PublicationDelivery(
                                                     check_constraints=CheckConstraintsRelStructure(
                                                         check_constraint_ref_or_check_constraint=[
                                                             CheckConstraint(
-                                                                id='naptPoi:8100OPK_E3_C1',
+                                                                id='naptPoi:8100OPK_E3_C1-1',
                                                                 version='any',
                                                                 name=MultilingualString(
-                                                                    value='Entrance to Security gate - incoming'
+                                                                    content=[
+                                                                        'Entrance to Security gate - incoming',
+                                                                    ]
                                                                 ),
-                                                                order=1,
                                                                 check_direction=CheckDirectionEnumeration.FORWARDS,
                                                                 check_process=CheckProcessTypeEnumeration.SECURITY_CHECK,
                                                                 access_feature_type=AccessFeatureEnumeration.CONFINED_SPACE,
@@ -3356,7 +3629,7 @@ obj = PublicationDelivery(
                                                                 delays=CheckConstraintDelaysRelStructure(
                                                                     check_constraint_delay_ref_or_check_constraint_delay=[
                                                                         CheckConstraintDelay(
-                                                                            id='naptPoi:8100OPK_E3_C1_Del_VB_i',
+                                                                            id='naptPoi:8100OPK_E3_C1_Del_VB_i-1',
                                                                             validity_conditions_or_valid_between=[
                                                                                 ValidityConditionsRelStructure(
                                                                                     choice=[
@@ -3369,13 +3642,12 @@ obj = PublicationDelivery(
                                                                                 ),
                                                                             ],
                                                                             version='any',
-                                                                            order=1,
                                                                             minimum_likely_delay=XmlDuration("PT20M"),
                                                                             average_delay=XmlDuration("PT30M"),
                                                                             maximum_likely_delay=XmlDuration("PT60M")
                                                                         ),
                                                                         CheckConstraintDelay(
-                                                                            id='naptPoi:8100OPK_E3_C1_Del_VB_d',
+                                                                            id='naptPoi:8100OPK_E3_C1_Del_VB_d-2',
                                                                             validity_conditions_or_valid_between=[
                                                                                 ValidityConditionsRelStructure(
                                                                                     choice=[
@@ -3388,13 +3660,12 @@ obj = PublicationDelivery(
                                                                                 ),
                                                                             ],
                                                                             version='any',
-                                                                            order=2,
                                                                             minimum_likely_delay=XmlDuration("PT8M"),
                                                                             average_delay=XmlDuration("PT15M"),
                                                                             maximum_likely_delay=XmlDuration("PT30M")
                                                                         ),
                                                                         CheckConstraintDelay(
-                                                                            id='naptPoi:8100OPK_E3_C1_Del_VB_o',
+                                                                            id='naptPoi:8100OPK_E3_C1_Del_VB_o-99',
                                                                             validity_conditions_or_valid_between=[
                                                                                 ValidityConditionsRelStructure(
                                                                                     choice=[
@@ -3407,13 +3678,12 @@ obj = PublicationDelivery(
                                                                                 ),
                                                                             ],
                                                                             version='any',
-                                                                            order=99,
                                                                             minimum_likely_delay=XmlDuration("PT3M"),
                                                                             average_delay=XmlDuration("PT3M"),
                                                                             maximum_likely_delay=XmlDuration("PT6M")
                                                                         ),
                                                                         CheckConstraintDelay(
-                                                                            id='naptPoi:8100OPK_E3_C1_Del_B_i',
+                                                                            id='naptPoi:8100OPK_E3_C1_Del_B_i-1',
                                                                             validity_conditions_or_valid_between=[
                                                                                 ValidityConditionsRelStructure(
                                                                                     choice=[
@@ -3426,13 +3696,12 @@ obj = PublicationDelivery(
                                                                                 ),
                                                                             ],
                                                                             version='any',
-                                                                            order=1,
                                                                             minimum_likely_delay=XmlDuration("PT25M"),
                                                                             average_delay=XmlDuration("PT25M"),
                                                                             maximum_likely_delay=XmlDuration("PT50M")
                                                                         ),
                                                                         CheckConstraintDelay(
-                                                                            id='naptPoi:8100OPK_E3_C1_Del_B_d',
+                                                                            id='naptPoi:8100OPK_E3_C1_Del_B_d-2',
                                                                             validity_conditions_or_valid_between=[
                                                                                 ValidityConditionsRelStructure(
                                                                                     choice=[
@@ -3445,13 +3714,12 @@ obj = PublicationDelivery(
                                                                                 ),
                                                                             ],
                                                                             version='any',
-                                                                            order=2,
                                                                             minimum_likely_delay=XmlDuration("PT6M"),
                                                                             average_delay=XmlDuration("PT15M"),
                                                                             maximum_likely_delay=XmlDuration("PT30M")
                                                                         ),
                                                                         CheckConstraintDelay(
-                                                                            id='naptPoi:8100OPK_E3_C1_Del_B_o',
+                                                                            id='naptPoi:8100OPK_E3_C1_Del_B_o-99',
                                                                             validity_conditions_or_valid_between=[
                                                                                 ValidityConditionsRelStructure(
                                                                                     choice=[
@@ -3464,13 +3732,12 @@ obj = PublicationDelivery(
                                                                                 ),
                                                                             ],
                                                                             version='any',
-                                                                            order=99,
                                                                             minimum_likely_delay=XmlDuration("PT3M"),
                                                                             average_delay=XmlDuration("PT3M"),
                                                                             maximum_likely_delay=XmlDuration("PT6M")
                                                                         ),
                                                                         CheckConstraintDelay(
-                                                                            id='naptPoi:8100OPK_E3_C1_Del_N_i',
+                                                                            id='naptPoi:8100OPK_E3_C1_Del_N_i-1',
                                                                             validity_conditions_or_valid_between=[
                                                                                 ValidityConditionsRelStructure(
                                                                                     choice=[
@@ -3483,13 +3750,12 @@ obj = PublicationDelivery(
                                                                                 ),
                                                                             ],
                                                                             version='any',
-                                                                            order=1,
                                                                             minimum_likely_delay=XmlDuration("PT10M"),
                                                                             average_delay=XmlDuration("PT20M"),
                                                                             maximum_likely_delay=XmlDuration("PT40M")
                                                                         ),
                                                                         CheckConstraintDelay(
-                                                                            id='naptPoi:8100OPK_E3_C1_Del_N_d',
+                                                                            id='naptPoi:8100OPK_E3_C1_Del_N_d-2',
                                                                             validity_conditions_or_valid_between=[
                                                                                 ValidityConditionsRelStructure(
                                                                                     choice=[
@@ -3502,13 +3768,12 @@ obj = PublicationDelivery(
                                                                                 ),
                                                                             ],
                                                                             version='any',
-                                                                            order=2,
                                                                             minimum_likely_delay=XmlDuration("PT4M"),
                                                                             average_delay=XmlDuration("PT10M"),
                                                                             maximum_likely_delay=XmlDuration("PT20M")
                                                                         ),
                                                                         CheckConstraintDelay(
-                                                                            id='naptPoi:8100OPK_E3_C1_Del_N_o',
+                                                                            id='naptPoi:8100OPK_E3_C1_Del_N_o-99',
                                                                             validity_conditions_or_valid_between=[
                                                                                 ValidityConditionsRelStructure(
                                                                                     choice=[
@@ -3521,7 +3786,6 @@ obj = PublicationDelivery(
                                                                                 ),
                                                                             ],
                                                                             version='any',
-                                                                            order=99,
                                                                             minimum_likely_delay=XmlDuration("PT3M"),
                                                                             average_delay=XmlDuration("PT3M"),
                                                                             maximum_likely_delay=XmlDuration("PT6M")
@@ -3530,12 +3794,13 @@ obj = PublicationDelivery(
                                                                 )
                                                             ),
                                                             CheckConstraint(
-                                                                id='naptPoi:8100OPK_E3_C2',
+                                                                id='naptPoi:8100OPK_E3_C2-1',
                                                                 version='any',
                                                                 name=MultilingualString(
-                                                                    value='Entrance to Security gate - Going Out'
+                                                                    content=[
+                                                                        'Entrance to Security gate - Going Out',
+                                                                    ]
                                                                 ),
-                                                                order=1,
                                                                 check_direction=CheckDirectionEnumeration.BACKWARDS,
                                                                 check_process=CheckProcessTypeEnumeration.EGRESS,
                                                                 access_feature_type=AccessFeatureEnumeration.CONFINED_SPACE,
@@ -3543,7 +3808,7 @@ obj = PublicationDelivery(
                                                                 delays=CheckConstraintDelaysRelStructure(
                                                                     check_constraint_delay_ref_or_check_constraint_delay=[
                                                                         CheckConstraintDelay(
-                                                                            id='naptPoi:8100OPK_E3_C2_Del_VB_d',
+                                                                            id='naptPoi:8100OPK_E3_C2_Del_VB_d-2',
                                                                             validity_conditions_or_valid_between=[
                                                                                 ValidityConditionsRelStructure(
                                                                                     choice=[
@@ -3556,13 +3821,12 @@ obj = PublicationDelivery(
                                                                                 ),
                                                                             ],
                                                                             version='any',
-                                                                            order=2,
                                                                             minimum_likely_delay=XmlDuration("PT8M"),
                                                                             average_delay=XmlDuration("PT15M"),
                                                                             maximum_likely_delay=XmlDuration("PT30M")
                                                                         ),
                                                                         CheckConstraintDelay(
-                                                                            id='naptPoi:8100OPK_E3_C2_Del_VB_e',
+                                                                            id='naptPoi:8100OPK_E3_C2_Del_VB_e-3',
                                                                             validity_conditions_or_valid_between=[
                                                                                 ValidityConditionsRelStructure(
                                                                                     choice=[
@@ -3575,13 +3839,12 @@ obj = PublicationDelivery(
                                                                                 ),
                                                                             ],
                                                                             version='any',
-                                                                            order=3,
                                                                             minimum_likely_delay=XmlDuration("PT10M"),
                                                                             average_delay=XmlDuration("PT20M"),
                                                                             maximum_likely_delay=XmlDuration("PT30M")
                                                                         ),
                                                                         CheckConstraintDelay(
-                                                                            id='naptPoi:8100OPK_E3_C2_Del_VB_o',
+                                                                            id='naptPoi:8100OPK_E3_C2_Del_VB_o-99',
                                                                             validity_conditions_or_valid_between=[
                                                                                 ValidityConditionsRelStructure(
                                                                                     choice=[
@@ -3594,13 +3857,12 @@ obj = PublicationDelivery(
                                                                                 ),
                                                                             ],
                                                                             version='any',
-                                                                            order=99,
                                                                             minimum_likely_delay=XmlDuration("PT3M"),
                                                                             average_delay=XmlDuration("PT3M"),
                                                                             maximum_likely_delay=XmlDuration("PT6M")
                                                                         ),
                                                                         CheckConstraintDelay(
-                                                                            id='naptPoi:8100OPK_E3_C2_Del_B_d',
+                                                                            id='naptPoi:8100OPK_E3_C2_Del_B_d-2',
                                                                             validity_conditions_or_valid_between=[
                                                                                 ValidityConditionsRelStructure(
                                                                                     choice=[
@@ -3613,13 +3875,12 @@ obj = PublicationDelivery(
                                                                                 ),
                                                                             ],
                                                                             version='any',
-                                                                            order=2,
                                                                             minimum_likely_delay=XmlDuration("PT6M"),
                                                                             average_delay=XmlDuration("PT15M"),
                                                                             maximum_likely_delay=XmlDuration("PT30M")
                                                                         ),
                                                                         CheckConstraintDelay(
-                                                                            id='naptPoi:8100OPK_E3_C2_Del_B_e',
+                                                                            id='naptPoi:8100OPK_E3_C2_Del_B_e-3',
                                                                             validity_conditions_or_valid_between=[
                                                                                 ValidityConditionsRelStructure(
                                                                                     choice=[
@@ -3632,13 +3893,12 @@ obj = PublicationDelivery(
                                                                                 ),
                                                                             ],
                                                                             version='any',
-                                                                            order=3,
                                                                             minimum_likely_delay=XmlDuration("PT8M"),
                                                                             average_delay=XmlDuration("PT15M"),
                                                                             maximum_likely_delay=XmlDuration("PT25M")
                                                                         ),
                                                                         CheckConstraintDelay(
-                                                                            id='naptPoi:8100OPK_E3_C2_Del_B_o',
+                                                                            id='naptPoi:8100OPK_E3_C2_Del_B_o-99',
                                                                             validity_conditions_or_valid_between=[
                                                                                 ValidityConditionsRelStructure(
                                                                                     choice=[
@@ -3651,13 +3911,12 @@ obj = PublicationDelivery(
                                                                                 ),
                                                                             ],
                                                                             version='any',
-                                                                            order=99,
                                                                             minimum_likely_delay=XmlDuration("PT3M"),
                                                                             average_delay=XmlDuration("PT3M"),
                                                                             maximum_likely_delay=XmlDuration("PT6M")
                                                                         ),
                                                                         CheckConstraintDelay(
-                                                                            id='naptPoi:8100OPK_E3_C2_Del_N_d',
+                                                                            id='naptPoi:8100OPK_E3_C2_Del_N_d-2',
                                                                             validity_conditions_or_valid_between=[
                                                                                 ValidityConditionsRelStructure(
                                                                                     choice=[
@@ -3670,13 +3929,12 @@ obj = PublicationDelivery(
                                                                                 ),
                                                                             ],
                                                                             version='any',
-                                                                            order=2,
                                                                             minimum_likely_delay=XmlDuration("PT4M"),
                                                                             average_delay=XmlDuration("PT10M"),
                                                                             maximum_likely_delay=XmlDuration("PT20M")
                                                                         ),
                                                                         CheckConstraintDelay(
-                                                                            id='naptPoi:8100OPK_E3_C2_Del_N_e',
+                                                                            id='naptPoi:8100OPK_E3_C2_Del_N_e-3',
                                                                             validity_conditions_or_valid_between=[
                                                                                 ValidityConditionsRelStructure(
                                                                                     choice=[
@@ -3689,13 +3947,12 @@ obj = PublicationDelivery(
                                                                                 ),
                                                                             ],
                                                                             version='any',
-                                                                            order=3,
                                                                             minimum_likely_delay=XmlDuration("PT6M"),
                                                                             average_delay=XmlDuration("PT12M"),
                                                                             maximum_likely_delay=XmlDuration("PT20M")
                                                                         ),
                                                                         CheckConstraintDelay(
-                                                                            id='naptPoi:8100OPK_E3_C2_Del_N_o',
+                                                                            id='naptPoi:8100OPK_E3_C2_Del_N_o-99',
                                                                             validity_conditions_or_valid_between=[
                                                                                 ValidityConditionsRelStructure(
                                                                                     choice=[
@@ -3708,7 +3965,6 @@ obj = PublicationDelivery(
                                                                                 ),
                                                                             ],
                                                                             version='any',
-                                                                            order=99,
                                                                             minimum_likely_delay=XmlDuration("PT3M"),
                                                                             average_delay=XmlDuration("PT3M"),
                                                                             maximum_likely_delay=XmlDuration("PT6M")
@@ -3724,7 +3980,9 @@ obj = PublicationDelivery(
                                                                 id='naptPoi:8100OPK_E3_Eq3',
                                                                 version='any',
                                                                 name=MultilingualString(
-                                                                    value='Assistance available'
+                                                                    content=[
+                                                                        'Assistance available',
+                                                                    ]
                                                                 )
                                                             ),
                                                         ]
@@ -3738,10 +3996,14 @@ obj = PublicationDelivery(
                                                     id='naptPoi:8100OPK_E4',
                                                     version='any',
                                                     name=MultilingualString(
-                                                        value='2012 Olympic Park East Entrance'
+                                                        content=[
+                                                            '2012 Olympic Park East Entrance',
+                                                        ]
                                                     ),
                                                     description=MultilingualString(
-                                                        value='Entrance from East  '
+                                                        content=[
+                                                            'Entrance from East  ',
+                                                        ]
                                                     ),
                                                     types=TypeOfZoneRefsRelStructure(
                                                         type_of_zone_ref=[
@@ -3767,13 +4029,19 @@ obj = PublicationDelivery(
                                                         id='naptPoi:8100OPK_E4_addr1',
                                                         version='any',
                                                         building_name=MultilingualString(
-                                                            value='Park West Entrance'
+                                                            content=[
+                                                                'Park West Entrance',
+                                                            ]
                                                         ),
                                                         address_line1=MultilingualString(
-                                                            value='Warton Road'
+                                                            content=[
+                                                                'Warton Road',
+                                                            ]
                                                         ),
                                                         town=MultilingualString(
-                                                            value='Stratford'
+                                                            content=[
+                                                                'Stratford',
+                                                            ]
                                                         ),
                                                         post_code='E15'
                                                     ),
@@ -3783,6 +4051,8 @@ obj = PublicationDelivery(
                                                         mobility_impaired_access=LimitationStatusEnumeration.TRUE,
                                                         limitations=AccessibilityLimitationsRelStructure(
                                                             accessibility_limitation=AccessibilityLimitation(
+                                                                id='naptPoi:8100OPK_E4_ACAS1',
+                                                                version='any',
                                                                 wheelchair_access=WheelchairAccess(
                                                                     value=LimitationStatusEnumeration.TRUE
                                                                 ),
@@ -3815,12 +4085,13 @@ obj = PublicationDelivery(
                                                     check_constraints=CheckConstraintsRelStructure(
                                                         check_constraint_ref_or_check_constraint=[
                                                             CheckConstraint(
-                                                                id='naptPoi:8100OPK_E4_C1',
+                                                                id='naptPoi:8100OPK_E4_C1-1',
                                                                 version='any',
                                                                 name=MultilingualString(
-                                                                    value='Entrance to Security gate - incoming'
+                                                                    content=[
+                                                                        'Entrance to Security gate - incoming',
+                                                                    ]
                                                                 ),
-                                                                order=1,
                                                                 check_direction=CheckDirectionEnumeration.FORWARDS,
                                                                 check_process=CheckProcessTypeEnumeration.SECURITY_CHECK,
                                                                 access_feature_type=AccessFeatureEnumeration.CONFINED_SPACE,
@@ -3828,7 +4099,7 @@ obj = PublicationDelivery(
                                                                 delays=CheckConstraintDelaysRelStructure(
                                                                     check_constraint_delay_ref_or_check_constraint_delay=[
                                                                         CheckConstraintDelay(
-                                                                            id='naptPoi:8100OPK_E4_C1_Del_VB_i',
+                                                                            id='naptPoi:8100OPK_E4_C1_Del_VB_i-1',
                                                                             validity_conditions_or_valid_between=[
                                                                                 ValidityConditionsRelStructure(
                                                                                     choice=[
@@ -3841,13 +4112,12 @@ obj = PublicationDelivery(
                                                                                 ),
                                                                             ],
                                                                             version='any',
-                                                                            order=1,
                                                                             minimum_likely_delay=XmlDuration("PT20M"),
                                                                             average_delay=XmlDuration("PT30M"),
                                                                             maximum_likely_delay=XmlDuration("PT60M")
                                                                         ),
                                                                         CheckConstraintDelay(
-                                                                            id='naptPoi:8100OPK_E4_C1_Del_VB_d',
+                                                                            id='naptPoi:8100OPK_E4_C1_Del_VB_d-2',
                                                                             validity_conditions_or_valid_between=[
                                                                                 ValidityConditionsRelStructure(
                                                                                     choice=[
@@ -3860,13 +4130,12 @@ obj = PublicationDelivery(
                                                                                 ),
                                                                             ],
                                                                             version='any',
-                                                                            order=2,
                                                                             minimum_likely_delay=XmlDuration("PT8M"),
                                                                             average_delay=XmlDuration("PT15M"),
                                                                             maximum_likely_delay=XmlDuration("PT30M")
                                                                         ),
                                                                         CheckConstraintDelay(
-                                                                            id='naptPoi:8100OPK_E4_C1_Del_VB_o',
+                                                                            id='naptPoi:8100OPK_E4_C1_Del_VB_o-99',
                                                                             validity_conditions_or_valid_between=[
                                                                                 ValidityConditionsRelStructure(
                                                                                     choice=[
@@ -3879,13 +4148,12 @@ obj = PublicationDelivery(
                                                                                 ),
                                                                             ],
                                                                             version='any',
-                                                                            order=99,
                                                                             minimum_likely_delay=XmlDuration("PT3M"),
                                                                             average_delay=XmlDuration("PT3M"),
                                                                             maximum_likely_delay=XmlDuration("PT6M")
                                                                         ),
                                                                         CheckConstraintDelay(
-                                                                            id='naptPoi:8100OPK_E4_C1_Del_B_i',
+                                                                            id='naptPoi:8100OPK_E4_C1_Del_B_i-1',
                                                                             validity_conditions_or_valid_between=[
                                                                                 ValidityConditionsRelStructure(
                                                                                     choice=[
@@ -3898,13 +4166,12 @@ obj = PublicationDelivery(
                                                                                 ),
                                                                             ],
                                                                             version='any',
-                                                                            order=1,
                                                                             minimum_likely_delay=XmlDuration("PT25M"),
                                                                             average_delay=XmlDuration("PT25M"),
                                                                             maximum_likely_delay=XmlDuration("PT50M")
                                                                         ),
                                                                         CheckConstraintDelay(
-                                                                            id='naptPoi:8100OPK_E4_C1_Del_B_d',
+                                                                            id='naptPoi:8100OPK_E4_C1_Del_B_d-2',
                                                                             validity_conditions_or_valid_between=[
                                                                                 ValidityConditionsRelStructure(
                                                                                     choice=[
@@ -3917,13 +4184,12 @@ obj = PublicationDelivery(
                                                                                 ),
                                                                             ],
                                                                             version='any',
-                                                                            order=2,
                                                                             minimum_likely_delay=XmlDuration("PT6M"),
                                                                             average_delay=XmlDuration("PT15M"),
                                                                             maximum_likely_delay=XmlDuration("PT30M")
                                                                         ),
                                                                         CheckConstraintDelay(
-                                                                            id='naptPoi:8100OPK_E4_C1_Del_B_o',
+                                                                            id='naptPoi:8100OPK_E4_C1_Del_B_o-99',
                                                                             validity_conditions_or_valid_between=[
                                                                                 ValidityConditionsRelStructure(
                                                                                     choice=[
@@ -3936,13 +4202,12 @@ obj = PublicationDelivery(
                                                                                 ),
                                                                             ],
                                                                             version='any',
-                                                                            order=99,
                                                                             minimum_likely_delay=XmlDuration("PT3M"),
                                                                             average_delay=XmlDuration("PT3M"),
                                                                             maximum_likely_delay=XmlDuration("PT6M")
                                                                         ),
                                                                         CheckConstraintDelay(
-                                                                            id='naptPoi:8100OPK_E4_C1_Del_N_i',
+                                                                            id='naptPoi:8100OPK_E4_C1_Del_N_i-1',
                                                                             validity_conditions_or_valid_between=[
                                                                                 ValidityConditionsRelStructure(
                                                                                     choice=[
@@ -3955,13 +4220,12 @@ obj = PublicationDelivery(
                                                                                 ),
                                                                             ],
                                                                             version='any',
-                                                                            order=1,
                                                                             minimum_likely_delay=XmlDuration("PT10M"),
                                                                             average_delay=XmlDuration("PT20M"),
                                                                             maximum_likely_delay=XmlDuration("PT40M")
                                                                         ),
                                                                         CheckConstraintDelay(
-                                                                            id='naptPoi:8100OPK_E4_C1_Del_N_d',
+                                                                            id='naptPoi:8100OPK_E4_C1_Del_N_d-2',
                                                                             validity_conditions_or_valid_between=[
                                                                                 ValidityConditionsRelStructure(
                                                                                     choice=[
@@ -3974,13 +4238,12 @@ obj = PublicationDelivery(
                                                                                 ),
                                                                             ],
                                                                             version='any',
-                                                                            order=2,
                                                                             minimum_likely_delay=XmlDuration("PT4M"),
                                                                             average_delay=XmlDuration("PT10M"),
                                                                             maximum_likely_delay=XmlDuration("PT20M")
                                                                         ),
                                                                         CheckConstraintDelay(
-                                                                            id='naptPoi:8100OPK_E4_C1_Del_N_o',
+                                                                            id='naptPoi:8100OPK_E4_C1_Del_N_o-99',
                                                                             validity_conditions_or_valid_between=[
                                                                                 ValidityConditionsRelStructure(
                                                                                     choice=[
@@ -3993,7 +4256,6 @@ obj = PublicationDelivery(
                                                                                 ),
                                                                             ],
                                                                             version='any',
-                                                                            order=99,
                                                                             minimum_likely_delay=XmlDuration("PT3M"),
                                                                             average_delay=XmlDuration("PT3M"),
                                                                             maximum_likely_delay=XmlDuration("PT6M")
@@ -4002,12 +4264,13 @@ obj = PublicationDelivery(
                                                                 )
                                                             ),
                                                             CheckConstraint(
-                                                                id='naptPoi:8100OPK_E4_C2',
+                                                                id='naptPoi:8100OPK_E4_C2-1',
                                                                 version='any',
                                                                 name=MultilingualString(
-                                                                    value='Entrance to Security gate - Going Out'
+                                                                    content=[
+                                                                        'Entrance to Security gate - Going Out',
+                                                                    ]
                                                                 ),
-                                                                order=1,
                                                                 check_direction=CheckDirectionEnumeration.BACKWARDS,
                                                                 check_process=CheckProcessTypeEnumeration.EGRESS,
                                                                 access_feature_type=AccessFeatureEnumeration.CONFINED_SPACE,
@@ -4015,7 +4278,7 @@ obj = PublicationDelivery(
                                                                 delays=CheckConstraintDelaysRelStructure(
                                                                     check_constraint_delay_ref_or_check_constraint_delay=[
                                                                         CheckConstraintDelay(
-                                                                            id='naptPoi:8100OPK_E4_C2_Del_VB_d',
+                                                                            id='naptPoi:8100OPK_E4_C2_Del_VB_d-2',
                                                                             validity_conditions_or_valid_between=[
                                                                                 ValidityConditionsRelStructure(
                                                                                     choice=[
@@ -4028,13 +4291,12 @@ obj = PublicationDelivery(
                                                                                 ),
                                                                             ],
                                                                             version='any',
-                                                                            order=2,
                                                                             minimum_likely_delay=XmlDuration("PT8M"),
                                                                             average_delay=XmlDuration("PT15M"),
                                                                             maximum_likely_delay=XmlDuration("PT30M")
                                                                         ),
                                                                         CheckConstraintDelay(
-                                                                            id='naptPoi:8100OPK_E4_C2_Del_VB_e',
+                                                                            id='naptPoi:8100OPK_E4_C2_Del_VB_e-3',
                                                                             validity_conditions_or_valid_between=[
                                                                                 ValidityConditionsRelStructure(
                                                                                     choice=[
@@ -4047,13 +4309,12 @@ obj = PublicationDelivery(
                                                                                 ),
                                                                             ],
                                                                             version='any',
-                                                                            order=3,
                                                                             minimum_likely_delay=XmlDuration("PT10M"),
                                                                             average_delay=XmlDuration("PT20M"),
                                                                             maximum_likely_delay=XmlDuration("PT30M")
                                                                         ),
                                                                         CheckConstraintDelay(
-                                                                            id='naptPoi:8100OPK_E4_C2_Del_VB_o',
+                                                                            id='naptPoi:8100OPK_E4_C2_Del_VB_o-99',
                                                                             validity_conditions_or_valid_between=[
                                                                                 ValidityConditionsRelStructure(
                                                                                     choice=[
@@ -4066,13 +4327,12 @@ obj = PublicationDelivery(
                                                                                 ),
                                                                             ],
                                                                             version='any',
-                                                                            order=99,
                                                                             minimum_likely_delay=XmlDuration("PT3M"),
                                                                             average_delay=XmlDuration("PT3M"),
                                                                             maximum_likely_delay=XmlDuration("PT6M")
                                                                         ),
                                                                         CheckConstraintDelay(
-                                                                            id='naptPoi:8100OPK_E4_C2_Del_B_d',
+                                                                            id='naptPoi:8100OPK_E4_C2_Del_B_d-2',
                                                                             validity_conditions_or_valid_between=[
                                                                                 ValidityConditionsRelStructure(
                                                                                     choice=[
@@ -4085,13 +4345,12 @@ obj = PublicationDelivery(
                                                                                 ),
                                                                             ],
                                                                             version='any',
-                                                                            order=2,
                                                                             minimum_likely_delay=XmlDuration("PT6M"),
                                                                             average_delay=XmlDuration("PT15M"),
                                                                             maximum_likely_delay=XmlDuration("PT30M")
                                                                         ),
                                                                         CheckConstraintDelay(
-                                                                            id='naptPoi:8100OPK_E4_C2_Del_B_e',
+                                                                            id='naptPoi:8100OPK_E4_C2_Del_B_e-3',
                                                                             validity_conditions_or_valid_between=[
                                                                                 ValidityConditionsRelStructure(
                                                                                     choice=[
@@ -4104,13 +4363,12 @@ obj = PublicationDelivery(
                                                                                 ),
                                                                             ],
                                                                             version='any',
-                                                                            order=3,
                                                                             minimum_likely_delay=XmlDuration("PT8M"),
                                                                             average_delay=XmlDuration("PT15M"),
                                                                             maximum_likely_delay=XmlDuration("PT25M")
                                                                         ),
                                                                         CheckConstraintDelay(
-                                                                            id='naptPoi:8100OPK_E4_C2_Del_B_o',
+                                                                            id='naptPoi:8100OPK_E4_C2_Del_B_o-99',
                                                                             validity_conditions_or_valid_between=[
                                                                                 ValidityConditionsRelStructure(
                                                                                     choice=[
@@ -4123,13 +4381,12 @@ obj = PublicationDelivery(
                                                                                 ),
                                                                             ],
                                                                             version='any',
-                                                                            order=99,
                                                                             minimum_likely_delay=XmlDuration("PT3M"),
                                                                             average_delay=XmlDuration("PT3M"),
                                                                             maximum_likely_delay=XmlDuration("PT6M")
                                                                         ),
                                                                         CheckConstraintDelay(
-                                                                            id='naptPoi:8100OPK_E5_C2_Del_B_d',
+                                                                            id='naptPoi:8100OPK_E5_C2_Del_B_d-2',
                                                                             validity_conditions_or_valid_between=[
                                                                                 ValidityConditionsRelStructure(
                                                                                     choice=[
@@ -4142,13 +4399,12 @@ obj = PublicationDelivery(
                                                                                 ),
                                                                             ],
                                                                             version='any',
-                                                                            order=2,
                                                                             minimum_likely_delay=XmlDuration("PT4M"),
                                                                             average_delay=XmlDuration("PT10M"),
                                                                             maximum_likely_delay=XmlDuration("PT20M")
                                                                         ),
                                                                         CheckConstraintDelay(
-                                                                            id='naptPoi:8100OPK_E5_C2_Del_B_e',
+                                                                            id='naptPoi:8100OPK_E5_C2_Del_B_e-3',
                                                                             validity_conditions_or_valid_between=[
                                                                                 ValidityConditionsRelStructure(
                                                                                     choice=[
@@ -4161,13 +4417,12 @@ obj = PublicationDelivery(
                                                                                 ),
                                                                             ],
                                                                             version='any',
-                                                                            order=3,
                                                                             minimum_likely_delay=XmlDuration("PT6M"),
                                                                             average_delay=XmlDuration("PT12M"),
                                                                             maximum_likely_delay=XmlDuration("PT20M")
                                                                         ),
                                                                         CheckConstraintDelay(
-                                                                            id='naptPoi:8100OPK_E5_C2_Del_B_o',
+                                                                            id='naptPoi:8100OPK_E5_C2_Del_B_o-99',
                                                                             validity_conditions_or_valid_between=[
                                                                                 ValidityConditionsRelStructure(
                                                                                     choice=[
@@ -4180,7 +4435,6 @@ obj = PublicationDelivery(
                                                                                 ),
                                                                             ],
                                                                             version='any',
-                                                                            order=99,
                                                                             minimum_likely_delay=XmlDuration("PT3M"),
                                                                             average_delay=XmlDuration("PT3M"),
                                                                             maximum_likely_delay=XmlDuration("PT6M")
@@ -4196,7 +4450,9 @@ obj = PublicationDelivery(
                                                                 id='naptPoi:8100OPK_E4_Eq3',
                                                                 version='any',
                                                                 name=MultilingualString(
-                                                                    value='Assistance available'
+                                                                    content=[
+                                                                        'Assistance available',
+                                                                    ]
                                                                 )
                                                             ),
                                                         ]
@@ -4210,10 +4466,14 @@ obj = PublicationDelivery(
                                                     id='naptPoi:8100OPK_E5',
                                                     version='any',
                                                     name=MultilingualString(
-                                                        value='2012 Olympic Park Press'
+                                                        content=[
+                                                            '2012 Olympic Park Press',
+                                                        ]
                                                     ),
                                                     description=MultilingualString(
-                                                        value='Entrance for press '
+                                                        content=[
+                                                            'Entrance for press ',
+                                                        ]
                                                     ),
                                                     types=TypeOfZoneRefsRelStructure(
                                                         type_of_zone_ref=[
@@ -4239,13 +4499,19 @@ obj = PublicationDelivery(
                                                         id='naptPoi:8100OPK_E2_addr2',
                                                         version='any',
                                                         building_name=MultilingualString(
-                                                            value='North Entrance'
+                                                            content=[
+                                                                'North Entrance',
+                                                            ]
                                                         ),
                                                         address_line1=MultilingualString(
-                                                            value='Temple Mill Lane'
+                                                            content=[
+                                                                'Temple Mill Lane',
+                                                            ]
                                                         ),
                                                         town=MultilingualString(
-                                                            value='Stratford'
+                                                            content=[
+                                                                'Stratford',
+                                                            ]
                                                         ),
                                                         post_code='E15'
                                                     ),
@@ -4255,6 +4521,8 @@ obj = PublicationDelivery(
                                                         mobility_impaired_access=LimitationStatusEnumeration.TRUE,
                                                         limitations=AccessibilityLimitationsRelStructure(
                                                             accessibility_limitation=AccessibilityLimitation(
+                                                                id='naptPoi:8100OPK_E5_ACAS1',
+                                                                version='any',
                                                                 wheelchair_access=WheelchairAccess(
                                                                     value=LimitationStatusEnumeration.TRUE
                                                                 ),
@@ -4288,12 +4556,13 @@ obj = PublicationDelivery(
                                                     check_constraints=CheckConstraintsRelStructure(
                                                         check_constraint_ref_or_check_constraint=[
                                                             CheckConstraint(
-                                                                id='naptPoi:8100OPK_E5_C1',
+                                                                id='naptPoi:8100OPK_E5_C1-1',
                                                                 version='any',
                                                                 name=MultilingualString(
-                                                                    value='Entrance to Security gate - incoming'
+                                                                    content=[
+                                                                        'Entrance to Security gate - incoming',
+                                                                    ]
                                                                 ),
-                                                                order=1,
                                                                 check_direction=CheckDirectionEnumeration.FORWARDS,
                                                                 check_process=CheckProcessTypeEnumeration.SECURITY_CHECK,
                                                                 access_feature_type=AccessFeatureEnumeration.CONFINED_SPACE,
@@ -4301,7 +4570,7 @@ obj = PublicationDelivery(
                                                                 delays=CheckConstraintDelaysRelStructure(
                                                                     check_constraint_delay_ref_or_check_constraint_delay=[
                                                                         CheckConstraintDelay(
-                                                                            id='naptPoi:8100OPK_E5_C1_Del_VB_i',
+                                                                            id='naptPoi:8100OPK_E5_C1_Del_VB_i-1',
                                                                             validity_conditions_or_valid_between=[
                                                                                 ValidityConditionsRelStructure(
                                                                                     choice=[
@@ -4314,13 +4583,12 @@ obj = PublicationDelivery(
                                                                                 ),
                                                                             ],
                                                                             version='any',
-                                                                            order=1,
                                                                             minimum_likely_delay=XmlDuration("PT5M"),
                                                                             average_delay=XmlDuration("PT10M"),
                                                                             maximum_likely_delay=XmlDuration("PT10M")
                                                                         ),
                                                                         CheckConstraintDelay(
-                                                                            id='naptPoi:8100OPK_E5_C1_Del_VB_o',
+                                                                            id='naptPoi:8100OPK_E5_C1_Del_VB_o-99',
                                                                             validity_conditions_or_valid_between=[
                                                                                 ValidityConditionsRelStructure(
                                                                                     choice=[
@@ -4333,13 +4601,12 @@ obj = PublicationDelivery(
                                                                                 ),
                                                                             ],
                                                                             version='any',
-                                                                            order=99,
                                                                             minimum_likely_delay=XmlDuration("PT3M"),
                                                                             average_delay=XmlDuration("PT3M"),
                                                                             maximum_likely_delay=XmlDuration("PT6M")
                                                                         ),
                                                                         CheckConstraintDelay(
-                                                                            id='naptPoi:8100OPK_E5_C1_Del_N_o',
+                                                                            id='naptPoi:8100OPK_E5_C1_Del_N_o-99',
                                                                             validity_conditions_or_valid_between=[
                                                                                 ValidityConditionsRelStructure(
                                                                                     choice=[
@@ -4352,7 +4619,6 @@ obj = PublicationDelivery(
                                                                                 ),
                                                                             ],
                                                                             version='any',
-                                                                            order=99,
                                                                             minimum_likely_delay=XmlDuration("PT3M"),
                                                                             average_delay=XmlDuration("PT3M"),
                                                                             maximum_likely_delay=XmlDuration("PT6M")
@@ -4361,12 +4627,13 @@ obj = PublicationDelivery(
                                                                 )
                                                             ),
                                                             CheckConstraint(
-                                                                id='naptPoi:8100OPK_E5_C2',
+                                                                id='naptPoi:8100OPK_E5_C2-1',
                                                                 version='any',
                                                                 name=MultilingualString(
-                                                                    value='Entrance to Security gate - Going Out'
+                                                                    content=[
+                                                                        'Entrance to Security gate - Going Out',
+                                                                    ]
                                                                 ),
-                                                                order=1,
                                                                 check_direction=CheckDirectionEnumeration.BACKWARDS,
                                                                 check_process=CheckProcessTypeEnumeration.EGRESS,
                                                                 access_feature_type=AccessFeatureEnumeration.CONFINED_SPACE,
@@ -4374,7 +4641,7 @@ obj = PublicationDelivery(
                                                                 delays=CheckConstraintDelaysRelStructure(
                                                                     check_constraint_delay_ref_or_check_constraint_delay=[
                                                                         CheckConstraintDelay(
-                                                                            id='naptPoi:8100OPK_E5_C2_Del_N_o',
+                                                                            id='naptPoi:8100OPK_E5_C2_Del_N_o-99',
                                                                             validity_conditions_or_valid_between=[
                                                                                 ValidityConditionsRelStructure(
                                                                                     choice=[
@@ -4387,7 +4654,6 @@ obj = PublicationDelivery(
                                                                                 ),
                                                                             ],
                                                                             version='any',
-                                                                            order=99,
                                                                             minimum_likely_delay=XmlDuration("PT1M"),
                                                                             average_delay=XmlDuration("PT1M"),
                                                                             maximum_likely_delay=XmlDuration("PT1M")
@@ -4403,7 +4669,9 @@ obj = PublicationDelivery(
                                                                 id='naptPoi:8100OPK_E4_LS3',
                                                                 version='any',
                                                                 name=MultilingualString(
-                                                                    value='Assistance available'
+                                                                    content=[
+                                                                        'Assistance available',
+                                                                    ]
                                                                 )
                                                             ),
                                                         ]
@@ -4429,7 +4697,9 @@ obj = PublicationDelivery(
                                                     id='naptPoi:8100OPK_SPC_1',
                                                     version='any',
                                                     name=MultilingualString(
-                                                        value='Bridge between Velodrome etc, and Hockey Centre etc'
+                                                        content=[
+                                                            'Bridge between Velodrome etc, and Hockey Centre etc',
+                                                        ]
                                                     ),
                                                     public_use=PublicUseEnumeration.ALL,
                                                     lighting=LightingEnumeration.WELL_LIT,
@@ -4439,7 +4709,9 @@ obj = PublicationDelivery(
                                                     id='naptPoi:8100OPK_SPC_2',
                                                     version='any',
                                                     name=MultilingualString(
-                                                        value='Bridge between Basketball  etc, and Handball Arana etc'
+                                                        content=[
+                                                            'Bridge between Basketball  etc, and Handball Arana etc',
+                                                        ]
                                                     ),
                                                     public_use=PublicUseEnumeration.ALL,
                                                     lighting=LightingEnumeration.WELL_LIT,
@@ -4449,7 +4721,9 @@ obj = PublicationDelivery(
                                                     id='naptPoi:8100OPK_SPC_3',
                                                     version='any',
                                                     name=MultilingualString(
-                                                        value='Bridge between Waterpolo  etc, and Stadium  Centre etc'
+                                                        content=[
+                                                            'Bridge between Waterpolo  etc, and Stadium  Centre etc',
+                                                        ]
                                                     ),
                                                     public_use=PublicUseEnumeration.ALL,
                                                     lighting=LightingEnumeration.WELL_LIT,
@@ -4459,7 +4733,9 @@ obj = PublicationDelivery(
                                                     id='naptPoi:8100OPK_SPC_4',
                                                     version='any',
                                                     name=MultilingualString(
-                                                        value='Bridge between Velodrome etc, and Hockey Centre etc'
+                                                        content=[
+                                                            'Bridge between Velodrome etc, and Hockey Centre etc',
+                                                        ]
                                                     ),
                                                     public_use=PublicUseEnumeration.ALL,
                                                     lighting=LightingEnumeration.WELL_LIT,
@@ -4469,7 +4745,9 @@ obj = PublicationDelivery(
                                                     id='naptPoi:8100OPK_SPC_5',
                                                     version='any',
                                                     name=MultilingualString(
-                                                        value='Bridge between Aquatics  etc, and Stadium etc'
+                                                        content=[
+                                                            'Bridge between Aquatics  etc, and Stadium etc',
+                                                        ]
                                                     ),
                                                     public_use=PublicUseEnumeration.ALL,
                                                     lighting=LightingEnumeration.WELL_LIT,
@@ -4479,7 +4757,9 @@ obj = PublicationDelivery(
                                                     id='naptPoi:8100OPK_SPC_6',
                                                     version='any',
                                                     name=MultilingualString(
-                                                        value='Bridge between Northen ENtrance etc, and Velodrome  Centre etc'
+                                                        content=[
+                                                            'Bridge between Northen ENtrance etc, and Velodrome  Centre etc',
+                                                        ]
                                                     ),
                                                     public_use=PublicUseEnumeration.ALL,
                                                     lighting=LightingEnumeration.WELL_LIT,
@@ -4488,28 +4768,32 @@ obj = PublicationDelivery(
                                             ]
                                         ),
                                         path_links=SitePathLinksRelStructure(
-                                            path_link_ref_or_site_path_link=[
+                                            site_path_link_ref_or_site_path_link=[
                                                 SitePathLink(
                                                     id='naptPoi:8100OPK_E1_to_pj1',
                                                     version='any',
                                                     name=MultilingualString(
-                                                        value='from stratford entrance to pj1'
+                                                        content=[
+                                                            'from stratford entrance to pj1',
+                                                        ]
                                                     ),
                                                     distance=Decimal(20),
-                                                    from_value=PathLinkEndStructure(
-                                                        place_ref=PointOfInterestRefStructure(
+                                                    from_value=SitePathLinkEndStructure(
+                                                        choice=PointOfInterestRefStructure(
                                                             value='',
                                                             version='any',
                                                             ref='naptPoi:8100OPK'
                                                         ),
-                                                        entrance_ref=EntranceRefStructure(
-                                                            value='',
-                                                            version='any',
-                                                            ref='naptPoi:8100OPK_E1'
-                                                        )
+                                                        entrance_ref=[
+                                                            EntranceRefStructure(
+                                                                value='',
+                                                                version='any',
+                                                                ref='naptPoi:8100OPK_E1'
+                                                            ),
+                                                        ]
                                                     ),
-                                                    to=PathLinkEndStructure(
-                                                        place_ref=PlaceRefStructure(
+                                                    to=SitePathLinkEndStructure(
+                                                        choice=PlaceRefStructure(
                                                             value='',
                                                             version='any',
                                                             ref='naptPoi:8100OPK_pj1'
@@ -4521,6 +4805,8 @@ obj = PublicationDelivery(
                                                         mobility_impaired_access=LimitationStatusEnumeration.TRUE,
                                                         limitations=AccessibilityLimitationsRelStructure(
                                                             accessibility_limitation=AccessibilityLimitation(
+                                                                id='naptPoi:8100OPK_fully_accessible',
+                                                                version='any',
                                                                 wheelchair_access=WheelchairAccess(
                                                                     value=LimitationStatusEnumeration.TRUE
                                                                 ),
@@ -4555,18 +4841,20 @@ obj = PublicationDelivery(
                                                     id='naptPoi:8100OPK_pj11_to_SPC_4',
                                                     version='any',
                                                     name=MultilingualString(
-                                                        value='from pJ  to Bridge 4'
+                                                        content=[
+                                                            'from pJ  to Bridge 4',
+                                                        ]
                                                     ),
                                                     distance=Decimal(20),
-                                                    from_value=PathLinkEndStructure(
-                                                        place_ref=PlaceRefStructure(
+                                                    from_value=SitePathLinkEndStructure(
+                                                        choice=PlaceRefStructure(
                                                             value='',
                                                             version='any',
                                                             ref='naptPoi:8100OPK_pj1'
                                                         )
                                                     ),
-                                                    to=PathLinkEndStructure(
-                                                        place_ref=PointOfInterestSpaceRefStructure(
+                                                    to=SitePathLinkEndStructure(
+                                                        choice=PointOfInterestSpaceRefStructure(
                                                             value='',
                                                             version='any',
                                                             ref='naptPoi:8100OPK_SPC_4'
@@ -4596,27 +4884,31 @@ obj = PublicationDelivery(
                                                     id='naptPoi:8100OPK_pj1_to_V5-E1',
                                                     version='any',
                                                     name=MultilingualString(
-                                                        value='from pj1  to Aquatics E1'
+                                                        content=[
+                                                            'from pj1  to Aquatics E1',
+                                                        ]
                                                     ),
                                                     distance=Decimal(20),
-                                                    from_value=PathLinkEndStructure(
-                                                        place_ref=PlaceRefStructure(
+                                                    from_value=SitePathLinkEndStructure(
+                                                        choice=PlaceRefStructure(
                                                             value='',
                                                             version='any',
                                                             ref='naptPoi:8100OPK_pj1'
                                                         )
                                                     ),
-                                                    to=PathLinkEndStructure(
-                                                        place_ref=PointOfInterestRefStructure(
+                                                    to=SitePathLinkEndStructure(
+                                                        choice=PointOfInterestRefStructure(
                                                             value='',
                                                             version='any',
                                                             ref='naptPoi:8100OPK_V4_AQUA'
                                                         ),
-                                                        entrance_ref=EntranceRefStructure(
-                                                            value='',
-                                                            version='any',
-                                                            ref='naptPoi:8100OPK_V4_AQUA_E1'
-                                                        )
+                                                        entrance_ref=[
+                                                            EntranceRefStructure(
+                                                                value='',
+                                                                version='any',
+                                                                ref='naptPoi:8100OPK_V4_AQUA_E1'
+                                                            ),
+                                                        ]
                                                     ),
                                                     accessibility_assessment_ref_or_accessibility_assessment=AccessibilityAssessmentRef(
                                                         value='',
@@ -4642,27 +4934,31 @@ obj = PublicationDelivery(
                                                     id='naptPoi:8100OPK_pj1_to_V4-E2',
                                                     version='any',
                                                     name=MultilingualString(
-                                                        value='from pj1 to WaterPolo  E2'
+                                                        content=[
+                                                            'from pj1 to WaterPolo  E2',
+                                                        ]
                                                     ),
                                                     distance=Decimal(20),
-                                                    from_value=PathLinkEndStructure(
-                                                        place_ref=PlaceRefStructure(
+                                                    from_value=SitePathLinkEndStructure(
+                                                        choice=PlaceRefStructure(
                                                             value='',
                                                             version='any',
                                                             ref='naptPoi:8100OPK_pj1'
                                                         )
                                                     ),
-                                                    to=PathLinkEndStructure(
-                                                        place_ref=PointOfInterestRefStructure(
+                                                    to=SitePathLinkEndStructure(
+                                                        choice=PointOfInterestRefStructure(
                                                             value='',
                                                             version='any',
                                                             ref='naptPoi:8100OPK_V5_WPOL'
                                                         ),
-                                                        entrance_ref=EntranceRefStructure(
-                                                            value='',
-                                                            version='any',
-                                                            ref='naptPoi:8100OPK_V5_WPOL_E2'
-                                                        )
+                                                        entrance_ref=[
+                                                            EntranceRefStructure(
+                                                                value='',
+                                                                version='any',
+                                                                ref='naptPoi:8100OPK_V5_WPOL_E2'
+                                                            ),
+                                                        ]
                                                     ),
                                                     accessibility_assessment_ref_or_accessibility_assessment=AccessibilityAssessmentRef(
                                                         value='',
@@ -4688,27 +4984,31 @@ obj = PublicationDelivery(
                                                     id='naptPoi:8100OPK_SPC_3_to_V5-E1',
                                                     version='any',
                                                     name=MultilingualString(
-                                                        value='from Bridge3 to WaterPolo E1'
+                                                        content=[
+                                                            'from Bridge3 to WaterPolo E1',
+                                                        ]
                                                     ),
                                                     distance=Decimal(20),
-                                                    from_value=PathLinkEndStructure(
-                                                        place_ref=PointOfInterestSpaceRefStructure(
+                                                    from_value=SitePathLinkEndStructure(
+                                                        choice=PointOfInterestSpaceRefStructure(
                                                             value='',
                                                             version='any',
                                                             ref='naptPoi:8100OPK_SPC_3'
                                                         )
                                                     ),
-                                                    to=PathLinkEndStructure(
-                                                        place_ref=PointOfInterestRefStructure(
+                                                    to=SitePathLinkEndStructure(
+                                                        choice=PointOfInterestRefStructure(
                                                             value='',
                                                             version='any',
                                                             ref='naptPoi:8100OPK_V5_WPOL'
                                                         ),
-                                                        entrance_ref=EntranceRefStructure(
-                                                            value='',
-                                                            version='any',
-                                                            ref='naptPoi:8100OPK_V5_WPOL_E1'
-                                                        )
+                                                        entrance_ref=[
+                                                            EntranceRefStructure(
+                                                                value='',
+                                                                version='any',
+                                                                ref='naptPoi:8100OPK_V5_WPOL_E1'
+                                                            ),
+                                                        ]
                                                     ),
                                                     accessibility_assessment_ref_or_accessibility_assessment=AccessibilityAssessmentRef(
                                                         value='',
@@ -4734,27 +5034,31 @@ obj = PublicationDelivery(
                                                     id='naptPoi:8100OPK_SPC_4_to_V5-E2',
                                                     version='any',
                                                     name=MultilingualString(
-                                                        value='from Bridge5 to Aquatics E2'
+                                                        content=[
+                                                            'from Bridge5 to Aquatics E2',
+                                                        ]
                                                     ),
                                                     distance=Decimal(20),
-                                                    from_value=PathLinkEndStructure(
-                                                        place_ref=PointOfInterestSpaceRefStructure(
+                                                    from_value=SitePathLinkEndStructure(
+                                                        choice=PointOfInterestSpaceRefStructure(
                                                             value='',
                                                             version='any',
                                                             ref='naptPoi:8100OPK_SPC_5'
                                                         )
                                                     ),
-                                                    to=PathLinkEndStructure(
-                                                        place_ref=PointOfInterestRefStructure(
+                                                    to=SitePathLinkEndStructure(
+                                                        choice=PointOfInterestRefStructure(
                                                             value='',
                                                             version='any',
                                                             ref='naptPoi:8100OPK_V4_AQUA'
                                                         ),
-                                                        entrance_ref=EntranceRefStructure(
-                                                            value='',
-                                                            version='any',
-                                                            ref='naptPoi:8100OPK_V4_AQUA_E2'
-                                                        )
+                                                        entrance_ref=[
+                                                            EntranceRefStructure(
+                                                                value='',
+                                                                version='any',
+                                                                ref='naptPoi:8100OPK_V4_AQUA_E2'
+                                                            ),
+                                                        ]
                                                     ),
                                                     accessibility_assessment_ref_or_accessibility_assessment=AccessibilityAssessmentRef(
                                                         value='',
@@ -4780,23 +5084,27 @@ obj = PublicationDelivery(
                                                     id='naptPoi:8100OPK_E2_to_pj12',
                                                     version='any',
                                                     name=MultilingualString(
-                                                        value='from Northern entrance to pj12'
+                                                        content=[
+                                                            'from Northern entrance to pj12',
+                                                        ]
                                                     ),
                                                     distance=Decimal(20),
-                                                    from_value=PathLinkEndStructure(
-                                                        place_ref=PointOfInterestRefStructure(
+                                                    from_value=SitePathLinkEndStructure(
+                                                        choice=PointOfInterestRefStructure(
                                                             value='',
                                                             version='any',
                                                             ref='naptPoi:8100OPK'
                                                         ),
-                                                        entrance_ref=EntranceRefStructure(
-                                                            value='',
-                                                            version='any',
-                                                            ref='naptPoi:8100OPK_E2'
-                                                        )
+                                                        entrance_ref=[
+                                                            EntranceRefStructure(
+                                                                value='',
+                                                                version='any',
+                                                                ref='naptPoi:8100OPK_E2'
+                                                            ),
+                                                        ]
                                                     ),
-                                                    to=PathLinkEndStructure(
-                                                        place_ref=PlaceRefStructure(
+                                                    to=SitePathLinkEndStructure(
+                                                        choice=PlaceRefStructure(
                                                             value='',
                                                             version='any',
                                                             ref='naptPoi:8100OPK_pj12'
@@ -4826,18 +5134,20 @@ obj = PublicationDelivery(
                                                     id='naptPoi:8100OPK_pj12_to_SPC_6',
                                                     version='any',
                                                     name=MultilingualString(
-                                                        value='from pJ12  to Bridge 6'
+                                                        content=[
+                                                            'from pJ12  to Bridge 6',
+                                                        ]
                                                     ),
                                                     distance=Decimal(20),
-                                                    from_value=PathLinkEndStructure(
-                                                        place_ref=PlaceRefStructure(
+                                                    from_value=SitePathLinkEndStructure(
+                                                        choice=PlaceRefStructure(
                                                             value='',
                                                             version='any',
                                                             ref='naptPoi:8100OPK_pj12'
                                                         )
                                                     ),
-                                                    to=PathLinkEndStructure(
-                                                        place_ref=PointOfInterestSpaceRefStructure(
+                                                    to=SitePathLinkEndStructure(
+                                                        choice=PointOfInterestSpaceRefStructure(
                                                             value='',
                                                             version='any',
                                                             ref='naptPoi:8100OPK_SPC_6'
@@ -4867,27 +5177,31 @@ obj = PublicationDelivery(
                                                     id='naptPoi:8100OPK_pj12_to_V9-E1',
                                                     version='any',
                                                     name=MultilingualString(
-                                                        value='from pj12  to Eton Manor E1'
+                                                        content=[
+                                                            'from pj12  to Eton Manor E1',
+                                                        ]
                                                     ),
                                                     distance=Decimal(20),
-                                                    from_value=PathLinkEndStructure(
-                                                        place_ref=PlaceRefStructure(
+                                                    from_value=SitePathLinkEndStructure(
+                                                        choice=PlaceRefStructure(
                                                             value='',
                                                             version='any',
                                                             ref='naptPoi:8100OPK_pj12'
                                                         )
                                                     ),
-                                                    to=PathLinkEndStructure(
-                                                        place_ref=PointOfInterestRefStructure(
+                                                    to=SitePathLinkEndStructure(
+                                                        choice=PointOfInterestRefStructure(
                                                             value='',
                                                             version='any',
                                                             ref='naptPoi:8100OPK_V9_EMAN'
                                                         ),
-                                                        entrance_ref=EntranceRefStructure(
-                                                            value='',
-                                                            version='any',
-                                                            ref='naptPoi:8100OPK_V9_EMAN_E1'
-                                                        )
+                                                        entrance_ref=[
+                                                            EntranceRefStructure(
+                                                                value='',
+                                                                version='any',
+                                                                ref='naptPoi:8100OPK_V9_EMAN_E1'
+                                                            ),
+                                                        ]
                                                     ),
                                                     accessibility_assessment_ref_or_accessibility_assessment=AccessibilityAssessmentRef(
                                                         value='',
@@ -4913,23 +5227,27 @@ obj = PublicationDelivery(
                                                     id='naptPoi:8100OPK_E4_to_pj13',
                                                     version='any',
                                                     name=MultilingualString(
-                                                        value='from Eastern entrance to pj13'
+                                                        content=[
+                                                            'from Eastern entrance to pj13',
+                                                        ]
                                                     ),
                                                     distance=Decimal(20),
-                                                    from_value=PathLinkEndStructure(
-                                                        place_ref=PointOfInterestRefStructure(
+                                                    from_value=SitePathLinkEndStructure(
+                                                        choice=PointOfInterestRefStructure(
                                                             value='',
                                                             version='any',
                                                             ref='naptPoi:8100OPK'
                                                         ),
-                                                        entrance_ref=EntranceRefStructure(
-                                                            value='',
-                                                            version='any',
-                                                            ref='naptPoi:8100OPK_E4'
-                                                        )
+                                                        entrance_ref=[
+                                                            EntranceRefStructure(
+                                                                value='',
+                                                                version='any',
+                                                                ref='naptPoi:8100OPK_E4'
+                                                            ),
+                                                        ]
                                                     ),
-                                                    to=PathLinkEndStructure(
-                                                        place_ref=PlaceRefStructure(
+                                                    to=SitePathLinkEndStructure(
+                                                        choice=PlaceRefStructure(
                                                             value='',
                                                             version='any',
                                                             ref='naptPoi:8100OPK_pj13'
@@ -4959,27 +5277,31 @@ obj = PublicationDelivery(
                                                     id='naptPoi:8100OPK_pj13_to_E3',
                                                     version='any',
                                                     name=MultilingualString(
-                                                        value='from pJ12  to Southern Entrance6'
+                                                        content=[
+                                                            'from pJ12  to Southern Entrance6',
+                                                        ]
                                                     ),
                                                     distance=Decimal(20),
-                                                    from_value=PathLinkEndStructure(
-                                                        place_ref=PlaceRefStructure(
+                                                    from_value=SitePathLinkEndStructure(
+                                                        choice=PlaceRefStructure(
                                                             value='',
                                                             version='any',
                                                             ref='naptPoi:8100OPK_pj12'
                                                         )
                                                     ),
-                                                    to=PathLinkEndStructure(
-                                                        place_ref=PointOfInterestRefStructure(
+                                                    to=SitePathLinkEndStructure(
+                                                        choice=PointOfInterestRefStructure(
                                                             value='',
                                                             version='any',
                                                             ref='naptPoi:8100OPK'
                                                         ),
-                                                        entrance_ref=EntranceRefStructure(
-                                                            value='',
-                                                            version='any',
-                                                            ref='naptPoi:8100OPK_E3'
-                                                        )
+                                                        entrance_ref=[
+                                                            EntranceRefStructure(
+                                                                value='',
+                                                                version='any',
+                                                                ref='naptPoi:8100OPK_E3'
+                                                            ),
+                                                        ]
                                                     ),
                                                     accessibility_assessment_ref_or_accessibility_assessment=AccessibilityAssessmentRef(
                                                         value='',
@@ -5005,18 +5327,20 @@ obj = PublicationDelivery(
                                                     id='naptPoi:8100OPK_pj13_to_V11',
                                                     version='any',
                                                     name=MultilingualString(
-                                                        value='from pj12  to Warm up'
+                                                        content=[
+                                                            'from pj12  to Warm up',
+                                                        ]
                                                     ),
                                                     distance=Decimal(20),
-                                                    from_value=PathLinkEndStructure(
-                                                        place_ref=PlaceRefStructure(
+                                                    from_value=SitePathLinkEndStructure(
+                                                        choice=PlaceRefStructure(
                                                             value='',
                                                             version='any',
                                                             ref='naptPoi:8100OPK_pj12'
                                                         )
                                                     ),
-                                                    to=PathLinkEndStructure(
-                                                        place_ref=PointOfInterestRefStructure(
+                                                    to=SitePathLinkEndStructure(
+                                                        choice=PointOfInterestRefStructure(
                                                             value='',
                                                             version='any',
                                                             ref='naptPoi:8100OPK_V11_WARM'
@@ -5046,18 +5370,20 @@ obj = PublicationDelivery(
                                                     id='naptPoi:8100OPK_SPC_6_to_pj11',
                                                     version='any',
                                                     name=MultilingualString(
-                                                        value='from Bridge6 to pj11 '
+                                                        content=[
+                                                            'from Bridge6 to pj11 ',
+                                                        ]
                                                     ),
                                                     distance=Decimal(20),
-                                                    from_value=PathLinkEndStructure(
-                                                        place_ref=PointOfInterestSpaceRefStructure(
+                                                    from_value=SitePathLinkEndStructure(
+                                                        choice=PointOfInterestSpaceRefStructure(
                                                             value='',
                                                             version='any',
                                                             ref='naptPoi:8100OPK_SPC_6'
                                                         )
                                                     ),
-                                                    to=PathLinkEndStructure(
-                                                        place_ref=PlaceRefStructure(
+                                                    to=SitePathLinkEndStructure(
+                                                        choice=PlaceRefStructure(
                                                             value='',
                                                             version='any',
                                                             ref='naptPoi:8100OPK_pj11'
@@ -5087,18 +5413,20 @@ obj = PublicationDelivery(
                                                     id='naptPoi:8100OPK_pj11_to_SPC_1',
                                                     version='any',
                                                     name=MultilingualString(
-                                                        value='from pJ11  to Bridge 1'
+                                                        content=[
+                                                            'from pJ11  to Bridge 1',
+                                                        ]
                                                     ),
                                                     distance=Decimal(20),
-                                                    from_value=PathLinkEndStructure(
-                                                        place_ref=PlaceRefStructure(
+                                                    from_value=SitePathLinkEndStructure(
+                                                        choice=PlaceRefStructure(
                                                             value='',
                                                             version='any',
                                                             ref='naptPoi:8100OPK_pj11'
                                                         )
                                                     ),
-                                                    to=PathLinkEndStructure(
-                                                        place_ref=PointOfInterestSpaceRefStructure(
+                                                    to=SitePathLinkEndStructure(
+                                                        choice=PointOfInterestSpaceRefStructure(
                                                             value='',
                                                             version='any',
                                                             ref='naptPoi:8100OPK_SPC_1'
@@ -5128,27 +5456,31 @@ obj = PublicationDelivery(
                                                     id='naptPoi:8100OPK_pj11_to_V7-E1',
                                                     version='any',
                                                     name=MultilingualString(
-                                                        value='from pj11  to Velodrome'
+                                                        content=[
+                                                            'from pj11  to Velodrome',
+                                                        ]
                                                     ),
                                                     distance=Decimal(20),
-                                                    from_value=PathLinkEndStructure(
-                                                        place_ref=PlaceRefStructure(
+                                                    from_value=SitePathLinkEndStructure(
+                                                        choice=PlaceRefStructure(
                                                             value='',
                                                             version='any',
                                                             ref='naptPoi:8100OPK_pj11'
                                                         )
                                                     ),
-                                                    to=PathLinkEndStructure(
-                                                        place_ref=PointOfInterestRefStructure(
+                                                    to=SitePathLinkEndStructure(
+                                                        choice=PointOfInterestRefStructure(
                                                             value='',
                                                             version='any',
                                                             ref='naptPoi:8100OPK_V7_VELO'
                                                         ),
-                                                        entrance_ref=EntranceRefStructure(
-                                                            value='',
-                                                            version='any',
-                                                            ref='naptPoi:8100OPK_V7_VELO_E1'
-                                                        )
+                                                        entrance_ref=[
+                                                            EntranceRefStructure(
+                                                                value='',
+                                                                version='any',
+                                                                ref='naptPoi:8100OPK_V7_VELO_E1'
+                                                            ),
+                                                        ]
                                                     ),
                                                     accessibility_assessment_ref_or_accessibility_assessment=AccessibilityAssessmentRef(
                                                         value='',
@@ -5174,27 +5506,31 @@ obj = PublicationDelivery(
                                                     id='naptPoi:8100OPK_pj11_to_V8-E1',
                                                     version='any',
                                                     name=MultilingualString(
-                                                        value='from pj11  to BMX'
+                                                        content=[
+                                                            'from pj11  to BMX',
+                                                        ]
                                                     ),
                                                     distance=Decimal(20),
-                                                    from_value=PathLinkEndStructure(
-                                                        place_ref=PlaceRefStructure(
+                                                    from_value=SitePathLinkEndStructure(
+                                                        choice=PlaceRefStructure(
                                                             value='',
                                                             version='any',
                                                             ref='naptPoi:8100OPK_pj11'
                                                         )
                                                     ),
-                                                    to=PathLinkEndStructure(
-                                                        place_ref=PointOfInterestRefStructure(
+                                                    to=SitePathLinkEndStructure(
+                                                        choice=PointOfInterestRefStructure(
                                                             value='',
                                                             version='any',
                                                             ref='naptPoi:8100OPK_V8_BMXT'
                                                         ),
-                                                        entrance_ref=EntranceRefStructure(
-                                                            value='',
-                                                            version='any',
-                                                            ref='naptPoi:8100OPK_V8_BMXT_E1'
-                                                        )
+                                                        entrance_ref=[
+                                                            EntranceRefStructure(
+                                                                value='',
+                                                                version='any',
+                                                                ref='naptPoi:8100OPK_V8_BMXT_E1'
+                                                            ),
+                                                        ]
                                                     ),
                                                     accessibility_assessment_ref_or_accessibility_assessment=AccessibilityAssessmentRef(
                                                         value='',
@@ -5220,27 +5556,31 @@ obj = PublicationDelivery(
                                                     id='naptPoi:8100OPK_pj11_to_V6-E1',
                                                     version='any',
                                                     name=MultilingualString(
-                                                        value='from pj11  to Basketball'
+                                                        content=[
+                                                            'from pj11  to Basketball',
+                                                        ]
                                                     ),
                                                     distance=Decimal(20),
-                                                    from_value=PathLinkEndStructure(
-                                                        place_ref=PlaceRefStructure(
+                                                    from_value=SitePathLinkEndStructure(
+                                                        choice=PlaceRefStructure(
                                                             value='',
                                                             version='any',
                                                             ref='naptPoi:8100OPK_pj11'
                                                         )
                                                     ),
-                                                    to=PathLinkEndStructure(
-                                                        place_ref=PointOfInterestRefStructure(
+                                                    to=SitePathLinkEndStructure(
+                                                        choice=PointOfInterestRefStructure(
                                                             value='',
                                                             version='any',
                                                             ref='naptPoi:8100OPK_V6_BKTB'
                                                         ),
-                                                        entrance_ref=EntranceRefStructure(
-                                                            value='',
-                                                            version='any',
-                                                            ref='naptPoi:8100OPK_V6_BKTB_E1'
-                                                        )
+                                                        entrance_ref=[
+                                                            EntranceRefStructure(
+                                                                value='',
+                                                                version='any',
+                                                                ref='naptPoi:8100OPK_V6_BKTB_E1'
+                                                            ),
+                                                        ]
                                                     ),
                                                     accessibility_assessment_ref_or_accessibility_assessment=AccessibilityAssessmentRef(
                                                         value='',
@@ -5266,18 +5606,20 @@ obj = PublicationDelivery(
                                                     id='naptPoi:8100OPK_pj11_to_pj9',
                                                     version='any',
                                                     name=MultilingualString(
-                                                        value='from pj11  to pj9'
+                                                        content=[
+                                                            'from pj11  to pj9',
+                                                        ]
                                                     ),
                                                     distance=Decimal(20),
-                                                    from_value=PathLinkEndStructure(
-                                                        place_ref=PlaceRefStructure(
+                                                    from_value=SitePathLinkEndStructure(
+                                                        choice=PlaceRefStructure(
                                                             value='',
                                                             version='any',
                                                             ref='naptPoi:8100OPK_pj11'
                                                         )
                                                     ),
-                                                    to=PathLinkEndStructure(
-                                                        place_ref=PlaceRefStructure(
+                                                    to=SitePathLinkEndStructure(
+                                                        choice=PlaceRefStructure(
                                                             value='',
                                                             version='any',
                                                             ref='naptPoi:8100OPK_pj9'
@@ -5307,27 +5649,31 @@ obj = PublicationDelivery(
                                                     id='naptPoi:8100OPK_pj9_to_V6-E1',
                                                     version='any',
                                                     name=MultilingualString(
-                                                        value='from p9  to Basketball'
+                                                        content=[
+                                                            'from p9  to Basketball',
+                                                        ]
                                                     ),
                                                     distance=Decimal(20),
-                                                    from_value=PathLinkEndStructure(
-                                                        place_ref=PlaceRefStructure(
+                                                    from_value=SitePathLinkEndStructure(
+                                                        choice=PlaceRefStructure(
                                                             value='',
                                                             version='any',
                                                             ref='naptPoi:8100OPK_pj9'
                                                         )
                                                     ),
-                                                    to=PathLinkEndStructure(
-                                                        place_ref=PointOfInterestRefStructure(
+                                                    to=SitePathLinkEndStructure(
+                                                        choice=PointOfInterestRefStructure(
                                                             value='',
                                                             version='any',
                                                             ref='naptPoi:8100OPK_V6_BKTB'
                                                         ),
-                                                        entrance_ref=EntranceRefStructure(
-                                                            value='',
-                                                            version='any',
-                                                            ref='naptPoi:8100OPK_V6_BKTB_E1'
-                                                        )
+                                                        entrance_ref=[
+                                                            EntranceRefStructure(
+                                                                value='',
+                                                                version='any',
+                                                                ref='naptPoi:8100OPK_V6_BKTB_E1'
+                                                            ),
+                                                        ]
                                                     ),
                                                     accessibility_assessment_ref_or_accessibility_assessment=AccessibilityAssessmentRef(
                                                         value='',
@@ -5353,18 +5699,20 @@ obj = PublicationDelivery(
                                                     id='naptPoi:8100OPK_pj9_to_SPC_2',
                                                     version='any',
                                                     name=MultilingualString(
-                                                        value='from pJ9  to Bridge 2'
+                                                        content=[
+                                                            'from pJ9  to Bridge 2',
+                                                        ]
                                                     ),
                                                     distance=Decimal(20),
-                                                    from_value=PathLinkEndStructure(
-                                                        place_ref=PlaceRefStructure(
+                                                    from_value=SitePathLinkEndStructure(
+                                                        choice=PlaceRefStructure(
                                                             value='',
                                                             version='any',
                                                             ref='naptPoi:8100OPK_pj9'
                                                         )
                                                     ),
-                                                    to=PathLinkEndStructure(
-                                                        place_ref=PointOfInterestSpaceRefStructure(
+                                                    to=SitePathLinkEndStructure(
+                                                        choice=PointOfInterestSpaceRefStructure(
                                                             value='',
                                                             version='any',
                                                             ref='naptPoi:8100OPK_SPC_2'
@@ -5394,18 +5742,20 @@ obj = PublicationDelivery(
                                                     id='naptPoi:8100OPK_SPC_1_to_pj10',
                                                     version='any',
                                                     name=MultilingualString(
-                                                        value='from Bridge1 to pj10 '
+                                                        content=[
+                                                            'from Bridge1 to pj10 ',
+                                                        ]
                                                     ),
                                                     distance=Decimal(20),
-                                                    from_value=PathLinkEndStructure(
-                                                        place_ref=PointOfInterestSpaceRefStructure(
+                                                    from_value=SitePathLinkEndStructure(
+                                                        choice=PointOfInterestSpaceRefStructure(
                                                             value='',
                                                             version='any',
                                                             ref='naptPoi:8100OPK_SPC_1'
                                                         )
                                                     ),
-                                                    to=PathLinkEndStructure(
-                                                        place_ref=PlaceRefStructure(
+                                                    to=SitePathLinkEndStructure(
+                                                        choice=PlaceRefStructure(
                                                             value='',
                                                             version='any',
                                                             ref='naptPoi:8100OPK_pj10'
@@ -5435,18 +5785,20 @@ obj = PublicationDelivery(
                                                     id='naptPoi:8100OPK_SPC_2_to_pj8',
                                                     version='any',
                                                     name=MultilingualString(
-                                                        value='from Bridge2 to pj8 '
+                                                        content=[
+                                                            'from Bridge2 to pj8 ',
+                                                        ]
                                                     ),
                                                     distance=Decimal(20),
-                                                    from_value=PathLinkEndStructure(
-                                                        place_ref=PointOfInterestSpaceRefStructure(
+                                                    from_value=SitePathLinkEndStructure(
+                                                        choice=PointOfInterestSpaceRefStructure(
                                                             value='',
                                                             version='any',
                                                             ref='naptPoi:8100OPK_SPC_2'
                                                         )
                                                     ),
-                                                    to=PathLinkEndStructure(
-                                                        place_ref=PlaceRefStructure(
+                                                    to=SitePathLinkEndStructure(
+                                                        choice=PlaceRefStructure(
                                                             value='',
                                                             version='any',
                                                             ref='naptPoi:8100OPK_pj8'
@@ -5476,18 +5828,20 @@ obj = PublicationDelivery(
                                                     id='naptPoi:8100OPK_pj10_to_pj8',
                                                     version='any',
                                                     name=MultilingualString(
-                                                        value='from pj10 to pj8'
+                                                        content=[
+                                                            'from pj10 to pj8',
+                                                        ]
                                                     ),
                                                     distance=Decimal(20),
-                                                    from_value=PathLinkEndStructure(
-                                                        place_ref=PlaceRefStructure(
+                                                    from_value=SitePathLinkEndStructure(
+                                                        choice=PlaceRefStructure(
                                                             value='',
                                                             version='any',
                                                             ref='naptPoi:8100OPK_pj10'
                                                         )
                                                     ),
-                                                    to=PathLinkEndStructure(
-                                                        place_ref=PlaceRefStructure(
+                                                    to=SitePathLinkEndStructure(
+                                                        choice=PlaceRefStructure(
                                                             value='',
                                                             version='any',
                                                             ref='naptPoi:8100OPK_pj8'
@@ -5517,18 +5871,20 @@ obj = PublicationDelivery(
                                                     id='naptPoi:8100OPK_pj10_to_SPC_4',
                                                     version='any',
                                                     name=MultilingualString(
-                                                        value='from pj10 to SPC_4'
+                                                        content=[
+                                                            'from pj10 to SPC_4',
+                                                        ]
                                                     ),
                                                     distance=Decimal(20),
-                                                    from_value=PathLinkEndStructure(
-                                                        place_ref=PlaceRefStructure(
+                                                    from_value=SitePathLinkEndStructure(
+                                                        choice=PlaceRefStructure(
                                                             value='',
                                                             version='any',
                                                             ref='naptPoi:8100OPK_pj10'
                                                         )
                                                     ),
-                                                    to=PathLinkEndStructure(
-                                                        place_ref=PlaceRefStructure(
+                                                    to=SitePathLinkEndStructure(
+                                                        choice=PlaceRefStructure(
                                                             value='',
                                                             version='any',
                                                             ref='naptPoi:8100OPK_SPC_4'
@@ -5558,18 +5914,20 @@ obj = PublicationDelivery(
                                                     id='naptPoi:8100OPK_pj8_to_pj6',
                                                     version='any',
                                                     name=MultilingualString(
-                                                        value='from pj8  to pj6'
+                                                        content=[
+                                                            'from pj8  to pj6',
+                                                        ]
                                                     ),
                                                     distance=Decimal(20),
-                                                    from_value=PathLinkEndStructure(
-                                                        place_ref=PlaceRefStructure(
+                                                    from_value=SitePathLinkEndStructure(
+                                                        choice=PlaceRefStructure(
                                                             value='',
                                                             version='any',
                                                             ref='naptPoi:8100OPK_pj8'
                                                         )
                                                     ),
-                                                    to=PathLinkEndStructure(
-                                                        place_ref=PlaceRefStructure(
+                                                    to=SitePathLinkEndStructure(
+                                                        choice=PlaceRefStructure(
                                                             value='',
                                                             version='any',
                                                             ref='naptPoi:8100OPK_pj6'
@@ -5599,18 +5957,20 @@ obj = PublicationDelivery(
                                                     id='naptPoi:8100OPK_pj8_to_pj7',
                                                     version='any',
                                                     name=MultilingualString(
-                                                        value='from pj8  to pj7'
+                                                        content=[
+                                                            'from pj8  to pj7',
+                                                        ]
                                                     ),
                                                     distance=Decimal(20),
-                                                    from_value=PathLinkEndStructure(
-                                                        place_ref=PlaceRefStructure(
+                                                    from_value=SitePathLinkEndStructure(
+                                                        choice=PlaceRefStructure(
                                                             value='',
                                                             version='any',
                                                             ref='naptPoi:8100OPK_pj8'
                                                         )
                                                     ),
-                                                    to=PathLinkEndStructure(
-                                                        place_ref=PlaceRefStructure(
+                                                    to=SitePathLinkEndStructure(
+                                                        choice=PlaceRefStructure(
                                                             value='',
                                                             version='any',
                                                             ref='naptPoi:8100OPK_pj7'
@@ -5640,27 +6000,31 @@ obj = PublicationDelivery(
                                                     id='naptPoi:8100OPK_pj8_to_V2-E1',
                                                     version='any',
                                                     name=MultilingualString(
-                                                        value='from pj8  to Handball'
+                                                        content=[
+                                                            'from pj8  to Handball',
+                                                        ]
                                                     ),
                                                     distance=Decimal(20),
-                                                    from_value=PathLinkEndStructure(
-                                                        place_ref=PlaceRefStructure(
+                                                    from_value=SitePathLinkEndStructure(
+                                                        choice=PlaceRefStructure(
                                                             value='',
                                                             version='any',
                                                             ref='naptPoi:8100OPK_pj8'
                                                         )
                                                     ),
-                                                    to=PathLinkEndStructure(
-                                                        place_ref=PointOfInterestRefStructure(
+                                                    to=SitePathLinkEndStructure(
+                                                        choice=PointOfInterestRefStructure(
                                                             value='',
                                                             version='any',
                                                             ref='naptPoi:8100OPK_V3_HAND'
                                                         ),
-                                                        entrance_ref=EntranceRefStructure(
-                                                            value='',
-                                                            version='any',
-                                                            ref='naptPoi:8100OPK_V3_HAND_E1'
-                                                        )
+                                                        entrance_ref=[
+                                                            EntranceRefStructure(
+                                                                value='',
+                                                                version='any',
+                                                                ref='naptPoi:8100OPK_V3_HAND_E1'
+                                                            ),
+                                                        ]
                                                     ),
                                                     accessibility_assessment_ref_or_accessibility_assessment=AccessibilityAssessmentRef(
                                                         value='',
@@ -5686,27 +6050,31 @@ obj = PublicationDelivery(
                                                     id='naptPoi:8100OPK_pj10_to_V3-E1',
                                                     version='any',
                                                     name=MultilingualString(
-                                                        value='from pj10  to Hockey 1 E1'
+                                                        content=[
+                                                            'from pj10  to Hockey 1 E1',
+                                                        ]
                                                     ),
                                                     distance=Decimal(20),
-                                                    from_value=PathLinkEndStructure(
-                                                        place_ref=PlaceRefStructure(
+                                                    from_value=SitePathLinkEndStructure(
+                                                        choice=PlaceRefStructure(
                                                             value='',
                                                             version='any',
                                                             ref='naptPoi:8100OPK_pj10'
                                                         )
                                                     ),
-                                                    to=PathLinkEndStructure(
-                                                        place_ref=PointOfInterestRefStructure(
+                                                    to=SitePathLinkEndStructure(
+                                                        choice=PointOfInterestRefStructure(
                                                             value='',
                                                             version='any',
                                                             ref='naptPoi:8100OPK_V2_HOCK'
                                                         ),
-                                                        entrance_ref=EntranceRefStructure(
-                                                            value='',
-                                                            version='any',
-                                                            ref='naptPoi:8100OPK_V2_HOCK_E1'
-                                                        )
+                                                        entrance_ref=[
+                                                            EntranceRefStructure(
+                                                                value='',
+                                                                version='any',
+                                                                ref='naptPoi:8100OPK_V2_HOCK_E1'
+                                                            ),
+                                                        ]
                                                     ),
                                                     accessibility_assessment_ref_or_accessibility_assessment=AccessibilityAssessmentRef(
                                                         value='',
@@ -5732,27 +6100,31 @@ obj = PublicationDelivery(
                                                     id='naptPoi:8100OPK_pj10_to_V3-E2',
                                                     version='any',
                                                     name=MultilingualString(
-                                                        value='from pj10  to Hockey 1 E2'
+                                                        content=[
+                                                            'from pj10  to Hockey 1 E2',
+                                                        ]
                                                     ),
                                                     distance=Decimal(20),
-                                                    from_value=PathLinkEndStructure(
-                                                        place_ref=PlaceRefStructure(
+                                                    from_value=SitePathLinkEndStructure(
+                                                        choice=PlaceRefStructure(
                                                             value='',
                                                             version='any',
                                                             ref='naptPoi:8100OPK_pj10'
                                                         )
                                                     ),
-                                                    to=PathLinkEndStructure(
-                                                        place_ref=PointOfInterestRefStructure(
+                                                    to=SitePathLinkEndStructure(
+                                                        choice=PointOfInterestRefStructure(
                                                             value='',
                                                             version='any',
                                                             ref='naptPoi:8100OPK_V2_HOCK'
                                                         ),
-                                                        entrance_ref=EntranceRefStructure(
-                                                            value='',
-                                                            version='any',
-                                                            ref='naptPoi:8100OPK_V2_HOCK_E2'
-                                                        )
+                                                        entrance_ref=[
+                                                            EntranceRefStructure(
+                                                                value='',
+                                                                version='any',
+                                                                ref='naptPoi:8100OPK_V2_HOCK_E2'
+                                                            ),
+                                                        ]
                                                     ),
                                                     accessibility_assessment_ref_or_accessibility_assessment=AccessibilityAssessmentRef(
                                                         value='',
@@ -5778,18 +6150,20 @@ obj = PublicationDelivery(
                                                     id='naptPoi:8100OPK_E5_to_pj10',
                                                     version='any',
                                                     name=MultilingualString(
-                                                        value='from Prsss entrance to pj10'
+                                                        content=[
+                                                            'from Prsss entrance to pj10',
+                                                        ]
                                                     ),
                                                     distance=Decimal(20),
-                                                    from_value=PathLinkEndStructure(
-                                                        place_ref=PointOfInterestEntranceRefStructure(
+                                                    from_value=SitePathLinkEndStructure(
+                                                        choice=PointOfInterestEntranceRefStructure(
                                                             value='',
                                                             version='any',
                                                             ref='naptPoi:8100OPK_E5'
                                                         )
                                                     ),
-                                                    to=PathLinkEndStructure(
-                                                        place_ref=PlaceRefStructure(
+                                                    to=SitePathLinkEndStructure(
+                                                        choice=PlaceRefStructure(
                                                             value='',
                                                             version='any',
                                                             ref='naptPoi:8100OPK_pj10'
@@ -5819,23 +6193,27 @@ obj = PublicationDelivery(
                                                     id='naptPoi:8100OPK_E3_to_pj2',
                                                     version='any',
                                                     name=MultilingualString(
-                                                        value='from Southern entrance to pj2'
+                                                        content=[
+                                                            'from Southern entrance to pj2',
+                                                        ]
                                                     ),
                                                     distance=Decimal(20),
-                                                    from_value=PathLinkEndStructure(
-                                                        place_ref=PointOfInterestRefStructure(
+                                                    from_value=SitePathLinkEndStructure(
+                                                        choice=PointOfInterestRefStructure(
                                                             value='',
                                                             version='any',
                                                             ref='naptPoi:8100OPK'
                                                         ),
-                                                        entrance_ref=EntranceRefStructure(
-                                                            value='',
-                                                            version='any',
-                                                            ref='naptPoi:8100OPK_E3'
-                                                        )
+                                                        entrance_ref=[
+                                                            EntranceRefStructure(
+                                                                value='',
+                                                                version='any',
+                                                                ref='naptPoi:8100OPK_E3'
+                                                            ),
+                                                        ]
                                                     ),
-                                                    to=PathLinkEndStructure(
-                                                        place_ref=PlaceRefStructure(
+                                                    to=SitePathLinkEndStructure(
+                                                        choice=PlaceRefStructure(
                                                             value='',
                                                             version='any',
                                                             ref='naptPoi:8100OPK_pj2'
@@ -5865,18 +6243,20 @@ obj = PublicationDelivery(
                                                     id='naptPoi:8100OPK_SPC_5_to_pj2',
                                                     version='any',
                                                     name=MultilingualString(
-                                                        value='from Bridge5 to pj2'
+                                                        content=[
+                                                            'from Bridge5 to pj2',
+                                                        ]
                                                     ),
                                                     distance=Decimal(20),
-                                                    from_value=PathLinkEndStructure(
-                                                        place_ref=PointOfInterestSpaceRefStructure(
+                                                    from_value=SitePathLinkEndStructure(
+                                                        choice=PointOfInterestSpaceRefStructure(
                                                             value='',
                                                             version='any',
                                                             ref='naptPoi:8100OPK_SPC_5'
                                                         )
                                                     ),
-                                                    to=PathLinkEndStructure(
-                                                        place_ref=PlaceRefStructure(
+                                                    to=SitePathLinkEndStructure(
+                                                        choice=PlaceRefStructure(
                                                             value='',
                                                             version='any',
                                                             ref='naptPoi:8100OPK_pj2'
@@ -5906,18 +6286,20 @@ obj = PublicationDelivery(
                                                     id='naptPoi:8100OPK_pj2_to_pj3',
                                                     version='any',
                                                     name=MultilingualString(
-                                                        value='from pj2  to pj3'
+                                                        content=[
+                                                            'from pj2  to pj3',
+                                                        ]
                                                     ),
                                                     distance=Decimal(20),
-                                                    from_value=PathLinkEndStructure(
-                                                        place_ref=PlaceRefStructure(
+                                                    from_value=SitePathLinkEndStructure(
+                                                        choice=PlaceRefStructure(
                                                             value='',
                                                             version='any',
                                                             ref='naptPoi:8100OPK_pj2'
                                                         )
                                                     ),
-                                                    to=PathLinkEndStructure(
-                                                        place_ref=PlaceRefStructure(
+                                                    to=SitePathLinkEndStructure(
+                                                        choice=PlaceRefStructure(
                                                             value='',
                                                             version='any',
                                                             ref='naptPoi:8100OPK_pj3'
@@ -5947,18 +6329,20 @@ obj = PublicationDelivery(
                                                     id='naptPoi:8100OPK_pj2_to_pj4',
                                                     version='any',
                                                     name=MultilingualString(
-                                                        value='from pj2  to pj4'
+                                                        content=[
+                                                            'from pj2  to pj4',
+                                                        ]
                                                     ),
                                                     distance=Decimal(20),
-                                                    from_value=PathLinkEndStructure(
-                                                        place_ref=PlaceRefStructure(
+                                                    from_value=SitePathLinkEndStructure(
+                                                        choice=PlaceRefStructure(
                                                             value='',
                                                             version='any',
                                                             ref='naptPoi:8100OPK_pj2'
                                                         )
                                                     ),
-                                                    to=PathLinkEndStructure(
-                                                        place_ref=PlaceRefStructure(
+                                                    to=SitePathLinkEndStructure(
+                                                        choice=PlaceRefStructure(
                                                             value='',
                                                             version='any',
                                                             ref='naptPoi:8100OPK_pj4'
@@ -5988,18 +6372,20 @@ obj = PublicationDelivery(
                                                     id='naptPoi:8100OPK_SPC_4_to_pj3',
                                                     version='any',
                                                     name=MultilingualString(
-                                                        value='from Bridge4 to pj3'
+                                                        content=[
+                                                            'from Bridge4 to pj3',
+                                                        ]
                                                     ),
                                                     distance=Decimal(20),
-                                                    from_value=PathLinkEndStructure(
-                                                        place_ref=PointOfInterestSpaceRefStructure(
+                                                    from_value=SitePathLinkEndStructure(
+                                                        choice=PointOfInterestSpaceRefStructure(
                                                             value='',
                                                             version='any',
                                                             ref='naptPoi:8100OPK_SPC_4'
                                                         )
                                                     ),
-                                                    to=PathLinkEndStructure(
-                                                        place_ref=PlaceRefStructure(
+                                                    to=SitePathLinkEndStructure(
+                                                        choice=PlaceRefStructure(
                                                             value='',
                                                             version='any',
                                                             ref='naptPoi:8100OPK_pj3'
@@ -6029,18 +6415,20 @@ obj = PublicationDelivery(
                                                     id='naptPoi:8100OPK_SPC_3_to_pj5',
                                                     version='any',
                                                     name=MultilingualString(
-                                                        value='from Bridge3to pj5'
+                                                        content=[
+                                                            'from Bridge3to pj5',
+                                                        ]
                                                     ),
                                                     distance=Decimal(20),
-                                                    from_value=PathLinkEndStructure(
-                                                        place_ref=PointOfInterestSpaceRefStructure(
+                                                    from_value=SitePathLinkEndStructure(
+                                                        choice=PointOfInterestSpaceRefStructure(
                                                             value='',
                                                             version='any',
                                                             ref='naptPoi:8100OPK_SPC_3'
                                                         )
                                                     ),
-                                                    to=PathLinkEndStructure(
-                                                        place_ref=PlaceRefStructure(
+                                                    to=SitePathLinkEndStructure(
+                                                        choice=PlaceRefStructure(
                                                             value='',
                                                             version='any',
                                                             ref='naptPoi:8100OPK_pj5'
@@ -6070,18 +6458,20 @@ obj = PublicationDelivery(
                                                     id='naptPoi:8100OPK_pj3_to_pj5',
                                                     version='any',
                                                     name=MultilingualString(
-                                                        value='from pj2  to pj3'
+                                                        content=[
+                                                            'from pj2  to pj3',
+                                                        ]
                                                     ),
                                                     distance=Decimal(20),
-                                                    from_value=PathLinkEndStructure(
-                                                        place_ref=PlaceRefStructure(
+                                                    from_value=SitePathLinkEndStructure(
+                                                        choice=PlaceRefStructure(
                                                             value='',
                                                             version='any',
                                                             ref='naptPoi:8100OPK_pj3'
                                                         )
                                                     ),
-                                                    to=PathLinkEndStructure(
-                                                        place_ref=PlaceRefStructure(
+                                                    to=SitePathLinkEndStructure(
+                                                        choice=PlaceRefStructure(
                                                             value='',
                                                             version='any',
                                                             ref='naptPoi:8100OPK_pj5'
@@ -6111,18 +6501,20 @@ obj = PublicationDelivery(
                                                     id='naptPoi:8100OPK_pj4_to_V1',
                                                     version='any',
                                                     name=MultilingualString(
-                                                        value='from pj4   to Stadium'
+                                                        content=[
+                                                            'from pj4   to Stadium',
+                                                        ]
                                                     ),
                                                     distance=Decimal(20),
-                                                    from_value=PathLinkEndStructure(
-                                                        place_ref=PlaceRefStructure(
+                                                    from_value=SitePathLinkEndStructure(
+                                                        choice=PlaceRefStructure(
                                                             value='',
                                                             version='any',
                                                             ref='naptPoi:8100OPK_pj4'
                                                         )
                                                     ),
-                                                    to=PathLinkEndStructure(
-                                                        place_ref=PointOfInterestRefStructure(
+                                                    to=SitePathLinkEndStructure(
+                                                        choice=PointOfInterestRefStructure(
                                                             value='',
                                                             version='any',
                                                             ref='naptPoi:8100OPK_V1_STDM'
@@ -6152,18 +6544,20 @@ obj = PublicationDelivery(
                                                     id='naptPoi:8100OPK_pj6_to_V1',
                                                     version='any',
                                                     name=MultilingualString(
-                                                        value='from pj6   to Stadium'
+                                                        content=[
+                                                            'from pj6   to Stadium',
+                                                        ]
                                                     ),
                                                     distance=Decimal(20),
-                                                    from_value=PathLinkEndStructure(
-                                                        place_ref=PlaceRefStructure(
+                                                    from_value=SitePathLinkEndStructure(
+                                                        choice=PlaceRefStructure(
                                                             value='',
                                                             version='any',
                                                             ref='naptPoi:8100OPK_pj6'
                                                         )
                                                     ),
-                                                    to=PathLinkEndStructure(
-                                                        place_ref=PointOfInterestRefStructure(
+                                                    to=SitePathLinkEndStructure(
+                                                        choice=PointOfInterestRefStructure(
                                                             value='',
                                                             version='any',
                                                             ref='naptPoi:8100OPK_V1_STDM'
@@ -6193,18 +6587,20 @@ obj = PublicationDelivery(
                                                     id='naptPoi:8100OPK_pj7_to_V1',
                                                     version='any',
                                                     name=MultilingualString(
-                                                        value='from pj7   to Stadium'
+                                                        content=[
+                                                            'from pj7   to Stadium',
+                                                        ]
                                                     ),
                                                     distance=Decimal(20),
-                                                    from_value=PathLinkEndStructure(
-                                                        place_ref=PlaceRefStructure(
+                                                    from_value=SitePathLinkEndStructure(
+                                                        choice=PlaceRefStructure(
                                                             value='',
                                                             version='any',
                                                             ref='naptPoi:8100OPK_pj7'
                                                         )
                                                     ),
-                                                    to=PathLinkEndStructure(
-                                                        place_ref=PointOfInterestRefStructure(
+                                                    to=SitePathLinkEndStructure(
+                                                        choice=PointOfInterestRefStructure(
                                                             value='',
                                                             version='any',
                                                             ref='naptPoi:8100OPK_V1_STDM'
@@ -6234,18 +6630,20 @@ obj = PublicationDelivery(
                                                     id='naptPoi:8100OPK_pj5_to_pj4',
                                                     version='any',
                                                     name=MultilingualString(
-                                                        value='from pj5 to p4'
+                                                        content=[
+                                                            'from pj5 to p4',
+                                                        ]
                                                     ),
                                                     distance=Decimal(20),
-                                                    from_value=PathLinkEndStructure(
-                                                        place_ref=PlaceRefStructure(
+                                                    from_value=SitePathLinkEndStructure(
+                                                        choice=PlaceRefStructure(
                                                             value='',
                                                             version='any',
                                                             ref='naptPoi:8100OPK_pj5'
                                                         )
                                                     ),
-                                                    to=PathLinkEndStructure(
-                                                        place_ref=PlaceRefStructure(
+                                                    to=SitePathLinkEndStructure(
+                                                        choice=PlaceRefStructure(
                                                             value='',
                                                             version='any',
                                                             ref='naptPoi:8100OPK_pj4'
@@ -6275,18 +6673,20 @@ obj = PublicationDelivery(
                                                     id='naptPoi:8100OPK_pj5_to_pj10',
                                                     version='any',
                                                     name=MultilingualString(
-                                                        value='from pj5 to p10'
+                                                        content=[
+                                                            'from pj5 to p10',
+                                                        ]
                                                     ),
                                                     distance=Decimal(20),
-                                                    from_value=PathLinkEndStructure(
-                                                        place_ref=PlaceRefStructure(
+                                                    from_value=SitePathLinkEndStructure(
+                                                        choice=PlaceRefStructure(
                                                             value='',
                                                             version='any',
                                                             ref='naptPoi:8100OPK_pj5'
                                                         )
                                                     ),
-                                                    to=PathLinkEndStructure(
-                                                        place_ref=PlaceRefStructure(
+                                                    to=SitePathLinkEndStructure(
+                                                        choice=PlaceRefStructure(
                                                             value='',
                                                             version='any',
                                                             ref='naptPoi:8100OPK_pj10'
@@ -6316,18 +6716,20 @@ obj = PublicationDelivery(
                                                     id='naptPoi:8100OPK_pj4_to_pj6',
                                                     version='any',
                                                     name=MultilingualString(
-                                                        value='from pj4  to pj6'
+                                                        content=[
+                                                            'from pj4  to pj6',
+                                                        ]
                                                     ),
                                                     distance=Decimal(20),
-                                                    from_value=PathLinkEndStructure(
-                                                        place_ref=PlaceRefStructure(
+                                                    from_value=SitePathLinkEndStructure(
+                                                        choice=PlaceRefStructure(
                                                             value='',
                                                             version='any',
                                                             ref='naptPoi:8100OPK_pj4'
                                                         )
                                                     ),
-                                                    to=PathLinkEndStructure(
-                                                        place_ref=PlaceRefStructure(
+                                                    to=SitePathLinkEndStructure(
+                                                        choice=PlaceRefStructure(
                                                             value='',
                                                             version='any',
                                                             ref='naptPoi:8100OPK_pj6'
@@ -6357,18 +6759,20 @@ obj = PublicationDelivery(
                                                     id='naptPoi:8100OPK_pj5_to_pj6',
                                                     version='any',
                                                     name=MultilingualString(
-                                                        value='from pj5  to pj6'
+                                                        content=[
+                                                            'from pj5  to pj6',
+                                                        ]
                                                     ),
                                                     distance=Decimal(20),
-                                                    from_value=PathLinkEndStructure(
-                                                        place_ref=PlaceRefStructure(
+                                                    from_value=SitePathLinkEndStructure(
+                                                        choice=PlaceRefStructure(
                                                             value='',
                                                             version='any',
                                                             ref='naptPoi:8100OPK_pj5'
                                                         )
                                                     ),
-                                                    to=PathLinkEndStructure(
-                                                        place_ref=PlaceRefStructure(
+                                                    to=SitePathLinkEndStructure(
+                                                        choice=PlaceRefStructure(
                                                             value='',
                                                             version='any',
                                                             ref='naptPoi:8100OPK_pj6'
@@ -6396,13 +6800,15 @@ obj = PublicationDelivery(
                                                 ),
                                             ]
                                         ),
-                                        path_junctions=PathJunctionsRelStructure(
-                                            path_junction_ref_or_path_junction=[
+                                        path_junctions=SitePathJunctionsRelStructure(
+                                            choice=[
                                                 PathJunction(
                                                     id='naptPoi:8100OPK_pj1',
                                                     version='any',
                                                     name=MultilingualString(
-                                                        value='Between aquatics centres and sotratfor entrance'
+                                                        content=[
+                                                            'Between aquatics centres and sotratfor entrance',
+                                                        ]
                                                     ),
                                                     location=LocationStructure2(
                                                         longitude=Decimal(-180),
@@ -6413,7 +6819,9 @@ obj = PublicationDelivery(
                                                     id='naptPoi:8100OPK_pj2',
                                                     version='any',
                                                     name=MultilingualString(
-                                                        value='Near s jouth entrance centres'
+                                                        content=[
+                                                            'Near s jouth entrance centres',
+                                                        ]
                                                     ),
                                                     location=LocationStructure2(
                                                         longitude=Decimal(-180),
@@ -6424,7 +6832,9 @@ obj = PublicationDelivery(
                                                     id='naptPoi:8100OPK_pj3',
                                                     version='any',
                                                     name=MultilingualString(
-                                                        value='Between south entrance and PJ3, PJ4 and Bridge4 '
+                                                        content=[
+                                                            'Between south entrance and PJ3, PJ4 and Bridge4 ',
+                                                        ]
                                                     ),
                                                     location=LocationStructure2(
                                                         longitude=Decimal(-180),
@@ -6435,7 +6845,9 @@ obj = PublicationDelivery(
                                                     id='naptPoi:8100OPK_pj4',
                                                     version='any',
                                                     name=MultilingualString(
-                                                        value='Between pj2  and stadium3'
+                                                        content=[
+                                                            'Between pj2  and stadium3',
+                                                        ]
                                                     ),
                                                     location=LocationStructure2(
                                                         longitude=Decimal(-180),
@@ -6446,7 +6858,9 @@ obj = PublicationDelivery(
                                                     id='naptPoi:8100OPK_pj5',
                                                     version='any',
                                                     name=MultilingualString(
-                                                        value='Between pridgeS 3 and pj3, pj4, pj6, pj8'
+                                                        content=[
+                                                            'Between pridgeS 3 and pj3, pj4, pj6, pj8',
+                                                        ]
                                                     ),
                                                     location=LocationStructure2(
                                                         longitude=Decimal(-180),
@@ -6457,7 +6871,9 @@ obj = PublicationDelivery(
                                                     id='naptPoi:8100OPK_pj6',
                                                     version='any',
                                                     name=MultilingualString(
-                                                        value='Between stadium  and pj3, pj4, pj7, pj8'
+                                                        content=[
+                                                            'Between stadium  and pj3, pj4, pj7, pj8',
+                                                        ]
                                                     ),
                                                     location=LocationStructure2(
                                                         longitude=Decimal(-180),
@@ -6468,7 +6884,9 @@ obj = PublicationDelivery(
                                                     id='naptPoi:8100OPK_pj7',
                                                     version='any',
                                                     name=MultilingualString(
-                                                        value='Between stadium  and pj8'
+                                                        content=[
+                                                            'Between stadium  and pj8',
+                                                        ]
                                                     ),
                                                     location=LocationStructure2(
                                                         longitude=Decimal(-180),
@@ -6479,7 +6897,9 @@ obj = PublicationDelivery(
                                                     id='naptPoi:8100OPK_pj8',
                                                     version='any',
                                                     name=MultilingualString(
-                                                        value='Between bridge 2 and pj5, pj6, pj7, pj10 '
+                                                        content=[
+                                                            'Between bridge 2 and pj5, pj6, pj7, pj10 ',
+                                                        ]
                                                     ),
                                                     location=LocationStructure2(
                                                         longitude=Decimal(-180),
@@ -6490,7 +6910,9 @@ obj = PublicationDelivery(
                                                     id='naptPoi:8100OPK_pj9',
                                                     version='any',
                                                     name=MultilingualString(
-                                                        value='Between bridge 2 and pj1 and bascketball arean'
+                                                        content=[
+                                                            'Between bridge 2 and pj1 and bascketball arean',
+                                                        ]
                                                     ),
                                                     location=LocationStructure2(
                                                         longitude=Decimal(-180),
@@ -6501,7 +6923,9 @@ obj = PublicationDelivery(
                                                     id='naptPoi:8100OPK_pj10',
                                                     version='any',
                                                     name=MultilingualString(
-                                                        value='Between bridge 1 and pj8 and hockey arean'
+                                                        content=[
+                                                            'Between bridge 1 and pj8 and hockey arean',
+                                                        ]
                                                     ),
                                                     location=LocationStructure2(
                                                         longitude=Decimal(-180),
@@ -6512,7 +6936,9 @@ obj = PublicationDelivery(
                                                     id='naptPoi:8100OPK_pj11',
                                                     version='any',
                                                     name=MultilingualString(
-                                                        value='Between bridge 1 and pj9and basketball area, velodrom, bmxn'
+                                                        content=[
+                                                            'Between bridge 1 and pj9and basketball area, velodrom, bmxn',
+                                                        ]
                                                     ),
                                                     location=LocationStructure2(
                                                         longitude=Decimal(-180),
@@ -6523,7 +6949,9 @@ obj = PublicationDelivery(
                                                     id='naptPoi:8100OPK_pj12',
                                                     version='any',
                                                     name=MultilingualString(
-                                                        value='Between bridge 1 and North entrance'
+                                                        content=[
+                                                            'Between bridge 1 and North entrance',
+                                                        ]
                                                     ),
                                                     location=LocationStructure2(
                                                         longitude=Decimal(-180),
@@ -6534,7 +6962,9 @@ obj = PublicationDelivery(
                                                     id='naptPoi:8100OPK_pj13',
                                                     version='any',
                                                     name=MultilingualString(
-                                                        value='Between southern entrance 1 and eastern entrance'
+                                                        content=[
+                                                            'Between southern entrance 1 and eastern entrance',
+                                                        ]
                                                     ),
                                                     location=LocationStructure2(
                                                         longitude=Decimal(-180),
@@ -6549,7 +6979,9 @@ obj = PublicationDelivery(
                                                     id='napt:Access:8100OPK_N1_ac1',
                                                     version='any',
                                                     name=MultilingualString(
-                                                        value='Access to Olympic Park from Stratford metro'
+                                                        content=[
+                                                            'Access to Olympic Park from Stratford metro',
+                                                        ]
                                                     ),
                                                     distance=Decimal('0.0'),
                                                     transfer_duration=TransferDurationStructure(
@@ -6583,23 +7015,27 @@ obj = PublicationDelivery(
                                                     id='naptPoi:8100OPK_N3.1i_OPK-E1_to_V1',
                                                     version='any',
                                                     name=MultilingualString(
-                                                        value='From Stratford  entrance E3 to Olympic Stadium'
+                                                        content=[
+                                                            'From Stratford  entrance E3 to Olympic Stadium',
+                                                        ]
                                                     ),
                                                     distance=Decimal(500),
-                                                    from_value=PathLinkEndStructure(
-                                                        place_ref=PointOfInterestRefStructure(
+                                                    from_value=SitePathLinkEndStructure(
+                                                        choice=PointOfInterestRefStructure(
                                                             value='',
                                                             version='any',
                                                             ref='naptPoi:8100OPK'
                                                         ),
-                                                        entrance_ref=EntranceRefStructure(
-                                                            value='',
-                                                            version='any',
-                                                            ref='naptPoi:8100OPK_E1'
-                                                        )
+                                                        entrance_ref=[
+                                                            EntranceRefStructure(
+                                                                value='',
+                                                                version='any',
+                                                                ref='naptPoi:8100OPK_E1'
+                                                            ),
+                                                        ]
                                                     ),
-                                                    to=PathLinkEndStructure(
-                                                        place_ref=PointOfInterestRefStructure(
+                                                    to=SitePathLinkEndStructure(
+                                                        choice=PointOfInterestRefStructure(
                                                             value='',
                                                             version='any',
                                                             ref='naptPoi:8100OPK_V1_STDM'
@@ -6611,6 +7047,8 @@ obj = PublicationDelivery(
                                                         mobility_impaired_access=LimitationStatusEnumeration.TRUE,
                                                         limitations=AccessibilityLimitationsRelStructure(
                                                             accessibility_limitation=AccessibilityLimitation(
+                                                                id='naptPoi:8100OPK_N3.1i_OPK-E1_to_V1',
+                                                                version='any',
                                                                 wheelchair_access=WheelchairAccess(
                                                                     value=LimitationStatusEnumeration.TRUE
                                                                 ),
@@ -6653,32 +7091,38 @@ obj = PublicationDelivery(
                                                     id='naptPoi:8100OPK_N3.2i_OPK-E1_to_V2-E1',
                                                     version='any',
                                                     name=MultilingualString(
-                                                        value='From Stratford  entrance E3 to Handball Arena'
+                                                        content=[
+                                                            'From Stratford  entrance E3 to Handball Arena',
+                                                        ]
                                                     ),
                                                     distance=Decimal(1000),
-                                                    from_value=PathLinkEndStructure(
-                                                        place_ref=PointOfInterestRefStructure(
+                                                    from_value=SitePathLinkEndStructure(
+                                                        choice=PointOfInterestRefStructure(
                                                             value='',
                                                             version='any',
                                                             ref='naptPoi:8100OPK'
                                                         ),
-                                                        entrance_ref=EntranceRefStructure(
-                                                            value='',
-                                                            version='any',
-                                                            ref='naptPoi:8100OPK_E1'
-                                                        )
+                                                        entrance_ref=[
+                                                            EntranceRefStructure(
+                                                                value='',
+                                                                version='any',
+                                                                ref='naptPoi:8100OPK_E1'
+                                                            ),
+                                                        ]
                                                     ),
-                                                    to=PathLinkEndStructure(
-                                                        place_ref=PointOfInterestRefStructure(
+                                                    to=SitePathLinkEndStructure(
+                                                        choice=PointOfInterestRefStructure(
                                                             value='',
                                                             version='any',
                                                             ref='naptPoi:8100OPK_V3_HAND'
                                                         ),
-                                                        entrance_ref=EntranceRefStructure(
-                                                            value='',
-                                                            version='any',
-                                                            ref='naptPoi:8100OPK_V3_HAND_E1'
-                                                        )
+                                                        entrance_ref=[
+                                                            EntranceRefStructure(
+                                                                value='',
+                                                                version='any',
+                                                                ref='naptPoi:8100OPK_V3_HAND_E1'
+                                                            ),
+                                                        ]
                                                     ),
                                                     accessibility_assessment=AccessibilityAssessment(
                                                         id='naptPoi:8100OPK_N3.2i_OPK-E1_to_V2-E1_ac1',
@@ -6686,6 +7130,8 @@ obj = PublicationDelivery(
                                                         mobility_impaired_access=LimitationStatusEnumeration.TRUE,
                                                         limitations=AccessibilityLimitationsRelStructure(
                                                             accessibility_limitation=AccessibilityLimitation(
+                                                                id='naptPoi:8100OPK_N3.2i_OPK-E1_to_V2-E1_ac1',
+                                                                version='any',
                                                                 wheelchair_access=WheelchairAccess(
                                                                     value=LimitationStatusEnumeration.TRUE
                                                                 ),
@@ -6728,32 +7174,38 @@ obj = PublicationDelivery(
                                                     id='naptPoi:8100OPK_N3.3i_OPK-E1_to_V3-E1',
                                                     version='any',
                                                     name=MultilingualString(
-                                                        value='From Stratford  entrance E3 to Hockey Centre '
+                                                        content=[
+                                                            'From Stratford  entrance E3 to Hockey Centre ',
+                                                        ]
                                                     ),
                                                     distance=Decimal(1500),
-                                                    from_value=PathLinkEndStructure(
-                                                        place_ref=PointOfInterestRefStructure(
+                                                    from_value=SitePathLinkEndStructure(
+                                                        choice=PointOfInterestRefStructure(
                                                             value='',
                                                             version='any',
                                                             ref='naptPoi:8100OPK'
                                                         ),
-                                                        entrance_ref=EntranceRefStructure(
-                                                            value='',
-                                                            version='any',
-                                                            ref='naptPoi:8100OPK_E1'
-                                                        )
+                                                        entrance_ref=[
+                                                            EntranceRefStructure(
+                                                                value='',
+                                                                version='any',
+                                                                ref='naptPoi:8100OPK_E1'
+                                                            ),
+                                                        ]
                                                     ),
-                                                    to=PathLinkEndStructure(
-                                                        place_ref=PointOfInterestRefStructure(
+                                                    to=SitePathLinkEndStructure(
+                                                        choice=PointOfInterestRefStructure(
                                                             value='',
                                                             version='any',
                                                             ref='naptPoi:8100OPK_V2_HOCK'
                                                         ),
-                                                        entrance_ref=EntranceRefStructure(
-                                                            value='',
-                                                            version='any',
-                                                            ref='naptPoi:8100OPK_V2_HOCK_E1'
-                                                        )
+                                                        entrance_ref=[
+                                                            EntranceRefStructure(
+                                                                value='',
+                                                                version='any',
+                                                                ref='naptPoi:8100OPK_V2_HOCK_E1'
+                                                            ),
+                                                        ]
                                                     ),
                                                     accessibility_assessment=AccessibilityAssessment(
                                                         id='naptPoi:8100OPK_N3.3i_OPK-E1_to_V3-E1',
@@ -6761,6 +7213,8 @@ obj = PublicationDelivery(
                                                         mobility_impaired_access=LimitationStatusEnumeration.TRUE,
                                                         limitations=AccessibilityLimitationsRelStructure(
                                                             accessibility_limitation=AccessibilityLimitation(
+                                                                id='naptPoi:8100OPK_N3.3i_OPK-E1_to_V3-E1',
+                                                                version='any',
                                                                 wheelchair_access=WheelchairAccess(
                                                                     value=LimitationStatusEnumeration.TRUE
                                                                 ),
@@ -6803,32 +7257,38 @@ obj = PublicationDelivery(
                                                     id='naptPoi:8100OPK_N3.4i_OPK-E1_to_V4-E1',
                                                     version='any',
                                                     name=MultilingualString(
-                                                        value='From Stratford  entrance E3 to Aquatics Centre '
+                                                        content=[
+                                                            'From Stratford  entrance E3 to Aquatics Centre ',
+                                                        ]
                                                     ),
                                                     distance=Decimal(100),
-                                                    from_value=PathLinkEndStructure(
-                                                        place_ref=PointOfInterestRefStructure(
+                                                    from_value=SitePathLinkEndStructure(
+                                                        choice=PointOfInterestRefStructure(
                                                             value='',
                                                             version='any',
                                                             ref='naptPoi:8100OPK'
                                                         ),
-                                                        entrance_ref=EntranceRefStructure(
-                                                            value='',
-                                                            version='any',
-                                                            ref='naptPoi:8100OPK_E1'
-                                                        )
+                                                        entrance_ref=[
+                                                            EntranceRefStructure(
+                                                                value='',
+                                                                version='any',
+                                                                ref='naptPoi:8100OPK_E1'
+                                                            ),
+                                                        ]
                                                     ),
-                                                    to=PathLinkEndStructure(
-                                                        place_ref=PointOfInterestRefStructure(
+                                                    to=SitePathLinkEndStructure(
+                                                        choice=PointOfInterestRefStructure(
                                                             value='',
                                                             version='any',
                                                             ref='naptPoi:8100OPK_V4_AQUA'
                                                         ),
-                                                        entrance_ref=EntranceRefStructure(
-                                                            value='',
-                                                            version='any',
-                                                            ref='naptPoi:8100OPK_V4_AQUA_E1'
-                                                        )
+                                                        entrance_ref=[
+                                                            EntranceRefStructure(
+                                                                value='',
+                                                                version='any',
+                                                                ref='naptPoi:8100OPK_V4_AQUA_E1'
+                                                            ),
+                                                        ]
                                                     ),
                                                     accessibility_assessment=AccessibilityAssessment(
                                                         id='naptPoi:8100OPK_N3.4i_OPK-E1_to_V4-E1_ac1',
@@ -6836,6 +7296,8 @@ obj = PublicationDelivery(
                                                         mobility_impaired_access=LimitationStatusEnumeration.TRUE,
                                                         limitations=AccessibilityLimitationsRelStructure(
                                                             accessibility_limitation=AccessibilityLimitation(
+                                                                id='naptPoi:8100OPK_N3.4i_OPK-E1_to_V4-E1_ac1',
+                                                                version='any',
                                                                 wheelchair_access=WheelchairAccess(
                                                                     value=LimitationStatusEnumeration.TRUE
                                                                 ),
@@ -6878,32 +7340,38 @@ obj = PublicationDelivery(
                                                     id='naptPoi:8100OPK_N3.5i_OPK-E1_to_V5-E1',
                                                     version='any',
                                                     name=MultilingualString(
-                                                        value='From Stratford  entrance E3 to Water Polo Arena '
+                                                        content=[
+                                                            'From Stratford  entrance E3 to Water Polo Arena ',
+                                                        ]
                                                     ),
                                                     distance=Decimal(100),
-                                                    from_value=PathLinkEndStructure(
-                                                        place_ref=PointOfInterestRefStructure(
+                                                    from_value=SitePathLinkEndStructure(
+                                                        choice=PointOfInterestRefStructure(
                                                             value='',
                                                             version='any',
                                                             ref='naptPoi:8100OPK'
                                                         ),
-                                                        entrance_ref=EntranceRefStructure(
-                                                            value='',
-                                                            version='any',
-                                                            ref='naptPoi:8100OPK_E1'
-                                                        )
+                                                        entrance_ref=[
+                                                            EntranceRefStructure(
+                                                                value='',
+                                                                version='any',
+                                                                ref='naptPoi:8100OPK_E1'
+                                                            ),
+                                                        ]
                                                     ),
-                                                    to=PathLinkEndStructure(
-                                                        place_ref=PointOfInterestRefStructure(
+                                                    to=SitePathLinkEndStructure(
+                                                        choice=PointOfInterestRefStructure(
                                                             value='',
                                                             version='any',
                                                             ref='naptPoi:8100OPK_V5_WPOL'
                                                         ),
-                                                        entrance_ref=EntranceRefStructure(
-                                                            value='',
-                                                            version='any',
-                                                            ref='naptPoi:8100OPK_V5_WPOL_E2'
-                                                        )
+                                                        entrance_ref=[
+                                                            EntranceRefStructure(
+                                                                value='',
+                                                                version='any',
+                                                                ref='naptPoi:8100OPK_V5_WPOL_E2'
+                                                            ),
+                                                        ]
                                                     ),
                                                     accessibility_assessment=AccessibilityAssessment(
                                                         id='naptPoi:8100OPK_N3.5i_OPK-E1_to_V5-E1_ac1',
@@ -6911,6 +7379,8 @@ obj = PublicationDelivery(
                                                         mobility_impaired_access=LimitationStatusEnumeration.TRUE,
                                                         limitations=AccessibilityLimitationsRelStructure(
                                                             accessibility_limitation=AccessibilityLimitation(
+                                                                id='naptPoi:8100OPK_N3.5i_OPK-E1_to_V5-E1_ac1',
+                                                                version='any',
                                                                 wheelchair_access=WheelchairAccess(
                                                                     value=LimitationStatusEnumeration.TRUE
                                                                 ),
@@ -6953,32 +7423,38 @@ obj = PublicationDelivery(
                                                     id='naptPoi:8100OPK_N3.6i_OPK-E1_to_V6-E1',
                                                     version='any',
                                                     name=MultilingualString(
-                                                        value='From Stratford  entrance E3 to Velodrome'
+                                                        content=[
+                                                            'From Stratford  entrance E3 to Velodrome',
+                                                        ]
                                                     ),
                                                     distance=Decimal(1750),
-                                                    from_value=PathLinkEndStructure(
-                                                        place_ref=PointOfInterestRefStructure(
+                                                    from_value=SitePathLinkEndStructure(
+                                                        choice=PointOfInterestRefStructure(
                                                             value='',
                                                             version='any',
                                                             ref='naptPoi:8100OPK'
                                                         ),
-                                                        entrance_ref=EntranceRefStructure(
-                                                            value='',
-                                                            version='any',
-                                                            ref='naptPoi:8100OPK_E1'
-                                                        )
+                                                        entrance_ref=[
+                                                            EntranceRefStructure(
+                                                                value='',
+                                                                version='any',
+                                                                ref='naptPoi:8100OPK_E1'
+                                                            ),
+                                                        ]
                                                     ),
-                                                    to=PathLinkEndStructure(
-                                                        place_ref=PointOfInterestRefStructure(
+                                                    to=SitePathLinkEndStructure(
+                                                        choice=PointOfInterestRefStructure(
                                                             value='',
                                                             version='any',
                                                             ref='naptPoi:8100OPK_V6_BKTB'
                                                         ),
-                                                        entrance_ref=EntranceRefStructure(
-                                                            value='',
-                                                            version='any',
-                                                            ref='naptPoi:8100OPK_V6_BKTB_E1'
-                                                        )
+                                                        entrance_ref=[
+                                                            EntranceRefStructure(
+                                                                value='',
+                                                                version='any',
+                                                                ref='naptPoi:8100OPK_V6_BKTB_E1'
+                                                            ),
+                                                        ]
                                                     ),
                                                     accessibility_assessment=AccessibilityAssessment(
                                                         id='naptPoi:8100OPK_N3.6i_OPK-E1_to_V6-E1_ac1',
@@ -6986,6 +7462,8 @@ obj = PublicationDelivery(
                                                         mobility_impaired_access=LimitationStatusEnumeration.TRUE,
                                                         limitations=AccessibilityLimitationsRelStructure(
                                                             accessibility_limitation=AccessibilityLimitation(
+                                                                id='naptPoi:8100OPK_N3.6i_OPK-E1_to_V6-E1_ac1',
+                                                                version='any',
                                                                 wheelchair_access=WheelchairAccess(
                                                                     value=LimitationStatusEnumeration.TRUE
                                                                 ),
@@ -7028,32 +7506,38 @@ obj = PublicationDelivery(
                                                     id='naptPoi:8100OPK_N3.7i_OPK-E1_to_V7-E1',
                                                     version='any',
                                                     name=MultilingualString(
-                                                        value='From Stratford  entrance E3 to Basketball'
+                                                        content=[
+                                                            'From Stratford  entrance E3 to Basketball',
+                                                        ]
                                                     ),
                                                     distance=Decimal(1750),
-                                                    from_value=PathLinkEndStructure(
-                                                        place_ref=PointOfInterestRefStructure(
+                                                    from_value=SitePathLinkEndStructure(
+                                                        choice=PointOfInterestRefStructure(
                                                             value='',
                                                             version='any',
                                                             ref='naptPoi:8100OPK'
                                                         ),
-                                                        entrance_ref=EntranceRefStructure(
-                                                            value='',
-                                                            version='any',
-                                                            ref='naptPoi:8100OPK_E1'
-                                                        )
+                                                        entrance_ref=[
+                                                            EntranceRefStructure(
+                                                                value='',
+                                                                version='any',
+                                                                ref='naptPoi:8100OPK_E1'
+                                                            ),
+                                                        ]
                                                     ),
-                                                    to=PathLinkEndStructure(
-                                                        place_ref=PointOfInterestRefStructure(
+                                                    to=SitePathLinkEndStructure(
+                                                        choice=PointOfInterestRefStructure(
                                                             value='',
                                                             version='any',
                                                             ref='naptPoi:8100OPK_V7_VELO'
                                                         ),
-                                                        entrance_ref=EntranceRefStructure(
-                                                            value='',
-                                                            version='any',
-                                                            ref='naptPoi:8100OPK_V7_VELO_E1'
-                                                        )
+                                                        entrance_ref=[
+                                                            EntranceRefStructure(
+                                                                value='',
+                                                                version='any',
+                                                                ref='naptPoi:8100OPK_V7_VELO_E1'
+                                                            ),
+                                                        ]
                                                     ),
                                                     accessibility_assessment=AccessibilityAssessment(
                                                         id='naptPoi:8100OPK_N3.7i_OPK-E1_to_V7-E1_ac1',
@@ -7061,6 +7545,8 @@ obj = PublicationDelivery(
                                                         mobility_impaired_access=LimitationStatusEnumeration.TRUE,
                                                         limitations=AccessibilityLimitationsRelStructure(
                                                             accessibility_limitation=AccessibilityLimitation(
+                                                                id='naptPoi:8100OPK_N3.7i_OPK-E1_to_V7-E1_ac1',
+                                                                version='any',
                                                                 wheelchair_access=WheelchairAccess(
                                                                     value=LimitationStatusEnumeration.TRUE
                                                                 ),
@@ -7103,32 +7589,38 @@ obj = PublicationDelivery(
                                                     id='naptPoi:8100OPK_N3.8i_OPK-E1_to_V8-E1',
                                                     version='any',
                                                     name=MultilingualString(
-                                                        value='FromStratford  entrance E3 to BMX Track'
+                                                        content=[
+                                                            'FromStratford  entrance E3 to BMX Track',
+                                                        ]
                                                     ),
                                                     distance=Decimal(1850),
-                                                    from_value=PathLinkEndStructure(
-                                                        place_ref=PointOfInterestRefStructure(
+                                                    from_value=SitePathLinkEndStructure(
+                                                        choice=PointOfInterestRefStructure(
                                                             value='',
                                                             version='any',
                                                             ref='naptPoi:8100OPK'
                                                         ),
-                                                        entrance_ref=EntranceRefStructure(
-                                                            value='',
-                                                            version='any',
-                                                            ref='naptPoi:8100OPK_E1'
-                                                        )
+                                                        entrance_ref=[
+                                                            EntranceRefStructure(
+                                                                value='',
+                                                                version='any',
+                                                                ref='naptPoi:8100OPK_E1'
+                                                            ),
+                                                        ]
                                                     ),
-                                                    to=PathLinkEndStructure(
-                                                        place_ref=PointOfInterestRefStructure(
+                                                    to=SitePathLinkEndStructure(
+                                                        choice=PointOfInterestRefStructure(
                                                             value='',
                                                             version='any',
                                                             ref='naptPoi:8100OPK_V8_BMXT'
                                                         ),
-                                                        entrance_ref=EntranceRefStructure(
-                                                            value='',
-                                                            version='any',
-                                                            ref='naptPoi:8100OPK_V8_BMXT_E1'
-                                                        )
+                                                        entrance_ref=[
+                                                            EntranceRefStructure(
+                                                                value='',
+                                                                version='any',
+                                                                ref='naptPoi:8100OPK_V8_BMXT_E1'
+                                                            ),
+                                                        ]
                                                     ),
                                                     accessibility_assessment=AccessibilityAssessment(
                                                         id='naptPoi:8100OPK_N3.8i_OPK-E1_to_V8-E1_ac1',
@@ -7136,6 +7628,8 @@ obj = PublicationDelivery(
                                                         mobility_impaired_access=LimitationStatusEnumeration.TRUE,
                                                         limitations=AccessibilityLimitationsRelStructure(
                                                             accessibility_limitation=AccessibilityLimitation(
+                                                                id='naptPoi:8100OPK_N3.8i_OPK-E1_to_V8-E1_ac1',
+                                                                version='any',
                                                                 wheelchair_access=WheelchairAccess(
                                                                     value=LimitationStatusEnumeration.TRUE
                                                                 ),
@@ -7176,15 +7670,14 @@ obj = PublicationDelivery(
                                                     path_links_in_sequence=PathLinksInSequenceRelStructure(
                                                         path_link_in_sequence=[
                                                             PathLinkInSequence(
-                                                                id='naptPoi:8100OPK_N1_l01',
+                                                                id='naptPoi:8100OPK_N1_l01-1',
                                                                 version='any',
-                                                                description=[
-                                                                    MultilingualString(
-                                                                        value='Entrance to aquatics vicinity'
-                                                                    ),
-                                                                ],
-                                                                order=1,
-                                                                path_link_ref=PathLinkRef(
+                                                                description=MultilingualString(
+                                                                    content=[
+                                                                        'Entrance to aquatics vicinity',
+                                                                    ]
+                                                                ),
+                                                                generic_path_link_ref=PathLinkRef(
                                                                     value='',
                                                                     version='any',
                                                                     ref='naptPoi:8100OPK_E1_to_pj1'
@@ -7194,15 +7687,14 @@ obj = PublicationDelivery(
                                                                 transition=TransitionEnumeration.LEVEL
                                                             ),
                                                             PathLinkInSequence(
-                                                                id='naptPoi:8100OPK_N1_l02',
+                                                                id='naptPoi:8100OPK_N1_l02-2',
                                                                 version='any',
-                                                                description=[
-                                                                    MultilingualString(
-                                                                        value='quatics vicinity to bridge 4'
-                                                                    ),
-                                                                ],
-                                                                order=2,
-                                                                path_link_ref=PathLinkRef(
+                                                                description=MultilingualString(
+                                                                    content=[
+                                                                        'quatics vicinity to bridge 4',
+                                                                    ]
+                                                                ),
+                                                                generic_path_link_ref=PathLinkRef(
                                                                     value='',
                                                                     version='any',
                                                                     ref='naptPoi:8100OPK_pj11_to_SPC_4'
@@ -7212,15 +7704,14 @@ obj = PublicationDelivery(
                                                                 transition=TransitionEnumeration.LEVEL
                                                             ),
                                                             PathLinkInSequence(
-                                                                id='naptPoi:8100OPK_N1_l03',
+                                                                id='naptPoi:8100OPK_N1_l03-3',
                                                                 version='any',
-                                                                description=[
-                                                                    MultilingualString(
-                                                                        value='from bridge 4 to Stadium vicinity '
-                                                                    ),
-                                                                ],
-                                                                order=3,
-                                                                path_link_ref=PathLinkRef(
+                                                                description=MultilingualString(
+                                                                    content=[
+                                                                        'from bridge 4 to Stadium vicinity ',
+                                                                    ]
+                                                                ),
+                                                                generic_path_link_ref=PathLinkRef(
                                                                     value='',
                                                                     version='any',
                                                                     ref='naptPoi:8100OPK_SPC_4_to_pj3'
@@ -7230,15 +7721,14 @@ obj = PublicationDelivery(
                                                                 transition=TransitionEnumeration.LEVEL
                                                             ),
                                                             PathLinkInSequence(
-                                                                id='naptPoi:8100OPK_N1_l04',
+                                                                id='naptPoi:8100OPK_N1_l04-4',
                                                                 version='any',
-                                                                description=[
-                                                                    MultilingualString(
-                                                                        value='Stadium vicinity to Stadium vicinity '
-                                                                    ),
-                                                                ],
-                                                                order=4,
-                                                                path_link_ref=PathLinkRef(
+                                                                description=MultilingualString(
+                                                                    content=[
+                                                                        'Stadium vicinity to Stadium vicinity ',
+                                                                    ]
+                                                                ),
+                                                                generic_path_link_ref=PathLinkRef(
                                                                     value='',
                                                                     version='any',
                                                                     ref='naptPoi:8100OPK_pj3_to_pj5'
@@ -7248,15 +7738,14 @@ obj = PublicationDelivery(
                                                                 transition=TransitionEnumeration.LEVEL
                                                             ),
                                                             PathLinkInSequence(
-                                                                id='naptPoi:8100OPK_N1_l05',
+                                                                id='naptPoi:8100OPK_N1_l05-5',
                                                                 version='any',
-                                                                description=[
-                                                                    MultilingualString(
-                                                                        value='Stadium vicinity to handball arvicinity ea'
-                                                                    ),
-                                                                ],
-                                                                order=5,
-                                                                path_link_ref=PathLinkRef(
+                                                                description=MultilingualString(
+                                                                    content=[
+                                                                        'Stadium vicinity to handball arvicinity ea',
+                                                                    ]
+                                                                ),
+                                                                generic_path_link_ref=PathLinkRef(
                                                                     value='',
                                                                     version='any',
                                                                     ref='naptPoi:8100OPK_pj5_to_pj10'
@@ -7266,15 +7755,14 @@ obj = PublicationDelivery(
                                                                 transition=TransitionEnumeration.LEVEL
                                                             ),
                                                             PathLinkInSequence(
-                                                                id='naptPoi:8100OPK_N1_l06',
+                                                                id='naptPoi:8100OPK_N1_l06-6',
                                                                 version='any',
-                                                                description=[
-                                                                    MultilingualString(
-                                                                        value='Handball vicinity to haHockey  arvicinity ea'
-                                                                    ),
-                                                                ],
-                                                                order=6,
-                                                                path_link_ref=PathLinkRef(
+                                                                description=MultilingualString(
+                                                                    content=[
+                                                                        'Handball vicinity to haHockey  arvicinity ea',
+                                                                    ]
+                                                                ),
+                                                                generic_path_link_ref=PathLinkRef(
                                                                     value='',
                                                                     version='any',
                                                                     ref='naptPoi:8100OPK_pj10_to_pj8'
@@ -7284,15 +7772,14 @@ obj = PublicationDelivery(
                                                                 transition=TransitionEnumeration.LEVEL
                                                             ),
                                                             PathLinkInSequence(
-                                                                id='naptPoi:8100OPK_N1_l07',
+                                                                id='naptPoi:8100OPK_N1_l07-7',
                                                                 version='any',
-                                                                description=[
-                                                                    MultilingualString(
-                                                                        value='hockey vicinity to bridge 2'
-                                                                    ),
-                                                                ],
-                                                                order=7,
-                                                                path_link_ref=PathLinkRef(
+                                                                description=MultilingualString(
+                                                                    content=[
+                                                                        'hockey vicinity to bridge 2',
+                                                                    ]
+                                                                ),
+                                                                generic_path_link_ref=PathLinkRef(
                                                                     value='',
                                                                     version='any',
                                                                     ref='naptPoi:8100OPK_pj10_to_SPC_4'
@@ -7302,15 +7789,14 @@ obj = PublicationDelivery(
                                                                 transition=TransitionEnumeration.LEVEL
                                                             ),
                                                             PathLinkInSequence(
-                                                                id='naptPoi:8100OPK_N1_l08',
+                                                                id='naptPoi:8100OPK_N1_l08-8',
                                                                 version='any',
-                                                                description=[
-                                                                    MultilingualString(
-                                                                        value='bridge2  to velo vicinity '
-                                                                    ),
-                                                                ],
-                                                                order=8,
-                                                                path_link_ref=PathLinkRef(
+                                                                description=MultilingualString(
+                                                                    content=[
+                                                                        'bridge2  to velo vicinity ',
+                                                                    ]
+                                                                ),
+                                                                generic_path_link_ref=PathLinkRef(
                                                                     value='',
                                                                     version='any',
                                                                     ref='naptPoi:8100OPK_pj11_to_SPC_4'
@@ -7320,15 +7806,14 @@ obj = PublicationDelivery(
                                                                 transition=TransitionEnumeration.LEVEL
                                                             ),
                                                             PathLinkInSequence(
-                                                                id='naptPoi:8100OPK_N1_l09',
+                                                                id='naptPoi:8100OPK_N1_l09-9',
                                                                 version='any',
-                                                                description=[
-                                                                    MultilingualString(
-                                                                        value='to BMX'
-                                                                    ),
-                                                                ],
-                                                                order=9,
-                                                                path_link_ref=PathLinkRef(
+                                                                description=MultilingualString(
+                                                                    content=[
+                                                                        'to BMX',
+                                                                    ]
+                                                                ),
+                                                                generic_path_link_ref=PathLinkRef(
                                                                     value='',
                                                                     version='any',
                                                                     ref='naptPoi:8100OPK_pj11_to_V8-E1'
@@ -7344,32 +7829,38 @@ obj = PublicationDelivery(
                                                     id='naptPoi:8100OPK_N3.9i_OPK-E1_to_V9-E1',
                                                     version='any',
                                                     name=MultilingualString(
-                                                        value='From Stratford  entrance E3 to Eton Manor'
+                                                        content=[
+                                                            'From Stratford  entrance E3 to Eton Manor',
+                                                        ]
                                                     ),
                                                     distance=Decimal(2000),
-                                                    from_value=PathLinkEndStructure(
-                                                        place_ref=PointOfInterestRefStructure(
+                                                    from_value=SitePathLinkEndStructure(
+                                                        choice=PointOfInterestRefStructure(
                                                             value='',
                                                             version='any',
                                                             ref='naptPoi:8100OPK'
                                                         ),
-                                                        entrance_ref=EntranceRefStructure(
-                                                            value='',
-                                                            version='any',
-                                                            ref='naptPoi:8100OPK_E1'
-                                                        )
+                                                        entrance_ref=[
+                                                            EntranceRefStructure(
+                                                                value='',
+                                                                version='any',
+                                                                ref='naptPoi:8100OPK_E1'
+                                                            ),
+                                                        ]
                                                     ),
-                                                    to=PathLinkEndStructure(
-                                                        place_ref=PointOfInterestRefStructure(
+                                                    to=SitePathLinkEndStructure(
+                                                        choice=PointOfInterestRefStructure(
                                                             value='',
                                                             version='any',
                                                             ref='naptPoi:8100OPK_V9_EMAN'
                                                         ),
-                                                        entrance_ref=EntranceRefStructure(
-                                                            value='',
-                                                            version='any',
-                                                            ref='naptPoi:8100OPK_V9_EMAN_E1'
-                                                        )
+                                                        entrance_ref=[
+                                                            EntranceRefStructure(
+                                                                value='',
+                                                                version='any',
+                                                                ref='naptPoi:8100OPK_V9_EMAN_E1'
+                                                            ),
+                                                        ]
                                                     ),
                                                     accessibility_assessment=AccessibilityAssessment(
                                                         id='naptPoi:8100OPK_N3.9i_OPK-E1_to_V9-E1_ac1',
@@ -7377,6 +7868,8 @@ obj = PublicationDelivery(
                                                         mobility_impaired_access=LimitationStatusEnumeration.TRUE,
                                                         limitations=AccessibilityLimitationsRelStructure(
                                                             accessibility_limitation=AccessibilityLimitation(
+                                                                id='naptPoi:8100OPK_N3.9i_OPK-E1_to_V9-E1_ac1',
+                                                                version='any',
                                                                 wheelchair_access=WheelchairAccess(
                                                                     value=LimitationStatusEnumeration.TRUE
                                                                 ),
@@ -7419,32 +7912,38 @@ obj = PublicationDelivery(
                                                     id='naptPoi:8100OPK_N3.10i_OPK-E1_to_V10-E1',
                                                     version='any',
                                                     name=MultilingualString(
-                                                        value='From Stratford  entrance E3 to Press Centre'
+                                                        content=[
+                                                            'From Stratford  entrance E3 to Press Centre',
+                                                        ]
                                                     ),
                                                     distance=Decimal(1700),
-                                                    from_value=PathLinkEndStructure(
-                                                        place_ref=PointOfInterestRefStructure(
+                                                    from_value=SitePathLinkEndStructure(
+                                                        choice=PointOfInterestRefStructure(
                                                             value='',
                                                             version='any',
                                                             ref='naptPoi:8100OPK'
                                                         ),
-                                                        entrance_ref=EntranceRefStructure(
-                                                            value='',
-                                                            version='any',
-                                                            ref='naptPoi:8100OPK_E1'
-                                                        )
+                                                        entrance_ref=[
+                                                            EntranceRefStructure(
+                                                                value='',
+                                                                version='any',
+                                                                ref='naptPoi:8100OPK_E1'
+                                                            ),
+                                                        ]
                                                     ),
-                                                    to=PathLinkEndStructure(
-                                                        place_ref=PointOfInterestRefStructure(
+                                                    to=SitePathLinkEndStructure(
+                                                        choice=PointOfInterestRefStructure(
                                                             value='',
                                                             version='any',
                                                             ref='naptPoi:8100OPK_V10_PRSC'
                                                         ),
-                                                        entrance_ref=EntranceRefStructure(
-                                                            value='',
-                                                            version='any',
-                                                            ref='naptPoi:8100OPK_V10_PRSC_E1'
-                                                        )
+                                                        entrance_ref=[
+                                                            EntranceRefStructure(
+                                                                value='',
+                                                                version='any',
+                                                                ref='naptPoi:8100OPK_V10_PRSC_E1'
+                                                            ),
+                                                        ]
                                                     ),
                                                     accessibility_assessment=AccessibilityAssessment(
                                                         id='naptPoi:8100OPK_N3.10i_OPK-E1_to_V10-E1_ac1',
@@ -7452,6 +7951,8 @@ obj = PublicationDelivery(
                                                         mobility_impaired_access=LimitationStatusEnumeration.TRUE,
                                                         limitations=AccessibilityLimitationsRelStructure(
                                                             accessibility_limitation=AccessibilityLimitation(
+                                                                id='naptPoi:8100OPK_N3.10i_OPK-E1_to_V10-E1_ac1',
+                                                                version='any',
                                                                 wheelchair_access=WheelchairAccess(
                                                                     value=LimitationStatusEnumeration.TRUE
                                                                 ),
@@ -7494,23 +7995,27 @@ obj = PublicationDelivery(
                                                     id='naptPoi:8100OPK_N3.11i_OPK-E1_to_V11-E1',
                                                     version='any',
                                                     name=MultilingualString(
-                                                        value='From Stratford  entrance E3 to Warm Um area'
+                                                        content=[
+                                                            'From Stratford  entrance E3 to Warm Um area',
+                                                        ]
                                                     ),
                                                     distance=Decimal(1200),
-                                                    from_value=PathLinkEndStructure(
-                                                        place_ref=PointOfInterestRefStructure(
+                                                    from_value=SitePathLinkEndStructure(
+                                                        choice=PointOfInterestRefStructure(
                                                             value='',
                                                             version='any',
                                                             ref='naptPoi:8100OPK'
                                                         ),
-                                                        entrance_ref=EntranceRefStructure(
-                                                            value='',
-                                                            version='any',
-                                                            ref='naptPoi:8100OPK_E1'
-                                                        )
+                                                        entrance_ref=[
+                                                            EntranceRefStructure(
+                                                                value='',
+                                                                version='any',
+                                                                ref='naptPoi:8100OPK_E1'
+                                                            ),
+                                                        ]
                                                     ),
-                                                    to=PathLinkEndStructure(
-                                                        place_ref=PointOfInterestRefStructure(
+                                                    to=SitePathLinkEndStructure(
+                                                        choice=PointOfInterestRefStructure(
                                                             value='',
                                                             version='any',
                                                             ref='naptPoi:8100OPK_V11_WARM'
@@ -7522,6 +8027,8 @@ obj = PublicationDelivery(
                                                         mobility_impaired_access=LimitationStatusEnumeration.TRUE,
                                                         limitations=AccessibilityLimitationsRelStructure(
                                                             accessibility_limitation=AccessibilityLimitation(
+                                                                id='naptPoi:8100OPK_N3.11i_OPK-E1_to_V11-E1_ac1',
+                                                                version='any',
                                                                 wheelchair_access=WheelchairAccess(
                                                                     value=LimitationStatusEnumeration.TRUE
                                                                 ),
@@ -7564,27 +8071,31 @@ obj = PublicationDelivery(
                                                     id='naptPoi:8100OPK_N3.1o_OPK-E1_to_V1',
                                                     version='any',
                                                     name=MultilingualString(
-                                                        value='From Olympic Stadium to Stratford  entrance E3  '
+                                                        content=[
+                                                            'From Olympic Stadium to Stratford  entrance E3  ',
+                                                        ]
                                                     ),
                                                     distance=Decimal(500),
-                                                    from_value=PathLinkEndStructure(
-                                                        place_ref=PointOfInterestRefStructure(
+                                                    from_value=SitePathLinkEndStructure(
+                                                        choice=PointOfInterestRefStructure(
                                                             value='',
                                                             version='any',
                                                             ref='naptPoi:8100OPK_V1_STDM'
                                                         )
                                                     ),
-                                                    to=PathLinkEndStructure(
-                                                        place_ref=PointOfInterestRefStructure(
+                                                    to=SitePathLinkEndStructure(
+                                                        choice=PointOfInterestRefStructure(
                                                             value='',
                                                             version='any',
                                                             ref='naptPoi:8100OPK'
                                                         ),
-                                                        entrance_ref=EntranceRefStructure(
-                                                            value='',
-                                                            version='any',
-                                                            ref='naptPoi:8100OPK_E1'
-                                                        )
+                                                        entrance_ref=[
+                                                            EntranceRefStructure(
+                                                                value='',
+                                                                version='any',
+                                                                ref='naptPoi:8100OPK_E1'
+                                                            ),
+                                                        ]
                                                     ),
                                                     accessibility_assessment=AccessibilityAssessment(
                                                         id='naptPoi:8100OPK_N3.1o_OPK-E1_to_V1_ac1',
@@ -7592,6 +8103,8 @@ obj = PublicationDelivery(
                                                         mobility_impaired_access=LimitationStatusEnumeration.TRUE,
                                                         limitations=AccessibilityLimitationsRelStructure(
                                                             accessibility_limitation=AccessibilityLimitation(
+                                                                id='naptPoi:8100OPK_N3.1o_OPK-E1_to_V1_ac1',
+                                                                version='any',
                                                                 wheelchair_access=WheelchairAccess(
                                                                     value=LimitationStatusEnumeration.TRUE
                                                                 ),
@@ -7634,32 +8147,38 @@ obj = PublicationDelivery(
                                                     id='naptPoi:8100OPK_N3.2o_OPK-E1_to_V2-E1',
                                                     version='any',
                                                     name=MultilingualString(
-                                                        value='From Handball Arena to Stratford  entrance E3 '
+                                                        content=[
+                                                            'From Handball Arena to Stratford  entrance E3 ',
+                                                        ]
                                                     ),
                                                     distance=Decimal(1000),
-                                                    from_value=PathLinkEndStructure(
-                                                        place_ref=PointOfInterestRefStructure(
+                                                    from_value=SitePathLinkEndStructure(
+                                                        choice=PointOfInterestRefStructure(
                                                             value='',
                                                             version='any',
                                                             ref='naptPoi:8100OPK_V3_HAND'
                                                         ),
-                                                        entrance_ref=EntranceRefStructure(
-                                                            value='',
-                                                            version='any',
-                                                            ref='naptPoi:8100OPK_V3_HAND_E1'
-                                                        )
+                                                        entrance_ref=[
+                                                            EntranceRefStructure(
+                                                                value='',
+                                                                version='any',
+                                                                ref='naptPoi:8100OPK_V3_HAND_E1'
+                                                            ),
+                                                        ]
                                                     ),
-                                                    to=PathLinkEndStructure(
-                                                        place_ref=PointOfInterestRefStructure(
+                                                    to=SitePathLinkEndStructure(
+                                                        choice=PointOfInterestRefStructure(
                                                             value='',
                                                             version='any',
                                                             ref='naptPoi:8100OPK'
                                                         ),
-                                                        entrance_ref=EntranceRefStructure(
-                                                            value='',
-                                                            version='any',
-                                                            ref='naptPoi:8100OPK_E1'
-                                                        )
+                                                        entrance_ref=[
+                                                            EntranceRefStructure(
+                                                                value='',
+                                                                version='any',
+                                                                ref='naptPoi:8100OPK_E1'
+                                                            ),
+                                                        ]
                                                     ),
                                                     accessibility_assessment=AccessibilityAssessment(
                                                         id='naptPoi:8100OPK_N3.2o_OPK-E1_to_V2-E1',
@@ -7667,6 +8186,8 @@ obj = PublicationDelivery(
                                                         mobility_impaired_access=LimitationStatusEnumeration.TRUE,
                                                         limitations=AccessibilityLimitationsRelStructure(
                                                             accessibility_limitation=AccessibilityLimitation(
+                                                                id='naptPoi:8100OPK_N3.2o_OPK-E1_to_V2-E1',
+                                                                version='any',
                                                                 wheelchair_access=WheelchairAccess(
                                                                     value=LimitationStatusEnumeration.TRUE
                                                                 ),
@@ -7709,32 +8230,38 @@ obj = PublicationDelivery(
                                                     id='naptPoi:8100OPK_N3.3o_OPK-E1_to_V3-E1',
                                                     version='any',
                                                     name=MultilingualString(
-                                                        value='From Hockey Centre to Stratford  entrance E3 '
+                                                        content=[
+                                                            'From Hockey Centre to Stratford  entrance E3 ',
+                                                        ]
                                                     ),
                                                     distance=Decimal(1500),
-                                                    from_value=PathLinkEndStructure(
-                                                        place_ref=PointOfInterestRefStructure(
+                                                    from_value=SitePathLinkEndStructure(
+                                                        choice=PointOfInterestRefStructure(
                                                             value='',
                                                             version='any',
                                                             ref='naptPoi:8100OPK_V2_HOCK'
                                                         ),
-                                                        entrance_ref=EntranceRefStructure(
-                                                            value='',
-                                                            version='any',
-                                                            ref='naptPoi:8100OPK_V2_HOCK_E1'
-                                                        )
+                                                        entrance_ref=[
+                                                            EntranceRefStructure(
+                                                                value='',
+                                                                version='any',
+                                                                ref='naptPoi:8100OPK_V2_HOCK_E1'
+                                                            ),
+                                                        ]
                                                     ),
-                                                    to=PathLinkEndStructure(
-                                                        place_ref=PointOfInterestRefStructure(
+                                                    to=SitePathLinkEndStructure(
+                                                        choice=PointOfInterestRefStructure(
                                                             value='',
                                                             version='any',
                                                             ref='naptPoi:8100OPK'
                                                         ),
-                                                        entrance_ref=EntranceRefStructure(
-                                                            value='',
-                                                            version='any',
-                                                            ref='naptPoi:8100OPK_E1'
-                                                        )
+                                                        entrance_ref=[
+                                                            EntranceRefStructure(
+                                                                value='',
+                                                                version='any',
+                                                                ref='naptPoi:8100OPK_E1'
+                                                            ),
+                                                        ]
                                                     ),
                                                     accessibility_assessment=AccessibilityAssessment(
                                                         id='naptPoi:8100OPK_N3.3o_OPK-E1_to_V3-E1_ac1',
@@ -7742,6 +8269,8 @@ obj = PublicationDelivery(
                                                         mobility_impaired_access=LimitationStatusEnumeration.TRUE,
                                                         limitations=AccessibilityLimitationsRelStructure(
                                                             accessibility_limitation=AccessibilityLimitation(
+                                                                id='naptPoi:8100OPK_N3.3o_OPK-E1_to_V3-E1_ac1',
+                                                                version='any',
                                                                 wheelchair_access=WheelchairAccess(
                                                                     value=LimitationStatusEnumeration.TRUE
                                                                 ),
@@ -7784,32 +8313,38 @@ obj = PublicationDelivery(
                                                     id='naptPoi:8100OPK_N3.4o_OPK-E1_to_V4-E1',
                                                     version='any',
                                                     name=MultilingualString(
-                                                        value='From Aquatics Centre to Stratford  entrance E3 '
+                                                        content=[
+                                                            'From Aquatics Centre to Stratford  entrance E3 ',
+                                                        ]
                                                     ),
                                                     distance=Decimal(100),
-                                                    from_value=PathLinkEndStructure(
-                                                        place_ref=PointOfInterestRefStructure(
+                                                    from_value=SitePathLinkEndStructure(
+                                                        choice=PointOfInterestRefStructure(
                                                             value='',
                                                             version='any',
                                                             ref='naptPoi:8100OPK_V4_AQUA'
                                                         ),
-                                                        entrance_ref=EntranceRefStructure(
-                                                            value='',
-                                                            version='any',
-                                                            ref='naptPoi:8100OPK_V4_AQUA_E1'
-                                                        )
+                                                        entrance_ref=[
+                                                            EntranceRefStructure(
+                                                                value='',
+                                                                version='any',
+                                                                ref='naptPoi:8100OPK_V4_AQUA_E1'
+                                                            ),
+                                                        ]
                                                     ),
-                                                    to=PathLinkEndStructure(
-                                                        place_ref=PointOfInterestRefStructure(
+                                                    to=SitePathLinkEndStructure(
+                                                        choice=PointOfInterestRefStructure(
                                                             value='',
                                                             version='any',
                                                             ref='naptPoi:8100OPK'
                                                         ),
-                                                        entrance_ref=EntranceRefStructure(
-                                                            value='',
-                                                            version='any',
-                                                            ref='naptPoi:8100OPK_E1'
-                                                        )
+                                                        entrance_ref=[
+                                                            EntranceRefStructure(
+                                                                value='',
+                                                                version='any',
+                                                                ref='naptPoi:8100OPK_E1'
+                                                            ),
+                                                        ]
                                                     ),
                                                     accessibility_assessment=AccessibilityAssessment(
                                                         id='naptPoi:8100OPK_N3.4o_OPK-E1_to_V4-E1_ac1',
@@ -7817,6 +8352,8 @@ obj = PublicationDelivery(
                                                         mobility_impaired_access=LimitationStatusEnumeration.TRUE,
                                                         limitations=AccessibilityLimitationsRelStructure(
                                                             accessibility_limitation=AccessibilityLimitation(
+                                                                id='naptPoi:8100OPK_N3.4o_OPK-E1_to_V4-E1_ac1',
+                                                                version='any',
                                                                 wheelchair_access=WheelchairAccess(
                                                                     value=LimitationStatusEnumeration.TRUE
                                                                 ),
@@ -7859,32 +8396,38 @@ obj = PublicationDelivery(
                                                     id='naptPoi:8100OPK_N3.5o_OPK-E1_to_V5-E1',
                                                     version='any',
                                                     name=MultilingualString(
-                                                        value='From Water Polo to Stratford  entrance E3 Arena '
+                                                        content=[
+                                                            'From Water Polo to Stratford  entrance E3 Arena ',
+                                                        ]
                                                     ),
                                                     distance=Decimal(100),
-                                                    from_value=PathLinkEndStructure(
-                                                        place_ref=PointOfInterestRefStructure(
+                                                    from_value=SitePathLinkEndStructure(
+                                                        choice=PointOfInterestRefStructure(
                                                             value='',
                                                             version='any',
                                                             ref='naptPoi:8100OPK_V5_WPOL'
                                                         ),
-                                                        entrance_ref=EntranceRefStructure(
-                                                            value='',
-                                                            version='any',
-                                                            ref='naptPoi:8100OPK_V5_WPOL_E2'
-                                                        )
+                                                        entrance_ref=[
+                                                            EntranceRefStructure(
+                                                                value='',
+                                                                version='any',
+                                                                ref='naptPoi:8100OPK_V5_WPOL_E2'
+                                                            ),
+                                                        ]
                                                     ),
-                                                    to=PathLinkEndStructure(
-                                                        place_ref=PointOfInterestRefStructure(
+                                                    to=SitePathLinkEndStructure(
+                                                        choice=PointOfInterestRefStructure(
                                                             value='',
                                                             version='any',
                                                             ref='naptPoi:8100OPK'
                                                         ),
-                                                        entrance_ref=EntranceRefStructure(
-                                                            value='',
-                                                            version='any',
-                                                            ref='naptPoi:8100OPK_E1'
-                                                        )
+                                                        entrance_ref=[
+                                                            EntranceRefStructure(
+                                                                value='',
+                                                                version='any',
+                                                                ref='naptPoi:8100OPK_E1'
+                                                            ),
+                                                        ]
                                                     ),
                                                     accessibility_assessment=AccessibilityAssessment(
                                                         id='naptPoi:8100OPK_N3.5o_OPK-E1_to_V5-E1_ac1',
@@ -7892,6 +8435,8 @@ obj = PublicationDelivery(
                                                         mobility_impaired_access=LimitationStatusEnumeration.TRUE,
                                                         limitations=AccessibilityLimitationsRelStructure(
                                                             accessibility_limitation=AccessibilityLimitation(
+                                                                id='naptPoi:8100OPK_N3.5o_OPK-E1_to_V5-E1_ac1',
+                                                                version='any',
                                                                 wheelchair_access=WheelchairAccess(
                                                                     value=LimitationStatusEnumeration.TRUE
                                                                 ),
@@ -7934,32 +8479,38 @@ obj = PublicationDelivery(
                                                     id='naptPoi:8100OPK_N3.6o_OPK-E1_to_V6-E1',
                                                     version='any',
                                                     name=MultilingualString(
-                                                        value='From   Velodrome to Stratford  entrance E3 '
+                                                        content=[
+                                                            'From   Velodrome to Stratford  entrance E3 ',
+                                                        ]
                                                     ),
                                                     distance=Decimal(1750),
-                                                    from_value=PathLinkEndStructure(
-                                                        place_ref=PointOfInterestRefStructure(
+                                                    from_value=SitePathLinkEndStructure(
+                                                        choice=PointOfInterestRefStructure(
                                                             value='',
                                                             version='any',
                                                             ref='naptPoi:8100OPK_V6_BKTB'
                                                         ),
-                                                        entrance_ref=EntranceRefStructure(
-                                                            value='',
-                                                            version='any',
-                                                            ref='naptPoi:8100OPK_V6_BKTB_E1'
-                                                        )
+                                                        entrance_ref=[
+                                                            EntranceRefStructure(
+                                                                value='',
+                                                                version='any',
+                                                                ref='naptPoi:8100OPK_V6_BKTB_E1'
+                                                            ),
+                                                        ]
                                                     ),
-                                                    to=PathLinkEndStructure(
-                                                        place_ref=PointOfInterestRefStructure(
+                                                    to=SitePathLinkEndStructure(
+                                                        choice=PointOfInterestRefStructure(
                                                             value='',
                                                             version='any',
                                                             ref='naptPoi:8100OPK'
                                                         ),
-                                                        entrance_ref=EntranceRefStructure(
-                                                            value='',
-                                                            version='any',
-                                                            ref='naptPoi:8100OPK_E1'
-                                                        )
+                                                        entrance_ref=[
+                                                            EntranceRefStructure(
+                                                                value='',
+                                                                version='any',
+                                                                ref='naptPoi:8100OPK_E1'
+                                                            ),
+                                                        ]
                                                     ),
                                                     accessibility_assessment=AccessibilityAssessment(
                                                         id='naptPoi:8100OPK_N3.6o_OPK-E1_to_V6-E1_ac1',
@@ -7967,6 +8518,8 @@ obj = PublicationDelivery(
                                                         mobility_impaired_access=LimitationStatusEnumeration.TRUE,
                                                         limitations=AccessibilityLimitationsRelStructure(
                                                             accessibility_limitation=AccessibilityLimitation(
+                                                                id='naptPoi:8100OPK_N3.6o_OPK-E1_to_V6-E1_ac1',
+                                                                version='any',
                                                                 wheelchair_access=WheelchairAccess(
                                                                     value=LimitationStatusEnumeration.TRUE
                                                                 ),
@@ -8009,32 +8562,38 @@ obj = PublicationDelivery(
                                                     id='naptPoi:8100OPK_N3.7o_OPK-E1_to_V7-E1',
                                                     version='any',
                                                     name=MultilingualString(
-                                                        value='From Basketball to Stratford  entrance E3 '
+                                                        content=[
+                                                            'From Basketball to Stratford  entrance E3 ',
+                                                        ]
                                                     ),
                                                     distance=Decimal(1750),
-                                                    from_value=PathLinkEndStructure(
-                                                        place_ref=PointOfInterestRefStructure(
+                                                    from_value=SitePathLinkEndStructure(
+                                                        choice=PointOfInterestRefStructure(
                                                             value='',
                                                             version='any',
                                                             ref='naptPoi:8100OPK_V7_VELO'
                                                         ),
-                                                        entrance_ref=EntranceRefStructure(
-                                                            value='',
-                                                            version='any',
-                                                            ref='naptPoi:8100OPK_V7_VELO_E1'
-                                                        )
+                                                        entrance_ref=[
+                                                            EntranceRefStructure(
+                                                                value='',
+                                                                version='any',
+                                                                ref='naptPoi:8100OPK_V7_VELO_E1'
+                                                            ),
+                                                        ]
                                                     ),
-                                                    to=PathLinkEndStructure(
-                                                        place_ref=PointOfInterestRefStructure(
+                                                    to=SitePathLinkEndStructure(
+                                                        choice=PointOfInterestRefStructure(
                                                             value='',
                                                             version='any',
                                                             ref='naptPoi:8100OPK'
                                                         ),
-                                                        entrance_ref=EntranceRefStructure(
-                                                            value='',
-                                                            version='any',
-                                                            ref='naptPoi:8100OPK_E1'
-                                                        )
+                                                        entrance_ref=[
+                                                            EntranceRefStructure(
+                                                                value='',
+                                                                version='any',
+                                                                ref='naptPoi:8100OPK_E1'
+                                                            ),
+                                                        ]
                                                     ),
                                                     accessibility_assessment=AccessibilityAssessment(
                                                         id='naptPoi:8100OPK_N3.7o_OPK-E1_to_V7-E1',
@@ -8042,6 +8601,8 @@ obj = PublicationDelivery(
                                                         mobility_impaired_access=LimitationStatusEnumeration.TRUE,
                                                         limitations=AccessibilityLimitationsRelStructure(
                                                             accessibility_limitation=AccessibilityLimitation(
+                                                                id='naptPoi:8100OPK_N3.7o_OPK-E1_to_V7-E1',
+                                                                version='any',
                                                                 wheelchair_access=WheelchairAccess(
                                                                     value=LimitationStatusEnumeration.TRUE
                                                                 ),
@@ -8084,32 +8645,38 @@ obj = PublicationDelivery(
                                                     id='naptPoi:8100OPK_N3.8o_V8-E1_to_OPK-E1',
                                                     version='any',
                                                     name=MultilingualString(
-                                                        value='From BMX Track to Stratford Entrance  E3  '
+                                                        content=[
+                                                            'From BMX Track to Stratford Entrance  E3  ',
+                                                        ]
                                                     ),
                                                     distance=Decimal(1850),
-                                                    from_value=PathLinkEndStructure(
-                                                        place_ref=PointOfInterestRefStructure(
+                                                    from_value=SitePathLinkEndStructure(
+                                                        choice=PointOfInterestRefStructure(
                                                             value='',
                                                             version='any',
                                                             ref='naptPoi:8100OPK_V8_BMXT'
                                                         ),
-                                                        entrance_ref=EntranceRefStructure(
-                                                            value='',
-                                                            version='any',
-                                                            ref='naptPoi:8100OPK_V8_BMXT_E1'
-                                                        )
+                                                        entrance_ref=[
+                                                            EntranceRefStructure(
+                                                                value='',
+                                                                version='any',
+                                                                ref='naptPoi:8100OPK_V8_BMXT_E1'
+                                                            ),
+                                                        ]
                                                     ),
-                                                    to=PathLinkEndStructure(
-                                                        place_ref=PointOfInterestRefStructure(
+                                                    to=SitePathLinkEndStructure(
+                                                        choice=PointOfInterestRefStructure(
                                                             value='',
                                                             version='any',
                                                             ref='naptPoi:8100OPK'
                                                         ),
-                                                        entrance_ref=EntranceRefStructure(
-                                                            value='',
-                                                            version='any',
-                                                            ref='naptPoi:8100OPK_E1'
-                                                        )
+                                                        entrance_ref=[
+                                                            EntranceRefStructure(
+                                                                value='',
+                                                                version='any',
+                                                                ref='naptPoi:8100OPK_E1'
+                                                            ),
+                                                        ]
                                                     ),
                                                     accessibility_assessment=AccessibilityAssessment(
                                                         id='naptPoi:8100OPK_N3.8o_V8-E1_to_OPK-E1_ac1',
@@ -8117,6 +8684,8 @@ obj = PublicationDelivery(
                                                         mobility_impaired_access=LimitationStatusEnumeration.FALSE,
                                                         limitations=AccessibilityLimitationsRelStructure(
                                                             accessibility_limitation=AccessibilityLimitation(
+                                                                id='naptPoi:8100OPK_N3.8o_V8-E1_to_OPK-E1_ac1',
+                                                                version='any',
                                                                 wheelchair_access=WheelchairAccess(
 
                                                                 ),
@@ -8164,15 +8733,14 @@ obj = PublicationDelivery(
                                                     path_links_in_sequence=PathLinksInSequenceRelStructure(
                                                         path_link_in_sequence=[
                                                             PathLinkInSequence(
-                                                                id='naptPoi:8100OPK_N2_l01',
+                                                                id='naptPoi:8100OPK_N2_l01-1',
                                                                 version='any',
-                                                                description=[
-                                                                    MultilingualString(
-                                                                        value='to BMX'
-                                                                    ),
-                                                                ],
-                                                                order=1,
-                                                                path_link_ref=PathLinkRef(
+                                                                description=MultilingualString(
+                                                                    content=[
+                                                                        'to BMX',
+                                                                    ]
+                                                                ),
+                                                                generic_path_link_ref=PathLinkRef(
                                                                     value='',
                                                                     version='any',
                                                                     ref='naptPoi:8100OPK_pj11_to_V8-E1'
@@ -8182,15 +8750,14 @@ obj = PublicationDelivery(
                                                                 transition=TransitionEnumeration.LEVEL
                                                             ),
                                                             PathLinkInSequence(
-                                                                id='naptPoi:8100OPK_N2_l02',
+                                                                id='naptPoi:8100OPK_N2_l02-2',
                                                                 version='any',
-                                                                description=[
-                                                                    MultilingualString(
-                                                                        value='bridge2  to velo vicinity '
-                                                                    ),
-                                                                ],
-                                                                order=2,
-                                                                path_link_ref=PathLinkRef(
+                                                                description=MultilingualString(
+                                                                    content=[
+                                                                        'bridge2  to velo vicinity ',
+                                                                    ]
+                                                                ),
+                                                                generic_path_link_ref=PathLinkRef(
                                                                     value='',
                                                                     version='any',
                                                                     ref='naptPoi:8100OPK_pj11_to_SPC_4'
@@ -8200,15 +8767,14 @@ obj = PublicationDelivery(
                                                                 transition=TransitionEnumeration.LEVEL
                                                             ),
                                                             PathLinkInSequence(
-                                                                id='naptPoi:8100OPK_N2_l03',
+                                                                id='naptPoi:8100OPK_N2_l03-3',
                                                                 version='any',
-                                                                description=[
-                                                                    MultilingualString(
-                                                                        value='hockey vicinity to bridge 2'
-                                                                    ),
-                                                                ],
-                                                                order=3,
-                                                                path_link_ref=PathLinkRef(
+                                                                description=MultilingualString(
+                                                                    content=[
+                                                                        'hockey vicinity to bridge 2',
+                                                                    ]
+                                                                ),
+                                                                generic_path_link_ref=PathLinkRef(
                                                                     value='',
                                                                     version='any',
                                                                     ref='naptPoi:8100OPK_pj10_to_SPC_4'
@@ -8218,15 +8784,14 @@ obj = PublicationDelivery(
                                                                 transition=TransitionEnumeration.LEVEL
                                                             ),
                                                             PathLinkInSequence(
-                                                                id='naptPoi:8100OPK_N2_l04',
+                                                                id='naptPoi:8100OPK_N2_l04-4',
                                                                 version='any',
-                                                                description=[
-                                                                    MultilingualString(
-                                                                        value='Handball vicinity to haHockey  arvicinity ea'
-                                                                    ),
-                                                                ],
-                                                                order=4,
-                                                                path_link_ref=PathLinkRef(
+                                                                description=MultilingualString(
+                                                                    content=[
+                                                                        'Handball vicinity to haHockey  arvicinity ea',
+                                                                    ]
+                                                                ),
+                                                                generic_path_link_ref=PathLinkRef(
                                                                     value='',
                                                                     version='any',
                                                                     ref='naptPoi:8100OPK_pj10_to_pj8'
@@ -8236,15 +8801,14 @@ obj = PublicationDelivery(
                                                                 transition=TransitionEnumeration.LEVEL
                                                             ),
                                                             PathLinkInSequence(
-                                                                id='naptPoi:8100OPK_N2_l05',
+                                                                id='naptPoi:8100OPK_N2_l05-5',
                                                                 version='any',
-                                                                description=[
-                                                                    MultilingualString(
-                                                                        value='Stadium vicinity to handball  vicinity ea'
-                                                                    ),
-                                                                ],
-                                                                order=5,
-                                                                path_link_ref=PathLinkRef(
+                                                                description=MultilingualString(
+                                                                    content=[
+                                                                        'Stadium vicinity to handball  vicinity ea',
+                                                                    ]
+                                                                ),
+                                                                generic_path_link_ref=PathLinkRef(
                                                                     value='',
                                                                     version='any',
                                                                     ref='naptPoi:8100OPK_pj5_to_pj10'
@@ -8254,15 +8818,14 @@ obj = PublicationDelivery(
                                                                 transition=TransitionEnumeration.LEVEL
                                                             ),
                                                             PathLinkInSequence(
-                                                                id='naptPoi:8100OPK_N2_l06',
+                                                                id='naptPoi:8100OPK_N2_l06-6',
                                                                 version='any',
-                                                                description=[
-                                                                    MultilingualString(
-                                                                        value='Stadium vicinity to Stadium vicinity '
-                                                                    ),
-                                                                ],
-                                                                order=6,
-                                                                path_link_ref=PathLinkRef(
+                                                                description=MultilingualString(
+                                                                    content=[
+                                                                        'Stadium vicinity to Stadium vicinity ',
+                                                                    ]
+                                                                ),
+                                                                generic_path_link_ref=PathLinkRef(
                                                                     value='',
                                                                     version='any',
                                                                     ref='naptPoi:8100OPK_pj3_to_pj5'
@@ -8272,15 +8835,14 @@ obj = PublicationDelivery(
                                                                 transition=TransitionEnumeration.LEVEL
                                                             ),
                                                             PathLinkInSequence(
-                                                                id='naptPoi:8100OPK_N2_l07',
+                                                                id='naptPoi:8100OPK_N2_l07-7',
                                                                 version='any',
-                                                                description=[
-                                                                    MultilingualString(
-                                                                        value='from bridge 4 to Stadium vicinity '
-                                                                    ),
-                                                                ],
-                                                                order=7,
-                                                                path_link_ref=PathLinkRef(
+                                                                description=MultilingualString(
+                                                                    content=[
+                                                                        'from bridge 4 to Stadium vicinity ',
+                                                                    ]
+                                                                ),
+                                                                generic_path_link_ref=PathLinkRef(
                                                                     value='',
                                                                     version='any',
                                                                     ref='naptPoi:8100OPK_SPC_4_to_pj3'
@@ -8290,15 +8852,14 @@ obj = PublicationDelivery(
                                                                 transition=TransitionEnumeration.LEVEL
                                                             ),
                                                             PathLinkInSequence(
-                                                                id='naptPoi:8100OPK_N2_l08',
+                                                                id='naptPoi:8100OPK_N2_l08-8',
                                                                 version='any',
-                                                                description=[
-                                                                    MultilingualString(
-                                                                        value='quatics vicinity to bridge 4'
-                                                                    ),
-                                                                ],
-                                                                order=8,
-                                                                path_link_ref=PathLinkRef(
+                                                                description=MultilingualString(
+                                                                    content=[
+                                                                        'quatics vicinity to bridge 4',
+                                                                    ]
+                                                                ),
+                                                                generic_path_link_ref=PathLinkRef(
                                                                     value='',
                                                                     version='any',
                                                                     ref='naptPoi:8100OPK_pj11_to_SPC_4'
@@ -8308,15 +8869,14 @@ obj = PublicationDelivery(
                                                                 transition=TransitionEnumeration.LEVEL
                                                             ),
                                                             PathLinkInSequence(
-                                                                id='naptPoi:8100OPK_N2_l09',
+                                                                id='naptPoi:8100OPK_N2_l09-9',
                                                                 version='any',
-                                                                description=[
-                                                                    MultilingualString(
-                                                                        value='Entrance to aquatics vicinity'
-                                                                    ),
-                                                                ],
-                                                                order=9,
-                                                                path_link_ref=PathLinkRef(
+                                                                description=MultilingualString(
+                                                                    content=[
+                                                                        'Entrance to aquatics vicinity',
+                                                                    ]
+                                                                ),
+                                                                generic_path_link_ref=PathLinkRef(
                                                                     value='',
                                                                     version='any',
                                                                     ref='naptPoi:8100OPK_E1_to_pj1'
@@ -8332,32 +8892,38 @@ obj = PublicationDelivery(
                                                     id='naptPoi:8100OPK_N3.9o_OPK-E1_to_V9-E1',
                                                     version='any',
                                                     name=MultilingualString(
-                                                        value='From Eton Manor to Stratford entrance E3 '
+                                                        content=[
+                                                            'From Eton Manor to Stratford entrance E3 ',
+                                                        ]
                                                     ),
                                                     distance=Decimal(2000),
-                                                    from_value=PathLinkEndStructure(
-                                                        place_ref=PointOfInterestRefStructure(
+                                                    from_value=SitePathLinkEndStructure(
+                                                        choice=PointOfInterestRefStructure(
                                                             value='',
                                                             version='any',
                                                             ref='naptPoi:8100OPK_V9_EMAN'
                                                         ),
-                                                        entrance_ref=EntranceRefStructure(
-                                                            value='',
-                                                            version='any',
-                                                            ref='naptPoi:8100OPK_V9_EMAN_E1'
-                                                        )
+                                                        entrance_ref=[
+                                                            EntranceRefStructure(
+                                                                value='',
+                                                                version='any',
+                                                                ref='naptPoi:8100OPK_V9_EMAN_E1'
+                                                            ),
+                                                        ]
                                                     ),
-                                                    to=PathLinkEndStructure(
-                                                        place_ref=PointOfInterestRefStructure(
+                                                    to=SitePathLinkEndStructure(
+                                                        choice=PointOfInterestRefStructure(
                                                             value='',
                                                             version='any',
                                                             ref='naptPoi:8100OPK'
                                                         ),
-                                                        entrance_ref=EntranceRefStructure(
-                                                            value='',
-                                                            version='any',
-                                                            ref='naptPoi:8100OPK_E1'
-                                                        )
+                                                        entrance_ref=[
+                                                            EntranceRefStructure(
+                                                                value='',
+                                                                version='any',
+                                                                ref='naptPoi:8100OPK_E1'
+                                                            ),
+                                                        ]
                                                     ),
                                                     accessibility_assessment=AccessibilityAssessment(
                                                         id='naptPoi:8100OPK_N3.9o_OPK-E1_to_V9-E1_ac1',
@@ -8365,6 +8931,8 @@ obj = PublicationDelivery(
                                                         mobility_impaired_access=LimitationStatusEnumeration.TRUE,
                                                         limitations=AccessibilityLimitationsRelStructure(
                                                             accessibility_limitation=AccessibilityLimitation(
+                                                                id='naptPoi:8100OPK_N3.9o_OPK-E1_to_V9-E1_ac1',
+                                                                version='any',
                                                                 wheelchair_access=WheelchairAccess(
                                                                     value=LimitationStatusEnumeration.TRUE
                                                                 ),
@@ -8407,32 +8975,38 @@ obj = PublicationDelivery(
                                                     id='naptPoi:8100OPK_N3.10o_OPK-E1_to_V10-E1',
                                                     version='any',
                                                     name=MultilingualString(
-                                                        value='From Press Centre to Stratford  entrance E3 '
+                                                        content=[
+                                                            'From Press Centre to Stratford  entrance E3 ',
+                                                        ]
                                                     ),
                                                     distance=Decimal(1700),
-                                                    from_value=PathLinkEndStructure(
-                                                        place_ref=PointOfInterestRefStructure(
+                                                    from_value=SitePathLinkEndStructure(
+                                                        choice=PointOfInterestRefStructure(
                                                             value='',
                                                             version='any',
                                                             ref='naptPoi:8100OPK_V10_PRSC'
                                                         ),
-                                                        entrance_ref=EntranceRefStructure(
-                                                            value='',
-                                                            version='any',
-                                                            ref='naptPoi:8100OPK_V10_PRSC_E1'
-                                                        )
+                                                        entrance_ref=[
+                                                            EntranceRefStructure(
+                                                                value='',
+                                                                version='any',
+                                                                ref='naptPoi:8100OPK_V10_PRSC_E1'
+                                                            ),
+                                                        ]
                                                     ),
-                                                    to=PathLinkEndStructure(
-                                                        place_ref=PointOfInterestRefStructure(
+                                                    to=SitePathLinkEndStructure(
+                                                        choice=PointOfInterestRefStructure(
                                                             value='',
                                                             version='any',
                                                             ref='naptPoi:8100OPK'
                                                         ),
-                                                        entrance_ref=EntranceRefStructure(
-                                                            value='',
-                                                            version='any',
-                                                            ref='naptPoi:8100OPK_E1'
-                                                        )
+                                                        entrance_ref=[
+                                                            EntranceRefStructure(
+                                                                value='',
+                                                                version='any',
+                                                                ref='naptPoi:8100OPK_E1'
+                                                            ),
+                                                        ]
                                                     ),
                                                     accessibility_assessment=AccessibilityAssessment(
                                                         id='naptPoi:8100OPK_N3.10o_OPK-E1_to_V10-E1_ac1',
@@ -8440,6 +9014,8 @@ obj = PublicationDelivery(
                                                         mobility_impaired_access=LimitationStatusEnumeration.TRUE,
                                                         limitations=AccessibilityLimitationsRelStructure(
                                                             accessibility_limitation=AccessibilityLimitation(
+                                                                id='naptPoi:8100OPK_N3.10o_OPK-E1_to_V10-E1_ac1',
+                                                                version='any',
                                                                 wheelchair_access=WheelchairAccess(
                                                                     value=LimitationStatusEnumeration.TRUE
                                                                 ),
@@ -8482,27 +9058,31 @@ obj = PublicationDelivery(
                                                     id='naptPoi:8100OPK_N3.11o_OPK-E1_to_V11-E1',
                                                     version='any',
                                                     name=MultilingualString(
-                                                        value='From  Warm Um area to Stratford  entrance E3 '
+                                                        content=[
+                                                            'From  Warm Um area to Stratford  entrance E3 ',
+                                                        ]
                                                     ),
                                                     distance=Decimal(1200),
-                                                    from_value=PathLinkEndStructure(
-                                                        place_ref=PointOfInterestRefStructure(
+                                                    from_value=SitePathLinkEndStructure(
+                                                        choice=PointOfInterestRefStructure(
                                                             value='',
                                                             version='any',
                                                             ref='naptPoi:8100OPK_V11_WARM'
                                                         )
                                                     ),
-                                                    to=PathLinkEndStructure(
-                                                        place_ref=PointOfInterestRefStructure(
+                                                    to=SitePathLinkEndStructure(
+                                                        choice=PointOfInterestRefStructure(
                                                             value='',
                                                             version='any',
                                                             ref='naptPoi:8100OPK'
                                                         ),
-                                                        entrance_ref=EntranceRefStructure(
-                                                            value='',
-                                                            version='any',
-                                                            ref='naptPoi:8100OPK_E1'
-                                                        )
+                                                        entrance_ref=[
+                                                            EntranceRefStructure(
+                                                                value='',
+                                                                version='any',
+                                                                ref='naptPoi:8100OPK_E1'
+                                                            ),
+                                                        ]
                                                     ),
                                                     accessibility_assessment=AccessibilityAssessment(
                                                         id='naptPoi:8100OPK_N3.11o_OPK-E1_to_V11-E1_ac1',
@@ -8510,6 +9090,8 @@ obj = PublicationDelivery(
                                                         mobility_impaired_access=LimitationStatusEnumeration.TRUE,
                                                         limitations=AccessibilityLimitationsRelStructure(
                                                             accessibility_limitation=AccessibilityLimitation(
+                                                                id='naptPoi:8100OPK_N3.11o_OPK-E1_to_V11-E1_ac1',
+                                                                version='any',
                                                                 wheelchair_access=WheelchairAccess(
                                                                     value=LimitationStatusEnumeration.TRUE
                                                                 ),
@@ -8555,10 +9137,14 @@ obj = PublicationDelivery(
                                         id='naptPoi:8100OPK_V1_STDM',
                                         version='any',
                                         name=MultilingualString(
-                                            value='2012 Olympic Stadium'
+                                            content=[
+                                                '2012 Olympic Stadium',
+                                            ]
                                         ),
                                         short_name=MultilingualString(
-                                            value='Olympic Park'
+                                            content=[
+                                                'Olympic Park',
+                                            ]
                                         ),
                                         types=TypeOfZoneRefsRelStructure(
                                             type_of_zone_ref=[
@@ -8585,14 +9171,15 @@ obj = PublicationDelivery(
                                         alternative_names=AlternativeNamesRelStructure(
                                             alternative_name=[
                                                 AlternativeName(
-                                                    id='naptPoi:8100OPK_V1_STDM',
+                                                    id='naptPoi:8100OPK_V1_STDM-1',
                                                     name_type=NameTypeEnumeration.TRANSLATION,
                                                     type_of_name='Title',
                                                     name=MultilingualString(
-                                                        value='Stade Olympic',
-                                                        lang='fr'
-                                                    ),
-                                                    order=1
+                                                        lang='fr',
+                                                        content=[
+                                                            'Stade Olympic',
+                                                        ]
+                                                    )
                                                 ),
                                             ]
                                         ),
@@ -8605,16 +9192,149 @@ obj = PublicationDelivery(
                                             value='',
                                             version='any',
                                             ref='naptPoi:8100OPK'
+                                        ),
+                                        levels=LevelsRelStructure(
+                                            level_ref_or_level=[
+                                                Level(
+                                                    id='naptPoi:8100OPK_V1_STDM-L1',
+                                                    version='any',
+                                                    name=MultilingualString(
+                                                        content=[
+                                                            'Level 1',
+                                                        ]
+                                                    ),
+                                                    public_use=True
+                                                ),
+                                                Level(
+                                                    id='naptPoi:8100OPK_V1_STDM-L2',
+                                                    version='any',
+                                                    name=MultilingualString(
+                                                        content=[
+                                                            'Level 2',
+                                                        ]
+                                                    ),
+                                                    public_use=True
+                                                ),
+                                                Level(
+                                                    id='naptPoi:8100OPK_V1_STDM-L3',
+                                                    version='any',
+                                                    name=MultilingualString(
+                                                        content=[
+                                                            'Level 3',
+                                                        ]
+                                                    ),
+                                                    public_use=True
+                                                ),
+                                            ]
+                                        ),
+                                        site_structures=SiteStructuresRelStructure(
+                                            site_structure=[
+                                                SiteStructure(
+                                                    id='naptPoi:8100OPK_V1_STDM-S1',
+                                                    version='any',
+                                                    name=MultilingualString(
+                                                        content=[
+                                                            'East Access Block',
+                                                        ]
+                                                    ),
+                                                    levels_in_structure=LevelsInStructureRelStructure(
+                                                        level_in_structure=[
+                                                            LevelInStructure(
+                                                                id='naptPoi:8100OPK_V1_STDM-S1-1',
+                                                                version='any',
+                                                                floor_label=MultilingualString(
+                                                                    content=[
+                                                                        '1',
+                                                                    ]
+                                                                ),
+                                                                level_ref=LevelRef(
+                                                                    value='',
+                                                                    ref='naptPoi:8100OPK_V1_STDM-L1'
+                                                                )
+                                                            ),
+                                                            LevelInStructure(
+                                                                id='naptPoi:8100OPK_V1_STDM-S1-2',
+                                                                version='any',
+                                                                floor_label=MultilingualString(
+                                                                    content=[
+                                                                        '2',
+                                                                    ]
+                                                                ),
+                                                                level_ref=LevelRef(
+                                                                    value='',
+                                                                    ref='naptPoi:8100OPK_V1_STDM-L1'
+                                                                )
+                                                            ),
+                                                            LevelInStructure(
+                                                                id='naptPoi:8100OPK_V1_STDM-S1-3',
+                                                                version='any',
+                                                                floor_label=MultilingualString(
+                                                                    content=[
+                                                                        '3',
+                                                                    ]
+                                                                ),
+                                                                level_ref=LevelRef(
+                                                                    value='',
+                                                                    ref='naptPoi:8100OPK_V1_STDM-L1'
+                                                                )
+                                                            ),
+                                                        ]
+                                                    )
+                                                ),
+                                                SiteStructure(
+                                                    id='naptPoi:8100OPK_V1_STDM-S2',
+                                                    version='any',
+                                                    name=MultilingualString(
+                                                        content=[
+                                                            'West  Access Block',
+                                                        ]
+                                                    ),
+                                                    levels_in_structure=LevelsInStructureRelStructure(
+                                                        level_in_structure=[
+                                                            LevelInStructure(
+                                                                id='naptPoi:8100OPK_V1_STDM-S2-1',
+                                                                version='any',
+                                                                floor_label=MultilingualString(
+                                                                    content=[
+                                                                        '1',
+                                                                    ]
+                                                                ),
+                                                                level_ref=LevelRef(
+                                                                    value='',
+                                                                    ref='naptPoi:8100OPK_V1_STDM-L1'
+                                                                )
+                                                            ),
+                                                            LevelInStructure(
+                                                                id='naptPoi:8100OPK_V1_STDM-S2-2',
+                                                                version='any',
+                                                                floor_label=MultilingualString(
+                                                                    content=[
+                                                                        '2',
+                                                                    ]
+                                                                ),
+                                                                level_ref=LevelRef(
+                                                                    value='',
+                                                                    ref='naptPoi:8100OPK_V1_STDM-L1'
+                                                                )
+                                                            ),
+                                                        ]
+                                                    )
+                                                ),
+                                            ]
                                         )
                                     ),
                                     PointOfInterest(
                                         id='naptPoi:8100OPK_V2_HOCK',
                                         version='any',
                                         name=MultilingualString(
-                                            value='Hockey Centre'
+                                            content=[
+                                                'Hockey Centre',
+                                            ]
                                         ),
                                         short_name=MultilingualString(
-                                            value='Hockey'
+                                            content=[
+                                                'Hockey',
+                                            ]
                                         ),
                                         types=TypeOfZoneRefsRelStructure(
                                             type_of_zone_ref=[
@@ -8641,14 +9361,15 @@ obj = PublicationDelivery(
                                         alternative_names=AlternativeNamesRelStructure(
                                             alternative_name=[
                                                 AlternativeName(
-                                                    id='naptPoi:8100OPK_V2_HOCK',
+                                                    id='naptPoi:8100OPK_V2_HOCK-1',
                                                     name_type=NameTypeEnumeration.TRANSLATION,
                                                     type_of_name='Title',
                                                     name=MultilingualString(
-                                                        value='Centre de Hockey',
-                                                        lang='fr'
-                                                    ),
-                                                    order=1
+                                                        lang='fr',
+                                                        content=[
+                                                            'Centre de Hockey',
+                                                        ]
+                                                    )
                                                 ),
                                             ]
                                         ),
@@ -8663,12 +9384,14 @@ obj = PublicationDelivery(
                                             ref='naptPoi:8100OPK'
                                         ),
                                         entrances=SiteEntrancesRelStructure(
-                                            entrance_ref_or_parking_entrance_ref_or_entrance=[
+                                            parking_entrance_ref_or_entrance_ref_or_entrance=[
                                                 PointOfInterestEntrance(
                                                     id='naptPoi:8100OPK_V2_HOCK_E1',
                                                     version='any',
                                                     name=MultilingualString(
-                                                        value='Hockey Centre Entrance 1'
+                                                        content=[
+                                                            'Hockey Centre Entrance 1',
+                                                        ]
                                                     ),
                                                     types=TypeOfZoneRefsRelStructure(
                                                         type_of_zone_ref=[
@@ -8688,7 +9411,9 @@ obj = PublicationDelivery(
                                                     id='naptPoi:8100OPK_V2_HOCK_E2',
                                                     version='any',
                                                     name=MultilingualString(
-                                                        value='Hockey Centre Entrance 2'
+                                                        content=[
+                                                            'Hockey Centre Entrance 2',
+                                                        ]
                                                     ),
                                                     types=TypeOfZoneRefsRelStructure(
                                                         type_of_zone_ref=[
@@ -8711,10 +9436,14 @@ obj = PublicationDelivery(
                                         id='naptPoi:8100OPK_V3_HAND',
                                         version='any',
                                         name=MultilingualString(
-                                            value='Handball Arena'
+                                            content=[
+                                                'Handball Arena',
+                                            ]
                                         ),
                                         short_name=MultilingualString(
-                                            value='Handball'
+                                            content=[
+                                                'Handball',
+                                            ]
                                         ),
                                         types=TypeOfZoneRefsRelStructure(
                                             type_of_zone_ref=[
@@ -8741,14 +9470,15 @@ obj = PublicationDelivery(
                                         alternative_names=AlternativeNamesRelStructure(
                                             alternative_name=[
                                                 AlternativeName(
-                                                    id='naptPoi:8100OPK_V3_HAND',
+                                                    id='naptPoi:8100OPK_V3_HAND-1',
                                                     name_type=NameTypeEnumeration.TRANSLATION,
                                                     type_of_name='Title',
                                                     name=MultilingualString(
-                                                        value='Centre de Handball',
-                                                        lang='fr'
-                                                    ),
-                                                    order=1
+                                                        lang='fr',
+                                                        content=[
+                                                            'Centre de Handball',
+                                                        ]
+                                                    )
                                                 ),
                                             ]
                                         ),
@@ -8763,12 +9493,14 @@ obj = PublicationDelivery(
                                             ref='naptPoi:8100OPK'
                                         ),
                                         entrances=SiteEntrancesRelStructure(
-                                            entrance_ref_or_parking_entrance_ref_or_entrance=[
+                                            parking_entrance_ref_or_entrance_ref_or_entrance=[
                                                 PointOfInterestEntrance(
                                                     id='naptPoi:8100OPK_V3_HAND_E1',
                                                     version='any',
                                                     name=MultilingualString(
-                                                        value='Handball Arena Entrance 1'
+                                                        content=[
+                                                            'Handball Arena Entrance 1',
+                                                        ]
                                                     ),
                                                     types=TypeOfZoneRefsRelStructure(
                                                         type_of_zone_ref=[
@@ -8791,10 +9523,14 @@ obj = PublicationDelivery(
                                         id='naptPoi:8100OPK_V4_AQUA',
                                         version='any',
                                         name=MultilingualString(
-                                            value='Aquatics Centre'
+                                            content=[
+                                                'Aquatics Centre',
+                                            ]
                                         ),
                                         short_name=MultilingualString(
-                                            value='Aquatics'
+                                            content=[
+                                                'Aquatics',
+                                            ]
                                         ),
                                         types=TypeOfZoneRefsRelStructure(
                                             type_of_zone_ref=[
@@ -8821,14 +9557,15 @@ obj = PublicationDelivery(
                                         alternative_names=AlternativeNamesRelStructure(
                                             alternative_name=[
                                                 AlternativeName(
-                                                    id='naptPoi:8100OPK_V4_AQUA',
+                                                    id='naptPoi:8100OPK_V4_AQUA-1',
                                                     name_type=NameTypeEnumeration.TRANSLATION,
                                                     type_of_name='Title',
                                                     name=MultilingualString(
-                                                        value='Centre Aquatique',
-                                                        lang='fr'
-                                                    ),
-                                                    order=1
+                                                        lang='fr',
+                                                        content=[
+                                                            'Centre Aquatique',
+                                                        ]
+                                                    )
                                                 ),
                                             ]
                                         ),
@@ -8843,12 +9580,14 @@ obj = PublicationDelivery(
                                             ref='naptPoi:8100OPK'
                                         ),
                                         entrances=SiteEntrancesRelStructure(
-                                            entrance_ref_or_parking_entrance_ref_or_entrance=[
+                                            parking_entrance_ref_or_entrance_ref_or_entrance=[
                                                 PointOfInterestEntrance(
                                                     id='naptPoi:8100OPK_V4_AQUA_E1',
                                                     version='any',
                                                     name=MultilingualString(
-                                                        value='Aquatics Centre Entrance 1'
+                                                        content=[
+                                                            'Aquatics Centre Entrance 1',
+                                                        ]
                                                     ),
                                                     types=TypeOfZoneRefsRelStructure(
                                                         type_of_zone_ref=[
@@ -8868,7 +9607,9 @@ obj = PublicationDelivery(
                                                     id='naptPoi:8100OPK_V4_AQUA_E2',
                                                     version='any',
                                                     name=MultilingualString(
-                                                        value='Aquatics Centre Entrance 2'
+                                                        content=[
+                                                            'Aquatics Centre Entrance 2',
+                                                        ]
                                                     ),
                                                     types=TypeOfZoneRefsRelStructure(
                                                         type_of_zone_ref=[
@@ -8891,10 +9632,14 @@ obj = PublicationDelivery(
                                         id='naptPoi:8100OPK_V5_WPOL',
                                         version='any',
                                         name=MultilingualString(
-                                            value='Water Polo Arena'
+                                            content=[
+                                                'Water Polo Arena',
+                                            ]
                                         ),
                                         short_name=MultilingualString(
-                                            value='Water Polo'
+                                            content=[
+                                                'Water Polo',
+                                            ]
                                         ),
                                         types=TypeOfZoneRefsRelStructure(
                                             type_of_zone_ref=[
@@ -8928,12 +9673,14 @@ obj = PublicationDelivery(
                                             ref='naptPoi:8100OPK'
                                         ),
                                         entrances=SiteEntrancesRelStructure(
-                                            entrance_ref_or_parking_entrance_ref_or_entrance=[
+                                            parking_entrance_ref_or_entrance_ref_or_entrance=[
                                                 PointOfInterestEntrance(
                                                     id='naptPoi:8100OPK_V5_WPOL_E1',
                                                     version='any',
                                                     name=MultilingualString(
-                                                        value='Water Polo Arena Entrance 1'
+                                                        content=[
+                                                            'Water Polo Arena Entrance 1',
+                                                        ]
                                                     ),
                                                     types=TypeOfZoneRefsRelStructure(
                                                         type_of_zone_ref=[
@@ -8953,7 +9700,9 @@ obj = PublicationDelivery(
                                                     id='naptPoi:8100OPK_V5_WPOL_E2',
                                                     version='any',
                                                     name=MultilingualString(
-                                                        value='Water Polo Arena Entrance 2'
+                                                        content=[
+                                                            'Water Polo Arena Entrance 2',
+                                                        ]
                                                     ),
                                                     types=TypeOfZoneRefsRelStructure(
                                                         type_of_zone_ref=[
@@ -8976,10 +9725,14 @@ obj = PublicationDelivery(
                                         id='naptPoi:8100OPK_V6_BKTB',
                                         version='any',
                                         name=MultilingualString(
-                                            value='Basketball Arena'
+                                            content=[
+                                                'Basketball Arena',
+                                            ]
                                         ),
                                         short_name=MultilingualString(
-                                            value='Basketball'
+                                            content=[
+                                                'Basketball',
+                                            ]
                                         ),
                                         types=TypeOfZoneRefsRelStructure(
                                             type_of_zone_ref=[
@@ -9014,12 +9767,14 @@ obj = PublicationDelivery(
                                             ref='naptPoi:8100OPK'
                                         ),
                                         entrances=SiteEntrancesRelStructure(
-                                            entrance_ref_or_parking_entrance_ref_or_entrance=[
+                                            parking_entrance_ref_or_entrance_ref_or_entrance=[
                                                 PointOfInterestEntrance(
                                                     id='naptPoi:8100OPK_V6_BKTB_E1',
                                                     version='any',
                                                     name=MultilingualString(
-                                                        value='Basketball A rena Entrance 1'
+                                                        content=[
+                                                            'Basketball A rena Entrance 1',
+                                                        ]
                                                     ),
                                                     types=TypeOfZoneRefsRelStructure(
                                                         type_of_zone_ref=[
@@ -9042,10 +9797,14 @@ obj = PublicationDelivery(
                                         id='naptPoi:8100OPK_V7_VELO',
                                         version='any',
                                         name=MultilingualString(
-                                            value='Velodrome'
+                                            content=[
+                                                'Velodrome',
+                                            ]
                                         ),
                                         short_name=MultilingualString(
-                                            value='Velodrome'
+                                            content=[
+                                                'Velodrome',
+                                            ]
                                         ),
                                         types=TypeOfZoneRefsRelStructure(
                                             type_of_zone_ref=[
@@ -9072,14 +9831,15 @@ obj = PublicationDelivery(
                                         alternative_names=AlternativeNamesRelStructure(
                                             alternative_name=[
                                                 AlternativeName(
-                                                    id='naptPoi:8100OPK_V7_VELO',
+                                                    id='naptPoi:8100OPK_V7_VELO-1',
                                                     name_type=NameTypeEnumeration.TRANSLATION,
                                                     type_of_name='Title',
                                                     name=MultilingualString(
-                                                        value='Vewlodrome',
-                                                        lang='fr'
-                                                    ),
-                                                    order=1
+                                                        lang='fr',
+                                                        content=[
+                                                            'Vewlodrome',
+                                                        ]
+                                                    )
                                                 ),
                                             ]
                                         ),
@@ -9094,12 +9854,14 @@ obj = PublicationDelivery(
                                             ref='naptPoi:8100OPK'
                                         ),
                                         entrances=SiteEntrancesRelStructure(
-                                            entrance_ref_or_parking_entrance_ref_or_entrance=[
+                                            parking_entrance_ref_or_entrance_ref_or_entrance=[
                                                 PointOfInterestEntrance(
                                                     id='naptPoi:8100OPK_V7_VELO_E1',
                                                     version='any',
                                                     name=MultilingualString(
-                                                        value='Velodrome Entrance 1'
+                                                        content=[
+                                                            'Velodrome Entrance 1',
+                                                        ]
                                                     ),
                                                     types=TypeOfZoneRefsRelStructure(
                                                         type_of_zone_ref=[
@@ -9122,10 +9884,14 @@ obj = PublicationDelivery(
                                         id='naptPoi:8100OPK_V8_BMXT',
                                         version='any',
                                         name=MultilingualString(
-                                            value='BMX Track'
+                                            content=[
+                                                'BMX Track',
+                                            ]
                                         ),
                                         short_name=MultilingualString(
-                                            value='BMX'
+                                            content=[
+                                                'BMX',
+                                            ]
                                         ),
                                         types=TypeOfZoneRefsRelStructure(
                                             type_of_zone_ref=[
@@ -9152,14 +9918,15 @@ obj = PublicationDelivery(
                                         alternative_names=AlternativeNamesRelStructure(
                                             alternative_name=[
                                                 AlternativeName(
-                                                    id='naptPoi:8100OPK_V8_BMXT',
+                                                    id='naptPoi:8100OPK_V8_BMXT-1',
                                                     name_type=NameTypeEnumeration.TRANSLATION,
                                                     type_of_name='Title',
                                                     name=MultilingualString(
-                                                        value='Circuit BMX',
-                                                        lang='fr'
-                                                    ),
-                                                    order=1
+                                                        lang='fr',
+                                                        content=[
+                                                            'Circuit BMX',
+                                                        ]
+                                                    )
                                                 ),
                                             ]
                                         ),
@@ -9174,12 +9941,14 @@ obj = PublicationDelivery(
                                             ref='naptPoi:8100OPK'
                                         ),
                                         entrances=SiteEntrancesRelStructure(
-                                            entrance_ref_or_parking_entrance_ref_or_entrance=[
+                                            parking_entrance_ref_or_entrance_ref_or_entrance=[
                                                 PointOfInterestEntrance(
                                                     id='naptPoi:8100OPK_V8_BMXT_E1',
                                                     version='any',
                                                     name=MultilingualString(
-                                                        value='BMX Track Entrance 1'
+                                                        content=[
+                                                            'BMX Track Entrance 1',
+                                                        ]
                                                     ),
                                                     types=TypeOfZoneRefsRelStructure(
                                                         type_of_zone_ref=[
@@ -9193,12 +9962,13 @@ obj = PublicationDelivery(
                                                     check_constraints=CheckConstraintsRelStructure(
                                                         check_constraint_ref_or_check_constraint=[
                                                             CheckConstraint(
-                                                                id='naptPoi:8100OPK_V8_BMXT_E1_C1',
+                                                                id='naptPoi:8100OPK_V8_BMXT_E1_C1-1',
                                                                 version='any',
                                                                 name=MultilingualString(
-                                                                    value='Entrance to BMX gate - incoming'
+                                                                    content=[
+                                                                        'Entrance to BMX gate - incoming',
+                                                                    ]
                                                                 ),
-                                                                order=1,
                                                                 check_direction=CheckDirectionEnumeration.FORWARDS,
                                                                 check_process=CheckProcessTypeEnumeration.INGRESS,
                                                                 access_feature_type=AccessFeatureEnumeration.CONFINED_SPACE,
@@ -9206,7 +9976,7 @@ obj = PublicationDelivery(
                                                                 delays=CheckConstraintDelaysRelStructure(
                                                                     check_constraint_delay_ref_or_check_constraint_delay=[
                                                                         CheckConstraintDelay(
-                                                                            id='naptPoi:8100OPK_V8_BMXT_E1_C1_Del_VB_i',
+                                                                            id='naptPoi:8100OPK_V8_BMXT_E1_C1_Del_VB_i-1',
                                                                             validity_conditions_or_valid_between=[
                                                                                 ValidityConditionsRelStructure(
                                                                                     choice=[
@@ -9219,13 +9989,12 @@ obj = PublicationDelivery(
                                                                                 ),
                                                                             ],
                                                                             version='any',
-                                                                            order=1,
                                                                             minimum_likely_delay=XmlDuration("PT10M"),
                                                                             average_delay=XmlDuration("PT15M"),
                                                                             maximum_likely_delay=XmlDuration("PT25M")
                                                                         ),
                                                                         CheckConstraintDelay(
-                                                                            id='naptPoi:8100OPK_V8_BMXT_E1_C1_Del_VB_o',
+                                                                            id='naptPoi:8100OPK_V8_BMXT_E1_C1_Del_VB_o-99',
                                                                             validity_conditions_or_valid_between=[
                                                                                 ValidityConditionsRelStructure(
                                                                                     choice=[
@@ -9238,13 +10007,12 @@ obj = PublicationDelivery(
                                                                                 ),
                                                                             ],
                                                                             version='any',
-                                                                            order=99,
                                                                             minimum_likely_delay=XmlDuration("PT31M"),
                                                                             average_delay=XmlDuration("PT3M"),
                                                                             maximum_likely_delay=XmlDuration("PT6M")
                                                                         ),
                                                                         CheckConstraintDelay(
-                                                                            id='naptPoi:8100OPK_V8_BMXT_E1_C1_Del_B_i',
+                                                                            id='naptPoi:8100OPK_V8_BMXT_E1_C1_Del_B_i-1',
                                                                             validity_conditions_or_valid_between=[
                                                                                 ValidityConditionsRelStructure(
                                                                                     choice=[
@@ -9257,13 +10025,12 @@ obj = PublicationDelivery(
                                                                                 ),
                                                                             ],
                                                                             version='any',
-                                                                            order=1,
                                                                             minimum_likely_delay=XmlDuration("PT5M"),
                                                                             average_delay=XmlDuration("PT10M"),
                                                                             maximum_likely_delay=XmlDuration("PT20M")
                                                                         ),
                                                                         CheckConstraintDelay(
-                                                                            id='naptPoi:8100OPK_V8_BMXT_E1_C1_Del_B_o',
+                                                                            id='naptPoi:8100OPK_V8_BMXT_E1_C1_Del_B_o-99',
                                                                             validity_conditions_or_valid_between=[
                                                                                 ValidityConditionsRelStructure(
                                                                                     choice=[
@@ -9276,13 +10043,12 @@ obj = PublicationDelivery(
                                                                                 ),
                                                                             ],
                                                                             version='any',
-                                                                            order=99,
                                                                             minimum_likely_delay=XmlDuration("PT3M"),
                                                                             average_delay=XmlDuration("PT3M"),
                                                                             maximum_likely_delay=XmlDuration("PT6M")
                                                                         ),
                                                                         CheckConstraintDelay(
-                                                                            id='naptPoi:8100OPK_V8_BMXT_E1_C1_Del_N_i',
+                                                                            id='naptPoi:8100OPK_V8_BMXT_E1_C1_Del_N_i-1',
                                                                             validity_conditions_or_valid_between=[
                                                                                 ValidityConditionsRelStructure(
                                                                                     choice=[
@@ -9295,13 +10061,12 @@ obj = PublicationDelivery(
                                                                                 ),
                                                                             ],
                                                                             version='any',
-                                                                            order=1,
                                                                             minimum_likely_delay=XmlDuration("PT3M"),
                                                                             average_delay=XmlDuration("PT3M"),
                                                                             maximum_likely_delay=XmlDuration("PT6M")
                                                                         ),
                                                                         CheckConstraintDelay(
-                                                                            id='naptPoi:8100OPK_V8_BMXT_E1_C1_Del_N_o',
+                                                                            id='naptPoi:8100OPK_V8_BMXT_E1_C1_Del_N_o-99',
                                                                             validity_conditions_or_valid_between=[
                                                                                 ValidityConditionsRelStructure(
                                                                                     choice=[
@@ -9314,7 +10079,6 @@ obj = PublicationDelivery(
                                                                                 ),
                                                                             ],
                                                                             version='any',
-                                                                            order=99,
                                                                             minimum_likely_delay=XmlDuration("PT3M"),
                                                                             average_delay=XmlDuration("PT3M"),
                                                                             maximum_likely_delay=XmlDuration("PT6M")
@@ -9323,12 +10087,13 @@ obj = PublicationDelivery(
                                                                 )
                                                             ),
                                                             CheckConstraint(
-                                                                id='naptPoi:8100OPK_V8_BMXT_E1_C2',
+                                                                id='naptPoi:8100OPK_V8_BMXT_E1_C2-1',
                                                                 version='any',
                                                                 name=MultilingualString(
-                                                                    value='Entrance to Security gate - Going Out'
+                                                                    content=[
+                                                                        'Entrance to Security gate - Going Out',
+                                                                    ]
                                                                 ),
-                                                                order=1,
                                                                 check_direction=CheckDirectionEnumeration.BACKWARDS,
                                                                 check_process=CheckProcessTypeEnumeration.EGRESS,
                                                                 access_feature_type=AccessFeatureEnumeration.CONFINED_SPACE,
@@ -9336,7 +10101,7 @@ obj = PublicationDelivery(
                                                                 delays=CheckConstraintDelaysRelStructure(
                                                                     check_constraint_delay_ref_or_check_constraint_delay=[
                                                                         CheckConstraintDelay(
-                                                                            id='naptPoi:8100OPK_V8_BMXT_E1_C2_Del_VB_e',
+                                                                            id='naptPoi:8100OPK_V8_BMXT_E1_C2_Del_VB_e-3',
                                                                             validity_conditions_or_valid_between=[
                                                                                 ValidityConditionsRelStructure(
                                                                                     choice=[
@@ -9349,13 +10114,12 @@ obj = PublicationDelivery(
                                                                                 ),
                                                                             ],
                                                                             version='any',
-                                                                            order=3,
                                                                             minimum_likely_delay=XmlDuration("PT10M"),
                                                                             average_delay=XmlDuration("PT10M"),
                                                                             maximum_likely_delay=XmlDuration("PT20M")
                                                                         ),
                                                                         CheckConstraintDelay(
-                                                                            id='naptPoi:8100OPK_V8_BMXT_E1_C2_Del_VB_o',
+                                                                            id='naptPoi:8100OPK_V8_BMXT_E1_C2_Del_VB_o-99',
                                                                             validity_conditions_or_valid_between=[
                                                                                 ValidityConditionsRelStructure(
                                                                                     choice=[
@@ -9368,13 +10132,12 @@ obj = PublicationDelivery(
                                                                                 ),
                                                                             ],
                                                                             version='any',
-                                                                            order=99,
                                                                             minimum_likely_delay=XmlDuration("PT3M"),
                                                                             average_delay=XmlDuration("PT3M"),
                                                                             maximum_likely_delay=XmlDuration("PT6M")
                                                                         ),
                                                                         CheckConstraintDelay(
-                                                                            id='naptPoi:8100OPK_V8_BMXT_E1_C2_Del_B_e',
+                                                                            id='naptPoi:8100OPK_V8_BMXT_E1_C2_Del_B_e-3',
                                                                             validity_conditions_or_valid_between=[
                                                                                 ValidityConditionsRelStructure(
                                                                                     choice=[
@@ -9387,13 +10150,12 @@ obj = PublicationDelivery(
                                                                                 ),
                                                                             ],
                                                                             version='any',
-                                                                            order=3,
                                                                             minimum_likely_delay=XmlDuration("PT8M"),
                                                                             average_delay=XmlDuration("PT10M"),
                                                                             maximum_likely_delay=XmlDuration("PT20M")
                                                                         ),
                                                                         CheckConstraintDelay(
-                                                                            id='naptPoi:8100OPK_V8_BMXT_E1_C2_Del_B_o',
+                                                                            id='naptPoi:8100OPK_V8_BMXT_E1_C2_Del_B_o-99',
                                                                             validity_conditions_or_valid_between=[
                                                                                 ValidityConditionsRelStructure(
                                                                                     choice=[
@@ -9406,13 +10168,12 @@ obj = PublicationDelivery(
                                                                                 ),
                                                                             ],
                                                                             version='any',
-                                                                            order=99,
                                                                             minimum_likely_delay=XmlDuration("PT3M"),
                                                                             average_delay=XmlDuration("PT3M"),
                                                                             maximum_likely_delay=XmlDuration("PT6M")
                                                                         ),
                                                                         CheckConstraintDelay(
-                                                                            id='naptPoi:8100OPK_V8_BMXT_E1_C2_Del_N_e',
+                                                                            id='naptPoi:8100OPK_V8_BMXT_E1_C2_Del_N_e-3',
                                                                             validity_conditions_or_valid_between=[
                                                                                 ValidityConditionsRelStructure(
                                                                                     choice=[
@@ -9425,13 +10186,12 @@ obj = PublicationDelivery(
                                                                                 ),
                                                                             ],
                                                                             version='any',
-                                                                            order=3,
                                                                             minimum_likely_delay=XmlDuration("PT6M"),
                                                                             average_delay=XmlDuration("PT3M"),
                                                                             maximum_likely_delay=XmlDuration("PT6M")
                                                                         ),
                                                                         CheckConstraintDelay(
-                                                                            id='naptPoi:8100OPK_V8_BMXT_E1_C2_Del_N_o',
+                                                                            id='naptPoi:8100OPK_V8_BMXT_E1_C2_Del_N_o-99',
                                                                             validity_conditions_or_valid_between=[
                                                                                 ValidityConditionsRelStructure(
                                                                                     choice=[
@@ -9444,7 +10204,6 @@ obj = PublicationDelivery(
                                                                                 ),
                                                                             ],
                                                                             version='any',
-                                                                            order=99,
                                                                             minimum_likely_delay=XmlDuration("PT3M"),
                                                                             average_delay=XmlDuration("PT3M"),
                                                                             maximum_likely_delay=XmlDuration("PT6M")
@@ -9466,10 +10225,14 @@ obj = PublicationDelivery(
                                         id='naptPoi:8100OPK_V9_EMAN',
                                         version='any',
                                         name=MultilingualString(
-                                            value='Eton Manor'
+                                            content=[
+                                                'Eton Manor',
+                                            ]
                                         ),
                                         short_name=MultilingualString(
-                                            value='Eton Manor'
+                                            content=[
+                                                'Eton Manor',
+                                            ]
                                         ),
                                         types=TypeOfZoneRefsRelStructure(
                                             type_of_zone_ref=[
@@ -9503,12 +10266,14 @@ obj = PublicationDelivery(
                                             ref='naptPoi:8100OPK'
                                         ),
                                         entrances=SiteEntrancesRelStructure(
-                                            entrance_ref_or_parking_entrance_ref_or_entrance=[
+                                            parking_entrance_ref_or_entrance_ref_or_entrance=[
                                                 PointOfInterestEntrance(
                                                     id='naptPoi:8100OPK_V9_EMAN_E1',
                                                     version='any',
                                                     name=MultilingualString(
-                                                        value='Eton MANor Entrance 1'
+                                                        content=[
+                                                            'Eton MANor Entrance 1',
+                                                        ]
                                                     ),
                                                     types=TypeOfZoneRefsRelStructure(
                                                         type_of_zone_ref=[
@@ -9531,10 +10296,14 @@ obj = PublicationDelivery(
                                         id='naptPoi:8100OPK_V10_PRSC',
                                         version='any',
                                         name=MultilingualString(
-                                            value='Media Centre'
+                                            content=[
+                                                'Media Centre',
+                                            ]
                                         ),
                                         short_name=MultilingualString(
-                                            value='Media Centre'
+                                            content=[
+                                                'Media Centre',
+                                            ]
                                         ),
                                         types=TypeOfZoneRefsRelStructure(
                                             type_of_zone_ref=[
@@ -9569,12 +10338,14 @@ obj = PublicationDelivery(
                                             ref='naptPoi:8100OPK'
                                         ),
                                         entrances=SiteEntrancesRelStructure(
-                                            entrance_ref_or_parking_entrance_ref_or_entrance=[
+                                            parking_entrance_ref_or_entrance_ref_or_entrance=[
                                                 PointOfInterestEntrance(
                                                     id='naptPoi:8100OPK_V10_PRSC_E1',
                                                     version='any',
                                                     name=MultilingualString(
-                                                        value='Media Centre Entrance 1'
+                                                        content=[
+                                                            'Media Centre Entrance 1',
+                                                        ]
                                                     ),
                                                     types=TypeOfZoneRefsRelStructure(
                                                         type_of_zone_ref=[
@@ -9598,7 +10369,9 @@ obj = PublicationDelivery(
                                                     id='naptPoi:8100OPK_V10_PRSC_S1',
                                                     version='any',
                                                     name=MultilingualString(
-                                                        value='Press Centre'
+                                                        content=[
+                                                            'Press Centre',
+                                                        ]
                                                     ),
                                                     centroid=SimplePointVersionStructure(
                                                         location=LocationStructure2(
@@ -9631,7 +10404,9 @@ obj = PublicationDelivery(
                                                     id='naptPoi:8100OPK_V10_PRSC_S2',
                                                     version='any',
                                                     name=MultilingualString(
-                                                        value='Brodcasting Centre'
+                                                        content=[
+                                                            'Brodcasting Centre',
+                                                        ]
                                                     ),
                                                     centroid=SimplePointVersionStructure(
                                                         location=LocationStructure2(
@@ -9667,10 +10442,14 @@ obj = PublicationDelivery(
                                         id='naptPoi:8100OPK_V11_WARM',
                                         version='any',
                                         name=MultilingualString(
-                                            value='Warm up Area'
+                                            content=[
+                                                'Warm up Area',
+                                            ]
                                         ),
                                         short_name=MultilingualString(
-                                            value='Warm up Area'
+                                            content=[
+                                                'Warm up Area',
+                                            ]
                                         ),
                                         types=TypeOfZoneRefsRelStructure(
                                             type_of_zone_ref=[
@@ -9705,6 +10484,50 @@ obj = PublicationDelivery(
                                         )
                                     ),
                                 ]
+                            ),
+                            tariff_zones=TariffZonesInFrameRelStructure(
+                                tariff_zone_dummy=[
+                                    TariffZone(
+                                        id='Zone3',
+                                        version='any',
+                                        short_name=MultilingualString(
+                                            content=[
+                                                'Zone3',
+                                            ]
+                                        )
+                                    ),
+                                    TariffZone(
+                                        id='Zone4',
+                                        version='any',
+                                        short_name=MultilingualString(
+                                            content=[
+                                                'Zone4',
+                                            ]
+                                        )
+                                    ),
+                                ]
+                            ),
+                            groups_of_tariff_zones=GroupsOfTariffZonesInFrameRelStructure(
+                                group_of_tariff_zones=[
+                                    GroupOfTariffZones(
+                                        id='lul_zones',
+                                        version='any',
+                                        members=TariffZoneRefsRelStructure(
+                                            tariff_zone_ref_dummy=[
+                                                TariffZoneRef(
+                                                    value='',
+                                                    version='any',
+                                                    ref='Zone3'
+                                                ),
+                                                TariffZoneRef(
+                                                    value='',
+                                                    version='any',
+                                                    ref='Zone4'
+                                                ),
+                                            ]
+                                        )
+                                    ),
+                                ]
                             )
                         ),
                         ResourceFrame(
@@ -9712,7 +10535,9 @@ obj = PublicationDelivery(
                             created=XmlDateTime(2011, 2, 23, 10, 0, 0, 0, 0),
                             version='001',
                             name=MultilingualString(
-                                value='NaPTAN Types'
+                                content=[
+                                    'NaPTAN Types',
+                                ]
                             ),
                             types_of_value=TypesOfValueInFrameRelStructure(
                                 choice=[
@@ -9720,36 +10545,46 @@ obj = PublicationDelivery(
                                         id='napt:Stop_types',
                                         version='any',
                                         name=MultilingualString(
-                                            value='UK NaPTAN Zone  Types'
+                                            content=[
+                                                'UK NaPTAN Zone  Types',
+                                            ]
                                         ),
-                                        values=TypesOfValueStructure(
+                                        values=TypesOfValueRelStructure(
                                             type_of_value_or_type_of_entity=[
                                                 TypeOfZone(
                                                     id='napt:type_of_zone@GTMU',
                                                     version='any',
                                                     name=MultilingualString(
-                                                        value='Metro Station Stop Area'
+                                                        content=[
+                                                            'Metro Station Stop Area',
+                                                        ]
                                                     )
                                                 ),
                                                 TypeOfZone(
                                                     id='napt:type_of_zone@GRLS',
                                                     version='any',
                                                     name=MultilingualString(
-                                                        value='Rail Station Stop Area'
+                                                        content=[
+                                                            'Rail Station Stop Area',
+                                                        ]
                                                     )
                                                 ),
                                                 TypeOfZone(
                                                     id='napt:type_of_zone@PIE',
                                                     version='any',
                                                     name=MultilingualString(
-                                                        value='Point of Interest Entrance'
+                                                        content=[
+                                                            'Point of Interest Entrance',
+                                                        ]
                                                     )
                                                 ),
                                                 TypeOfZone(
                                                     id='napt:type_of_zone@POI',
                                                     version='any',
                                                     name=MultilingualString(
-                                                        value='Point of Interest'
+                                                        content=[
+                                                            'Point of Interest',
+                                                        ]
                                                     )
                                                 ),
                                             ]
@@ -9759,22 +10594,28 @@ obj = PublicationDelivery(
                                         id='napt:Bus_Stop_types',
                                         version='any',
                                         name=MultilingualString(
-                                            value='NAPTAN Type of Place'
+                                            content=[
+                                                'NAPTAN Type of Place',
+                                            ]
                                         ),
-                                        values=TypesOfValueStructure(
+                                        values=TypesOfValueRelStructure(
                                             type_of_value_or_type_of_entity=[
                                                 TypeOfPlace(
                                                     id='napt:type_of_place@Park',
                                                     version='any',
                                                     name=MultilingualString(
-                                                        value='Park'
+                                                        content=[
+                                                            'Park',
+                                                        ]
                                                     )
                                                 ),
                                                 TypeOfPlace(
                                                     id='napt:type_of_place@Venue',
                                                     version='any',
                                                     name=MultilingualString(
-                                                        value='Park'
+                                                        content=[
+                                                            'Park',
+                                                        ]
                                                     )
                                                 ),
                                             ]

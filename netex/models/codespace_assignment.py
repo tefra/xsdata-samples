@@ -29,3 +29,8 @@ class CodespaceAssignment(CodespaceAssignmentVersionedChildStructure):
             "type": "Ignore",
         },
     )
+    id: str = field(
+        metadata={
+            "type": "Attribute",
+        }
+    )
