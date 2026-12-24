@@ -28,7 +28,7 @@ SUITES = {
     "crossref": "crossref/schema/schemas/crossref5.5.0.xsd",
     "databinding": "databinding/schemas/examples.wsdl",
     "datexii": "datexii/schemas/DATEXII_3_D2Payload.xsd",
-    "ewp": "ewp/schemas/ewp-specs-api-discovery/stable-v5/manifest.xsd",
+    "ewp": "ewp/schemas/ewp-specs-api-discovery/stable-v6/manifest.xsd",
     "generali": "generali/schemas -r --extensions xsd,wsdl",
     "ipxact": "ipxact/schemas/index.xsd",
     "netex": "netex/NeTEx/xsd/NeTEx_publication.xsd",

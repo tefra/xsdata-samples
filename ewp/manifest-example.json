@@ -1,0 +1,149 @@
+{
+  "host": {
+    "admin-email": [
+      {
+        "value": "admin-or-developer@example.com"
+      }
+    ],
+    "admin-provider": {
+      "value": "MUCI (USOS)"
+    },
+    "admin-notes": {
+      "value": "It's not a real manifest. Just an example."
+    },
+    "apis-implemented": {
+      "other_element": [
+        {
+          "qname": "{https://github.com/erasmus-without-paper/ewp-specs-api-discovery/blob/stable-v6/manifest-entry.xsd}discovery",
+          "text": "",
+          "children": [
+            {
+              "qname": "{https://github.com/erasmus-without-paper/ewp-specs-api-discovery/blob/stable-v6/manifest-entry.xsd}url",
+              "text": "https://example.com/manifest.xml",
+              "children": [],
+              "attributes": {}
+            }
+          ],
+          "attributes": {
+            "version": "6.0.0"
+          }
+        },
+        {
+          "qname": "{https://github.com/erasmus-without-paper/ewp-specs-api-echo/blob/stable-v2/manifest-entry.xsd}echo",
+          "text": "",
+          "children": [
+            {
+              "qname": "{https://github.com/erasmus-without-paper/ewp-specs-architecture/blob/stable-v1/common-types.xsd}admin-email",
+              "text": "usually-a-developer@example.com",
+              "children": [],
+              "attributes": {}
+            },
+            {
+              "qname": "{https://github.com/erasmus-without-paper/ewp-specs-architecture/blob/stable-v1/common-types.xsd}admin-email",
+              "text": "some-other-developer@example.com",
+              "children": [],
+              "attributes": {}
+            },
+            {
+              "qname": "{https://github.com/erasmus-without-paper/ewp-specs-architecture/blob/stable-v1/common-types.xsd}admin-notes",
+              "text": "Some notes which might be useful for client developers.",
+              "children": [],
+              "attributes": {}
+            },
+            {
+              "qname": "{https://github.com/erasmus-without-paper/ewp-specs-api-echo/blob/stable-v2/manifest-entry.xsd}http-security",
+              "text": "",
+              "children": [
+                {
+                  "qname": "{https://github.com/erasmus-without-paper/ewp-specs-sec-intro/tree/stable-v2}client-auth-methods",
+                  "text": "",
+                  "children": [
+                    {
+                      "qname": "{https://github.com/erasmus-without-paper/ewp-specs-sec-cliauth-tlscert/tree/stable-v1}tlscert",
+                      "text": "",
+                      "children": [],
+                      "attributes": {
+                        "allows-self-signed": "true"
+                      }
+                    },
+                    {
+                      "qname": "{https://github.com/erasmus-without-paper/ewp-specs-sec-cliauth-httpsig/tree/stable-v1}httpsig",
+                      "text": "",
+                      "children": [],
+                      "attributes": {}
+                    }
+                  ],
+                  "attributes": {}
+                },
+                {
+                  "qname": "{https://github.com/erasmus-without-paper/ewp-specs-sec-intro/tree/stable-v2}server-auth-methods",
+                  "text": "",
+                  "children": [
+                    {
+                      "qname": "{https://github.com/erasmus-without-paper/ewp-specs-sec-srvauth-tlscert/tree/stable-v1}tlscert",
+                      "text": "",
+                      "children": [],
+                      "attributes": {}
+                    },
+                    {
+                      "qname": "{https://github.com/erasmus-without-paper/ewp-specs-sec-srvauth-httpsig/tree/stable-v1}httpsig",
+                      "text": "",
+                      "children": [],
+                      "attributes": {}
+                    }
+                  ],
+                  "attributes": {}
+                }
+              ],
+              "attributes": {}
+            },
+            {
+              "qname": "{https://github.com/erasmus-without-paper/ewp-specs-api-echo/blob/stable-v2/manifest-entry.xsd}url",
+              "text": "https://example.com/ewp/echo",
+              "children": [],
+              "attributes": {}
+            }
+          ],
+          "attributes": {
+            "version": "2.0.0"
+          }
+        }
+      ]
+    },
+    "institutions-covered": {
+      "hei": {
+        "other-id": [
+          {
+            "value": "999572294",
+            "type": "pic"
+          },
+          {
+            "value": "PL WARSZAW01",
+            "type": "erasmus"
+          },
+          {
+            "value": "45834-EPP-1-2014-1-PL-EPPKA3-ECHE",
+            "type": "erasmus-charter"
+          }
+        ],
+        "name": [
+          {
+            "value": "University of Warsaw",
+            "lang": "en"
+          }
+        ],
+        "id": "uw.edu.pl"
+      }
+    },
+    "client-credentials-in-use": {
+      "rsa-public-key": [
+        "MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAkQojIPtX+BYGGC2f1zXrU3ijq5oApW6YA+mSiB3p5pEQRUuvIHKbSKRXQaW/5hORYpWU1GzU2Wq99vykjX9b8GQlM+0xbFP0cILIhjz23R0Q53mKcf2xAzQt2b3f56QOnjUaKbXsuB+ejTLAtQ4DyKYSodCzUFkuUZUw+TK7G9ySMbcVHqrG8qDCw3/7CXkN0Wf9HpSnYP5fwd426fayu6RXGeX5vUuX5BJkjsxoL8Smn7TB31LSFn3LbQLzG4UuxGaGgHWZCMSC35dX2d3z4zcpZxgyN8LNWXCf4g95b20Ljsbnvk1dIUTJtRJJ29zbWXcgXgVl69UKQx8NxXIx6wIDAQAB"
+      ]
+    },
+    "server-credentials-in-use": {
+      "rsa-public-key": [
+        "MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAkQojIPtX+BYGGC2f1zXrU3ijq5oApW6YA+mSiB3p5pEQRUuvIHKbSKRXQaW/5hORYpWU1GzU2Wq99vykjX9b8GQlM+0xbFP0cILIhjz23R0Q53mKcf2xAzQt2b3f56QOnjUaKbXsuB+ejTLAtQ4DyKYSodCzUFkuUZUw+TK7G9ySMbcVHqrG8qDCw3/7CXkN0Wf9HpSnYP5fwd426fayu6RXGeX5vUuX5BJkjsxoL8Smn7TB31LSFn3LbQLzG4UuxGaGgHWZCMSC35dX2d3z4zcpZxgyN8LNWXCf4g95b20Ljsbnvk1dIUTJtRJJ29zbWXcgXgVl69UKQx8NxXIx6wIDAQAB"
+      ]
+    }
+  }
+}
